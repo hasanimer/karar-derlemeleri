@@ -44,10 +44,14 @@ Davalı tedarikçi ve müdür Barhudarov ... tarafından temsil edilen... ... İ
 
 ## İstanbul BAM 15. HD 2021/2492 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/717586400)
+
 Yargıtay HGK'nın 22/05/2013 tarih ve 2012/11-1601 esas, 2013/752 karar sayılı ilamının emsal olduğunu; taraflar arasındaki sözleşmelerin bütünüyle geçersiz kabul edilmeyecek ise de, sözleşmenin tahkim şartı dahil, tek taraflı, kamu düzenine aykırı ve kelepçeleme olarak kabul edilecek hükümlerinin, TBK 21. maddesi uyarınca sözleşmeye yazılmamış sayılması yahut hükümsüz sayılması gerektiğini; sözleşmenin 9. maddesindeki tahkim şartının muğlaklığın ötesinde tahkim şartına müracaat edilebilmesi için sözleşmenin fesh edilmesi yahut işin tamamlanması gibi müvekkili haklarından peşinen feragat etmeye yahut muğlaklık oluşturup hak arama özgürlüğünü engellemeye dair kanunun emredici düzenlemelerine aykırı hükümler ihtiva ettiğinden sözleşmeye yazılmamış sayılması gerektiğini; gerekçeli kararda "tahkim iradesinin hiç bir duraksamaya neden olmayacak şekilde açık ve kesin olması gerektiğine" işaret edilmekle birlikte, bu koşulun somut olayda gerçekleşmediği, davalı tarafın sözleşmeye koyduğu tek taraflı tahkim düzenlemesi ile taraflar arasındaki hukuki uyuşmazlığı çözümlemeye yönelik alternatif bir çözüm yolu oluşturmak düşüncesi ile değil, muğlaklık oluşturup, müvekkili peşinen bazı haklardan
 feragat ettirip, kendisi lehine uyuşmazlığı çözümsüz kılmaya yönelik bir hükmü sözleşmeye koymasının anlaşılamadığını; bu sebeple mahkemenin öncelikli olarak TBK 20 vd... hükümlerine göre, tahkim itirazına dayanak olan sözleşme hükmünü hükümsüz yahut sözleşmeye yazılmamış sayılmasına karar vererek yargılamanın esasına girmesi gerektiğini;
 
 ## İstanbul BAM 18. HD 2021/2047 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/697268200)
 
 …
 
@@ -60,6 +64,8 @@ A.Ş. ile Agency Friends arasında 12/06/2012 tarihinde yapılan Aracılık/Acen
 H Ü K Ü M: Gerekçesi yukarıda açıklandığı üzere ; 1.Davacının istinaf istemiyle davalının istinaf isteminin 6100 sayılı HMK'nın 353/1-b-1 maddesi uyarınca, istinaf konusu ilk derece mahkemesi kararının usul ve yasaya uygun olması nedeniyle ayrı ayrı ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2021/1140 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/677653500)
 
 Davacı vekili dava dilekçesi ile, müvekkili ile davalı arasında ticari olarak metal satın alınmasına ilişkin bir mutabakat sağlandığını, mutabakat doğrultusunda müvekkili şirketin toplamda 90.100,22 Amerikan Doları tutarı karşılığında davalıdan metal satın alacağını, söz konusu metal alımı için davalı tarafından düzenlenen proforma faturaya istinaden %90'a tekabül eden 81.090,20 Amerikan Doları tutarında bir avans ödemesi gerçekleştiğini, ancak yüklemenin dokuz ayı aşkın bir süre geçmesine rağmen bir türlü gerçekleşmediğini, davalı tarafından her seferinde farklı bahaneler sunulduğunu, güvenini yitiren müvekkilinin derhal avans ödemesinin iadesini talep etmişse de davalı tarafından ödemenin iadesi için herhangi bir adım atılmadığını, 09/02/2018 tarihinde Üsküdar 9. Noterliği'nin ... yevmiye numarası ile davalıya ihtar gönderildiğini, alacağın tahsili için son çare olarak da İstanbul 11. İcra Müdürlüğü'nün ... E.sayılı dosyası ile takip başlatıldığını, davalının yetki itirazı üzerine dosyanın İstanbul Anadolu 18. İcra Müdürlüğü'ne gönderilerek ...
 E. sayılı dosya numarası ile yeni bir ödeme emri çıkarıldığını, davalının haksız ve kötü niyetli olarak icra takibine itirazı ile takibin durduğunu, davalının borca, faize ve fer'ilere itirazının iptali ile takibin devamına, alacağın %20'sinden az olmamak üzere icra inkar tazminatına mahkum edilmesine, davalının borcun tahsili amacıyla tüm alacak ve mal varlıklarıyla birlikte doğrudan sorumlu tutulmasına, yargılama gideri ile vekalet ücretinin karşı tarafa yükletilmesine karar verilmesini talep etmiştir.Davalı vekili cevap dilekçesi ile, müvekkili ile davacı arasında sözleşmeler bulunmaktaysada bu sözleşmelerin metal alım satımına ilişkin olmadığını, davacı şirketin göstermiş olduğu merkez adresinin Türkiye Cumhuriyeti sınırları içerisinde olmadığını, Hindistan Cumhuriyeti sınırları içerisinde olduğunu, bu sebeple yabancılık unsurunun oluştuğunu, icra dairesi tarafından haksız ve hukuka aykırı biçimde teminat yatırılmasına ilişkin bir karar alınmadığını ve usule aykırı şekilde takibin teminata ilişkin karar alınmadan devam ettirildiğini, açılan davanın devamı için uygun bir teminat belirlenmesini, davacının bu teminatı yatırmadığı takdirde davanın usulden reddini talep ettiklerini,
@@ -75,6 +81,8 @@ Tahkim masrafları, tahkim teşkilatı tarafından aksine bir karar verilmedikç
 A-Davacının istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 43. HD 2021/664 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/666015300)
 
 DAVA: Davacı vekili dava dilekçesinde özetle; taraflar arasında 2017 yılında bayilik sözleşmesi imzalandığını, sözleşme içeriği ürünlerin tüm bölgeler dahilinde münhasır olmayan satış hakkının müvekkili firmaya verildiğini, müvekkili firmanın taraflar arasındaki sözleşmenin davacı tarafından sebep gösterilmeksizin ve sözleşmedeki süreye aykırı olarak fesih edildiği 01/08/2018 tarihine kadar sözleşme gereğince yükümlü olduğu tüm edimleri yerine getirdiğini, davalının sözleşme gereği edimini yerine getirmediğini bildirdiğinden bahisle 45.929,94 Euro' nun sözleşme fesih tarihi olan 01/08/2018 tarihinden itibaren yabancı paraya uygulanan en yüksek mevduat faizi ile birlikte fiili ödeme tarihindeki Türk lirası karşılığının davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
 

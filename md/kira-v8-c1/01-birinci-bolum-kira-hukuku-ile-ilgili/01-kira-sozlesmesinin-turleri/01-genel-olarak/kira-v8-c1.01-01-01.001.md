@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2024/320 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1055700500)
+
 2\. 6098 sayılı Kanun'un 299 uncu maddesinde "Kira sözleşmesi, kiraya verenin bir şeyin kullanılmasını veya kullanmayla birlikte ondan yararlanılmasını kiracıya bırakmayı, kiracının da buna karşılık kararlaştırılan kira bedelini ödemeyi üstlendiği sözleşmedir" şeklinde tanımlanmış; Türk Hukuk Lûgatı'nda da bu tanım tekrarlanarak karşılıklı edimleri içeren bir sözleşme olduğuna değinilmiştir (Türk Hukuk Lûgatı: Türk Hukuk Kurumu, Ankara 2021, C.1, s. 694).
 
 … 2. Yargıtay 3. Hukuk Dairesinin yukarıda tarih ve sayısı belirtilen kararıyla;
@@ -30,6 +32,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 Bu durumda, 11/02/2016 tarihli protokolün kira sözleşmesi, davalılar ... ve ...'in bu sözleşme gereği kiracı olduğu göz önünde bulundurularak sonucuna göre bir karar verilmesi gerekirken, yazılı şekilde karar verilmesi doğru görülmemiş, bozmayı gerektirmiştir. …
 
 ## Yargıtay HGK 2022/352 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/774147100)
 
 … 29. Kira sözleşmesi kiraya verenin bir şeyin kullanılmasını veya kullanılmasıyla birlikte ondan yararlanılmasını kiracıya bırakmayı, kiracının da buna karşılık kararlaştırılan kira bedelini ödemeyi üstlendiği sözleşmedir. Mülga Borçlar Kanunu’nun 248. maddesinde yer alan (TBK m. 299) “Adi icar, bir akittirki mucir onunla, müstecire ücret mukabilinde bir şeyin kullanılmasını terk etmeği iltizam eder” şeklindeki tanımdan da anlaşılacağı üzere kira sözleşmesi karşılıklı edimleri içeren bir sözleşmedir.
 
@@ -43,6 +47,8 @@ Bu durumda, 11/02/2016 tarihli protokolün kira sözleşmesi, davalılar ... ve 
 
 ## Yargıtay HGK 2020/713 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/638147900)
+
 … 17. Kira sözleşmesi ise TBK’nın 299. maddesinde, kiraya verenin bir şeyin kullanılmasını veya kullanmayla birlikte ondan yararlanılmasını kiracıya bırakmayı, kiracının da buna karşılık kararlaştırılan kira bedelini ödemeyi üstlendiği sözleşme şeklinde tanımlanmıştır.
 
 18\. Kira sözleşmesi, tam iki tarafa borç yükleyen rızaî bir sözleşme olup, kira sözleşmesinin meydana gelmesi için kiraya veren ile kiracının sözleşmenin esaslı noktaları üzerinde anlaşmaları, irade beyanlarının karşılıklı ve birbirine uygun olması gerekir. Sözleşmede bir şeyin kullanılmasını devretmeyi üstlenen kişiye kiraya veren, buna karşılık bir bedel ödemeyi üstlenen kişiye de kiracı denir. Kiraya veren, kiralanan şeyin maliki olabileceği gibi o şey üzerinde sınırlı bir aynî hak sahibi veya kiracı da olabilir. 6100 sayılı HMK'nın 4. maddesinde; “...kira ilişkisinden doğan alacak davalarında değerine bakılmaksızın” sulh hukuk mahkemelerinin görevli olduğu düzenlenmiştir.
@@ -52,6 +58,8 @@ Bu durumda, 11/02/2016 tarihli protokolün kira sözleşmesi, davalılar ... ve 
 20\. Ayrıca medeni usul hukuku alanında doğru ve adil bir yargılama için bazı temel ilkeler kabul edilmiştir. …
 
 ## Yargıtay HGK 2020/712 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/620783700)
 
 … 17. Kira sözleşmesi ise TBK’nın 299. maddesinde, kiraya verenin bir şeyin kullanılmasını veya kullanmayla birlikte ondan yararlanılmasını kiracıya bırakmayı, kiracının da buna karşılık kararlaştırılan kira bedelini ödemeyi üstlendiği sözleşme şeklinde tanımlanmıştır.
 
@@ -69,6 +77,8 @@ TBK'nun 299. maddesine göre Kira Sözleşmesi kiraya verenin bir şeyin kullan�
 
 ## Yargıtay 3. HD 2024/3105 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1095364000)
+
 … 1. 6098 sayılı Kanun'un 299 uncu maddesinde, “Kira sözleşmesi, kiraya verenin bir şeyin kullanılmasını veya kullanmayla birlikte ondan yararlanılmasını kiracıya bırakmayı, kiracının da buna karşılık kararlaştırılan kira bedelini ödemeyi üstlendiği sözleşmedir.”, aynı Kanun'un 310 uncu maddesinde, "Sözleşmenin kurulmasından sonra kiralanan herhangi bir sebeple el değiştirirse, yeni malik kira sözleşmesinin tarafı olur." düzenlemeleri bulunmakta olup, söz konusu kanun maddesi uyarınca, davalı yeni malik sözleşmenin tarafı olmuştur.
 
 2\. Geçerli olan bir kira sözleşmesi ya tarafların birbirine uygun fesih bildirimi ile ya mahkeme kararı ile ya da kiralananın yok olması ile sona erer.
@@ -77,14 +87,20 @@ TBK'nun 299. maddesine göre Kira Sözleşmesi kiraya verenin bir şeyin kullan�
 
 ## Yargıtay 3. HD 2019/7562 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/546873800)
+
 Kira sözleşmesi 6098 sayılı Türk Borçlar Kanununun 299 ve devam eden maddelerinde düzenlemiş olup, 299. maddesinde kira sözleşmesinin tanımı "Kira sözleşmesi, kiraya verenin bir şeyin kullanılmasını veya kullanmayla birlikte ondan yararlanılmasını kiracıya bırakmayı, kiracının da buna karşılık kararlaştırılan kira bedelini ödemeyi üstlendiği sözleşmedir." olarak yapılmıştır. Kira sözleşmesi, tarafların serbest iradelerinin birleşmesi ile hukuki sonuç doğuran, iki tarafa borç yükleyen rızai bir sözleşmedir. Kira sözleşmesi karşılıklı borç ilişkisi doğurur, bu borç şahsi borç ilişkisi olup ancak sözleşmenin tarafları için hüküm ifade eder. Kira ilişkisinin devri 6098 sayılı Kanunun 323. maddesinde düzenlenmiş olup, kiracının kira ilişkisini başkasına devredebilmesi kiraya verenin yazılı iznine tabi tutulmuştur. Bu durumda kira ilişkisini devralan kişi kiracı olacaktır. Yani kira sözleşmesinin devri için kiraya veren, kiracı ve devir alan kişinin kiracılık ilişkisinin devri konusunda anlaşması gerekmektedir.
 Kanunda bahsedilen yasal düzenlemenin yanında, 01/01/2013 tarihli kira sözleşmesinin 10. madesinde, Belediyenin yazılı izni olmaksızın kiracının kiralananı devredemeyeceği kararlaştırılmıştır. Somut olayda, kiraya veren ve kiracının rızası olmadığından kira ilişkisinin rızai devri söz konusu değildir. Uyuşmazlık kiraya veren ve kiracının izni olmadan, kiracının, kiralama ve kullanım haklarına haciz konulması ve satılması halinde alıcının kiracı sıfatına sahip olup olmayacağı ve davacı kiracının, kiracılık sıfatının sona erip ermediği konusundadır. …
 
 ## Yargıtay 3. HD 2019/3000 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/515637200)
+
 6098 sayılı Türk Borçlar Kanunu’nun 299. maddesinde “Kira sözleşmesi, kiraya verenin bir şeyin kullanılmasını veya kullanmayla birlikte ondan yararlanılmasını kiracıya bırakmayı, kiracının da buna karşılık kararlaştırılan kira bedelini ödemeyi üstlendiği sözleşmedir” düzenlemesi mevcuttur. Bu itibarla kiracı, yararlanmanın karşılığı kiraya verene bir bedel ödeyecektir. Kira sözleşmesinin tarafı olan kiraya verenin mutlaka malik olması gerekmez. Diğer bir anlatım ile kira sözleşmeleri şahsi hak doğuran sözleşmelerden olduğundan kiraya verenin malik olmasına gerek yoktur. Davacı kiraya veren olarak sözleşmenin tarafı olup, hak ve yetkilerini sözleşmeden almaktadır.
 
 ## Yargıtay 3. HD 2019/2365 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/497748800)
 
 Davacı, davalı ile aralarında 27.05.2010 başlangıç tarihli beş yıl süreli kira sözleşmesi bulunduğunu, kira sözleşmesi kapsamının fabrika binası, makine ve demirbaşlara ilişkin olduğunu, sözleşmeye uygun olarak yükümlülükler yerine getirildiği halde davalı ve onun yetkilendirildiği kişiler tarafından üretim faaliyeti, ürün sevkiyatı ile taşınmazın kullanımını engeller şekilde işlem ve eylemlerde bulunulduğunu, özellikle 22.12.2012 tarihinde sonra kullanımı engeller faaliyetlerin yoğunlaştığını, fabrika binasının kapısı kapatılarak ürün sevkiyatına engel olunduğunu, devamında fabrika binasındaki " ..." logolu bayrak ve tabelaların kaldırılması girişiminde bulunulduğunu, çalışanlar tehdit edilerek makinelerin zorla kapattırıldığını, suların ve elektriklerin kesilerek üretime fiilen engel olunduğunu, olaylara ilişkin jandarma karakolunda tutanaklar bulunduğunu, 27.12.2012 ve 02.01.2013 tarihli ihtarlar ile kullanım hakkının engellenmesine yönelik fiillere son verilmesi ihtar edilmiş ise de haksız ve hukuka aykırı eylemlerin dava tarihi itibariyle de devam ettiğini belirterek taraflar arasındaki geçerli bir kira ilişkisinin varlığının tespiti, kullanım hakkına yönelik haksız
 müdahalenin menine karar verilmesini istemiştir. …
@@ -97,14 +113,20 @@ SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle davalının ( birleşen 
 
 ## Yargıtay 3. HD 2019/1197 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/485546800)
+
 2-) 6098 sayılı Türk Borçlar Kanunu’nun 299. maddesinde “Kira sözleşmesi, kiraya verenin bir şeyin kullanılmasını veya kullanmayla birlikte ondan yararlanılmasını kiracıya bırakmayı, kiracının da buna karşılık kararlaştırılan kira bedelini ödemeyi üstlendiği sözleşmedir” düzenlemesi mevcuttur. Bu itibarla kiracı, yararlanmanın karşılığı kiraya verene bir bedel ödeyecektir. Kira sözleşmesinin tarafı olan kiraya verenin mutlaka malik olması gerekmez. Diğer bir anlatım ile kira sözleşmeleri şahsi hak doğuran sözleşmelerden olduğundan kiraya verenin malik olmasına gerek yoktur. Davalı kiraya veren olarak sözleşmenin tarafı olup , hak ve yetkilerini sözleşmeden almaktadır.
 
 ## Yargıtay 20. HD 2017/5625 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/352649900)
 
 … Uyuşmazlık konusu sözleşmenin kira sözleşmesi niteliğinde olup olmadığı hususu ihtilaflı olduğundan Mahkememizin görevli olup olmadığı sözleşme hakkında yapılacak değerlendirme sonunda ortaya çıkacaktır. TBK'nın 299. maddesine göre "Kira sözleşmesi, kiraya verenin bir şeyin kullanılmasını veya kullanmayla birlikte ondan yararlanılmasını kiracıya bırakmayı, kiracının da buna karşılık kararlaştırılan kira bedelini ödemeyi üstlendiği sözleşmedir." Maddeden anlaşılacağı üzere kiralanan şey bu sözleşme ile birlikte kiracıya teslim edilecek, teslimden sonra kiracı bir bedel karşılığında ondan yararlanacaktır. Taraflar arasındaki sözleşmenin 2. maddesine göre davacı davalının ... şehir içi ulaşımını karşılamayı taahhüt etmektedir. Aracın davalıya teslimi sözkonusu değildir. Davacı aracı kendisi kullanacak ya da nitelikleri belirlenen ve yeterli personel tarafından servis hizmeti verilecek, çalıştırılacak personelin iş yasalarından kaynaklanabilecek tüm sorumluluklarını araç sahibi davacı üstlenecektir. Bu koşullardan anlaşılacağı şekilde kira sözleşmesinin yasada öngörülen koşullarının bu sözleşme bakımından gerçekleşmediği ortadadır.
 Sadece sözleşme başlığında "kira sözleşmesi" ifadesinin yazılması kira sözleşmesi olması için yeterli değildir. İçeriğinin de yasada belirlenen niteliklere uygun olması gerekir. Diğer yandan, bir kısım tarafların sözleşme damga vergisinin yüksek, kira sözleşmesine ait damga vergisinin daha düşük olması nedeniyle sözleşme başlığını kira sözleşmesi olarak belirleyebildikleri gerekçesiyle görevsizlik kararı vermiş, temyiz edilmeksizin kesinleşmiştir.
 
 ## Yargıtay 6. HD 2015/3689 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/147946400)
 
 … 6098 sayılı Türk Borçlar Kanun'unun 299. maddesinde; "kira sözleşmesi, kiraya verenin birşeyin kullanılmasını veya kullanmayla birlikte ondan yararlanılmasını kiracıya bırakmayı, kiracının da buna karşılık kararlaştırılan kira bedelini ödemeyi üstlendiği sözleşmedir." şeklinde tanımlanmıştır. Bu tanımlamaya göre otoparkın davalı tarafından kullanılması karşılığında bir ücret ödenmeyeceği kararlaştırıldığından taraflar arasındaki sözleşmenin kira sözleşmesi olduğundan bahsedilemez.
 
@@ -112,16 +134,22 @@ Sadece sözleşme başlığında "kira sözleşmesi" ifadesinin yazılması kira
 
 ## Yargıtay 9. HD 2014/31296 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/100640500)
+
 … Kira sözleşmesi ise 6098 sayılı TBK.’un 299. Maddesinde tanımlanmıştır. Buna göre “Kira sözleşmesi, kiraya verenin bir şeyin kullanılmasını veya kullanmayla birlikte ondan yararlanılmasını kiracıya bırakmayı, kiracının da buna karşılık kararlaştırılan kira bedelini ödemeyi üstlendiği sözleşmedir”. Kira sözleşmesi, sadece sözleşme konusu şeyin geçici bir süre için karşı tarafa kullanma ve yararlanma hakkını devir borcunu doğurur. Bu kullanma üzerine kiracı bağımsızca kullanma ve yararlanma hakkını kullanır. Kiracı serbest değil ve bağımsızca yararlanma hakkını kullanmıyor ise kira sözleşmesinden sözedilemez.
 
 Dosya içeriğine ve tanık anlatımlarına göre davalının kuaför olarak işlettiği işyeri içinde bulunan mutfak kısmında gelen müşterilere içecek ikramı davacı tarafından sağlanmaktadır. Kira sözleşmesi sunulmamış olup, davacının kiralamadan dolayı kiraladığı yeri bağımsız olarak çalıştırmadığı, davalının müşterilerine hizmet için talimatı altına hareket ederek çalıştığı, kira ilişkisinin unsurlarının bulunmadığı, davacının bağımlı olarak çalıştığı ve arada iş ilişkisi bulunduğu anlaşılmaktadır. …
 
 ## Yargıtay 6. HD 2014/13661 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/97451700)
+
 6098 Sayılı Türk Borçlar Kanunu'nun 299. maddesi gereğince kira sözleşmesi, kiraya verenin bir şeyin kullanılmasını veya kullanmayla birlikte ondan yararlanılmasını kiracıya bırakmayı, kiracının da buna karşılık kararlaştırılan kira bedelini ödemeyi üstlendiği sözleşmedir. Petrol arama ve üretme işi ile iştigal eden davacı şirket de, çalışmaları kapsamında ihtiyaç duyduğu mera nitelikli parsel taşınmazın bir bölümünün tahsis amacının değiştirilerek kiralanması konusunda başvuruda bulunmuştur. Diyarbakır Valiliği'nin 03.02.2011 ve 29.01.2013 tarihli olurları ile de, Diyarbakır İl Tarım Müdürlüğü ve Mera Komisyonu ile akdedilen sözleşmelerle yirmi yıllık ot geliri bedeli ve geri dönüşüm teminatı karşılığında parselin sözleşmelerde belirtilen kısımları davacıya tahsis edilmiştir. Her ne kadar sözleşme “eski vasıf ve kapasitesine getirilmesi sözleşmesi” başlığını taşısa da, sözleşmeler bir kira sözleşmesinde bulunması gereken tüm unsurları taşımaktadır. Sözleşmede kira parası ve kiralanan taşınmazın eski hale getirilmesi bedeli açıkça belirtilmiştir. Sözleşmenin Mera Kanunu ve Mera Yönetmeliği'na aykırı bir yönü bulunmamaktadır.
 Kaldı ki, dava kira sözleşmesinin iptaline ilişkin olmayıp, sözleşmenin kira sözleşmesi olup olmadığının ve geçerli olup olmadığının tartışılmasının yeri işbu dava kapsamı değildir. Davacı işbu dava ile, sözleşmelerle kendisine tahsis edilen taşınmaza davalının yaptığı müdahalenin önlenmesini ve taşınmazdaki kiracılık sıfatının tespitini istemektedir. …
 
 ## Yargıtay 6. HD 2013/14690 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/532750700)
 
 … 6098 Sayılı Türk Borçlar Kanun'unun 299.maddesinde "kira sözleşmesi, kiraya verenin bir şeyin kullanılmasını veya kullanmayla birlikte ondan yararlanılmasını kiracıya bırakmayı, kiracının da buna karşılık kararlaştırılan kira bedelini ödemeyi üstlendiği sözleşmedir" şeklinde tanımlanmıştır. Kural olarak kira sözleşmesi şekle bağlı değildir. Sözlü olarak yapılabileceği gibi yazılı olarak da yapılabilir. Kira sözleşmesinden kaynaklanan uyuşmazlıklarda, kira ilişkisi ve kira miktarı kiraya veren, ödeme savunması ise kiracı tarafından ispatlanmalıdır.
 
@@ -132,14 +160,20 @@ Hüküm bu nedenle bozulmalıdır. …
 
 ## Yargıtay 6. HD 2013/8583 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/539101300)
+
 Taraflar arasında 13.12.2006 tarihli araç kiralama sözleşmesi olduğu hususunda uyuşmazlık bulunmamaktadır. İbraz edilen kira sözleşmesinde kira sözleşmesinin başlangıcı, araçların teslim tarihi, kira bedeli, ödeme günü belirlenmemiştir.Sözleşmede bahsedilen Ek Protokol ise taraflarca sunulmamıştır. Mahkemece davacının ticari defterleri usulüne uygun tutulmadığından davalının ticari defterlerine göre sonuca gidilmişse de yeterli araştırma yapılmadığı görülmektedir.6098 sayılı Türk Borçlar Kanun'unun 299. maddesinde; "kira sözleşmesi, kiraya verenin birşeyin kullanılmasını veya kullanmayla birlikte ondan yararlanılmasını kiracıya bırakmayı, kiracının da buna karşılık kararlaştırılan kira bedelini ödemeyi üstlendiği sözleşmedir." şeklinde tanımlanmıştır. Kural olarak kira sözleşmesi şekle bağlı değildir. Sözlü olarak yapılabileceği gibi yazılı olarak da yapılabilir. Kira sözleşmesinin yazılı olması zorunluluğu bulunmadığından, kira ilişkisinin varlığı ve koşullarının ispatı önem kazanmaktadır. Kira sözleşmesinden kaynaklanan uyuşmazlıklarda, kira ilişkisi ve kira miktarını kiraya veren ödeme savunmasının ise kiracı tarafından ispatlanması gerekir.
 Mahkemece öncelikle davacıya alacağın hangi aylar kira bedeline ilişkin olduğu açıklatılarak, aylık kira bedeli ve ödeme şekline ilişkin davacı delilleri sorulup davacı kiraya verenin alacağı belirlendikten sonra alacağın ödendiğini ispat yükünün davalı kiracıda olduğu gözetilerek davalı kiracının da bu yöndeki delilleri sorulup tarafların tüm delilleri toplanarak sonucuna göre bir karar verilmesi gerekirken eksik araştırmayla yazılı şekilde karar verilmesi doğru olmamıştır.
 
 ## Yargıtay 6. HD 2013/8277 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/549559900)
+
 6098 Sayılı Türk Borçlar Kanun'unun 299.maddesinde "kira sözleşmesi, kiraya verenin bir şeyin kullanılmasını veya kullanmayla birlikte ondan yararlanılmasını kiracıya bırakmayı, kiracının da buna karşılık kararlaştırılan kira bedelini ödemeyi üstlendiği sözleşmedir" şeklinde tanımlanmıştır. Kural olarak kira sözleşmesi şekle bağlı değildir. Sözlü olarak yapılabileceği gibi yazılı olarak da yapılabilir. Kira sözleşmesinden kaynaklanan uyuşmazlıklarda, kira ilişkisi ve kira miktarının kiraya veren, ödeme savunmasının ise kiracı tarafından ispatlanması gerekir.
 
 ## Yargıtay 6. HD 2013/3920 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/550963500)
 
 … 6098 sayılı TBK.nun 299. maddesinde; "kira sözleşmesi, kiraya verenin birşeyin kullanılmasını veya kullanmayla birlikte ondan yararlanılmasını kiracıya bırakmayı, kiracının da buna karşılık kararlaştırılan kira bedelini ödemeyi üstlendiği sözleşmedir." şeklinde tanımlanmıştır. Kural olarak kira sözleşmesi şekle bağlı değildir. Sözlü olarak yapılabileceği gibi yazılı olarak da yapılabilir. Kira sözleşmesinin yazılı olması zorunluluğu bulunmadığından, kira ilişkisinin varlığının ispatı önem kazanmaktadır.
 
@@ -151,20 +185,28 @@ Görev hususu kamu düzenine ilişkin olup, yargılamanın her aşamasında haki
 
 ## İstanbul BAM 37. HD 2025/934 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1127725200)
+
 … 6100 sayılı HMK'nın 4/I-a maddesinde kiralanan taşınmazların, 9/6/1932 tarihli ve 2004 sayılı İcra ve İflas Kanununa göre ilâmsız icra yoluyla tahliyesine ilişkin hükümler ayrık olmak üzere, kira ilişkisinden doğan alacak davaları da dâhil olmak üzere tüm uyuşmazlıkları konu alan davalar ile bu davalara karşı açılan davalara, konuları ve değerlerine bakılmaksızın sulh hukuk mahkemelerinde bakılacağı hükmüne yer verilmiştir. Bk 299. maddesi "Kira sözleşmesi, kiraya verenin bir şeyin kullanılmasını veya kullanmayla birlikte ondan yararlanılmasını kiracıya bırakmayı, kiracının da buna karşılık kararlaştırılan kira bedelini ödemeyi üstlendiği sözleşmedir." hükmünü amirdir. Karma nitelikli sözleşmelerde, karma niteliğinin bir sonucu olarak da taraflar arasında bir uyuşmazlık doğması halinde, bu karma sözleşmeyi oluşturan unsurların ait olduğu sözleşme tiplerine ilişkin hükümlerinin kıyasen uygulanacağı kabul edilmektedir. Taraflar arasındaki sözleşmenin konusu, mutfak alanlarından üye tarafından yararlanılması ve BM Hizmetleri ile ilgili olarak taraflar'ın karşılıklı hak ve yükümlülüklerine ilişkindir.
 İddianın ileri sürülüş biçimine göre, uyuşmazlık alt kiracılık ilişkisinin süresinden önce feshi nedeniyle tazminat isteminden kaynaklanmakta olup, uyuşmazlığın. sözleşmeye karma sözleşme hüviyetini kazandıran hükümlerinden ziyade sözleşmenin kiraya ilişkin hükümleri ile kira hukukuna göre çözümlenecek olduğuna göre davaya bakmak görevi münhasır görevli sulh hukuk mahkemesine ait bulunmaktadır.
 
 ## Adana BAM 9. HD 2024/2182 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1105032600)
 
 6098 Sayılı Türk Borçlar Kanunu'nun 299. Maddesinde; "Kira sözleşmesi, kiraya verenin bir şeyin kullanılmasını veya kullanmayla birlikte ondan yararlanılmasını kiracıya bırakmayı, kiracının da buna karşılık kararlaştırılan kira bedelini ödemeyi üstlendiği sözleşmedir." düzenlemesine yer verilmiş olup, bu düzenleme karşısında taraflar arasında kira ilişkisinden sözedebilmek için bir şeyin kullanılmasının veya ondan yararlanılmasının kiracıya bırakılması, kiralanan demirbaşların işletme ruhsatı ile birlikte kiraya verilmesi gerekmektedir. Somut olayımızda takip konusu faturalar incelendiğinde, davacının araç kiralama bedeli ve işçilik tutarının da talep edildiği, söz konusu aracın işletme ruhsatı ile birlikte davalıya bırakılmadığı, işçilik ücretinin de talep edildiği anlaşılmakla taraflar arasında kira ilişkisinden söz etmek mümkün değildir.
 Tarafların tacir oldukları, aralarındaki hukuki ilişkinin tacirler arası hizmet ilişkisi kapsamında değerlendirilmesi gerektiği, uyuşmazlığın her iki tarafın ticari işletmesiyle ilgili hususlardan doğduğu, dolayısıyla uyuşmazlığın çözümünde 6102 Sayılı Türk Ticaret Kanunu'nun 4. ve 5. maddeleri uyarınca Ticaret Mahkemesi'nin görevli olduğu, bu nedenlerle ilk derece mahkemesince yetki itirazı kabul edilerek İstanbul(Çağlayan) Asliye Ticaret Mahkemesinin görevli olduğuna karar verilmesinin usul ve yasaya uygun olduğu, davalı vekilinin aksi yöndeki istinaf sebeplerinin ise yerinde olmadığı anlaşılmaktadır.
 
 ## İstanbul BAM 45. HD 2024/1063 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1065058200)
+
 … İstinaf dilekçesinde ayrıca reklamların çeşitli mecralarda yayınlanmasının bir anlamda kira ilişkisine işaret ettiği ileri sürülmüştür. Genel olarak kira sözleşmesi TBK'nın 299.maddesinde "Kira sözleşmesi, kiraya verenin bir şeyin kullanılmasını veya kullanmayla birlikte ondan yararlanılmasını kiracıya bırakmayı, kiracının da buna karşılık kararlaştırılan kira bedelini ödemeyi üstlendiği sözleşme" şeklinde tanımlanmıştır. Somut olayda ise, reklamların yayınlandığı alanlar davalıya kiralanmamıştır. Sadece sponsorluk sözleşmesinin gereği olarak reklam alanlarının kallanılması hakkı tanınmıştır. Bu durumda taraflar arasında imzalanan sözleşme 16/11/2018 tarih ve 30597 sayılı Resmi Gazete'de yayımlanan Türk Parası Kıymetini Koruma Hakkında 32 Sayılı Karara İlişkin Tebliğ (Tebliğ No: 2008-32/34)'de Değişiklik Yapılmasına Dair Tebliğ (Tebliğ No: 2018-32/52)'in 8. maddesinin 7.bendinde ifade edilen hizmet sözleşmesi kapsamında kalmadığından, mahkemenin bu hususlara yönelik değerlendirmesinde usul ve yasaya aykırı bir yön bulunmamaktadır.Husumet itirazı;
 6098 sayılı TBK'nın 183.maddesine göre kanun, sözleşme veya işin niteliği engel olmadıkça alacaklı, borçlunun rızasını aramaksızın alacağını üçüncü bir kişiye devredebilir, TBK'nın 184.maddesine göre alacağın devrinin geçerliliği, yazılı şekilde yapılmış olmasına bağlıdır. Alacağın temliki; bir alacağın alacaklı tarafından bir başka kimseye devredilmesidir. Bu suretle borç münasebetinde alacaklının şahsında bir değişiklik vuku bulmakta, eski alacaklının (temlik edenin) yerini, yeni alacaklı (temellük eden) almaktadır. …
 
 ## İstanbul BAM 49. HD 2024/650 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1010104000)
 
 … 01.10.2011 tarihinde yürürlüğe giren 6100 Sayılı HMK'nun 4/1-a maddesinde, Sulh Hukuk Mahkemeleri, dava konusunun değer veya tutarına bakılmaksızın; kiralanan taşınmazların, 9/6/1932 tarihli ve 2004 sayılı İcra ve İflas Kanun'una göre ilamsız icra yoluyla tahliyesine ilişkin hükümler ayrık olmak üzere, kira ilişkisinden doğan alacak davaları da dâhil olmak üzere tüm uyuşmazlıkları konu alan davalar ile bu davalara karşı açılan davaları görürler, hükmüne yer verilmiştir. 6098 sayılı Türk Borçlar Kanun'unun 299. maddesinde; "kira sözleşmesi, kiraya verenin bir şeyin kullanılmasını veya kullanmayla birlikte ondan yararlanılmasını kiracıya bırakmayı, kiracının da buna karşılık kararlaştırılan kira bedelini ödemeyi üstlendiği sözleşmedir." şeklinde tanımlanmıştır. Dosya kapsamından; davaya dayanak olan 18/02/2019 tarihli Abonelik Sözleşmesinin 3.1.
 Maddesinde" İş bu sözleşmeye konu otopark 1.450,00TL+KDV aylık abone ücreti karşılığında ABONE'ye, üyelerine çalışanlarına ve müşterilerine ücretsiz olarak kullandırmak üzere bırakılacaktır." hükmünün bulunduğu, yine sözleşmenin 3.4 maddesinde " ABONE otoparkın temizliği ve çevre düzenlemesi hususlarında gerekli titizliği göstermek zorundadır. ABONE, ilgili alanda görevli alanda bulunacak personelinin kılık- kıyafet, hal ve hareketlerini denetim altında tutacak ve herhangi bir olumsuzluğu sebebiyet verilmesini engelleyecektir" hükmünün bulunduğu anlaşılmıştır. Sözleşme ve 30/01/2019 tarihli yazı içeriğine göre; dava konusu otoparkın zilyetliğinin davalıya devredildiği, davalının aylık 1.450,00 TL + KDV bedeli karşılığı otoparkı kullandığı, buna göre taraflar arasındaki akdi ilişkinin 6098 sayılı Türk Borçlar Kanun'unun 299. Maddesinde düzenlenen kiralama ilişkisi olduğu, sözleşmenin 3.1.

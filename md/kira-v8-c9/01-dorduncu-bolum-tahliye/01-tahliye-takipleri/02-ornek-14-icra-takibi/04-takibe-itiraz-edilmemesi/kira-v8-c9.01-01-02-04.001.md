@@ -22,9 +22,13 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 8. HD 2018/15729 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/451649600)
+
 İİK 273 md. “ Müddeti içinde itiraz olunmaz veya itiraz kaldırılırsa kiralanan taşınmaz müddetin hitamında zorla tahliye ve kiralayana teslim olunur. Ancak tahliye emrindeki müddetin geçmesi lazımdır.” hükmünü içerir. Borçlu takibe yasal süresi içinde itiraz etmediğinden takip kesinleşmiştir. Bu durumda kesinleşen takipten dolayı davacı alacaklının icra mahkemesinden tahliye istemesinde hukuki yararı bulunmamaktadır. O halde davanın hukuki yarar yokluğundan reddine karar verilmesi gerekirken yazılı gerekçe ile işin esası hakkında kararı verilmesi doğru değildir.
 
 ## Yargıtay 12. HD 2018/9793 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/462987300)
 
 … Tahliye takibinde 2004 sayılı İcra ve İflas Kanunu'nun 274. maddesi hükmüne göre; “İtiraz etmek isteyen kiracı itirazını tahliye emrinin tebliğinden itibaren yedi gün içinde dilekçe ile veya şifahen icra dairesine bildirir. Bu suretle yapılan itiraz tahliye takibini durdurur.”
 
@@ -38,8 +42,12 @@ Somut olayda, borçluya örnek 14 numaralı ödeme emrinin 20/03/2015 tarihinde 
 
 ## Yargıtay 12. HD 2017/5759 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/334628300)
+
 İİK'nun 274/1. maddesinde; "İtiraz etmek isteyen kiracı itirazını tahliye emrinin tebliğinden itibaren yedi gün içinde dilekçe ile veya şifahen icra dairesine bildirir. Bu suretle itiraz tahliye takibini durdurur" hükmüne yer verilmiştir. Anılan yasa maddesine göre; itirazın, tahliye emrinin tebliğinden itibaren yedi gün içerisinde icra dairesine bildirilmesi gerekir. Bu hüküm uyarınca borçlunun süresinde tahliye emrine itiraz etmesi halinde takibin icra müdürlüğünce durdurulması gerekir. Aksi yönde verilen karar, bir hakkın yerine getirilmemesi niteliğinde olup, İİK'nun 16/2. maddesi uyarınca süreye tâbi olmaksızın şikayet konusu yapılabilir.
 
 ## Yargıtay 6. HD 2015/1321 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/145988300)
 
 İcra takibinde ve davada dayanılan 08.09.2010 başlangıç tarihli ve üç yıl süreli kira sözleşmesi konusunda taraflar arasında uyuşmazlık bulunmamaktadır. İİK'nun 272. maddesinde taahhüt edilen tarihten itibaren 1 ay içinde icra dairesinde taahhütnameye dayalı takip başlatılabileceği düzenlenmiştir. Davacı kiraya veren 25.04.2014 tarihinde başlattığı icra takibi ile, 02.01.2014 tarihinde düzenlenen 21.04.2014 tahliye tarihli taahhütnameye dayanarak kiralananın tahliyesini istemiştir. Davalı kiracı yasal süresinde yaptığı itirazında taşınmazın fiilen kendisine teslim edilmediğini ve taahhüdü boş imzaladığını belirtmiş, yargılama sırasında da aynı savunmayı yapmıştır. Mahkemece, davalı kiracının taahütnameyi kabul etmediği, uyuşmazlığın yargılamayı gerektirdiğinden bahisle davanın reddine karar verilmiş ise de; Davalı kiracı taahütname altındaki imzaya itiraz etmeyip, kendisine ait olduğunu kabul ettiğinden mahkemece işin esası incelenerek sonucuna göre bir karar verilmesi gerekirken yazılı şekilde karar verilmesi isabetsiz olup bozmayı gerektirmiştir.

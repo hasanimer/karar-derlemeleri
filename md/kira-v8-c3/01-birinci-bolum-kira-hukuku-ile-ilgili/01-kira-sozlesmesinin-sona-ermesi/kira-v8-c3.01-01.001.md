@@ -21,10 +21,14 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2024/320 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1055700500)
+
 “...1) Davaya dayanak yapılan "protokol" başlıklı 11/02/2016 tarihli belge, davacılardan ... ile davalılar ... ve ... arasında imzalanmış olup söz konusu belgede, aylık kira bedelinin 25.000 TL olduğu, kira süresinin 5+5 yıl olarak belirlendiği ve kira sözleşmesinin başlangıç tarihinin 01/03/2016 olduğu hüküm altına alındığı anlaşılmış olup belge tüm unsurlarını taşımakta olduğundan kira sözleşmesi niteliğindedir. Protokolün 9. maddesinde yer alan "Anahtar tesliminde resmi sözleşme yapılıp ödeme yapılacaktır " hükmü nedeniyle protokolün kira sözleşmesi niteliğinde olmadığı değerlendirilmiş ise de, bu madde gereği başka bir sözleşme yapılmaması bu sözleşmenin geçersiz olduğu sonucu doğurmayacağı gibi ön sözleşme olarak da kabulünü gerektirmez. Protokol gereği ... ve ... kiracı sıfatına sahip olup kira sözleşmesinin sona erdiği davalılarca ispatlanamamıştır. Yine temerrüt ihtarnamesinin yalnızca davalı şirket adına keşide edilmesi, gerçek kişi davalılar adına gönderilmemesi, tahliye davasında gözetilecek bir husus olup kiracılık sıfatının belirlemesi yönünden sonuca etkili değildir.
 Bu durumda, 11/02/2016 tarihli protokolün kira sözleşmesi, davalılar ... ve ...'in bu sözleşme gereği kiracı olduğu göz önünde bulundurularak sonucuna göre bir karar verilmesi gerekirken, yazılı şekilde karar verilmesi doğru görülmemiş, bozmayı gerektirmiştir.
 
 ## Yargıtay HGK 2023/989 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/978385800)
 
 … Kiraya veren, yapmaktan kurtulduğu giderler ile kiralananı başka biçimde kullanmakla elde ettiği veya elde etmekten kasten kaçındığı yararları kira bedelinden indirmekle yükümlüdür." düzenlemesi bulunmaktadır.
 
@@ -36,23 +40,33 @@ Bu durumda, 11/02/2016 tarihli protokolün kira sözleşmesi, davalılar ... ve 
 
 ## Yargıtay HGK 2023/937 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/952858900)
+
 Kira sözleşmesinin “Kiralayanın sözleşmeyi tek taraflı fesih hakkı” başlıklı 7. maddesinde “kiralayanın ikinci veya üçüncü kira dönemine ilişkin kabul iradesini yazılı olarak göstermeyerek işbu sözleşmeyi ilk beş yıllık kira süresinin hitamında tek taraflı olarak feshedilmesi halinde kira sözleşmesinin sona erdiği tarihten kira dönemi sonuna kadar işlememiş süre olarak kabul edilerek döneme tekabül eden toplam 7.532.342USD+KDV tutarındaki kira bedelini işbu sözleşmenin imza tarihinde geçerli olan 12 aylık USD libor+5 üzerinden, işlemiş kira süresi esas alınarak hesaplanacak faiziyle birlikte USD cinsinden veya fatura tarihinde geçerli TCMB döviz satış kuru üzerinden hesaplanacak TL karşılığı olarak ödemeyi kabul ve taahhüt eder.” hükmü yer almaktadır. Davalı, 12.11.2014 tarihinde davacıya ihtarname göndererek kira sözleşmesinin ikinci beş yıl için devam etmesini istemediklerini bildirerek kira sözleşmesini tek taraflı olarak feshetmiştir.
 
 … Bu durumun sözleşmedeki kira ödeme planına uygun olduğu anlaşılmaktadır. Davalı bayinin ibra beyanı sonucu davacının sözleşmeye göre ve fatura karşılığı yaptığı kira ödemelerinin 2005 yılında yapılmış sözleşmeye istinaden yapıldığının kabulü mümkün değildir. …
 
 ## Yargıtay HGK 2022/266 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/776555400)
+
 20\. Tüm bu açıklamalar, yasal düzenlemeler somut olay birlikte değerlendirildiğinde; davacı şirketin Milli Emlak Müdürlüğüne ait işyerini 01.01.2007 ilâ 31.12.2011 tarihleri arasında beş yıllık süre ile kiraladığı, resmî olarak faaliyetlerine ise 17.09.2008 tarihinde başladığı, davalılar tarafından 25.05.2009 tarihinde başlatılan otopark inşaatı nedeniyle davacının kiralamış olduğu işyerinin kullanılamaz hâle gelmesinden dolayı kazanç kaybı isteminde bulunulduğu anlaşılmaktadır. Hükme esas alınan 03.02.2012 tarihli bilirkişi raporunda, olay tarihinden (25.05.2009) kira sözleşmesinin sona ereceği (31.12.2011) tarihe kadar ki mahrum kalınan kazanç tutarı hesaplanmıştır. Ancak davacı tarafından bu işyeri boşaltıldıktan sonra yeni bir işyerinin kiralanması ve ticari faaliyetlere devam edilmesi mümkündür.
 
 ## Yargıtay HGK 2021/1722 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/744316800)
 
 Kiralanan çatılı işyeri olmayıp, arsa niteliğindedir. Takibe dayanak kira sözleşmesinin 15.04.2010 başlangıç tarihli ve bir yıl süreli olduğu gözetildiğinde TBK’nın 327. (BK 263) maddesine göre kural olarak sözleşmenin bu sürenin sonunda sona ereceğinin kabulü gerekir. Her ne kadar kira sözleşmesinin özel şartlar bölümünün 8. maddesinde “kiracı kiralananı boşaltmak istediği takdirde bir ay evvelinden mal sahibine ulaşacak şekilde bildirmek zorundadır” hükmü kararlaştırılmış ise de Bursa 15. Noterliğinin 07.06.2010 tarihli ve 14964 yevmiye nolu feshi ihbarında; feshi ihbar edenin kiracı ...’e vekâleten ..., muhatabın kiralayan ... olduğu, kira sözleşmesinin tek taraflı olarak feshedildiği, arsanın hiç kullanılmadığı ve bundan sonra da kullanılmayacağı, arsanın muhatap tarafından dilediği gibi kullanmakta serbest bulunduğunun belirtildiği, ancak bu feshi ihbarın muhatap tanınmadığından 17.06.2010 tarihinde tebliğ edilemeden iade edildiği anlaşılmaktadır. Bu hâli ile tebliğ edilemeyen feshi ihbar, kira akdini sonlandıran İİK’nın 269/c maddesinin 1. fıkrasında yazılı belgelerden kabul edilemez. Taşınmazın fiilen teslim edildiğine dair aynı nitelikte belgeye de dayanılmamıştır.
 
 ## Yargıtay HGK 2021/614 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/686728500)
+
 29\. Taraflar arasındaki kira ilişkisi daha öncesinde yani 01.12.1994 tarihli kira sözleşmesi ile başlamış olsa bile, taraflar bir araya gelerek önce 01.12.1999 tarihli ve üç yıl süreli kira sözleşmesini, daha sonra da 01.12.2005 tarihli ve bir yıl süreli kira sözleşmelerini imzalamışlardır. Açıklamalar bölümünde de belirtildiği üzere, ilk sözleşmeden sonra taraflar bir araya gelerek yeniden bir kira sözleşmesi yapmışlar ise on yıllık süre bu sözleşmenin bitim tarihinden sonra hesaplanmalıdır. Yani her yenileme sözleşmesi on yıllık süreyi yeniden başlatır. Belirtilen sözleşmelere göre, TBK’nın 347. maddesinin 1. fıkrasının son cümlesinde öngörülen hükmün uygulanabilmesi için 01.12.2005 tarihli kira sözleşmesinin bitim tarihi olan 01.12.2006 tarihinden itibaren sözleşmenin kendiliğinden yıldan yıla yenilenerek uzaması, bu şekildeki yenilemenin on yıllık uzama süresine ulaşması gerekir. En son düzenlenen 01.12.2005 tarihli kira sözleşmesine göre on yıllık uzama süresi dolmamıştır. Bu durumda kiraya veren yönünden TBK’nın 347. maddesinde belirtilen bildirim yoluyla kira sözleşmesinin sona ermesi şartları oluşmamıştır.
 
 ## Yargıtay HGK 2020/88 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/602213200)
 
 … İki tarafa borç yükleyen finansal kiralama sözleşmesinin sona ermesini düzenleyen hâller mülga 3226 sayılı FFK’nın 21 ila 23. maddeleri arasında düzenlenmiş olup, 24. maddede sözleşmenin sona ermesinin, 25. maddede ise sözleşmenin feshinin sonuçlarına yer verilmiştir. Buna göre; sözleşme kararlaştırılan sürenin dolmasıyla son bulur. Ancak, taraflardan her biri sürenin bitiminden en az üç ay önce bildirmek kaydıyla, mevcut veya yeni şartlarla sözleşmenin uzatılmasını talep edebilir. Sözleşmenin uzatılması tarafların anlaşmasına bağlıdır (m. 21). Sözleşme; şirketin sona ermesi, tüzel kişiliğinin hitamı, kiracının iflası veya aleyhine yapılan bir icra takibinin semeresiz kalması, kiracının ölümü veya fiil ehliyetini kaybetmesi veya işletmesini tasfiye etmesi hâllerinde, sözleşmede aksine bir hüküm yoksa sona erer (m. 22). Kiralayan, finansal kiralama bedelini ödemede temerrüde düşen kiracıya verdiği otuz günlük süre içinde de ödenmemesi hâlinde, sözleşmeyi feshedebilir. Ancak, sözleşmede, süre sonunda mülkiyetin kiracıya geçeceği kararlaştırılmış ise, bu süre altmış günden az olamaz.
 Taraflardan birinin sözleşmeye aykırı harekette bulunduğu hâllerde, bu aykırılık nedeniyle diğer tarafın sözleşmeyi devam ettirmesinin beklenemeyeceği durumlarda, sözleşme feshedilebilir (m. 23). Sözleşme sona erdiğinde, sözleşmeden doğan satın alma hakkını kullanmayan veya bu hakkı bulunmayan kiracı, finansal kiralama konusu malı derhal geri vermekle mükelleftir (m. 24). …
@@ -60,6 +74,8 @@ Taraflardan birinin sözleşmeye aykırı harekette bulunduğu hâllerde, bu ayk
 … Dava dosyası içinde bulunan imzaları inkâr edilmeyen noter huzurunda alınmış teslim tesellüm belgesi ve teslim alan imzalı irsaliyeli faturalar göz önüne alındığında sözleşmeye konu menkullerin kiracıya tesliminin gerçekleştiğinin kabulü gerekir. …
 
 ## Yargıtay HGK 2010/260 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/76857100)
 
 Diğer taraftan, yukarıda sözü edildiği üzere sözleşme 31.03.2005 tarihinde feshedildiğinden bu tarihten kira sözleşmesinin sona ereceği 31.12.2005 tarihine kadar geçecek dönemde davacının fesih nedeniyle sağladığı yani tasarruf ettiği haklar ve yine bu süre içerisinde başka işten sağlayacağı veya sağlamaktan kasten kaçındığı değerlerin de davacının kâr mahrumiyeti zararından düşülmesi gerekir. Bu hususa 26.03.2008 günlü ek bilirkişi raporunda değinildiği halde mahkemece gözden kaçırılmıştır.
 
@@ -88,6 +104,8 @@ davalılar kira sözleşmesinin tarafı olmadıklarından tazminat davası yön�
 
 ## Yargıtay 3. HD 2025/6065 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1205615700)
+
 … 6098 sayılı Türk Borçlar Kanunu'nun (TBK) "Kiralananın sözleşmenin bitiminden önce geri verilmesi" başlıklı 325. maddesi uyarınca; "Kiracı, sözleşme süresine veya fesih dönemine uymaksızın kiralananı geri verdiği takdirde, kira sözleşmesinden doğan borçları, kiralananın benzer koşullarla kiraya verilebileceği makul bir süre için devam eder. Kiracının bu sürenin geçmesinden önce kiraya verenden kabul etmesi beklenebilecek, ödeme gücüne sahip ve kira ilişkisini devralmaya hazır yeni bir kiracı bulması hâlinde, kiracının kira sözleşmesinden doğan borçları sona erer.
 
 Kiraya veren, yapmaktan kurtulduğu giderler ile kiralananı başka biçimde kullanmakla elde ettiği veya elde etmekten kasten kaçındığı yararları kira bedelinden indirmekle yükümlüdür."
@@ -98,10 +116,14 @@ Hal böyle olunca, İlk Derece Mahkemesince; TBK m. …
 
 ## Yargıtay 3. HD 2025/4480 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184878600)
+
 Olağanüstü fesih, belirli ve belirsiz süreli sürekli borç ilişkilerini haklı sebeple, vaktinden önce ve ileriye yönelik olarak sona erdiren bir imkandır. Olağanüstü feshin; olağan fesih karşısındaki özelliği, geçerliliğinin akdi veya kanuni bir fesih sebebine (haklı sebebe) dayanmasıdır. Olağanüstü nedenler yasada sayılmış olup bunlardan birisi de 6098 sayılı Kanunun 331. maddesinde düzenlenen önemli sebeplerle kira sözleşmesinin feshi halidir. Herhangi bir nedenle, sürekli edimli sözleşmeler kapsamında olan kira sözleşmesinde, eğer taraflardan herhangi birisi için çekilmezlik hali durumu ortaya çıkmışsa, o tarafın sözleşme ile bağlı kalması kendisinden beklenemez. Önemli sebep kapsamında çekilmezlik, tarafın sözleşmeye katlanamayacağı haldir. Bu duruma örnek olarak, kiracı memurun başka bir şehre atanması hali gösterilebilir. Böyle bir durumda, kiracı memur için kira sözleşmesinin devamı, çekilmez bir hal sayılır. Çekilmezlik halinin varlığında, taraflardan her biri, fesih süresine uymak şartıyla sözleşmeyi her zaman için feshetme hakkını kullanabilir.
 Genel kural niteliğinde olan bu tür fesih hakkı, sözleşme belirli veya belirsiz olsun, konut ve çatılı işyeri kirası dahil her tür kira ilişkisinde kullanılabilir. İlgili hükümde düzenlenen bu fesih türünün kullanılabilmesi için, taraflar arasında akdedilen geçerli bir kira sözleşmesinin varlığı, kira sözleşmesinin devamını tarafları için beklenemez kılan haklı sebeplerin var olması ve haklı sebebe dayanan kiraya veren ve kiracının, 6098 sayılı Kanunun 329. maddesine göre (üç ay) ve aynı Kanunun 330. maddesine göre (üç gün) yasal fesih bildirimi süresine uyarak fesih bildiriminde bulunması gerekmektedir.
 
 ## Yargıtay 3. HD 2025/3523 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1159367400)
 
 Davacı vekili; müvekkili ile davalı Vakıf arasında 01.09.1999 tarihli yap-işlet-devret modeli bir sözleşme düzenlendiğini, sözleşme uyarınca davalı Vakfa ait olan arsa üzerine müvekkili tarafından akaryakıt istasyonu ve lokanta işletmesini yapılarak faaliyete geçirildiğini, 2006-2007 yıllarında ekonomik krizden etkilenen müvekkilinin davalı Vakfın sözleşmenin devrine izin de vermemesi nedeniyle gelen icra ve hacizler nedeniyle işletmesini kapatmak zorunda kaldığını, müvekkilinin sözleşme gereğince akaryakıt istasyonu ve lokanta işletme hakkını elinde bulundurduğu halde davalı Vakfın, restoran binasını ise 01.01.2011 tarihli kira sözleşmesi ile davalı ...’e, akaryakıt istasyonunu ise 01.02.2012 tarihli kira sözleşmesi ile davalı şirkete kiraya verdiğini, davalı Vakfın kullanım ve tasarruf hakkı müvekkiline ait taşınmazlar için yaptığı kira sözleşmelerinin geçersiz olduğunu, diğer iki davalının da müvekkilinin sözlemesinden haberdar oldukları halde bilerek bu sözleşmeleri imzaladıklarını ileri sürerek; davalıların dava konusu petrol istasyonu ve lokantaya yapmış oldukları müdahale ve işgalin önlenmesine, belirlenecek ecrimisil bedelinin davalılardan tahsiline karar verilmesini talep
 etmiş; 27.08.2021 tarihli ıslah dilekçesi ile davasının tamamen ıslah ederek, Vakfın haksız olarak petrol istasyonunu ve lokantayı kiraya vermesi nedeniyle müvekkilinin elde etmesi beklenen menfaati elde edemediğini ileri sürerek; davalı Vakıf ile yapılan 01.09.1999 tarihli sözleşmenin feshine, müvekkilinin 1.064.965,73 TL gelir kaybının davalı Vakfından tahsiline, diğer davalılardan ise 3.000,00 TL’nin tahsiline karar verilmesini istemiştir. …
@@ -117,10 +139,14 @@ davalılar kira sözleşmesinin tarafı olmadıklarından tazminat davası yön�
 
 ## Yargıtay 3. HD 2025/3048 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1155987500)
+
 Öte yandan, 6098 sayılı Kanun 350/son maddesine göre belirli süreli konut ve çatılı iş yeri kira sözleşmelerinde ihtiyaç (gereksinim) sebebiyle tahliye davalarının, sözleşme süresinin sonunda, belirsiz süreli sözleşmelerde ise kiraya ilişkin genel hükümlere göre fesih dönemine ve fesih bildirimi için öngörülen sürelere uyularak belirlenecek tarihten başlayarak açılabileceği emredici şekilde düzenlenmiş olup, bu husus kamu düzenine ilişkindir. Belirli süreli kira sözleşmelerinde, sözleşme süresi sona ermeden, belirsiz süreli sözleşmelerde ise kiraya ilişkin genel hükümlere göre fesih dönemine ve fesih bildirimi için öngörülen sürelere uyularak belirlenecek tarihten önce kiraya veren kiracıdan dava yolu ile ihtiyaç nedeniyle tahliye isteminde bulunulamayacağı halde bu süreler öncesinde açılacak bir dava, süresinde açılmış bir dava olarak kabul edilmeyeceğine göre, dava şartı olarak arabuluculuğa başvuruda bulunabilmek için de öncelikle uyuşmazlığın doğması, yani kira sözleşmesinin süresinin sona ermesi ve kiraya verenin tahliye davası yolu ile tahliye isteminde bulunma hakkının doğması gerekir.
 Aksi takdirde henüz tahliye davası açma hakkı bulunmayan kiraya verenin kira süresinin sona ermesinden çok öncesinde dava şartı arabuluculuk başvurusunda bulunduğu durumda bu başvuru tarihi itibariyle şartlarına göre tahliye etmeyi kabul etmeyen kiracının anlaşmamaya ilişkin son tutanağın düzenlenmesi sonrasında sürenin sona ermesine kadar aradan geçen sürede şartlarının değişmesiyle süre bitimi itibariyle tahliyeyi gerçekleştirdiğinde dava açma hakkı doğmadan erken yapılan ve olumsuz olarak neticelenen dava şartı arabuluculuk faaliyeti işlevsiz hale gelecektir. Kiraya verenin tahliye davası açma hakkının doğduğu andan itibaren arabuluculuğa başvurusu ile arabuluculukta geçen süre bakımından dava açma hakkının kullanım süresi bakımından bir kaybı olmayacaktır zira dava şartı arabuluculuğa başvuru ile son anlaşmama tutanağının düzenlenmesine kadarki geçen süre 6325 sayılı kanunun 16/2 maddesi uyarınca zamanaşımı ve hak düşürücü sürelerin hesaplanmasında dikkate alınmaz.
 
 ## Yargıtay 3. HD 2025/2532 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1162944600)
 
 … Genel hükümlere tabi kira sözleşmelerinde, belirli süreli kira sözleşmesinin süresiz hale gelmemesi için, kiraya veren kira süresi bitmeden veya dava açma süresi içinde kira sözleşmesini yenilemeyeceğine dair ihtarname tebliğ ettirirse kira sözleşmesi yenilenmeyeceği gibi süresiz hale de gelmez. Bu durumda her zaman süre bitimi nedeniyle tahliye davası açılabilir. Aynı Kanunun 328. maddesinde yer alan düzenlemeye göre ise; belirsiz süreli kira sözleşmelerinde taraflardan her biri, daha uzun bir fesih bildirim süresi veya başka bir fesih dönemi kararlaştırılmış olmadıkça, yasal fesih dönemlerine ve fesih bildirim sürelerine uyarak sözleşmeyi feshedebilir. Sözleşmede veya kanunda belirtilen fesih dönemine veya bildirim süresine uyulmamışsa, bildirim bir sonraki fesih dönemi için geçerli olur.
 
@@ -129,19 +155,27 @@ Bu haliyle fesih bildiriminin, 01.01.2019-01.01.2020 dönemi için, ilk altı ay
 
 ## Yargıtay 3. HD 2025/2195 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1162748600)
+
 … Genel hükümlere tabi kira sözleşmesinde; sözleşme süresinin sona ermesi halinde, sözleşme belirsiz süreli sözleşmeye dönüşür. Taşınmaz ve taşınır yapı kiralarıyla ilgili belirsiz süreli kira sözleşmelerinde feshi ihbar süresi ise 6098 sayılı Kanunun 329. maddesi hükmüne göre belirlenecek olup, buna göre taraflardan her biri, bir taşınmaza veya taşınır bir yapıya ilişkin kira sözleşmesini, yerel âdette belirlenen kira döneminin sonu için veya böyle bir âdetin bulunmaması durumunda, altı aylık kira döneminin sonu için, üç aylık fesih bildirim süresine uyarak feshedebilir.
 
 Somut olayda kiralananın genel hükümlere tabi olması karşısında, sözleşmenin 06.07.2013 tarihi itibariyle belirsiz süreli sözleşmeye dönüştüğü ve davalı tarafça sözleşmenin feshedileceğine ilişkin 02.12.2014 tarihli ihtarnamenin düzenlendiği anlaşılmaktadır. Bu halde Mahkemece; uyulan bozma ilamının gerekleri tam olarak yerine getirilerek, öncelikle son dönem yıllık kira bedeli üzerinden eksik harcın tamamlattırılması, akabinde davalının keşide ettiği 02.12.2014 tarihli ihtarnamenin tebliğ belgesi getirtilip feshin süresinde olup olmadığı tespit edilerek varılacak sonuca göre bir karar verilmesi gerekirken, yanılgılı değerlendirme ve eksik inceleme ile davanın kabulüne karar verilmesi usul ve kanuna aykırı olup, bozmayı gerektirmiştir. …
 
 ## Yargıtay 3. HD 2024/4437 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1124966900)
+
 Bir kira sözleşmesinin sona ermesi, ya mahkeme kararı ile veya tarafların birbirine uygun fesih bildirimi ile ya da kiralananın yok olması ile mümkündür. Söz konusu kira sözleşmesinin usulüne uygun olarak açılan tahliye davası ile veya tarafların karşılıklı irade beyanları ile veya kiralananın tamamen yok olması ile sona erdiğine ilişkin dosyaya bir belge sunulmamıştır. Sözleşmenin feshi ve tahliye davası açma koşullarının bulunması durumunda bile, mahkeme kararı ile tahliye ilamı alınmadığı sürece sözleşmenin sona erdiğinden söz edilemez.
 
 ## Yargıtay 3. HD 2024/570 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1010749500)
+
 Temyiz olunan Bölge Adliye Mahkemesi kararında; taraflar arasındaki uyuşmazlığa yukarıda yer verilen kanun maddelerinin usulüne uygulandığı, davalı kiracı tarafından kiralananda tadilat yapılırken 18.10.2007 tarihinde yapı tatil zaptı düzenlendiği, kiralananın mühürlenmiş olmasının kira sözleşmesinin sona ermesine neden olmayacağı, geçerli olan bir kira sözleşmesinin; tarafların birbirine uygun fesih bildirimi, mahkeme kararı yahut kiralananın yok olması ile sona ereceği, buna göre kiracının, kiralananı tahliye ve kiraya verene teslim ettiği tarihe kadar kira bedellerini ödemekle yükümlü olduğu, davalı kiracı tarafından taşınmazın tahliye edildiği ve anahtarlarının teslim edildiğinin usulüne uygun olarak ispat edilemediği anlaşılmakla, davalının temyiz itirazlarının reddi ile usul ve kanuna uygun bulunan kararın onanmasına karar vermek gerekmiştir.
 
 ## Yargıtay 3. HD 2023/3287 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/984240900)
 
 Olağanüstü fesih; belirli ve belirsiz süreli sürekli borç ilişkilerini haklı sebeple, vaktinden önce ve ileriye yönelik olarak sona erdiren bir imkandır. Olağanüstü feshin, olağan fesih karşısındaki özelliği geçerliliğinin akdi veya kanuni bir fesih sebebine (haklı sebebe) dayanmasıdır. Olağanüstü nedenler yasada sayılmış olup bunlardan birisi de 6098 sayılı Kanun'un 331 inci maddesinde düzenlenen önemli sebeplerle kira sözleşmesinin feshi halidir. Herhangi bir nedenle, sürekli edimli sözleşmeler kapsamında olan kira sözleşmesinde eğer taraflardan herhangi birisi için çekilmezlik hali durumu ortaya çıkmışsa, o tarafın sözleşme ile bağlı kalması kendisinden beklenemez. Önemli sebep kapsamında çekilmezlik, tarafın sözleşmeye katlanamayacağı haldir. Bu duruma örnek olarak kiracı memurun başka bir şehre atanması hali gösterilebilir. Böyle bir durumda, kiracı memur için kira sözleşmesinin devamı, çekilmez bir hal sayılır. Çekilmezlik halinin varlığında, taraflardan her biri, fesih süresine uymak şartıyla sözleşmeyi her zaman için feshetme hakkını kullanabilir.
 Genel kural niteliğinde olan bu tür fesih hakkı, sözleşme belirli veya belirsiz olsun, konut ve çatılı işyeri kirası dahil her tür kira ilişkisinde kullanılabilir. Kanunda düzenlenen bu fesih türünün kullanılabilmesi için, taraflar arasında akdedilen geçerli bir kira sözleşmesinin varlığı, kira sözleşmesinin devamını tarafları için beklenemez kılan haklı sebeplerin var olması ve haklı sebebe dayanan kiraya veren ve kiracının, aynı Kanun'un yasal fesih bildirimi süresine uyarak fesih bildiriminde bulunması gerekmektedir.

@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 15. HD 2015/1233 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/181009300)
+
 Asıl ve karşı dava, hakem kurulu kararının iptâli istemine ilişkin olup; mahkemece asıl ve karşı davanın reddine dair verilen karar davacı karşı davalı iş sahibi idare vekilince temyiz edilmiştir. 4686 sayılı Milletlerarası Tahkim Kanunu'nun 15. maddesi uyarınca, işin esasına yönelik temyiz gerekçeleri hakem kararının iptâli davasında dinlenemeyeceği gibi temyiz nedeni olarak da kabul edilemeyeceğinden, davacı karşı davalı iş sahibi idare vekilinin işin esasına yönelen temyiz nedenleri inceleme kapsamı dışında tutularak temyiz incelemesi yapılmıştır.
 
 Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle 4721 sayılı Türk Medeni Kanunu'nun 702 ile 818 sayılı Borçlar Kanunu'nun 388, 530 ve 534. maddeleri uyarınca yetkisiz ortak tarafından açılan davaya diğer ortaklarca muvafakat edildiğinden, tahkim yargılamasında aktif husumet sorununun aşılmış olmasına göre davacı karşı davalı iş sahibi idare vekilinin ve aşağıdaki bendin kapsamı dışında kalan diğer temyiz itirazları yerinde görülmemiş reddi gerekmiştir.
@@ -39,6 +41,8 @@ SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davacı karşı davalı iş s
 
 ## Yargıtay 15. HD 2015/423 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/181325700)
+
 Uyuşmazlık tarihi itibariyle olaya uygulanması gereken 818 sayılı mülga Borçlar Kanunu’nun 167. maddesi gereğince, borçlu iş sahibi şirket temlik eden yüklenici şirkete karşı haiz olduğu def’i ve itirazlarını, temellük eden davacı konsorsiyuma karşı da ileri sürebilir. Davalı, Borçlar Kanunu’nun 81. maddesinden kaynaklanan haklarını da aynı madde uyarınca temlik alanlara karşı ileri sürebilir. Bu durumda, yüklenici şirket temlik ettiği haklardan kaynaklanan alacağını kesinleşen hakem kararı ile tahsil imkanına kavuştuğundan temlik alanlar tarafından açılan davanın dinlenmesi imkanı bulunmamaktadır.
 
 Hakem heyetince kesin hesap alacağı olarak belirlenen 14.979.731,18 USD alacaktan 10.113.390,02 USD temliknamelerden bakiye bedelin mahsubu ile 4.866.341,16 USD kesin hesap alacağının iş sahibinden tahsili ile yükleniciye ödenmesi gerekirken, 14.979.731,18 USD alacağın tahsiline ilişkin karar verilmiş olması ve kararın 4686 sayılı Milletlerarası Tahkim Kanunu'nun 15. maddesi kapsamında sınırlı inceleme ile hakem kararının iptali davasına konu edilerek reddine karar verilip, bu kararın onanmış olması nedeniyle kesinleşmiş olduğu gözetildiğinde, hakem heyetince yüklenici lehine tahsile karar verilen 14.979.731,18 USD alacağın içerisinde temliknamelerden bakiye olup eldeki davaya konu edilen 10.113.390,02 USD iş bedelinin de bulunduğu, iş sahibinin bu bedelin ödenmemesi için elinden gelen tüm çabayı göstererek tüm hukuki yollara başvurduğu, buna rağmen temliknamelere konu edilen bedelin ödenmemesi yönünde karar alamadığı anlaşıldığından, eldeki davanın reddine karar verilmesi yerine kabulü doğru değildir.
@@ -48,6 +52,8 @@ Hakem heyetince kesin hesap alacağı olarak belirlenen 14.979.731,18 USD alacak
 SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davalı iş sahibi şirket vekilinin sair temyiz itirazlarının reddine, 2. bent uyarınca kabulüyle hükmün davalı iş sahibi şirket yararına BOZULMASINA …
 
 ## Yargıtay 19. HD 2014/2806 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/107069900)
 
 Mahkemece taraflar arasında düzenlenen satım akdi kapsamında davalı şirketin uğradığı zararın giderilmesine yönelik 3.504,600 USD tazminatın davacıdan tahsili doğrultusunda İstanbul Ticaret Odası Hakem Heyetince karar verilmiş olduğunun saptanmış ise de her iki tarafın da tacir olduğu, yanlar arasındaki uyuşmazlığın ticari ilişkiden kaynaklanması nedeniyle 6102 Sy. TTK'nun 4/1-1 cümlesine göre uyuşmazlığın ticari nitelikte bulunması karşısında davaya bakmakla görevli mahkemenin Asliye Ticaret Mahkemesi olduğu gerekçesiyle 6102 Sy.
 
@@ -60,6 +66,8 @@ Mahkemece taraflar arasında düzenlenen satım akdi kapsamında davalı şirket
 SONUÇ:Yukarıda açıklanan nedenlerle hükmün davacı yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2014/409 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/102613700)
 
 Davalılar, davanın reddini dilemişler, açmış oldukları ve iş bu dava ile birleşen Ankara 22. Asliye Hukuk Mahkemesine ait 2011/261 esas sayılı ve Ankara 24.
 
@@ -81,6 +89,8 @@ SONUÇ : 1. Bentte açıklanan nedenlerle temyiz edilen hükmün BOZULMASINA …
 
 ## Yargıtay 11. HD 2014/300 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/345577100)
+
 Davacı vekili, davacının uluslararası nakliye faaliyeti yürüttüğünü ve 1.150 çuval pirinç yükünün transit olarak Hindistan'dan Dohuk/Irak'a taşınması işini üstlendiğini, Mersin Limanı'na gelen emtianın karayolu ile Irak'a taşınması gerektiğini, akdedilen sözleşmeye göre davalının emtiayı iki parçaya bölüp konteynerle gemiye yükleyerek Mersin'e taşıdığını, Mersin Limanı'nda liman görevlileri tarafından emtia boşaltılması sırasında konteynerlerden birinin üst kısmının delindiğini ve delikten suyun akarak emtianın 379 çuvallık kısmının tamamen ıslanarak tam olarak hasarlandığının belirlendiğini, hasarın 16.827,00 USD olduğunu ve bu bedelin davacı şirketten tahsil edildiğini, hasardan tamamen davalının kusurlu olduğunu, bedelin ödenmesi için davalı şirkete ihtarname gönderildiğini, ancak ödeme yapılmaması üzerine Mersin 4.
 
 …
@@ -101,6 +111,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarını
 
 ## Yargıtay 11. HD 2013/10896 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/536997800)
+
 Davacı vekili, taraflar arasında düzenlenen acentelik sözleşmesine istinaden davalı şirket tarafından müvekkili aleyhine açılan tahkim yargılamasında verilen kararın hatalı oluşturulduğunu ve hakem heyeti kararının hukuka açıkça aykırı olduğunu ileri sürerek, bu kararın iptalini talep ve dava etmiştir.
 
 Mahkemece, dosya üzerinden yapılan inceleme sonucunda, davanın, deniz ve hava taşımacılığına ilişkin acentelik sözleşmesinden kaynaklanan alacak konusunda verilen hakem heyeti kararının iptali istemine ilişkin olduğu, uyuşmazlık konusu alacak kalemleri içerisinde TTK’nın 5. kitabında yer alan navlun alacağının da bulunduğu, bu durumda davaya bakma görevinin ... 51. ve 52. Asliye Ticaret Mahkemelerine ait olduğu gerekçesiyle, dava dilekçesinin görevsizlik nedeni ile reddine karar verilmiştir.
@@ -112,6 +124,8 @@ Dava, 6102 sayılı TTK’nın yürürlüğe girdiği tarihten sonra açılan ha
 SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin temyiz itirazlarının kabulü ile kararın hüküm bölümünün birinci fıkrasında yer alan “... ... 51 veya 52 Asliye Ticaret Mahkemesine…” kelimelerinin hükümden çıkartılarak, yerine “...... Nöbetçi Asliye Hukuk Mahkemesine...” kelimeleri yazılmak suretiyle hükmün DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 11. HD 2013/10243 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/521334400)
 
 Davacı vekili, müvekkilince taraflar arasındaki ihtilaf nedeniyle hakem heyeti önünde açılan, fazlaya ilişkin hakları saklı kalmak kaydıyla 244.000.00 $ alacağın, müvekkilinin sigortalısına ödenme tarihinden itibaren işleyecek faizi ile davalılardan tahsiline ilişkin davanın, hakem heyetince reddedildiğini ve Milletlerarası Tahkim Kanunu'nun 15. maddesine aykırı davranıldığını ileri sürerek, 16.12.2011 tarihli kararın iptalini talep ve dava etmiştir.
 
@@ -127,6 +141,8 @@ SONUÇ: Yukarıda açıklanan nedenle, davacı vekilinin temyiz itirazlarının 
 
 ## Yargıtay 15. HD 2013/6301 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/262059100)
+
 4686 Sayılı Milletlerarası Tahkim Kanunu uyarınca verilen hakem kararının yerinde olmadığı ileri sürülerek ticaret mahkemesince açılan iptâl davası davaya asliye hukuk mahkemesinde bakılacağından bahisle görev yönünden reddedilmiş, verilen karar taraf vekillerince temyiz edilmiştir.
 
 4686 Sayılı Kanun’un 15. maddesinde iptâl davasının yetkili asliye hukuk mahkemesine açılacağı ve öncelikle ve ivedilikle görüleceği belirtilmiştir. Aynı Kanunun 3. maddesinde de yine asliye hukuk mahkemesinin görevli olduğu düzenlenmiştir. Ancak asliye ticaret mahkemeleri bulundukları yerlerdeki asliye hukuk mahkemesinin daireleri durumunda olup özel değil, genel mahkemeler arasında yer alırlar (.....sayılı Kararı). İş bölümü yönünden asliye ticaret mahkemesi bulunan yerlerde görevli mahkeme asliye ticaret mahkemesi olduğundan, Dairemizin yerleşik uygulaması da bu yönde olup, taraflarca da göreve dair bir itiraz ileri sürülmediğinden, mahkemenin görevli olduğu kabul edilerek işin esası hakkında karar verilmesi gerekirken dava dilekçesinin görevsizlik nedeniyle reddedilmiş olması doğru bulunmadığından karar bozulmalıdır.
@@ -135,9 +151,13 @@ SONUÇ:Yukarıda açıklanan nedenlerle temyiz olunan kararın BOZULMASINA …
 
 ## Yargıtay 15. HD 2013/1201 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/258221000)
+
 Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere 4686 sayılı Milletlerarası Tahkim Kanunu'nun 15. maddesinde düzenlenen iptâl koşullarından hiçbirisinin gerçekleşmemiş bulunmasına göre yerinde olmayan tüm temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 900,00 TL duruşma vekâlet ücretinin davacıdan alınıp Yargıtay duruşmasında vekille temsil olunan davalıya verilmesine, aşağıda yazılı bakiye 19,70 TL temyiz ilam harcının temyiz eden davacıdan alınmasına, 21.02.2013 gününde oybirliğiyle karar verildi.
 
 ## Yargıtay 11. HD 2013/963 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/252016600)
 
 Davacı vekili, müvekkili ile davalı arasında 08.04.2010 tarihli icap ve 09.04.2010 tarihli kabul beyanlarını içeren e-mailler gereğince müvekkilinin davalıya ait yükün gemi ile taşınmasını üstlendiğini, ancak davalı brokerinin gönderdiği iptal yazısı sonucu söz konusu taşımanın yapılamadığını, bu nedenle TTK’nun 1040. maddesi uyarınca müvekkilinin yarı miktardaki navluna hak kazandığını ileri sürerek, kararlaştırılan navlun tutarı olan 23.500,00 USD’nin TTK’nun 1040. maddesi uyarınca yarısı olan 11.750,00 USD pişmanlık navlunu alacağının faiziyle birlikte davalıdan tahsilini talep etmiştir.
 
@@ -150,6 +170,8 @@ Dava, pişmanlık navlunu istemine ilişkindir. Taraflar arasındaki uyuşmazlı
 4686 sayılı Milletlerarası Tahkim Kanunu’na göre verilen hakem kararlarına karşı başvurulabilecek kanun yolu anılan Kanun'un 15.maddesinde düzenlenmiş olup, hakem kararlarına karşı yalnızca asliye hukuk mahkemesinde iptal davası açılabileceği ve mahkemenin bu konuda verdiği karara karşı temyiz yoluna başvurulabileceği öngörülmüştür. Bu durumda mahkeme kararlarına karşı gidilebilecek olan temyiz ve karar düzeltme yollarına Milletlerarası Tahkim Kanunu’nda yer verilmemiştir. Bu itibarla, davalı vekilinin hakem kararının taraflara tebliği amacıyla hakem heyeti tarafından mahkemeye ibraz edilen hakem kararına karşı yaptığı temyiz isteminin 4686 sayılı Milletlerarası Tahkim Kanunu’nun 15. maddesi uyarınca reddine karar vermek gerekmiştir.
 
 ## Yargıtay 11. HD 2012/20179 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1066163600)
 
 Davacı Akel A.Ş. vekili, müvekkilinin ABD’den satın aldığı mısır emtiasının davalıya ait gemi ile taşındığını, geminin Bandırma Limanı’na yükte herhangi bir hasar olmadan yanaşarak tahliyeye başladığını ancak yağan yağmurda geminin ambar kapaklarını kapatamaması nedeniyle yaklaşık 512 m/ton mısırın ıslanarak hasarlandığını, ortaya çıkan zarardan davalı taşıyanın sorumlu olduğunu ileri sürerek, toplam 167.250,00 USD zararın faiziyle birlikte davalıdan tahsilini talep ve dava etmiş olup, yargılama sırasında davacıya ait emtiayı taşıma rizikolarına karşı sigortalayan sigorta şirketleri davacı sigortalıya yaptıkları ödeme miktarlarına dayanarak halefiyete dayalı olarak davalıdan istemde bulunmuşlar, birleşen davada ise davacı ...Ş. vekili, Akel Tekstil San.A.Ş.’ye ait mısır emtiasının taşıma rizikolarına karşı sigortasının müvekkili tarafından temin edilmiş olduğunu, davalı tarafından taşınan emtianın varma limanında hasara uğradığının tespit edilmesi sonucu müvekkili tarafından sigortalıya 13.947.353.000.-TL ödemede bulunulduğunu ileri sürerek, TTK’nun 1301. maddesi uyarınca ödenen sözkonusu miktarın davalıdan faiziyle birlikte tahsilini talep ve dava etmiştir.
 
@@ -165,6 +187,8 @@ Bu genel açıklamalardan sonra somut olaya dönülecek olursa konşimentoda tah
 SONUÇ: Yukarıda açıklanan nedenlerle birleşen davada davacı ...Ş vekilinin karar düzeltme isteminin kabulü ile yerel mahkeme kararını bozan Dairemiz 2009/13780 E, 2012/1687 K sayılı bozma ilamının (3) numaralı bendinin kaldırılarak birleşen davaya yönelik verilen mahkeme kararının ONANMASINA …
 
 ## Yargıtay 11. HD 2012/3915 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1049428000)
 
 Davacı vekili, taraflar arasında davalının sahip olduğu Afyon Çimento San.
 
@@ -185,6 +209,8 @@ SONUÇ: Yukarıda (1) ve (2) numaralı bentlerde açıklanan nedenlerle davalı 
 
 ## Yargıtay 15. HD 2012/1423 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/761272800)
+
 Dava, Milletlerarası Tahkim Kanunu 15. maddesine göre hakem kararının iptâli talebine ilişkin olup, mahkemece davanın reddine dair verilen karar davacı tarafından temyiz edilmiştir.
 
 Davacı yüklenici ... İnş. ve Tesisat A.Ş tarafından açılan davada davalı alt yüklenici …AŞ ile aralarında düzenlenen 29.08.2002 tarihli sözleşmeden kaynaklanan ihtilâf ile ilgili olarak Tahkim Heyetince 05.09.2007 tarihinde nihai karar verildiği belirtilerek bu kararın 4686 Sayılı Milletlerarası Tahkim Kanunu’nun 15. maddesine göre iptâli talep edilmiştir. Mahkemece daha önce davacı tarafından hakem kararına karşı düzeltme talebinde bulunulduğu, bu talep hakkında düzenlenen zeyilnamenin davacıya 21.04.2008 tarihinde tebliğ edildiği eldeki davanın yasal süresinden sonra açıldığı gerekçesi ile dava reddedilmiştir.
@@ -201,9 +227,13 @@ SONUÇ:Yukarıda açıklanan sebeplerle kararın temyiz eden davacı yararına B
 
 ## Yargıtay 17. HD 2011/8928 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/790934700)
+
 Davalı ...Ş., yargılama sırasında kendisini vekil ile temsil ettirdiği halde, vekili yerine davalı asıla hakem kararının tebliği 7201 Sayılı Tebligat Kanunu’nun 11. ve Tüzüğün 15. maddelerine aykırıdır. Bu nedenle, davalı ... şirketi vekiline hakem kararının usulen tebliğ ile temyiz süresinin beklenmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE 10.10.2011 tarihinde oybirliğiyle karar verildi.
 
 ## Yargıtay 17. HD 2011/7982 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/791870700)
 
 …
 
@@ -223,6 +253,8 @@ Dava; 4686 sayılı Milletlerarası Tahkim Kanununun 15.maddesine göre açılm�
 
 ## Yargıtay 11. HD 2011/5318 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1023351200)
+
 Davacı vekili, taraflar arasındaki danışmanlık sözleşmesi kapsamında çıkan uyuşmazlıklar nedeniyle, davalı şirketin tahkim yoluna başvurması sonucu, Hakem Mahkemesince menfi zararı bulunduğuna dair verilen kararın doğru olmadığını, davalının menfi zararının bulunmadığını ileri sürerek, tahkim mahkemesince verilen 21.07.2008 tarihli kararın iptalini talep ve dava etmiştir.
 
 Davalı vekili, iptal isteminin Milletlerarası Tahkim Kanununun 15. maddesinde sayılan şartlara uymadığını, yapılmış olan tahkim anlaşmasının Türk Hukukuna göre geçerli olduğunu ve mahkemenin yargılamayı usul ve yasaya uygun yürüttüğünü, kararda kamu düzenine aykırılık oluşturacak bir husus bulunmadığını savunarak, davanın reddini istemiştir.
@@ -234,6 +266,8 @@ Mahkemece, toplanan delillere ve benimsenen bilirkişi raporuna göre, 4686 say�
 SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 15. HD 2011/2857 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/763887200)
 
 Dava, hakem kararının iptâli istemiyle açılmış, mahkemece davanın reddine karar verilmiş, karar davacılar vekili tarafından temyiz edilmiştir.
 

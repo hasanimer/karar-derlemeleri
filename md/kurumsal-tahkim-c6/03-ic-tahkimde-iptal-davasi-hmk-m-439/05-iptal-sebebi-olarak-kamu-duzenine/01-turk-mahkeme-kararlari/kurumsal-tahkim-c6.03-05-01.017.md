@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 19. HD 2007/5944 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/890568400)
+
 Davalı vekili, Kocaeli Asliye Hukuk Mahkemesi’nin yetkisiz olduğunu, yetkili mahkemenin davalının ikametgahı mahkemesi Gebze Asliye hukuk Mahkemesi olduğunu belirterek yetki itirazında bulunmuş, ayrıca yabancı hakem kararının masraf kısmının kamu düzenine aykırı olduğunu, müvekkilinin yaptığı yargılama giderlerinin sanki Eldra tarafından yapılmış gibi değerlendirildiğini, davacılardan ... ile davalı arasında geçerli bir tahkim şartı bulunmadığını, 29.09.1995 tarihli sözleşmede ...’ın imzasının olmadığını belirterek tenfiz talebinin reddini istemiştir.
 
 …
@@ -36,6 +38,8 @@ Tenfizi istenen hakem kararında davalı ...’un davacı ... şirketine 64.579.
 SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davacılar vekilinin diğer temyiz itirazlarının reddine, (2) nolu bentte açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 18. HD 2006/10656 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/884082900)
 
 Davacı, dava dilekçesinde; üyesi olduğu T.C.Merkez Bankası Mensupları Sosyal Güvenlik ve Yardımlaşma Sandığı Vakfının senedine göre ek emeklilik aylığı için gerekli süreyi doldurmadan bankadan emekli olduğundan vakıf üyeliğinin hariç üye olarak devam ettiğini ileri sürerek, on yıllık prim ödeme sonunda kendisine ek emeklilik aylığı bağlanması gerektiğine karar verilmesini talep ve dava etmiştir.
 
@@ -53,6 +57,8 @@ doğru değil ise de; bu hususun düzeltilmesi yeniden yargılama yapılmasını
 
 ## Yargıtay 15. HD 2006/7195 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/864774400)
+
 Davacı ... Otomobil Lastik Mak.Tic.İnş. A.Ş. vekili; ... Ticaret Odası Hakem Heyetinin 08.12.2003 tarihli kararının kendileri yönünden temyiz edilmeksizin kesinleştiğini, bu nedenle kesinleşme şerhinin, kararı tebliğe çıkaran ... Asliye ... e Ticaret Mahkemesi Başkanınca tasdiki gerektiğini, ancak mahkeme başkanlığınca karar yerinde açıklanan gerekçe ile talepleri hakkında karar ittihazına yer olmadığına karar verildiğini ileri sürerek, hakem kararının kendileri yönünden kesinleşmiş olduğunun başkanlıkça tasdikini istemiştir.
 
 …
@@ -62,6 +68,8 @@ O halde mahkemece yapılması gereken iş; davacı yönünden hakem kararının 
 SONUÇ:Yukarıda açıklanan nedenlerle kararın temyiz eden davacı yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2006/3951 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/840425900)
 
 Davacı vekili, davalı avukatın müvekkilinin vekili olarak kamulaştırma bedelinin arttırılması için Karayolları Genel Müdürlüğü aleyhine açtığı davayı sonuçlandırdığını, kararı icraya koyarak 49.497.930.000 lira tahsil ettiği halde müvekkiline 47.022.930.000 TL ödediğini ileri sürerek bakiye alacak olan 2.475.000.000 liranın davalıdan tahsiline karar verilmesini istemiştir.
 

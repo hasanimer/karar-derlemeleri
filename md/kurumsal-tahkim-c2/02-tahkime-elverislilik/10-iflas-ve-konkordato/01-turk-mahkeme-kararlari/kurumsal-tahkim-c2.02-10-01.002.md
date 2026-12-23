@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 6. HD 2024/3457 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1109179200)
+
 Davacılar vekili; müvekkilleri ile yüklenici dava dışı ... İnşaat Nakliye Gıda Turz. San. ve Tic. Ltd. Şti. arasında arsa payı karşılığı inşaat sözleşmesi imzalandığını, yüklenici olarak sözleşmeyi akdeden ... İnş. Nak. Gıda Turz.
 
 …
@@ -51,6 +53,8 @@ SONUÇ: Yukarıda (1) numaralı paragrafta açıklanan nedenlerle, davalılar ve
 
 ## Yargıtay 6. HD 2023/3348 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/982947400)
+
 Davacı vekili dava dilekçesinde özetle; davacı vekili, taraflar arasında 13.05.2008 tarihinde akdedilen sözleşme ile davalının Demirpark Alışveriş Merkezi ve Dedeman Zonguldak Otelinin mekanik tesisat işlerini işlerinin yapımını üstlenen davalı tarafça sözleşmeden doğan alacaklara ilişkin anlaşmazlık yaşandığını, davalının tahkim yoluna başvurduğunu, hakem kurulu anlaşmazlığına ilişkin 02/12/2022 tarihli hakem kararı ve 20/02/2023 tarihli Hakem Heyeti Kararı'nın tavzihi, düzeltilmesini ve tamamlanmasına ilişkin ek karar verdiğini, oyçokluğu ile alınmış bir karar bulunmadığını, heyetin hakediş hesaplamasını sözleşme hükümlerine göre yapacağına ilişkin tutanağa rağmen yetkinin aşıldığını, geçici kabul ve kesin hakediş yapılmadığını, ilave iş hesaplama yönteminin yanlış olduğunu, tarafların eşitliği ilkesine riayet edilmediğini, ispat yükü karşı tarafta olmasına rağmen kendilerinde bilgi ve belge bulunmaması sebebiyle davacının iddialarının doğru kabul edildiğini, davacının hazırlamış olduğu hakediş taslağı üzerinden karar verilmesinin hatalı olduğunu, denetime elverişli hesap raporu alınmadan karar verildiğini, üç heyet üyesinin mutabık kaldığının teknik rapor bulunmadığını, hakediş
 hesaplamaları nihai kararla gönderildiğini, taraflarınca sözleşme kapsamında yapılan ödemenin 1.443.171,53 TL olduğunu, ödemelerin hakem kararında 1.395.000 TL olarak dikkate alındığını, ek kararda ise 1.388.000 TL olarak kabul edildiğini, hesaplamada gecikme bedeli kesintisi yapılması gerektiğini, yüklenicinin teknik yeterlilikte personelin bulunmama sebebiyle hakedişinden kesinti yapılmasının gerektiğini, mimari, statik ve mekanik, elektrik ve peyzaj projelerinin tamamı dava dışı firmaya fatura karşılığı yaptırılmasına rağmen bu bedelin hakedişten düşülmesi gerektiğini, sözleşmede sabit fiyat esası belirlendiğini, yeni birim fiyat belirlemesi üzerinden hesaplama yapılmasının doğru olmadığını, daha önceki hakem heyeti dosyasında teknik bilirkişi raporuyla davacının hakedişi 120.165,16 TL belirlenmişken, heyet raporu bağlayıcı iken bu raporun dikkate alınmadığını, fazi başlangıç tarihinin yanlış belirlendiğini, hakem heyeti kararının ve ek kararın iptaline karar verilmesini talep ve dava etmiştir.
 
@@ -63,6 +67,8 @@ Mahkeme kararın kamu düzenine aykırı olmaması ile uyuşmazlığın Türk hu
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanunun 370 nci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 6. HD 2023/1367 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/890170300)
 
 Bölge Adliye Mahkemesince bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın kabulüne karar verilmiştir.
 
@@ -80,6 +86,8 @@ Alacaklı ... vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi i
 
 ## Yargıtay 11. HD 2022/1829 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/748680200)
+
 Davacı vekili, müvekkili şirket tarafından doğrudan iflas istemiyle Ankara 1. Asliye Ticaret Mahkemesi'nin 2020/218 Esas sayılı dava dosyasından açılan davada davalı olarak yer alan...Petrol Rafinaj San. ve Tic. A.Ş'nin TTK'nın 7. maddesi gereği 28.01.2014 tarihinde re'sen terkin edildiğinin öğrenildiğini, taraf teşkilini sağlamak amacıyla anılan şirketin ihyası için dava açmak için mahkemece kendilerine yetki ve kesin süre verildiğini ileri sürerek...Petrol Rafinaj San. ve Tic. A.Ş'nin söz konusu dava ile bağlı davalardaki hukuki işlemlerin yapılabilmesi için ihyasına karar verilmesini talep etmiştir.
 
 Davalı Kurum yetkili temsilcisi, şirketin usulüne uygun olarak ticaret sicilinden re'sen terkin edildiğini, şirketin sicilden terkin edildiği tarihten itibaren davanın açıldığı tarih itibarıyla 5 yıllık hak düşürücü sürenin dolduğunu, TTK'nın 547/2. maddesi gereği şirketin ihyasının gerektiğini, bu tür davalarda yasal hasım sıfatını haiz olan müvekkili kurum aleyhine yargılama giderlerine ve vekalet ücretine hükmedilemeyeceğini savunarak davanın reddine karar verilmesini istemiştir.
@@ -94,6 +102,8 @@ SONUÇ: Yukarda açıklanan nedenlerle, davalı ile fer'i müdahiller ..., ... v
 
 ## Yargıtay 6. HD 2022/872 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/736010900)
+
 Davacı vekili, mr, usg, rontgen, mammografi cihazları ile radyoloji alanında hizmet verdiğini, ancak meydana gelen ekonomik sıkıntılardan dolayı şirketin mali durumunun bozulduğunu, konkordatonun tasdiki halinde şirketin bu durumdan kurtulabileceğini ileri sürerek alacaklıların ana parasının konkordatonun tasdiki tarihinde başlayarak 6 yılda 3'er aylık eşit taksitler ile borcun tamamını faizsiz ve teminatsız olarak ödenmesine karar verilmesini, geçici mühlet ve ardından 1 yıl kesin mühlet verilmesini, konkordatonun tasdik edilmesine karar verilmesini talep ve dava etmiştir.
 
 Mahkemece, konkordato projesini ve projedeki ödeme planını toplam kaydedilmiş alacaklıların ve alacak tutarının yarısını aşan bir çoğunluk tarafından da kabul edildiği, adi konkordatoda teklif edilen tutar borçlunun iflası halinde alacaklıların eline geçebilecek muhtemel miktardan da fazla olduğu, şirketin elde edeceği gelir ile kârın ve nakit fazlalığının borçlarının ödenmesi hususunda önemli bir kaynak yaratacağı, yine şirketin aktifinde kayıtlı ruhsatların satışından beklenen gelir ve kâr ile aktifinin de toplam borçtan fazla olduğundan teklif edilen tutarın borçlunun kaynakları ile orantılı olduğu gerekçesi ile talep eden şirketin konkordato talebinin tasdikine karar verilmiş, çekişmeli alacaklı ... ile davacı borçlu arasında uyuşmazlık ile ilgili karar veren hakem ...'ın 2018/1 Esas-2019/1 Karar sayılı kararının hükmün birinci fıkrasındaki iki adet senet karşılığı 500.000,00 USD'nin TL karşılığı hesaplanan 3.095.000,00 TL'nin çekişmeli alacak olarak .
@@ -105,6 +115,8 @@ kabul edildiği, bu çekişmeli alacağın esasına ilişkin maddi anlamda kesin
 SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle müdahil ... vekilinin temyiz itirazının kabulü ile Bölge Adliye Mahkemesi kararının kaldırılarak hükmün temyiz eden Müdahil ... yararına BOZULMASINA …
 
 ## Yargıtay 3. HD 2021/10653 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/716071700)
 
 Davacı; davalı ile imzaladığı taşınmaz satış vaadi ve inşaat sözleşmesinde teslim tarihinin 31/10/1999 olarak kararlaştırıldığını, evin bedelinin peşin olarak ödendiğini, 30/11/1999 tarihli noter ihtarı ile yapımı devam eden inşaatta tespit edilen eksik ve kusurlu işleri davalıya bildirdiğini, yine sözleşmedeki aylık 500 USD cezayı talep ettiğini, evin 19 ay 22 gün gecikme ile teslim edildiğini, evi tüm haklarını saklı tutarak teslim aldığını, 11/07/2001 tarihinde eksik ve kusurlu işlerin tespiti için mahkemeye başvurduğunu, tarafların sözleşmedeki şart nedeni ile hakeme başvurduklarını, hakem heyeti kararının Yargıtay tarafından bozulduğunu, taraflar arasındaki sözleşmeye göre hükme bağlanmış olan cezai şart alacağının 9.867 USD olduğunu, bu bedele dava tarihine kadar faiz işletilmesi, cezai şartı aşan kira alacağı ile ayıplı ve eksik iş bedellerinin talep edilmesi gerektiğini, dava tarihine göre bu bedellerin talep edilmesinin mümkün olduğunu belirterek; fazlaya ilişkin hakları saklı kalmak kaydıyla 2.000 USD cezai şart bedelinin, cezai şartı aşan kira kaybı nedeni ile şimdilik 2.000 USD'nin, ayıp ve eksik işler nedeni ile 1.000 TL'nin teslim tarihinden itibaren işleyecek yasal
 faizi ile davalıdan tahsilini karar verilmesini talep etmiş; 30/10/2014 tarihli ıslah dilekçesi ile cezai şart alacağı talebini 8.617 USD, cezai şartı aşan kira kaybı alacağını 7.743,3 USD, eksik işler karşılığı alacağını 8.282 TL olarak ıslah etmiştir.
@@ -121,6 +133,8 @@ SONUÇ:Yukarıda 1. bentte açıklanan nedenlerle, davalı birleşen dava davac�
 
 ## Yargıtay 15. HD 2020/1932 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/588938200)
+
 Gerçek ya da tüzel kişiler arasında çıkan uyuşmazlıklarda asıl olan uyuşmazlığın devlet bünyesindeki yargı organları (mahkemeler) tarafından çözümlenmesidir. Alternatif uyuşmazlık çözüm yolları arasında sayılan arabulucuk, tahkim, hakem vs. gibi yollarla uyuşmazlıkların çözümü tarafların serbest iradesi ya da bu yola başvurmayı zorunlu kılan yasa hükmünün varlığına bağlıdır. Buna göre tahkim yolu, uyuşmazlıkların çözümünde tarafların devlet yargısı yerine hakem olarak adlandırılan özel kişileri görevli ve yetkili kılmalarını ifade eder.
 
 Tahkim sözleşmesi, tarafların iradesine tabi olan uyuşmazlıklar için mümkündür (6100 sayılı HMK m. 408/I). Başka bir deyişle, tarafların dava konusu üzerinde kabul veya sulh yolu ile serbestçe tasarruf edemeyecekleri hallerde, tahkim mümkün değildir. Örneğin, boşanma ve ayrılık davaları, iflas davaları ve çekişmesiz yargı işleri için tahkim sözleşmesi yapılamaz. Aynı şekilde taşınmaz mallar üzerindeki ayni haklardan veya iki tarafın iradelerine tabi olmayan işlerden kaynaklanan uyuşmazlıklar tahkimin konusu olamaz (HMK m. 408/I).
@@ -132,6 +146,8 @@ Tahkim yoluna gidilebilmesi için tarafların tahkim sözleşmesi yapmaları ya 
 SONUÇ: Yukarıda açıklanan nedenlerle davacının temyiz itirazlarının kabulü ile kararın davacı yararına BOZULMASINA …
 
 ## Yargıtay 15. HD 2020/1042 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/648056000)
 
 Asıl ve birleşen dava, hakem kararının iptâli istemine ilişkin olup, mahkemece asıl ve birleşen davanın kabulüne dair verilen karar taraf vekilleri tarafından temyiz edilmiştir.
 
@@ -154,9 +170,13 @@ SONUÇ: Yukarıda açıklanan nedenlerle tarafların temyiz itirazlarının kabu
 
 ## Yargıtay 15. HD 2019/2440 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/504423100)
+
 Hakem kararının iptâli davasının davacısı ... Taah. Grubu İnş. San. ve Tur. Tic. A.Ş.'nin dosyaya ibraz ettiği 02.01.2019 ve 21.01.2019 tarihli dilekçeleri üzerine UYAP üzerinden çıkartılan mahkeme kararına göre ... 1. Asliye Ticaret Mahkemesi'nin 2018/951 Esas 2018/1147 Karar sayılı ilamı ile 14.11.2018 günü saat 16:13 itibariyle sözkonusu şirketin iflasına karar verilmiş olup; iflasın açılmasından sonra İİK 191. ve 192. maddeleri gereği müflisi, iflas idaresi temsil edeceği ve vekilin vekâlet ilişkisi 6098 sayılı TBK. 513. maddesi gereğince sona ereceğinden;Davalı vekilinin temyiz dilekçesi, temyize cevap dilekçesi ve Hakem kararının iptâli davası sonucunda verilen kararın iptâl davasının davacısı şirketin iflas idaresine tebliğ edilip, temyiz süresinin geçmesi beklendikten ve temyiz halinde gerekli işlemler tamamlandıktan sonra dosyanın Dairemize gönderilmesi için mahalline GERİ ÇEVRİLMESİNE, 22.05.2019 gününde oybirliğiyle karar verildi.
 
 ## Yargıtay 15. HD 2019/950 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/487198500)
 
 Davacılar vekili, müvekkili davacılar ile yüklenici davalı şirket arasında 19.04.2011 tarih ve ... yevmiye numaralı “Düzenleme Şeklinde Gayrimenkul Satış Vaadi ve Kat Karşılığı İnşaat Sözleşmesi” imzalandığını, davacıların büyük hissedarları olduğu arsa üzerine teknik şartnameye uygun şekilde anahtar teslim iş merkezinin yapılmasının üstlenildiğini, tesliminin ruhsattan itibaren 24 ay olarak kararlaştırıldığını, ruhsatın ise, sözleşmeden itibaren 4 ay içinde yüklenici tarafından alınacağının kararlaştırılmasına rağmen 30.09.2011 tarihinde ruhsatın alınmasına karşın, 24 aylık süre sonu olan 30.09.2013 tarihine kadar anahtar teslimini gerçekleşmediğini, kira kaybının söz konusu olduğunu, davalı aleyhine her bir davacı için şimdilik 1.000.000,00 TL olmak üzere 2.000.000,00 TL için iflas yolu ile takibe başlanıldığını, borçlunun takibe itiraz ettiğini ileri sürerek davalının itirazının kaldırılması ile iflas talebinin ilanına, takip borçlusunun borç ve fer’ilerini süresinde ödemediği taktirde, iflasın açılmasına karar verilmesini talep ve dava etmiştir.
 
@@ -176,6 +196,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarını
 
 ## Yargıtay 23. HD 2019/796 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/495725400)
+
 Davacı vekili, taraflar arasında 07.09.2007 tarihinde yürürlüğe giren dağıtım sözleşmesinin davalının talebi ile 31.03.2011 tarihine kadar uzadığını, uzayan dönemde davalının müvekkili şirketi satın alma talebinde bulunduğunu, davalı tarafın sözleşme konusu ürünleri tedarik edememesi nedeni ile davacı şirketin maddi zarara uğradığını, davalı tarafın talebi ile davalı adına harcamalar yapıldığını, piyasaya indirimli ücretsiz ürünler verildiğini ve bunların nakliye masraflarını karşıladığını, buna ilişkin 6 adet faturanın tebliğ edildiğini, bunun üzerine takip başlatıldığını, davalı taraf ile sözleşme yapıldığı 2007 yılında diğer tüm içki markaları ile yapılan sözleşmelerin feshedildiğini, davalı tarafın gümrük müfettişleri tarafından düzenlenen raporlar ile vergi kaybına neden olduklarının tespit edildiğini bu nedenle ......’ye içki ithal edemez duruma geldiklerini ileri sürerek davalının haksız itirazının kaldırılarak iflasına karar verilmesini talep ve dava etmiştir.
 
 Davalı vekilli, faturalara süresinde itiraz edildiğini ve faturaların sözleşme hükümlerine aykırı olduğunu, sözleşmenin 3. maddesine göre kendiliğinden sona erdiğini, davacı hisselerinin alınmasına yönelik olarak yapılan görüşmelerinin gerektiği gibi yapılmadığını ve böyle bir inanç yaratılmadığını, davacının tahkim şartına uymadığını, taraflar arasındaki sözleşmenin C bendinde Gümrük ile ilgili risklerin tanımlandığını, davacı tarafın zincir mağazalara ile ticari ilişkiye girebilmesinin ancak davacının onayı ile olabileceğini, davacının 09.02.2011 tarihli yazısında “sözleşmesel olarak söz konusu faturalarda ödeme yükümlülüğünün olmamasını” kabul ettiğini savunarak davanın reddini istemiştir.
@@ -190,6 +212,8 @@ SONUÇ:Yukarıda (1) numaralı bentte açıklanan nedenlerle davalı vekilinin t
 
 ## Yargıtay 23. HD 2018/5560 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/470154500)
+
 Davalı vekili, müvekkili şirketin davacı şirkete borcu bulunmadığını, taraflar arasında imzalanan sözleşmelerde uyuşmazlığın tahkim yolu ile çözüleceğinin kararlaştırıldığını savunarak davanın reddini istemiştir.
 
 Mahkemece, iddia, savunma ve dosya kapsamına göre, taraflar arasında akdedilen 04...2007 tarihli standart tedarik koşulları sözleşmesinde, sözleşmenin uygulanmasıyla ilgili bütün anlaşmazlıkların tahkim yoluyla çözüleceği, tahkim yargılamasının ...'de yapılacağının kararlaştırıldığı, yine 09...2009 tarihli genel tedarik koşullarının .... maddesine göre de taraflar arasındaki tüm ihtilaflar için tahkime başvurulacağı ve tahkim davalarının ... şehrinde görüleceğinin kararlaştırıldığı, davalı vekilinin süresinde görev ve yetki itirazında bulunduğu, mahkemenin görevli ve yetkili olmadığı anlaşılmakla davanın usülden reddine karar verilmiştir.
@@ -203,6 +227,8 @@ Mahkemece, iddia, savunma ve dosya kapsamına göre, taraflar arasında akdedile
 SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin tüm temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün gerekçesi değiştirilerek ONANMASINA …
 
 ## Yargıtay 23. HD 2015/6987 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/160690000)
 
 Davacı vekili, davalı aleyhine iflas yolu ile takip yaptıklarını, takibin, davalının haksız itirazı üzerine durduğunu ileri sürerek, davalının iflasına karar verilmesini talep etmiştir.
 

@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Ankara BAM 23. HD 2025/992 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1181941400)
+
 Davacı vekili özetle; taraflar arasında satış ve eser sözleşmesi imzalandığını, davalının sözleşme tarihinden kısa süre sonra teslim tarihini ötelemeye çalıştığını, ekipmanın zamanında teslim edilmemesi halinde YEKDEM teşviklerinden yararlanma imkanlarının ortadan kalkma riski bulunduğundan zarara uğrayacaklarını değerlendirerek davalının süre uzatım taleplerinin kabul edilmediğini, davalının sözleşmeyi eylemli ve haksız olarak 2019 yılında feshettiğini, buna rağmen bir yıl sonra ihtarname göndererek cezai şart talebinde bulunduğunu, müvekkilinin de cevabi ihtarname ile cezai şart talebinde bulunduğunu ve Bakırköy 2. Asliye Ticaret Mahkemesi'nin 2024/993 esas sayılı itirazın kaldırılması ve iflas talepli davayı açtığını, müvekkilinin cezai şart alacağının tahsili için başlattığı Ankara 5. Genel İcra Dairesi'nin 2024/87253 sayılı iflas yolu ile takibin davalının haksız itirazı üzerine durduğunu ileri sürerek davaların birleştirilmesine ve davalının icra takibine vaki itirazın kaldırılması ile iflasına karar verilmesini talep etmiştir.
 
 Davalı vekili özetle, tahkim itirazında bulunduklarını, taraflar arasındaki sözleşmeye aykırı olarak davacının avans ödeme ve akreditif açma yükümlülüğünü yerine getirmediğini, müvekkilinin ifa için hazırlık yapmasına rağmen başka bir tedarikçi ile anlaşma yaptığını, bunun üzerine müvekkili tarafından gönderilen ihtarname ile cayma nedeni ile cezai şart alacağının tahsilinin talep edildiğini, ödenmemesi üzerine icra takibi başlatıldığını, davacının haksız itirazı üzerine Bakırköy 2. Asliye Ticaret Mahkemesi'nin 2024/993 esas sayılı davasının açıldığını, müvekkilinin borçlu değil alacaklı olduğunu savunarak davanın reddine karar verilmesini talep etmiştir.
@@ -43,6 +45,8 @@ HMK m. 353/1.a.4 gereğince, Ankara 3. Asliye Ticaret Mahkemesi'nin 2025/164 E.,
 
 ## Ankara BAM 31. HD 2025/206 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1126672000)
+
 Davalı vekili tarafından verilen cevap dilekçesinde özetle; Müvekkili kurum aleyhine açılmış olan hukuka aykırı davanın reddi gerektiğini, davanın zamanaşımı süresinden sonra açılmış olması nedeniyle zamanaşımı nedeniyle reddi gerektiğini, davacının sözleşme gereği yapımını üstlendiği işin yapımını; sözleşmeye, eklerine, projesine, iş programına ve işin devamında ...
 
 …
@@ -54,6 +58,8 @@ Tahkim sözleşmesi, tarafların iradesine tabi olan uyuşmazlıklar için mümk
 Ankara 4. Asliye Ticaret Mahkemesi'nin 28/09/2022 tarihli ve 2016/254 Esas 2022/713 Karar sayılı kararının, 6100 sayılı HMK’nun 353/1-a-6 maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 45. HD 2025/103 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1113115000)
 
 Dava, yabancı mahkemece verilen iflas kararının tanınmasına ilişkindir.
 
@@ -72,6 +78,8 @@ H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davacı vekilinin ist
 
 ## Ankara BAM 23. HD 2025/88 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1118439400)
+
 Davacı vekili; davalı ... İnşaat A.Ş.'nin 2010 yılında tahvil ihraç etmek suretiyle borçlandığını, müvekkilinin davalının ihraç etmiş olduğu 10.11.2015 vadeli, %9.5 yıllık getirili 200.000 USD itibari değere sahip tahvili satın aldığını, tahvilin hali hazırda müvekkilinin ... Bankası A.Ş. ... saklama kuruluşunda bulunan hesabında saklandığını, tahvil uyarınca müvekkiline 2015 yılından itibaren yıllık %9.5 oranında kupon ödemesi yapılması gerektiği halde ana para ödemesi ile birlikte hiçbir faiz ödemesi de yapılmadığını, müvekkilince 200.000 USD ana para ve 20.01.2017 tarihinden takip tarihine kadar %9.5 sözleşmesel faiz oranı üzerinden 95.000 USD faiz alacağı için Ankara 1.
 
 …
@@ -83,6 +91,8 @@ Davacı vekili; davalı ... İnşaat A.Ş.'nin 2010 yılında tahvil ihraç etme
 Öte yandan iflas yoluyla takipte itirazın kaldırılması aşamasının tahkimde çözülmesi gerektiğinin kabulü halinde, elde edilecek hakem kararının tekrar iflas talebi ile mahkemeye sunulması, bir diğer ifade ile yeniden iflas isteminde bulunulması gerekecektir ki, bu da usul ekonomisine aykırıdır (Bkz. Ekşi, Nuray: Hukuk Muhakemeleri Kanunu'nda Tahkim, 2. Bası, Beta Yayınevi, İstanbul 2019, s. 110).
 
 ## İzmir BAM 17. HD 2024/1434 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1059980500)
 
 Davacı vekili 08/04/2024 tarihli dilekçesi ile; mahkemenin 2024/302 E. sayılı dosyası üzerinden görülen davada, 18.03.2024 tarihli dava dilekçemiz ile ihtiyati haciz kararı verilmesi talep edildiği, bunun üzerine mahkemece 27.03.2024 tarihinde onaylanan ihtiyati haciz kararının (3) numaralı hükmü ile ihtiyati haciz taleplerinin talebin %15’i oranında teminat yatırılması suretiyle kabulüne karar verildiği, öte yandan, öngörülen teminata ilişkin olarak, müvekkilinin İtalya’da mukim bir şirket olması, banka hesaplarının ve çalıştığı bankaların İtalya'da olması, muhabir bankalar aracılığıyla teminat mektubu alınması/ yurt dışı nakit transferi gibi süreçlerin zaman alması nedeniyle Mahkemenizin 27.03.2024 onay tarihli kararı ile öngörülen teminatın, süresi içerisinde mahkemeye depo edilemediği, mahkemece bilindiği üzere, her ne kadar ihtiyati haciz kararı ile öngörülen teminatın süresi içerisinde yatırılıp infaz işlemlerine geçilemediğinden ihtiyati haciz kararı kendiliğinden ortadan kalksa da, teminat şartı yerine getirilmek suretiyle bir kez daha ihtiyati haciz kararı talep etmenin önünde bir engel bulunmadığını, nitekim bu hususun Bölge Adliye Mahkemesi kararları ile sabit olduğunu,
 açıklanan sebeplerle, 2004 sayılı İcra İflas Kanunu 257/1 maddesinin bir para borcunun vadesi gelmiş, borç muaccel olmuş, fakat buna rağmen ödenmemişse ve rehinle de temin edilmemiş ise ihtiyati haciz istenebilecektir, düzenlemesi ışığında, müvekkilinin Milletlerarası Ticaret Odası Milletlerarası Tahkim Divanı'nın 22515/GR numaralı ve 15 Şubat 2021 tarihli nihai ve bağlayıcı yabancı hakem kararı ile vadesi gelen, muaccel olan ve rehinle de temin edilmemiş, 315.272,45-EURO alacak; 80.000,00-EURO ve 84.000,00-USD masraf ve vekalet ücreti alacağına istinaden ihtiyati haciz kararı verilmesini talep etmiştir.
@@ -99,6 +109,8 @@ Muğla Asliye Ticaret Mahkemesinin 2024/302 Esas sayılı dosyasında verilen 29
 
 ## İstanbul BAM 17. HD 2024/782 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1049714000)
+
 GEREĞİ DÜŞÜNÜLDÜ: Davacılar vekili dava dilekçesi ile; müvekkilleri ile yüklenici ... Tic. Ltd. Şti. arasında Beyoğlu ... Noterliği'nin 19/04/2011 tarih ve ... yevmiye numaralı "Düzenleme Şeklinde Gayrimenkul Satış Vaadi Ve Kat Karşılığı İnşaat Sözleşmesi" düzenlendiğini, yüklenici olarak sözleşmeyi akdeden ... Tic. Ltd. Şti.'nin 12/02/2020 tarihli ... sayılı Türkiye Ticaret Sicil Gazetesi'nde yayınlanan ilanla tam bölünme nedeni ile infisah ettiğini, şirketin varlıkları ile borçlarının davalı şirketlere devredildiğini, müvekkilinin Beyoğlu ... Noterliği'nin 09/03/2021 tarih ... yevmiye numaralı ihtarnamesi ile bölünme planı uyarınca sözleşmeden doğan borçların hangi şirkete devredildiği hakkında bilgi verilmesinin talep edildiğini, ancak davalı şirketlerin cevap vermediğini, sözleşmesinin 9. maddesinde kat mülkiyeti kuruluncaya kadar emlak vergilerinin yüklenici tarafından ödeneceğinin kararlaştırıldığını, yükleniciye sözleşmede üstlendiği edimi yerine getirmesi için Beyoğlu .... Noterliği aracılığı ile 09/03/2021 tarih ... yevmiye numaralı ihtarname keşide edildiğini, ödemenin yapılması veya emlak vergisi borcunu karşılayacak tutardaki teminatın TBK md.
 195/III uyarınca taraflarına tevdi edilmesi ihtarında bulunulduğunu, söz konusu ihtara cevap verilmediğini ve gereğinin yerine getirilmediğini, arabuluculuk yolundan da sonuç alamadıklarını, bunun üzerine İstanbul ... İcra Müdürlüğü'nün ... esas sayılı dosyasında emlak vergi borcu bakımından TBK md. 195/III uyarınca teminat gösterilmesi için iflas yolu ile icra takibi başlatıldığını, borçlu şirketlerin takibe itiraz ettiklerini, itirazların haksız ve mesnetsiz olduğunu ileri sürerek davalıların takibe itirazın kaldırılarak iflaslarına kararı verilmesini talep ve dava etmiştir.
 
@@ -114,6 +126,8 @@ CEVAP Davalılar vekili cevabında; sözleşmenin tarafı olmayan davalı .... A
 
 ## İstanbul BAM 15. HD 2024/406 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1036126200)
+
 Tarafların, Hukuk Usulü Muhakemeleri Kanunu ile İcra ve İflas Kanununa göre istemde bulunma hakları saklıdır. Tahkim yargılaması öncesi veya tahkim yargılaması sırasında taraflardan birinin istemi üzerine mahkemece verilen ihtiyatî tedbir ya da ihtiyatî haciz kararı, hakem veya hakem kurulu kararının icra edilebilir hale gelmesiyle ya da davanın hakem veya hakem kurulu tarafından reddedilmesi halinde kendiliğinden ortadan kalkar.MTK’nın 6. maddesinde yer alan, “taraflardan birinin, tahkim yargılamasından önce veya tahkim yargılaması sırasında mahkemeden ihtiyatî tedbir veya ihtiyatî haciz istemesi ve mahkemenin böyle bir tedbire veya hacze karar vermesi, tahkim anlaşmasına aykırılık teşkil etmez” hükmünü, aynı kanunun 1. Maddesinde yer alan, “bu Kanunun 5 ve 6 ncı madde hükümleri, tahkim yerinin Türkiye dışında belirlendiği durumlarda da uygulanır” hükmü de dikkate alınarak, taraflar arasında akdedilmiş bulunan tahkim anlaşmasının varlığına rağmen Türk mahkemelerinin ihtiyati tedbir kararı verecek şekilde yorumlanması gerekmektedir.
 Zira, MTK’nın 6. maddesindeki bu hüküm, mahiyeti itibariyle ihtiyati tedbirin tahkim yargılamasının dışında kalan bir husus olduğunu ve tahkim anlaşmasının varlığının ihtiyati tedbir talep edilmesine engel teşkil etmeyeceğini ortaya koymaktadır (Şanlı Cemal/Esen Emre/ Ataman-Figanmeşe İnci; Milletlerarası Özel Hukuk, 7. Baskı, Beta Yayınları, İstanbul-2019, s. 518 vd.).Yasal düzenlemeler gereğince, talepte bulunan tarafından MTK 6 maddesi doğrultusunda geçici koruma niteliğinde bulunan ihtiyati haciz talebinde bulunma hakkı bulunmaktadır.
 
@@ -122,6 +136,8 @@ Zira, MTK’nın 6. maddesindeki bu hüküm, mahiyeti itibariyle ihtiyati tedbir
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-Davalı vekilinin istinaf başvurusunun KABULÜNE, 2-İstanbul 17. Asliye Ticaret Mahkemesi'nin 20/12/2023 tarih, 2023/117 D.iş, 2023/116 Karar sayılı kararının KALDIRILMASINA …
 
 ## İzmir BAM 20. HD 2024/240 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1002829800)
 
 Davalı vekili cevap dilekçesinde özetle; dava dilekçesinde de açıklandığı üzere, davacı tarafça müvekkili olduğu şirket aleyhinde İzmir 6.Asliye Ticaret Mahkemesinin 2020/642 Esas ve 2022/567 Karar sayılı dosyası ile 50.000,00- TL bedelin tazmini için belirsiz alacak davası açıldığını, bu davada bilirkişi incelemeleri yaptırıldığını, davacı tarafın talebini ıslahla artırmak suretiyle 259.750,00 -TL’ye yükselttiğini talebi kabul anlamına gelmemek kaydı ile davacı tarafın işbu davada talebini belirsiz alacak davası olarak yöneltemeyeceğini, meydana gelen hasar poliçe genel ve özel şartları gereği değerlendirildiğini ve müvekkili olan şirket poliçelerden doğan yükümlülüklerini yerine getirdiğini, davanın öncelikle görev ve davacı tarafın daha önce yapmış olduğu ıslah dikkate alınarak HMK madde 109/1 gereği belirsiz alacak davası açmasında hukuki menfaati olmadığı için usulden reddini, esasa girildiği takdirde ise zamanaşımı ve yapılan ödemeler dikkate alınarak müvekkili olduğu şirket hakkında açılan davanın esastan reddine karar verilmesini talep ettiği görülmüştür.
 
@@ -143,6 +159,8 @@ Davacı vekili istinaf başvuru dilekçesinde özetle; müvekkilinin ilk açtı�
 
 ## İzmir BAM 17. HD 2023/2261 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/993484900)
+
 6100 sayılı Hukuk Muhakemeleri Kanunu ise, İcra ve İflas Kanunu'nda bir hüküm olmayan hallerde, ancak İcra ve İflas Kanunu'nda açıkça gönderme olması (İİK 50, 68/a-4 gibi) veya bu kanunun özel veya genel hükümlerine aykırı olmaması (zorunlu dava arkadaşlığı) hallerinde uygulanabilir. Bu ilkeler ışığında HMK'nın 209/1. maddesinin ilamsız icra takiplerine etkisi değerlendirilmelidir. Bu maddeye göre “adi bir senetteki yazı veya imza inkar edildiğinde, bu konuda bir karar verilinceye kadar, o senet herhangi bir işleme esas alınamaz.” Bu maddenin icra takiplerinde uygulanması gerektiğine ilişkin olarak İcra ve İflas Kanunun'da bir hüküm bulunmamaktadır.
 
 …
@@ -152,6 +170,8 @@ Muğla Asliye Ticaret Mahkemesinin 27/09/2023 tarih ve 2022/1427 sayılı ihtiya
 …
 
 ## İstanbul BAM 17. HD 2023/935 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/942645200)
 
 GEREĞİ DÜŞÜNÜLDÜ: Davacı vekili dava dilekçesinde; müvekkili tarafından, davalı aleyhine İstanbul ... İcra Müdürlüğünün ... Esas sayılı dosyası ile başlatılan genel iflas yolu ile takibin davalının yetki ve borca itirazları sebebiyle durduğunu, davalı, taraflar arasında akdedilen 05/02/2018 tarihli Protokolde, …
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Ankara BAM 27. HD 2026/412 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203478600)
+
 Davacı vekili; müvekkilinin EPDK’dan aldığı lisans kapsamında ... RES projesi için davalı şirket ile 8 adet rüzgar türbini tedarik, kurulum ve devreye alınması konulu 20.06.2016 tarihli ... Extension RES Wind Power Project (Tedarik ve Kurulum) Sözleşmesi akdettiğini, sözleşmenin 5. maddesi uyarınca tamamlama (devreye alma ve teslim) tarihinin 19.01.2017 günü olduğunu, müvekkili şirket tarafından sözleşmede belirlenen süre içinde konteynırların yerleştirileceği sahanın alt yapı tesisleri ile birlikte hazır duruma getirildiğini, ancak davalı şirketin taahhüt ettiği montaj takvimine uymadığını, saha hazır olduğu halde zamanında montaja başlamadığını ve sonuçta takvimin sarkmasına ve kış koşullarının ağırlaşmasına sebebiyet vererek rüzgâr tribünlerinin teslimini geciktirdiğini, davalı şirkete gönderilen Ankara 15.
 Noterliği'nin 24.01.2017 tarih ve 01053 no'lu ihtarnamesi ile 19.01.2017 tarihi itibari ile teslimde geciktiği ve 20.01.2017 tarihinden itibaren sözleşmenin 5.6.3 maddesi gereğince gecikme cezası işletilmeye başlandığı ve gecikme cezalarına ilişkin faturaların 5.6.5 maddesi gereği tanzim edilerek gönderileceğinin bildirildiğini, davalı tarafın sözleşmeye aykırı davranışları ile sebebiyet verdiği bu gecikmenin müvekkili şirketin kamu yararı kapsamında yürütülen projeyi faaliyete geçirememesine, üretim gelirinden mahrum kalmasına, taahhüdü altında olan yolların açık tutulması için gerekli ekip ve ekipmanlara önemli tutarda harcama yapmasına neden olduğunu, müvekkili şirketin sözleşmenin 5.6.3 maddesi kapsamında o tarihe kadar oluşan gecikme için fatura düzenleyerek davalıya gönderdiğini ancak davalı tarafın Beşiktaş 26.
 Noterliği'nin 08.02.2017 tarihli 04823 no'lu cevabi ihtarnamesi ile teslimin gerçekleşmediğini kabul etmiş ise de haksız ve dayanaksız nedenler ileri sürerek faturayı iade ettiğini, davalı şirket tarafından müvekkili şirkete mail olarak gönderilen günlük iş durumunu gösterir ilerleme raporlarında 4 set kanadın sahaya ulaştırılmadığı dolayısıyla taşıma montaj işlerinin tamamlanmadığı, ancak tamamlanmayan işler bedelinin akreditif açan bankadan tahsil edildiğinin öğrenildiğini, Ankara 15. Noterliği'nin 20.02.2017 tarih 02610 yevmiye no'lu ihtarnamesi ile akreditifin geri çekilmesi, fatura ve ödemenin iptal edilmesi gerektiğinin ihtar edildiğini, sözleşmeye konu rüzgar türbinlerinin 22.01.2017, 10.03.2017, 14.03.2017 (2adet), 30.03.2017, 03.04.2017 (2 adet), 20.04.2017 tarihlerinde müvekkili şirkete teslim edildiğini ileri sürerek, sözleşme gereği ödenmesi gereken gecikme cezasının tespiti ile şimdilik 10.000 Euro’nun 1 yıllık Avrupa Bankalar Arası Satış oranı artı yüzde 3 oranında günlük faizi ile birlikte tahsil tarihindeki döviz kuru üzerinden davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
@@ -42,6 +44,8 @@ Taraf vekillerinin istinaf başvurularının HMK'nın 353/1-b.1 maddesi gereğin
 
 ## Adana BAM 9. HD 2025/1315 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1156346700)
+
 İktisadi Müesseselerde Mecburi Türkçe Kullanılması Hakkındaki 805 sayılı Kanun’un 1. maddesinde; “Türk tabiiyetindeki her nevi şirket ve müesseseler, Türkiye dahilindeki her nevi muamele, mukavele, muhabere, hesap ve defterlerini Türkçe tutmaya mecburdurlar.” denildikten sonra 4. maddede, “bu Kanun’un mevkii meriyete vaz’ından sonra birinci ve ikinci maddeler ahkamına muhalif olarak tanzim kılınmış olan evrak, vesaik, şirket ve müesseseler lehine nazarı itibara alınmaz.” hükmü getirilmiştir.
 
 805 Sayılı İktisadi Müesseselerde Mecburi Türkçe Kullanılması Hakkındaki Kanun'un 1. maddesi Türkiye Cumhuriyet taabiyetindeki şirket ve müesseselerin ülke içindeki her türlü sözleşmeleri hesap ve defterlerini Türkçe olarak düzenlemek zorundadır. Bu zorunluluğa uyulmaksızın düzenlenen sözleşmeler ise aynı Kanun'un 4. maddesine göre geçersizdir (Yargıtay 11. HD., 05/02/2019 tarih, 2017/5003 E., 2019/842 K.).
@@ -56,6 +60,8 @@ Tahkim heyetince çözümleneceğine dair hükmün İngilizce dilinde kaleme al�
 2)-Mersin 1. Asliye Ticaret Mahkemesi'nin 20/12/2024 tarih ve 2024/631 esas 2024/1071 kararının HMK.'nun 353/1-a-6 maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 43. HD 2025/1026 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1160537300)
 
 DAVA: Davacı vekili dava dilekçesinde özetle; müvekkili tarafından ...'ya ait "ethyl hexanol" emtiasının, taşıma sırasında oluşabilecek rizikolara karşı Nakliyat Emtia Sigorta Poliçesi ile teminat altına alındığını, müvekkili şirket sigortalısının Türkiye'de yerleşik ... A.Ş. firmasına ethyl hexanol emtiası ihraç ettiğini, sözkonusu emtia ...
 IMO numaralı ... gemisine yüklendiğini, sözkonusu emtianın gemi tanklarına yüklenmesi sırasında emtianın yüklendiği tankın kontamine olduğunun tespit edildiğini,zira kontaminasyonun sebebinin sorumluluğundaki geminin ambarlarının ve gemi iç hatlarında biriken suyun yeterince temizlenmemesi olduğunun tespit edildiğini, davalı şirket taşımaya ilişkin 1,2,3 numaralı 26.08.2021 tarihli konişimentoları düzenlemek ve taşıma işlemini fiilen gerçekleştirmek suretiyle somut olaya konu taşımada "fiili taşıyan" olarak hareket ettiğini aynı zamanda navlun faturası düzenlemesi sebebiyle TTK md 1138 ve Yargıtay içtihatları gereğince somut olaya konu taşımada "akdi taşıyan" olarak hareket etmiş olduğundan sorumluluğu söz konusu olduğunu, davalı fiili/akdi taşıyan sıfatına haiz olduğundan sözkonusu hasar sebebiyle sorumluluğu bulunduğunu, sözkonusu hasara ilişkin olarak müvekkili şirketin sigortalısına hasar ödemesi gerçekleştirmiş olduğunu, akabinde ise hem davalıya hem de ...
@@ -78,9 +84,13 @@ KARAR: Yukarıda ayrıntısı ile açıklanan nedenlerle; 1-Davacı vekilinin is
 
 ## İstanbul BAM 53. HD 2023/388 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/896730200)
+
 Davalı vekili, birleşen davanın reddini talep etmiştir. Mahkemece ilk olarak 2014/1205 E - 2018/351 K sayılı 04.04.2018 tarihli kararla, esas ve birleşen davanın her iki yanının da Türkiye Cumhuriyeti Tabiyetinde bulunan şirketler olduğu, aralarındaki 30/11/2010 tarihli sözleşmenin ifa yerinin Türkiye dâhilinde olduğu gözetildiğinde, 805 sayılı Kanunun 1. maddesi uyarınca Türkçe olması zorunlu iken İngilizce düzenlenen sözleşmenin aynı Yasanın (4). maddesi uyarınca geçersiz olduğu, ayrıca, TMK.nun. 706. ve 818. sayılı BK.nun.
 
 ## İstanbul BAM 43. HD 2022/1402 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/849185500)
 
 DAVA: Davacı vekili dava dilekçesinde özetle, Davacı vekili dava dilekçesinde özetle; davacı ... Tic. A.Ş ile ... Şirketi olan ... arasında 07/04/2014 tarihinde imzalanmış bulunan Distribütörlük sözleşmesi gereğince, davacı şirket yaklaşık o tarihten bu yana davalı şirketten aldığı ürünleri Türkiye'de sattığı, davalı şirket merkezi yurt dışında bulunan bir firma olduğu, davacı şirket sözleşme gereğince davalı şirketin satışını arttırmak için faaliyet gösterdiği, piyasaya mallarını tanıtmış, pazar araştırması yapmış ve davalı şirketin müşteri kazanması için büyük çaba gösterdiği, Türkiye'nin çeşitli yerlerindeki satış noktalarında pazarlamasını yaptığı, …
 
@@ -103,6 +113,8 @@ KARAR: Yukarıda ayrıntısı ile açıklanan nedenlerle;1-Davacı vekilinin ist
 
 ## İstanbul BAM 45. HD 2022/1058 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/821424400)
+
 DAVA Davacı vekili dava dilekçesinde özetle; Müvekkili ile davalı arasında 01/05/2008 tarihinde imzalanan hizmet sözleşmesi gereğince müvekkilinin, davalıya mobil telefonlara ilişkin pazar araştırma ve geliştirme faaliyetlerinin yürütülmesi ve ürünün pazarlanmasına yönelik danışmanlık hizmeti verdiğini ancak davalının sözleşmenin 7.2 maddesine aykırı davranarak müvekkilinin bilgisi dışında sözleşme konusu hizmetleri 3. şahıslardan alarak ödeme yaptığının öğrenildiğini, bu nedenle müvekkilinin kar kaybına uğradığnı, taraflar arasında sözleşmenin feshi tarihi noktasında ihtilaf olmakla birlikte işbu dava yönünden taleplerini fazlaya ilişkin hakları saklı kalmak kaydıyla 01/05/2008-31/12/2009 tarihi arasındaki işlemlerle sınırlı tuttuklarını beyanla şimdilik 10.000,00 TL tazminatın dava tarihinden tahsil tarihine kadar işleyecek yasal faizi ile birlikte, yargılama masrafları ve vekalet ücretinin davalıdan tahsiline karar verilmesi talep ve dava edilmiştir.
 
 …
@@ -122,10 +134,14 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacı vekilinin istinaf başvurus
 
 ## İstanbul BAM 15. HD 2021/2437 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/717608100)
+
 4686 sayılı MTK'nın 5. maddesinde, tahkim anlaşmasının konusunu oluşturan bir uyuşmazlıkta dava mahkemede açılmışsa karşı tarafın tahkim itirazında bulunabileceği, tahkim itirazının ileri sürülmesi ve tahkim anlaşmasının geçerliliğine ilişkin uyuşmazlıkların çözülmesinin Hukuk Usulü Muhakemeleri Kanunu'nun ilk itirazlara ilişkin hükümlerine tabi olduğu, tahkim itirazının kabulü halinde mahkemenin davayı usulden reddedeceği düzenlenmiş; HMK'nın 413. maddesinde de benzer düzenleme yer almıştır. 805 sayılı İktisadi Müesseselerde Mecburi Türkçe Kullanılması Hakkındaki Kanun’un 1.maddesi gereğince Türk tabiiyetindeki her nevi şirket ve müesseselerin her nevi işlem, sözleşme, yazışma, hesap ve defterlerinin Türkçe tutulması zorunluluğu bulunmaktadır. Aynı yasanın 4. maddesinde sözleşmelerin Türkçe düzenlenmesi konusundaki gerekliliğe uyulmamasının müeyyidesi yer almaktadır. Sözleşmenin taraflarından olan dava dışı...'un dosya kapsamına göre yabancı olduğunun anlaşılmasına göre, sözleşmede taraflardan birisinin yabancı olması halinde sözleşmenin yabancı dilde düzenlenmesinde 805 sayılı yasanın 1.
 Maddesi ve mevzuata göre aykırılık teşkil etmeyeceği, bu nedenle sözleşmenin geçerli olduğu anlaşılmaktadır. Bu durumda, sözleşmede düzenlenen tahkim şartı da geçerli olup, davalı tarafın tahkim şartı itirazı yerinde olduğundan, mahkemece tahkim şartının geçerli kabul edilerek davanın usulden reddine karar verilmesi isabetli olmuştur.
 
 ## İstanbul BAM 15. HD 2021/2309 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/717630800)
 
 Mahkemece, "...esas davada taraflar arasındaki uyuşmazlık; taraflar arasında düzenlenen 30/11/2010 tarihli sözleşme uyarınca davacı şirket yetkilisinin ortaklıktan ayrıldığında sözleşmede yazılı dava konusu taşınmazların davalı adına olan tapu kaydının iptali ile davacı adına tescilini talep etmekte davacının haklı bulunup bulunmadığı; noktalarında toplanmaktadır. Birleşen davada taraflar arasındaki uyuşmazlık; taraflar arasında düzenlenen 30/11/2010 tarihli sözleşmeden sonra davacının, 30/11/2010-21/03/2011 tarihine kadarki süreçte inşaatta imalat yapmaya devam edip etmediği; davacı tarafından inşaatta yapılan imalat varsa tutarının ne olduğu ile davacının, bu tutarın kendisine ödenmesini talep etmekte haklı bulunup bulunmadığı ile dava konusu taşınmazların, davalı adına olan tapu kayıtlarının iptali ile davacı adına kayıt ve tescilini talep etmekte haklı bulunup bulunmadıkları; noktalarında toplanmaktadır.
 Taraflar arasındaki uyuşmazlığın çözümü amacıyla yapılan yargılama ve yargılama sırasında bilirkişilerden alınan denetime elverişli rapor içeriklerine göre; esas ve birleşen davanın her iki yanının da Türkiye Cumhuriyeti Tabiyetinde bulunan şirketler olduğu; aralarındaki varlığı çekişmesiz olan 30/11/2010 tarihli sözleşmenin ifa yerinin, Türkiye dâhilinde olduğu gözetildiğinde; 805 sayılı Kanunun 1. maddesi uyarınca, Türkçe olması zorunlu iken İngilizce düzenlendiği dikkate alındığında; aynı yasanın (4). maddesindeki müeyyide uyarınca sözleşmenin, Türkçe düzenlenmesi konusundaki gerekliliğe uyulmadığından geçersiz bulunduğu; ayrıca, TMK.nun. 706. ve 818. sayılı BK.nun.
@@ -135,6 +151,8 @@ Taraflar arasındaki uyuşmazlığın çözümü amacıyla yapılan yargılama v
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-Davacı ve davalı vekillerinin istinaf başvurusunun KABULÜNE, 2-İstanbul Anadolu 6. Asliye Ticaret Mahkemesi'nin 04/04/2018 tarih, 2014/1205 Esas, 2018/351 Karar sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 12. HD 2021/185 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/641350000)
 
 DAVA:
 Davacı vekili ; müvekkili şirketin Mayıs 2004’den bu yana davalı şirket ürünlerinin Türkiye Bölgesi ile sınırlı olmak kaydıyla “münhasıran yetkiyle” distribütör olarak ticari ilişkisi bulunduğunu, son zamanlarda davalıdan satın alınarak müşterilerine satılan pompalarda arızalara yönelik sayısız şikayet ve ayıp bildirimi aldığını, davalının gizli ayıplı mal satmaya devam ettiğini, ticari ilişkinin haklı nedenlerle feshedildiğini, sürekli arıza yapan ve arızaları davalı tarafından giderilmeyen uzaktan kumanda ve alıcı (reciever) arızaları aşırı ısınma (hararet) sorunlarının müvekkilinin 5 yıl boyunca uğradığı zarar tazmin edilmeksizin sadece teknik açıdan ve kısmi şekilde çözüme kavuşturulan “Pumping Piston” (Pompalama Pistonu) arızlarının fazla gürültülü çalışma ve titreme sorunlarının ortaya çıkmasına neden olduğunu, müvekkiline zararların karşılanmasına yönelik taleplere ilişkin mutabakata rağmen ödeme yapılmadığını, ayıbın bilirkişi raporu ile tespit edildiğini, Bakırköy 2.Sulh Hukuk Mahkemesi’nin 2016/71 D.İş sayılı dosyası ile davalının Yeşilköy CNR Expo Fuar Merkezi’nde düzenlenen Ankomak 2016 Uluslararası İş Makine ve İnşaat Teknolojileri Fuarı’nda ... marka beton

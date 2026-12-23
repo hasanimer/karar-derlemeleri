@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2024/3012 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1029515900)
+
 Davacı vekili dava dilekçesinde; müvekkili ile davalının Amerikan sert kırmızı kışlık buğday alım/satımı hususunda mutabık kaldıklarını, sözleşme ile 50.000 metrik ton Amerikan 2 numara sert kışlık buğday emtiasının 01-25.03.2011 tarihleri arasında satıcı tarafından Türkiye'ye sevk edilmesi ve sözleşme konusu mal bedelinin metrik ton başına 410,00 USD üzerinden ödeneceğinin kararlaştırıldığını, sözleşme kapsamında çıkacak uyuşmazlıkların çözümü için İngiltere'de bulunan Hububat ve Yem Ticaret Birliği Tahkim Mahkemesi (GAFTA) tarafından çözülmesi konusunda tarafların anlaştıklarını, davalının sözleşmeyi ihlal etmesi nedeniyle tahkime başvuru yapıldığını, verilen kararın temyiz incelemesi sonucunda kesinleştiğini, tahkim kararı ile müvekkili Cargill'in talebinin kabulüne, 1.715.500,00 USD'nin ve 26.02.2011 tarihinden başlayarak üç aylık aralıklarla birleştirilecek şekilde yıllık %4 faiz, tahkim masrafları ve tahkim temyiz masraflarının davalı tarafından müvekkili Cargill'e ödenmesine karar verildiğini iddia ederek kesinleşen 06.11.2015 tarihli tahkim kararının Türkiye ve İngiltere'nin taraf olduğu Yabancı Hakem Kararlarının Tanınması ve Tenfizi Hakkındaki New York Anlaşmasına (New
 York Anlaşması) göre aynen tenfizine karar verilmesini talep etmiştir.
 
@@ -41,6 +43,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 i
 
 ## Yargıtay 11. HD 2024/2257 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1051323200)
+
 Davalılar davaya cevap vermemişlerdir.
 
 …
@@ -52,6 +56,8 @@ Hal böyle olmakla birlikte, Mahkemece tenfizi istenen Uluslararası İhtilaf Ç
 İlk Derece Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 11. HD 2024/1567 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1030884900)
 
 Davacı vekili dava dilekçesinde; müvekkili ile davalı arasında mercimek alım satımına ilişkin sözleşme imzalandığını, bu sözleşmeden doğan uyuşmazlık nedeniyle İngiltere’de yerleşik Hububat ve Yem Ticaret Birliği nezdinde tahkim yoluna gidildiğini, tahkim kararı ile davalının davacıya 525.658,48 usd asıl alacak, bu asıl alacağa 28 Ocak 2011 tarihinden itibaren fiili ödeme gününe kadar her üç ayda bir bileşik olarak hesap edilecek yıllık % 4 faiz ve 10.592,00 İngiliz Sterlini yargılama gideri ödemesine karar verildiğini, davalıya söz konusu hakem kararına konu borcu ödemesinin bildirilmesine karşılık davalı tarafından borcun ödenmediğini ileri sürerek, söz konusu kesinleşmiş hakem kararının tanıma ve tenfizine karar verilmesini talep etmiştir.
 
@@ -73,6 +79,8 @@ Davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usu
 
 ## Yargıtay 3. HD 2024/1358 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1061068500)
+
 Davacı vekili; taraflar arasında imzalanan sözleşme gereğince Türkiye Tohumcular Birliği Hakem Kuruluna başvuruda bulunduklarını ancak, Hakem Kurulunun 07.01.2023 tarihinde yapılan oturumunda düzenli bir tutanağın yazılmadığını, iddia ve savunmanın özünü teşkil eden beyanlarının eksik şekilde tutanağa geçirildiğini, kararın duruşmada alınmadığını ve içeriği hakkında bilgi verilmediğini, Kurulun usul hukuka aykırı işlem yaptığını, soruşturmayı eksik yaptığını, delil toplamadan yanlı ve hukuka aykırı kararla tespiti istemediklerine karar verdiğini, sözleşmeye aykırılığın ve gizli ayıbın tespiti için sundukları delillerin toplanmadığını, tahkim yargılamasında yerinde keşif yapılması gerekirken bu konuda bir işlem yapılmadığını, delil tespiti ile sunulan bilgi ve belgelerin görmezden gelindiğini, TBK'nın 221 inci maddesine göre, satıcı, satılanın ayıbını alıcıdan hile ile gizlemiş ise, satımda tekeffül hükmünü kaldıran veya sınırlayan her türlü şartın batıl olduğunu, bu durum kamu düzenini ilgilendirdiğinden HMK'nın 439/2-ğ maddesi gereğince Hakem Heyeti kararının iptal edilmesi gerektiğini, davalının sözleşmenin başında mikado cinsi kayısılarda aşı-anaç uyuşmazlığını bilmesi veya
 bilebilecek durumda olması halinde zarardan sorumlu olacağını ileri sürerek, Türkiye Tohumcular Birliği Hakem Kurulunun 13/06/2023 tarih ve HK-2023/95 sayılı dosyada verilen kararının HMK'nun 439/2-(d) ve (ğ) maddesine aykırılığının tespiti ile kararın iptaline karar verilmesini istemiştir.
 
@@ -92,6 +100,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 371 i
 
 ## Yargıtay 6. HD 2024/504 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/998959700)
+
 Davalı vekili cevap dilekçesinde özetle; tenfiz isteminin 5718 sayılı ... hükümlerine aykırı olduğunu, zira; ...
 
 …
@@ -104,6 +114,8 @@ Ayrıca dostane çözümün ne şekilde olacağı sözleşmede detaylandırılma
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanunun 370 nci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2023/4366 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/956334700)
 
 Davalı vekili cevap dilekçesinde; davacıların, tahkim yargılaması sürecinde hakemin şahsına ve niteliklerine yönelik herhangi bir itirazda bulunmadıklarını ve hakem seçimine ilişkin kararın kesinleştiğini, davacı yanın iddia ettiği gibi taraflar arasında çerçeve niteliğinde bir tek satıcılık sözleşmesi ve bu sözleşmeden bağımsız birel satış sözleşmeleri bulunmadığını, sadece tek satıcılık sözleşmesi bulunduğunu, ticari ilişkinin bu sözleşme tahtında kurulup sürdürüldüğünü ve uyuşmazlığın da münhasıran bu sözleşmeden kaynaklandığını, taraflar arasındaki uyuşmazlığın sınırlarının, tahkim şartının ve yargılama sürecinde dair sair hususların tek hakem tarafından tanzim edilen ve taraflarca imzalanan görev belgesiyle belirlendiğini, davacıların tahkim yargılaması sürecinde bu belgeye ilişkin olarak da herhangi bir şekilde itirazda bulunmadıklarını, davacılarca iptal sebebi olarak ileri sürülen diğer hususların ise uyuşmazlığın esasına ilişkin olup işbu iptal davasında değerlendirilemeyeceğini savunarak davanın reddini istemiştir.
 
@@ -118,6 +130,8 @@ Davacılar vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile 
 
 ## Yargıtay 6. HD 2023/4010 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/989657900)
+
 Davacı vekilince, hakem heyeti tarafından yasada belirtilen sürelere uyulmadığı ileri sürülmüş ise de, davalının (tahkim davacısı) tahkime başvuru tarihinin 25.08.2021, baş hakemin atanma tarihinin 10.11.2021, bunun baş hakeme tebliğ tarihinin 01.12.2021, Görev Belgesi sürecinin tamamlanması için Divan tarafından Hakem Kurulu'na verilen verilen sürenin bitiş tarihinin 15.01.2022 olduğu, HMK'nın 427/1. maddesinde öngörülen 1 yıllık sürenin başlangıç tarihinin de bu tarih olduğu, bu tarihten itibaren 1 yıllık sürenin dolması üzerine, Hakem Heyeti tarafından HMK'nın 427/2. maddesi kapsamında talep edilen 15 günlük ek sürenin taraf vekillerince yerinde görüldüğüne dair 16/01/2023 tarihli onay e-maillerinin dosya içinde mevcut olduğu, hakem heyeti kararının bu 15 günlük ek sürenin dolduğu son gün olan 31/01/2023 tarihinde verilmiş olduğu, davacı vekilinin buna ilişkin iptal talebinin de yerinde olmadığı anlaşılmıştır.
 
 …
@@ -130,6 +144,8 @@ davacının delillerin toplanmadığı ve bilirkişi ile incelemesine yönelik i
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanunun 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2023/2361 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/933425200)
 
 Davacı vekili dava dilekçesinde; müvekkilinin deniz yük sigorta poliçesi ile Habaş Sınai ve Tıbbi Gazlar İstihsal Endüstrisi A.Ş. tarafından İspanya'da kurulu Aceros Jose Agustin Ormazabal SA firmasına satılan galvanizli rulo cinsi yükü nakliye rizikolarına karşı sigortaladığını, yükün alıcısına teslimi amacıyla Aliağa İzmir'den teslim yeri Bilboa İspanya'ya deniz yolu ile taşınmasının davalının donatanı olduğu M/V Polarnet gemisi aracılığıyla gerçekleştirildiğini, gemi kaptanı adına acentesi Mertaş Turizm Denizcilik İşletmeciliği Nakliyat ve Tic.
 
@@ -147,6 +163,8 @@ Somut olayda Türk olan taraflar arasındaki tahkim şartını içeren çarter p
 İlk Derece Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 11. HD 2023/1762 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/931211300)
 
 Davacı vekili dava dilekçesinde; müvekkili ile Jaguar Cars Exports Limited arasında imzalanan 25.06.1985 tarihli tek satıcılık sözleşmesi ile davacının Jaguar markalı araçların Türkiye Bölgesinde satışı hususunda münhasır yetkili kılındığını, 25.02.2013 tarihli sözleşme ile davalı ...’in Jaguar Cars Exports Limited’in 25.06.1985 tarihli sözleşme ile üstlendiği borçları devraldığını, Jaguar grubunun 21.08.2012 tarihli fesih bildirimi ile tek satıcılık sözleşmesini 20.08.2014 tarihi itibariyle şeklen sona erdirmişse de müvekkille çalışmaya devam edeceği yönünde güven oluşturduğunu, ne var ki neticede tek satıcılık yetkisini dava dışı şirkete verdiğini, sulh görüşmelerinde müvekkilinin haklı taleplerinin kabul edilmediği gibi ICC nezdinde bir tahkim davası açılıp Türk Mahkemelerinde iki ayrı tedbir talep edildiğini, müvekkilinin denkleştirme tazminatına hak kazandığını, sözleşme ilişkisinin devamı esnasında satılan ürünlerdeki teknik aksaklıklar sebebiyle açılan davalarda müvekkilinin 425.338,58 TL ödemek zorunda kaldığını, sözleşmenin sona ermesi ile birlikte müvekkilinin stoklarında kalan ve artık bulundurulmaları müvekkilinin ekonomik çıkarlarına hizmet etmeyen toplam 5.594 kalem
 yedek parça/ stok ürünlerin davalı tarafından geri alınması gerektiğini ileri sürerek şimdilik 6102 sayılı Türk Ticaret Kanunu’nun (6102 sayılı Kanun) 122 nci maddesi uyarınca 100.000,00 TL’nin tahsilini, müvekkilinin ödemek zorunda kaldığı ve halen yükümlülük tehlikesi altında bulunduğu tazminatlar sebebiyle rücuen ödenmesi gereken tazminat miktarının tespiti ile 100.000,00 TL’nin tahsilini, yedek parça stokunun davalı yanca geri alınması gerektiğinin tespiti ile 23.314,00 İngiliz Sterlininin tahsilini, anılan meblağlara 01.10.2014 tarihinden itibaren 3095 sayılı Kanuni Faiz ve Temerrüt Faizine İlişkin Kanunda (3095 sayılı Kanun) öngörülen temerrüt faizi işletilmesini talep etmiştir.
@@ -173,6 +191,8 @@ Bir davanın hakemde görüleceğine dair hakem sözleşmesinin ya da bir sözle
 
 ## Yargıtay 11. HD 2022/9061 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/868133400)
+
 Davalı vekili, davacının tüm söylemleri ve istemlerinin taraflar arasındaki sözleşme ilişkisine, maddi vakıaya, uygulanması gereken sözleşme hükümlerine ve yasal düzenlemelere aykırı olduğunu, gerek usul gerekse de esas yönünden davanın reddine karar verilmesi gerektiğini, taraflar arasındaki sözleşme gereğince davanın öncelikle tahkim şartına göre çözümlenmesi gerektiğini, davacının HMK’nın 29. maddesinde ifade edilen dürüst davranma ve doğruyu sözleşme yükümlülüğüne aykırı hareket ettiğini, ileri sürdüğü taleplerinin 6098 sayılı TBK’nın 209. maddesine ve TTK’nın 23. vd. hükümlerine aykırı olduğunu savunarak davanın reddini istemiştir.
 
 …
@@ -185,6 +205,8 @@ Somut uyuşmazlıkta taraflar arasında teati edilen ve imza altına alınan 200
 SONUÇ: Yukarıda açıklanan nedenlerle, davacının temyiz isteminin kabulü ile İlk Derece Mahkemesince verilen karara yönelik istinaf başvurusunun esastan reddine ilişkin Bölge Adliye Mahkemesi kararının BOZULARAK KALDIRILMASINA …
 
 ## Yargıtay 4. HD 2022/8736 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/825631400)
 
 Davacı vekili; davalı nezdide kasko sigortalı araçta tek taraflı trafik kazası nedeniyle hasar oluştuğundan bahisle Sigorta Tahkim Komisyonu'na başvurduklarını, İtiraz Hakem Heyetince yetkili mahkemede dava açılmak üzere kararın kaldırılması gerektiğinden bahisle başvurunun usulden reddine karar verildiğini belirterek Sigorta Tahkim Komisyonu İtiraz Hakem Heyeti kararının kaldırılarak şimdilik 8.300,00 TL tazminatın kaza tarihinden itibaren işleyecek yasal faizi ile davalıdan tahsiline karar verilmesini talep etmiştir.
 
@@ -200,6 +222,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle; davacı vekilinin temyiz itirazların�
 
 ## Yargıtay 11. HD 2022/5132 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/794736000)
+
 Hakem Kurulunca; davalı yanın sözleşmenin feshinde haklı olmakla birlikte sözleşmenin 10.1.,10.2 ve 7/h maddelerine uygun bir şekilde feshedilmediğinden davacının bir kısım taleplerinde haklı olduğu, sözleşmenin davacının kusurlu davranışları nedeniyle feshedilmesinden dolayı dava dilekçesinde talep edilen zarar kaleminin reddine, banka teminat mektuplarının gelir kaydedilmesi bağlamında davacının gerek temerrüde düşmesi ve sözleşmenin ilgili hükümleri dikkate alınarak 1/3 oranında teminat indiriminin hakkaniyete uygun bir sonuç doğuracağı, davalı lehine %65 oranındaki tutarın (4.768.218,00 TL) davacıya intikal ettirilmesine oy çokluğuyla karar verilmiştir.
 
 …
@@ -207,6 +231,8 @@ Hakem Kurulunca; davalı yanın sözleşmenin feshinde haklı olmakla birlikte s
 SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 6. HD 2022/4258 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/819314600)
 
 Davacı vekili, taraflar arasında iş geliştirme projelendirme ve ruhsat hizmetleri konusunda sözlü olarak anlaşıldığını, davacı tarafından hizmetlerin yapıldığının tespiti konusunda dava açıldığını, yapılan yargılama sonunda İstanbul 15.
 

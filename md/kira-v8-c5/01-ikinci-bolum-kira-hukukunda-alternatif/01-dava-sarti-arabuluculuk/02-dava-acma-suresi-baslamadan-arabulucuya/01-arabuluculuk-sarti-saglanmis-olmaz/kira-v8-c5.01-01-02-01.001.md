@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 3. HD 2025/5038 K. (BAM daireleri arasındaki uyuşmazlığın giderilmesi)
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187874500)
+
 Hal böyle olunca; Dairece verilen 26.05.2025 tarihli ve 2025/1495 E., 2025/3408 K. sayılı kararla, 6098 sayılı Kanunun 350. maddesi uyarınca, belirli süreli konut ve çatılı iş yeri kira sözleşmelerinde sürenin sonunda, belirsiz süreli sözleşmelerde ise kiraya ilişkin genel hükümlere göre fesih dönemine ve fesih bildirimi için öngörülen sürelere uyularak belirlenecek tarihten başlayarak açılacak olan ihtiyaç nedeniyle tahliye davalarında, **dava şartı olan zorunlu arabuluculuk başvurusunun; tahliye davası açma hakkının doğumundan sonra, diğer bir anlatımla dava açma süresi içerisinde yapılması gerektiğine** karar verilmiş olmakla…
 
 ## İstanbul BAM 55. HD 2025/4717 K.
@@ -31,6 +33,8 @@ Hal böyle olunca; Dairece verilen 26.05.2025 tarihli ve 2025/1495 E., 2025/3408
 **başvurusunun da tahliye davası açma hakkının doğumundan sonra yapılması gerektiği ancak davacının, dava açma hakkı doğmadan 30/12/2024 tarihinde zorunlu arabuluculuğa başvurduğu, arabuluculuk son tutanağının 16/01/2025 tarihinde düzenlendiği, işbu davanın ise 23/01/2025 tarihinde açıldığı, Mahkeme kararında bir isabetsizlik bulunmadığı, istinaf sebeplerinin yerinde olmadığı, anlaşılmıştır.**
 
 ## Yargıtay 3. HD 2025/3048 K. (BAM daireleri arasındaki uyuşmazlığın giderilmesi)
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1155987500)
 
 **Taraflar arasında uyuşmazlık çıktığından söz edilebilmesi için; taraflardan birinin diğer tarafa karşı bir hak iddiasında bulunması, bunu ileri sürmesi; ancak karşı tarafın bu iddia ve talebi kabul etmemesi sonucunda kendi aralarında anlaşamamış olmaları gerekir.**
 

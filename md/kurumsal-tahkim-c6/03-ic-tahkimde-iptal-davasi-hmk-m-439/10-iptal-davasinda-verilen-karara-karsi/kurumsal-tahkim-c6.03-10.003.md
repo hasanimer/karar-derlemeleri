@@ -183,6 +183,8 @@ Dairemizin 11.11.2025 tarihli ve 2025/3505 E., 2025/3830 K. sayılı ilamının 
 
 ## Yargıtay 11. HD 2026/937 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203854300)
+
 İtiraz Hakem Heyeti kararı davacı vekili tarafından temyiz edilmekle; temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, temyiz dilekçesinin kabulüne karar verildikten ve Tetkik Hâkimi tarafından hazırlanan rapor dinlendikten sonra dosyadaki belgeler incelenip gereği düşünüldü:
 
 …

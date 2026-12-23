@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 3. HD 2025/3048 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1155987500)
+
 … IV. DEĞERLENDİRME VE GEREKÇE
 
 Bölge Adliye Mahkemesi Hukuk Dairelerinin yukarıda açıklanan kesin nitelikteki kararları arasındaki uyuşmazlık; 6098 sayılı Kanunun 350. maddesi uyarınca açılan tahliye davalarında, dava şartı olan arabuluculuk başvurusunun, davanın açılması için kanunda öngörülen süreden önce yapılıp yapılamayacağı noktasında toplanmaktadır.

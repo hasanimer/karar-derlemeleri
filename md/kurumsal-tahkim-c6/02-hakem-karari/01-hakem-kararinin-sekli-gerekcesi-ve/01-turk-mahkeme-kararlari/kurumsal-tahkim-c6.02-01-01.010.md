@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 17. HD 2020/6542 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/620827000)
+
 İstanbul Anadolu 2.Asliye Ticaret Mahkemesi'nin 16.03.2018 tarih ve 2018/238-2018/287 E-K sayılı ilamında somut olayda uygulanacak 5684 sayılı Sigortacılık Kanunu 30/12. maddesi gereğince temyiz yolu açık iken veya kesin karar varken hakem kararının iptali için dava açılmasında hukuki yarar olmadığı gerekçesiyle dava şartı yokluğundan davanın usulden reddine karar verilmiş; davacı vekili tarafından istinaf yoluna başvurulmuş, İstanbul Bölge Adliye Mahkemesi’nce davacı vekilinin istinaf başvurusunun HMK'nın 353/1(b)1. maddesi uyarınca esastan reddine karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
 
 …
@@ -30,6 +32,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin tüm temyiz itirazlarının reddi ile Bölge Adliye Mahkemesince verilen kararın HMK'nın 370/1. maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 13. HD 2020/2474 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/580150700)
 
 Davacı davalı ile akraba olduğunu, davacının davalıya 112.000 TL borç para verdiğini, davalı ... 'ın davacıya konfeksiyon sektöründe iş yapmayı teklif ettiğini, buradan gelecek para ile 112.000 TL'yi ödeyeceğini beyan ederek, bu şekilde tarafların eşleri üzerinden bir şirket kurarak, konfeksiyon sektöründe işe giriştiklerini, ancak davacının konfeksiyon sektörünü bilmemesi nedeniyle gelir elde edemediklerini ve 112.000 TL'nin de davacıya ödenmediğini, tarafların tahkim yolunu seçtiklerini, sözleşmenin tarafların tanıdığı ve güvendiği bir Avukat tarafından gerçekleştirildiğini, tahkim sözleşmesi uyarınca yapılan yargılama sırasında, …
 
@@ -43,6 +47,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle temyiz olunan hükmün davacı yararın
 
 ## Yargıtay 19. HD 2020/568 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/582862400)
+
 Davacı vekili, taraflar arasında 23.04.2012 ve ...-1/2012 numaralı "Alım-Satım Sözleşmesi" akdedildiğini, bu sözleşme uyarınca 16.941,771 ton Rus menşeli kazan kömürü, ... limanından ... taşınarak, ... Çimento San. ve Tic.
 
 …
@@ -54,11 +60,15 @@ Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere ,deli
 
 ## Yargıtay 17. HD 2019/9465 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/549928500)
+
 Başvuru sahibi yönünden verilen kararın temyiz incelemesine gelince; dosya içerisindeki bilgi ve belgelere, hakem kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde; özellikle oluşa uygun olarak düzenlenen uzman bilirkişi raporunda belirtilen maddi tazminata ilişkin hesaplamanın hükme esas alınmasında bir usulsüzlük bulunmamasına göre; başvuru sahibi vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi gerekmiştir.
 
 SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle karşı taraf sigorta şirketi vekilinin başvuru sahibi lehine hükmedilen tazminat miktarı açısından verilen karara yönelik temyiz isteminin kararların kesin olması nedeniyle REDDİNE, (2) numaralı bentte açıklanan nedenlerle başvuru sahibi vekilinin temyiz istemin reddi ile hükmün ONANMASINA ve aşağıda dökümü yazılı 15 …
 
 ## Yargıtay 11. HD 2019/7059 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/692071500)
 
 Davacı vekili; davalı ... ile müvekkili arasında konusu İntrend Tekstil San. Ve Tic. Ltd.
 
@@ -78,6 +88,8 @@ SONUÇ: Yukarıda (1) no'lu bentte açıklanan nedenle, davacı vekilinin sair t
 
 ## Yargıtay 11. HD 2019/6443 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/546671800)
+
 Davacı vekili, müvekkili adına davalı ... aleyhine Sigorta Tahkim Komisyonuna yaptıkları 17/05/2018 tarihli başvuru neticesinde verilen 2018 E. 39606 ve K-2018/71878 nolu karara karşı 12/11/2018 tarihinde Sigorta Tahkim Komisyonu İtiraz Hakem Heyetine itirazda bulunduklarını, itiraz sonucu verilen 2018.i.11489, 2018/İHK-285 nolu başvurunun reddine dair kararının TTK 1474 ve Genel Şartlar gereğince sigortalının avukatına ilişkin harcamalarının poliçe kapsamında olduğu gerekçesiyle iptali gerektiğini, Sigorta Tahkim Komisyonu İtiraz Hakem Heyeti kararının haksız ve hukuka aykırı olduğunu ileri sürerek, 07.02.2019 tarih ve 2019/İHK-285 sayılı Sigorta Tahkim Komisyonu İtiraz Hakem Heyeti kararının HMK'nın 439. maddesi gereğince iptal edilmesine karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, itiraz hakem heyetince verilen başvurunun reddi kararının usul ve yasaya uygun olduğunu, poliçede hukuksal koruma teminatının yer almadığını savunarak, davanın reddini istemiştir.
@@ -91,6 +103,8 @@ SONUÇ: Yukarıda açıklanan nedenle davacı vekilinin 11.07.2019 günlü Bölg
 …
 
 ## Yargıtay 15. HD 2019/5261 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/558373300)
 
 İlk derece mahkemesi sıfatıyla ... Bölge Adliyesi 15. Hukuk Dairesi’nce davanın kabulü ile davaya konu 10.04.2014 tarihli hakem kararının iptâline dair verilen karar, davalılar vekilince temyiz edilmiştir.
 
@@ -108,6 +122,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davalıların temyiz itirazlarının re
 
 ## Yargıtay 11. HD 2019/4264 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/517265600)
+
 Davacı vekili, müvekkili ile davalı Essentium Grupo SL arasında 12/01/2010 tarihli hisse alım anlaşması imzalandığını ve bu anlaşmada tahkim şartına ilişkin düzenleme bulunduğunu, yine müvekkili ile davalı Esentium GrupoSL, ..., ... ..., ... ... ve Essentium Enerji Yatırımları A.Ş. arasında imzalanan 12/01/2010 tarihli hissedarlar sözleşmesinin 13. maddesinde tahkim şartı düzenlendiğini, müvekkili ile davalı Essentium Grupo SL, ..., ... ... ve Redaş Elektrik ..
 
 …
@@ -123,6 +139,8 @@ SONUÇ: Yukarda (1) numaralı bentte açıklanan nedenlerle davalılar vekilinin
 
 ## Yargıtay 11. HD 2019/4259 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/517252400)
+
 Davalı vekili, davaya konu hakem kararının sadece hakem heyetinin kendi yetkisine dair vermiş olduğu bir karar olup, bu karar taraflar arasındaki uyuşmazlığın esasına dair bir hüküm içermediğinden kesin delil veya hüküm etkisi yaratacak ve dolayısıyla tanımaya konu olabilecek bir karar olmadığını, başka bir ifadeyle kararın ara kararı niteliğinde olup, nihai karar olmadığı, davacının davada hukuki yararının bulunmadığını, tahkim incelemesinin sona ermeyip devam ettiğini ve tahkim yargılaması sonucunda davacının tüm taleplerinin reddedildiğini savunarak, davanın reddini istemiştir.
 
 İlk derece mahkemesince iddia, savunma ve tüm dosya kapsamına göre, davaya konu hakem kararı nihai bir karar olmayıp, ara karar niteliğinde olduğu, nitekim tahkimin bu ara karardan sonra devam ettiği, ara kararların tanınamayacağı, davacının nihai amacının birinci tahkim yargılaması sonunda verilen kararın icra edilmesini önlemek olduğu, oysa birinci tahkim kararının ülkemizde uygulanabilmesi için de tenfizinin gerektiği, tenfizi için karşı taraf dava açtığında, davacı tarafça ara kararlardaki tespitlere dayanılarak davaya karşı konabileceği, ilk tahkim kararının Türkiye'de tanınması ya da tenfizi için bir dava açılmadığı, herhangi bir şekilde işleme konulmadığı, bu haliyle hukuki menfaatin bulunmadığı gerekçesiyle, HMK'nın 114. m. uyarınca, davanın usulden reddine karar verilmiştir.
@@ -135,6 +153,8 @@ SONUÇ: Yukarda açıklanan nedenlerle, davacı vekilinin temyiz itirazlarının
 
 ## Yargıtay 15. HD 2019/3987 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/541514700)
+
 Dava, 4686 sayılı Milletlerarası Tahkim Kanunu'nun 15. maddesi uyarınca açılmış olup hakem kararının iptâli istemine ilişkindir.Hakem davasının, davalı-karşı davacısı tarafından davacı-karşı davalısı aleyhine açılan hakem kararının iptâli davası sonucunda tahkim şartı geçerli kabul edilip buna yönelik iptâl istemi yerinde görülmeyerek taraflar arasındaki sözleşmenin 32.4. maddesinde tarafların hakem kararının iptâl davasından feragat etmiş olmaları gerekçesi ile iptâl davasının reddine dair verilen karar, iptâl davasını açan hakem kararı davalı-karşı davacısı vekilince temyiz edilmiştir.4686 sayılı Milletlerarası Tahkim Kanunu'nun 15/A maddesinin 5. fıkrasında tarafların iptâl davası açma hakkında kısmen veya tamamen feragat edebilecekleri belirtildikten sonra 2. cümlesinde, yerleşim yerleri veya olağan oturma yerleri Türkiye dışında bulunan taraflar, tahkim anlaşmasına koyacakları açık bir beyanla veya sonradan yazılı şekilde anlaşmak suretiyle iptâl davası açma hakkından tamamen feragat edebilecekleri gibi; yukarıda sayılan bir veya birkaç sebepten dolayı iptâl davası açmak hakkından da feragat edebilirler şeklinde düzenleme yapılmıştır.Taraflar arasında imzalanan 11.08.2011
 tarihli ... ve ...projesi 3. kısım inşaatı, 11.08.2011 tarihli... ve ... Projesi 2. kısım inşaatı, 30.01.2012 tarihli ... ve ... Projesi 1. kısım inşaatı tarihli sözleşmelerinin ihtilaflar ve hukuk başlıklı 32. 2. maddesinde tarafların bu sözleşmeden doğabilecek her türlü ihtilafı 4686 sayılı Milletlerarası Tahkim Kanunu Hükümleri uyarınca tahkim yolu ile çözeceği belirtildikten sonra 32/4. maddesinde tarafların 4686 sayılı Milletlerarası Tahkim Kanunu'nun 15/A hükmü kapsamında iptâl davası açma hakkından tamamen, koşulsuz ve gayrı kabili rücu şeklinde feragat ederler denilmek sureti ile iptâl davası açma hakkından feragat etmişlerdir.Az yukarıda açıklanan 4686 sayılı ...'nun 15/A. 5. bendi gereğince bu kanuna göre …
 
@@ -143,6 +163,8 @@ tarihli ... ve ...projesi 3. kısım inşaatı, 11.08.2011 tarihli... ve ... Pro
 bulunan tarafların sözleşme ya da tahkim şartında iptâl davasından feragatlarının hüküm doğurması mümkün değildir. (Yargıtay 15. Hukuk Dairesi'nin 2010/7197 Esas, 2011/2857 Karar sayılı ilamının gerekçesi, Prof. Dr. Ziya Akıncı Milletlerarası Tahkim 4. baskı, sayfa 263 ve devamı) Sözleşmeler tahkim davası ve hakem kararının iptâli davasının tarafları Türkiye'deki ticaret sicillerine kayıtlı Türk şirketleri olduğu gibi yerleşim yerleri veya olağan oturma yerlerinin Türkiye dışında olmadığı, Türkiye olduğu ihtilaf konusu değildir.Bu durumda hakem kararının iptâl davasına bakan Bölge Adliye Mahkemesince tarafların iptâl davası açma hakkından kısmen veya tamamen feragat ederler şeklindeki düzenlemenin geçersiz olup taraflar için bağlayıcılığının bulunmaması sebebi ile diğer iptâl sebepleri ile ilgili işin esası incelenip sonucuna uygun bir karar verilmesi gerekirken yanlış değerlendirme ile iptâl davasının reddi doğru olmamış, kararın bozulması uygun bulunmuştur.SONUÇ: Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile ... Bölge Adliye Mahkemesi 7. Hukuk Dairesi'nin İlk Derece Mahkemesi sıfatı ile açılan hakem kararının iptâli davasının reddine ilişkin hükmünün BOZULMASINA …
 
 ## Yargıtay 15. HD 2019/3335 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/527191300)
 
 Davacı iş sahibi vekili dava dilekçesinde özetle; taraflar arasında 01.11.2012 tarihinde “... Eğitim ve Sağlık Kampüsü Lösemili Çocuklar Kenti Projesinin Gerçekleştirilmesi Sözleşmesi” düzenlendiğini, sözleşmenin 9. maddesine göre davalının sözleşme konusu işi 18 ayda tamamlaması gerekirken, işin belirtilen sürede bitirilemediğini, bunun üzerine taraflar arasında işin süresinde bitirilememesi nedeniyle ortaya çıkan uyuşmazlığın hakem heyetince çözümlendiğini, hakem heyeti kararının müvekkili vakıf aleyhine olan kısımlarının somut gerçekliğe ve hukuka aykırı olduğunu, hakem heyetinin bu hususlara ilişkin değerlendirme yaparken müvekkili vakfın hukuki dinlenilme hakkını ihlâl ettiği gibi, taraflara eşit davranma ilkesine de aykırı davrandığını, bu kararın iptâline yönelik usule ilişkin iptâl sebeplerinin; a)Hakem heyetinin, yetkisini aşarak ...
 
@@ -157,6 +179,8 @@ Hakem heyetince açılan dava, birleşen dava ve karşı dava tarihlerine göre 
 
 ## Yargıtay 15. HD 2019/3318 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/519347800)
+
 Yukarıda yapılan açıklama ve sözü edilen kurallarla birlikte somut olay değerlendirildiğinde; gerekçeli kararda, ilgili kanun maddeleri sıralandıktan sonra iptâli istenen hakem yargılamasının aşamaları açıklanmış, hakem kararının hüküm bölümü yazılmış, hakemlerce verilen ek karar ve ek kararın gerekçesi belirtilmiş, akabinde tarafların asıl ve birleşen dava dilekçesinde dayandıkları hakem kararının iptâl sebeplerinin neler olduğu ifade edildikten sonra gerekçeleri açıklanmaksızın dayanılan iptâl sebeplerinin yerinde görülmediği sonucuna ulaşılmıştır. Ancak gerekçede bu sonuca ulaşılmasını sağlayan hususlara değinilmemiş, tarafların kesin hükme yönelik itirazlarının neden yerinde olmadığı, uyuşmazlığın tahkime elverişli bulunmadığa dair itirazın hangi sebeple haklı görülmediği, hakem kararındaki kamu düzenine aykırılığı ileri sürülen kısımların niçin aykırılık içermediğinin gerekçeleri açıklanmamıştır. Bu durumda ilk derece mahkemesi sıfatı ile yargılama yapan ... Bölge Adliye Mahkemesi 27.
 Hukuk Dairesi’nce, asıl ve birleşen dosyalarda verilen hükümlerin gerekçeleri yazılmamış olup bu haliyle verilen kararın hukuka uygunluğunun denetlenmesi mümkün olmadığı gibi usulüne uygun yazılmış bir karar bulunduğunun kabulü de mümkün değildir.
 
@@ -166,12 +190,16 @@ SONUÇ: Yukarıda açıklanan nedenlerle taraf vekillerinin temyiz itirazların�
 
 ## Yargıtay 19. HD 2019/3283 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/517594600)
+
 Mahkemece, hakem kararının saklanmak üzere gönderildiği, taraflarca hakem kararının iptali yoluna başvurulmadığı gerekçesiyle 11.05.2016 tarihli hakem kararının ve eklerinin HMK’nın 436/3 maddesi uyarınca saklanmasına, dosyanın temyiz incelemesi için Yargıtay’a gönderilmesine karar verilmiştir.
 
 Taraflar arasındaki ihtilaf dolayısıyla hakem kurulu tarafından verilen 11.05.2016 tarihli karar, davalı-karşı davacı vekilince temyiz edilmiştir. HMK’nın 439 vd. maddelerine ve Yargıtay İçtihatları Birleştirme Hukuk Genel Kurulu’nun 13.04.2018 tarih, 2016/2 E.- 2018/4 K. sayılı içtihatları birleştirme kararına göre hakem heyetinin oluşturulmasına ilişkin tahkim şartı hangi tarihte yapılırsa yapılsın, hakem kararının verildiği tarihe göre işlem yapılacağı ve hakem kararlarına karşı iptal davası açılabileceği açıktır. Açılacak iptal davası sonucunda verilecek kararlara karşı temyiz yolu açıktır. Hakem kararlarına karşı iptal davaları ise ilgili Bölge Adliye Mahkemesinde açılmalıdır. Hakem kararı davalı-karşı davacı vekiline 06.06.2016 tarihinde tebliğ edilmiş, davalı-karşı davacı vekilince 15.06.2016 tarihinde temyiz dilekçesi verilmiştir. Temyiz olarak vasıflandırılan iş bu dilekçede hakem kararına karşı temyiz kanun yolu tercih edilmiş, bunun gerekçeleri de açıklanmıştır. Hukuki nitelendirme mahkemeye ait olup, anılan bu dilekçenin hakem kararına karşı iptal davası başvurusu olarak kabul edilmesi gerekmektedir.
 Bu itibarla davalı-karşı davacı vekilinin başvurusunun Dairemizce incelenmesi mümkün olmadığından, davalı-karşı davacının dilekçesinin iptal davası olarak ilgili Bölge Adliye Mahkemesi’ne gönderilmek üzere dosyanın ilk derece mahkemesine tetkiksiz iadesine karar vermek gerekmiştir.
 
 ## Yargıtay 15. HD 2019/2896 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/519761900)
 
 Yüklenici şirket tarafından 25.02.2015 tarihli hakem kurulu kararının iptâli istemiyle dava açılması üzerine Bölge Adliye Mahkemesi’nce “Hakem kurulu tarafından kararın verildiği 25.02.2015 tarihi itibariyle, hakem kurulunun dayanak olarak aldığı 27.02.2014 tarihli (ilk) hakem kurulu kararına karşı açılmış ve sonuçlanmamış iptâl davaları bulunduğu, muacceliyet ve temerrüt olgularının cezai şart başlangıcına esas alınan hususlardan olup, bu olguların 27.02.2014 tarihli ilk hakem kararında değerlendirilip, oluştukları sonucuna varılarak ilk hakem kurulu kararında temerrüt tarihinden dava tarihine kadar cezai şartın hesaplanıp hüküm altına alındığı, ancak 27.02.2014 tarihli ilk hakem kurulu kararına karşı taraflarca iptâl davası açıldığından hakem kurulu kararının ve dolayısıyla temerrüt konusunun kesinleşmediği, iptâli istenen 25.02.2015 tarihli hakem kurulu kararında ise henüz kesinleşmeyen bir hakem kararına (27.02.2014 tarihli ilk hakem kurulu kararına) dayanıldığı, hakemde görülen davanın davalısı yüklenici şirket tarafından ilk hakem kurulu kararının bekletici mesele yapılması istenmesine rağmen bu talebin hakemlerce kabul edilmediği, oysa henüz kesinleşmemiş olan temerrüt
 hususundaki değerlendirmenin daha sonra açılan davada hakem kurulunu bağlayacağından söz edilemeyeceği, aksinin kabulünün HMK’nın 439/2-e bendinde belirtilen ‘tahkim yargılamasının usul hükümlerine uygun yürütülmemesi ve bu durumun esasa etkili olması’ ve HMK’nın 439/2-f bendinde belirtilen ‘hukuki dinlenilme hakkının ihlâli’ sonucunu doğuracağı, her iki bendin de hakem kararının iptâli nedeni olduğu, hakem kurulunca kesinleşmemiş hakem kararı esas alınarak yazılı şekilde davanın kabulüne karar verilmesinin doğru olmadığı” gerekçesiyle 25.02.2015 tarihli hakem kurulu kararının HMK’nın 439/2-e ve 439/2-f bentleri gereğince iptâline karar verilmiştir.
@@ -181,6 +209,8 @@ hususundaki değerlendirmenin daha sonra açılan davada hakem kurulunu bağlaya
 SONUÇ: Yukarıda açıklanan nedenlerle davalının temyiz itirazlarının kabulü ile Bölge Adliye Mahkemesi kararının temyiz eden davalı yararına BOZULMASINA …
 
 ## Yargıtay 11. HD 2019/1252 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/485390000)
 
 Davacı vekili, taraflar arasında akdedilen Danışman Direktör Sözleşmesi’nde tahkim kaydı bulunduğunu, davalı şirketin, taraflar arasındaki sözleşmenin müvekkilince haksız olarak feshedildiği ve sözleşmenin fesih sonrası yükümlülükler öngören 9....-K maddesinin ihlal edildiği iddialarıyla hakem heyetine başvurarak, müvekkilinden sözleşmeyle cezai şart olarak öngörülen ....000,00 USD’nin tahsilini talep ettiğini, hakem heyetince yapılan yargılama sonucunda, sözleşmenin niteliği yanlış değerlendirilerek talebin kısmen kabulüne karar verildiğini, hakem heyetinin kabulünün aksine taraflar arasındaki sözleşmenin TBK 393. maddesi anlamında bir hizmet sözleşmesi olduğunu, hizmet sözleşmelerinde sadece işçi aleyhine yükümlülükler öngören cezai şart hükümlerin geçerli olmadığını, sözleşmedeki cezai şart hükmünün müvekkilinin Anayasa ile güvence altına alınan çalışma hürriyeti ve ifade özgürlüğü haklarını ihlal eder niteliği hasebiyle kamu düzenine aykırı olduğunu ileri sürerek, hakem heyeti kararının iptalini istemiştir.
 
@@ -194,6 +224,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazların�
 
 ## Yargıtay 17. HD 2018/11739 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/505553200)
+
 Dosya içerisindeki bilgi ve belgelere, hakem kararının gerekçesinde dayanılan delillerin tartışılıp değerlendirilmesinde ve özellikle vekalet ücretinin hesabına ilişkin hususlarda HMK hükümlerinin kıyasen uygulanmasında bir usulsüzlük bulunmamasına göre, başvuru sahibi vekilinin yerinde görülmeyen sair temyiz itirazlarının reddi gerekmiştir.
 
 …
@@ -202,11 +234,15 @@ SONUÇ:Yukarıda (1) numaralı bentte açıklanan nedenlerle başvuru sahibi vek
 
 ## Yargıtay 20. HD 2018/8054 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/466416800)
+
 …
 
 ... 8. Asliye Ticaret Mahkemesince, görev kuralları kamu düzenine ilişkin olduğundan, görev konusunda taraflar için bir müktesep hak doğmaz. Bu itibarla yeni bir kanunla kabul edilen görev kuralları, geçmişe de etkilidir. Davanın açıldığı anda ki kurallara göre görevli olan mahkeme, yeni bir kanunla görevsiz hale gelmiş ise Mahkemenin görevsizlik kararı vermesi, görev kurallarının yukarıda belirtilen özelliği de dikkate alındığında zorunludur. Açıklanan bu sebeplerle, anılan Kanun değişikliği doğrultusunda hakem kararının iptali davalarında görevli mahkemenin bölge adliye mahkemeleri olduğu gerekçesiyle görevsizlik kararı verilmiştir.
 
 ## Yargıtay 17. HD 2018/4215 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/426197600)
 
 Dosya içerisindeki bilgi ve belgelere, hakem kararının gerekçesinde dayanılan delillerin tartışılıp değerlendirilmesinde bir usulsüzlük bulunmamasına, kaza tarihinin 18.6.2014 olmasına, davacının ölenin salt mirasçısı sıfatıyla değil, destekten yoksun kalan üçüncü kişi sıfatıyla dava açmasına, ölüm nedeniyle doğrudan davacı üzerinde doğan destekten yoksunluk zararının oluşumundaki kusurun davacıya yansıtılamayacağına; dolayısıyla araç sürücüsünün veya işletenin tam kusurlu olmaları halinde, desteğinden yoksun kalan davacıyı etkilemeyeceğine;
 2918 sayılı Karayolları Trafik Kanunu ve Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası Genel Şartları’na göre, aracın zorunlu mali sorumluluk sigortacısı davalı sigorta şirketi, işletenin üçüncü kişilere verdiği zararları teminat altına aldığına ve olayda işleten veya sürücü tam kusurlu olsalar bile, destekten yoksun kalan davacı da zarar gören üçüncü kişi konumunda bulunduğundan, davalı sigorta şirketi sorumlu olacağına (HGK'nun 15.6.2011 gün ve 2011/17-142 esas-411 karar, HGK'nun 22.2.2012 gün 2011/17-787 esas 2012/92 karar sayılı, HGK'nun 16.1.2013 gün ve 2012/17-1491 esas,2013/74 karar sayılı, HGK'nun 18.11.2015 gün ve 2014/17-691 Esas- …

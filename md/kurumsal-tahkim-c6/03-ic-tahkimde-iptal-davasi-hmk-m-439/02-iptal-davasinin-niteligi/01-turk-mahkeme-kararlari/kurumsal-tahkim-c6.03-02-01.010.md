@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2010/13023 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1046854700)
+
 Davacı Maraton Uluslararası Taş.ve Petrol Ürünleri Deniz.
 
 …
@@ -40,6 +42,8 @@ SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı (birleşen davanın d
 
 ## Yargıtay 15. HD 2009/1372 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/854974700)
+
 Yanlar arasındaki uyuşmazlık Orhaneli Termik Santrali Baca Gazı Arıtma Tesisi inşasına ilişkin 22.07.1993 tarihli protokol ve 01.10.1993 tarihli sözleşmeden kaynaklanan alacakların tahsili ve teminat mektupların iadesi istemine ilişkin olup, hakem heyetince asıl ve karşı davanın kısmen kabulüne dair verilen karar davalı ve karşı davacı Elektrik Üretim A.Ş (EÜAŞ) vekilince temyiz edilmiştir.
 
 Taraflar arasındaki 22.07.1993 tarihli protokol ve 01.10.1993 tarihli sözleşme 4686 sayılı Milletlerarası Tahkim Kanunu’nun yürürlüğe girdiği 05 Temmuz 2001 gününden önce imzalanmıştır. Hakemlerce tahkikat 4686 sayılı Kanuna göre yürütülmüş ise de 03.01.2004 günlü toplantı tutanağının iş sahibi hakemi tarafından itirazî kayıtla imzalanmış olması ve iş sahibi vekili 21.01.2004 tarihli dilekçesi ile yargılama usulünün 4686 sayılı Kanun hükümlerine göre belirlenmesine dair alınan karardan rücu edilmesini talep ettiğinden hakem kararına karşı iptâl davası açılamayacağı ve kararın temyizen incelenmesi gerektiği oybirliği ile kabul edilmiştir.
@@ -51,6 +55,8 @@ Taraflar arasındaki 22.07.1993 tarihli protokol ve 01.10.1993 tarihli sözleşm
 SONUÇ: Yukarıda 1. bendde yazılı nedenlerle davalı ve karşı davacı iş sahibinin diğer temyiz itirazlarının reddine, temyiz incelemesine konu hakem kararının 2 ve 3. bentlerinde açıklanan nedenlerle davalı ve karşı davacı Elektrik Üretim A.Ş (EÜAŞ) yararına BOZULMASINA …
 
 ## Yargıtay 15. HD 2007/7216 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16627000)
 
 4686 sayılı Milletlerarası Tahkim Kanunu uyarınca verilen hakem kararının iptali istemi ile açılan davada, mahkemece iptal isteminin reddine karar verilmiş, kararın temyiz edilmesi üzerine Dairemizce, talep edilmeyen bir konuda karar verildiği ve hakemlerin yetkisini aştığı, 4686 sayılı Kanun'un 15/l.e maddesindeki iptal sebebinin oluştuğu kabul edilerek mahkeme karan davacı yaranna bozulmuştur. Bu kararda sair temyiz itirazları da reddedilmiş bulunmaktadır. Mahkemece bozmaya uyularak yapılan yargılama sonunda iptal istemi kabul edilerek 15.11.2005 tarihli hakem kararının iptaline karar verilmiştir.
 
@@ -98,6 +104,8 @@ Ayrıca İİK'nın 177/1.4 maddesi gereğince doğrudan doğruya iflas davası a
 
 ## İstanbul BAM 14. HD 2026/159 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194873600)
+
 İlk Derece Mahkemesince yapılan yargılama sonucunda; "...Somut olayda; İcra edilebilirliğine ilişkin Mahkememizden belge verilmesi istenilen talep konusu Milletlerarası Ticaret Odası Tahkim Divanı tarafından ... ...numaralı dosyasının tahkim yargılaması sonucunda 26 Ekim 2023 tarihli hakem kararına karşı iptal talebi ile karşı tarafın başvuru yaptığı ve yargılama sonucu İstanbul Bölge Adliye Mahkemesi 14. Hukuk Dairesi 2023/5 Esas, 2024/5 Karar sayılı dosyası ile davanın reddine karar verildiği, karşı tarafın bu sefer temyiz yoluna başvurduğunu ve bu temyiz incelemesi sonucu Yargıtay 11.
 
 …
@@ -126,10 +134,14 @@ Davacı vekili istinafa cevap dilekçesinde özetle: ... İcra Müdürlüğü ..
 
 ## İstanbul BAM 13. HD 2024/1791 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1093180200)
+
 DELİLLERİN DEĞERLENDİRİLMESİ VE GEREKÇE: Dava, yabancı hakem kararının tenfizi talebine ilişkindir. Dairemizin ilk kararında belirtildiği gibi; tenfizi istenilen ICC Uluslararası Tahkim Mahkemesi'nin kararı kesinleşmiştir ve hakem kararına konu uyuşmazlığın mevzuatımız uyarınca tahkim yoluyla çözümü mümkündür. Bu noktalarda taraflar arasında da bir uyuşmazlık yoktur. Uyuşmazlık tenfize konu hakem kararının yargılama giderlerine ilişkin bölümlerinin kamu düzenine aykırı olup olmadığı noktasında toplanmaktadır. Yargıtay İçtihadı Birleştirme Genel Kurulu'nun 2010/1 Esas, 2012/1 Karar sayılı ve 10/02/2012 tarihli kararında kamu düzeninden ne anlaşılması gerektiği ve tenfiz mahkemesince kamu düzeni denetiminin ne şekilde yapılacağı ortaya konulmuştur. Somut davada, hakem heyeti, taraflarca uygulanması kabul edilen ICC tahkim kuralları uyarınca karar vermiş, yargılama sırasında davacının talep ettiği yargılama giderlerinin her bir kalemi yönünden davalıların itirazlarını değerlendirmiş ve yargılama neticesinde davalıların haksız bulunmaları nedeniyle davacının yargılama giderlerinden sorumlu tutulmalarına karar vermiştir.
 Davalılar tarafından hakem kararına karşı iptal davası açılmamış ve kararının kesinleşmiş olduğu da nazara alındığında yabancı hakem kararının kamu düzenine aykırı olmadığı, davalıların kamu düzenine aykırılık savunmalarını İsviçre ve Türk Usul Kanunlarına dayandırmaları nedeniyle hukuki bir değerlendirme yapılacağından bilirkişi incelemesi yaptırılmasına gerek olmadığı ve tenfiz şartlarının gerçekleştiği anlaşılmıştır. Bu minvalde Dairemizce, istinaf incelemesi neticesinde verilen ilk kararda vefat etmiş olduğu anlaşılan davalı ... mirasçısı olduğu tespit edilerek karara eklenen davalılar ..., ... ve ...'nin, İstanbul Anadolu 4. Sulh Hukuk Mahkemesinin 2021/6 E. ve 2021/12 K. Sayılı ve 30/03/2021 kesinleşme tarihli kararı uyarınca murisleri ...'nin mirasını reddetmiş oldukları ve kendilerine husumet yöneltilemeyeceği anlaşıldığından adı geçen davalılar aleyhine açılan davanın pasif husumet yokluğundan reddine, diğer davalılar yönünden ise davanın kabulüne karar verilmiş ve aşağıdaki şekilde hüküm tesis edilmiştir.
 
 ## İstanbul BAM 43. HD 2024/1367 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1072270400)
 
 İLK DERECE MAHKEMESİ KARARI: İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, " ..Hakem kararında "aşırı yetki" halinin söz konusu olmadığı gibi dosyasında davalının da bu yönde itirazının bulunmadığı, Türk mahkemelerinin münhasıran yetkili olmamasını öngören şart bağlamında ise Almanya 'da görülen davanın taraflar arsındaki sözleşme kapsamında tazminat talebine ilişkin olduğu ve bu nedenle de Türk mahkemelerinin münhasır yetkisine girmediği, davalı tarafça hakem heyeti somut sorunu çözmede yetkili olmadığı, taraf temsilcilerinin tahkim sözleşmesi yapmak hususunda yetkili olmadıkları savunmasında bulunmuşsa da, taraflar arsındaki uyuşmazlığını çözümü için davalının kendisinin sözleşmedeki tahkim kaydına dayanarak tahkim yoluna başvurduğu, söz konusu hakem kararına karşı verildiği ülkede iptal davası açılmadığı düşünüldüğünde, davalı savunmasının yerinde bulunmadığı anlaşılmakla talebe konu kararın tenfizine.." karar verilmiştir.
 
@@ -151,6 +163,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle: Davalı vekilinin istinaf başvurusunu
 
 ## İstanbul BAM 14. HD 2024/1036 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1049593800)
+
 22.01.2021 tarihli bilirkişi raporunda sonuç olarak; New York Konvansiyonu md. V(1) (e) New York Konvansivonu'nun V(1). maddesinin (e) bendi uyarınca hakem kararının, taraflar için bağlayıcılık kazanmamış veya verildiği yer kanunu veya tabi olduğu kanun bakımından yetkili bir makam tarafından iptal edilmiş veya hükmün icrasının geri bırakılmış olmasının bir tenfiz engeli olduğu, ancak bu engelin devreye girebilmesi için tenfiz davasının davalısı tarafından bu yönde bir itirazın olması gerektiği, davalı ... Lid. hakem kararının kesinleşmediğini ve icra kabiliyeti kazanmadığını öne sürdüğü, davacı tarafın hakem kararının kesinleşmiş olduğuna dair Ukrayna Temyiz Mahkemesince verilen kararı ve usulüne uygun tercümesini dosyaya ibraz ettiği, tıpkı Türk Hukukunda olduğu gibi Ukrayna Hukukunda da hakem kararına karşı yalnızca iptal davası açılabileceği, nitekim somut olayda da 217/2018 sayılı ve 10.9.2019 tarilili hakem kararının iptali için Ukrayna Temyiz Mahkemesi'nde dava açıldığı, hakem kararına karşı davalı ...
 
 Ltd avukatı aracılığıyla Kiev Temyiz Mahkemesi'ne başvurarak söz konusu hakem kararının iptalinin istendiği, İptal davasına cevap veren ...AŞ iptal sebeplerinin bulunmadığını öne sürdüğü ve davanın reddini talep ettiği, Kiev Temyiz Mahkemesi'nin 6.8.2020 tarihli ve 22-sk/824/1/2020 dosyaya ilişkin kararında ...AŞ ile ...Ltd. arasındaki uyuşmazlığa ilişkin olarak verilen hakem kararının, iptali sebeplerinin Ukrayna Hukuk Muhakemeleri Kanunu'nun 459. maddesinde ve Uluslararası Ticari Tahkim Mahkemeleri Hakkında Kanun'un 3. maddesinde tahdidi olarak sayıldığı, iptal sebeplerinin bulunmaması nedeniyle iptal isteminin reddedildiğinin ifade edildiği, dolayısıyla, Ukrayna Temyiz Mahkemesince verilen kararın kesinleşmesi üzerine hakem kararına karşı başvurulacak başka bir yol kalmadığından hakem kararı kesinleşmiş ve bağlayıcılık kazandığı, 217/2018 sayılı ve 10.9.2019 tarihli hakem kararı Ukrayna da iptal edilmediği, icrası geri bırakılmadığı, dolayısıyla New York Konvansiyonu nun V(1)(e) maddesi uyarınca hakem karanın tenfizine engel bir durum olmadığı, Türkiye ile Ukrayna arasında Hukuki Konularda Adli Yardımlaşma Anlaşması nın 14 maddesinde âkit devlet vatandaşlarının teminat
@@ -164,6 +178,8 @@ New York Konvansiyonunun V. maddesinde yer alan tenfiz engellerinden herhangi bi
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1-HMK'nın 353/1.b.1 maddesi uyarınca, davalı vekilinin istinaf başvurusunun esastan reddine …
 
 ## İstanbul BAM 44. HD 2023/1612 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/975185500)
 
 DAVA: Davacı vekili dava dilekçesinde; müvekkilinin davalı şirkette çalışırken "ambalajlama konusunda" bir buluş yaptığını, buluşunu 26/10/2016 tarihinde davalıya bildirdiğini, ayrıca bu buluş üzerinde hak talebini ( ücret talebini ) davalıya beyan ettiğini, buluşun Türk Patent nezdinde 21/09/2021 tarihinde ... numarayla tescil edildiğini, böylece davacı müvekkilinin 6769 sayılı Sınai Mülkiyet Kanununun 11. Madde gereğince teşvik ödülüne hak kazandığını, davalı tarafından bir miktar bedel ödenmesi gerektiğini, SMK 115 madde gereğince taraflar arasında anlaşma sağlanamazsa buluş bedelinin tahkim yoluyla belirlenmesi gerektiği ifade edilerek, hakem heyetinin seçimi konusunda davalıya başvurulduğu ancak bir sonuç alınamadığı da bildirilerek, HMK 416/1 maddesi gereğince hakem heyetinin mahkeme tarafından tayinini talep ve dava etmiştir.
 

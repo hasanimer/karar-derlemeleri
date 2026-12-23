@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2024/7556 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1098082000)
+
 Davalı vekili cevap dilekçesinde; davacının bildirdiği tebligatın usulsüzlüğü ile ilgili konuda müvekkili nezdinde herhangi bir bilgi bulunmadığından, ...
 
 …
@@ -34,6 +36,8 @@ Bölge Adliye Mahkemesi'nce İlk Derece Mahkemesi sıfatıyla yapılan yargılam
 Davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 11. HD 2024/3281 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1041162500)
 
 Davacı vekili dava dilekçesinde; müvekkilinin yasal halefi ile davalılar arasında 26.12.2011 tarihinde imzalanan vekalet anlaşmasında tahkim şartı bulunan hüküm uyarınca açtığı davanın İsviçre Odaları Tahkim Kurumu tarafından kabul edilerek tahkim yargılaması sonucunda davalıların tazminat ödemekle yükümlü tutulduklarını ancak bu ödemenin yapılmadığını, İsviçre Odaları Tahkim Kurumu’nun uyuşmazlığa ilişkin 14.10.2014 tarihli kesin kararına karşı tarafların kanun yoluna başvurmadığını, İsviçre Federal Mahkeme Şansölyeliği’nin 19.02.2015 tarihli tasdiknamesi ile söz konusu hakem kararına karşı taraflarca yapılmış bir itirazın bulunmadığının teyit edildiğini, kararın kesinleştiğini ve taraflar arasında bağlayıcı olduğunu, yabancı hakem kararlarının Türkiye’de tenfızinde uygulanmasında Yabancı Hakem Kararlarının Tanınması ve Tenfızi ve İcrası Hakkındaki New York Sözleşmesi'nin uygulanması gerektiğini, Türkiye’nin de usulüne uygun olarak onaylayıp yürürlüğe koyduğu uluslararası anlaşma koşullarının sağlandığını ileri sürerek İsviçre Odaları Tahkim Kurumu'nun 14.10.2014 tarihli hakem kararının 5718 sayılı Milletlerarası Özel Hukuk ve Usul Hukuku Hakkındaki Kanun (5718 sayılı Kanun) ve
 New York Sözleşmesi uyarınca tenfizine karar verilmesini talep etmiştir.
@@ -55,6 +59,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 i
 
 ## Yargıtay 6. HD 2024/2306 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1086438300)
+
 Davacı vekili dava dilekçesinde özetle; Gemi Mühendisleri Odası Başkanlığının tayin ettiği hakem ... tarafından verilen 20/06/2022 tarihli hakem kararının iptalini talep etmiştir.
 
 …
@@ -70,6 +76,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile; t
 Temyiz olunan Bölge Adliye Mahkemesi (İlk Derece) kararının BOZULMASINA …
 
 ## Yargıtay 11. HD 2024/2252 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1051322100)
 
 Davacı vekili dava dilekçesinde; davalı ... tarafından yaklaşık 10 yıl süreyle müvekkili şirkette çalıştığı, iş sözleşmesinin 03.01.2020 tarihinde feshedildiği, bu süre boyunca şirkette endüstriyel tasarım sorumlusu olarak çalıştığı ve bu süre boyunca 29 adet buluş gerçekleştirdiği, bu buluş ve faydalı modellerin tescil ettirildiği, bu buluşlardan kaynaklanan buluş bedeli ve teşvik ödülü alacağınının ödenmediğinden bahisle İstanbul Tahkim Merkezine başvuru yapılması neticesi ISTAC 2021/DA-720 dosya sayılı karar ile talebin kısmen kabulü kararı verilmiş ise de hükme esas alınan bilirkişi raporu ve hakem kararının usul ve yasaya aykırı olduğunu, kararın somut verilere dayanmadığını, hükmedilen tazminat miktarlarının dosya gerçeklerine uygun olmadığını, hakemin kişisel kanaatinin ...'nin ıslah ettiği tutar kadar olduğunu, 23.365,20 TL'yi kendi takdiri ile 250.000,00 TL'ye artırdığını, bunun gerekçesini açıklamadığını, salt buna göre karar verilmesinin "en yüksek inisiyatif" kullanılması olacağını, ...'nin buluş bedeli olarak 280.000,00 TL talep ettiğini, hakemin hiçbir maddi olguyu değerlendirmeden Yönetmeliğe uygun olarak hesaplanan 23.365,20 TL olan tutarı gelirin %2'sine tekabül
 edecek şekilde artırarak 208.437,00 TL'ye artırdığını, sonra kişisel takdiri ile 250.000,00 TL'ye çıkardığını, finans bilirkişi yönünden yaptıkları itirazlar nazara alınmadan söz konusu bilirkişi raporu dikkate alınarak hüküm kurulduğunu, bilirkişi tarafından istenen tüm belgelerin kendisine ulaştırıldığını ancak incelendiğine dair bir veriye rastlanmadığını, tahkim dosyası çerçevesinde gerçekleşen duruşmada ... tanığının kendi tanıkları ve hatta ...'nin kendisinin faydalı model/patent kapsamındaki geliştirme unsurlarının müşterinin bu yöndeki talebi ile meydana geldiğini teyit etmelerine rağmen bu delillere hakem kararında yer verilmediğini ileri sürerek Hakem kararının iptaline karar verilmesini talep etmiştir.
@@ -88,9 +96,13 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 6. HD 2024/1148 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1083372600)
+
 6100 Sayılı Hukuk Muhakemeleri Kanunu'nun tahkim yargılamasında hakem seçimini düzenleyen 416/2.c maddesinde "Hakem seçimi ile yetkilendirilen üçüncü kişi, kurum veya kuruluş, hakemi ya da hakem kurulunu seçemezse, hakem veya hakem kurulunun seçimi, taraflardan birinin talebi üzerine mahkeme tarafından yapılır. Mahkemenin, gerektiğinde tarafları dinledikten sonra bu fıkra hükümlerine göre verdiği kararlara karşı kanun yoluna başvurulamaz..."hükmüne yer verilmiştir.
 
 ## Yargıtay 11. HD 2024/1042 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1124315700)
 
 Davacılar vekili dava dilekçesinde, taraflar arasında 26 Ekim 2020 tarihli bir pay devri sözleşmesi akdedildiğini, sözleşmede ISTAC Tahkim Kurallarının uygulanacağına dair tahkim anlaşması olduğunu, akit sonrası taraflar arası sözleşmesel alacak iddiasının meydana geldiğini, bu suretle yapılan tahkim yargılamasında hakemin usulüne uygun seçilmediğini, hakem seçiminde davalı vekilinin etkin rol oynadığını, sundukları delillerin hiçbirinin hükümde tartışılmadığını ve bu durumun kamu düzenini zedeler nitelikte olduğunu, dava konusu idari para cezasının tebliği tarihinin hakemce yanlış belirlendiğini, iki kez vekalet ücretine hükmedildiğini, hakemin taraflı olduğunu, tahkim yargılaması sonrasındaki vergisel yükümlülüklerin usule aykırı belirlendiğini ileri sürerek hakem kararının iptaline, karar verilmesini talep etmiştir.
 
@@ -108,6 +120,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının ONANMASINA …
 
 ## Yargıtay 6. HD 2024/504 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/998959700)
+
 Davalı vekili cevap dilekçesinde özetle; tenfiz isteminin 5718 sayılı ... hükümlerine aykırı olduğunu, zira; ...
 
 …
@@ -122,6 +136,8 @@ Halk Cumhuriyeti arasında imzalanan Hukuki, Ticari ve Cezai Konularda Adli Yard
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanunun 370 nci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 6. HD 2023/4290 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/990808900)
 
 Bölge Adliye Mahkemesince bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın reddine karar verilmiştir.
 
@@ -152,6 +168,8 @@ kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 6. HD 2023/3789 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/985289400)
+
 Davacı vekili; müvekkili şirket ile davalı şirket arasında 10.02.2017 tarihinde turizm hizmet sözleşmesi imzalandığını, müvekkili tarafından yapılan başvurulara rağmen davalı şirketin ödeme yapmadığını, bunun üzerine davalı şirkete karşı tahkim mahkemesine başvurmak zorunda kalındığını, Ukrayna Uluslararası Ticaret Tahkim Mahkemesinin 82/2019 sayılı 17 Nisan 2020 tarihli kararı ile; müvekkilinin davalı şirketten 958.135,35 ABD dolar alacağının tahsiline kesin olarak karar verildiğini ileri sürerek alacağın tahsil edilebilmesi için Ukrayna Uluslararası Ticaret Tahkim Mahkemesi 82/2019 sayılı kararının Türkiye'de tenfizine karar verilmesini talep ve dava etmiştir.
 
 …
@@ -167,6 +185,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararıyla; te
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanunun 370 nci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2023/3008 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/987479900)
 
 Davacı; kendisinin menajer, davalının ise profesyonel futbolcu olduğunu, taraflar arasında 05.05.2021 tarihli 24 ay süreli menajerlik sözleşmesi imzalandığını, sözleşmeyle münhasır yetkisi kabul edilmiş olmasına rağmen, menajerlik ilişkisi devam ederken ve bu ilişki kapsamında sözleşmeden doğan yükümlülüklerini yerine getirmekteyken, davalı futbolcunun kendisini devre dışı bırakarak Kasımpaşaspordan Trabzonspora transfer olduğunu ve böylece ücrete hak kazandığını, bunun üzerine ... Federasyonu Uyuşmazlık Çözüm Kuruluna 23.05.2022 tarihinde başvuru yapılarak menajerlik ücreti olan 2.450.000,00 TL'nin davalıdan tahsilini talep ettiğini, ancak talebin reddine karar verildiğini, bu karara karşı ...
 
@@ -184,6 +204,8 @@ Tahkim Kurulunun yetkili olduğu, tarafların hukuki ve fiili ehliyetinin ve hus
 Temyiz olunan Bölge Adliye Mahkemesi kararının ONANMASINA …
 
 ## Yargıtay 6. HD 2023/2839 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/958250700)
 
 İlk Derece Mahkemesi kararı davalılar vekili tarafından duruşma istemli temyiz edilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, 19.09.2023 tarihinde duruşma yapılmasına ve duruşma gününün taraflara davetiye ile bildirilmesine karar verilmiştir.
 
@@ -204,6 +226,8 @@ Davalılar vekili cevap dilekçesinde; taraflar arasında imzalanan kat karşıl
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanunun 370 nci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 6. HD 2023/2676 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/947063900)
 
 Davacı vekili dava dilekçesinde özetle; taraflar arasında imzalanan 04/02/2020 tarihli İnşaat Yapım Sözleşmesinin haksız feshi nedeni ile davacı şirketin uğradığı kar kaybı ile sözleşme nedeni ile alınan teminat mektuplarının iadesi için hakem heyeti oluşturularak hakem heyetine başvurulduğunu, hakem heyetinin 17.06.2021 tarihli kararı ile taleplerin reddettiğini belirterek hakem heyetinin 02.06.2022 tarihli kararının iptaline karar verilmesini talep etmiştir.
 

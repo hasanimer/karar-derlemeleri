@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2022/4932 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/793123300)
+
 Davacı vekili, M/V Ocean Whisper gemisinin donatanı ile davalı arasında 18.03.2016 tarihli navlun sözleşmesi akdedildiğini, müvekkilinin ise işbu sözleşmeye aracılık ettiğini, navlun sözleşmesi uyarınca tarafların paketlenmiş çimento emtiasının M/V Ocean Whisper gemisi ile Türkiye'den Yemen'e taşınması konusunda anlaştıklarını, 18.03.2016 tarihli fixture recapta yer alan Arb in London + Eng Law to apply maddesinin İngiltere'de tahkim ve İngiliz Hukuku anlamına geldiğini, böylelikle tarafların navlun sözleşmesinden doğabilecek uyuşmazlıkların İngiliz Hukukuna tabi olacağı ve İngiltere'de tahkim yargılaması ile çözümleneceği hususunda anlaştıklarını, ayrıca fixture recapın son maddesinde M/V Federal Hudson isimli gemi için akdedilmiş olan 17.09.2015 tarihli çarter parti hükümlerine de atıf yapıldığını, bu gemi için düzenlenen 17.09.2015 tarihli çarter partinin Gencon 1994 formunda olduğunu, dolayısıyla Gencon 1994 form çarter partide yer alan uygulanacak hukuk ve tahkim konusundaki 19. maddenin 18.03.2016 tarihli navlun sözleşmesinin bir hükmü haline getirildiğini, donatanın 18.03.2016 tarihli navlun sözleşmesi nezdinde taşıma hizmetini ifa ettiğini, ancak davalının taşıma sebebiyle
 doğmuş olan demuraj alacağını ödemediğini, bu nedenle donatan tarafından hakem yargılamasına başvurulduğunu, 02.09.2016 tarihinde Londra'da tahkim yargılamasının başlatıldığını, tahkim yargılaması neticesinde hakem ...tarafından 09.02.2017 tarihinde nihai kararın verildiğini, müvekkili davacı ile donatan arasında akdedilen 14.12.2016 tarihli temlikname ile donatan M/V Ocean Whisper isimli gemi için akdedilmiş olan 18.03.2016 tarihli navlun sözleşmesi uyarınca doğmuş olan alacaklar için başlatılan tahkim yargılamasına konu alacağın davacıya temlik edildiğini, dolayısıyla davacının temlik alan sıfatıyla hakem kararına konu alacağı davalıdan tahsil etme hakkına sahip olduğunu, İngiliz Hakem ...tarafından verilen 09.02.2017 tarihli hakem kararında davalının 241.202,37 ABD Doları tutarındaki borcu 03.08.2016 tarihinden itibaren ödeme tarihine kadar üç aylık bileşik tutar üzerinden yıllık % 5 faiz ile birlikte donatana ödemeye mahkum edildiğini, ayrıca 8.300,00 GBP tutarındaki yargılama masrafları ve ödenen ücretlerin 08.06.2017 tarihinden itibaren ödeme tarihine kadar üç aylık bileşik faiz tutarı üzerinden yıllık % 5 faiz ile birlikte donatana ödenmesine karar verildiğini, taraflar
 arasında geçerli bir tahkim sözleşmesinin bulunması ve Türkiye ile İngiltere'nin New York Konvansiyonu’na taraf bulunması nedeniyle hakem kararının tenfiz edilmesinde hukuki bir engel bulunmadığını, ayrıca uyuşmazlığın hakeme elverişli olup kamu düzenine aykırılık teşkil etmediğini iddia ederek 09.02.2017 tarihli hakem kararının tenfizine karar verilmesini talep ve dava etmiştir.
@@ -42,6 +44,8 @@ SONUÇ: Yukarda açıklanan nedenlerle, davalı vekilinin temyiz isteminin reddi
 
 ## Yargıtay 6. HD 2022/4699 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/839164900)
+
 İlk derece mahkemesince tedbir kararı verilmesinin ardından, taraflar arasındaki sözleşme ile belirlendiği şekilde Milletlerarası Ticaret Odası (ICC) Uluslararası Tahkim Mahkemesinde (International Court Of Arbitration) dava açılmıştır. İhtiyati tedbir talebine itiraz edilmesi üzerine, mahkemece itirazın asıl uyuşmazlığa bakan yabancı hakem heyeti tarafından değerlendirilmesi gerektiğine karar verilmiştir.
 
 …
@@ -49,6 +53,8 @@ SONUÇ: Yukarda açıklanan nedenlerle, davalı vekilinin temyiz isteminin reddi
 Geçici hukuki koruma önlemleri açısından yaratılan bu farklılıkta milli ve milletlerarası tahkimin ayırıcı vasıflarının da dikkate alındığı anlaşılmaktadır. Daha sonra Milletlerarası Tahkim Kanunu'nda yapılan değişikliklerde bu farklılığın giderilmemesi de dikkate alındığında, bu farklılığın bilinçli olarak oluşturulduğu anlaşılmaktadır. Bu konuda HMK’ya dayalı tahkim yargılamasının Türkiye’de yapılması nedeniyle her zaman Türk mahkemelerinin yardımına başvurulacak olması, hakem kararına karşı itiraz edilmesinin ve temyiz yolunun Türkiye de icra edilecek olması ve Türk mahkemelerinin verdiği kararlar üzerinde ülke dışında hakem heyetlerinin karar vermesinin Türk Mahkemelerinin bağımsızlığı açısından yerinde görülmemesi gibi sebeplerin etkili olduğu anlaşılmaktadır.
 
 ## Yargıtay 15. HD 2020/2913 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/613291900)
 
 Davacı ile dava dışı ... Doğalgaz İletişim A.Ş. arasında ...-... ... Doğalgaz Boru Hattı Projesi kapsamında kompresör ve ölçüm istasyonları sözleşmesinin imzalanmasından sonra 347-TKN-SC-011 numaralı bu projenin MS2, CS5 ve CS5 Off-take kısmına ilişkin inşaat, yapı ve mimari işleri için taraflar arasında 05.11.2016 tarihli sözleşme imzalanmıştır. Sözleşme İngilizce olarak düzenlenmiş, sözleşmenin 15.3.2 maddesinde sözleşmeden kaynaklanan uyuşmazlıkların tahkim yoluyla çözümleneceği, tahkim yerinin ..., tahkim dilinin İngilizce olacağı kabul edilmiştir. 15.3.2 maddesindeki düzenleme sözleşme içerisinde yapıldığından tahkim şartı niteliğindedir. Tahkim şartı da asıl sözleşme gibi İngilizce olarak yazılmıştır.
 
@@ -61,6 +67,8 @@ Tahkim sözleşmesi ya da asıl sözleşme içerisinde yer alsa dahi tahkim şar
 SONUÇ: Yukarıda açıklanan nedenlerle davacının temyiz itirazlarının kabulü ile ... Bölge Adliye Mahkemesi kararının kaldırılarak, ilk derece mahkemesi kararının davacı yararına BOZULMASINA …
 
 ## Yargıtay 11. HD 2019/5321 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/542596900)
 
 Davacı vekili, müvekkilinin dava dışı firmaya kiraladığı gemi ile davalı Moral Gıda San. ve Tic. Ltd. Şti.'ye ait malın taşındığını, dava dışı kiracı firmanın Süveyş Kanalı ücreti de dahil navlunun bir kısmını ödemeyerek ortadan kaybolduğunu, bunun üzerine zararın daha fazla artmaması için müvekkili ile davalılar arasında protokol imzalandığını, buna göre davalıların kanal geçiş ücretini ödemeyi üstlendikleri halde herhangi bir ödeme yapmadıklarını, protokol gereğince uyuşmazlığın çözümü için hakeme başvurulduğunu, ancak hakem heyetinin usul ve yasaya aykırı karar verdiğini ileri sürerek, hakem heyeti kararının 4686 sayılı MTK'nın 15. maddesi gereğince iptaline karar verilmesini talep ve dava etmiştir.
 
@@ -78,6 +86,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazların�
 
 ## Yargıtay 11. HD 2019/4259 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/517252400)
+
 Davalı vekili, davaya konu hakem kararının sadece hakem heyetinin kendi yetkisine dair vermiş olduğu bir karar olup, bu karar taraflar arasındaki uyuşmazlığın esasına dair bir hüküm içermediğinden kesin delil veya hüküm etkisi yaratacak ve dolayısıyla tanımaya konu olabilecek bir karar olmadığını, başka bir ifadeyle kararın ara kararı niteliğinde olup, nihai karar olmadığı, davacının davada hukuki yararının bulunmadığını, tahkim incelemesinin sona ermeyip devam ettiğini ve tahkim yargılaması sonucunda davacının tüm taleplerinin reddedildiğini savunarak, davanın reddini istemiştir.
 
 İlk derece mahkemesince iddia, savunma ve tüm dosya kapsamına göre, davaya konu hakem kararı nihai bir karar olmayıp, ara karar niteliğinde olduğu, nitekim tahkimin bu ara karardan sonra devam ettiği, ara kararların tanınamayacağı, davacının nihai amacının birinci tahkim yargılaması sonunda verilen kararın icra edilmesini önlemek olduğu, oysa birinci tahkim kararının ülkemizde uygulanabilmesi için de tenfizinin gerektiği, tenfizi için karşı taraf dava açtığında, davacı tarafça ara kararlardaki tespitlere dayanılarak davaya karşı konabileceği, ilk tahkim kararının Türkiye'de tanınması ya da tenfizi için bir dava açılmadığı, herhangi bir şekilde işleme konulmadığı, bu haliyle hukuki menfaatin bulunmadığı gerekçesiyle, HMK'nın 114. m. uyarınca, davanın usulden reddine karar verilmiştir.
@@ -92,6 +102,8 @@ Mahalli bir usul hukuku sistemine tabi olsun olmasın, tahkim muhakemesi sürerk
 SONUÇ: Yukarda açıklanan nedenlerle, davacı vekilinin temyiz itirazlarının kabulü ile İlk Derece Mahkemesince verilen karara yönelik istinaf başvurusunun esastan reddine ilişkin Bölge Adliye Mahkemesi kararının BOZULARAK KALDIRILMASINA …
 
 ## Yargıtay 11. HD 2019/3958 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/505737100)
 
 Davalı vekili; aktif husumet itirazında bulunarak, çarterpartiyi müvekkili adına imzalayan vekilin özel yetkisinin bulunmadığını, bu sebeple tahkim şartının geçersiz olduğundan tenfizinin mümkün olmadığını, hakem kararının tebliğ edilmediğini, kesinleşmediğini, icra kabiliyetinin bulunmadığını, müvekkilinin savunma hakkının kısıtlandığını, davanın nispi harca tabi olduğunu savunarak davanın reddini istemiştir.
 
@@ -111,10 +123,14 @@ SONUÇ: Yukarda açıklanan nedenlerle, davalı vekilinin temyiz isteminin reddi
 
 ## Yargıtay 15. HD 2019/2725 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/519726000)
+
 Öğretide kabul edilen bir değerlendirmeye göre,”Bilindiği üzere uyuşmazlık, bir hakkın kapsamı, varlığı veya ihlâl edilip edilmediği konusunda taraflar arasında ortaya çıkan anlaşmazlıklardır. Uyuşmazlığın türü ve tarafların sıfatına göre çözüm araçları da değişir. Ancak uyuşmazlık hangi alanda veya ne tür olursa olsun, kural olarak, bireylerin kendiliğinden hak alması (ihkakı hak) yasaktır. Esasen devletin gücünü elinde tutmasını en önemli sebeplerinden birisi de, kendiliğinden hak almayı yasaklamaktır. Uyuşmazlıklarında çözüm yolları ikiye ayırarak incelemek mümkündür. Buna göre, uyuşmazlıklar, dava veya alternatif (dostane) uyuşmazlık çözüm yollarından birisiyle çözülebilir. Dava yoluyla çözüm de kendi içerisinde ikiye ayrılabilir. Buna göre, ilk olarak Devlet yargısı (mahkemeler) önünde dava yoluyla çözüm; ikinci olanak ise, Devlet yargısına alternatif bir yargılama yolu olan tahkimden söz edilebilir. Medeni usul hukukunun konusu, esasen Devlet yargısı, yani mahkemeler önünde gerçekleşen yargılamanın yapılma biçimidir.
 Nitekim HMK. görevli ve yetkili mahkemeleri, yargılama usulünü, tarafların hak ve yetkilerini, hakimin yargılamayı yürütmesi ve karar verme usulünü ayrıntılı biçimde düzenlemektedir. Öte yandan HMK, tahkime ilişkin hükümler de içermektedir. (m. 407 vd.). Zira Devlet yargısının alternatifi olmakla birlikte, tahkim de mahkeme kararının sahip olduğu kesin hüküm gücünü taşır ve uyuşmazlığı bütün bir gelecek için sonuçlandırır”. (Prof. Dr...., Prof. Dr...., Prof. Dr. ..., Medeni Usul Hukuku 1. Baskı Yetkin Yayınları, sh. 55-56)
 
 ## Yargıtay 19. HD 2018/5253 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/462242300)
 
 Davacı vekili, davacı ile davalı arasında gayrimenkul satış vaadi sözleşmesi akdedildiğini, davalının sözleşmede belirtilen süre içerisinde gayrimenkulün fiilen teslim edilmediği gerekçesiyle tahkim yoluna başvurduğunu, yapılan yargılamada hakem kurulunun davalı lehine kira kaybı nedeniyle tazminata hükmettiğini, ancak hakem kurulunun inşaatın iskan ruhsatının alınmasının mücbir sebepler nedeniyle gecikmesi yönünde inceleme yapmadığını, sözleşme ile vaat edilen 24 ay içerisinde gayrimenkullerin fiilen teslim edildiğini ve ... yerlerinin kullanılmaya başlandığını, bu nedenle kira alacağı kaybının olmasının mümkün olmadığını ileri sürerek hakem kararının iptalini talep ve dava etmiştir.
 
@@ -131,6 +147,8 @@ SONUÇ : Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 11. HD 2018/1154 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/406693200)
+
 Davacı vekili; müvekkili tarafından büyükşehir belediye mücavir alanları içinde toplu taşıma otomasyonu ve araç takip sistemi kurulması ve işletilmesi için ihale yapıldığını, ihalenin davalı üzerinde kaldığını ve 08.10.2009 tarihinde ihalenin onaylandığını, ardından davalı ile 30.10.2009 tarihli “toplu taşıma elektronik ücret toplama ve araç takip sistemi sözleşmesi”nin imzalandığını, dava dışı bir kişi tarafından anılan ihalenin feshi talepli olarak .... 1.
 İdare Mahkemesi'nin 2010/184 esas sayılı dosyasından dava açıldığını ve mahkemece anılan ihalenin iptaline karar verildiğini, bunun üzerine müvekkili tarafından sözleşmenin feshedildiğini, ancak sözleşmenin feshine rağmen yüklenici tarafından yasa ve sözleşme hükümlerine aykırı olarak işin tasfiyesinin yapılmadığını, taraflar arasında herhangi bir sözleşme olmamasına rağmen davalı tarafından sözleşmeye konu işlerin görülmeye devam edildiğini, mevcut durumun yasal mevzuata aykırı olduğunu, her ne kadar daha sonra ihalenin feshi davasının reddine karar verilmiş ve karar kesinleşmiş ise de bunun feshedilmiş sözleşmeyi ihya edemeyeceğini, davalının hesaplarının ve hesaplarındaki bakiyelerin ne kadar olduğunun bilinmediğini, işin tasfiyesi esnasında öncelikle ve acilen bu hesapların tasfiyesinin gerektiğini ileri sürerek davalının haksız olarak yürüttüğü iş hakkındaki müdahalesinin ref'ine, hesapların güvenceye alınmasına, hesapların denetim, idare ve tasfiyesi için kayyum atanmasına karar verilmesini talep ve dava etmiştir.
 
@@ -144,6 +162,8 @@ SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin bütün tem
 
 ## Yargıtay 15. HD 2017/2981 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/366633200)
+
 Dava, taraflar arasında imzalanan 08.05.2013 tarihli eser sözleşmesinin davalı iş sahibince 14.02.2014 tarihinde feshinden sonra, yine yanlar arasında düzenlenen 01.03.2014 tarihli protokol ile davacı yükleniciye ödenmesi kararlaştırıldığı halde ödenmediği iddia edilen imalât bedeli ve vade farkı alacaklarının tahsili için yapılan ilâmsız icra takibine itirazın iptâli ve takibin devamı istemine ilişkindir. Mahkemece tahkim ilk itirazının kabulü ile davanın görev yönünden usulden reddine, davacının tahkimde dava açmakta muhtariyetine dair verilen karar, davacı vekilince temyiz edilmiştir.
 
 Uyuşmazlığın tahkim yoluyla çösülebilmesi için iki temel şart vardır. Bunlardan ilki uyuşmazlığın tahkime elverişli olması, ikincisi yanların uyuşmazlığın tahkim yoluyla çözülmesi konusunda anlaşmış olmalarıdır. Uyuşmazlığın tahkim yoluyla çözümleneceği yolunda tahkim sözleşmesi ya da tahkim şartı yoksa tahkim yoluna başvurmak mümkün değildir. Bu da asıl sözleşmeye konulan tahkim şartı ya da ayrı bir tahkim sözleşmesi ile kararlaştırılabilir. Tahkim şartı bulunan veya tahkim sözleşmesi yapılan hallerde, asıl sözleşme feshedilse dahi feshedilen sözleşmeden kaynaklanan uyuşmazlıklar tahkim şartı ya da sözleşmesi gereği hakemde görülebilecektir. Ancak burada dikkat edilmesi gereken husus uyuşmazlığın tahkim şartı bulunan sözleşmeden doğmuş olmasıdır. Feshedilen sözleşmeden doğmayan uyuşmazlıklar feshedilen sözleşmedeki tahkim şartı ya da o sözleşme ile ilgili yapılan tahkim sözleşmesi nedeniyle hakemde görülemez.
@@ -155,6 +175,8 @@ Somut olaya gelince, taraflar arasında imzalanan 08.05.2013 tarihli NEF 11 Proj
 SONUÇ: Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile kararın davacı yararına BOZULMASINA …
 
 ## Yargıtay 11. HD 2016/8701 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/277203100)
 
 Davacı vekili, müvekkili ile davalı arasında Milletler Arası Ticaret Odası Arabuluculuk ve Tahkim Kuralları Çerçevesinde tek hakem tarafından görülen tahkim yargılaması sonucunda 18681/MHM/EMT dava numaralı ve ... Nisan 2014 tarihli karar verildiğini, yabancı hakem kararının tenfizine yasal engel bulunmadığını, taraflar arasındaki tedarik sözleşmesinin ....maddesine göre tarafların tedarik sözleşmesinden doğan uyuşmazlıkların .... tahkim kurallarına uygun şekilde yürütülecek bir tahkim yargılaması ile çözüleceği konusunda anlaştıklarını, yabancı hakem kararlarının tenfizine ilişkin şartların .....
 
@@ -172,6 +194,8 @@ SONUÇ :Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarını
 
 ## Yargıtay 15. HD 2007/7754 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/859349200)
+
 …
 
 maliklere 3.100.000 USD ödemeyi taahhüt ve kabul etmiştir. Sözleşmenin bu hükmü ile birlikte tamamı dikkate alındığında davacıların satın alıp inşaat yapacakları taşınmazdaki bağımsız bölümlerin 1/2’sinin alım hakkının davalıya tanınması amaçlanmıştır. Adi yazılı şekilde düzenlendiğinden alım sözleşmesi geçersizdir. Sözleşmede, asıl sözleşmenin geçersizliğinin tahkim şartını ortadan kaldırmayacağına dair hüküm bulunmamaktadır. Alım (iştira) sözleşmesinin resmi şekilde yapılmasına ilişkin hüküm kamu düzenine ilişkindir. Mahkeme olarak kabulü mümkün olmayan hakem kararıyla tapuda taşınmaz mal payının devri sağlanamaz. Bu nedenledir ki tapuda pay devrini gerektiren sözleşmelerde tahkim usulü cereyan etmeyeceğinden sözleşmeye konulan tahkim şartı da geçersizdir.
@@ -181,6 +205,8 @@ maliklere 3.100.000 USD ödemeyi taahhüt ve kabul etmiştir. Sözleşmenin bu h
 SONUÇ:Yukarıda açıklanan nedenlerle davacıların temyiz itirazlarının kabulü ile kararın BOZULMASINA …
 
 ## Yargıtay 15. HD 2007/3494 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/859528000)
 
 Davacı (taşınmazın paydaşı), sözleşmenin ilk aşamasını yani imâr plânlarının hazırlanması ve onaylatılması işlerini davalı yapmadığı halde, yapmış gibi gösterdiğini, yapıldığı kabul edilse bile taşınmazlardan %40 yerine %52 oranında kesinti yapıldığından işin ayıplı olduğunu, bu konuda imâr planlarının iptâli için dava açtığını vs. ileri sürerek fesih hakkını kullandığını belirterek 06.05.2002 tarihinde noterde düzenlenen 20528 ve 20529 No’lu iki adet sözleşmenin feshini talep ve dava etmiştir.
 

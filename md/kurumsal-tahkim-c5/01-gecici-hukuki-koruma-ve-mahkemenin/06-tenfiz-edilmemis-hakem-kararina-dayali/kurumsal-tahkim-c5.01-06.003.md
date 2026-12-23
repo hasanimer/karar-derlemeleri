@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 12. HD 2021/1375 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/685038000)
+
 TALEP:
 Davacı vekili, ... ile davalı ... arasında ...'nin ürettiği ilaçların Türkiye'de davalı Farma - Tek tarafından dağıtımı, ithalatı, pazarlamasına yönelik 2008 yılında Tek Satıcılık Sözleşmesi imzalandığını, 2011 yılında yapılan ek protokol ile müvekkilinin de sözleşmenin tarafı olduğunu, ...'nin Türkiye'deki faaliyetlerine Türkiye'de kurulu bir bağlı şirket ile devam etme kararı aldığını ve müvekkilinin kendisi ve ... adına 21 Ocak 2014 tarihinde Tek Satıcılık Sözleşmesi'nin 31 Ocak 2015'te sonlanacağına dair davalı ...'e Fesih İhbar Mektubu gönderdiğini, davalı şirketler arasında organik bağ bulunduğunu, Tek Satıcılık Sözleşmesi'nin sonlanma sürecine ilişkin davalılar ile müvekkili şirket, ... ve ...'nin taraf olduğu 11 Aralık 2014 tarihli Geçiş Anlaşması imzalandığını, Geçiş Anlaşması ile Tek Satıcılık Sözleşmesi'nin 31 Ocak 2015 tarihi itibariyle geçerli bir şekilde feshedildiğini ve Geçiş Anlaşması'nın onun yerine geçtiğini davalıların kabul ettiğini, Geçiş Anlaşması ile davalılara verilen sınırlı dağıtım haklarının süresinin 31 Aralık 2017'de sona ereceğinin düzenlendiğini, davalıların Geçiş Anlaşması'nı ihlal ettiklerini, davalıların Geçiş Anlaşması ile taahhüt ettikleri
 yükümlülükleri yerine getirmediklerini, davalıların talebi ile 26 Mart 2015 tarihli Geçiş Anlaşması Tadili imzalandığını, Geçiş Anlaşması Tadili'nin 8.maddesi ile sözleşmeye uygulanacak hukukun İsviçre Hukuku olduğunu ve Bern, İsviçre Mahkemelerinin uyuşmazlık konularında münhasıran yetkili olduğunu düzenlendiğini, Geçiş Sözleşmesi'nin sona erdiği 31 Aralık 2017 tarihi itibariyle ödenmemiş faturalardan kaynaklı davalıların toplam da 23.678.178,98 -TL müvekkiline borcu bulunduğunu, 7 Aralık 2017 tarihli temlik sözleşmesi ile tüm alacakların müvekkiline devredildiğini, borçların ödenmemesi üzerine 12 Aralık 2017 ve 13 Şubat 2018 tarihlerinde İsviçre Bern Ticaret Mahkemelerinde davalılar aleyhine dava açıldığını, bu davalarda ödenmeyen fatura tutarları ve Geçiş Anlaşması'nın 4.3 maddesi kapsamında cezai şart talep edildiğini, İsviçre Bern Kantonu Ticaret Mahkemesi'nin 6 Mayıs 2020 tarih ve HG 17 198/18 17 sayılı kararı ile davalıların müteselsilen 5.594.534,61 EUR tutarındaki alacağı faiziyle birlikte müvekkiline ödemesine karar verdiğini, dava tarihine kadar 397.381,70 EUR faiz işlediğini ve toplam 5.991.916,31- EUR'ye tekabül ettiğini,davalıların kararı temyiz ettiğini, İsviçre
@@ -37,6 +39,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle: İhtiyati hacze itiraz eden davalılar
 
 ## İstanbul BAM 13. HD 2021/1368 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/685488000)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ: İlk Derece Mahkemesi 30/06/2021 tarih ve 2021/315 Esas sayılı Ek Kararı ile; ".... dosyanın tetkikinde; aleyhine ihtiyati haciz verilen davalı tarafından ihtiyati haczin dayandığı sebeplere yönelik yapılan itirazda; yabancı mahkeme kararlarının tanıma ve tenfiz işlemi yapılmadan icra edilemeyeceği ileri sürülmüş ise de, davacı tarafça tanıma ve tenfizi talep edilen yabancı hakem kararının apostilli aslının dosyamıza sunulduğu, söz konusu kararın kesinleşmiş olduğu, her ne kadar yabancı hakem kararlarının tanıma ve tenfizi yapılmadan Türkiye'de icrası mümkün değil ise de, ihtiyati haciz kararının bir icra işlemi olmadığı, yine ihtiyati haczi tamamlayan işlerin yerine getirilip getirilmemesi gibi hususların da ihtiyati haciz kararı verilmesine engel oluşturmadığı, …
 
 …
@@ -49,6 +53,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle: İhtiyati hacze itiraz eden davalılar
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davalı ...'nun istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2021/1080 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/669405900)
 
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ: İlk Derece Mahkemesi 14/01/2021 tarih 2020/398 Esas sayılı ara kararında; " İtiraz eden tarafça tenfiz davasının bir alacak davası olarak kabul edilmesi halinde dava şartı olarak arabuluculuğa tabi olduğu, arabuluculuğa gidilmeden dava açıldığından ihtiyati haciz kararının kaldırılması gerektiği, alacak davası olarak kabul edilmediği durumda da gerek İİK'nun 264/3.maddesinin açık metnine aykırılık nedeniyle gerekse ihtiyati haczi tamamlayan merasim bakımından merasimin yerine gelmemesi sebebiyle ihtiyati haciz kararının kaldırılmasına karar verilmesi talep edilmiş ise de, MÖHUK 50/1. maddesine göre tenfiz kararı kesinleşmeden infazı mümkün olmamakla birlikte, bu karara dayanılarak ihtiyati haciz kararı verilmesine yasal bir engel bulunmamaktadır.
 
@@ -64,6 +70,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Tarafların istinaf başvuruların�
 
 ## İstanbul BAM 15. HD 2021/1065 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/661737700)
+
 Karşı taraf vekili, ihtiyati haciz kararının görevsiz merci tarafından verildiğini, zira sözleşmede tahkim şartının düzenlendiğini ve müvekkilince 05/03/2020 tarihinde tahkim yoluna başvurulduğunu, bu nedenle derdestliğin de söz konusu olduğunu, öte yandan ihtiyati haciz talep eden tarafın yükümlülüklerini gereği gibi ifa etmediğini, geminin inşa edilmesi için temin ettiği malzemelerin kalitesiz ve deforme olmuş şekilde teslim edilmesi nedeniyle işin aksadığını, müvekkilinin bu nedenle ekstra masraflar yaptığını ve bedelini alamadığını, sözleşme uyarınca 50.000,00 USD başarı priminin de ödenmediğini, müvekkilinin yaptığı işçilik maliyetleri ve ilave masraflar bedeli 384.304,00 USD’nin tahsili için tahkim yoluna başvurulduğunu, tahkim yargılamasında son aşamaya gelindiğini, yaklaşık ispat koşulunun sağlanamadığını, müvekkilinin herhangi bir borcu olmayıp aksine alacaklı olduğunu, bağımsızlığından şüphe duyulan kişilerce tanzim edilen raporların müvekkilinin borcun olup olmadığını ortaya koyamadığını, geminin dümen boğazı montaj işleminin müvekkilince yapılmadığını, hakem kararını düzenleyen firma tarafından yapıldığını belirterek, ihtiyati haciz kararının kaldırılmasına, aksi halde
 teminat tutarının artırılmasına karar verilmesini istemiştir.
 
@@ -74,6 +82,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1-Karşı taraf vekilinin 
 …
 
 ## İstanbul BAM 13. HD 2020/328 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/575402200)
 
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ: İlk Derece Mahkemesi 14/10/2019 tarih 2019/1378 D. İş 2019/1391 Karar sayılı kararında; ''...Somut olayda İstanbul 12. ATM'nin 2019/128-611 E.K. sayılı tenfiz kararının henüz kesinleşmediği sabittir. Yüksek Yargıtay'ın yerleşik uygulamasına göre tenfiz kararı kesinleşmeden infaz edilemez ise de bu karara dayanarak ihtiyati haciz istenmesinde yasal bir engel bulunmamaktadır.
 
@@ -88,6 +98,8 @@ HÜKÜM : Yukarıda açıklanan nedenlerle; İhtiyati haciz talep eden alacaklı
 
 ## İstanbul BAM 14. HD 2020/158 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/569486300)
+
 TALEP İhtiyati haciz talep eden alacaklı vekili, müvekkili şirket ile aleyhine ihtiyati haciz talep edilen borçlu şirketler arasında, Milletlerarası Ticaret Odası Tahkim Kuralları çerçevesinde ... numaralı dosya üzerinden yürütülen tahkim yargılamasında, …
 
 …
@@ -100,6 +112,8 @@ E. sayılı icra dosyasından takibe konu edildiği, yabancı hakem kararının 
 KARAR: Yukarıda açıklanan gerekçelerle; İlk derece mahkemesinin istinafa konu ihtiyati haciz talebinin reddine dair kararının İİK'nın 258/3 ve HMK'nın 353/1.b.2 maddeleri uyarınca kaldırılmasına …
 
 ## İstanbul BAM 12. HD 2018/909 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/416088600)
 
 İTİRAZ:Muteriz borçlu vekili ihtiyati haciz talep edenler ile 24/01/2015 tarihinde hisse alım satım sözleşmesi uyarınca itiraz edenin, adı geçen şahısların .. ..AŞ'deki hisselerinin tamamını 39 milyon TL bedelle satın aldığını,satış bedelinin yarısını 10 Şubat 2015 tarihinde alacaklılara ve dava dışı ...'a ödediğini, tarafların, alacaklıların da belirttiği gibi bakiye tutarın 2016,2017 ve 2018 yıllarında 3 taksitte ödenmesi konusunda anlaştıklarını, şirketin mali durumunun, alacaklıların taahhüt ettiği gibi olmadığını ve hisse devri bedelinin olması gerekenden fazla hesaplandığının tespit edildiğini, sonuç olarak itiraz edenin, alacaklılara ayıp definde bulunarak bakiye hisse devir bedelini ödemediğini, bunun üzerine alacaklıların İst. ...İcra Dairesinin ... esas sayılı dosyası ile icra takibi başlatıldığını ve ..AŞ tarafından itiraz üzerine takibin durduğunu, sözleşme uyarınca itiraz eden ..AŞ tarafından alacaklılar ve dava dışı şahısa karşı MTO da tahkim yargılaması başlattığını, tahkim sonucunda verilen nihai hakem kararı ile alacaklıların bazı taleplerinin kabul edildiğini, nihai hakem kararının kamu düzenine aykırılıklar içerdiğinden İst.
 

@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2014/1027 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/348608600)
+
 Davacı vekili, müvekkilinin 15/05/2009 tarihli Gemi Kiralama Sözleşmesi ile ... isimli gemiyi davalıya kiraladığını, kiralama sözleşmesinin 17. maddesine göre sözleşmeden kaynaklanan tüm ihtilafların ...'da tahkime götürüleceğinin, 50.000 USD'ye kadar olan taleplerin ... Denizcilik Hakemleri Birliği küçük talepler prosedürüne uygun olarak ele alınacağının belirtildiğini, davalının gemi kiralama sözleşmesini gereği gibi yerine getirmemesi nedeniyle ... Denizcilik Hakemleri Birliği küçük talepler prosedürüne uygun olarak tahkim yoluna başvurulduğunu, 05/04/2011 tarihli nihai tahkim kararında davacının davalı taraftan sözleşme gereği talep ettiği miktarın hüküm altına alındığını, davalının nihai tahkim kararına rağmen borcunu ödemediğini ileri sürerek, 05/04/2011 tarihli nihai tahkim kararının tenfizine ve tanınmasına karar verilmesini talep ve dava etmiştir.
 
 …
@@ -36,6 +38,8 @@ sözleşmeye taraf olduğundan tahkim sözleşmesinde hakem kararının bağlay�
 SONUÇ: Yukarıda açıklanan nedenlerle, kararın hüküm fıkrasının 1. bendinde yer alan “tenfizine” ibaresinden sonra gelen kısımların, bu bentten ve hüküm fıkrasından çıkarılmasına, kararın işbu düzeltilen şekli ile ONANMASINA …
 
 ## Yargıtay 11. HD 2013/14728 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1043594500)
 
 Davacı vekili, müvekkili şirket ile ..., ... ve ... arasında Mün'akid 16.10.2007 tarihli ortaklık sözleşmesi ve 29.02.2008 tarihli Ortaklık Ek Sözleşmesinin "L. İhtilaflar " maddesinin 2.
 
@@ -56,6 +60,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazların�
 
 ## Yargıtay 13. HD 2012/25406 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/642935100)
+
 Davalı, Hakem Heyetince verilmiş olan kararın iptalini gerektirecek şartların mevcut olmadığını, kararda kamu düzenine aykırı bir hususun da bulunmadığını, Tahkim Heyeti üyelerinin dallarında uzman kişiler olduğunu, tarafların uyuşmazlığın çözümünde devlet yargısı yerine milletlerarası tahkimi seçmiş olmaları nedeniyle davacının, karara bağlanmış bir uyuşmazlığı yeniden yargılama konusu yapamayacağını savunarak, Milletlerarası Ticaret Odası Tahkim Kararının iptaline yönelik talebin reddini dilemiştir.
 
 …
@@ -68,11 +74,15 @@ SONUÇ: Yukarda açıklanan nedenlerle temyiz edilen hükmün, temyiz eden davac
 
 ## Yargıtay 12. HD 2012/10395 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/58461600)
+
 Bu durumda mahkemece, yabancı hakem kararının tenfizine ilişkin kararın kesinleşmeden takibe konamayacağına ilişkin yukarıdaki düzenlemeler nazara alınarak, takibin iptaline karar verilmesi gerekirken, somut olayda uygulama yeri bulunmayan, 3533 Sayılı Tahkim Yasasına göre değerlendirme yapılarak, yazılı gerekçeyle şikayetin reddine karar verilmesi isabetsizdir.
 
 SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 19. HD 2012/7290 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/809030600)
 
 Davacı vekili, müvekkili ile davalı arasında bağıtlanan 14.02.2007 tarihli anlaşma uyarınca müvekkilinin mühendislik çalışması HWL 2060N tipi bir Ekato karıştırıcının teslimi konusundaki edimini yerine getirdiğini davalının ise sözleşmenin varlığını inkarla ödeme yapmaktan kaçındığını, müvekkilinin uyuşmazlığı uluslararası Tahkim Mahkemesi (1CC)'ne taşımak zorunda kaldığını, Uluslararası Ticaret Odası Tahkim Mahkemesinin müvekkilinin anılan anlaşma hükümleri kapsamındaki yükümlülüklerini yerine getirdiğini,davalının ise edimini yerine getirmediğini tespit ettiğini belirterek 10.02.2009 tarihli nihai hükmün tenfizine karar verilmesini talep ve dava etmiştir.
 
@@ -83,6 +93,8 @@ Mahkemece, Türkiye ile Avusturya arasında anlaşma bulunduğu, Avusturya'da ve
 Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere ve özellikle uyuşmazlığın siparış teyit formundaki "188 sayılı Kanun genel koşulları geçerlidir" kaydı gözetilerek hakemde çözülmüş olmasında ve tenfizi istenen kararda kamu düzenine bir aykırılık bulunmamasına göre, davalı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, 900 TL duruşma vekalet ücretinin davalıdan alınarak davacıya ödenmesine aşağıda yazılı onama harcının temyiz edenden alınmasına, 30.04.2012 gününde oybirliğiyle karar verildi.
 
 ## Yargıtay 19. HD 2012/5598 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17258600)
 
 Davacı vekili; taraflar arasında nikel briket maddesinin satımı için 2 ayrı sözleşme imzalandığını, çıkan uyuşmazlığın çözümü ve müvekkilinin davalıdan olan alacağını tahsil etmek üzere sözleşmelerde yer alan tahkim yoluna başvurduğunu, Kore Ticari Tahkim Kurulu'nca yapılan tahkim yargılaması sonunda verilen hakem kararının kesinleştiğini belirterek, Yabancı Hakem Kararı'nın tenfizine karar verilmesini talep ve dava etmiştir.
 
@@ -95,6 +107,8 @@ Tenfizi istenen yabancı hakem kararı belirli bir alacağın tahsiline yönelik
 S o n u ç: Yukarıda açıklanan nedenlerle hükmün (BOZULMASINA)
 
 ## Yargıtay 2. HD 2011/20293 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17169300)
 
 5718 sayılı Milletlerarası Özel Hukuk ve Usul Hukuku Hakkında Kanunun 53. maddesinde tenfiz dilekçesine eklenerek belgeler belirtilmiş olup, bu hükme göre yabancı mahkeme ilamının o ülke makamlarınca usulen onanmış aslı veya ilamı veren yargı organı tarafından onanmış örneği ve onanmış tercümesi ile ilamın kesinleştiğini gösteren ve o ülke makamlarınca usulen onanmış yazı veya belge ile onanmış tercümesinin dilekçeye eklenmesi zorunlu olduğu halde, fotokopi ile yetinilmesi usul ve yasaya aykırı bulunmuştur.
 
@@ -114,6 +128,8 @@ S o n u ç: Yukarıda (1) nolu bentte açıklanan nedenlerle davacının temyiz 
 
 ## Yargıtay 19. HD 2011/7268 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/807349300)
+
 Mahkemece, MÖHUK’un 41/2.maddesi uyarınca tenfiz kararlarının kesinleşmeden icra edilemeyeceği, bu nedenle ihtiyati haczin kesin hacze dönüştürülmesinin mümkün olmadığı belirtilerek itirazın kabulüne, ihtiyati haczin kaldırılmasına karar verilmiş, hüküm ihtiyati haciz isteyen vekili tarafından temyiz edilmiştir.
 
 Yabancı hakem kararının tenfizine ilişkin karara dayanarak alacaklı tarafından ihtiyati haciz istenmiş, verilen ihtiyati haciz kararı borçlunun itirazı üzerine kaldırılmıştır. Tenfiz kararı kesinleşmeden infaz edilemez ise de, bu karara dayanarak ihtiyati haciz istenmesine yasal bir engel bulunmamaktadır. İhtiyati haczi tamamlayan merasimin gerçekleşip gerçekleşmeyeceği sonraki bir aşama olup hükme gerekçe yapılamaz. Mahkemece bu yön gözetilerek itirazın reddi gerekirken, yazılı gerekçeyle kabulünde isabet görülmemiştir.
@@ -121,6 +137,8 @@ Yabancı hakem kararının tenfizine ilişkin karara dayanarak alacaklı tarafı
 SONUÇ: Yukarıda açıklanan nedenle hükmün BOZULMASINA …
 
 ## Yargıtay 13. HD 2009/15528 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/834979600)
 
 Mahkemece, 7.10.2008 tarihli bilirkişi raporu hükme esas alınmak suretiyle, tenfiz koşullarının oluştuğu gerekçesiyle davanın kabulüne, 8.2.2007 tarihli tahkim kararının tenfizine karar verilmiş, hüküm, taraflarca temyiz edilmiştir.
 
@@ -134,6 +152,8 @@ SONUÇ: 1. bent gereğince, davacının tüm, davalının diğer temyiz itirazla
 
 ## Yargıtay 15. HD 2008/5499 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/858108000)
+
 Dava, yabancı hakem kararının kısmen tenfizi istemine, karşı dava ise eksik ve kusurlu işler bedelinin tahsili istemine ilişkindir.
 
 …
@@ -145,6 +165,8 @@ Milletlerarası Özel Hukuk ve Usul Hukuku Hakkındaki Kanunun 44. maddesine gö
 SONUÇ: Yukarıda 1. bentte yazılı nedenlerle davalı-karşı davacının karşı davaya yönelik temyiz itirazlarının reddine, 2. bent uyarınca kabulüyle hükmün asıl dava yönünden BOZULMASINA. Asıl davayla ilgili diğer temyiz itirazlarının şimdilik incelenmesine yer olmadığına 550 …
 
 ## Yargıtay 15. HD 2006/5435 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/859796100)
 
 Eldeki davadan önce hakemler ... ..., ... ..., ... ... tarafından aynı konularda bir karar verildiği, ancak bu hakem kararının taraflara tebliğ edilip edilmediği anlaşılamadığı gibi kesinleşip kesinleşmediği de saptanamamıştır. Bu nedenle mahkemece öncelikle söz konusu hakem kararının taraflara tebliğ edilip edilmediği taraflardan sorulup kesinleşmemiş ise kesinleşmesi sağlanarak ve temyiz edildiği takdirde sonucu beklenerek hakem kararındaki belirlemeler de dikkate alınıp davanın sonuçlandırılması gerekirken, bu husus üzerinde durulmadan yazılı şekilde hüküm kurulması doğru olmamıştır.
 

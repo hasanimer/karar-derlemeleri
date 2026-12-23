@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 13. HD 2025/2182 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1186813000)
+
 Davacı vekili dava dilekçesinde özetle; davacı şirketin 27/04/2023 tarihinde Kazakistan merkezli "... ... Service LLC" firması ile forwarding sözleşmesi akdedildiğini, bu sözleşme kapsamında 14.408,20 USD taşıma bedeli karşılığında malların Almanya'dan Kazakistan'ın Uralsk şehrine taşınması hususunda anlaşıldığını, taşınacak ürün kodları ...olduğunu, anlaşmada malların Türkiye'den transit olarak geçeceğini, sözleşme gereğince malların taşınması için davalı ... firması ile 24/11/2022 tarihinde sözleşme akdedildiğini, malların tırlara yüklenerek İstanbul'daki depoya sağlam bir şekilde teslim edildiğini, ...
 
 …
@@ -36,6 +38,8 @@ Mahkemece yapılacak iş, tahkim itirazının tüm davalılar yönünden geçerl
 İstanbul 4. Asliye Ticaret Mahkemesi'nin 25/03/2025 tarih ve 2024/768 Esas ve 2025/251 Karar sayılı kararının HMK'nın 297, 353/1-a6 maddeleri uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 45. HD 2025/1587 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188204000)
 
 Davalı vekili cevap dilekçesi ile; ilgili faturaların düzenlendiği tarihte müvekkili firmaya, davacı tarafından herhangi bir tam tasdik raporu sunulmamakla beraber yükümlülüklerini yerine getirmediğini, işin yapılmaması nedeniyle salt fatura kesilmesinden kaynaklanan bir alacağın varlığından bahsetmek mümkün olmadığını, kaldı ki bu hususlar ve sözleşme içeriği ve uygulaması ile ilgili işlerin yapılıp yapılmadığı verilen hizmet gereğinin yerine getirilip getirilmemesi taraflar arasında yapılan sözleşme tahkim şartı gereği hakem yargılamasında ortaya konularak çözümlenmesi ve karara bağlanılması gerekeceğinden mahkemenizce esasa girilerek alacak iddiasına dair inceleme ve değerlendirme yapılamayacağını belirterek öncelikle tahkim itirazımızın kabulü ile davanın usulden reddine, mahkeme aks kanaatte ise esasa yönelik itirazlarımızın kabulü ile davanın reddine davacı aleyhine alacağın %20'sinden aşağı olmamak üzere tazminata hükmedilmesine, yargılama giderleri ve ücret-i vekaletin karşı yana tahmiline karar verilmesini talep etmiştir.
 
@@ -61,6 +65,8 @@ Davacı vekilinin istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b.1 maddesi
 
 ## Ankara BAM 31. HD 2025/1129 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1185738900)
+
 Davalı ... Bankası A.Ş. yanında müdahil olan ... vekili beyan dilekçesinde; dava konusu teminat mektubunun teminat altına aldığı riskin gerçekleşmediğini, projenin eksiksiz olarak tamamlandığından bankanın sorumluluğunun sona erdiğini, teminat mektubunun geçerliliğini yitireceği anın bütün ünitelerin kesin kabul bağlayan ibarenin şart niteliğinde ve tereddüte yer bırakmayacak kadar açık olduğunu, projenin teminatı olarak verilen mektubun davacının iddia ettiği zararların teminatı olmadığını, belirterek davanın reddini istemiştir.
 
 …
@@ -72,6 +78,8 @@ Davacı vekili; asıl davada ileri sürdüğü hususları tekrar ederek anahtar 
 Mahkememizin 24/02/2023 tarihli gerekçeli kararının temyiz kanun yolu aşamasından geçerek kesinleştiği, iş bu kararın hüküm fıkrasında asıl dava yönünden vekalet ücretinin davacıdan tahsili ile davalılara ödenmesi ve davalılardan ... A.Ş.'nin lehine hükmedilen ücretin sınırlandırılması yönünde hüküm tesis edildiği, tavzih talebine konu mahkememiz gerekçeli kararının ve hüküm fıkrasının açık, tereddütten ari olduğu, birbirine aykırı fıkralar içermediği, icrasının mümkün olduğu, hükmün infazı yönünde yaşanacak diğer tereddütlerin icra mevzuatı kapsamında çözüme kavuşturulması gerektiği, bu haliyle davalının tavzih talebinin Hukuk Muhakemeleri 305. maddesi şartlarını taşımadığı" gerekçesi ile, davalı vekilinin tavzih talebinin reddine karar verilmiştir.
 
 ## İstanbul BAM 44. HD 2025/1080 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1165877800)
 
 CEVAP DİLEKÇESİ:Davalılar vekili cevap dilekçesinde özetle;müvekkili markanın yatırımcısı olduğu halde şirketi diğer yatırımcılarla birlikte itibarsızlaştırma çalışmasıyla devam ettiğini,sözleşmenin müvekkili tarafından fesh edildiği iddiasının gerçek dışı olduğunu, müvekkili şirketin her fırsatta içerideki üyelerin şikayetlerini, mevcuttaki Franchiselar ile yaşadıkları olumsuz süreçleri, desteklenmediklerini, muhattap bulamadıklarını, ... müvekkile başta ödememle ilgili ilettiklerinden hepsini açıklıkla anlattığını, müvekkili şirket ... markasına gücüne güven duyduğu için ... ticaretine imza attığını,markanın müvekkiline ve diğer franchislara hiç bir şekilde maddi & manevi desteği olmadığını, müvekkilin Reklam -pazarlama kampanyasına, şirkete tahsis edilen herhangi bir ... ofisi mevcut oluşmaması, herhangi yeni üye görüşme toplantılarına dahil olunmadığı, sadece şirkete döküman ileterek haftada 1 online görüşmeyle 1 saatlik o döküman üzerinden süreç yönetmeye çalışıldığını,yeni üyeliklerdeki ödeme krizlerini çözümlenmesini kadar tüm süreçlerde şirket yalnız bırakıldığını, davacı yanca, müvekkiline ...
 ( ...) isimli kuruluşun Türkiye'de 40+ grubu olduğunu, 1500+ üyesi olduğu, bu zamana dek 4.18 Milyar TL Türkiye ekonomisine katkıda bulundaklarını, sunacağı enstrümanlar ile franchise sahiplerini %100 desteklediklerini, verecekleri eğitimler ile yönetimi kolaylaştıracaklarını dile getirerek yanıltıcı bilgiler verilip iradesi sakatlandığını, hali hazırda bugün dahi Türkiye çapında sadece 526 üye sayısı ve 19 grubu bulunan davacının, mevcut sahip olduğu gruplardan 14 veya 15 üye sayısına sahip olan 6 grubu bulunduğunu, maddelere ve yükümlülüklere uyulmaması halinde ödeneceği kararlaştırıldığını, madde içeriğinde kanunda belirtilen zaman ve yer kavramları bulunmadığını, bu suretle sözlşemede yer alan ceza türü, öğretide ifa yerine seçimlik ceza koşulu olarak adlandırıldığını,bu durumda, sözleşmenin hiç ya da gereği gibi ifa edilmediğini düşünen taraf, sözleşmenin ifasını ya da bu cezanın tahsilini isteyebileceğini, bir başka deyişle sözleşmenin ifasını isteyen taraf cezayı,ceza isteyen ise ifayı isteyeceğini,somut olayda, öncelikle akdin ifasını isteyen davacı tarafın, seçimlik cezayı istemesi mümkün olmadığını,haksız ve kötü niyetli davanın reddine karar verilmesini talep etmiştir.
@@ -106,6 +114,8 @@ Davacı vekilinin istinaf başvurusunun ESASTAN REDDİNE …
 
 ## İstanbul BAM 45. HD 2025/803 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1158667200)
+
 DAVA: Davacı vekili dava dilekçesi ile; Müvekkil firma davalı şirket ile anlaşması gereği olarak davalı şirketin talebine istinaden, davalı şirketlere iş sağlığı ve iş güvenliği alanında hizmet verdiğini, müvekkil firmanın davalı şirkete vermiş olduğu hizmet karşılığı olarak icra takibine konu asıl alacağı oluşturan 30/06/2024 tarihli 155.516,00-TL bedelli fatura ile yine 30/06/2024 tarihli 167.834,00-TL bedelli fatura düzenlenerek toplam 323.350,00-TL bedelli faturala davalı şirkete iletildiğini, davalı şirketin almış oldukları iş sağlığı ve iş güvenliği hizmetleri karşılığı olarak düzenlenen faturalara yasal süresi içerisinde bir itirazları olmadığını, ancak davalı şirket tarafından müvekkil firmanın hak ettiği hizmetlerin bedeli süresinde ödenmediğinden davalı şirket hakkında icra takibi başlatıldığını, davalının itiraz etmesi nedeniyle takibin durduğunu, bu nedenle davalının haksız itirazını iptali ile takibin devamına ve davalının %20 den az olmamak üzere icra inkar tazminatına sorumlu tutulmasına karar verilmesini talep ve dava etmiştir.
 
 CEVAP: Davalı vekili cevap dilekçesi ile; Taraflar arasında imzalanan 01.05.2022 tarihli Hizmet Sözleşmesi'nin "Yetkili Mahkeme ve Uygulanacak Hukuk" başlıklı 14. Maddesinde "Bu sözleşmenin uygulanmasından ve yorumlanmasından doğabilecek ihtilaflarda İSTANBUL Ticaret ve Sanayi Odası Tahkim Kurulu'nun yetkili olacağını kabul etmişlerdir." klozu ile taraflar arasındaki ihtilafların tahkim yolu ile çözüleceği hükme bağlandığını, huzurdaki davada taraflar arasındaki uyuşmazlığın, işbu sözleşmenin uygulanmasından kaynaklandığı açık olup bu sebeple taraflar arasında geçerli tahkim sözleşmesinin mevcudiyetine rağmen genel mahkemelerde dava açılmasına itiraz ettiklerine, ilk itiraz olarak tahkim itirazımızın kabulü ile 6100 Sayılı Hukuk Muhakemeleri Kanunu'nun 413. Maddesi uyarınca davanın usulden reddine karar verilmesini talep etmiştir.
@@ -124,6 +134,8 @@ H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1.Davacı vekilinin ist
 
 ## İstanbul BAM 43. HD 2025/506 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1142307100)
+
 İLK DERECE MAHKEMESİ KARARI:İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda,"... ... İnşaatı, ... işi için davacı kurum ile ...-...
 
 …
@@ -137,6 +149,8 @@ Kural olarak tahkim yargısı istisnai nitelikte olup, bir uyuşmazlığın tahk
 HÜKÜM:Yukarıda açıklanan nedenlerle: 1-Davalılar vekillerinin istinaf başvurularının HMK'nın 353(1)b-1 maddesi uyarınca ayrı ayrı ESASTAN REDDİNE …
 
 ## İstanbul BAM 14. HD 2025/164 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1120607500)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ İlk Derece Mahkemesince yapılan yargılama sonucunda; "...Yapılan tercüme sonunda; Davalı tarafa mahkememizce çıkarılan tebligatın 25/01/2023tarihinde yapıldığı, hir ne kadar dava dosyasına davalı adına vekaletname sunulmuş ise de davalı vekiline dava dilekçesi ve eklerinin tebligat kanunu hükümlerine göre mahkememizce tebliğ edilmediği, vekaletnamenin sunulmasıyla yasal olarak tebligatın yapılmış sayılamayacağı, vekaletnamenin sunulduğu 22/12/2022 tarihinde yasal olarak yapılan bir tebligat bulunmadığından mahkememizin davalı asile yapılan 25/01/2023 tarihyi tebligat ile bağlı olduğu, tebliğ tarihi itibariyle davalının verdiği cevap dilekçesinin ve ilk itirazın yasal süre içinde yapıldığı anlaşılmıştır.
 
@@ -174,5 +188,7 @@ Bir tahkim sözleşmesinden söz edebilmek için öncelikle tarafların bu konud
 Davalının istinaf başvuru talebinin ESASTAN REDDİNE …
 
 ## Ankara BAM 24. HD 2025/83 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1114125000)
 
 Uyuşmazlıkların tahkim yolu ile çözümlenmesine ilişkin irade açıklaması, tahkim sözleşmesinin temel kurucu unsurudur. Geçerli bir tahkim anlaşmasından bahsedebilmek için tarafların tahkim iradeleri, yazılı olarak yaptıkları sözleşmede karışıklığa yer vermeyecek şekilde açıkça belirtilmelidir. Açık ve kesin irade açıklaması, tahkim anlaşması ister bağımsız bir tahkim sözleşmesi şeklinde isterse bir tahkim şartı şeklinde yapılsın, akdin geçerliliği için aranan esaslı şartlardandır. Tahkim sözleşmesi veya şartının, uyuşmazlığın tahkim yoluyla çözümlenmesi yolundaki taraf iradesini tereddüte yol açmayacak şekilde içermesi gerekmektedir. (Türk Hukukunda Tahkim Sözleşmesi ve Tabi Olduğu Hükümler- Prof. Dr. Cevdet Yavuz). Yargıtay'ın bu konuda yerleşik bulunan içtihatları uyarınca tahkim sözleşmesinin veya şartının geçerliliği, bu husustaki iradelerin kesin bir biçimde ortaya konulmasına bağlıdır. (Yargıtay 3. H.D.27/04/2015 tarih ve E:2014/12342, K:2015/6885 sayılı kararı).

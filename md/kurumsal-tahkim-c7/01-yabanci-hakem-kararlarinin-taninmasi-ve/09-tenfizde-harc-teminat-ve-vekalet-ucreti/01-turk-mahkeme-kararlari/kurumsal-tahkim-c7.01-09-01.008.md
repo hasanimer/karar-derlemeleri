@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 15. HD 2023/549 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/905379900)
+
 3\. ..., ...'e haksız yere kullandığı banka teminatı kapsamında 7.037.500 Euroyu, aşağıda belirtilen ödeme tarihleri esas alınarak her bir haksız ödeme için yıllık %5 oranındaki gecikme faizi ile ödemekle yükümlüdür.
 17 Haziran 2016 tarihinden itibaren %5 gecikme fazi ile 1.407.500 Euro, 09 Eylül 2016 tarihinden itibaren %5 gecikme fazi ile 1.407.500 Euro, 16 Eylül 2016 tarihinden itibaren %5 gecikme fazi ile 1.407.500 Euro, 14 Ekim 2016 tarihinden itibaren %5 gecikme fazi ile 1.407.500 Euro, 14 Ekim 2016 tarihinden itibaren %5 gecikme fazi ile 1.407.500 Euro, 4...., ...'e banka teminatının ortak deneme çalışmasına ilişkin haksız kullanımı kapsamında 2.134.049 Euroyu 28 Nisan 2016 tarihinden itibaren yıllık %5 oranındaki gecikme fazi ile ödemekle yükümlüdür. 5. ..., ...'e ortak deneme çalışması kapsamında masraf hesaplamasına ilişkin 180.213 Amerikan doları 12 Mayıs 016 tarihinden itibaren hesaplanan %5 oranındaki gecikme fazi ile ödemekle yükümlüdür; ayrıca ..., ...'e ortak deneme kapsamında kâr kaybına ilişkin 500.000 Amerikan Doları 12 Mayıs 2016 tarihinden itibaren yıllık %5 oranındaki gecikme faizi ile ödemekle yükümlüdür, fazlaya ilişkin taleplerin reddine, 6. ..., kendisi tarafından teyit ve kabul edilen alacaklar olan 2.734.038 Euro tutarındaki meblağı ...'E 15 Ocak 2016 tarihinden itibaren yıllık %5 oranındaki gecikme faizi ile birlikte ödemekle yükümlüdür. 7. ...'ın karşı dava
 dilekçeleri reddedilmiştir. 9. Tarafların diğer talepleri ve dilekçeleri reddedilmiştir. " şeklinde karar verildiği anlaşılmaktadır. Yabancı hakem kararlarının tanınması ve tenfizi 5718 sayılı Milletlerarası Özel Hukuk ve Usul Hukuku Hakkında Kanun'un 60-63. maddeleri arasında düzenlenmiştir. Öte yandan “Türkiye’de Yabancı Hakem Kararlarının Tanınması ve İcrası Hakkındaki 10 Haziran 1958 tarihli New York Sözleşmesi” 08.05.1991 tarih ve 3731 sayılı Resmi Gazete'de yayınlanarak yürürlüğe girmiş olup, yabancı hakem kararlarının tanınması ve tenfizinde bu sözleşme hükümlerinin öncelikle uygulanması gerekmektedir.
@@ -31,6 +33,8 @@ dilekçeleri reddedilmiştir. 9. Tarafların diğer talepleri ve dilekçeleri re
 Yabancı hakem kararlarının Türkiye’de icra edilebilmesi tenfiz prosedürüne tabi olup, Milletlerarası Ticaret Odası Hakem Kararının New York Sözleşmesine göre tenfiz şartlarının gerçekleşip gerçekleşmediğinin incelenmesi gerekecektir. Newyork Sözleşmesinin V. maddesinde yabancı hakem kararlarının tenfizini engelleyen hususlar düzenlenmiştir. Buna göre, hakem kararının konusunu teşkil eden uyuşmazlığın tanıma veya tenfiz istenilen ülkenin hukukuna göre tahkim yoluyla çözümünün mümkün olmaması ve hakem kararının kamu düzenine aykırı olması hususlarının mahkemece kendiliğinden dikkate alınması gereklidir.
 
 ## İstanbul BAM 45. HD 2023/545 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/880110400)
 
 İLK DERECE MAHKEMESİ KARARI Mahkemece; "...Dosya kapsamında yapılan incelemede, alacaklı olduğunu ileri süren şirket ile ... Limited şirketi arasında akdi ilişki olduğu, diğer şirketlerle arada sözleşmesel bir ilişkinin olmadığı, uyuşmazlık yargılamayı gerektirdiği görülmekle, İİK 257 ve devamı madde hükümlerinde ön görülen koşullar gerçekleşmediğinden ihtayiti haciz isteminin bu aşamada reddine" karar verilmiştir.
 
@@ -52,6 +56,8 @@ H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere;1-İhtiyati haciz talep 
 
 ## İstanbul BAM 15. HD 2023/252 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/877864100)
+
 Yüklenici olan ihtiyati haciz talep eden şirket iş bedelini alamadığı iddiası ile taraflar arasındaki sözleşme gereğince uluslararası tahkime başvurmuş, tahkim kurulu tarafından yapılan inceleme neticesinde karar verilmiş, tahkim kurulu tarafından verilen kararın tenfizi için İstanbul 16. Asliye Ticaret Mahkemesinde açılan dava sonucunda mahkemenin 30.12.2021 tarih ve 2018/1157 esas, 2021/997 karar sayılı kararı ile davanın kabulüne, tahkim kurulu kararının tenfizine karar verilmiştir.
 İhtiyati haciz talep eden tarafça, yerel mahkeme kararı ile tenfizine kararı verilen alacak için ihtiyati haciz talebinde bulunulmuş olduğu anlaşılmaktadır.Dosya kapsamına göre, yerel mahkemece 25.02.2022 tarihinde ihtiyati haciz kararı verilmiş, henüz yasal olarak itiraz süresi içerisinde ve mahkemece belirlenen teminatın yatırılması için ve icra takibine başlanması için gereken süreler dolmadan önce, aleyhine ihtiyati haciz kararı verilen şirket vekili tarafından verilen dilekçe üzerine, mahkemece 01/03/2022 tarihli ek karar ile İİK'nın 266 maddesi kapsamında, 400.000.000,00 TL teminat karşılığında ihtiyati haciz kararının kaldırılmasına karar verilmiştir.Mahkeme tarafından İİK 257 maddesi gereğince ihtiyati haciz talebi kabul edilerek %15 teminat yatırılması halinde ihtiyati hacize karar verilmiştir. Mahkemenin vermiş olduğu ihtiyati haciz kararına karşı itiraz İİK'nın 265. maddesinde düzenlenmiş olup, bu maddeye göre, borçlu, kendisi dinlenmeden verilen ihtiyati haczin dayandığı sebeplere, mahkemenin yetkisine ve teminata karşı itiraz edebilecektir.
 İİK'nın 265. maddesinde sayılan itiraz sebepleri sınırlı olarak belirtilmiş olup, bunlar haricinde bir nedenle ihtiyati hacze itiraz edilemez.2004 sayılı İcra ve İflas Kanunu’nun 266. maddesinde; "Borçlu para veya mahkemece kabul edilecek rehin veya esham yahut tahvilat depo etmek veya taşınmaz rehin yahut muteber bir banka kefaleti göstermek şartıyla ihtiyati haczin kaldırılmasını mahkemeden istiyebilir.
@@ -64,6 +70,8 @@ Asliye Ticaret Mahkemesinin 2018/1157 Esas 2021/997 Karar sayılı 30/12/2021 ta
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1-İhtiyati haciz talep eden vekilinin istinaf başvurusunun KISMEN KABULÜNE, karşı taraf vekilinin istinaf başvurusunun REDDİNE, 2-İstanbul 16. Asliye Ticaret Mahkemesi'nin 03/10/2022 tarih, 2022/66 D.iş, 2022/68 Karar sayılı kararının KALDIRILMASINA …
 
 ## Ankara BAM 31. HD 2023/9 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/861188100)
 
 Davacı vekili tarafından verilen 31/01/2020 havale tarihli dava dilekçesinde özetle; işbu davanın, Moskova Bölge Arbitraj (Ticaret) Mahkemesi'nin A41-79068/17 numaralı dosya üzerinden verdiği 26.09.2018 tarihli ve 12.12.2018 tarihinde kesinleşmiş yabancı mahkeme kararının tenfizine ilişkin olduğunu, müvekkili ... A.Ş. ile davalının, 07.11.2012 tarih ve 552y/90 no.lu Genel Taahhüt Sözleşmesi'ni imzaladığını, bu sözleşmeye göre davalının, Rusya'nın Nizhniy Tagil şehri Dzerzhinskiy ilçesinde yeni polikliniğin "anahtar teslimi" donatılması ve bununla ilgili işlerin ifasını taahhüt ettiğini, davalının sözleşme tahtında ifa etmesi gereken bazı yükümlülüklerini ifa etmemesi üzerine ... A.Ş’nin sözleşmeyi 18.09.2017 tarihinde feshettiğini ve akabinde bedeli ödenmiş ve davalı tarafından yerine getirilmemiş iş ve işlemlere ilişkin olarak bedel iadesi talebinde ve mezkûr feshe bağlı sair taleplerde bulunmuş olduğunu, davalı tarafın bu ödemeyi yapmaması üzerine müvekkili ...
 A.Ş.’nin davalı ... aleyhinde Moskova Bölge Arbitraj (Ticaret) Mahkemesi'nde A41-79068/17 dosya numaralı davayı ikame ettiğini, Moskova Bölge Arbitraj (Ticaret) Mahkemesi'nde tenfize konu işbu dosya kapsamında gerçekleştirilen yargılama sonucunda mahkemenin, davalının, müvekkili ...
@@ -93,6 +101,8 @@ Davalı vekilinin istinaf başvuru talebinin ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2022/1533 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/832558900)
+
 Dava, yabancı hakem kararının tenfizi talebine ilişkindir.
 
 …
@@ -109,6 +119,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davalılar vekilinin istinaf başvu
 
 ## İstanbul BAM 15. HD 2022/1513 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/817244800)
+
 Asliye Ticaret Mahkemesi'nin 2022/66 Değişik İş sayılı ilamı ile tahkim kararında belirtilen ve kabul edilen 22.881.837 Euro, 1.020.213 USD ve 1.500.000 CHF asıl alacak ve 4.097.033,19 TL yargılama gideri, harç ve vekalet ücreti alacakları yönünden ihtiyati haciz kararı tesis edilmiş ve bu kez asıl alacak miktarlarına işleyecek faiz alacağı için ihtiyati haciz kararı verilmesi talep edilmiş, tahkim kararında faiz oranlarının ve faiz başlangıç tarihlerinin belirtildiği beyan edilerek ve buna göre ihtiyati haciz talep eden tarafından oluşturulmuş tabloya göre 6.627.108,99 Euro ve 199.404,91 USD faiz alacağı talep edilmekte olup her ne kadar İstanbul 16.
 Asliye Ticaret Mahkemesince tenfiz kararı verildikten sonra 2022/66 Değişik iş sayılı ilamla asıl alacaklar için ihtiyati haciz kararı verilmiş ise de bu alacak kalemlerinin tahkim kararında net, açık, anlaşılır ve somut miktarlar olduğu, oysa faiz alacakları için her ne kadar her bir alacak kalemi için ayrı ayrı faiz oranı ve faiz başlangıç tarihi belirtilmiş ise de tahkim kararı içerisinde 5 ayrı dava ve her bir dava kendi içerisinde farklı alacak kalemleri barındırmakta olup sadece 2 no'lu dava için 5 ayrı faiz başlangıç tarihi bulunduğu, buna göre sadece talep edenin oluşturulduğu tabloya göre faiz alacaklarına hükmetmek mümkün olmayıp faiz alacakları yönünden yargılama yapıp tek tek her bir alacak için ayrı hesaplama yapılması gerekmekte olup İİK 257 Md. ve şartları gözönüne alınarak ihtiyati haciz talebinin reddine karar verilmesi gerektiği gerekçesiyle, faize ilişkin ihtiyati haciz isteminin reddine karar verilmiştir. Talep eden vekili istinaf dilekçesiyle, ihtiyati haciz konusunun işlemiş faiz alacağı olduğu, mahkemenin bu talebin hesaplama ve yargılamayı gerektirdiği gerekçesiyle İİK 257.
 
@@ -117,6 +129,8 @@ Asliye Ticaret Mahkemesince tenfiz kararı verildikten sonra 2022/66 Değişik i
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1-Karşı taraf vekilinin istinaf başvurusunun reddine, talep eden vekilinin istinaf başvurusunun KABULÜNE,2-İstanbul 7. Asliye Ticaret Mahkemesi'nin 30/03/2022 tarih, 2022/478 D.iş, 2022/513 Karar sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 12. HD 2022/1427 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/815622100)
 
 İLK DERECE MAHKEMESİ KARARI: Mahkemece ilk olarak 13/02/2020 tarihli kararıyla, tenfizi talep olunan yabancı tahkim ilamının ülkemiz kamu düzenine aykırı bir yönünün bulunmadığı, yargılama sırasında tenfizi talep olunan kararın verildiği ülkenin usul hükümlerinin uygulanmasının doğal olduğu, yargılama safhasında adil yargılama hakkının ihlal edilmediği, usulüne uygun kesinleştiği, 5718 Sayılı Kanunu'nun 54. maddesinde belirtilen tüm tenfiz şartlarının bulunduğu gerekçesiyle davanın kabulüne, Kore Tahkim Kurulu'nun 17/05/2018 tarihli ... numaralı kararının tenfizine karar verilmiştir.
 
@@ -132,6 +146,8 @@ Karar sayılı ilamından da anlaşılacağı üzere, yabancı hakem kararların
 HÜKÜM: Yukarıda açıklanan nedenlerle:Davalı vekilinin istinaf başvurusunun KABULÜNE, Bakırköy 7. Asliye Ticaret Mahkemesi'nin 2021/947 Esas - 2022/502 Karar sayılı 12/05/2022 tarihli kararının, HMK.'nun 353(1)b-2 gereği KALDIRILMASINA; "Davanın kabulü ile …
 
 ## İstanbul BAM 12. HD 2022/1090 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/785163500)
 
 İLK DERECE MAHKEMESİ KARARI: Mahkemece; henüz dava dilekçesi davalıya tebliğ edilmeden davalı tarafın vekili aracılığı ile cevap dilekçesi sunduğu,cevap dilekçesinin süresinde olduğu, tasfiye sözleşmesinin geçerli kanun ve tahkim başlıklı 15. maddesinde "İşbu Sözleşme Türkiye kanunlarına uygun olarak yönetilecektir. İşbu Sözleşmeden doğan ya da Sözleşme ile bağlantılı olarak ortaya çıkan tüm ihtilaflar Uluslararası Ticaret Odası Tahkim Kuralları çerçevesinde söz konusu Kurallara bağlı olarak tayin edilen üç (3) hakem tarafından nihai olarak çözümlenecektir.
 

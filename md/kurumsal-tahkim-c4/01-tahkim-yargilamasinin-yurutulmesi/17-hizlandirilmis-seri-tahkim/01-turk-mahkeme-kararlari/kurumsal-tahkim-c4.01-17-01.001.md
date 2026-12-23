@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2026/597 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1198352700)
+
 Davacı vekili dava dilekçesinde; hukuki dinlenilme hakkının ihlali suretiyle yapılan tahkim yargılamasındaki kararın iptaline karar verilmesi gerektiğini, dava konusunun ve iddiaların büyük oranda banka kayıtlarındaki bilgi ve belgelerle ispat edilmesi mümkün iken banka kayıtlarının davalı bankadan istenilmemiş olması nedeniyle de kararın iptal şartlarının oluştuğunu, ...
 Tahkim Merkezi Tahkim Kuralları'nın 29/1 ve 5 fıkralarına göre davanın dayanağı olan bir vakıanın tespiti için taraflardan delil sunulmasının istenilebileceğini, söz konusu maddedeki açık düzenlemeye rağmen Hakem Kurulu'nun taleplerini gerekçesiz olarak reddettiğini, bu suretle müvekkilin delillerinin dosyaya kazandırılamadığını, dava konusu kasko poliçesinin henüz kredi sözleşmesinin imzalanması tarihinde davalı banka çalışanı ... tarafından hazırlandığını, fiyat teklifi alındığını ve ancak yine davalı banka çalışanının ihmali neticesinde poliçe onayı verilmediğinden aktif edilmediğini, davalı banka çalışanı ...'nin işbu dosya kapsamındaki tüm yazışmaları incelendiğinde görüleceği üzere davalı bankanın henüz ilk işlemden itibaren kusurlu hareket ettiğini, bu itibarla müvekkile yükletilebilecek hiçbir kusur olmadığını, hüküm ile gerekçe arasında çelişki bulunması nedeniyle kararın iptal edilmesi gerektiğini, gerekçeli kararda atıf yapılan yönetmelik hükümleri ile kararın neticesi arasında çelişki bulunduğunu, gerekçeye rağmen müvekkilin meydana gelen zarardan %40 oranında sorumlu tutulduğunu, uyuşmazlık konusu değer kaybı hususunda bilirkişi raporu eksik olmasına rağmen eksiklik
 giderilmeksizin karar verilmesinin usul ve yasaya aykırı olduğunu, dosyaya sunulan bilirkişi raporuna itiraz ettiklerini ve araç değer kaybı yönünden inceleme yapılmamış olması nedeniyle bu hususta ek rapor alınmasını talep ettiklerini, ancak bu taleplerinin gerekçesiz olarak reddedildiğini, yargılamanın başlangıcında taraflarınca davacı adına hakem olarak belirlenen hakemin daha önce davalı aleyhine birden çok davada taraf vekilliği yapmış olduğu ve tarafsız olmadığı değerlendirilmekle davalı tarafından yapılan itiraz üzerine divan tarafından anılan kişinin hakemliğinin kabul edilmediğini, bu kişinin aynı zamanda avukat olmasından dolayı görevi gereği üstlenmiş olduğu vekillik görevi sırasında davalı bankanın taraf olduğu yargılamalarda taraf vekilliği yapmış olmasının avukatlık mesleğinin gereği olduğunu, uyuşmazlığın tarafı olarak addedilmesinin kabul edilemeyeceğini, buna karşılık divan tarafından davalı tarafın haksız ve mesnetsiz itirazının kabul edildiğini, bu suretle mevcut uyuşmazlığı çözmek için belirlenen hakem seçiminin usulsüz olduğunu, hakem kurulu kararının gerekçesinin ve müvekkili davacıya atfedilen kusur oranının hangi kriterlere göre belirlendiğinin denetime
@@ -43,6 +45,8 @@ V. SONUÇ: Davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının re
 
 ## Yargıtay 11. HD 2025/3210 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1152991300)
+
 Davacı vekili dava dilekçesinde; müvekkili ile davalının tek ortağı ve yönetim kurulu başkanı olduğu ... Güzellik Merkezi ve Kozmetik Ürünleri San. ve Tic. A.Ş. arasında, ... konseptinde bir mağazanın New York'ta açılması konusunda 14.09.2021 tarihinde franchise sözleşmesi imzalandığını ancak sözleşmeye şirket kaşesi vurulmadığını, sözleşmenin New York'ta ifa edilebilmesi ruhsata tabi olup bu ruhsat ancak New York Hukuku'na göre kurulmuş bir şirket adına çıkarılabileceğinden sözleşmenin ifası için müvekkili tarafından New York'ta ... unvanlı bir şirket kurulduğunu, ... kurulduktan sonra sözleşmenin ... A.Ş.'nin bilgi ve onayı ile franchise alan olarak ... şirketine devredildiğini, franchise sözleşmesini devralan ... adına, franchise veren ...
 A.Ş.'nin banka hesabına franhcise bedelinin 10.000,00 USD'lik kısmının ödendiğini ancak davalının sözleşmesel yükümlülüklerini yerine getirmediğini, bu nedenle de ... şirketi nezdinde 83.000,00 USD zarar doğduğunu, sözleşmenin haklı nedenle feshedildiğini, sözleşmenin feshi üzerine davalı tarafından kendi nam ve hesabına tahkim davası açıldığını ve Hakem tarafından "...davalının tahkime elverişsizlik, aktif ve pasif husumet ve tahkim yetkisi itirazlarının reddine, sözleşmenin 15.2. maddesinde yer alan ve davacı talebine mesnet teşkil eden rekabet etmeme yükümlülüğünün geçersiz olması sebebiyle cezai şart talebinin reddine, davacının bakiye franchise bedelinin tazminine ilişkin talebinin kabulü ile 15.000,00 USD'nin davacı tarafça davalıya gönderilen ihtarnamenin davalıya tebliğ tarihi olan 11.04.2023 tarihinden itibaren işleyecek Devlet Bankalarının yabancı para ile açılmış bir yıl vadeli mevduat hesabına ödediği en yüksek faiz oranı ile davalıdan alınarak davacıya verilmesine..." karar verildiğini, bu kararın hukuka aykırı olduğunu, hakem kararına dayanak sözleşmenin genel işlem şartı teşkil ettiğini, konu ve yürürlük tarihi açısından seri tahkim usulünün uygulanmasının mümkün
 olmadığını, bu konudaki itirazlarının yetkisiz yazı işleri tarafından reddedildiğini, sözleşmenin genel işlem koşulunun bulunması ve tahkim dosyasının davacısı tarafından dayanılan hükümlerin, rekabete ilişkin ekonomik kamu düzeni teşkil eden konulara ilişkin olması nedeniyle tahkime elverişli olmadığını, franchise veren yönünden sözleşmenin tarafının davalı değil, ... Güzellik Merkezi San. Tic. A.Ş. olduğunu, ...'in aktif dava ehliyeti bulunmadığını, bu konuya ilişkin itirazlarının reddinin hatalı olduğunu, davalı tarafından düzenlenen faturanın şirket adına düzenlendiğini, ifanın şirket adına gerçekleştiğini, franchise alan yönünden franchise verenin talimatı ve onayı doğrultusunda katılma yoluyla sözleşmenin ...
@@ -58,6 +62,8 @@ yargılaması usûlü açısından bir fark oluşturmayacağı, hakem yargılama
 VI. SONUÇ: Açıklanan sebeplerle davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 6. HD 2025/2073 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1157642600)
 
 Davacı vekili dava dilekçesinde; hakem kararının açıkça kamu düzenine ve hukuka aykırı olduğunu, tarafların eşitliği ve hukuki dinlenilme hakkına riayet edilmediğini, uyuşmazlığın mahiyeti gereğince davanın tek hakemle ve seri tahkim kurallarına göre görülmesinin hatalı olduğunu, tahkim yargılamasının 6100 sayılı HMK hükümlerine göre yürütülmediğini, dikkate alınmaması gereken tanık beyanlarının ve bilirkişi raporlarının hükme esas alındığını, taraflarınca aynı sözleşme ilişkisi kapsamında açılan hakem davasına da konu olan takas ve mahsup savunmalarının dikkate alınmadığını, davaya konu uyuşmalıkla ilgili olarak müvekkilinin eski şirket çalışanı hakkında yapılan şikayete dair soruşturma dosyası akıbetinin beklenmediğini belirterek, davaya konu hakem kararının iptaline karar verilmesini talep etmiştir.
 
@@ -75,6 +81,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı HMK'nın 370/1 h
 
 ## Yargıtay 6. HD 2025/569 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1142648200)
+
 Davacı (tahkim yargılaması davalısı) vekili dava dilekçesinde özetle; tahkim davacısı ... Sanayi Ticaret ve Pazarlama .......,Şirketi'nin 06.02.2023 tarihinde lateks charm 2.547,00 m kumaş sipariş verdiğini, yapılan imalatın kararlaştırılan sürede teslim edildiğini buna rağmen vadesinde ödeme yapılmadığını, cari hesap uyarınca 12.804,00 USD alacaklı olduklarını, alacağın geciken her ay için vade farkı ile tahsilini talep ederek tahkim yoluna başvurduğunu, öncelikle tahkim anlaşmasının varlığı, geçerliliği, içeriği, kapsamı veya uygulanmasına ilişkin her türlü hususa itiraz ettiklerini eksik ve hatalı hakem kararının iptalini talep ettiklerini, ileri sürerek öncelikle usul ve maddi hukuk kurallarına açıkça aykırılık teşkil eden hakem kararının iptaline karar verilmesini, dava ile ilgili her türlü yargılama gideri, harç, masraf ve vekalet ücretinin davacı taraf üzerinde bırakılmasına karar verilmesini talep etmiştir.
 
 …
@@ -90,6 +98,8 @@ Davalı vekili davaya cevap dilekçesinde özetle; davacının esasa ilişkin id
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 370/1. maddesi hükmü uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2024/8733 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1104294400)
 
 Davacı vekili dava dilekçesinde; müvekkili ...'in davalı şirket ... Gaz Armatürleri Tic. A.Ş.'de çalışması sırasında geliştirdiği buluşun, davalı tarafça Türk Patent ve Marka Kurumu (TÜRKPATENT) nezdinde 2006/00048 sayılı patent başvurusuna konu edilmesi ve tescilinin alınması, bu patent üzerinden uzun yıllardır süregelen şekilde kazanç elde etmesi, ancak müvekkiline buluştan kaynaklı bedel hakkının ödenmemesi sebepleriyle tahkim kararının iptalini talep ettiklerini, iptalini talep ettikleri tahkim kararının pek çok yönden kamu düzenine aykırılık barındırdığını, tahkim kararının, yürütülen tahkim yargılamasındaki tüm deliller, uzman görüşleri ve taraf beyanlarına aykırı bir şekilde, …
 
@@ -109,6 +119,8 @@ V. SONUÇ: Davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının re
 
 ## Yargıtay 11. HD 2024/8652 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1104127500)
+
 Davacı vekili dava dilekçesinde; müvekkili ile davalı arasındaki uyuşmalığa dayalı olarak İstanbul Tahkim Merkezi tarafından müvekkili şirket aleyhine karar verildiğini, her ne kadar düzeltme için talepde bulunulmuşsa da düzeltme kararında uyuşmazlığın esası ile ilgili lehlerinde bir düzeltme olmadığını, müvekkili Kahramanmaraş merkezli bir şirket olup, şirket merkezinin depremde yıkıldığını ve depoda bulunan tüm ticari ürünlerinin ziyan olduğunu, taraflar arasında Tahkim yetkisine dair bir anlaşma bulunmadığından ve karşı tarafça sunulan elektronik veriler taraflarınca kabul edilmediğinden uyuşmazlığın İstanbul Tahkim Merkezinde görülemeyeceğini, müvekkili aleyhine yöneltilecek uyuşmazlıkların Kahramanmaraş Asliye Ticaret Mahkemesi ve Kahramanmaraş İcra Dairelerinde görülmesi gerektiğini, iddia edilen uyuşmazlığın tarafının müvekkili şirket olmadığını, davalının müvekkiline herhangi bir ödeme yapmadığını, dosyaya sunulan banka kayıtları ve diğer evrakın müvekkili ile ilgili olmadığını, kabul etmemekle beraber dosyaya sunulan banka dekontları ve diğer belgelerde ... ismi geçmekte olup ilgili belgelerin müvekkili ile bir ilişiği bulunmadığını, bu sebeple davanın husumet yönünden
 reddi gerektiğini, kararın tahkim süresi içerisinde verilmediğini, hakem kararı 29.12.2023 tarihine kadar karar verilmesi gerekirken 19.01.2024 tarihinde verildiğini, dosyaya sunulan belgelerin müvekkili ile ilgisinin bulunmadığını, davalı şirketin müvekkili ile 26.000 litre olmak üzere Rafineri Ayçiçek Yağı ürününün satışı hakkında anlaşma sağlandığını iddia ettiğini, bu anlaşma kapsamında müvekkiline 49.542,19 USD (Amerikan Doları) tutarında ödeme yapıldığının iddia edildiğini, işbu iddiaların müvekkili ile bir ilgisi bulunmadığını, dosyaya sunulan belgelerde yer alan imzaların müvekkili yetkililerine ait olmadığını, davalı tarafından sunulan banka dekontu incelendiğinde işlem tarihinde müvekkili şirketin kurulmadığını ileri sürerek hakem kararının iptalini talep etmiştir.
 
@@ -123,6 +135,8 @@ tarafın hakem kararının süresinde verilmediğine dair itirazın yerinde gör
 Davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 11. HD 2024/2252 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1051322100)
 
 Davacı vekili dava dilekçesinde; davalı ... tarafından yaklaşık 10 yıl süreyle müvekkili şirkette çalıştığı, iş sözleşmesinin 03.01.2020 tarihinde feshedildiği, bu süre boyunca şirkette endüstriyel tasarım sorumlusu olarak çalıştığı ve bu süre boyunca 29 adet buluş gerçekleştirdiği, bu buluş ve faydalı modellerin tescil ettirildiği, …
 
@@ -148,6 +162,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 6. HD 2023/4009 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/989657000)
+
 İptal davasında davacı vekili, davalı tarafın bakiye bedellerin ödenmediği ve haksız fesih iddialarıyla İstanbul Tahkim Merkezi nezdinde 2022/430-DA numaralı tahkim dava dosyasıyla tahkime başvurduğunu, taraflar arasında akdedilen hizmet sözleşmesinin 11.maddesine göre sözleşmeden doğan uyuşmazlıkların İstanbul Tahkim Merkezi nezdinde tahkim yargılamasıyla çözümleneceğini, tahkim yargılaması sırasında tahkim heyeti tarafından taraflara usuli zaman çizelgesi gönderildiğini, bu zaman çizelgesine göre duruşma tarihinin 07/11/2022 günü olarak belirlendiğini, nihai karar tarihinin ise duruşma sonrası dilekçenin sunulmasının ardından 1 ay olarak belirlendiğini, İSTAÇ Seri Tahkim Kuralları 7.madde uyarınca nihai hakem kararının dosyanın hakeme havale edilmesinin ardından 3 ay olduğunu, ancak tahkim hakeminin talebi üzerine iş yoğunluğu nedeniyle bu sürenin 04/01/2021 tarihine uzatıldığını, davanın taraflarınca da bu talebin kabul edildiğini, gelinen aşamada nihai hakem kararının 05/01/2021 tarihinde saat 16.53'te taraflara İSTAÇ Hakem Sekreteryası tarafından e-posta yoluyla gönderildiğini, buna mukabil ıslak imzalı nihai hakem kararının 16/01/2023 tarihinde taraflarına tebliğ edildiğini,
 yasanın amir hükmü uyarınca hakem kararının tahkim süresi içerisinde verilmemesinin hakem kararının iptal nedeni olduğunu, olayda hakem kararının süresi içerisinde verilmediğini, e-posta gönderisi esas alınsa dahi 05/01/2023 günü kararın verildiğini, alacaklı vekilince hakem kararının Ankara 29.İcra Müdürlüğü'nün 2023/418 Esas sayılı dosyasıyla ilamlı icra takibi konusu yapıldığını ileri sürerek 04/01/2023 tarihli hakem kurulu kararının iptaline karar verilmesini talep ve dava etmiştir.
 
@@ -166,6 +182,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanunun 370 inci
 
 ## Yargıtay 11. HD 2022/5025 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/794724500)
+
 Davacılar vekili; taraflar arasındaki iş ilişkisinin fesdinden sonra davalının 31.01.2018 tarihinde bir sulh protokolü imzalandığını, bu protokolüne göre ayartıldığı iddia edilen her bir iş ortağı için davalıya 166.666,66 TL cezai şart ödemesi gerektiğinin iddia edildiğini ileri sürerek İstanbul Tahkim Merkezi'nin 2019/DA-320 sayılı dosyası ile davacılar hakkında, …
 
 …
@@ -181,6 +199,8 @@ ilkesine de aykırılık bulunmadığı, yabancılık unsuru nedeniyle uyuşmazl
 SONUÇ: Yukarda açıklanan nedenlerle, davacılar vekilinin temyiz isteminin reddi ile Bölge Adliye Mahkemesince verilen kararın ONANMASINA …
 
 ## İstanbul BAM 13. HD 2025/2217 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187007700)
 
 Davacı vekili dava dilekçesinde özetle; Davalı (borçlu) şirket ile müvekkili arasında ticari faaliyetler yapıldığını, yapılan bu faaliyetler faturalandırıldığını, ( müvekkil şirket, davalı tarafa endüstriyel mutfak ürünleri - soğuk pasta dolabı, soğuk pasta vitrin, hamur yoğurma makinası v.d. - ürünlerinin satışını yapmıştır.), fatura alacağının tahsili amacıyla İstanbul 8. İcra Dairesi'nin ... Esas sayılı icra dosyasında takip başlatıldığını ancak davalı tarafça takibe haksız ve hukuka aykırı olarak itiraz edildiğini, haksız itirazın iptalini, takibin devamını ve davalı aleyhine %20'den aşağı olmamak üzere icra inkar tazminatına hükmedilmesini talep etmiştir.
 

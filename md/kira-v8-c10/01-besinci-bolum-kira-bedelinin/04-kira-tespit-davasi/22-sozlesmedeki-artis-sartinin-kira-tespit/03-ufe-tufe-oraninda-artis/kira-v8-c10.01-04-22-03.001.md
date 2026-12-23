@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 3. HD 2023/2250 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/982000100)
+
 … V. TEMYİZ
 
 A. Temyiz Yoluna Başvuranlar
@@ -50,9 +52,13 @@ Uyuşmazlık, kira bedelinin tespiti istemine ilişkindir.
 
 ## Yargıtay 6. HD 2016/666 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/207990600)
+
 Taraflar arasında 21.02.2007 başlangıç tarihli ve beş yıl süreli kira sözleşmesinin varlığı hususunda uyuşmazlık bulunmamaktadır. Kira sözleşmesi 4. maddesinde yıllık kira bedelinin net 55.000,00 TL olduğu müteakip yıllarda TÜİK tarafından açıklanacak bir önceki yılın aynı ayına göre ÜFE-TÜFE oranlarının aritmetik ortalaması oranında artış yapılacağı kararlaştırılmıştır. Davacı dava dilekçesinde 2014-2015 dönemi ödenmesi gereken kira bedelinin yıllık 140.143,64 TL olması gerektiğini davalıca eksik ödeme yapıldığını belirterek 6.991,26 TL nin tahsilini talep etmiştir. Davacı kiraya veren ... 2. Sulh Hukuk Mahkemesi'ne ait 2012/183-65 sayılı dosyası ile 21.02.2012 tarihinden itibaren yıllık kira bedelinin tespitini istemiş, mahkemece 21.02.2012 tarihinden itibaren yıllık kira bedelinin 117.000, 00 TL olarak tespitine karar verilmiştir. Karar dairemizce onanarak kesinleşmiştir. Mahkeme kararıyla tespit edilen dönemi takip eden dönemlerde kira bedeli kira sözleşmesinin 4. maddesine göre belirlenmelidir.
 Buna göre 117.000,00 TL kira bedeline TÜİK verilerine göre 2013 yılı Şubat ayında bir önceki yılın aynı ayına göre TÜFE değişim oranı olan % 7,03 ile ÜFE değişim oranı olan % 1,84 hesaplamaya alınarak aritmetik ortalaması uygulanarak 21.02.2013 tarihinden itibaren ödenmesi gereken kira bedeli hesaplanmalıdır. …
 
 ## Yargıtay 6. HD 2014/9702 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/97192000)
 
 Buna göre davacılardan A.. C..’ın 12/10/2009 başlangıç tarihli kira sözleşmesine göre yıllık kira bedeli 2400 TL, Ş.. A..in 01/11/2002 başlangıç tarihli kira sözleşmesine göre yıllık kira bedeli 900 TL, E.. A..’ün 19/01/2009 başlangıç tarihli kira sözleşmesine göre yıllık kira bedeli 4020 TL dir. Kira sözleşmelerinde kira bedelinin TÜFE veya ÜFE oranında artırılacağı kararlaştırılmıştır. Dava dilekçesinde dava değeri gösterilmemesine rağmen harçlandırma formunda dava değeri 2400 TL olarak gösterilmiş ve bu miktar üzerinden harç alınmıştır. Kiralananların güncel kira bedelleri dosya kapsamından anlaşılamasa da belirtilen dava değerinin kira sözleşmelerinde belirtilen değerlere göre düşük olduğu görülmektedir. Bu durumda mahkemece bu husus üzerinde durulup dava tarihi itibarı ile davacıların ödedikleri yıllık kira bedeli tespit edilerek, bu değer üzerinden yukarıdaki esaslara göre harcın tamamlattırılarak, ondan sonra yargılamaya devam olunması gerekirken yazılı şekilde harç tamamlattırılmadan yargılamaya devam edilerek hüküm kurulması da doğru görülmemiştir.

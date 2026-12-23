@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 15. HD 2017/2981 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/366633200)
+
 Davacı, anılan protokol uyarınca yapılan kesin hakediş hesaplamaları neticesinde oluştuğunu iddia ettiği alacakları ve vade farkının ödenmemesi üzerine davacı iş sahibi aleyhine yaptığı ilâmsız icra takibine itiraz üzerine itirazın iptâli takibin devamı ve inkâr tazminatı talepli eldeki davayı açmıştır.
 
 Bu durumda mahkemece, davalının 08.05.2013 tarihli sözleşmeyi feshetmesinden sonra tarafların imzaladıkları 01.03.2014 tarihli sözleşme ile gerçekleştirilen imalat bedelleri ve fiyat farklarının ne şekilde ödeneceği kararlaştırıldığı, davacının talebinin feshedilen sözleşmeye dayalı değil, geçerli olarak düzenlenmış protokole dayalı olduğu ve protokolde açıkça bu taahhüdün daha önceki beyan ve anlaşmaları geçersiz kıldığı kabul edildiği, protokolde sadece işçi ve taşeronların proje sahasında yapacakları eylem, gösteri ve toplantılar için tahkim şartı konulmuş olup protokolde ödenmesi kararlaştırılan imalât bedeli ve vade farkı ile ilgili tahkim şartı ve ayrıca tahkim sözleşmesi bulunmadığı, feshedilen 08.05.2013 tarihli sözleşmedeki tahkim şartının protokolun uygulanmasıyla ilgili ortaya çıkan bu uyuşmazlıkta geçerli sayılması ve uygulanması mümkün olmadığından tahkim ilk itirazı reddedilip işin esası incelendikten sonra sonucuna uygun bir karar verilmesi gerekirken, yanlış değerlendirme ile davanın görevsizlik nedeniyle usulden reddi doğru olmamış, kararın bozulması gerekmiştir.
@@ -30,6 +32,8 @@ Bu durumda mahkemece, davalının 08.05.2013 tarihli sözleşmeyi feshetmesinden
 SONUÇ: Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile kararın davacı yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2017/2892 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/393683400)
 
 Davacı vekili, müvekkilinin davalıya sondaj ekipmanı ile bu doğrultuda ihtiyaç duyulacak diğer hizmetleri sağladığını, talep edilen ekipmanın yüksek meblağlarla satın alınması ve yurt dışından getirtilmesi gerektiğinden kiralanma günü olarak minimum 300 gün garantisinin istendiğini, garanti verilmesi üzerine ekipmanın satın alınıp getirtildiğini, çamur pompasının 68,5 gün kullanıldığını, bu kısma tekabül eden fatura bedelinin ödendiğini, eksik kalan günlük pompa kira bedelinin faturasının düzenlenerek davalıya gönderildiğini, faturaya itiraz edilmediğini, iade de edilmediğini, yapılan e-mail yazışmalarında davalının bu borcu ikrar ettiğini, ancak ödeme yapmadığını, bunun üzerine davalı hakkında icra takibi yapıldığını, itiraz üzerine takibin durduğunu ileri sürerek, davalının itirazının iptaline % 40 inkâr tazminatına karar verilmesini talep ve dava etmiştir.
 
@@ -42,6 +46,8 @@ Mahkemece iddia, savunma ve dosya kapsamına göre, davalıca tahkim itirazında
 SONUÇ: Yukarıda açıklanan nedenlerle, davalı vekilinin tüm temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 11. HD 2017/2824 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/359618800)
 
 Davacı vekili, müvekkilinin donatanı olduğu ... Gemisi’nin ...’nın ... Limanı’ndan ...’e “dökme buğday kepeği” yükü taşımak üzere taşıtan ... Ltd. arasında 30.01.2008 tarihinde yapılan Charter Party gereğince bir sefer için taşıtanın kullanımına tahsis edildiğini, ... Limanı'ndan 17.02.2008 tarihinde yüklemenin tamamlanmasından sonra, geminin 26.02.2008 tarihinde ...’e vardığını ve yükünü tahliyeye hazır olduğunu bildirdiğini, 03.03.2008 günü saat:12.35’te yükü tahliyeye başladığını, ancak gönderilen davalı ... Gıda Ltd. Şti’nin 03.03.2008 günü saat 23.30’dan itibaren yükün eksik olduğunu iddia ederek yükün çok az bir kısmını gemide bırakarak tahliye işlemini durdurduğunu, daha sonra da 05.03.2008 tarihine kadar hiçbir işlem yapmadan bekleyerek tedbiren mahkemeden seferden men edilmesi talebinde bulunduklarını, verilen tedbir kararının müvekkilinin teminat yatırarak kaldırdığını, ancak bu arada üç gün fazla beklemek zorunda kaldığını, E-TTK'nın m.
 1110/1 gereği; taşıyan ile gönderilen arasındaki hukuki ilişkilerde konşimentonun esas tutulacağını, konşimentonun 30.01.2008 tarihli Charter Party’e atıf yaptığını, Charter Party hükümlerine göre yapılan ölçümlere göre eksik mal teslim edilmediğini, eksiklik olduğu kabul edilse bile eksik çıktığı iddia edilen miktarın yüke oranının %1,89 olup, Yargıtay kararlarına göre kabul edilen %2 fire oranından dahi az olduğunu, açıklanan nedenlerle seferden men kararının haksız olduğunu ileri sürerek 03.03.2008 tarihinden 06.03.2008 tarihine kadar 8.588,00 USD tutarında surastarya, yine aynı süre için Charter Party hükümlerine göre günlük surastarya ücreti olan 3.300,00 USD üzerinden hesaplanan 3.689,73 USD tutarında kayıp zaman alacağı, yine bu sürede acente tayin edilmesi zorunda kalınması nedeniyle acenteye ödenen 1.625,00 USD olmak üzere toplam 13.902,73 USD’nin dava tarihinden itibaren 3095 sayılı Kanun m. 4/a gereğince işleyecek faiziyle birlikte tahsilini talep ve dava etmiştir.
@@ -61,11 +67,15 @@ SONUÇ : Yukarıda açıklanan nedenlerle Dairemizin 25/06/2014 gün ve 2014/616
 
 ## Yargıtay 15. HD 2017/2201 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/333245000)
+
 Yerel mahkemece yasal süresi içinde gerçekleştirilen tahkim ilk itirazı göz önünde bulundurulmuş olup, söz konusu uyuşmazlığın tahkim yargılamasına konu olacağı şeklinde davanın usulden reddine karar verilmiş ise de, davanın dayanağının taraflar arasında akdedilen sözleşme ilişkisi olmadığı, davacı tarafça ödenen hakem ücretinin rücuen tahsili istemine ilişkin olduğu; bu kapsamda işin esasının incelenip karar verilmesi gerekirken tahkim ilk itirazının kabul edilerek davanın usulden reddine hükmedilmesi doğru olmamış, kararın bozulması uygun bulunmuştur.
 
 SONUÇ: Yukarıda yazılı nedenlerle kararın davacı yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2017/1816 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/353115500)
 
 Davacı vekili, müvekkil şirketin kurumsallaşma ve daha iyi muhasebe kaydı yapılması, ticari defterlerde hata ve hile yapılmaması gibi amaçlarla davalı ile denetim ve tam tasdik sözleşmesi imzaladığını, davalının yönetmelik ve sözleşme hükümlerine uygun bir denetleme yapmadığını, kendisine verilen sorumluluğu yerine getirmediğinden müvekkil şirketin mağdur olduğunu ileri sürerek, fazlaya ilişkin haklarının saklı kalmak kaydıyla şimdilik 15.000,00 TL'nin davalıdan tahsilini talep ve dava etmiştir.
 
@@ -79,11 +89,15 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin tüm temyiz itirazla
 
 ## Yargıtay 15. HD 2017/1522 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/322370100)
+
 Bu durumda mahkemece sözleşmenin uygulanmasından doğan uyuşmazlıkların tahkim yoluyla çözümlenmesi kararlaştırıldıktan sonra bu konuda çözüm bulunamadığında başvuru makamlarının İstanbul mahkemeleri ve icra daireleri olduğu kabul edilmek suretiyle şeklinde konulan kaydın tahkim iradesinin mutlak ve kesin olmadığı ve bu kaydın tahkim şartını hükümsüz kıldığı kabul edilerek tahkim ilk itirazı reddedilip işin esası incelendikten sonra sonucuna uygun bir karar verilmesi yerine, yanlış değerlendirme yapılarak davanın usulden reddi doğru olmamış, kararın bozulması uygun bulunmuştur.
 
 SONUÇ: Yukarıda açıklanan nedenlerle davacının temyiz itirazlarının kabulü ile kararın yararına BOZULMASINA …
 
 ## Yargıtay 15. HD 2017/512 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/297045800)
 
 Dava, eser sözleşmesi gereğince davacı ortak girişim tarafından davalı iş sahibine verilip haksız olarak paraya çevrilen kesin teminat ve avans teminat mektupları bedellerinin tahsili istemine ilişkindir.
 
@@ -97,6 +111,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davacıların temyiz itirazlarının ka
 
 ## Yargıtay 15. HD 2017/259 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/296569600)
+
 Az yukarıda belirtildiği gibi taraflar sözleşmenin bir kısmının uygulanmasından çıkan uyuşmazlıkların tahkim yoluyla çözülmesini kararlaştırabilirlerse de; eldeki davanın dayanağı sözleşmenin tahkim şartını içeren 37. maddesinin birinci fıkrasında sözleşmenin uygulanmasından doğabilecek her türlü anlaşmazlıklar hakemlik yoluyla demek suretiyle sözleşmeden doğan uyuşmazlıkların tümünün tahkim yoluyla çözümünü kararlaştırdıktan sonra, üçüncü fıkrasında hususlarda ve kelimelerinden sonra "sözleşme ve eklerinde belirtilen durumlarda başvuru makamı İstanbul mahkemeleri ve icra daireleri" demek suretiyle tahkim şartının sözleşmenin bir kısmıyla ilgili olmadığı ve bu hallerde mahkemelerin ve icra dairelerinin görevli olduğunu belirtmek suretiyle tahkim iradelerinin mutlak ve kesin olmadığını ortaya koymuşlardır.
 
 Bu durumda mahkemece sözleşmenin uygulanmasından doğan tüm uyuşmazlıkların tahkim yoluyla çözümlenmesi kararlaştırıldıktan sonra sözleşme ve eklerinde belirtilen durumlarda başvuru makamlarının İstanbul mahkemeleri ve icra daireleri olduğu kabul edilmek suretiyle şeklinde konulan kaydın tahkim iradesinin mutlak ve kesin olmadığı ve bu kaydın tahkim şartını hükümsüz kıldığı kabul edilerek tahkim ilk itirazı reddedilip işin esası incelendikten sonra sonucuna uygun bir karar verilmesi yerine, yanlış değerlendirme yapılarak davanın usulden reddi doğru olmamış, kararın bozulması uygun bulunmuştur.
@@ -104,6 +120,8 @@ Bu durumda mahkemece sözleşmenin uygulanmasından doğan tüm uyuşmazlıklar�
 SONUÇ: Yukarıda açıklanan nedenlerle davacının temyiz itirazlarının kabulü ile kararın yararına BOZULMASINA …
 
 ## Yargıtay 11. HD 2017/259 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/295456600)
 
 Davacı vekili, davalı ...’nun müvekkilinin Türkiye'de maden alım sözleşmeleri kapsamında malların belirlenen teslim yerlerine gönderilmesinden sorumlu olduğunu, davalı ... Madencilik A.Ş'nin müvekkili ile tedarikçiler arasında aracılık görevi yaptığını, malları kendi adına alıp müvekkiline sattığını, bu kapsamda M1319-P nolu maden alım sözleşmesi ile 1000 ton üzerinde madenin ... Madencilik A.Ş'den satın alındığını, bedel olarak 1.353.378,09 USD ödendiğini, madenlerin teslim yerine gönderilmek üzere davalı ... Depo.
 
@@ -119,6 +137,8 @@ SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin bütün tem
 
 ## Yargıtay 11. HD 2017/240 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/295356000)
+
 Davacı vekili, dava dışı ... Demir Çelik San. A.Ş’nin ... ...’dan ... ...’ye ihraç edilen çelik emtiasını geniş teminat (all risks) bakımından sigortaladığını, sigortalı emtianın .... ... gemisine 30/10/2010 tarihinde hasardan ari olarak yüklenip yüklemeye ilişkin olarak gemi kaptanı tarafından konişmento düzenlendiğini, 19/11/2010 tarihinde tahliye limanındaki tahliye esnasında sigortalı emtianın deniz suyu ile ıslanarak paslandığını sigortalı tarafından durum hemen donatana ihbar edildiğini ardından da gemi kaptanı, ... kulüp temsilcileri huzurunda eksperler tarafından tespit yapıldığını, zararın deniz suyu nedeniyle meydana geldiğinin tespit edildiğini, zararın 55.000 Sterlin tutarında olduğunu ve müvekkilince dava dışı sigortalıya ödendiğini, bu nedenle müvekkilinin eTK m.
 
 …
@@ -130,6 +150,8 @@ TTK 1110. maddesi hükmüne göre taşıyan ile gönderilen arasındaki hukuki i
 SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile hükmün temyiz eden davalı yararına BOZULMASINA …
 
 ## Yargıtay 22. HD 2016/21049 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/285437000)
 
 Davacı işçi, iş sözleşmesinin geçerli sebep olmadan işverence feshedildiğini ileri sürerek bakiye kıdem tazminatı, bakiye ihbar tazminatı, fazla mesai alacağı ve ulusal bayram ve genel tatil ücreti alacağının tahsiline karar verilmesini talep etmiştir.
 
@@ -144,6 +166,8 @@ Somut olayda, özel hakem şartını içeren belirsiz süreli iş sözleşmesi 1
 SONUÇ: Hükmün yukarıda açıklanan sebeplerden BOZULMASINA …
 
 ## Yargıtay 22. HD 2016/21048 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/332845700)
 
 DAVA : Davacı, kıdem tazminatı, bakiye ihbar tazminatı, fazla mesai ile ulusal bayram ve genel tatil ücreti alacaklarının ödetilmesine karar verilmesini istemiştir.
 
@@ -160,6 +184,8 @@ Somut olayda, özel hakem şartını içeren belirsiz süreli iş sözleşmesi 3
 SONUÇ: Hükmün yukarıda açıklanan sebeplerden BOZULMASINA …
 
 ## Yargıtay 22. HD 2016/17467 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/219509400)
 
 DAVA : Davacı, icra takibine yapılan itirazın iptaline ve icra inkar tazminatının ödetilmesine karar verilmesini istemiştir.
 
@@ -179,6 +205,8 @@ SONUÇ: Hükmün yukarıda açıklanan sebepten BOZULMASINA …
 
 ## Yargıtay 19. HD 2016/14937 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/330952900)
+
 Davacı vekili, taraflar arasında düzenlenen ve 15/09/2014 tarihli 331.235,75 USD tutarlı sözleşme gereğince ödenmesi gereken bedelin ödenmemesi üzerine ilamsız takip başlatıldığını, takibe haksız şekilde itiraz edildiğini ileri sürerek, itirazın iptaline karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, taraflar arasında düzenlenen 18/06/2014 tarihli sözleşmenin 10. madde hükümlerinde tahkim şartı bulunduğunu, sözleşmeye konu ihtilafın tahkime götürülmesi gerektiğini, taraflar arasında doğrudan bir ticari ilişki bulunmadığını savunarak, davanın reddini istemiştir.
@@ -190,6 +218,8 @@ Mahkemece, takibe konu 18/06/2014 tarihli sözleşmenin 10. madde hükümlerine 
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün davacı yararına BOZULMASINA …
 
 ## Yargıtay 22. HD 2016/11095 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/197304300)
 
 Davacı işçi, iş sözleşmesinin geçerli sebep olmadan işverence feshedildiğini ileri sürerek feshin geçersizliğine ve işe iadesine karar verilmesini, boşta geçen süre ücret ve diğer haklar ile işe başlatılmama halinde ödenmesi gereken tazminatın belirlenmesini istemiştir.
 
@@ -216,6 +246,8 @@ Taraflar arasındaki diğer sorun iş sözleşmesinin kurulması sırasında yap
 SONUÇ:Hükmün yukarıda açıklanan sebeplerden BOZULMASINA …
 
 ## Yargıtay 23. HD 2016/3339 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/233099900)
 
 Davacı vekili, davalı ile müvekkili arasında 11.06.2010, 13.07.2010, 03.10.2010 ve 28.12.2010 tarihlerinde sistem bağlantı anlaşması ve sistem kullanım anlaşması imzalandığını, sistem kullanım anlaşmasının 10. maddesinde TEİAŞ tesislerinde kullanıcının bağlı olduğu fidere 00.00-24.00 saatleri arasında üç veya daha fazla arıza intikal ederek kesicinin açması halinin bir ihlâl olarak düzenlendiğini, bu maddenin ihlâli durumunda TEİAŞ'ın yaptırım uygulayacağının ifade edildiğini, davalı TEİAŞ'ın Kasım 2011 döneminde müvekkilinin bağlı olduğu fiderlere 00.00-24.00 saatleri arasında üç veya daha fazla arızanın intikal ederek kesicinin açtığını iddia ettiğini, bu fider açmaları dolayısıyla müvekkiline 29.11.2010 tarihli yazı ile fatura muhteviyat çizelgesi ekindeki 41.893,59 TL'lik ceza faturası gönderdiğini, cezai şart faturasının müvekkili şirket tarafından usulsüzlüklere rağmen olası zararların büyümemesi ve ticari itibarının zedelenmemesi için ihtirazi kayıtla ödendiğini, sözleşmede tüm ihlâl hallerinde cezai şart uygulayabilmek için ihtar gönderilmesinin ve süre verilmesinin öngörüldüğünü, oysa TEİAŞ tarafından hiç bir ihtar gönderilmediği ve ihlâlin giderilmesi için süre
 verilmediğini, kesilen faturanın yasal dayanaktan da uzak olduğunu ileri sürerek, 41.893,59 TL'lik ceza bedelinin ödeme tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsilini talep ve dava etmiştir.

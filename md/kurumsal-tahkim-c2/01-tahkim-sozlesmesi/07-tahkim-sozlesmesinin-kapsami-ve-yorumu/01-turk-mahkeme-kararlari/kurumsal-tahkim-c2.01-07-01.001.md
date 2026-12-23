@@ -61,6 +61,8 @@ Davalı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel D
 
 ## Yargıtay HGK 2025/618 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1186890900)
+
 Davacılar vekili; taraflar arasında yapılan 13.05.2015 tarihli "münferit hisse satış sözleşmesi"nin cezai hüküm başlıklı 8.1 maddesinde taraflardan birinin sözleşme kapsamındaki yükümlülüğünü yerine getirmemesi hâlinde diğer tarafa cezai şart ödeyeceğinin kararlaştırıldığını, yine aynı tarihli "hisse satış sözleşmesi"nin 9.2 maddesinde de cezai şart hükmüne yer verildiğini, davalı tarafın sözleşmeye aykırı davranarak hisse satış bedelini ödemediğini, hisse devrine konu ... ... Enerji Üretim Pazarlama A.Ş'yi (... A.Ş.) geliştirmek için yapılandırma yapmadığını, projenin geliştirilmesi için şirkete kredi niteliğinde borç verilmediğini, genel kurulu toplamadığını, sözleşmedeki yükümlülükleri yerine getirmediğini, bu nedenle kararlaştırılan cezai şartı davalı tarafın ödemekle yükümlü olduğunu, müvekkillerinin davalı borçludan olan cezai şart alacağının tahsili için İstanbul 1.
 
 …
@@ -73,6 +75,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile; b
 Direnme kararının yukarıda belirtilen değişik gerekçe ve nedenlerden dolayı 6100 sayılı Kanun’un 371. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2025/591 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1180513000)
 
 İlk Derece Mahkemesince verilen kararın taraf vekilleri tarafından istinaf edilmesi üzerine, Bölge Adliye Mahkemesince istinaf başvurularının ayrı ayrı esastan reddine karar verilmiştir.
 
@@ -94,6 +98,8 @@ kaldırılıp işin esasının incelenmesi gerektiğinden yeniden yargılama yap
 
 ## Yargıtay HGK 2025/584 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1179690000)
+
 4\. 25.06.1985 tarihli sözleşmeni K(i) maddesinde ... ve Distribütörün işbu anlaşma ile ilgili olarak aralarındaki her türlü anlaşmazlığı görüşme yoluyla ya da başka bir şekilde dostane biçimde çözmek üzere daima çaba gösterecekleri kararlaştırıldıktan sonra K (ii) maddesi "Bu şekilde çözümlenemeyen her türlü ihtilaf, bu kapsamda İngiltere Uluslararası Ticaret Odası Ulusal Komitesi olan Başkanın kurallarına uygun olarak tayin edilen bir ya da birkaç hakem tarafından Uluslararası Ticaret Odası kuralları kapsamında kesin olarak çözümlenecektir. Tahkim Londra'da yapılacaktır" şeklinde düzenlenmiş, L (i) maddesinde işbu anlaşmanın, tüm hususta İngiliz Hukukuna tabi olacağı ve bu hukuka uygun olarak tefsir edileceği belirtildikten sonra L (ii) maddesinde ... ve Distribütörün İngiliz Mahkemelerinin gayri münhasır yetkilerini kabul ettikleri ifade edilmiştir.
 
 …
@@ -101,6 +107,8 @@ kaldırılıp işin esasının incelenmesi gerektiğinden yeniden yargılama yap
 Davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının yukarıda açıklanan değişik gerekçe ve nedenlerden dolayı 6100 sayılı Kanun'un 371. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2023/1348 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/984243600)
 
 Davalı vekili cevap dilekçesinde; davacının İstanbul 15.
 
@@ -117,6 +125,8 @@ Hukuk Dairesi vermiş olduğu kararda özetle ... ... taraf sıfatı bulunmadı�
 
 ## Yargıtay HGK 2023/1185 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/984226400)
+
 Davalı vekili; taraflar arasında ilk olarak 01.06.2005 tarihinde distribütörlük sözleşmesinin imzalandığını, daha sonra 01.01.2007 tarihinde ilk sözleşmeyle son derece benzer hüküm ve koşullar içeren ikinci distribütörlük sözleşmesinin imzalandığını, son olarak 01.01.2008 tarihinde üçüncü distribütörlük sözleşmesinin imzalandığını, taraflar arasında bu tarihten sonra herhangi bir sözleşme imzalanmadığını ve ilişkinin 2008 tarihli sözleşmenin hüküm ve koşulları uyarınca devam ettiğini, tüm sözleşmelerde sözleşmenin Kore hukukuna tâbi olduğunun ve sözleşmeden ... uyuşmazlıkların Kore Ticari Tahkim Kurulunun Ticari Tahkim Kuralları uyarınca tahkim yoluyla çözüleceğinin hükme bağlandığını, geçerli tahkim şartı nedeniyle davanın reddi gerektiğini, öte yandan müvekkilinin sözleşmeden kaynaklı yükümlülüklerini yerine getirdiğini, davacının sözleşmeye aykırı tutum ve eylemlerinden dolayı müvekkili tarafından sözleşmenin haklı nedenle feshedildiğini ileri sürerek davanın reddini savunmuştur.
 
 …
@@ -125,6 +135,8 @@ Dosyanın incelenmesinden; taraflar arasında 2005 tarihinde birinci, 2007 tarih
 Öte yandan 01.01.2008 tarihli sözleşmenin süre olarak sona ermesinden sonra taraflar arasındaki ilişki bu sözleşme çerçevesinde devam etse bile bu sözleşmedeki tahkim şartının da taraflarca kabul edildiği sonucuna varmak isabetsizdir. Zira bu sözleşmenin aynı şartlarla yenilendiğine ve tahkim şartının da kabul edildiğine dair tarafların açık iradelerini gösteren bir veriye dosyada rastlanmamıştır. O halde bu sözleşmenin sona ermesinden sonra taraflar arasında yazılı sözleşmeye bağlı olmayan bir distribütörlük ilişkisinin devam ettiğinin kabulü dosya kapsamına uygun olacaktır.
 
 ## Yargıtay HGK 2023/1066 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/978424300)
 
 Mahkemece, 13.12.2012 tarihli hakem kararının Türk mahkemelerince verilmiş ve kesinleşmiş mahkeme kararı ile çeliştiği, 19.12.2013 (doğrusu 19.06.2013) tarihli kararın ise adil yargılanma hakkının ihlali suretiyle yapılan tahkim yargılaması sonucu verildiği ve kamu düzenine aykırı olduğu gerekçesi ile davanın reddine karar verilmiştir.
 
@@ -137,6 +149,8 @@ Nitekim dava konusu 13.12.2012 tarihli yabancı hakem kararında yapılan yargı
 Yukarıda (B) bendinde (§17-43) belirtilen gerekçeyle MTO hakem heyetinin 13.12.2012 tarihli kararına yönelik davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı 6217 sayılı Kanun’un 30 uncu maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu’na eklenen geçici 3 üncü maddesi atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 429 uncu maddesi gereğince BOZULMASINA oy çokluğuyla …
 
 ## Yargıtay HGK 2022/1844 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/863720900)
 
 Davalı vekili cevap dilekçesinde; iptali istenen hakem heyeti kararının usul ve yasaya uygun olduğunu, tarafların özgür iradeleri ile imzaladıkları yazılı sözleşmede ...
 
@@ -152,6 +166,8 @@ yasal sürede söz konusu hakem kararının iptalinin talep edildiği anlaşılm
 Somut olayda; Bölge Adliye Mahkemesince ilk derece mahkemesi sıfatıyla yapılan yargılama sonucu davanın kabulüne, HMK’nın 439/2-a maddesinde düzenlenen “Tahkim sözleşmesinin taraflarından birinin ehliyetsiz ya da tahkim sözleşmesinin geçersiz olduğu” ve 439/2-f maddesinde düzenlenen “Tarafların eşitliği ilkesi ve hukuki dinlenilme hakkına riayet edilmediği” gerekçesiyle ... Ticaret Odası Hakem Heyetinin 2019/2 ve birleşen 2019/3 Tahkim sayılı dosyalarına ilişkin 05.03.2021 tarihli kararının iptaline dair verilen karar davalı vekilinin temyizi üzerine …
 
 ## Yargıtay HGK 2022/973 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/794717600)
 
 Davacı vekili dava dilekçesinde; müvekkilinin Malatya’da Devlet Su İşleri Genel Müdürlüğüne (DSİ) ait olan Derme Sulama Sisteminin işletmesini 2005 yılında devraldığını, devir kapsamında tarımsal sulama şebekesinin büyük bir kısmının bakım, onarım ve işletmesini yaparak tarımsal sulama suyunu çiftçilere tevzi ettiğini, sulama kanalının davalı Türkiye Şeker Fabrikaları A.Ş.’nin (Şeker Fabrikası) akıttığı sular nedeniyle çamur ve atıkla dolduğunu, bu durumunun Malatya 1. Sulh Hukuk Mahkemesinin 2007/160 D.
 
@@ -169,6 +185,8 @@ Davalı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel D
 
 ## Yargıtay HGK 2022/285 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/766022600)
+
 4\.
 
 …
@@ -185,6 +203,8 @@ Davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının yukarı
 
 ## Yargıtay HGK 2022/129 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/757615900)
+
 4\.
 
 …
@@ -200,6 +220,8 @@ Davalılar vekili cevap dilekçesinde; daha önce taraflar arasında tahkim yarg
 Davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 371. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2021/1710 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/736943200)
 
 4\.
 
@@ -218,6 +240,8 @@ yoluyla takibe itiraz üzerine açılan davada, iflâs takibinin konusu alacağ�
 
 ## Yargıtay HGK 2021/1318 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/720125900)
+
 Bu sistem ile sigorta konusundaki uyuşmazlıkların uzman kişiler tarafından az maliyetle, hızlı ve adil şekilde çözüme kavuşturularak sigortacılık sektörüne olan güvenin artırılması amaçlanmış, bu kapsamda sistemin işleyişine özgü düzenlemeler getirilmiştir. Örneğin; Sigortacılık Kanununa göre hakem seçimi Sigorta Tahkim Komisyonu tarafından yerine getirilir. Sigortacılık tahkiminde taraflar hakemleri serbestçe belirleyemezler. Sigorta tahkiminde görev yapacak hakemlerin Kanun’un 30/8 ve Tahkim Yönetmeliğinin 16. maddesindeki nitelikleri taşıması zorunlu tutulmuştur. Hakemler hayat ve hayat dışı sigorta gruplarından sadece birinde görev yapacak şekilde önceden hazırlanmış listelere göre belirlenir. Hakemler, görevlendirildikleri tarihten itibaren en geç dört ay içinde karar vermek zorundadır. Ancak, bu süre tarafların açık ve yazılı muvafakatleriyle uzatılabilir.
 
 …
@@ -225,6 +249,8 @@ Bu sistem ile sigorta konusundaki uyuşmazlıkların uzman kişiler tarafından 
 Direnme kararının 6100 sayılı Hukuk Muhakemeleri Kanunu’na eklenen “Geçici Madde 3” atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 429. maddesi gereğince usulden BOZULMASINA …
 
 ## Yargıtay HGK 2015/2020 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/114692000)
 
 Davalı, Hakem Heyetince verilmiş olan kararın iptalini gerektirecek şartların mevcut olmadığını, kararda kamu düzenine aykırı bir hususun da bulunmadığını, Tahkim Heyeti üyelerinin dallarında uzman kişiler olduğunu, tarafların uyuşmazlığın çözümünde devlet yargısı yerine milletlerarası tahkimi seçmiş olmaları nedeniyle davacının, karara bağlanmış bir uyuşmazlığı yeniden yargılama konusu yapamayacağını savunarak, Milletlerarası Ticaret Odası Tahkim Kararının iptaline yönelik talebin reddini dilemiştir.
 
@@ -241,6 +267,8 @@ Bilindiği üzere, 21.6.2001 tarihinde, 4686 sayılı Milletlerarası Tahkim Kan
 SONUÇ: Davacılar vekillerinin temyiz itirazlarının kabulü ile, direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı BOZULMASINA …
 
 ## Yargıtay HGK 2007/554 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/76592000)
 
 Bilindiği üzere; yargılama yetkisi kural olarak mahkemeler eliyle kullanılmakta, tahkim usulü ise yargılama hukukumuzda istisnai bir kurum olarak düzenleme alanı bulmaktadır.
 

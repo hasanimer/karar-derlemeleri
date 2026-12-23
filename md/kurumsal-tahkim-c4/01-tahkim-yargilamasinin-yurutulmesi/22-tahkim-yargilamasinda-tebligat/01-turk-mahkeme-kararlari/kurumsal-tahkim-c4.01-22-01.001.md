@@ -39,6 +39,8 @@ V. SONUÇ: Açıklanan sebeplerle davacı vekilinin yerinde görülmeyen tüm te
 
 ## Yargıtay 11. HD 2025/6778 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1181003900)
+
 Davacı vekili dava dilekçesinde, taraflar arasında 26.04.2016 tarihli sözleşme imzalandığını, bu sözleşmenin 12. maddesinde tahkim anlaşması yapıldığını, tahkim anlaşmasına göre taraflar arasındaki uyuşmazlıkların çözümünde ... Derneği'nin yetkili olduğunu, tahkim yargılaması neticesinde hüküm kurulduğunu, hakem kararının davalı tarafa bildirildiğini, davalının hakem kararı doğrultusunda borcunu ifa etmediğini, kararın tenfiz koşullarının gerçekleştiğini ileri sürerek hakem kararının tenfizine karar verilmesini talep etmiştir.
 
 …
@@ -57,6 +59,8 @@ VI. SONUÇ: Yukarıda açıklanan nedenlerle, davalı vekilinin temyiz itirazlar
 
 ## Yargıtay 11. HD 2025/5964 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1177154600)
+
 Davacı vekili dava dilekçesinde; müvekkili tarafından, davalı şirket ile aralarındaki tedarik sözleşmesinden kaynaklanan uyuşmazlığın çözümü amacıyla Romanya Ticaret ve Sanayi Oda Başkanlığı Uluslararası Ticari Tahkim Mahkemesi'ne başvurulduğunu, davalı şirketin, söz konusu uyuşmazlığın çözümü ve kendisini savunması için usulüne uygun şekilde dört kez tahkim yerine çağrıldığını, hakem kararına göre müvekkili lehine, ürün tutarı için 18.000,00 euro, uygun olmayan kalitedeki ürünlerin teslimatı için 18.000,00 euro, tahkim masrafları için ise 6.294,58 euro ve 15.665,00 Ley'e hükmedildiğini, müvekkili nezdinde bulunan hamur bölme makinesinin de davalı şirket tarafından geri alınmasına karar verildiğini, hakem kararının 27.01.2021 tarihi itibariyle kesinleştiğini ve taraflara usulüne uygun tebliğ edildiğini, 5718 sayılı Milletlerarası Özel Hukuk ve Usul Hukuku Hakkında Kanun’un (5718 sayılı Kanun) 54. maddesi şartları sağlandığını ileri sürerek Romanya Ticaret ve Sanayi Oda Başkanlığı Uluslararası Ticari Tahkim Mahkemesinin 18.01.2021 tarihli ve 2020/42 dosya numaralı ve 6 numaralı hakem kararının tenfizine karar verilmesini talep etmiştir.
 
 …
@@ -74,6 +78,8 @@ V. SONUÇ: Yukarıda açıklanan nedenlerle, davalının temyiz itirazlarının 
 
 ## Yargıtay 9. HD 2024/14339 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1091457400)
+
 Bölge Adliye Mahkemesince 04.09.2024 tarihli ek karar ile temyiz dilekçesinin süreden reddine karar verilmiştir.
 
 …
@@ -85,6 +91,8 @@ Bölge Adliye Mahkemesince 04.09.2024 tarihli ek karar ile temyiz dilekçesinin 
 Bölge Adliye Mahkemesince verilen 04.09.2024 tarihli ek kararın ONANMASINA …
 
 ## Yargıtay 11. HD 2024/7837 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1098285100)
 
 Davacı vekili dava dilekçesinde; müvekkili ile davalı şirket arasında 4.000 metrik ton 2014 yılı mahsulü Ukrayna ayçiçeği posasının metrik tonu 256.000,00 ABD Doları bedelle 5-31.03.2015 tarihleri arasında teslimi hususunda 10.02.2015 tarihli satış sözleşmesi imzaladıklarını, sözleşmede CİF Antalya olarak ve satıcıya sözleşme bedeli üzerinden hesaplanmak üzere %10 oranında eksik veya fazla teslimat opsiyonu da tanımak suretiyle anlaştıklarını, müvekkilinin ürünü Kanton adlı gemiyle Ukrayna limanından Antalya limanına gönderilmek üzere hazırladığını, alıcının ise ürünün gönderilmesine müteakip sözleşmeyi fesih ettiğini bildirdiğini, müvekkilinin alıcı temerrüdü nedeniyle uğradığı zararın tazmini için faturayı alıcıya ilettiğini, ancak alıcının herhangi bir ödeme yapmadığını, bunun üzerine GAFTA (Hububat ve Yem Ticaret Birliği Tahkim Mahkemesi) nezdinde tahkim başvurusunda bulunduklarını, GAFTA tarafından 13.01.2016 tarihli 15-247 nolu karara hükmedildiğini, 04.04.2016 tarihinde kesinleşerek nihai hüküm haline geldiğini beyanla, müvekkilinin alacağa kavuşması maksadıyla 5718 sayılı Milletlerarası Özel Hukuk ve Usul Hukuku Hakkında Kanun u (5718 sayılı Kanun) uyarınca GAFTA tahkim
 kararının Türkiye'de tenfizini talep etmiştir.
@@ -103,6 +111,8 @@ Hukuk Dairesinin 06.12.2021 Tarih 2020/4516 E., 2021/6853 K. sayılı ilamı), d
 VI.SONUÇ: Yukarda açıklanan nedenlerle, tarafların temyiz istemlerinin reddi ile Bölge Adliye Mahkemesince verilen kararın 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2024/1088 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1018134100)
 
 Davacı vekili dava dilekçesinde; müvekkilinin Norveç Bayraklı Siem Pilot isimli römorkörün maliki ve donatanı olduğunu, römorkörün 31 Ekim 2016 tarihli LOF 2000 formunda düzenlenmiş olan kurtarma sözleşmesi tahtında Bolivya Bayraklı ... adlı gemiye ve içindeki 3075 mt hurda ... eşyasına Akdenizde kurtarma hizmeti verdiğini, gemi ve eşyayı emniyete alarak kurtarma ücretine hak kazandığını, kurtarma sözleşmesinde ihtilaflar için Lloyds’s Standart Kurtarma ve Tahkim Kurallarının uygulanarak Londra'da tahkim yoluyla çözüleceğinin kabul edildiğini, davalı şirketin kurtarma hizmeti verilen gemide yüklü bulunan hurda ... emtiasının gönderileni ve maliki olduğunu, müvekkilinin geminin donatanı ile gemiye isabet eden kurtarma ücretleri ve masrafından dolayı haricen sulh olunduğunu, ancak davalı ile sulh olunamadığını, bu nedenle yüke ilişkin kurtarma ücreti alacağından dolayı Londra'da tahkim davası başlatıldığının davalıya bildirildiğini, ... ... Sanayi A.Ş.'nin ...
 Metalurji A.Ş. tarafından aktif ve pasifleri alacakları ile devralındığını, devralan şirket ile müvekkili arasında yapılan sulh görüşmelerinde uzlaşma sağlanamadığını ileri sürerek tahkim yargılaması sonucunda Hakem tarafından düzenlenen 11.07.2017 tarihli kesinleşmiş hakem kararının tanınması ve tenfizine karar verilmesini talep etmiştir.
@@ -126,6 +136,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 .
 
 ## Yargıtay 11. HD 2023/2088 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/932126600)
+
 Asıl davada davacı vekili dava dilekçesinde; müvekkili şirkete savcılık aracılığıyla Hanseatik Yüksek Mahkemesi 6. Sivil Senatosu tarafından gönderilen Hamburg Mal Borsası Derneği Hakem Heyeti kararı ve bu kararın icra edilebilirliğinin tanınmasına yönelik dilekçe tebliğ edildiğini, ancak davacı şirketin tebligatın muhatabı olan Aso Food Industry Ltd. Şti.'den farklı bir tüzel kişiliğe haiz olduğunu ileri sürerek bu dilekçenin davacı şirket ile ilgisinin olmadığının tespitine ve hakem heyeti kararının iptaline karar verilmesini talep etmiştir.
 
 …
@@ -142,6 +154,8 @@ davalısına tebligatların usulüne uygun yapıldığı, davalıya savunma hakk
 Asıl davada davacı/birleşen davada davalı Aso Gıda San. Tic. ve Paz. İth. İhr. Ltd. Şti. vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 11. HD 2022/3493 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/790697100)
 
 Davacı vekili, taraflar arasında 31.03.1962 tarihli acente sözleşmesi imzalandığını, davalının prim alacaklarının tahsili için sözleşmesi hükümlerine uygun olarak uyuşmazlığın çözümü için hakeme başvurduğunu, hakem kurulunun sözleşme yasaya uygun şekilde yargılamayı sürdürmediğinden kararın iptaline karar verilmesini talep ve dava etmiştir.
 
@@ -169,6 +183,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz isteminin kabu
 
 ## Yargıtay 19. HD 2020/568 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/582862400)
+
 Davalı vekili, davalı şirketin ticari faaliyet yerinin ... adresi olması nedeniyle davada yetkili mahkemenin ... Mahkemeleri olduğunu, sözleşmeye konu kömür bedelinin ödendiğini, kömürün vasat halde olduğunun mahkeme aracılığı ile tespit edildiğini, ...'nın ... Çimento'nun yetkilisi olmayan kişi tarafından imzalanan ve taslak niteliğindeki geçersiz belgeye dayanılarak kömürün fazla kalorili olduğu ve prime hak kazandığı iddiası ile tahkim yoluna başvurduğunu, Londra'da verilen hakem kararının dayanağını oluşturan tahkim şartının sözleşmenin imzalandığı tarih itibari ile şirketin yetkili temsilcisi tarafından imzalanmaması nedeniyle geçersiz olduğunu, olsa dahi şirket temsilcisinin tahkim anlaşması yapabilmesi için özel yetkisinin bulunması gerektiğini, taraflar arasında satım ilişkisinin dayanağını FLM-SCMNT-1/2012 nolu sözleşmenin oluşturmadığını, sözleşmedeki tahkim kaydından Londra Mahkemelerine mi Londra'da tahkime mi gidileceğinin açık olmadığını, tahkim yargılaması sırasında yapılan tebligatların usulsüz olduğunu, hakemin tahkim kaydının geçersizliğine ilişkin olarak ... Çimento tarafından ileri sürülen iddiayı karara bağlamadığını, tahkim yargılaması sırasında ...
 Çimento tarafından ibraz edilen belgelerin dikkate alınmadığını ve böylece savunma haklarının ihlal edildiğini,davacının haksız ve hileli davranışları ile Türk Mahkemelerinin yargılama yetkisini bertaraf etmeye çalıştığını, MÖHUK'un 62. maddesine aykırı olduğunu savunarak hakem kararının tenfizi talebinin reddini talep etmiştir.
 
@@ -180,6 +196,8 @@ Bölge Adliye Mahkemesince,İngiltere ve Türkiye'nin yabancı hakem kararların
 Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere ,delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle muhakeme hukukuna ve maddi hukuka uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 19. HD 2020/253 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/582708500)
 
 Davacı vekili, davacı ile davalı arasında mercimek alım satımına ilişkin sözleşme imzalandığını, bu sözleşmeden doğan uyuşmazlık nedeniyle İngiltere’de yerleşik Hububat ve Yem Ticaret Birliği nezdinde tahkim yoluna gidildiğini, tahkim kararı ile davalının davacıya 525.658,48 ABD doları asıl alacak, bu asıl alacağa 28 Ocak 2011 tarihinden itibaren fiili ödeme gününe kadar her üç ayda bir bileşik olarak hesap edilecek yıllık % 4 faiz ve 10.592,00 İngiliz Sterlini yargılama gideri ödemesine karar verildiğini, davalıya söz konusu hakem kararına konu borcu ödemesinin bildirilmesine karşılık davalı tarafından borcun ödenmediğini ileri sürerek, söz konusu kesinleşmiş hakem kararının tanıma ve tenfizine karar verilmesini talep ve dava etmiştir.
 

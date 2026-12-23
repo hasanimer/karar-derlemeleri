@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 19. HD 2020/154 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/581699400)
+
 Davacı vekili, taraflar arasındaki uyuşmazlıkla ilgili olarak ... Ticaret Odasının 2010/6 sayılı dosyası kapsamında verilen hakem heyeti kararının iptali için açılan davanın Yargıtay incelemesinden geçerek kesinleştiğini, kesinleşmiş olan karara ilişkin olarak bakiye tazminat alacağının bulunduğu iddiası ile bu kez davalı tarafından yeniden başvuru yapıldığını ve 2016/6 sayılı ve 18.04.2017 tarihli nihai hakem kararının verildiğini, ilk açılanın kısmi dava değil tam dava olduğunu, bu nedenle tahkim ile ek dava açma haklarının bulunmadığını ek dava istemli 2016/6 sayılı kararda hakem heyetince tahkim şartı yokluğuna ilişkin itirazların incelenmeden karar verildiğini, taraflar arasında ki sözleşmenin eser sözleşmesi olduğunu ve 5 yıllık zamanaşımına tabii olduğunu,temerrüt tarihinin ek dava talebini içeren 29.07.2016 tarihli ihtarname olması gerekirken dönme tarihi olan 14.04.2010 tarihinin kabul edilmesinin yasal olmadığını, tahkim şartının 2010/6 saylı kesin hakem kararı ile tüketildiğinden geriye dönük ek dava ile talep hakları olmadığını belirterek 18.04.2017 tarihli hakem heyeti kararının iptalini talep ve dava etmiştir.
 
 Davalı vekili,ilk açılan 2010/6 sayılı kısmi dava ile verilen karar kesinleşmiş olmakla davacının 2016/6 sayılı ek davaya ilişkin tüm iddialarının esastan inceleme yasağı kapsamında olduğunu, MTK 15.madde çerçevesinde sınırlı olarak sayılan iptal sebeplerine ilişkin olarak da davacının net bir talebinin söz konusu olmadığını savunarak davanın reddini istemiştir.
@@ -37,6 +39,8 @@ SONUÇ: Yukarıda açıklanan gerekçe doğrultusunda ve dosyadaki yazılara, ka
 
 ## Yargıtay 23. HD 2019/3678 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/533891100)
+
 Davacı vekili, müvekkili şirket ile davalı arasında yapılan sözleşme gereğince müvekkilinin edimlerini yerine getirdiğini, ancak düzenlenen hizmet bedeline ait fatura bedelinin davalı tarafça ödenmemesi üzerine davalı hakkında başlatılan icra takibine haksız itiraz edildiğini ileri sürerek itirazın iptali ile %20'den aşağı olmamak üzere icra inkâr tazminatına karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, taraflar arasındaki sözleşmede uyuşmazlığın tahkim yolu ile çözümleneceğine ilişkin hüküm bulunduğunu ve tahkim itirazında bulunarak davanın reddini dilemiştir.
@@ -48,6 +52,8 @@ Mahkemece iddia, savunma ve tüm dosya kapsamına göre; taraflar arasında imza
 SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin tüm temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 15. HD 2019/3335 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/527191300)
 
 Davacı iş sahibi vekili dava dilekçesinde özetle; taraflar arasında 01.11.2012 tarihinde “... Eğitim ve Sağlık Kampüsü Lösemili Çocuklar Kenti Projesinin Gerçekleştirilmesi Sözleşmesi” düzenlendiğini, sözleşmenin 9. maddesine göre davalının sözleşme konusu işi 18 ayda tamamlaması gerekirken, işin belirtilen sürede bitirilemediğini, bunun üzerine taraflar arasında işin süresinde bitirilememesi nedeniyle ortaya çıkan uyuşmazlığın hakem heyetince çözümlendiğini, hakem heyeti kararının müvekkili vakıf aleyhine olan kısımlarının somut gerçekliğe ve hukuka aykırı olduğunu, hakem heyetinin bu hususlara ilişkin değerlendirme yaparken müvekkili vakfın hukuki dinlenilme hakkını ihlâl ettiği gibi, taraflara eşit davranma ilkesine de aykırı davrandığını, bu kararın iptâline yönelik usule ilişkin iptâl sebeplerinin; a)Hakem heyetinin, yetkisini aşarak ... A.Ş.’nin talebinden fazlasına hükmetmesi: Tahkim yargılamasında davacı ... ...
 A.Ş.’nin asıl davanın devamı sırasında hakem heyetine sunduğu 11.02.2015 tarihli dilekçe ile muaccel olmayan alacaklarını da ifade eder şekilde, uyuşmazlığa ilişkin tüm alacaklarının tahsilini talep ettiğini, aynı şekilde karşı dava niteliğindeki 10.07.2015 tarihli dilekçesinde de 24-25-26-27-28-29 ve 30 nolu hakkedişler için toplam 7.000.000,00 TL talep ederken, 31 nolu hakedişinin ise daha sonra muaccel hale geleceğini belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla 1.000.000,00 TL tutarındaki sabit genel gider ve sabit kârın faiziyle birlikte tahsilini talep ettiğini, hakem heyetinin ise kararında; tahkim yargılamasında tarafların iddia ve savunmalarını değiştirip genişletebileceklerinin HMK’nın 428/3 maddesi ile hüküm altına alındığı, ... ve ... A.Ş.'nin fesih hakkına sahip oldukları halde kendilerini sözleşme ile bağlı tutarak 16.09.2015 tarihinde geçici kabulü imza altına aldıkları, dahası yargılamanın devamında zaman zaman muaccel olan alacakları karşılıklı ifa ettikleri gerekçelerine dayanarak ... A.Ş.'nin 11.02.2015 ve 10.07.2015 tarihli dilekçelerindeki taleplerinin HMK’nın 428/3 maddesi uyarınca kabul ettiğini, hakem heyetince talebe bağlı kalınmayarak, ...
@@ -80,6 +86,8 @@ SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle iptâl davası davacısının
 
 ## Yargıtay 12. HD 2018/6364 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/428908800)
+
 Alacaklı tarafından borçlu aleyhine tahkim sözleşmesi uyarınca icra edilen milli tahkim yargılaması kapsamında verilen hakem heyeti kararına dayalı ilamlı takip yapıldığı, borçlunun icra mahkemesine başvurusunda; alacaklıyla aralarındaki franchise sözleşmesi gereğince, taraflar arasındaki uyuşmazlıkların hakem heyetince "Türk Maddi Hukuk Kuralları" çerçevesinde HUMK ile getirilmiş yargılama usulüne uyularak adalet ve nesafet esaslarına göre çözümlenmesinin kararlaştırıldığını, buna göre hakem heyeti kararının kesinleşmesi için HUMK'da düzenlenen yöntemin izlenmesi gerektiğini, anılan yasanın 533. maddesinde, mahkemece, hakem heyeti kararının taraflara tebliğinin gerektiğini ve ancak bundan sonra kararın taraflar arasında sonuç doğuracağını, yine aynı yasanın 536. maddesinde; hakemlerin verdikleri kararın temyiz müddeti geçtikten sonra hakim tarafından tasdik olunacağını ve ancak bu suretle kabili icra olduğunun ifade edildiğini, hakem heyeti kararının mahkeme tarafından kendilerine tebliğ edilmediğini, dolayısıyla kesinleşmediğini, kesinleşmeden takibe konamayacağını ileri sürerek takibin iptaline karar verilmesini talep ettiği, mahkemece istemin kabulü ile takibin iptaline
 hükmolunduğu görülmektedir.
 
@@ -91,6 +99,8 @@ anlaşılmaktadır.
 SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366. ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 11. HD 2017/6952 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/389102300)
 
 Davacı vekili, taraflar arasındaki sözleşme kapsamında uyuşmazlık halinde 3 kişilik tahkim heyeti tarafından ihtilafın çözüme kavuşturulacağı yönünde hüküm bulunduğu, 3 kişilik hakem heyetinin kurulduğunu ancak alınan kararla HMK'nun 421/f.3. hükmü uyarınca tahkimin sona erdirildiğini ileri sürerek konunun ... Tahkim Kurulu'na havale edilmesi ve ... Tahkim Kurulu'nun uygun görülmemesi halinde sözleşmelerinin 7. maddesinde ifade edilen ihtilafın tahkim yolu ile çözülmesi maddesini uygulama imkanı kalmayacağından konunun ilgili mahkemeye taşınması yolunun açılmasına ve 81.889euro alacağının tahsiline karar verilmesini talep ve dava etmiştir.
 
@@ -106,6 +116,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazının k
 
 ## Yargıtay 11. HD 2017/1870 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/323898400)
+
 Davacı vekili; müvekkilleri ile davalı arasında 07/04/2014 tarihli varlık satın alım ve satım sözleşmesi bulunduğunu, ancak davalının sözleşmeyle üstlendiği edimleri yerine getirmediğini, sözleşmeyi sürüncemede bıraktığı ve nihayetinde de fesih yoluna gittiğini, haksız fesih nedeniyle müvekkillerinin zarara uğradığını ileri sürerek şimdilik 1.000.000,00 TL üzerinden ihtiyati tedbir ve ihtiyati hacze karar verilmesini ve kısmi davanın kabulünü talep ve dava etmiştir.
 
 Davalı vekili; müvekkili şirketin yabancı sermayeli bir şirket olduğunu ve yürürlükte bulunan yabancı sermaye mevzuatına tabi olarak faaliyette bulunduğunu, oluşacak sözleşmeden kaynaklanan bir uyuşmazlık halinde ilgili uyuşmazlığın Türkiye dışında tahkim yargılaması ile çözümlenmesi konusunda tüm tarafların anlaştıklarını, Türk Mahkemelerinin görev ve yetkisinin bulunmadığını savunarak davanın tahkim sözleşmesi nedeniyle usulden reddini savunmuştur.
@@ -117,6 +129,8 @@ Mahkemece iddia, savunma ve tüm dosya kapsamına göre; taraflar arasındaki 07
 SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 23. HD 2017/1729 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/351200400)
 
 Davacı vekili, müvekkilinin de aralarında bulunduğu arsa sahipleri ile davalı yüklenici arasında imzalanan 12.01.2007 tarihli arsa payı karşılığı inşaat sözleşmesinde, teslim süresinin yapı ruhsatı tarihinden itibaren 24 ay olarak kararlaştırıldığını, müvekkiline düşen 6930 ada 6 parsel 5 no'lu konutun yapı ruhsatının 31.12.2007 tarihinde, 6929 ada 3 parsel 2 no'lu iş merkezinin yapı ruhsatının 23.06.2009 tarihinde alındığını, buna göre konut ve iş merkezinin sırasıyla 31.12.2009 ve 23.06.2011 tarihlerinde teslim edilmesi gerekirken, halen teslim edilmediğini ileri sürerek, fazlaya ilişkin hakları saklı kalmak kaydıyla, konut için 15.000,00 TL, iş merkezi için 35.000,00 TL olmak üzere, toplam 50.000,00 TL gecikme tazminatının faizi ile birlikte tahsilini talep ve dava etmiş, ıslah yoluyla, konuta ilişkin gecikme tazminatı istemini 28.721,17 TL'ye, işyerine ilişkin gecikme tazminatını istemini ise 70.334,71 TL'ye artırmıştır.
 
@@ -133,6 +147,8 @@ Dosyadaki yazılara, kararın dayandığı delillerle gerektirici sebeplere, del
 SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, davacı vekilinin tüm, davalı vekilinin diğer temyiz itirazlarının reddine, (2) numaralı bentte açıklanan nedenlerle, davalı vekilinin temyiz itirazının kabulü ile hükmün davalı yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2016/22116 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/285679000)
 
 Davacı, davalı kulüp ile aralarında 27.01.2014 başlangıç, 31.05.2014 bitiş tarihli "Profosyonel Futbolcu Tip Sözleşmesi" ve bu sözleşmenin eki niteliğinde "Sözleşme" bulunduğunu, davalı kulüpte görev yaptığı dönem boyunca sözleşmeden doğan tüm yükümlülüklerini eksiksiz yerine getirdiğini, ancak davalı kulübün "ücret ödeme" yükümlülüğünü sözleşmede belirtildiği şekilde yerine getirimediğini ileri sürerek; asıl dava dosyasında 728.775,4 EURO paranın tahsiline, birleştirilen dava dosyasında ise 29.05.2014 tarih 2014/77 sayılı Yönetim Kurulu Kararı ile verilen 60.000 TL para cezasının haksız olduğunu beyanla iptaline karar verilmesini istemiştir.
 

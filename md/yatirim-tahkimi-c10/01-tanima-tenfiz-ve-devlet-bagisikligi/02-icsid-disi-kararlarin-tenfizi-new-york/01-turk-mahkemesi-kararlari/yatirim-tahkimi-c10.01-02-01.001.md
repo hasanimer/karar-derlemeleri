@@ -65,6 +65,8 @@ Davalı ve davacı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uy
 
 ## İstanbul BAM 43. HD 2025/1853 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187942700)
+
 Davalı cevap dilekçesinde özetle, Davalının süresinde sonra sunduğu cevap dilekçesinde özetle; 6100 Sayılı Kanununun 6. maddesi uyarınca genel yetkili mahkemenin davalının gerçek veya tüzel kişinin davanın açıldığı tarihteki yerleşim yeri mahkemesi olduğunu, dava yetkisiz mahkemede açıldığından ve yerleşim yeri Büyükçekmece ilçesi olduğu için davanın yetkili mahkemeye gönderilmesini öncelikle talep ettiğini, Kuveyt uyruklu bir iş adamı olduğunu ve ... ...
 
 …

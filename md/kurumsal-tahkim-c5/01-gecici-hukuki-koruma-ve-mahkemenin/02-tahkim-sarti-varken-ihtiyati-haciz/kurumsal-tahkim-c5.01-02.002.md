@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 15. HD 2026/345 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1200979900)
+
 ISTAC 2024/DA-210 sayılı dosyası ile tahkim davasını ikame ettirdiğini, tahkim davası kapsamında 05/11/2024 tarihli 4 nolu ara kararının 1. bendi uyarınca davalı şirketin yabancı sermayeli olması nedeniyle; Tahkim davasında Milletlerarası Tahkim Kanununun uygulanacağına karar verildiğini, MTK uyarınca yetkili mahkemenin Türkiye'de davalının yerleşim yeri veya olağan oturma yeri ya da işyerinin bulunduğu yer asliye hukuk mahkemesi olacağını, ihtiyati hacze konu hakem kararına karşı iptal davasının açılması MTK 15/A maddesi uyarınca kararının icrasını durdurduğunu, Hakem Kararına karşı davalı şirketin İstanbul BAM 53. Hukuk Dairesinin 2025/7 Hakem sayılı dosyası ile tehir-i icra talepli olarak iptal davasının açtıklarını, icra takiplerinin MTK md. 15/A uyarınca durdurulduğunu, iptal davasının derdest olduğunu, ihtiyati haciz için başlatılan İstanbul 1.
 İcra Dairesinin ... sayılı dosyasının MTK 15/A maddesi uyarınca takibin durdurulması için talepte bulunulmuş ise de dosyanın ihtiyati haciz aşamasında olduğu gerekçesiyle talebin reddine karar verildiğini, belirterek; uyuşmazlığa bakmakla yetkili mahkemelerin Mersin Mahkemeleri olması nedeniyle mahkemenin yetkisizliğine, itirazlar uyarınca ihtiyati haciz kararının kaldırılmasına, karar verilmesini talep etmiştir.Mahkemece 04.09.2025 tarihli karar ile;Taraflar arasında düzenlenen sözleşmenin; 9-2. Maddesinde "Sözleşmeden doğan veya onunla ilgili herhangi bir itilaf, uyuşmazlık, ayrılık veya talep, ilgili anda yürürlükte bulunan İstanbul Tahkim Merkezi Kurallarına( ISTAC) göre çözümlenir. İtilaflar üç hakemle halledilecek, tahkim dili Türkçe, tahkim Yeri İstanbul olacaktır." ve ".......her tahkim kararı taraflar arasında bağlayıcı olacaktır." hükmünün yer aldığını, Milletlerarası Tahkim Kanunu'nun 17.
 Maddesinde "bu kanunda düzenlenen konularda, aksine hüküm bulunmadıkça, Hukuk Usulü Muhakemeleri Kanunu uygulanmaz." hükmü bulunmakta olup, 4686 sayılı Milletlerarası Tahkim Kanunu'nda hakem kararının icrası ile ilgili bir düzenleme bulunmadığından; kararın icrası hususunda İcra İflas Kanunu hükümlerinin uygulanacağını, hakem kararları ilam hükmünde olup; İcra İflas Kanunu 34.
@@ -59,6 +61,8 @@ Varılan bu sonuca göre, tahkim anlaşmasının varlığına rağmen yabancıl�
 
 ## İstanbul BAM 12. HD 2025/1811 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1177113200)
+
 TALEP: Alacaklı vekili; ihtiyati haciz talep eden tarafından Yağlı Tohumlar ve Yağ Birlikleri Federasyonu (...) tarafından ver ilen 03/04/2024 tarihli ve ... numaralı numaralı kesinleşmiş tahkim kararında, tarafların sözleşmeyi 13/09/2022 akdettikleri ve ihtiyati haciz talep edenin karşı taraftan alacaklı olduğunu iddia ettiği, İstanbul Anadolu 4. ATM nin 2024/812 Esas 2025/491 Karar sayılı ilamı ile yabancı tahkim kararının tenfizine karar verildiği ancak tenfiz kararının henüz kesinleşmediği gerekçesiyle ihtiyati haciz kararı verilmesini talep etmiştir.
 
 İHTİYATİ HACİZ KARARI: Mahkemece; MÖHUK'un 2. bölümünde "Yabancı Mahkeme ve Hakem Kararlarının Tenfizi ve Tanınması" üst başlığına yer verildiği,Kanun'un 60-63. maddelerinde yabancı hakem kararlarının tenfizi düzenlendiği,buna göre, “kesinleşmiş” ve “icra kabiliyeti kazanmış” veya “taraflar için bağlayıcı olan” yabancı hakem kararlarının tenfiz şartlarını, yabancı mahkeme kararlarının tenfizi şartlarından farklı olarak ayrıntılı olarak düzenlendiği; tenfizine karar verilen yabancı hakem kararında hükme bağlanan alacağın İİK'nın 257/1 maddesi anlamında “vadesi gelmiş alacak” olarak kabul edilmesi gerektiğinden 83.040-USD alacak bakımından %15 teminat karşılığında ihtiyati haciz verilmiştir.
@@ -74,6 +78,8 @@ verilmiştir.
 İhtiyati hacze itiraz eden vekilinin istinaf başvurusunun kabulüne; İstanbul Anadolu 9. Asliye Ticaret Mahkemesi'nin 2025/945 D.İş 2025/949 Karar sayılı 06/10/2025 tarihli ek kararın HMK'nun 353(1)b-2 gereği KALDIRILMASINA; "İhtiyati haciz kararının hükümsüz kaldığına ilişkin itirazın reddine" İhtiyati hacze itiraz eden tarafından yatırılan 615 …
 
 ## İstanbul BAM 12. HD 2025/1624 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1172541000)
 
 İtiraz üzerine mahkemece; karşı tarafın yabancı hakem kararına karşı 02/04/2025 tarihinde temyiz yoluna başvurduğu, böylece tahkimde verilen kararın da henüz kesinleşmediği, nitekim talep edenin de apostille şerhini sunamadığı görüldüğünden itirazın kabulü ile ihtiyati haciz kararının kaldırılmasına karar verilmiştir.Alacaklı vekili; karşı tarafın, GAFTA kararının temyizde olması nedeniyle kesinleşmediği iddiasının, ihtiyati haciz kurumunun niteliğiyle bağdaşmadığını, karşı tarafın, karara karşı temyiz yoluna başvurmuş olması, kararın "bağlayıcı" niteliğini ve ihtiyati haciz için "güçlü delil" olma vasfını ortadan kaldırmayacağını, ihtiyati haciz, nihai bir icra işlemi olmadığından, kararın tüm kanun yollarından geçerek kesinleşmesi şartı aranmadığını ileri sürerek itirazın kabulüne ilişkin ek kararın kaldırılmasına karar verilerek itirazın reddine karar verilmesini talep etmiştir.Yabancı hakem kararının temyiz edildiğinden henüz keşinleşmediği anlaşılmaktadır. MÖHUK 60 (1)madde uyarınca "Kesinleşmiş ve icra kabiliyeti kazanmış veya taraflar için bağlayıcı olan yabancı hakem kararları tenfiz edilebilir.
 Yerleşik yargı uygulamasında; kesinleşmiş hakem kararı açılan tenfiz davasında veya önce muaccel alacağın varlığına dair kanaat verici delil kabul edilmektedir. Henüz kesinleşmeyen hakem kararına dayalı verilen ihtiyati haciz kararına itirazın kabulüne karar verilmesinde isabetsizlik olmadığından ek karara yönelik istinaf nedenleri yerinde görülmeyen ihtiyati haciz talep eden vekilinin istinaf başvurusunun esastan reddine karar verilmiştir.
@@ -92,6 +98,8 @@ Somut olayda, Sigorta Tahkim Komisyonu'nun .../... tarih, ....E... başvuru, ...
 
 ## İzmir BAM 11. HD 2025/1476 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1185428500)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece dosya üzerinde yapılan inceleme neticesinde, ihtiyati haciz talep eden vekili tarafından 24.03.2025 tarihli başvuru üzerine Sigorta Tahkim Komisyonu Uyuşmazlık Hakemi'nin 28.05.2025 karar tarihli 2025.E.175272 Esas K-2025/271353 Karar sayılı kararı uyarınca başvurunun kabulü ile 3.437,50 TL hasar bedeli ve 10.000,00 TL değer kaybı bedelinin 14.03.2025 tarihinden itibaren işleyecek yasal faiziyle birlikte sigorta şirketinden alınarak başvuruna verilmesine, toplam 4.000,00 TL yargılama giderinin sigorta şirketinden alınarak başvuru sahibine verilmesine, başvuran kendisini vekille temsil ettirdiğinden kabul edilen miktara göre hesaplanan 13.437,50 TL vekalet ücretinin sigorta şirketinden alınarak, başvuru sahibine ödenmesine kesin olarak karar verildiği;
 Sigorta Tahkim Komisyonu Uyuşmazlık Hakem'inin 28.05.2025 karar tarihli 2025.E.175272 Esas K-2025/271353 sayılı kararının miktar itibariyle kesin olarak verildiği görülmüş ise de, sigorta şirketleri ....nın teminatı altında olup, söz konusu şirketlerin iflası veya ruhsat iptali gibi nedenlerden ötürü aleyhine hükmedilen tazminatların sigorta şirketlerince ödenmemesi durumunda sorumluluk ....na yüklenebileceği; sigorta şirketinin devlet denetimine tabi ve Türkiye genelinde faaliyet gösteren sigorta şirketi olması, taahhütlerinden kurtulmak maksadıyla mallarını gizleme, kaçırma ve hileli işlemlerde devlet denetiminden ötürü bulunma ihtimali de bulunmadığından genel kanun niteliğinde olan 2004 sayılı İKK 257 vd. hükümleri gereği ihtiyati haciz talep edilerek infaz edilebilmesinin İİK' nın 257/1 maddesi uyarınca ihtiyati haciz şartlarının oluşmadığı gerekçesiyle ihtiyati haciz talebinin reddine karar verilmiştir.
 
@@ -106,6 +114,8 @@ Talep konusu Sigorta Tahkim Komisyonu Hakem Heyeti kararı taraflarında da kabu
 
 ## Adana BAM 9. HD 2025/699 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1139202900)
+
 Davacı vekili dava dilekçesinde özetle; taraflar arasında Londra’da görülen tahkim yargılaması sonucunda 15.01.2024 tarihli hakem kararı ile davacı şirketin alacaklı olduğuna hükmedildiğini, hakem kararının tanınması ve tenfizi istendiğini, karara konu alacağın rehin veya başka şekilde güvence altına alınmadığı ileri sürülerek teminat aranmaksızın 55.495,80 USD alacağı karşılayacak şekilde borçlunun taşınır ve taşınmaz malları ile üçüncü kişilerdeki hak ve alacaklarının ihtiyaten haczine karar verilmesi talep edilmiştir.
 
 …
@@ -119,6 +129,8 @@ dair verilen ara kararda isabetsizlik yoktur. Bu sebeplerle, davacı vekilinin a
 
 ## İstanbul BAM 43. HD 2025/559 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1137318000)
+
 …
 
 :Talep; yabancı mahkeme kararının tenfizi istemiyle açılan derdest davada verilen ihtiyati haciz kararına yapılan itirazın reddine ilişkin ara kararın istinafına ilişkindir.İstinafa gelen uyuşmazlık temelde, talep konusuna ilişkin olarak ihtiyati haciz şartlarının oluşup oluşmadığı noktasındadır.Davacı tarafça Uluslararası Yağlar ve Tohumlar Federasyonu (FOSFA) nezdinde tahkim kurulunca verilen 29.04.2024 tarihli ve 1206 sayılı, 26.07.2024 tarihli ve 1206A sayılı hakem kararlarının tenfizi istemiyle dava açılmış olup, hakem kararları dosyada sunulu vaziyettedir. İlk derece mahkemesince 17.01.2025 tarihli ara karar ile ihtiyati haciz kararı verilmiş, davalı tarafça ihtiyati haciz kararına itiraz edilmesi üzerine duruşma açılarak mahkemece yapılan mürafaa sonucunda 20.02.2025 tarihli ara karar ile davalının ihtiyati hacze itirazının reddine karar verilmiştir. 2004 sayılı İcra ve İflas Kanunu(İİK)'nun 257/1. Maddesine göre, rehinle temin edilmemiş ve vadesi gelmiş bir para borcunun alacaklısı, borçlunun yedinde veya üçüncü şahısta olan taşınır ve taşınmaz mallarını ve alacaklariyle diğer haklarını ihtiyaten haczettirebilir.
@@ -129,6 +141,8 @@ Bu nedenle İİK'nın 257.maddesi uyarınca ihtiyati haczin yasal koşulları ol
 HÜKÜM: Yukarıda açıklanan nedenlerle: İhtiyati hacze itiraz eden davalı vekilinin istinaf başvurusunun KABULÜ İLE; istinaf incelemesine konu İlk Derece Mahkemesinin 20.02.2025 tarihli ihtiyati hacze vaki itirazın reddine ilişkin ara kararın HMK'nın 353(1)b-2 maddesi uyarınca KALDIRILMASINA …
 
 ## Ankara BAM 31. HD 2025/264 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1129274500)
 
 Mahkemece 12/12/2024 tarihli ara karar ile; davacı vekilinin ihtiyati haciz talebinin kabulü ile 1.838.631,62 USD tutarındaki alacak için Merkez Bankası Efektif Satış Kuru karşılığı olarak hesaplanan 64.205.016,17 TL'lik alacak yönünden talep ilama dayalı olduğundan İİK'nın 259/2. Maddesi uyarınca teminatsız olarak davalının menkul ve gayrimenkul malları ile 3.
 

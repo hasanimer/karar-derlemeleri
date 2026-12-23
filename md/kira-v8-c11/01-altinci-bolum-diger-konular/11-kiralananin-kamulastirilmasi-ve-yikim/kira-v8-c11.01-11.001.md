@@ -32,6 +32,8 @@ durumu tespit edilerek, sosyal tesis olarak belirtilen bina yönünden belirtile
 
 ## Yargıtay 3. HD 2023/2584 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/993750300)
+
 Davacılar vekili; müvekkili ...'in davalıların murisi ...'a ait taşınmazı 12.05.2004 tarihli sözleşme ile sürücü kursu direksiyon eğitim alanı olarak kullanılmak üzere kiraladığını, sözleşmede taşınmazın sürücü kursu direksiyon eğitim alanı yapılması ve inşaat ile imalat işlerinin kiracı tarafından üstlenilmesinin kararlaştırıldığını, taşınmazın bir kısmının kamulaştırılması nedeniyle kiralananı terk etmek zorunda kaldıklarını belirterek; yapmış oldukları imalat, inşaat ve diğer işlemler için fazlaya ilişkin hakları saklı kalmak kaydıyla, 45.000,00 TL'nin dava tarihinden itibaren işleyecek yasal faiziyle birlikte davalılardan tahsilini talep etmiştir. …
 
 … 3.
@@ -41,6 +43,8 @@ dikkate alınarak), ayrıca davacılardan ... Özel Sürücü Kursu ... İnşaat
 … 1. Temyiz olunan Mahkeme kararının 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun (1086 sayılı Kanun) 428 inci maddesi gereğince davalılar yararına BOZULMASINA …
 
 ## Yargıtay 3. HD 2023/1677 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/965302900)
 
 Davacı; davalıya ait taşınmazı aylık 43.000TL+KDV bedeli üzerinden, 10.05.2010 başlangıç tarihli ve 5 yıllık bir süreli sözleşme ile kiraladığını, bu uzun vadeli kiralama ilişkisine güvenerek, kiralananda birçok önemli nitelikte tamirat ve tadilat yaptırdığını, bunlar için kiraya verenden bir bedel talep etmediğini, kiralananın, uzun sürede gerçekleştirilen yüksek masraflı tamirat ve tadilattan sonra, kira sözleşmesindeki amaca uygun şekilde kullanılabilir hale geldiğini ancak taşınmaz henüz 1 yıl kullanılmışken İstanbul Aydın Üniversitesinin taşınmazı kamulaştırma kararı aldığını, müvekkilinin çaresiz kalarak İstanbul Aydın Üniversitesi ile tahliye için kendilerine makul bir süre verilmesi hususunda bazı şartlarda protokol imzalamak zorunda kaldığını, işbu protokol uyarınca 01.11.2012 tarihinde taşınmazın bir kısmını 19.04.2013 tarihinde ise geri kalan kısmını boşaltarak taşınmazı tahliye ettiğini, davalının meydana gelen bütün zararları giderme borcunun söz konusu olduğunu, ciro kaybı, taşınma masrafları, kira farkı, taşınmaza yapılan yatırım masrafı, iş adresi değişikliğinin olumsuz etkisi gibi zarar kalemlerinin oluştuğunu, ayrıca taşınma nedeniyle eski taşınmaz çevresinde
 oturan personel taşıma masrafının arttığını, bu durumun da tazminat bedeli hesaplanırken değerlendirilmesi gerektiğini ileri sürerek; fazlaya ilişkin hakları saklı kalmak kaydıyla, uğradığı zararın 1.000.000 TL'lik kısmının, kiralanan taşınmazın boşaltılması için İstanbul Aydın Üniversitesi tarafından gönderilen icra emrinin tebliğ edildiği tarihten itibaren işleyecek ticari reeskont faizi ile birlikte davalı kiralayandan tahsiline karar verilmesini talep etmiştir. …
@@ -53,6 +57,8 @@ edebileceği, o halde, Mahkemece, mahallinde uzman bir heyet ile keşif yapılar
 
 ## Yargıtay 6. HD 2016/6706 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/326456700)
+
 Davacı vekili dava dilekçesinde, müvekkilinin, 01/06/2013 başlangıç tarihli, 5 yıl süreli, 2 ayrı kira sözleşmesi ile davalılara ait taşınmazları kiraladığını, depozito bedeli olarak 41.000 TL bedelli çeklerin davalılara teslim edildiğini, müvekkilin kiralananın tefrişi ve kendi işinde kullanılır hale gelmesi için KDV hariç 270.890,65 TL harcama yaptığını, taşındıktan 1-2 ay sonra belediyeden gelen ekiplerin bina hakkında yıkım kararı bulunduğunu belirterek taşınmazı acil olarak tahliye etmeleri gerektiğini bildirdiklerini, yaptıkları araştırmada taşınmazın hem kaçak yapı olduğunu hem de kamulaştınldığını, kiraya verenlerin bu durumu çok önceden bildiklerini öğrendiklerini, davalıların ayıbı saklayarak taşınmazları kiraya verdiğini, Ekim ayının başında işyerinin elektriğinin kesildiğini ve kiralananın kullanılamaz hale geldiğini, siparişlerini yetiştiremediği için itibar kaybına ve maddi zarara uğradığını, 15/11/2013 tarihli ihtarname ile sözleşmeden dönme beyanı ile birlikte maddi ve manevi zararları ile depozitonun iadesinin istendiğini, ödeme yapmayınca davalılar hakkında icra takibi başlattıklarını, müvekkilinin sözleşmeye güvenden kaynaklanan 270.890,65 TL menfi zararının
 tazminini talep ettiklerini, bu talebin sözleşmenin ifa edileceğine güvenerek yaptıkları taşınma masrafları, kiralanana göre sistem kurma ve her türlü tefriş, tesisat ve yerleşme masraflarını kapsadığını, 41.000 TL depozito bedelinin iade edilmesi gerektiğini, 25.000 TL manevi tazminat talep ettiklerini belirterek 270.890.65 TL menfi zarar, 41.000 TL depozito bedeli, 25.000 TL manevi zarar olmak üzere toplam 336.890.65 TL alacağa yönelik itirazın iptaline karar verilmesini talep etmiştir. …
 
@@ -63,6 +69,8 @@ Ancak, kiralananın yıkıldığı sabit ise de kamulaştırma nedeniyle mi yık
 … SONUÇ: Yukarıda 2 nolu bentte açıklanan nedenlerle davalıların, 3 nolu bentte açıklanan nedenlerle davacının temyiz itirazlarının kabulü ile 6100 sayılı HMK ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428.maddesi uyarınca hükmün BOZULMASINA …
 
 ## Yargıtay 6. HD 2012/17665 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/268982400)
 
 Davacı vekili, davalı ile davacı arasında 01.03.2007 başlangıç tarihli, on yıl beş ay süreli kira sözleşmesi imzalandığını, davalının kiralananı süresinden önce tahliye etmek için bir takım yollar aradığını, bu kapsamda davalının...Büyük Şehir Belediyesine müracaat ederek kiralananın imar planındaki durumunu ve...bağlantı yolları projesi kapsamında kalıp kalmadığını sorduğunu, Büyükşehir... …
 

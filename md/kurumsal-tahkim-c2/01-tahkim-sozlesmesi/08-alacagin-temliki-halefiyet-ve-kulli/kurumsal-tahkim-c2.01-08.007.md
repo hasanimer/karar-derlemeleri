@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 43. HD 2022/24 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1045946400)
+
 DAVA:Davacı vekili, müvekkili sigorta şirketi tarafından ... AŞ’ye ait “...” cinsi emtianın, taşıma sırasında oluşabilecek rizikolara karşı Nakliyat Emtia Sigorta Poliçesi ile teminat altına alındığını, müvekkili şirket sigortalısı, …
 
 …
@@ -40,6 +42,8 @@ KARAR: Yukarıda ayrıntısı ile açıklanan nedenlerle; 1-Davacı vekilinin is
 
 ## İstanbul BAM 18. HD 2021/2047 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/697268200)
+
 A.Ş. ile Agency Friends arasında 12/06/2012 tarihinde yapılan Aracılık/Acente Sözleşmesinin 7.maddesinde FİFA'ya başvurulacağının belirtildiği, bununla beraber Tahkim ibaresinin kullanılmadığı ve FİFA'nın hangi organına başvurulacağının belirtilmediği, dolayısıyla tahkim iradesinin açık ve tereddüte yer bırakmayacak şekilde ortaya konulmadığı, ayrıca 7.maddede "FİFA'ya sunulacaktır." ibaresi ile FİFA futbolcuların statüsü komitesinin mi yoksa FİFA Uyaşmazlık Çözüm Kurulu'nun mu kastedildiğinin belli olmadığı, üstelik aracılık/acente sözleşmesinden doğan uyuşmazlıkların FİFA tarafından düzenlenen sözleşmelerle her iki organın görev ve yetkisi dışında tutulduğu, bu şekilde yapılan tahkim anlaşmasının "Patolojik Tahkim Anlaşması" olarak adlandırılan tahkim anlaşması türlerinden biri olduğu, bu tür tahkim anlaşmaları geçerli olmadığından tahkim itirazının mahkemece dikkate alınamayacağı, üstelik zaten davayı 12/06/2012 tarihli sözleşmenin tarafı olan ve alacağı temlik eden ... değil, alacağı temellük alan ...'in açtığı 12/06/2012 tarihli sözleşmenin 7.maddesinin ...'e karşı öne sürülemeyeceği, aracı/agency şirketinin alacağının temlik alan davacının, davalıdan takip tarihi itibariyle
 200.000 Euro alacak ücreti bulunduğu, bu miktarın 137.000 Euro indirilmesinin gerekip gerekmediğinin mahkemenin takdirinde olduğu, bu alacağın dava tarihinden itibaren işletilecek yasal döviz faizi (3095 sayılı Faiz Kanunu'nun 4/a maddesi) ile birlikte tahsil edilmesi gerektiğine ilişkin rapor alındığı görülmüş, bilirkişi raporu usulüne uygun olarak taraflara tebliğ edilmiş, taraf vekillerinin rapora karşı beyan ve itirazları alınmış ve itirazlar kapsamına göre dosya yeniden bilirkişi heyetine tevdi edilmiş, bilirkişiler tarafından verilen 06/04/2021 tarihli ayrıntılı ek raporun sonuç kısmında açıklandığı üzere, kök raporda gerek tahkim itirazı açısından gerekse esasa ilişkin olarak yapılan ayrıntılı değerlendirmelere eklenecek herhangi bir hususun bulunmadığının rapor altına alındığı görülmüş, bu ek rapor da taraf vekillerine tebliğ edilmiş, bu ek rapora da itiraz edilmesi üzerine, itirazların kapsamına ve mahiyetine göre özellikle davalı ...
 
@@ -48,6 +52,8 @@ A.Ş. ile Agency Friends arasında 12/06/2012 tarihinde yapılan Aracılık/Acen
 H Ü K Ü M: Gerekçesi yukarıda açıklandığı üzere ; 1.Davacının istinaf istemiyle davalının istinaf isteminin 6100 sayılı HMK'nın 353/1-b-1 maddesi uyarınca, istinaf konusu ilk derece mahkemesi kararının usul ve yasaya uygun olması nedeniyle ayrı ayrı ESASTAN REDDİNE …
 
 ## İstanbul BAM 43. HD 2021/1629 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/722256400)
 
 İLK DERECE MAHKEMESİ KARARI:
 Mahkemece toplanan delilere göre, taraflar arasında 22/08/2017 ve 22/11/2017 tarihli satış sözleşmelerinin yapıldığı ve sözleşmenin 5. maddesinde, taraflar arasında iş bu sözleşmeden kaynaklanan herhangi bir uyuşmazlığın, tahkim yargılaması ile çözüme kavuşturulacağı, tahkim yerinin TOBB tahkim merkezi olduğu belirtildikten sonra işlemlerin İstanbul'da yapılacağının belirtildiği, tahkim itirazının HMK 116. maddesine göre ilk itirazlardan olduğu ve davalının itirazının süresinde bulunduğu, 4686 sayılı Milletlerarası Tahkim Kanununun 4. maddesi uyarınca, tahkim anlaşması, tarafların, sözleşmeden kaynaklansın veya kaynaklanmasın aralarında mevcut bir hukukî ilişkiden doğmuş veya doğabilecek uyuşmazlıkların tümünün veya bazılarının tahkim yoluyla çözülmesi konusunda yaptıkları anlaşma olup, tahkim anlaşmasının, asıl sözleşmeye konan tahkim şartı veya ayrı bir sözleşme ile yapılabileceği, taraflar arasında tanzim edilen sözleşmenin 5. maddesinde, anlaşmazlıkların tahkim yolu ile çözümleneceğinin belirtildiği, tahkim sözleşmesinin sözleşmede yer alan diğer hükümlerden bağımsız olarak değerlendirileceği, tahkim sözleşmesinin tarafları bağlayacak nitelikte ve detayda bulunduğu, bu nedenle,
@@ -68,12 +74,16 @@ HÜKÜM: Yukarıda açıklanan nedenlerle: Taraf vekillerinin istinaf başvurula
 
 ## İstanbul BAM 14. HD 2021/1363 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/699916000)
+
 Sigortalı ile davalılar arasında düzenlenen sözleşme ifa edilerek, sözleşme konusu emtianın sigortalıya satımı ve kurulumu yapılmıştır. İşletme sırasında meydana gelen zararın üretim hatasından kaynaklanıp kaynaklanmadığı, bu kapsamda satıcının ayıba karşı sorumluluğu kapsamında değerlendirme yapılarak uyuşmazlık çözülecektir. Bu durumda, taraflar arasında diğer hükümleri ifa edilen satım sözleşmesi ve eklerinde düzenlenen tahkim şartının sigortalı açısından bağlayıcı olduğu kabul edilmelidir.Halefiyet ilkesi gereğince, davacı sigorta şirketi, sigortalısının koşullarına tabidir. Sigortalının yaptığı tahkim anlaşması, onun halefi olan sigorta şirketini de bağlar. Tahkim şartı içeren sözleşmelerin şirket yetkililerince imzalandığı, ifa edildiği, sözleşmenin hükümlerinin taraflar için bağlayıcı olduğu anlaşılmaktadır. Tahkim anlaşması yapmak için vekilin özel yetkiyle donatılmasına ilişkin TBK'nın 504/3. Maddesinin olayda uygulanma yeri yoktur. Çünkü, sözleşmenin vekil eliyle imzalandığına dair bir kayıt yoktur. Kaldı ki ifa edilmiş bir sözleşmede tahkim koşulunun bağlayıcı olmadığının ileri sürülmesi TMK'nın 2. maddesiyle de bağdaşmaz.
 Açıklanan bu gerekçelerle, HMK'nın 353/1.b.1 maddesi uyarınca dosya üzerinden yapılan inceleme sonucurda, ilk derece mahkemesinin istinafa konu kararının usul ve yasaya uygun olduğu, ileri sürülen istinaf başvuru nedenlerinin yerinde olmadığı kanaatine varıldığından, istinaf başvurusunun esastan reddine dair aşağıdaki şekilde karar verilmiştir.
 
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-HMK'nın 353/1.b.1. maddesi uyarınca, davacı vekilinin asıl ve birleşen davada istinaf başvurusunun esastan reddine …
 
 ## İstanbul BAM 13. HD 2021/1223 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1046744500)
 
 İlk Derece Mahkemesince verilen 10.03.2021 tarihli karar her ne kadar TTK m.1237 f. 3 hükmüne dayandırılmakta ise de neticede konişmentoda atıf yapılan çarter parti hükümlerinde yer alan tahkim şartının gönderilen sigortalı bakımından geçerli hale geldiği ifade edilerek tahkim itirazının kabulüne karar verildiğini, söz konusu tahkim şartı her yönüyle geçersizdir ve huzurdaki uyuşmazlığa uygulanamayacağını, …
 
@@ -87,6 +97,8 @@ Bu durumda konişmentodaki tahkim klozu yükü teslim alan sigortalı- gönderil
 Davacının istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İzmir BAM 17. HD 2021/711 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/659650900)
 
 Davacı vekili; sigorta şirketi olup, dava dışı ........ AŞ ye ait pres makinesi emtiasının taşıma sırasında oluşabilecek rizikolara karşı nakliyat abonman sigorta poliçesi ve nakliyat emtia abonman sigorta sözleşmesi ile teminat altına alındığını, sigortalıya ait emtianın üstü açık konteyner ile Bursa'dan Şili'ye taşınması sırasında 13/10/2015 tarihinde gemiye yüklendiğini, alıcısına hasarlı teslim edilmesi üzerine yapılan eksper incelemesinde hasarın taşıyanın sorumluluğunda meydana geldiğini, müvekkili sigorta tarafından zararın 07/04/2016 tarihinde tazmin edildiğini, zararının rücuen tahsili için İzmir 27. İcra Müdürlüğünün 2016/9944 sayılı takip dosyası ile başlatılan icra takibine itiraz edildiğini belirterek, takibin devamına ve itirazın iptaline karar verilmesini talep ve dava etmiştir.
 
@@ -106,6 +118,8 @@ Sonuç olarak, dava; deniz taşıması sırasında meydana gelen hasardan dolay�
 
 ## İstanbul BAM 43. HD 2021/528 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/654418500)
+
 İLK DERECE MAHKEMESİ KARARI: Mahkemece, MHÖK 60. maddesi uyarınca hakem kararlarının tenfizi için gerekli koşullardan olan hakem kararının kesinleşmiş olduğuna ilişkin şerh veya yazı ibraz edilmediğinden davanın reddine karar verilmiştir.Bu karara karşı davacı vekili ve katılma yoluyla davalı vekili tarafından istinaf yoluna başvurulmuştur.
 
 …
@@ -122,6 +136,8 @@ HÜKÜM :Yukarıda açıklanan nedenlerle: Davalı vekilinin istinaf başvurusun
 
 ## İstanbul BAM 14. HD 2020/1355 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/619229100)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ İlk Derece Mahkemesince, davanın tefrikinden sonra yapılan yargılama sonucunda; "... Konişmentonun incelenmesinde, yükletenin ... Limited, alıcının ...San. AŞ., yükleme limanının Chennaı- Hindistan, tahliye limanının Ambarlı, ve taşıyanın ... Ltd. olduğu anlaşılmıştır. Dava konusu taşımaya konu esas konişmentonun arka sayfasındaki 25.maddesindeki kloz ile uyuşmazlığın Hindistan' da tahkim yoluyla çözümleneceği kararlaştırılmıştır. Konşimentoda yer alan tahkim şartının davacının sigortalısı ile halefiyet koşulları gereğince davacı ... şirketini bağlayacağı, taraflar arasındaki uyuşmazlığın tahkimde çözümlenmesi gerektiği kanaatine varıldığından , davalı vekilinin tahkim itirazının kabulü ile taşıma sözleşmesindeki tahkim şartı nedeni ile davalı ... karşı açılan davada HMK'nun 116/1-b maddesi yollamasıyla aynı yasanın 117/3 maddesi gereğince usulden reddine,..." gerekçesiyle, davalının tahkim itirazının kabulü ile, uyuşmazlığın tahkim yoluyla çözümlenmesi gerektiğinden davanın usulden reddine karar verilmiştir.Bu karara karşı davacı vekili tarafından istinaf başvurusunda bulunulmuştur.
 
 …
@@ -135,6 +151,8 @@ HÜKÜM Gerekçesi yukarıda açıklandığı üzere;1-HMK'nın 353/1.b.1. madde
 
 ## İstanbul BAM 14. HD 2020/498 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/581675000)
+
 İLK DERECE MAHKEMESİ KARARI ÖZETİ İlk Derece Mahkemesinin kararında; "Taraf vekillerince davaya ilişkin tüm delilleri belge ve dayanakları ile birlikte dosyaya sunulmuştur. Gemi kira sözleşmesi için kullanılacak Konişmentonun incelenmesinde, yükletenin ..., alıcının ... olduğu, taşıma koşulları için arka sayfaya atıf yapıldığı, konişmentonun .. gemisi kaptanı ... tarafından imzalandığı, Fixcure recapın 14. sayfasındaki kloz ile uyuşmazlığın Londra' da tahkim yoluyla çözümleneceğinin kararlaştırıldığı anlaşılmıştır. Tahkim şartının davacının sigortalısı ile halefiyet koşulları gereğince davacı ... şirketini bağlayacağı dolayısıyla taraflar arasındaki uyuşmazlığın tahkimde çözümlenmesi gerektiği kanaatine varıldığından davalı vekilinin tahkim itirazının kabulü ile HMK'nun 116/1-b maddesi yollamasıyla aynı yasanın 117/3 maddesi gereğince usulden reddine " karar vermiştir. Bu karara karşı davacı vekili istinaf başvurusunda bulunulmuştur.
 
 …
@@ -147,6 +165,8 @@ Bu durumda, fixture recap'ta yer alan tahkim şartının davacının sigortalıs
 KARAR: Gerekçesi yukarıda açıklandığı üzere; 1-HMK'nın 353/1.b.1. maddesi uyarınca istinaf başvurusunun esastan reddine …
 
 ## İstanbul BAM 12. HD 2020/189 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/569939100)
 
 DAVA: Davacı vekili, dava dışı sigortalı ... A.Ş. tarafından Ukrayna'da yerleşik ... şirketine Kalsiyum Karbonot sattığını, emtianın davalı tarafından işletilen gemi ile İstendurun limanında yüklenerek Ukrayna'ya sevk edildiğini, varma yerinde emtianın hasarlı olduğu belirlenmesi üzerine sigortalıya 5.865,75-USD ödeme yapıldığını ileri sürerek ödenen miktarın halefiyet nedeni ile başlatılan takibe vaki itirazın iptaline karar verilmesini talep ve dava etmiştir.
 
@@ -163,6 +183,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusun
 
 ## İstanbul BAM 43. HD 2020/167 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/600771900)
+
 İLK DERECE MAHKEMESİ KARARI: İlk derece mahkemesince yapılan yargılamada, dava konusu taşımaya konu esas ve sigortalı şirketin de imza ve kaşesinin bulunduğu konişmentonun arka sayfasındaki 25. maddesindeki kloz ile uyuşmazlığın Hindistan'da tahkim yoluyla çözümleneceğinin kararlaştırıldığı, konşimentoda yer alan tahkim şartının davacının sigortalısı ile halefiyet koşulları gereğince davacı ... şirketini bağlayacağı, taşıma sözleşmesindeki tahkim şartı nedeni ile 2 nolu davalıya karşı açılan davada tahkim itirazının yerinde olduğu, 1 nolu davalı ...
 
 …
@@ -176,6 +198,8 @@ Somut olaya döndüğümüzde, tahkim şartını içeren sözleşmenin bir taraf
 HÜKÜM : Gerekçesi yukarıda açıklandığı üzere;1-Davalı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 18. HD 2018/272 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/395333300)
 
 Davalı vekili; yabancı uyruklu olması nedeniyle MÖHÜK m.
 

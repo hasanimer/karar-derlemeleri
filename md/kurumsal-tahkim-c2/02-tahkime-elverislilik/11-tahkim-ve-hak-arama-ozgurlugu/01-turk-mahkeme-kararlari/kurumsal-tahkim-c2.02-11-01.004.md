@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 13. HD 2012/25434 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/642849600)
+
 Davacı avukat olduğunu, davalının taraf olduğu dava ve işleri takip etmek için davalıyla 14.7.2004 tarihli avukatlık ücret sözleşmesi düzenlediklerini, ancak davalının vekalet ücretini ödemediğini, ihtarında sonuç vermemesi üzerine haklı olarak istifa ettiğini, vekalet ücretinin tahsili için yaptığı takibe davalıca haksız olarak itiraz edildiğini ileri sürerek, itirazın iptalini istemiştir.
 
 Davalı, davacıyı haklı olarak azlettiğini, sözleşme ile çıkabilecek ihtilafların çözümü için dava dışı şahsın hakem olarak atandığını savunarak davanın reddini dilemiştir.
@@ -36,6 +38,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle; temyiz olunan kararın davacı yararı
 
 ## Yargıtay 17. HD 2011/11441 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/794224600)
+
 Ankara 9.Asliye Hukuk Mahkemesince, hakem tayini konusunda görevli mahkemenin Ankara 15.Asliye Hukuk mahkemesi olduğu gerekçesiyle görevsizlik kararı verilmiştir.
 
 Ankara 15.Asliye Hukuk Mahkemesi ise, dava konusu uyuşmazlığın zorunlu tahkime tabi olmadığı, Ankara 15.Asliye Hukuk Mahkemesinin 3533 s. Kanun bakımından zorunlu tahkime tabi dosyalarda en kıdemli Asliye Hukuk Mahkemesi Hakimi sıfatıyla bakmaya görevli olduğu gerekçesiyle görevsizlik yönünde hüküm kurmuştur.
@@ -47,6 +51,8 @@ Somut olayda, Davacı ile davalının yaptıkları sözleşme uyarınca meydana 
 Aynı mahkemeler arasındaki ilişki, iş bölümü ilişkisi olup, süresinde davalılar tarafından iş bölümü itirazında bulunulmadığı gibi, uyuşmazlığın hakem tayinine yönelik olduğu ve taraflar arasında zorunlu tahkime tabi bir uyuşmazlık bulunmadığı belirlendiğinden, davanın tevzien verilen ilk mahkeme olan Ankara 9. Asliye Hukuk Mahkemesinde görülüp sonuçlandırılması gerekir.
 
 ## Yargıtay 18. HD 2008/7536 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/876935700)
 
 Davacı, dava dilekçesinde T.C.Merkez Bankası Mensupları Sosyal Güvenlik ve Yardımlaşma Sandığı Vakfı üyesi olduğunu ve anılan vakfın Sosyal Güvenlik Yardımları Yönetmeliğinin 23. maddesinde "Vakıf ile üye arasında vakıf senedi ile yönetmeliğin uygulanmasından doğacak uyuşmazlıklar tahkim yolu ile halledilir.
 
@@ -110,6 +116,8 @@ Davalı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESA
 
 ## Ankara BAM 27. HD 2025/1301 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184341700)
+
 Mühendislik ve Müşavirlik Anonim Şirketi (Kahramankazan VD / ...) ....com.tr mail adresi ile internet sitesini kullandığı, bu şirket araştırıldığında ... İnşaat ile sıkı ilişkiler içinde olduğunun fark edildiği, ...’in taşeronu olarak iş yaptığı, bu hususular göz önüne alındığında hakemin tarafsızlığının imkansız olduğu, ayrıca ... Mühendislik ve Müşavirlik Anonim Şirketi (ve yöneticilerinin aynı olduğu ... Endüstri İnşaat ve Ticaret A.Ş.) ile ... İnşaat ve Mühendislik A.Ş.’nin TMB – Türkiye Müteahhitler Birliğinde yönetimde bir arada olduğu dönemlerin bulunduğu, Türkiye Odalar ve Borsalar Birliği Ekonomi ve Teknoloji Üniversitesi “Ortak Eğitim Anlaşmalı Kurumlar” listesinde avukat ... ile ... Holding A.Ş. birlikte yer aldığı, 6100 Sayılı HMK’nın 418. maddesinde; “1) Taraflar, hakemin reddi usulünü serbestçe kararlaştırabilirler.(2) Hakemi reddetmek isteyen taraf, hakemin veya hakem kurulunun seçiminden ya da hakemin reddi talebinde bulunabileceği bir durumun ortaya çıktığını öğrendiği tarihten itibaren iki hafta içinde ret talebinde bulunabilir ve bu talebini karşı tarafa yazılı olarak bildirir.
 Reddedilen hakem kendiliğinden çekilmez veya diğer taraf reddi kabul etmez ise ret hakkında, hakem kurulunca karar verilir.(3) Hakem kurulundan bir veya birden çok hakemin reddini isteyen taraf, ret talebini ve gerekçesini hakem kuruluna bildirir. Ret talebinin kabul edilmediğini öğrenen taraf, bu tarihten itibaren karara karşı bir ay içinde mahkemeye başvurarak bu kararın kaldırılmasını ve hakem veya hakemlerin reddine ilişkin talep hakkında karar verilmesini isteyebilir.” düzenlemesinin olduğu, 6100 sayılı HMK’nın 418. maddesi uyarınca gerekli tüm adımların atıldığının 26.03.2025 tarihinde tam olarak tespit edilmiş olduğundan hemen aynı gün içerisinde ... İnşaat ve Mühendislik A.Ş.'ye bu konu ile ilgili İzmir 21.
 
@@ -123,6 +131,8 @@ Dr. ...’in HMK’nın 417. ve 418. maddeleri gereğince hakemlikten çekilmesi
 İhtiyati tedbir talep eden davacı vekilinin istinaf başvurusunun HMK'nın 353/1-b.1 maddesi gereğince esastan reddine …
 
 ## Ankara BAM 23. HD 2025/88 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1118439400)
 
 Davacı vekili; davalı ... İnşaat A.Ş.'nin 2010 yılında tahvil ihraç etmek suretiyle borçlandığını, müvekkilinin davalının ihraç etmiş olduğu 10.11.2015 vadeli, %9.5 yıllık getirili 200.000 USD itibari değere sahip tahvili satın aldığını, tahvilin hali hazırda müvekkilinin ... Bankası A.Ş. ... saklama kuruluşunda bulunan hesabında saklandığını, tahvil uyarınca müvekkiline 2015 yılından itibaren yıllık %9.5 oranında kupon ödemesi yapılması gerektiği halde ana para ödemesi ile birlikte hiçbir faiz ödemesi de yapılmadığını, müvekkilince 200.000 USD ana para ve 20.01.2017 tarihinden takip tarihine kadar %9.5 sözleşmesel faiz oranı üzerinden 95.000 USD faiz alacağı için Ankara 1.
 

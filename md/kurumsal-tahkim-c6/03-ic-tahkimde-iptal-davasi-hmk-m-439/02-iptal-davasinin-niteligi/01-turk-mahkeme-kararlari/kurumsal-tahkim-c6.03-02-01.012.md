@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 14. HD 2018/1042 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/437464300)
+
 Davalı ... vekili cevap dilekçesi ile; müvekkilinin İspanya Kanunlarına tabi bir şirket olduğunu, Türkiye'de enerji yatırımları yapmak üzere ... .. Tic.
 
 …
@@ -36,6 +38,8 @@ HMK 353/1.b.1.maddesi uyarınca, tüm davalılar vekillerinin ve davacı vekilin
 
 ## İstanbul BAM 12. HD 2018/909 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/416088600)
+
 İLK DERECE MAHKEMESİ KARARI: Mahkemece yabancı hakem kararları kesinleşmeden infaz edilemez ise de, bu hususun ihtiyati haciz kararı vermeye engel teşkil etmediği, ihtiyati haciz kararı vermenin hakem kararının infazı ve icrasından farklı hukuki işlemler olduğu, hakem kararı ile davacının davalıdan alacaklı olduğunun güçlü bir delille yaklaşık olarak ispatlandığı, alacağın talep tarihi itibariyle kabul edilen kısmının muaccel hale geldiği, red edilen kısım yönünden ise muaccel olmadığı bu sebeble kısmi kabul kararı verildiği, davacı tarafça mahkemenin yetki ve görevine de itiraz edilmişse de, MTK, HMK ve 6545 sayılı Yasanın 45.maddeleri uyarınca ihtiyati hacizde mahkemenin görevli olduğu, yine davacı tarafından yetkiye yönelik itirazda bulunulmuş ise de, davacının bizzat kendi dilekçelerinde dahi Sarıyer adresini kullandıkları,mahkemenin yargı çevresi içinde kaldığı, yetki itirazının reddi gerektiği gerekçesiyle itirazın reddine karar verilmiştir.
 
 …
@@ -47,6 +51,8 @@ HMK 353/1.b.1.maddesi uyarınca, tüm davalılar vekillerinin ve davacı vekilin
 Muteriz vekilinin istinaf başvurusunun HMK 'nun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 14. HD 2018/129 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/393926900)
 
 Davalı vekili, çarterpartinin ve gerekse tahkim yargılamasının tarafı dava dışı ... olup, davanın tahkim yargılamasının tarafı olmayan şirket tarafından açıldığını, bu nedenle davacının aktif husumet ehliyetinin bulunmadığını, kabul anlamına gelmemek kaydıyla tahkim yargılamasına konu çarter partide tahkim şartına yer verilmiş ise de, sözleşmeyi paraflayan ... olup, bu kişinin müvekkili şirket adına tahkim sözleşmesini imza etmek konusunda özel yetkisinin bulunmadığını, bu bakımdan geçerli bir tahkim sözleşmesinden bahsedilemeyeceğini, kaldı ki garantör konumundaki müvekkili yönünden tahkim şartının bağlayıcılığının bulunmadığını, davanın maktu harç yatırılarak açıldığını, oysaki davanın nisbi harca tabi olduğunu, tenfize konu hakem kararının müvekkili şirkete tebliğ edilmediğini, savunma ve kanun yolu hakkının kısıtlandığını, geçerli olmayan tahkim sözleşmesi çerçevesinde ve yalnızca garantör sıfatı bulunan müvekkili şirket hakkında hakem kararının tenfizinin kamu düzenine aykırı olduğunu belirterek davanın reddine karar verilmesini istemiştir.
 
@@ -77,6 +83,8 @@ HMK 353/1.b.1.maddesi uyarınca, istinaf başvurusunun esastan reddine …
 
 ## İstanbul BAM 14. HD 2018/112 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/393953700)
+
 Davacı şirket vekili ve yetkilisi, turistik tesis işletilmek amacıyla kurulan davacı şirket iki ortaklı olup, şirketin %51 payının yetkilisi ... adına; %49 payın ise davalı adına kayıtlı ve tescilli olduğunu, ...'in yakın akrabası olan davalıyı sermaye koymaksızın davacı şirkete ortak yaptığını, davalının davacı şirketi uzun süre müdür olarak yönettiğini, ortaklar arasında ihtilaf çıkması üzerine hakeme başvurma kararı alınarak bu konuda protokol akdedildiğini, bu protokole istinaden seçilen Hakem Av.... tarafından 10.03.2002 tarihli 2012/1 Esas; 2014/1 Karar sayılı kararın ve bu karara itiraz edilmesi üzerine 02.12.2014 tarihli ek kararın verildiğini, anılan hakem kararında davalının davacı şirketten çıkma talebinin kabulü ile 14.680.465,52 TL ayrılma akçesinin ödenmesine karar verildiğini, itiraz üzerine alınan ek kararda ise, ek kararın 1, 2, 3.
 
 …
@@ -88,6 +96,8 @@ Dava dosyasının istinaf incelemesine gönderilmesi aşamasında, ilk derece ma
 Davacının istinaf başvurusunun esastan reddine …
 
 ## İstanbul BAM 14. HD 2018/27 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/393725000)
 
 Yasa, açıkça temyiz yolundan söz etmiştir. HMK'da hakem kararlarına karşı sadece iptal davası açma hakkı getirilmiş; hakem kararına karşı doğrudan istinaf kanun yolu getirilmemiştir. Bu nedenle HMK'nın 341/5.maddesi hakem kararları hakkında uygulanamaz.
 

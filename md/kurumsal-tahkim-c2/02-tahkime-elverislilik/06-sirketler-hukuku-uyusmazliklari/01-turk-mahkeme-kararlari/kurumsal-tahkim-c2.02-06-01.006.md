@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Kayseri BAM 6. HD 2025/1298 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1156287800)
+
 Davacı vekili dava dilekçesinde özetle; Müvekkili şirket ile tedarikçi davalı şirket arasında 17/07/2019 tarihli ... numaralı sözleşmenin akdedildiğini, müvekkilinin sözleşme doğrultusunda 1.997.169,21 Euro tutarında ödeme yaptığını, ancak davalının mal tesliminden kaçındığını bunun üzerine Moskova Tahkim Mahkemesi'ne başvurulduğunu ve Moskova Tahkim Mahkemesi'nin A-41-100183/22 dosya numaralı 12.04.2024 tarihli kararı ile davalının 641.997,08 EUR ve 200.000 Rus Rublesini ödemesine karar verildiğini, kararın kesinleştiğini ileri sürerek, Moskova Tahkim Mahkemesi'nin A-41-100183/22 dosya numaralı 12.04.2024 tarihli kararının tanıma ve tenfizine karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili cevap dilekçesinde özetle;
@@ -39,6 +41,8 @@ KAYSERİ 2. ASLİYE TİCARET MAHKEMESİ'nin istinafa konu edilen 25/03/2025 tari
 
 ## İzmir BAM 17. HD 2025/845 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1151298100)
+
 Talep eden vekili talep dilekçesinde özetle; Karşı taraf ... Limited Şirketi'nin İzmir ticaret Borsası'na, taraflar arasındaki uyuşmazlığın tahkim yolu ile çözümü hakkında yaptığı başvurunun, İzmir Ticaret Borsası'nın 24/12/2024 tarihli 52482322 ÜYİK.2024/747-2708 sayılı kararı ile itiraz yolu açık olmak üzere kabul edildiğini, müvekkilinin uyuşmazlığın tahkim yolu ile çözümünü talep etmediğini, taraflar arasında uyuşmazlığın tahkim yolu ile çözülmesine dair herhangi bir sözleşme bulunmadığını beyanla itirazlarının kabulü ile taraflar arasındaki uyuşmazlığın mahkeme nezdinde çözülmesine karar verilmesini talep ettiği görülmüştür.
 
 İLK DERECE MAHKEMESİ KARARI: Mahkemece "...Talebe ekli İzmir Ticaret Borsası'nın 24/12/2024 tarihli 52482322 ÜYİK.2024/747-2708 sayılı kararının tetkikinde; karşı taraf ... Limited Şirketi vekilinin, müvekkili şirketin ... ile aralarındaki kuru üzüm alım satımından kaynaklı uyuşmazlığın tahkim yolu ile çözümü hususunda talepte bulunduğu, talebin itiraz yolu açık olmak üzere kabulüne karar verildiği görülmüştür.
@@ -48,6 +52,8 @@ Talep eden vekili talep dilekçesinde özetle; Karşı taraf ... Limited Şirket
 İzmir 2. Asliye Ticaret Mahkemesi'nin 10/01/2025 tarih, 2025/3 D.İş sayılı kararına karşı talep edenin istinaf başvuru sebeplerinin HMK'nın 353/1-b-1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2025/583 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1135281000)
 
 Yabancı hakem kararlarının tenfizi 5718 Sayılı Milletlerarası Özel Hukuk Ve Usul Hukuku Hakkında Kanun ile Yabancı Hakem Kararlarının Tanınması ve İcrası Hakkındaki New York Sözleşmesinin Onaylanmasının Uygun Bulunduğuna Dair Kanun ile ülkemiz açısından bağlayıcılık kazanan, Yabancı Hakem Kararlarının Tanınması Ve İcrası Hakkında New York Sözleşmesi'nde düzenlenmiştir. MÖHUK'un 61. ve New York Sözleşmesi'nin IV. maddesi uyarınca, yabancı hakem kararının tenfizinin talep edilmesi halinde; tahkim sözleşmesi veya şartının aslı yahut usulüne göre onanmış örneğinin, hakem kararının usulen kesinleşmiş ve icra kabiliyeti kazanmış veya taraflar için bağlayıcılık kazanmış aslı veya usulüne göre onanmış örneğinin, söz konusu tahkim sözleşmesi veya şartı ile hakem kararının yeminli tercüman tarafından tercüme edilmiş ve usulen onanmış örneklerinin Mahkemeye sunulması gerekmektedir.
 
@@ -87,6 +93,8 @@ Davalının istinaf başvuru talebinin ESASTAN REDDİNE …
 
 ## Kayseri BAM 6. HD 2024/1956 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1080816600)
+
 Davalı vekili cevap dilekçesinde özetle;
 Yabancı hakem kararının tanınması ve tenfiz edilebilmesi için gerekli belgelerin usulünce onaylanmış suretinin sunulmadığını, tenfiz aşamasına kadar ki süreç içinde tüm aşamalarda müvekkili tarafından tahkim şartı içeren sözleşmenin müvekkili tarafından imzalanmadığın, davacının iddiasına konu sözleşmenin aslının sunulması gerektiğini ve yetkisine itiraz edildiğini, davacının tahkim şartı içerdiği iddia edilen sözleşme aslını tenfiz davasına kadar olan aşamada ICA tahkime sunulmadığını, davacı tarafından dosyaya sunulan fotokopi belge üzerindeki imzanın müvekkiline ait olmadığını, imza itirazını tahkim aşamasında ileri sürdüklerini ancak ICA tahkim tarafından fotokopi belge ile karar verildiğini, sözleşme aslının dava taraftan talep edilmediğini, dava tarafından aslına uygunluğu tasdik edilmiş hakem şartı içeren sözleşme suretinin sunulmadığını, hakem kararının dayandığı tahkim şartı veya sözleşmesinin aslını veya aslına uygunluğu onaylanmış suretinin, hakem kararının onaylanmış aslını veya aslına uygunluğu onaylanmış bir suretinin, hakem kararı ve tahkim şartı veya sözleşmesinin uygun ve onaylı tercümelerinin sunulması nedeniyle mesnetsiz davanını reddine, yargılama giderleri ve
 vekalet ücretinin davacı tarafa yükletilmesini talep etmiştir.
@@ -107,9 +115,13 @@ KAYSERİ 2. ASLİYE TİCARET MAHKEMESİ'nin istinafa konu edilen 11/06/2024 tari
 
 ## İzmir BAM 11. HD 2024/1893 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1079962800)
+
 5235 sayılı Kanun’un 5. maddesinin üçüncü fıkrasının ikinci cümlesinde konusu parayla ölçülebilen uyuşmazlıklarda dava değeri bir milyon Türk Lirasının üzerinde olan dava ve işler ile dava değerine bakılmaksızın; (1) iflas, iflasın kaldırılması, iflasın kapatılması, konkordato ve yeniden yapılandırmadan kaynaklanan iş ve davalara, (2) 6102 sayılı Kanun’da hâkimin kesin olarak karara bağlayacağı işler ile davalara, (3) şirketler ve kooperatifler hukukundan kaynaklanan genel kurul kararlarının iptali ve butlanına ilişkin davalara, yönetim organları ve denetim organları aleyhine açılacak sorumluluk davalarına, organların azline ve geçici organ atanmasına ilişkin davalara, fesih, infisah ve tasfiyeye yönelik davalara, (4) 12/1/2011 tarihli ve 6100 sayılı Hukuk Muhakemeleri Kanunu’na ve 21/6/2001 tarihli ve 4686 sayılı Milletlerarası Tahkim Kanunu’na göre yapılan tahkim yargılamasında; tahkim şartına ilişkin itirazlara, hakemlerin seçimi ve reddine yönelik davalar ile yabancı hakem kararlarının tanıma ve tenfizine yönelik davalara ilişkin tüm yargılama safhalarının, bir başkan ve iki üye ile toplanacak heyetçe yürütülüp sonuçlandırılacağı hükme bağlanmıştır.
 
 ## İstanbul BAM 13. HD 2024/1791 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1093180200)
 
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ: İlk Derece Mahkemesi 19/12/2019 tarih 2019/388 Esas - 2019/608 Karar sayılı kararında; "...Tüm dosya kapsamı birlikte değerlendirildiğinde, Yabancı Hakem Kararlarının Tanınması ve İcrası Hakkındaki 10 Haziran 1958 tarihli New York Sözleşmesi ile 5718 sayılı Milletlerarası Özel Hukuk ve Usul Hukuk Hakkında Kanun uyarınca 1958 tarihli Yabancı Hakem Kararlarının Tanınması ve Tenfizine İlişkin Birleşmiş Milletler Konvansiyonu 60. Maddesine aranmış olduğu Yabancı Hakem Kararının Tenfizi için gerekli olan şartlardan tahkim şartını içeren sözleşmenin aslı hakem kararının kesinleşmiş ve onanmış örneğinin sunulduğu, yine bu kararların Türkçe diline tercümesinin yapılmış olduğu ve şekil şartlarının yerine getirildiği,
 
@@ -125,6 +137,8 @@ Aleyhine tenfiz istenilen tarafça ileri sürülmesi halinde incelecek ve yine a
 uygulanması gereken hukuk kuralları ile hukuki ilişkinin nitelendirilmesine, dava şartlarına, yargılama ve ispat kuralları ile kararda belirtilen gerekçelere göre usul ve kanuna uygun olup davalılar ..., ..., ... vekili ile davalı ... vekilince temyiz dilekçelerinde ileri sürülen nedenler kararın bozulmasını gerektirecek nitelikte görülmemiştir. Davalılar ..., ... ve ... vekilinin temyiz itirazlarına gelince; davalılar ..., ... ve ...'nin, murisleri ...'nin mirasını reddettikleri, mirası ret hususunun İstanbul Anadolu 4. Sulh Hukuk Mahkemesinin vermiş olduğu 2021/6 E. ve 2021/12 K. sayılı kararı ile sabit olduğu, bu kararın 30.03.2021 tarihinde kesinleştiği anlaşılmış olup anılan bu davalılar (..., ... ve ...) yönünden davalı ...'nin mirasını ret ettikleri hususunun değerlendirilmesi için bir karar verilmek üzere Bölge Adliye Mahkemesinin 01.02.2023 tarihli ek kararının kaldırılarak 27.10.2022 tarihli esas kararının bozulması gerekmiştir. " gerekçesi ile, "Davalılar ..., ..., ... vekili ile davalı ... vekilinin temyiz itirazlarının REDDİNE, Davalılar ..., ... ve ... vekilinin temyiz itirazlarının kabulü ile Bölge Adliye Mahkemesinin 01.02.2023 tarihli ek kararının KALDIRILMASINA …
 
 ## İstanbul BAM 45. HD 2023/910 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/913258600)
 
 DAVA Davacı vekili dava dilekçesinde özetle; İspanya Futbol Federasyonu'na kayıtlı menajerlik faaliyetleri yürüten müvekkili ile davalı ... A.Ş. arasında imzalanan sözleşme gereği, davalı ... A.Ş.'nin futbolcusu ...'in 2015/2016 sezonunda İtalyan Kulübü ...'ye geçici transferi karşılığında, müvekkiline hizmet bedeli ödemeyi taahhüt ettiğini, davalı tarafça borcun zamanında ödenmemesi üzerine davalı aleyhine İsviçre Lozan şehrinde bulunan Spor Tahkim Mahkemesi'nde (...) açılan alacak davasının kabulüne karar verildiğini, Türkiye Cumhuriyeti'nin Yabancı Hakem Kararlarının Tanınması ve İcrası Hakkındaki New York Sözleşmesi'ne taraf olduğunu, anılan kararın, Türkiye'de icra edilebilmesi için tenfizine karar verilmesi gerektiğini ileri sürerek dilekçesinde bildirdiği diğer nedenlerle ... (...) 04/01/2018 tarihli ve 2017/O/5261 sayılı hakem kararının tenfizine karar verilmesini talep ve dava etmiştir.
 
@@ -143,6 +157,8 @@ tahkim şartının sözleşmeyi imzalayan ...’nin tahkime yetkili olmaması ne
 HÜKÜM: Gerekçesi Yukarıda Açıklandığı Üzere 1-Davacı vekilinin istinaf talebinin 6100 sayılı HMK'nın 353/1.b.2 maddesi uyarınca KABULÜNE, 2-İstanbul 11. Asliye Ticaret Mahkemesi'nin 21/11/2019 tarihli 2018/987 E. 2019/927 K. sayılı kararının KALDIRILMASINA ve DAİREMİZCE YENİDEN HÜKÜM TESİS EDİLMESİNE …
 
 ## Bursa BAM 5. HD 2023/217 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/879536800)
 
 Davacılar ... ve ... vekili istinafa cevap dilekçesinde, tahkime elverişli uyuşmazlıkların tarafların iradelerine bağlı olan ve üzerinde serbestçe tasarrufta bulunabilecekleri uyuşmazlıklar olup şirket genel kurul kararlarının iptali talebinin bu yönde bir uyuşmazlık olmadığını, aksi düşünülse bile şirket esas sözleşmesinde ortaklar arası doğabilecek uyuşmazlıkların tahkime gidilebileceğinin düzenlendiğini, oysaki işbu davadaki uyuşmazlığın ortaklar arasında olmayıp şirket ile ortak arasındaki bir uyuşmazlık olduğunu, ihalenin kesinleşmesiyle beraber müvekkili davacının TTK m.596/1 hükmü gereğince genel kurul onayı gerekmeksizin hisseye bağlı oy ve toplantıya katılma hakkı dahil tüm hak ve borçları iktisap ettiğini, ...' ın hisselerinin cebri icra yoluyla satılmasına rağmen toplantıya katılma ve oy kullanma hakkının olduğuna dair istinaf iddialarının hukuki dayanaktan yoksun olduğunu savunarak istinaf başvurusunun reddini talep etmiştir.
 

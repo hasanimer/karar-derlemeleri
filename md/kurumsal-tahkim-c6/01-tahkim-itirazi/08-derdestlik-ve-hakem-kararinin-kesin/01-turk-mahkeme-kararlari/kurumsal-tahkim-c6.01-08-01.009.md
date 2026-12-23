@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2019/99 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/477492500)
+
 Davacı vekili, müvekkili ile davalı şirket arasında akdedilen taşıma sözleşmesinde tahkim kaydının bulunduğunu, taraflar arasında çıkan uyuşmazlığın çözümü için hakem heyeti tayin edildiğini, ilk hakem heyetine süresi içinde dava dilekçesi sunulmadığı için hakem kurulunun tahkim yargılamasının sona ermesine dair 04.02.2015 tarihinde verilen kararın iptali için açılan iptal davası sonucunda ... 14.Asliye Ticaret Mahkemesinin 2015/514E-2015/441 K. Sayılı ilamı ile hakem kararının iptal edildiğini, kararın Yargıtay 11.Hukuk Dairesinin ......2016 tarih ve 2016/11499E-2016/8373K sayılı ilamı ile sair temyiz itirazları reddedilerek yargılama gideri yönünden bozulduğunu, bu iptal davasının derdest olduğunu, bu arada davalı ...
 
 …
@@ -41,6 +43,8 @@ SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin bütün tem
 
 ## Yargıtay 11. HD 2018/8099 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/465588700)
+
 Davalı, dava dilekçesi ve dava konusu hakem heyeti kararı kendisine tebliğ edilmediğinden herhangi bir savunmada bulunamamıştır.
 
 …
@@ -56,6 +60,8 @@ Somut olayda, davacı tarafça, STK’na yapılan 15.11.2016 tarih ve 2016/34507
 SONUÇ: Yukarıda (1) no’lu bentteki gerekçelerle, davacı vekilinin temyiz talebinin kabulü ile, yerel mahkeme hükmünün tüm sonuçlarıyla ortadan kaldırılarak, mahkeme hükmünün re’sen BOZULMASINA …
 
 ## Yargıtay 11. HD 2018/5726 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/450535800)
 
 Davacı vekili, müvekkili şirketin, ... 17. Asliye Ticaret Mahkemesinin 2016/306 Esas sayılı dosyasında, ... ... Nak. Tur. ve ... Tic. Ltd. Şti.’den alacaklı olduğu iddiası ile yurt...ında verilen hakem kararının tanınması ve tenfiz edilmesi amacıyla dava açtığını, yargılama aşamasında şirketin sicilden terkin edildiğinin görüldüğünü, ... 17. Asliye Ticaret Mahkemesi’nin 2016/306 Esas sayılı dosyası nezdinde şirketin davalı sıfatının devam edebilmesi için işbu şirketin ihyası konulu davanın açılması için kendilerine süre verildiğini, ihyası talep edilen şirkete karşı ... İcra Müdürlüğünün 2014/760 Esas dosyası tahtında 20/08/2014 tarihinde taşınır rehninin paraya çevrilmesi yoluyla icra takibi başlatıldığını ve takipte ödeme emrinin borçlu şirkete, …
 
@@ -75,6 +81,8 @@ SONUÇ: Yukarda açıklanan nedenlerle, davalı yan vekilinin temyiz isteminin r
 
 ## Yargıtay 17. HD 2018/4895 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/429711300)
+
 Davacılar vekili, müvekkillerinin desteğinin, davalılardan ... Tic. Ltd. Şti.'nin işlettiği, sürücü davalı ... sevk ve idaresinde bulunan, diğer davalıya trafik sigortalı römorkun çarpması sonucu hayatını kaybettiğini açıklayıp 22.000,00 TL maddi tazminat ile toplam 50.000,00 TL manevi tazminatın tahsiline karar verilmesini talep ve dava etmiştir.
 
 Davalı ... ve .... Tic. Ltd. Şirketi vekili, müvekkillerinin herhangi bir kusurunun olmadığını; davacı tarafça talep edilen maddi ve manevi tazminat bedelinin fahiş olduğunu ileri sürerek davanın reddine karar verilmesini talep etmiştir.
@@ -88,6 +96,8 @@ Somut olayda, davacı tarafça bu davadan önce davalıların sürücüsü ve i�
 SONUÇ:Yukarıda (1) nolu bentte açıklanan nedenlerle davacılar vekilinin sair temyiz itirazlarının reddine, (2) nolu bentte açıklanan nedenlerle davacılar vekilinin, (3) nolu bentte açıklanan nedenlerle ...Güb. Müt. Nak. Malz. San. Tic. Ltd. Şti. ve ... vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 11. HD 2018/1886 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/467964100)
 
 Davacı vekili, müvekkiline ait biçerdöverin devrilip hasara uğradığını, kullanılamaz duruma geldiğini, davalı ... şirketine ... Risk Sigortası yaptırdığını, davalı şirketin hasarı ödemeyi red ettiğini, kazanın gerçekleştiği yerin müstakil bir tarla olduğunu, KTK m....'de sayılan yerlerden olmadığını, kaza anından hemen sonra çekilen fotoğraflarda da kazanın karayolunda değil, tarlada gerçekleştiğinin belli olduğunu, araç sürücüsünün kusurunun olmadığını iddia ederek hasar bedelinden şimdilik 1.000,00 TL'nin temerrüt tarihinden işletilecek faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
 
@@ -103,6 +113,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davalı vekilinin temyiz itirazların�
 
 ## Yargıtay 17. HD 2017/8591 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/390296500)
+
 Davacı vekili dava dilekçesinde; müvekkili adına kayıtlı ... plaka sayılı 2012 Model ... Linea modelli aracını Motorlu Kara Taşıtları Birleşik Kasko Sigortası Poliçesi Kapsamında 02/02/2012 tarihinde davalı şirkete tanzim ettirdiğini, 27/05/2012 tarihli trafik kazası neticesinde müvekkilinin aracında meydana gelen hasar nedeniyle aracı ... Ltd. Şti tarafından tüm hasarlarının onarıldığını, aracın tamiratı sonucu oluşan tamirat bedelinin ödenmesi için fatura düzenlenip müvekkili şirkete gönderildiğini, müvekkilinin ise bahse konu faturayı davalı şirkete gönderdiğini, davalı şirket ile yapılan görüşmede sürücünün alkollü olması nedeni ile ödeme yapılamayacağını bildirdiklerini, aracın tamirini yapan ... Ltd. Şti.'nin müvekkili aleyhine ... Asliye Hukuk Mahkemesinde dava açtıklarını sonucunda 18.000,00 TL bedel ödendiğini, davalı ... Türk ... A.ş hakkında ... 2....
 Müdürlüğünün 2015/5098 Esas sayılı dosyası ile takip başlattıklarını, söz konusu takibe itiraz edilmesi üzerine takibin durduğunu, itirazın iptali ile ... takibinin devamına, itirazın haksız olduğu ve kötüniyetli olduğunu, bu sebeple %20'den aşağı olmamak üzere ... inkar tazminatına mahkum edilmesine ve yargılama giderleri ile vekalet ücretinin davalı tarafa yükletilmesine karar verilmesini talep ve dava etmiştir.
 
@@ -116,6 +128,8 @@ Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayan�
 
 ## Yargıtay 15. HD 2017/2240 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/359793400)
+
 Dava, hakem kararının iptâli istemine ilişkin olup, mahkemece davanın reddine dair verilen karar, davacı vekili tarafından temyiz edilmiştir.
 
 Davacı ... ...Şti. aleyhine açılan temyize konu eldeki davada, hakem heyeti tarafından verilen 19.01.2016 tarihli davanın kısmen kabulüne ilişkin kararın iptâline karar verilmesi istenilmiştir. Dairemizin 08.12.2016 tarihli geri çevirme kararı ilk dosyaya kazandırılan İstanbul 2. Asliye Ticaret Mahkemesi'nin 2016/233 Esas sayılı dosyasının incelenmesinde ise, davacı Tebo Teknolojik .... davalı gösterilerek 19.01.2016 tarihli aynı hakem heyeti kararının iptâli için dava açıldığı ve davanın halen derdest olduğu anlaşılmaktadır.
@@ -127,6 +141,8 @@ Davacı ... ...Şti. aleyhine açılan temyize konu eldeki davada, hakem heyeti 
 SONUÇ: Yukarıda açıklanan nedenlerle kararın BOZULMASINA …
 
 ## Yargıtay 23. HD 2017/1524 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/353748200)
 
 Davacı vekili, taraflar arasında akdedilen 17.04.2009 tarihli arsa payı karşılığı inşaat sözleşmesinin haklı nedenle feshedildiğinin tespiti ile fazla hakediş tutarı olan 3.750.977,00 TL alacağın tahsili amacıyla müvekkili aleyhine hakem heyeti nezdinde dava ikame edildiğini, taraflar arasında imzalanan arsa payı karşılığı inşaat sözleşmesinde yer alan tahkim şartının geçersiz olduğunu,... Asliye Ticaret Mahkemesi'nin 2013/854 Esas sayılı davasında verilen tahkim şartının geçerli ve yetkili olduğuna ilişkin kararının hukuka aykırı olduğunu, uyuşmazlık konusu olan aktin feshinin, taraf iradelerinin birleşmemesi nedeniyle tahkime elverişli olmadığını, hakem heyetinin talep dışında karar vermek suretiyle yetkisini de açtığını ileri sürerek, hakem heyetinin 25.11.2014 tarihli kararının iptaline karar verilmesini talep ve dava etmiştir.
 
@@ -142,6 +158,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin tüm temyiz itirazla
 
 ## Yargıtay 11. HD 2016/281 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/159271100)
+
 Davacı vekili, müvekkili ile dava arasında makine kırılma poliçesi tanzim edildiğini, davalı firmasının üretici, diğer davalının ise makinenin tamirini üstlendiğini, dava konusu vincin tamir sırasında hasar gördüğünü, tespit raporu ile vinçte imalat hatası bulunduğunun da belirlendiğini, sigortalının zararının karşılandığını, davalıların sorumlu olduğunu ileri sürerek, 1.013.393,48 USD tazminatın tahsilini talep ve dava etmiştir.
 
 Davalılar vekilleri, davanın daha önceden tahkimde karara bağlandığını, kesin hüküm bulunduğunu savunarak, davanın reddini istemişlerdir.
@@ -153,6 +171,8 @@ Mahkemece, davalı üretici ile sigortalı arasındaki sözleşmede tahkim şart
 SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davacı vekilinin karar düzeltme isteminin kabulü ile Dairemizin 09.10.2014 gün ve 2013/10562-2014/-15247 sayılı bozma kararına bir bent eklenerek kararın bu nedenle davalı yönünden de BOZULMASINA …
 
 ## Yargıtay 11. HD 2014/15247 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/101963100)
 
 Davacı vekili, müvekkili ile dava dışı G.L.İşl. AŞ. arasında makine kırılma poliçesi tanzim edildiğini, davalı L.firmasının üretici, diğer davalının ise makinenin tamirini üstlendiğini, dava konusu vincin tamir sırasında hasar gördüğünü, tespit raporu ile vinçte imalat hatası bulunduğunun da belirlendiğini, sigortalının zararının karşılandığını, davalıların sorumlu olduğunu ileri sürerek, 1.013.393,48 USD tazminatın tahsilini talep ve dava etmiştir.
 
@@ -170,6 +190,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davalı L.-W.yön�
 
 ## Yargıtay 13. HD 2014/409 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/102613700)
+
 Davacı Sosyal Güvenlik Kurumu tarafından açılan asıl davada davacı, Emekli Sandığına ait 6 otelin yenilenmesi ya da yıkılarak yeniden inşa ve dekore edilmesi işlerinin yapımında danışmanlık ve proje hizmetlerinin sağlanması için taraflar arasında 15.1.2002 tarihli bir sözleşmenin imzalandığını, sözleşme kapsamında olan stad otelinin yenileme ve onarım işleri ile ilgili olarak davalılar tarafından gerekli özenin gösterilmemesi nedeniyle 12.460.591,12 YTL tutarındaki standart üstü harcamanın faizi ile birlikte tahsili için Hakem Heyetine başvurduklarını, taleplerinin kısmen kabulüne karar verildiğini, Hakem Heyetince, stad oteline ilişkin maliyet hesabında 3 ve 4 yıldız üzerinden yapılan yatak başı ortalama maliyet 2013/19689 2014/409 hesabının esas alındığını, oysa ki maliyet hesabının 3 yıldızlı otel verilerine göre yapılması gerektiğini ileri sürerek, 29.5.2010 tarihli Hakeme Heyeti Kararının bu yönden kısmen iptaline karar verilmesini istemiştir.
 
 Davalılar, davanın reddini dilemişler, açmış oldukları ve iş bu dava ile birleşen Ankara 22. Asliye Hukuk Mahkemesine ait 2011/261 esas sayılı ve Ankara 24. Asliye Hukuk Mahkemesine ait 2011/238 esas sayılı dava dosyalarında ise; Hakem Heyetince tarafların eşitliği ilkesinin gözetilmediğini, Hakem Heyeti Başkanının yetkilerini aştığını, aynı taraflar arasında daha önce görülen ayrı bir tahkim davasında, …
@@ -186,12 +208,16 @@ SONUÇ : 1. Bentte açıklanan nedenlerle temyiz edilen hükmün BOZULMASINA …
 
 ## Yargıtay 15. HD 2013/3184 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/258362200)
+
 Somut olayda; uygulanması gereken 1086 Sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 532. maddesindeki düzenlemeye göre hakemler, kararlarını yetkili ve görevli mahkeme kalemine verirler. Hakem kararı mahkeme kalemince, evrak mahzeninde saklanır ve isteyen tarafa bir sureti verilir. Hakem kararı kendisine verilen mahkeme, hakem kararının kendisine verildiğini ve kararın neden ibaret olduğunu iki tarafa yazılı olarak tebliğ eder. Karar, iki taraf hakkında ancak bu tebliğ tarihinde mevcut sayılır. Temyiz süresi de tebliğ tarihinden itibaren başlar. Aynı Kanun'un 536. maddesi gereğince, hakem kararları, temyiz süresi geçince mahkeme başkanı veya hakim tarafından tasdik edilir. Temyiz edilmeksizin kesinleşen bu kararların tasdiki, yalnızca kararın kesinleştiğini tespit eden bir şerh niteliğinde olmayıp; aynı zamanda hakem kararının usule, şekle ve kamu düzenine uygunluğunu tespit eden ve bu karara kesin hüküm ve icra edilebilir olma niteliğini veren yargısal bir karardır. Hakem veya hakem kurulu kararının tebliği üzerine taraflarca ya da taraflardan biri tarafından temyiz edilmiş olması durumunda ise; kararın onaylanmasına gerek kalmaz.
 Bu durumda, hakem kurulu kararı ve bağlı dosyasının temyiz incelemesi için Yargıtay'a gönderilmesi gerekir.
 
 Yukarıda açıklanan yasal nedenle, hakem kararının saklanmasında ve taraflara tebliğinde görevli ve yetkili ... 47. Asliye Ticaret Mahkemesi'dir. O halde, ... 40. Asliye Ticaret Mahkemesi'nin 2012/43 Esas sayılı dosyasının kaydını kapatarak, gereğinin yapılması için dosyanın 47. Asliye Ticaret Mahkemesi'ne gönderilmesi ve bu mahkemece de hakem kurulu kararı ve tavzihe ilişkin kararı ile tüm dosyası kapsamı ile birlikte temyiz incelemesi yapılmak üzere Dairemize gönderilmesi gerekmektedir.
 
 ## Yargıtay 11. HD 2012/19940 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/616367600)
 
 Davacı vekili hakem heyetine vermiş olduğu dava dilekçesinde, taraflar arasında imzalanan İşletme Lisansı Anlaşması uyarınca müvekkiline Agora Alışveriş Merkezi Balçova/İzmir adresinde Burger Kıng sistemi kapsamında fast-food hamburger restoranı işletme lisansı verildiğini, anlaşmanın 20 (3) maddesi uyarınca anlaşmadan ortaya çıkacak bütün uyuşmazlıkların İTO Tahkim Kuralları uyarınca, bu kurallar uyarınca atanacak bir veya daha çok hakem tarafından çözümleneceğini, taraflar arasındaki anlaşmanın davalı tarafından haksız olarak feshi nedeniyle müvekkilinin çok büyük zararlara uğradığını ileri sürerek fazlaya ilişkin hakları saklı kalmak kaydıyla 9.000.000,00 TL tazminatın davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
 
@@ -204,6 +230,8 @@ Sigorta Tahkim Komisyonu'nca toplanan delillere ve uyulan bozma ilamına göre, 
 SONUÇ: Yukarıda açıklanan nedenlerden dolayı davacı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hakem kararının ONANMASINA …
 
 ## Yargıtay 19. HD 2010/8882 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/818742100)
 
 Davacı vekili, davalıya gönderilen mal avanslarının teminatı olarak iki adet ipotek tesis edildiğini, davalının taahhüt ettiği malları müvekkiline göndermediğini, ... 5.İcra Müdürlüğünün 2003/6029 E, ve 2003/6030 Es sayılı dosyalarından ipoteğin paraya çevrilmesi yoluyla icra takibi yapıldığını, vaki itiraz üzerine takibin durduğunu belirterek takip dosyalarında belirtilen toplam 2.300.000.TL alacağın tahsilini talep etmiştir.
 
@@ -219,6 +247,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davalı vekilinin temyiz isteminin kabu
 
 ## Yargıtay 11. HD 2010/1571 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1009338000)
+
 Davacı vekili hakem heyetine vermiş olduğu dava dilekçesinde, taraflar arasında imzalanan İşletme Lisansı Anlaşması uyarınca müvekkiline Agora Alışveriş Merkezi Balçova/İzmir adresinde Burger Kıng sistemi kapsamında fast-food hamburger restoranı işletme lisansı verdiğini, anlaşmanın 20 (3) maddesi uyarınca anlaşmadan ortaya çıkacak bütün uyuşmazlıkların İTO Tahkim Kuralları uyarınca, bu kurallar uyarınca atanacak bir veya daha çok hakem tarafından çözümleneceğini, taraflar arasında anlaşmanın davalı tarafından haksız olarak feshi nedeniyle müvekkilinin çok büyük zararlara uğradığını ileri sürerek fazlaya ilişkin hakları saklı kalmak kaydıyla 9.000.000,00 YTL tazminatın davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, taraflar arasındaki sözleşmenin 15. maddesinin 8. bendinde "Lisans alanın hisse devri veya ihracı ve bu hisselere bağlı haklardaki değişiklikler, Lisans Verenin ön yazılı onayına tabidir." denilmek suretiyle hisse devirlerinin müvekkilinin onayına tabi tutulmasına rağmen, davacı şirket ortakları arasındaki hisse oranı değiştiğinden sözleşmenin 15 ve 23. maddelerine uygun olarak haklı nedenlerle feshedildiğini, davacı şirket ortaklık yapısının ... ve ... arasında % 50'şer iken ...'nun hakkındaki icra takipleri nedeniyle % 49 payını diğer ortağa devrettiğini, ...'nun şirkette kalan % 1'lik hissesi üzerine haciz kararı işlendiğini, sözleşmenin 16. maddesinin 1. fıkrasının (i) bendinde lisans alan aleyhine icra takibine geçilmesinin sözleşmenin haklı nedenle feshi nedeni sayıldığını, kabul anlamına gelmemek kaydıyla istenen tazminatın da fahiş olduğunu belirterek davanın reddini istemiştir.
@@ -231,6 +261,8 @@ Yargıtay'dan bozularak gelen bu davanın Yargıtay tarafından HUMK'nun kuralla
 SONUÇ: Yukarıda açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile 17.12.2008 tarihli hakem kararının BOZULMASINA …
 
 ## Yargıtay 20. HD 2006/10790 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/901271300)
 
 Hükmüne uyulan Yargıtay 20. Hukuk Dairesinin 17.03.2005 gün 2005/2067-2922 sayılı bozma kararında özetle: "Mahkemece çekişmeli taşınmazın öncesi ve eylemli durumu itibariyle orman sayılan yerlerden olduğu, 1969 orman kadastrosunda orman sınırları dışında bıraklıdığı, ... Asliye Hukuk Mahkemesinin hakem sıfatıyla verdiği 17.12.1984 gün 1983/337-323 sayılı kararı ile B=348574.92 m2 orman olarak sınırlandırıldığı, A=118.044,28 m2 orman sınırları dışında bırakıldığı gerekçesi ile hakem kararına itibar edilerek karar verilmiştir. Hakem kararı Feslek Serisi ormanlarının sınırlarını belirlemeye yönelik olup, çekişmeli taşınmazın bulunduğu ... Köyü, idari sınırları içindeki tüm ormanların sınırlardırılmasına ilişkin değildir. Diğer taraftan taşınmazın ... Belediyesi ile ilgisi olmadığı Orman Yönetiminin ... Belediyesi aleyhine açtığı dava sonunda verilip kesinleştirilen hakem kararı davanın tarafları ve üçüncü kişiler yönündün kesin hüküm oluşturmadığı gibi 3533 Sayılı Yasanın 4. ve 6. maddeleri gereği tespit niteliğinde karar verilebileceği; bu nedenlerle, davanın kabulüne, tamamının orman niteliği ile Hazine adına tesciline karar verilmesi" gereğine değinilmiştir.
 Mahkemece, bozma kararına uyulduktan sonra davanın kabulüne ve dava konusu ... köyü 112 ada 139 parselin orman niteliği ile Hazine adına tapuya tesciline karar verilmiş, hüküm davacı Hazine tarafından temyiz edilmiştir.

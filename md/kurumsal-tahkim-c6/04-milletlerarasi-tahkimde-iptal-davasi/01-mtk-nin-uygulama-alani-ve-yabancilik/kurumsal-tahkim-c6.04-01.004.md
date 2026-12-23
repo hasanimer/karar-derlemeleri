@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 19. HD 2020/253 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/582708500)
+
 Davacı vekili, davacı ile davalı arasında mercimek alım satımına ilişkin sözleşme imzalandığını, bu sözleşmeden doğan uyuşmazlık nedeniyle İngiltere’de yerleşik Hububat ve Yem Ticaret Birliği nezdinde tahkim yoluna gidildiğini, tahkim kararı ile davalının davacıya 525.658,48 ABD doları asıl alacak, bu asıl alacağa 28 Ocak 2011 tarihinden itibaren fiili ödeme gününe kadar her üç ayda bir bileşik olarak hesap edilecek yıllık % 4 faiz ve 10.592,00 İngiliz Sterlini yargılama gideri ödemesine karar verildiğini, davalıya söz konusu hakem kararına konu borcu ödemesinin bildirilmesine karşılık davalı tarafından borcun ödenmediğini ileri sürerek, söz konusu kesinleşmiş hakem kararının tanıma ve tenfizine karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, davanın nisbi harca tabi olduğunu, MÖHUK’un 53. maddesi gereği, yabancı hakem kararının aslı ibraz edilmediği gibi ilamın kesinleştiğini gösteren o ülke mercilerince usulen onanmış tercümesinin de bulunmadığını, tarafların tahkim yolunu seçebilmeleri için MÖHUK’un 62/a maddesi uyarınca tahkim sözleşmesi yapmaları gerektiği, taraflar arasında tahkim sözleşmesi bulunmadığını, sözleşme olduğu iddia edilen belge tarihi olan 27.10.2010 tarihi itibariyle uygulanması gereken HUMK’un 517. maddesi gereğince tahkim sözleşmesinin yazılı olarak yapılmasının zorunlu olduğunu, fotokopisi sunulan ve sözleşme olduğu iddia edilen belgede davalıyı ilzam eden imza bulunmadığını, MÖHUK 62/1-ç maddesine göre davalının hakem önünde usulüne uygun temsil edilmediğini, belirterek davanın reddini istemiştir.
@@ -42,6 +44,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 15. HD 2019/3640 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/564002500)
+
 Tahkim yargılamasına konu uyuşmazlıkta 4686 sayılı Kanun'un 2. maddesi gereğince yabancılık unsuru söz konusu olup, aynı yasanın 1/2. maddesi gereğince, Milletlerarası Tahkim Kanunu uygulanacaktır. Taraflar arasındaki sözleşmenin 17.2 maddesinde, Türk maddi hukukunun uygulanması, 17.3 maddesinde de doğacak ihtilâfların ... Ticaret Odası Tahkim Uzlaşma Hakem Bilirkişilik Yönetmeliği uyarınca kurulacak hakem kurulu tarafından çözümleneceği kararlaştırılmıştır.
 
 MTK’ya göre yapılan tahkim yargılamasında verilen kararlara karşı iptâl davası açılabilcektir. MTK’nın 15. maddesinde iptâl nedenleri tek tek sayılmıştır. Birinci bölümde yer alan iptâl sebepleri; tarafların ileri sürüp ispat edecekleri sebepler, ikinci bölümde ise; iptâl davasına bakacak mahkemenin de resen dikkate alacağı sebepler yer almaktadır. Uyuşmazlığın tahkime elverişli olmaması ve kamu düzenini aykırılık resen dikkate alınabilecek sınırlı iki sebeptir.
@@ -51,6 +55,8 @@ MTK’ya göre yapılan tahkim yargılamasında verilen kararlara karşı iptâl
 SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davacının tüm temyiz itirazlarının reddine, 2. bent uyarınca davalının temyiz itirazlarının kabulü ile hükmün davalı yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2019/1333 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/479706500)
 
 Davacı, davalı kulüp ile aralarında 2014/2015 basketbol sezonu için yaptıkları sözleşmeye göre, muaccel hale gelen 10.08.2014 tarihinden 10.05.2015 tarihine kadar vadelendirilmiş toplam 264.000,00 TL ücret alacağının, keşide edilen ihtarnameye rağmen, davalı kulüp tarafından ödenmediğini ileri sürerek; fazlaya dair haklar saklı tutulmak suretiyle 10.000,00 TL'nin tahsiline karar verilmesini istemiştir.
 
@@ -66,6 +72,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, temyiz olunan hükmün BOZULMASINA …
 
 ## Yargıtay 15. HD 2018/119 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/403812800)
+
 Davalı vekili; sözleşmenin 30. maddesi gereğince tahkim hususunun belirsiz hale geldiğini ve sulh yolu ile çözülmesi gerektiğini belirterek davanın reddini savunmuştur. mahkemece Bölge Adliye Mahkemesi'nin görevli olduğundan bahisle görevsizlik kararı verilmiş,verilen karar, davalı vekili tarafından yasal süresi içerisinde temyiz edilmiştir.
 
 Mahkemece, hakem kararın iptâli talebiyle açılan davada asliye ticaret mahkemesinin değil Bölge Adliye (İstinaf) Mahkemesi'nin görevli olduğundan bahisle dava dilekçesinin görev yönünden reddine karar verilmiştir. Uyuşmazlık hakem seçimi talebiyle açılan davada asliye ticaret mahkemesinin mi, Bölge Adliye (İstinaf) Mahkemesi'nin mi görevli olduğu noktasında toplanmaktadır.
@@ -76,9 +84,13 @@ Bu durumda 5235 sayılı Kanun 5. madde değişikliğinden önceki düzenlemeler
 
 ## Yargıtay 20. HD 2017/7167 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/369785000)
+
 Somut olayda açıkça, yabancı hakem kararının usulüne uygun olarak verilip kesinleştiği gerekçesiyle tenfizi istenmiştir. Dolayısıyla HMK'nın 407 ve devamı maddelerinden kaynaklanan "tahkim" usulüne ilişkin bir talep söz konusu olmadığı gibi HMK'nın 407. maddesi açıkça "Bu kısımda yer alan hükümler, 21/6/2001 tarihli ve 4686 sayılı Milletlerarası Tahkim Kanununun tanımladığı anlamda yabancılık unsuru içermeyen ve tahkim yerinin Türkiye olarak belirlendiği uyuşmazlıklar hakkında uygulanır." denilmek suretiyle, yabancılık unsuru içermeyen ve tahkim yerinin Türkiye olarak belirlendiği uyuşmazlıklar, 6100 sayılı HMK kapsamındadır.
 
 ## Yargıtay 11. HD 2017/4895 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/371769800)
 
 Dava, iç tahkimde hakem heyetinin reddi istemine ilişkin olup, mahkemece, yazılı şekilde, bölge adliye mahkemesinin görevli olduğu gerekçesiyle dava dilekçesinin görev yönünden reddine karar verilmiştir. Mahkemece verilen kararda kanun yolu istinaf olarak gösterilmiş ve davacı vekilince karara karşı özelikle temyiz yoluna başvurulmuş ve mahkemece dosya temyiz incelemesi için Dairemize gönderilmiştir.
 
@@ -87,6 +99,8 @@ Dava, iç tahkimde hakem heyetinin reddi istemine ilişkin olup, mahkemece, yaz�
 Ancak, somut uyuşmazlıktaki talep, hakem kararının iptali istemine ilişkin olmayıp, sadece hakem heyetinin reddi istemine ilişkindir. Bu nedenle, hakem heyetinin reddine ilişkin talep sonucunda ilk derece mahkemelerince verilen kararların 6100 sayılı HMK’nın 361/1. ve 439/6. maddeleri uyarınca değerlendirilmesi mümkün olmadığından, bu kararlar için doğrudan temyiz yoluna başvurulamayacaktır.
 
 ## Yargıtay 13. HD 2017/3322 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/353631000)
 
 Davacı, davalı şirket ile davacı kurum arasında 10.03.2006 TARİHLİ imtiyaz sözleşmesi imzalandığını, bu sözleşmenin bazı maddelerinin uygulanması konusunda ortaya çıkan itilaf nedeniyle davalı şirket tarafından ... nezdinde Milletlerarası Tahkim Mahkemesinde 18632/GZ/MHM numaralı dava açıldığını, hakem kararına konu olan uyuşmazlığın Danıştay'da çözümlenmesi gerektiği, bu nedenle hakem kurulunun yetkisiz olduğunu, tahkime konu alacağın ...
 
@@ -106,6 +120,8 @@ SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle hükmün davacı yararı
 
 ## Yargıtay 11. HD 2017/260 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/318366300)
+
 Davacı vekili; müvekkili ...’in, davalı .... ile 20.08.2007 ve devam eden yıllar için süresiz distribütörlük anlaşması yaptığını, sözleşmeye rağmen, davalı şirket yetkilisinin 12 Mart 2012 tarihinde diğer davalı şirketlerle başka bir distribütörlük sözleşmesi imzaladığını, fazlaya dair hakları saklı kalmak şartıyla davalıların kendi aralarında yapmış olduğu sözleşmenin iptalini, yürürlüğünün durdurulmasını, ürün ithalinin durdurulmasını, haksız rekabetin menini, tek yetkili satıcının tespitini talep ve dava etmiştir.
 
 Davalılar vekili; 20/08/2007 tarihli distribütörlük sözleşmesinin 15.6 maddesine göre sözleşmeye ilişkin davalarda.../... ... Devletleri Mahkemeleri'nin yetkili olduğunun açıkca kararlaştırıldığını, 15. madde uyarınca uyuşmazlığın önce ...... Kurulu'na veya taraflar anlaşırlarsa ... ...'ne götürüleceğini, sonuç alınmaz ise veya hasarlar 500.000 USD’den fazla ise ... Yargısının yetkili olacağını savunarak davanın reddini talep etmiştir.
@@ -119,6 +135,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davacı ... vekilinin tüm temyiz itir
 …
 
 ## Yargıtay 13. HD 2016/22116 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/285679000)
 
 Davacı, davalı kulüp ile aralarında 27.01.2014 başlangıç, 31.05.2014 bitiş tarihli "Profosyonel Futbolcu Tip Sözleşmesi" ve bu sözleşmenin eki niteliğinde "Sözleşme" bulunduğunu, davalı kulüpte görev yaptığı dönem boyunca sözleşmeden doğan tüm yükümlülüklerini eksiksiz yerine getirdiğini, ancak davalı kulübün "ücret ödeme" yükümlülüğünü sözleşmede belirtildiği şekilde yerine getirimediğini ileri sürerek; asıl dava dosyasında 728.775,4 EURO paranın tahsiline, birleştirilen dava dosyasında ise 29.05.2014 tarih 2014/77 sayılı Yönetim Kurulu Kararı ile verilen 60.000 TL para cezasının haksız olduğunu beyanla iptaline karar verilmesini istemiştir.
 
@@ -135,6 +153,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, temyiz olunan kararın BOZULMASINA …
 
 ## Yargıtay 8. HD 2015/19388 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/131039700)
+
 Alacaklı tarafından borçlu aleyhine başlatılan ilamlı takipte borçlu vekili İcra Mahkemesi'ne başvurusunda; takibin dayanağı olan hakem kararının infaz edilebilmesi için 4686 sayılı Yasa'nın 15. maddesi hükmü gereğince Asliye Hukuk Mahkemesi'nden karar alınması gerektiğini, ayrıca ilgili hakem kararının iptali için İstanbul 24. Asliye Hukuk Mahkeme'sinin 2013/476 Esas sayılı dosyasında açtıkları davanın derdest olduğunu açıklayarak takibin iptaline karar verilmesini talep etmiştir.
 
 Mahkeme'ce, tahkim davasının tarihi itibari ile yürürlükte olan İstanbul Ticaret Odası Tahkim...Yönetmeliği 34.maddesi, HMK'nun 439/4.maddesi hükmü gereğince hakem kararına karşı iptal davası açılmasının kararın icrasını durdurmayacağı gerekçesiyle şikayetin reddine karar verilmiş, hüküm borçlu vekili tarafından temyiz edilmiştir.
@@ -148,6 +168,8 @@ O halde, 4686 sayılı Yasa'nın 15. maddesi hükmü gereğince takibe dayanak H
 SONUÇ: Borçlu vekilinin temyiz itirazlarının kabulü ile Mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve 6100 sayılı HMK'nun Geçici 3. maddesi yollamasıyla 1086 sayılı HUMK'nun 428. maddeleri uyarınca BOZULMASINA …
 
 ## Yargıtay 19. HD 2015/17519 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/194724200)
 
 Davacı vekili, müvekkili ile davalı şirket arasında imzalanan krom cevheri satım sözleşmesinden doğan edimlerin davalılarca ifa edilmemesi sebebiyle müvekkilinin zarara uğradığını, taraflar arasında imzalanan 16.07.2008 tarihli tahkim sözleşmesine göre uyuşmazlıkların....Uluslararası Ekonomik ve Ticaret Tahkim Komisyonunca çözümleneceğini ve tahkim kararının her iki taraf için bağlayıcı olduğunu ileri sürere... Uluslararası Ekonomik ve Ticaret Tahkim Komisyonu'nca verilen ve kesinleşen 19.02.2010 tarihli hakem kararının tenfizine karar verilmesini talep ve dava etmiştir.
 
@@ -163,6 +185,8 @@ SONUÇ : Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 23. HD 2015/7833 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/162202600)
+
 Davacı vekili, taraflar arasında imzalanan 17.09.2002 tarihli sözleşmenin 27. maddesinde taraflar arasındaki uyuşmazlıkların Hakem yolu ile çözüme ulaştırılacağının hükme bağlandığını, Hakem Kurulu tarafından anlaşmazlığın çözümünde HMK yerine, 4686 sayılı Milletlerarası Tahkim Kanunu hükümlerinin uygulandığını, ayrıca daha önce adli yargılama aşamasında yaptırılan bilirkişi incelemeleri ile yetinildiğini, bu bilirkişi raporlarına dayanılarak davanın esası hakkında karar verildiğini, hakem heyeti tarafından verilen 20.01.2014 tarihli nihai kararın HMK ve 4856 sayılı Milletlerarası Tahkim Kanunu hükümlerine aykırı olduğunu ileri sürerek, hakem kararının iptalini talep ve dava etmiştir.
 
 Davalılar vekili, ... ... .... .... yabancı sermayeli bir şirket olduğu, bu nedenle 4856 sayılı Milletlararası Tahkim Kanunu'nun uygulanmasının gerektiğini, 4856 sayılı Milletlerarası Tahkim Kanunu'nun 15. maddesinde iptal sebeplerinin tahdidî olarak sayıldığını, buna göre, usule aykırılık dışında esasa ilişkin itiraz ileri sürülemeyeceğini belirterek davanın reddini istemiştir.
@@ -175,11 +199,15 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin tüm temyiz itirazla
 
 ## Yargıtay 15. HD 2015/6354 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/138041200)
+
 Asıl ve karşı dava, 4686 sayılı Kanun kapsamında teşekkül etmiş bulunan hakem kurulu kararının iptâli istemine ilişkin olup; mahkemece asıl ve karşı davanın reddine dair verilen karar, davacı karşı davalı iş sahibi idare vekilince temyiz edilmiş, Dairemizden verilen 16.03.2015 tarih, 2015/375-1233 Esas ve Karar sayılı ilâmla bozulmasına karar verilmiştir. Davacı karşı davalı iş sahibi idare vekilince bu kez bozma kapsamı dışında kalan yönler bakımından bozma kararı verilmesi gerektiği gerekçesiyle karar düzeltme yoluna başvurulmuştur.
 
 4686 sayılı Milletlerarası Tahkim Kanunu'nun 15. maddesi uyarınca, iptal davası hakkında verilen kararlara karşı temyiz yoluna başvurulması mümkün olmakla birlikte, karar düzeltme yoluna başvurulmasının mümkün olmadığı ifade edilmiştir. Dairemiz bozma ilâmında maddi hata sonucu bozma ilâmına karşı karar düzeltme yoluna başvurulabileceği ifade edilmişse de, maddi hata müktesep hak kazandırmayacağı gibi Kanun'un vermemiş olduğu bir hakkın Dairece verilmesi de mümkün olmayacağından, davacı karşı davalı iş sahibi idare vekilinin karar düzeltme dilekçesinin reddine karar verilmesi gerekmiştir.
 
 ## Yargıtay 15. HD 2014/4607 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/289983300)
 
 Davalı süresinde verdiği cevap dilekçesinde, sözleşmelerdeki tahkim şartının geçerli olduğunu savunarak tahkim ilk itirazında bulunmuştur.
 
@@ -193,6 +221,8 @@ Yabancılık unsuru içermeyen ve tahkim yeri Türkiye olarak belirlenen uyuşma
 
 ## Yargıtay 15. HD 2014/4606 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/289949500)
+
 Davalı süresinde verdiği cevap dilekçesinde, sözleşmelerdeki tahkim şartının geçerli olduğunu savunarak tahkim ilk itirazında bulunmuştur.
 
 …
@@ -200,6 +230,8 @@ Davalı süresinde verdiği cevap dilekçesinde, sözleşmelerdeki tahkim şart�
 Yabancılık unsuru içermeyen ve tahkim yeri Türkiye olarak belirlenen uyuşmazlıklarda kural olarak HMK'nın tahkime ilişkin 407-444 arasındaki hükümleri uygulanır (HMK.m.407). Ancak 4686 sayılı Milletlerarası Tahkim Kanunu'na göre taraflar kendi iradeleri ile 4686 sayılı Kanun'un uygulama alanına girmeyen uyuşmazlıklara da bu kanun hükümlerinin uygulanmasını kararlaştırabilirler. Bu durumda yabancılık unsuru içermeyen ve tahkim yeri Türkiye olarak belirlenen uyuşmazlıklara da 4686 sayılı Milletlerarası Tahkim Kanunu hükümleri uygulanacaktır. Somut olayda, uyuşmazlık yabancılık unsuru içermemektedir. Tahkim yeri olarak da Bursa/Türkiye kararlaştırılmıştır. Bu haliyle uyuşmazlık 4686 sayılı Kanun kapsamı dışında kalmakta ise de, taraflarca uyuşmazlığın 4686 sayılı Milletlerarası Tahkim Kanunu hükümlerine göre çözümleneceği kararlaştırıldığından uyuşmazlığa bu kanun hükümlerinin uygulanması gerekir.
 
 ## Yargıtay 11. HD 2014/1599 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/361797400)
 
 Davacı vekili, müvekkili ile davalı şirket arasında görülen tahkim yargılaması neticesinde, hakem kurulu tarafnıdan 31/05/2013 tarihli hakem kararı düzenlendiğini, hakem kararının hüküm bölümünün 5. Maddesinde taraflardan her birinin giderini ödemek koşuluyla hakem kararının mahkemeye gönderilmesini isteyebileceğine karar verildiğini ileri sürerek 31/05/2013 tarihli hakem kararının ve hakem dosyasının muhafaza edilmesi talep ve dava etmiştir.
 
@@ -210,6 +242,8 @@ Mahkemece, tüm dosya kapsamı uyarınca davacının yabancı ülkede kurulu bir
 SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 11. HD 2014/300 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/345577100)
 
 Davacı vekili, davacının uluslararası nakliye faaliyeti yürüttüğünü ve 1.150 çuval pirinç yükünün transit olarak Hindistan'dan Dohuk/Irak'a taşınması işini üstlendiğini, Mersin Limanı'na gelen emtianın karayolu ile Irak'a taşınması gerektiğini, akdedilen sözleşmeye göre davalının emtiayı iki parçaya bölüp konteynerle gemiye yükleyerek Mersin'e taşıdığını, Mersin Limanı'nda liman görevlileri tarafından emtia boşaltılması sırasında konteynerlerden birinin üst kısmının delindiğini ve delikten suyun akarak emtianın 379 çuvallık kısmının tamamen ıslanarak tam olarak hasarlandığının belirlendiğini, hasarın 16.827,00 USD olduğunu ve bu bedelin davacı şirketten tahsil edildiğini, hasardan tamamen davalının kusurlu olduğunu, bedelin ödenmesi için davalı şirkete ihtarname gönderildiğini, ancak ödeme yapılmaması üzerine Mersin 4. İcra Müdürlüğü'nün 2011/4002 sayılı takip dosyasında icra takibi başlattıklarını, davalının itirazı üzerine takibin durduğunu, itirazın haksız ve kötü niyetli olduğunu iddia ederek, itirazın iptalini ve takibin devamını, davalı aleyhine alacağın %40'ından aşağı olmamak üzere tazminata hükmedilmesini talep ve dava etmiştir.
 

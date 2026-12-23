@@ -81,6 +81,8 @@ HMK'nın 353/1.b.1 maddesi uyarınca, davacı vekilinin istinaf başvurusunun es
 
 ## Kayseri BAM 6. HD 2026/701 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202540000)
+
 Davacı vekili dava dilekçesinde özetle; müvekkili ile davalı arasında ticari ilişki mevcut olduğunu, 10 Mart 2023 tarih ve ...-... numaralı sözleşme ile ticari ilişkilerinin yazılı olduğunu, söze konu sözleşme itibari ile müvekkilinin ödemeler yaptığını, davalı borçlunun ise müvekkiline mal teslimatı yaptığını, müvekkilinin son olarak yine bir ticari ilişki gereği davalıya 840.357,44 EUR ödeme yaptığını, ancak davalı tarafından Mayıs 2024 tarihinde yapılması gereken mal teslimatının yapılmadığını, davalı yanca mal teslimatı yapmamasının tedarik dar boğazından kaynaklandığını iddia edilerek teslimatı Haziran 2024’e ertelenmiş ise de, Haziran 2024’te de müvekkiline herhangi bir teslimat yapılmadığını, davalının, vekil ... ile yaptığı görüşmeler sonucunda tüm ihtar ve fesih bildirimlerinin taraflarına ulaştığı açıkça ikrar olunduğundan davalının kasıtlı ve kötü niyetli davranarak müvekkilini ağır mağduriyete uğrattığınin sabit hale geldiğini, bu noktada davalının sahibi olduğu ... şirketine huzurdaki davanın ihbar edilerek, davalı sıfatı ile dosyaya eklenmesini talep ederek, müvekkilinin yaşadığı maddi manevi zorluklar sebebiyle davalı aleyhine hem Almanya'da hem Türkiye'de yargıya
 başvurulduğunu, huzurdaki dava öncesinde Türkiye Kayseri Cumhuriyet Başsavcılığı 2025/18837 soruşturma numaralı dosya ile Almanya'da ise ...
 
@@ -97,6 +99,8 @@ Dosya üzerinden yapılan inceleme sonucunda; davacının dava dilekçesinde ile
 Kayseri 1.Asliye Ticaret Mahkemesi'nin istinafa konu edilen 22/12/2025 tarih ve 2025/456 E. - 2025/1142 K. sayılı nihai kararının usul ve esas yönünden hukuka uygun olduğu anlaşılmakla davacı vekilinin istinaf başvurusunun HMK'nın 353/1-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 16. HD 2026/469 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1201661000)
 
 Davalı vekili cevap dilekçesinde özetle; Taraflar arasındaki sözleşmede hangi şartların gerçekleşmesi halinde tahkim yoluna başvurulabileceği ve başvuru usulünün nasıl olacağı belirlendiğini, davanın bu şartlar gerçekleşmeden ikame edildiğini, davacının, tahkim itirazından zımnen feragat edildiği ve tahkim iradesinin kesin olmadığına ilişkin beyanlarını kabul etmediklerini savunarak tahkim itirazlarının kabulü ile davanın usulden reddine aksi halde davanın esastan da reddine karar verilmesini talep etmiştir.
 
@@ -117,6 +121,8 @@ Dosya kapsamı, mevcut delil durumu ve ileri sürülen istinaf sebepleri dikkate
 Davacı vekilinin istinaf talebinin HMK'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 15. HD 2026/367 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1201481500)
 
 Davacı vekili;
 Müvekkili şirketin alt işveren firma olup, tersane sektöründe faaliyet göstermekte olduğunu, davalı ile müvekkili firma arasında alt işveren-üst işveren ilişkisi tesis edilmiş olup, işbu alt işveren-üst işveren ilişkisine istinaden müvekkili firmanın davalı firma işyeri olan tersanede gemi bakım, onarım, montaj ve benzeri hizmetlerde çalışma gerçekleştirmekte olduğunu, ticari dava şartı kapsamında arabuluculuğa başvuru yapıldığını, ancak taraflar arasında anlaşma sağlanamamış olduğunu, müvekkili şirket ile davalı şirket arasında mevcut alt işveren-üst işveren ilişkisi kapsamında müvekkili firmanın davalı iş yerinde 2021-2022-2023 yıllarında gerçekleştirmiş olduğu çalışma karşılığında hak etmiş olduğu alacaklarının ödemesinini davalı şirket tarafından müvekkiline eksik yapılmış olduğunu, davalı şirketin hakediş bildirimlerinde, yapılan hizmet bedelinden, herhangi bir sözleşmeye veya hukuki düzenlemeye dayanmayan teminat ve kesinti temizlik adı altında iki ayrı kesinti kalemi bulunduğunu, bu kesintilerin, müvekkili şirketin fiilen yaptığı ve karşılığını hak ettiği hizmet bedelinden keyfi olarak düşülen ve ödenmeyen tutarları oluşturmakta olduğunu, hak edişlerin tespiti ve
@@ -155,6 +161,8 @@ Bu açıklama ve tespitlere göre dosya kapsamı değerlendirildiğinde; Tarafla
 BAKIRKÖY 2. ASLİYE TİCARET MAHKEMESİ'nin 23/09/2025 tarih, 2025/496 Esas, 2025/856 Karar sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 13. HD 2026/325 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194354300)
 
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ:İlk Derece Mahkemesi 08/12/2025 tarih ve 2025/700 Esas - 2025/855 Karar sayılı kararında;"...Somut olayda; taraflar arasında akdedilen sözleşmenin 11.1. Maddesinde uyuşmazlıkla ilgili öncelikle tahkim yoluna gidileceği ancak tahkimle çözüme ulaşılmadığı taktirde İstanbul mahkemelerinin yetkili olacağı belirtilmiştir.
 

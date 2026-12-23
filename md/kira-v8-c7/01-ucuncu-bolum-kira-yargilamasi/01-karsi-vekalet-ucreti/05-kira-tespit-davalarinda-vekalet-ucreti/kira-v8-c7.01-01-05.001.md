@@ -21,17 +21,25 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 3. HD 2018/6020 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/424004600)
+
 Avukatlık Asgari Ücret Tarifesinin 9. maddesine göre kira tespiti davalarında mahkemece tespit olunan kira bedeli farkının bir yıllık tutarı üzerinden tarifenin üçüncü kısmı gereğince hesaplanacak nispi vekâlet ücretine hükmedilir. Davaya konu taşınmazın tespit edilen brüt kira bedelinden, davalı tarafından ödenen yıllık brüt kira bedelinin çıkartılarak, aradaki yıllık fark üzerinden davacı yararına vekâlet ücreti takdir edilmesi gerekirken yazılı şekilde karar verilmesi de doğru görülmemiş, bozmayı gerektirmiştir.
 
 ## Yargıtay 3. HD 2017/16739 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/387350000)
 
 Davalının, lehine takdir edilen vekalet ücretine ilişkin hükme yönelik temyiz itirazlarına gelince; Avukatlık Asgari Ücret Tarifesinin 9. maddesine göre kira tespiti davalarında tespit olunan kira bedeli farkının bir yıllık tutarı üzerinden tarifenin üçüncü kısmı gereğince hesaplanacak miktarın tamamı, vekalet ücreti olarak hükmolunur. Halen ödenmekte olan aylık kira bedeli ile hüküm altına alınan miktar arasındaki farkın bir yıllık tutarı üzerinden davacı yararına, davada talep edilen aylık kira bedeli ile hüküm altına alınan aylık kira bedeli arasındaki farkın bir yıllık tutarı üzerinden de davalı yararına vekalet ücreti takdiri gerekir. Bu miktarlar, Tarifenin ikinci kısmının ikinci bölümünde davanın görüldüğü mahkemeye göre belirlenmiş bulunan ücretten az olamaz. Bu husus gözetilmeden davalı yönünden yazılı şekilde vekalet ücretine hükmedilmesi doğru değil ise de bu hususun düzeltilmesi yeniden yargılama yapılmasını gerektirmediğinden, hükmün 438/7 gereğince düzeltilerek onanmasına karar verilmesi gerekmiştir.
 
 ## Yargıtay 3. HD 2017/14816 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/391043100)
+
 Davalının yargılama gideri ve vekalet ücretine yönelik temyiz itirazlarının incelenmesinde;Avukatlık Asgari Ücret Tarifesinin 9. maddesine göre kira tespiti davalarında tespit olunan kira bedeli farkının bir yıllık tutarı üzerinden tarifenin üçüncü kısmı gereğince hesaplanacak miktarın tamamı, vekalet ücreti olarak hükmolunur. Halen ödenmekte olan aylık kira bedeli ile hüküm altına alınan miktar arasındaki farkın bir yıllık tutarı üzerinden davacı yararına, davada talep edilen aylık kira bedeli ile hüküm altına alınan aylık kira bedeli arasındaki farkın bir yıllık tutarı üzerinden de davalı yararına vekalet ücreti takdiri gerekir. Bu miktarlar, Tarifenin ikinci kısmının ikinci bölümünde davanın görüldüğü mahkemeye göre belirlenmiş bulunan ücretten az olamaz.
 
 ## Yargıtay 6. HD 2016/4429 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/225078700)
 
 … Avukatlık Asgari Ücret Tarifesinin 9.maddesinde "kira tespiti davalarında tespit olunan kira bedeli farkının bir yıllık tutarı üzerinden tarifenin üçüncü kısmı gereğince hesaplanacak miktarın tamamı vekalet ücreti olarak hükmolunur" düzenlemesi mevcuttur. Mahkemece yapılan yargılama ve alınan bilirkişi raporuna göre, dava konusu kiralanan için
 
@@ -41,9 +49,13 @@ Mahkemece aylık kira bedelinin net 8.586,00 TL olarak tespitine karar verilmiş
 
 ## Yargıtay 6. HD 2015/3870 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/148191200)
+
 492 sayılı Harçlar Kanunu’nun Yargı Harçları ile ilgili 1 sayılı tarifesinde nispi karar ve ilam harcının “Konusu belli bir değerle ilgili bulunan davalarda esas hakkında karar verilmesi halinde hüküm altına alınan anlaşmazlık konusu değer üzerinden” alınacağı belirtilmiştir. Kira tespiti davalarında tespite konu dönemde ödenen brüt kira parası ile tespiti istenen kira parasının brüt tutarı arasındaki fark anlaşmazlık konusu olup dava değerini oluşturur. Nispi karar harcının, uyuşmazlık konusu olup kabul edilen miktar üzerinden alınması gerekir. Avukatlık Asgari Ücret Tarifesinin 9. Maddesi gereğince tespit olunan kira bedeli farkının bir yıllık tutarı üzerinden davacı yararına reddedilen kısmın bir yıllık tutarı üzerinden ise davalı yararına vekalet ücreti hesaplanması gerekir.
 
 ## Yargıtay 3. HD 2013/1488 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/254415300)
 
 Yargıtay'ın yerleşik içtihatlarına göre vergi, stopaj gibi konular kira bedeli ile bağlantılı olmadığından brüt kira bedelinin belirlenmesi asıldır; mahkeme net kira bedeli belirlemesi yapamaz. Avukatlık Asgari Ücret Tarifesinin 9.maddesinde; "kira tespiti davalarında tespit olunan kira bedeli farkının 1 yıllık tutarı üzerinden tarifenin 3.kısmı gereğince hesaplanacak miktarın tamamı vekalet ücreti olarak hükmolunur" düzenlemesi yeralmaktadır. Davalı yararına hesaplanacak olan vekalet ücreti ise; anılan kural gereğince reddedilen kira bedelinin 1 yıllık tutarı üzerinden tarifenin 3.kısmı gereğince hesaplanmalıdır. Bu hesaplamalar yapılır iken de, kira bedelinin brüt olarak alınması gerekmektedir.
 

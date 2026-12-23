@@ -55,6 +55,8 @@ Gerek 818 sayılı yasa ve 6762 TTK sayılı ve Türkiye'nin de tarafı olduğu 
 
 ## İstanbul BAM 13. HD 2025/370 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1126363600)
+
 İlk derece Mahkemesinde yapılan inceleme sonucunda verilen karara karşı istinaf kanun yoluna başvurulmuş olmakla dava dosyası incelendi:
 
 …
@@ -79,6 +81,8 @@ tarihinde 20.000-Euro ödeme daha aldığını, 1147 ceket için 33.974,14-Euro 
 Davacı, 10.01.2017 tarihli e-postası ile malları kontrol ettiğini, mallarda fermuar ve baskı hatası gibi açık ayıplarının bulunduğunu tespit ettiğini bununla birlikte malların bu hali ile satılmasının ve müşteriye teslim edilmesinin mümkün olmadığını davalı ... şirketine bildirmekle birlikte, 13.01.2017 tarihli e-postası ile müşterileri ...... Şirketinin söz konusu ceketleri şikayet konusu ettiğini davalıya bildirmiştir. Bu halde, davacının teslim edilen malları muayene ederek, açık ayıp niteliğindeki ayıpları tespit ettiği, davalıya bildirdiği, ayıba istinaden kullanmak istediği seçimlik hakkını davalıya bildirmediği, bununla birlikte müşteriye söz konusu malları vermesinin mümkün olmadığını belirtmesine rağmen, ...... şirketine malları gönderdiği anlaşılmaktadır. Bu kapsamda; ayıp tespiti sonrasında söz konusu malları müşterisi ...... şirketine teslim eden davacının, malları bu haliyle kabul ettiği , malları kabul ederek müşterisine teslim etmesi sonrasında, malların müşterice kabul edilmemesi dolayısıyla ayıba dayanarak tazminat talep edemeyeceği değerlendirilmekle, davanın reddine karar verilmiştir.
 
 ## İzmir BAM 17. HD 2022/1145 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/784927300)
 
 Davacı vekili birleşen İzmir 4. ATM'nin 2016/876 Esas sayılı dosyasına sunduğu dava dilekçesinde; davacının davalı şirketten Hıg Glass Akrilik Yüzey Kaplama Malzemesi satın alınmak istendiğini ve yapılan anlaşma gereğince davalının numune örnekleri gönderdiğini, gönderilen numune örneklerinin onaylanması ile beraber toplamda üç konteyner mal sipariş edildiğini, taraflar arasındaki sözleşme uyarınca davacı tarafından ... Bankası Torbalı Şubesinin 1117Z00242 referans nolu akreditif açma talebinde bulunulduğunu, daha sonraki sipariş nedeniyle ...
 
@@ -115,6 +119,8 @@ Açıklanan nedenlerle TTK'nin 23.maddesine göre alıcı malı teslim aldıktan
 
 ## Yargıtay 11. HD 2020/5806 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/632436900)
+
 Davacı vekili, davacı ile davalı arasında teslimatı 2011 yılının Ocak ayında yapılmak üzere 1204 ton kar beyazı tuz alımı için anlaşıldığını, satıma konu tuzların hangi bileşenleri ihtiva edeceği hususunda uzlaşıldığını, mal bedeli olarak 110.000 Euro ödeme yapıldığını, satıma konu mallar incelettirildiğinde gerekli bileşenlerden E 536 "Anticake" maddesini %0,06 oranında içermesi gerekmesine rağmen bu oranın %0,01'in de altında olduğunun tespit edildiğini, bu hususun Nisan ve Mayıs 2011 tarihinde davalıya bildirildiğini ve Temmuz 2011'de de analiz sonuçlarının davalı firmaya gönderildiğini, bildirim anı itibariyle tüm malların satıldığını, 417 tonluk bir kısmın geri alındığını daha sonra şikayetler üzerine malların tamamının iade edildiğini, davacının depolarında iade alınan yaklaşık 1.000 ton tuz bulunduğunu tuzların ayıplı olması nedeniyle kullanılamadığını, taraflar arasındaki sözleşmenin feshedildiğini ileri sürerek, davacı şirketçe uğranılan 167.763,00 Euro zararın 110.000 Euro’sunun davacı şirket tarafından davalı firmaya ödendiği tarihten ve geri kalan 57.763 Euro’nun da ödendiği tarihten itibaren ticari faizi ile birlikte davacıya iadesine karar verilmesini talep ve dava
 etmiştir.
 
@@ -127,6 +133,8 @@ Davalı vekili, dava dilekçesinde ileri sürülen savları kabul etmediklerini,
 Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına ve özellikle Milletlerarası Mal Satımına İlişkin Sözleşmeler Hakkında Birleşmiş Milletler Antlaşması’nın 38.maddesinde de alıcıya şartların elverdiği ölçüde malları en kısa sürede muayene etmek ve ettirmek yükümlülüğü getirmiş olmasına ve 39.maddeye göre makul süre içinde satıcıya durumu bildirmemesi halinde sözleşmeye aykırılığa dayanma hakkını da kaybedecek olmasına göre, davacı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle muhakeme hukukuna ve maddi hukuka uygun bulunan hükmün ONANMASINA, dosyanın ilk derece mahkemesine gönderilmesine, kararın bir örneğinin Bölge Adliye Mahkemesine gönderilmesine, aşağıda yazılı bakiye 18,50 TL temyiz ilam harcının temyiz eden davacıdan alınmasına, 10.12.2020 tarihinde oybirliğiyle karar verildi.
 
 ## İstanbul BAM 14. HD 2022/379 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/749783000)
 
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; Davalı vekilinin istinaf başvurusunun HMK'nın 353/1.b.2 maddesi uyarınca kısmen kabulü ile ilk derece mahkemesinin istinafa konu kararının kaldırılmasına, davanın esası hakkında Dairemizce yeniden hüküm kurulmasına, bu doğrultuda;
 1-Davanın kabulü ile 64.250-Euro’nun 06.02.2012 tarihinden itibaren işleyecek 3095 sayılı Kanun'un 4/a maddesi uyarınca Devlet bankalarınca bir yıl vadeli Euro cinsi mevduata uygulanan en yüksek faizi ile birlikte, 14.750 Euro’nun ve 36.672,15 TL’nın ise faizsiz olarak davalı ...’den alınarak davacıya verilmesine; birlikte ifa kuralı gereğince sözleşme konusu V 10 model toz ve pelleti aynı kapsüle dozajlayan otomatik kapsül makinesinin davacıdan alınarak davalıya iadesine, edimlerin birlikte ifasına, 2-Harçlar Kanunu gereğince alınması gereken 15.240,79 TL harçtan, peşin alınan 2.272,00 TL başvurma harcı, 1.878,96 TL ıslah harcı olmak üzere toplam 4.150,96 TL harcın mahsubu ile bakiye 11.089,83 TL harcın davalı ...'den tahsili ile Hazineye gelir kaydına, 3-Karar tarihinde yürürlükte bulunan A.A.Ü.T gereğince taktir edilen 19.336,73 TL vekalet ücretinin davalı ...'den alınarak davacıya verilmesine, 4-Davacı tarafından yapılan 21,15 TL başvurma harcı, 2.272,00-TL peşin harç gideri, 1.878,96 TL ıslah harcı, 9.998,55 TL bilirkişi, tebligat ve müzekkere giderleri olmak üzere toplam 14.170,66 TL yargılama giderlerinin davalı ...'den alınarak davacıya verilmesine, 5-Davalı ...'ye izafeten

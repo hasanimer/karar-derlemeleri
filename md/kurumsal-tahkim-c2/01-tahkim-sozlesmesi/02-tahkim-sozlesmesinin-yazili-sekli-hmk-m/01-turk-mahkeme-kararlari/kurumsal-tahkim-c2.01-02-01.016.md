@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 12. HD 2020/184 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/569654100)
+
 İLK DERECE MAHKEMESİ KARARI : Mahkemece, ''2'' nolu davalı ...'nın tahkim itirazının incelendiğini, ''2'' nolu davalı ...'nın tahkim itirazının süresinde ve yerinde olduğu gerekçesiyle kabulü ile; HMK 116/2 maddesi gereğince bu davalıya yönelik davanın usulden reddine, davalı ... yönünden dosyanın tefriki ile mahkemede ayrı bir esasa alınmasına, yargılamaya bu esas üzerinden devam edilmesine karar verilmiştir.
 
 …
@@ -38,6 +40,8 @@ HÜKÜM : Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusu
 
 ## İstanbul BAM 5. HD 2019/917 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/499848600)
+
 Bununla birlikte asliye mahkemelerinden sayılan ticaret mahkemelerinin görev alanına 6545 sayılı Yasa ile değişik 5235 sayılı yasanın 5/4 maddesi ile ekleme yapılmıştır. İş bu 5/4.madde "12/1/2011 tarihli ve 6100 sayılı Hukuk Muhakemeleri yasanına ve 21/6/2001 tarihli ve 4686 sayılı Milletlerarası Tahkim yasasına göre yapılan tahkim yargılamasında; tahkim şartına ilişkin itirazlara, iptal davalarına, hakemlerin seçimi ve reddine yönelik davalar ile yabancı hakem kararlarının tanıma ve tenfizine yönelik davalara, ilişkin tüm yargılama safhaları, bir başkan ve iki üye ile toplanacak heyetçe yürütülür ve sonuçlandırılır..." hükmünü içermektedir.Böylelikle 5235 sayılı yasanın 5/4 maddesi ile MÖHUK 51 kapsamına göre görevli ve yetkili mahkemenin İstanbul Anadolu 9. Asliye Ticaret Mahkemesi olduğu anlaşıldığından, ilgili mahkemece yargılamaya devam edilmesi gerekirken, yazılı şekilde karar verildiğinden, davalı ... Sistemleri İnş.San. ve Tic.Ltd.Şti. Adına ...'nun istinaf itirazının kabulüne dair aşağıdaki şekilde karar verilmiştir.
 
 …
@@ -46,12 +50,16 @@ Bununla birlikte asliye mahkemelerinden sayılan ticaret mahkemelerinin görev a
 
 ## İstanbul BAM 13. HD 2019/748 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/500325700)
+
 DELİLLERİN DEĞERLENDİRİLMESİ: HMK'nın 355. maddesine göre istinaf incelemesi; istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak ve kamu düzenine aykırılık görüldüğü takdirde ise resen gözetilmek suretiyle yapılmıştır.Talep, doğalgaz alım satımına yönelik sözleşme hükümlerine aykırı fatura düzenlendiği iddiasıyla, sözleşme uyarınca verilen teminat mektuplarının nakde çevrilmesinin önlenmesi yönünde verilen ihtiyati tedbir kararına itiraza ilişkindir. İlk derece mahkemesince talep uygun görülerek kabul edilmiş, ancak itiraz üzerine yukarıda açıklanan gerekçelerle ihtiyati tedbir kararına itirazın reddine karar verilmiştir.
 Dosya kapsamında mevcut belgelerden, 11.12.2018 tarihli ihtiyati tedbir kararının yasal sürede uygulandığı, ihtiyati tedbir talep eden tarafın sözleşmenin 16.maddesi hükmüne dayanarak 21.12.2018 tarihinde ...’da tahkim davası açtığı, akabinde karşı tarafın 26.12.2018 tarihinde ihtiyati tedbir kararına itiraz ettiği anlaşılmaktadır.Bu durumda HMK 390. ve 414/5,422,426 maddeleri hükümleri dikkate alınarak ihtiyati tedbir kararına itirazın, tahkim davasında hakem kurulunca değerlendirilmesi için dosyanın ...’a gönderilmesi gerekirken, yazılı şekilde karar verilmesi doğru görülmemiş, açıklanan bu gerekçelerle ihtiyati tedbire itiraz eden vekilinin istinaf nedenleri incelenmeksizin ek kararın kaldırılmasına ve itiraz karara bağlanmak üzere tahkim kuruluna gönderilmesi yönünde karar verilmek üzere dosyanın mahkemesine gönderilmesi gerektiği kanaatine varılarak aşağıdaki hüküm kurulmuştur.
 
 HÜKÜM : Yukarıda açıklanan nedenlerle; 1-İstanbul Anadolu 7. Asliye Ticaret Mahkemesi'nin 07/02/2019 tarih ve 2018/9276 D.iş 2018/9276 Karar sayılı ek kararının HMK 353/1-a3 maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 14. HD 2018/129 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/393926900)
 
 Davalı vekili, çarterpartinin ve gerekse tahkim yargılamasının tarafı dava dışı ... olup, davanın tahkim yargılamasının tarafı olmayan şirket tarafından açıldığını, bu nedenle davacının aktif husumet ehliyetinin bulunmadığını, kabul anlamına gelmemek kaydıyla tahkim yargılamasına konu çarter partide tahkim şartına yer verilmiş ise de, sözleşmeyi paraflayan ... olup, bu kişinin müvekkili şirket adına tahkim sözleşmesini imza etmek konusunda özel yetkisinin bulunmadığını, bu bakımdan geçerli bir tahkim sözleşmesinden bahsedilemeyeceğini, kaldı ki garantör konumundaki müvekkili yönünden tahkim şartının bağlayıcılığının bulunmadığını, davanın maktu harç yatırılarak açıldığını, oysaki davanın nisbi harca tabi olduğunu, tenfize konu hakem kararının müvekkili şirkete tebliğ edilmediğini, savunma ve kanun yolu hakkının kısıtlandığını, geçerli olmayan tahkim sözleşmesi çerçevesinde ve yalnızca garantör sıfatı bulunan müvekkili şirket hakkında hakem kararının tenfizinin kamu düzenine aykırı olduğunu belirterek davanın reddine karar verilmesini istemiştir.
 

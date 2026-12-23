@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 17. HD 2018/1525 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/451523200)
+
 5235 Sayılı Adli Yargı İlk Derece Mahkemesi ile Bölge Adliye Mahkemelerinin Kuruluş Görev ve Yetkileri Hakkındaki Kanunun 25 ve geçici 2. maddeleri uyarınca tüm yurtta 20.07.2016 tarihinde göreve başlamıştır.5684 Sayılı Sigortacılık Kanunun “Sigortacılıkta Tahkim” başlıklı 12. maddesinin son cümlesinde “Temyize ilişkin usul ve esaslar hakkında Hukuk Usulü Muhakemeleri Kanunun uygulanır” düzenlemesi, 6100 Sayılı Hukuk Muhakemeleri Kanununun 447/2 maddesi “Mevzuatta yürürlükten kaldırılan 18/06/1927 tarihli ve 1086 sayılı Hukuk Usulü Muhakemeleri Kanununa yapılan yollamalar, Hukuk Muhakemeleri Kanununun bu hükümlerinin karşılığını oluşturan maddelerine yapılmış sayılır.” düzenlemesi ile sigortacılıkta tahkim ile ilgili kanun yolunda Hukuk Muhakemeleri Kanunun uygulanacağı anlaşılmaktadır.
 Ayrıca 6100 Sayılı Hukuk Muhakemeleri Kanununun 341/5. maddesinde diğer kanunlarda temyiz edilebileceği veya haklarında Yargıtay’a başvurulabileceği belirtilmiş olup da bölge adliye mahkemelerinin görev alanına giren dava ve işlere ilişkin nihai kararlarına karşı, bölge adliye mahkemelerine başvurulabileceği düzenlenmiştir.HMK.’nın 439/1 maddesinde hakem kararına karşı yalnızca iptal davası açılabileceği, iptal davasının ise tahkim yerindeki mahkemede açılabileceği, HMK’nın 410. maddesinde ise tahkim yargılamasında, mahkeme tarafından yapılacağı belirtilen işlerde görevli ve yetkili mahkemenin tahkim yeri bölge adliye mahkemesi olduğu düzenlenmiştir.
 HMK.’nın 361. maddesinde bölge adliye mahkemesi hukuk dairelerinden verilen temyizi kabil nihai kararlar ile hakem kararlarının iptali talebi üzerine verilen kararlara karşı tebliğ tarihinden itibaren bir ay içinde temyiz yoluna başvurulabileceği düzenlenmiştir.Ayrıca 28 Haziran 2014 tarihinde yürürlüğe giren 6545 Sayılı Kanunun 45. maddesi ile 5235 Sayılı Adli Yargı İlk Derece Mahkemesi ile Bölge Adliye Mahkemelerinin Kuruluş Görev ve Yetkileri Hakkındaki Kanunun 5. maddesinin 2. fıkrası değiştirilerek 12/01/2011 tarihli ve 6100 sayılı Hukuk Muhakemeleri Kanununa ve 21/6/2001 tarihli ve 4686 sayılı Milletlerarası Tahkim Kanununa göre yapılan tahkim yargılamasında; tahkim şartına ilişkin itirazlara, iptal davalarına, hakemlerin seçimi ve reddine yönelik davalar ile yabancı hakem kararlarının tanıma ve tenfizine yönelik davalara asliye ticaret mahkemesinin heyetçe karar vereceği düzenlenmiştir.Bütün bu düzenlemeler birlikte değerlendirildiğinde HMK.’nın 439/1. maddesi gereği hakem heyeti kararlarına karşı yalnız iptal davası açılabileceği anlaşılmaktadır. HMK’nın 439. maddesinin 6. fıkrasında iptal davasına karşı temyiz yolunun açık olduğu belirtilmiştir.
@@ -30,6 +32,8 @@ Ancak bu düzenleme HMK’nın 410. maddesi gereği tahkim yargılamasında, mah
 İptal davalarına ister HMK’nın 410. maddesi gereği bölge adliye mahkemesince bakılsın, ister 5235 Sayılı Adli Yargı İlk Derece Mahkemesi ile Bölge Adliye Mahkemelerinin Kuruluş Görev ve Yetkileri Hakkındaki Kanunun 5. maddesinin 2. fıkrası gereği asliye ticaret mahkemelerince heyet halinde bakılsın, HMK’nın 361. maddesi gereği temyiz yoluna başvurulabilmesi için bölge adliye mahkemesi hukuk dairelerinden verilen temyizi kabil nihai kararlar ile hakem kararlarının iptali talebi üzerine verilen kararlara karşı tebliğ tarihinden itibaren bir ay içinde temyiz yoluna başvurulabilir. Bu durum istinaf yargı yolunun …
 
 ## Yargıtay 11. HD 2017/5518 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/377631300)
 
 Davacılar, taraflar arasındaki uyuşmazlığın çözümü amacıyla hakeme başvurulduğunu, 10.03.2014 tarihli Hakem kararının taraflarca açıkça belirtilmediği halde hak ve nesafet kurallarına göre verildiğini, Hakemce tarafların eşitliği ve hukuki dinlenilme haklarına riayet edilmediğini, kararın HMK nın 439. maddesinde sayılan kurallara aykırı olduğunu ileri sürerek, dava konusu Hakem kararının iptaline karar verilmesini talep ve dava etmiştir.
 
@@ -51,6 +55,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davacıların temyiz itirazlarının r
 
 ## Yargıtay 19. HD 2017/3599 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/394772600)
+
 Davacı vekili, 01/12/02014 tarih ve 26503/03 nolu hakem heyeti kararının iptaline karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, Milletlerarası Tahkim Kanunu uyarınca iptal davası açılmayacağını ve süresinde açılmadığını savunarak davanın reddini istemiştir.
@@ -61,6 +67,8 @@ yöntemi olarak geliştirilmiş olan Uyap üzerinden dava açmanın tek ve zorun
 Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere göre, davacı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 11. HD 2016/8221 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/274439900)
 
 Davacı vekili, ... gemisi donatanı ... Tic. Ltd.
 
@@ -78,6 +86,8 @@ SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin bütün tem
 
 ## Yargıtay 23. HD 2016/5486 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/280811300)
+
 Davacı vekili, tahkim kurulunda açtığı davada, taraflar arasında imzalanan arsa payı karşılığı inşaat sözleşmesi gereğince, cezai şart, gecikme tazminatı, eksik ve kusurlu işler bedeli ile paylaşım oranına göre eksik verilen inşaat alanının hesaplanarak değerinin ve diğer alacaklarının tahsilini; karşı davada, davacı yüklenici vekili, müvekkilinin eksik aldığı inşaat alanı nedeniyle uğradığı zararın ve arsa sahibinin yapması gereken harcamaların ve diğer alacaklarının tahsilini talep ve dava etmişler; hakem kurulunca verilen karara karşı davacı-karşı davalı vekilince iptal davası açılmıştır.
 
 Mahkemece, taraflar arasında 29.01.2014 günlü tahkim sözleşmesi imzalandığı, iptal davasının bir aylık hak düşürücü sürede açıldığı, 6100 sayılı HMK'nun 439/2. maddesinde sınırlı olarak sayılan iptal sebeplerinin bulunmadığı gerekçesiyle, davanın reddine karar verilmiştir.
@@ -87,6 +97,8 @@ Mahkemece, taraflar arasında 29.01.2014 günlü tahkim sözleşmesi imzalandı�
 SONUÇ: Yukarıda açıklanan nedenlerle, asıl davada davacı-karşı davada davalı vekilinin temyiz itirazlarının reddiyle mahkeme kararının ONANMASINA …
 
 ## Yargıtay 15. HD 2014/5858 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/469977400)
 
 Davalı, asıl davadaki talep bakımından hak düşürücü sürenin geçirildiğini, birleşen davadaki hakem kararının iptaline ilişkin talebin ise yasada sayılan nedenlere dayanmadığını savunarak davanın reddine karar verilmesini talep etmiştir.
 
@@ -103,6 +115,8 @@ SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle feri müdahil ...'in temyiz i
 
 ## Yargıtay 15. HD 2014/5270 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/291733900)
+
 Taraflar arasında ........1996 tarihinde “... ... ... .... Müdürlüğü ve Su ve Atıksu İşletme Hizmetlerinin verilmesine ilişkin sözleşme” akdedilmiştir. Sözleşmenin yapıldığı tarihte yürürlükte bulunan 1086 sayılı HUMK'nın 516 ve devamı maddelerinde bu kanuna göre verilecek hakem kararına karşı temyiz yoluna başvurulabileceği kabul edilerek bozma sebepleri düzenlenmiştir. 01.....2011 tarihinde yürürlüğe giren 6100 sayılı HMK'nın 439. maddesinde hakem kararlarına karşı yalnızca iptâl davası açılabileceği hükmü getirilmiş ve iptâl sebepleri tahdidi olarak sayılmıştır. Hakem davası ....09.2002 günü açılmıştır. Tahkim şartını düzenleyen sözleşmenin “.... ....” başlığı altında ........... “Tek Kanun Yolu” başlıklı maddede “Taraflar ne olursa olsun herhangi bir sebeple bu sözleşmenin uygulanması veya yorumlanmasından çıkan ve taraflardan birinin dostane çözüm talebinin diğer tarafın eline geçmesinden itibaren 30 gün içinde madde .......'de belirtildiği gibi giderilemeyen ihtilâfların bu madde hükümlerine uygun olarak ve sadece tahkim yoluyla çözümleneceğini kabul ederler” hükmüne yer verilmiştir.
 Sözleşmenin genel hükümler bölümünün tanımlara ilişkin ....... maddesinde “Cari Kanunlar Türkiye Cumhuriyeti'nin kanunları anlamına gelir” denilmiş, aynı maddenin ....... maddesinde, uygulanacak hukukun Türkiye Cumhuriyeti kanunları olduğu, sözleşmenin Türkiye Cumhuriyeti kanunlarına göre yorumlanacağı ve her türlü ihtilâf da uygulanacağı taraflarca belirlenmiştir. Yine sözleşmenin tahkim kuralları başlıklı ........... maddesinin c bendinde “hakemler ihtilâfı cari kanunların maddi hukuk normlarını ve usul kurallarını dikkate alarak çözümleyecektir” denilmek suretiyle hakemlerin uygulaması gereken usul ve maddi hukuk kurallarını kararlaştırmışlardır. Bu düzenlemeler dışında tahkimle ilgili taraflar arasında yeni bir sözleşme ve ihtilâfın HMK'ya göre çözümlenmesini kabul ettiklerine dair bir anlaşmanın varlığı da ileri sürülmemiştir.
 
@@ -112,6 +126,8 @@ durumda tahkim şartını da ihtiva eden yanlar arasındaki sözleşme maddi huk
 Mahkemece iptâl davasının reddine karar verilmesi sonucu itibariyle doğru olduğundan 6100 sayılı HMK'nın geçici .... maddesi yollamasıyla uygulanması gerekli 1086 sayılı HUMK'nın 438/son maddesi uyarınca gerekçe bu şekilde değiştirilerek ve düzeltilerek hükmün ONANMASINA …
 
 ## Yargıtay 17. HD 2013/17301 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/526521700)
 
 Davacı, müvekkilinin işleteni olduğu aracın jantlarının yolun bozukluğundan ötürü hasarlandığını belirterek 22.429,44.-TL maddi tazminatın tahsilini talep etmiştir.
 
@@ -125,6 +141,8 @@ SONUÇ: Yukarıda açıklanan nedenle davacı vekilinin Sigorta Tahkim Komisyonu
 
 ## Yargıtay 8. HD 2012/5954 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/631763600)
+
 Somut olayda, alacaklı tarafından borçlu aleyhinde, Prof. ..., Av. ...ve Av. Aylin ...den oluşan Hakem Mahkemesi'nin 26.05.2011 tarih ve 2010/001 Esas, 2011/001 sayılı Nihayi kararı ile ilamların icrası yolu ile ilamlı takip başlatıldığı, örnek 4-5 icra emriyle, toplam 273.036,44 TL'nin faiziyle tahsilinin talep edildiği, borçlu dayanak kararın 4686 sayılı Milletlerarası Tahkim Yasası uygulanarak oluşturulan hakem kararı olduğunu, kararın iptali için Kadıköy 5. Asliye Ticaret Mahkemesi'nin 2011/731 Esas sayılı dosyası ile iptal davası açtıklarını ve karar temyiz edildiğinden kesinleşmediğini belirtip hakem kararının henüz icra edilebilir olmaması nedeniyle takibin iptaline karar verilmesini talep etmiş, mahkemece HMK.nun 439. maddesi gereğince hakem kararlarına karşı iptal davasının açılmasının kararın icrasını durdurmayacağından şikayetin reddine karar verilmiştir.
 
 Takip konusu hakem mahkemesi kararı incelendiğinde, hüküm bölümü D bendinde, ''4686 sayılı Milletlerarası Tahkim Kanununun 2. maddesinde tanımlanan yabancılık unsurunun gerçekleştiği sabit olmakla, aynı kanunun 15.maddesine göre işbu karara karşı taraflara bildirildiği tarihten başlayarak 30 gün içinde iptal davası açılabileceğine'' hükmedildiği anlaşılmaktadır.
@@ -134,6 +152,8 @@ Bu durumda mahkemece yukarıda anılan yasanın 1.maddesi gereğince, hakem heye
 SONUÇ: Borçlu vekilinin temyiz isteminin kabulü ile mahkeme kararının yukarıda yazılı nedenlerle, İİK.nun 366. ve HUMK.nun 428.maddeleri uyarınca BOZULMASINA …
 
 ## Yargıtay 15. HD 2012/1423 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/761272800)
 
 Davacı yüklenici ... İnş. ve Tesisat A.Ş tarafından açılan davada davalı alt yüklenici …AŞ ile aralarında düzenlenen 29.08.2002 tarihli sözleşmeden kaynaklanan ihtilâf ile ilgili olarak Tahkim Heyetince 05.09.2007 tarihinde nihai karar verildiği belirtilerek bu kararın 4686 Sayılı Milletlerarası Tahkim Kanunu’nun 15. maddesine göre iptâli talep edilmiştir. Mahkemece daha önce davacı tarafından hakem kararına karşı düzeltme talebinde bulunulduğu, bu talep hakkında düzenlenen zeyilnamenin davacıya 21.04.2008 tarihinde tebliğ edildiği eldeki davanın yasal süresinden sonra açıldığı gerekçesi ile dava reddedilmiştir.
 

@@ -49,6 +49,8 @@ HMK'nın 353/1.b.1. maddesi uyarınca, asıl ve birleşen davalarda her iki tara
 
 ## İstanbul BAM 12. HD 2025/1191 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1159379000)
+
 DAVA: Davacı vekili; müvekkili şirketin Bulgaristan'da faaliyet gösterdiğini, davalılarla 30/04//2019 tarihinde "Ahşap Pelet Üretim Tesisi Alım ve Satım Sözleşmesi" akdedildiğini, bu sözleşmeye ek olarak 10/02/2020 tarihli sözleşmenin imzalandığını, davalıların müvekkili şirkete karşı yerine getirmesi gereken akdi yükümlülükleri yerine getirmemesi üzerine sözleşmedeki tahkim şartı uyarınca Bulgaristan Ticaret ve Sanayi Odası Tahkim Mahkemesinde dava açıldığını, tahkim süreci sonunda 42.306-Euro gecikme cezası, 1.650-Euro masraf, 7.77,90-BGN yargılama masraflarının müvekkiline ödenmesine karar verildiğini belirterek Bulgaristan Ticaret Sanayi Odası Tahkim Mahkemesi'nin 19.07.2022 tarih ve 23/2021 sayılı kararının tenfizine karar verilmesini talep ve dava etmiştir.
 
 CEVAP: Davalı ...Ltd Şti vekili; davacının tenfiz için dilekçesine eklemekte zorunlu olduğu belgeleri eklemediğini, ayrıca tahkim yargılamasında müvekkiline adil yargılanma hakkının tanınmadığını, savunma hakkının kısıtlandığını, tahkim şartı ile belirlenen sınırları aşacak şekilde karar verildiğini, müvekkili firma ile diğer davalının tahkim sürecine usulüne uygun bir şekilde katılımının sağlanmadığını, adil yargılanma hakkının ihlal edildiğini, kararın Türk kamu düzenine aykırılık teşkil ettiğini, hükmedilen tutarların fahiş nitelikte olduğunu belirterek davanın reddine karar verilmesini talep etmiştir.Davalı ...Ltd Şti tarafından cevap dilekçesi sunulmamıştır.
@@ -66,6 +68,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle: Davalı ... Ltd Şti vekili ve davalı
 
 ## İstanbul BAM 13. HD 2025/861 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1151513000)
+
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ:İlk Derece Mahkemesi'nin 22/06/2022 tarih 2022/74 Esas- 2022/400 Karar sayılı kararında;"Dava; Londra Denizcilik Hakemleri Birliği tarafından verilen 24 Eylül 2021 tarihli hakem kararının tenfizi istemine ilişkindir.
 
 …
@@ -78,6 +82,8 @@ Tahkim yargılamasında davalı ... AŞ, bir avukat tutmamış; savunmalarını 
 HÜKÜM:Yukarıda açıklanan nedenlerle;1-Davalının istinaf başvurusunun 6100 sayılı HMK' nın 353/1-b-1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Sakarya BAM 7. HD 2025/450 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1129275300)
 
 Davacı vekili dava dilekçesinde özetle;Müvekkili sigorta şirketi'nin sigortalısı Kastamonu Entegre Ağaç Sanayi ve Tic.
 A.Ş'nin AMERODA AG ünvanlı firmadan CFR bazda satın alıp ithal ettiği gübre cinsi eşyanın Abugır (Mısır) Limanından İzmit Bay Limanına, 19 Ağustos 2018 tarihli konşimentoya 5.500,00 mton hasarsız, eksiksiz ve temiz (clean on board) olduğu kayıtlanarak RİMONA isimli gemi ile taşındığını, taşıma konusu eşyanın 28/08/2018 - 30/08/2018 tarihleri arasında gemiden tahliye edildiğini, 28/08/2018 günü tahliye esnasında geminin ambar duvarlarından dökülen metal parçacıklarından dolayı eşyanın kirlendiğini ve neticeten 125 mt kirli üre tahliye ile ayrı bir yerde toplandığını, tahliye başladığında ambar duvarlarından metal parçacıklarının döküldüğünün görülmesi üzerine sigortalı tarafından yapılan ihbar üzerine görevlendirilen bağımsız sigortalı ekspertiz kuruluşu sörveyörü tahliye devam ederken 29/08/2018 günü gemiye intikal ettiğini ve raporun tanzim edildiğini, 29/08/2018 günü 100 mton ürenin hasarlı olarak tahliye edildiğini, ayrıca gemide gözetim hizmeti veren uluslararası bağımsız gözetim şirketi ARTIMET İnternational Commodity Inspectors firması da eşyanın kirli/hasarlı olarak tahliye edildiğini tespit ederek tutanağa geçirildiğini, hasarlı/kirli olarak tahliye edilen eşya sigortalı
@@ -101,6 +107,8 @@ Dosyanın incelenmesinde; davacının sigortalısının dava dışı AMERODA AG 
 
 ## İstanbul BAM 12. HD 2024/534 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1020233300)
+
 DAVA: Davacı vekili; müvekkilinin sigorta poliçesi kapsamında sigortacısı olduğu ... IMO numaralı ... gemisinin kuru havuz bakım/onarım işlemlerinin yapılması için 13.11.2021 tarihinde ...
 Tersanesi iskelesine yanaştığını, 17.11.2021 tarihinde geminin yüzer havuza alındığını, havuzda gerçekleştirilen tamir işlemlerinden sonra 27.11.2021 tarihinde gemi yüzer havuzdan çıkarılarak, 28.11.2021 tarihinde yeniden tersane rıhtımına yanaştırıldığını, 29.11.2021 tarihinde bakım ve onarım işleri nedeniyle ana makinesi çalışır vaziyette olmayan ve bu nedenle de hiçbir surette denizde kendi kendine hareket kabiliyeti bulunmayan ...gemisinin hava muhalefeti nedeniyle yanaşık vaziyette bulunduğu beton iskelede rüzgâr ve dalgaların etkisiyle dövülmeye başladığını, gemiyi güvene almak için yeterli önlemler alınmadığını, geminin şiddetli bir şekilde su alması ve suyun tahliye edilememesi nedeniyle geminin batma tehlikesi ile karşı karşıya kalmasının engellenemediğini, geminin su almaya devam etmesi ve yardım çağrıları neticesinde gelen yardımların yetersiz kalması nedeniyle ... gemisinin 01.12.2021 saat 03:00 sularında iskele tarafına 30° yan yatarak su hattı çizgisine kadar denize battığını ve deniz dibine oturduğunu, bundan dolayı müvekkili sigorta şirketinin sigortalısının zararını tazmin ettiğini belirterek müvekkilinin yapmak zorunda kaldığı 2.008.397,00-USD ve 656.497,33-TL
 tutarındaki ödemelerin, geminin batarak tam zayi olduğu 01.12.2021 tarihinden itibaren faizi işletilerek davalıdan tahsiliyle müvekkiline ödenmesine karar verilmesini talep etmiştir.
@@ -118,6 +126,8 @@ Her ne kadar davalı tarafça uyuşmazlığın haksız fiilden kaynaklandığı,
 HÜKÜM:Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusunun HMK'nun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 43. HD 2024/363 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1019769800)
 
 DAVA:
 Davacı vekili dava dilekçesinde özetle; müvekkili ile davalı şirket arasında "..." ve "..." isimli gemiler için kira sözleşmeleri yapıldığını, bu sözleşmelerden kaynaklanan navlun ve demuraj alacaklarının ödenmemesi üzerine bağlama özetinde yer alan tahkim şartına göre Londra'da tahkim yoluna başvurulduğunu, tahkim yargılaması sonucunda verilen iki ayrı hakem kararında kabul edilen alacakların ödenmesi için davalıya Beyoğlu ...Noterliğinden 28/09/2016 tarihli ihtarname çekildiğini, ihtarnameye rağmen ödeme yapılmadığını, bu nedenle hakem kararlarının tenfizi için tenfiz davası açılması zarureti hasıl olduğunu, tenfiz davasında gerek İngiltere gerekse Türkiye'nin yabancı hakem kararlarının tanınması ve tenfizine ilişkin New York Konvansiyonuna taraf olmaları sebebiyle davadan New York Konvansiyonunun uygulanması gerektiğini, söz konusu konvansiyonda aranılan tenfize ilişkin şartların her iki hakem kararı yönünden de gerçekleştiğini, hakem kararlarının tenfizine herhangi bir engel bulunmadığını ileri sürerek kesinleşen 3 Temmuz 2013 ve 3 Ağustos 2015 tarihli İngiliz Hakem Kararlarının tenfizine, 150.731,13 ABD Doları ile 7.375,00 İngiliz Sterlini anapara alacağının, 3 Temmuz 2013
@@ -139,6 +149,8 @@ Hakem kararının kesinleşmesine ilişkin 17 Kasım 2016 tarihli yazıda kararl
 HÜKÜM:Yukarıda açıklanan nedenlerle: 1-Davalı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 14. HD 2024/322 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1042793100)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ İlk Derece Mahkemesince yapılan yargılama sonucunda;
 "... dava konusunun İngiliz Hakem ... tarafından ... gemisi ile ilgili navlun ve demuraj alacağının tahsili konusunda verilen 03/07/2013 tarihli hakem kararının tahsili istemine ilişkin olduğu, kararın verildiği İngiltere ile TC'nin yabancı hakem kararlarının tanınması ve tenfizi hakkındaki New York Konvansiyonuna taraf olmaları ve MÖHUK'te milletlerarası anlaşmaların saklı tutulmuş olması nedeniyle dava konusu hakem kararının tenfizi talebinin New York Konvansiyonu hükümlerine göre değerlendirilmesi gerektiği, tahkim kararının navlun ve demuraj alacağına ilişkin olması nedeniyle Türk Hukukuna göre tahkime elverişli olduğu, hakem kararında Türk Kamu düzeni ile genel ahlaka aykırı bir durum bulunmadığı, karar içeriğinden anlaşıldığı üzere davalının hakem seçiminden usulüne uygun şekilde haberdar edildiği ve davacı vekili tarafından sunulan e-mail yazışmalarından hakem kararının tahkim sekretaryası tarafından e-mail yoluyla taraflara gönderildiği anlaşılmış olduğundan ... gemisine ilişkin hakem kararı yönünden New York Konvansiyonu hükümlerine göre herhangi bir tenfiz engelinin bulunmadığı kanaatine varıldığından..." gerekçesiyle davanın kabulü ile ... gemisi ile ilgili İngiliz Hakem

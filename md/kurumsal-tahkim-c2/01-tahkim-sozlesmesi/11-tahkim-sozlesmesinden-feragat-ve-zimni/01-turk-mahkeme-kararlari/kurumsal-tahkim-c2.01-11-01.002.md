@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 6. HD 2023/4290 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/990808900)
+
 Davalı vekili cevap dilekçesinde özetle; iptali istenen hakem heyeti kararının usul ve yasaya uygun olduğunu, tarafların özgür iradeleri ile imzaladıkları yazılı sözleşmede İZTO Hakem Heyetini yetkili kıldıklarını, Hakem Heyetinin bağımsız ve tarafsız hakemlerden oluştuğunu, karar yönünden de İzmir Ticaret Odasından tamamen bağımsız bir kurum olduğunu, hakem heyetinin taraflardan her birinin birer hakem seçmesiyle oluştuğunu, tacir olan davacının uyuşmazlığın hakem yolu ile çözümleneceğini kabul edip, hiçbir ihtirazı kayıt koymadan hakemini seçerek davasını açtığını, davacının hakem yargılaması aşamasında HMK’nın 409, 412/3 ve 422/3 üncü maddesinde öngörülen sürede hiçbir itirazda bulunmadığından itiraz hakkından feragat etmiş sayılması gerektiğini, kural olarak hakem kararlarının iptal sebeplerinin sadece usule ilişkin hususlar olduğunu, iptal davalarında içerik ve esas denetimi yapılamayacağını, HMK’nın 439 uncu maddesinde düzenlenen iptal nedenlerinin sınırlı sayıda olduğunu ve davada ileri sürülen iddiaların hiçbirinin iptal sebeplerinden olmadığını, iptal hakkının dürüstlük kuralına uygun olarak kullanılması gerektiğini belirterek davanın reddini istemiştir.
 
 …
@@ -35,6 +37,8 @@ Dairemizin 28.03.2023 tarihli ve 2023/989 Esas, 2023/1241 Karar sayılı kararı
 kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 3. HD 2023/3131 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1005733700)
 
 Davacı vekili, müvekkilinin davalının vekili sıfatıyla trafik kazasından kaynaklanan tazminat davasını takip ettiğini, görevini özenle yerine getirmesine rağmen haksız olarak azledildiğini, vekalet ücreti ve yargılama giderlerinin tahsili için Türkiye Barolar Birliği (...) Tahkim Merkezi'ne başvurduğunu, Hakem kararı ile davalının gerek dava dilekçesinde gerek delil çizelgesinde tahkim anlaşmasına ilişkin bir belge sunmadığı, …
 
@@ -54,6 +58,8 @@ Bu durumda tarafların tahkim şartının uygulanmasından vazgeçmiş olmaları
 
 ## Yargıtay 6. HD 2023/1241 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/891230600)
+
 Davalı vekili cevap dilekçesinde özetle; iptali istenen hakem heyeti kararının usul ve yasaya uygun olduğunu, tarafların özgür iradeleri ile imzaladıkları yazılı sözleşmede İZTO Hakem Heyetini yetkili kıldıklarını, Hakem Heyetinin bağımsız ve tarafsız hakemlerden oluştuğunu, karar yönünden de İzmir Ticaret Odasından tamamen bağımsız bir kurum olduğunu, hakem heyetinin taraflardan her birinin birer hakem seçmesiyle oluştuğunu, tacir olan davacının uyuşmazlığın hakem yolu ile çözümleneceğini kabul edip, hiçbir ihtirazı kayıt koymadan hakemini seçerek davasını açtığını, davacının hakem yargılaması aşamasında HMK’nın 409., 412/3. ve 422/3. maddesinde öngörülen sürede hiçbir itirazda bulunmadığından itiraz hakkından feragat etmiş sayılması gerektiğini, kural olarak hakem kararlarının iptal sebeplerinin sadece usule ilişkin hususlar olduğunu, iptal davalarında içerik ve esas denetimi yapılamayacağını, HMK’nın 439. maddesinde düzenlenen iptal nedenlerinin sınırlı sayıda olduğunu ve davada ileri sürülen iddiaların hiçbirinin iptal sebeplerinden olmadığını, iptal hakkının dürüstlük kuralına uygun olarak kullanılması gerektiğini belirterek davanın reddini istemiştir.
 
 …
@@ -66,6 +72,8 @@ Somut olayda, davacı iddiaları; HMK 439/2-b bendinde düzenlenen hakem veya ha
 Temyiz olunan Bölge Adliye Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 6. HD 2023/544 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/885888500)
 
 Davacı vekili dava dilekçesinde özetle; davalının fatura alacağı talebiyle toplam 56.143,18 TL'nin tahsili için müvekkili aleyhine icra takibi başlattığını, müvekkili şirketin takibe itirazı üzerine takibin durduğunu, davalının İstanbul Tahkim Merkezine başvurduğunu, tahkim yargılamasından hakemin takibe itirazın kısmen iptaline karar verdiğini, uyuşmazlığın tahkimde görülemeyeceğini, tek hakemin yetkili olmadığını, davalı lehine icra inkar tazminatına hükmetmesinin ve müvekkili lehine ise kötüniyet tazminatına hükmetmemesinin hatalı olduğunu, hakemin vekalet ücretini kabul ve ret oranına göre belirlemesine rağmen kabul ve ret oranına göre yargılama giderine hükmedilmediğini, davalının tahkim yargılamasında iddiasını genişlettiğini, hakemin bilirkişi incelemesi yapmadığını, tarafların eşitliği ilkesinin gözetilmediğini ileri sürerek İstanbul Tahkim Merkezi'nin 2021/DA-650 Esas ve 17/02/2022 tarihli hakem kararının iptalini talep etmiştir.
 
@@ -81,6 +89,8 @@ Somut olayda; davacı, diğer tarafla aralarındaki tahkim sözleşmesine rağme
 
 ## Yargıtay 11. HD 2022/1005 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/740415200)
+
 Belirtilen nedenle, bu konuda tarafların sözleşmeden doğan hak ve yükümlülükleri konusunda bir uyuşmazlık bulunmaktadır" şeklinde uyuşmazlık konusunun belirlendiği, hakem heyeti kararına konu uyuşmazlığın, Türk Hukuku’na göre tahkime elverişli olduğu, taraflar arasındaki tahkim sözleşmesinin 2.10. maddesinde, tahkim kurulunun kararının kesin ve nihai olarak taraflar üzerinde bağlayıcı olacağının düzenlendiği, 4686 sayılı Milletlerarası Tahkim Kanunu'nun 15/A maddesinin 5. fıkrası gereğince tahkim sözleşme ya da şartına konulan feragatin geçerli olabilmesi için tarafların yerleşim yerleri veya olağan oturma yerlerinin Türkiye dışında bulunması gerektiği, sözleşmedeki hüküm açıkça feragate ilişkin olmadığı gibi tarafların yerleşim yerlerinin Türkiye'de olduğu, sözleşmenin 2.10 maddesinin devamında karara karşı kanun yoluna başvurulmasının hükmün icrasını durdurmayacağının düzenlendiği dikkate alındığında tarafların kanun yoluna başvurmaktan feragat etmiş olduğunun kabul edilemeyeceği, davacının usul yönünden iptal sebeplerinin öncelikle incelendiği, davacı vekilinin, hükümde kanun yolunun ve süresinin gösterilmediğini belirtmiş ise de, davacı tarafça karara karşı süresi içinde
 usulüne uygun olarak kanun yoluna başvurulduğu, salt kanun yolunun ve süresinin gösterilmemesinin iptal sebebi olarak kabul edilemeyeceği dikkate alındığında kamu düzenine aykırılık kapsamında değerlendirilemeyecek olan bu yöndeki istemin reddi gerektiği, davacı vekilinin diğer usuli itirazının karşı dava yönünden karar verilmediğine ilişkin olduğu, uyuşmazlığa konu hükümde, "1-Davacı-karşı davalının 2015-2016 ve 2016-2017 Futbol sezonları için Paket B ve Paket C yayın hakları ile ilgili herhangi bir borcunun bulunmadığının tespitine ilişkin talebinin kabulüne, ... 3-Tarafların diğer tüm taleplerinin reddine" şeklinde karar verildiği, 4686 sayılı Kanun'un 14/B maddesine göre, "Taraflardan her biri, hakem kararının kendilerine bildirilmesinden itibaren otuz gün içinde, karşı tarafa da bilgi vermek kaydıyla, yargılama sırasında ileri sürülmüş olmasına rağmen karara bağlanmamış konularda tamamlayıcı hakem kararı verilmesini isteyebilir.
 
@@ -89,6 +99,8 @@ usulüne uygun olarak kanun yoluna başvurulduğu, salt kanun yolunun ve süresi
 SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 7. HD 2021/1614 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/702341700)
 
 Davacı vekili, 01/10/2008 tarihinde ölen mirasbırakan ...'in terekesinin borca batık olması nedeni ile mirası hükmen reddin tespitini istemiştir.
 
@@ -101,6 +113,8 @@ Davacı vekili, 01/10/2008 tarihinde ölen mirasbırakan ...'in terekesinin borc
 SONUÇ: Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 19. HD 2020/154 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/581699400)
 
 Davacı vekili, taraflar arasındaki uyuşmazlıkla ilgili olarak ...
 
@@ -119,6 +133,8 @@ Kısmi dava HMK’nun 109. maddesi hükmünde "Talep konusunun niteliği itibari
 SONUÇ: Yukarıda açıklanan gerekçe doğrultusunda ve dosyadaki yazılara, kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 11. HD 2019/5343 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/538094800)
 
 Davacılar-karşı davalılar vekili, müvekkillerine ait şirketin merkezinin Almanya'da bulunduğunu ve Almanya'da üretilen emtianın Türkiye'de şube açılarak satışına karar verildiğini, bu şubenin Ankara Ticaret Sicil Memurluğu'na kayıt ve ilan edilerek faaliyete geçirildiğini, Ankara Şubesi müdürü olarak tayin edilen davalı ...'ın BK'nun 449. maddesi uyarınca ticari mümessil olduğunu, yanlar arasında 20.01.1997 tarihli sözleşme imzalandığını, Türkiye'de bulunan müşterilere Ankara Şubesi aracılığı ile teslim edilen malların bedellerinin şube aracılığı ile asıl şirkete aktarıldığını, 1998 yılında gerçekleştirilen satış bedellerinden 393.359,23 DM'nin ... tarafından tahsil edildiği halde şirket merkezine aktarılmadığını, bu davalının diğer davalı şirketin münferit yetkili müdürü sıfatı ile faaliyet yürüttüğünü, davalının bu eyleminin haksız rekabet oluşturduğunu ileri sürerek, 100.000 DM'nin davalılardan müştereken ve müteselsilen tahsilini talep ve dava etmiştir.
 
@@ -140,6 +156,8 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle birleşen davada davac�
 
 ## Yargıtay 15. HD 2019/5139 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/556269500)
+
 Olayda öncelikle çözümlenmesi gereken konu sözleşmedeki tahkim şartının geçerli bulunup bulunmadığı konusudur. Gerçekten de Bölge Adliye Mahkemesinin gerekçeli kararında belirtildiği gibi tahkim anlaşmasının geçerli olabilmesi için tarafların tahkim iradelerinin şüpheye ve karışıklığa yer vermeyecek şekilde açık ve kesin olması gerekir. Uyuşmazlıkların öncelikli olarak hakemlerce, olmazsa mahkemelerce çözüme bağlanacağı kararlaştırılan tahkim sözleşmeleri veya şartları açık ve kesin tahkim iradesini içermediğinden geçerli sayılamaz. Somut olayda 20.08.2007 tarihli asıl sözleşmede 12.maddede; "...... uyuşmazlıkların hallinde iş bu sözleşmeden doğan veya sözleşmeyle ilişkili olan tüm uyuşmazlıklar ... Ticaret Odasının tahkim kuralları uyarınca tahkim yoluyla çözüme bağlamayı taraflar kabul ederler" hükmü kabul edilmiş, 14.10.2010 tarihli düzenleme şeklinde ek sözleşmede ise XIV. Maddesin de tahkime ilişkin hüküm " ..... çözümlenemeyen uyuşmazlıkların hallinde ... Ticaret Odası Tahkim kuralları çerçevesinde ... Ticaret Odasının Tahkim Kurullarının görevli ve yetkili oldukları, ... tahkim kurullarının bu görevi yapmasının mümkün olamadığı halde, ...
 Mahkeme ve İcra Müdürlüklerinin yetkili olduğunu, taraflar gayri kabili rücu kabul, beyan ve taahhüt ederler" şeklinde düzenlenmiştir. Görüleceği gibi ek sözleşmedeki düzenleme de tahkim iradesinden açıkça vazgeçilmemiş, istisnai olarak İTO tahkim kurullarının bu görevi yapmasının mümkün olamaması halinde ... Mahkeme ve İcra Müdürlüklerinin yetkili olduğu kabul edilmiştir. Bu nedenle taraflar arasındaki tahkim anlaşmasının geçerli olduğunun …
 
@@ -148,6 +166,8 @@ Mahkeme ve İcra Müdürlüklerinin yetkili olduğunu, taraflar gayri kabili rü
 SONUÇ: Yukarıda açıklanan nedenlerle davalının temyiz itirazlarının kabulüyle Bölge Adliye Mahkemesi kararının temyiz eden davalı yararına BOZULMASINA …
 
 ## Yargıtay 11. HD 2019/4259 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/517252400)
 
 Davalı vekili, davaya konu hakem kararının sadece hakem heyetinin kendi yetkisine dair vermiş olduğu bir karar olup, bu karar taraflar arasındaki uyuşmazlığın esasına dair bir hüküm içermediğinden kesin delil veya hüküm etkisi yaratacak ve dolayısıyla tanımaya konu olabilecek bir karar olmadığını, başka bir ifadeyle kararın ara kararı niteliğinde olup, nihai karar olmadığı, davacının davada hukuki yararının bulunmadığını, tahkim incelemesinin sona ermeyip devam ettiğini ve tahkim yargılaması sonucunda davacının tüm taleplerinin reddedildiğini savunarak, davanın reddini istemiştir.
 
@@ -169,6 +189,8 @@ SONUÇ: Yukarda açıklanan nedenlerle, davacı vekilinin temyiz itirazlarının
 
 ## Yargıtay 15. HD 2019/3987 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/541514700)
+
 4686 sayılı Milletlerarası Tahkim Kanunu'nun 15/A maddesinin 5. fıkrasında tarafların iptâl davası açma hakkında kısmen veya tamamen feragat edebilecekleri belirtildikten sonra 2. cümlesinde, yerleşim yerleri veya olağan oturma yerleri Türkiye dışında bulunan taraflar, tahkim anlaşmasına koyacakları açık bir beyanla veya sonradan yazılı şekilde anlaşmak suretiyle iptâl davası açma hakkından tamamen feragat edebilecekleri gibi; yukarıda sayılan bir veya birkaç sebepten dolayı iptâl davası açmak hakkından da feragat edebilirler şeklinde düzenleme yapılmıştır.Taraflar arasında imzalanan 11.08.2011 tarihli ... ve ...projesi 3. kısım inşaatı, 11.08.2011 tarihli... ve ... Projesi 2. kısım inşaatı, 30.01.2012 tarihli ... ve ...
 Projesi 1. kısım inşaatı tarihli sözleşmelerinin ihtilaflar ve hukuk başlıklı 32. 2. maddesinde tarafların bu sözleşmeden doğabilecek her türlü ihtilafı 4686 sayılı Milletlerarası Tahkim Kanunu Hükümleri uyarınca tahkim yolu ile çözeceği belirtildikten sonra 32/4. maddesinde tarafların 4686 sayılı Milletlerarası Tahkim Kanunu'nun 15/A hükmü kapsamında iptâl davası açma hakkından tamamen, koşulsuz ve gayrı kabili rücu şeklinde feragat ederler denilmek sureti ile iptâl davası açma hakkından feragat etmişlerdir.Az yukarıda açıklanan 4686 sayılı ...'nun 15/A. 5. bendi gereğince bu kanuna göre …
 
@@ -178,9 +200,13 @@ bulunan tarafların sözleşme ya da tahkim şartında iptâl davasından feraga
 
 ## Yargıtay 15. HD 2019/2725 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/519726000)
+
 Bu açıklamalardan sonra somut olaya gelince hakem heyeti çoğunluğu tarafından taraflarca bilirkişi listesi verilmemesi sebebiyle gerekçesi de gösterilmek suretiyle bilirkişi incelemesinden vazgeçilip, ispat yükümlülüğüne ilişkin maddi ve usul hukuku kurallarına göre değerlendirme yapılarak karar verilmiş olduğundan davanın taraflarına karşı farklı davranma hali söz konusu olmayıp hakem kurulunun tarafsızlıklarını yitirdikleri somut delillerle kanıtlanmadığı ve taraflara tahkim yargılaması süresince eşit olarak iddia ve savunmalarını ve itirazlarını ileri sürme imkanı tanınıp taraflarca bu hak kullanılmış olduğundan bilirkişi incelemesi yaptırılmasından vazgeçilerek karar verilmesi nedeniyle tarafların eşitliği ilkesinin ihlâl edildiği ve hukuki dinlenilme hakkına aykırı davranılıp karar verildiğinin kabulü mümkün değildir. Hakem kararının iptâli davalarında iptâl sebepleri tahdidi olarak sayıldığından kararın esası yönünden hukuka uygun ve yerinde olup olmadığının incelenmesi mümkün değildir (Yargıtay 11. Hukuk Dairesi'nin 22.06.2016 gün 2016/4931 Esas 2016/6886 Karar sayılı ilamı). Kanunda bu hal iptâl sebebi olarak kabul edilmemiştir.
 
 ## Yargıtay 13. HD 2019/1333 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/479706500)
 
 Davacı, davalı kulüp ile aralarında 2014/2015 basketbol sezonu için yaptıkları sözleşmeye göre, muaccel hale gelen 10.08.2014 tarihinden 10.05.2015 tarihine kadar vadelendirilmiş toplam 264.000,00 TL ücret alacağının, keşide edilen ihtarnameye rağmen, davalı kulüp tarafından ödenmediğini ileri sürerek; fazlaya dair haklar saklı tutulmak suretiyle 10.000,00 TL'nin tahsiline karar verilmesini istemiştir.
 

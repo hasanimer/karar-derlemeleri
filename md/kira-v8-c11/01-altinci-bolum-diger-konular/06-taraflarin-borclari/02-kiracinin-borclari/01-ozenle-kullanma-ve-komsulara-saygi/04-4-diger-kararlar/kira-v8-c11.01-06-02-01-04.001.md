@@ -24,6 +24,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2023/642 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/920523900)
+
 … 9. Somut uyuşmazlıkta alacaklı tarafından kira alacağının tahsili amacıyla tahliye talepli olarak başlatılan ilâmsız icra takibine dayanak 01.11.1992 başlangıç tarihli yazılı kira sözleşmesinde kiraya veren olarak alacaklının murisi ...'un, kiracı olarak Koray Ltd. Şti'nin, kefil olarak ...'nin imzasının bulunduğu; kira sözleşmesine ilişkin bilgilerin yer aldığı "Kiralayanın adı soyadı ve ikametgahı" kısmında ise "Koray Ltd. Şti. (...).....Kızılay" yazılı olduğu görülmüştür.
 
 10\. 05.06.2018 tarihli takip talebinde Koray Çorap Çamaşır Tur. Tic. San. A.Ş., ... ve...'nin borçlu olarak gösterilmiş, örnek 13 nolu ödeme emri borçlular ... ve...'ye 06.06.2018 tarihinde tebliğ edilmiş ise de borçlu Koray Çorap Çamaşır Tur. Tic. San. A.Ş'nin "Tunalı ..... (Eski No.....) Kavaklıdere/Ankara" adresine çıkartılan tebligat 06.06.2018 tarihinde bila tebliğ iade edilmiştir. Buna rağmen borçlu Koray Çorap Çamaşır Tur. Tic. San. A.Ş. tarafından takibin kendiliğinden öğrenilmesi üzerine diğer borçlularla birlikte vekil aracılığı ile 08.06.2018 tarihinde borca ve fer'ilerine itiraz edilmiş, alacaklı vekili ise icra mahkemesine başvurarak borçluların itirazlarının kaldırılması ile tahliyelerine karar verilmesini talep etmiştir.
@@ -32,11 +34,15 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2022/201 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/759685500)
+
 … 17. İcra ve İflas Kanunu’nun 269/d maddesinin atfı ile uygulanması gereken aynı Kanun’un 70. maddesine göre icra mahkemesi temerrüt nedeniyle tahliye talebini basit yargılama usulüne göre (İİK m. 18; HMK m. 316-322) duruşmalı olarak inceler.
 
 18\. İcra ve İflas Kanunu’nun 269/a maddesi takibin kesinleşmesini yeterli görmemekte ve icra mahkemesince verilecek tahliye kararını aramaktadır. Temerrüt nedeniyle tahliye talebinde kural olarak taraflarca getirilme ilkesi uygulanır. Ancak ihtarın haklılığının yani geçerli bir takip talebinin ve buna uygun bir ödeme emrinin olup olmadığının, ödeme emrinde yasal sürelerin gösterilip gösterilmediğinin saptanmasında kendiliğinden araştırma ilkesi geçerlidir. …
 
 ## Yargıtay HGK 2021/1738 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/737184500)
 
 … Diğer kira ilişkilerinde ise, kiraya veren, kiracıya önceden bir ihtarda bulunmaksızın, yazılı bir bildirimle sözleşmeyi hemen feshedebilir.
 
@@ -50,10 +56,14 @@ Konut ve çatılı işyeri kirasında, kiracının kiralanana kasten ağır bir 
 
 ## Yargıtay HGK 2015/1042 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/112900300)
+
 Hukuk Genel Kurulundaki görüşmeler sırasında bir kısım üyelerce, taraflar arasındaki 19.01.1983 tarihli sözleşmenin 26.maddesinde sözleşmenin sona erme sebepleri düzenlenerek, “ofis” ile bayilik sözleşmesinin herhangi bir nedenle feshedilmesi durumunda sözleşmenin kendiliğinden fesih olacağının kararlaştırıldığı, bu madde hükmüyle açıkça, davalı kiracı ile dava dışı dağıtıcı firma (Petrol Ofisi Genel Müdürlüğü) arasındaki bayilik sözleşmesinin ilişkilendirildiği, bu durumun da dağıtıcı firmayı belirleme yetkisinin kiraya veren davacı tarafta olduğunun 1983 tarihli sözleşmeyle belirlendiğinin kabulün gerektirdiği, ayrıca bu yönde kuvvetli delil hükmünde olan Beyoğlu 2.Asliye Ticaret Mahkemesi’nin 2006/39 Esas, 2006/143 Karar sayılı muarazanın men'i davası kararının bulunduğu, 1983 yılından 2005 yılına kadar fiili uygulamanın da aynı yönde olduğu, kiraya veren davacının sözleşme yaptığı dağıtıcı firmalarla davalı tarafın aynı tarihte bayilik sözleşmesi imzaladığı, ticari teamül ve akde aykırı davranış nedeniyle tahliye istemekte davacı tarafın haklı olduğu, bu nedenlerle yerel mahkemenin tahliye yönündeki kararının onanması gerektiği belirtilmiş ise de çoğunluk tarafından bu görüş
 benimsenmeyerek 818 sayılı Borçlar Kanunu’nun 256.maddesi (6098 sayılı TBK m. 316) hükmü uyarınca mecurdan tahliyenin ancak kiralananın kullanımından kaynaklanan bir nedenle istenebileceği, taraflar arasındaki sözleşmenin hasılat kirası niteliğinde değil 6570 sayılı Kanun kapsamında kira sözleşmesi olduğunun daha önce üç ayrı mahkeme ilamıyla belirlenmiş olduğu, kira sözleşmesinde de bayrak hakkının davacı tarafa tanındığı yönünde hüküm bulunmadığı, kiralananın kullanımından kaynaklanan bir tahliye nedeni de bulunmadığı gerekçeleriyle Özel Daire bozma ilamının yerinde olduğu belirtilmiştir.
 
 ## Yargıtay HGK 2014/383 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/84168000)
 
 … Somut olayda olduğu gibi sözleşmenin 4.maddesi ile münhasıran Lee Cooper markalarını kapsayan bay-bayan hazır giyim ürünleri ve aksesuarlarının teşhir, pazarlama ve perakende satışının yapılması koşuluna rağmen bir başka markanın ürünlerinin satılması doğrudan kullanımla ilgili aykırılık sayılmaz.
 
@@ -67,6 +77,8 @@ Uyuşmazlıkta Türk Borçlar Kanununun 316.maddesine göre tahliye koşulları 
 
 ## Yargıtay HGK 2013/845 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/77413400)
+
 …
 Hukuk Genel Kurulundaki görüşmeler sırasında bazı üyelerce, 6570 sayılı Yasa’da tahliye sebeplerinin sınırlı olarak sayıldığı, anılan Yasa’nın 8. ve 6098 sayılı Yasa’nın 354.maddesi gereğince kira sözleşmesinin sona erdirilmesi ilişkin hükümlerin kiracı aleyhine genişletilemeyeceği, dolayısı ile sözleşme ile Kanun’da düzenlenmeyen yeni tahliye sebeplerinin kararlaştırılamayacağı, 818 sayılı Yasa’nın 256. ve 6098 sayılı Yasa’nın 316.maddelerinde düzenlenen “akde aykırılık nedeniyle tahliye”ye karar verilebilmesi için de, akde aykırı davranıldığı ileri sürülen eylemin bizatihi taşınmazın kullanımı ile ilgili olması gerektiği, somut olayda ise, kiralanan taşınmazın kira sözleşmesinde L..C.. tabelası altında bu marka ürünlerin satışı kararlaştırılmışken, G-L.. markalı ürünleri satışa arz etmesi halinin bizatihi taşınmazın kullanımı ile ilgili olmadığını, öteki deyişle, eldeki davada taşınmazın bizatihi kullanımı ile ilgili olmayan sözleşmenin bir hükmünün yerine getirilmemesi halinde sadece aktin feshine karar verilmesi gerekip, kiralananın tahliyesini gerektirmediği, nitekim Hukuk Genel Kurulu’nun 23.02.2005 gün ve 2005/6-69-96 sayılı kararında da bu ilkenin benimsendiği, görüşü ileri
 sürülmüş ise de, bu görüş, aktin feshine karar verilmesinden sonra, davalı kiracının halen taşınmazda oturmasına izin verilmesinin taraflar arasında yeni ihtilaflara sebebiyet vereceği, olayda akte aykırı davranıldığı hususunun hem mahkemece, hem de Özel Daire’ce kabul edildiğine göre kiralananın tahliyesine de karar verilmesi gerektiği gerekçeleri ile çoğunluk tarafından kabul edilmemiştir.
@@ -74,6 +86,8 @@ sürülmüş ise de, bu görüş, aktin feshine karar verilmesinden sonra, daval
 Tarafların karşılıklı iddia ve savunmaları, dosyadaki tutanak ve kanıtlar, mahkeme kararında açıklanan gerektirici nedenler gözetildiğinde, yerel mahkemenin yazılı şekilde karar vermesinde bir isabetsizlik görülmediğinden, usul ve yasaya uygun direnme kararının onanması gerekmiştir. …
 
 ## Yargıtay 3. HD 2025/3120 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1159458000)
 
 … 6098 sayılı Türk Borçlar Kanunu’nun (6098 sayılı Kanun) 316. maddesi hükmü uyarınca, kiracı kiralananı tam bir özenle kullanmak ve aynı Kanun'un 334. maddesi gereğince sözleşme sonunda aldığı hali ile kiralayana teslim etmekle yükümlüdür. Ancak, kiracı sözleşmeye uygun kullanma dolayısıyla oluşan eskime ve bozulmalardan sorumlu olmayıp, münhasıran kötü kullanım nedeniyle oluşan zarar ve hasardan sorumludur.
 
@@ -87,16 +101,22 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemele
 
 ## Yargıtay 3. HD 2025/2839 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1158092500)
+
 … 2. 6098 sayılı Türk Borçlar Kanunu'nun (6098 sayılı Kanun) 316. maddesi uyarınca; kiracı, kiralananı tam bir özenle kullanmak ve aynı Kanun'un 334. maddesi uyarınca da, kira sözleşmesinin sonunda kiralananı aldığı hali ile kiraya verene teslim etmekle yükümlüdür.
 
 Somut olayda; kiraya verenlerce, kira sözleşmesinin sona ermesi ve kiralananın tahliye edilmesi üzerine taşınmazın eski hale getirilmesi istenilmiş olmakla, belirlenen imalatların tahliye tarihindeki rayiç değerleri üzerinden eski hale getirme bedelleri gözetilerek bir karar verilmesi gerekirken, keşif tarihi itibariyle belirlenen rayiç değerleri dikkate alınarak karar verilmesi usul ve yasaya aykırı olup, bozmayı gerektirmiştir. …
 
 ## Yargıtay 3. HD 2024/2191 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1088787000) ⚠ Bedesten künyesindeki karar tarihi (11.09.2024) metindeki hüküm tarihiyle (18.09.2024) uyuşmuyor; metin bu künyeye ait olmayabilir.
+
 Dairemizce verilen 15.11.2018 tarihli ve 2017/9436 E., 2018/11608 K. sayılı ilamla; "... BK 53 (TBK 74) maddesi doğrultusunda yapılacak değerlendirmeye göre, ceza mahkemesince verilen beraat hükmü eldeki davaya bakan mahkemeyi bağlamayacağından, söz konusu beraat kararı esas alınarak hazırlanan bilirkişi raporu dayanak yapılarak hüküm tesisi doğru değildir.
 Bu itibarla, TBK.'nun 369/2 maddesine göre oturma hakkı sahibi olan kiracının binanın bakımındaki eksiklikten doğan zararlardan malik ile birlikte müteselsilen sorumlu olduğu, TBK.'nun 318. maddesine göre; büyük onarımların kiracı tarafından ancak kiraya verene haber verilerek giderilebileceği, TBK.'nun 316. maddesine göre, kiracının kiralananı özenle kullanmak yükümlülüğü, TBK.'nun 334. maddesine göre; kiracının kiralananı ne durumda almış ise kira sözleşmesinin bitiminde o durumda geri vermekle yükümlü olduğu nazara alınmak suretiyle somut olayda kiracının sorumluluğunun bulunup bulunmadığının; dava konusu kiralanan taşınmazın yer aldığı binanın durumu, kullanım şekli, yaşı vs. hususlar nazara alınarak da aynı zamanda yapı sahibi olan kiraya verenin binanın yapım-bakım sorumluluğu yönünden müterafik kusuru bulunup bulunmadığının tespit edilerek sonucuna göre karar verilmesi gerekirken hatalı bilirkişi raporuna dayanılmak suretiyle eksik inceleme ile karar verilmesi hatalıdır... " gerekçesiyle karar bozulmuştur.
 
 ## Yargıtay 3. HD 2023/2630 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/978728500)
 
 … 1. 6098 sayılı Türk Borçlar Kanunu'nun ( 6098 sayılı Kanun) 316 ncı maddesi hükmü uyarınca, kiracı kiralananı tam bir özenle kullanmak ve aynı Kanun'un 334 üncü maddesi gereğince, sözleşme sonunda aldığı hali ile kiraya verene teslim etmekle yükümlüdür.
 
@@ -112,9 +132,13 @@ Bu itibarla, TBK.'nun 369/2 maddesine göre oturma hakkı sahibi olan kiracını
 
 ## Yargıtay 3. HD 2023/804 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/980629900)
+
 Tarafların iddia ve savunmaları ile dayandıkları belgelere, uyuşmazlığın nitelendirilmesi ile yukarıda yer verilen hukuk kurallarına, temyiz olunan kararda da belirtildiği üzere çatılı iş yeri niteliğindeki kiralananı özenle kullanma borcuna aykırı davrandığı sabit olan davalı kiracıya, davacı kiraya veren tarafından yukarıda yer verilen TBK'nın 316/1 ve 2 nci fıkraları uyarınca ihtar gönderilmemiş olduğunun anlaşılmasına göre, davacının yerinde görülmeyen temyiz itirazlarının reddi gerekir.
 
 ## Yargıtay 3. HD 2021/12852 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/719446300)
 
 … Bu bildirim yapılmazsa, kiracı her türlü sorumluluktan kurtulur. Ancak, teslim alma sırasında olağan incelemeyle belirlenemeyecek olan eksikliklerin ve ayıpların varlığı hâlinde, kiracının sorumluluğu devam eder. Kiraya veren, bu tür eksiklikleri ve ayıpları belirlediğinde, kiracıya hemen yazılı olarak bildirmek zorundadır."
 
@@ -126,6 +150,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün HUMK'nın 428. maddesi gereği
 
 ## Yargıtay 3. HD 2021/10439 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/704409400)
+
 … 818 sayılı Kanun'un 256. maddesi hükmü uyarınca, kiracı kiralananı tam bir özenle kullanmak ve aynı Kanun'un 266. maddesi gereğince sözleşme sonunda aldığı hâli ile kiralayana teslim etmekle yükümlüdür. Ancak kiracı sözleşmeye uygun olağan kullanma dolayısıyla oluşan eskime ve bozulmalardan sorumlu olmayıp münhasıran kötü kullanım nedeniyle oluşan zarar ve hasardan sorumludur.
 
 Davalının, kiralananı kullandığı süre ve kullanma amacı gözetildiğinde olağan kullanımdan kaynaklanan yıpranma ve eskimelerin olacağı kuşkusuzdur. Mahkemece hükme esas alınan bilirkişi raporunda; davalının takas mahsup talebine yönelik olarak delil tespiti sırasında alınan bilirkişi raporundaki makine, cihaz ve ataşmanların tespit edilen değerlerinin resmi kayıtlardan çıkarılmış olması nedeniyle 24/04/2008 fiyatlarına uygun olduğu belirtilmiş ve demirbaşların hasarlı bedelleri 147.600 TL olarak hesaplanmıştır. Ne var ki, delil tespiti sırasında alınan bilirkişi raporunda tahliye sırasında teslim edilmeyen eksik makineler ile hasarlı teslim olunan mevcut makinelerin değerlerinin; imal yılları, hâli hazır durumları ve piyasa şartları incelenerek bulunduğu; mevcut makine gruplarının da ekonomik ve teknolojik ömürlerini doldurduğundan ancak yoğun bakım sonrası çalıştırılmalarının mümkün olabileceği belirtilmiştir.
@@ -133,6 +159,8 @@ Davalının, kiralananı kullandığı süre ve kullanma amacı gözetildiğinde
 Buna göre, mahkemece; bilirkişinin görüşüne yeniden başvurulması, bu bağlamda mevcut olmadığı tespit edilen demirbaşların imal tarihi itibariyle (imal tarihi tespit edilemediği takdirde kira sözleşmesinin başlangıç tarihi itibariyle ekonomik ve teknolojik ömürlerini doldurup doldurmadıkları) ekonomik ve teknolojik ömürlerini doldurmayanların değeri belirlenerek bu değerden tahliye tarihinde kadarki yıpranma payı da düşülmek suretiyle belirlenecek değerin mevcut olduğu tespit edilen demirbaşlarda ise hor kullanım ve olağan kullanım nedeniyle oluşan zarar ve hasar ayrımı yapıldıktan sonra hor kullanıldığı tespit edilen demirbaşların değeri belirlenerek kullanım süresi ile orantılı olarak tespit edilen yıpranma payının düşülmesi suretiyle belirlenecek değerin hesaplamaya dahil edilmesinin mevcut olan ancak hasar gördüğü tespit edilen demirbaşların 30/04/2008 tarihli bilirkişi raporunda belirtildiği üzere ekonomik ve teknolojik ömürlerini doldurmuş olanlarının bu hesaplamaya dahil edilmemesinin istenmesi ve gerçek zarara göre bir karar verilmesi gerekirken, yetersiz bilirkişi raporuna dayalı olarak yazılı şekilde karar verilmesi usul ve kanuna aykırı olup bozmayı gerektirmiştir. …
 
 ## Yargıtay 3. HD 2021/3420 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/690406600)
 
 … Sözleşmenin belirtilen maddelerine göre, kiracının, kiralananı teslim aldığı gibi eski hale getirerek teslim etmesi gerekmekte olup, kiraya verenin benimsemediği ve taşınmaza faydalı olmayan tadilatlar yönünden kiralananın eski hale getirilmesini veya bu nedenle yapılacak masrafları talep etme hakkı vardır. Kiralananda meydana gelen hasarın tespitine yönelik kiraya veren tarafından 13/10/2014 tarihinde bilirkişi marifetiyle tespit yaptırılmış, tespit raporunda hor kullanım sonucu oluşan zarar ve eski hale getirme bedeli yıpranma payı düşülerek 52.370TL olduğu hesaplanmıştır. Mahkemece hükme esas alınan bilirkişi raporunda ise; kiralananın market olmasından kaynaklı yıpranmaların olağan kullanımdan kaynaklandığı, hor kullanım olarak nitelendirilemeyeceği belirtilerek projeye aykırı imalatların projeye uygun hale getirilmesi için gerekli bedelin 12.390TL olduğu hesaplanmıştır. Rapor bu haliyle hüküm kurmaya elverişli değildir.
 
@@ -142,14 +170,20 @@ O halde Mahkemece; yukarıda açıklanan maddi ve hukuki olgular çerçevesinde,
 
 ## Yargıtay 3. HD 2019/9072 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/568760000)
+
 Somut olayda; davacı ile davalı şirketler arasında imzalanan 01.05.2012 başlangıç tarihli ve 36 ay süreli araç kira sözleşmenin varlığı hususunda uyuşmazlık bulunmamaktadır. Sözleşmenin "Kiralanan Araçların Kullanım Esasları, Bakım, Onarım ve Genel Hizmetler" başlıklı 3. maddesinde; "Kiraya veren, söz konusu araçları sağlam olarak teslim etmeyi, Kiracı da; taahhüt ettiği süre içerisinde aracı özenle kullanmayı, muhafazayı ve vasıtayı kiralama dönemi sonunda veya kiralayanın haklı sebeplerle akdi tek taraflı feshetmesi halinde derhal ve aynen (olağan kullanımdan kaynaklanan yıpranmalar hariç) geri iade etmeyi kabul eder. Varsa aracın üzerindeki çizik arıza ve problemleri giderip, ayrıca aksesuar avadanlıkla tam ve eksiksiz teslim etmeyi, eğer yapmazsa kiraya verenin bu eksiklikleri giderip göndereceği faturayı kabul eder." B/3-f maddesinde; “Kiralanan araçlardaki hasar ve zararların, kullanıcı hatası sonucunda olup olmadığına, vasıtanın getirildiği yetkili servis karar verir. Yetkili servisin yaptığı bu tespiti tarafların kabul etmemesi halinde hasarlı ya da arızalı vasıta distribütör ya da üretici firmaların yetkilendirdiği kişi ya da heyet tarafından kontrol edilir.
 Bu kişi ya da heyet tarafından hasarın kullanıcı hatası olup olmadığı tespit edilir” B/3-a maddesinde; "...Araç bakımlarında üretici firmaların belirlediği periyodik bakım parçaları dışında, parça ve sarf malzeme değişmeyecek, değişim gerekirse kiracıdan onay alınacaktır... …
 
 ## Yargıtay 3. HD 2019/6126 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/543380400)
+
 Öte yandan; 6098 Sayılı TBK’ nın 316. maddesi hükmü uyarınca kiracı kiralananı tam bir özenle kullanmak ve aynı kanunun 334. maddesi gereğince sözleşme sonunda aldığı hali ile kiraya verene teslim etmekle yükümlüdür. Ancak kiracı sözleşmeye uygun olağan kullanma dolayısıyla oluşan eskime ve bozulmalardan sorumlu olmayıp münhasıran kötü kullanım nedeniyle oluşan zarar ve hasardan sorumludur. Davacı, taşınmaza zarar verildiğini iddia etmiş, kira sözleşmesi uyarınca depozito bedeli muhtemel hasarlar karşılanmak üzere verilmiştir. Davacının kötü kullanım iddiası üzerinde durulmadan depozito bedelinin kira bedelinden mahsubu doğru değildir.
 
 ## Yargıtay 3. HD 2019/1278 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/487385900)
 
 … 6098 Sayılı TBK.nun 316 (BK 256) maddesi hükmü uyarınca kiracı kiralananı tam bir özenle kullanmak ve aynı Kanunun 334 (BK 266) maddesi gereğince sözleşme sonunda aldığı hali ile kiraya verene teslim etmekle yükümlüdür. Ancak kiracı sözleşmeye uygun kullanma dolayısıyla oluşan eskime ve bozulmalardan sorumlu olmayıp münhasıran kötü kullanım nedeniyle oluşan zarar ve hasardan sorumludur.
 
@@ -158,14 +192,20 @@ Bu durumda, Mahkemece, uzman bilirkişi marifetiyle inceleme yaptırılarak hor 
 
 ## Yargıtay 3. HD 2018/12416 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/471466300)
+
 Hükme esas alınan 01.08.2013 başlangıç tarihli sözleşmenin genel şartlar 6. Maddesinde; depozito bedeli alınmış olup, tahliye sırasında kiracının mecuru borçsuz ve hasarsız tahliye ederek boş, temiz, boyalı ve bakımlı bir şekilde teslim edilmesi şartıyla depozitonun kiracıya aynen iade edileceği belirtilmiştir.6098 Sayılı TBK.nun 316. (BK 256) maddesi hükmü uyarınca kiracı kiralananı tam bir özenle kullanmak ve aynı Kanunun 334. (BK 266) maddesi gereğince sözleşme sonunda aldığı hali ile kiralayana teslim etmekle yükümlüdür. Ancak, kiracı sözleşmeye uygun kullanma dolayısıyla oluşan eskime ve bozulmalardan sorumlu olmayıp münhasıran kötü kullanım nedeniyle oluşan zarar ve hasardan sorumludur. Mahkemece, sözleşme hükmü ve bahsedilen Kanun maddeleri gereğince, inceleme ve değerlendirme yapılarak; tahliye sonrası kiraya veren tarafından iade edilmesi gereken depozito bedelinin de hesaplanacak alacak miktarından mahsubu ile sonucuna göre bir karar verilmesi gerekirken, eksik inceleme ile yazılı şekilde karar verilmesi de doğru değildir.
 
 ## Yargıtay 3. HD 2018/11608 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/463244600)
 
 Bu durumda; BK 53 (TBK 74) maddesi doğrultusunda yapılacak değerlendirmeye göre, ceza mahkemesince verilen beraat hükmü eldeki davaya bakan mahkemeyi bağlamayacağından, söz konusu beraat kararı esas alınarak hazırlanan bilirkişi raporu dayanak yapılarak hüküm tesisi doğru değildir. Bu itibarla, TBK.'nun 369/2 maddesine göre oturma hakkı sahibi olan kiracının binanın bakımındaki eksiklikten doğan zararlardan malik ile birlikte müteselsilen sorumlu olduğu, TBK.'nun 318. maddesine göre; büyük onarımların kiracı tarafından ancak kiraya verene haber verilerek giderilebileceği TBK.'nun 316.maddesine göre, kiracının kiralananı özenle kullanmak yükümlülüğü, TBK.'nun 334.
 Maddesine göre; kiracının kiralananı ne durumda almış ise kira sözleşmesinin bitiminde o durumda geri vermekle yükümlü olduğu, nazara alınmak suretiyle somut olayda kiracının sorumluluğunun bulunup bulunmadığının; dava konusu kiralanan taşınmazın yer aldığı binanın durumu, kullanım şekli, yaşı vs hususlar nazara alınarak da aynı zamanda yapı sahibi olan kiraya verenin binanın yapım-bakım sorumluluğu yönünden müterafik kusuru bulunup bulunmadığının tespit edilerek sonucuna göre karar verilmesi gerekirken hatalı bilirkişi raporuna dayanılmak suretiyle eksik inceleme ile karar verilmesi hatalıdır.
 
 ## Yargıtay 3. HD 2018/11083 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/463138200)
 
 … 6098 Sayılı T.B.K.nun 316. (B.K.nun 256) maddesi hükmü uyarınca kiracı kiralananı tam bir özenle kullanmak ve aynı kanunun 334. (B.K.nun 266) maddesi gereğince sözleşme sonunda aldığı hali ile kiraya verene teslim etmekle yükümlüdür. Ancak kiracı sözleşmeye uygun olağan kullanma dolayısıyla oluşan eskime ve bozulmalardan sorumlu olmayıp münhasıran kötü kullanım nedeniyle oluşan zarar ve hasardan sorumludur.
 
@@ -175,13 +215,19 @@ Mahkemece, söz konusu rapor hükme esas alınarak karar verilmiş ise de; bilir
 
 ## Yargıtay 3. HD 2018/331 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/405666700)
+
 Dosyadaki belgelerden taşınmazın ihale ile doğal kaynak suyu işletmesi olarak kiraya verildiği anlaşılmaktadır. Kiralananın TBK' nun 339. ve devamı maddeleri uyarınca çatılı işyeri olarak kabul edilmesi halinde, davalı kiraya verenin tek taraflı olarak akdi feshedemeyeceği, tarafların ortak iradesi veya yargı kararı ile sözleşme sona erdirilmedikçe geçerliliğini koruyacağı kabul edilmektedir. Kiralananın, TBK' nun 357. maddesi uyarınca ürün kirası hükümlerine tabi olduğunun anlaşılması halinde ise akde aykırılık nedeniyle TBK 316/2 son cümle uyarınca kiraya veren derhal sözleşmeyi feshedebilecektir.
 
 ## Yargıtay 3. HD 2017/14805 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/391052100)
+
 Somut olayda; Türk Borçlar Kanunu'nun 316. maddesinde, mahkemenin kabulünde olduğu gibi otuz gün süreli eski hale getirme ihtarnamesinin kiracılara gönderilmesi gerekmektedir. Kiralananı fuzuli işgal eden davalı şirket için yasada ihtar şartı düzenlenmemiştir. Davacının dava dilekçesinde, kiralananın rızası dışında davalı şirkete kiralandığını ve devredildiğini, bu durumun akde aykırılık oluşturduğunu belirttiği anlaşılmaktadır. Bu durumda Mahkemece yapılacak iş, Türk Borçlar Kanunun'nun 316. maddesinde alt kiracıya veya işgalciye karşı ihtar zorunluluğu düzenlenmediğinden işin esası incelenerek karar verilmesi gerekirken eksik araştırma ve inceleme ile yazılı şekilde karar verilmesi usul ve yasaya aykırı olup bozmayı gerektirmiştir.
 
 ## Yargıtay 3. HD 2017/6038 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/359448600)
 
 … 6098 sayılı T.B.K.nun 316. (B.K.nun 256) maddesi hükmü uyarınca kiracı kiralananı tam bir özenle kullanmak ve aynı kanunun 334. (B.K.nun 266) maddesi gereğince sözleşme sonunda aldığı hali ile kiralayana teslim etmekle yükümlüdür. Ancak kiracı sözleşmeye uygun olağan kullanma dolayısıyla oluşan eskime ve bozulmalardan sorumlu olmayıp münhasıran kötü kullanım nedeniyle oluşan zarar ve hasardan sorumludur.
 
@@ -192,5 +238,7 @@ Davacı kiraya verenin talebi üzerine, taşınmazlarda meydana gelen değişikl
 Mahkemece konusunda uzman bilirkişilerden yeniden rapor aldırılmadan, tek taraflı ve davalı tarafından itiraza uğrayan tespit raporu esas alınarak hüküm kurulmuştur. …
 
 ## Yargıtay 3. HD 2017/5831 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/359400400)
 
 Kira akdi kullandırma akitlerindendir. Kiralanan, bu ilişkiyi doğuran kira akdinde ne şekilde kullanılacaksa, kiracı kiraladığı taşınmazı akitle kastedilen şekilde özenle kullanmakla yükümlüdür. Akde aykırılığın kabul edilebilmesi için, herşeyden önce akde aykırı hareketin, kiralananın aynına bir zarar verip vermediğinin belirlenmesi, taşınmazın aynına zarar verilmiş ise akde aykırılık nedeni ile tahliye kararı verilmesi gerekir.

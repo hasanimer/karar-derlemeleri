@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Sakarya BAM 7. HD 2022/1700 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/811936700)
+
 Davacı vekilinin dava dilekçesinde özetle; dava tarafları arasında iş ilişkisi başlamadan önce davacı Doğal Katkı A.Ş. dava dışı Cargill isimli şirket ile dava konusu aroma sektöründe çalışırken davalı şirket, davacı şirketin münhasıran kendileri ile çalışması karşılığında Türkiye bölgesini davacıya bırakarak çalışma teklifinde bulunduğunu, davacı şirketin, davalı şirkete güvenerek rakip şirketin aroma tek satıcılık işini bıraktığını ve tarafların "Türkiye bölgesinde", "davalılar tarafından isimleri belirli bir grup uluslararası şirket saklı tutulduğundan sadece saklı tutulan bu bir grup uluslararası şirket hariç" kendine has, "adi ortaklık ilişkisine benzeyen" özel bir tek satıcılık iş ilişkisi kapsamında BK madde l'e uygun olarak 01.01.2011 tarihinden itibaren çalışmaya başladıklarını, davacı şirketler ile davalı şirketler arasında Türkiye bölgesinde tek satıcılık sözleşmesi bulunduğunu, kötü niyetli davalı şirketlerin bizzat yazışmaları ile davacılara ait tek satıcılık payesini ikrar ettiklerini ve çekişmesiz hale getirdikleri halde tazminat ödeme sorumluluğundan kurtulmak amacı ile bu payeyi davacılara vermediklerini, davacı şirketlerin, davalı şirketlere bugüne kadar 22 Milyon
 Euro'nun üzerinde bedel ödediğini, tarafların ticari defterleri ile bu durumun sabit olduğunu, davalı şirketlerden üretici konumunda olan IFF Aroma A.Ş, taraflar arasındaki yaklaşık 10 yıl süren, kendisine has bu tek satıcılık sözleşmesi iş ilişkisini, hiçbir neden göstermeksizin, güven ilkesine, verdikleri güven ve teşviklere, hakkaniyete aykırı olarak, sadece bir numaralı davacı için 3 ay eksik süre vermek suretiyle, haksız ve MK madde 2'ye, çelişkili davranma yasağına aykın olarak, kötü niyetli ve keyfi bir şekilde, 16 Aralık 2019 tarihli ve 40495 nolu ihtarnamesi (Kadıköy 32.
 Noterliği'nin 16.12.2019 tarih ve 40495 yevmiye sayılı ihtarnamesi ve 18 Aralık 2019 tarihli tebliğ şerhi) ile tek taraflı bir şekilde feshettiğini, davalı şirketlerin, taraflar arasındaki kendine özgü tek satıcılık iş ilişkisini bir davacı yönünden eksik süre vererek bir davacı yönünden hiç süre vermeyerek, sebep göstermeksizin, tek yanlı olarak haksız fesih ettiklerini ve fesih tarihinde davacılar tarafından aroma profili belirlendiğini ve artık sipariş aşamasına gelmiş olan bir kısım yeni iş ürünlerinin haksız fesihten sonra davalılar tarafından kullanılması ve ayrıca kullanılacak olması sebebiyle davacıların yoksun kaldığı kar bedellerini de tazmin etmesi gerektiğini, davalı şirketlerin, tek satıcılık iş ilişkisi döneminde, davacılara tahsis edilen Türkiye bölgesi içinde, doğrudan satış yapmama yükümlülüğünü, sadakat yükümlülüğünü ve tek satıcılık iş ilişkisini ihlal ettiklerini ve davacıların yoksun kaldığı kar bedellerini tazmin etmesi gerektiğini, davalı şirketlerin tek satıcılık sözleşmesini, haklı bir neden olmaksızın feshettiklerini, davalı şirketlerin davacı şirketlere denkleştirme bedeli ödemesi gerektiğini, davalı şirketlerin taraflar arasındaki açıklanan iş ilişkisini
@@ -47,6 +49,8 @@ Davacı İngredium Gıda Sanayi ve Ticaret Anonim Şirketi ile IFF Turkey Aroma 
 
 ## İstanbul BAM 12. HD 2022/1090 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/785163500)
+
 DAVA: Davacı vekili; taraflar arasında 24.11.2017 tarihli temel mutabakat anlaşmasının uygulama ve detaylarını belirlemek üzere 21.12.2017 tarihinde hisse alım sözleşmesi, hissedarlar sözleşmesi ve tasfiye sözleşmesi başlığı altında sözleşmeler akdedildiğini, sözleşmelerde; belirlenen bedelin müvekkili tarafından ödenmesi kaydıyla, tarafların iş ortaklığı olarak devam ettikleri Ankara metrolarına yönelik işlerin iç ilişkide tasfiyesi, …
 
 …
@@ -68,6 +72,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle: Davacı ve davalı vekilinin istinaf 
 
 ## İstanbul BAM 12. HD 2022/1011 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/785558600)
+
 DAVA: Davacı vekili, müvekkili ile davalı şirket arasında 28/08/2014 tarihli Distribütörlük sözleşmesi imzalandığını, davalı şahısların da sözleşmeyi imzaladığını,davalı şirkete gönderilen faturaların,ihtarlara rağmen ödenmediğini, sözleşmede; sözleşmeyle ilgili bir ihtilafın, Uluslararası İhtilaf Çözüm Merkezi'nin uluslararası tahkim kuralları uyarınca tahkim yoluyla çözüme kavuşturulacağının, hakem sayısının üç olacağının, tahkimin yerinin Atlanta, olacağının, tahkimin İngilizce dilinde yürütüleceğinin kararlaştırıldığını, müvekkilinin alacağını tahsil edememesi üzerine 10/01/2018 tarihinde Uluslararası İhtilaf Çözüm Merkezi Amerikan Tahkim Kurulu nezdinde, …
 
 …
@@ -84,6 +90,8 @@ Tahkim yargılamasında, tarafların sözleşme ile kararlaştırılan usule gö
 HÜKÜM: Yukarıda açıklanan nedenlerle: Davalılar vekilinin istinaf başvurusunun HMK'nun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2022/610 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/750157800)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ: İlk Derece Mahkemesi 02/02/2022 tarih ve 2021/704 Esas - 2022/47 Karar sayılı kararında; "....Taraflar arasındaki sözleşmenin X. maddesine göre taraflar arasındaki uyuşmazlığın hakemde görülüp çözümlenmesi gerektiği anlaşılmıştır. Davalı tarafından Tahkim ilk itirazı süresinde yapıldığından ve taraflar arasındaki sözleşmesinin X. maddesine göre taraflar arasındaki ihtilafların tahkim yolu ile çözümlenmesi düzenlendiğinden davalı tarafın Tahkim ilk itirazının yerinde olduğu sonuç ve kanatine varılmıştır.
 
@@ -116,6 +124,8 @@ HMK'nın 407. Maddesi tahkimin uygulama alanını düzenlemiştir. Buna göre "B
 HMK m. 353/1,b,1 gereğince; Ankara 12. Asliye Ticaret Mahkemesi'nin 2021/204E., 2021/443K. sayılı dava dosyasında verdiği 16.06.2021 tarihli kararına yönelik davacı vekilinin İSTİNAF BAŞVURUSUNUN ESASTAN REDDİNE.
 
 ## İstanbul BAM 14. HD 2021/1363 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/699916000)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ İlk Derece Mahkemesi kararında özetle; "...Her iki dava, İİK 67.maddesi gereğince itirazın iptali istemine ilişkindir. Mahkememiz asıl dava dosyasında; İstanbul ... İcra Dairesinin ... ve ... numaralı takip dosyalarında Mahkememiz dosyası ile birleşen stanbul 2 Asliye Ticaret Mahkemesi 2018/236-377 sayılı dosyasında İstanbul ... İcra Dairesinin ... Esas sayılı takip dosyasında Davacı alacağının dayanağı, TTK 1472.maddesinde açıklanan halefiyet ilkesi gereğince sigortalısına ödeme yapan sigortacının rücuen tazminat alacağıdır. TTK 1472.maddesi gereğince sigortacı ödeme yaptığı sigortalı - lehtarın hak ve yükümlülüklerine aynen sahip olmaktadır. Dava dışı sigortalının bağıtladığı 07/10/2010 tarihli tedarik sözleşmesinin 18.maddesinde uyuşmazlıkların çözümünde "Uluslararası Ticaret Odası'nın tahkim kuralları uyarınca uyuşmazlık bağlayıcı tahkime sunulacaktır. Tüm tahkim süreci Fransa'da Paris şehrinde ve İngilizce dilinde olacaktır." şeklinde tahkim anlaşması yapıldığı görülmüştür. Davalı taraf her iki davada HMK 116/1-b maddesi gereğince tahkim anlaşmasını ilk itiraz olarak ileri sürmüştür. İtiraz sözleşmeye ve yasaya uygundur.
 Bu nedenle dava dosyasında ilk itirazın kabulü ile asıl ve birleşen davanın usulen reddine karar vermek gerekmiştir. Davacı vekilinin mahkememizin 2018/153 Esas sayılı dosyasının sonucunun bekletme talebi mahkememizce dosya karara bağlandığından kabul edilmemiş..." asıl ve birleşen davanın usulden reddine karar verilmiştir. Bu karara karşı asıl ve birleşen davanın davacı vekili tarafından istinaf başvurusunda bulunulmuştur.

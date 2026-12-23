@@ -27,6 +27,8 @@ Bu ilamlarda açıkça, tahkim usulünün yargılama hukukununda istisnai bir ku
 
 ## Yargıtay HGK 2006/656 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/77077300)
+
 Yanlar arasındaki sözleşme 5.7.2001 günlü resmi gazetede yayımlanarak aynı gün yürürlüğe giren 4686 sayılı Milletlerarası Tahkim Kanunundan önce imzalanmıştır. Sözleşmenin Genel Hükümler bölümünün Tanımlara ilişkin 1.1 maddesinde, “Cari Kanunlar Türkiye Cumhuriyeti’nin Kanunları anlamına gelir” denilmiş, aynı maddenin 1.2 maddesinde, uygulanacak hukukun Türkiye Cumhuriyeti Kanunları olduğu, sözleşmenin Türkiye Cumhuriyeti Kanunlarına göre yorumlanacağı ve her türlü ihtilafa da uygulanacağı taraflarca belirlenmiştir. Yine sözleşmenin Tahkim Kuralları başlıklı 10.4.4.maddesinin c. bendinde, “hakemler ihtilafı cari kanunların maddi hukuk normlarını ve usul kurallarını dikkate alarak çözümleyecektir” denilmek suretiyle hakemlerin uygulaması gereken usul ve maddi hukuk kurallarını kararlaştırmışlar, sözleşmenin 2.2 maddesiyle, yazılı olmadıkça ve tarafların her biri veya onun yetkili bir temsilcisi tarafından onun adına imzalanmadıkça bu sözleşmede yapılan herhangi bir değişiklik veya ilavenin geçerli olmayacağını kabul etmişlerdir.
 Her nekadar hakem kurulunca düzenlenen görev belgesinde yargılamanın 4686 sayılı Yasa uyarınca yapılacağı belirtilmiş ve taraf vekillerince imzalanmış ise de, taraf vekillerinin sözleşmenin 2.2 maddesince, yeniden tahkim anlaşması yapmak ve sözleşme hükümlerini değiştirmek yetkileri bulunmamaktadır. Vekaletnamedeki tahkim ifadesinden yeniden tahkim anlaşması yapmak yetkisi olduğu sonucunun çıkartılamayacağı da açıktır. Taraflarca sözleşme dışında yeniden tahkim anlaşması yapılabileceği esasen kabul edilebilir. Ancak dosyada bu şekilde yeni bir tahkim anlaşmasının varlığı iddia ve ispat edilmiş değildir. Görev belgesi sözleşmeyi değiştirici nitelikte kabul edilemeyeceğinden davada uygulanması gereken ve asıl olan, taraf iradelerinin kabul ettiği ve düzenlemesi HUMK.nun 516-526 maddeleri arasında yapılan hükümlerdir. Sonradan yürürlüğe giren Milletlerarası Tahkim Kanununda Kanunun yürürlüğe girdiği tarih hakkında ayrı ve özel bir hüküm bulunmadığından Kanunun 5.7.2001 tarihinden sonraki uyuşmazlıklar hakkında uygulanacağının, daha önce var olan ve devam eden uyuşmazlıklarda ise tarafların serbest iradeleriyle o tarihteki mevzuat uygulamasını seçtiklerinin kabulü zorunludur.
 
@@ -139,6 +141,8 @@ Hakem kararlarının infazı lazım geldiğine dair şerh verilmesi iç tahkim k
 
 ## Yargıtay 3. HD 2025/6353 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207692200)
+
 Davacı vekili; davalının, müvekkilinin avukatlık işlerinin yürüttüğünü, aralarında yazılı sözleşme bulunduğunu, vekalet ücreti alacağına ilişkin hakeme başvurulup karar verildiğini, ancak tahkim yerinin yetkisiz olduğunu, uyuşmazlığın konusunu oluşturan Avukatlık Sözleşmesinin hukuka aykırı olduğunu, sözleşmenin 2. bendinde bedele ve cezai şarta ilişkin hüküm kurulduğunu, ancak tahkime başvuran tarafın sözleşmeye koyduğu bu hükmün talep ettiği vekalet ücreti için geçerli olmadığını, zira sözleşmedeki hüküm gereği başvurucunun ücrete hak kazanabilmesi için kendi müvekkili lehine bir sonuç çıkarması gerektiğini, dava konusu olayda böyle bir durumun gerçekleşmediğini, zira dava sonuçlanmadan vekalet ilişkisinin sona erdiğini, azil söz konusu olduğunda bu talebini isteyebileceğine dair olan sözleşme şartının da geçerli olmadığını, sözleşmenin tahkime elverişli olmasının mümkün olmadığını, ayrıca kendisinin okuma yazma bilmediğini belirterek, tahkim kararının iptaline karar verilmesini talep etmiştir.
 
 …
@@ -154,6 +158,8 @@ Mahkemenin yukarıda tarih ve sayısı belirtilen kararıyla; hakemin hukuku do�
 Temyiz olunan Bölge Adliye Mahkemesi (İlk Derece) kararının davacı yararına BOZULMASINA …
 
 ## Yargıtay 3. HD 2025/6344 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207683900)
 
 Davacı vekili; hakem kararının gerekçesi hatalı tanzim edildiğinden hakem kararının usul ve yasaya aykırı olduğunu, davalı avukatın görevini yerine getirmemesi ve müvekkilinin menfaatlerini gözetmemesi nedeniyle haklı olarak azledildiğini, hatalı tanzim edilen rapora dayanarak verilen hakem kararının kamu düzenine aykırı olduğunu ileri sürerek; TBB Tahkim Merkezinin 2024/30 E. sayılı dosyası ile verilen hakem kararının iptaline karar verilmesini talep etmiştir.
 
@@ -171,6 +177,8 @@ Temyiz olunan Bölge Adliye Mahkemesi (İlk Derece) kararının davacı yararın
 
 ## Yargıtay 11. HD 2025/5161 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1173536500)
+
 Davacı vekili dava dilekçesinde, Liberya bayraklı ... ... isimli geminin donatanı olan müvekkilinin, Türkiye’de yerleşik davalı ... Denizcilik ile yapılan 24 Ocak 2019 tarihli çarterparti sözleşmesi uyarınca 104.459,38 USD alacaklı olduğunu, davalının borcunu kabul edip ödeme taahhüdünde bulunmasına rağmen bu yükümlülüğünü yerine getirmediğini, tahkim şartı uyarınca Londra Denizcilik Hakemleri Birliği nezdinde tahkim yoluna başvurulduğunu, tahkim sürecinde ihtiyati haciz kararı alınarak davalının banka hesabına haciz uygulandığını, İngiltere'de verilen 02.07.2020 tarihli karar ile borcun ve 28.08.2020 tarihli karar ile masrafların davalıya yükletildiğini, her iki kararın kesinleştiğini, New York Sözleşmesi’nin şartlarının somut olayda sağlandığını, taraflar arasındaki uyuşmazlığın ticari nitelikte olduğunu ve tenfiz engelinin bulunmadığını ileri sürerek her iki hakem kararının aynen tenfizini talep etmiştir.
 
 …
@@ -182,6 +190,8 @@ Davacı vekili dava dilekçesinde, Liberya bayraklı ... ... isimli geminin dona
 VI. SONUÇ: Yukarıda açıklanan nedenlerle, davalı vekilinin temyiz itirazlarının reddi ile Bölge Adliye Mahkemesince verilen kararın HMK'nın 370/1 hükmü uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2025/4036 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1173082800)
 
 Davacı vekili; müvekkilinin avukat olduğunu, taraflar arasında 27.04.2023 tarihinde avukatlık hizmet ve ücret sözleşmesi imzalandığını, müvekkilinin davalının vekalet ücreti alacağını ödememesi üzerine ... Tahkim Merkezine başvuruda bulunduğunu, ... Tahkim Merkezinin 20.08.2024 tarihli ve 2023/53 E. sayılı kararı ile hakemin yetkisizliği nedeniyle talebin usulden reddine karar verildiğini, davalının herhangi bir baskı altında olmadan sözleşmeyi imzaladığını, taraflar arasında yapılan sözleşmenin ve sözleşmede kararlaştırılan tahkim şartının geçerli olduğunu ileri sürerek; hakemin yetkisizliği nedeniyle usulden redde ilişkin ...
 
@@ -199,6 +209,8 @@ Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri Kanunu’nu
 
 ## Yargıtay 6. HD 2025/2074 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1157644000)
+
 Davacılar vekili dava dilekçesinde; taraflar arasında imzalanan 06.06.2023 tarihli hizmet sözleşmesinden doğan edimlerin davalılarca yerine getirilmemesi sebebiyle Bursa ....
 
 …
@@ -214,6 +226,8 @@ Bölge Adliye Mahkemesinin (ilk derece mahkemesi sıfatıyla) yukarıda tarih ve
 Temyiz olunan Bölge Adliye Mahkemesi kararının HMK m. 370/1. md. uyarınca ONANMASINA …
 
 ## Yargıtay 6. HD 2025/2073 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1157642600)
 
 Davacı vekili dava dilekçesinde; hakem kararının açıkça kamu düzenine ve hukuka aykırı olduğunu, tarafların eşitliği ve hukuki dinlenilme hakkına riayet edilmediğini, uyuşmazlığın mahiyeti gereğince davanın tek hakemle ve seri tahkim kurallarına göre görülmesinin hatalı olduğunu, tahkim yargılamasının 6100 sayılı HMK hükümlerine göre yürütülmediğini, dikkate alınmaması gereken tanık beyanlarının ve bilirkişi raporlarının hükme esas alındığını, taraflarınca aynı sözleşme ilişkisi kapsamında açılan hakem davasına da konu olan takas ve mahsup savunmalarının dikkate alınmadığını, davaya konu uyuşmalıkla ilgili olarak müvekkilinin eski şirket çalışanı hakkında yapılan şikayete dair soruşturma dosyası akıbetinin beklenmediğini belirterek, davaya konu hakem kararının iptaline karar verilmesini talep etmiştir.
 
@@ -231,6 +245,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı HMK'nın 370/1 h
 
 ## Yargıtay 6. HD 2025/1802 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1168221300)
+
 Davalı vekili cevap dilekçesinde; davacı yüklenicinin sözleşmeye ilişkin yükümlülüklerini eksik ifa etmesi nedeniyle müvekkili tarafından ... Ticaret ve Sanayi Odası Uluslararası Ticaret Tahkim Mahkemesi'nde dava açıldığını ve 19.07.2023 tarihli kesin karar ile davacının müvekkiline 209.661,46 Euro ödemesine hükmedildiğini, hakem kararının Türkiye’de tanınması için dava açıldığını, davacı tarafın yargılamayı uzatmak amacıyla iş bu davayı açtığını, taraflar arasında imzalanan sözleşmede tahkim şartının açıkça düzenlendiğini, davacının adil yargılanma hakkının ihlal edildiğini iddiasının yersiz olduğunu, savunarak davanın reddini talep etmiştir.
 
 …
@@ -242,6 +258,8 @@ Taraflar arasında imzalanan sözleşmenin 8.3 maddesinde yer alan tahkim şart�
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 370/1. maddesi hükmü uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2025/1584 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1163696000)
 
 Davacı vekili; müvekkili ... ile davalı arasında, müvekkilinin dava dışı profesyonel futbolcu ...'un ...'a transferi ve tescili sırasında menajerlik hizmeti vermesi ve karşılığınında da ...spor'un müvekkiline ücret ödemesi ile ilgili olarak 31.07.2017 tarihinde "Temsilcilik Sözleşmesi" imzaladığını, sözleşme uyarınca müvekkilinin futbolcunun transfer ve tescilinde menajerlik hizmeti verdiğini ve transfer işlemlerinin tamamlandığını, davalı Kulüp'ün taraflar arasında imzalanan sözleşmenin 2. maddesi uyarınca, müvekkiline toplam 150.000 Euro ödemeyi kabul ve taahhüt ettiğini, ancak davalının kendine yapılan ihtara rağmen müvekkiline ödeme yapmadığını belirterek, müvekkilinin alacağı için başlatılan icra takibine vaki itirazın iptalini ve takibin devamını, icra inkar tazminatına hükmedilmesini istemiştir.
 

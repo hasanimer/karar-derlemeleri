@@ -61,6 +61,8 @@ Davalı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel D
 
 ## Yargıtay HGK 2025/584 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1179690000)
+
 Davacı vekili; tahkim şartının açık ve kesin olmaması nedeniyle geçersiz olduğunu, Özel Daire ve Mahkemece sadece tahkim şartının açık ve kesin olup olmadığı üzerinde durulduğunu, oysa denkleştirme hakkını tanımayan bir hukukun uygulanması ihtimali de gözetilerek tahkim şartının geçersizliğinin MÖHUK 6. maddesi kapsamında değerlendirilmesi gerektiğini, aksi durumun kanunun amacına aykırılık taşıyacağını, MÖHUK'un 24/4. maddesi gereğince Türk mahkemelerinde Türk hukukunun uygulanması gerektiğini, müvekkilinin tahkim şartının geçersiz olduğu kanaatiyle tahkim yargılamasına iştirak etmediğini ileri sürerek direnme kararının bozulmasını talep etmiştir.
 
 …
@@ -73,6 +75,8 @@ Bu nedenle, tahkim iradesinin mevcudiyeti MTK'nın 4/3. maddesi uyarınca maddi 
 Davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının yukarıda açıklanan değişik gerekçe ve nedenlerden dolayı 6100 sayılı Kanun'un 371. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2023/1066 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/978424300)
 
 Mahkemece, 13.12.2012 tarihli hakem kararının Türk mahkemelerince verilmiş ve kesinleşmiş mahkeme kararı ile çeliştiği, 19.12.2013 (doğrusu 19.06.2013) tarihli kararın ise adil yargılanma hakkının ihlali suretiyle yapılan tahkim yargılaması sonucu verildiği ve kamu düzenine aykırı olduğu gerekçesi ile davanın reddine karar verilmiştir.
 
@@ -88,6 +92,8 @@ Yukarıda (B) bendinde (§17-43) belirtilen gerekçeyle MTO hakem heyetinin 13.1
 
 ## Yargıtay HGK 2019/812 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/520338900)
+
 Davalı vekili, davanın reddini istemiştir.
 
 Mahkemece, toplanan delillere göre; tenfizi talep olunan yabancı ülke tahkim kararının apostille şerhli kesinleşmiş aslı ve noter tercümesinin dosyaya sunulduğu, tenfizi talep olunan yabancı tahkim ilamının ülkemiz kamu düzenine aykırı bir yönünün bulunmadığı, münhasıran Türk Mahkemelerinin yetkisine giren bir konuya ilişkin olmadığı, yargılama sırasında tenfizi talep olunan ülkenin usul hükümlerinin uygulanmasının doğal olup, yargılama sırasında adil yargılama hakkının ihlal edilmediği, usulüne uygun kesinleştiği, davalının, tenfizi talep edilen ilamın Türk kamu düzenini ilgilendiren vergi ve gümrük mevzuatına aykırı olduğuna ilişkin savunmasının tenfizi talep edilen ilamın temyiz safhası ve temyizden önceki safhada ileri sürüldüğü ve bu savunmanın yargılamada tartışılıp değerlendirildiği, Türk kamu düzenine aykırılık bulunmadığı gibi, İngiltere Devleti ile ülkemiz arasında aynı konuda çifte vergilendirmenin önlenmesine ilişkin uluslararası sözleşmenin varlığı karşısında davalının bunu ülkemizde dile getirip varsa mağduriyetini önleyebileceği, tenfiz davasında yerindelik denetimi yapılamayacağı, İngiltere Devleti ile ülkemiz arasında bu tür davalarla ilgili olarak gerek
@@ -98,6 +104,8 @@ uluslararası sözleşme gerekse fiili uygulama bulunduğundan mütekabiliyet ko
 Hemen belirtmek gerekir ki, yabancılık unsuru taşıyan özel hukuka ilişkin işlem ve ilişkilerde uygulanacak hukuk, Türk mahkemelerinin milletlerarası yetkisi, yabancı kararların tanınması ve tenfizi 5718 sayılı Milletlerarası Özel Hukuk ve Usul Hukuku Hakkında Kanun ile düzenlenmiştir.
 
 ## Yargıtay HGK 2018/1365 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/457008400)
 
 Davalı vekili, iptal davasında maddi hukuk esaslarının incelenemeyeceğini, hakem kararının üç profesör tarafından oy birliği ile verildiğini, ihtara rağmen davacı hakemini seçmeyince mahkeme tarafından hakem atandığını, tahkim yargılamasının usulüne uygun yürütüldüğünü, kamu düzenine aykırılık bulunmadığını, yürürlüğe girişinden sonra HMK hükümlerinin uygulanmasının yerinde olduğunu savunarak davanın reddini istemiştir.
 
@@ -113,6 +121,8 @@ Hakem heyeti kararının esası, yerinde olup olmadığı, hukuku doğru uygulay
 SONUÇ: Direnme kararının yukarıda açıklanan değişik gerekçe ve nedenlerle 6100 sayılı Hukuk Muhakemeleri Kanunu'nun Geçici 3. maddesine göre uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 429. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2006/656 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/77077300)
 
 Yerel Mahkeme ara kararları ile; Antalya Asliye 1. Ticaret Mahkemesi’nin, Hakem Kurulu Kararı’nın taraflara tebliğine dair kararını kaldırmış ve taraflar arasındaki Sözleşmeden sonra, Hakem Kuruluna verilen Görev Belgesi içeriğine göre işbu davaya Milletlerarası Tahkim Kanununa göre hakem heyeti kararına itiraz davası olarak bakılmasına, davanın Hukuk Usulü Muhakemeleri Kanunu‘na göre hakem kararının temyizi şeklinde nitelendirilmediğine ve yargılamanın belirtildiği gibi iptal davası olarak çözümlenmesine, karar vermiştir.
 

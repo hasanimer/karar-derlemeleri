@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2018/7501 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/471843800)
+
 Davacı vekili, ICC Milletlerarası Ticaret Odası Tahkim Divanı'nın 17586/FM/MHM/EMT no'lu dosyasından yapılan yargılama neticesi verilen .../.../2012 ve .../06/2013 tarihli kararların New York Sözleşmesi uyarınca tanınmasını ve tenfizini talep ve dava etmiştir.
 
 Davalı vekili, tahkim yargılamasında müvekkilinin savunma hakkının kısıtlandığını, verilen kararın Türkiye’de alınan mahkeme kararları ile çeliştiğini savunarak, davanın reddini talep etmiştir.
@@ -49,6 +51,8 @@ SONUÇ: Yukarida açıklanan nedenlerle davacı vekilinin temyiz itirazlarının
 
 ## Yargıtay 11. HD 2018/3984 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/425487400)
+
 Davacılar vekili, ...'da mukim bulunan davalının, müvekkilleri aleyhine ... İcra Müdürlüğü'nde ipoteğin paraya çevrilmesi yoluyla takip başlattığını, müvekkillerinin itirazı üzerine de tahkim yoluna başvurarak itirazın iptalini talep ettiğini, yapılan tahkim yargılaması sonucunda 17.03.2015 tarihli kararla ve oy çokluğu ile davanın kabulüne karar verildiğini, ancak hakem heyetince hukuka aykırı olarak yetkili olduklarının kabul edildiğini, tahkim yargılamasının usul açısından tarafların anlaşmalarına ve Türk hukukuna uygun olarak yürütülmediğini, tarafların eşitliği ilkesinin gözetilmediğini, kararın kamu düzenine aykırılık taşıdığını ileri sürerek 17.03.2015 tarihli hakem kararının iptalini talep ve dava etmiştir.
 
 Davalı vekili, davanın reddini istemiştir.
@@ -63,6 +67,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davacılar vekilinin temyiz itirazları
 
 ## Yargıtay 15. HD 2018/3436 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/440640800)
+
 Yapılan değişiklikler ile 4686 sayılı Milletlerarası Tahkim Kanunu ve 6100 sayılı HMK'daki tahkim konusundaki görev kuralları benzer hale getirilmiştir.Yapılan bu düzenlemeler mahkemelerin görevine ilişkindir. Görev düzenlemesi yapılan 7101 sayılı Kanun'da görev kuralına ilişkin yapılan değişikliklerin eldeki davalara uygulanıp uygulanmayacağı konusunda bir hükme yer verilmemiştir. Sonuç olarak uygulanması gereken geçiş hükmü bulunmamaktadır. Usul kuralları ve bu kapsamda yer alan görev kuralları kamu düzenine ilişkin olup, aksine düzenleme yoksa derhal uygulanacağından, yapılan görev kuralı değişikliklerinin kanunda istisna niteliğinde geçiş hükümlerine yer verilmediği için eldeki davalara da uygulanması gerekir.Davanın 6100 sayılı HMK'nın yürürlüğe girdiği tarihten önce ya da bölge adliye mahkemelerinin faaliyete geçtiği tarihten önce açılıp açılmadığının da bir önemi bulunmamaktadır.
 Aynı şekilde sözleşme tarihi itibarıyla hakem kararlarına karşı iptâl davası mı açılacağı ya da temyiz yoluna mı başvurulması gerektiği konusundaki görüş ayrılığı da 13.04.2018 tarih, ve 20162 Esas, 2018/4 Karar sayılı İçtihadı Birleştirme Kararı ile giderilip sözleşme tarihine bakılmaksızın iptâl davası olarak belirlenmiştir. 6100 sayılı HMK geçici 1/1. maddede bu Kanun'un yargı yolu ve göreve ilişkin hükümlerinin Kanun'un yürürlüğe girmesinden önceki tarihte açılmış davalarda uygulanmayacağı düzenlemesi, geçici 3/3. maddede ise, bu Kanun'da bölge adliye mahkemelerine görev verilen hallerde bu mahkemelerin göreve başlama tarihine kadar 1086 sayılı Kanun'un bu Kanun'a aykırı olmayan hükümlerinin uygulanacağı düzenlemeleri bulunmakta ise de bu maddeler 6100 sayılı Kanun ile yapılan düzenlemelere ilişkin olup 6100 sayılı Kanun'da değişiklik yapan 7101 sayılı Kanun hükümlerini kapsadığından söz edilemez.
 
@@ -70,9 +76,13 @@ Yukarıda yapılan açıklama ve sözü edilen kurallarla birlikte somut olay de
 
 ## Yargıtay 15. HD 2018/2470 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/429017800)
+
 Söz konusu düzenlemeler hakem heyeti kararına karşı başvurulabilecek kanun yoluna ilişkindir. Bahsi geçen değişiklik kanununda 7101 sayılı Kanun'un 60. maddesi ile yapılan değişikliğin eldeki davalara uygulanıp uygulanmayacağı konusunda bir hükme yer verilmemiştir. Bir başka deyişle; uygulanması gereken geçiş hükmü bulunmamaktadır. Usul kuralları kamu düzenine ilişkin olup, aksine düzenleme yoksa derhal uygulanacağından, yapılan kanun yoluna ilişkin değişikliklerinin kanunda istisna niteliğinde geçiş hükümlerine yer verilmediği için eldeki davalara da uygulanması gerekir.
 
 ## Yargıtay 11. HD 2018/626 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/405963900)
 
 Davacı vekili; müvekkili ile davalı arasında imzalanan taşıma sözleşmesinden kaynaklanan uyuşmazlığın çözümü için sözleşme gereğince hakeme başvurulduğunu, bunun üzerine Prof. Dr. ...., Prof. Dr. .... ve Doç. Dr. ...'den oluşan hakem heyetinin uyuşmazlığın çözümünde görevlendirildiğini, hakem heyeti belirlendikten sonra dava dilekçesinin ekleriyle birlikte hakem heyetine sunulmak üzere hakem Prof. Dr. ...ve başhakem Prof. Dr. ...'e tanıklar huzurunda teslim edildiğini, dava dilekçesi sunulduğu halde hakem heyetinin 18.12.2014 tarihli "ilk oturum ve tensip tutanağında" dava dilekçesinin 20 gün içerisinde verilmesinin karara bağlandığını, 16.01.2015 tarihinde yapılan oturumda ise dava dilekçesi teslim edilmediği gerekçesiyle "tahkim yargılamasına son verilmesine" ilişkin kararın verildiğini, verilen kararın usul ve yasaya aykırı olduğunu ileri sürerek hakem heyeti kararının iptalini, tahkim yargılamasının kaldığı yerden devamını talep ve dava etmiştir.
 
@@ -86,11 +96,15 @@ SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin bütün tem
 
 ## Yargıtay 20. HD 2017/7166 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/369784300)
+
 …
 
 ... 16. Asliye Ticaret Mahkemesi, HMK'nın 410. maddesi gereğince hakem kararlarının iptali isteminde görevli ve yetkili mahkemenin bölge adliye mahkemesi olduğu, bölge adliye mahkemelerin, 20.07.2016 tarihi itibariyle faaliyete başladığı, yine HMK'nın 361 ve 439/6 bent gereğince hakem kararının iptali isteminde verilecek hükmün temyize tabi olduğu, ayrıca görevin kamu düzenine ilişkin bulunduğu gerekçesiyle görevsizlik yönünde hüküm kurmuştur.
 
 ## Yargıtay 13. HD 2017/3322 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/353631000)
 
 Davacı, davalı şirket ile davacı kurum arasında 10.03.2006 TARİHLİ imtiyaz sözleşmesi imzalandığını, bu sözleşmenin bazı maddelerinin uygulanması konusunda ortaya çıkan itilaf nedeniyle davalı şirket tarafından ... nezdinde Milletlerarası Tahkim Mahkemesinde 18632/GZ/MHM numaralı dava açıldığını, hakem kararına konu olan uyuşmazlığın Danıştay'da çözümlenmesi gerektiği, bu nedenle hakem kurulunun yetkisiz olduğunu, tahkime konu alacağın ...
 
@@ -111,6 +125,8 @@ SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle hükmün davacı yararı
 
 ## Yargıtay 11. HD 2017/414 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/296066500)
+
 Davacı vekili; limanların özelleştirilmesi için yapılan ilk uygulama kapsamında olan ve ... İşletmeleri A.Ş. ait ... Limanı'nın 17.06.1997 tarihinde imzalanan işletme hakkı devir sözleşmesi ile işletme hakkının 30 yıl süreyle davalıya devredildiğini, ödeme planının limanda yapılmakta olan yatırımlar sebebiyle davalı talebi doğrultusunda üç kez değiştirildiğini, 17.06.2010 vadeli taksit bedelinin ödenmemesi üzerine teminat mektuplarının nakde çevrildiğini ve kalan tutar için hakeme gidildiğini, hakem heyeti tarafından bakiye 6.096.899,91 USD’nin 17.06.2010 tarihinden itibaren faiziyle müvekkiline ödenmesine karar verildiğini, daha sonra davalı tarafından 06.02.2012 tarihinde müvekkili idareye yapılan başvuruda ... Limanı'nın bu şartlar altında yönetilemeyeceğini ve sözleşmenin ifasının imkansız hale geldiğini belirtilerek limanın ... İşletmeleri A.Ş’ye iadesi için gereken işlemlerin yapılmasının istendiğini, bunun üzerine sözleşmenin müvekkili idarenin ve ... İşletmeleri A.Ş’nin tazmin hakları saklı kalmak üzere feshedilmesine ve limanın ...
 İşletmeleri A.Ş. tarafından geri alınmasının uygun görüldüğünü, davalının ödemesi gereken taksitler ve faizlerin toplam 74.673.983 USD olduğunu, bu bedelin tahsili için hakeme gittiklerini, hakem heyetinin kararında taraflar arasındaki sözleşme ilişkisinin işletme izni alınamaması sebebiyle 01.11.2010 tarihi itibariyle kusursuz ifa imkansızlığı nedeniyle sona erdiğini belirterek taleplerinin reddedildiğini, limanın işletilmesinin kamu düzenine ilişkin olup işletilmemesinden dolayı kamu zararı oluştuğunu, liman yeri incelenerek, konuya ilişkin rapor alınmadan ve keşif yapılmadan verilen hakem kararının HMK’nın 439. maddesi uyarınca kamu düzenine aykırılık taşıdığını ileri sürerek hakem kararının iptaline karar verilmesini talep ve dava etmiştir.
 
@@ -123,6 +139,8 @@ Mahkemece, iddia, savunma ve tüm dosya kapsamına göre; HMK’nın 439. maddes
 SONUÇ: Yukarıda açıklanan nedenlerden dolayı davacı vekilinin ek karara yönelik tüm temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan ek kararın ONANMASINA …
 
 ## Yargıtay 11. HD 2016/8701 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/277203100)
 
 Davacı vekili, müvekkili ile davalı arasında Milletler Arası Ticaret Odası Arabuluculuk ve Tahkim Kuralları Çerçevesinde tek hakem tarafından görülen tahkim yargılaması sonucunda 18681/MHM/EMT dava numaralı ve ... Nisan 2014 tarihli karar verildiğini, yabancı hakem kararının tenfizine yasal engel bulunmadığını, taraflar arasındaki tedarik sözleşmesinin ....maddesine göre tarafların tedarik sözleşmesinden doğan uyuşmazlıkların .... tahkim kurallarına uygun şekilde yürütülecek bir tahkim yargılaması ile çözüleceği konusunda anlaştıklarını, yabancı hakem kararlarının tenfizine ilişkin şartların ..... Konvansiyonu çerçevesinde tahdidi olarak belirlendiğini, buna göre taraflar arasında geçerli bir tahkim anlaşması bulunduğunu, tahkim anlaşmasında ihtilafın .. kuralları uyarınca atanan bir tahkim heyeti tarafından çözümlenmesine karar verildiğini, 28 Ağustos 2012 tarihli davalı itirazı .... divanı tarafından ... Ekim 2012 tarihinde reddedilerek ...... tahkim kurallarına uygun olarak prosedür işletilip hakem belirlendiğini, kararın Türk kamu düzenine açıkça aykırı olmadığını ileri sürerek, anılan yabancı hakem kararının tenfizini talep ve dava etmiştir.
 
@@ -148,6 +166,8 @@ SONUÇ :Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarını
 
 ## Yargıtay 13. HD 2016/5292 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/219324000)
+
 Davacılar, davalı şirket ile imzalanan “GSM Mobil Telefon Sistemi Kurulması ve İşletilmesi ile İlgili Lisans Verilmesine İlişkin İmtiyaz Sözleşmesi”nin, 8. maddesi gereğince, aylık brüt satışların %15’inin her ay Hazineye ödenmesi gerektiğini, davalı tarafından “bağlayıcı tarife belirleme işlemleri nedeniyle işletmecilere iade edilen bedeller üzerinden Hazine payı ve kurum masraflarına katkı payı ödenmemesi gerektiğine ve bu nedenle yapılan ödemelerin iadesine” ilişkin olarak, kendileri, Hazine Müsteşarlığı ve Ulaştırma Bakanlığı aleyhine Milletlerarası Ticaret Odası Tahkim Mahkemesinde (ICC) 17314/GZ Referans numarası ile dava açıldığını, Hakem Heyetince talebin kabul edildiğini, söz konusu kararın Kurumlar aleyhine olan kısımlarının 4686 sayılı Milletlerarası Tahkim Kanunu'nun 15. maddesinin, başta “kamu düzeni” olmak üzere ilgili maddeleri gereğince iptal edilmesi gerektiğini ileri sürerek, 24.2.2012 tarih ve 17314/GZ Referans numaralı ICC (Uluslararası Tahkim Mahkemesi) tahkim kararının Kurumlar aleyhine verilmiş olan hükümlerinin iptal edilmesine karar verilmesini istemişler, birleşen davada da davacı ..., aynı davalıya karşı açmış olduğu davada, söz konusu tahkim kararının
 aynı gerekçelerle aleyhe olan kısımlarının iptalini talep etmiştir.
 
@@ -165,6 +185,8 @@ SONUÇ: Yukarda açıklanan nedenlerle, temyiz edilen hükmün, temyiz eden ası
 
 ## Yargıtay 11. HD 2016/3733 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/200591400)
+
 Davacı vekili, davalı aleyhine İşletme Hakkı Devir Sözleşmesinin 4. maddesi kapsamında 2009 ve 2010 yılı TDİ payları olan 1.004.871,34 USD ve 968.084,51 USD'nin tahsili amacıyla icra takibi başlattıklarını ancak, davalının itirazı ile takibin durduğunu, sözleşmenin 37. maddesi kapsamında uyuşmazlığın çözümü için hakeme gidildiğini, davalı tarafından dava kabul edilmesine rağmen icra inkar tazminatı talebine itiraz edildiğini, hakem heyetinin icra inkar tazminatının reddine karar verdiğini ve red kararının kamu düzenine aykırı olduğunu ileri sürerek, hakem kararının icra inkar tazminatının reddine ilişkin kısmının iptalini talep ve dava etmiştir.
 
 Davalı vekili, 2008 yılına ilişkin tahkim yargılamasında daha karar verilmeden davacının 2009 ve 2010 yıllarına ilişkin alacaklarıyla ilgili olarak icra takibi başlattığını, bu nedenle müvekkili tarafından yapılan itirazın kötü niyetli olduğunun söylenemeyeceğini, icra inkar tazminatına hükmedilebilmesi için alacağın likit olması gerektiğini oysa, henüz 2008 yılı tahkim yargılamasının sonuçlanmamış olduğunu savunarak, davanın reddini istemiştir.
@@ -176,6 +198,8 @@ Mahkemece iddia, savunma, toplanılan deliller ve tüm dosya kapsamına göre, H
 SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 11. HD 2016/708 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/225450000)
 
 Davacılar vekili, ....'da mukim davalının ipoteğin paraya çevrilmesi yoluyla başlattığı takibe müvekkilince itiraz edilmesi üzerine davalının itirazın iptali için tahkim yoluna başvurduğunu, hakem heyetince verilen kararın, hukuka aykırı olarak yetkili olduklarına karar vermeleri, tahkim yargılamasını usul açısından tarafların anlaşmalarına ve Türk hukukuna uygun olarak yürütülmemesi, tarafların eşitliği ilkesinin gözetilmemesi ve kamu düzenine aykırı karar verilmesi nedenleriyle iptali koşullarının oluştuğunu ileri sürerek 17.03.2015 tarihli hakem kararının iptalini talep ve dava etmiştir.
 
@@ -190,6 +214,8 @@ Mahkemece, tüm dosya kapsamına göre, davalının yabancı şirket olduğu, ta
 SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile kararın BOZULMASINA …
 
 ## Yargıtay 13. HD 2015/23707 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/175624200)
 
 Davacı ..., davalı tarafından başlatılan, “...”ne (...) ilişkin olarak davalı ile 18.8.2000 tarihinde “... İnşaat Sözleşme Paketleri Kapsamında İskan Birimlerinin Yeniden Yapılandırılmasının Denetimi İçin Danışmanlık Hizmetleri Sözleşmesi” imzaladıklarını, sözleşmenin tahkim şartını düzenleyen 8.2. maddesinde, taraflar arasında doğacak uyuşmazlıkların çözümünde Milletlerarası Ticaret Odası kurallarının uygulanacağının kararlaştırıldığını, davalı ile “sözleşme bedelinin ödenmesi” konusunda ortaya çıkan uyuşmazlık nedeniyle 8.11.2004 tarihinde Milletlerarası Ticaret Odası (MTO) Uluslararası Tahkim Divanına başvurduklarını, oluşturulan Tahkim Kurulu tarafından yapılan yargılama sonucunda, …
 

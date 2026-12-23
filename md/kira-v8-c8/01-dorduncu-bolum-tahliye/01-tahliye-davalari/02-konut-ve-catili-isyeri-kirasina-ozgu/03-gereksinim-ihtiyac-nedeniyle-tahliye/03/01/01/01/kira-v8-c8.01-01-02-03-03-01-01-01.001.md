@@ -26,11 +26,15 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 3. HD 2025/97 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1127105000)
+
 6098 sayılı Türk Borçlar Kanunu'nun 351. maddesine göre işyeri ihtiyacına dayalı olarak açılan tahliye davalarında; ihtiyaçlının kirada olması halinde, ihtiyacın varlığının kabulü için **ihtiyaçlının ya tahliye tehdidi altında bulunması veya kiralananın yapılacak iş için daha üstün ya da en azından halen iş yapılan yerle eşdeğer nitelikte bulunması gerekir**
 
 Eşdeğerlik durumu varsa mülkiyet hakkına üstünlük tanınmalıdır.
 
 ## Yargıtay 6. HD 2010/1171 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/606635500)
 
 Davacı vekili, dava dilekçesinde, müvekkilinin pamuk ipliği, polyester, akrilik viskon iplikler, kumaş çeşitleri vb üretim ve ihracatı ile iştigal ettiğini, merkezi ...'te olmakla birlikte ihracat potansiyelinin yüksek olması nedeniyle başta İstanbul olmak üzere dünya piyasasına kolay açabileceği şehirlerde iş yapmak ihtiyacının doğduğunu, bu amaçla davalının kiracısı olduğu taşınmazları satın aldığını, bu şekilde ...’te kurulu bulunan fabrika ve iş yerlerinin İstanbul ile bağlantılarını sağlamak istediğini, kiralananları irtibat bürosu ve şube olarak kullanacağını, iktisap ve ihtiyaç durumunun davalıya ihtarname ile bildirilmesine karşın sonuç alınamadığını belirterek, davalının kiralananlardan tahliyesini talep etmiştir.
 

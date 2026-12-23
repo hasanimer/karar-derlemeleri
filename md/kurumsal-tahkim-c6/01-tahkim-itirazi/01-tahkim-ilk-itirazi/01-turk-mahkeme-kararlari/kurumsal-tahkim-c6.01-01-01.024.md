@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Sakarya BAM 7. HD 2022/1700 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/811936700)
+
 Davacı vekilinin dava dilekçesinde özetle; dava tarafları arasında iş ilişkisi başlamadan önce davacı Doğal Katkı A.Ş. dava dışı Cargill isimli şirket ile dava konusu aroma sektöründe çalışırken davalı şirket, davacı şirketin münhasıran kendileri ile çalışması karşılığında Türkiye bölgesini davacıya bırakarak çalışma teklifinde bulunduğunu, davacı şirketin, davalı şirkete güvenerek rakip şirketin aroma tek satıcılık işini bıraktığını ve tarafların "Türkiye bölgesinde", "davalılar tarafından isimleri belirli bir grup uluslararası şirket saklı tutulduğundan sadece saklı tutulan bu bir grup uluslararası şirket hariç" kendine has, "adi ortaklık ilişkisine benzeyen" özel bir tek satıcılık iş ilişkisi kapsamında BK madde l'e uygun olarak 01.01.2011 tarihinden itibaren çalışmaya başladıklarını, davacı şirketler ile davalı şirketler arasında Türkiye bölgesinde tek satıcılık sözleşmesi bulunduğunu, kötü niyetli davalı şirketlerin bizzat yazışmaları ile davacılara ait tek satıcılık payesini ikrar ettiklerini ve çekişmesiz hale getirdikleri halde tazminat ödeme sorumluluğundan kurtulmak amacı ile bu payeyi davacılara vermediklerini, davacı şirketlerin, davalı şirketlere bugüne kadar 22 Milyon
 Euro'nun üzerinde bedel ödediğini, tarafların ticari defterleri ile bu durumun sabit olduğunu, davalı şirketlerden üretici konumunda olan IFF Aroma A.Ş, taraflar arasındaki yaklaşık 10 yıl süren, kendisine has bu tek satıcılık sözleşmesi iş ilişkisini, hiçbir neden göstermeksizin, güven ilkesine, verdikleri güven ve teşviklere, hakkaniyete aykırı olarak, sadece bir numaralı davacı için 3 ay eksik süre vermek suretiyle, haksız ve MK madde 2'ye, çelişkili davranma yasağına aykın olarak, kötü niyetli ve keyfi bir şekilde, 16 Aralık 2019 tarihli ve 40495 nolu ihtarnamesi (Kadıköy 32.
 Noterliği'nin 16.12.2019 tarih ve 40495 yevmiye sayılı ihtarnamesi ve 18 Aralık 2019 tarihli tebliğ şerhi) ile tek taraflı bir şekilde feshettiğini, davalı şirketlerin, taraflar arasındaki kendine özgü tek satıcılık iş ilişkisini bir davacı yönünden eksik süre vererek bir davacı yönünden hiç süre vermeyerek, sebep göstermeksizin, tek yanlı olarak haksız fesih ettiklerini ve fesih tarihinde davacılar tarafından aroma profili belirlendiğini ve artık sipariş aşamasına gelmiş olan bir kısım yeni iş ürünlerinin haksız fesihten sonra davalılar tarafından kullanılması ve ayrıca kullanılacak olması sebebiyle davacıların yoksun kaldığı kar bedellerini de tazmin etmesi gerektiğini, davalı şirketlerin, tek satıcılık iş ilişkisi döneminde, davacılara tahsis edilen Türkiye bölgesi içinde, doğrudan satış yapmama yükümlülüğünü, sadakat yükümlülüğünü ve tek satıcılık iş ilişkisini ihlal ettiklerini ve davacıların yoksun kaldığı kar bedellerini tazmin etmesi gerektiğini, davalı şirketlerin tek satıcılık sözleşmesini, haklı bir neden olmaksızın feshettiklerini, davalı şirketlerin davacı şirketlere denkleştirme bedeli ödemesi gerektiğini, davalı şirketlerin taraflar arasındaki açıklanan iş ilişkisini
@@ -47,6 +49,8 @@ Tahkim sözleşmesi ya da asıl sözleşme içerisinde yer alsa dahi tahkim şar
 
 ## Ankara BAM 22. HD 2022/1686 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/847787300)
+
 Davalı vekili 04/03/2020 tarihli cevap dilekçesinde özetle; müvekkili ile davacı arasında imzalanan 01/03/2015 tarihli ve 09/04/2018 tarihli sözleşmelerde tahkim şartının ve yetki düzenlemesinin bulunduğunu, davanın tahkim ilk itirazı nedeniyle usulden reddinin gerektiğini, aksi halde mahkemenin yetkisiz olması nedeniyle yetki yönünden reddi gerektiğini beyan etmiş, süre uzatım talebinin kabulü üzerine 19/03/2020 tarihinde sunulan ayrıntılı cevap dilekçesinde özetle; zamanaşımı ve hak düşürücü sürelerin geçtiğini, haksız rekabet nedeniyle tazminat talebi ile diğer talepler yönünden davaların ayrılması gerektiğini, 2010 ve 2015 tarihli sözleşmelerin davacı ile ...
 
 …
@@ -64,6 +68,8 @@ Uyuşmazlık, sözleşmelerin 805 Sayılı Kanun kapsamında geçerli olup olmad
 
 ## İstanbul BAM 15. HD 2022/1661 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/823064800)
+
 Davalı vekili; davacı tarafından hukuki ilişkinin dayanağı olarak gösterilen sözleşmede tahkim şartı bulunduğundan, tahkim ilk itirazında bulunduklarını, müvekkili şirketin taraf ehliyeti bulunmadığını; huzurdaki dava bakımından pasif husumetin yerine getirilmediğini, ayrıca davacının maddi hukuk bakımından da hak sahibi olmamasından dolayı davacı sıfatı bulunmadığını; esasa ilişkin olarak; müvekkili şirket ile davacı arasında yazılı olarak herhangi bir eser sözleşmesi akdedilmediğini, taraflar arasındahki hukuki minasebetin tamamıyla sözlü bir mutabakata dayandığını, davacının dosyaya sunduğu sözleşmenin imza tarihi itibariyle müvekkilini temsile yetkili ... ve ...'ün sözleşmede imzalarının bulunmadığını, sözleşmenin yok hükmünde olduğunu; aradaki şifahi sözleşme gereğince iş yapıldıkça müvekkiline ödeme yapılacağını, işin bedelinin de taraflar arasında şifahen ve tahmini olarak konuşulduğunu, taraflar arasında işin bedelinin en başta asgari bir tutar olarak belirlendiğini, ancak bu tutarın işe başlandıktan sonra işin gidişatı kapsamında arttırılacağı hususunda sözlü olarak mutabık kalındığını, müvekkilinin şifahi sözleşme uyarınca ödenen avans parası karşılığı olan işleri
 yaptığını, ancak davacının taahhütlerine aykırı hareket etmesi ve iş devam ederken bir süre sonra hiçbir ödemede bulunmaması neticesinde, müvekkilinin aradaki sözleşmeyi usulüne uygun olarak feshettiğini, yaptıkları işin bilirkişi incelemesi sonucunda belirleneceğini, yazılı sözleşmede yazan bedeli hiçbir şekilde kabul etmediklerini, işin devamı sırasında iş bedelinin arttırımı noktasında müvekkili ile davacı arasında ihtilaflar çıktığını, işin yapılan kısmı için 90.000,00 TL tutarında fatura kesildiğini, işin devamında davacı tarafça avans ödemesi yapılmadığı için, işin devamının getirilemediğini, aradaki hukuki ilişkinin belirsiz süreli eser sözleşmesi olduğunu belirterek, davanın reddini istemiştir.
 
@@ -72,6 +78,8 @@ yaptığını, ancak davacının taahhütlerine aykırı hareket etmesi ve iş d
 A)1-Davalı vekilinin istinaf talebinin KABULÜNE, 2-İstanbul Anadolu 8. Asliye Ticaret Mahkemesi'nin 09/07/2019 tarih ve 2016/809 Esas, 2019/746 Karar sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 12. HD 2022/1651 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/838477900)
 
 DAVA: Davacı vekili, müvekkili ile davalılar arasında 07.09.2015 tarihli sözleşme yapıldığını, bu sözleşmede ...’e ait olan; Sakarya İli, Arifiye İlçesi, ... Mahallesi, ... Caddesi ... Ada, ... Parsel, 9.939,80 m2 yüzölçümlü çelik fabrika binası ve arsası, ... ada, ... parsel, 6.999,82 m2 yüzölçümlü çelik fabrikası binası ve arsası, ... ada, ... parsel, 4.003,53 m2 yüzölçümlü arsa, ... Mahallesi, ... ada ... parsel, 4.026,45 m2 yüz ölçümlü arsa, ... Mahallesi, …
 
@@ -94,6 +102,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle: Davalılar vekilinin istinaf başvurus
 
 ## İstanbul BAM 43. HD 2022/1406 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1047686800)
+
 DAVA: Davacı vekili dava dilekçesinde özetle; müvekkilinin sigortalısı ... A.Ş.ne ait 3.211,740 kg dökme pirinç kepeği emtiasının Temryuk/Rusya'dan TCDD/İzmir Limanına taşınması için yüklerin ... isimli gemiye tam, sağlam ve hasarsız olarak yüklendiğini, taşıma işinin davalılar tarafından yapıldığını, yüklerin İzmir Limanında tahliye işlemleri esnasında yükün 22.390 kg eksik olduğunun tespit edildiğini, müvekkilinin sigorta poliçesi kapsamında sigortalısının zararının tazmin ettiğini, 891,28USD tazminat ödemesi gerçekleştirerek ve sigortalısının haklarına halef olduğunu, yapılan görüşmelerde anlaşma sağlanamaması üzerine İstanbul Anadolu .. İcra Müdürlüğünün ... Esas sayılı dosyası ile icra takibine başlandığını, davalının itirazı üzerine takibin durduğunu beyanla İstanbul Anadolu .. İcra Müdürlüğünün ... Esas sayılı dosyasına yapılan itirazın iptaline ve %20 den aşağı olmamak üzere icra inkar tazminatına hükmedilmesini talep ve dava etmiştir.
 
 CEVAP: Davalılar vekili cevap dilekçesinde özetle; dava konusu uyuşmazlığın tahkim yargılamasına tabii olduğunu, bu nedenle tahkim itirazlarının bulunduğunu, müvekkili ... yönünden Mahkemenin yetkili olmadığını, yetkili Mahkemelerin Bandırma/Balıkesir Mahkemeleri olduğunu, arabuluculuk dava şartının yerine getirilmediğini, varlığı iddia edilen fire oranının, Olağan Fire Oranının altında kaldığını, fire oranının %5 olarak belirlendiğini, Çarter Sözleşmesi ve Recap kapsamında müvekkili şirketlerin herhangi bir sorumluluğunun bulunmadığını beyanla öncelikle her iki müvekkilini yönünden açılan davanın usulden reddine ve nihayetinde davanın esastan da reddine karar verilmesini talep etmiştir.
@@ -111,6 +121,8 @@ Maddesinde, bir Âkit Devlet mahkemesinin, tarafların, işbu maddenin anladığ
 KARAR: Yukarıda ayrıntısı ile açıklanan nedenlerle; 1-Davacı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 43. HD 2022/1402 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/849185500)
 
 DAVA: Davacı vekili dava dilekçesinde özetle, Davacı vekili dava dilekçesinde özetle; davacı ... Tic. A.Ş ile ... Şirketi olan ... arasında 07/04/2014 tarihinde imzalanmış bulunan Distribütörlük sözleşmesi gereğince, davacı şirket yaklaşık o tarihten bu yana davalı şirketten aldığı ürünleri Türkiye'de sattığı, davalı şirket merkezi yurt dışında bulunan bir firma olduğu, davacı şirket sözleşme gereğince davalı şirketin satışını arttırmak için faaliyet gösterdiği, piyasaya mallarını tanıtmış, pazar araştırması yapmış ve davalı şirketin müşteri kazanması için büyük çaba gösterdiği, Türkiye'nin çeşitli yerlerindeki satış noktalarında pazarlamasını yaptığı, …
 
@@ -132,6 +144,8 @@ GEREKÇE: Davacı, taraflar arasındaki distribütörlük sözleşmesini davalı
 KARAR: Yukarıda ayrıntısı ile açıklanan nedenlerle;1-Davacı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Samsun BAM 3. HD 2022/1352 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/819667700)
 
 Davalı vekilinin cevap dilekçesinde özetle; davacının temlik aldığını iddia ettiği ancak davacı tarafça temlike ilişkin herhangi bir sözleşme veya belge sunulmadığını, dava konusu sebebiyle davacının mahkemede dava yoluna değil Uluslararası Ticaret Odasına başvurarak tahkim yoluyla anlaşmazlığın çözümüne gitmesi gerektiğinden bahisle öncelikle davanın HMK 116 maddesi gereği reddi gerektiğini, kısmı dava açılamayacağı ve harcın dilekçede belirtilmiş olan talep tutarı olan 675.000ABD Doları üzerinden tamamlanmasına karar verilmesini, tamamlanmadığı takdirde davanın usulden reddine karar verilmesini, davacı tarafın davanın esasına yönelik beyan ve taleplerinin yasal dayanaktan yoksun olduğunu belirterek, davanın tümüyle reddi ile yargılama giderleri ve vekalet ücretinin davacı tarafa yüklenilmesine karar verilmesini talep ettiği anlaşılmıştır.
 

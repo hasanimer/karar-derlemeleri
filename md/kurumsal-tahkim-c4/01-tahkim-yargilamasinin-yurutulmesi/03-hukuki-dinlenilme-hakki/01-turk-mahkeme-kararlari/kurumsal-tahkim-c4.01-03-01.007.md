@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2019/2161 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/498008700)
+
 Davacı vekili, müvekkili ile davalı ...’nun dava dışı Durak A.Ş’nin ortakları olduğunu ve taraflar arasında söz konusu şirket ortaklığından kaynaklanacak uyuşmazlıkların çözümü hususunda tahkim sözleşmesi imzalandığını, taraflar arasında anlaşmazlık çıkması üzerine diğer davalılardan oluşan hakem heyetinin oluşturulduğunu, tahkim yargılaması sürecinde hakem heyetinin, kendilerini yetkilendiren tahkim sözleşmesindeki hükümlere uymadığını, keyfi kararlar aldığını, sözleşmenin kapsamının dışına çıktıklarını, çeşitli iletişim kanallarını kullanarak hukuka aykırı karar verdiklerini, bunun üzerine hakem heyetini reddettiklerini bildirmelerine rağmen bu talepleri hakkında karar verilmeden yargılamaya devam edildiğini, hukuki dinlenilme haklarının ihlal edildiğini, HMK’nın 408. maddesi uyarınca tahkim yargılamasına konu edilemeyecek olmasına rağmen müvekkilinin taşınmazları hakkında ihtiyati tedbir kararı verildiğini, HMK’nın 416. maddesindeki zorunluluğa rağmen hakemlerden hiç birisinin hukukçu olmadığını, yargılamanın tahkim sözleşmesinde kararlaştırılan yerde yapılmadığını, HMK’nın 430. maddesindeki zorunluluğa rağmen dava dilekçesi olmadan yargılamanın sürdürülüp sonuca bağlandığını ve
 hakem heyeti kararının HMK’nın 436. maddesinde öngörülen unsurları taşımadığını ileri sürerek, davaya konu hakem heyeti kararının iptalini istemiştir.
 
@@ -37,6 +39,8 @@ SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı ... vekilinin bütün
 
 ## Yargıtay 19. HD 2016/9679 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/222159900)
+
 Davacı vekili,müvekkili şirket ile davalı şirket arasında 1500 ton demir madeninin satışı ile ilgili sözleşme çerçevesinde ticari ilişki kurulduğunu, sözleşme gereği taraflar arasındaki ihtilafların tahkim marifetiyle çözülmesinin kesin olarak kararlaştırıldığını, sözleşmede, müvekkili şirketin sözleşmenin imzalanmasından itibaren en geç iki gün içinde satış bedelinin %15'i oranında depozito ödenmesi, …
 
 …
@@ -48,6 +52,8 @@ Mahkemece,dava konusu tahkim kararının usulüne uygun kesinleşmiş ve tarafla
 Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere göre, davalı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 11. HD 2016/7777 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/273215400)
 
 Davacı vekili, taraflar arasında 12.08.2003 tarihinde lisans sözleşmesi imzalandığını, sözleşmenin "Anlaşmazlıkların çözümü" başlıklı 21.maddesi uyarınca, taraflar arasında sözleşmenin yorumlanması, uygulanması, ihlali veya feshine ilişkin ihtilafların Milletlerarası Tahkim Mahkemesinin tahkim kurallarına istinaden tahkim usulüyle ve üç hakem tarafından çözümleneceği, …
 
@@ -64,6 +70,8 @@ SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin bütün tem
 
 ## Yargıtay 4. HD 2014/7080 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/94691000)
+
 Davacı, davalılar aleyhine İstanbul Y. M. M. Odası Hakem Heyetinde açmış olduğu davada, davalıların verdiği 29/06/2009 tarihli dilekçe ile kişilik haklarına saldırıda bulunduklarını belirterek uğradığı manevi zararın davalılarca tazmin edilmesini talep etmiştir.
 
 …
@@ -77,6 +85,8 @@ Dosyada bulunan bilgi ve belgeler ile tanık beyanları birlikte değerlendirild
 SONUÇ: Temyiz edilen kararın yukarıda gösterilen nedenlerle BOZULMASINA ve peşin alınan harcın istek halinde geri verilmesine 05/05/2014 gününde oybirliğiyle karar verildi.
 
 ## Yargıtay 11. HD 2013/7002 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/497083400)
 
 Davacı vekili, müvekkilinin borç sözleşmeleri ve bunları takip eden garanti sözleşmelerinden doğan alacaklarına yönelik olarak Sofya' da bulunan Bulgaristan Ticaret Sanayi Odası Hakem Mahkemesi'ne başvurusu üzerine görülen uluslararası hakem davası üzerine verilen ve kesinleşen 23.02.2010 tarihli 14/2009 sayılı Sofya'daki Bulgaristan Ticaret Sanayi Odası Hakem Mahkemesi kararına istinaden alacağının tahsiline karar verildiğini, hakem mahkemesi kararına konu borç sözleşmelerinde ve ek olarak davalıların imzaladıkları garanti sözleşmelerinde hakem şartı öngörüldüğünü, borçluların borçlarını ödemediklerini, ayrıca davalıların sahibi ve ortağı oldukları Bulgaristan kökenli Ace İnternatıonel ODD şirketinin hakem kararında 3. borçlu konumunda olup şirketin iflasına karar verildiği için bu şirketten alacaklarının tahsil imkanı kalmadığını, hakem kararının 23.03.2010 tarihinde kesinleştiğini, ileri sürerek Bulgaristan Ticaret Sanayi Odası Hakem Mahkemesi'nin 23.02.2010 tarih 14/2009 sayılı kesinleşmiş kararının tenfizini ve borca yetecek miktarda davalıların mallarına ihtiyati haciz konulmasını, talep ve dava etmiştir.
 
@@ -126,6 +136,8 @@ Hakem Heyeti kararının 33. Sayfasının 89 numaralı paragrafında davalı tar
 Davalı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 43. HD 2024/1593 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1087889500)
 
 DAVA: Davacı vekili dava dilekçesinde özetle; Davacı vekili dava dilekçesinde özetle; müvekkilleri ile davalılardan ... Gıda Dış Ticaret AŞ. ve dava dışı ... Inc. arasında davacıya ait ürünlerin 1 Ağustos 2014 tarihinden geçerli olmak üzere, Türkiye ve Kuzey Kıbrıs Türk Cumhuriyeti'nde ... Dış Ticaret AŞ. tarafından satılmasına ilişkin münhasır bir Distribütörlük Sözleşmesi imzalandığını; bu Sözleşme uyarınca diğer davalı ... ile ... arasında 19 Mart 2018 tarihinde bir Garanti Sözleşmesi imzalandığını; Davalı ...'nın Distribütörlük Sözleşmesi uyarınca davacı şirkete 3.7 milyon ABD dolar tutarında ödeme yapması gerekirken yapmadığını; bunun üzerine taraflar arasında 17 Eylül 2018 tarihinde Borç Yapılandırma Protokolü imzalandığını;
 

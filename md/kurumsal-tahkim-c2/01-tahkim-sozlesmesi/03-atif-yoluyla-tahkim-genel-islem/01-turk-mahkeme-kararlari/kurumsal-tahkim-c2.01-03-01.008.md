@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Sakarya BAM 7. HD 2025/450 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1129275300)
+
 Davalı vekili cevap dilekçesinde özetle; öncelikle davanın yetkisiz ve görevsiz mahkemede açıldığını, yetkili ve görevli mahkemelerin Londra tahkim mahkemeleri olduğunu, uygulanması gereken hukukun ise ingiliz hukuku olduğunu, dava konusu taşıma kurallarını havi Çarter Partinin 14. maddesi klozundan da açıkça anlaşılacağı üzere taraflar arasındaki her türlü uyuşmazlığın Londra'da Tahkim Mahkemesinde İngiltere hukuku uyarınca çözümlenmesi gerektiğini, iş bu sebeplerle gerek kanun gerekse de taraflar arasındaki sözleşme uyarınca, Türkiye Cumhuriyeti mahkemeleri taraflar arasındaki dava konusu taşıma ilişkisine ilişkin davayı görmeye yetkili olmadığını, bu nedenle davanın esasa girilmeksizin usulden reddini talep ettiklerini, davacı halefiyet koşullarını sağladığını ispat edemediğinden dava açma ehliyetini haiz olmadığını, bu nedenle davanın aktif husumet ehliyeti bakımından reddini gerektiğini, davacı, dava dilekçesinde TTK m.
 
 …
@@ -40,6 +42,8 @@ Yerleşik yargı uygulamalarında çarter partinin konişmentoyla birlikte taş�
 
 ## İstanbul BAM 14. HD 2025/212 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1119856900)
+
 İNCELEME VE GEREKÇE Dava, haksız fiil ve şirket yöneticisinin sorumluluğuna dayalı olarak başlatılan ilamsız icra takibine yönelik itirazın İİK'nın 67.maddesi uyarınca iptali talebine ilişkindir.İlk derece mahkemesince yapılan yargılama sonucunda, yukarıda açıklanan gerekçelerle davacının dava açmakta hukuki yararı bulunmadığı gerekçesiyle dava şartı yokluğundan davanın usulden redine karar verilmiş, bu karara karşı davacı vekili tarafından, yasal süresi içerisinde istinaf kanun yoluna başvurulmuştur. İstinaf incelemesi, HMK'nın 355. maddesi uyarınca, istinaf başvuru nedenleri ve kamu düzenine aykırılık yönüyle sınırlı olarak yapılmıştır. 5235 sayılı Adlî Yargı İlk Derece Mahkemeleri ile Bölge Adliye Mahkemelerinin Kuruluş, Görev ve Yetkileri Hakkında Kanun'un 18.06.2014 tarih, 6545 sayılı Kanun'un 45. maddesi ile değişik 5. maddesinde ''Asliye ticaret mahkemesi kurulan yerlerde bu mahkemelerde bir başkan ile yeteri kadar üye bulunur. Konusu parayla ölçülebilen uyuşmazlıklarda dava değeri beş yüz bin Türk Lirasının üzerinde olan dava ve işler ile dava değerine bakılmaksızın;
 İflas, iflasın kaldırılması, iflasın kapatılması, konkordato ve yeniden yapılandırmadan kaynaklanan iş ve davalara, 13/1/2011 tarihli ve 6102 sayılı Türk Ticaret Kanununda hâkimin kesin olarak karara bağlayacağı işler ile davalara, şirketler ve kooperatifler hukukundan kaynaklanan genel kurul kararlarının iptali ve butlanına ilişkin davalara, yönetim organları ve denetim organları aleyhine açılacak sorumluluk davalarına, organların azline ve geçici organ atanmasına ilişkin davalara, fesih, infisah ve tasfiyeye yönelik davalara, 12/1/2011 tarihli ve 6100 sayılı Hukuk Muhakemeleri Kanununa ve 21/6/2001 tarihli ve 4686 sayılı Milletlerarası Tahkim Kanununa göre yapılan tahkim yargılamasında; tahkim şartına ilişkin itirazlara, hakemlerin seçimi ve reddine yönelik davalar ile yabancı hakem kararlarının tanıma ve tenfizine yönelik davalara ilişkin tüm yargılama safhaları, bir başkan ve iki üye ile toplanacak heyetçe yürütülür ve sonuçlandırılır. Heyet hâlinde bakılacak davalarla ilgili olmak üzere, dava açılmadan önce veya açıldıktan sonra talep edilen ihtiyati haciz ve ihtiyati tedbirler de heyet tarafından incelenir ve karara bağlanır.'' hükmü yer almaktadır.
 Eldeki davanın, 18.04.2018 tarihinde yöneticinin sorumluluğuna dayalı iddiaları da içerdiği anlaşılmakla, davanın mahkeme heyetince görülmesi gerekirken, tek hâkim tarafından yürütülen yargılama sonucu verilen karar, usule aykırı olmuştur. Açıklanan bu gerekçelerle, ilk derece mahkemesince mahkemeye ilişkin dava şartlarına aykırı karar verildiği anlaşılmakla, HMK'nın 353/1.a.4. maddesi uyarınca, ilk derece mahkemesinin istinafa konu kararının kaldırılmasına ve davanın heyet hâlinde yeniden görülmesi için dosyanın, kararı veren ilk derece mahkemesine gönderilmesine dair aşağıdaki karar verilmiştir.
@@ -47,6 +51,8 @@ Eldeki davanın, 18.04.2018 tarihinde yöneticinin sorumluluğuna dayalı iddial
 KARAR:Yukarıda açıklanan gerekçelerle; 1-HMK'nın 353/1.a.4 maddesi uyarınca, ilk derece mahkemesinin istinafa konu kararının kaldırılmasına …
 
 ## Ankara BAM 31. HD 2025/206 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1126672000)
 
 Davalı vekili tarafından verilen cevap dilekçesinde özetle; Müvekkili kurum aleyhine açılmış olan hukuka aykırı davanın reddi gerektiğini, davanın zamanaşımı süresinden sonra açılmış olması nedeniyle zamanaşımı nedeniyle reddi gerektiğini, davacının sözleşme gereği yapımını üstlendiği işin yapımını; sözleşmeye, eklerine, projesine, iş programına ve işin devamında ...
 
@@ -60,6 +66,8 @@ Ankara 4. Asliye Ticaret Mahkemesi'nin 28/09/2022 tarihli ve 2016/254 Esas 2022/
 
 ## Adana BAM 3. HD 2024/799 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1009622400)
+
 İLK DERECE MAHKEMESİ KARARI: Mahkemece, davacının maluliyeti bulunmadığından davanın reddine karar verilmiştir.
 
 …
@@ -67,6 +75,8 @@ Ankara 4. Asliye Ticaret Mahkemesi'nin 28/09/2022 tarihli ve 2016/254 Esas 2022/
 Somut olayda, davacı vekilinin 04/08/2020 tarihli dilekçesi ile davalı sigorta şirketine araç hasarı ve değer kaybına ilişkin tazminat talebi için başvuruda bulunduğu, ancak davalının ödeme talebine cevap vermediği anlaşılmaktadır. Özel kanunlarda tahkim veya başka bir alternatif uyuşmazlık çözüm yoluna başvuru bulunduğu hallerde dava şartı olarak arabuluculuğa başvurulamayacağının düzenlemesine göre davacı vekilinin özel dava şartı olarak düzenlenen Karayolları Trafik Kanunu'nun 97. maddesi kapsamında zorunlu başvuru şartını yerine getirdiği gözetilerek işin esasına girilerek karar verilmesi gerekirken davanın usulden reddine karar verilmesi doğru olmamış, hükmün bozulmasına karar vermek gerekmiştir." şeklindeki gerekçe ile sigorta şirketine kaşı açılacak olan davalarda davadan önce ara bulucuya başvurmanın zorunlu bir dava şartı olmadığı kabul edilmektedir.
 
 ## İstanbul BAM 12. HD 2023/1009 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/912067700)
 
 Davalı tarafça ihtiyati tedbir kararının teminat yolu ile kaldırılması taleplerinin reddi kararına karşı da istinaf kanun yoluna başvurmuş ise de HMK 395/2 maddesinde, aynı yasanın 394. maddenin üçüncü ve dördüncü fıkralarına atıf yapılmış, kanun yolunu düzenleyen beşinci fıkraya atıf yapılmamıştır. Beşinci fıkraya atıf yapılmamasının sebebi de madde gerekçesinde açıklanmış olup; teminat üzerine verilen kararlara karşı kanun yolu öngörülmediği belirtilmiştir. Bu nedenle teminat karşılığı ihtiyati tedbirin kaldırılması talepleri ile ilgili verilen kararlara karşı kanun yolu açık değildir. Bunun dışında taraflar arasında tahkim şartı bulunduğu, mahkemece tedbir kararı verilemeyeceği, değerlendirmenin ise İsveç Hukuku'na göre yapılması gerektiği ileri sürülmekte ise de tahkim itirazının ilk itiraz niteliğinde olduğu, esas davada ön inceleme aşamasında değerlendirilmesi gerektiği, geçici hukuki koruma niteliğindeki ihtiyati tedbir kararına itiraz aşamasında tahkim şartının ve uygulanması gereken hukukun incelenemeyeceği anlaşıldığından davalının aksi yöndeki istinaf nedenleri yerinde görülmemiştir. Yine, İstanbul 10.
 ATM'nin 2022/248 D.iş sayılı dosyasında verilen ihtiyati tedbir kararının infazına yönelik işlem yapıldığı dikkate alındığında, bahsi geçen ihtiyati tedbir kararının infaz edilememesi nedeniyle kendiliğinden kalktığına yönelik istinaf gerekçesi de haklı bulunmamıştır.
@@ -76,6 +86,8 @@ ATM'nin 2022/248 D.iş sayılı dosyasında verilen ihtiyati tedbir kararının 
 HÜKÜM:Yukarıda açıklanan nedenlerle: İhtiyati tedbire itiraz eden davalı ... Ltd vekilinin istinaf başvurusunun HMK'nun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2023/993 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/906023700)
 
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ: İlk Derece Mahkemesi'nin 17/02/2021 tarih ve 2014/1448 Esas - 2021/77 Karar sayılı kararında; "Dava; davacının yurtdışında mukim ... firmasından 29/11/2013 tarihli satım sözleşmesiyle CIF teslim şartı esasına göre satın aldığı 2013 yılı ürünü dökme halinde 3000 ton öğütmelik buğday yükünün Rostov-On-Don Limanından Samsun/Marmara Bölgesi Limanlarına taşınması için ... isimli gemiye yüklendikten sonra liman başkanlığının geminin limandan ayrılmasına müsaade etmemesi, daha sonra da gemi donatanının iflas etmesi nedeniyle taşımanın gerçekleşememiş olması sonucunda yükün zayi olması nedeniyle ortaya çıkan hasar bedelinin nakliyat sigortacısı olan davalı ... şirketinden tahsili istemine ilişkindir.
 
@@ -87,6 +99,8 @@ Açıklanan nedenlerle davacının istinaf başvurusunun kabulü ile, ilk derece
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacının istinaf başvurusunun KABULÜ ile; İstanbul 17. Asliye Ticaret Mahkemesi'nin (DENİZCİLİK İHTİSAS MAHKEMESİ SIFATIYLA) 17/02/2021 tarih ve 2014/1448 Esas - 2021/77 Karar sayılı kararının HMK'nın 355, 353/1-a-6 maddeleri uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 13. HD 2023/398 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/871530300)
 
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ: İlk Derece Mahkemesi 23/11/2022 tarih 2022/167 Esas 2022/1108 Karar sayılı kararında; "Her ne kadar davacı taraf, sözleşmenin 35.1 maddesinde düzenlenen tahkim şartını gerek Brezilya hukukuna gerekse Türk hukukuna göre geçersiz olduğunu iddia etmiş ise de; tahkim şartını içeren sözleşmenin 35.1 maddesinde tahkim heyetinin kaç kişiden oluşacağı, tahkimde hangi yönetmeliğin uygulanacağı ve tahkim yerinin neresi olacağının kararlaştırıldığı, bu bağlamda tarafların uyuşmazlığın tahkimle çözülmesi hususundaki iradelerini açıkça ortaya koydukları, dolayısıyla sözleşmede belirtilen tahkim şartının geçerli olduğu mahkememizce değerlendirilmiştir.
 
@@ -100,6 +114,8 @@ Brezilya Tahkim Kanunu'nun (9.307/1996 sayılı Kanun) 4. maddesinin 2. fıkras�
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacının istinaf başvurusunun 6100 sayılı HMK' nın 353/1-b-1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 43. HD 2023/17 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1043836500)
 
 DAVA: Davacı vekili dava dilekçesinde özetle; Davalı aleyhine borcundan dolayı İstanbul Anadolu ... İcra Müdürlüğü'nün ... Esas sayılı icra dosyası üzerinden icra takibi başlatıltığını, ancak davalının haksız itirazda bulunarak takibe ve borca itiraz ettiğini, müvekkilince ve diğer sigortalılarca müşterek sigortalanan 05/10 Mayıs 2016 tarihleri arasında Mersin ve Toros Tarım/Ceyhan limanında bulunan ... (IMO: ...) gemisinin sigortalı ... Tic. A.Ş tarafından Itacoatiara/Brezilya limanından getirilen toplam 26,139.550 kg dökme soya fasulyesi emtiasının tahliyesi gerçekleştirildiğini, tahliye bitiminde toplam 25.893.450 KG dökme soya fasulyesi emtiası tahliye edilerek sigortalı alıcı ... Tic. A.Ş'ye teslim edildiğini, tahliye bitiminde 246.100 kg eksiklik tespit edildiğini ve rapor tanzim edildiğini, sigorta poliçesi şartlarından "Beher hasarda sigorta bedeli üzerinden %0.30 oranında tenzili muafiyet uygulanacaktır'' maddesi gereğince tespit edilen bu eksikliğin 167.681 kilogramının muafiyet üstü kaldığını, davaya konu emtianın hasarlanması nedeniyle müvekkili sigortalısının zararına sebebiyet vererek müvekkil .... Sigorta dava dışı sigortalısı ...
 Gıda'ya 9.770,00-USD hasar tazminatı ödediğini, davanın kabulü ile borçlunun takibe asıl alacağa ve faize ilişkin haksız itirazlarının kaldırılmasına İstanbul Anadolu ... İcra Müdürlüğü'nün ... Esas sayılı icra dosyasındaki takibin devamına, davalı borçlunun %20’den aşağı olmamak üzere icra inkâr tazminatına mahkûm edilmesine, yargılama giderleri ve ücreti vekâletin davalı üzerinde bırakılmasına karar verilmesini talep ve dava etmiştir.
@@ -120,6 +136,8 @@ Kısmı uyarınca kararlaştırılan tahkim klozunda “İşbu Navlun Sözleşme
 KARAR: Yukarıda ayrıntısı ile açıklanan nedenlerle; 1-Davacı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 43. HD 2022/1406 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1047686800)
 
 İLK DERECE MAHKEMESİ KARARI: İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, "Davalı vekili cevap süresi içerisinde milletlerarası tahkim itirazında bulunmuş olduğundan tahkim itirazının öncelikle değerlendirilmesi gerekmektedir. Dosya kapsamı ile tarafların beyanlarından, dava dışı sigortalı ...
 
@@ -143,6 +161,8 @@ New York Sözleşmesinin II-1 maddesine uyarınca, tarafların akte dayanan veya
 KARAR: Yukarıda ayrıntısı ile açıklanan nedenlerle; 1-Davacı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 18. HD 2021/2047 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/697268200)
 
 Yine MTK'nın 5 ve 6.maddelerinin tahkim yerinin Türkiye dışında belirlendiği durumlarda uygulanacağı Kanunun 1. maddesinin 3. fıkrasında açıkça belirtilmiştir. MTK'nın 5. maddesinde ise, davanın mahkemede açılması durumunda karşı tarafın tahkim itirazında bulunabileceği ve bu itirazın HMK'nın ilk itirazlara ilişkin hükümlere tabi olduğu, tahkim itirazının kabulü halinde ise davanın usulden reddine karar verileceği açıkça ve emredici şekilde düzenlenmiştir. Davalı taraf ise cevap dilekçesi ile ve süresi içinde ilk itiraz olarak HMK m.116'da düzenlenen tahkim ilk itirazında bulunmuştur. Bu durumda mahkemece yapılması gereken 4846 sayılı Milletlerarası Tahkim Kanunu'nun (MTK) anılan hükümleri uyarınca davanın usulden reddine karar vermesi olduğu halde, yazılı gerekçe ile hem itirazın iptalinin kabulüne, hem de alacak davasının kısmen kabulüne karar verilmesi, böylece davanın esastan sonuçlandırılması doğru olmamıştır. Bu yöne ilişkin istinaf sebebi haklı bulunmuştur. Bu itibarla, esas incelenmeden HMK m.353/1-b-2 uyarınca davalı tarafın, usule ilişkin istinaf sebebi yönünde, istinaf başvurusunun kabulüne, MTK m.5, HMK m.116 uyarınca tahkim itirazı nedeniyle davanın usulden reddine....
 A.İstinaf başvurusu yönünden; 1.HMK m. 353/1-b-2 uyarınca davalı tarafın istinaf başvurusunun kabulüne, mahkeme kararının kaldırılmasına... B.Davanın Esası Yönünden; 1.MTK m.5, HMK m.116 uyarınca tahkim itirazı nedeniyle davanın usulden reddine..." karar verilmiş ve bu karara karşı süresinde davacı vekili tarafından temyiz kanun yoluna başvurulmuştur. Yargıtay 13. Hukuk Dairesi'nin 23/10/2019 tarih, 2018/2348 Esas, 2019/10372 Karar sayılı ilamı ile "...Dava, ödenmediği iddia olunan temsilcilik ücretinden kaynaklanmakta olup, davacının temlik alan sıfatıyla eldeki bu davayı açtığı anlaşılmaktadır. Davalı ile dava dışı şirket arasında yapılan sözleşmenin 7. maddesi "İş bu sözleşmeden doğan ya da sözleşme ile ilişkili olan tüm ihtilaflar FİFA'ya ibraz edilecektir." düzenlemesi yer almakta olup, sözleşmede yer alan bu ibarenin gerçekten tahkim şartı olup olmadığının açıklığa kavuşturulması gerekmektedir.

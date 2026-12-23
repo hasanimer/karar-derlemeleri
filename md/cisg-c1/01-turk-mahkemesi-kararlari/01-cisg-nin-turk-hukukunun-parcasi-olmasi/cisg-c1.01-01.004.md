@@ -69,6 +69,8 @@ Cevap dilekçesi vermeyen davalı duruşmadaki beyanında; " davacı taraf ile a
 
 ## İstanbul BAM 14. HD 2021/1248 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/699598400)
+
 Özel Marka Üretim Sözleşmesinin eki niteliğinde olan ''Ote Genel Şart ve Koşulları'' isimli belgenin incelenmesinde; ''XXI Tabi Olunan Hukuk ve İhtilaflar'' başlıklı maddede Viyana Satış Anlaşmasının uygulanmasının açıkça hariç tutulduğu görülmektedir. Dolayısıyla ayıba ilişkin değerlendirmeler TTK hükümleri doğrultusunda yapılacaktır.
 
 ## İstanbul BAM 2021/563 K.

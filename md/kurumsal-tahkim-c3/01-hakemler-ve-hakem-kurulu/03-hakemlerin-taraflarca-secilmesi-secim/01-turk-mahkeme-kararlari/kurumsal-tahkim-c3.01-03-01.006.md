@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Ankara BAM 22. HD 2024/170 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1009706300)
+
 Davalı ... Turizm San.
 
 …
@@ -34,6 +36,8 @@ Davacı vekili istinaf başvuru dilekçesinde özetle; mahkemece sözleşmenin h
 Somut olayda her nekadar mahkemece tahkim ilk itirazı nedeniyle davanın usulden reddine karar verilmiş ise de, taraflar arasında imzalanan sözleşmenin 42.1.2 bendinde 4686 sayılı Milletlerarası Tahkim Kanunun 2/1-1 gereğince yabancılık unsuru bulunması halinde uyuşmazlığın 4686 sayılı Milletlerarası Tahkim Kanunu hükümlerine çözüleceğinin ve hakem atanacağının kararlaştırıldığı, davalıların 4686 sayılı Milletlerarası Tahkim Kanunu gereğince yabancılık unsuru taşımadıkları, bu kapsamda taraflar arasında tahkim şartının kararlaştırıldığından bahsedilemeyeceği, mahkemece yanılgılı değerlendirme ile yazılı şekilde karar verildiği anlaşıldığından davacının istinaf isteminin kabulü ile HMK 353/1-a-6 maddesi uyarınca aşağıdaki şekilde hüküm kurulmuştur.
 
 ## İzmir BAM 14. HD 2023/1871 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/977826000)
 
 Davalı vekili tarafından verilen cevap dilekçesi ile özetle; Taraflar arasındaki sözleşmenin 18. Maddesi uyarınca; Sözleşmeden doğan uyuşmazlıkların tahkim yolu ile çözülmesi kararlaştırılmış olup, İzmir Ticaret Odası tahkim merkezi olarak belirlendiği, davacı tarafça da tahkim yoluna gidilmiş ve İzmir Ticaret Odası Uzlaştırma ve Tahkim Merkezince, taraflardan birinin oda üyesi olmaması nedeniyle tahkim başvurusu reddedildiği, söz konusu karara karşı davacı tarafça İzmir 5.
 
@@ -47,11 +51,15 @@ Bu kapsamda tacir olan tarafların imzaladıkları 29.06.2013 tarihli sözleşme
 
 ## İstanbul BAM 44. HD 2023/1612 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/975185500)
+
 GEREKÇE; İstinaf başvurusuna konu kararın İstanbul 7. Asliye Ticaret Mahkemesi'nin 12/09/2022 tarihli 2022/171 E- 2022/277 K sayılı istinaf başvurusunun reddine ilişkin, mahkeme kararı olduğu anlaşılmaktadır. Davalı ... A.Ş. vekilinin 25/08/2023 tarihli dilekçesinin, İstanbul Bölge Adliye Mahkemesi'ne hitaben hazırlandığı, dilekçe içeriğinde 11/08/2023 tarihli hakem heyeti kararına itirazların ileri sürülerek, Hakem Heyeti kararının kaldırılmasının ve davanın reddinin talep edildiği anlaşılmakla, ilk derece mahkemesince, kesin nitelikte bulunan hakem tayini kararının istinaf edildiği şeklinde değerlendirme ile istinaf başvurusunun reddine karar verilmesi yerinde değilse de; HMK 439/1 maddesi gereğince esasen hakem kararlarına karşı yalnızca tahkim yeri bölge adliye mahkemesinde iptal davası açılacağından, istinaf başvurusu üzerine Dairemize gelen dosyanın esas numarası aldığı anlaşıldığından, esasın kapatılarak ilk derece mahkemesi sıfatıyla hakem kararının iptali davası olarak bakılmak üzere, tevzi sırasına göre tevzi edilmek üzere İstanbul Bölge Adliye Mahkemesi Hukuk Tevzi Bürosuna gönderilmesine karar verilmiştir.
 
 H Ü K Ü M: Yukarıda açıklanan gerekçe ile: Hukuk mahkemeleri esası üzerinden açılması gerekirken istinaf yoluyla Daire esası üzerinden açılan işbu Hakem kararının iptaline ilişkin istinaf daire esasının kapatılmasına …
 
 ## İstanbul BAM 12. HD 2023/209 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/863673700)
 
 Dr. ...'ın seçilerek iki kişilik hakem heyetinin teşekkül ettirildiği, 12.08.2013 tarihli Hakem Kurulu kararı ile meydana gelen hasarların yarısına davacının katlanması gerektiği, 955.000-TL'lik hasarın kabul edilebilir olduğu, bu miktarın yarısı olan 477.500-TL'lik kısım bakımından davacının ödeme yükümlülüğü'nün bulunduğu, bu miktar bakımından davacının iddiasının reddine, 6.689.452-TL bakımından kabulüne karar verildiği, ... tarafından Ankara 8. ATM nde hakem kararının iptali davası açıldığı, Ankara 8. ATM'nin 17.06.2015 tarihli 2013/575 esas - 2015/410 karar sayılı kararıyla “...HMK'nun 415. maddesinin emredici nitelikte olduğu, bu kanundaki koşula uyulması gerektiği, iki hakem tarafından oy birliği ile karar verilmesinin tek hakem kuralına uyulmamayı gerektirmeyeceği, iki hakem tarafından verilen kararın geçersiz olduğu...” gerekçesiyle Hakem Kurulu Kararının iptal edildiği, Yargıtay 11. HD'nin 17.04.2018 tarihli 2018/79 Esas 2018/2805 Karar sayılı kararıyla kararın onanmasına karar verildiği, böylelikle Hakem Kurulu Kararının ortadan kaldırılarak tahkim sürecine sona erdiği anlaşılmaktadır. Taraflar arası dava süreçleri ve kronolojik sıralama göz önüne alındığında Giresun 1.
 Asliye Hukuk Mahkemesi'nin 2000/191 Esas sayılı dosyasında görülen menfi tespit davasında sözleşmenin 17.maddesine göre hasar ve sorumluluk kavramlarının yargılama faaliyetine konu edildiği, davalının tahkim itirazının yerel mahkemece kabul edilmediği ve işin esasına girilerek davacının 1/10 oranında sorumluluğuna karar verildiği aşamada kararın temyiz edilip edilmeyeceği ve kesinleşme hususları sabit olmadan ....'nin iş bu alacak davasını açtığı sabittir. Dikkat edilecek ilk husus ilk açılan dava menfi tespit davası olup bu dava sonucunda verilecek olan hüküm icrai nitelikte olmayıp somut olayda da sadece sorumluluğun belirlenmesi ve hasarın nevi yönünden karar verilmiştir. Alacaklının alacağını tahsil edebilme ve icrai bir hüküm elde edebilmesi için her halukarda bir eda davasına ihtiyaç olup alacak davasını açmakta hukuki yararı vardır. Menfi tespit davası sırasında davalı ...'nin tahkim itirazında bulunmuş olması yasal mevzuat kapsamında kendisine tanınmış usuli bir haktır.
@@ -67,6 +75,8 @@ Sözleşmenin 37.maddesi işletilmekteyken iki kişiden teşekkül eden hakem he
 HÜKÜM:Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusunun kabulüne; İstanbul 2. Asliye Ticaret Mahkemesi'nin 13/02/2020 Tarih 2014/460 Esas 2020/82 Karar sayılı kararın HMK'nun 353(1)a-6 gereği KALDIRILMASINA; "Davanın yeniden görülmek üzere dosyanın kararı veren mahkemeye GÖNDERİLMESİNE"Davacı tarafından yatırılan 54 …
 
 ## İzmir BAM 14. HD 2022/1532 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/831601600)
 
 Davalı vekili tarafından verilen dava dilekçesine yanıt dilekçesi ile özetle; Taraflar arasında uyuşmazlıklar çıktığını, davacı tarafın işin bitiş tarihi, yapılan işlem, elektrik panelleri hasarı, temizlik, kalite teminatı, masraflar vb. konularda tahkim yoluna başvurduğunu, tenfiz isteminin 5718 sayılı MÖHUK hükümlerine aykırı olduğunu, zira;
 Çin Halk Cumhuriyeti’nde verilmiş bir hakem kararının tenfizi için adli yardımlaşma anlaşması ve MÖHUK’da yer alan hakem kararlarının tenfizine ilişkin hükümlerin dikkate alınacağını, adli yardımlaşma anlaşmasının 24/1.maddesine göre hakem kararlarının tanınması ve tenfizinin istekte bulunulan akit tarafın mahkemelerince kendi milli kanununun usullerine göre kararlaştırılacağını, davacı tarafın tahkime gitmek için ön şart olan iyiniyetle müzakere yolunu tüketmediğini, tenfiz engellerinden olan tahkim şartına başvurunun mevsimsiz olması, savunma/adil yargılanma/hukuki dinlenilme hakkının kullanımı, usule aykırılık ve kamu düzenine aykırılık sebebiyle hakem kararının tenfizinin reddinin gerektiğini, red sebeplerinin MÖHUK’un 62.maddesinde sayıldığını, taraflar arasında iyiniyet ve müzakere konusunda e-posta yazışmalarının olduğunu, tahkim şartına başvuru için ön şartın yerine getirilmediğini, müzakere şartına uyulmadan hakeme gidildiğini, hakem heyeti kararının taraflar arasındaki sözleşmeye, yasaya ve usule aykırı olarak alındığını, müvekkili tarafından hakem heyeti içerisinde öncelikle bir Türk hakemin olması isteğinde bulunulduğunu, ancak ne hakem kurulunun ne de davacının onay
@@ -86,6 +96,8 @@ Taraflar arasında düzenlenen sözleşme hükümlerine ve CIETAC kurallarına g
 
 ## İzmir BAM 14. HD 2022/1190 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/810032800)
+
 Davalı vekili cevap dilekçesinde; Davalı ... A.Ş ile talepte bulunan arasında, 27.05.2015 tarihli taşeron sözleşmesi imzalandığını, 04.08.2015 tarihinde ise sözleşmenin davalı şirket tarafından haklı sebeple feshedildiğini, taraflar arasında bu sözleşme kapsamında hukuki ilişki bulunduğunu ancak talepte bulunanın gerek ihtarname gerekse dava dilekçesinde belirttiği gibi; sözleşmenin haksız olarak değil aksine haklı olarak feshedildiğini ,27.05.2015 tarihinde imzalanan Taşeron Sözleşmesinin, Karşıyaka 5.
 
 …
@@ -101,6 +113,8 @@ Toplanan tüm delillerin değerlendirilmesi sonucunda; davacı tarafça, tarafla
 İzmir 1. Asliye Ticaret Mahkemesi'nin 13.12.2021 tarih ve 2020/542 Esas, 2021/245 Karar sayılı ek kararı, usul ve esas yönünden hukuka uygun bulunduğundan, davacı ve davalı avukatlarının bu karara karşı yapmış oldukları istinaf kanun yoluna başvurularının, 6100 sayılı HMK'nın 353/(1)-b-1. maddesi gereğince ayrı ayrı ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2022/610 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/750157800)
 
 TC kimlik nolu ... tarafından imzalanmış olduğunu, 23/03/2021 tarihli sözleşmede davalı şirket kaşesi üstüne atılan imza incelendiğinde bu imzanın açık ve gözle görülür bir şeklide ...'a ait olmadığının görüldüğünü, Her iki imza karşılaştırıldığında 23/03/2021 tarihli sözleşmede davalı şirket adına kaşe üzerine imzasını atan kişinin ... olmadığı, sözleşmenin davalı şirket adına imza yetkilisi olmayan kişi tarafından imzalandığının görüleceğini, Sonuç olarak davalı taraf adına sözleşmeyi imzalayan kişinin yetkisiz olması göz önüne alındığında 23/03/2021 tarihli sözleşmenin X.maddesinde yer alan Tahkim Anlaşmasının da geçersiz olduğunun ortaya çıktığını, Tahkim anlaşmasında tarafların tahkim iradeleri açık ve net olmadığını, Yüksek mahkeme ve içtihatlarına göre taraflar arasında kurulacak tahkim anlaşmasının karışıklığa neden olmayacak biçimde açık ve kesin olarak belirtilmesi gerektiğini, bu vesileyle, uyuşmazlığa hangi tahkim yargılama usul kurallarının uygulanacağı, hakem veya hakemlerin seçimlerinin nasıl olacağı, tahkim yeri gibi hususlar da tahkim iradesinin kurucu ve zorunlu unsurlarından olduğunu, bu hususların belli veya belirlenebilir olmaması halinde taraflar arasında
 tahkim yargılamasının gerçekleşmesi imkansız hale gelmekte ve bu vesileyle tahkim anlaşması geçersiz hale gelmekte olduğunu, Taraflar arasında kurulacak Tahkim anlaşmasının karışıklığa neden olmayacak biçimde açık ve kesin olarak belirtilmesinin zorunlu olduğu Yargıtay kararları ile de sabit olduğun, (Yargıtay 13. H.D. 2018/2348 E. 2019/10372 K. sayılı 23.10.2019 tarihli karar) 23.03.2021 tarihli Sözleşmenin X maddesinin Türkçe tercümesinin; "Sözleşenin akdedilmesi, yorumlanması, ifa edilmesi, ihlali, feshi veya geçersizliği dahil olmak üzere bu sözleşmeyle ilgili olarak ortaya çıkan herhangi bir anlaşmazlık, ihtilaf veya iddia, nihai olarak Tahkim kuralları çerçevesinde ve söz konusu kurallara uygun olarak atanan tek hakem tarafından çözülecektir. Tahkim yeri karşılıklı olarak kararlaştırılacaktır, Tahkim dili İngilizce olacaktır." şeklinde olduğunu, Sözleşmenin X.
@@ -129,6 +143,8 @@ Ankara 13. Asliye Ticaret Mahkemesi ....Karar sayılı 27/12/2019 tarihli karar�
 
 ## İstanbul BAM 12. HD 2021/1545 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/694526800)
+
 İLK DERECE MAHKEMESİ KARARI:
 Mahkemece, davalının faturalarda atıf yapılan internet sitesindeki tahkim şartı metninin varlığına bir itiraz bulunmadığı, bir çok kez gönderilen faturalardaki bu kayda bir itiraz olunmaksızın ticari ilişkinin devam ettirildiği, hakem kararında da bu hususa değinilerek tahkim şartının, tüm sipariş onayları ve faturalarda atıf suretiyle konulmuş olduğu, davalı tarafın tahkim yargılamasının her aşamasında bulunduğu, tahkim şartının geçersizliğine ilişkin bir itirazda bulunmadığı, davalının hakemin tayininden veya hakemlik prosedüründen usulü dairesinde haberdar edilmemiş olduğunun ispatlanamadığı, gerekli bildirimlerin ... ile davalı tarafa yapıldığı, davalıya savunma hakkı tanınmadığı iddialarının hakem kararının bu hususa ilişkin ayrıntılı içeriğinin aksine ispatlanamadığı, tahkim kararının tebliğ edilmiş olduğu, davalının tahkim kararına karşı kanun yoluna başvurmadığı, kararın tebliğ edildiği davalı adresindeki ...'in davalı şirket çalışanı olmadığı beyan edilse de tahkim kararında bahsedilen 2 ayrı tebligatın yine ...'e yapıldığının sabit olduğu, New York Sözleşmesi hükümlerinin nazara alınacağı, MÖHUK hükümleri gereğince de bir eksiklik olmadığı, New York Sözleşmesinin 5.
 maddesinde hangi durumlarda tenfiz talebinin reddedileceğinin tek tek sayıldığı, dava konusu yabancı hakem heyeti kararında tenfize engel bir durum bulunmadığı gerekçesiyle davanın kabulüne karar verilmiştir.
@@ -144,6 +160,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle: Davalı vekilinin istinaf başvurusunu
 
 ## İstanbul BAM 44. HD 2021/1473 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/706739200)
+
 HMK 412. maddesinde; "Tahkim sözleşmesi, tarafların, sözleşme veya sözleşme dışı bir hukuki ilişkiden doğmuş veya doğabilecek uyuşmazlıkların tamamının veya bir kısmının çözümünün hakem veya hakem kuruluna bırakılması konusunda yaptıkları anlaşmadır. Tahkim sözleşmesi, taraflar arasındaki sözleşmenin bir şartı veya ayrı bir sözleşme şeklinde yapılabilir. Tahkim sözleşmesi yazılı şekilde yapılır. HMK 408. maddesinde; Taşınmaz mallar üzerindeki ayni haklardan veya iki tarafın iradelerine tabi olmayan işlerden kaynaklanan uyuşmazlıklar tahkime elverişli değildir. HMK 416. maddesinde; Taraflar, hakem veya hakemlerin seçim usulünü kararlaştırmakta serbesttir. TBK 26. maddesinde; Taraflar bir sözleşmenin içeriğini kanunda öngörülen sınırlar içinde özgürce belirleyebilirler. TBK 27.maddesinde; Kanunun emredici hükümlerine, ahlaka, kamu düzenine, kişilik haklarına aykırı veya konusu imkansız olan sözleşmeler kesin olarak hükümsüzdür. Sözleşmenin içerdiği hükümlerden bir kısmının hükümsüz olması, diğerlerinin geçerliliğini etkilemez. Ancak bu hükümler olmaksızın sözleşmenin yapılmayacağı açıkça anlaşılırsa, sözleşmenin tamamı kesin olarak hükümsüz olur" düzenlemeleri mevcuttur.
 Taraflar aralarındaki sözleşmenin 8. maddesinde franchise sözleşmesinden kaynaklanan ihtilafların HMK 407 ve devamı maddelerinde düzenlenen tahkim usulüne göre çözümlenmesini serbest iradeleri ile kabul etmişlerdir.
 
@@ -152,6 +170,8 @@ Taraflar aralarındaki sözleşmenin 8. maddesinde franchise sözleşmesinden ka
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1- Usûl ve yasaya uygun İstanbul 6. Asliye Ticaret Mahkemesi'nin 29/04/2021 tarih ve 2020/749 E. 2021/376 K. Sayılı kararına karşı davacı vekili tarafından yapılan istinaf talebinin 6100 Sayılı HMK'nın 353/1-b/1. maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 15. HD 2021/981 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/662692900)
 
 Mahkemece dosya üzerinde yapılan inceleme sonucunda;
 "HMK'nın 435/2.maddesinde hakem kurulunun yetkisinin yargılamanın sona ermesiyle ortadan kalkacağının düzenlendiği, oysa ki mevcut hakem kurulu kararının iptali neticesinde yargılamanın sona erdiğinden söz etmenin mümkün olmadığı, yine davalı tarafın HMK'nın 439/7 ve 439/2-e maddeleri uyarınca üçüncü hakem seçiminin mümkün bulunmadığı yönündeki iddiasının da bahsi geçen yasa hükümlerinin somut olayda gerçekleşmemesi nedeni ile yersiz olduğu, HMK'nın 421/3.maddesi gereğince tahkim yargılamasının sona erdiği yönündeki savunmanın da söz konusu maddenin hakem kurulunun karar çoğunluğunu ortadan kaldıracak sayıda hakemin görevinin herhangi bir sebeple sona ermesi hâlinde uygulanabileceği ancak 3 kişilik hakem kurulunda tek hakemin istifası sonrasında geriye iki hakem kaldığından ve karar çoğunluğunun görevi devam ettiğinden bu yöndeki savunmanın da yersiz olduğu, netice itibariyle iptal kararı sonrasında tahkim yargılamasının sürdüğü, istifa eden hakemin yerine mahkememizce Doç.Dr.... tayin edildiği, dolayısıyla sözleşme gereği geçerli bir tahkim ilişkisi halen devam ettiğinden HMK'nın 411. maddesi uyarınca tespit talebi konusunda mahkemenin yetkisi bulunmadığı" gerekçesi ile davacının

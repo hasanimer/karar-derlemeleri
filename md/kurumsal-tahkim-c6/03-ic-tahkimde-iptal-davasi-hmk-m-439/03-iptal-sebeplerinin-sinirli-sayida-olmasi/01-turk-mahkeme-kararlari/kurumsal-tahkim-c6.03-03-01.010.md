@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 15. HD 2020/2379 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/596346500)
+
 Uyuşmazlık eser sözleşmesinden kaynaklanmış olup, tahkim şartı nedeniyle hakemde açılan dava ve karşı davadaki hakem kararının iptâli davasında bozmaya uyularak yapılan yargılama sonucunda ... Bölge Adliye Mahkemesi 27. Hukuk Dairesi’nce iş sahibinin açtığı davanın kabulü ile hakem kararının iptâline dair verilen karar, iptâl davası davalısı yüklenici şirket vekilince temyiz edilmiştir.
 
 Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle HMK 439. maddedeki düzenlemeler gözetilmek üzere hakem kararının iptali talebi, Bölge Adliye mahkemesince ilk derece mahkemesi sıfatıyla uygun biçimde inceleme yapılıp bir isabetsizlik bulunmaksızın karar verilmiş olmasına, HMK 439. maddesinde yer alan iptâl sebepleri ile sınırlı yapılan incelemede; dava şartları ve hukukun uygulanması bakımından da hükmün bozulmasını gerektirir bir neden bulunmamasına ve özellikle bozmaya uygun olarak davada talep edilmeyen ve karşı dava tarihlerinde muaccel olmayan hakediş ve alacaklarla ilgili hakem kararının iptâlinde bir isabetsizlik bulunmamasına göre yüklenici ve hakem kararının iptâli davası davalısı ... A.Ş.nin aşağıdaki bendin kapsamı dışında kalan diğer temyiz itirazları yerinde görülmemiş, reddi gerekmiştir.
@@ -33,6 +35,8 @@ bakan mahkemece ayrılması mümkün olmasa dahi, iptâl kararı üzerine hakeml
 
 ## Yargıtay 15. HD 2020/1042 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/648056000)
+
 Bölge Adliye Mahkemesince ise, adi ortaklıkta davanın tüm ortaklar tarafından açılması gerektiği, birlikte dava açılmadığı takdirde diğer ortaktan davaya muvafakat alınması, muvafakat vermeyen ortak olursa onun hakkında da dava açılması ve bu suretle taraf teşkilinin tamamlanması gerektiği, hakem heyetince yüklenici konsorsiyumun diğer ortağı olan ... ... ... ... ... şirketinin davaya katılımı olmaksızın ve muvafakatı da alınmaksızın yargılama yapılarak hüküm kurulduğu, yine hakem heyeti kısa kararında 356.000 $’ın temerrüt tarihinden itibaren tahsiline, gerekçeli kararın hüküm kısmında ise 356.000 $’ın 17.11.2010 temerrüt tarihinden itibaren tahsiline şeklinde hüküm kurularak gerekçeli ve kısa kararın hüküm fıkraları arasında çelişki oluşturulduğu belirtilerek 6100 sayılı HMK’nın 439/2-ğ maddesi gereğince kamu düzenine aykırılık sebebiyle, taraf vekillerinin ileri sürdükleri diğer iptâl nedenleri incelenmeksizin asıl ve birleşen davanın kabulüyle hakem heyeti kararının iptâline karar verilmiştir.
 
 …
@@ -40,6 +44,8 @@ Bölge Adliye Mahkemesince ise, adi ortaklıkta davanın tüm ortaklar tarafınd
 SONUÇ: Yukarıda açıklanan nedenlerle tarafların temyiz itirazlarının kabulü ile hükmün taraflar yararına BOZULMASINA …
 
 ## Yargıtay 19. HD 2020/154 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/581699400)
 
 Davacı vekili, taraflar arasındaki uyuşmazlıkla ilgili olarak ...
 
@@ -57,6 +63,8 @@ SONUÇ: Yukarıda açıklanan gerekçe doğrultusunda ve dosyadaki yazılara, ka
 
 ## Yargıtay 11. HD 2019/7103 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/546830300)
+
 Asıl davada, davacı şirket vekili; hakem kararlarının iptali sebeplerinin HMK'nın 439. maddesinde sayıldığını, hakem kurulunun davaya konu kararın anılan yasal düzenlemeye aykırı, keyfi, taraflı ve dayanaksız olduğunu, davacının davasını TBK'nın 28. maddesindeki gabin (aşırı yararlanma) olgusuna dayandırdığını ve bu nedenle edimler arasındaki oransızlığın giderilmesini dava ettiğini, tahkim yargılamasının son aşamasına gelindiğinde ise ayrıca borca aykırılıktan hüküm kurulması talebini ileri sürdüğünü, hakem heyetinin bu talebi dikkate alarak yargılamayı talebi aşar şekilde sonuçlandırdığını, taraflar arasındaki tüm sözleşmeler feshedilip ortaklık sona erdirildikten ve taraflar birbirini ibra ettikten sonra dava açılmasının haksız olduğunu, hakem kararının kendi içinde çelişkili olduğunu, 01.08.2013 tarihli fesih ve devir sözleşmesi ile davalılara ait bin adet hissenin devre konu yapıldığını, sözleşmenin 5. maddesi uyarınca tarafların hisse devir bedellerinin ödenmesi karşılığında ibra beyanında bulunduklarını, hakem heyetinin gabine ilişkin talebi reddetmesine rağmen ve davalılara tüm hisse bedelleri ödenmiş olmasına rağmen alacak talebini kısmen kabul etmesinin çelişki olduğunu,
 hakem heyetinin sözleşme hükümlerini yok sayarak karar verdiğini, hakem nezdindeki beyanların ikrar olarak kabul edilmesinin usule aykırı olduğunu, sözleşmelerde açık ibra bulunduğunu, fesih ve ibraya konu olan %20 hisse ve değerine yönelik taleplerin dinlenilmesinin mümkün olmadığını, kararının kamu düzenine, kanunun emredici hükümlerine ve Anayasa'nın 48. maddesiyle teminat altına alınan sözleşme özgürlüğüne aykırı olduğunu, hukuki dinlenilme hakkı ve tarafların eşitliği ilkesinin ihlal edildiğini ileri sürerek davanın kısmen kabulüyle 2.000.000,00 TL'nin tahsiline ilişkin 2 nolu bendinin iptaline karar verilmesini talep etmiştir.
 
@@ -73,6 +81,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, asıl davada davacı vekilinin, birle�
 
 ## Yargıtay 15. HD 2019/5261 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/558373300)
+
 İptâl davasına konu olan hakem yargılamasında 28.03.2019 tarihinde yapılan ve hakem kurulunu oluşturan üç hakemin de katıldığı toplantıda bir sonraki toplantı tarihi kararlaştırılmamıştır. 10.04.2019 tarihl...dışındaki iki hakem tarafından düzenlenen toplantı tutanağında, 05.04.2019 tarihinde üç hakemin bir araya gelerek toplantı düzenledikleri yazılmış ise de; dosya kapsamında ve hakem dosyasında tüm hakemlerin katılımıyla düzenlenip imzalanan 05.04.2019 tarihli bir toplantı tutanağı bulunmamaktadır. Gerek 05.04.2019 tarihinde yapıldığı belirtilen, gerekse kararın verildiği 10.04.2019 tarihli toplantıya iptâl davası davacısı hakemi ...’ün usulden davet edildiğine dair, hakem dosyasında tebligat belgesi, e-mail, mektup ve diğer bildirim belgesi ve delil bulunmamaktadır. Hakem kararının iptâli davasının davalıları tarafından da iptâl davası sürecinde bu konuda bir delil ibraz edilmemiş ve ...’ün 10.04.2019 tarihli karar toplantısına davet edildiği kanıtlanamamıştır. Hakem ...’ün istifası da 11.04.2019 tarihinde ve diğer iki hakemin toplanarak karar verdikleri 10.04.2019 tarihinden bir gün sonradır. Hakemin karar toplantısı ve alınan karardan sonra istifası söz konusu değildir.
 İki hakem tarafından üçüncü hakemin istifa etmesinden önce toplanılarak karar verildiği anlaşılmaktadır.
 
@@ -81,6 +91,8 @@ Bu durumda dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun ge
 SONUÇ: Yukarıda açıklanan nedenlerle davalıların temyiz itirazlarının reddi ile hakem kararının iptâline ilişkin .... Bölge Adliye Mahkemesi 15. Hukuk Dairesi’nin ilk derece mahkemesi sıfatıyla verdiği hükmün ONANMASINA, fazla alınan temyiz peşin harcının istek halinde temyiz eden davalılara geri verilmesine, 6100 sayılı HMK 373. madde hükümleri gözetilerek dosyanın İstanbul Bölge Adliye Mahkemesi 15. Hukuk Dairesi'ne gönderilmesine, 19.12.2019 gününde kesin olmak üzere oybirliğiyle karar verildi.
 
 ## Yargıtay 15. HD 2019/5138 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/566984500)
 
 …
 
@@ -91,6 +103,8 @@ feshedildiğine hükmedildiği, sözleşme hükümlerine göre davacı yüklenic
 SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davalının tüm, davacının diğer temyiz itirazlarının reddine, 2. bentte açıklanan nedenlerle davacının temyiz itirazlarının kabulüyle Bölge Adliye Mahkemesi kararının temyiz eden davacı yararına BOZULMASINA …
 
 ## Yargıtay 11. HD 2019/5000 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/514154100)
 
 Davacı vekili; hakem heyeti tarafından bakılan davalının açtığı kar paylarının dağıtımına ilişkin tahkim yargılamasında, yetkilerin aşıldığını, şirket ana sözleşmesinde bulunan tahkim şartının klasik manada tahkim şartı olmayıp ihtiyari arabuluculuk niteliğinde olduğunu, geçersiz olduğunu, bu durumun göz ardı edilerek hüküm kurulduğunu, hakem heyeti kararında oy birliği sağlanamadığından, taleplerin reddi gerekirken oy çokluğu ile kabulünün hukuka aykırı olduğunu, ana sözleşmeden hakemlerin oy birliği ile karar alacağının kararlaştırıldığını, hakem heyetinin yetkilerini aşarak davacının 2013-2017 yıllarına ilişkin tüm taleplerini kabul ettiğini, tarafların eşitliği ilkesi ve hukuki dinlenilme hakkına riayet etmeden karar verildiğini, hükme esas alınan rapora karşı müvekkilinin itirazlarının değerlendirilmediğini, davalının 2017 yılı genel kurul kararının iptali ile kar payının dağıtılmamasına ilişkin karara karşı muhalefet şerhi olmadığının tespit edildiğini, talep olunan yıllar için davalının genel kurul toplantısına katılmadığını, karşı oy kullanarak muhalefet şerhi koymadığını, hak düşürücü sürenin geçmiş olması sebebi ile huzurdaki davanın reddi gerektiğini, davalının dava
 ehliyetinin bulunmadığını, kar payı ve pay akçelerinin tahsili için açılan davanın şirketin feshi talebini de havi olacağından, davalının payı da şirketin feshini isteme nisabını karşılamadığından iş bu davayı açamayacağını ileri sürerek hakem heyeti kararının iptalini talep ve dava etmiştir.
@@ -107,6 +121,8 @@ başvurulamayacağı, hakem kararında davalının talebinin, genel kurul karar�
 SONUÇ: Yukarda açıklanan nedenlerle, davalı vekilinin temyiz isteminin reddi ile Bölge Adliye Mahkemesince verilen kararın ONANMASINA …
 
 ## Yargıtay 15. HD 2019/3640 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/564002500)
 
 …
 
@@ -134,6 +150,8 @@ SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davacının tüm temyiz itira
 
 ## Yargıtay 15. HD 2019/3335 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/527191300)
+
 Davacı iş sahibi vekili dava dilekçesinde özetle; taraflar arasında 01.11.2012 tarihinde “... Eğitim ve Sağlık Kampüsü Lösemili Çocuklar Kenti Projesinin Gerçekleştirilmesi Sözleşmesi” düzenlendiğini, sözleşmenin 9. maddesine göre davalının sözleşme konusu işi 18 ayda tamamlaması gerekirken, işin belirtilen sürede bitirilemediğini, bunun üzerine taraflar arasında işin süresinde bitirilememesi nedeniyle ortaya çıkan uyuşmazlığın hakem heyetince çözümlendiğini, hakem heyeti kararının müvekkili vakıf aleyhine olan kısımlarının somut gerçekliğe ve hukuka aykırı olduğunu, hakem heyetinin bu hususlara ilişkin değerlendirme yaparken müvekkili vakfın hukuki dinlenilme hakkını ihlâl ettiği gibi, taraflara eşit davranma ilkesine de aykırı davrandığını, bu kararın iptâline yönelik usule ilişkin iptâl sebeplerinin; a)Hakem heyetinin, yetkisini aşarak ...
 
 …
@@ -147,6 +165,8 @@ Hem iptâl davasını gören mahkeme hemde temyiz incelemesi yapan dairemizin bu
 
 ## Yargıtay 15. HD 2019/2896 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/519761900)
+
 Yüklenici şirket tarafından 25.02.2015 tarihli hakem kurulu kararının iptâli istemiyle dava açılması üzerine Bölge Adliye Mahkemesi’nce “Hakem kurulu tarafından kararın verildiği 25.02.2015 tarihi itibariyle, hakem kurulunun dayanak olarak aldığı 27.02.2014 tarihli (ilk) hakem kurulu kararına karşı açılmış ve sonuçlanmamış iptâl davaları bulunduğu, muacceliyet ve temerrüt olgularının cezai şart başlangıcına esas alınan hususlardan olup, bu olguların 27.02.2014 tarihli ilk hakem kararında değerlendirilip, oluştukları sonucuna varılarak ilk hakem kurulu kararında temerrüt tarihinden dava tarihine kadar cezai şartın hesaplanıp hüküm altına alındığı, ancak 27.02.2014 tarihli ilk hakem kurulu kararına karşı taraflarca iptâl davası açıldığından hakem kurulu kararının ve dolayısıyla temerrüt konusunun kesinleşmediği, iptâli istenen 25.02.2015 tarihli hakem kurulu kararında ise henüz kesinleşmeyen bir hakem kararına (27.02.2014 tarihli ilk hakem kurulu kararına) dayanıldığı, hakemde görülen davanın davalısı yüklenici şirket tarafından ilk hakem kurulu kararının bekletici mesele yapılması istenmesine rağmen bu talebin hakemlerce kabul edilmediği, oysa henüz kesinleşmemiş olan temerrüt
 hususundaki değerlendirmenin daha sonra açılan davada hakem kurulunu bağlayacağından söz edilemeyeceği, aksinin kabulünün HMK’nın 439/2-e bendinde belirtilen ‘tahkim yargılamasının usul hükümlerine uygun yürütülmemesi ve bu durumun esasa etkili olması’ ve HMK’nın 439/2-f bendinde belirtilen ‘hukuki dinlenilme hakkının ihlâli’ sonucunu doğuracağı, her iki bendin de hakem kararının iptâli nedeni olduğu, hakem kurulunca kesinleşmemiş hakem kararı esas alınarak yazılı şekilde davanın kabulüne karar verilmesinin doğru olmadığı” gerekçesiyle 25.02.2015 tarihli hakem kurulu kararının HMK’nın 439/2-e ve 439/2-f bentleri gereğince iptâline karar verilmiştir.
 
@@ -156,12 +176,16 @@ SONUÇ: Yukarıda açıklanan nedenlerle davalının temyiz itirazlarının kabu
 
 ## Yargıtay 15. HD 2019/2725 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/519726000)
+
 6100 sayılı Hukuk Muhakemeleri Kanunu'nun iptâl davası başlıklı 439. maddesinde hakem kararlarına karşı yalnızca iptâl davası açılabileceği kabul edilmiş ve iptâl sebepleri 2. bendinde dokuz alt bent halinde ve sınırlı olarak sayılmıştır. İptâl davası davacısı tarafından hakem kurulunun tahkim sözleşmesi dışında kalan bir konuda ve yetkisini aşarak karar vermesi nedeniyle HMK'nın 439/2-d maddesi, sözleşmede ve bu kısımda yer alan usul hükümlerine uyulmaması ve bunun kararın sonucuna etkili olması sebebiyle HMK'nın 439/2-e maddesi ve 4686 sayılı Milletlerarası Tahkim Kanunu'nun uygulanması gerekirken 6100 sayılı HMK'nın tahkime ilişkin hükümlerinin uygulanması sebepleriyle de hakem kararının iptâli talep edilmiş ise de; iptâl davasına bakan bölge adliye mahkemesince ileri sürülen diğer iptâl sebepleri yerinde görülmeyerek, hakem kararının HMK'nın 439/2-f bendinde belirtilen tarafların eşitliği ilkesi ve hukuki dinlenilme hakkına riayet edilmemesi sebebiyle iptâline karar verilmiş, diğer iptâl sebeplerinin yerinde görülmemesi kararına karşı iptâl davası davacısınca temyiz kanun yoluna başvurulmuştur.
 Bunun sonucu olarak Dairemizce temyiz incelemesi tarafların eşitliği ilkesi ve hukuki dinlenilme hakkına riayet edilmediği iptâl sebebi ile sınırlı olarak yapılmıştır.
 
 Çekişmeli ve çekişmesiz yargı işlerinde, bu yargılamalarla bağlantılı geçici hukuki korumalarda, icra takiplerinde, tahkim yargılamasında ve hatta alternatif uyuşmazlık çözüm yollarında, her bir yargılama ve çözüm yolunda uyuşmazlığın niteliğiyle bağlantılı şekilde tarafların eşitliği ilkesi ve hukuki dinlenilme hakkına uygun davranılmalıdır (Yargıtay 20. HD.'nin 07.02.2012 gün, 2011/15852 Esas, 2012/1321 Karar sayılı ilamı). Bu ilkeler sonucu tahkim yargılamasında hakemlerce taraflara eşit davranılması ve hukuki dinlenilme hakkının hakem yargılaması sürecinde devam etmesi gerekir. Bu husus kamu düzeni ile ilgili olmadığından hakemlerce taraflara eşit davranılmadığı ve hukuki dinlenilme hakkına uyulmadığı hakem kararının iptâlini talep eden tarafça ileri sürülüp ispatlanmadıkça iptâl davasına bakan mahkemece kendiliğinden gözetilip hakem kararının iptâl edilmesi mümkün değildir.
 
 ## Yargıtay 19. HD 2019/1377 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/518855600)
 
 Davacı vekili, davacının davalıya teslim ettiği ürünlerin bedelinin ödenmediğini, toplam 3.433,08 TL nin tahsili amacıyla İstanbul Ticaret İl Müdürlüğü Hal Hakem Heyetine 2016/7 dosya nolu ile başvuru yaptıklarını, ancak şikayetlerinin 2016/42 sayılı Hal Hakem Heyeti Kararıyla reddedildiğini, kararın 08/03/2016 tarihinde kendilerine tebliğ edildiğini, Hal Hakem Heyeti Kararı hakkaniyete uygun olmadığı gibi hukuka da aykırı olduğunu, ödemelerin 3.kişilere yapıldığını, ancak ödemenin yapıldığı kişilerin davacı şirketin yetkilisi olmadıklarını, davalının basiretli bir tacir gibi davranmadığını, bu nedenle de iyiniyetli olarak kabul edilmesinin mümkün olmadığını ileri sürerek söz konusu kararın iptalini talep ve dava etmiştir.
 
@@ -179,6 +203,8 @@ Taraflar isterlerse eski hakemleri tayin edebilirler."Hükmü gereğince hangi h
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 11. HD 2019/1252 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/485390000)
 
 Davacı vekili, taraflar arasında akdedilen Danışman Direktör Sözleşmesi’nde tahkim kaydı bulunduğunu, davalı şirketin, taraflar arasındaki sözleşmenin müvekkilince haksız olarak feshedildiği ve sözleşmenin fesih sonrası yükümlülükler öngören 9....-K maddesinin ihlal edildiği iddialarıyla hakem heyetine başvurarak, müvekkilinden sözleşmeyle cezai şart olarak öngörülen ....000,00 USD’nin tahsilini talep ettiğini, hakem heyetince yapılan yargılama sonucunda, …
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2022/6217 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/838289000)
+
 Davacı vekili, davalıların sorumluluğunda taşınan emtianın hasarlanması üzerine sigortalıya ödenen sigorta bedelinin tahsili amacıyla başvurulan hakem heyeti tarafından geçerli bir tahkim anlaşması bulunmadığı gerekçesi ile hakem heyetinin uyuşmazlığın çözümünde yetkili olmadığına oy çokluğu ile karar verildiğini, oysa konişmentonun ön yüzünde yer alan "Çarter parti ile birlikte kullanılır" ve arka yüzünde yer alan "uygulanacak hukuk ve tahkim klozu dahil çarter partinin tüm hükmü konişmentoya dahil edilmiştir" klozları gereğince çarter partiye açıkça atıf yapılmış olduğundan, konişmento hamili Sheel Processing (Midlands) Ltd.'nin tahkim şartı ile bağlı olduğunu, bu nedenle aksi yöndeki hakem heyeti kararının iptali gerektiğini, tahkim şartının geçersizliğinin yalnızca konişmento hamili gönderilen Sheel Processing (Midlands) Ltd. tarafından ileri sürülebileceğini, tahkim yoluna konişmento hamilinin halefi sıfatıyla sigortacı başvurduğundan, çarter partiye atıf yapılıp yapılmadığının önemi olmadığını, TTK 1237/3 maddesi hükmünün konişmento hamilini korumak amacıyla düzenlendiğini, taşıyanın kendi imzaladığı çarter parti hükümlerinden kurtulması için gerekçe olamayacağını, taşıyanın
 kendi hazırladığı çarter partide yer verdiği tahkim şartının geçersizliğini iddia etmesinin dürüstlük kuralının düzenlendiği MK 2. maddeye aykırı olduğunu, hakem heyeti kararının bu sebeple iptali gerektiğini, davalı tarafın benzer carter partilerin kullanıldığı başka olaylarda hukuk mahkemeleri nezdinde açılan davalarda tahkim itirazında bulunduğunu, tahkim davası açıldığında ise tahkim şartının geçersizliğini ileri sürdüğünü, çelişkili davranış yasağına aykırı ve kötü niyetli itirazı dikkate alındığında tahkim şartının geçersiz olduğuna karar verilmesinin haksız olup iptali gerektiğini, dava konusu taşıma kapsamında tek bir çarter parti düzenlendiğinden konişmentoda çarter partinin tarihine atıf yapılmasının gerekmediğini, bu nedenle de hakem heyeti kararının iptali gerektiğini ileri sürerek hakem heyetinin 03/12/2020 tarihli kararının Milletlerarası Tahkim Kanununu 15/1-d maddesi uyarınca iptaline ve hakem heyetinin yetkili olduğuna karar verilmesini talep etmiştir.
 
@@ -36,6 +38,8 @@ Bölge Adliye Mahkemesince (İlk Derece Mahkemesi sıfatıyla) incelenen dayanak
 SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz isteminin kabulü ile hükmün davacı yararına BOZULMASINA …
 
 ## Yargıtay 15. HD 2020/2913 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/613291900)
 
 Dosyadaki belgeler, vekâletnameler, dayanak imza sirküleri ve ticaret sicil kayıtlarından davacı taşeron ve davalı yüklenici şirketlerin Türkiyedeki ticaret sicillerine kayıtlı Türk tabiiyetindeki şirketler olduğu sabit olduğu gibi, tarafların ve taraflardan birinin Türk tabiiyetinde bulunmadığına dair davalının bir savunması da bulunmamaktadır. Yine sözleşme ve tahkim şartının Türkiye dahilinde düzenlenip imzalandığı hususu da ihtilâfsızdır.
 
@@ -72,6 +76,8 @@ Karşıyaka Asliye Ticaret Mahkemesinin 10/07/2026 tarih, 2026/273 Esas ve 2026/
 
 ## İstanbul BAM 12. HD 2026/214 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1191861400)
+
 DAVA:Davacı vekili; taraflar arasında görülen tahkim yargılamasında ICC Uluslararası Tahkim Mahkemesi'nin 28250/HTG/YMK Dava numaralı nihai tahkim kararı tesis edildiğini, ICC Uluslararası Tahkim Mahkemesi'nin 28250/HTG/MYK Dava numaralı nihai tahkim kararının “XE.
 
 …
@@ -88,6 +94,8 @@ konunun çözümlenmesi konusunda bir ay içinde anlaşmaya varamamaları halind
 HÜKÜM:Yukarıda açıklanan nedenlerle: Davalı vekilinin istinaf başvurusunun HMK'nun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2025/1154 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1157222200)
 
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ: İlk Derece Mahkemesi 05/02/2025 tarih ve 2024/733 Esas - 2025/176 Karar sayılı kararında;"...Dava, alacak ( ticari satımdan kaynaklanan) talebine ilişkindir.Küçükçekmece 10. Asliye Hukuk Mahkemesinin 21/08/2024 tarihli 2024/280 Esas-2024/268 Karar sayılı görevsizlik kararı ile mahkememize gönderilen dosyanın mahkememizin yukarıdaki esasına kaydı yapılarak yargılamaya devam olunmuştur.
 
@@ -106,6 +114,8 @@ Nitekim 6100 sayılı HMK'nın 412. maddesinde New York Sözleşmesi ve Milletle
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacının istinaf başvurusunun 6100 sayılı HMK' nın 353/1-b1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Sakarya BAM 7. HD 2025/282 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1129273200)
 
 Davacı vekili dava dilekçesinde özetle; HP-Chemie Pelzer GmbH İle Pimsa Poliüretan İmalat San. ve Tic. A.Ş. 31.01.2000 tarihinde bir araya gelerek, Türkiye'de kuracakları anonim şirketin temelini oluşturan ortak Girişim Sözleşmesi'ni akdettiklerini, işbu anlaşma üzerine, 18.05.2000 tarihinde, HP Pelker Pimsa Otomotiv A.Ş. (HP Pelzer Pimsa) ortaklık yapısı ile kurulduğunu, Ortak Girişim Sözleşmesinin imzalandığı tarihten bu yana HP-Chemie Pelzer GmbH'in ticari unvanının ... (Adler Pelzer / APG), Pimsa Poliüretan İmalat San. ve Tic. A.Ş.'nin ticari unvanının Pimsa Otomotiv A.Ş. (Pimsa) şeklinde değiştiğini, Ortak Girişim Sözleşmesinin Giriş bölümüne göre;
 
@@ -126,10 +136,14 @@ Buna göre, taraflar arasındaki Ortak Girişim Anlaşması'nda tahkim şartın�
 
 ## İstanbul BAM 3. HD 2024/1444 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1034694900)
+
 HMK.nun 355. maddesi uyarınca, ileri sürülen istinaf sebepleri ile sınırlı olarak yapılan inceleme sonucunda; Dosyadaki bilgi ve belgelere göre; Emeklilik Sözleşmesi'nin 9.10 hükmü (Tahkim Şartı”) uyarınca; "İşbu Sözleşme'den doğan veya bu Sözleşme ile bağlantılı uyuşmazlıkların tamamı nihai olarak uluslararası Ticaret Odası'nın Tahkim Kurallarına (“ICC Kuralları”) göre atanan üç hakem tarafından İCC Kuralları'na uygun bir şekilde çözümlenecektir.9.10.1. Tahkim yeri Zürih, İsviçre olacaktır.9.10.2, Tüm tahkim muameleleri İngilizce olarak yürütülecektir.910.3. Tarafları tahkim heyetinin kararının kendileri için nihal ve bağlayıcı olacağını kabul eder ve tahkimin Taraflarından her biri, tahkim heyetinin kararına itiraz etmesine imkân tanıyan her türlü haktan feragat eder.” şeklinde düzenleme bulunmaktadır.Dava konusu uyuşmazlıkta davalı taraf cevap dilekçesinde tahkim ilk itirazı ileri sürmüştür. Tahkim ilk itirazı HMK. m. 413'te şu şekilde düzenlenmiştir:(1) Tahkim sözleşmesinin konusunu oluşturan bir uyuşmazlığın çözümü için mahkemede dava açılmışsa, karşı taraf tahkim ilk itirazında bulunabilir.
 Bu durumda tahkim sözleşmesi hükümsüz, tesirsiz veya uygulanması imkânsız değil ise mahkeme tahkim itirazını kabul eder ve davayı usulden reddeder.(2) Tahkim itirazının ileri sürülmesi, tahkim yargılamasına engel değildir. ”şeklindedir.Sözleşmede tahkim yeri İsviçre olarak belirlenmiştir. Tahkim yoluna başvurulması halinde anılan hakem kararı yabancı hakem kararı sayılacaktır.
 
 ## İstanbul BAM 12. HD 2024/864 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1036053100)
 
 DAVA: Davacı vekili; 09.04.2021 tarihli alım satım sözleşmesi ile 250.000 kutu nitril eldiven için1.675.000- USD bedel ödeneceğini, müvekkili şirketin anlaştığı ...' şirketinin sözleşmeyi iptal ettiğini, daha sonra anlaştığı Alman şirketine ise davalılar ödeme yapmadığından teslim alamadığını ,sözleşmenin 8.6 maddesinde “ürünün belirtilen ülkeye getirilmesi sonrasında ödemenin en geç 5 iş gününde yapılmaması durumunda satıcı sözleşmeyi tek taraflı fesheder. Avans ide edilmez.
 
@@ -150,6 +164,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusun
 
 ## Ankara BAM 23. HD 2024/482 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1010078100)
+
 Davacı vekili, müvekkilinin uluslararası nakliyeciler derneğinin ortaklığıyla kurulmuş kamu kurumu niteliğinde meslek kuruluşu iştirakinde olduğunu, ayrıca Ortak Transit Sözleşmesi'ne taraf bir ülke sınırlarında ticari faaliyet yürüttüğünü, Tobbund, hizmetler konusunda, …
 
 …
@@ -168,6 +184,8 @@ Ankara 11. Asliye Ticaret Mahkemesi'nin 2022/521 E., 2023/20 5K. sayılı dava d
 
 ## Ankara BAM 24. HD 2023/1403 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/949899400)
+
 TALEP:
 Davacı vekili dava dilekçesinde, Amerikan Hükümeti ve Amerikan Denizaşırı Operasyonları Bürosu (OBO) tarafından açılan projelerde birlikte çalışmak üzere, Amerika Birleşik Devletlerinde faaliyetine devam eden davacı...'ın sahibi ve yöneticisi olduğu davacı firma ile davalı firma arasında 15/07/2017 tarihinde işbirliği sözleşmesi (joınt venture) akdedildiğini, kurulan işbirliği neticesinde her iki firmanın gerçek kişi temsilcilerinden yönetim kurulu oluşturulduğunu, ihalelere katılıp katılmama konusunda nihai kararın bu kurul tarafından verildiğini, taraflar arasında imzalanan işbirliği sözleşmesi'nin konusunun Gabon'da bir, Riyad'da iki adet olmak üzere toplamda üç projeye ilişkin olup, bunların dışında tarafların işbirliğini gerektiren başka bir projenin bulunmadığını, imza tarihinden itibaren 5 yıl süre ile sözleşmenin yürürlükte kalacağının sözleşmede hüküm altına alındığını, 15/07/2022 tarihi itibariyle sözleşmenin artık yürürlükte olmadığını, sözleşme kapsamındaki taraflar arasındaki uyuşmazlığın Ocak/2022 tarihi itibariyle tahkim yargılamasının konusu haline gelip halen derdest olduğunu, ancak, 17/10/2022 tarihinde davalı firma tarafından davacıya ihtarname keşide edildiğini
 ve söz konusu ihtarname ile, yürürlükte olmadığı halde, sözleşme dayanak yapılarak bir yönetim kurulu düzenleneceğinin, katılımın gerçekleşmemesi durumunda yokluklarında oy çokluğu ile karar alınabileceği hususunun ihtar edildiğini, 15/11/2022 tarihinde hukuka ve kanuna aykırı bir şekilde yönetim kurulu toplantısının yokluklarında yapılarak, yürürlükte olmayan sözleşme dayanak alınmak suretiyle davalı şirketin dahil olmadığı ve herhangi bir hakkının bulunmadığı projenin davalı şirkete taşere edilerek hak ediş bedeli tayin edildiğini ve bu bedelin 15 gün içerisinde ödenmesinin davacı şirketten istendiğini, taraflar arasındaki dava konusu işbirliği sözleşmesinin Ocak/2022 tarihi itibariyle tahkim yargılamasının konusu haline geldiği hususun davacı tarafından keşide edilen 21/10/2022 tarihli ihtarname ile davalı tarafa bildirildiğini, davalı şirketin salt davacı şirketi zarara uğratmak amacıyla taraflar arasındaki ticari işbirliğinin bitmiş olmasına rağmen davacı şirketin rızası hilafına hukuka ve kanuna aykırı şekilde yönetim kurulu tertip etmesi ve karar ihdas etmesinin hukuk düzeninde bir karşılığının bulunmadığını belirterek, 15/11/2022 tarihli yönetim kurulu kararının yokluğunun
@@ -182,6 +200,8 @@ Taraflar arasında imzalanan 15/07/2017 tarihli İşbirliği Sözleşmesi'nin "U
 Taraflar arasındaki işbirliği sözleşmesinde tahkim şartının belirlendiği ve taraflar arasında sözleşmeden kaynaklanan uyuşmazlığa ilişkin derdest bir tahkim yargılamasının yapılmakta olduğu, davalının tahkim ilk itirazında bulunduğu anlaşıldığından, mahkemece; tahkim itirazının kabulü ile yazılı şekilde hüküm kurulmasında isabetsizlik görülmemiştir.
 
 ## İstanbul BAM 44. HD 2023/335 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/877922900)
 
 Tahkim sürece, Uluslararası Anlaşmazlık Çözüm Merkezi (ICDR) veya halefi tarafından idare edilecektir. ICDR'ın artık mevcut olmaması durumunda, tahkim süreci Amerikan Anlaşmazlık Çözüm Merkezi (ADRC) veya halefi tarafından idare edilecektir. Hem ICDR hem de ADRC artık mevcut değiller ise o zaman taraflar alternatif bir idari tahkim mercinde beraber karar kılacaklardır. Tarafların karşılıklı mutabakat sağlayamaması durumunda taraflar, kurumun seçilmesi için konuyu yetkili mahkemeye taşımayı kabul etmektedirler. Tahkim dili İngilizcedir. Tahkim kararını, Restoran'ın konumlandığı ülkenin kanunları idari tahkim kuruluşu tarafından atanacak ek hakemler gerektirmiyorsa tek hakem verecektir. Taraflar tahkim sürecini mümkün olan en kısa zamanda sonlandırmayı ve hükmün, taraflardan herhangi biri özellikle bir sözlü duruşma istemedikçe dosyalar ve kayıtlar temel alınarak verileceğini kabul ederler.
 Hakem kararları, yetkili herhangi bir Mahkeme tarafından onanabilir" şeklinde olduğu, taraflarca tahkim şartının öngörüldüğü ve söz konusu tahkim şartının geçerlilik koşullarını taşıdığı, tahkim iradesi açıkça belirtilmiş olup sözleşmenin herhangi bir çekince konulmaksızın taraflarca imzalandığı görülmektedir.

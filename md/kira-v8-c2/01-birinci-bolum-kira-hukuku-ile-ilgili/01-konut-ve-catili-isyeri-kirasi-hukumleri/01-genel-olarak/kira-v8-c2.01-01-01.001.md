@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2022/11 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/744302100)
+
 … Noterliğinin 31.10.2014 tarihli ve 23092 yevmiye numaralı ihtarnamesi ile yine yazılı kira akdinin hususi şartlarının 20. maddesi gereğince kiralayanın kira sözleşmesinde yazılı olan adresi Atatürk Caddesi No:96 Sancaktepe/İstanbul adresine ihtarname yoluyla bildirilmiştir” şeklinde borca ve tüm fer'îlere itiraz ettiği görülmektedir.
 
 21\. Borçlu itirazında takibe dayanak kira sözleşmesindeki imzasını açık ve kesin olarak reddetmediğinden İİK’nın 269 maddesinin 2. fıkrası uyarınca kira sözleşmesinin varlığı ve içeriği, sözleşmenin hususi şartlarına göre belirlenen kira alacağı takip hukuku bakımından kesinleşmiştir.
@@ -30,6 +32,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 23\. O hâlde anahtarın teslim edildiği borçlu tarafından İİK’nın 269/c maddesinin 1. fıkrasında yazılı belgelerle ispatlanamadığından alacaklı tarafından bildirilen tarihin tahliye tarihi olarak kabul edilmesi gerekir. …
 
 ## Yargıtay HGK 2021/1517 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/724738400)
 
 … Bu hüküm kiraya veren lehine konulmuş emredici bir hüküm olduğu için taraflar sözleşmede bunun aksine bir kayıt koyamazlar.
 
@@ -43,6 +47,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2021/1302 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/720125600)
+
 … 17. Kanun koyucu, konut ve çatılı işyeri kiralarını TBK’da bağımsız bir ayrım içinde özel olarak düzenlemiştir. Bunun nedeni, konut ve çatılı işyeri kiralarında kiracı, sözleşmenin zayıf tarafını oluşturduğu için bu tür kira sözleşmelerinin nitelik ve içerik olarak kiracıyı korumaya yönelik hüküm ve kurallardan oluşma gereksinimidir (Eren, Fikret: Borçlar Hukuku Özel Hükümler, Ankara 2019, s. 398).
 
 18\. Konut ve çatılı işyeri kira sözleşmeleri belirli süreli veya belirsiz süreli olarak kararlaştırılabilir. Açık veya örtülü biçimde bir süre belirlenmişse ve herhangi bir bildirim olmaksızın kararlaştırılan sürenin geçmesiyle sona erecek kira sözleşmesi belirli süreli kira sözleşmesidir. Başlangıcı belli süresi belli olan sözleşmelerdir (Ceran, Mithat: Kira Sözleşmesi ve Tahliye Davaları Ankara 2019, s. 130).
@@ -54,6 +60,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 21\. …
 
 ## Yargıtay HGK 2021/614 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/686728500)
 
 … 22. TBK’nın 347. maddesinde açıkça belirtildiği üzere, konut ve çatılı işyeri kiralarında kiracı, belirli süreli sözleşmelerin süresinin bitiminden en az on beş gün önce bildirimde bulunmak suretiyle isterse, sözleşmeyi sona erdirebilir. Ancak, kiracı böyle bir bildirimde bulunmadığı takdirde sözleşme, aynı şartlarda bir yıl için uzatılmış sayılır. Buna karşılık kiraya veren, aynı imkâna sahip olmadığı için onun, sözleşme süresinin bitiminden on beş gün önce bildirimde bulunmak suretiyle sözleşmeyi sona erdirme hakkı yoktur. Kiraya veren ancak on yıllık uzama süresi sonunda, bu süreyi izleyen her uzama yılının bitiminden en az üç ay önce bildirimde bulunmak şartıyla, herhangi bir sebep göstermeksizin sözleşmeyi sona erdirebilir. Bu hüküm kiraya veren lehine konulmuş emredici bir hüküm olduğu için taraflar sözleşmede bunun aksine bir kayıt koyamazlar.
 
@@ -67,6 +75,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2013/859 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/77430100)
+
 Konut ve çatılı işyeri kiralarında sözleşmenin sona erdiren sebepleri yukarıda açıklanan nedenlerle mümkündür. TBK'nun dava sebeplerinin sınırlılığı başlıklı 354.maddesinde “dava yoluyla kira sözleşmesinin sona erdirilmesine ilişkin hükümler kiracı aleyhine değiştirilemez” hükmü getirilmiştir.
 
 ## Yargıtay 3. HD 2026/2869 K.
@@ -78,6 +88,8 @@ Konut ve çatılı işyeri kiralarında sözleşmenin sona erdiren sebepleri yuk
 Davacı kiracının isteyebileceği kâr kaybının hesabında ise, davacının itirazları ve usuli kazanılmış hakkı da gözetilerek 6098 sayılı Kanunun 123. ve 124. maddeleri gereğince kâr kaybı zararına uğrayan tarafın isteyebileceği zararın saptanmasında kıyasen aynı Kanunun 408. maddesinde gösterilen kesinti yönteminin de uygulanması gereklidir. Bu yönteme göre, kâr kaybı sözleşme ifa ile bitse idi zarar görenin elde etmesi muhtemel bütün gelirlerden yapması gereken bilcümle zorunlu harcama kalemleri ile sözleşme süresinden evvel feshedildiğinden süresinden evvel fesih nedeniyle sağladığı tasarruf ettiği haklar, yine bu süre içerisinde başka işten sağlayacağı veya kasten sağlamaktan kaçındığı kazanç miktarları toplamı indirilerek bulunur. Elde edilecek fark miktara da net kâr denilir. …
 
 ## Yargıtay 3. HD 2024/1444 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1080971000)
 
 … 2. Genel kira sözleşmesi bakımından kiraya verenin teslim borcu 6098 sayılı Türk Borçlar Kanunu’nun (6098 sayılı Kanun) 301 inci maddesinde şu şekilde düzenlenmiştir: “Kiraya veren, kiralananı kararlaştırılan tarihte, sözleşmede amaçlanan kullanıma elverişli bir durumda teslim etmek ve sözleşme süresince bu durumda bulundurmakla yükümlüdür. Bu hüküm, konut ve çatılı işyeri kiralarında kiracı aleyhine değiştirilemez; diğer kira sözleşmelerinde ise, kiracı aleyhine genel işlem koşulları yoluyla bu hükme aykırı düzenleme yapılamaz.”
 
@@ -92,6 +104,8 @@ Davacı kiracının isteyebileceği kâr kaybının hesabında ise, davacının 
 7\. …
 
 ## Yargıtay 3. HD 2023/2860 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/979282500)
 
 … Kiralananın önemli olmayan ayıplarla tesliminde ise kiracı, kiralananda sonradan ortaya çıkan ayıplardan dolayı kiraya verenin sorumluluğuna ilişkin hükümlere başvurabilir." ve 305 inci maddede; “Kiralanan sonradan ayıplı duruma gelirse kiracı, kiraya verenden ayıpların giderilmesini veya kira bedelinden ayıpla orantılı bir indirim yapılmasını ya da zararının giderilmesini isteyebilir. Ancak, zararın giderilmesi istemi diğer seçimlik hakların kullanılmasını önlemez. Önemli ayıp durumunda kiracının sözleşmeyi fesih hakkı saklıdır.” şeklinde düzenlenmiştir.
 
@@ -109,6 +123,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararında belirtilen gerekçelere, özell
 
 ## Yargıtay 3. HD 2023/2733 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/979253300)
+
 … Kiraya veren, kiracıya aynı malın ayıpsız bir benzerini hemen vererek ve uğradığı zararın tamamını gidererek, onun seçimlik haklarını kullanmasını önleyebilir.” şeklindedir.
 
 3\. Değerlendirme
@@ -124,43 +140,61 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemele
 
 ## Yargıtay 3. HD 2018/7140 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/430121300) ⚠ Bedesten künyesindeki karar tarihi (26.06.2018) metindeki hüküm tarihiyle (19.06.2018) uyuşmuyor; metin bu künyeye ait olmayabilir.
+
 BK.nun 260.maddesi) düzenlenmiştir. Buna göre, istenen kira parasının veya yan giderin muaccel (istenebilir) olması ve kira bedeli ile yan giderin verilen sürede ödenmemiş bulunması, ihtarnamede verilen süre içerisinde kira parasının ödenmemesi halinde akdin feshedileceğinin açıkça belirtilmesi gerekir. Kiracıya verilecek süre konut ve çatılı işyeri kiralarında en az otuz gün, ürün kiralarında en az altmış gün, diğer kira ilişkilerinde ise en az on gündür. Kira parasının geç ödenmesi nedeniyle davalı kiracıya keşide edilen ihtarname kiracının temerrütünü düzenleyen ve az önce yukarıda açıklanan yasanın emredici hükmüne aykırı olduğundan, hukuki sonuç doğurmayacağı gibi söz konusu fesih nedeniyle tazminat isteminde bulunulamaz. Belirtilen bu gerekçelerle tazminat ve cezai şart isteminin reddi gerekirken mahkemece yazılı şekilde kabul kararı verilmesi hatalı olmuştur. ..." gerekçesiyle hüküm bozulmuştur.
 Mahkemece bozma ilamına uyularak, kira alacağına ilişkin verilen ilk hüküm kesinleştiğinden bu talepler yönünden yeniden karar verilmesine yer olmadığına, davacı idarenin tazminat ve cezai şart isteminin reddine, yargılama giderlerinin davacı üzerinde bırakılmasına karar verilmiş, hüküm davacı tarafından temyiz edilmiştir.
 
 ## Yargıtay 6. HD 2015/8387 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/129346800)
 
 Dosya kapsamına göre, kiralananın Borçlar Kanununun çatılı işyeri kirası hükümlerine tabi bir yer olduğu anlaşılmaktadır. Kira akdinin sona erme sebeplerinden biri de kiracının temerrüdü olup kira parasının ödenmemesi veya geç ödenmesi durumunda akdin feshinin biçim ve koşulları 6098 sayılı Türk Borçlar Kanununun 315.maddesinde (818 sayılı BK.nun 260.maddesi) düzenlenmiştir. Buna göre, istenen kira parasının veya yan giderin muaccel(istenebilir) olması ve kira bedeli ile yan giderin verilen sürede ödenmemiş bulunması, ihtarnamede verilen süre içerisinde kira parasının ödenmemesi halinde akdin feshedileceğinin açıkça belirtilmesi gerekir. Kiracıya verilecek süre konut ve çatılı işyeri kiralarında en az otuz gün, ürün kiralarında en az altmış gün, diğer kira ilişkilerinde ise en az on gündür. Davacı,cezai şart istemini sözleşmenin feshini müteakip sözleşmenin 14.maddesi gereğince ödenmesi gereken cezai şart istemine dayandırmıştır.
 Nevarki, davacının gönderdiği kira parasının ödenmesine ve sözleşmenin feshine ilişkin ihtarnamelerde kira paralarının ödenmesi için 15 günlük süre verilmiş olup kiracının temerrüdünü düzenleyen ve az yukarıda açıklanan yasanın emredici hükmüne aykırı olduğundan, hukuki sonuç doğurmaz. Bu nedenle,davacının cari yıl kirasına ilişkin tazminat isteminin reddi yerindedir. Ancak, dava dilekçesinde davacı tarafça diğer talepler yanında önceki dönemden kalan eksik hesaplanan 1 aylık kira bedeli (1.275 TL), 12.04.2011– 11.04.2012 döneminden 4 taksit tutarı kira parası talep edilmiş olup,makul süre kirası yada tahliye tarihine kadar işleyen kira parasının tahsiline ilişkin bir talep bulunmamaktadır.
 
 ## Yargıtay 6. HD 2015/718 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/147588400)
+
 dışında kullanması, taahhüdünü sözleşme ve şartname hükümlerine uygun olarak yerine getirmemesi veya işletme ruhsatının her ne sebeple olursa olsun iptal edilmesi hallerinde kira sözleşmesi 2886 Sayılı Kanunun 62. maddesine göre tebligat yapmaya gerek kalmaksızın idarece feshedilerek kesin teminatı gelir kaydedilir ve cari yıl kira bedeli tazminat olarak tahsil edilir." düzenlemesine yer verilmiştir. Fesih durumunda davalının tazminat ile sorumlu tutulabilmesi için öncelikle feshin davacı idare yönünden haklı nedene dayanıyor olması gerekir. Kira akdinin sona erme sebeplerinden biri de kiracının temerrüdü olup kira parasının ödenmemesi veya geç ödenmesi durumunda akdin feshinin biçim ve koşulları 6098 sayılı Türk Borçlar Kanun'unun 315.maddesinde (818 sayılı BK.nun 260.maddesi) düzenlenmiştir. Buna göre, istenen kira parasının veya yan giderin muaccel (istenebilir) olması ve kira bedeli ile yan giderin verilen sürede ödenmemiş bulunması, ihtarnamede verilen süre içerisinde kira parasının ödenmemesi halinde akdin feshedileceğinin açıkça belirtilmesi gerekir.
 Kiracıya verilecek süre konut ve çatılı işyeri kiralarında en az otuz gün, ürün kiralarında en az altmış gün, diğer kira ilişkilerinde ise en az on gündür. Kira parasının geç ödenmesi nedeniyle davalı kiracıya keşide edilen ihtarname kiracının temerrüdünü düzenleyen ve az önce yukarıda açıklanan yasanın emredici hükmüne aykırı olduğundan, hukuki sonuç doğurmayacağı gibi söz konusu fesih nedeniyle tazminat isteminde bulunulamaz. Belirtilen bu gerekçelerle tazminat isteminin reddi gerekirken mahkemece yazılı şekilde kabul kararı verilmesi hatalı olmuştur.
 
 ## Yargıtay 6. HD 2014/5740 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/97279700)
 
 Dosya kapsamına göre, kiralananın Borçlar Kanununun adi kiraya ilişkin hükümlerine tabi bir yer olduğu anlaşılmaktadır. Kira akdinin sona erme sebeplerinden biri de kiracının temerrütü olup kira parasının ödenmemesi veya geç ödenmesi durumunda akdin feshinin biçim ve koşulları 6098 sayılı Türk Borçlar Kanununun 315.maddesinde (818 sayılı BK.nun 260.maddesi) düzenlenmiştir. Buna göre, istenen kira parasının muaccel(istenebilir) olması ve kira bedelinin verilen sürede ödenmemiş bulunması, ihtarnamede verilen süre içerisinde kira parasının ödenmemesi halinde akdin feshedileceğinin açıkça belirtilmesi gerekir. Kiracıya verilecek süre konut ve çatılı işyeri kiralarında en az otuz gün, ürün kiralarında en az altmış gün, diğer kira ilişkilerinde ise en az on gündür.Birleşen dava davacısı cezai şart istemini kira bedellerinin ödenmemesi nedeniyle sözleşmenin şartlarına aykırı hareket edilmesine dayandırmıştır. Ne var ki, davacının gönderdiği sözleşmenin feshine ilişkin 09.03.2009 tarihli ihtarname kiracının temerrüdünü düzenleyen ve az yukarıda açıklanan yasanın emredici hükmüne aykırı olduğundan, hukuki sonuç doğurmaz.
 Kiranın geç ödenmesinin müeyyidesi Kanunda yer aldığından, geç ödeme cezai şartla ilgili olan sözleşmeye aykırılık halini oluşturmaz. Bu nedenle, mahkemece cezai şart isteminin tümden reddi gerekirken, yazılı şekilde kısmen kabulüne karar verilmesi hatalı olmuştur. Öte yandan kiracı elinde bulunan dekontlara ait ödemelerin kim tarafından yapıldığına ilişkin araştırma sonucuna göre kira alacağı yönünden hüküm kurulması gerekirken eksik inceleme ile karar verilmesi doğru değildir.
 
 ## Yargıtay 6. HD 2014/4138 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/97229500)
+
 Kira akdinin sona erme sebeplerinden biri de kiracının temerrüdü olup kira parasının ödenmemesi veya geç ödenmesi durumunda akdin feshinin biçim ve koşulları 6098 sayılı Türk Borçlar Kanununun 315.maddesinde (818 sayılı BK.nun 260.maddesi) düzenlenmiştir. Buna göre, istenen kira parasının veya yan giderin muaccel(istenebilir) olması ve kira bedeli ile yan giderin verilen sürede ödenmemiş bulunması, ihtarnamede verilen süre içerisinde kira parasının ödenmemesi halinde akdin feshedileceğinin açıkça belirtilmesi gerekir. Kiracıya verilecek süre konut ve çatılı işyeri kiralarında en az otuz gün, ürün kiralarında en az altmış gün, diğer kira ilişkilerinde ise en az on gündür. Davacı cezai şart istemini sözleşmenin feshini müteakip şartnamenin 31.maddesi gereğince ödenmesi gereken cezai şart istemine dayandırmıştır. Ne var ki, davacının gönderdiği sözleşmenin feshine ilişkin 19.10.2010 tarihli ihtarname kiracının temerrüdünü düzenleyen ve az yukarıda açıklanan yasanın emredici hükmüne aykırı olduğundan, hukuki sonuç doğurmaz. Bu nedenle, mahkemece cezai şart isteminin tümden reddi gerekirken, yazılı şekilde kısmen kabulüne karar verilmesi doğru değildir.
 
 ## Yargıtay 6. HD 2014/1130 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/97181100)
+
 … Buna göre, istenen kira parasının veya yan giderin muaccel (istenebilir) olması ve kira bedeli ile yan giderin verilen sürede ödenmemiş bulunması, ihtarnamede verilen süre içerisinde kira parasının ödenmemesi halinde akdin feshedileceğinin açıkça belirtilmesi gerekir. Kiracıya verilecek süre konut ve çatılı işyeri kiralarında en az otuz gün, ürün kiralarında en az altmış gün, diğer kira ilişkilerinde ise en az on gündür. Davacı tarafından kira parasının geç ödenmesi nedeniyle davalı kiracıya keşide edilen ihtarname kiracının temerrüdünü düzenleyen ve az önce yukarıda açıklanan yasanın emredici hükmüne aykırı olduğundan, hukuki sonuç doğurmayacağı gibi söz konusu fesih nedeniyle davacı tazminat isteminde bulunamaz. Belirtilen bu gerekçelerle tazminat isteminin reddi gerekirken, mahkemece yazılı şekilde kabul kararı verilmesi hatalı olmuştur.
 
 ## Yargıtay 6. HD 2013/10824 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/659345900)
 
 Dosya kapsamına göre, kiralananın Borçlar Kanununun adi kiraya ilişkin hükümlerine tabi bir yer olduğu anlaşılmaktadır. Kira akdinin sona erme sebeplerinden biri de kiracının temerrüdü olup kira parasının ödenmemesi veya geç ödenmesi durumunda akdin feshinin biçim ve koşulları 6098 sayılı Türk Borçlar Kanununun 315.maddesinde (818 sayılı BK.nun 260.maddesi) düzenlenmiştir. Buna göre, istenen kira parasının veya yan giderin muaccel(istenebilir) olması ve kira bedeli ile yan giderin verilen sürede ödenmemiş bulunması, ihtarnamede verilen süre içerisinde kira parasının ödenmemesi halinde akdin feshedileceğinin açıkça belirtilmesi gerekir. Kiracıya verilecek süre konut ve çatılı işyeri kiralarında en az otuz gün, ürün kiralarında en az altmış gün, diğer kira ilişkilerinde ise en az on gündür. Davacı cezai şart istemini sözleşmenin feshini müteakip şartnamenin 31.maddesi gereğince ödenmesi gereken cezai şart istemine dayandırmıştır. Ne var ki, davacının gönderdiği sözleşmenin feshine ilişkin 12.02.2007 tarihli ihtarname kiracının temerrüdünü düzenleyen ve az yukarıda açıklanan yasanın emredici hükmüne aykırı olduğundan, hukuki sonuç doğurmaz.
 Bu nedenle, mahkemece cezai şart isteminin tümden reddi gerekirken, yazılı şekilde kısmen kabulüne karar verilmesi hatalı olmuştur.
 
 ## Yargıtay 6. HD 2012/12635 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1054851500)
+
 Dosya kapsamına göre, kiralananın Borçlar Kanununun adi kiraya ilişkin hükümlerine tabi bir yer olduğu anlaşılmaktadır. Kira akdinin sona erme sebeplerinden biri de kiracının temerrüdü olup kira parasının ödenmemesi veya geç ödenmesi durumunda akdin feshinin biçim ve koşulları 6098 sayılı Türk Borçlar Kanununun 315.maddesinde (818 sayılı BK.nun 260.maddesi) düzenlenmiştir. Buna göre, istenen kira parasının veya yan giderin muaccel(istenebilir) olması ve kira bedeli ile yan giderin verilen sürede ödenmemiş bulunması, ihtarnamede verilen süre içerisinde kira parasının ödenmemesi halinde akdin feshedileceğinin açıkça belirtilmesi gerekir. Kiracıya verilecek süre konut ve çatılı işyeri kiralarında en az otuz gün, ürün kiralarında en az altmış gün, diğer kira ilişkilerinde ise en az on gündür. Davacı cezai şart istemini sözleşmenin feshini müteakip kiralananın geç tahliye edilmesine dayandırmıştır. Ne var ki, davacının gönderdiği sözleşmenin feshine ilişkin 31.07.2007 tarihli ihtarname kiracının temerrüdünü düzenleyen ve az yukarıda açıklanan yasanın emredici hükmüne aykırı olduğundan, hukuki sonuç doğurmaz ve fesih ihbarını müteakip kiralananın geç teslim edildiğinden de bahsedilemez.
 Bu nedenle, mahkemece cezai şart isteminin tümden reddi gerekirken, yazılı şekilde kısmen kabulüne karar verilmesi hatalı olmuştur.
 
 ## İzmir BAM 17. HD 2025/912 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1151244500)
 
 … 6098 sayılı TBK'nun 301. Maddesine göre ise "Kiraya veren, kiralananı kararlaştırılan tarihte, sözleşmede amaçlanan kullanıma elverişli bir durumda teslim etmek ve sözleşme süresince bu durumda bulundurmakla yükümlüdür. Bu hüküm, konut ve çatılı işyeri kiralarında kiracı aleyhine değiştirilemez; diğer kira sözleşmelerinde ise, kiracı aleyhine genel işlem koşulları yoluyla bu hükme aykırı düzenleme yapılamaz.
 
@@ -169,6 +203,8 @@ Bu nedenle, mahkemece cezai şart isteminin tümden reddi gerekirken, yazılı �
 Somut olay incelendiğinde, davaya konu kambiyo evraklarının taraflar arasındaki kiralama ilişkisinden kaynaklandığı anlaşılmaktadır. Kira sözleşmesinden kaynaklanan tüm uyuşmazlıklarda görevli mahkeme HMK'nun 4/1-a maddesi gereğinceSulh Hukuk Mahkemesidir. Hal böyle olunca davanın ticari dava olarak kabulünün mümkün olmadığı, takibe dayanak belgenin kambiyo evrakı olmasının tek başına uyuşmazlığı ticari uyuşmazlık haline getirmeyeceği ve mahkememizin görevli olmadığı sonuç ve kanaatine varılmıştır. …
 
 ## İstanbul BAM 37. HD 2023/3374 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/976098800)
 
 İSTANBUL ANADOLU 11. ASLİYE TİCARET MAHKEMESİ ise,"... Davanın kiralayan ... Şirketinin, davacı şirketin konkordato sürecinin başından bu yana personelinin veya mal ve ürünlerinin havalimanına girişine engel olmak da dahil işletme faaliyetlerini zorlaştırmaya yönelik davranışlarda bulunulduğu ve davacı şirketi kiralanan alandan fiilen tahliye etmeye çalıştığından bahisle açılmış olduğu görülmektedir...davanın Sulh Hukuk Mahkemesinde görülmesi gerektiği sonuç ve kanaatine varılmıştır..." gerekçesiyle karşı görevsizlik kararı verilmiştir. 6100 Sayılı HMK.'nun 4/I-a maddesinde ise, kiralanan taşınmazların, 9/6/1932 tarihli ve 2004 sayılı İcra ve İflas Kanununa göre ilamsız icra yoluyla tahliyesine ilişkin hükümler ayrık olmak üzere, kira ilişkisinden doğan alacak davaları da dâhil olmak üzere tüm uyuşmazlıkları konu alan davalar ile bu davalara karşı açılan davalara, konuları ve değerine bakılmaksızın sulh hukuk mahkemelerinde bakılacağı belirtilmiştir. TBK 301. maddesi," Kiraya veren, kiralananı kararlaştırılan tarihte, sözleşmede amaçlanan kullanıma elverişli bir durumda teslim etmek ve sözleşme süresince bu durumda bulundurmakla yükümlüdür.
 Bu hüküm, konut ve çatılı işyeri kiralarında kiracı aleyhine değiştirilemez; diğer kira sözleşmelerinde ise, kiracı aleyhine genel işlem koşulları yoluyla bu hükme aykırı düzenleme yapılamaz." hükmünü amirdir. Dava, taraflar arasındaki 08/07/2019 tarihli Alan Kira Sözleşmesine istinaden davalı kiralayan ...Şirketi'nin TBK'nın 301. maddesine aykırılık oluşturan eylemleri sebebiyle uğranılan zararların tazmini için açıldığına göre işbu kira sözleşmesinden kaynaklanan ihtilafa bakmak görevi az yukarıda açıklanan yasal düzenleme uyarınca sulh hukuk mahkemesine ait bulunmaktadır.

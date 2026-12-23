@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay İDDK 2021/2780 E., 2022/3873 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/938510600)
+
 Öte yandan, Sözleşme'de öngörülen inşaat süresinin 26 ay olduğu dikkate alındığında 4501 sayılı Kanun'un yürürlüğünden önce davacı şirket tarafından inşaat süresinin önemli bir kısmının projede ilerleme kaydedilmeksizin tüketildiği, imtiyaz sahibinin 04/02/1999 tarihli yazısında "inşaata başlama tarihini evvelce belirlenen program doğrultusunda, fakat kontrolümüz dışında olabilecek gecikmeler hariç Ekim 1999 olarak muhafaza ediyoruz.", İşletmeye geçiş tarihini Aralık 2001 olarak öngörmekteyiz." ifadelerine yer verildiği, davacı şirketin Sözleşme'nin imzalanmasından sonraki faaliyetleri hakkında Bakanlığa bilgi verdiği 11/02/1999 tarihli yazıda, "Danışmanımız … firması ile birlikte Kasım ve Aralık aylarında ABD'de kreditör kuruluşlar ile görüşmeler yaptık. Tahkim konusu görüşme gündemlerinin ana maddesi olarak ortaya çıktı.
 ABD ile Türkiye arasındaki İkili Yatırım Anlaşması çerçevesinde, YİD projelerinin uluslararası tahkimden yararlanabilme imkânlarının araştırıldığının" belirtildiği, yine davacı şirket tarafından gerçekleştirilen faaliyetler hakkında Bakanlığa bilgi vermek için yazılan 13/08/2019 tarihli yazıda, "Bakanlığınız ile önceden mutabık olduğumuz, İmtiyaz Sözleşmesinde Danıştay'dan talep edilecek değişiklikler metnine Hazine Müsteşarlığının isteklerinin ilave edildiği, yine tahkim imkânına ilişkin birtakım görüş ve önerilere" yer verildiği, projenin davalı idareler tarafından engellendiğine ilişkin bir talep ya da yakınma olmadığı gibi, re'sen yapılan incelemede de projenin davalı idareler tarafından engellendiğine yönelik bir hususun bulunmadığının anlaşıldığı;
 
@@ -39,6 +41,8 @@ Davalı vekili cevap dilekçesinde; ... nezdinde hakem kararının iptali istemi
 02.06.1988 tarihli, 19830 sayılı resmi gazetede yayınlanan 3460 sayılı Devletler ve Diğer Devletlerin Vatandaşları Arasındaki Yatırım Uyuşmazlıklarının Çözümlenmesi Hakkında Sözleşmenin Onaylanmasının Uygun Bulunduğuna Dair Kanun ile 24.6.1987 tarihinde imzalanan ve Yatırım Uyuşmazlıklarının Çözümü için Uluslararası Merkezi (...) kuran Devletler ve Diğer Devlet Vatandaşları Arasındaki Yatırım Uyuşmazlıklarının Çözümlenmesi Hakkındaki Sözleşmenin onaylanmasına karar verilmesi ile Türkiye Cumhuriyeti ... sözleşmesinin tarafı haline gelmiştir. Yabancı yatırımın güvencesi olan ... tahkimi, yatırım uyuşmazlıklarının çözümünde başvurulan en önemli ve en çok tercih edilen yargı mercii olarak karşımıza çıkmaktadır. (Faruk Kerem Giray; Milletlerarası Yatırım Tahkiminde Kamulaştırmadan ... Tazminat ve Tazminat Hesaplamasında Kullanılan Yöntemler, Beta Yayınları, s. 60). Bu teveccühü dikkate alan devletler de, özellikle yatırım çekmek amacıyla, bu sözleşmenin tarafı olmayı tercih etmiş ve sözleşme çok fazla devlet tarafından imzalanmıştır.
 
 ## Yargıtay 12. HD 2021/4586 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/664774600)
 
 ICSID Ana Sözleşmesi’nin 54/1. maddesinde; her üye ülkenin bu sözleşmeye uygun olarak verilmiş her kararı bağlayıcı kabul edeceği ve kararın parasal yükümlülüklerini kendi sınırları içerisinde kendi Devletinin mahkemesinin nihaî bir kararı gibi yerine getireceği düzenlendikten sonra, aynı maddenin ikinci fıkrasında bu kararların akit ülke sınırlarında uygulanma usulü düzenlenmektedir. Buna göre; bu kararların akit ülkelerde tanınmasını ve yürütülmesini isteyen tarafın, âkit devletin bu amaçla atayacağı uygun bir mahkeme veya otoriteye başvurarak Genel Sekreterce onaylanmış kararın bir örneğini sunmaları gerekmektedir.
 
@@ -77,5 +81,7 @@ Davalı taraf kararın kesinleşmediğine yönelik istinafı yönünden yapılan
 Davalı ve davacı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ayrı ayrı ESASTAN REDDİNE …
 
 ## Ankara BAM 27. HD 2025/166 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1119610400)
 
 Eser sözleşmesinden kaynaklanan ICSID hakem heyeti kararına ilişkin icra edilebilirlik şerhi talepli davada mahkemece davanın kabulüne dair verilen karara karşı süresi içinde davalı vekilince istinaf kanun yoluna başvurulması üzerine yapılan incelemede;

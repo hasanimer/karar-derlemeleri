@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 3. HD 2025/6343 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207749800)
+
 Mahkemenin yukarıda tarih ve sayısı belirtilen kararıyla; asıl ve birleşen davaların süresinde açıldığı, tahkime konu uyuşmazlığın, tarafların üzerinde serbestçe tasarruf edebilecekleri avukatlık sözleşmesinden kaynaklanması nedeniyle tahkime elverişli olduğu, asıl dava yönünden;
 6100 sayılı Hukuk Muhakemeleri Kanunu'nun (6100 sayılı Kanun) 436/1-c ve ç bentleri gereğince hakem kararlarında kararın dayandığı hukuki sebepler ile gerekçesi, bir sıra numarası altında açık ve kesin bir biçimde taraflara yüklenen hak ve borçlar ile yargılama giderlerinin gösterilmesi gerektiği, davaya konu 29.04.2024 tarihli ve 2023/41 sayılı hakem kararının gerekli açıklamaları içermeyen ve hükmün de infazda tereddüt uyandıracak nitelikte olduğu için infazda tereddüt oluşturacağı, birleşen davalar yönünden; birleşen davalara konu tavzih, tashih ve tamamlama talebi üzerine verilen 11.06.2024 tarihli kararda, asıl kararın tamamen değiştirilerek 6100 sayılı Kanun'un 437. maddesine aykırılık teşkil ettiği ve çelişkili olduğu, hakemin tarafsızlığın yargılama süresince korunması ve tarafsızlık şüphesini uyandıracak hal ve davranışlardan kaçınılması ilkesine aykırı hareket ettiği, asıl davada davacı tarafından iptal nedeni olarak ileri sürülen diğer husuların iş bu davada da inceleme kapsamı dışında kaldığı gerekçesiyle; asıl ve birleşen davaların kabulüne, davaların konusu Türkiye Barolar Birliği Tahkim Merkezinin 29.04.2024 tarihli ve 2023/41 E. sayılı Tek Hakem kararının ve Türkiye
 Barolar Birliği Tahkim Merkezinin 11.06.2024 tarihli ve 2023/41 E. sayılı "Tavzih, Tashih ve Tamamlama Talebi Hakkında Karar"'ın iptaline karar verilmiş; karara karşı, asıl ve birleşen 2024/9 E. sayılı davalarda davacı-birleşen 2024/10 E. sayılı davada davalı ... vekili ile asıl ve birleşen 2024/9 E. sayılı davalarda davalılar - birleşen 2024/10 E. sayılı davada davacılar ..., ... vekili tarafından temyiz yoluna başvurulmuştur.
@@ -32,6 +34,8 @@ Barolar Birliği Tahkim Merkezinin 11.06.2024 tarihli ve 2023/41 E. sayılı "Ta
 Temyiz olunan asıl ve birleşen 2024/9 E. sayılı davalarda Bölge Adliye Mahkemesi kararının 6100 sayılı Kanunun 370/1. maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2025/6277 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1181602500)
 
 Davacılar vekili dava dilekçesinde; müvekkilleri, davalı ve dava dışı kişiler arasında 12.01.2010 tarihli Hissedarlar Sözleşmesi imzalandığını, sözleşmenin 13. maddesi ile taraflar arasındaki uyuşmazlıklar bakımından tahkim şartı öngörüldüğünü, ... A.Ş. tarafından İsviçre'de bulunan ICC Milletlerarası Ticaret Odası Tahkim Divanı nezdinde müvekkilleri ve dava dışı kişiler aleyhine tahkim davası açıldığını, yargılama neticesinde ICC Tahkim Divanı'nca verilen 23.10.2018 tarihli kararın 686.b ve 687.h numaralı hükümlerinde ...
 
@@ -51,6 +55,8 @@ VI. SONUÇ: Yukarda açıklanan nedenlerle, davalı vekilinin temyiz itirazları
 
 ## Yargıtay 4. HD 2025/4566 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1163802000)
+
 Davacı vekili dava dilekçesinde; 11.09.2020 tarihinde davalı ... tarafından Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası (ZMSS) Poliçesi ile teminat altına alınan aracın karıştığı trafik kazası sonucu davacının desteği olan bisikletli sürücünün vefat ettiğini belirterek fazlaya ilişkin haklar saklı kalmak kaydıyla şimdilik 100,00 TL destekten yoksun kalma tazminat bedelinin tahsiline karar verilmesini talep etmiş; ıslah dilekçesiyle taleplerini 126.812,00 TL'ye yükseltmiştir.
 
 …
@@ -67,6 +73,8 @@ Davalı vekilinin tüm temyiz itirazlarının reddi ile temyiz olunan İtiraz Ha
 
 ## Yargıtay 4. HD 2025/4466 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1145314900)
+
 Davacı vekili dava dilekçesinde; 13.12.2018 tarihinde davacının yolcu olduğu ve davalı ... tarafından zorunlu mali sorumluluk sigortası yapılan aracın karıştığı trafik kazasında davacının yaralandığını ve sürekli bakıma muhtaç kaldığını, davalı ... şirketine yapılan başvuruya olumlu yanıt verilmediğini ileri sürerek, 360.000,00 TL sürekli bakıcı giderinin kaza tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsilini talep etmiştir.
 
 …
@@ -82,6 +90,8 @@ Uyuşmazlık Hakem Heyetinin yukarıda belirtilen kararına karşı süresi içi
 Davalı vekilinin tüm temyiz itirazlarının reddi ile temyiz olunan İtiraz Hakem Heyeti kararının ONANMASINA …
 
 ## Yargıtay 11. HD 2025/3165 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1151149100)
 
 Davacı vekili dava dilekçesinde; davalının şikayeti üzerine WİPO Tahkim ve Arabuluculuk Merkezinin D2024/2365 sayılı kararı ile "duocap.com" alan adının davalı şikayetçiye devrine karar verildiğini, kararın hukuka aykırılık taşıdığını, davalının bu ibare üzerinde hak sahibi olmadığını ileri sürerek WIPO Alan Adı Uyuşmazlık Karar No: D2024-2365 Nihai Hakem Kararı'nın kaldırılmasına ve icrasının geri bırakılmasına karar verilmesini talep etmiştir.
 
@@ -100,6 +110,8 @@ V. SONUÇ: Davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının re
 
 ## Yargıtay 4. HD 2025/1026 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1149102000)
+
 Davacı vekili dava dilekçesinde; 19.12.2018 tarihinde davacı yayaya davalı ... tarafından zorunlu mali sorumluluk sigortası yapılan aracın çarpması sonucu oluşan trafik kazasında davacının yaralandığını ve malul kaldığını, davalı ... şirketine yapılan başvuruya olumlu yanıt verilmediğini ileri sürerek açtığı belirsiz alacak davasında fazlaya ilişkin haklarını saklı tutarak 5.100,00 TL sürekli iş göremezlik tazminatının temerrüt tarihi olan 05.02.2021 tarihinden itibaren işleyecek faizi ile birlikte davalıdan tahsilini talep etmiş, sürekli iş göremezlik tazminatı talebini 66.287,24 TL'ye artırmıştır.
 
 …
@@ -115,6 +127,8 @@ Uyuşmazlık Hakem Heyetinin yukarıda belirtilen kararına karşı süresi içi
 Yukarıda (2) numaralı bentte açıklanan sebeplerle davalı vekilinin temyiz itirazlarının kabulü ile temyiz olunan İtiraz Hakem Heyeti kararının BOZULMASINA …
 
 ## Yargıtay 4. HD 2025/853 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1133565900)
 
 Davacı vekili dava dilekçesinde; Sompo Sigorta A.Ş. tarafından tanzim edilen Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigorta Poliçesi ile sorumluluğu temin edilen araç ile davacının yolcu konumunda olduğu aracın 21.09.2021 tarihinde karıştığı trafik kazası neticesinde başvuranın yaralanarak malul kalması nedeni ile fazlaya ilişkin hakları saklı kalmak kaydı ile 10.000,00 TL sürekli iş göremezlik tazminatının 600,00 TL adli tıp rapor ücreti ile birlikte sigorta şirketinden tahsilini talep etmiş, ıslah ile talebini 127.436,89 TL olarak belirlemiştir.
 
@@ -132,6 +146,8 @@ Yukarıda (2) numaralı bentte açıklanan sebeplerle davacı vekilinin temyiz i
 
 ## Yargıtay 4. HD 2025/849 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1128501500)
+
 Davacı vekili dava dilekçesinde; 16.07.2019 tarihinde, davalı ... şirketine zorunlu trafik sigortalı araç ile davacının yolcu olarak bulunduğu motosiklet arasında meydana gelen trafik kazası neticesinde davacının yaralanarak malul kaldığını, bu nedenle fazlaya ilişkin hakları saklı kalmak kaydı ile 5.100,00 TL sürekli iş göremezlik tazminatının 27.08.2021 tarihinden itibaren işleyecek faiziyle birlikte davalı ... şirketinden tahsilini talep etmiş, ıslah ile talebini toplam 86.094,78 TL'ye yükseltmiştir.
 
 …
@@ -148,6 +164,8 @@ Davalı vekilinin tüm temyiz itirazlarının reddi ile temyiz olunan İtiraz Ha
 
 ## Yargıtay 4. HD 2025/509 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1128426200)
+
 Davacı vekili dava dilekçesinde; 22.04.2019 tarihinde davalının ZMSS' si olduğu motosiklette yolcu konumunda olan müvekkilinin yaralandığını belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla 4.000,00 TL sürekli iş göremezlik, 500,00 TL geçici iş göremezlik, 500,00 TL geçici bakıcı gideri tazminatının davalıdan tahsilini talep etmiş, ıslah ile talebini 268.942,18 TL'ye yükseltmiştir.
 
 …
@@ -163,6 +181,8 @@ Uyuşmazlık Hakem Heyetinin yukarıda belirtilen kararına karşı süresi içi
 Davalı vekilinin tüm temyiz itirazlarının reddi ile temyiz olunan İtiraz Hakem Heyeti kararının ONANMASINA …
 
 ## Yargıtay 4. HD 2025/162 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1134522800)
 
 Davacı vekili dava dilekçesinde; davalıya Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası (ZMSS) Poliçesi ile sigortalı aracın 05.07.2014 tarihinde karıştığı trafik kazası sonucu müvekkilinin yaralandığını ve malul kaldığını belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla 4.000,00 TL sürekli iş göremezlik tazminatı ve 1.000,00 TL geçici iş göremezlik tazminatı olmak üzere toplam 5.000,00 TL maddi tazminatın temerrüt tarihinden itibaren işleyecek temerrüt faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiş, 27.06.2022 tarihli ıslah dilekçesiyle talebini 111.203,08 TL sürekli iş göremezlik tazminatı, 415,81 TL geçici iş göremezlik tazminatı olmak üzere toplam 111.618,89 TL'ye yükseltmiştir.
 
@@ -182,6 +202,8 @@ Yukarıda (2) numaralı bentte açıklanan nedenlerle davalı vekilinin temyiz i
 
 ## Yargıtay 4. HD 2024/13952 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1124603400)
+
 Davacı vekili dava dilekçesinde; Pazarcık/Kahramanmaraş merkezli olarak 06.02.2023 tarihinde gerçekleşen deprem sonucu müvekkilinin Dulkadiroğlu/Kahramanmaraş'ta bulunan konutunun ağır hasar aldığını, davalının 251.232,80 TL ödeme yaptığını, ödemenin eksik olduğunu, poliçe başlangıç ve bitiş tarihinin 19.08.2022-19.08.2023 olduğunu ancak 25.11.2022 tarih ve 32024 sayılı Zorunlu Deprem Sigortası Tarife ve Talimat Tebliğinde Değişiklik Yapılmasına İlişkin Tebliğin ek prim ve zeyilnameye gerek olmadan uygulanması gerektiğini beyanla, fazlaya dair hakları saklı kalmak kaydıyla 261.487,20 TL tazminatın başvuru tarihinden işleyecek mevduata uygulanacak en yüksek faiziyle davalıdan tahsilini talep etmiştir.
 
 …
@@ -197,6 +219,8 @@ Davaya konu dosya incelendiğinde davacı tarafça bakiye DASK tazminatı talep 
 Yukarıda (1) numaralı bentte açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile temyiz olunan İtiraz Hakem Heyeti kararının BOZULMASINA …
 
 ## Yargıtay 4. HD 2024/13099 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1157798200)
 
 Davacı vekili dava dilekçesinde; 16.08.2020 tarihinde meydana gelen kazada müvekkilinin yaralandığını ve malul kaldığını belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla 100,00 TL geçici iş göremezlik tazminatı, 100,00 TL geçici bakıcı gideri ve 2.000,00 TL tedavi gideri olmak üzere toplam 2.200,00 TL tazminatın temerrüt tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
 
@@ -215,6 +239,8 @@ Davacı vekilinin tüm temyiz itirazlarının reddi ile temyiz olunan İtiraz Ha
 
 ## Yargıtay 4. HD 2024/10375 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1102086600)
+
 Davacı vekili dava dilekçesinde; 03.04.2017 tarihinde meydana gelen trafik kazası sonucunda, motosiklet sürücüsü müvekkilinin yaralandığını ve malul kaldığını beyanla, fazlaya ilişkin haklarını saklı tutarak şimdilik 500,00 TL maddi tazminatın davalıdan tahsiline karar verilmesini talep etmiş, talebini 74.645,82 TL'ye arttırmıştır.
 
 …
@@ -230,6 +256,8 @@ Somut olayda; Daire bozmasından sonra İtiraz Hakem Heyeti tarafından bozma ka
 Yukarıda (1) numaralı bentte açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile temyiz olunan İtiraz Hakem Heyeti kararının BOZULMASINA …
 
 ## Yargıtay 11. HD 2024/8873 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1105764500)
 
 Davacı vekili dava dilekçesinde; müvekkili şirketin uluslararası sularda kimyasal maddeler haricinde dökme kuru yük taşıması ile iştigal eden Malta'da yerleşik bir şirket olduğunu, taraflar arasında akdedilen sözleşme uyarınca Mersin limanından Libya ülkesinde bulunan Bingazi ve Trablus limanlarına çuval un taşınmak üzere davalı tarafından sözleşme konusu geminin müvekkili şirketten sefer esaslı kiralandığını, ancak bir kısım malların gemiden tahliye edilemediğini, bu durumun müvekkili şirkete bildirildiğini, tahliye edilemeyen kargonun kalan yükü ile Mersin'deki limana döndüğünü, geçen süreç içerisinde müvekkili şirketin Bingazi şehrinde meydana gelen demuraj bedeli, Mersin ilinde meydana gelen demuraj bedeli, Mersin şehrinde geminin alıkoyma bedeli, Mersin ilindeki liman masrafları ile tamamen davalı tarafından Mersin ilinde oluşan armatör masrafları ile müvekkilinin ciddi derecede kayıp ve zarara uğradığını, Londra'da gerçekleşen tahkim yargılaması neticesinde verilmiş ve kesinleşmiş olan 16 Mayıs 2013 tarihli hakem kararının 1958 Tarihli Yabancı Hakem Kararlarının Tanınması ve İcrası Hakkındaki New York Sözleşmesi ve 5718 sayılı Milletlerarası Özel Hukuk ve Usul Hukuku Hakkında
 Kanunu (5718 sayılı Kanun) uyarınca tenfizine karar verilmesini talep etmiştir.

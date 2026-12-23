@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 12. HD 2021/1546 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/695874100)
+
 İLK DERECE MAHKEMESİ KARARI: Mahkemece, tenfizi talep olunan yabancı tahkim ilamının kamu düzenine aykırı bir yönünün bulunmadığı, yargılama sırasında tenfizi talep olunan kararın verildiği ülkenin usul hükümlerinin uygulanmasının doğal olduğu, yargılama safhasında adil yargılama hakkının ihlal edilmediği, usulüne uygun kesinleştiği, 5718 Sayılı Kanunu'nun 54. maddesinde belirtilen tüm tenfiz şartlarının bulunduğu gerekçesiyle davanın kabulüne, Kore Tahkim Kurulu'nun 17/05/2018 tarihli KCAB/IA No.17113-0011 numaralı kararının tenfizine karar verilmiştir.
 
 …
@@ -36,6 +38,8 @@ HÜKÜM :Yukarıda açıklanan nedenlerle: Davalı vekilinin istinaf başvurusun
 
 ## İstanbul BAM 12. HD 2021/1225 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/675172300)
+
 İLK DERECE MAHKEMESİ KARARI: Mahkemece; İİK'nun 257. maddesindeki yasal koşullar gerçekleştiği gerekçesiyle İstanbul 5. Asliye Ticaret Mahkemesinin 14/01/2021 günlü, 2020/108 E, 2021/13 Karar sayılı tenfize ilişkin kararın henüz kesinleşmemiş olması göz önünde bulundurularak; borçlunun ve üçüncü şahısların muhtemel zarar ve ziyanlarına karşı %15 oranında ( 3.921.311,00 TL) teminat yatırılması suretiyle tahsilde tekerrür olmamak kaydıyla, borçlunun/borçluların taşınır ve taşınmaz malları ile üçüncü şahıslardaki hak ve alacaklarının borca yeter miktarının İİK'nda gösterilen muayyen tahditler dairesinde İstanbul ...
 
 …
@@ -47,6 +51,8 @@ Somut olayda; ihtiyati haciz isteyen tarafından İİK 261.madde hükmüne uygun
 HÜKÜM:Yukarıda açıklanan nedenlerle: İhtiyati hacze itiraz eden vekilinin istinaf başvurusunun HMK'nun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2021/1080 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/669405900)
 
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ: İlk Derece Mahkemesi 14/01/2021 tarih 2020/398 Esas sayılı ara kararında; " İtiraz eden tarafça tenfiz davasının bir alacak davası olarak kabul edilmesi halinde dava şartı olarak arabuluculuğa tabi olduğu, arabuluculuğa gidilmeden dava açıldığından ihtiyati haciz kararının kaldırılması gerektiği, alacak davası olarak kabul edilmediği durumda da gerek İİK'nun 264/3.maddesinin açık metnine aykırılık nedeniyle gerekse ihtiyati haczi tamamlayan merasim bakımından merasimin yerine gelmemesi sebebiyle ihtiyati haciz kararının kaldırılmasına karar verilmesi talep edilmiş ise de, MÖHUK 50/1. maddesine göre tenfiz kararı kesinleşmeden infazı mümkün olmamakla birlikte, bu karara dayanılarak ihtiyati haciz kararı verilmesine yasal bir engel bulunmamaktadır.
 
@@ -60,6 +66,8 @@ Sonuç itibariyle, yargılamayı yürütüp uyuşmazlığı esastan karara bağl
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Tarafların istinaf başvurularının 6100 Sayılı HMK' nın 353/1-b1. maddesi gereğince ayrı ayrı ESASTAN REDDİNE …
 
 ## İstanbul BAM 15. HD 2021/1074 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/664455300)
 
 GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ: Davacı vekili, Milletlerarası Ticaret Odası Tahkim Mahkemesi'nin 22 Temmuz 2019 tarihli ve 22236/ZF/AYZ dava nolu dosyasından verdiği hakem kararında yer alan tazminat, yargılama masrafı ile avukatlık ve diğer tazmin edilebilir maliyetlerin davalı tarafından müvekkiline ödenmesine dair hakem kararının 5718 Sayılı MÖHUK ve New York Sözleşmesi uyarınca tenfizine karar verilmesini talep ve dava etmiştir. Davalı vekili, davanın nisbi harca tabi olduğundan öncelikle buna dair harç ikmalinin sağlanması gerektiğini, Yabancı Hakem Kararlarının tenfizi davalarında görevli mahkemenin Asliye Hukuk Mahkemeleri olduğunu, bu nedenle görevsizlik kararı verilmesi gerektiğini, ayrıca MÖHUK Madde 60 düzenlemesine bağlı olarak davalı Devletin Büyükelçiliğinin bulunduğu ''... Cad. ... Çankaya/ANKARA'' adresine göre yetkili mahkemelerin Ankara Mahkemeleri olduğunu belirterek, öncelikle usule ilişkin itirazlarının sırasıyla değerlendirilerek davanın usulden reddine, sonrasında ise esas hakkında da tenfiz şartları gerçekleşmediğinden davanın reddine karar verilmesini talep etmiştir.
 Davacı vekili duruşmada da tekrar ettiği 10/11/2020 tarihli dilekçesi ile davalı tarafın yetki itirazını kabul ettiğini ifade etmiştir.
@@ -88,6 +96,8 @@ Somut olayda davacı yüklenici, davalı iş sahibi olup, 08.05.2014 tarihli sö
 
 ## İstanbul BAM 13. HD 2021/276 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/641873800)
+
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ: İlk Derece Mahkemesi 30/12/2020 tarih ve 2020/549 Esas sayılı ara kararı ile; " Davalı tarafın mahkememizce verilen 04.11.2020 tarihli ihtiyati haciz kararına ilişkin itirazı, mevcut delil durumu, hakem kararı içeriği, hesap cetveli, İstanbul 15. Asliye Ticaret Mahkemesinin 2016/1049 Esas sayılı dosyasında davalı itiraz eden tarafından verilmiş ve hakem itirazını içeren cevap dilekçesi, hakem kararının kesinleşmesine ilişkin yabancı mahkeme tasdik şerhi ve hakem kararı nazara alındığında, alacağın yaklaşık ıspatının sağlandığı ve İİK'nın 257/1.
 
 …
@@ -105,12 +115,16 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davalının istinaf başvurusunun 6
 
 ## İstanbul BAM 16. HD 2020/1765 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/600524900)
+
 Bu da göstermektedir ki, bu maddede belirtilen hususların ihlal edilip edilmediği tenfizi istenilen kararın verildiği yer kanunlarına göre belirlenecektir........." Eldeki davaya dönüldüğünde; Adalet Bakanlığı Uluslararası Hukuk ve Dış İlişkiler Genel Müdürlüğü ile yapılan yazışmalardan ; iki ülke arasında ikili anlaşma bulunmadığı; Avustralya devletinin uygulamada kamu düzeni, evrensel savunma hakkı gibi kıstaslara uyarak yabancı mahkeme kararlarını tenfiz edebildiği, taleple ilgili olarak mahkemenin takdirinde olduğu yazılıdır.Yine gelen yazı cevabında Türk Mahkemelerinden verilen kararların Avustralya Devletinde tenfizi için izlenmesi gereken usullerle ilgili Dışışleri Bakanlığı yazısı da eklidir.Bu durumda Avustralya Mahkemesi kararının Türkiye'de infazı hususunda "fiili uygulama" mevcudiyetinden bahsetmek mümkündür.Ancak ; davacının yabancılık teminatından muaf olmadığı ve bu yönde bir karşılıklılık esası bulunmadığı ,mahkemece teminat alınmadığı 492 sayılı Harçlar Kanunu’nun 4. maddesine göre tenfiz davası nisbi harca tabidir.
 O halde mahkemece tenfizi istenilen karardaki alacak miktarının dava tarihindeki Türk Lirası karşılığı tespit ettirilip, 492 sayılı Harçlar Kanunu’nun 28/a ve 32. maddeleri gözetilerek, davacı vekiline bu miktar üzerinden harcın tamamlanması konusunda kesin süre verilerek sonucuna göre işlem yapılması gerekirken, eksik harç ile yargılamaya devam edildiği Karara karşı temyiz yoluna gidilmediğine ilişkin yazı cevabının muğlak bir ifade olduğu, yani tebligat yapılarak yasal sürede itiraz edilmediği anlamı taşıyabileceği gibi , henüz bu aşamaların tamamlanmadığının da anlaşılabileceği, yani hükmün kesinleşmiş olduğuna ilişkin bir net ibarenin apostilde bulunmadığı Dava dilekçesinin ve kararın " Avustralya Usul Yasalarına" uygun şekilde tebliğ edildiğinin de anlaşılamadığı görülmektedir.Bu nedenle ilk derece mahkemesi kararı hem dava şartlarındaki eksiklikle ilgili işlemlerin yapılmaması hem de eksik inceleme ve araştırılma nedeni ile hatalı olmakla davalı yanın istinaf başvurusunun bu nedenlerle kabulüne karar vermek gerekmiştir.
 
 H Ü K Ü M :Yukarıda açıklanan gerekçe ile 1 - Davalı yanın istinaf başvurusunun HMK 353/ 1-a- 4 ve 353/1-a-6 maddelerine gereğince KABULÜNE ; İlk derece mahkemesi kararının KALDIRILMASINAYargılama yapılmak üzere dosyanın İLK DERECE MAHKEMESİNE GÖNDERİLMESİNE 2- Davalı yanca yatırılan peşin harcın talebi halinde yatırana iade edilmesine 3-İstinaf yargılama gideri olan …
 
 ## İstanbul BAM 14. HD 2020/917 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/597805500) ⚠ Bedesten künyesindeki karar tarihi (17.09.2020) metindeki hüküm tarihiyle (07.09.2020) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Buna göre, “kesinleşmiş” ve “icra kabiliyeti kazanmış” veya “taraflar için bağlayıcı olan” yabancı hakem kararlarının tenfiz şartları, New York Sözleşmesi'ne paralel olarak düzenlenmiştir.MÖHUK'un 60/1. maddesinde "Kesinleşmiş ve icra kabiliyetini kazanmış veya taraflar için bağlayıcı olan yabancı hakem kararları tenfiz edilebilir." Aynı Yasa'nın 61. maddesine ve New York Sözleşmesi'nin IV. maddesine göre ise yabancı bir hakem kararının tenfizini isteyen tarafın dilekçesine tahkim sözleşmesi veya şartının aslı yahut usulüne göre onanmış örneğini, hakem kararının usulen kesinleşmiş ve icra kabiliyeti kazanmış veya taraflar için bağlayıcılık kazanmış aslı veya usulüne göre onanmış örneğini, sayılan belgelerin tercüme edilmiş ve usulen onanmış örneklerini eklemek zorundadır.Davacı vekili açmış olduğu iş bu davada, tahkim sözleşmesinin aslının onanmış sureti ile tercümesini, yabancı hakem kararının apostil şerhli ve tercümesi yapılmış belge örneklerini ibraz etmiştir.
 
@@ -119,6 +133,8 @@ Davalı vekilinin 2. cevap dilekçesi başlıklı sunduğu 30.03.2018 tarihli di
 Yargıtay 11 HD, 16.07.2013 tarih, 2012/16024-2013/14728 E.K sayılı ilamı).Eldeki dava, yabancı hakem kararının tenfizi istemine ilişkin olup, hakem kararlarının tenfizi davalarında nispi harç alınacağına dair bir düzenleme bulunmadığından, maktu haç alınması gerekir. İlk derece mahkemesince yargılama harcı ile davacı yararına takdir edilen vekalet ücretinin, nispi değil maktu olarak belirlenmesi gereklidir. Bu durumda, ilk derece mahkemesince, nispi harç ile davacı yararına nispi vekalet ücretine hükmedilmesi doğru olmadığından, davalı vekilinin bu yöndeki istinafı yerinde olup, kararın bu yönden düzeltilmesine karar verilmiştir (Bkz. HGK, 27.06.2019 tarih, 2017/19-930 -2019/812 E.K ).Açıklanan bu gerekçelerle, HMK'nın 353/1.b.2. maddesi uyarınca, dosya üzerinde yapılan inceleme sonucunda, davalının istinaf talebinin kısmen haklı bulunduğu, harç ve vekalet ücreti konusundaki hüküm fıkrasının düzeltilmesi gerektiği kanaatine varıldığından, ilk derece mahkemesi kararının kaldırılarak yeniden hüküm verilmesine dair aşağıdaki hüküm verilmiştir.
 
 ## İstanbul BAM 13. HD 2020/328 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/575402200)
 
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ: İlk Derece Mahkemesi 14/10/2019 tarih 2019/1378 D. İş 2019/1391 Karar sayılı kararında; ''...Somut olayda İstanbul 12.
 

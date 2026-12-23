@@ -25,4 +25,6 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 3. HD 2025/5408 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1205495200)
+
 Bu durumda kiralanan kiracıya teslim edilmeden kira sözleşmesiyle birlikte verilen yazılı tahliye taahhüdü geçersizdir. Bu nedenle geçersiz yazılı tahliye taahhüdüne uyulmamasına sözleşmede bağlanan sonuçlarda bir hüküm ifade etmez.

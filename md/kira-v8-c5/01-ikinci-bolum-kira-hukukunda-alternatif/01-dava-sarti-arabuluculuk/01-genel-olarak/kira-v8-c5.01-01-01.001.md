@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2025/223 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1152349800)
+
 … C. Uyuşmazlık
 
 Direnme yolu ile Hukuk Genel Kurulu önüne gelen uyuşmazlık; İlk Derece Mahkemesi kararına yönelik taraf vekillerinin istinaf başvurularının Bölge Adliye Mahkemesince 6100 sayılı Hukuk Muhakemeleri Kanunu'nun (HMK) 353/1-b-1 maddesi gereğince esastan reddedildiği somut olayda; Bölge Adliye Mahkemesi kararının gerekçesinde İlk Derece Mahkemesi karar gerekçesinin değiştirilip değiştirilmediği, buradan varılacak sonuca göre Bölge Adliye Mahkemesinin uygun gerekçe ile yeniden esastan bir karar vermesinin gerekip gerekmediği noktalarında toplanmaktadır.
@@ -58,9 +60,13 @@ Belirtilen bu yasal düzenlemeler ve 6100 sayılı Kanun döneminde temyiz yolu 
 
 ## Yargıtay 11. HD 2025/7367 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1198571300)
+
 6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu'nun 18/B maddesine göre ise, kiralanan taşınmazların 2004 sayılı Kanuna göre ilamsız icra yoluyla tahliyesine ilişkin hükümler hariç olmak üzere, kira ilişkisinden kaynaklanan uyuşmazlıklar, taşınır ve taşınmazların paylaştırılmasına ve ortaklığın giderilmesine ilişkin uyuşmazlıklar, 23.06.1965 tarihli ve 634 sayılı Kat Mülkiyeti Kanunundan kaynaklanan uyuşmazlıklar, komşu hakkından kaynaklanan uyuşmazlıklar hakkında dava açılmadan önce arabulucuya başvurulması bir dava şartı olarak kabul edilmiştir.
 
 ## Yargıtay 3. HD 2025/5081 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1185105500)
 
 … 6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu’nun (6325 sayılı Kanun) 01.09.2023 tarihinde yürürlüğe giren "Bazı uyuşmazlıklarda dava şartı olarak arabuluculuk" başlıklı 18/B maddesinin birinci fıkrasının (a) bendi uyarınca "Kiralanan taşınmazların 2004 sayılı Kanuna göre ilamsız icra yoluyla tahliyesine ilişkin hükümler hariç olmak üzere, kira ilişkisinden kaynaklanan uyuşmazlıklar.” bakımından dava açılmadan önce arabulucuya başvurulması dava şartıdır.
 
@@ -70,14 +76,20 @@ Hal böyle olunca, İlk Derece Mahkemesince; davanın esası incelenerek karar v
 
 ## Yargıtay 3. HD 2025/3048 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1155987500)
+
 Öte yandan, 6098 sayılı Kanun 350/son maddesine göre belirli süreli konut ve çatılı iş yeri kira sözleşmelerinde ihtiyaç (gereksinim) sebebiyle tahliye davalarının, sözleşme süresinin sonunda, belirsiz süreli sözleşmelerde ise kiraya ilişkin genel hükümlere göre fesih dönemine ve fesih bildirimi için öngörülen sürelere uyularak belirlenecek tarihten başlayarak açılabileceği emredici şekilde düzenlenmiş olup, bu husus kamu düzenine ilişkindir. Belirli süreli kira sözleşmelerinde, sözleşme süresi sona ermeden, belirsiz süreli sözleşmelerde ise kiraya ilişkin genel hükümlere göre fesih dönemine ve fesih bildirimi için öngörülen sürelere uyularak belirlenecek tarihten önce kiraya veren kiracıdan dava yolu ile ihtiyaç nedeniyle tahliye isteminde bulunulamayacağı halde bu süreler öncesinde açılacak bir dava, süresinde açılmış bir dava olarak kabul edilmeyeceğine göre, dava şartı olarak arabuluculuğa başvuruda bulunabilmek için de öncelikle uyuşmazlığın doğması, yani kira sözleşmesinin süresinin sona ermesi ve kiraya verenin tahliye davası yolu ile tahliye isteminde bulunma hakkının doğması gerekir.
 Aksi takdirde henüz tahliye davası açma hakkı bulunmayan kiraya verenin kira süresinin sona ermesinden çok öncesinde dava şartı arabuluculuk başvurusunda bulunduğu durumda bu başvuru tarihi itibariyle şartlarına göre tahliye etmeyi kabul etmeyen kiracının anlaşmamaya ilişkin son tutanağın düzenlenmesi sonrasında sürenin sona ermesine kadar aradan geçen sürede şartlarının değişmesiyle süre bitimi itibariyle tahliyeyi gerçekleştirdiğinde dava açma hakkı doğmadan erken yapılan ve olumsuz olarak neticelenen dava şartı arabuluculuk faaliyeti işlevsiz hale gelecektir. Kiraya verenin tahliye davası açma hakkının doğduğu andan itibaren arabuluculuğa başvurusu ile arabuluculukta geçen süre bakımından dava açma hakkının kullanım süresi bakımından bir kaybı olmayacaktır zira dava şartı arabuluculuğa başvuru ile son anlaşmama tutanağının düzenlenmesine kadarki geçen süre 6325 sayılı kanunun 16/2 maddesi uyarınca zamanaşımı ve hak düşürücü sürelerin hesaplanmasında dikkate alınmaz.
 
 ## Yargıtay 9. HD 2025/1987 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1120977700)
+
 Dava açılmadan önce arabulucuya başvurulmuş, sürecin anlaşamama ile sonuçlanması üzerine 17.12.2018 tarihli son tutanak dava dilekçesine eklenerek somut dava açılmıştır. Arabuluculuk faaliyeti tarafların anlaşamadığına ilişkin düzenlenen son tutanak tarihinden önce muaccel olan alacaklar için gerçekleştirilmiştir. Hükme esas alınan ve davacının ıslahına dayanak oluşturan bilirkişi ek raporunda; dava konusu alacaklara ilişkin hesaplama, arabuluculuk son tutanak tarihi aşılarak 31.12.2018 tarihine kadar yapılmıştır. Arabuluculuk son tutanak tarihinden sonra muaccel hâle gelen talep dönemi için arabuluculuk dava şartının yerine getirilmediği dikkate alındığında, bu dönem yönünden davanın dava şartı yokluğu sebebiyle usulden reddine karar verilmesi gerekirken yazılı şekilde hüküm kurulması hatalıdır.
 
 ## Yargıtay 3. HD 2025/1441 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1155476400)
 
 … Uygulamada dava şartı arabuluculuk süreciyle birlikte dava sürecinin uzaması kiralananın gösterilmesi istenilen kira döneminin aşılması sonucunu doğurmakta uzayan yargılama süreci mülkiyet hakkının kapsamında kalan kiralananı satma ve tasarruf etme, ekonomik olarak faydalanma hakkının kiraya verenin elinden alınmasına yol açabilecektir.
 
@@ -86,9 +98,13 @@ Bu bağlamda; kiracının özel hayatının gizliliği, kiralananın niteliği, 
 
 ## Yargıtay 9. HD 2024/9409 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1053784400)
+
 2\. 7036 sayılı Kanun'un 3 üncü maddesinin birinci fıkrasında; kanuna, bireysel veya toplu iş sözleşmesine dayanan işçi veya işveren alacağı ve tazminatı ile işe iade talebiyle açılan davalarda, arabulucuya başvurulması dava şartı olarak kabul edilmiş olup maddenin ikinci fıkrasında ise arabulucuya başvurulmadan dava açıldığının anlaşılması hâlinde herhangi bir işlem yapılmaksızın dava şartı yokluğu sebebiyle davanın usulden reddine karar verileceği düzenlenmiştir.
 
 ## Yargıtay 11. HD 2023/5044 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/968079400)
 
 … C. Gerekçe
 
@@ -113,6 +129,8 @@ Dava; davalı şirketin işleyişi ile ilgili bilgi alma ve inceleme hakkının 
 VI. KARAR …
 
 ## Yargıtay 3. HD 2023/3299 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/984264100)
 
 … Anılan Kanun maddesi, önceleri sadece Hazine tarafından bu Kanun hükümlerine göre kiraya verilen taşınmazlar hakkında uygulanırken, 13.07.2005 tarihinde yürürlüğe giren 5393 sayılı Belediye Kanunu'nun 15/p-3 maddesi hükmüyle Belediye taşınmazları, 5538 sayılı Kanun'un 26/b maddesi uyarınca İl Özel İdareleri, 5737 sayılı Kanun'un 79/c maddesi uyarınca Vakıflar Genel Müdürlüğü ve son olarak da 21.03.2018 tarihli ve 7103 sayılı Kanun'un 26 ncı maddesi ile özel bütçeli idarelerin mülkiyetinde bulunan taşınmazlar hakkında da uygulanması öngörülmüştür. Bu madde ile adı geçen kurumlara tahliye konusunda bir ayrıcalık tanınmıştır. Anılan maddenin üçüncü fıkrası uyarınca, kira sözleşmesinin bitim tarihinden itibaren ecrimisil alınacağı hüküm altına aldığından, aynı Kanun'un 1 inci maddesi uyarınca usulüne uygun yeni bir sözleşme yapılmadıkça kiracıyı fuzuli şagil kabul etmek gerekir.
 
@@ -154,16 +172,22 @@ Her ne kadar önceki Yargıtay kararlarında açılan dönem için süresinde ol
 
 ## İstanbul BAM 44. HD 2026/564 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203827300)
+
 5/A ile konusu bir miktar paranın ödenmesi olan alacak ve tazminat talepleri hakkında arabuluculuk dava şartı olarak düzenlendiği, ancak işbu davanın malın iadesi davası olup, arabuluculuk dava şartının aranmadığı, taraflar arasında Beyoğlu ...Noterliğinde 11.07.2011 tarih,... yevmiye ve ... sözleşme numaralı finansal kiralama sözleşmesi akdedildiği, sözleşme konusu malların davalı kiracıya teslim edildiği, davalı tarafından muaccel kira borcunun ödenmemesi üzerine Beşiktaş ...
 Noterliğinin 26/10/2018 tarih ve ..., ..., ..., ..., ... ve ... yevmiye numaralı ihtarnameleri gönderildiği, ihtarnamenin , davalının finansal kiralama sözleşmesinde belirtilen adresine usulüne uygun şekilde tebliğ edildiği, davalının kendisine verilen 60 günlük süre içinde ihtarnamede belirtilen borcu ödenmediği, davalı tarafından davacıya ait kayıt ve belgelerin aksine kira borcunun ödendiği borcun bulunmadığının geçerli yazılı delil ile ispatlanamadığı bu hali ile, davalının süresinde kira borcunu ödemediği temerrüde düştüğü, verilen 60 günlük sürenin dolduğu tarihi itibariyle sözleşmenin haklı nedenle feshedildiği, sözleşme konusu malların bedelinin tahsili için icra takibi başlatılmış olmasının, sözleşmenin haklı nedenle feshine engel olmadığı,6361 sayılı kanunun 32.md ve 33.md uyarınca davalı kiracının malı iade etme yükümlülüğü bulunduğu anlaşılmakla davacı tarafın davasının kabulü yönünde verilen kararda aykırılık bulunmadığı anlaşıldığından davalının istinaf isteminin reddine karar vermek gerekmiştir.Dosyadaki belgelere, duruşma sürecini yansıtan tutanaklar ve gerekçe içeriğine göre, İlk Derece Mahkemesi kararında davanın esasıyla ilgili tarafların gösterdiği hükme etki
 edecek tüm delillerin toplandığı, kanunun olaya uygulanmasında ve gerekçede hata edilmediği, ihtilafın doğru olarak tanımlandığı, kararın usul ve yasaya uygun olduğu anlaşıldığından davalının yerinde bulunmayan istinaf başvurusunun 6100 Sayılı HMK'nın 353/1-b/1. maddesi gereğince esastan reddine karar verilmesi gerektiği kanaat ve sonucuna varılarak aşağıdaki hüküm kurulmuştur.
 
 ## Sakarya BAM 7. HD 2026/226 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1198018900)
+
 Eldeki davada, mahkemece; öncelikle taraflar arasındaki sözleşmenin niteliği ve uyuşmazlığın hukuki mahiyetinin belirlenmesinin gerektiği anlaşılmaktadır. Özellikle davacı tarafından kiralanan iş makinelerinin şoförlü mü yoksa şoförsüz mü kiralandığı, dolayısıyla ilişkinin salt bir kira sözleşmesi mi yoksa hizmet unsuru içeren bir sözleşme mi olduğu hususunun ortaya konulmasının gerektiği değerlendirilmiştir. Bu belirleme yapılmadan uyuşmazlığın ticari dava niteliğinde olup olmadığı ve zorunlu arabuluculuğa tabi bulunup bulunmadığı konusunda sağlıklı bir değerlendirme yapılmasının mümkün olmadığı, zorunlu arabuluculuğa ilişkin değerlendirime yapılabilmesi için öncelikle uyuşmazlığın hukuki niteliğinin açıklığa kavuşturulmasının gerekmektedir. Yargıtay'ın yerleşik içtihatları uyarınca araç kiralama sözleşmeleri şoförlü olduğu taktirde hizmet alım sözleşmesi, şoförsüz olduğu taktirde kira sözleşmesi niteliğindedir. Uyuşmazlık kira sözleşmesi kapsamında kaldığında da görevli mahkeme Sulh Hukuk Mahkemesidir.
 Sözleşmenin niteliği ve mahkemenin görevi belirlenmeden, bu kapsamda tarafların iddia ve savunmaları alınmadan verilen kararın bu haliyle usul ve yasaya aykırı olduğu anlaşılmıştır.
 
 ## İstanbul BAM 13. HD 2026/167 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1192908000)
 
 … Maddesi gereği menfaat elde etme şartı gerçekleşmeyeceğinden, davacı bayi lehine denkleştirme tazminatına hükmedilemeyeceği kanaatine varılmıştır.Asıl dava yönünden; HUAK 18/A-(13) ve (14). Fıkrası hükümleri gereğince arabuluculuk gideri olarak Arabuluculuk Dava Şartı Dosya No: 2019/1585 sayılı dosyasından arabulucu olarak atanan...'e 1.320,00-TL tarife bedeli üzerinden ödeme yapıldığı tespit edilerek her iki tarafın arabuluculuk ilk oturumuna katıldıkları ve davanın kısmen kabul kısmen reddine karar verildiği gözetilerek; taraflar aleyhine ret ve kabul oranına göre arabulucuk ücretine hükmedilmesi gerektiği anlaşılmış ve aşağıdaki şekilde hüküm tesis edilmiştir.Birleşen İstanbul 3. Asliye Ticaret Mahkemesi'nin 2019/399 Esas 2020/171 Karar sayılı dosyası yönünden; HUAK 18/A-(13) ve (14). Fıkrası hükümleri gereğince arabuluculuk gideri olarak Arabuluculuk Dava Şartı Dosya No:
 2019/2091 sayılı dosyasından arabulucu olarak atanan ...'e 1.320,00-TL tarife bedeli üzerinden kesilen Serbest Meslek Makbuzu doğrultusunda ödeme yapıldığı tespit edilerek, davanın kabulüne karar verildiği de dikkate alınarak davalı aleyhine arabulucuk giderlerinin de yükletilmesi gerektiği anlaşılmıştır.Birleşen İstanbul 13. Asliye Ticaret Mahkemesi'nin 2019/411 Esas 2019/1011 Karar sayılı dosyası yönünden; HUAK 18/A-(13) ve (14). …
@@ -192,6 +216,8 @@ Davacının, kiralananın tahliyesi istemıyle açtığı davanın 6325 Sayılı
 Usul kuralları yargılamanın hukuka uygun yürütülmesi için gerekli olmakla birlikte usul kuralının amacı dışında şekilci uygulanması ile esasa yönelik hakkın zayi olmamasına da dikkat edilmelidir. Somut olayda; taraflar, kira uyarlama davası için yapılan arabuluculuk görüşmesinde bedel konusunda anlaşamadıklarına göre ıslah edilen kira bedelinin tespiti davasında yeniden arabuluculuk yapılmasında uzlaşmaları beklenemeyecektir. Zira her iki davanın konusu da kira bedelidir.
 
 ## İstanbul BAM 9. HD 2025/2217 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1185561600)
 
 Şti. arasında düzenlenen “Çöp Toplama, Nakli ve Kent Temizliği İçin Araç Kiralama” hizmetine ait sözleşmenin 20.maddesine göre belediyenin denetleme ve kontrol yetkisi bulunduğu ve kazaya kusuru ile sebebiyet veren çöp kamyonu sürücüsünün davalı belediyenin çalışanı olduğu anlaşıldığından KTK'nın 85 ve 91. maddeleri ile TBK'nın 162 ve 163. maddelerindeki düzenlemeler gereğince davalı belediye ile araç maliki olan hizmet sözleşmesi gereği çöp toplama faaliyetini yürüten ... İnş. San. ve Dış Tic. Ltd. Şti. ve araç sürücüsü tazminattan müştereken ve müteselsilen sorumlu olacaktır.Anayasa Mahkemesi'nin 2023/160 E, 2024/77 K. sayılı ve 14/03/2024 tarihli kararıyla, 6325 sayılı Kanunun 18/A maddesinin 11. fıkrası kısmen iptal edilmiş ve fıkranın birinci cümlesinde yer alan "... bu taraf davada kısmen veya tamamen haklı çıksa bile yargılama giderinin tamamından sorumlu tutulur." ibaresi ile fıkranın "Ayrıca bu taraf lehine vekâlet ücretine hükmedilmez." şeklindeki ikinci cümlesi Anayasa'ya aykırı bulunarak iptaline ve kararın RG'de yayımlanmasından başlayarak dokuz ay sonra yürürlüğe girmesine karar verilmiştir. Söz konusu iptal kararı 18/4/2024 tarihli RG'de yayınlanmıştır.
 Bu karar yürürlüğe girmeden önce 07/11/2024 tarihli ve 7531 sayılı Kanunun 25. maddesinde 6325 sayılı Kanunun 18/A maddesinin 11. fıkrası, "Taraflardan birinin geçerli bir mazeret göstermeksizin ilk toplantıya katılmaması sebebiyle arabuluculuk faaliyetinin sona ermesi durumunda toplantıya katılmayan taraf, son tutanakta belirtilir ve bu taraf davada kısmen veya tamamen haklı çıksa bile karşı tarafın ödemekle yükümlü olduğu yargılama giderlerinin yarısından sorumlu tutulur. (Değişik ikinci cümle: 7/11/2024-7531/25 md.) Ayrıca bu taraf lehine AAÜT'ne göre belirlenen vekâlet ücretinin yarısına hükmedilir (son cümlesinde değişiklik yapılmamıştır). Her iki tarafın da ilk toplantıya katılmaması sebebiyle sona eren arabuluculuk faaliyeti üzerine açılacak davalarda tarafların yaptıkları yargılama giderleri kendi üzerlerinde bırakılır." şeklinde değiştirilmiştir. Söz konusu değişiklik 14/11/2024 tarihli RG'de yayımlanarak yürürlüğe girmiş olup, bir usul hükmü olduğundan, derhal uygulanması gerekmektedir.

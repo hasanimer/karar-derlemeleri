@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 6. HD 2023/3348 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/982947400)
+
 Davacı vekili dava dilekçesinde özetle; davacı vekili, taraflar arasında 13.05.2008 tarihinde akdedilen sözleşme ile davalının Demirpark Alışveriş Merkezi ve Dedeman Zonguldak Otelinin mekanik tesisat işlerini işlerinin yapımını üstlenen davalı tarafça sözleşmeden doğan alacaklara ilişkin anlaşmazlık yaşandığını, davalının tahkim yoluna başvurduğunu, hakem kurulu anlaşmazlığına ilişkin 02/12/2022 tarihli hakem kararı ve 20/02/2023 tarihli Hakem Heyeti Kararı'nın tavzihi, düzeltilmesini ve tamamlanmasına ilişkin ek karar verdiğini, oyçokluğu ile alınmış bir karar bulunmadığını, heyetin hakediş hesaplamasını sözleşme hükümlerine göre yapacağına ilişkin tutanağa rağmen yetkinin aşıldığını, geçici kabul ve kesin hakediş yapılmadığını, ilave iş hesaplama yönteminin yanlış olduğunu, tarafların eşitliği ilkesine riayet edilmediğini, ispat yükü karşı tarafta olmasına rağmen kendilerinde bilgi ve belge bulunmaması sebebiyle davacının iddialarının doğru kabul edildiğini, davacının hazırlamış olduğu hakediş taslağı üzerinden karar verilmesinin hatalı olduğunu, denetime elverişli hesap raporu alınmadan karar verildiğini, üç heyet üyesinin mutabık kaldığının teknik rapor bulunmadığını, hakediş
 hesaplamaları nihai kararla gönderildiğini, taraflarınca sözleşme kapsamında yapılan ödemenin 1.443.171,53 TL olduğunu, ödemelerin hakem kararında 1.395.000 TL olarak dikkate alındığını, ek kararda ise 1.388.000 TL olarak kabul edildiğini, hesaplamada gecikme bedeli kesintisi yapılması gerektiğini, yüklenicinin teknik yeterlilikte personelin bulunmama sebebiyle hakedişinden kesinti yapılmasının gerektiğini, mimari, statik ve mekanik, elektrik ve peyzaj projelerinin tamamı dava dışı firmaya fatura karşılığı yaptırılmasına rağmen bu bedelin hakedişten düşülmesi gerektiğini, sözleşmede sabit fiyat esası belirlendiğini, yeni birim fiyat belirlemesi üzerinden hesaplama yapılmasının doğru olmadığını, daha önceki hakem heyeti dosyasında teknik bilirkişi raporuyla davacının hakedişi 120.165,16 TL belirlenmişken, heyet raporu bağlayıcı iken bu raporun dikkate alınmadığını, fazi başlangıç tarihinin yanlış belirlendiğini, hakem heyeti kararının ve ek kararın iptaline karar verilmesini talep ve dava etmiştir.
 
@@ -45,6 +47,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanunun 370 nci 
 
 ## Yargıtay 11. HD 2023/718 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/920589200)
+
 Davacı vekili dava dilekçesinde; müvekkilinin satın aldığı muzların M/V Nova Florida isimli gemi ile Ekvador’dan Mersin’e taşındığını, Mersin Limanındaki tahliye esnasında muzlarda bozulmalar tespit edildiğini, Mersin 1. Asliye Ticaret Mahkemesinin 2015/755 D.
 
 …
@@ -62,6 +66,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 15. HD 2019/5139 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/556269500)
+
 Dava, taraflar arasında düzenlenen 20.08.2007 tarihli kat karşılığı inşaat sözleşmesinin 12. maddesinde ve 14.10.2010 tarihli ek sözleşmenin 14. maddesinde düzenlenen tahkim şartı uyarınca verilmiş bulunan 05.05.2017 tarihli hakem kurulu kararının 6100 Sayılı HMK'nın 439. maddesi uyarınca iptâli talebine ilişkin olup Bölge Adliye Mahkemesi'nce hakem kurulu kararının 6100 sayılı HMK'nın 439. maddesine göre verilen iptâl kararı davalı vekili tarafından temyiz edilmiştir.
 
 Taraflar arasında düzenlenen 20.08.2007 tarihli arsa payı karşılığı kat yapım sözleşmesine göre davacı şirket yüklenici , davalılar arsa sahibidir. Eldeki dosyanın davalıları olan arsa sahipleri sözleşmedeki tahkim şartına dayanarak hakem heyetinde açtıkları davalarında eksik ve kusurlu işler bedeli ile kira kaybı ve cezai şart bedelinin yükleniciden tahsiline karar verilmesini istemişler, hakem heyetince davanın kısmen kabulüne karar verilmesi üzerine yüklenici davacı tarafından tahkim sözleşmesinin geçersiz olduğu, geçersiz sözleşmeye dayanarak yapılan hakem yargılaması sonucu verilen hakem kararının iptali gerektiği iddia edilerek iptâl kararı verilmesi talebiyle dava açılmıştır.
@@ -73,6 +79,8 @@ Hakem heyeti kararlarının iptâlini düzenleyen 6100 sayılı HMK'nın 439. ma
 SONUÇ: Yukarıda açıklanan nedenlerle davalının temyiz itirazlarının kabulüyle Bölge Adliye Mahkemesi kararının temyiz eden davalı yararına BOZULMASINA …
 
 ## Yargıtay 11. HD 2019/3958 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/505737100)
 
 Davalı vekili; aktif husumet itirazında bulunarak, çarterpartiyi müvekkili adına imzalayan vekilin özel yetkisinin bulunmadığını, bu sebeple tahkim şartının geçersiz olduğundan tenfizinin mümkün olmadığını, hakem kararının tebliğ edilmediğini, kesinleşmediğini, icra kabiliyetinin bulunmadığını, müvekkilinin savunma hakkının kısıtlandığını, davanın nispi harca tabi olduğunu savunarak davanın reddini istemiştir.
 
@@ -92,6 +100,8 @@ SONUÇ: Yukarda açıklanan nedenlerle, davalı vekilinin temyiz isteminin reddi
 
 ## Yargıtay 11. HD 2015/9883 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/126082400)
+
 Davacı vekili, taraflar arasında 06.12.2012 tarihinde hizmet akdinin kurularak davalının C grubu imza yetkisi ve genel müdür sıfatıyla görevlendirildiğini, sözleşmede sürenin 2 yıl olduğu ve 120 gün önceden yazılı olarak adrese tebliğ edilmek şartıyla sözleşmenin feshedilebileceğinin düzenlendiğini, bu usul ve şartlara uyulmadan fesih halinde 50.000 TL'nin cezai şartın ödeneceğinin kararlaştırıldığını, davalının sürelere riayet etmeksizin 23.01.2014 tarihinde istifa dilekçesi verip aynı gün işyerinden ayrıldığını ileri sürerek davalının sözleşme hükümlerini ihlali nedeniyle şimdilik 15.000 TL'nin cezai şartın, verilen 13.403TL'nin avansın ve hizmet sözleşmesinin süreli olmasından dolayı sözleşmedeki bakiye süre veya şirketin zararına istinaden şimdilik 1.000 TL'nin tahsilini talep ve dava etmiştir.
 
 Davalı vekili, davacının eksik sigorta primi yatırması üzerine müvekkilinin ayrılmak zorunda kaldığını, sözleşmenin tamamen işçi aleyhine hükümler içerdiğini, yöneticiler tarafından müvekkiline mobbing uygulandığını, hakaret edildiğini, şirketin isteği üzerine müvekkilin ayrıldığını savunarak davanın reddini istemiştir.
@@ -108,6 +118,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarını
 
 ## Yargıtay 6. HD 2013/1334 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/243959900)
+
 Davacı, dava dilekçesinde 01.08.2005 başlangıç tarihli kira sözleşmesine istinaden kira alacağı talebinde bulunmuştur. Davalı yasal süresi içerisinde verdiği cevap dilekçesinde, taraflar arasında geçerli olan sözleşmenin davacının dayandığı sözleşme değil, 01.10.2005 tarihli kira sözleşmesi olduğunu, kira borcunun bulunmadığını, ayrıca kira sözleşmesinde, Ticaret odasının hakemliğinin kararlaştırıldığını, davacının bu hususu nazara almadığını belirterek davanın reddini savunmuştur.
 
 Gerek davacının dayandığı 01.08.2005 tarihli sözleşmenin 11. maddesinde, gerekse de davalının dayandığı 01.10.2005 başlangıç tarihli kira sözleşmesinin 7. maddesinde ihtilaf halinde Ticaret Odasından ve Esnaf Odasından 2 şer kişinin hakemliğine başvurulacağı kararlaştırılmıştır. Davalı tarafından yasal süresi içerisinde verilen cevap dilekçesinde, taraflar arasındaki ihtilaflarda hakeme başvurulacağı hususunu bildirerek itirazda bulunmuştur. Öncelikle Kira sözleşmesindeki tahkime ilişkin hüküm ve davalının bu yöndeki itirazının 1086 Sayılı HMUK'un 516 vd. maddeleri ve 6100 Sayılı HMK'nun 412 v.d maddeleri çerçevesinde değerlendirilmesi gerekirken, davalının bu yöndeki ilk itirazları değerlendirilmeden davanın esası hakkında karar verilmesi doğru değildir.
@@ -118,6 +130,8 @@ SONUÇ:Yukarıda yazılı nedenlerle davalının temyiz itirazlarının kabulü 
 
 ## İstanbul BAM 13. HD 2025/583 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1135281000)
+
 2019 tarihli çarterparti ile ... isimli geminin 18000 mt ... cinsi yükün 18-20.9 2020 tarihleri arasında Tekirdağ- Türkiye'den Barsetona-İspanya'ya taşınması için davalıya kiralandığı, davacının gemi bağlama özeti ve çarter partideki tahkim şartına dayanarak ölü navlun bedelinin tahsili için Londra'da tahkime başvurduğu, ..., ... ve ...'dan oluşan hakem heyetinin uyuşmazlığın esasına ilişkin olarak 27.08.2020 tarihinde karar verdiği, İngiltere ve Türkiye'nin Yabancı Hakem Kararlarının Tanınması ve Tenfizi Hakkında New York Konvansiyonu'na taraf olması ve MÖHUK m.1/f.2'de Milletlerarası Antlaşmaların saklı tutulması nedeniyle Londra'da verilen Hakem kararlarının Türkiye'de tenfizi koşullarının New York Konvansiyonu hükümlerene göre değerlendirileceği, İngiltere ile Türkiye'nin New York Konvansiyonu'na taraf olmaları sebebiyle iki devlet arasında, hakem kararlarının tenfizi konusunda mütekabiliyetin bulunduğu, hakem kararı çarter partiden doğan navlun alacağına ilişkin olduğundan uyuşmazlığın Türk hukukuna göre tahkime elverişli olduğu, davacı tarafın New York Kanvansiyonu'nun IV. maddesinde anılan belgeleri dosyaya ibraz ettiği, hakem kararında Türk kamu düzenine aykırılık
 görülmediği, New York Konvansiyonu hükümlerine göre tenfizine engel bir durum bulunmadığı kanaatine varıldığından, bu kanaat ışığında davanın kabulü ile 27.08.2020 tarihli hakem kararının tenfizine karar vermek gerekmiştir..."gerekçesi ile; ''1-Davanın KABULÜ ile İngiltere/Londra'da, ..., ... ve ...'dan oluşan hakem heyeti tarafından verilen 27.08.2020 tarihli hakem kararının TENFİZİNE,'' karar verilmiş ve karara karşı davalı vekili tarafından istinaf başvurusunda bulunulmuştur.
 
@@ -126,6 +140,8 @@ görülmediği, New York Konvansiyonu hükümlerine göre tenfizine engel bir du
 HÜKÜM:Yukarıda açıklanan nedenlerle; 1-Davalının istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b-1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2024/1693 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1088050500)
 
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ:İlk Derece Mahkemesi 02/02/2022 tarih ve 2021/178 Esas - 2022/38 Karar sayılı kararında;"Dava;Gemi kiralama sözleşmesinden kaynaklanan alacağa ilişkin olarak İngillere-Londra'da verilen 02.07.2020 ve 28.08.2020 tarihli iki ... hakem kararının Türkiye'de tenfizi istemine ilişkindir.Yabancı hakem kararlarının tenfizi 5718 sayılı MÖHÜK'de düzenlenmiştir. Bu konudaki diğer bir düzenleme ise Türkiye tarafından 1991 yılında onaylanan (RG. 25.9 1991/21002) Yabancı Hakem Kararlarının Tanınması ve Tenfizi Hakkındaki New York Konvansiyonudur.
 
@@ -140,6 +156,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle; 1-Davalının istinaf başvurusunun 61
 
 ## İstanbul BAM 12. HD 2024/797 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1035749800)
+
 İTİRAZ ÜZERİNE VERİLEN ARA KARAR: Mahkemece; davalı vekili tarafından yetki itirazında bulunulmuş ise de ihtiyati haczin esas dava ile birlikte talep edilmesi nedeniyle mahkemenin yetkili olduğu, dosyada mübrez 16/04/2022 tarihli çarterparti ile hakem kararının Türkçe tercümesi incelendiğinde, davacı ile davalı arasında Singapur bayraklı, ...
 IMO nolu M/V "..." isimli geminin kiralanması hususunda anlaşıldığı, 09/10/2023 tarihli hakem kararı ile 510.269,30-USD tutarındaki sürastarya ücretinin davacı donatana ödenmesine, söz konusu alacağa 30/09/2022 tarihinden itibaren üç aylık dönemler halinde yıllık %6,0 oranında bileşik faiz uygulanmasına karar verildiği, MTK'nın 6.maddesine göre tahkim yargılamasından önce ve sonra ihtiyati haciz kararı verilmesinin mümkün olduğu, tedbir niteliğinde bulunan ihtiyati haciz kararı verilebilmesi için yabancı hakem kararının tenfiz edilmesi koşulunun aranmasına gerek bulunmadığı, dosya kapsamına göre tenfiz talebine konu hakem kararında hüküm altına alınan alacak yönünden İİK'nun 257 vd. maddelerindeki ihtiyati haciz koşullarının mevcut olduğu, takdir edilen teminatın uygun olduğu gerekçesiyle ihtiyati haciz kararına itirazın reddine karar verilmiştir.
 
@@ -148,6 +166,8 @@ IMO nolu M/V "..." isimli geminin kiralanması hususunda anlaşıldığı, 09/10
 HÜKÜM: Yukarıda açıklanan nedenlerle: İhtiyati hacze itiraz eden vekilinin istinaf başvurusunun HMK'nun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 12. HD 2022/282 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1045822500)
 
 CEVAP: Davalı ... A.Ş ile ... AŞ vekilleri cevap dilekçesinde;
 Davacı şirketin gemi maliki ile birlikte dispeç raporunun tasdikini talep etmesinin yasal dayanağını açıklanması gerektiğini, sigorta şirketleri müşterek avarya ilgilisi olarak sayılmadığından müvekkilinin pasif husumet ehliyeti bulunmadığını, raporda bahsi geçen sarf belgelerinin, faturaların, imzalı asıllarının dosyaya sunulması gerektiğini, davacıların mali defter ve kayıtları ile Vergi Dairesi beyanlarının incelenmesini talep ettiklerini, davacının ağır kusuru ile seferin başında denize ve yola elverişsiz olan gemisini sefere çıkardığı için talep hakkı bulunmadığını, makina arızası için Vigo Limanında yaklaşık 6 aylık bekleme ve bu sürede yapılan acentelik masraflarının makul gider olarak kabul edilemeyeceğini, yine bekleme süresi için belirlenen iaşe bedelleri ile personel maaşlarına da gerek süre yönünden gerekse tutarların yüksek olması nedeniyle itiraz ettiklerini, yakıt bedelinin fahiş olduğunu, danışmanlık bedeli olarak müşterek avarya gideri içinde gösterilen 10.000 ABD Dolarına da itiraz ettiklerini, davacı tarafın harcamalarını müvekkili sigorta şirketinden tekne makina sigorta poliçesi tahtında tamamen tahsil ettiğini, bu nedenle yeniden talepte bulunulmasının haksız
@@ -168,6 +188,8 @@ HÜKÜM :Yukarıda açıklanan nedenlerle: Davalılar/itiraz edenler vekillerini
 
 ## İstanbul BAM 19. HD 2018/2085 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/453435600)
+
 Davacı vekili, dava dilekçesinde özetle; fazlaya ilişkin ve dava tarihinden teslim tarihine kadar geçecek sürede doğacak zararlar ile ilgili talep ve dava hakları saklı kalmak kaydıyla, davanın kabulü ile davalının borcun tamamı için yapmış olduğu itirazın iptalini, ve icra takibinin devamını, Bakırköy ... İcra Müdürlüğü'nün ... Esas sayılı dosyanın takip tarihinden itibaren işleyecek olan yasa faizini, davalı iddia konusu alacağın asgari %20'inden az olmamak üzere icra inkar tazminatı ödemeye mahkum edilmesini, yargılama masraf ve giderleri ile vekalet ücretinin karşı taraf üzerine yükletilmesine karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili cevap dilekçesinde özetle; öncelikle davanın 11/04/2007 tarihli sözleşmede taraflar arasındaki uyuşmazlıkların tahkim yoluyla çözümleneceğine ilişkin şart gereğince davanın reddini, bu talebi kabul görmemesi halinde davacının usul ve yasaya ve içtihatlara aykırı açtığı davanın reddini, yargılama giderleri ve vekalet ücretinin karşı tarafa tahmiline karar verilmesini talep ve dava etmiştir.
@@ -182,6 +204,8 @@ Davacı gerçek kişi olup tacir olduğuna ilişkin dosyada bir iddia ve bilgi b
 İlk derece Mahkemesi KARARININ KALDIRILMASINA …
 
 ## İstanbul BAM 14. HD 2018/129 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/393926900)
 
 Davalı vekili, çarterpartinin ve gerekse tahkim yargılamasının tarafı dava dışı ... olup, davanın tahkim yargılamasının tarafı olmayan şirket tarafından açıldığını, bu nedenle davacının aktif husumet ehliyetinin bulunmadığını, kabul anlamına gelmemek kaydıyla tahkim yargılamasına konu çarter partide tahkim şartına yer verilmiş ise de, sözleşmeyi paraflayan ... olup, bu kişinin müvekkili şirket adına tahkim sözleşmesini imza etmek konusunda özel yetkisinin bulunmadığını, bu bakımdan geçerli bir tahkim sözleşmesinden bahsedilemeyeceğini, kaldı ki garantör konumundaki müvekkili yönünden tahkim şartının bağlayıcılığının bulunmadığını, davanın maktu harç yatırılarak açıldığını, oysaki davanın nisbi harca tabi olduğunu, tenfize konu hakem kararının müvekkili şirkete tebliğ edilmediğini, savunma ve kanun yolu hakkının kısıtlandığını, geçerli olmayan tahkim sözleşmesi çerçevesinde ve yalnızca garantör sıfatı bulunan müvekkili şirket hakkında hakem kararının tenfizinin kamu düzenine aykırı olduğunu belirterek davanın reddine karar verilmesini istemiştir.
 

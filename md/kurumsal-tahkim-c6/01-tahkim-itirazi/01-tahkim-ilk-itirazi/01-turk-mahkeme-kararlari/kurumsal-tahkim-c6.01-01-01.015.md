@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 19. HD 2006/6237 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/889640500)
+
 Davacı vekili, davalının bayii olan müvekkilinin bayilik sözleşmesinin davalı tarafından usul ve yasaya, bayilik sözleşmesine aykırı olarak fesh edildiğini belirterek fazlaya ilişkin hak saklı kalmak kaydıyla 8.830.00 YTL maddi, 1.270.00 YTL manevi tazminata karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, yetkili mahkemenin müvekkilinin ikametgahı yeri olan Beyoğlu mahkemeleri olduğunu bildirirerek yetki ve tahkim itirazında bulunduğu gibi esasen de davanın reddi gerektiğini savunmuştur.
@@ -34,6 +36,8 @@ Mahkemece, davalının yetki itirazı yerinde bulunarak İstanbul Ticaret Mahkem
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 15. HD 2006/4411 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/860460900)
 
 Davalı (LG) cevabında, konsorsiyum sözleşmesindeki geçerli tahkim şartı uyarınca davanın hakemde görülmesi gerektiğini davanın konsorsiyum sözleşmesinin ihlaline dayandırıldığını savunmuştur.
 

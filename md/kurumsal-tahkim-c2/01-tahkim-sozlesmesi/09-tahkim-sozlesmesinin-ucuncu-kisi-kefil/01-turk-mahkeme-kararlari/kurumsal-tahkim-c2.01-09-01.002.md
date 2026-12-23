@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2015/8707 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/135490400)
+
 Davacılar vekili, davalı tarafça müvekkilleri ile dava dışı BTK aleyhine Uluslararası Ticaret Odası Uluslararası Tahkim Divanı nezdinde dava açıldığını, bu davada verilen kararın 4686 sayılı Kanun uyarınca iptalinin gerektiğini, zira kararda kamu düzenine aykırılık ve yetki aşımının bulunduğunu, tahkim şartı ile bağlı olmayan müvekkilleri hakkında karar verilmesinin yetki aşımı oluşturduğunu, öte yandan kesinleşmiş karar ve Yargıtay ilamları ile çelişkili olması karşısında kararın kamu düzenine de aykırılık teşkil ettiğini ileri sürerek, Uluslararası Tahkim Mahkemesi tarafından verilen 12.04.2013 tarihli kararın iptaline karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, tahkim kararının iptali için yasada sayılan koşulların oluşmadığını, davacıların tahkim şartı ile bağlı bulunduklarını savunarak, davanın reddini istemiştir.
@@ -43,6 +45,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davacılar vekilinin temyiz itirazlar�
 
 ## Yargıtay 15. HD 2013/4112 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/100829700)
+
 Dava, eser sözleşmesinden kaynaklanan alacağın tahsili istemi ile girişilen icra takibine itirazın iptâli, takibin devamı ve %40 icra inkar tazminatı istemiyle açılmış, mahkemece davalılardan D.. Yapı San. ve Tic. Ltd. Şti'nin tahkim ilk itirazının kabulü ile davanın usulden reddine, HMK'nın 20. maddesi hükmü uyarınca davacının tahkimde dava açmakta muhtariyetine karar verilmiş, karar davacı tarafından temyiz edilmiştir.
 
 Davacı Ş..Hafriyat İnş. Taah. San. Tic. Şti. ile davalılardan Ş.. M.. San. ve Tic. Ltd. Şti. arasında imzalanan hafriyat sözleşmenin ihtilâfların halli başlıklı maddesinde taraflar arasında işbu sözleşmenin ifası, yorumu ve sair hususlarda ortaya çıkabilecek ihtilâflarda İstanbul Ticaret Odasının Tahkim Kurulu'nun yetkili olduğu, ihtilâfın üç kişilik kurul tarafından çözümleneceği kararlaştırılmıştır. Davalılardan O.. D.. sözü edilen sözleşmeyi diğer davalı Ş..Mobilya San. ve Tic. Ltd. Şti'ni temsilen imzalamış olup davalı D.. Yapı San. ve Tic. Ltd. Şti. tahkim şartını içeren sözleşmede taraf olarak yer almamıştır. Davalı D..Ltd. Şti. hafriyat işi yapılan inşaatın yapımını yüklenici Ş.. Mobilya Ltd. Şti'nden 07.01.2009 tarihli devir sözleşmesi ile devralmıştır. Davalı D.. A.Ş. tahkim şartını içeren sözleşmede taraf olmadığından ve sözleşmenin tarafı olan Ş..Mobilya Ltd. Şti. de HMK'nın 413. maddesi uyarınca tahkim ilk itirazında bulunmadığından mahkemece işin esasına girilerek sonucuna göre bir karar verilmesi gerekirken tahkim şartı geçerli ve bağlayıcı kabul edilerek yazılı şekilde hüküm kurulması doğru olmamış, kararın bozulması gerekmiştir.
@@ -50,6 +54,8 @@ Davacı Ş..Hafriyat İnş. Taah. San. Tic. Şti. ile davalılardan Ş.. M.. San
 SONUÇ:Yukarıda açıklanan nedenlerle temyiz olunan kararın BOZULMASINA …
 
 ## Yargıtay 19. HD 2012/11570 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/806523500)
 
 Davacı vekili; davalı ile kredi kartı işyeri üyelik sözleşmesi yapıldığını ve imprinter makinesi verildiğini, davalının yurt dışından gelen turistlere araç kiraladığını ve bunun teminatını teşkil etmek üzere boş slip çektiğini, araç kira bedellerinin dava dışı... adlı şirketçe davalıya ödenmesine rağmen davalının boş slipleri doldurarak müvekkilinden bir kez daha tahsil yoluna gittiğini, davalıdan önce 26.350 USD charge-back tutarı istenmişse de hakem komitesince bunun bir kısmının iptal edilmesi ile 2. kez 998,08 USD ile 8.948,48 EUR talebi ile ihtar gönderildiğini, ödenmemesi üzerine başlatılan takibe itiraz edildiğini belirterek itirazın iptaline, %40 tazminata karar verilmesini talep ve dava etmiştir.
 
@@ -64,6 +70,8 @@ Hükmüne uyulan bozma ilamında “Davacı yanın takibine dayanak yaptığı a
 SONUÇ : Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 13. HD 2006/12276 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/841529800)
 
 Davacılar, davalının düzenlediği ...-2 adlı geziye 23-30 ... 2003 tarihinde katılmak üzere sözleşme yapıldığını, ancak gezide ayıplı hizmet verildiğini ileri sürerek, ödenen tur bedeli 1732 dolar ile 50’şer YTL. manevi tazminata karar verilmesini istemiştir.
 
@@ -108,6 +116,8 @@ Davalı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESA
 
 ## İstanbul BAM 15. HD 2026/345 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1200979900)
+
 Şirketi olan bir Türk şirketi olduğunu ve ilgili şantiyede yaşanan çeşitli olumsuzluklar nedeniyle; davalının menkul ve gayrimenkul mallarını alacaklılardan kaçırmak amacıyla üçüncü kişilere devretme ve bu şekilde alacaklılardan mal kaçırma hazırlıklarına başladıklarına ilişkin çeşitli haberler olduğunun kamuoyu nezdinde bilindiğini, İcra İflas Kanunu'nun "İhtiyati Hacizde Teminat" başlıklı 259. maddesinin 2. fıkrası "Ancak alacak bir ilama müstenid ise teminat aranmaz." hükmünü içerdiğinden; teminat istenmeyeceğini, belirterek; fazlaya ilişkin hakları saklı kalmak kaydıyla; İstanbul Tahkim Merkezi'nin 2024/DA-210 sayılı dosyasından verilen 29.07.2025 tarihli tahkim kararına istinaden toplam 1.389.717,06-USD ve toplam 6.080.810,87-TL alacağın tahsilini teminen, davalının menkul ve gayrimenkul malları ile üçüncü kişilerdeki hak ve alacaklarının borca yeter miktarının İcra İflas Kanunu'nun 259/2. Maddesi uyarınca teminatsız olarak ihtiyaten haczedilmesi talep etmiştir.Mahkemece 08.08.2025 tarihli karar ile;
 Hakem kararları ilam hükmünde olduğundan İİK 259/2 maddesine göre teminat alınmasına yer olmadığı, faiz alacağının bu aşamada hesaplanmasının mümkün olmadığı, gerekçesi ile;1.232.078,00 USD ve 6.080.810,00 TL toplam 56.251.027,03 TL üzerinden ihtiyati haciz talebinin teminatsız kabulüne, karar verilmiştir. İhtiyati hacze itiraz eden karşı yan vekili 28/07/2025 tarihli dilekçesi ile; haciz talep eden şirket tarafından 11/08/2025 tarihinde İstanbul 1. İcra Dairesinin ... sayılı dosyası ile takibe geçildiğini, Mahkemenin yetkisiz olduğunu, ihtiyati hacze konu hakem kararına karşı iptal davasının açılması, iptal davasının açılmasının; Milletlerarası Tahkim Kanunu 15/A maddesi uyarınca hakem kararının icrasını kendiliğinden durdurulması, davalı şirketin muayyen yerleşim yerinin olduğu ve mal kaçırma ihtimalinin blunmadığının göz önünde bulundurulması gerektiğini, yetkili mahkemenin Mersin Asliye Ticaret Mahkemelerinin olduğunu, taraflar arasında 03/08/2022 tarihli ... no'lu sözleşmenin akdedildiğini, sözleşmede tahkim şartının bulunduğunu, karşı tarafın, davalıdan sözleşme kapsamında birtakım alacaklarının bulunduğu iddiasıyla;
 
@@ -116,6 +126,8 @@ ISTAC 2024/DA-210 sayılı dosyası ile tahkim davasını ikame ettirdiğini, ta
 Maddesinde "bu kanunda düzenlenen konularda, aksine hüküm bulunmadıkça, Hukuk Usulü Muhakemeleri Kanunu uygulanmaz." hükmü bulunmakta olup, 4686 sayılı Milletlerarası Tahkim Kanunu'nda hakem kararının icrası ile ilgili bir düzenleme bulunmadığından; kararın icrası hususunda İcra İflas Kanunu hükümlerinin uygulanacağını, hakem kararları ilam hükmünde olup; İcra İflas Kanunu 34.
 
 ## İstanbul BAM 14. HD 2026/241 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1196811000)
 
 Davacı vekili, dava dilekçesinde özetle; müvekkili yirketin, davalı ... A.Ş.'nin “... markalı ..." işi dışındaki... işlerinin tamamının kısmi bölünme yoluyla devri için yeni bir şirket olarak kurulduğunu, kuruluşun 31.01.2013 tarihinde tescil edildiğini, şirketin tüm sermayesinin ... A.Ş.'nin bölünmesi sonucu ayni olarak ödendiğini, müvekkilinin kuruluşu ile davalı ... A.Ş.'nin hissedarlarının aynı zamanda yeni kurulan müvekkili şirkette hisseleri oranında ortak olduğunu, bu şekilde müvekkilinin, ... Grubunun tamamına sahip olduğu ...
 A.Ş.'nin bir iştiraki haline geldiğini, kuruluştan sonraki altı aylık süreçte müvekkilinin hisseleri üçüncü kişi ...'ye satılana kadar müvekkilinin davalıların kontrolünde kaldığını, kısmi bölünmenin kanunun emredici hükümlerine aykırı olması sebebiyle hükümsüz olduğunu, geçersiz bir işleme karşı hak düşürücü süreye bağlı olmaksızın her zaman geçersizliğin tespiti davası açılabileceğini, bölünmenin usulüne uygun şekilde onaylanmadığını, ... tarafından gerçekleştirilen kısmi bölünme ile müvekkilinin kurulma işleminin TTK'daki şartlara uygun olarak yapılmadığını, bölünme belgeleri aşamasında iş birimini oluşturan aktif ve pasiflerin belirli şekilde listelenmediğini, kısmi bölünme planının bir envanter içermediğini, aktif ve pasiflerin bir listesinin yapılmadığını, hissedarların incelemesi aşamasında, bölünen şirketin hissedarlarının kanuna uygun şekilde bilgilendirilmediğini, alacaklıların inceleme yapmalarına ilişkin ticari sicilde ilanının süresine yapılmadığını, alacaklıların korunması aşamasında, alacaklılara teminat gösterilmediğini, teminat gösterme yükümlülüğünün olmadığını tespit eden bilirkişi raporunun hatalı olduğununu, alacaklıların kısmi bölünme öncesi haklarını
@@ -138,6 +150,8 @@ HMK'nın 353/1.b.1 maddesi uyarınca, davacı vekilinin istinaf başvurusunun es
 
 ## İstanbul BAM 16. HD 2025/1313 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1174107100)
+
 DAVA: Davacılar vekili dava dilekçesinde; müvekkillerinin babası ... ile davalının %50'şer oranında paya sahip dava dışı ... ... Gayrimenkul A.Ş.'yi kurduklarını, davalının şirketin içini boşalttığının tespit edilmesi üzerine ortaklar ile şirket alacaklılarının da aralarında bulunduğu dost meclisi kurulduğunu, müvekkillerinin babasını borçlu gösterme operasyonu başlatılarak baskı, …
 
 …
@@ -154,6 +168,8 @@ kararın 20/10/2022 tarihinde kesinleştiği tespit edilmiştir. İstanbul 49. A
 1-6100 sayılı HMK.'nın 353/1-b-1 maddesi gereğince davacılar vekilinin yerinde görülmeyen istinaf isteminin ESASTAN REDDİNE …
 
 ## İstanbul BAM 15. HD 2025/1292 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183519100)
 
 Dairemizin 2019/1902 Esas ,2020/52 Karar sayılı ilamıyla , HMK 412/4.maddesinde; Tahkim sözleşmesine karşı, asıl sözleşmenin geçerli olmadığı veya tahkim sözleşmesinin henüz doğmamış olan bir uyuşmazlığa ilişkin olduğu itirazında bulunulamayacağı; 413.maddesinde ise; tahkim sözleşmesinin konusunu oluşturan bir uyuşmazlığın çözümü için mahkemede dava açılmışsa, karşı tarafın tahkim ilk itirazında bulunabileceği, bu durumda tahkim sözleşmesi hükümsüz, tesirsiz veya uygulanması imkansız değilse mahkemenin tahkim itirazını kabul edeceği ve davayı usulden reddedeceği hususu düzenlendiği ,HMK 114/1-ı maddesinde aynı davanın daha önceden açılmamış ve halen görülmemekte olması dava şartı olarak öngörülmüş, 115/2 maddesinde de mahkemece dava şartı noksanlığının tespiti halinde davanın usulden reddedileceğinin düzenlendiği ,Dosya kapsamına göre; ... Yatırım A.Ş. ile ...
 Geliştirme ve Yapı A.Ş. arasında Tahkim Sözleşmesinin akdedildiği, sözleşme ile; ...Yapı tarafından (ortak ve bağlı grup şirketler tarafından) ... adına (ortak ve bağlı grup şirketler adına) yapılan işlerin maliyet tutarına %15 ilave edilerek bulunacak tutarın, ... tarafından ...Yapı'ya ödeneceği hususunda taraflar arasında anlaşma bulunduğu ve aralarındaki ihtilafların hakem usulüyle çözülmesine karar verdikleri, hakem tarafından yapılan yargılama sonunda 22/09/2016 tarihli hakem kararı verildiğinin anlaşıldığı, tarafların hakem kararı sonrasında 12/10/2016 tarihli Tahkim Sulh Protokolü düzenlediği taraflar arasında imzalanan tahkim sulh protokolü ile "22/09/2016 tarihli tahkim yargılaması hakem kararı kapsamında belirlenen taraflar arasındaki alacak borç ilişkisini sona erdirmek, hakem kararını icra takibine konu etmeden borcun tasfiyesini sağlamak, ...Grup alacağının ödenmesi şartlarını ve işbu protokol tarihi itibariyle taraflar arasındaki her türlü ticari ilişkiden dolayı oluşan hak ve yükümlülüklerden taraflardan birini ibra etme şartlarını düzenlemek" amaçlandığı ,Mahkemece, davacı tarafın dava konusu ettiği yeminli mali müşavir raporunda tespit edildiği ileri sürülen

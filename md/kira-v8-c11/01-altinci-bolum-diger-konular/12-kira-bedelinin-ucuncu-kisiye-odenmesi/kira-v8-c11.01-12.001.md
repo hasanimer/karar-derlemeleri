@@ -20,6 +20,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 3. HD 2025/3145 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1158250600)
+
 Davacı vekili; davacının, davalıya ait inşaat halindeki binasını hastane olarak kullanmak üzere 01.05.2013 tarihli kira sözleşmesi ile aylık 750.000,00 TL bedelle kiraladığını, 10 aylık kira bedelini indirimli olarak ödediğini, bu hususun sözleşmenin (22.) maddesinde belirtildiğini, sözleşmenin (19.) maddesi uyarıca yapının plan tadilatı, masraf ve harçlarının 100.000,00 TL'lik kısmı ile binaya yapılan ilave katların imalat masraflarını ödemesi gereken davalı kiraya veren aleyhine açılan alacak davasının derdest olduğunu, ... tarafından davacı şirkete gönderilen paranın sözleşmenin (19.) maddesi uyarınca avans ödemesi olduğunu, davacı tarafından peşin ödenen 630.000,00 TL kira bedeli için mükerrer olarak icra takibi başlatıldığını, icra tehdidi altında ihtirazı kayıtla ödeme yapıldığını ileri sürerek; talep edilen kira borcu bulunmadığının tespiti ile mükerrer olarak ödenen bedelin istirdadına, davalı aleyhine kötüniyet tazminatına hükmedilmesni talep etmiştir. …
 
 … Taraflar arasında imzalanan 01.05.2013 başlangıç tarihli ve aylık net 75.000,00 TL bedelli kira sözleşmesinin Özel Hükümler başlıklı kısmının (22.) maddesinde; kiracının ilk 10 ay 01.05.2013-28.02.2014 arası kirayı peşin olduğu için indirimli şekilde toplam 650.000,00 TL olarak kiraya verene ödediği açıkça belirtilmiştir. İmzası inkar edilmeyen sözleşme hükmü geçerli olup, tacir olan davalıyı bağlayıcıdır. Sözleşme hükmünün aksi ise aynı kuvvette yazılı delil ile ispat edilmemiş olup, ödemenin kiraya verenin ticari defterlerine kaydedilmemesi sözleşmenin aksini ispata yeterli değildir. Yine sözleşmenin nisbiliği ilkesi uyarınca, sözleşmede aksi belirtilmedikçe taraf olmayan üçüncü kişiye yapılan ödeme, sözleşmenin ifası olarak kabul edilmeyeceği gibi üçüncü kişi tarafından yapılan iade de ödenen bedelin iadesi olarak kabul edilemeyecektir.
@@ -29,6 +31,8 @@ Hal böyle olunca İlk Derece Mahkemesince; imzası inkar edilmeyen ve tacir ola
 … 2. İlk Derece Mahkemesi kararının aynı Kanun'un 371. maddesi uyarınca davacı yararına BOZULMASINA …
 
 ## Yargıtay 8. HD 2018/13466 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/446203500)
 
 Davacı alacaklı 15.10.2011 başlangıç tarihli yazılı kira akdine dayanarak 21.11.2013 tarihinde haciz ve tahliye talepli olarak başlattığı icra takipleri ile aylık 10.600,00 TL’den 2013 yılı Temmuz ayından Kasım ayına kadarki kira alacağı + KDV alacağı, 1.795,00 TL damga vergisi alacağının işlemiş faizi ile birlikte toplam 65.137,41 TL olarak tahsilini talep etmiş, ödeme emri davalı borçlulara 25.11.2013 tarihinde tebliğ edilmiştir. Davalı kiracı şirket 02.12.2013 tarihli itiraz dilekçesinde, takipte istenilen kira bedelleri ile KDV'lerinin tamamen ödendiğini, bu nedenle takip ile istenilen kira bedelleri ile KDV alacağının ve faizinin yerinde olmadığını, ayrıca ödenmiş olan damga vergisinin de taraflarından istenemeyeceğini ileri sürerek kira alacağı, KDV, faiz ve damga vergisi alacağının tümüne itiraz etmiştir. …
 
@@ -41,6 +45,8 @@ Mahkemece bozmaya uyulmak suretiyle yapılan yargılama sonunda; bozma ilamı do
 
 ## Yargıtay 8. HD 2018/12782 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/424406200)
+
 Davacı alacaklı 01.05.2008 başlangıç tarihli yazılı kira akdine dayanarak 30.10.2009 tarihinde başlattığı icra takibi ile 6 aylık kira bedeli 49.580,00 TL, 01.05.2008 - 30.10.2009 dönemi işlemiş faizi 44.951 TL, sözleşmenin 3.3.maddesi uyarınca 01.11.2008 - 23.03.2009 dönemi kira bedeli 71.500 TL, 24.03.2009 - 30.10.2009 dönemi işlemiş faizi 26.216,67 TL, 1.062,00 TL damga vergisi olmak üzere toplam 193.309,67 TL’nin tahsilini talep etmiş, ödeme emri davalı borçlu kiracı ve kefile 12.11.2009 tarihinde tebliğ edilmiştir. …
 
 … Taraflar arasında 01.05.2008 başlangıç tarihli, 6 ay süreli kira sözleşmesinin varlığı hususunda uyuşmazlık bulunmamakta olup, kira sözleşmesi kiraya veren davacı ...Tic. A.Ş. ve kiracı davalı ... arasında akdedilmiş, davalı ... müşterek borçlu müteselsil kefil sıfatıyla imzalamış ve 6 aylık kira bedeli KDV hariç 42.000,00 TL’nin peşin olarak ödeneceği kararlaştırılmıştır. Davacı alacaklı 30.10.2009 tarihinde kiracı ve kefil aleyhine başlattığı icra takibi ile 6 aylık kira bedeli KDV dahil 49.580,00 TL ile birlikte sözleşmenin 3.3.maddesi uyarınca 01.11.2008 – 23.02.2009 tarihleri arası günlük 500,00 TL'den 71.500,00 TL kira alacağı ve damga vergisinin işlemiş faiziyle tahsilini talep etmiştir. Davalı borçlular süresinde verdiği itiraz dilekçesinde borcun tamamına itiraz etmiştir. Davalı borçlular vekili yargılama aşamasında, takibe konu edilen 6 aylık kira bedeli 42.000 TL’nin alacaklı tarafça tahsil edildiğini, tahsil edilen kira bedellerinin kira sözleşmesinin arkasına tarih tarih yazıldığını beyan ederek buna dair sözleşme suretini dosyaya sunmuştur.
@@ -52,10 +58,14 @@ Ayrıca sözleşmenin özel şartlar 3.3.maddesi ile “Sözleşme uzatılamaz. 
 
 ## Yargıtay 8. HD 2017/5011 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/359049600)
+
 Davacı alacaklı, 17/03/2010 başlangıç tarihli ve bir yıl süreli yazılı kira sözleşmesine dayanarak 22/10/2015 tarihinde başlattığı icra takibi ile 2015 yılı Eylül ve Ekim aylarına ait toplam 1.260,00 TL kira alacağının tahsilini talep etmiş , davalı borçlu süresinde verdiği itiraz dilekçesi ile borca itiraz etmiştir. Davalı icra takibine, dayanak yazılı kira sözleşmesinin varlığına, kiracılığa, takip alacaklısının sıfatına itiraz etmemiştir. TBK.nun 245.maddesi uyarınca kiralananın satılması ile birlikte onun yarar ve hasarı alıcıya geçer. Davacı yeni malik taşınmazı satın almakla TBK.nun 310.maddesi uyarınca kira sözleşmesinin tarafı olur. Satış tarihinden sonraki kira bedellerinin yeni malike ödenmesi gerekir. Davacı, iktisap ihtarnamesinde ihtiyacının varlığı ile birlikte kira döneminde yapılacak ödemelerin belirtilen banka hesabına yapılması gerektiğini davalı kiracıya bildirmiştir. Bu durumda, davacının icra takibi yaparak iktisaptan sonraki ödenmeyen kira bedellerini talep etmesinde herhangi bir usulsüzlük bulunmamaktadır.
 Kaldı ki ,alacaklı dışında üçüncü kişiye yapılan ödeme borçluyu borcundan kurtarmaz bu nedenle dava dışı ...’a yapılan kira ödemesinin varlığı nedeniyle temerrütün gerçekleşmediği kabul edilemez. Bu durumda takip talebinde verilen 30 günlük ödeme süresi içerisinde davacı alacaklıya takip konusu 2015 yılı Ekim ayına ait ödeme yapılmadığı sabittir. Mahkemece davanın kabulü ile kiralananın tahliyesine karar verilmesi gerekirken, yazılı gerekçe ile davanın reddine karar verilmesi doğru değildir.
 
 ## Yargıtay 8. HD 2017/4519 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/326787000)
 
 Davacı alacaklı, 10.02.2014 tarihli sözlü kira akdine dayanarak 03.06.2015 tarihinde haciz ve tahliye talepli olarak başlattığı icra takibi ile aylık 541,00 TL’den 2014 yılı Şubat ayından, 2015 yılı Nisan ayına kadarki kira bedelleri karşılığı 8.115,00 TL kira alacağının işlemiş faiziyle tahsilini istemiş, ödeme emri davalı borçluya 16.06.2015 tarihinde tebliğ edilmiştir. Davalı borçlu 23.06.2015 tarihli itiraz dilekçesinde, herhangi bir borcu bulunmadığını bildirerek borcun tamamına, faize ve ferilerine itiraz etmiştir. …
 
@@ -65,6 +75,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarını
 
 ## Yargıtay 6. HD 2015/3373 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/147287800)
+
 2- Davacının alacağa yönelik temyiz itirazlarına gelince;Takibe dayanak yapılan ve hükme esas alınan 15.10.2011 başlangıç tarihli ve altı ay süreli yazılı kira sözleşmesi konusunda taraflar arasında bir uyuşmazlık bulunmamaktadır. Sözleşmede kira parasının aylık 9.800,00 TL + KDV olduğu ve kira paralarının her ayın yirminci günü akşamına kadar peşin ödeneceği, hususi şartlar 7. maddesinde de sözleşmelere ait damga vergisinin süresinde kiracı tarafından ödeneceği kararlaştırılmıştır.
 Davacı alacaklı 21.11.2013 tarihinde kiracı ve kefil aleyhine başlattığı icra takibi ile 2013 yılı Temmuz ila Kasım ayları arası aylık 10.600,00 TL den kira ve aylık 1.908,00 TL den KDV alacağı ile 1.795,00 TL damga vergisi alacağı olmak üzere toplam 64.494,45 TL alacağın tahsilini talep etmiştir.Davalı borçlu kiracı, süresinde verdiği itiraz dilekçesinde, kira bedelleri ve KDV bedelinin tamamının ödendiğini ,damga vergisinin kendilerinden talep edilemeyeceğini belirterek borca itiraz etmiştir.Davalı kiracı yargılama aşamasında, 03.10.2012 tarihli tahsilat makbuzunda yer alan çeklerin kira parasına istinaden verildiğini beyan ederek kira paralarının bir kısmının davacı şirket banka hesabına davalı kiracı şirket tarafından bir kısmının ise kiracı şirket ortaklarından D.. S...tarafından davacı şirket ortaklarından İ...K...banka hesabına ödendiğini savunmuştur. Kira bedeli aksi kararlaştırılmadıkça kiraya verene ödenmesi gereken borçlardan olup üçüncü kişiye yapılan ödeme kiracıyı borcundan kurtarmaz. Bu nedenle davacıca kira ödemesi olarak kabul edilmeyen kiracı şirket ortağı D... S... tarafından yapılan ödemeler davacı kiracı şirketi borcundan kurtarmaz.
 Bu nedenle mahkemece bu husus dikkate alınarak sonucuna göre karar verilmesi gerekirken anılan ödemelerin de kira parası olduğu kabul edilerek yazılı şekilde karar verilmesi doğru değildir.Öte yandan mahkemece damga vergisi konusunda hatalı görüş bildiren bilirkişi raporu hükme esas alınarak davacı alacaklı tarafından ödenen damga vergisine hükmedilmemiştir. Kira sözleşmesinin 7. maddesinde damga vergisinin kiracı tarafından ödeneceği kararlaştırıldığına göre davacı alacaklı 14.11.2013 tarihinde ödemiş olduğu damga vergisi bedelini de talep edebilir. …
@@ -72,6 +84,8 @@ Bu nedenle mahkemece bu husus dikkate alınarak sonucuna göre karar verilmesi g
 … SONUÇ :Yukarıda açıklanan 2. bentte yazılı nedenlerle asıl davaya ilişkin kararın BOZULMASINA …
 
 ## Yargıtay 6. HD 2015/712 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/147604600)
 
 Davacı vekili, dava dilekçesinde; davalıların 2011 yılı Eylül, Ekim, Kasım ve Aralık ayları kira bedelini ödemediklerini, kira alacağının tahsili için yapılan takibe haksız olarak itiraz edildiğini belirterek itirazın iptaline karar verilmesini talep etmiştir. Davalı kiracı ... cevabında, diğer davalı ...'in emlakçı olduğunu, ev sahibi ile yazılı anlaşması bulunduğu beyan ederek kiraların kendisine ödenmesini istediğini, bu nedenle kira bedellerini davalı ...'e elden ödediğini beyan ederek davanın reddini savunmuştur. …
 
@@ -81,6 +95,8 @@ Hüküm bu nedenle bozulmalıdır.
 
 ## Yargıtay 6. HD 2013/12997 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/537681000)
+
 Davalı, davacının ödeme yapmadığını, davacının ibraz ettiği belgeyi de kabul etmediklerini belirterek davanın reddine karar verilmesini savunmuştur. …
 
 … Taraflar arasındaki kira sözleşmesinde, kiraya veren davalı ... olup, kira borcunun kiraya veren dışında bir kişiye veya yere yapılacağına ilişkin sözleşmede bir düzenleme yoktur. Davacı kira parasını davalının oğlu ...'e ödediğini belirterek belge sunmuş ise de, davalı tarafından yapılan ödeme kabul edilmediği gibi, davacı tarafından, ödeme yapılan ...'e, davalının kira parasını tahsile yetki verdiği de kanıtlanamamıştır. Yetkisiz kişiye yapılan ödeme usulüne uygun ödeme sayılmaz.
@@ -88,6 +104,8 @@ Davalı, davacının ödeme yapmadığını, davacının ibraz ettiği belgeyi d
 Bu nedenle takibe konu dönem, yıllık kira parasının miktarı üzerinde durularak davanın esası hakkında bir karar verilmesi gerekirken, yazılı şekilde davacının ödeme iddiasını kanıtladığından bahisle davanın kabulüne karar verilmesi doğru değildir.
 
 ## Yargıtay 6. HD 2012/11890 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1059609400)
 
 Davacı vekili; davalı hakkında ödenmeyen kira bedellerinin tahsili için başlatılan icra takibinde borcunu ödediğini iddia ederek itirazda bulunarak takibin durduğunu ileri sürerek, icra dosyasına yapılan itirazın iptaline, davalının % 40'dan aşağı olmamak üzere icra inkar tazminatına mahkum edilmesine karar verilmesini talep etmiştir.Davalı vekili; gerçekte kiraya verenin aynı zamanda sözleşmede imzası bulunan mülk sahibi ... olduğunu, bu şahsın davacı şirketin ortağı olduğunu bildirerek davanın reddine karar verilmesini istemiştir.Mahkeme davanın reddine karar vermiştir. …
 

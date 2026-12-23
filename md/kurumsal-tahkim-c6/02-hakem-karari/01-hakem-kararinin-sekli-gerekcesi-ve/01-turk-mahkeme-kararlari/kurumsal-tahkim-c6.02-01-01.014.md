@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 12. HD 2025/423 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1127028200)
+
 DAVA: Davacı vekili; müvekkili ile davalı ... A.Ş. arasında 01.01.2016 tarihli Doğalgaz Alımı Satımı Sözleşmesi imzalandığını, davalı ... A.Ş.'nin merkezi Rusya Federasyonu’nda bulunan dava dışı ... ile 11.09.2007 tarihli Doğalgaz İthalat Sözleşmesi imzalandığını, davalı şirkete İstanbul 6.
 Sulh Hukuk Mahkemesi'nin 23/01/2017 tarih ve 2017/232 D.iş sayılı kararıyla davalı TMSF'nin kayyım olarak atandığını, taraflar arasındaki Sözleşme'nin 8. maddesine dayalı olarak davalı şirketin dava dışı ... ile arasındaki gaz ithalat fiyatının 01.01.2017 tarihinden itibaren geçmişe yönelik olarak %10,25 artırdığını bildirerek müvekkili şirketten 5.833.577,49- USD ek alacak talebinde bulunduğunu, davalı şirketin, müvekkili tarafından ödemesi yapılan ticari ilişki sonrasında geriye dönük ücret farkı talebinde bulunduğunu, bu durumun haksız rekabet oluşturduğunu, taraflar arasındaki doğalgaz alım satım sözleşmesinin tahkim koşulu içerdiğini, müvekkili tarafından gaz satışları 01.01.2017 ile 30.10.2018 tarihleri aralığında mevcut sözleşmede yer alan cari fiyatlar ve EPDK'nın belirlediği sınırlar dahilinde yapıldığını, davalı şirketin tedarik süreci hakkında yanıltıcı beyanlarda bulunarak müvekkilinin kendisini koruyacak tedbirleri almasını veya diğer girişimlerde bulunmasını engellediğini, davalı şirketin dava dışı şirket ile gaz alım sözleşmesini gizlilik kaydı olduğu iddiasıyla paylaşmadığını ileri sürerek dilekçesinde bildirdiği diğer nedenlerle TTK 55. ve 56.maddeleri uyarınca
 haksız rekabet olduğunun tespitine, men'i ile geçmişe dönük olarak fiyat farkı yansıtılmasına ilişkin maddi durumun ortadan kaldırılmasına; dilekçede bilgileri yazılı ... AŞ.nin 03.07.2017 tarihli 1.787.708-USD bedelli; ... A.Ş.nin 03.07.2017 tarihli 5.178.260-USD bedelli; ... A.Ş.nin 03.10.2018 tarihli 2.408.221-USD bedelli; ... A.Ş.nin 10.08.2018 tarihli 1.589.514- USD bedelli; ... A.Ş.nin 22.09.2017 tarihli 778.963-USD bedelli toplam değeri 11.742.666-USD olan teminat mektuplarının iadesine karar verilmesini talep etmiştir.
@@ -44,6 +46,8 @@ HÜKÜM :Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusun
 
 ## Ankara BAM 26. HD 2025/189 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1124482200)
+
 Davacı vekili dava dilekçesinde özetle; 11.12.2017 tarihinde, davalı şirkete zorunlu mali sorumluluk sigortası ile sigortalı, sürücü ... sevk ve idaresindeki ... plaka sayılı aracın, yoldan karşıdan karşıya geçmekte olan davacı ...'ya çarptığını, davacının yaralanmasına ve sakatlanmasına neden olduğunu, dava konusu kaza neticesinde davacının uğramış olduğu sakatlık oranının %6 olarak tespit edildiğini, davacının zararının giderilmesi amacıyla davalı sigorta şirketine başvuru yapıldığını, davalı tarafından 34.826,00 TL ödeme yapıldığını, davacının zararının çok daha fazla olduğunu belirterek belirsiz alacak davası niteliğinde olmak üzere şimdilik 10.000,00 TL maddi tazminatın temerrüt tarihinden itibaren avans faizi ile birlikte davalı sigorta şirketinden tahsiline karar verilmesini talep etmiş, dava dilekçesinde maddi tazminatın geçici ve kalıcı iş göremezlik nedeniyle bakiye maddi tazminat olduğunun belirtmiştir.
 
 Davalı vekili cevap dilekçesinde özetle; davacı başvuru şartını yerine getirmediğinden taleplerinin usulden reddi gerektiğini, başvuruya dayanak kazadan kaynaklı her türlü talebinden feragat ettiği hususunun taraflar arasında düzenlenen ibraname ile sabit olduğunu, yapılan hesaplama sonucu davacıya 34.826,00 TL tutarında maddi tazminatın 20.06.2018 tarihinde ödendiğini, başvuran taraf ile sigorta şirketi arasında düzenlenen ibraname üzerinden 2 yıl geçmiş olduğu açık olup ilgili geçerli ibraname doğrultusunda haksız başvurunun reddi gerektiğini, davacı tarafa yapılan ödemenin yeterli olduğu hususunun, STK'nın K-2020/31412 sayılı kararı ile de sabit olduğunu belirterek davanın reddini savunmuştur.
@@ -62,6 +66,8 @@ Bu durumda, davacının sürekli işgöremezlik tazminatı talebi yönünden ver
 Davacı vekilinin istinaf başvurusunun HMK'nın 353/1-a.6 maddesi gereğince kabulü ile ilk derece mahkemesi kararının KALDIRILMASINA …
 
 ## İstanbul BAM 43. HD 2024/1593 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1087889500)
 
 DAVA: Davacı vekili dava dilekçesinde özetle; Davacı vekili dava dilekçesinde özetle; müvekkilleri ile davalılardan ... Gıda Dış Ticaret AŞ. ve dava dışı ... Inc. arasında davacıya ait ürünlerin 1 Ağustos 2014 tarihinden geçerli olmak üzere, Türkiye ve Kuzey Kıbrıs Türk Cumhuriyeti'nde ... Dış Ticaret AŞ. tarafından satılmasına ilişkin münhasır bir Distribütörlük Sözleşmesi imzalandığını; bu Sözleşme uyarınca diğer davalı ... ile ... arasında 19 Mart 2018 tarihinde bir Garanti Sözleşmesi imzalandığını; Davalı ...'nın Distribütörlük Sözleşmesi uyarınca davacı şirkete 3.7 milyon ABD dolar tutarında ödeme yapması gerekirken yapmadığını; bunun üzerine taraflar arasında 17 Eylül 2018 tarihinde Borç Yapılandırma Protokolü imzalandığını;
 
@@ -84,6 +90,8 @@ KARAR: Yukarıda ayrıntısı ile açıklanan nedenlerle; 1-Davalı ... ve daval
 
 ## İzmir BAM 17. HD 2024/1434 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1059980500)
+
 DAVA: İhtiyati haciz isteyen vekili talep dilekçesinde özetle; Milletlerarası Ticaret Odası Milletlerarası Tahkim Divanı nezdinde Cenevre, İsviçre'de gerçekleşen tahkim yargılaması neticesinde verilen ve aleyhine herhangi bir kanun yoluna başvurulmayan, Cenevre Cumhuriyeti ve Kantonu Hukuk Mahkemesi'nce icra edilebilirlik şerhi (exeguatur) de 19 Eylül 2023 tarihinde verilmiş olan, 22515/GR numaralı ve 15 Şubat 2021 tarihli nihai ve bağlayıcı yabancı hakem kararının (“Nihai Karar”) tenfizine karar verilmesi ile; fazlaya dair tüm haklarımız saklı kalmak kaydıyla, Davacı Müvekkilin alacağının Nihai Karar ile hüküm altına alınmış olduğu da gözetilerek bu aşamada takdiren teminat alınmaksızın Nihai Karar'da belirtilen ana para 315.272,45 Avro;
 
 …
@@ -105,6 +113,8 @@ Muğla Asliye Ticaret Mahkemesinin 2024/302 Esas sayılı dosyasında verilen 29
 
 ## İzmir BAM 11. HD 2023/1669 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/966209700)
+
 DAİREMİZİN KALDIRMA KARARINDAN ÖNCEKİ İLK DERECE MAHKEMESİ KARARININ ÖZETİ :
 Mahkemece, Sigorta Tahkim Komisyonunun 29/01/2018 tarih 2018.E.8172 Başvuru, 12/03/2018-K-2018/15761 Karar sayılı Uyuşmazlık Hakem Kararının incelenmesinde, davacılar tarafından yapılan başvuruların alacaklı borçlu sıfatlarının birleştiği gerekçesiyle ayrı ayrı reddine karar verildiği, davacıların itirazları üzerine 02/04/2018- 2018.İ.2915 Başvuru, 14/05/2018-2018/İHK-3686 Karar sayılı İtiraz Hakem Heyeti Kararı dosyasında yapılan yargılamada davacıların itirazlarının haklı görülmesi akabinde gerekli bilirkişi incelemesinin yapılabilmesi amacıyla başvurucular vekiline gerekli delil avansı bedelini yatırmak üzere kesin süre verilmesine rağmen, bilirkişi ücretinin verilen kesin süre içerisinde yatırılmaması sebebiyle başvurucuların itirazlarının reddine karar verildiği, bu kapsamda iş bu dosya ile aynı konuda aynı davacılar açısından aynı netice-i taleplere yönelik olarak açılmış dava açısından, İtiraz Hakem Heyeti Kararının kesin hüküm teşkil ettiği, davalı vekilinin bu yöndeki itirazının haklı ve yerinde olduğu, dava şartlarının bulunup bulunmadığının yargılamanın her aşamasında mahkemece re'sen gözetileceği gerekçesiyle, 6100 sayılı HMK'nın 114/1-i. maddesi yollamasıyla 115/2.
 maddesi gereğince dava şartı yokluğu sebebiyle davanın usulden reddine karar verilmiştir.
@@ -114,6 +124,8 @@ maddesi gereğince dava şartı yokluğu sebebiyle davanın usulden reddine kara
 Davacılar vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Gaziantep BAM 11. HD 2023/1221 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/963934200)
 
 Davalı taraf davaya cevap vermemiştir.
 
@@ -143,6 +155,8 @@ Davacı vekilinin istinaf başvurusunun KABULÜ ile, Ankara 1. Asliye Ticaret Ma
 
 ## Ankara BAM 27. HD 2022/361 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/750047700)
+
 Davalı ......Ltd. Şti. vekili özetle; sözleşmede her türlü uyuşmazlığın tahkim yoluyla çözüleceğinin kararlaştırıldığını, davaya konu uyuşmazlık da tahkim şartı gereğince yürütülmüş olan hakem yargılamasından doğduğundan tahkimde görülmesi ve bu nedenle davanın usulden reddine karar verilmesi gerektiğini, müvekkiline husumet yöneltilemeyeceğini, talebin hakeme yöneltilmesi gerektiğini, hakem kararının iptali üzerine taraflarca yeniden tahkim yargılaması başlatıldığını, hakem heyetinin Ankara 10.
 
 …
@@ -155,6 +169,8 @@ Somut olayda davacı ... iş sahibi, davalılar adi ortaklığı oluşturan yük
 Asliye Hukuk Mahkemesinin 2011/54 esas-2012/130 karar sayılı davada verilen 102.582,43 TL'nin müteselsilen sorumlu olmak üzere davalılardan tahsiline dair kararın Yargıtay 15. Hukuk Dairesi tarafından davalı ... lehine bozulmasına karar verildiği, bozma sonrasında 2014/22 esasa kaydedilen davada mahkemece bozmaya uyularak davanın kısmen kabulü ile 86.938,50 TL'nin davalı ...'dan 27.02.2010 tarihinde itibaren yasal faiziyle tahsiline karar verildiği, kararın onanmak ve karar düzeltme talebinin reddine karar verilmekle 02.03.2015 tarihinde kesinleştiği, ilamın Ankara 28. İcra Müdürlüğünün 2012/4671 sayılı dosyasında takibe konulduğu, ... tarafından icra dosyasına ve serbest meslek makbuzuyla alacaklıya yapılan ödemelerle takibe konu borcun ödendiği, eldeki davada ...'ın belirtilen kesinleşmiş mahkeme kararı gereğince icra dosyasına ve alacaklıya yaptığı ödemeler ile mahkeme karar harcı, onama harcı ve karar düzeltme para cezası için yaptığı ödemelerin tahsilinin talep edildiği, taraflar arasında akdedilen sözleşmenin …
 
 ## İstanbul BAM 12. HD 2021/1546 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/695874100)
 
 İLK DERECE MAHKEMESİ KARARI: Mahkemece, tenfizi talep olunan yabancı tahkim ilamının kamu düzenine aykırı bir yönünün bulunmadığı, yargılama sırasında tenfizi talep olunan kararın verildiği ülkenin usul hükümlerinin uygulanmasının doğal olduğu, yargılama safhasında adil yargılama hakkının ihlal edilmediği, usulüne uygun kesinleştiği, 5718 Sayılı Kanunu'nun 54. maddesinde belirtilen tüm tenfiz şartlarının bulunduğu gerekçesiyle davanın kabulüne, Kore Tahkim Kurulu'nun 17/05/2018 tarihli KCAB/IA No.17113-0011 numaralı kararının tenfizine karar verilmiştir.
 
@@ -169,11 +185,15 @@ HÜKÜM :Yukarıda açıklanan nedenlerle: Davalı vekilinin istinaf başvurusun
 
 ## İstanbul BAM 14. HD 2020/917 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/597805500) ⚠ Bedesten künyesindeki karar tarihi (17.09.2020) metindeki hüküm tarihiyle (07.09.2020) uyuşmuyor; metin bu künyeye ait olmayabilir.
+
 Yukarıda açıklandığı üzere, MÖHUK'un 60. maddesine göre kesinleşmiş ve icra kabiliyetini kazanmış veya taraflar için bağlayıcı olan yabancı hakem kararları tenfiz istenebilir. MÖHUK'un 62. maddesinin 1. Fıkrasının (h) bendi uyarınca, hakem kararı tabi olduğu veya verildiği ülke hukuku hükümlerine veyahut tabi olduğu usule göre kesinleşmemiş yahut icra kabiliyeti veya bağlayıcılık kazanmamış veya verildiği yerin yetkili mercii tarafından iptâl edilmiş ise tenfiz mahkemesinin bu kararın tenfizi talebini reddetmesi gerekir. Somut olayda, dava konusu tenfizi istenen hakem kararına karşı verildiği yer ülkesinde iptal davası açıldığı iddia edilmediği gibi ICC Tahkim Kurallarına göre kararın kesin olduğu dikkate alındığında, hakem kararının infaz kabiliyeti kazandığı anlaşılmaktadır.Davalılar vekili, tenfize konu hakem kararına dayanak sözleşmedeki şirket yetkilisinin imzasına ve ICCA tahkim kararına itiraz ettiklerini ileri sürerek kararı istinaf etmiştir.
 Davalı vekilinin 2. cevap dilekçesi başlıklı sunduğu 30.03.2018 tarihli dilekçe içeriğindeki açıklamaları ile daha sonra şirket ortaklığından ayrılan ... tarafından sözleşmenin imzalandığı, şirketin eski ve yeni ortakları arasındaki sözleşmeler uyarınca bu tür tazminatlarda hukuki sorumluluğun eski ortaklarda bırakılması nedeniyle davaya bu şekilde cevap verildiği beyanları ile tenfizi istenen hakem kararına ilişkin yargılamaya davalının vekilleri aracılığı ile katıldıkları, bu yönde hakem yargılamasında bir iddiada ileri sürmedikleri gözetildiğinde, davalı vekilinin bu yöndeki istinaf nedenleri yerinde görülmemiştir. Hakem kararının ICC Tahkim kararları gereği kesin olduğu, yabancı hakem kararının kamu düzenine aykırı olmadığı ve yukarıda belirtilen tenfiz şartlarının somut olayda gerçekleştiği gözetildiğinde, ilk derece mahkemesince, hakem kararının tenfizine karar verilmesinde usule ve yasaya aykırılık görülmemiştir (Emsal Bkz.
 Yargıtay 11 HD, 16.07.2013 tarih, 2012/16024-2013/14728 E.K sayılı ilamı).Eldeki dava, yabancı hakem kararının tenfizi istemine ilişkin olup, hakem kararlarının tenfizi davalarında nispi harç alınacağına dair bir düzenleme bulunmadığından, maktu haç alınması gerekir. İlk derece mahkemesince yargılama harcı ile davacı yararına takdir edilen vekalet ücretinin, nispi değil maktu olarak belirlenmesi gereklidir. Bu durumda, ilk derece mahkemesince, nispi harç ile davacı yararına nispi vekalet ücretine hükmedilmesi doğru olmadığından, davalı vekilinin bu yöndeki istinafı yerinde olup, kararın bu yönden düzeltilmesine karar verilmiştir (Bkz. HGK, 27.06.2019 tarih, 2017/19-930 -2019/812 E.K ).Açıklanan bu gerekçelerle, HMK'nın 353/1.b.2. maddesi uyarınca, dosya üzerinde yapılan inceleme sonucunda, davalının istinaf talebinin kısmen haklı bulunduğu, harç ve vekalet ücreti konusundaki hüküm fıkrasının düzeltilmesi gerektiği kanaatine varıldığından, ilk derece mahkemesi kararının kaldırılarak yeniden hüküm verilmesine dair aşağıdaki hüküm verilmiştir.
 
 ## İstanbul BAM 12. HD 2020/615 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/580454900)
 
 İLK DERECE MAHKEMESİ KARARI: Mahkemece, Türkiye ve Ukrayna'nın yabancı hakem kararlarının tanınması ve tenfizi ile ilgili olarak uluslararası düzenlenen New York Sözleşmesine imza atan akit devletlerden olduğu, yabancı hakem kararının onanmış sureti ve Türkçe tercümesinin dosya içerisine ikmal edildiği, hakem kararının incelenmesinde New York Konvansiyonu'nun 5/2.b maddesi kapsamında kamu düzenine aykırı bir duruma rastlanılmadığı ve MÖHUK 62.maddesinde yer alan red sebeplerinin bulunmadığı gerekçesiyle davanın kabulüne karar verilmiştir.
 

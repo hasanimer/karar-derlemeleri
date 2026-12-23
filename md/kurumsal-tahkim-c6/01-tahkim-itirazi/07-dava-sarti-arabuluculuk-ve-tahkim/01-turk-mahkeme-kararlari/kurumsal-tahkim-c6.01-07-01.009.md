@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2022/9061 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/868133400)
+
 Davalı vekili, davacının tüm söylemleri ve istemlerinin taraflar arasındaki sözleşme ilişkisine, maddi vakıaya, uygulanması gereken sözleşme hükümlerine ve yasal düzenlemelere aykırı olduğunu, gerek usul gerekse de esas yönünden davanın reddine karar verilmesi gerektiğini, taraflar arasındaki sözleşme gereğince davanın öncelikle tahkim şartına göre çözümlenmesi gerektiğini, davacının HMK’nın 29. maddesinde ifade edilen dürüst davranma ve doğruyu sözleşme yükümlülüğüne aykırı hareket ettiğini, ileri sürdüğü taleplerinin 6098 sayılı TBK’nın 209. maddesine ve TTK’nın 23. vd. hükümlerine aykırı olduğunu savunarak davanın reddini istemiştir.
 
 …
@@ -35,6 +37,8 @@ bir sözleşmeye tahkim koşulu konulmasının haksız şart sayılamayacağı, 
 SONUÇ: Yukarıda açıklanan nedenlerle, davacının temyiz isteminin kabulü ile İlk Derece Mahkemesince verilen karara yönelik istinaf başvurusunun esastan reddine ilişkin Bölge Adliye Mahkemesi kararının BOZULARAK KALDIRILMASINA …
 
 ## Yargıtay 11. HD 2022/8645 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/848393200)
 
 Davacı vekili; davacının ifa ettiği Ordu Üniversitesi Diş Hekimliği Fakültesi İkmal İnşaat Yapım İşleri ile ilgili olarak davalı ile İnşaat All Risk Sigorta Poliçesi düzenlendiğini, inşaatın bakım devresinde hasar meydana geldiğini, hasar nedeniyle davacının zarara uğradığını, sigorta şirketine yazılı başvuruya rağmen sigorta tazminatının ödenmediğini ileri sürerek fazlaya ilişkin hakları saklı kalmak kaydıyla 10.000,00 TL’nin hasar tarihinden itibaren avans faiziyle birlikte tahsilini talep etmiş, ıslah dilekçesiyle talebini 307.531,75 TL’ye çıkartmıştır.
 
@@ -49,6 +53,8 @@ Davalı vekili; arabuluculuk şartının yerine getirilmediği, kısmi davada hu
 SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan kararın ONANMASINA …
 
 ## Yargıtay 4. HD 2022/8371 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/825632000)
 
 Davacı vekili, 12/05/2018 tarihinde davalıya sigortalı aracın müvekkiline yaya halde iken çarpması sonucunda meydana gelen çift taraflı trafik kazasında, davacının yaralanarak malul kaldığını,sigortaca yapılan ödemden sonra maluliyetinde artış olduğunu bu nedenle %21 oranındaki maluliyeti için, fazlaya ilişkin hakları saklı kalmak üzere (belirsiz alacak) şimdilik 10,00 TL maddi tazminatın faizi ile birlikte davalıdan tahsilini talep etmiş, yargılama sırasında bilirkişi raporu doğrultusunda talebini 70.643,15TL'ye yükseltmiştir.
 
@@ -65,6 +71,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davalı vekilinin 
 
 ## Yargıtay 11. HD 2022/6087 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/838262400)
+
 İstanbul Ticaret Odası Tahkim ve Arabulucuk Merkezince verilen 30.12.2020 gün ve 2019/3 sayılı kararın iptali istemi ile İlk Derece Mahkemesi sıfatıyla Bölge Adliye Mahkemesine açılan davanın yargılaması sonucunda davanın reddine ilişkin verilen 15.04.2021 gün ve 2021/1-2021/1 sayılı karar, yasal sürede davacı vekilince duruşmalı olarak temyiz edilmiş olmakla, duruşma için belirlenen 20.09.2022 günü hazır bulunan davacı vekili Av. ..... ile davalı vekilleri Av. ... ile Av. .......dinlenildikten sonra duruşmalı işlerin yoğunluğu ve süre darlığından ötürü işin incelenerek karara bağlanması ileriye bırakıldı. Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçeler, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
 
 …
@@ -73,6 +81,8 @@ SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin bütün tem
 
 ## Yargıtay 11. HD 2022/4906 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/794734300)
+
 İstanbul Ticaret Odası Tahkim ve Arabuluculuk Merkezi (İTOTAM) Heyetince verilen 05.04.2021 gün ve 2019/9 sayılı kararın iptali istemi ile İlk Derece Mahkemesi sıfatıyla Bölge Adliye Mahkemesine açılan davanın yargılaması sonucunda asıl ve birleşen davanın reddine ilişkin verilen 21.12.2021 gün ve 2021/5-2021/7 sayılı karar, yasal sürede duruşmalı olarak asıl ve birleşen davaların davacıları vekilleri tarafından istenmiş ve temyiz dilekçelerinin süresi içinde verildiği anlaşılmış olmakla, duruşma için belirlenen 14.06.2022 günü hazır bulunan asıl davada davacılar ve birleşen davada davalılar vekili Av. ... ile asıl davada davalı ve birleşen davada davacı vekili Av. ... dinlenildikten sonra duruşmalı işlerin yoğunluğu ve süre darlığından ötürü işin incelenerek karara bağlanması ileriye bırakıldı. Tetkik Hakimi ...tarafından düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, duruşma tutanakları ve tüm belgeler okunup incelendikten sonra işin gereği görüşülüp, düşünüldü:
 
 …
@@ -80,6 +90,8 @@ SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin bütün tem
 SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle asıl ve birleşen davada davacılar vekillerinin sair temyiz itirazlarının reddine, (2) nolu bentte açıklanan nedenlerle asıl ve birleşen davada davacılar vekillerinin temyiz itirazlarının kabulü ile Bölge Adliye Mahkemesi'nin ilk derece mahkemesi sıfatıyla verdiği kararın BOZULMASINA …
 
 ## Yargıtay 4. HD 2022/2233 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/745362800)
 
 Davacı vekili, davalıya Zorunlu Trafik Sigorta Poliçesi ile sigortalı olan ... plaka sayılı aracın davacının sevk ve idaresindeki motorsiklete çarpması sonucu meydana gelen çift taraflı kaza neticesinde davacının yaralandığını ve malul kaldığını belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla 5.000,00 TL sürekli iş göremezlik zararının davalıdan tahsilini talep etmiştir.
 
@@ -91,6 +103,8 @@ Dosya içerisindeki bilgi ve belgelere, kararın gerekçesinde, dayanılan delil
 
 ## Yargıtay 11. HD 2022/1197 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/748892400)
+
 Davalılar vekili, taraflar arasında imzalanan sözleşmenin 7.maddesinde yer alan "Tahkim Şartı" nedeniyle davanın usulden reddi gerektiğini, müvekkilleri ... ve ...'nın sözleşmede taraf olmadıklarını, yalnızca diğer iki davalı şirketin ortakları olmalarından ötürü kendilerine husumet yöneltilemeyeceğini belirterek davanın reddini istemiştir.
 
 İlk Derece Mahkmesince iddia, savunma ve tüm dosya kapsamına göre; sözleşmenin "Anlaşmazlığın Hakem Yoluyla Çözülmesi" başlıklı 7. maddesinde yer alan, uyuşmazlığın Belarus Cumhuriyeti Ticaret ve Sanayi Odası Uluslararası Ticaret Hakem Heyeti Mahkemesi'nde çözüleceği şartına göre yapılan değerlendirmede, davacı tarafından Belarus Ticaret ve Sanayi Odası Uluslararası Ticaret Mahkemesi adına düzenlenmiş 19.04.2017 tarihli yazı da, Belarus Ticaret ve Sanayi Odası'nda herhangi bir arabuluculuk merkezinin veya anlaşmazlık çözme uluslararası tahkim heyetinin bulunmadığı belirtilmiş ise de, aynı kurum tarafından düzenlenen 22.08.2017 tarihli yazı da, sözleşmelerin uygulanması esnasında meydana gelen anlaşmazlıkların incelenmesi ve çözülmesi amacıyla BelSTO'ya bağlı Uluslararası Tahkim Mahkemesi'nin kurulduğunun belirtildiği, bu sebeple taraflar arasındaki uyuşmazlığın anılan BelSTO'ya bağlı uluslararası tahkim mahkemesinde çözümlenmesi gerektiği kanaatine varıldığı gerekçesiyle davalı şirketler hakkında açılan davanın tahkim şartı nedeniyle usulden reddine, davalılar ... ile ... hakkında açılan davanın hukuki yarar yokluğundan usulden reddine karar verilmiştir.
@@ -100,6 +114,8 @@ Davalılar vekili, taraflar arasında imzalanan sözleşmenin 7.maddesinde yer a
 SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle İlk Derece Mahkemesince verilen karara yönelik istinaf başvurusunun esastan reddine ilişkin Bölge Adliye Mahkemesi kararının re’sen BOZULMASINA …
 
 ## Yargıtay 4. HD 2021/11349 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/801507100)
 
 Davacı vekili Sigorta Tahkim Komisyonuna başvurusunda; 03/07/2011 tarihinde davacının sürücüsü olduğu bisiklet ile davalının sigortacısı olduğu aracın karıştığı kaza sonucunda davacının yaralandığını, %22 oranında malul kaldığını belirterek HMK md.107 uyarınca fazlaya ilişkin haklar saklı kalmak kaydıyla 10,00 TL sürekli işgöremezlik, 10,00 TL geçici işgöremezlik tazminatı, 10,00 TL bakıcı gideri, 10,00 TL ... tarafından karşılanmayan kaçınılmaz tedavi gideri (yol, yemek, refakatçi, ilaç ve sair tedavi gideri) olmak üzere şimdilik 40,00 TL maddi tazminatın temerrüt tarihinden itibaren avans faizi ile davalı ... şirketinden tahsiline karar verilmesini talep etmiş, dava değerini 55.029,75 TL'ye yükseltmiştir.
 
@@ -114,6 +130,8 @@ Davalı vekili; davacı tarafça arabuluculuk aşamasındayken anlaşılmış ol
 SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davalı vekilinin temyiz itirazının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 4. HD 2021/3999 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/697640000)
 
 Davalı vekili, başvurunun reddini savunmuştur.
 
@@ -131,11 +149,15 @@ SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazının k
 
 ## Yargıtay 15. HD 2019/2725 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/519726000)
+
 Hakem yargılamasının mecburi ve ihtiyari hakem şeklinde iki ayrı çeşidi bulunmakla birlikte alternatif uyuşmazlık çözüm yolu olduğu tartışmasızdır. Bunun gibi, alternatif çözüm yolları bulunmakta olup, arabuluculuk olarak bilinen 6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu olup, mahkemelerin iş yükünü azaltmak amacıyla yasa koyucu tarafından getirilmiş bir yöntemdir. Ancak arabuluculuk kanunun uygulanmasında yasada getirilen düzenlemeler dikkate alınması zorunludur. Yani arabuluculuk kanunu uygulanırken getirilen sınırlamalar dikkate alınmalıdır. Bunun gibi tahkimde de hakemlerin görevlerini yaparken yasal düzenlemelere aykırı davranmamaları gerekir. Esasında HMK'nın “Yargılama usulünün belirlenmesi” başlıklı 424. maddesinde, “Taraflar, hakem veya hakem kurulunun uygulayacağı yargılama usulüne ilişkin kuralları, bu Kısmın emredici hükümleri saklı kalmak kaydıyla, serbestçe kararlaştırabilirler ya da tahkim kurullarına yollama yaparak belirleyebilirler. Taraflar arasında böyle bir sözleşme yoksa hakem veya hakem kurulu, tahkim yargılamasını, bu Kısmın hükümlerini gözeterek uygun bulduğu bir şekilde yürütür.” Denilmektedir. HMK’nın 423. maddesinde ise;
 “Taraflar, tahkim yargılamasında eşit hak ve yetkiye sahiptirler. Taraflara hukuki dinlenilme hakkını kullanma imkanı tanınır.” Denilmiştir. Hukuki dinlenilme hakkı, Yargılamaya Hakim Olan İlkeler başlıklı HMK'nın Birinci kısım İkinci Bölümde düzenlenmiş olup, 27. maddesinde de düzenlenmiştir. Bu maddede; “(1) Davanın tarafları, müdahiller ve yargılamanın diğer ilgilileri, kendi hakları ile bağlantılı olarak hukuki dinlenilme hakkına sahiptirler. (2) Bu hak; a) Yargılama ile ilgili olarak bilgi sahibi olunmasını, b) Açıklama ve ispat hakkını, c) Mahkemenin, açıklamaları dikkate alarak değerlendirmesini ve kararların somut ve açık olarak gerekçelendirilmesini, içerir.” Denilmiştir. Hukuki dinlenilme hakkıyla ilgili doktrinden bir örnek vermek gerekirse; “Hukuki dinlenilme hakkını, iddia,savunma ve özellikle somutlaştırma yükleri ile dğrudan ilgisi vardır. Zira davanın taraflarının hak arama özgürlüklerini ve savunma haklarını gerçek anlamda etkin kullanabilmeleri, dava ile ilgili bütün bilgi ve belgeler konusunda kanaat (bilgi) sahibi olabilmesine bağlıdır.
 Dolayısıyla, davanın sebebini oluşturan vakıalar (veya iddialar) hakkında taraflara yeterli bir bilgi verilmesi zorunludur; aksi taktirde tarafların birbirine cevap vermesi, etkin savunma yapması, karşı iddiada bulunması, ispat faaliyetine girişmesi veya delil göstermesi mümkün olmaz. Bu kapsamda, yargılamada iddia konusu ile dava konusun belirlenebilmeli, hukuki dinlenilme hakkının kullanılabilmesi için önemlidir. ..Hukuki dinlenilme hakkının ikinci unsuru olan, açıklama hakkını her iki taraf için de tam olarak sağlanması gerekir. Başka bir deyişle, tarafların, her ikisine de uyuşmazlık konusu ile ilgili her türlü iddia, savunma ve ispat hakkı tanınmalıdır; kısaca taraflara kendi haklarında verilecek kararı etkileyebilme imkanı verilmelidir. ..”(Yard. Doç. Dr. Levent Börü, Medeni Usul Hukukunda İddia ve Somutlaştırma yükü, Yetkin Yayınları 2016 baskı sh. 95-96) denilmiştir.
 
 ## Yargıtay 12. HD 2015/10027 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/397739600)
 
 Alacaklı tarafından ... 1. Asliye Hukuk Mahkemesi'nin 2014/106 D.İş sayılı ve 15.10.2014 tarihli ihtiyati haciz kararının uygulanması için aynı gün icra müdürlüğüne başvurulduğu, borçlunun talebi üzerine icra müdürlüğünce 27.10.2014 tarihinde 7 günlük süre içerisinde esas takibe geçilmediğinden ihtiyati hacizlerin kaldırılmasına karar verildiği, bu sefer alacaklının ihtiyati hacizlerin kaldırılması işleminin durdurulması ve yeniden hacizlerin konulması talebi üzerine icra müdürlüğünce 31.10.2014 tarihinde tenfizin bir dava olmadığı ve esas takibe geçilmediği nedeniyle talebin reddetmesi üzerine, alacaklının memurluk kararının iptali talebi ile icra mahkemesine başvurduğu anlaşılmıştır.
 
@@ -144,6 +166,8 @@ Alacaklı tarafından ... 1. Asliye Hukuk Mahkemesi'nin 2014/106 D.İş sayılı
 O halde mahkemece şikayetin kabulü gerekirken yazılı gerekçe ile reddine karar verilmesi isabetsizdir.SONUÇ: Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 15. HD 2009/4916 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/854806100)
 
 Yanlar arasında imzalanan sözleşmenin 14. maddesinde ihtilâfın Uluslararası Ticaret Odası Arbitraj Kanunlarına göre çözüleceği ve üç arabulucunun atanabileceği, arabulucuların kararının kesin olduğu belirtilmiş ise de, aynı sözleşmenin 15/son maddesinde, ihtilâf halinde “Marmaris Yargı çevresinin yetkili olduğu” belirtilmiştir. Yargı çevresinden amaç, mahkemenin yargı çevresi olup, bu hali ile yanlar arasında kesin bir tahkim iradesinin varlığından sözedilemez. İhtilâf halinde mahkemelerin görevli olması asıl olup, tahkim yolu ihtiyari bir tercihtir. Tahkim iradesi kesin olmadığı sürece davaya tahkim yoluyla bakılamayacağından mahkemece tahkim ilk itirazının reddi ile davanın esasının incelenerek, sonucuna uygun bir karar verilmelidir. Bu hususlar üzerinde durulmadan görevsizlik kararı verilmesi doğru olmamış, kararın bozulması uygun bulunmuştur.
 
@@ -208,6 +232,8 @@ Bu düzenleme ile sigortacıya başvuru bir dava şartı olarak getirilmiştir. 
 İzmir 4.Asliye Ticaret Mahkemesinin 23.10.2024 tarih 2023/836 Esas - 2024/727 Karar sayılı kararının KALDIRILMASINA …
 
 ## Kayseri BAM 3. HD 2026/320 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1195889300)
 
 Davalı vekili cevap dilekçesinde özetle; davacının dava öncesi ek tazminat talebiyle KTK 97.maddesi uyarınca başvuru yapmadığını, davacıya 18.852,00 TL tazminat ödemesi yapıldığını, davacının itirazı olmadan ödemeyi kabul ettiğini, davanın yetkisiz mahkemede açıldığını, davacı tarafın aşan zararını ispat etmesi gerektiğini, ibraname ile borcun sona erdiğini, bu nedenlerle kazaya sebebiyet veren araç sürücüsü ve işletenine davanın ihbarına, dava şartı yokluğundan dolayı davanın reddine, yetkisizlik nedeniyle reddine, esas bakımından davanın reddine karar verilmesini talep etmiştir.
 

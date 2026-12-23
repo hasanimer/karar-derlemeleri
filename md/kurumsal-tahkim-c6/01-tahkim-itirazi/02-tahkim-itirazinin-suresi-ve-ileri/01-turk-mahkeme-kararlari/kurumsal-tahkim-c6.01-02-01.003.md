@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 6. HD 2023/4010 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/989657900)
+
 İptal davasında davacı vekili, davalı (tahkim davacısı) şirketin 15.01.2016 tarihli "GES EPC sözleşmesinin "11. maddesindeki tahkim şartına dayalı olarak davacı (tahkim davalısı) şirket aleyhine açmış olduğu dava neticesinde, …
 
 …
@@ -50,6 +52,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanunun 370 inci
 
 ## Yargıtay 6. HD 2023/3991 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/989642100)
+
 Davacı vekili dava dilekçesinde özetle; müvekkilleri ile davalı şirket ve dava dışı iki kişi arasında akdedilen kat karşılığı inşaat sözleşmesinden kaynaklanan anlaşmazlıkların çözümü için sözleşmenin 18.maddesindeki tahkim şartına dayanılarak davalı şirket tarafından davacının aleyhine tahkimde açılan 2014/1, 2015/1 ve 2020/1 sayılı dosyalar ile davacılar tarafından açılan 2019/1 sayılı dosyaların birleştirilerek görüldüklerini, dört davanın da cezai şart talebine ilişkin olduğunu, tahkim yargılaması sonunda yüklenici tarafından açılan 2014/1 Esas, 2015/1 Esas ve 2020/1 Esas sayılı dosyalar için kısmi kabul kısmi ret, müvekkileri tarafından açılan 2019/1 Esas sayılı dosya için ise ret kararı verildiğini, tahkim sözleşmesinin yapılabilmesi için vekaletnamede açıkça ve özel olarak tahkim yetkisinin verilmiş olması gerektiğini, sözleşmeyi imzalayan kişilere verilen vekaletnamelerde vekillere tahkim sözleşmesi yapmak için herhangi bir özel yetki verilmediğini, bu nedenle sözleşmenin 18.maddesinde yer alan tahkim şartının geçersiz olduğunu, ayrıca HMK'nın 427.
 
 …
@@ -67,6 +71,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanunun 370 nci 
 
 ## Yargıtay 4. HD 2023/3324 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/984672500)
+
 Davacı vekili dava dilekçesinde; 03.05.2013 tarihinde davalıya Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası (...) Poliçesi ile sigortalı aracın, davacının sürücüsü olduğu araçla karıştığı çift taraflı trafik kazası sonucu davacı sürücünün yaralanarak %23,2 oranında malul kaldığını, 90 gün geçici iş göremezlik ve 45 gün geçici bakıcı ihtiyacı oluştuğunu, davalıya başvuru yapılmasına karşın sonuç alınamadığını belirterek açılan belirsiz alacak davasında 40.000,00 TL sürekli iş göremezlik, 100,00 TL geçici iş göremezlik tazminatı ile 100,00 TL geçici bakıcı gideri olmak üzere toplam 40.200,00 TL tazminatın temerrüt tarihinden itibaren işleyecek avans faiziyle birlikte davalıdan tahsilini talep etmiş; 30.11.2021 tarihli bedel artırım dilekçesi ile talebini toplam 253.943,29 TL'ye artırmıştır.
 
 …
@@ -83,6 +89,8 @@ Değerlendirme bölümünde açıklanan sebeplerle davacı vekilinin temyiz itir
 
 ## Yargıtay 12. HD 2023/3294 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/932496600)
+
 Asıl dosyada davacı borçlu ... Telekominikasyon ... Elektrik Elektronik Taahhüt San. Tic. İth. İhr. Ltd. Şti. dava dilekçesinde; şikayete konu takiplerin kesinleşmediğini, takas iradesini TBK.nın 143.maddesi uyarınca mahkemeye bildirdiklerini, takas talebİnin takibe konu hakem kararında yer alan asıl alacak ve işlemiş faiz ile sınırlı olduğunu, bunlar dışındaki alacak kalemleri için takas talebinde bulunmadıklarını, şikayete konu Ankara 4. İcra Müdürlüğü'nün 2016/23431 Esas sayılı dosyada istenen faizin 3095 sayılı kanunun 4/a hükmüne aykırı olduğunu, asıl alacağa tatbik edilen faiz oranının fahiş uygulandığını, fiilen uygulanan oranlar olmadığını, Ankara 12. İcra Müdürlüğü'nün 2016/23757 Esas sayılı dosyadaki 96.165,40 USD alacağı ile Ankara 4. İcra Müdürlüğü'nün 2016/23431 Esas sayılı dosyadaki borcunun takas mahsubuna, takibin 96.165,40 USD kısmının iptaline, Ankara 4. İcra Müdürlüğü'nün 2016/23431 Esas sayılı takip dosyasında talep edilen 11.851,90 USD işlemiş faizin bilirkişi incelemesi sonucunda bulunacak 3095 sayılı kanunun 4/a hükmüne aykırı hesaplanan kısmının iptaline karar verilmesini talep ve dava etmiştir.
 
 Birleşen dosyada davacı borçlu ZTE İstanbul Telekominikasyon San. ve Tic. Ltd. Şti.'nin Ankara 12. İcra Müdürlüğü'nün 2016/23757 Esas sayılı dosyadaki 96.165,40 USD borcunun Ankara 4. İcra Müdürlüğü'nün 2016/23431 Esas sayılı dosyadaki 102.351,90 USD alacağı ile takas ve mahsup edilmesi gerektiğini, Ankara 12. İcra Müdürlüğü'nün 2016/23757 Esas sayılı dosyada 96.165,40 USD tutarındaki takibin iptali ve talep edilen 14.582,40 USD işlemiş faizin 3095 sayılı kanunun 4/a maddesine aykırı kısmının iptaline karar verilmesini talep ve dava etmiştir.
@@ -96,6 +104,8 @@ Asıl dosyada davalı alacaklı vekili tarafından verilen cevap dilekçesinde; 
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 4. HD 2023/3219 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/984613200)
 
 Davacı vekili dava dilekçesinde; davalıya Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigorta (...) Poliçesi ile sigortalı olan aracın yapmış olduğu tek taraflı kaza neticesinde araçta yolcu olan davacının yaralandığını ve % 4,3 oranında malul kaldığını belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla 5.000,00 TL sürekli iş göremezlik tazminatının işleyecek yasal faizi birlikte davalıdan tahsilini talep etmiş; 01.03.2019 tarihli bedel arttırım dilekçesiyle talebini 40.971,44 TL'ye yükseltmiştir.
 
@@ -112,6 +122,8 @@ Maddi hukuktan kaynaklanan bir def'i ve savunma aracı olan zamanaşımının ya
 Değerlendirme bölümününde açıklanan sebeplerle davacı vekilinin temyiz itirazlarının kabulü ile temyiz olunan ... kararının BOZULMASINA …
 
 ## Yargıtay 6. HD 2023/2096 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/934950000)
 
 İlk Derece Mahkemesince bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın reddine karar verilmiştir.
 
@@ -133,6 +145,8 @@ Davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usu
 
 ## Yargıtay 11. HD 2023/1786 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/931229300)
+
 Davacı vekili dava dilekçesinde; davalı şirket ile aralarındaki 29.05.2017 tarihli sözleşme yükümlülüklerinin eksiksiz yerine getirildiğini bu nedenle sözleşme teminatı olarak davalıya verilen 373.370,80 Amerikan doları tutarındaki teminat mektubunun davalı tarafından davacıya fiilen iadesine veya hükmen iptal edilmesine karar verilmesini talep etmiştir.
 
 …
@@ -149,6 +163,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 i
 
 ## Yargıtay 3. HD 2023/1468 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/964712400)
+
 Davacı vekili; davalının vekili sıfatıyla trafik kazasından kaynaklanan tazminat davasını takip ettiğini, davalının kendisini haksız olarak azlettiğini, vekalet ücreti ve yargılama giderlerinin tahsili için Türkiye Barolar Birliği Tahkim Merkezi'ne başvurduğunu, Tahkim Merkezi Yönergesinin 8 inci maddesi gereğince davalıya tebliğ edilen başvuru dilekçesine cevap verilmediğini, tahkim ilk itirazının diğer ilk itirazlar gibi cevap süresi içinde ve cevap dilekçesinde ileri sürülmesi gerektiğini, aksi halde dinlenemeyeceğini, Hakemce esasa girilerek bir karar verilmesi gerekirken yargılama yetkisinin olmadığına dair karar verildiğini, bu kararın hukuka aykırı olduğunu ileri sürerek TBB Tahkim Merkezi'nin 23.05.2022 tarihli ve 2021/55 sayılı Hakem kararının 6100 sayılı kanunun 439 uncu maddesi gereğince iptaline karar verilmesini talep etmiştir.
 
 …
@@ -161,6 +177,8 @@ karar verilmiş olması dikkate alındığında somut olayda 23.05.2022 tarih ve
 Temyiz olunan Bölge Adliye Mahkemesi kararının ONANMASINA …
 
 ## Yargıtay 11. HD 2022/9061 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/868133400)
 
 Davacı vekili, müvekkili şirketin Mayıs 2004’ten bu yana davalı şirket ürünlerini Türkiye Bölgesi ile sınırlı olmak kaydıyla “münhasıran yetkiyle” distribütör olarak satmak şeklinde ticari ilişkisi bulunduğunu, son zamanlarda davalıdan satın alınarak müşterilerine satılan pompalarda arızalara yönelik sayısız şikayet ve ayıp bildirimi aldığını, davalının gizli ayıplı mal satmaya devam ettiğini, ticari ilişkinin haklı nedenlerle feshedildiğini, sürekli arıza yapan ve arızaları davalı tarafından giderilmeyen uzaktan kumanda ve alıcı (reciever) arızaları aşırı ısınma (hararet) sorunlarının müvekkilinin 5 yıl boyunca uğradığı zarar tazmin edilmeksizin sadece teknik açıdan ve kısmi şekilde çözüme kavuşturulan “Pumping Piston” (Pompalama Pistonu) arızalarının fazla gürültülü çalışma ve titreme sorunlarının ortaya çıkmasına neden olduğunu, müvekkiline zararların karşılanmasına yönelik taleplere ilişkin mutabakata rağmen ödeme yapılmadığını, ayıbın bilirkişi raporu ile tespit edildiğini, Bakırköy 2. Sulh Hukuk Mahkemesi’nin 2016/71 D.
 İş sayılı dosyası ile davalının Yeşilköy CNR Expo Fuar Merkezi’nde düzenlenen Ankomak 2016 Uluslararası İş Makine ve İnşaat Teknolojileri Fuarı’nda Stetter marka beton mikserlerinin Beta İş Mak. San. ve Tic. Ltd.
@@ -185,6 +203,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davacının temyiz isteminin kabulü i
 
 ## Yargıtay 11. HD 2022/8966 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/848461200)
+
 Davacı vekili, dava dışı Desiba Enerji İnşaat Gayrımenkul Sanayi ve Ticaret A.Ş. ile davacı arasında 28/02/2018 tarihinde temlik sözleşmesi akdedildiğini, davacının, temlik eden şirketin davalı şirketten alacağı olan 46.151,86-USD'yi temlik aldığını, davalı şirket ile dava dışı temlik eden şirket arasında Recom model 270 watt polkristal ürünün satımı ile ilgili 22/08/2017 tarihli satış sözleşmesi akdedildiğini, dava dışı şirket tarafından ürünlerin davalı şirkete teslim edilmesine rağmen davalı şirketin ürün bedellerini ödememesi üzerine başlatılan icra takibine davalının itiraz ettiğini ileri sürerek, itirazın iptaline, takibin devamına ve davalı aleyhine icra inkar tazminatına karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, temlik sözleşmesinin dayanağı olan 22.08.2017 tarihli sözleşmenin, tarafları arasında akdedilen 22.11.2017 tarihli satış sözleşmesi ile açıkça ortadan kaldırıldığını, geçersiz olduğunu, kabul anlamına gelmemekle birlikte hem 22/08/2017 tarihli sözleşme "İhtilafın Çözümü" başlıklı m. 5 hükmünde ve hem de 22/11/2017 tarihli sözleşmenin "İhtilafların Çözümü" başlıklı m. 5 hükmünde açıkça tahkim şartı getirildiğinden tahkim ve yetki itirazında bulunduklarını belirterek, haksız ve mesnetsiz davanın reddini ve davacı aleyhine kötü niyet tazminatına hükmedilmesini istemiştir.
@@ -198,6 +218,8 @@ SONUÇ: Yukarda açıklanan nedenlerle, davalı vekilinin temyiz isteminin reddi
 …
 
 ## Yargıtay 11. HD 2022/5153 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/793067200)
 
 Davacı vekili; müvekkili ile davalı arasında Münhasır Yetkili Distribütörlük Sözleşmesi imzalandığını, 2016 yılına kadar süren bir ticari ilişkinin bulunduğunu, ancak davalının ticari ilişkinin gereklerine basiretli tacir yükümlülüğüne ve özen yükümlülüğüne aykırı davranması sebebiyle müvekkilinin sorunlar yaşadığını, bu nedenle de müvekkilinin sözleşmeyi haklı sebeplerle feshettiğini, bu kapsamda müvekkilinin yoksun kaldığı ve kalacağı kâr bedelinden şimdilik 10.000.-TL portföy tazminatının dava tarihinden itibaren işleyecek avans faiziyle birlikte davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
 

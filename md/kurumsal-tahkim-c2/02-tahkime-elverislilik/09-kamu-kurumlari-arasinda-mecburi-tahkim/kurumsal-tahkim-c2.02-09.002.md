@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 20. HD 2017/5702 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/353658200)
+
 Davacı vekili, ... 1. Asliye Hukuk Mahkemesine (hakem sıfatıyla) vermiş olduğu dava dilekçesinde özetle; ... ili, ... ilçesi, ... mevkiinde bulunan pafta 46, parsel 1405, 2853, 1396, 1492, 1532, 2769, 2840, 2931 ve 2971 sayılı taşınmazların ... adına kayıtlı olduğunu, taşınmazların bulunduğu bölgenin ...
 
 …
@@ -33,6 +35,8 @@ Dava önce tahkim yoluyla açıldığı için, davacı, mülkiyetin tespiti ve t
 İncelenen dosya kapsamına, kararın dayandığı gerekçeye göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve kanuna uygun olan hükmün ONANMASINA
 
 ## Yargıtay 15. HD 2017/2646 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/350998000)
 
 Dava, mecburi tahkimde alacak istemine ilişkin açılmış olup; mahkemece verilen görevsizlik kararı davacı vekili tarafından temyiz edilmiştir.
 
@@ -50,6 +54,8 @@ SONUÇ: Yukarıda yazılı nedenlerle davacı vekilinin temyiz itirazlarının k
 
 ## Yargıtay 23. HD 2017/106 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/295796800)
+
 Davacı vekili, davalı ile aralarında imzalanan ....02.2010 tarihli sözleşmenin .... maddesi gereği taraflar arasındaki uyuşmazlıkların tahkim yolu ile giderileceğinin öngörüldüğünü ileri sürerek, mahkeme aracılığı ile hakem seçiminin gerçekleşmesini talep ve dava etmiştir.
 
 Davalı vekili; sözleşmede uyuşmazlıkların uluslararası tahkim kurulu tarafından çözüleceğinin kararlaştırıldığını, bu nedenle davacının ... ..... Kurulu'na başvurması gerektiği, aksi düşünülse dahi gerek 6100 sayılı Kanun gereği gerekse 4686 sayılı Kanun gereği davacı kendi hakemini seçmeli ve bunu karşı tarafa bildirerek ... ay içinde kendi hakemini seçmesini istemek durumunda olduğu, ancak ... ay içinde karşı taraf seçmezse kendisinin mahkemeye başvurabileceğini, ayrıca tarafların tacir olması nedeniyle davanın ticaret mahkemesinde açılması gerektiğini savunarak, davanın reddini istemiştir.
@@ -66,15 +72,21 @@ SONUÇ;Yukarıda (...) numaralı bentte açıklanan nedenlerle, hükmün BOZULMA
 
 ## Yargıtay 4. HD 2016/6821 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/211393700)
+
 351 sayılı Kanun ile özel hukuk hükümlerine göre kurulmuş olan ..., bu Kanun’un 27. ve 28. maddelerine göre sermayesinin tamamı Devlete ait olmadığından, 3533 sayılı Kanun kapsamında değildir ve uyuşmazlık 3533 sayılı Kanun gereğince tahkim yolu ile çözümlenemez. Bu nedenle, mahkemece açıklanan yönler gözetilerek işin esası incelenip varılacak sonuca göre bir karar verilmesi gerekirken, davaya hakem sıfatı ile bakılması gerektiği gerekçesiyle davanın reddedilmiş olması usul ve yasaya uygun düşmediğinden kararın bozulması gerekmiştir.
 
 SONUÇ: Temyiz edilen kararın yukarıda gösterilen nedenlerle BOZULMASINA ve peşin alınan harcın istek halinde geri verilmesine 23/05/2016 gününde oybirliğiyle karar verildi.
 
 ## Yargıtay 15. HD 2016/4212 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/269653800)
+
 Tarafların sıfatına göre davaya 3533 sayılı “Umumi Mülhak ve Hususi Bütçelerle İdare Edilen Daireler ve Belediyeler ile Sermayesinin Tamamı Devlete veya Belediye veya Hususi İdarelere ait Daire ve Müesseseler Arasındaki İhtilâfların Tahkim Yoluyla Halli Hakkında” Kanuna göre bakılmış ve karar verilmiştir. Aynı Kanun'un 6. maddesi uyarınca bu kararların temyizi kabil olmayıp aynı mahkemeye itiraz olunabilir. İtiraz üzerine verilen kararlar da kesindir. Bu nedenle dilekçenin temyiz istemi olarak değerlendirilip incelenmesi mümkün değildir. Temyiz dilekçesi itiraz dilekçesi niteliğinde kabul edilerek mahkemesince bir karar verilmelidir. Bu nedenle dosyanın mahalline geri çevrilmesi gerekir.
 
 ## Yargıtay 13. HD 2015/12250 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/181622700) ⚠ Bedesten künyesindeki karar tarihi (15.04.2015) metindeki hüküm tarihiyle (08.04.2015) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı, ... personelinin de yararlandığı ulaşım ihalesi nedeniyle kamu zararı oluştuğunu, aylık olarak talep ettikleri tarihler dikkate alınarak hesaplanan toplam 40.900,18 TL faizin de kuruma ödenmesi gerektiğini ileri sürerek faiz alacağı olan 45.365,76 TL nin 17/09/2013 temerrüd tarihinden itibaren işleyen yasal faizi ile birlikte davalıdan tahsilini istemiştir.
 
@@ -89,6 +101,8 @@ Mahkemece, 3533 Sayılı Yasanın 1. maddesine göre mahkeme görevsiz olduğund
 SONUÇ:Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA
 
 ## Yargıtay 13. HD 2015/10013 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/190126200)
 
 Davacı Belediye, açılan ihaleler sonucunda, davalı işverenlerle hizmet sözleşmeleri yapıldığını, davalı şirketlerin çalıştırmış oldukları işçilerden .. .’ün işçilik alacakları nedeniyle iş mahkemesinde açmış olduğu davanın Belediye aleyhine sonuçlandığını, başlatılan icra takibi üzerine ödeme yapmak zorunda kaldıklarını ileri sürerek, fazlaya ilişkin hakları saklı kalmak üzere dava dışı işçiye yapılan 27.296,33 TL ödemenin, ödeme tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan sorumlulukları oranında rücuen tahsiline karar verilmesini istemiştir.
 
@@ -107,6 +121,8 @@ SONUÇ: Yukarıda (1) bentte açıklanan nedenlerle davalı ...’in tüm, davac
 
 ## Yargıtay 20. HD 2015/8460 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/134057400)
+
 …
 
 ... Asliye Hukuk Mahkemesince "...davanın taraflarının 3533 sayılı Kanun kapsamındaki kuruluşlardan olduklarının davaya bakma görevinin hakem mahkemesine ait olduğu..." gerekçesiyle görevsizlik kararı verilmiş, temyiz edilmeksizin kesinleşmiştir.
@@ -114,6 +130,8 @@ SONUÇ: Yukarıda (1) bentte açıklanan nedenlerle davalı ...’in tüm, davac
 ... Asliye Hukuk Mahkemesi (Hakem sıfatıyla) "...davacının 3533 sayılı Kanun kapsamındaki kuruluşlardan olmadığından davaya bakma görevinin genel yetkili asliye hukuk mahkemesine ait olduğu..." gerekçesiyle görevsizlik kararı vermiş, temyiz edilmeksizin kesinleşmiştir.
 
 ## Yargıtay 1. HD 2015/4334 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/139082800)
 
 Davacı, “.. Vakfı” adına kayıtlı 65 ada 60 parsel sayılı taşınmazın haklı ve geçerli bir neden olmaksızın davalı tarafından araç park yeri olarak kullanıldığını ileri sürerek, 1.12.2005 tarihinden 31.12.2011 tarihine kadar 30.912,00-TL ecrimisile karar verilmesini istemiştir.
 
@@ -133,9 +151,13 @@ Anılan husus davacının karar düzeltme isteği üzerine yeniden yapılan ince
 
 ## Yargıtay 13. HD 2014/39497 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/354628100)
+
 Taraflar arasındaki uyuşmazlık, 3533 sayılı yasa uyarınca ve Hakem sıfatıyla 07.11.2013 tarihinde karara bağlanmış olup, 01.10.2011 tarihi itibariyle yürürlükte bulunan 6100 sayılı HMK 439/1 maddesi gereğince “Hakem kararına karşı yalnızca iptal davası açılabileceği, İptal davasının, tahkim yerindeki mahkemede açılarak; öncelikle ve ivedilikle görüleceği“ belirtilmiş olmakla, anılan kanunun Zaman bakımından uygulanma başlıklı 448.maddesindeki, “Bu Kanun hükümleri, tamamlanmış işlemleri etkilememek kaydıyla derhâl uygulanır” hükmü birlikte değerlendirildiğinde, davacı tarafa ait temyiz dilekçesinin “Hakem Kararına karşı iptal davası” niteliğinde olduğu anlaşıldığından, yerel mahkemece bir karar verilmek üzere, dava dosyasının mahal mahkemesine GERİ ÇEVRİLMESİNE, 11.12.2014 gününde oybirliğiyle karar verildi.
 
 ## Yargıtay 1. HD 2014/16856 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/84311300)
 
 Mahkemece; davalının çekişmeli taşınmazı kullandığının ispatlanamadığı gerekçesiyle davanın reddine karar verilmiştir.
 
@@ -147,6 +169,8 @@ Davalı vekilinin temyiz itirazları belirtilen nedenlerle yerindedir. Kabulüyl
 
 ## Yargıtay 1. HD 2014/5488 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/84060300)
+
 Hemen belirtmek gerekir ki; 3533 sayılı Umumi Mülhak ve Hususi Bütçelerle İdare Edilen Daireler ve Belediyelerle Sermayesinin Tamamı Devlete veya Belediye veya Hususi İdarelere Aid Daire ve Müesseseler Arasındaki İhtilafların Tahkim Yoluyla Halli Hakkında Kanunun 1. maddesi hükmünde açıkça; “Umumi, mülhak ve hususi bütçelerle idare edilen daireler ve belediyelerle sermayesinin tamamı Devlete veya belediye veya hususi idarelere ait olan daire ve müesseseler arasında çıkan ihtilaflardan adliye mahkemelerinin vazifesi dahilinde bulunanlar bu kanun da yazılı tahkim usulüne göre halledilirler." düzenlemesine yer verilmiştir.
 
 …
@@ -156,6 +180,8 @@ O halde; davacı ile davalı Y.. K..nun sıfatı ile 3533 sayılı kanunun 1. ve
 Davalının bu yönlere değinen temyiz itirazları yerindedir. Kabulü ile hükmün (6100 sayılı Hukuk Muhakemeleri Kanununun geçici 3. maddesi aracılığıyla) 1086 sayılı HUMK.nun 428. maddesi gereğince BOZULMASINA
 
 ## Yargıtay 4. HD 2013/12831 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/264465400)
 
 Davalı ... Belediyesi vekili, davanın reddine karar verilmesini savunmuştur.
 
@@ -168,6 +194,8 @@ Bir uyuşmazlığın 3533 sayılı “Umumi Mülhak ve Hususi Bütçelerle İdar
 SONUÇ: Temyiz edilen kararın yukarıda açıklanan nedenle BOZULMASINA ve peşin alınan harcın istek halinde geri verilmesine 03/07/2013 gününde oybirliğiyle karar verildi.
 
 ## Yargıtay 13. HD 2013/1263 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/250351000)
 
 Davacı üniversitenin Tıp Fakültesi hastanelerinde tedavi gören davalı ... mensuplarına ve bakmakla yükümlü olduğu kişilere verilen hizmetlere istinaden, Medula sistemi üzerinden davalı kuruma teslim edilen 2010 yılı Temmuz dönemi faturalarından "mutabakat faiz kesintisi" adı altında davalı kurumca 1.077.899,46 TL haksız kesinti yapıldığını ileri sürerek şimdilik 10,000,00 TL'nin yasal faizi ile birlikte tahsiline karar verilmesini istemiştir.
 
@@ -183,9 +211,13 @@ SONUÇ:Yukarıda gösterilen nedenlerle hükmün BOZULMASINA
 
 ## Yargıtay 6. HD 2013/354 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/241485400)
+
 3533 sayılı Kanunla (Umumi Mülhak ve Hususi Bütçelerle İdare Edilen Daireler ve Belediyelerle Sermayesinin Tamamı Develete veya Belediye veya Hususi İdarelere Aid Daire ve Müesseseler Arasındaki İhtilafların Tahkim Yoluyla Halli Hakkında Kanun) "Mecburi Tahkim Usulü" getirilmiş olup kamu kuruluşları arasındaki uyuşmazlıkların ortadan kaldırılması adli yargının görev alanından çıkarılarak bu kanunda belirlenen hakemlere verilmiştir. Kanun'un 4. maddesindeki uyuşmazlıklarda o yerin en kıdemli hukuk hakiminin hakemlik görevini yapacağı kararlaştırılmış bulunmaktadır. Aynı Kanun'un 6. maddesine göre hakemlerce verilen kararlar kesin olup bu kararlar için hiçbir makam ve mercie başvuralamaz. Ancak kararı uygun bulmayan taraf hakeme itiraz edebilir. Bu nedenlerle temyiz talebinin REDDİNE, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 16.01.2013 tarihinde kesin olmak üzere oybirliğiyle karar verildi.
 
 ## Yargıtay 4. HD 2012/14679 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1002292100)
 
 Görüldüğü üzere; kanun koyucunun, görevli mahkemenin tespitinde esas aldığı unsur sermayenin aidiyetidir. Buna göre, sermayesinin tamamı devlete ait olan davalı ..., 3533 sayılı kanun kapsamında bir kamu kuruluşudur.
 
@@ -195,6 +227,8 @@ Görüldüğü üzere; kanun koyucunun, görevli mahkemenin tespitinde esas ald�
 
 ## Yargıtay 17. HD 2012/14109 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/795393100)
+
 …
 
 ... 3. Asliye Hukuk Mahkemesi, tarafların genel bütçeye tabi kamu kurumları olup, davanın tazminat davası olduğundan 3533 Sayılı Kanun uyarınca hakem sıfatıyla çözümleneceği gerekçesiyle görevsizlik kararı vermiştir.
@@ -203,6 +237,8 @@ Beyoğlu 1. Asliye Hukuk (Hakem sıfatıyla) Mahkemesi ise, taşınmazın mazbut
 
 ## Yargıtay 12. HD 2012/10395 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/58461600)
+
 Somut olayda, icra takibinin dayanağı olan İzmir 4. Asliye Ticaret Mahkemesi'nin 14.04.2011 tarih ve 2009/821-2011/145 sayılı yabancı hakem (Uluslararası Tahkim Mahkemesi) kararının tenfızine ilişkin hükmünün henüz kesinleşmediği (dayanak ilamın borçlu tarafından temyiz edildiği ilgili mahkeme yazı işleri müdürlüğünün 25.05.2011 tarihli derkenar yazısında) anlaşılmaktadır.
 
 Bu durumda mahkemece, yabancı hakem kararının tenfizine ilişkin kararın kesinleşmeden takibe konamayacağına ilişkin yukarıdaki düzenlemeler nazara alınarak, takibin iptaline karar verilmesi gerekirken, somut olayda uygulama yeri bulunmayan, 3533 Sayılı Tahkim Yasasına göre değerlendirme yapılarak, yazılı gerekçeyle şikayetin reddine karar verilmesi isabetsizdir.
@@ -210,6 +246,8 @@ Bu durumda mahkemece, yabancı hakem kararının tenfizine ilişkin kararın kes
 SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 13. HD 2012/9838 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/755117000)
 
 Davacı, davalı belediyede görev yapan personel ve personel yakınlarına tedavi hizmeti sunulduğunu, hizmet bedeli olarak ödenmeyen faturaların davalıya gönderildiğini, sözkonusu borcun ödenmediğini, ödenmeyen 23.769,61 TL'nin zararının oluştuğu tarihten itibaren yasal faizi ile davalıdan tahsiline karar verilmesini istemiştir.
 
@@ -225,6 +263,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle tmeyiz olunan hükmün BOZULMASINA
 
 ## Yargıtay 8. HD 2012/5014 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/618054900)
+
 Davacı Hazine vekili, Devletin hüküm ve tasarrufu altında bulunan 79961 m2'lik kısma davalılar tarafından, elektrik direkleri dikmek, tarımsal sulama havuzu yapmak, yer altı yer üstü boruları döşemek, içme suyu kulesi dikmek, yol geçirmek suretiyle müdahalede bulunulduğu ileri sürülerek elatmanın önlenmesi ve muhdesatların yıkımı isteğinde bulunmuştur.
 
 Mahkemece, davalılardan İl Özel İdaresi bakımından davanın hakem sıfatı ile görülmesi gerektiği belirtilerek davanın tefriki ile ayrı bir esasa kaydedilmesine karar verilmiş ve tefrik edilen eldeki dava bakımından tarafların kamu kurumu olması nedeniyle davaya hakem sıfatı ile bakılmak üzere mahkemenin görevsizliğine, karar kesinleştiğinde ve istek halinde dosyanın hakem sıfatı ile bakılmak üzere kıdemli Tarsus 1. Asliye Hukuk Mahkemesine gönderilmesine hükmetmiş, karar davacı Hazine vekili tarafından temyiz edilmiştir.
@@ -237,11 +277,15 @@ Davacı Hazine vekilinin temyiz itirazlarının kabulü ile hükmün 6100 sayıl
 
 ## Yargıtay 6. HD 2011/14227 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1059935500)
+
 Olayımızda uyuşmazlık ... ile Belediye arasındadır. Davacı ... ile davalı ... arasındaki bu uyuşmazlığa 3533 sayılı yasaya göre, Hakem sıfatıyla bakılması gerekir. Aynı yasaya göre Hakem tarafından verilen kararların temyizi kabil olmayıp ancak 30 günlük süre içinde karar veren hakeme itiraz olunabilir ve itiraz üzerine verilen karar kesindir. Mahkemece davaya bu yasa dairesinde Hakem sıfatıyla bakılması gerekirken Asliye Hukuk Mahkemesi sıfatıyla bakılıp hüküm verilmesi usul ve yasaya aykırı olduğundan hükmün bozulması gerekmiştir.
 
 SONUÇ:Yukarıda açıklanan nedenle hükmün BOZULMASINA
 
 ## Yargıtay 20. HD 2011/12335 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/821796200)
 
 Hükmüne uyulan Yargıtay 20. Hukuk Dairesinin27/09/2005 gün ve 2005/6591-11154 sayılı bozma kararında özetle, “Dava, hakem sıfatı ile görülüp sonuçlandırılmıştır. 3533 sayılı Mecburi Tahkim Yasasının 4. maddesinde katma bütçe ile idare edilen daireler, belediyeler, özel bütçe ile idare olunan ve sermayesinin tamamı devlet, belediye veya özel idarelere ait olan daire ve müesseselerden biriyle genel bütçeye dahil dairelerden biri arasında çıkan uyuşmazlıkların o yerdeki yüksek dereceli hukuk mahkemesi başkanı veya hakimi tarafından çözümleneceği hükme bağlanmıştır. Somut olayda, davacı ... Yönetimi ile davalı Hazine, anılan kanun kapsamındaki kurumlardan ise de, dava dilekçesinde ileri sürülen iddia gözönünde bulundurulduğunda, taraflar arasında mecburi tahkim yoluyla çözümlenmesi gereken bir uyuşmazlık bulunmamaktadır. Şöyle ki; 19.07.2003 tarihinde yürürlüğe giren ve bu davada uygulanması gereken 4916 sayılı Yasanın 24. maddesi ile değiştirilen 3533 sayılı Yasanın 4. maddesi gereğince “...taşınmazların aynına yönelik olan...” uyuşmazlıkların hakemde görülemeyeceği hükümleri getirilmiş olduğu anlaşılmakla, bu davanın hakemde görülme olanağı bulunmamaktadır.
 Kaldı ki; hakem mahkemesinin verdiği kararlar kesin ise de, hakemin görevi dışında yetki aşımı suretiyle verdiği kararlar temyiz edilebilir. Ayrıca; Hukuk Genel Kurulunun 17.05.1985 gün, 8/905-461 ve 13.10.1999 gün, 20/681-834 sayılı kararları ile dairenin 12.05.1997 gün, 4414/5125 sayılı kararlarında kabul edildiği ve 5519 Sayılı Yasa hükümlerinden anlaşıldığı gibi, tapu kaydının iptali ve tescile karar verme yetkisinin genel mahkemelere ait olduğu ve görev konusunun kamu düzenine ait öncelikle incelenmesi gereken konu olduğu düşünülmeden görevsizlik kararı verilmesi yerine, işin esasına girilerek davanın kabulü yönünde hüküm kurulması doğru olmadığı” gereğine değinilmiştir.
@@ -251,6 +295,8 @@ Kaldı ki; hakem mahkemesinin verdiği kararlar kesin ise de, hakemin görevi d�
 SONUÇ: Yukarıda açıklanan nedenlerle; davacı ... Yönetimi temyiz itirazlarının kabulü ile hükmün BOZULMASINA
 
 ## Yargıtay 4. HD 2011/10465 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1003361200)
 
 Dava, davalı TCDD'ye ait tren hattından çıkan yangının, ormana sirayet etmesi nedeni ile oluşan davacı ... zararının tazmini istemine ilişkindir. Hakem sıfatı ile bakan mahkemece, davalı TCDD'nin 3533 sayılı kanun kapsamında kamu kuruluşu olmadığı gerekçesi ile görevsizlik kararı verilmiş; hüküm davacı tarafından temyiz edilmiştir.
 
@@ -264,6 +310,8 @@ SONUÇ: Temyiz edilen kararın yukarıda açılanan nedenlerle davacı yararına
 
 ## Yargıtay 1. HD 2011/7629 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/78898500)
+
 Davacı, 80 ayrı taşınmazın, 775 sayılı Yasaya göre konut alanı olarak kullanılmak üzere davalı belediyeye devredildiğini, amacına uygun kullanılmadığını 775 sayılı Yasanın 3/3 ve 11.maddesine göre geri alım koşullarının oluştuğunu, bir kısım taşınmazların kıyıda kaldığını, eski eser şerhi bulunduğu, hakemde açtıkları, davanın genel mahkemede görülmesi gerektiği gerekçesiyle reddedildiğini ileri sürerek, tapuların iptali ile Hazine adına tescili isteminde bulunmuştur. Davalı, davanın reddini savunmuştur.
 
 Davaya hakem sıfatıyla bakılması gerektiği gerekçesiyle verilen görevsizlik kararı, Dairece;"... 29.6.1938 tarihli 3533 sayılı Yasanın 1.maddesi gereğince Umumi, Mülhak ve Hususi Bütçelerle idare edilen Daireler ve Belediyelerle sermayesinin tamamı Devlete veya Belediye veya Hususi idarelere Daire ve Müesseseler arasındaki ihtilafların tahkim yolu (hakem marifetiyle) ile çözümlenmesi gerekeceği muhakkaktır. Davadaki tarafların ise, anılan Yasanın 1.maddesinde belirtilen kuruluşlardan olduğu ve dava sebebinin taşınmazın aynına yönelik bulunduğu da sabittir. Ne varki, 3.7.2003 tarihinde kabul edilip 19.7.2003 tarihinde yürürlüğe giren 4916 sayılı Yasanın 24.maddesi ile 3533 sayılı Yasanın 4.maddesi hükmü değiştirilmiş, taşınmazın aynı ile ilgili ihtilaflar bu maddenin kapsamı dışına çıkılarak çekişmelerin genel mahkemelerde çözüme kavuşturulacağı hükme bağlanmıştır. Görev kuralı; kamu düneziyle ilgili olup, mahkemece davanın her aşamasında kendiliğinden (re'sen) gözetilmesi gerekli bir usul kuralıdır.
@@ -274,6 +322,8 @@ Hal böyle olunca, ihtilafın taşınmazın aynına yönelik olduğu gözetilere
 Davacının, bu yöne değinen temyiz itirazları yerindedir. Kabulü ile hükmün açıklanan nedenlerden ötürü HUMK.'nun 428.maddesi gereğince BOZULMASINA
 
 ## Yargıtay 14. HD 2011/7198 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/762116200)
 
 Davalı, davanın 3533 sayılı Yasa uyarınca hakemde görülmesi gerektiğini, esas bakımından da Maden Kanununun 14. maddesi gereğince kendilerinden istemde bulunulamayacağını, davanın reddini savunmuştur.
 
@@ -291,6 +341,8 @@ SONUÇ: Yukarıda açıklanan nedenle temyiz olunan kararın BOZULMASINA
 
 ## Yargıtay 4. HD 2011/6626 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1005705000)
+
 Dava, davalının payına düşen atık su bedelinin ödetilmesi istemine ilişkindir. Yerel mahkemece, "...3533 Sayılı Kanun Hükümleri gereği taraflar arasındaki davanın hakem sıfatı ile görülmesi gerektiği ve en kıdemli Asliye Hukuk Mahkemesi hakimi tarafından davaya bakılması gerektiği..." gerekçesiyle, mahkemenin görevsizliği nedeniyle dava dilekçesi reddedilmiş; karar davalı tarafından temyiz olunmuştur.
 
 3533 Sayılı Yasa'nın 1. maddesi gereğince; genel, katma ve özel bütçelerle yönetilen daireler ve belediyelerle sermayesinin tamamı devlete veya belediyelere yahut özel idareye ait olan daire ve müesseseler arasında çıkan uyuşmazlıklardan adalet mahkemelerinin görevi içinde bulunanlar, anılan Yasa'da yazılı tahkim usulüne göre çözümlenir.
@@ -300,5 +352,7 @@ Dava, davalının payına düşen atık su bedelinin ödetilmesi istemine ilişk
 SONUÇ: Temyiz olunan kararın yukarıda gösterilen nedenlerle BOZULMASINA ve peşin alınan harcın istek halinde geri verilmesine 08/06/2011 gününde oybirliğiyle karar verildi.
 
 ## Yargıtay 17. HD 2011/3513 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/791708100)
 
 Bir uyuşmazlığın 3533 Sayılı “Umumi Mülhak ve Hususi Bütçelerle İdari Edilen Daireler ve Belediyelerle Sermayesinin Tamamı Devlete veya belediye ve Hususi İdarelere Ait Daire ve Müesseseler Arasındaki ihtilafların Tahkim yolu ile "Halli Hakkında Kanun” çerçevesinde çözülebilmesi için uyuşmazlığın aynı yasanın 1. maddesinde belirtilen, Umumi Mülhak ve Hususi Bütçelerle İdare Edilen Daireler ve Belediyelerle, Sermayesinin tamamı Devlete veya Belediye veya hususi İdarelere ait olan daire ve müesseseler arasında çıkmalı adli yargının görev alını içinde olmalıdır. Keza uyuşmazlığın iki tarafınında bu yasada öngörülen müesseselerden olması gereklidir. Ancak, davalı Vakıf Ünüversitesi olup yönetsel ve mali özerkliğe sahip bir yükseköğretim kurumudur. Mali özerklikten kasıt Devlet bütçesine bağlı olmaksızın yatırımlarını ve cari işlemlerini kendi olanakları ile yapabilmesidir.Öyle olunca hakkında hususi hukuk hükümleri uygulanır. Bu durumda uyuşmazlığın 3533 sayılı yasa kapsamında çözülmesine olanak yoktur.Davaya bakmak genel mahkemenin görevi içinde kaldığından, uyuşmazlığın Adana 2.Asliye Hukuk Mahkemesinde görülüp, sonuçlandırılması gerekmektedir.

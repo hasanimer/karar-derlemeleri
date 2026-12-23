@@ -43,6 +43,8 @@ Davacının istinaf başvurusunun 6100 Sayılı HMK'nun 353/1-b-1 maddesi gereğ
 
 ## İstanbul BAM 16. HD 2025/1255 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1180638800)
+
 Davacı vekilinin dava dilekçesi özetle; Müvekkili şirketin 2013 yılında Amerika Birleşik Devletlerinde mukim dünyaca tanınmış bir iş geliştirme platformunun Türkiye temsilcisi olarak faaliyette bulunmak amacıyla kurulduğunu, Müvekkil firmanın iş sisteminde, …
 
 …
@@ -64,6 +66,8 @@ Davacı vekilinin istinaf talebinin KABULÜNE, 2-İstanbul 15.Asliye Ticaret Mah
 
 ## İstanbul BAM 44. HD 2025/1080 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1165877800)
+
 CEVAP DİLEKÇESİ:Davalılar vekili cevap dilekçesinde özetle;müvekkili markanın yatırımcısı olduğu halde şirketi diğer yatırımcılarla birlikte itibarsızlaştırma çalışmasıyla devam ettiğini,sözleşmenin müvekkili tarafından fesh edildiği iddiasının gerçek dışı olduğunu, müvekkili şirketin her fırsatta içerideki üyelerin şikayetlerini, mevcuttaki Franchiselar ile yaşadıkları olumsuz süreçleri, desteklenmediklerini, muhattap bulamadıklarını, ... müvekkile başta ödememle ilgili ilettiklerinden hepsini açıklıkla anlattığını, müvekkili şirket ... markasına gücüne güven duyduğu için ... ticaretine imza attığını,markanın müvekkiline ve diğer franchislara hiç bir şekilde maddi & manevi desteği olmadığını, müvekkilin Reklam -pazarlama kampanyasına, şirkete tahsis edilen herhangi bir ... ofisi mevcut oluşmaması, herhangi yeni üye görüşme toplantılarına dahil olunmadığı, sadece şirkete döküman ileterek haftada 1 online görüşmeyle 1 saatlik o döküman üzerinden süreç yönetmeye çalışıldığını,yeni üyeliklerdeki ödeme krizlerini çözümlenmesini kadar tüm süreçlerde şirket yalnız bırakıldığını, davacı yanca, müvekkiline ...
 ( ...) isimli kuruluşun Türkiye'de 40+ grubu olduğunu, 1500+ üyesi olduğu, bu zamana dek 4.18 Milyar TL Türkiye ekonomisine katkıda bulundaklarını, sunacağı enstrümanlar ile franchise sahiplerini %100 desteklediklerini, verecekleri eğitimler ile yönetimi kolaylaştıracaklarını dile getirerek yanıltıcı bilgiler verilip iradesi sakatlandığını, hali hazırda bugün dahi Türkiye çapında sadece 526 üye sayısı ve 19 grubu bulunan davacının, mevcut sahip olduğu gruplardan 14 veya 15 üye sayısına sahip olan 6 grubu bulunduğunu, maddelere ve yükümlülüklere uyulmaması halinde ödeneceği kararlaştırıldığını, madde içeriğinde kanunda belirtilen zaman ve yer kavramları bulunmadığını, bu suretle sözlşemede yer alan ceza türü, öğretide ifa yerine seçimlik ceza koşulu olarak adlandırıldığını,bu durumda, sözleşmenin hiç ya da gereği gibi ifa edilmediğini düşünen taraf, sözleşmenin ifasını ya da bu cezanın tahsilini isteyebileceğini, bir başka deyişle sözleşmenin ifasını isteyen taraf cezayı,ceza isteyen ise ifayı isteyeceğini,somut olayda, öncelikle akdin ifasını isteyen davacı tarafın, seçimlik cezayı istemesi mümkün olmadığını,haksız ve kötü niyetli davanın reddine karar verilmesini talep etmiştir.
 
@@ -79,6 +83,8 @@ başlıklı 413. maddesi; ''(1) Tahkim sözleşmesinin konusunu oluşturan bir u
 HÜKÜM:Gerekçesi yukarıda açıklandığı üzere;1-Davacı vekilinin istinaf isteminin KABULÜ ile; 2-İstanbul 3. Asliye Ticaret Mahkemesi'nin 30/05/2025 tarih, 2025/99 E. 2025/457 K. sayılı kararının 6100 sayılı HMK'nın 353/1-a-4,6. maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 13. HD 2025/861 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1151513000)
 
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ:İlk Derece Mahkemesi'nin 22/06/2022 tarih 2022/74 Esas- 2022/400 Karar sayılı kararında;"Dava; Londra Denizcilik Hakemleri Birliği tarafından verilen 24 Eylül 2021 tarihli hakem kararının tenfizi istemine ilişkindir. Davacı tarafın iddiaları ile dosyaya sunulan delillerden, 30 Eylül 2020 Tarihli ... sözleşmesi ile davacının, ...'den İskenderun'a Gübre yükü taşınması için Davalı'ya ... isimli gemiyi kiraladığı, taraflar arasında bağıtlanan ...
 
@@ -102,6 +108,8 @@ Daha önce davacı tarafından tahkim komisyonuna 11.11.2016 tarihinde başvurul
 
 ## İstanbul BAM 8. HD 2025/641 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1139413200)
+
 İlk derece mahkemesince yapılan yargılama sonucunda;
 "somut olayda kaza tarihi itibariyle 2 yıllık zamanaşımı süresinin uygulanması gerektiği, davaya konu trafik kazasının gerçekleştiği tarihin 19/12/2021 olduğu, kaza tespit tutanağı ile davacının zararı ve tazminat yükümlüsünü öğrendiği, arabuluculuk başvuru tarihinin 20/05/2024 olduğu, dava tarihinin 08/07/2024 olduğu, arabuluculuk başvuru tarihinden önce zamanaşımı süresinin dolduğu, dosya kapsamında zamanaşımını kesen veya durduran bir sebebin bulunmadığı..." gerekçesiyle davanın zaman aşımı sebebiyle reddine karar verilmiş, karara karşı davacı vekili tarafından; mahkemece, Sigorta Tahkim Komisyonu nezdinde sigorta şirketine karşı açılan davanın zamanaşımı süresini kestiğinin göz ardı edildiği, KTK'nın 109/3.maddesi hükmüne göre zamanaşımının kesilmesi hususunun gözetilmediği, 19/12/2021 günlü kaza sebebiyle oluşan zarara ilişkin 11/01/2023 tarihinde Sigorta Tahkim Komisyonu'na başvurulduğu, bu başvurunun 06/08/2023 tarihinde sonuçlandığı, akabinde sigorta şirketi tarafından karşılanmayan miktarlar yönünden görülmekte olan davanın açıldığı, bu nedenle ilk derece mahkemesince verilen kararın hatalı olduğu, kararın kaldırılarak davanın kabulüne karar verilmesi gerektiği ileri
 sürülerek, istinaf yasa yoluna başvurulmuştur. Dava, trafik kazasından kaynaklanan araç hasarına bağlı değer kaybı bedeli ile aracın kullanılamamasından kaynaklanan zararların (kazanç kaybı) tahsili istemine ilişkindir. Görülmekte olan davada davalı taraf, talep olunan alacakların zamanaşımına uğradığını, davacı taraf ise zamanaşımı süresi içerisinde sigortacıya karşı Sigorta Tahkim Komisyonu nezdinde dava açıldığını ve açılan dava ile zamanaşımı süresinin KTK'nın 109/3.maddesi kapsamında diğer sorumlular yönünden de kesildiğini, müteakip yeniden işlemeye başlayan 2 yıllık zamanaşımı süresi içerisinde dava açıldığını savunmuş, ilk derece mahkemesince KTK'nın 109.maddesi kapsamında kaza tarihi ile dava tarihi arasında 2 yıllık zamanaşımı süresinin geçtiğinden bahisle davanın reddine karar verilmiştir. Davanın; zamanaşımı süresi içerisinde açılıp açılmadığı hususunda yanlar arasında uyuşmazlık bulunmaktadır.
@@ -114,6 +122,8 @@ Zamanaşımının kesilmesi için, zamanaşımının işlemekte olması gerekir.
 GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca,1/Davacı vekilinin istinaf başvurusunun yukarıda açıklanan nedenlerle kabulü ile bilgileri karar başlığında yazılı bulunan ilk derece mahkemesinin kararının HMK'nın 353/1-a/4.maddesi hükmü uyarınca kaldırılmasına …
 
 ## İstanbul BAM 12. HD 2025/528 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1143756800)
 
 DAVA: Davacı vekili ; taşıtanın Antalya'da mukim ... Dış Tic AŞ tarafındanr Kudüs'te mukim alıcıya gönderilen taze domates yükü için müvekkilinin konteyner tedariki üstlendiği, yükün hasarlandığı iddiası ile İzmir 5. ATM'nin 2019/31 Esas sayılı dosyası ile ... firmasına ve müvekkiline karşı dava açıldığını, müvekkilinin gemi ile ilgisinin bulunmadığını, davaya pasif husumet itirazlarını sunduklarını,TTK nın1188/3. maddesi uyarınca rücu davası açmak zaruretinde olduklarını, müvekkiline karşı ikame edilen davanın henüz çok erken bir safhada olduğunu, hak düşürücü süre ve ek sürenin bitmesine kadar ilgili davanın sonuçlanmayacağını, bu nedenle belirsiz alacak davası olarak ikame edilen işbu davada İzmir 5. ATM'deki dava dosyasının bekletici mesele yapılmasını ve dosyanın sonucuna bağlı olarak dava değerini artırmaları gerekebileceğini ileri sürerek, fazlaya dair hakları saklı kalmak kaydı ile davanın kabulüne karar verilmesini talep etmiştir.
 
@@ -147,6 +157,8 @@ Davalı vekillerinin istinaf başvurusunun açıklanan sebeplerle KABULÜ ile Ye
 
 ## Ankara BAM 31. HD 2025/206 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1126672000)
+
 Davalı vekili tarafından verilen cevap dilekçesinde özetle; Müvekkili kurum aleyhine açılmış olan hukuka aykırı davanın reddi gerektiğini, davanın zamanaşımı süresinden sonra açılmış olması nedeniyle zamanaşımı nedeniyle reddi gerektiğini, davacının sözleşme gereği yapımını üstlendiği işin yapımını; sözleşmeye, eklerine, projesine, iş programına ve işin devamında ...
 
 …
@@ -158,6 +170,8 @@ Tahkim sözleşmesi ya da asıl sözleşme içerisinde yer alsa dahi tahkim şar
 Ankara 4. Asliye Ticaret Mahkemesi'nin 28/09/2022 tarihli ve 2016/254 Esas 2022/713 Karar sayılı kararının, 6100 sayılı HMK’nun 353/1-a-6 maddesi gereğince KALDIRILMASINA …
 
 ## Diyarbakır BAM 4. HD 2024/1855 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1080955400)
 
 Davalı vekili cevap dilekçesinde;Davacı tarafın aracının hasar bedeli için 32.328,29 TL ödendiğini ve aracın tamamen onarıldığını, bu nedenle davanın reddi gerektiğini,kusur durumuna itiraz ettiklerini,trafik sigortası genel şartları ekinde yer alan kriterlere göre hesaplama yapılması gerektiğini, hasar ve değer kaybı hesaplaması yapılırken davacı tarafa ait aracın km'si, tramer kaydı, daha önceki kazalar ve yaşının göz önüne alınmasını, kaza tarihinden itibaren faiz talebinin ve ticari faiz talebinin reddine karar verilmesini talep etmiştir.
 
@@ -182,6 +196,8 @@ Davacı taraf, eldeki davanın açılmasından evvel ... tarihinde davalı sigor
 1-) Davacı vekilinin inceleme konusu ilk derece mahkemesi kararına yönelik istinaf başvurusunun HMK'nın 353/1-b.1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 14. HD 2024/1568 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1088469200)
 
 …
 

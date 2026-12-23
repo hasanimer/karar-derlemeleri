@@ -23,10 +23,14 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 6. HD 2010/13111 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1065774700)
+
 Dinar İcra Müdürlüğü'nün 2009/1942 sayılı takip dosyasının incelenmesinde; tahliye istekli olarak başlatılan takibi üzerine, icra müdürlüğünce davalıya örnek 14 (ö6) nolu tahliye emri gönderildiği 23.10.2009 tarihinde davalıya tebliğ edildiği, davalının da 26.10.2009 tarihinde süresinde icra takibine itiraz ettiği görülmüştür. Davacı da tahliye taahhüdüne dayalı olarak itirazın kaldırılması ve tahliyeye karar verilmesini istemiştir. Bu durumda takibin ve davacının tahliye taahhüdüne dayandığının kabulü gerekir. Mahkemece az yukarıda açıklanan maddi ve hukuki vakıaların gözetilmek suretiyle hasıl olacak sonuca göre karar verilmesi gerekirken, yanılgılı değerlendirme sonucunda temerrüt nedenine göre karar verilmesi hatalı olmuştur.
 Bu durumda davacı dava dilekçesinde bu takip dosyasına dayanarak itirazın kaldırılmasını ve tahliyeyi istediğine göre, mahkemenin karar gerekçesinde davacının bu talebini açıkladığı halde, bu yönde gerekli incelemenin yapılarak neticesine göre talep doğrultusunda bir karar verilmesi gerekirken, yazılı gerekçe ile Borçlar Kanununun 269.maddesi gereğince kira borcunun 30 gün içerisinde itirazın kaldırılmasına ve kiralananın tahliyesine karar verilmesi hatalı olmuştur. Karar bu nedenle bozulmalıdır.
 
 ## Yargıtay 12. HD 2009/14737 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/67920200)
 
 … İİK.nun 272.maddesinde; "Mukavelename ile kiralanan bir taşınmazın müddeti bittikten sonra bir ay içinde mukavelenin icra dairesine ibrazı ile tahliyesi istenebilir Bunun üzerine icra müdürü bir tahliye emri tebliği suretiyle taşınmazın on beş gün içinde tahliye ve teslimini emreder. Tahliye emrinde; ...mukavele tarihi ve kiranın yenilendiğine veya uzatıldığına dair bir itirazı varsa yedi gün içinde daireye müracaatla beyan etmez ve itirazda bulunmaz veya kendiliğinden tahliye etmezse zorla çıkarılacağı yazılır"
 
@@ -40,13 +44,19 @@ Somut olayda ise borçluya menkul teslimi veya gayrimenkul tahliye veya teslimin
 
 ## Yargıtay 6. HD 2009/4394 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16863500)
+
 Takibe dayanak yapılan ve karara esas alınan 25.6.2004 başlangıç tarihli 1 yıl süreli kira sözleşmesi konusunda taraflar arasında bir uyuşmazlık bulunmamaktadır. Davacı 23.7.2007 düzenleme tarihli taahhütnameye dayanarak 8.8.2008 tarihinde başlattığı icra takibi ile kiralananın tahliyesini istemiş tahliye emri davalıya 19.8.2008 tarihinde tebliğ edilmiştir. Davalı tahliye emrinin tebliği üzerine süresinde verdiği itiraz dilekçesinde tahliye taahhüdünün ilk kira sözleşmesi ile birlikte baskı altında verildiğini ve sözleşmenin bir yıl süreyle uzadığını ileri sürmüş, taahhütname altındaki imzaya ve tarihe açıkca karşı koymamıştır. Davalı B.K.'nun 31.maddesi gereğince tahliye taahhüdünün iptali konusunda bir yıl içinde bir dava açmadığına göre taahhütnamesinin geçersizliğinin ileri sürülmesi mümkün değildir. Öte yandan tahliye taahhütnamesinin mutlaka noterden yapılması da gerekmez.
 
 ## Yargıtay 12. HD 2007/11586 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/72390000)
+
 İtiraz niteliğinde olmayan dilekçe esas alınarak icra müdürlüğünce İİK'nun 274/2. maddesine göre takibin durdurulması mümkün bulunmamaktadır. O halde şikayetin kabulüne ve icra müdürlüğünün 16.1.2007 tarihli kararının kaldırılmasına karar verilmesi gerekirken yazılı şekilde hüküm tesisi isabetsizdir.
 
 ## Yargıtay 12. HD 2006/23284 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/67924100)
 
 Alacaklının 1.6.2001 başlangıç tarihli kira kontratına dayanak örn:14 tahliye emri tebliği suretiyle başlattığı takipte borçlu tarafça 7.6.2006 tarihinde tebliğ olunan tahliye emri tebligat işleminin usulsüz yapıldığından bahisle icra mahkemesine 11.7.2006 tarihinde başvurduğu görülmüştür. Mahkemece taleple bağlı kalınarak şikayet konusunun esası incelenerek oluşacak sonuca göre bir karar vermek gerekirken yazılı gerekçelerle re’sen takibin iptaline karar verilmesi doğru görülmemiştir. Zira usulsüz tebliğe muttali olan borçlunun muttali olduğunu beyan ettiği tarih itibari ile icra dairesine tahliye taahhüdü vermediğine ilişkin bir itirazı da yoktur. Mahkemece re’sen takibin iptali de bu nedenle de yerinde değildir.
 

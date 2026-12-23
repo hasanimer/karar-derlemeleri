@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 6. HD 2022/4699 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/839164900)
+
 İlk derece mahkemesince tedbir kararı verilmesinin ardından, taraflar arasındaki sözleşme ile belirlendiği şekilde Milletlerarası Ticaret Odası (ICC) Uluslararası Tahkim Mahkemesinde (International Court Of Arbitration) dava açılmıştır. İhtiyati tedbir talebine itiraz edilmesi üzerine, mahkemece itirazın asıl uyuşmazlığa bakan yabancı hakem heyeti tarafından değerlendirilmesi gerektiğine karar verilmiştir.
 
 …
@@ -43,6 +45,8 @@ MTK’nın 6. maddesinde yer alan, “taraflardan birinin, tahkim yargılamasın
 
 ## Yargıtay 15. HD 2019/3335 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/527191300)
+
 Davacı iş sahibi vekili dava dilekçesinde özetle; taraflar arasında 01.11.2012 tarihinde “... Eğitim ve Sağlık Kampüsü Lösemili Çocuklar Kenti Projesinin Gerçekleştirilmesi Sözleşmesi” düzenlendiğini, sözleşmenin 9. maddesine göre davalının sözleşme konusu işi 18 ayda tamamlaması gerekirken, işin belirtilen sürede bitirilemediğini, bunun üzerine taraflar arasında işin süresinde bitirilememesi nedeniyle ortaya çıkan uyuşmazlığın hakem heyetince çözümlendiğini, hakem heyeti kararının müvekkili vakıf aleyhine olan kısımlarının somut gerçekliğe ve hukuka aykırı olduğunu, hakem heyetinin bu hususlara ilişkin değerlendirme yaparken müvekkili vakfın hukuki dinlenilme hakkını ihlâl ettiği gibi, taraflara eşit davranma ilkesine de aykırı davrandığını, bu kararın iptâline yönelik usule ilişkin iptâl sebeplerinin; a)Hakem heyetinin, yetkisini aşarak ...
 
 …
@@ -58,9 +62,13 @@ Dr. ...’in muhalefeti ile oy çokluğuyla karar verilmiştir...” kararı ver
 
 ## Yargıtay 15. HD 2019/2725 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/519726000)
+
 Çekişmeli ve çekişmesiz yargı işlerinde, bu yargılamalarla bağlantılı geçici hukuki korumalarda, icra takiplerinde, tahkim yargılamasında ve hatta alternatif uyuşmazlık çözüm yollarında, her bir yargılama ve çözüm yolunda uyuşmazlığın niteliğiyle bağlantılı şekilde tarafların eşitliği ilkesi ve hukuki dinlenilme hakkına uygun davranılmalıdır (Yargıtay 20. HD.'nin 07.02.2012 gün, 2011/15852 Esas, 2012/1321 Karar sayılı ilamı). Bu ilkeler sonucu tahkim yargılamasında hakemlerce taraflara eşit davranılması ve hukuki dinlenilme hakkının hakem yargılaması sürecinde devam etmesi gerekir. Bu husus kamu düzeni ile ilgili olmadığından hakemlerce taraflara eşit davranılmadığı ve hukuki dinlenilme hakkına uyulmadığı hakem kararının iptâlini talep eden tarafça ileri sürülüp ispatlanmadıkça iptâl davasına bakan mahkemece kendiliğinden gözetilip hakem kararının iptâl edilmesi mümkün değildir.
 
 ## Yargıtay 11. HD 2013/8031 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/508967300)
 
 İhtiyati tedbir talep eden vekili, müvekkilinin İran merkezli bir denizcilik şirketi, davalının ise müvekkilinin yetkili acentesi olduğunu, davalının müvekkil adına tahsil ettiği navlun bedellerini güveni kötüye kullanarak iade etmediğini, davalı şirket yetkilileri hakkında güveni kötüye kullanma suçundan cezalandırılması talebi ile açılan kamu davasının derdest bulunduğunu, soruşturma esnasında alınan bilirkişi raporunda davalının navlun bedellerini ödemekten imtina ettiğinin belirtildiğini ileri sürerek davalının Garanti Bankası ... Şubesindeki USD ve Euro hesapları ile tüm banka hesaplarına tedbir konulmasını talep etmiştir.
 
@@ -73,6 +81,8 @@ HMK'nun 414/4 maddesi uyarınca tahkimde dava açılmadan önce mahkemece ihtiya
 SONUÇ:Yukarıda açıklanan nedenlerle ihtiyati tedbir talep eden vekilinin tüm temyiz itirazlarının reddiyle sonucu itibariyle doğru bulunan kararın HUMK'nun 438/son maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 15. HD 2013/1427 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/256170100) ⚠ Bedesten künyesindeki karar tarihi (01.03.2013) metindeki hüküm tarihiyle (28.02.2013) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı vekilinin temyiz itirazları incelendiğinde; yukarıda açıklandığı gibi, Hakem Kurulu'nca verilen kararın 1086 Sayılı HUMK'nın 536. maddesi hükmü gereğince, mahkemece onaylanması gerekirken, istemin reddine karar verilmesinin doğru olmadığı ileri sürülerek, yukarıda sayısı açıklanan mahkeme kararı temyiz edilmiştir.
 
@@ -90,9 +100,13 @@ SONUÇ:Yukarıda 1. bentte belirtilen nedenlerle Erzurum 3. Asliye Hukuk Mahkeme
 
 ## Yargıtay 15. HD 2012/5337 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/525147800)
+
 Dosyadaki bilgilere, toplanan delillere sözleşme ve yasa hükümlerine, hakemlerce yapılan yargılama sonucunda verilen kararda bir isabetsizlik bulunmamasına ve özellikle bu davada hüküm altına alınan faiz alacağının ... 7. Asliye Ticaret Mahkemesi'nin 2006/542 E. sayılı davasında talep edilen haksız ihtiyati tedbir ile ilgili zararın miktarı hesaplanırken dikkate alınacağının tabiî bulunmasına göre tarafların yerinde görülmeyen temyiz itirazlarının reddiyle usul, yasa ve sözleşmeye uygun bulunan hakem kararının …
 
 ## Yargıtay 11. HD 2011/2072 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1016353400)
 
 Davacı vekili, müvekkili ile dava dışı Bayındır İnşaat A.Ş. arasında Pakistan Otoyolu Projesinin İslamabad-Peshawar bölümünün yapımı için bir otoyol yapım sözleşmesi imzalandığını, bu çerçevede müvekkilince anılan şirkete (2.523.009.751,70) ...
 
@@ -195,6 +209,8 @@ Davacı vekili ihtiyati tedbir talepli dava dilekçesinde özetle; ... İl Hal H
 Hal Hakem Heyeti tarafından verilen kararın iptali istemiyle açılan davada, 5957 sayılı yasanın 10/5 maddesine göre, parasal sınırın altında kalan uyuşmazlıklarda mahkemenin vereceği kararlar kesin olup, Kanun tarafından, ara karar veya gerekçeli karar yönünden bir ayrıma gidilmediğinden, mahkemece ihtiyati tedbir talebinin reddine ilişkin karar kesin nitelikte olduğundan davacı vekilinin istinaf talebinin usulden reddine karar verilmesi gerekir.( Bknz. Yargıtay 19. Hukuk Dairesinin 25.06.2015 tarih ve 2014/20047 esas, 2015/9436 karar, Yargıtay 11. Hukuk Dairesinin 20/02/2017 tarih ve 2015/13037 esas, 2017/930 karar sayılı emsal ilamları,)
 
 ## İstanbul BAM 13. HD 2026/859 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1206893700)
 
 Mahkeme gerekçesinde belirtildiği üzere; tahkim yargılamasının ve tanıma davası nın konusunu taraflar arasındaki hisse intifa sözleşmelerinin oluşturduğu ve günlük işleri aşan faaliyetlerinin tedbiren durdurulması talep edilen şirketler eldeki davanın tarafı olmadığı gibi, bu şirketlerin faaliyetlerinin tanıma davasının konusunu oluşturmadığı, yine davalının malvarlığının da uyuşmazlığın konusunu teşkil etmediği, HMK'nun 389 maddesi uyarınca ihtiyati tedbirin ancak doğrudan uyuşmazlığın konusu hakkında verilebileceği, uyuşmazlığın konusunun ise hakem kararının tanınması koşullarının mevcut olup olmadığından ibaret bulunduğu, yapılan bu saptamalar karşısında davacının tedbir istemlerinin reddine karar verilmesinde usul ve yasaya aykırı bir yön bulunmadığı anlaşılmış olup, kamu düzenine aykırılık da saptanmadığından davacının istinaf başvurusunun 6100 Sayılı HMK'nun 353/1-b1 maddesi uyarınca esastan reddine karar vermek gerekmiştir.
 

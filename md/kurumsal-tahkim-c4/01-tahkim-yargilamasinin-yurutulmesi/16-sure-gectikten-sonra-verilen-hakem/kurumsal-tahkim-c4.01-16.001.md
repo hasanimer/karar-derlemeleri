@@ -79,6 +79,8 @@ Davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının HMK'nı
 
 ## Yargıtay 11. HD 2024/7826 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1108573900)
+
 Davacı vekili dava dilekçesinde; taraflar arasındaki uyuşmazlığın hakem heyeti kararıyla neticelendirildiğini ancak hakem heyetinin görev sınırlarını aştığını, uyuşmazlığın arabuluculuk nezdinde çözümü noktasında tahkim yargılamasını beklettiğini, arabuluculuk nezdinde anlaşmanın sağlanamaması ihtimalinde ise yeniden (aynı ya da başka hakem heyeti) hakem heyeti teşekkül ettirilerek ve usulü anlamda yeni bir dava açılmak sureti ile sonuca varılması biçiminde olması gerektiğini, tahkim heyetinin derdest davayı görmeye muktedir olup olmamasına ilişkin problemin kamu düzenine ilişkin olduğunu, taraflar arasındaki sözleşmenin 13.1 ve 13.2 maddeleri birlikte incelendiğinde İstanbul Tahkim Kurulunun yetkili olarak tespit edildiğini, davanın "İstanbul Tahkim Merkezi"nde değil, "İstanbul Tahkim Kurulu"nda görülmesi gerektiğini, hakem heyetinin davacının sözleşme ihlallerini dikkate almadığını, sözleşme ekindeki takvime göre 4. ve son teslimat 2016 Ocak ayı başında tamamlanması gerektiğini, teslimatlarda büyük gecikmeler yaşandığını, gecikmenin varlığını ve gecikmenin davacının kusurundan kaynaklandığını ortaya koyduğunu, davacının hiçbir alacak talebi kabul edilmemekle birlikte yapılan
 açıklamaların dışında, davacı yan, müvekkile gönderdiği yazı ile akreditifli alacağından feragat ettiğini, feragat edilen hakkın dava konusu edilmesinin mümkün olmadığını, taraflar arasındaki sözleşmede ya da sair bir belgede ölçüm işlerinin sorumluluğunun müvekkilde olduğunu gösteren hiçbir açıklama olmadığını, müvekkil şirket yetkilisi ...'ya ait olduğu iddia edilen parafın da kendisine ait olmadığını, somut olayda imza bile olmadığından, tanık beyanı ile müvekkil aleyhine borç yaratılamayacağını ileri sürerek hakem heyeti kararının iptaline karar verilmesini talep etmiştir.
 
@@ -93,6 +95,8 @@ Dava dosyası içerisindeki bilgi ve belgelere, Bölge Adliye Mahkemesi kararın
 V. SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazlarının reddi ile Bölge Adliye Mahkemesince verilen kararın 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2024/2252 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1051322100)
 
 Davacı vekili dava dilekçesinde; davalı ... tarafından yaklaşık 10 yıl süreyle müvekkili şirkette çalıştığı, iş sözleşmesinin 03.01.2020 tarihinde feshedildiği, bu süre boyunca şirkette endüstriyel tasarım sorumlusu olarak çalıştığı ve bu süre boyunca 29 adet buluş gerçekleştirdiği, bu buluş ve faydalı modellerin tescil ettirildiği, bu buluşlardan kaynaklanan buluş bedeli ve teşvik ödülü alacağınının ödenmediğinden bahisle İstanbul Tahkim Merkezine başvuru yapılması neticesi ISTAC 2021/DA-720 dosya sayılı karar ile talebin kısmen kabulü kararı verilmiş ise de hükme esas alınan bilirkişi raporu ve hakem kararının usul ve yasaya aykırı olduğunu, kararın somut verilere dayanmadığını, hükmedilen tazminat miktarlarının dosya gerçeklerine uygun olmadığını, hakemin kişisel kanaatinin ...'nin ıslah ettiği tutar kadar olduğunu, 23.365,20 TL'yi kendi takdiri ile 250.000,00 TL'ye artırdığını, bunun gerekçesini açıklamadığını, salt buna göre karar verilmesinin "en yüksek inisiyatif" kullanılması olacağını, ...'nin buluş bedeli olarak 280.000,00 TL talep ettiğini, hakemin hiçbir maddi olguyu değerlendirmeden Yönetmeliğe uygun olarak hesaplanan 23.365,20 TL olan tutarı gelirin %2'sine tekabül
 edecek şekilde artırarak 208.437,00 TL'ye artırdığını, sonra kişisel takdiri ile 250.000,00 TL'ye çıkardığını, finans bilirkişi yönünden yaptıkları itirazlar nazara alınmadan söz konusu bilirkişi raporu dikkate alınarak hüküm kurulduğunu, bilirkişi tarafından istenen tüm belgelerin kendisine ulaştırıldığını ancak incelendiğine dair bir veriye rastlanmadığını, tahkim dosyası çerçevesinde gerçekleşen duruşmada ... tanığının kendi tanıkları ve hatta ...'nin kendisinin faydalı model/patent kapsamındaki geliştirme unsurlarının müşterinin bu yöndeki talebi ile meydana geldiğini teyit etmelerine rağmen bu delillere hakem kararında yer verilmediğini ileri sürerek Hakem kararının iptaline karar verilmesini talep etmiştir.
@@ -115,6 +119,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 11. HD 2022/2867 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/770798600)
+
 Davacı vekili, taraflar arasında imzalanan taşıma sözleşmesinden kaynaklanan uyuşmazlığın çözümü için sözleşme gereğince hakeme başvurulduğunu,taraflar arasında düzenlenen sözleşmenin 13.maddesi hükmü uyarınca İngiliz Hukukunun uygulanması gerektiği halde uygulanmadığını, hakem heyetince İngiliz Hukukunun uygulanmamasının HMK.
 
 …
@@ -129,6 +135,8 @@ SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin bütün tem
 
 ## Yargıtay 4. HD 2021/8164 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/900917500)
+
 Davacı vekili; 20/09/2014 tarihinde plakası tespit edilemeyen bir aracın yaya konumunda olan müvekkiline çarpması sonucu müvekkilinin yaralandığını ve malul kaldığını belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik 41.000,00 TL'nin temerrüt tarihinden itibaren yasal faizi ile davalıdan tahsiline karar verilmesini talep etmiş, dava değerini 146.766,71 TL'ye yükseltmiştir.
 
 …
@@ -140,6 +148,8 @@ Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyetince, başvurunun kabulü ile 1
 SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulüyle, İtiraz Hakem Heyeti kararının BOZULMASINA …
 
 ## Yargıtay 11. HD 2019/3874 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/517130800)
 
 Davacı vekili, taraflar arasında yatırım hesabı sözleşmesi, repo ve ters repo çerçeve anlaşması ve kredili menkul kıymet işlemleri çerçeve sözleşmesi imzalandığını, anılan sözleşmeler çerçevesinde davalı adına açılan hesaptan işlemler yapıldığını, davalının kendisine ait hesaptan emri ve bilgisi dışında işlem yapıldığını bu nedenle zarara uğradığı iddiasıyla ve taraflar arasındaki sözleşmede yer alan tahkim şartı uyarınca hakem heyetine başvuruda bulunduğunu, hakem heyetince yapılan yargılama neticesinde, …
 
@@ -155,6 +165,8 @@ uzatmanın belirli bir süreye bağlanmış olması gerektiği, aksi takdirde uz
 SONUÇ: Yukarda açıklanan nedenlerle, davalı vekilinin temyiz isteminin reddi ile Bölge Adliye Mahkemesince verilen kararın ONANMASINA …
 
 ## Yargıtay 13. HD 2017/3322 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/353631000)
 
 Davacı, davalı şirket ile davacı kurum arasında 10.03.2006 TARİHLİ imtiyaz sözleşmesi imzalandığını, bu sözleşmenin bazı maddelerinin uygulanması konusunda ortaya çıkan itilaf nedeniyle davalı şirket tarafından ... nezdinde Milletlerarası Tahkim Mahkemesinde 18632/GZ/MHM numaralı dava açıldığını, hakem kararına konu olan uyuşmazlığın Danıştay'da çözümlenmesi gerektiği, bu nedenle hakem kurulunun yetkisiz olduğunu, tahkime konu alacağın ... Müsteşarlığını alacaklarına ilişkin olduğunu, bu nedenle husumeti bulunmadığını, telsiz kullanım ücretini brüt satışlardan çıkararak vergi matrahının azaltılması suretiyle katkı payı ve ... payının düşürülmesinin Telekominikasyon Kurumunun gelir kaybına yol açacağını, gelir kaybına yol açacak şekilde hakem kararı verilmesinin kamu düzenine aykırı olduğunu ileri sürerek tahkim heyeti kararının Milletlerarası Tahkim Kanunun 15 maddesi gereğince iptalini istemiştir.
 
@@ -174,6 +186,8 @@ SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle hükmün davacı yararı
 
 ## Yargıtay 19. HD 2015/15747 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/194116500)
+
 Davacı vekili, müvekkilinin borçlular ... ve ... ile imzaladığı ... Sözleşmesinde taraflar arasındaki uyuşmazlıkların tahkim yoluyla çözüleceğinin kararlaştırıldığını, müvekkilinin bu sözleşme uyarınca dava dışı ...'ye ödediği tutarın borçlularca ödenmemesi üzerine başlattığı icra takibinin borçluların itirazı sonucu durduğunu, itirazın iptalini temin için tahkim yargılaması başlatıldığını, dilekçeler aşamasının devam etmesi, hakem heyetinin reddi talebiyle açılan davanın bekletici mesele yapılması gibi nedenlerle daha önce 4 kez uzatılan tahkim süresinin, kararın İngilizce yazılacak olması ve 4 klasörden oluşan dosya kapsamına göre tahkim yargılamasının 20/12/2014 tarihine kadar yetiştirilmeyeceği ...Toplantı Tutanağı'nda da kabul edildiğinden 4686 sayılı ... Kanunu'nun 10/B-2. maddesi gereğince 20.02.2014 tarihinden itibaren 3 ay süre ile uzatılmasına karar verilmesini talep etmiştir.
 
 Mahkemece, dosya üzerinden yapılan inceleme sonucunda, tahkim süresinin uzatılmasına yönelik gösterilen nedenlerin takdirinin Hakime ait olduğu belirtilerek, kararın İngilizce olarak yazılacağı ve dört klasörden oluşan dosya kapsamı ile tahkim süresinin sona ereceği 20/12/2014 tarihine kadar kararın yetiştirilemeyeceğine ilişkin ...Toplantı Tutanağı bulunduğu gerekçesiyle 4686 sayılı ... Kanununun 10/B maddesi uyarınca tahkim süresinin 20/12/2014 tarihinden itibaren 3 (üç) ay uzatılmasına karar verilmiş, hükmün ilgili kişiler vekili tarafından temyiz edilmesi üzerine mahkemece, temyiz edenlerin dosyada sıfatı bulunmadığı ve kararın kesin olarak verildiği gerekçesiyle temyiz talebinin reddine karar verilmiş, temyiz isteminin reddi kararı ilgili kişiler vekili tarafından temyiz edilmiştir.
@@ -184,6 +198,8 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle temyiz isteminin reddi 
 
 ## Yargıtay 19. HD 2011/11485 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/813583500)
+
 Mahkemece, HUMK'nun 532. maddesi gereğince hakem kararını tebliğ etmekte yetinilmesi gerektiğinden ve dosyanın incelenmesinden hakem kararını, taraflara tebliğ edildiği anlaşıldığından hakem kararı davalı vekili tarafından temyiz edildiğinden dosyanın ilgili dairesine gönderilmesine ve esasın bu şekilde kapatılmasına karar verilmiş, hakem heyeti kararı davalı vekilince temyiz edilmiştir.
 
 Dairemizin 14.07.2010 gün, 2010/4935.8882 Ek. Sayılı ilam ile hakem kararı “ ... HUMK'nun 533/1 hükmü uyarınca 6 aylık tahkim süresinin geçmesinden sonra hakem heyetince karar verilmesi usul ve yasaya aykırıdır” gerekçesiyle bozulmuş, mahkemece yapılan yargılama sonucunda, Hakem kararının tebliğ talebi yerine getirildiğinden karar verilmesine yer olmadığına dair karar verilmiş, karar davacı vekilince temyiz edilmiştir.
@@ -191,6 +207,8 @@ Dairemizin 14.07.2010 gün, 2010/4935.8882 Ek. Sayılı ilam ile hakem kararı �
 Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere göre, davacı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 19. HD 2010/8882 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/818742100)
 
 Davacı vekili, davalıya gönderilen mal avanslarının teminatı olarak iki adet ipotek tesis edildiğini, davalının taahhüt ettiği malları müvekkiline göndermediğini, ... 5.İcra Müdürlüğünün 2003/6029 E, ve 2003/6030 Es sayılı dosyalarından ipoteğin paraya çevrilmesi yoluyla icra takibi yapıldığını, vaki itiraz üzerine takibin durduğunu belirterek takip dosyalarında belirtilen toplam 2.300.000.TL alacağın tahsilini talep etmiştir.
 
@@ -205,6 +223,8 @@ Bu durumda somut olayda Milletlerarası Tahkim Kanununun değil, HUMK’un uygul
 SONUÇ: Yukarıda açıklanan nedenlerle davalı vekilinin temyiz isteminin kabulü ile hakem kararının BOZULMASINA, peşin harcın istek halinde iadesine, 14.07.2010 gününde oybirliğiyle karar verildi.
 
 ## Yargıtay 15. HD 2010/6858 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17042900)
 
 Yargıtay İçtihadı Birleştirme Hukuk Genel Kurulu’nun 28.1.1994 günlü ve Esas: 1993/4, Karar:1994/1 Sayılı İçtihadı Birleştirme Kararında taraflar tahkim sözleşmesi veya şartında hakemlerin, uyuşmazlığı maddi hukuk kurallarına göre çözümlenmelerini öngördükleri takdirde, buna aykırı karar verilmesinin temyiz nedeni oluşturacağı kabul edilmiştir. Taraflar arasındaki hakem şartında, (sözleşmede) uyuşmazlığın Türk Maddi Hukuk kurallarına, kanunlara ve sözleşmelerine göre çözümlenmesi kabul edilmiştir. Bu nedenle temyiz konusu karar HUMK.nun 533. maddesinde sayılan nedenlerle ve yasa ve sözleşme hükümlerine aykırılıklar halinde de bozulabileceğinden dosya ve temyiz nedenlerinin bu doğrultuda incelenmesi gerekli görülmüştür;
 

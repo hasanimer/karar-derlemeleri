@@ -73,6 +73,8 @@ Bu nedenlerle İstinaf Mahkemesinin direnme kararının onanması gerekirken boz
 
 ## Yargıtay HGK 2025/591 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1180513000)
+
 İlk Derece Mahkemesince verilen kararın taraf vekilleri tarafından istinaf edilmesi üzerine, Bölge Adliye Mahkemesince istinaf başvurularının ayrı ayrı esastan reddine karar verilmiştir.
 
 …
@@ -92,6 +94,8 @@ Davaya konu olaya gelince, taraflar arasındaki sözleşmenin 42. maddesinde “
 kaldırılıp işin esasının incelenmesi gerektiğinden yeniden yargılama yapılarak bir karar verilmesi için dosyanın ilk derece mahkemesine gönderilmesine karar verildiği, ilk derece mahkemesince borçlu şirketin 2.400.692,17 TL bedelli teminat mektubunu icra dosyasına sunduğundan iflâs davasının konusuz kaldığı gerekçesi ile davanın esası hakkında karar verilmesine yer olmadığına karar verildiği, karara karşı davalıların istinaf başvurusunda bulundukları iflâs yolu ile takibin teminat gösterilmesine ilişkin olup verilen süre içinde depo emri yerine getirildiğinden iflâs davasının reddine karar verilmekle birlikte istinaf eden davalının sıfatına göre istinaf başvurularının ayrı ayrı reddine karar verildiği kararın taraf vekillerince temyiz edilmesi üzerine Özel Dairece sözleşmede tahkim şartı olması nedeniyle öncelikle davacının, İstanbul Ticaret Odası Hakem Heyeti nezdinde alacağının varlığının ve miktarını ispatlayarak bir karar alması bu karara istinaden borçlu aleyhine iflâs yolu ile takip yapması gerektiği gerekçesi ile Bölge Adliye Mahkeme kararının kaldırılarak ilk derce mahkeme kararının bozulmasına karar verildiği ilk derece mahkemesinin kararında direndiği görülmektedir.
 
 ## Yargıtay HGK 2023/1348 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/984243600)
 
 Davacı vekili dava dilekçesinde; davalı tarafından İstanbul 15. Asliye Ticaret Mahkemesinin 2014/1571 Esas sayılı dosyasında müvekkilinin hâkim ortağı olduğu ... Grup isimli şirket ile iş geliştirme, …
 
@@ -129,6 +133,8 @@ Davacı vekilinin temyiz itirazlarının reddi ile direnme kararının yukarıda
 
 ## Yargıtay HGK 2021/1710 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/736943200)
+
 4\.
 
 …
@@ -150,9 +156,13 @@ Asliye ticaret mahkemesi iflas davasını basit yargılama usulüne göre incele
 
 ## Yargıtay HGK 2016/315 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/186193100)
+
 Ne var ki; 4686 sayılı Milletlerarası Tahkim Kanunu’nun 15. maddesine göre”... iptal davası hakkında verilen kararlara karşı Hukuk Usulü Muhakemeleri Kanunu’nun 440/IV.maddesi hükümlerine göre temyiz yolu açık olmakla birlikte, karar düzeltme yoluna gidilemeyeceği” hükmü karşısında somut uyuşmazlıkta karar düzeltme yoluna gidilemeyeceği anlaşılmıştır.
 
 ## Yargıtay HGK 2015/2020 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/114692000)
 
 Taraflar arasındaki “Milletlerarası Tahkim Mahkemesi (ICC) kararının iptali ” davasından dolayı yapılan yargılama sonunda; Ankara 25. Asliye Hukuk Mahkemesi tarafından asıl ve birleştirilen davanın reddine dair verilen 17.05.2011 gün ve 2010/384 E. 2011/252 K. sayılı kararın incelenmesi asıl ve birleştirilen davanın davacıları vekilleri tarafından istenilmesi üzerine, Yargıtay 13. Hukuk Dairesinin 13.11.2012 gün ve 2011/19737 E. 2012/25406 K. sayılı ilamı ile ;
 
@@ -176,6 +186,8 @@ Mahkemece de "kararın kamu düzenine aykırı olduğu konusunda davacılar tara
 SONUÇ: Davacılar vekillerinin temyiz itirazlarının kabulü ile, direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı BOZULMASINA …
 
 ## Yargıtay HGK 2006/656 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/77077300)
 
 “Taraflar arasında 25.11.1996 tarihinde imzalanan sözleşmede 10/4 maddede taraflar arasındaki uyuşmazlığın tahkim yolu ile çözümleneceğinin kabul edildiği, bu tahkimin HUMK’ da düzenlenen tahkim ise de, sözleşme tarihinden sonra 4686 sayılı Kanunun yürürlüğe girdiği, uyuşmazlığın 4686 sayılı Kanunun uygulanabilecek yabancılık unsuru taşıyan nitelikte olduğu, tarafların 16 Kasım 2002 tarihli imzaladıkları görev belgesinde 4686 sayılı Milletlerarası Tahkim Kanunun uygulanmasını kabul ettiklerinin anlaşıldığı, 25.11.1996 tarihli sözleşmeden sonra taraf vekillerince yapılan ve 4686 sayılı Kanunun 10/E maddesine göre hazırlanan görev belgesinin D ve F bölümlerinde 4686 Sayılı Yasanın uygulanacağının kararlaştırılıp imzalandığı, böylece ilk sözleşmenin hükmünü değiştiren yeni bir protokol yaparak ilk sözleşmeyi yine yazılı olarak değiştirdikleri, bu nedenlerle, uygulanması gereken tahkimin HUMK’ daki tahkim olmayıp, 4686 Sayılı Kanundaki tahkim olduğu ve davanın bu Kanuna dayalı iptal davası olduğu sonucuna varılarak; iptal istemi bu çerçevede incelenmiş ve sonuçta da 4686 sayılı Yasa’nın 15. maddesine bir aykırılık bulunmadığı”
 

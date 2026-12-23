@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 19. HD 2015/15207 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/139185500)
+
 Davacı vekili, taraflar arasındaki uyuşmazlıkla ilgili olarak ...... Ticaret Odasının 2010/6 sayılı dosyası kapsamında verilen Hakem Heyeti kararının iptali gerektiğini, zira uyuşmazlığın esasına Türk Hukuku uygulanması gerekirken CIGS kurallarının uygulandığını, yine müvekkilinin savunma hakkının kısıtlandığını, davalı yanın tahkimde görülen davada müspet zarar isterken sözleşmeyi ayakta tuttuğunu, bu talebini tahkimde 3 yıl boyunca sürdürdüğünü, oysa CIGS m.76'ya göre soyut yönteme göre hesaplanan zarara dayalı bir istemde bulunulabilmesi için sözleşmeden dönmenin şart olduğunu, hakem heyetinin ise davalının sözleşmeden döndüğünü yorumlayarak karar verdiklerini, bu durumun hem CIGS kurallarına hem de emredici Türk Hukuku maddi kurallarına aykırı olduğunu, yine faize hükmedilmesinin CIGS kurallarına aykırı olduğunu, hakem kararında tarafların eşitliği ilkesinin gözetilmediğini belirterek bahse konu hakem kararının 4686 sayılı Milletlerarası Tahkim Kanunu'nun 15. maddesi uyarınca iptaline karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, hakem kararlarının esastan incelenemeyeceğini, davacının ileri sürdüğü sebeplerin esasa dair olduğunu, tahkimde CIGS hükümlerinin uygulanmasını davacının da talep ettiğini, iptal sebeplerinin gerçekleşmediğini bildirerek, davanın reddini istemiştir.
@@ -32,6 +34,8 @@ Mahkemece, toplanan delillere göre, tahkim yargılama sürecinde hukuki dinleni
 Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 15. HD 2015/1233 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/181009300)
 
 Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle 4721 sayılı Türk Medeni Kanunu'nun 702 ile 818 sayılı Borçlar Kanunu'nun 388, 530 ve 534. maddeleri uyarınca yetkisiz ortak tarafından açılan davaya diğer ortaklarca muvafakat edildiğinden, tahkim yargılamasında aktif husumet sorununun aşılmış olmasına göre davacı karşı davalı iş sahibi idare vekilinin ve aşağıdaki bendin kapsamı dışında kalan diğer temyiz itirazları yerinde görülmemiş reddi gerekmiştir.
 
@@ -45,6 +49,8 @@ Yine 4686 sayılı Milletlerarası Tahkim Kanunu'nun 10/B maddesinde "Taraflar a
 SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davacı karşı davalı iş sahibi idarenin diğer temyiz itirazlarının reddine, 2. bent uyarınca kabulüyle hükmün davalı karşı davacı iş sahibi idare yararına BOZULMASINA …
 
 ## İstanbul BAM 16. HD 2023/1132 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/918595900)
 
 DAVA: Davacı vekili dava dilekçesinde özetle; davalı ...
 Hollanda şirketi ile müvekkili ... arasında 18.09.2019 tarihli Franchise Sözleşmesinin imzalandığını, bu sözleşme gereğince müvekkilinin sözleşmede belirtilen ödemeler karşılığında davalının ... markası altında sandviç, pizza ve salataların arzını kapsayan restoranların kurulumunu ve işletilmesi için sisteme dahil edildiğini, sözleşme süresinin 20 yıl olarak öngörüldüğünü, müvekkilinin sözleşmede öngörülen süre içinde davalıya ait marka altında tüm gerekleri yerine getirerek restoranı işletmeye başladığı ve bu süreçte her türlü edimlerini eksiksiz yerine getirmiş olmasına karşılık, davalı tarafça haksız ve hatta sözleşmede öngörülen usule aykırı bir biçimde sözleşmenin feshi yoluna gidildiğini, davacı müvekkilinin, 20 yıllık bir sözleşme imzaladığı ve bu nedenle franchise ödemesinde bulunduğunu, ancak davalının haksız feshi nedeniyle 18.09.2019 tarihinde imzalanan ve hüküm sonuç doğuran sözleşmenin 18.09.2039 yılına kadar geçerli olduğunu, bu nedenle davalı tarafın sözleşmeyi haksız fesih tarihi olan 15.10.2021 tarihinden 18.09.2039 tarihine kadar oluşan her türlü zararın karşılanmasının usul ve yasal bir bir zorunluluk olduğunu, davacının bu çerçevede her yıl elde ettiği karın
@@ -66,6 +72,8 @@ Huzurdaki davaya konu franchise sözleşmesi imzalanırken global ölçekte faal
 HÜKÜM: Yukarıda açıklanan nedenlerle;1-Davacı vekilinin istinaf talebinin HMK'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 15. HD 2021/859 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/653340100)
 
 …
 

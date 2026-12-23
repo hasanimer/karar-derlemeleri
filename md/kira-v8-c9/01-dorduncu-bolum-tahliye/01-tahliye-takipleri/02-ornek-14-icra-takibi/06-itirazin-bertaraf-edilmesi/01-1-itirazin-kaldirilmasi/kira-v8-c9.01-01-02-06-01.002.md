@@ -24,15 +24,21 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 6. HD 2011/2685 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1058436600)
+
 İcra takibinde ve davada dayanılan, karara esas alınan 1.1.2006 başlangıç tarihli ve üç yıl süreli kira sözleşmesi konusunda uyuşmazlık bulunmamaktadır. Sözleşme ile ... Çamlığı ... ... Mesire yeri davalı kiracıya kiralanmıştır. Kiralanan bu niteliği itibariyle Borçlar Kanunu hükümlerine tabidir. Kira sözleşmesi üç yıl olan süresinin dolmasıyla 1.1.2009 tarihinde sona ermiştir. İcra İflsa Kanunu'nun 272. maddesindeki düzenlemeye göre kira süresinin sonunu takip eden bir ay içinde icraya başvurularak kiralananın tahliyesi istenebilir. Davacı kiralayan da ... İcra Müdürlüğü’nün 2009 / 385 sayılı dosyası ile sözleşme gereği kiralananın tahliyesi için İcra ve İflas Kanunu’nun 272. maddesine göre davalı kiracı hakkında 7.2.2009 tarihinde icra takibi başlatmış, davalı kiracıya Örnek 14 tahliye emri 25.2.2009 tarihinde tebliğ olunmuştur. Davalı kiracının takibe yasal süresinde itiraz etmesi üzerine işbu dava açılmıştır Ne var ki anılan madde gereği icra takibi kira süresinin bitiminden itibaren bir ay içinde yapılmamış olmakla süresinde değildir.
 Bu durumda mahkemece itirazın kaldırılması isteminin reddine karar vermek gerekirken yazılı şekilde karar verilmesi isabetsiz olup bozmayı gerektirmiştir.
 
 ## Yargıtay 6. HD 2010/13111 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1065774700)
+
 Dinar İcra Müdürlüğü'nün 2009/1942 sayılı takip dosyasının incelenmesinde; tahliye istekli olarak başlatılan takibi üzerine, icra müdürlüğünce davalıya örnek 14 (ö6) nolu tahliye emri gönderildiği 23.10.2009 tarihinde davalıya tebliğ edildiği, davalının da 26.10.2009 tarihinde süresinde icra takibine itiraz ettiği görülmüştür. Davacı da tahliye taahhüdüne dayalı olarak itirazın kaldırılması ve tahliyeye karar verilmesini istemiştir. Bu durumda takibin ve davacının tahliye taahhüdüne dayandığının kabulü gerekir. Mahkemece az yukarıda açıklanan maddi ve hukuki vakıaların gözetilmek suretiyle hasıl olacak sonuca göre karar verilmesi gerekirken, yanılgılı değerlendirme sonucunda temerrüt nedenine göre karar verilmesi hatalı olmuştur.
 Bu durumda davacı dava dilekçesinde bu takip dosyasına dayanarak itirazın kaldırılmasını ve tahliyeyi istediğine göre, mahkemenin karar gerekçesinde davacının bu talebini açıkladığı halde, bu yönde gerekli incelemenin yapılarak neticesine göre talep doğrultusunda bir karar verilmesi gerekirken, yazılı gerekçe ile Borçlar Kanununun 269.maddesi gereğince kira borcunun 30 gün içerisinde itirazın kaldırılmasına ve kiralananın tahliyesine karar verilmesi hatalı olmuştur. Karar bu nedenle bozulmalıdır.
 
 ## Yargıtay 6. HD 2010/11648 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1063750000)
 
 Olayımıza gelince; icra takibinde ve davada dayanılan ve karara esas alınan 30.03.2005 başlangıç tarihli ve beş yıl süreli kira sözleşmesi konusunda taraflar arasında uyuşmazlık bulunmamaktadır. Davalı 02.08.2005 düzenleme tarihli taahhütname ile kiralananı boş ve hasarsız olarak teslim edeceğini kabul ve taahhüt etmiştir. Davacı kiralayan da bu taahhütnameye dayanarak kiralananın tahliyesi için 08.04.2010 tarihinde bir aylık yasal süresi içinde ... İcra Müdürlüğü’nün 2010 / 5730 esas sayılı dosyası ile icra takibi yapmıştır. Davalı takibe yaptığı itirazında kira sözleşmesine, tarihe ve imzaya karşı çıkmamış, kira sözleşmesinin başında verildiğinden geçersiz olduğunu belirtmiştir.Kiracı tahliye emrine itiraz ederken sözleşmedeki imzayı ve tarihi ayrıca ve açıkça inkar etmemiş olduğundan imzayı ve tarihi ikrar etmiş sayılır. Bu durumda kiralayan alacaklı İcra İflas Kanunu’nun 275 / II maddesi gereği icra mahkemesinden itirazın kaldırılmasını isteyebilir. Bu halde davalı kiracı icra mahkemesinde sözleşmedeki imzayı ve tarihi inkar edemez. Çünkü kiracı itiraz sebepleri ile bağlıdır. Tahliye emrine itiraz edilmiş olduğundan uyuşmazlığın icra mahkemesinde görülmesi gerekir.
 

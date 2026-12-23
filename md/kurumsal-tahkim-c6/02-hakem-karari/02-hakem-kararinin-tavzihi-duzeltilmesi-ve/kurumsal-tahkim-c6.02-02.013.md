@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 14. HD 2018/1042 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/437464300)
+
 Davacı vekili dava dilekçesinde özetle; müvekkili ile davalı ... arasında 12/01/2010 tarihli hisse alım anlaşması imzalandığını ve bu anlaşmada tahkim şartına ilişkin düzenleme bulunduğunu, yine müvekkili ile davalı ... ..., ... . ....... ve ... A.Ş. arasında imzalanan 12/01/2010 tarihli hissedarlar sözleşmesinin 13. maddesinde tahkim şartı düzenlendiğini, müvekkili ile davalı .. ..., .. . ve ... Elektrik ..
 A.Ş. arasında imzalanan 12/01/2010 tarihli hissedarlar sözleşmesinin tahkim şartı ihtiva ettiğini, bu kapsamda tahkim yargılamasının yapıldığı ICC Milletler Arası Ticaret Odası Tahkim Divanın 30/06/2014 tarihli ve ICC 018050/FM/MHM/EMT nolu davaya ilişkin kesin kararının verildiğini, davalı ... tarafından 1998 tarihli ICC Tahkim Kurallarının 29/2. maddesi tahtında düzeltilmesi için başvuruda bulunulduğunu, yine müvekkilinin 31/07/2014 tarihli yazıyla ICC Sekreterliğine kesin kararın düzeltilmesi için başvuruda bulunduğunu, ICC Milletler Arası Ticaret Odası Tahkim Divanının, ICC 018050/FM/MHM/EMT nolu davaya ilişkin 03/11/2014 tarihli ek karar uyarınca hüküm tesis ettiğini ve hükmün kesinleştiğini belirterek sonuçta, ICC Milletlerarası Tahkim Divanının 30/06/2014 tarihli ve 08050/FM/MHM/EMT dava nolu dosyasında verdiği karar ile iş bu kesin karara ek olan 03/11/2014 tarihli ek kararın MÖHUK ve Newyork Sözleşmesi uyarınca tenfizine karar verilmesini talep ve dava etmiştir.
 
@@ -47,6 +49,8 @@ Açıklanan bu nedenlerle, davalılar vekilinin, Hakem Kuruluşuna yapılan aç�
 HMK 353/1.b.1.maddesi uyarınca, tüm davalılar vekillerinin ve davacı vekilinin istinaf başvurularının esastan reddine …
 
 ## İstanbul BAM 9. HD 2018/811 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/408289300)
 
 Dava, trafik kazasından kaynaklanan, araç hasarı tazminatı istemine ilişkindir.
 

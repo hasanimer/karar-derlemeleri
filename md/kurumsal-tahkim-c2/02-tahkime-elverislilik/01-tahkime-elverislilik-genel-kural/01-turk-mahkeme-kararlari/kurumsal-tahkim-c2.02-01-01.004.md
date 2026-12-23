@@ -138,6 +138,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 4. HD 2025/11927 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184230400)
+
 Davacı vekili dava dilekçesinde; davacının sevk ve idaresindeki motosikletle plakası ve sürücüsü tespit edilemeyen aracın (tır) karıştığı 18.09.2021 tarihli trafik kazasında davacının yaralandığını ve maluliyeti oluştuğunu belirterek fazlaya dair hakları saklı kalarak 7.800,00 TL sürekli iş göremezlik tazminatı, 200,00 TL geçici iş göremezlik tazminatının zarar tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsilini talep etmiş, yargılama sırasında toplam talebini 287.655,00 TL'ye yükseltmiştir.
 
 …
@@ -155,6 +157,8 @@ Yukarıda (1) numaralı bentte açıklanan sebeplerle davalı vekilinin temyiz i
 
 ## Yargıtay 9. HD 2025/10226 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1193832200)
+
 Davacı vekili dava dilekçesinde; davalının müvekkili aleyhine ... Federasyonu (...) bünyesindeki Uyuşmazlık Çözüm Kuruluna maç başı ücreti alacağı talepli bir başvuruda bulunduğunu, ... Uyuşmazlık Çözüm Kurulu'nun davanın kabulüne karar verdiğini, bu karara karşı ...
 
 …
@@ -171,6 +175,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370/1 h
 
 ## Yargıtay 11. HD 2025/7649 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1199933400)
+
 Davalı vekili cevap dilekçesinde; davanın yetkisiz mahkemede açıldığını, taraflar arasında imzalanan sözleşme uyarınca uyuşmazlığın Uluslararası Ticaret Odası'nın tahkim kuralları uyarınca İsviçre'nin ... şehrinde görülmesi gerektiğini, sigortalının tazminat alacağının hukuki temelinin haksız eylemden, kanundan veya sözleşmeden kaynaklanmış olması arasında hiçbir fark olmadığını, 6102 sayılı Türk Ticaret Kanunu'nun 1472. maddesinden kaynaklanan halefiyet hakkının sigortacıya, zarar sorumlusundan, sigortalısına ödediği sigorta bedeli kadar talep hakkı …
 
 …
@@ -182,6 +188,8 @@ gerçekleştirileceğinin, tahkim müzakerelerinin dilinin İngilizce olacağın
 VI. SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının reddi ile Bölge Adliye Mahkemesince verilen kararın HMK'nın 370/1 hükmü uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2025/6343 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207749800)
 
 Bölge Adliye Mahkemesi kararı (İlk Derece Mahkemesi sıfatıyla), asıl ve birleşen davalarda taraf vekillerince temyiz edilmekle; temyiz incelemesinin duruşmalı olarak yapılması asıl ve birleşen 2024/9 Esas sayılı davalarda davalılar vekili tarafından istenilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, 23.12.2025 tarihinde duruşma yapılmasına ve duruşma gününün taraflara davetiye ile bildirilmesine karar verilmiştir.
 
@@ -210,6 +218,8 @@ Asıl ve birleşen 2024/9 E. sayılı davalarda davacı vekilinin temyiz itirazl
 Temyiz olunan asıl ve birleşen 2024/9 E. sayılı davalarda Bölge Adliye Mahkemesi kararının 6100 sayılı Kanunun 370/1. maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2025/4837 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1177512800)
 
 Davacı vekili dava dilekçesinde; davalı firma ile temsilci .. arasında, .. markasının ülkemizde ... tarafından kullanılacağına dair herhangi bir anlaşma ya da yazılı bir mutabakatın mevcut olmadığını, yine ... tarafından Türk Patent ve Marka Kurumu nezdinde yapılmış bir başvuru bulunmadığını, .. markasının Türkiye'de ciddi bir kullanımına dair de herhangi bir ispat sunulamadığını, itiraz dosyasında sunulan markaların birçoğunun, .... ve ... firmalarına ait olmadığını ve ... ve ...'ın doğrudan bağlantılı olmadığını, delil gösterilen bu ürünlerin davalı firma ile herhangi bir ticari bağının da bulunmadığını ileri sürerek müvekkiline ait alan adının davalıya devrini öngören İstanbul Tahkim Merkezi'nin 20.09.2024 tarih Referans No : .. Dava Dosya No : ... nihai hakem kararının iptalini talep etmiştir.
 

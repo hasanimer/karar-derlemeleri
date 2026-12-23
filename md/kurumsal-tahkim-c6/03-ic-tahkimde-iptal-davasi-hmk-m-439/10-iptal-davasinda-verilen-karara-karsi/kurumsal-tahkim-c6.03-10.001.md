@@ -97,9 +97,13 @@ Davalı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel D
 
 ## Yargıtay HGK 2024/538 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1103308000)
+
 Direnme kararı davalı mirasçı ... vekili tarafından temyiz edilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, temyiz dilekçesinin kabulüne karar verildikten sonra temyiz incelemesi sırasında duruşmanın düzenlendiği 6100 sayılı Hukuk Muhakemeleri Kanunu’nun 369 uncu maddesinin direnme kararının temyizini kapsamadığı, direnmenin düzenlendiği aynı Kanun’un 373 üncü maddesinde ise duruşmaya yer verilmediği gözetildiğinde direnme kararlarının temyiz incelemesinde duruşma yapılamayacağı kabul edilerek davacı vekilinin temyize cevap dilekçesinde talep ettiği duruşma talebinin reddine karar verilip Tetkik Hâkimi tarafından hazırlanan gündem ve dosyadaki belgeler incelenip gereği düşünüldü:
 
 ## Yargıtay HGK 2023/1348 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/984243600)
 
 Davalı vekili cevap dilekçesinde; davacının İstanbul 15.
 
@@ -114,6 +118,8 @@ Grup şirketinin yetkili temsilcisi olduğunun belli olmasına ve bu şirketin K
 Hukuk Dairesi vermiş olduğu kararda özetle ... ... taraf sıfatı bulunmadığı, taraf sıfatının bulunmamasının da kamu düzenine ilişkin olduğu bu nedenle de davanın kabulüne karar verilmesi gerektiği gerekçesiyle davanın reddine karar veren Bölge Adliye Mahkemesi kararını bozmuştur ve bu karara direnilmiştir.
 
 ## Yargıtay HGK 2023/1136 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/976309900)
 
 İlk Derece Mahkemesince verilen kararın taraf vekilleri tarafından istinaf edilmesi üzerine, Bölge Adliye Mahkemesince taraf vekillerinin istinaf başvurularının ayrı ayrı kabulüne, İlk Derece Mahkemesi kararının kaldırılmasına, el atmanın önlenmesi, ecrimisil ve tazminat talebinin reddine, tapu kaydındaki şerhin terkini talebi hakkında karar verilmesine yer olmadığına, dava dilekçesinde talep edilen miktar üzerinden vekâlet ücretine karar verilmiştir.
 
@@ -142,6 +148,8 @@ B) bendinde (§1-11) belirtilen nedenlerle davalı vekilinin temyiz itirazların
 
 ## Yargıtay HGK 2022/1844 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/863720900)
+
 Davalı vekili cevap dilekçesinde; iptali istenen hakem heyeti kararının usul ve yasaya uygun olduğunu, tarafların özgür iradeleri ile imzaladıkları yazılı sözleşmede ...
 
 …
@@ -149,6 +157,8 @@ Davalı vekili cevap dilekçesinde; iptali istenen hakem heyeti kararının usul
 Somut olayda; Bölge Adliye Mahkemesince ilk derece mahkemesi sıfatıyla yapılan yargılama sonucu davanın kabulüne, HMK’nın 439/2-a maddesinde düzenlenen “Tahkim sözleşmesinin taraflarından birinin ehliyetsiz ya da tahkim sözleşmesinin geçersiz olduğu” ve 439/2-f maddesinde düzenlenen “Tarafların eşitliği ilkesi ve hukuki dinlenilme hakkına riayet edilmediği” gerekçesiyle ... Ticaret Odası Hakem Heyetinin 2019/2 ve birleşen 2019/3 Tahkim sayılı dosyalarına ilişkin 05.03.2021 tarihli kararının iptaline dair verilen karar davalı vekilinin temyizi üzerine, Özel Dairece; davacının hakem kararının iptali istemiyle açtığı davada HMK’nın 439. maddesinde sınırlı olarak sayılan şartların oluşmadığı, davanın reddine karar verilmesi gerektiği gerekçesiyle bozulmuştur.
 
 ## Yargıtay HGK 2006/656 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/77077300)
 
 Taraflar arasındaki “hakem” davasından dolayı yapılan yargılama sonunda; Antalya Asliye 2.Ticaret Mahkemesince davanın reddine dair verilen 05.05.2005 gün ve 2004/644-2005/166 sayılı kararın incelenmesi Davacı vekili tarafından istenilmesi üzerine, Yargıtay 15.Hukuk Dairesinin 30.12.2005 gün ve 2005/4962-7229 sayılı ilamı ile; (...Yanlar arasında imzalanan 25.11.1996 tarihli (Antalya Su ve Atıksu İdaresi Genel Müdürlüğüne Su ve Atıksu İşletme hizmetlerinin verilmesine) ilişkin sözleşmenin uygulanmasından doğan ihtilaf nedeniyle taraflarca ve taraf hakemlerince seçilerek oluşturulan hakem heyetince verilen karara karşı ASAT (Antalya Su ve Atıksu İdaresi Genel Müdürlüğü) vekilince iptal davası açılmış, mahkemece iptal davasının reddine dair verilen karar davacı ASAT vekilince temyiz edilmiştir.
 

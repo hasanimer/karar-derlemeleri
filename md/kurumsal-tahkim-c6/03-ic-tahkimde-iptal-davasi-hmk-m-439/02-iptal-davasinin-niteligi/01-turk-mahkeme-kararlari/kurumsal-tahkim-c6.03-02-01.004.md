@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 6. HD 2025/3587 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182498600)
+
 Davacı vekili dava dilekçesinde; davalı ile ... .... İçme Suyu ve Kanalizasyon Şebekesi Yapım İşi Lot 1 kapsamında 22.10.2022 tarihli sözleşme imzalandığını, sözleşmenin 24. maddesi uyarınca taraflar arasında çıkacak uyuşmazlıkların hakem kararıyla çözüleceğinin kararlaştırıldığını, yaşanan deprem felaketi sonucunda işin ifasının imkansız hale gelmesi sebebiyle davalı tarafından 09.03.2023 tarihli 127 numaralı Cumhurbaşkanlığı Kararnamesi'nin 3-1-a maddesi gereği sözleşmenin tasfiye edilmesi talebinin davacı tarafından kabul edildiğini, yapılan tasfiye işlemi neticesinde davalının kesin hakedişe itiraz ederek hakeme başvurduğunu, hakem kararının oluşa ve hakkaniyete aykırı olduğunu, 6100 sayılı HMK'nın 439. maddesi kapsamında iptal şartlarının oluştuğunu belirterek, hakem kararının iptaline karar verilmesini talep etmiştir.
 
 …
@@ -39,6 +41,8 @@ hakkında HMK'nın 439. madde kapsamında hakem kararının iptal davası açıl
 Temyiz olunan Bölge Adliye Mahkemesi kararının HMK m. 370/1. md. uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2025/3024 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1147082900)
 
 Davacı vekili dava dilekçesinde; dava konusu hakem heyeti karanının açıkça hukuka aykırı olduğunu, ipotek veren 3. kişi ...İnş. Tur. San. ve Tic.
 
@@ -58,6 +62,8 @@ V. SONUÇ: Davacının yerinde görülmeyen tüm temyiz itirazlarının reddi il
 
 ## Yargıtay 6. HD 2025/2795 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1176481500)
+
 Davacı vekili dava dilekçesinde; davaya konu hakem kurulu kararın HMK' nın 349/ğ maddesine aykırı olduğunu, karar ile ihale sonrası imzalanan 28.09.2017 tarihli Uygulama Sözleşmesinin 37. maddesinin (g) bendi gereği Teklif Verme Şartnamesinin bir parçası olan ve sözleşmeyle birlikte uygulanması zorunlu olan EK:4 Teknik Değerlendirme Tablosunun yok sayıldığını, bu durumun ise ihaleye katılan diğer tüm isteklilerin ve sonuç olarak da kamunun haklarının gaspı sonucunu doğurduğundan kamu düzenine aykırılık teşkil etmekte olduğunu öne sürerek hakem heyeti kararın iptaline karar verilmesini talep etmiştir.
 
 …
@@ -76,6 +82,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemele
 
 ## Yargıtay 3. HD 2025/2522 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1162942600)
+
 Davacı vekili; davacının davalı ile imzalandığı 25.03.1994 tarihli rödovans sözleşmesinde "%7,5" olarak belirlenen rödovans payı oranının 01.01.2021 tarihinden geçerli olmak üzere "%50" olarak uyarlanması hususunda tahkim yoluna yaptığı başvurunun reddine karar verildiğini, hakemlerin tarafsız ve bağımsızlığı ilkesinin gözetilmediğini, hakem kararının öncelikle bu nedenle iptali gerektiğini, ayrıca imzalanan sözleşmenin rödövans sözleşmesi olduğuna dair kabulünün doğru olduğunu ancak kararda gösterilen gerekçenin maddi delillere ve hukuka aykırı olduğunu, uyarlama talep edilebileceğini, içtihadın hatalı yorumlandığını, kararlaştırılan rödovans oranının imza tarihi itibariyle de son derece düşük olduğunu, emsal maden sahaları için rödovans oranlarının daha yüksek olduğunu ileri sürerek; hakem kararının iptaline karar verilmesini talep etmiştir.
 
 …
@@ -93,6 +101,8 @@ Uyuşmazlık, hakem kararının iptaline ilişkindir.
 
 ## Yargıtay 6. HD 2025/2024 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1157569200)
+
 1\.
 
 …
@@ -104,6 +114,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile ta
 Yukarıda (7) no'lu bentte yazılı sebeplerle temyiz olunan Bölge Adliye Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 3. HD 2025/1828 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1170764700)
 
 Davacı vekili; hakemin görev süresinin 12.03.2015 tarihinde başladığını, ancak dosyanın 16.10.2016 tarihinde hakeme teslim edildiğini, hakemin görev süresinin devam edip etmediğini değerlendirmeden tahkim yargılamasına başlandığını, hakemden dosyanın kapatılması ve ödenen hakem ücretinin iadesi talep edilmişse de Milletlerarası Tahkim Ücret Tarifesi Hakkında Tebliğin 4/3. maddesi gerekçe yapılarak talebin reddedildiğini, Hakem tarafından düzenlenen görev belgesinde tahkim süresi ve tahkim süresinin başlangıcına yer verilmediğini ileri sürerek; süresi içinde yapılmayan tahkim yargılaması sonucu verilen 26.07.2023 tarihli tahkim yargılamasının sona ermesine ilişkin hakem kararının ve tüm kararların ve hakem ücretine ilişkin 11.01.2017 tarihli ara kararın iptali ile hakeme ödenmiş olan 18.585,00 TL hakem ücretinin ödeme tarihinden itibaren işleyecek olan yasal faizi ile birlikte müvekkiline iadesini talep etmiştir.
 
@@ -121,6 +133,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemele
 
 ## Yargıtay 11. HD 2025/1795 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1136981800)
+
 Davalı vekili cevap dilekçesinde; davacının sözleşmeden doğan hisse bedelini ödeme yükümlülüğünü yerine getirmemesi nedeniyle icra takibi başlattıklarını, itiraz üzerine de haklı olarak hakemde dava açtıklarını, müvekkilinin bakiye 2.400.000,00 TL alacağının kaldığını, bu paranın ödenmesini karşı tarafa ihtar etmelerine rağmen sonuç alınamaması üzere davaya konu icra takibinin başlatıldığını, karşı tarafın bu takibe haksız olarak itiraz ettiğini, iş bu iptal davasına konu tahkim yargılaması sonucunda verilen hakem kararıyla itirazın iptaline hükmedildiğini, müvekkilinin karşı tarafa herhangi bir taşınmaz değil, şirket hissesi sattığını, şirket hisselerinin şirkete ait aktif ve pasiflerle devredilmiş olduğunu, bu nedenle bodrumdaki villalar ile ilgili gizli ayıp iddialarının müvekkiline karşı ileri sürülemeyeceğini, üç yılı aşkın süredir müvekkilinin alacağının ödenmediğini, aynı sözleşme uyarınca hisse devreden diğer hissedarlar tarafından ... aleyhine ilamsız icra takipleri yapıldığını, bu takiplere itiraz üzerine İSTAC nezdinde itirazın iptali davasının açıldığını, o davada da hakem heyetince tıpkı eldeki davada olduğu gibi itirazın iptali ile takibin devamına hükmedildiğini,
 kararın derecattan geçerek onandığını, hakem heyetinin itirazın iptali davası bakımından yetkisinin bulunduğunun yerleşik Yargıtay içtihatlarıyla ve öğretide benimsendiğini, bu yöne ilişkin iptal talebinin de haksız olduğunu savunarak davanın reddini istemiştir.
 
@@ -135,6 +149,8 @@ dayalı iptal sebebinin de yerinde görülmediği gerekçesiyle iptal davasını
 V. SONUÇ: Davacının yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 6. HD 2025/1303 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1144252100)
 
 Davacı vekili dava dilekçesinde özetle; tahkim yargılaması sonucunda verilen 27.06.2024 tarihli hakem kurulu kararının iptaline karar verilmesini talep etmiştir.
 
@@ -152,6 +168,8 @@ dahil edilmesi gerekirken bu hususta hüküm kurulmadığı hususlarının incel
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 370/1. maddesi hükmü uyarınca ONANMASINA …
 
 ## Yargıtay 6. HD 2025/1118 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1144233500)
 
 Davacı vekili dava dilekçesinde; davalı ile Osmaniye Merkez İçme Suyu ve Kanalizasyon Şebekesi Yapım İşi Lot 1 kapsamında 22.10.2022 tarihli sözleşme imzalandığını, sözleşmenin 24. maddesi uyarınca tarafların aralarında çıkacak uyuşmazlıkların hakem kararıyla çözüleceğinin kararlaştırıldığını, yaşanan deprem felaketi sonucunda işin ifasının imkansız hale gelmesi sebebiyle davalı tarafından 09.03.2023 tarihli 127 numaralı Cumhurbaşkanlığı Kararnamesi'nin 3-1-a maddesi gereği sözleşmenin tasfiye edilmesi talebinin davacı tarafından kabul edildiğini, yapılan tasfiye işlemi neticesinde davalının kesin hak edişe itiraz ederek hakeme başvurduğunu, hakem kararının oluşa ve hakkaniyete aykırı olduğunu, 6100 sayılı HMK'nın 439. maddesi kapsamında iptal şartlarının oluştuğunu belirterek hakem kararının iptaline karar verilmesini talep etmiştir.
 
@@ -177,6 +195,8 @@ Temyiz olunan Bölge Adliye Mahkemesi (İlk Derece Mahkemesi Sıfatıyla) karar�
 
 ## Yargıtay 6. HD 2025/1006 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1144889700)
+
 Davacı vekili dava dilekçesinde; Gemi Mühendisleri Odası Başkanlığının tayin ettiği hakem ... tarafından verilen 20.06.2022 tarihli hakem kararının iptalini talep etmiştir.
 
 …
@@ -199,6 +219,8 @@ Davalı asilin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul v
 
 ## Yargıtay 3. HD 2025/671 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1127107200)
+
 Davacı vekili; müvekkili ile davalı arasında 25.12.2018 tarihinde "Sertifikalı Yonca Tohumluk Üretim Sözleşmesi" imzalandığını, müvekkili tarafından 2022 hasat sezonuna kadar sözleşmede belirtilen şartlara uygun olarak yonca tohumunun yetiştirildiğini ve davalı tarafından satın alındığını, 2022 yılında ise davalı şirket yetkililerinin sözleşme hükümlerine uymadığını, taraflar arasındaki sözleşmede tahkim şartı bulunduğundan, yetiştirilen yonca tohumlarının davalı tarafından usulüne uygun şekilde sözleşmede belirtilen miktar üzerinden satın alınması için Türkiye Tohumcular Birliği Hakem Kuruluna başvurulduğunu, sözleşmede yazılı olarak ürün fiyatı kararlaştırılmasına rağmen Hakem Kurulunca re'sen fiyat araştırması yoluna gidildiğini, hakemlerin yetkisinin dışına çıkarak karar verdiğini, Hakem Kurulu tarafından verilen kararın tahkim taleplerinin tamamını kapsamadığını, yonca tohumlarının sözleşmeye uygun üretildiği yolundaki kararın rapora dayalı olduğunu ve yerinde olduğunu, taraflar arasında fiyat anlaşmazlığı bulunsa dahi esas alınması gerekenin sözleşme hükümleri olduğunu belirterek, Türkiye Tohumcular Birliği Hakem Kurulu tarafından 2022/10 E. sayılı dosyadan 10.05.2023
 tarihinde verilen kararın HMK'nın 439/3. maddesi uyarınca, yonca tohumu fiyatı, tahkim ücreti, yargılama gideri ve vekalet ücreti yönünden iptalini istemiştir.
 
@@ -216,6 +238,8 @@ vekili temyiz isteminde bulunmuştur.
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 370. maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2025/670 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1125100900)
 
 Davacı vekili; müvekkili ile davalı arasında 25.12.2018 tarihinde "Sertifikalı Yonca Tohumluk Üretim Sözleşmesi" imzalandığını, müvekkili tarafından 2022 hasat sezonuna kadar sözleşmede belirtilen şartlara uygun olarak yonca tohumunun yetiştirildiğini ve davalı tarafından satın alındığını, 2022 yılında ise davalı şirket yetkililerinin sözleşme hükümlerine uymadığını, taraflar arasındaki sözleşmede tahkim şartı bulunduğundan, yetiştirilen yonca tohumlarının davalı tarafından usulüne uygun şekilde sözleşmede belirtilen miktar üzerinden satın alınması için Türkiye Tohumcular Birliği Hakem Kuruluna başvurulduğunu, sözleşmede yazılı olarak ürün fiyatı kararlaştırılmasına rağmen Hakem Kurulunca re'sen fiyat araştırması yoluna gidildiğini, hakemlerin yetkisinin dışına çıkarak karar verdiğini, Hakem Kurulu tarafından verilen kararın tahkim taleplerinin tamamını kapsamadığını, yonca tohumlarının sözleşmeye uygun üretildiği yolundaki kararın rapora dayalı olduğunu ve yerinde olduğunu, taraflar arasında fiyat anlaşmazlığı bulunsa dahi esas alınması gerekenin sözleşme hükümleri olduğunu belirterek, Türkiye Tohumcular Birliği Hakem Kurulu tarafından 2022/07 E. sayılı dosyadan 10.05.2023
 tarihinde verilen kararın HMK'nın 439/3. maddesi uyarınca, yonca tohumu fiyatı, tahkim ücreti, yargılama gideri ve vekalet ücreti yönünden iptalini istemiştir.

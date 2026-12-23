@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İzmir BAM 17. HD 2021/711 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/659650900)
+
 Davalı ..... ANONİM ŞİRKETİ; taraflar arasında akdedilen konşimentoda Londra Mahkemelerini yetkisinin kabul edildiğini, bu durumun tarafları bağladığını belirterek, davanın yetkisizlik nedeni ile, işin esasına girilmesi halinde ise esastan reddine karar verilmese gerektiğini savunmuştur.
 
 …
@@ -43,6 +45,8 @@ Sonuç olarak, dava; deniz taşıması sırasında meydana gelen hasardan dolay�
 
 ## İstanbul BAM 43. HD 2021/664 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/666015300)
+
 İLK DERECE MAHKEMESİ KARARI: İstinaf incelemesine konu ilk derece Mahkemesince dava hakkında, "Dava konusu uyuşmazlık taraflar arasında düzenlenen sözleşmeden kaynaklanmakta olup, davacı taraf her ne kadar sözleşmenin tek taraflı hazırlandığı, genel işlem şartına uygun olmadığı yönünde beyanda bulunmuş ise de davacı şirket TTK'nın 18/2. maddesi uyarınca basiretli davranma yükümlülüğü altında olduğu anlaşılmakla sözleşmenin 20.2 maddesinin geçersizliği yönündeki itirazları haklı görülmemiştir.
 
 …
@@ -54,6 +58,8 @@ KARAR:Yukarıda açıklanan nedenlerle: 1-Davacı vekilinin istinaf başvurusunu
 
 ## İstanbul BAM 44. HD 2021/657 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/663392100)
+
 …
 
 ödeme emrinde işlemiş faize dair bir bedel olmadığı halde 2.880.876,30TL toplam alacak olduğu yazılı olduğu, borcun sebebi açıklamasında ise sadece 3.028.471,88 TL ifadesinin yazılı olduğunu, itirazın iptali davasının, takip hukuku içinde ve takip talebiyle sıkı sıkıya bağlantılı olarak ele alınması gereken, sonucuyla takibin devamına etkili bir dava türü olup takip talebinde dayanılan borç ve borcun sebebine bağlılık esas olduğu, davaya konu icra takibinde borçluya tebliğ edilen ve dilekçeleri ekinde sundukları ödeme emrinde borcun sebebinin yazılı olmadığını; husumet , tahkim ilk itirazlarının olduğunu; müvekkili şirketin dava dilekçesi ile ibraz edilen, sözleşmenin konusu hisselerin, alıcısı sıfatı bulunmadığını; fotokopisi ibraz edilen sözleşmedeki imzanın müvekkili şirket yetkilisi eli ürünü olmadığını düşündüklerini, TBK.madde 138 uyarınca hakimin müdahalesini talep etme zaruriyetinin doğduğunu, davacının inkar tazminatı taleplerinin dayanaksız olduğunu; haksız ve kötü niyetli takip nedeni ile davacı aleyhine haksız takip tazminatına hükmedilmesi gerektiğini; usule dair itirazları gereğince davanın usulden reddini, esasa dair incelemeye geçilmesi halinde davaya dayanak
@@ -64,6 +70,8 @@ sözleşme aslının ibrazından sonra sözleşmedeki imza ve içeriğe dair sai
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1- Usûl ve yasaya uygun İstanbul Anadolu 10. Asliye Ticaret Mahkemesi'nin 24/02/2021 tarih ve 2020/299 E., 2021/175 K. sayılı kararına karşı davalı vekili tarafından yapılan istinaf talebinin 6100 Sayılı HMK'nın 353/1-b/1. maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 17. HD 2021/565 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/650074800)
 
 Davacı vekili dava dilekçesinde özetle; taraflar arasında akdedilen 24.01.2017 tarihli sözleşme ile müvekkili işletmenin, davalı için, Elazığ Keban Eski Flotasyon Tesisi Atıklarından Kurşun Ve Çinkonun Flotasyon Yöntemi İle Kazanılması Projesi için çalışma yaptığını, müvekkilinin edimini yerine getirdiğini, iş bedeli olan 118.000,00 TL'den, 70.800,00 TL'nin ödenmediğini belirterek 70.800,00 TL'nin raporun tanzim ve davalıya teslim tarihi olan 17.07.2017 tarihinden itibaren işleyecek avans faiziyle birlikte davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
 
@@ -98,6 +106,8 @@ Tefrik edilerek mahkemenin .... Esasına kaydedilen davada yapılan yargılama s
 
 ## İzmir BAM 14. HD 2021/400 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/640104600)
+
 Davacı avukatı tarafından verilen 22.10.2015 tarihli dava dilekçesinde özetle; davalı .... şirketi ile İş sahibi .... şirketinin Libya'da Sirte ve Bingazi şehirleri arasındaki 554 km demiryolu inşaatının yapımını üstlendiğini, iş sahibi firma işin belli bölümlerini yaptırmak için alt yüklenici müvekkili .... firması ile 29/04/2010 tarihinde 122.669.738,66 Euro değerinde inşaat yapım sözleşmesi ve 26/08/2010 tarihinde 17.167.704,97 Euro değerinde proje tasarım sözleşmesi olmak üzere 2 adet sözleşme imzalandığını, müvekkilinin anılan sözleşmeler kapsamında davalı işveren firmadan 25/11/2010 tarihinde avans teminat mektupları karşılığında 2 proje kapsamında toplam 27.817.524,64 Euro avans aldığını, bu gelişmelerin akabinde 16/02/2011 tarihinde Libya'da iç savaş başladığı ve arkasında BM Güvenlik Konseyinin kararı ile askeri müdahale yapıldığını, davalı iş sahibinin müvekkiline tüm çalışmalarını durdurma talimatı verdiğini ve işin durdurulduğunu, bu süreçte alınan avanstan daha fazla hakediş yapıldığı ve böylece verilen teminat mektuplarından dolayı herhangi bir riskin kalmamış olduğunu, ancak teminat mektuplarının iade edilmediği, müvekkili şirketin 2012 yılından bu yana bankada bloke
 edilen parasını kullanamaz durumda bırakıldığını, bu meyanda müvekkili firma hakkında İzmir 2.
 
@@ -129,6 +139,8 @@ Davalı vekili özetle; .... .. ve ... arasında mahkeme kararlarının tanınma
 
 ## İstanbul BAM 12. HD 2021/185 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/641350000)
+
 DAVA:
 Davacı vekili ; müvekkili şirketin Mayıs 2004’den bu yana davalı şirket ürünlerinin Türkiye Bölgesi ile sınırlı olmak kaydıyla “münhasıran yetkiyle” distribütör olarak ticari ilişkisi bulunduğunu, son zamanlarda davalıdan satın alınarak müşterilerine satılan pompalarda arızalara yönelik sayısız şikayet ve ayıp bildirimi aldığını, davalının gizli ayıplı mal satmaya devam ettiğini, ticari ilişkinin haklı nedenlerle feshedildiğini, sürekli arıza yapan ve arızaları davalı tarafından giderilmeyen uzaktan kumanda ve alıcı (reciever) arızaları aşırı ısınma (hararet) sorunlarının müvekkilinin 5 yıl boyunca uğradığı zarar tazmin edilmeksizin sadece teknik açıdan ve kısmi şekilde çözüme kavuşturulan “Pumping Piston” (Pompalama Pistonu) arızlarının fazla gürültülü çalışma ve titreme sorunlarının ortaya çıkmasına neden olduğunu, müvekkiline zararların karşılanmasına yönelik taleplere ilişkin mutabakata rağmen ödeme yapılmadığını, ayıbın bilirkişi raporu ile tespit edildiğini, Bakırköy 2.Sulh Hukuk Mahkemesi’nin 2016/71 D.İş sayılı dosyası ile davalının Yeşilköy CNR Expo Fuar Merkezi’nde düzenlenen Ankomak 2016 Uluslararası İş Makine ve İnşaat Teknolojileri Fuarı’nda ... marka beton
 mikserlerinin ... San. ve Tic. Ltd. Şti.’ standında satışa sunulmak üzere sergilendiğinin tespit edildiğini, davalının üçüncü bir kişiyi yetkilendirdiğini ve tanınan tek satıcılık yetkisinin ihlal edildiğini, müvekkilinin davalı .... ürünlerini marka haline getirdiğini,TTK 122.maddesi uyarınca portföy tazminatını hak ettiğini, ayıplı ve gizli ayıplı mallardan kaynaklı davalı tarafça kabul edilmesine rağmen ödenmeyen garanti ve ihtilaflı masraflar için şimdilik 60.311,51-euro karşılığı 371.651,58- TL, ticari ilişkinin davalı tarafın kusuru nedeniyle sona erdirildiğinden iade alınması gereken davacı stoklarında bulunan yedek parça bedellerinin karşılığı olarak 650.000-euro karşılığı 4.005.430-TL,davacının hak kazandığı portföy tazminatı için şimdilik 1.000-euro karşılığı 6.162,20- TL, rekabet yasağına aykırılık nedeniyle tazminat tutarı için şimdilik 1.000-euro karşılığı 6.162,20-TL olmak üzere toplam 712.311,51-euro karşılığı 4.389.405,98-TL'nin temerrüt tarihinden itibaren işleyecek faizi ile birlikte tahsiline karar verilmesini talep etmiştir.
@@ -148,6 +160,8 @@ HÜKÜM :Yukarıda açıklanan nedenlerle: Davacı vekilinin karar ve ek karara 
 
 ## İstanbul BAM 43. HD 2021/50 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/630433600)
+
 İLK DERECE MAHKEMESİ KARARI: ilk derece mahkemesince, davalı ....Ltd Şti hakkındaki davanın tefrik edildiği, taraflar arasında imzalanan ve uyuşmazlık konusu olmayan 09/02/2011 tarihli protokolün 5.maddesinde, taraflar arasında herhangi bir ihtilaf münhasır olarak, İsviçre Ticaret Odası İsviçre Uluslararası Tahkim Kuralları gereğince çözüleceğinin belirlendiği, davalı tahkim ilk itirazında bulunduğu, 09.02.2011 tarihli protokolün 5. madesiyle, taraflar arasındaki ticari ilişkiden doğan tüm ihtilaflar yönünden tahkim şartı getirildiği gerekçesiyle davacı tarafından davalı ... aleyhine açılan davanın yasal süresi içinde ileri sürülen tahkim ilk itirazı dikkate alınarak davanın usulden reddine karar verilmiştir.Bu karara karşı davacı vekili tarafından istinaf başvurusunda bulunulmuştur.
 
 …
@@ -159,6 +173,8 @@ Buna göre, taraflar arasındaki ticari ilişkiden doğan tüm ihtilaflar yönü
 HÜKÜM :Yukarıda açıklanan nedenlerle: 1-Davacı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 16. HD 2021/34 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/622234500)
 
 DAVA: Davacı vekili dava dilekçesinde, mimari esere yönelik davacının ihlal edilen 5846 sayılı yasa kapsamındaki haklarına dayalı olarak 10000TL manevi, kişilik hakların ihlali kapsamında 10000TL manevi, belisiz alacak hükümlerine göre şimdilik 10000TL maddi tazminatın davalıdan tahsili, proje müellifi davacının eserinde yapılan değişikliklerin eski hale getirilmesi, tecavüzün durdurulması, hükmün ilanına karar verilmesini talep etmiştir.
 
@@ -173,10 +189,14 @@ HÜKÜM: Gerekçesi ayrıntılı kararda açıklandığı üzere; 1-6100 sayıl�
 
 ## İstanbul BAM 37. HD 2020/2106 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/608908400)
+
 İş bu Kanun kapsamında tescilli bir sınai hakka dayalı uyuşmazlığın İstanbul Fikri ve Sınai Haklar Hukuk Mahkemesinde görülüp sonuçlandırılması gerektiği ..." gerekçesiyle görevsizlik kararı verilmiştir.İstanbul 1. Fikrive Sınai Haklar Hukuk Mahkemesi ise, "... uyuşmazlığının özü, franchise verilen markanın kendisinden kaynaklı bir ihtilaf olmayıp sözleşmenin uygulanması ile ilgili bir ihtilaftır. Nitekim davalının da beyanlarından bu husus net olarak anlaşılmaktadır. Öte yandan sözleşmede tahkim şartı bulunduğu da çok net biçimde kararlaştırılmış olup, ancak tahkim itirazının dahi görevli mahkemece değerlendirilmesi gerekli olup, markanın kendisinden kaynaklı bi ihtilaf bulunmadığı ..." gerekçesiyle görevsizlik yönünde hüküm kurmuştur. 556 sayılı KHK'nın 71/1. maddesi “Bu Kanun Hükmünde Kararnamede öngörülen davalarda, görevli mahkeme ihtisas mahkemeleridir. Bu mahkemeler tek hâkimli olarak görev yaparlar. Asliye hukuk ve asliye ceza mahkemelerinden hangilerinin ihtisas mahkemesi olarak görevlendirileceği ve bu mahkemelerin yargı çevresini, Adalet Bakanlığının teklifi üzerine Hakimler ve Savcılar Yüksek Kurulu belirler.” hükmünü amirdir.
 Ayrıca 5846 sayılı Kanundan doğan haklar ile 551, 555 ve 554 sayılı KHK'lardan doğan haklara ilişkin uyuşmazlıkları çözme görevi de ihtisas mahkemelerine bırakılmıştır.Somut olayda davacı vekili, müvekkil ile davalının aralarında imzalamış oldukları franchise sözleşmesi kapsamında haksız olarak ödenmeyen bedelin tahsili için yapılan takibe itirazın iptalini talep etmiştir.
 
 ## İstanbul BAM 14. HD 2020/1308 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/617876000)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ İlk Derece Mahkemesinin istinafa konu 22/01/2020 tarihli, 2019/640 Esas - 2020/43 Karar sayılı kararıyla;
 "...İncelenen iş sözleşmeleri ve rekabet yasağına ilişkin sözleşmelerde anlaşmazlıkların halli başlıklı maddede "iş bu sözleşmenin icrası ile çıkabilecek anlaşmazlıklar tarafların karşılıklı iyi niyetleri ile çözülemediği takdirde, çözümde İstanbul Ticaret Odası Tahkim Kurulu, Bilahare İstanbul Mahkemeleri ve İcra Daireleri yetkilidir" şeklinde düzenleme yapıldığı, bu düzenlemeye göre taraflar arasındaki uyuşmazlığın dostane çözümle halledilmemesi halinde öncelikle İstanbul Ticaret Odası nezdinde Tahkim'e başvurulması ve Tahkim sonucu dava açılacak ise İstanbul Mahkemelerinde görülmesi gerektiğine dair anlaşma yapıldığı görülmüştür.Bu durumda HMK'nın 116/1-B maddesinde belirtildiği üzere Tahkim şartı olması halinde bunun ilk itiraz olarak ileri sürülmesi halinde ön inceleme duruşmasında bunun karar bağlanması ve kabul edilmesi halinde davanın usulden reddine karar verilmesi gerektiği, somut uyuşmazlığın tahkime elverişli bir konu olduğu, konulan Tahkim şartının açık ve net olduğu, bu nedenle geçerli bir Tahkim anlaşması olduğu, Tahkim yoluna başvurulmadan dava açılması nedeni ile davalıların ilk itirazının yerinde olduğu..." gerekçesiyle, davanın usulden reddine karar verilmiştir.

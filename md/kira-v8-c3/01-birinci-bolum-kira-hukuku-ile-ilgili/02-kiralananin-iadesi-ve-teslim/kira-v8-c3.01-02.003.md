@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 44. HD 2025/1781 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188142200)
+
 … Somut olayda; Finansal kiralama sözleşmesinde kira konusu üç adet iş makinesi/araç için aylık kira bedellerinin toptan/ götürü şekilde düzenlenmiş olması; kiracının kira bedeli ödemelerini belirli bir araç için değil fakat kira konusu malların tamamı için yapmış bulunması ve kira konusu diğer iki aracı da 19.12.2016 ve 15.11.2017 tarihlerine kadar kullanmış olması karşısında; kiracının yaptığı 176.026 Euro luk kira bedeli ödemesinin münhasıran elinde kalan bir adet ... ...-2 lastik tekerlekli yükleyiciye yönelik ifa olarak değerlendirilemeyeceği, davacı tarafından davalıya, Kadıköy 29. Noterliği aracılığıyla 23.10.2017 tarih ve ... sayılı ihtarname göndererek bu hususta uyarıda bulunduğu ve davacı tarafından Kadıköy 29.
 Noterliği aracılığıyla 24.05.2018 tarih ve ... sayılı ihtarname gönderilerek kira ödeme planı ilettiği ve kira borçlarının ihtarnamenin tebliğinden yaren 60 gün içinde ödenmesini ihtar ettiği, (tebliğ edilmiş) Davalı şirket tarafından son ödeme tarihinin 18.05.2017 olduğu; bu tarihten sonra hiçbir ifada bulunulmadığı, davacının sözleşmenin feshi ile finansal kiralama sözleşmesine konu makinenin iadesini talepte haklı olduğu, davalı kayıtlarında da 31/12/2018 tarihinde davacıya 146.038,51 TL borç bakiyesi bulunduğu bilirkişi heyet raporu ile tespit edildiğinden, davalının temerrütü gerçekleşmiş olduğundan dava sübut bulmakla mahkemece davanın kabulüne dair verilen karar dosya kapsamına uygun görülmüştür.HMK 305 -A ya göre hükmün tamamlanması mümkün olduğundan mahkemece Ek karar ile davalılardan ... yönünden de yargılama giderlerine ilişkin hükmün tamamlanmasına karar verildiği anlaşılmakla davalıların Ek karara yönelik istinafı yerinde görülmemiştir. …
 
@@ -28,10 +30,14 @@ Noterliği aracılığıyla 24.05.2018 tarih ve ... sayılı ihtarname gönderil
 
 ## İstanbul BAM 14. HD 2024/1799 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1093282700)
+
 … Dava konusu taşınmaz Mayıs 2013'te davacıya fiilen teslim edilmiş olmakla birlikte iskan ruhsatının alınmadığı, davacının bu nedenle, bu adreste muayene ruhsatı alamadığı dosya kapsamıyla sabittir. Satış vaadi sözleşmesine göre davalı, taşınmazı, tüm ortak alanları tamamlanmış şekilde anahtar teslimi şeklinde teslim etmeyi vadetmiştir. Ancak teslim sırasında iskan ruhsatının alınmadığı konusunda ihtilaf yoktur. İlk derece mahkemesince deliller toplanmış, bilirkişi raporları alınmıştır. Davalı vekilinin asıl davaya yönelik istinaf başvurusunun incelenmesinde; Davacının asıl davadaki talebi, satıma konu bağımsız bölümün davacıya fiilen teslim edildiği Mayıs 2013 tarihinden dava tarihine kadar yoksun kalınan gelir nedeniyle tazminata ilişkindir. Asıl davada kira geliri talebi bulunmayıp sadece, hekim olan davacının muayenehane açamaması nedeniyle oluşan gelir kaybı zararı talep edilmiştir. Sözleşmede kararlaştırılan nihai teslim tarihinden sonra satıma konu bağımsız bölümün davacıya Mayıs 2013'te fiilen teslimi sırasında yapı kullanma izin belgesinin bulunmadığı ihtilafsız olup davacının bu nedenle taşınmazda muayenehane açamadığı hususu dosya kapsamıyla sabittir.
 Bilirkişi raporlarında da vurgulandığı üzere, yerleşik Yargıtay içtihatları uyarınca,sözleşmede taşınmazın anahtar teslimi şeklinde teslim edileceğinin vadedilmiş olması hâlinde, teslim sırasında yapı kullanma izin belgesinin yani iskan ruhsatının da alınmış olması gerekir. Bu husus, Yargıtay 6. …
 
 ## İstanbul BAM 13. HD 2024/1687 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1084735700)
 
 … 17.3.fıkrada ise;
 “Bayinin herhangi bir borcu olmaması halinde” teminatın iade edileceği” belirtildiğini, Bu nedenle davacıya “50.000 EURO cezai şart bedelinin ödenmesi aksi halde sözleşmenin 17.1.maddesi uyarınca cezai şart bedelinin teminatın paraya çevrilmesi suretiyle karşılanacağı ve teminattan artan miktarın, ihtarnamede belirtilen hususların muhatapça eksiksiz yerine getirilmesi halinde ilk taleple muhataba iade edileceği” belirtildiğini, oysa davacının, sözleşmenin ihlali nedeniyle ödemek zorunda olduğu cezai şartı ödemediğini, bu nedenle de sözleşmenin 17.3.maddesi gereğince söz konusu teminat mektubu davacıya iade edilmediğini, Kaldı ki sözleşmenin 26.maddesi dikkatli bir şekilde incelendiği taktirde teminatın “sözleşmeye aykırılık halinde cezai şartın teminatı” da olduğu madde lafzından açıkça anlaşılacağını, İlk derece mahkemesi yargılaması sırasında defter incelemesi sonucu hazırlanan bilirkişi raporunda Tarafların defterlerine göre müvekkilin davacıya borçlu görünmesinin nedeninin de “100.000 Euro” bedelli teminat çeki nedeniyle olduğunu, yapılan açıklamalar nedeniyle teminatın haklılığı belirlendiğinde, müvekkil şirketin muhasebesel olarak borçlu olmadığının da ortaya çıkacağını,
@@ -46,14 +52,20 @@ Teslimat prosedürüne davacının yukarıda açıklanan sözleşmeye aykırı d
 
 ## İstanbul BAM 43. HD 2024/1306 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1073805200)
+
 … Kusursuz sorumlulukta illiyet bağının kesilebilmesi için zarar görenin ağır kusurunun olması, üçüncü bir kişinin illiyet bağını kesebilecek nitelikte ağır kusurunun olması veya zararlandırıcı sonucun meydana gelmesinde öngörülmeyen bir halin bulunması şartlarından birini gerçekleşmesi gerekmektedir. Kural olarak bina maliki, binanın bakım ve onarımından (muhafazasından) doğan zararlardan kusuru bulunmasa bile ve hatta bu bakım ve muhafaza yükümlülüğü üçüncü bir şahsa (örneğin kiracıya) bırakılmış olsa dahi tazminat ile sorumludur. Muhafaza ve bakım, zarar doğmaması için gerekli olan zorunlu ve mutat nitelikteki tedbirlerdir. Bu kapsamda yapı maliki, binanın yapımındaki bozukluklardan veya bakımındaki eksikliklerden sorumlu olup, kişilerin can ve mal güvenliği açısından tehlike arz etmeyecek şekilde bozukluk ve bakımındaki eksiklikleri gidermek amacıyla önleyici tedbirleri almakla yükümlüdür. 6098 sayılı Kanun’un 561. maddesinde düzenlenen saklama sözleşmesi, saklayanın, saklatanın kendisine bıraktığı bir taşınırı güvenli bir yerde koruma altına almayı üstlendiği sözleşmedir.
 Saklayanın geri verme borcu 6098 sayılı Kanun’un 564. maddesinde, saklama sözleşmesinde bir süre belirlenmiş olsa bile saklayan, saklatanın her zaman ileri sürebileceği istemi üzerine, saklananı bütün çoğalmalarıyla birlikte geri vermekle yükümlü olduğu düzenlenmiştir. Yargıtay Hukuk Genel Kurulu 24/11/2022 tarih 2021/3(13) - 76 E. 2022/1587 K. …
 
 ## İstanbul BAM 12. HD 2024/1261 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1066568900)
+
 … Somut olayda; davacı ile davalı arasında, davalıya ait projedeki üç adet bağımsız bölümün davacıya satışına dair 17.12.2014 tarihli satış vaadi sözleşmesi akdedildiği, satış bedelinin ödenmesi konusunda taraflar arasında uyuşmazlık bulunmayıp, bağımsız bölümlerin tapu devirlerinin 06.07.2015, 29.01.2015 ve 14.01.2015 tarihlerinde gerçekleştirildiği, 06.01.2016 tarihli teslim tutanaklarına göre her üç bağımsız bölümün de bu tarih itibariyle davacıya tesliminin yapıldığı, ancak davacı tarafça geç teslim iddiasına dayalı olarak sözleşmede belirlenen kira kaybı alacağının tahsili istemiyle işbu davanın açıldığı anlaşılmaktadır. …
 
 ## İstanbul BAM 45. HD 2024/1217 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1073798900)
 
 … Sabit satış olup tamamı 32.500 TL ve özel ödeme tablosu mevcuttur" şeklinde belirtildiği, ekinde yer alan ödeme tablosuna göre ödenecek toplam bedelin 32.500,00 TL olduğu, 2011 yılı Mayıs ayında ödeneceğinin kararlaştırıldığı, bunun dışında ödenecek aylık bedel belirlenmediği anlaşılmaktadır. Kooperatif başkanı ... ile davacı imzası taşıyan 04/05/2011 tarihli "Maliyet ve Yapım Taahhütnamesidir" başlıklı belgede 1+1 giriş dairenin anahtar teslimi olarak teslim edileceği belirtilmiş, "Teslim Tarihi 2013 yılıdır", "Tamamı 32.500,00 TL olup özel ödeme tablosu mevcuttur" ibaresine yer verilmiştir. 29/03/2012 tarihli Konut Tahsis Belgesine göre kooperatif yönetim kurulunun 27/01/2012 tarih ve 396 sayılı kararı gereğince davacıya Arnavuköy ilçesi ... Mahallesi ... parsel ... Blok ... no.lu daire tahsis edilmiş olup söz konusu belgede davacının ve davalı kooperatif yönetim kurulu başkanı ...'in imzası bulunmaktadır. Yine 04/05/2013 tarihli "Ortaklık Senedi"ne göre kooperatif yönetim kurulunun 04/05/2013 tarih ve 330 sayılı kararı ile dava dışı ...'ın ortaklığa kabul edildiği, dava dışı ...'a tahsis edilecek konut ve bedelin "... parselde 1+1 giriş bağımsız bölüm seçme sıra no 4'dür.
 Sabit satış olup tamamı 32.500 TL ve özel ödeme tablosu mevcuttur" şeklinde belirtildiği, ekinde yer alan ödeme tablosuna göre ödenecek toplam bedelin 32.500,00 TL olduğu, 2011 yılı Mayıs ayında ödeneceğinin kararlaştırıldığı, bunun dışında ödenecek aylık bedel belirlenmediği anlaşılmaktadır. …

@@ -41,6 +41,8 @@ durumu tespit edilerek, sosyal tesis olarak belirtilen bina yönünden belirtile
 
 ## Yargıtay 3. HD 2025/6335 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207680200)
+
 3\.
 Dairece verilen 25.06.2019 tarihli ilamla; tarafların asıl davaya yönelik sair temyiz itirazlarının reddine karar verildikten sonra, asıl dava bakımından karar tarihinden sonra yürürlüğe girip geçmişe etkili sonuçlar doğuran ve usuli kazanılmış hakkın istisnasını oluşturan 3194 sayılı İmar Kanunu'na Geçici 16. maddenin eklenmesine dair, 7143 sayılı Kanunun 16. maddesinde düzenlenen İmar Barışı Yasası uyarınca eldeki davada inceleme ve değerlendirme yapılması, bu kapsamda yapılan değerlendirme neticesinde dava konusu binaların yasal hale getirilmediğinin belirlenmesi halinde ise; daha önce 161,12 m² olup, kiracı tarafından yaptırılan 351 m² binanın 189,88 m² kısmının imara aykırı oluşturduğu belirtilmekle, kiracı tarafından mevcut binanın yıkıldığı, yeni yapılan binanın ruhsatsız olarak inşa edildiği tespit edildiğine göre, 351 m² binanın tamamının imara aykırı olduğunun kabulü gerektiği, binanın kısmen imara uygun kabul edilmesinin hiçbir yasal dayanağı bulunmadığından binanın 161,12 m² kısmının değerine hükmedilmesinin doğru olmadığı, bekçi kulübesinin kiracı tarafından inşa edilmeyip eski halini koruduğu kabul edildiği halde 3.690,00 TL harcama yapıldığına ilişkin bilirkişi
 raporunda açıklama olmadığı, bekçi kulübesinde yapılan zorunlu ve faydalı masrafların nelerden ibaret olduğunun ayrıntılı ve denetime elverişli şekilde tespit edilerek oluşacak sonuca göre bir karar verilmesi gerektiği, zorunlu ve faydalı imalat bedeli olarak hükmedilen kalemler arasında yer alan elektrik tesisatı ile ısıtma ve sıhhi tesisat bedeli kalemleri yönünden ruhsatsız olarak inşa edilen binalar için bu kalem masraflar talep edilemeyeceğinden ruhsatsız yapılan binalar yönünden tesisat masraflarının düşülmesi gerektiği; birleşen dava bakımından ise 11 aylık kira bedeli dava konusu olup kiracı tarafından 01.07.2010 tarihinden başlayan 11 aylık kira bedelinin ödenmesine ilişkin 18.03.2015 düzenleme tarihli, 12.800 Euro bedelli senet verildiği, bu ödemenin temyiz aşamasında olan davanın sonunda davacı lehine doğacak alacaktan mahsup edileceği, dava sonunda davacının haklı olmadığı veya kiralayanın alacağından eksik alacak doğarsa senedin eksik kalan kira alacağı için takip konusu yapılabileceğinin belirtildiği, bu senet borcun ikrarı niteliğinde olmakla zamanaşımını kestiğinden dava tarihi itibariyle yeniden başlayan zamanaşımı süresi henüz dolmadığından, zamanaşımı nedeniyle
@@ -52,6 +54,8 @@ davanın reddine karar verilmesinin hatalı olduğu gerekçesiyle, karar bozulmu
 
 ## Yargıtay 3. HD 2025/6216 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207401400)
+
 Davacı vekili; davacının, taraflar arasında imzalanan 09.04.2012 tarihli ve üç yıl süreli kira sözleşmesi ile kafeterya şeklinde kullanılmak üzere bodrum kat 1 nolu bağımsız bölümü kiraladığını, gayrimenkulün mutfak ve bulaşıkhane olarak kullanılan bölümünün otopark alanı olarak ortak kullanım alanı olduğunu ve bu alandan doğal gaz hattı geçirileceğinin bildirilmesiyle kiralananın imara aykırı olarak kiraya verildiğini öğrendiğini, mahkeme aracılığıyla yapılan keşif sonucu alınan 30.05.2017 tarihli bilirkişi raporu ile imara aykırılığın belirlendiğini, taşınmazın 06.06.2017 tarihinde belediyece mühürlendiğini, ayıbın giderilmesi ve zararın tazmini hususunda gönderilen ihtarnamelerden sonuç alınamadığını ileri sürerek; kiralananın önemli ayıpla kiralanması nedeniyle 50.000,00 TL maddi tazminat ile 20.000,00 TL manevi tazminatın yapı tatil zaptı düzenlenen 06.06.2017 tarihinden itibaren işleyecek ticari faizi ile birlikte davalıdan tahsilini talep etmiştir. …
 
 … Temyiz olunan kararda belirtilen gerekçeye, imara aykırılığın kira sözleşmesi yapıldığında mevcut olup olmadığı ve kiracı tarafından meydana getirilip getirilmediği tam olarak belirlenememiş ve söz konusu yer yıkılmış ise de; kiracının kira sözleşmesine dayalı olarak kiralananı 09.04.2012- 06.06.2017 arası dönemde kullandığı, kira sözleşmesinin diğer şartlar başlıklı (6.) maddesinde yer alan "Kiracı sözleşmeyi imzalamakla söz konusu taşınmazı görmüş ve bütün şartları ile kabul etmiş sayılır..." hükmü uyarınca, derece mahkemelerince imara aykırılığın kira sözleşmesinden sonra yapıldığının kabulü gerektiği yönündeki değerlendirmelerde bir isabetsizlik bulunmadığının anlaşılmasına göre davacı vekilinin temyiz itirazlarının reddi ile usul ve kanuna uygun bulunan kararın onanmasına karar verilmiştir. …
@@ -59,6 +63,8 @@ Davacı vekili; davacının, taraflar arasında imzalanan 09.04.2012 tarihli ve 
 … Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri Kanununun 370/1 maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2025/5463 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1205940400)
 
 Davacı vekili; davacı ile taşınmaz maliklerinden olan davalı ...'ın 01.12.2011 başlangıç tarihli ve 5 yıl süreli kira sözleşmesi imzaladıklarını, davacının taşınmazı uzun yıllar kullanacağı inancı ve kiraya verenin bu yöndeki taahhütlerine güvenerek taşınmaza yüksek bedelli masraf ve yatırımlar yaptığını, tarafların 11.08.2014 tarihinde kira sözleşmesinin bedeli ve süresi konusunda yeniden mutabakata vararak ek kira sözleşmesi imzaladıklarını, bu ek sözleşmeye göre kira süresinin 15.01.2015 tarihinden itibaren 10 yıl uzatıldığını, taşınmaz maliki davalıların kiralananı 03.02.2015 tarihinde satması üzerine yeni malik tarafından yapılan tahliye işlemleri neticesinde kiralananın 05.10.2015 tarihinde tahliye edildiğini, davalıların taşınmaza yapılan zorunlu masraflar neticesinde taşınmazı ilk halinden çok daha yüksek fiyata satarak sebepsiz zenginleştiklerini, taşınmazda yapılan tadilat, tamirat, yenilik ve değişikliklere malik ve kiraya verenin bilgisi ve muvafakatinin de bulunduğunu ileri sürerek; zorunlu masraflar nedeniyle taşınmazda meydana gelen değer artışından fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik 2.500.000,00 TL'nin sebepsiz zenginleşme tarihi olan 03.02.2015
 tarihinden itibaren işleyecek ticari faiziyle birlikte davalılardan müşterek ve müteselsilen tahsiline karar verilmesini talep etmiştir. …
@@ -73,6 +79,8 @@ kendisine ait olacak ve mukavale müddeti bittiğinde yapılan her türlü masra
 
 ## Yargıtay 3. HD 2025/262 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1127190100)
+
 Davacı vekili; müvekkilinin davalı ile imzaladığı 01.07.2014 tarihli kira sözleşmesi ile dava konusu taşınmazı kiraladığını, kiralama sırasında binanın birçok eksiği bulunduğunu, bu nedenle sözleşmenin (22.) maddesi ile davalı kiraya verene bir kısım yükümlülüklerin yüklendiğini, yine bunların maliyetlerine katlanma külfetinin de kiraya verene ait olduğunu, söz konusu işlemlerin kiraya veren tarafından yapılmaması nedeniyle müvekkil şirket tarafından yapılmak zorunda kalındığını, 21.04.2017 tarihinde KDV dahil 60.000,00 TL bedelli fatura ile "proje tadilat ve iskan ruhsatı yenileme" bedelini ödemek zorunda kaldıklarını ileri sürerek; davalı adına katlanmak zorunda kaldığı masraflar karşılığı olarak şimdilik 61.000,00 TL'nin tahsilini talep etmiş, 22.06.2020 tarihli ıslah dilekçesi ile dava değerini 275.650,66 TL olarak artırmıştır. …
 
 … 2.
@@ -82,6 +90,8 @@ davacı vekilinin temyiz itirazlarının reddi ile kararın onanmasına karar ve
 … Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 370/1 maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2025/252 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1127187400)
 
 Davacı vekili; davalı ile 01.03.2009 başlangıç tarihli ve dört yıl süreli kira sözleşmesini imzalayan davacının taşınmaza kullanım amacına uygun olarak yatırım yaptığını, ancak taşınmazın 28.05.2009 tarihinde Belediye tarafından yapı tatil zaptı düzenlenerek mühürlendiğini, projenin kabul edilmeme sebebinin imar dışı değişiklikler olduğunu, taşınmaz amacına uygun olarak kullanılamadığından sözleşmenin feshedilerek anahtarların 31.03.2011 tarihinde davalıya teslim edildiğini, kiralananın ruhsatı bulunmadığını ve kullanım amacına uygun ruhsat alınamadığını ileri sürerek; fazlaya ilişkin hakları saklı kalmak kaydıyla delil tespit dosyası ile belirlenen dekorasyon ve inşaat masraflarına karşılık 54.000,00 TL maddi tazminat ile yoksun kalınan kâr tazminatına karşılık yıllık 60.000,00 TL'nin kanuni faizi ile birlikte davalıdan tahsilini talep etmiştir. …
 
@@ -94,6 +104,8 @@ Davacı vekili; davalı ile 01.03.2009 başlangıç tarihli ve dört yıl sürel
 
 ## Yargıtay 3. HD 2024/4473 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1117598100)
+
 1\. …
 
 … Temyiz olunan Bölge Adliye Mahkemesi kararında; hukuki ilişkinin ve bu ilişki nedeniyle ortaya çıkan uyuşmazlığa yukarıda yer verilen kanun maddelerinin doğru şekilde uygulandığı, davacı kiracının kira sözleşmesinin başlangıcından, kiralananın tahliye edildiği tarihine kadar yaklaşık 2 yıl boyunca kiralananı mevcut haliyle kullanıldığı, iş yeri açma ve çalışma ruhsatı olmaksızın faaliyet gösterdiği, bu şekilde kiralanı mevcut haliyle benimseyerek kullanan davacının kira sözleşmesini haklı nedenle feshettiğinin kabul edilemeyeceği, tazminat taleplerinin reddine karar verilmesinde bir usulsüzlük bulunmadığı gibi davalı kiraya veren tarafından taşınmazda meydana gelen zararın tahsili için açılan davada depozito bedelinin tazminat bedelinden mahsup edilmediği ve kararın bu haliyle kesinleştiği, bu nedenle depozito bedelinin kiracıya iadesine karar verilmesinde de bir isabetsizlik bulunmadığı anlaşılmakla, tarafların temyiz itirazlarının reddi ile usul ve kanuna uygun bulunan kararın onanmasına karar vermek gerekmiştir. …
@@ -101,6 +113,8 @@ Davacı vekili; davalı ile 01.03.2009 başlangıç tarihli ve dört yıl sürel
 … 2. Asıl dava yönünden, temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri Kanunu’nun 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2024/3062 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1098361000)
 
 Davacı vekili; müvekkilinin davalıya ait taşınmazı otel olarak işletilmek üzere 15.11.2016 tarihli kira sözleşmesi ile kiraladığını, davalının kiralananı kullanıma uygun olarak müvekkiline teslim etmediğini, davalının otel ruhsatı başvurusu yapmadığını ve binanın 20.06.2017 tarihinde mühürlendiğini, müvekklinin binayı otel olarak kullanabilmek için 10.000,00 USD masraf yaptığını, kiralananın otel olarak kullanılamayacağının davalı tarafından bilindiğini, davalının yükümlülüklerini başından itibaren yerine getirmemesi nedeniyle sözleşmeden dönüldüğünü, müvekkilinin sözleşmeye uygun olarak yaptığı ödeme ve masrafların tahsili için davalı hakkında takip başlatıldığını, takibe haksız olarak itiraz edildiğini ileri sürerek; itirazının iptaline ve davalı aleyhine icra inkar tazminatına hükmedilmesine karar verilmesini talep etmiştir. …
 
@@ -111,6 +125,8 @@ Davacı vekili; müvekkilinin davalıya ait taşınmazı otel olarak işletilmek
 … 3. İlk Derece Mahkemesi kararının hüküm fıkrasının ikinci bendinde yer alan "Davalı yararına takip konusu alacağın %20'si oranında icra inkar tazminatına hükmedilmesine,” ibaresinin çıkartılarak yerine "Davacının kötü niyetli olduğu ispatlanamadığından davalının tazminat isteminin reddine," ibaresinin yazılması suretiyle İlk Derece Mahkemesi kararının DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 6. HD 2023/4194 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1019218800)
 
 1.Davacılar vekili dava dilekçesinde özetle; taraflar arasında 19.04.2010 tarihli gayri menkul satış vaadi ve arsa payı karşılığı inşaat sözleşmesi imzalandığını ve davalı tarafın bu sözleşmeye uygun olarak süresinde ve evsafına uygun olarak edimini ifa etmediğini, müteahhidin sözleşmeye aykırı imalatlarının, mimari projeye göre yapılmadığı gibi halen teslim edilmediğini, yarım bırakıldığını, bu haliyle yapılan sözleşmeye aykırı imalat ve zamanında yapılamayan ve teslim edilmeyen inşaat sebebi ile müvekkillerinin mağdur olduğunu, yüklenicinin sözleşmede belirtilen ve kendisinin taahhüt ettiği vasıflara aykırı olarak bağımsız bölümleri ve ortak yerleri çok düşük nitelikte malzeme ve işçilikle yaptığından bu zararın belirlenmesi üzerine arttırılmak üzere 5.000,00 TL alacağın davalıdan alınıp davacılara verilmesine, tespit edilecek bedele dava tarihinden itibaren yasal faiz uygulanmasına, sözleşme gereği müvekkillerine verilmesi gereken her bir bağımsız bölüm için teslim süresinin dolduğu tarihten itibaren şimdilik 10.000,00 TL kira alacağının 20.09.2012 tarihinden itibaren yasal faizi ile tahsiliyle, sözleşme gereği %50'si müvekkillerine ait olan otopark kazancının 5 yıldır tahsil
 edilip davacılara ödenmeyen kısmının civardaki emsal otoparklara göre hesaplanarak fazlaya ilişkin hakları saklı kalmak üzere zararın belirlenmesine, 5.000,00 TL bedelin davalıdan alınıp davacılara verilmesine, alacağa dava tarihinden itibaren yasal faiz uygulanmasına karar verilmesini talep etmiştir.
@@ -125,6 +141,8 @@ yazılması gerekirken "davalıdan alınarak davalılara verilmesine" şeklinde 
 
 ## Yargıtay 3. HD 2023/2584 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/993750300)
+
 Davacılar vekili; müvekkili ...'in davalıların murisi ...'a ait taşınmazı 12.05.2004 tarihli sözleşme ile sürücü kursu direksiyon eğitim alanı olarak kullanılmak üzere kiraladığını, sözleşmede taşınmazın sürücü kursu direksiyon eğitim alanı yapılması ve inşaat ile imalat işlerinin kiracı tarafından üstlenilmesinin kararlaştırıldığını, taşınmazın bir kısmının kamulaştırılması nedeniyle kiralananı terk etmek zorunda kaldıklarını belirterek; yapmış oldukları imalat, inşaat ve diğer işlemler için fazlaya ilişkin hakları saklı kalmak kaydıyla, 45.000,00 TL'nin dava tarihinden itibaren işleyecek yasal faiziyle birlikte davalılardan tahsilini talep etmiştir. …
 
 … 3.
@@ -135,6 +153,8 @@ dikkate alınarak), ayrıca davacılardan ... Özel Sürücü Kursu ... İnşaat
 
 ## Yargıtay 3. HD 2023/452 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/885191900)
+
 Davacı; davalıya ait iş yerini 01.01.2017 başlangıç tarihli ve 2 yıl süreli sözleşme ile kiraladığını, kiralananı dava dışı ...'den devraldığını ve 2 ay süreyle işlettiğini, 03.03.2017 tarihinde iş yerinin ruhsatsız olduğu gerekçesiyle mühürlendiğini ve kendisinin de 08.05.2017 tarihinde tutuklandığını, kiraya verenin kiralananı üçüncü kişiye kiraya vermek suretiyle sözleşmeyi haksız feshettiğini, kiralananın bulunduğu yerin getirisi yüksek bir yer olduğunu ve haksız fesih sebebiyle zarara uğradığını, iş yerinin içinde bulunan masa, sandalye gibi kendisine ait eşyaların da kiralananla birlikte başkasına kiraya verilmesi sebebiyle zarara uğradığını iddia ederek; fazlaya dair hakları saklı kalmak üzere, 5.000 TL'nin fesih tarihinden itibaren işleyecek yasal faiziyle birlikte davalıdan tahsilini talep etmiştir. …
 
 … 3.Somut olayın özelliğine göre; kiralananın mühürlendiği, kiracı tarafından işletilmediği ve sonrasında da cezaevine girmesi nedeniyle kiracı tarafından kullanılmadığı, kiraya verenin kiralananın kullanılmamasında kusurunun bulunmadığı anlaşıldığından, İlk Derece Mahkemesince bu gerekçeyle davanın reddine karar verilmesi gerekirken, yazılı gerekçeyle davanın reddedilmiş olması bozmayı gerektirir.
@@ -144,6 +164,8 @@ Ne var ki karar usule ve kanuna uygun olduğundan, 6100 sayılı Hukuk Muhakemel
 … 2.Davacı tarafın gerekçeye yönelik temyiz itirazının kabulü ile Bölge Adliye Mahkemesi kararının ORTADAN KALDIRILMASINA …
 
 ## Yargıtay 3. HD 2023/156 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/979774900)
 
 Davacılar;
 22.08.2002 tarihli encümen kararı ile park yapmak ve çiçek serası olarak işletmek üzere taşınmazı önceki kiracısından devraldığını, devir işleminin 11.10.2006 tarihli encümen kararı ile onaylandığını, kiralananın tarafına boş olarak teslim edildiğini, belediye onaylı vaziyet planına göre peyzaj ve inşaat yapımını tamamlayarak faaliyete başladığını, kiralananı büfe-kafe olarak işletmek için yaptığı başvurusu üzerine davalı belediyeden 28.03.2008 tarihinde ruhsat aldığını, daha sonra kiralananı restaurant olarak işletme isteğinin sözlü olarak kabul edilmesi nedeniyle restaurant için uygun çevre düzenlemeleri yaptığını ancak ruhsat talebinin reddedildiğini, davalı Belediyece kiralananın sözleşmeye aykırı kullanıldığından bahisle ihtarname gönderildiğini ve mahkeme kararı ile kiralanandan tahliye edildiğini, vaziyet planına göre yaptığı peyzaj, çevre düzenlemesi ile kiralanana yaptığı yapıların taşınmazda kaldığını, yapılan işlerin faydalı ve zorunlu imalatlar olduğunu, davalının yapılan işlerin bedelini ödemeyerek sebepsiz zenginleştiğini iddia ederek; kiralananda meydana gelen değer artışının karşılığı olarak 5.000,00 TL’nin dava tarihinden itibaren işleyecek yasal faizi ile

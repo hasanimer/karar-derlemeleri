@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 19. HD 2019/4893 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/568277400)
+
 Davalı vekili, sözleşmeyi kabul anlamına gelmemekle, sözleşmeye göre, sözleşmeden doğan uyuşmazlıklarda Waren Vereın Der Hamburger Börse e.V tahkim kurulunun yetkili olduğunu belirterek, davanın reddini talep etmiştir.
 
 İlk derece mahkemesinde, davaya konu sözleşmeden doğan uyuşmazlıkların ... tahkim kurulu tarafından çözümleneceğinin kararlaştırıldığı gerekçesiyle davanın usulden reddine karar verilmiş, hükme karşı davacı vekili tarafından istinaf talebinde bulunulmuştur.
@@ -32,6 +34,8 @@ Bölge Adliye Mahkemesince, davalı tarafça süresi içinde tahkim ilk itirazı
 Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere göre, davacı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 15. HD 2019/3335 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/527191300)
 
 Davacı iş sahibi vekili dava dilekçesinde özetle; taraflar arasında 01.11.2012 tarihinde “... Eğitim ve Sağlık Kampüsü Lösemili Çocuklar Kenti Projesinin Gerçekleştirilmesi Sözleşmesi” düzenlendiğini, sözleşmenin 9. maddesine göre davalının sözleşme konusu işi 18 ayda tamamlaması gerekirken, işin belirtilen sürede bitirilemediğini, bunun üzerine taraflar arasında işin süresinde bitirilememesi nedeniyle ortaya çıkan uyuşmazlığın hakem heyetince çözümlendiğini, hakem heyeti kararının müvekkili vakıf aleyhine olan kısımlarının somut gerçekliğe ve hukuka aykırı olduğunu, hakem heyetinin bu hususlara ilişkin değerlendirme yaparken müvekkili vakfın hukuki dinlenilme hakkını ihlâl ettiği gibi, taraflara eşit davranma ilkesine de aykırı davrandığını, bu kararın iptâline yönelik usule ilişkin iptâl sebeplerinin; a)Hakem heyetinin, yetkisini aşarak ...
 
@@ -45,6 +49,8 @@ Davalı yüklenici vekili cevap dilekçesinde özetle;davacının usule ilişkin
 Görüldüğü gibi hakimin yardımının istenebileceği haller tek tek sayılmak suretiyle her konuda mahkemeye başvurulmasının ve mahkemece de her konuda tahkim yargılamasına müdahil olunmasının önüne geçilmesi amaçlanmıştır.
 
 ## Yargıtay 13. HD 2019/1333 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/479706500)
 
 Davacı, davalı kulüp ile aralarında 2014/2015 basketbol sezonu için yaptıkları sözleşmeye göre, muaccel hale gelen 10.08.2014 tarihinden 10.05.2015 tarihine kadar vadelendirilmiş toplam 264.000,00 TL ücret alacağının, keşide edilen ihtarnameye rağmen, davalı kulüp tarafından ödenmediğini ileri sürerek; fazlaya dair haklar saklı tutulmak suretiyle 10.000,00 TL'nin tahsiline karar verilmesini istemiştir.
 
@@ -60,6 +66,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, temyiz olunan hükmün BOZULMASINA …
 
 ## Yargıtay 11. HD 2019/842 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/485455800)
+
 Davacı vekili, davalı ile müvekkili arasında acentelik sözleşmesi olduğunu, davalının üç aylık olağan fesih hakkını kullanarak sözleşmeyi sona erdirdiğini, müvekkilinin fesihte kusuru olmadığını, ... 122. madde gereği denkleştirme alacağı alma hakkı olduğunu ileri sürerek şimdilik 200.000 ... Doları veya tahsil tarihindeki TL karşılığı tutarında denkleştirme tazminatının dava tarihinden itibaren işleyecek faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
 
 Davalı vekili, taraflar arasındaki sözleşmede tahkim şartı bulunduğunu savunarak tahkim itirazında bulunmuştur.
@@ -71,6 +79,8 @@ Somut olayda taraflar arasındaki tahkim şartını içeren acentalık sözleşm
 SONUÇ: Yukarıda açıklanan gerekçelerle, davacı vekilinin temyiz itirazının kabulü ile İlk Derece Mahkemesinin karara yönelik istinaf başvurusunun esastan reddine dair Bölge Adliye Mahkemesi kararının BOZULARAK KALDIRILMASINA …
 
 ## Yargıtay 11. HD 2019/833 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/485398300)
 
 Davacı vekili, müvekkili ile davalılar arasında deniz taşıma sözleşmesi düzenlendiği, bu sözleşme kapsamında 29.500 USD'nin fazladan tahsil edildiğini, buna dayalı olarak davalılar aleyhine icra takibine girişildiğini ancak davalıların itirazı üzerine takibin durduğunu ileri sürerek itirazın iptali ile takibin devamına, % 20'den aşağı olmamak üzere icra inkar tazminatına hükmedilmesini talep etmiştir.
 
@@ -88,6 +98,8 @@ SONUÇ: Yukarda açıklanan nedenlerle, davacı vekilinin temyiz isteminin kabul
 
 ## Yargıtay 3. HD 2018/8918 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/452636100)
+
 Davacı, davalı şirketin, düzenlediği elektrik faturaları ile kendisinden hukuka aykırı olarak kayıp-kaçak bedeli ve kayıp kaçak bedeli üzerinden enerji fonu,.....payı, elektrik tükerim vergisi ve KDV bedeli tahsil edildiğini ileri sürerek, bu bedellere karşılık olmak üzere 105.687,28 TL'nin ticari faizi ile birlikte davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
 
 Davalı, davacı ile yapılan elektrik abonelik sözleşmesinin 46. Maddesinde tahkim şartı bulunduğunu, davacı tarafından iş bu davaya konu edilen uyuşmazlığın tahkim yolu ile çözümlenmesi gerektiğini, açık sözleşme hükmüne rağmen mahkeme nezdinde adli yargı yoluna başvurulmuş olması nedeniyle tahkim ilk itirazında bulunduklarını belirterek, davanın öncelikle usulden, aksi halde esastan reddine karar verilmesini istemiştir.
@@ -103,6 +115,8 @@ Somut olayda; davanın, tahkim itirazı nedeniyle usulden reddine karar verilmi�
 SONUÇ: Yukarıda açıklanan nedenlerle hüküm fıkrasının 3. bendinde yer alan "...10.854,58 TL ücreti vekaletin ..." ifadesinin çıkartılarak yerine " 1500 TL maktu ücreti vekaletin" ifadesinin yazılmasına, hükmün düzeltilmiş bu şekliyle ONANMASINA …
 
 ## Yargıtay 11. HD 2018/6023 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/450209600)
 
 Davacı vekili, dava dışı gerçek kişiler ..., ..., ..., ...l ve ...l arasında iyi niyet mektubu imzalandığını, bu mektup uyarınca (diğerleri yanında)-yabancı gerçek kişilerin ...'da ... Pte. Ltd. müstakbel ismi ile yeni şirket kurması, Türk gerçek kişilerin yeni kurulan bu şirkette %50 ortak olması, yeni kurulan bu şirketin yine ... Pte.
 
@@ -120,6 +134,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarını
 
 ## Yargıtay 19. HD 2018/256 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/404852300)
+
 Mahkemece, uyuşmazlığın alım satım ilişkisinden kaynaklandığı, davaya konu sipariş belgelerindeki teklif talepleri ve teslimatlar bölümünde...adresinde yer genel şartlarımıza tabidir" hükmünün bulunduğu, sözkonusu genel şartların 13.4 maddesinde ortaya çıkacak uyuşmazlıkların tahkime tabi olduğunun öngörüldüğü gerekçesiyle dava ve karşı dava dilekçesinin görev yönünden reddine karar verilmiş, mahkeme kararı süresi içinde davacı ve davalı taraf vekilleri tarafından temyiz edilmiştir. Dairemizin 28.11.2012 tarih 2012/10514 esas ve 2012/17896 karar sayılı ilamı ile "... mahkemece, öncelikle uyuşmazlığın kendi görev alanına girip girmediğinin tespitinden sonra yetki itirazının incelenmesi, yetki itirazı yerinde görüldüğü takdirde dava dilekçesinin yetki yönünden reddine karar verilmesi gerekir. Zira tahkim itirazını incelemek görevli ve yetkili mahkemeye aittir. Mahkemece bu yönlerden yanılgıya düşülerek öncelikle tahkim itirazının kabulü ile yazılı şekilde görevsizlik kararı verilmesi isabetli görülmemiştir." gerekçesiyle karar bozulmuştur.
 
 Mahkemece bozma ilamına uyularak yapılan yargılamada, taraflar arasında davacı-karşı davalıya ait gemiye yedek parça alımına ilişkin alım satım sözleşmesi kurulduğu, genel şartların uygulanacağı ibaresinin sipariş teklif formunun içerisinde yer aldığı, genel şartların taraflar arasında kurulan sözleşmenin bir parçası olduğu, davalı-karşı davacı tarafından kendisine gönderilen sipariş formunda yer alan genel şartlara itirazının veya çekincesinin olmadığı ve kendi edimini kısmen de olsa yerine getirmesinin sözleşmenin benimsenmesi anlamını taşıdığı, böylelikle alım satım sözleşmesinin genel şartlar çerçevesinde kurulduğu, genel şartlar hükümleri arasında yer alan tahkim şartının gerek şekil gerek içerik olarak geçerli olup tarafları bağladığı, bu kapsamda davalı-karşı davacı tarafından ileri sürülen tahkim itirazının kabulü gerektiği, aynı uyuşmazlığa ilişkin karşı dava açan davalı-karşı davacının karşı davasının, asıl davayla aynı koşullarla birlikte görülmesi zorunlu olduğu gerekçesiyle asıl ve karşı davanın usulden reddine karar verilmiş, hüküm taraf vekilleri tarafından temyiz edilmiştir.
@@ -129,6 +145,8 @@ Taraflar arasındaki sipariş belgelerinin teklif talepleri ve teslimatlar böl�
 SONUÇ: Yukarında açıklanan sebeplerle hükmün BOZULMASINA …
 
 ## Yargıtay 11. HD 2018/146 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/403672200)
 
 Davacı vekili, müvekkili şirketin ... dışından hayvan yemi ihracat-ithalat eden bir firma olduğunu, yükün Rusya Limanından yüklendiğini, yükü gemi kaptanının hasarsız olarak teslim aldığını, söz konusu yükün ... limanında tahliyesi anında yükün kullanılmaz hale geldiğinin görüldüğünü, müvekkili şirketin davalıdan ... 1352/1-h maddesi gereği deniz alacağı bulunduğunu, yükün taşıma sırasında kullanılmaz hale geldiğini, yükün bu hale gelmesinde davalının sorumlu olduğunu ileri sürerek başlatılan icra takibine vaki haksız itirazın iptalini, karşı tarafın %20 inkar tazminatına mahkum edilmesini talep ve dava etmiştir.
 
@@ -145,6 +163,8 @@ Dava, deniz alacağı için başlatılan icra takibine vaki itirazın iptali dav
 SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazlarının kabulü ile kararın davacı yararına BOZULMASINA …
 
 ## Yargıtay 3. HD 2017/11228 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/354830600)
 
 Davacı vekili dilekçesinde; müvekkilinin davalı şirketin Ocak 2011- Temmuz 2012 dönemlerinde 8556436 abone no ile davalı şirketten elektrik hizmeti aldığını , davalı şirket tarafından adına düzenlenen faturalara ilişkin tüm yükümlülüklerini yerine getirdiğini ve davalı tarafa aldığı hizmet karşılığını ödediğini, söz konusu faturalarda hizmet bedeli karşılığı olmayan, kayıp kaçak bedeli, iletim sistemi kullanım, dağıtım, perakende satış hizmet, TRT payı bedelleri adı altında haksız ve nesnetsiz şekilde yüklü bir meblağın tahsil edildiğini beyanla haksız ve hukuka aykırı şekilde tahsil edilen bedellere karşılık olmak üzere, fazlaya dair tüm hakları saklı kalmak kaydıyla 1.000,00 TL'nin ödeme tarihinden itibaren işleyecek değişken oranlarındaki avans faizi ile birlikte davalılardan tahsilini talep ve dava etmiştir.
 
@@ -164,6 +184,8 @@ SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle davacı vekilinin sair t
 
 ## Yargıtay 11. HD 2017/6952 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/389102300)
+
 Davacı vekili, taraflar arasındaki sözleşme kapsamında uyuşmazlık halinde 3 kişilik tahkim heyeti tarafından ihtilafın çözüme kavuşturulacağı yönünde hüküm bulunduğu, 3 kişilik hakem heyetinin kurulduğunu ancak alınan kararla HMK'nun 421/f.3. hükmü uyarınca tahkimin sona erdirildiğini ileri sürerek konunun ... Tahkim Kurulu'na havale edilmesi ve ... Tahkim Kurulu'nun uygun görülmemesi halinde sözleşmelerinin 7. maddesinde ifade edilen ihtilafın tahkim yolu ile çözülmesi maddesini uygulama imkanı kalmayacağından konunun ilgili mahkemeye taşınması yolunun açılmasına ve 81.889euro alacağının tahsiline karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili; davacının ...'ın taraflar arasındaki ihtilafın tahkim yolu ile çözümünde aracı kılınmasına yönelik talebinin yasal dayanağının bulunmadığını savunarak davanın reddini istemiştir.
@@ -177,6 +199,8 @@ Dava, taraflar arasındaki 01.06.2009 tarihli sözleşmenin uygulanmasıyla ilgi
 SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazının kabulü ile hükmün davacı yararına BOZULMASINA; ödediği peşin temyiz harcının isteği halinde temyiz edene iadesine …
 
 ## Yargıtay 11. HD 2017/5688 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/387072400)
 
 Davacı vekili; müvekkilleri ile davalılar arasında “şirket harici devir ön sözleşmesi” imzalandığını, müvekkillerinin sözleşme ile yüklenmiş oldukları edimleri yerine getirmelerine rağmen davalıların edimlerini ifa etmediklerini, taraflar arasındaki sözleşmede tahkim şartı olmakla birlikte sözleşme ile belirlenen hakemlerin tarafsız olmadıklarını ileri sürerek sözleşmeden doğan alacakların ödenmesine karar verilmesini talep ve dava etmiştir.
 
@@ -196,11 +220,15 @@ SONUÇ: Yukarıda (1) ve (2) nolu bentlerde açıklanan nedenlerle kararın dava
 
 ## Yargıtay 19. HD 2017/5393 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/352010100)
+
 Mahkemece davalı tarafın tahkim itirazı kabul edilerek davanın usulden reddine karar verilmiş, davacı vekilinin temyizi üzerine görevsizlik kararı niteliğindeki bu hüküm Dairemizin 18/02/2016 gün 2015/11423-2016/2596 E.-K. sayılı ilamı ile bozulmuştur.
 
 Davalı vekili karar düzeltme talebinde bulunmuş ise de HUMK'nun 440/III-3 maddesi hükmü gereğince mahkemece verilen görevsizlik kararlarının onanması veya bozulmasına ilişkin Yargıtay karalarına karşı karar düzeltme yoluna başvurulamayacağından karar düzeltme talebinin REDDİNE …
 
 ## Yargıtay 11. HD 2017/4494 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/372657700)
 
 Davacı vekili, sigortalı A.B Gıda şirketinin Helm A.G ünvanlı firmadan CFR esasıyla satın aldığı ve Güney Afrika'nın Richards Bay Limanı’ndan ... Limanı’na M.T JO Betula isimli gemi ile taşınan toplam 8.542,165 m. ton fosforik asit cinsi eşyanın müvekkili sigorta şirketi tarafından %10 oranında sigortalandığını, eşyanın tahliye limanında yetkili konişmento hamili şirkete 170.485 kg eksik teslim edildiğini, müşterek sigorta poliçesi şartlarına göre %10 üzerinden hesaplanan 5.635,75 ABD dolarının ödendiğini, davalı donatanın eksik eşya tesliminden dolayı oluşan zarardan sorumlu olduğunu ileri sürerek, 5.635,75 ABD dolarının faiziyle davalıdan tahsilini talep ve dava etmiştir.
 
@@ -218,9 +246,13 @@ SONUÇ:Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazlarını
 
 ## Yargıtay 11. HD 2017/4377 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/362838500)
+
 Davacı vekilinin karar düzeltme istemi mahkemenin 09.02.2015 tarihli davalının tahkim itirazının kabulü ile dava dilekçesinin uyuşmazlığın tahkim yolu ile çözülmesi gerektiğinden usul yönünden reddine ilişkin kararının onanmasına ilişkin 16.02.2016 tarihli Dairemiz kararına karşı olduğundan, anılan yasa hükmü gereğince davacı vekilinin karar düzeltme dilekçesinin reddine karar vermek gerekmiştir.
 
 ## Yargıtay 15. HD 2017/3922 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/392324000)
 
 Eldeki davada kararlaştırılan tahkim şartında ... Mahkeme ve İcra Daireleri'nin yetkili olacağının belirtilmesi yanında hakemlerin uyuşmazlığı çözememeleri halinde son yol olarak mahkemelerin tercih edileceğinin ifade edildiği, bu şekliyle uyuşmazlığın çözümünde tek yetkili olarak hakem heyeti kabul edilmediği, taraflara mahkemede de dava açma yetkisi verildiği anlaşılmakta olup tahkim iradesi açık ve kesin olmadığından tahkim şartı geçersizdir.
 
@@ -229,6 +261,8 @@ Bu durumda mahkemece tahkim şartının geçersiz olması sebebiyle tahkim ilk i
 SONUÇ: Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile kararın davacılar yararına BOZULMASINA …
 
 ## Yargıtay 15. HD 2017/3532 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/386208300)
 
 Açıklanan kurallar dahilinde, mahkemece davanın hakem şartı nedeniyle usulden reddine karar verilmesi gerekirken, tahkim itirazına yönelik davalı şirket talebi hakkında bir karar da verilmeksizin işin esasının incelenerek karar verilmiş olması doğru olmayıp, diğer yönleri incelenmeyen hükmün bu yönden bozulması gerekmiştir.
 

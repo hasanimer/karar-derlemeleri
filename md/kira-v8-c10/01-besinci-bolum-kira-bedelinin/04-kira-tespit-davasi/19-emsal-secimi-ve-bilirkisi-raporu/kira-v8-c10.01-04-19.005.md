@@ -40,6 +40,8 @@ Yerleşik Yargıtay uygulamalarına göre “hak ve nesafet” ilkesi uyarınca 
 
 ## İzmir BAM 14. HD 2022/1135 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/799280100)
+
 … 6100 sayılı HMK'nın 94/3 maddesi gereğince kesin süre içinde yapılması gereken işlemi süresinde yapmayan tarafın o işlemi yapma hakkı ortadan kalkacaktır. Mahkememizce 04/01/2022 tarihli ara karar ile birlikte "Harçlar Kanunu'nun 30. maddesi gereğince kesin süre içerisinde eksik harcın tamamlanmaması nedeniyle dava dosyasının yasal süre içerisinde yenileninceye kadar 6100 sayılı HMK'nın 150. maddesi gereğince işlemden kaldırılmasına" karar verilmiştir.
 
 Dosyanın işlemden kaldırıldığı 04/01/2022 tarihinden bu yana geçen 3 aylık süreye rağmen davanın yenilenmediği anlaşıldığından, Hukuk Muhakemeleri Kanunu'nun 150/5. maddesi gereğince davacının davasının açılmamış sayılmasına..." şeklinde karar verilmiştir.

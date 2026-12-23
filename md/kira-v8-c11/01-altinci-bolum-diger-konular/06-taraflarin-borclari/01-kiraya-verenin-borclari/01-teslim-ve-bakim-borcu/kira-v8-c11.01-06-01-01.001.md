@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2022/1496 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/879579200)
+
 … 1124). Kiraya veren nasıl kiralananı sözleşme amacına uygun şekilde teslim etmek ve kira süresi içerisinde kullanıma, yararlanmaya elverişli olarak bulundurmak zorunda ise, kiracı da kiralananı özenle kullanmak ve olağan kullanmadan doğan yıpranmalar dışında kalan hâliyle geri vermek zorundadır. Eğer kiralanan olağan şekilde kullanılmamışsa kiracının iyi niyetle hareket etmediği ve kiralananı hoyratça kullandığı varsayılır (Aydemir, Efrail: Türk Borçlar Yasasına Göre Kira Hukuku, 4. Bası, s. 292).
 
 17\. Doktrin ve uygulamada “hor kullanma” olarak adlandırılan bu durumu kanun koyucu BK’nın 256/1. maddesinde şu şekilde düzenlemiştir:
@@ -41,10 +43,14 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2022/1155 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/837231100)
+
 … İl Sağlık Müdürlüğü'nün İlçe Sağlık Mdürülüğüne hitaben gönderdiği 06.03.2013 tarihli Dr. ...'ın muayenehane açma talebine verilen cevapta Çevre ve Şehircilik İl Müdürlüğü'nün 15.02.2013 tarihli depreme dayanıklılık raporunda muayenehanelerin bulunduğu binada tespit edilen eksikliklerin tamamlanması gerektiği belirtildiğinden Özel Sağlık Kuruluşları Hakkında Yönetmeliğin İlgili Hükümleri çerçevesinde sözkonusu binaya ait Çevre ve Şehircilik Müdürlüğünce uygun olduğunu belirtir depreme dayanıklılık raporunun gönderilmesi halinde muayehane uygunluk belgesi alma talebinin değerlendirileceği belirtilmiş ancak davalı kiraya veren tarafından İl Çevre ve Şehircilik Müdürlüğünce uygun bulunan ilgili mevzuata göre alınmış depreme uygunluk raporu ibraz edilememiştir. TBK.nun 301. maddesi gereğince kiraya veren kiralananı sözleşmede amaçlanan kullanıma elverişli bir durumda teslim etmek ve sözleşme süresince bu durumda bulundurmakla yükümlüdür. Davaya konu kiralananın bulunduğu binanın depreme uygunluk raporunun bulunmadığı açıktır. Davalının kiralanan kendi taşınmazındaki bu hukuki ayıbı bilmesi ve kira sözleşmesi akdedilirken bu ayıbı davacı kiracının bilgisine sunmuş olması gerekir.
 Zira taraflar sözleşmenin kurulması sırasında birbirine tam ve doğru bilgi vermek zorundadırlar. Kiraya arz edilen bir yapının yasal mevzuata uygun şekilde alınmış depreme dayanıklılık raporunun bulunması asıl olup, yanlış görünüm vermek veya kiralanandaki kusur ve ayıplar hakkında bilgilendirme yükümlüğünü ihlal etmek sözleşmenin ihlali niteliğindedir. …
 
 ## Yargıtay HGK 2022/846 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/794694800)
 
 … 23. Kira sözleşmesinde kiracının asli edim yükümü, kira bedelinin ödenmesi; kiraya verenin asli edim yükümü ise, kiralananı kira süresince kiracının kullanımına hazır bulundurmasıdır. BK’nın 249. maddesine göre \[6098 sayılı Türk Borçlar Kanunu (TBK) m. 301] “Mucir, mecuru akitten maksut olan kullanmağa salih bir hâlde müstecire teslim etmek ve icar müddeti zarfında bu hâlde bulundurmak ile mükelleftir.” Kiraya verenin teslim borcunu yerine getirmesi tek başına asli edim yükümlülüğünü yerine getirmesi anlamına gelmemekte olup sözleşme süresince de kiralananı kullanıma elverişli bir şekilde bulundurmakla da yükümlüdür.
 
@@ -55,6 +61,8 @@ Zira taraflar sözleşmenin kurulması sırasında birbirine tam ve doğru bilgi
 26\. Somut olayda taraflar arasında kira sözleşmesi mevcuttur. Bu sözleşme, davalı idarenin açtığı ihale sonucunda düzenlenmiştir. …
 
 ## Yargıtay HGK 2022/787 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/794375900)
 
 … Eğer kiralanan olağan şekilde kullanılmamışsa kiracının iyi niyetle hareket etmediği ve kiralananı hoyratça kullandığı varsayılır (Aydemir, Efrail: Türk Borçlar Yasasına Göre Kira Hukuku, 4. Bası, s. 292).
 
@@ -72,6 +80,8 @@ Zira taraflar sözleşmenin kurulması sırasında birbirine tam ve doğru bilgi
 
 ## Yargıtay HGK 2022/576 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/784789400)
+
 … 15. Kira sözleşmesinde kiracının asli edim yükümü, kira bedelinin ödenmesi; kiraya verenin asli edim yükümü ise, kiralananı kira süresince kiracının kullanımına hazır bulundurmasıdır. Kira sözleşmesinin düzenlendiği tarihte yürürlükte bulunan BK’nın 249. maddesine göre \[6098 sayılı Türk Borçlar Kanunu (TBK) m. 301] “Mucir, mecuru akitten maksut olan kullanmağa salih bir hâlde müstecire teslim etmek ve icar müddeti zarfında bu hâlde bulundurmak ile mükelleftir.” Kiraya verenin teslim borcunu yerine getirmesi tek başına asli edim yükümlülüğünü yerine getirmesi anlamına gelmemekte olup sözleşme süresince de kiralananı kullanıma elverişli bir şekilde bulundurmakla yükümlüdür.
 
 16\. Bir kira sözleşmesi, o yolda açık bir sözleşme hükmü bulunmasa dâhi, kira süresi bitmeden tarafların karşılıklı anlaşmalarıyla sona erdirilebilir; buna hukuken herhangi bir engel yoktur. Taraflar, kira sözleşmesinde, kiralananın kiracı tarafından tek taraflı bildirimde bulunulmak suretiyle kira süresinin bitiminden önce tahliye edilebileceğini de kararlaştırılabilirler. Ancak, bu bildirim sözleşmede belirli bir şekle ve süreye tabi tutulmuş ise, bildirimin geçerli olabilmesi için, kararlaştırılan koşullara uyulması zorunludur.
@@ -81,6 +91,8 @@ Zira taraflar sözleşmenin kurulması sırasında birbirine tam ve doğru bilgi
 18\. Kiralananın tahliye edildiğinin (kiracının kiralananı iade borcunu yerine getirdiğinin) kabul edilebilmesi için, kiralananın fiilen boşaltılması yeterli değildir; anahtarın da kiraya verene teslim edilmesi gerekir. …
 
 ## Yargıtay HGK 2022/386 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/784786100)
 
 … 19. Kira sözleşmesinde kiracının asli edim yükümü, kira bedelinin ödenmesi; kiraya verenin asli edim yükümü ise, kiralananı kira süresince kiracının kullanımına hazır bulundurmasıdır. Kira sözleşmesinin düzenlendiği tarihte yürürlükte bulunan mülga 818 sayılı Borçlar Kanunu’nun (BK) 249. maddesine göre \[6098 sayılı Türk Borçlar Kanunu (TBK) m. 301] “Mucir, mecuru akitten maksut olan kullanmağa salih bir halde müstecire teslim etmek ve icar müddeti zarfında bu halde bulundurmak ile mükelleftir”. Kiraya verenin teslim borcunu yerine getirmesi tek başına asli edim yükümlülüğünü yerine getirmesi anlamına gelmemekte olup sözleşme süresince de kiralananı kullanıma elverişli bir şekilde bulundurmakla yükümlüdür.
 
@@ -92,6 +104,8 @@ Zira taraflar sözleşmenin kurulması sırasında birbirine tam ve doğru bilgi
 
 ## Yargıtay HGK 2022/243 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/769984500)
+
 … 15. Kira sözleşmesinde kiracının asli edim yükümü, kira bedelinin ödenmesi; kiraya verenin asli edim yükümü ise, kiralananı kira süresince kiracının kullanımına hazır bulundurmasıdır. Kira sözleşmesinin düzenlendiği tarihte yürürlükte bulunan ve somut olaya uygulanması gereken 818 sayılı Borçlar Kanunu’nun (BK) 249. maddesine göre \[6098 sayılı Türk Borçlar Kanunu (TBK) m. 301] “Mucir, mecuru akitten maksut olan kullanmağa salih bir hâlde müstecire teslim etmek ve icar müddeti zarfında bu hâlde bulundurmak ile mükelleftir.” Kiraya verenin teslim borcunu yerine getirmesi tek başına asli edim yükümlülüğünü yerine getirmesi anlamına gelmemekte olup sözleşme süresince de kiralananı kullanıma elverişli bir şekilde bulundurmakla yükümlüdür.
 
 16\. Kira sözleşmesine ilişkin bu açıklamalardan sonra sebepsiz zenginleşme kavramı ve hukukî niteliği üzerinde durulması yerinde olacaktır.
@@ -102,6 +116,8 @@ Zira taraflar sözleşmenin kurulması sırasında birbirine tam ve doğru bilgi
 
 ## Yargıtay HGK 2021/1314 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/720126200)
+
 … Kiracı, aksine sözleşme ve yerel âdet olmadıkça, kira bedelini ve gerekiyorsa yan giderleri, her ayın sonunda ve en geç kira süresinin bitiminde ödemekle yükümlüdür (TBK m. 314). Ödeme günü geçmesine rağmen kira bedelinin ödenmemesi hâlinde, kiraya verene TBK’nın 315. maddesi uyarınca temerrüt ihtarında bulunarak verilecek sürede ödeme yapılmadığı takdirde sözleşmeyi fesih yetkisi tanınmıştır. Kiracının bu temerrüt ihtarıyla verilen sürede ödemeyi yapması hâlinde, TBK’nın 315. maddesi gereğince kiraya verenin kira sözleşmesini fesih yetkisi yoksa da kanun koyucu, TBK’nın 352/2. maddesindeki düzenleme ile kiracının kira bedelini her defasında temerrüt ihtarıyla ödemesi durumuna karşı kiraya vereni koruyarak bu “ihtar ile ödeme” nin suistimal edilmesini önlemek istemiştir. Genel itibariyle her iki düzenlemenin (TBK m. 315 ve m. 352/2) kiracının sözleşmeyle ödemeyi üstlendiği kira parasını ödememe ya da (ihtarın tebliğinden sonra olmak üzere) geç ödeme sebebine dayandığını söyleyebiliriz.
 
 19\. İhtarın kira bedelinin belirli bir ifa zamanında ödenmemesi nedeniyle gönderilmiş olmasıyla kiraya verenin haklı sayılması gerekir. İki haklı ihtarın aynı kira süresi içinde yapılması bir ön şart olarak sayılmaktadır. Aynı kira süresinden anlaşılması gereken ise, kira sözleşmesi bir yıldan kısa süreli olduğunda taraflarca kararlaştırılmış olan bu süre, kira sözleşmesi bir yıl ise bu ilk bir yıl ve TBK’nın 347/1. maddesi uyarınca birer yıl yenilemelerde uzayan birer yıllarda, bir yıldan daha uzun süreli kiralarda ise kiranın başlangıç tarihine göre hesaplanabilecek olan birer kira yılı veya bir kira yılını aşan sürenin anlaşılması gerekir (Kanık, Hikmet: Yargıtay Uygulamasında Kira Hukuku Davaları, Ankara 2021, s. 1304-1305).
@@ -109,6 +125,8 @@ Zira taraflar sözleşmenin kurulması sırasında birbirine tam ve doğru bilgi
 20\. İki haklı ihtar nedeniyle tahliyeye karar verilebilmesi için, aynı süre içinde kiracının muaccel olduğu hâlde iki ayın kira bedelini ödememesi, kiraya verenin de ödenmeyen her bir ay kira bedeli için kiracıya ayrı ayrı ödeme ihtarında bulunmuş olması gerekmektedir. İhtarların kira bedellerinin muaccel olması sonrasında yapılması gerekir. Ödenmeyen aylar üst üste gelen iki ay bile olsa kiraya verenin her ay kira bedeli için ayrı ihtar çekmiş olması aranır. …
 
 ## Yargıtay HGK 2021/1302 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/720125600)
 
 … 16. Bu aşamada konut ve çatılı işyeri kira sözleşmeleri hakkında açıklama yapılmasında fayda bulunmaktadır.
 
@@ -124,6 +142,8 @@ Zira taraflar sözleşmenin kurulması sırasında birbirine tam ve doğru bilgi
 
 ## Yargıtay HGK 2021/1171 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/713248100)
+
 … 27. Konya 2. İş Mahkemesinin 2013/644 E. sayılı dosyası ile davalı tarafından dava dışı Günkar Motorlu Araçlar San. ve Tic. Ltd. Şti. aleyhine işçilik alacaklarına yönelik olarak dava açıldığı, şirketin davacının oğullarına ait olduğu, bilirkişi incelemesinin yapıldığı, davanın hâlen derdest olduğu anlaşılmaktadır.
 
 28\. Taraflar arasında kira sözleşmesi bulunduğu yazılı belge ile sabit ve tarafların da kabulünde ise de, 01.10.2009 başlangıç tarihli kira sözleşmesine dayanarak dört yıl boyunca kira ödemesi yapılmamasına rağmen davacı tarafça herhangi bir talep bulunulmadığı, davalı işçinin işçilik alacaklarına yönelik dava açması üzerine eldeki davanın açıldığı anlaşılmaktadır. Kira sözleşmesi mevcut iken dört yıl boyunca kira ödemesi yapılmamasına rağmen bu yönde herhangi bir talepte bulunulmaması, işçiye her ay çalışması karşılığında ödenen ücretlerden kira bedeli olarak herhangi bir kesinti yapılmaması ve davalının tahliyesinin sağlanmaması gibi hususlar dikkate alındığında Hukuk Genel Kurulunun çoğunluğu tarafından davalının savunmasına itibar edilerek, taraflar arasındaki hukukî ilişkinin gerçek bir kira ilişkisi olmadığı, taşınmazın davalıya iş ilişkisi sebebiyle kira bedeli ödemeden oturması için tahsis edildiği sonucuna varılmıştır. Hayatın olağan akışına göre de herhangi bir bedel alınmaksızın dört yıl boyunca davalının kiralananda oturmasına izin verilmesi mümkün değildir. Davalı işçinin kullanımında olan taşınmazın iş ilişkisi sona erdiğinde boşaldığı da anlaşılmaktadır.
@@ -131,6 +151,8 @@ Zira taraflar sözleşmenin kurulması sırasında birbirine tam ve doğru bilgi
 29\. Hukuk Genel Kurulunda yapılan görüşmeler sırasında; davacının 01.10.2009 başlangıç tarihli kira sözleşmesi nedeniyle ödenmeyen kira alacaklarının tahsili istemiyle davalıya karşı icra takibi başlatmış olduğu, davalı kiracı kira sözleşmesi ve altındaki imzayı kabul ettiğinden işin esasına girilerek kira borcunun olup olmadığı tespit edilip oluşacak sonuca göre karar verilmesi gerektiği, dolayısıyla Özel Daire bozma kararında belirtilen nedenlerle kararın bozulması gerektiği görüşü ileri sürülmüş ise de, bu görüş yukarıda açıklanan gerekçelerle Kurul çoğunluğu tarafından benimsenmemiştir. …
 
 ## Yargıtay HGK 2021/1057 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/709858600)
 
 … 24. Kira sözleşmesinde kiracının asli edim yükümü, kira bedelini ödemesi; kiraya verenin asli edim yükümü ise, kiralananı kira süresince kiracının kullanımına hazır bulundurmasıdır. 6098 sayılı Türk Borçlar Kanunu’nun (TBK) 301. maddesine göre “Kiraya veren, kiralananı kararlaştırılan tarihte, sözleşmede amaçlanan kullanıma elverişli bir durumda teslim etmek ve sözleşme süresince bu durumda bulundurmakla yükümlüdür.” Kiraya verenin teslim borcunu yerine getirmesi tek başına asli edim yükümlülüğünü yerine getirmesi anlamına gelmemekte olup sözleşme süresince de kiralananı kullanıma elverişli bir şekilde bulundurmakla yükümlüdür.
 
@@ -142,6 +164,8 @@ Zira taraflar sözleşmenin kurulması sırasında birbirine tam ve doğru bilgi
 
 ## Yargıtay HGK 2021/614 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/686728500)
+
 15\. Kira sözleşmesinde kiracının asli edim yükümü, kira bedelini ödemesi; kiraya verenin asli edim yükümü ise, kiralananı kira süresince kiracının kullanımına hazır bulundurmasıdır. TBK’nın 301. maddesine göre “Kiraya veren, kiralananı kararlaştırılan tarihte, sözleşmede amaçlanan kullanıma elverişli bir durumda teslim etmek ve sözleşme süresince bu durumda bulundurmakla yükümlüdür.” Kiraya verenin teslim borcunu yerine getirmesi tek başına asli edim yükümlülüğünü yerine getirmesi anlamına gelmemekte olup sözleşme süresince de kiralananı kullanıma elverişli bir şekilde bulundurmakla yükümlüdür.
 
 … 31. Hâl böyle olunca, Hukuk Genel Kurulunca da benimsenen Özel Daire bozma kararına uyulması gerekirken önceki kararda direnilmesi usul ve yasaya aykırıdır.
@@ -149,6 +173,8 @@ Zira taraflar sözleşmenin kurulması sırasında birbirine tam ve doğru bilgi
 32\. Bu nedenle direnme kararı bozulmalıdır. …
 
 ## Yargıtay HGK 2013/1417 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/77540000)
 
 Kiralayanın bu madde ile düzenlenen teslim borcu, kiralananın sözleşmede kararlaştırılan biçimde kullanılmasına imkan sağlayacak nitelikte teslime ilişkindir. Buna göre, kiralayan, kiralananı kullanıma elverişli şekilde teslim ederken kullanım amacını gözetmeli, diğer bir deyişle kira sözleşmesinde kararlaştırılan ve kiracının beklediği menfaati sağlamasına yardımcı olmalıdır. Örneğin, bir konutun kiralanmasında konutun anahtarlarının teslimi, teslim borcunun kapsamına dahil olmakla beraber tek başına borcu sona erdirmeyebilir. Kiralayanın konuta girişine engel olabilecek tüm halleri ortadan kaldırması, kullanımı zorlaştıran, engelleyen ihlallerden kaçınması teslim borcunun uzantısı olarak karşımıza çıkmaktadır(Tandoğan H: Borçlar Hukuku Özel Borç İlişkileri, C.1, dördüncü bası, İstanbul 2008, s.110; Zevkliler A./Havutçu A.: Borçlar Hukuku Özel Borç İlişkileri, Seçkin Yayınları, Ankara 2007. s.194; Altaş H: Hasılat ve Şirket Kirası, Yetkin Yayınları, Ankara 2009, s.54).
 
@@ -165,6 +191,8 @@ Kiralanandaki ayıpların giderilebilir olduğu belirlenmekle birlikte ve bu dur
 
 ## Yargıtay 3. HD 2024/4438 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1144144600)
+
 … Diğer bir anlatımla, müspet zarar, sözleşmenin hiç veya gereği gibi yerine getirilmemesinden doğan zarardır, kuşkusuz kâr mahrumiyetini de içine alır.
 
 4\. Kâr kaybı, kârdan mahrum kalma karşılığı meydana gelen zarardır. Kural olarak sözleşmeyi kusuruyla fesheden taraftan istenir. Aslında kâr kaybı açısından kârdan yoksun kalan tarafın malvarlığında kusurlu fesihten önce ve sonra bir değişiklik yoktur. Burada kârdan yoksun kalan kusurlu fesih yüzünden mal varlığında ileride meydana gelecek çoğalmadan mahrum kalır. Kâr kaybı zararının, müspet zarar kapsamında bulunduğu şüphesizdir.
@@ -176,6 +204,8 @@ Kiralanandaki ayıpların giderilebilir olduğu belirlenmekle birlikte ve bu dur
 7\. Somut olayda; taraflar arasında bulunan dört adet iş yeri kira sözleşmesi uyarınca ödenmeyen kira bedellerinin tahsili için davacı kiracı aleyhine başlatılan icra takipleri neticesinde, davacının takiplere itirazı üzerine icra hukuk mahkemesince davacının kiralananlardan tahliyesine karar verilmiş, davacının temyizi neticesinde tahliye kararları bozulmuş ancak bu süreçte davalı icra marifetiyle kiralananlardan tahliye edilmiş, bozma üzerine mahkemece tahliye davalarının reddine dair verilen kararlar kesinleşmiştir. …
 
 ## Yargıtay 3. HD 2024/3920 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1117362700)
 
 … B. Mahkemece Bozma Sonrasında Verilen Karar
 
@@ -208,6 +238,8 @@ Uyuşmazlık, alıcının satış sözleşmesi uyarınca teslim borcunu ifa etme
 1.Mahkemece davacıların talep edebileceği kira kaybı tazminatı ve cezai şart miktarının hesabı konusunda rapor düzenlenmek üzere bilirkişi refakatinde mahallinde keşif icrasına karar verilerek davacı tarafa iki hafta kesin süre verilmiş, verilen kesin süre içerisinde eksik avansın tamamlanmaması halinde bu delile başvurmaktan vazgeçmiş sayılacağı ve dosya kapsamına göre karar verileceği ihtar edilmiş, masrafın yatırılmaması nedeni ile davanın reddine karar verilmiştir. …
 
 ## Yargıtay 3. HD 2023/2170 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/963527800)
 
 Davacı vekili; müvekkili ile davalı arasında 29.03.2017 tarihinde düzenlenen kira sözleşmesi gereği, ... plakalı aracın 01.04.2017 tarihinde davalıya teslim edildiğini, aracın davalının kullanımındayken 22.10.2017 tarihinde tutuşarak yandığını ve kullanılamayacak hale gelerek pert olduğunu, davalının yetkili servis dışında başka bir firma aracılığıyla araca siren sistemleri gibi farklı sistemleri monte ettirdiğini, davalının kullanımında iken meydana gelen yangın sebebiyle dava konusu aracın kullanılmaz hale geldiğini, aracın 2017 model olduğunu, müvekkili tarafından kiralanmadan önce birinci el olarak satın alındığını ve hiç kullanılmadan davalıya teslim edildiğini, olay tarihinde aracın değerinin 504.466,58 TL olduğunu, aracın kullanılmaz hale geldiği tarihten dava sonucu verilecek tazmin kararının infazına kadar geçecek sürede aracın kullanılamamasından ... kira hak kaybı tutarının yaklaşık 250.000,00 TL olduğunu ileri sürerek; fazlaya ilişkin hakları saklı kalmak kaydıyla, aracın tamamen yanarak kullanılmaz hale gelmesinden kaynaklanan araç bedelinin, araç bedeli tazmin edilinceye kadar aracın çalışmamasından doğacak kira hak kaybının tespitine, şimdilik 10.000,00 TL'nin
 davalıdan tahsiline, tazminat tutarına yangın tarihinden itibaren en yüksek ticari faiz işletilmesine karar verilmesini talep etmiştir. …

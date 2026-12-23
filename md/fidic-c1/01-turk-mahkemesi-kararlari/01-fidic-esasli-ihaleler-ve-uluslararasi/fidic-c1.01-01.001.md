@@ -38,6 +38,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptali yolundaki ... İdar
 
 ## Danıştay 13. D. 2022/2378 E., 2022/3794 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/930628300)
+
 (1.1) Dosyanın incelenmesinden; dava konusu ihalenin yapımını öngördüğü Ankara-İzmir Yüksek Hızlı Demiryolu Projesinin 17/03/2020 tarihli Cumhurbaşkanı Oluru ile dış finansman kullanılacak proje olarak 2020 yılı Yatırım Programına dâhil edildiği, ihaleyi gerçekleştiren idare tarafından proje için dış finansmanın yüklenici tarafından temin edilmesi için yetki verilmesinin Hazine ve Maliye Bakanlığı'ndan talep edildiği ve bu talebin … tarih ve E... sayılı işlemle uygun bulunduğu, 04/08/2020 tarih ve 2826 sayılı Cumhurbaşkanı kararıyla ikili işbirliği çerçevesinde sağlanacak dış finansman ile gerçekleştirilecek olan projeye ilişkin protokol ve finansman anlaşmalarında, 4734 sayılı Kanun hükümleri dışında rekabet esasına dayalı olmak kaydıyla farklı ihale usul ve esaslarının uygulanacağının öngörülebilmesine 4749 sayılı Kamu Finansmanı ve Borç Yönetiminin Düzenlenmesi Hakkında Kanun’un 7. maddesi gereğince karar verildiği, ... tarih ve ...sayılı Bakan Olurunda ihalenin ikili işbirliği protokolü çerçevesinde sağlanacak dış finansman ile gerçekleştirilecek olduğunun açıkça belirtildiği, “İsteklilere Talimatlar” başlıklı ihale dokümanının “Finansman” başlıklı 2. maddesinde, KDV hariç
 proje toplam tutarı bedelinin %100’ünün yüklenici tarafından uluslararası kredi kuruluşundan temin edilecek niyet mektubu çerçevesinde Türkiye Cumhuriyeti’ne sağlanacak kredi kullanılarak gerçekleştirileceğinin düzenlendiği, 23/12/2021 tarih ve 4969 sayılı Cumhurbaşkanı kararıyla da projenin dış finansman ihtiyacının karşılanması amacıyla yapılan finansman anlaşmalarının yürürlüğe girmesine 4749 sayılı Kanun’un 7. maddesi gereğince karar verildiği anlaşılmaktadır. Bu itibarla, 4749 sayılı Kanun'da dış borçlanma için öngörülen hukuki süreç izlenerek ve bu sürecin sonunda yürürlüğe giren kredi anlaşmalarıyla finanse edilerek gerçekleştirilen dava konusu ihalenin dış finansman ile yapıldığı açıktır.
 
@@ -55,6 +57,8 @@ Davanın yukarıda özetlenen gerekçeyle reddi yolundaki ... İdare Mahkemesi'n
 
 ## Danıştay 13. D. 2022/2402 E., 2022/2937 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/914995900)
+
 Bölge İdare Mahkemesi kararının özeti: … Bölge İdare Mahkemesi ... İdari Dava Dairesi'nce; davaya konu ihalenin 4734 sayılı Kanun'un 3/c maddesi uyarınca istisna kapsamında gerçekleştirildiği, yasaklamayı gerektiren davranışın sözleşmenin ifası aşamasına ilişkin olduğu, davalı idarenin istisna kapsamında gerçekleştirilen ihalelere yönelik ayrı bir düzenlemesinin bulunmadığı, dolayısıyla yasaklama konusunda 4735 sayılı Kanun'a atıfta bulunan herhangi bir düzenlemenin bulunmadığı, ihale sonucunda imzalanan sözleşmede 4735 sayılı Kanun'a herhangi bir atıf yapılmadığı, bu durumda, 4734 sayılı Kanun'un 3/c maddesi uyarınca gerçekleştirilen ihale üzerinde kalan davacı şirketin yükümlülüklerini yerine getirmediğinden bahisle sözleşmenin feshedildiği görülmekle birlikte, isnat edilen fiil ve davranışları işleyenler hakkında sözleşmede belirlenen yaptırımlar haricinde 4735 sayılı Kanun uyarınca kamu ihalelerine katılmaktan yasaklama kararı verilebileceği yönünde bir mevzuat kuralı bulunmadığı gibi, taraflar arasında imzalanan sözleşmede de bu yönde bir atıf olmadığı, dolayısıyla dava konusu işlemde hukuka uygunluk bulunmadığı sonucuna varılmıştır.
 
 …
@@ -62,6 +66,8 @@ Bölge İdare Mahkemesi kararının özeti: … Bölge İdare Mahkemesi ... İda
 Davanın yukarıda özetlenen gerekçeyle reddine ilişkin İdare Mahkemesi kararına yönelik istinaf başvurusunun kabulü ile dava konusu işlemin iptali yolundaki … Bölge İdare Mahkemesi ... İdari Dava Dairesi'nin … tarih ve E:…, K:… sayılı temyize konu kararında, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 49. maddesinde sayılan bozma nedenlerinden hiçbirisi bulunmadığından, anılan Bölge İdare Mahkemesi kararının ONANMASINA …
 
 ## Danıştay 13. D. 2015/1155 E., 2021/5412 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/789870000)
 
 İlk Derece Mahkemesi kararının özeti: .... İdare Mahkemesi'nce verilen kararda; davacının teklifinin değerlendirme dışı bırakıldığı ihalenin ... Çevre Teknolojisi Ticaret ve Sanayi A.Ş.- ... İnşaat Sanayi ve Ticaret A.Ş. iş ortaklığı üzerinde bırakıldığı, davacı tarafından yapılan itirazın reddi üzerine bakılan davanın açıldığı, …
 
@@ -79,6 +85,8 @@ TEMYİZ EDENİN İDDİALARI : Davacı tarafından, ihtisas alanı dışında kal
 Davanın yukarıda özetlenen gerekçeyle reddi yolundaki .... İdare Mahkemesi'nin ... tarih ve E:..., K:... sayılı temyize konu kararında, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 49. maddesinde sayılan bozma nedenlerinden hiçbirisi bulunmadığından anılan Mahkeme kararının ONANMASINA …
 
 ## Danıştay 13. D. 2009/860 E., 2012/937 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/45408600)
 
 Dava; … Genel Müdürlüğü tarafından 4734 sayılı Kamu İhale Kanunu'nun 3. maddesinin (c) bendi gereğince istisna kapsamında yapılan "…Atıksu Arıtma Tesisi İhalesi"nin iptali istemiyle açılmış; İdare Mahkemesi'nce, davalı idarece,...Bankası ile imzalanan Mali Sözleşmenin 6.04 maddesinde yer alan "Borçlu, Banka'ca uygun ve tatminkar şekilde tüm ülkelerin uluslarına eşit şartlarda uluslararası ihale yaparak Proje için mal ve hizmetler temin edecektir" hükmü gereğince (FIDIC) kurallarına göre ihaleye çıkarılan işin 4734 sayılı Kanun'un 3. maddesinin (c) bendi uyarınca bu Kanun'da belirtilen ihale usul ve esaslarına tabi olmadığı ileri sürüldüğünden, bahse konu yapım işinin 4734 sayılı Kanun'un 3/c maddesinde belirtilen istisna kapsamında olup olmadığının ortaya konulmasının uyuşmazlığın çözümüne esas teşkil ettiği, uyuşmazlık konusu olayda, … Atıksu Arıtma Projesinin finansmanına yönelik olarak davacı …
 Genel Müdürlüğü ile...Bankası arasında 11.10.2001 tarihli Mali Sözleşmenin imzalandığının görüldüğü, bir örneği dava dosyasında yer alan mali sözleşmenin 1.01 "Kredi Tutarı" başlığını taşıyan maddesi ile davalı idareye 60 milyon Euro tutarında bir kredinin projenin finansmanında kullanılmak üzere tahsis edildiği, dolayısıyla da anılan projenin sağlanan dış finansmanla yaptırıldığı noktasında bir tereddüt olmamakla birlikte, bu durumun varlığı anılan işin 4734 sayılı Kanun'un 3. maddesinin (c) bendi uyarınca bu Kanun'da belirtilen ihale usul ve esaslarına tabi olmadan ihaleye çıkarılabileceği sonucunu doğurmayacağı, zira anılan maddedeki istisna hükmünün uygulanabilmesinin, bu şartla birlikte finansman anlaşmasında farklı ihale usul ve esaslarının uygulanacağının belirtilmiş olması halinde mümkün olduğu, mali sözleşmenin bu yönüyle incelendiğinde, projenin ihalesine yönelik sözleşmede farklı ihale usul ve esaslarının uygulanacağı noktasında herhangi bir hükme yer verilmediğinin görüldüğü, 10.01.2008 tarihli ara kararla, anılan sözleşme dışında ihale usulüne ve şartlarına dair bir anlaşmanın mevcut olup olmadığı açıklığa kavuşturularak, var ise söz konusu bilgi ve belgelerin
@@ -99,6 +107,8 @@ Açıklanan nedenlerle, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 49. ma
 
 ## Danıştay 1. D. 2007/872 E., 2007/1124 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/18331600)
+
 Bunların yanı sıra; işin tasfiyesinden sonra yeniden ihale edilmesi durumunda, yeni ihaledeki teklif fiyatları; ileriki bir tarihte yapılacak olan ihale tarihindeki fiyatlar bazında olacağından, mevcut ihale tarihindeki teklif fiyatlarının reel değerlerini yansıtan ve ekteki sözleşme ile güncellenmiş fiyatların üstünde olması muhtemeldir.
 
 …
@@ -109,6 +119,8 @@ ulaşılan indirim tutarlarından daha yüksek kaldığı görülmektedir. Daha 
 
 ## Danıştay 2. D. 2001/5 E., 2001/537 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17672800) ⚠ Bedesten künyesindeki karar tarihi (05.04.2001) metindeki hüküm tarihiyle (01.03.2001) uyuşmuyor; metin bu künyeye ait olmayabilir.
+
 İçişleri Bakanlığından … gün ve … sayılı yazı ile gönderilen dosya 4483 sayılı Memurlar ve Diğer Kamu Görevlilerinin Yargılanması Hakkında Kanunun 9 uncu maddesi uyarınca incelenerek gereği görüşüldü:
 
 …
@@ -117,6 +129,8 @@ sonra usulüne uygun olarak ihaleye çıkartılıp yapılan ihalede katılan 5 �
 
 ## Yargıtay 15. HD 2009/4498 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/855864900)
+
 Davacı ... asıl dava ve birleşen 2003/743, 2005/911 ve 2004/225 Esas sayılı dava dosyalarında, yüklenici ... Ltd.Şti. ... Ltd.Şti., ...
 
 …
@@ -124,6 +138,8 @@ Davacı ... asıl dava ve birleşen 2003/743, 2005/911 ve 2004/225 Esas sayılı
 Nevar ki; ihale iş ve işlemleri 2886 Sayılı Devlet İhale Kanunu’na tâbi olmadan (FIDIC) kurallarına göre gerçekleştiğinden ve işe ait sözleşmenin, Kısım II. Özel Sözleşme Şartları bölümü aylık hakedişler başlıklı 60.1. maddesi (d) bendi ile “Md. 70’de açıklanan şekilde hesaplanmış fiyat ayarlamaları neticesi ortaya çıkan artış hakedişlere eklenecektir.” hükmünün getirilmesi ve sözleşmenin 70 nci maddesinde yüklenici alacaklarının (hakedişlerin) güncelleştirilmesine ilişkin hesap yönteminin ortaya konulmuş ve formüle bağlanmış olması karşısında sözleşme hükümleri uygulanarak ve güncelleştirme suretiyle ödenmeyen tüm hakediş bedelleri ve yüklenicinin ıslah talebi gözetilerek yüklenici alacağının belirlenmesi gerektiğinden sayın çoğunluğun yüklenicinin açtığı karşı davada talebini sınırlandırdığı, davalı idarenin de kabulünün aksine güncelleştirme yapılamayacağı yolundaki görüşüne katılmıyorum.
 
 ## Ankara BAM 27. HD 2025/1297 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1185168700)
 
 Davacı vekili, duruşmada tekrar ettiği rapora karşı beyan dilekçesini tekrar ederek, bilirkişi raporundaki tespit ve varılan sonuçlar itibariyle çelişkileri belirterek beyan ve itirazda bulunduklarını, bunların öncelikle değerlendirilerek ek rapor alınması yönündeki takdiri heyete bıraktıklarını, davalı vekili ise duruşmada rapora karşı yazılı itirazlarını tekrarla, talepleri doğrultusunda davanın reddine karar verilmesini talep ettiklerini belirtmiş olup raporda bozma ilamının gereğinin yerine getirildiği, itirazların karşılandığı, bir kısım itirazların kesinleşen hususlara yönelik olması bir kısım itirazların da raporda denetlenebilir şekilde giderildiği anlaşılmakla ek rapor alınmamasına karar verilmiştir.
 
@@ -139,6 +155,8 @@ Asliye Ticaret Mahkemesi’nin 2010/295 esasında açılmış bir dava da bulund
 
 ## Ankara BAM 31. HD 2025/206 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1126672000)
+
 Davalı vekili tarafından verilen cevap dilekçesinde özetle; Müvekkili kurum aleyhine açılmış olan hukuka aykırı davanın reddi gerektiğini, davanın zamanaşımı süresinden sonra açılmış olması nedeniyle zamanaşımı nedeniyle reddi gerektiğini, davacının sözleşme gereği yapımını üstlendiği işin yapımını; sözleşmeye, eklerine, projesine, iş programına ve işin devamında ...
 
 …
@@ -151,6 +169,8 @@ Yine, davalı tarafından dava dışı ...'a muhatap olarak gönderilen ve ayrı
 Ankara 4. Asliye Ticaret Mahkemesi'nin 28/09/2022 tarihli ve 2016/254 Esas 2022/713 Karar sayılı kararının, 6100 sayılı HMK’nun 353/1-a-6 maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 15. HD 2018/1351 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/443377500)
 
 İstanbul Anadolu 9. Asliye Ticaret Mahkemesi'nin 14/05/2018 tarih ve 2018/3175 D.İş, 2018/3648 Karar sayılı kararında usul ve esas yönünden yasaya aykırı bir durum bulunmamasına göre, davacı vekilinin istinaf başvurusunun HMK'nın 353/1-b-1 maddesi gereğince esastan REDDİNE, …
 

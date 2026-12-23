@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2023/7556 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1003483300)
+
 Davacı vekili dava dilekçesinde; taraflar arasında ''Sertifikalı Tohumluk Patates Üretim Sözleşmesi'' kapsamında patates tohumluklarını müvekkilinin sağlayacağı, üretim vs. giderleri ile davalının karşılayacağı, elde edilen hasatın yarı yarıya paylaşılacağının kararlaştırıldığı, bu kapsamda müvekkili tarafından yapılan işlemleri neticesinde temiz çıkan tohumlukların davalıya teslim edildiğini, ayrıca 900.000,00 TL avans verildiğini, bunun karşılığında ise davalıya ait taşınmazın ipotek edildiğini, 2017 yılının sonunda davalı tarafça dikimi gerçekleştirilen tohumlukların hasadının yapıldığını, hasadın paylaştırılarak fatura kesimi yapılarak hesapların kapatıldığını, 2018 yılında sertifikalı tohumluk tedarik sözleşmesi imzalanmamasına rağmen müvekkili tarafından davalıya teslim edilen toplam 900.000,00 TL tutarındaki avansın geri iade edilmediğini, müvekkilinin alacağının tahsili amacıyla ipoteğin paraya çevrilmesine ilişkin olarak 900.000,00 TL alacak için icra takibi başlatıldığını, davalıca müvekkili tarafından teslim edilen zararlarda hastalık oluştuğu, bu nedenle zarar ettiğini, bu durumun karşı tarafça bilindiğini, borçlu değil zararından dolayı alacaklı durumda olduğunu
 belirterek itiraz ettiğini beyanla itirazın iptaline, alacağın %20'sinden az olmayacak şekilde davalı aleyhine icra inkar tazminatına hükmedilmesine, yargılama giderleri ve vekalet ücretinin davalı tarafa bırakılmasına karar verilmesini talep etmiştir.
 
@@ -46,6 +48,8 @@ Bu durumda, davalı her ne kadar bu kapsamda tahkim şartı itirazında bulunmu�
 
 ## Yargıtay 11. HD 2023/6950 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/998917400)
+
 Davacı-karşı davalı vekili dava ve cevap dilekçesinde; davalıların müvekkilinin pay sahibi olduğu ... Sağlık Hizmetleri ve Ticaret A.Ş.'de 01.01.2006 - 31.12.2006 faaliyet yılı ile 01.01.2007 - 28.02.2007 tarihleri arasında yönetim kurulu üyeleri ve denetçi olarak görev yaptıklarını, davalıların görevleri sırasında görevlerini kötüye kullanarak anılan şirketi çok büyük zarara uğrattıklarını ileri sürerek fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik 10.000,00 TL şirket zararının avans faiziyle birlikte davalılardan müştereken ve müteselsilen tahsili ile ...
 
 …
@@ -66,6 +70,8 @@ Karşı davalarda davacılar vekilinin yerinde görülmeyen tüm temyiz itirazla
 
 ## Yargıtay 11. HD 2023/4926 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/954584100)
+
 Davacı vekili dava dilekçesinde; müvekkilinin sigortalısı Ereğli Demir ve Çelik Fabrikaları A.Ş. tarafından İsviçre'de yerleşik Novex Trading SA adlı firmadan satın alınan demir emtiasının davalıların acentesi olduğu 9549657 IMO no.lu M/V Nephrite gemisi ile Rusya'dan Ereğli Limanına taşındığını, emtianın gemiden tahliyesinden sonra alıcının deposunda yapılan incelemede paslanma hasarı tespit edildiğini, ekspertiz çalışmaları sonucunda tespit edilen 200.530,29 USD hasar bedelinin 14.08.2018 tarihinde sigortalıya ödenerek sigortalının haklarına halef olunduğunu, davalıların Türk Ticaret Kanunu'nun (6102 sayılı Kanun) 1178 inci maddesi gereğince yükteki hasarından sorumlu olmaları nedeniyle sigortalıya ödenen hasar bedelinin rücusu amacıyla başlatılan takibe yönelik davalıların itirazının haksız olduğunu ileri sürerek davalıların takibe itirazının iptali ile takibinin devamına, % 20'den az olmamak üzere icra inkar tazminatının davalılardan tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -82,6 +88,8 @@ tahkim şartının matbu şekilde düzenlenmesinin teamül olan deniz konşiment
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 6. HD 2023/3991 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/989642100)
 
 Davacı vekili dava dilekçesinde özetle; müvekkilleri ile davalı şirket ve dava dışı iki kişi arasında akdedilen kat karşılığı inşaat sözleşmesinden kaynaklanan anlaşmazlıkların çözümü için sözleşmenin 18.maddesindeki tahkim şartına dayanılarak davalı şirket tarafından davacının aleyhine tahkimde açılan 2014/1, 2015/1 ve 2020/1 sayılı dosyalar ile davacılar tarafından açılan 2019/1 sayılı dosyaların birleştirilerek görüldüklerini, dört davanın da cezai şart talebine ilişkin olduğunu, tahkim yargılaması sonunda yüklenici tarafından açılan 2014/1 Esas, 2015/1 Esas ve 2020/1 Esas sayılı dosyalar için kısmi kabul kısmi ret, müvekkileri tarafından açılan 2019/1 Esas sayılı dosya için ise ret kararı verildiğini, tahkim sözleşmesinin yapılabilmesi için vekaletnamede açıkça ve özel olarak tahkim yetkisinin verilmiş olması gerektiğini, sözleşmeyi imzalayan kişilere verilen vekaletnamelerde vekillere tahkim sözleşmesi yapmak için herhangi bir özel yetki verilmediğini, bu nedenle sözleşmenin 18.maddesinde yer alan tahkim şartının geçersiz olduğunu, ayrıca HMK'nın 427.
 
@@ -100,6 +108,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanunun 370 nci 
 
 ## Yargıtay 6. HD 2023/3348 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/982947400)
+
 Davacı vekili dava dilekçesinde özetle; davacı vekili, taraflar arasında 13.05.2008 tarihinde akdedilen sözleşme ile davalının Demirpark Alışveriş Merkezi ve Dedeman Zonguldak Otelinin mekanik tesisat işlerini işlerinin yapımını üstlenen davalı tarafça sözleşmeden doğan alacaklara ilişkin anlaşmazlık yaşandığını, davalının tahkim yoluna başvurduğunu, hakem kurulu anlaşmazlığına ilişkin 02/12/2022 tarihli hakem kararı ve 20/02/2023 tarihli Hakem Heyeti Kararı'nın tavzihi, düzeltilmesini ve tamamlanmasına ilişkin ek karar verdiğini, oyçokluğu ile alınmış bir karar bulunmadığını, heyetin hakediş hesaplamasını sözleşme hükümlerine göre yapacağına ilişkin tutanağa rağmen yetkinin aşıldığını, geçici kabul ve kesin hakediş yapılmadığını, ilave iş hesaplama yönteminin yanlış olduğunu, tarafların eşitliği ilkesine riayet edilmediğini, ispat yükü karşı tarafta olmasına rağmen kendilerinde bilgi ve belge bulunmaması sebebiyle davacının iddialarının doğru kabul edildiğini, davacının hazırlamış olduğu hakediş taslağı üzerinden karar verilmesinin hatalı olduğunu, denetime elverişli hesap raporu alınmadan karar verildiğini, üç heyet üyesinin mutabık kaldığının teknik rapor bulunmadığını, hakediş
 hesaplamaları nihai kararla gönderildiğini, taraflarınca sözleşme kapsamında yapılan ödemenin 1.443.171,53 TL olduğunu, ödemelerin hakem kararında 1.395.000 TL olarak dikkate alındığını, ek kararda ise 1.388.000 TL olarak kabul edildiğini, hesaplamada gecikme bedeli kesintisi yapılması gerektiğini, yüklenicinin teknik yeterlilikte personelin bulunmama sebebiyle hakedişinden kesinti yapılmasının gerektiğini, mimari, statik ve mekanik, elektrik ve peyzaj projelerinin tamamı dava dışı firmaya fatura karşılığı yaptırılmasına rağmen bu bedelin hakedişten düşülmesi gerektiğini, sözleşmede sabit fiyat esası belirlendiğini, yeni birim fiyat belirlemesi üzerinden hesaplama yapılmasının doğru olmadığını, daha önceki hakem heyeti dosyasında teknik bilirkişi raporuyla davacının hakedişi 120.165,16 TL belirlenmişken, heyet raporu bağlayıcı iken bu raporun dikkate alınmadığını, fazi başlangıç tarihinin yanlış belirlendiğini, hakem heyeti kararının ve ek kararın iptaline karar verilmesini talep ve dava etmiştir.
 
@@ -114,6 +124,8 @@ tarihli tavzihi, düzeltilmesi ve tamamlanması kararında muhalefet şerhi koya
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanunun 370 nci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2023/3131 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1005733700)
 
 Davacı vekili, müvekkilinin davalının vekili sıfatıyla trafik kazasından kaynaklanan tazminat davasını takip ettiğini, görevini özenle yerine getirmesine rağmen haksız olarak azledildiğini, vekalet ücreti ve yargılama giderlerinin tahsili için Türkiye Barolar Birliği (...) Tahkim Merkezi'ne başvurduğunu, Hakem kararı ile davalının gerek dava dilekçesinde gerek delil çizelgesinde tahkim anlaşmasına ilişkin bir belge sunmadığı, tahkim anlaşması mevcut olmadığından hakemin yargılama yetkisinin olmadığına karar verildiğini, ...
 
@@ -133,6 +145,8 @@ Bu durumda tarafların tahkim şartının uygulanmasından vazgeçmiş olmaları
 
 ## Yargıtay 3. HD 2023/2872 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/986068200)
+
 Davacı vekili; tarafların ... isimli profesyonel futbolcunun davacı klüpten davalı klübe gerçekleşecek kesin transferi kapsamında 10.07.2018 tarihli sözleşmeyi akdettiklerini, sözleşmenin 4. maddesinde futbolcunun davalı kulüp tarafından başka bir kulübe/şirkete kesin ve/veya geçici transferi halinde davacı kulübün elde edeceği transfer bedelinin %30’unun, takas yoluyla transferinin gerçekleşmesi halinde ise futbolcunun güncel piyasa değerinin transfer rayici olarak belirlenecek %30’unun davalı kulüp tarafından davacı kulübe ödeneceği hususlarında karşılıklı olarak mutabakata vardıklarını, davalı klübün futbolcu ile imzaladığı Profesyonel Futbolcu Sözleşmesi’nde belirlenen şartlara riayet etmeyerek futbolcunun sözleşmesini haklı nedenle feshetmesine neden olduğunu, davalının taraflar arasındaki sözleşmenin 4. maddesinde belirtilen davacı kulübün hak kazanacağı transfer ücreti ihtimalini de kendi kusuru ile ortadan kaldırdığını, davalıya bu konuda gönderilen ihtarda söz konusu bedelin davacıya ödenmesi için verilen sürenin 22.08.2019 tarihinde dolduğunu ileri sürerek futbolcunun güncel piyasa değerinin tespiti ile sonradan talebi artırma hakkı saklı kalmak kaydıyla şimdilik
 20.000,00 TL’nin 22.08.2019 tarihinden itibaren işleyecek ticari faiziyle birlikte davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
 
@@ -150,6 +164,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararıyla; ..
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 Sayılı Hukuk Muhakemeleri Kanunu’nun 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 6. HD 2023/2839 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/958250700)
 
 İlk Derece Mahkemesi kararı davalılar vekili tarafından duruşma istemli temyiz edilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, 19.09.2023 tarihinde duruşma yapılmasına ve duruşma gününün taraflara davetiye ile bildirilmesine karar verilmiştir.
 
@@ -171,6 +187,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanunun 370 nci 
 
 ## Yargıtay 11. HD 2023/2701 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/933447400)
+
 Davacı vekili dava dilekçesinde; müvekkili ... ile davalılar ... ve ... arasında 11.11.2014 tarihli hisse alım anlaşmasının imzalandığını, bu anlaşma kapsamında ...'ın sahibi olduğu Marel Maraş Enerji Üretim A.Ş.'nin hisseleriyle birlikte söz konusu şirkete ait Keşiş çayı üzerindeki Damlasu Hes projesine ilişkin kullanım hakkının davalılar ... ve ...'a devredildiğini, bu devir kapsamında müvekkili ...'a 1.700.000,00 USD ödeme yapılmasının kararlaştırıldığı, müvekkili sözleşmeden doğan yükümlülükleri yerine getirmiş ise de davalıların hisse alım sözleşmesinden doğan yükümlülüklerini yerine getirmediği, hakem heyeti kararının usul ve yasaya aykırı olduğunu, buna ilişkin talep olmamasına rağmen şirket hisselerinin davacıya ait olduğuna karar verildiğini, tarafların eşitliği ve hukuki dinlenilme hakkına riayet edilmediğini, ... isimli hakemin Karatay Üniversitesi'nde çalıştığını, davalı ...'ın Karatay Üniversitesi yönetim kurulu üyesi olduğunu, bu hususu karardan sonra öğrendiklerini, iki teknik rapor arasında çelişki giderilmeden karar verildiğini, keşif isteminin reddedilmesinin hatalı olduğunu, hakem kararında Prof Dr.
 
 …
@@ -186,6 +204,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile ha
 Davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 11. HD 2023/1586 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/936333000)
 
 Davacı vekili dava dilekçesinde; taraflar arasındaki sözleşmenin davalı tarafından haksız feshedildiğini ileri sürerek zararının tazminini istemiştir.
 

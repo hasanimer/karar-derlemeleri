@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 17. HD 2021/565 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/650074800)
+
 Davalı vekili cevap dilekçesinde özetle; davacının yükümlülüklerini zamanında yerine getirmediğini, sözleşmenin 7. maddesinde belirlenen 2 aylık sürede raporu hazırlayıp 24 Mart 2017 tarihine kadar sunmadığını, formülasyon raporunun müvekkiline 17.07.2017 tarihinde teslim edildiğini, Kiraladıkları fabrikanın gecikmeli olarak 16.04.2017 tarihinde üretime başladığını, formülasyon teslim edilmediği için başlayan üretim sürecinin verimsiz ve randımansız olarak başladığını ve bittiğini, müvekkilinin 14.06.2017 tarihinde faaliyetlerini tamamladığını, davacının sözleşmenin 11. maddesini ihlal ettiğini, sözleşme gereğince davacının öncelikle hakem heyetine daha sonra ise yargı mekanizmasına müracaat etmesi gerektiğini, davalının edimini süresinde yerine getirmemesi nedeni ile müvekkilinin maddi ve manevi zararlara uğradığını belirterek davanın reddini istemiştir.
 
 …
@@ -47,6 +49,8 @@ Talep süresinde ise HMK 127. maddesi gereğince davalı vekilinin cevap verme s
 
 ## İzmir BAM 14. HD 2021/400 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/640104600)
+
 İlk derece mahkemesi 26.04.2019 tarih ve 2015/981 Esas, 2019/556 Karar sayılı kararında özetle; "...Dava, davacı ile davalı ... arasında yapılan eser sözleşmelerine bağlı olarak davacının lehdar, davalı bankanın garanti veren ve diğer davalının muhatap olduğu iki ayrı avans niteliğindeki teminat mektuplarının hükümsüzlüğü ile davalı bankaca kullandırılan gayrinakdi kredi mahiyetindeki bu teminat mektuplarının teminatını oluşturan davacıya ait mevduatlardaki nakdi blokaj ile, gayrimenkuller üzerindeki risklerin kalkıp kalkmadığının ve/veya risk karşılığının hangi miktarlar bakımından kalktığının tespiti ile blokaj ve ipoteklerin fekki istemine ilişkindir.
 
 …
@@ -69,12 +73,16 @@ Bilirkişi raporunun belirttiği ilkeler hukuki yönden uygun olup, davanın iç
 
 ## İstanbul BAM 16. HD 2021/34 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/622234500)
+
 İNCELEME VE GEREKÇE Dava, mimari eser sahipliğine dayalı maddi ve manevi tazminat ile tecavüzün meni, durdurulması ve eski hale iadesi istemlerine ilişkindir. İlk derece mahkemesince davanın usulden reddine karar verilmiştir. Bu karara karşı davacı vekili, yasal süresi içinde istinaf kanun yoluna başvurmuştur. İstinaf incelemesi, HMK'nın 355. maddesi gereğince, ileri sürülen istinaf başvuru nedenleri ve kamu düzeni yönüyle sınırlı olarak yapılmıştır. Tahkim yoluna gidilebilmesi için tarafların tahkim sözleşmesi yapmaları ya da düzenledikleri sözleşmede tahkim şartına yer vermeleri gerekir. Tahkim anlaşması veya tahkim şartındaki uyuşmazlığın hakem veya hakemler kurulunca çözümlenmesine ilişkin irade beyan ve açıklaması tahkim şartı sözleşmesinin temel unsurudur. ( HMK m. 412 ). Tahkim şartı veya anlaşmasının geçerli olabilmesi için tarafların tahkim iradesini açıkladıkları tahkim şartı ya da sözleşmede tartışma ve karışıklığa neden olmayacak biçimde açık ve kesin olarak belirtmiş olmaları zorunludur. Somut uyuşmazlıkta; taraflar arasındaki hukuki ilişkinin esas dayanağı 17.05.2012 Tarihli protokoldür.
 Protokoldeki tahkim şartı açık ve kesin nitelikte olup davalı yanca süresinde tahkim itirazında bulunulmuş olması nedeni ile davanın usulden reddine karar verilmesi yerinde olduğu gibi, manevi tazminat talepleri ve fikri mülkiyet haklarının tahkime konu olabileceği (Akinci, Ziya, Milletlerarasi Tahkim, Ankara, 2007, s. 207) dikkate alındığında ilk derece mahkemesinin kararında usul ve esas yönünden hukuka aykırılık bulunmamaktadır. Açıklanan nedenle davacının istinaf isteminin HMK 353/1-b-1 maddesi gereğince esastan reddine karar vermek gerekmiştir.
 
 HÜKÜM: Gerekçesi ayrıntılı kararda açıklandığı üzere; 1-6100 sayılı HMK'nın 353/1-b-1 maddesi gereğince, davacı vekilinin yerinde görülmeyen istinaf isteminin ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2020/1187 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/601299600)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ: İlk Derece Mahkemesi 17/06/2020 tarih ve 2020/76 Esas - 2020/259 Karar sayılı kararında; ".... Bir dava için birden fazla (genel ve özel) yetkili mahkeme varsa, davacı bu mahkemelerden birinde dava açmak hususunda seçimlik hakka sahiptir. Davacı, davasını bu genel ve özel yetkili mahkemelerden hiç birisinde açmaz ve yetkisiz bir mahkeme de açar ise, o zaman seçme hakkı davalıya geçer.
 
@@ -89,6 +97,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; Davalının istinaf başvurusunun KAB
 
 ## İstanbul BAM 12. HD 2020/1169 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/607649500)
+
 İLK DERECE MAHKEMESİ KARARI:Mahkemece, 12.06.2008 tarihli münhasır distribütörlük sözleşmesi 18. maddesinde, sözleşmeye Çin Halk Cumhuriyeti hukuku uygulanacağı ve sözleşmenin bu ülke hukukuna göre yorumlanacağı, bu anlaşma ile ilgili ve anlaşmadan kaynaklı tüm uyuşmazlıkların mümkünse dostane müzakerelerle çözülmeye çalışılacağı, anlaşmaya varılamazsa, söz konusu uyuşmazlık taraflardan birinin talebinin olması halinde tahkim yoluyla çözüme kavuşturulacağı, tahkim yerinin İsveç' olduğu, tahkimin Stockholm Ticaret Odası Tahkim Merkezi'nde gerçekleştirileceği ve uyuşmazlığın çözümünde buranın tahkim kurallarının uygulanacağı, bu merciin vereceği kararının kesin olduğu ve tarafları bağlayacağı şeklinde düzenlemeye yer verildiği, somut olayda yabancılık unsurunun bulunduğu, 4686 sayılı Milletlerarası Tahkim Kanunu'nun 5. maddesinde tahkim anlaşmasının konusunu oluşturan bir uyuşmazlıkta dava mahkemede açılmışsa; karşı tarafın tahkim itirazında bulunabileceği, tahkim itirazının ileri sürülmesi ve tahkim anlaşmasının geçerliliğine ilişkin uyuşmazlıkların çözülmesinin HMK'nun ilk itirazlara ilişkin hükümlerine tâbi olduğu,davalının tahkim itirazının süresinde ve yerinde olduğu
 gerekçesiyle tahkim itirazının kabulü ile; yanlar arasındaki davanın tahkim dava şartı nedeniyle usulden reddine karar verilmiştir.
 
@@ -101,6 +111,8 @@ Sözleşme uyarınca belirli bir süre distürübütörlük verilen davacının 
 HÜKÜM: Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusunun HMK'nun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 12. HD 2020/250 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/575795400)
 
 DAVA: Davacı vekili, 2001 yılında müvekkili ile davalı arasında münhasır yetkili distribütörlük sözleşmesi başladığını ve 2016 yılına kadar da süren bir ticari ilişkinin bulunduğunu, ancak davalının ticari ilişkinin gereklerine basiretli bir tacir yükümlülüğüne ve özen yükümlülüğüne aykırı davranması sebebiyle müvekkilinin sorunlar yaşadığını, bu nedenle de müvekkilinin sözleşmeyi haklı sebeplerle feshettiğini, bu kapsamda müvekkilinin yoksun kaldığı ve kalacağı kar bedelinden şimdilik 10.000- TL portföy tazminatının dava tarihinden itibaren işleyecek avans faiziyle birlikte davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
 
@@ -116,6 +128,8 @@ Buna göre davacı vekilinin tahkim ilk itirazının süresinde olmadığına y�
 HÜKÜM: Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusunun KABULÜNE;İstanbul 5.Asliye Ticaret Mahkemesi'nin 11/12/2019 Tarih 2017/147 Esas 2019/1293 Karar sayılı hükmün HMK 353(1)a-4-6 gereği KALDIRILMASINA; "Davanın yeniden görülmek üzere dosyanın kararı veren mahkemeye GÖNDERİLMESİNE …
 
 ## İstanbul BAM 17. HD 2019/1795 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/542404800)
 
 GEREĞİ DÜŞÜNÜLDÜ: DAVA:Davacılar vekili dava dilekçesi ile; müvekkil şirket ile ... Ltd Şti adına Y.M. müşavir ... arasında 2011 yılı için 03/01/2011, 2012 yılı için 20/01/2012 tarihinde yıllık kurumlar vergisi beyannamesi tasdiki kapsamlı ''denetim ve tasdik sözleşmeleri" imzalandığını, ancak davalı ... şirket tarafından istenen tasdik raporlarını vermediğini, eksik inceleme ve özensiz çalışması sebebiyle sözleşmesi 2014 yılında feshedildiğini, bunun üzerine vergi dairesine şikayette bulunduğunu, 184.427,00 TL maddi zararın kendilerine ödenme tarihinden itibaren işleyecek ticari avans faizi ile birlikte istirdatı ile müvekkile ödenmesini, şirketin ticari itibar kaybı ve manevi zararları için 20.000,00 TL manevi tazminatın ödenmesini, davalıların aktif mal varlığı üzerine davalılar dinlenmeden üçüncü kişilere devri engellenecek şekilde teminatsız olarak ihtiyati tedbir konulmasını, kabul görmemesi durumunda teminatlı olarak tedbir konulmasını, yargılama gideri ve vekalet ücretinin karşı tarafa yükletilmesini talep ve dava etmiştir.
 
@@ -134,6 +148,8 @@ DELİLLERİN DEĞERLENDİRMESİ VE GEREKÇE Dava; davacı ile davalı şirket ar
 HÜKÜM : Gerekçesi Yukarıda Açıklandığı Üzere 1-Davacı vekilinin istinaf başvurusunun REDDİNE 2-Davalılar vekilinin istinaf başvurusunun KISMEN KABUL KISMEN REDDİ İLE, HMK' nın 353/1-b-2 maddesi uyarınca İstanbul Anadolu 2. Asliye Ticaret Mahkemesi 2017/1443 Esas, 2018/804 Karar ve 17.07.2018 tarihli ilamının KALDIRILMASINA ve YENİDEN HÜKÜM TESİSİNE 2-a Davacı ... Tic. Ltd. Şti. yönünden davalı .... Ltd. Şti. aleyhine açılan davanın tahkim itirazı nedeniyle HMK 413/1 maddesi uyarınca USULDEN REDDİNE 2-b Davacı ... San ve Dış. Tic. Ltd. Şti. yönünden davalı ... aleyhine açılan davanın pasif husumet yokluğu nedeniyle REDDİNE 2-c Davacı ... tarafından açılan davanın aktif husumet yokluğu nedeniyle REDDİNE 2-ç Maddi ve manevi Tazminat talepleri yönünden ayrı ayrı olmak üzere hüküm tarihinde yürürlükte bulunan Harçlar Kanunu'na bağlı tarife gereğince alınması gereken 71 …
 
 ## İstanbul BAM 12. HD 2019/1611 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/571743700)
 
 İLK DERECE MAHKEMESİ KARARI: Mahkemece, taraflar arasında imzalanan taşıma sözleşmesinin 23. Maddesinde "Arbitrasyon gerekirse Londra da yapılacak ve İngiliz Hukuku Kuralları ana kanunlar olarak geçerli olacaktır" kaydı yer aldığını, tahkim şartının ayrılabilirliği ilkesi nedeni ile tahkim şartının geçerli olup olmadığının asıl sözleşmede değerlendirilecek olup bu konuda karar verme yetkisinin kompetenz-kompetenz ilkesi uyarınca hakem heyetinde olduğu gerekçesiyle taraflar arasında tahkim anlaşması bulunduğu kabul edilerek mahkemenin görevsizliğine karar verilmiştir.
 

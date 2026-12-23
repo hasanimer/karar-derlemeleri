@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 12. HD 2006/20368 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/65343400)
+
 … Kira bedelinin tespiti davaları, HUMK'nun 440.madde III/2 hükmünde (parantez içindeki istisnalar arasında) sayılmamıştır. Bu nedenle, kira bedelinin tespiti davasında sulh mahkemesinin verdiği karar hakkındaki Yargıtay kararına karşı (mevcut kira ile tespiti istenen kira arasındaki farkın 1 yıllık tutarı karar düzeltme sınırından fazla olsa bile) karar düzeltme yoluna gidilemez.
 
 Takip dayanağı sulh hukuk mahkemesinin kira tespit ilamı 16.03.2006 tarihinde onanmış olmakla 31.03.2006 tarihinde takip tarihi itibari ile kesinleşmiş durumdadır. İlamın kira alacağı yönünden eda hükmü içermediğinden 06.006.00 YTL asıl alacak ve bunun 524.40 YTL faizi yönünden takip yapılamaz ise de 27.00 YTL harç 225.00 YTL yargılama gideri ve 720.00 YTL yargılama vekil ücreti yönünden takip yapılmasında bir usulsüzlük bulunmamaktadır. Mahkemece, bu ilkeler doğrultusunda bir karar verilmesi gerekirken ilamın kesinleşmediğinden bahisle yazılı şekilde hüküm tesisi isabetsizdir. …
@@ -56,13 +58,19 @@ Takibe konu kira sözleşmesinde kira bedelinin net mi yoksa brüt mü olduğu b
 
 ## Adana BAM 6. HD 2024/606 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1024978600)
+
 Ayrıca Irak ülkesinde iş makinesi kira bedelinin tespiti için Mersin Ticaret ve Sanayi Odası'na yazılan yazıya cevaben gönderilen günlük kira bedelinin ortalaması olan 250,00 TL üzerinden hesap yapılarak, davacının kira bedelinden kaynaklı alacak miktarının (250x90=)22.500,00 TL olarak hesaplanmış olması da hukuka uygundur.
 
 ## İstanbul BAM 7. HD 2018/1653 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/449820400)
+
 13.02.2018 tarihli İstanbul Bölge Adliye Mahkemesi Hukuk Daireleri ve Ceza Daireleri arasındaki iş bölümü kararı gereğince "Tarafların sıfatına bakılmaksızın, kira ilişkisinden kaynaklanan davalar (kira tespiti ve uyarlama dâhil) sonucu verilen hüküm ve kararlar" İstanbul Bölge Adliye Mahkemesi 35. veya 36. Hukuk Dairesinin görev alanındadır. İstanbul Bölge Adliye Mahkemesi Hukuk Daireleri arasındaki iş bölümünü düzenleyen 13.02.2018 tarihli kararı ve davanın açıklanan niteliği gereğince istinaf başvurusunu inceleme görevi İstanbul Bölge Adliye Mahkemesi 35. veya 36. Hukuk Dairesine ait olduğu, iş bölümü kararı gereğince dairemizin açıkça görevli olmadığı anlaşılmakla, dava dosyanın iş bölümü bakımından görevli İstanbul Bölge Adliye Mahkemesi 35. veya 36. Hukuk Dairesi'ne gönderilmesine karar verilmesi gerektiği kanaatine varılmış ve açıklanan nedenlerle aşağıdaki hüküm kurulmuştur.
 
 ## İstanbul BAM 13. HD 2018/256 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/397789300)
 
 … Salt şirket ortakları arasında bu yerin giderlerinin müvekkili tarafından karşılanacağına ilişkin kararın davalı müvekkiline TTK bağlamında temsil, tahliye ve teslim yetkisi vermediğini,
 

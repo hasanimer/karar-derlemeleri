@@ -145,6 +145,8 @@ Dairemizin 11.11.2025 tarihli ve 2025/3505 E., 2025/3830 K. sayılı ilamının 
 
 ## Yargıtay 3. HD 2025/5907 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204900600)
+
 Davacı vekili; müvekkili şirket ile davalı şirket arasında, müvekkili şirketin sahibi olduğu maden işletme izni ile ruhsatlandırılmış bulunan demir cevheri maden sahasının işletmeye alınması, işletme için gerekli araç gereç, makine ve ekipmanın temini, %60-62 tenörde demir cevherinin maden sahasından istihsali ve satışını en az 600.000 metrik ton miktarına ulaşıncaya kadar işletilmesi konulu adi ortaklık sözleşmesinin 27.05.2021 tarihinde imzalandığını, sözleşmede tahkim yerinin İstanbul olarak belirlendiğini, davalının sözleşmesel edimini yerine getirmediği halde haksız olarak 30.07.2024 tarihinde ad-hoc tahkim yoluna başvurduğunu, baş hakem seçilemediğinden dolayı tahkim baş hakeminin Mahkeme kararı ile belirlendiğini, hakem heyeti başkanı ile hakem heyeti üyesi tahkim duruşmasında açıkça ihsası reyde bulundukları için 07.04.2025 tarihinde reddi hakim talebinde bulunduklarını, ancak henüz bir karar verilmediğini ve reddedilen hakemler karar çoğunluğunu ortadan kaldıracak sayıda olduğundan reddi hakem talebi hakkında karar verilmesi için reddi hakem davası açarak suç duyurusunda bulunduklarını, müvekkili adına davalı şirket aleyhine aynı tahkim dosyasından karşı tahkim davası
 açtıklarını, ancak karşı tahkim davasının asıl dava ile birlikte yürütülmesi gerekirken kamu düzenine aykırı olarak tefrik kararı verildiğini, tahkim dosyası tefrik edildikten sonra davanın atiye bırakıldığı, harcı ödenmediği ve ıslah da yapılmadığı halde açılmamış sayılmasına karar verilerek 571.244.000,00 TL hakem kurulu ücretine, 30.000,00 TL maktu vekalet ücretine, 2.100,00 TL fotokopi ve dosyalama giderine hükmolunduğunu, harcı ödenmemiş bir dava için ancak 6100 sayılı Hukuk Muhakemeleri Kanunu (6100 sayılı Kanun) tarifesine göre maktu ücrete hükmedilmesi gerekirken fahiş miktarda nispi ücretlere hükmedilmesinin yerinde olmadığını ileri sürerek; müvekkili ile davalı şirket arasında adi ortaklıktan kaynaklanan uyuşmazlık neticesinde ad-hoc tahkim olarak devam eden tahkim yargılamasında asıl dosya ile görülmesi gereken karşı tahkim davasına ilişkin olarak verilen 19.03.2025 tarihli tefrik ara kararı ile 20.03.2025 tarihli nihai hakem kararının 6100 sayılı Kanunun 439. maddesinin 2/f, ğ fıkraları kapsamında iptaline karar verilmesi talep etmiştir.
 
@@ -166,6 +168,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanunun 370/1 ma
 
 ## Yargıtay 11. HD 2025/5297 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1186850800)
+
 Davalı vekili cevap dilekçesinde; davacının aynı talebe ilişkin başka davalar açtığını, davacının müvekkili ile dava dışı ...
 
 …
@@ -179,6 +183,8 @@ sözleşmesi dışında kalan bir konuda veya talebin tamamı hakkında karar ve
 VI. SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davacı vekilinin temyiz itirazlarının REDDİNE, (2) numaralı bentte açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile İlk Derece Mahkemesince verilen karara yönelik istinaf başvurusunun esastan reddine ilişkin Bölge Adliye Mahkemesi kararının BOZULARAK KALDIRILMASINA …
 
 ## Yargıtay 6. HD 2025/2074 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1157644000)
 
 Davacılar vekili dava dilekçesinde; taraflar arasında imzalanan 06.06.2023 tarihli hizmet sözleşmesinden doğan edimlerin davalılarca yerine getirilmemesi sebebiyle Bursa ....
 

@@ -135,6 +135,8 @@ VI. SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazlar
 
 ## Yargıtay 11. HD 2025/6398 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184906800)
+
 Davacı vekili dava dilekçesinde; ... Ticaret Odası Tahkim Kurulu (...) tarafından verilen 15.01.2025 tarih ve 2024/801 E. sayılı kararın iptali için işbu davanın açıldığını, tahkim kurulunun hukuki değerlendirmeden uzak, tamamen hak ve nesafet kurallarına göre bir karar vermesinin usule aykırılık taşıdığını, davalının talebinin kabulü halinde dahi iade edilmesi gereken miktarın 206.375,00 euro değil, 206.250,00 euro olduğunu, tarafsız hakem kurulu oluşturulmadığını, hakem seçiminde usulsüzlük yapıldığını, tanık dinlenme taleplerinin olmasına rağmen dinlenmediğini, tanığın yazılı beyanıyla yetinildiğini, müvekkili şirketin adresinin İskenderun olduğunu, bu nedenle işbu davada Adana Bölge Adliye Mahkemesi'nin ilk derece mahkemesi olarak yetkili ve görevli olduğunu ileri sürerek 4686 sayılı Milletlerarası Tahkim Kanunu'nun (4686 sayılı Kanun) 15. maddesine göre İTOTAM kararının iptaline, yargılamanın tekrar yapılmasına karar verilmesini talep etmiştir.
 
 …
@@ -146,6 +148,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile 01
 VI. SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazlarının reddi ile Bölge Adliye Mahkemesince verilen kararın HMK'nın 370/4 hükmü uyarınca gerekçesi DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 11. HD 2025/5885 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182961300)
 
 Davacı vekili dava dilekçesinde; davalı ... .
 
@@ -163,6 +167,8 @@ edilmiştir.
 VI.SONUÇ: Yukarda açıklanan nedenlerle, davacı vekilinin temyiz itirazlarının reddi ile Bölge Adliye Mahkemesince verilen kararın HMK'nın 370/1 hükmü uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2025/3961 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1164044000)
 
 Davacı vekili asıl davanın dava dilekçesinde; taraflar arasında 29.08.2017 tarihli saman balyası yükünün ... Limanından İzmir Limanına ... adlı gemi ile taşınması işine ilişkin ....
 94 tip Navlun Sözleşmesinin akdedildiğini, bu kapsamında müvekkili ile davalı arasında ticari nitelikte ihtilaf doğduğunu, sözleşmede açıkça "../ Genel Avarya Londra'da İngiliz Hukuku'na göre yürütülecektir" hükmü bulunduğunu ve ayrıca yine Bağlantı Özetinde "Diğer hususlar bağlantı özeti şartlarına göre mantıksal olarak tadil edilmiş hali ile temiz (değiştirilmemiş) Gencon 94 kiralama anlaşmasının hükümlerine tabi olacaktır." hükmü bulunduğunu, Gencon 94 tip çarter partide taraflar arasındaki ihtilafların ....da tahkim yoluyla çözüleceğine ilişkin şart bulunduğunu, müvekkilinin davalı aleyhine ...'da tahkime başvurduğunu ve usulüne göre hakemini atadığını, davalı vekilleri tarafından cevap ve savunma sunulduğunu, dava konusu hakem heyeti kararın davalı vekillerine tebliğ edildiğini, kararın İngiliz Hukuku'na göre nihai ve kesin bir karar haline geldiğini, kesinleşme şerhinin de hakemce yazıldığını ileri sürerek London Maritime Arbitrators Association (LMAA) Londra Denizcilik Hakemleri Birliği John Schofield tarafından verilen 16 Nisan 2018 tarihli hakem kararının Türkiye'nin de taraf olduğu Yabancı Hakem Kararlarının Tanınması ve İcrası Hakkında 10 Haziran 1958 tarihli New York
@@ -182,6 +188,8 @@ Davalı vekili asıl davanın cevap dilekçesinde; talebin kamu düzenine aykır
 VI. SONUÇ: Yukarıda açıklanan nedenlerle, asıl ve birleşen davada davalı vekilinin temyiz itirazlarının reddi ile Bölge Adliye Mahkemesince verilen kararın HMK'nın 370/1 hükmü uyarınca ONANMASINA …
 
 ## Yargıtay 6. HD 2025/1802 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1168221300)
 
 Davacı vekili dava dilekçesinde; taraflar arasında imzalanan 24.03.2021 tarihli sözleşme ve 06.12.2021 tarihli 1 numaralı ek sözleşme ile paketleme makinesi, otomatik bisküvi besleme makinesi, yan dikiş yapıştırma cihazı ve bisküvi konveyörünün yapımı için eser sözleşmesi akdedildiğini, sözleşmenin 8.3.1 maddesinde tahkim şartının düzenlendiğini, müvekkilinin sözleşmeye konu makineyi imal ederek davalıya teslim ettiğini, teslim ile birlikte ödenmesi kararlaştırılan 90.000,00 EURO'nun ödendiğini, ancak kabul sonrası ödenmesi gereken 22.500,00 EURO'nun ödenmediğini, davalının makine ile ilgili sorunlar olduğunu bildirdiğini, yerinde yapılan kontroller ile sözleşmeye konu makinede sorun olmadığının tespit edildiğini, davalının kötüniyetli ...'da tahkim mahkemesine başvurduğunu, ...'da tek kişilik hakem tarafından 19.07.2023 tarihli, 291/2022 sayılı tahkim kararı ile makine iade edilmeksizin 202.500,00 EURO'nun tahsiline karar verildiğini, uyuşmazlıkta Milletlerarası Tahkim Kanunu'nun uygulanması gerektiğinden tahkim kararının geçersiz olduğunu, sözleşmede tahkim yerinin tahkimi başlatan tarafa göre Kiev ve İstanbul olarak belirlendiğini ancak ... ve Türk Hukuk Kuralları itibariyle
 tahkimi başlatan tarafa göre farklı hukuki sonuçların ortaya çıkmasının kaçınılmaz ve tabii hakim ilkesine aykırı olduğunu, sözleşmede tahkim şartının açık ve belirli olmadığından tahkim şartının geçersiz olduğunu, tarafları temsil edecek birer hakemle yargılama yapılması gerekirken tek hakemle yargılama yapıldığını, adil yargılanma ve hukuki dinlenme haklarının ihlal edildiğini, hakem kararının tahkim süresinde verilmediğini belirtilerek ... Ticaret ve Sanayi Odası Uluslararası Ticaret Tahkim Mahkemesi'nin 19.07.2023 tarihli, 291/2022 sayılı hakem kararının iptaline karar verilmesini talep etmiştir.
@@ -207,6 +215,8 @@ Uyuşmazlığa konu olayda taraflardan birisi yabancı olmasına karşın, taraf
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 370/1. maddesi hükmü uyarınca ONANMASINA …
 
 ## Yargıtay 6. HD 2024/3430 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1109185500)
 
 Asıl davada davacı vekili, müvekkili şirket ile davalı ...Yapı Emlak...A.Ş. ve dava dışı ... ve ...isimli yabancı şirket arasında 30.11.2010 tarihinde bir sözleşme düzenlendiğini, müvekkili şirketin yetkilisi olan ...'nun aynı zamanda davalı şirketin de hissedarı olduğunu, sözleşmenin konusunun; ...'nun davalı şirket ortaklığından ayrılması karşılığında, şirketteki hisselerini davalı şirkete devretmesi ve Pendik'teki yapı işlerinin sonuçlandırılması olduğunu, bu kapsamda, …
 

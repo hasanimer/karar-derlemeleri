@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Ankara BAM 31. HD 2025/1007 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1179959400)
+
 Davacı vekili; taraflar arasında aktedilen 09/10/2019 tarihli sözleşmenin 18. maddesinde sözleşme kapsamındaki uyuşmazlıkların çözümünde Viyana'da bulunan Federal Ekonomi/Ticaret Odası'nın, Uluslarası Tahkim Heyeti tarafından çözüleceğinin kararlaştırıldığını, sözleşme kapsamında ortaya çıkabilecek uyuşmazlıkların çözümü için Viyana'da bulunan Avusturya Federal Ticaret Odası Uluslarası Tahkim Merkezi'nin (VIAC) yetkili kılındığını, davalı tarafça başvurulan tahkim neticesinde oluşan hakem heyeti tarafından verilen 22/12/2023 tarihli karar ile davanın yetkisizlikle reddedildiğini, lehlerine tahkim masrafları ile yargılama giderine hükmedildiğini ve kararın 23/04/2024 tarihinde kesinleştiğini.
 
 …
@@ -40,6 +42,8 @@ Taraflar arasında 09/10/2018 tarihinde hidroelektrik santralin bir kısım böl
 Anayasa Mahkemesinin, 09/01/2025 tarih 32777 sayılı Resmi Gazetede yayınlanan, 17/10/2024 günlü 2024/104 Esas ve 2024/173 sayılı kararında özetle; 492 Sayılı Harçlar Kanunun "Yabancı mahkeme ilamları" başlıklı 4. Maddesinde düzenlenen "Yabancı bir mahkeme tarafından verilen ilamların tenfizi için açılacak davalardan, bu ilamlarda hükmolunmuş şeyin değeri, nevi ve mahiyetine göre (1) sayılı tarife gereğince harç alınır." hükmünde yer alan "değeri" ibaresinin Anayasaya aykırı olmadığına karar verilmiştir.
 
 ## İzmir BAM 17. HD 2025/845 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1151298100)
 
 Talep eden vekili talep dilekçesinde özetle; Karşı taraf ... Limited Şirketi'nin İzmir ticaret Borsası'na, taraflar arasındaki uyuşmazlığın tahkim yolu ile çözümü hakkında yaptığı başvurunun, İzmir Ticaret Borsası'nın 24/12/2024 tarihli 52482322 ÜYİK.2024/747-2708 sayılı kararı ile itiraz yolu açık olmak üzere kabul edildiğini, müvekkilinin uyuşmazlığın tahkim yolu ile çözümünü talep etmediğini, taraflar arasında uyuşmazlığın tahkim yolu ile çözülmesine dair herhangi bir sözleşme bulunmadığını beyanla itirazlarının kabulü ile taraflar arasındaki uyuşmazlığın mahkeme nezdinde çözülmesine karar verilmesini talep ettiği görülmüştür.
 
@@ -61,6 +65,8 @@ Ltd.Şti ile müvekkili şirket arasında bir çok sayıda kontrat imzalandığ�
 
 ## İstanbul BAM 45. HD 2025/803 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1158667200)
+
 DAVA: Davacı vekili dava dilekçesi ile; Müvekkil firma davalı şirket ile anlaşması gereği olarak davalı şirketin talebine istinaden, davalı şirketlere iş sağlığı ve iş güvenliği alanında hizmet verdiğini, müvekkil firmanın davalı şirkete vermiş olduğu hizmet karşılığı olarak icra takibine konu asıl alacağı oluşturan 30/06/2024 tarihli 155.516,00-TL bedelli fatura ile yine 30/06/2024 tarihli 167.834,00-TL bedelli fatura düzenlenerek toplam 323.350,00-TL bedelli faturala davalı şirkete iletildiğini, davalı şirketin almış oldukları iş sağlığı ve iş güvenliği hizmetleri karşılığı olarak düzenlenen faturalara yasal süresi içerisinde bir itirazları olmadığını, ancak davalı şirket tarafından müvekkil firmanın hak ettiği hizmetlerin bedeli süresinde ödenmediğinden davalı şirket hakkında icra takibi başlatıldığını, davalının itiraz etmesi nedeniyle takibin durduğunu, bu nedenle davalının haksız itirazını iptali ile takibin devamına ve davalının %20 den az olmamak üzere icra inkar tazminatına sorumlu tutulmasına karar verilmesini talep ve dava etmiştir.
 
 CEVAP: Davalı vekili cevap dilekçesi ile; Taraflar arasında imzalanan 01.05.2022 tarihli Hizmet Sözleşmesi'nin "Yetkili Mahkeme ve Uygulanacak Hukuk" başlıklı 14. Maddesinde "Bu sözleşmenin uygulanmasından ve yorumlanmasından doğabilecek ihtilaflarda İSTANBUL Ticaret ve Sanayi Odası Tahkim Kurulu'nun yetkili olacağını kabul etmişlerdir." klozu ile taraflar arasındaki ihtilafların tahkim yolu ile çözüleceği hükme bağlandığını, huzurdaki davada taraflar arasındaki uyuşmazlığın, işbu sözleşmenin uygulanmasından kaynaklandığı açık olup bu sebeple taraflar arasında geçerli tahkim sözleşmesinin mevcudiyetine rağmen genel mahkemelerde dava açılmasına itiraz ettiklerine, ilk itiraz olarak tahkim itirazımızın kabulü ile 6100 Sayılı Hukuk Muhakemeleri Kanunu'nun 413. Maddesi uyarınca davanın usulden reddine karar verilmesini talep etmiştir.
@@ -78,6 +84,8 @@ H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1.Davacı vekilinin ist
 
 ## Ankara BAM 37. HD 2025/464 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1133263800)
+
 Davacı vekili dava dilekçesinde özetle; davalı şirket ile müvekkili şirket arasında TOBB Tahkim Divanın 2019/9 ve 2019/14 nolu tahkim davalarının bulunduğunu ve bu dosyalarda karar verildiğini, 2019/9 nolu dosyasında müvekkili lehine 18.200,00 TL, 2019/14 nolu tahkim dosyasında ise 208.625,00 TL vekalet ücretine hükmedildiğini, takiben 2019/9 nolu dosyadan hükmolunan 18.200,00 TL miktarlı vekalet ücretinin ödenmesi üzerine 10/07/2020 tarihli ibranamenin düzenlendiğini, ne var ki bu ibranamede hata yapılarak zuhulen 2019/14 numarasının yazıldığını, 2019/14 nolu tahkim dosyasından hükmolunan 208.625,00 TL miktarlı vekalet ücretinin ise ödenmediğini belirterek, T.O.B.B. Tahkim Divanının 2019/14 nolu tahkim davasında hükmedilen 208.625,00 TL'nin tahkim divanının karar tarihinden itibaren işleyecek en yüksek banka mevduat faizi ile birlikte ödenmesine, davalı aleyhine asıl alacağın %20'sinden aşağı olmamak üzere kötü niyet tazminatına hükmedilmesine, yargılama gideri ve vekalet ücretinin davalı tarafa yükletilmesine karar verilmesini talep ve dava ettiği görülmüştür.
 
 Davalı vekili cevap dilekçesinde özetle; Ankara 42. Hukuk Mahkemesinin 2021/435 esas sayılı dosyası kapsamında ... A.Ş.'nin davacı vekilini görevini gereği gibi yapmadığını savunarak azlettiğini, Av. ...'ın ... A.Ş. ile olan vekalet ilişkisinin devam edip etmediğinin açıklığa kavuşması için Ankara 42. Asliye Hukuk Mahkemesinin 2021/435 E. sayılı dosyasının sonuçlanmasının beklenilmesi gerektiğini, hata koşullarının oluşmadığını, davacının iddialarının hayatın olağan akışı ile uyumlu olmadığını, ibranameyi düzenleyenin mesleği nazara alındığında da hata iddiasının kabulünün mümkün olmadığını bildirerek davanın reddini istemiştir.
@@ -93,6 +101,8 @@ Somut olaya gelince; taraflar arasında rödovans sözleşmesinden kaynaklı TOB
 Dosya kapsamına, toplanan delillere, Ankara 13. Asliye Ticaret Mahkemesinin 09/05/2023 tarihli ve 2021/281 Esas, 2023/323 sayılı hükmünde mahkemenin vakıa ve hukuki değerlendirmesi bakımından usul ve esas yönünden yasaya aykırı bir durum bulunmamasına göre, davalı vekilinin istinaf kanun yolu başvuru isteminin 6100 Sayılı HMK'nin 353/1-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Ankara BAM 31. HD 2024/217 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/998702700)
 
 Davacı vekili, müvekkilinin 09/08/2018 tarihinde Milletlerarası Ticaret Odası Milletlerarası Tahkim Divanı (ICC) nezdinde 23860/FS dava numarası ile davalılar aleyhine alacak davası açtığını, uluslararası hukuka, …
 
@@ -118,6 +128,8 @@ Davalılar vekillerinin istinaf başvurularının HMK'nın 353/1-b.1 maddesi ger
 
 ## İstanbul BAM 45. HD 2023/318 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/871867100)
+
 DAVA Davacı vekili dava dilekçesinde özetle; müvekkili şirket ile davalı şirket arasında imzalanan 09/03/2016 tarihli sözleşme kapsamında davalının müvekkili şirket tarafından kendisine gönderilecek ham metaller içerisinde yer alan değerli madenleri ayrıştırma hizmetini sağlamayı, müvekkili şirketin ise bu hizmete mukabil sözleşme ile belirlenen ücreti ödemeyi taahhüt ettiğini, her ne kadar ayrıştırma hizmeti davalı tarafından taahhüt edilmişse de sözleşmenin 2.2.maddesi tahtında düzenlendiği üzere müvekkili şirketin ham metalleri Hoboken/Belçika adresinde bulunan ... isimli firmaya teslim edeceğinin, dava dışı 3. kişi firma tarafından ayrıştırılan ham metaller içerisinde yer alan değerli madenlerin ise müvekkili şirkete teslim edileceğinin hüküm altına alındığını, ... isimli firmanın hem Avrupa hem de dünya pazarında hurdanın en büyük işleme tesislerinden biri olduğunu ve küçük montanlı işleri doğrudan almadığını, bu sebeple müvekkili şirketin davalı ile anlaştığını ve anılan hizmetin ... tarafından görüleceğinin davalı tarafça taahhüt edildiğini, davalının alt yüklenicisi niteliğinde olan ... şirketinin müvekkili şirkete karşı doğrudan bir yükümlülüğünün bulunmadığını, bu
 itibarla sözleşmesel yükümlülüklerin yerine getirilememesinden kaynaklanan sorumluluğun davalının üzerinde olduğunu, taraflar arasındaki uyuşmazlığın ham metaller içerisinde yer alan değerli madenlerin müvekkili şirkete sözleşmeye uygun olarak teslim edilmemesinden kaynaklandığını, bu nedenle uğramış olduğu zararların tazmini istemiyle Milletlerarası Ticaret Odasınca (ICC) Ukrayna Ticaret Odası nezdinde teşekkül ettirilmiş Tahkim Divanına (Tahkim Divanı) başvurduğunu ve 25/05/2018 tarihinde verilen ... numaralı karar ile uğramış olduğu 542.994,12 USD zararın faizi ile birlikte davalıdan tahsiline karar verildiğini, Ukrayna hukukuna göre kararın icrası karar tarihinden itibaren 3 yıl boyunca mümkün olduğundan tenfizini talep etme zarureti hasıl olduğunu belirterek, kararın Türkiye Cumhuriyeti sınırları içerisinde icra edilebilmesi adına tenfizinin sağlanmasını talep ve dava etmiştir.
 
@@ -137,6 +149,8 @@ Yabancı Hakem Kararlarının Tanınması ve İcrası Hakkındaki New York Sözl
 HÜKÜM: Gerekçesi Yukarıda Açıklandığı Üzere 1-Davalı vekilinin istinaf talebinin HMK'nın 355.maddesi uyarınca KABULÜNE, 2-İstanbul Anadolu 11. Asliye Ticaret Mahkemesi'nin 07/12/2022 tarihli 2022/397 E. 2022/818 K. sayılı kararının, HMK'nın 353/1.b.2 maddeleri uyarınca KALDIRILMASINA ve YENİDEN HÜKÜM TESİS EDİLMESİNE …
 
 ## İstanbul BAM 43. HD 2022/1402 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/849185500)
 
 DAVA: Davacı vekili dava dilekçesinde özetle, Davacı vekili dava dilekçesinde özetle; davacı ... Tic. A.Ş ile ... Şirketi olan ... arasında 07/04/2014 tarihinde imzalanmış bulunan Distribütörlük sözleşmesi gereğince, davacı şirket yaklaşık o tarihten bu yana davalı şirketten aldığı ürünleri Türkiye'de sattığı, davalı şirket merkezi yurt dışında bulunan bir firma olduğu, davacı şirket sözleşme gereğince davalı şirketin satışını arttırmak için faaliyet gösterdiği, piyasaya mallarını tanıtmış, pazar araştırması yapmış ve davalı şirketin müşteri kazanması için büyük çaba gösterdiği, Türkiye'nin çeşitli yerlerindeki satış noktalarında pazarlamasını yaptığı, …
 
@@ -159,6 +173,8 @@ KARAR: Yukarıda ayrıntısı ile açıklanan nedenlerle;1-Davacı vekilinin ist
 
 ## İstanbul BAM 45. HD 2022/592 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/763487800)
+
 DAVA Davacı vekili dava dilekçesinde özetle; müvekkili şirket ile davalı şirket arasında imzalanan 09/03/2016 tarihli sözleşme kapsamında davalının müvekkili şirket tarafından kendisine gönderilecek ham metaller içerisinde yer alan değerli madenleri ayrıştırma hizmetini sağlamayı, müvekkili şirketin ise bu hizmete mukabil sözleşme ile belirlenen ücreti ödemeyi taahhüt edildiğini, her ne kadar bu "ayrıştırma hizmeti" davalı tarafından taahhüt edilmişse de sözleşmenin 2.2.maddesi tahtında düzenlendiği üzere müvekkili şirketin ham metalleri ...
 Hoboken/Belçika adresinde bulunan ... isimli firmaya teslim edeceğinin, anılan sözleşmede dava dışı 3. kişi firma tarafından ayrıştırılan ham metaller içerisinde yer alan değerli madenlerin ise müvekkili şirkete teslim edileceğinin hüküm altına alındığını, ... isimli firmanın hem Avrupa hem de dünya pazarında hurdanın en büyük işleme tesislerinden biri olduğunu ve küçük montanlı işleri doğrudan almadığını, bu sebeple müvekkili şirketin davalı ile anlaştığını ve anılan hizmetin ... tarafından görüleceğinin davalı tarafça taahhüt edildiğini, davalının alt yüklenicisi niteliğinde olan ... şirketinin müvekkili şirkete karşı doğrudan bir yükümlülüğünün bulunmadığını, bu itibarla sözleşmesel yükümlülüklerin yerine getirilememesinden kaynaklanan sorumluluğun davalının üzerinde olduğunu, taraflar arasındaki uyuşmazlığın ham metaller içerisinde yer alan değerli madenlerin müvekkili şirkete sözleşmeye uygun olarak teslim edilmemesinden kaynaklandığını, bu nedenle uğramış olduğu zararların tazmini istemiyle Milletlerarası Ticaret Odasınca (ICC) Ukrayna Ticaret Odası nezdinde teşekkül ettirilmiş Tahkim Divanına (Tahkim Divanı) başvurduğunu ve 25/05/2018 tarihinde verilen ... numaralı karar ile
 uğramış olduğu 542.994,12 USD zararın faizi ile birlikte davalıdan tahsiline karar verildiğini belirterek, kararın Türkiye Cumhuriyeti sınırları içerisinde icra edilebilmesi adına tenfizinin sağlanmasını dava ve talep etmiştir.
@@ -179,6 +195,8 @@ DELİLLERİN DEĞERLENDİRİLMESİ VE GEREKÇE İstinaf kanun yolu başvurusuna 
 H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davalı vekilinin istinaf başvurusunun KABULÜ ile İstanbul Anadolu 11. Asliye Ticaret Mahkemesinin 2021/493 E. 2021/850 K. sayılı 24/11/2021 tarihli kararının 6100 sayılı HMK'nın 353/1.a.3 bendi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 15. HD 2021/2345 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/716632500)
 
 Davalılar vekilleri, davacı taraf ile akdedilen 19/08/2016 tarihli sözleşmenin ihtilafların çözümüne ilişkin özel hüküm içeren 47.1 Maddesi ve devamında tarafların aralarındaki uyuşmazlığın çözümü için Türkiye Odalar ve Borsalar Birliği’nin Tahkim Tüzüğü hükümlerine göre tahkim yolunu seçtiklerini, daha önce davacı ile aynı nitelikte uyuşmazlık yaşanan elektrik taşeronlarından üçüyle husumetin yaşandığını, İstanbul Asliye Ticaret mahkemesi nezdinde açtıkları davalarda tahkim ilk itirazı üzerine davanın reddine karar verildiğini savunarak HMK'nın 116.madde gereğince tahkim ilk itirazlarının gözetilerek davanın reddine karar verilmeseni, aksi taktirde davanın esastan reddi ile davacı aliyhende kötü niyet tazminatına hükmedilmesi istemişlerdir. Mahkemece, sözleşme genel şartlarında tahkim şartının düzenlendiği, tüm yasal unsurların karar altına alındığı gibi esaslı unsurlarda herhangi bir eksiklik olmadığı, ayrıca tahkimde tespit edilen tüm hususların kanuna uygun olup herhangi bir aykırılık bulunmadığı, bu nedenle taraflar tarafından imzalanan tahkim şartının geçerli olduğu, düzenlenen sözleşmede tahkim ilk itirazının kabul gördüğü, HMK'nın 116. Maddesi delaletiyle HMK'nın 117.
 Maddesi gereğince tahkim ilk itirazının ön sorun olarak ele alındığı, tahkim yoluna başvurulmadan iş bu davanın açıldığının anlaşıldığı gerekçesiyle, taraflar arasında geçerli bir tahkim sözleşmesi bulunduğu anlaşılmakla, mahkemenin yargılama yetkisi bulunmadığından davanın HMK'nın 116/1-b maddesi yollamasıyla aynı yasanın 117/3. maddesi gereği davanın usulden reddine karar verilmiştir.

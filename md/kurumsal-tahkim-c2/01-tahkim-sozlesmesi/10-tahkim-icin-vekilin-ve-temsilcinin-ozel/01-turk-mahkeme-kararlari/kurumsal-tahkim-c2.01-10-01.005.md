@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 13. HD 2024/95 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/992239200)
+
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ: İlk Derece Mahkemesi 11/05/2023 tarih ve 2022/216 Esas - 2023/302 Karar sayılı kararı ile; "Dava; hukuki niteliği itibari ile menfi tespit davasına ilişkindir. HMK 116 maddesi kapsamında davalının ileri sürdüğü tahkim ilk itirazı değerlendirilmiştir.
 
 …
@@ -33,6 +35,8 @@ Bu sebeple davacı vekilinin söz konusu istinaf sebebi yerinde görülmemiş ve
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacının istinaf başvurusunun 6100 sayılı HMK' nın 353/1-b-1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Ankara BAM 31. HD 2024/17 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/987867400)
 
 Davacı vekili; Tarafların Çanakkale ilinde bulunan taşınmaz üzerinde altın arama ve çıkarma faaliyetlerinin davalının sahip olduğu ruhsatlar kapsamında davacı müvekkili tarafından gerçekleştirilmesi hususunda 15.06.2011 tarihli sözleşmeyi imzaladıklarını, sözleşmenin imzalanmasının ardından müvekkili şirketçe Çanakkale sınırları dâhilindeki maden sahalarında çalışmalarda bulunduğunu ve masraflar yaptığını, Sözleşmenin 2. Maddesi kapsamında, …
 
@@ -55,6 +59,8 @@ Mahkemece, dosya kapsamındaki bilgi, belge ve toplanan deliller değerlendirile
 Davacı vekilinin istinaf başvurusunun HMK'nın 353/1-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 14. HD 2023/1522 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/947384900)
 
 Bu nedenle de tahkim yargılaması sırasında taraflar arasında tahkim anlaşmasının geçerli olduğunun benimsendiği kabul edilmelidir. Bununla birlikte belirtmek gerekir ki tahkim anlaşmasının geçerliliği, tahkim anlaşmasının tabi kılındığı hukuka göre belirlenir. Davalılar vekili, İngiliz hukukuna göre tahkim anlaşmasının geçersiz olduğuna dair bir iddia ileri sürmemiştir. Davalılar vekili, tahkim yargılaması sırasında verdiği cevap dilekçelerinde, tahkim anlaşmasının geçersizliğine ve hakemin yetkisinin bulunmadığına dair bir itiraz ileri sürmemiş, esasa dair savunma yaparak hakemlerin yargılama yetkisini benimsemiştir. Davalılar vekili, tenfiz davasına verdiği cevap dilekçesinde, ikinci sayfada A.1 bendinde, tarafların 17 Ocak 2020 tarihli sözleşme ile ayçiçeği tohumlarının satılması konusunda anlaştıklarını, davalıların sözleşmeye aykırı bir davranışının bulunmadığını açıkça belirtmiştir. Bu beyan, sözleşme ilişkisinin kabulü niteliğinde olup, ardından sözleşmenin şirket yetkilisi tarafından imzalanmadığının, taraflar arasında sözleşme ilişkisi bulunmadığının savunulması, çelişkili davranış niteliğindedir.
 Davalı şirketin sözleşmenin ifasına yönelik yazışmaları, tahkim yargılamasındaki savunmaları dikkate alındığında, sözleşmeyi imzalayan kişinin yetkisiz olduğu bir an için kabul edilse dahi devam eden süreç sonucunda örtülü olarak hukuki işlemin onandığı ve davalıyı bağlayacağının kabulü isabetlidir. Yargıtay 11.
@@ -84,6 +90,8 @@ Mahkemece yapılan yargılama neticesinde; davacı adına vekili tarafından, da
 
 ## İstanbul BAM 45. HD 2023/910 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/913258600)
+
 DAVA Davacı vekili dava dilekçesinde özetle; İspanya Futbol Federasyonu'na kayıtlı menajerlik faaliyetleri yürüten müvekkili ile davalı ... A.Ş. arasında imzalanan sözleşme gereği, davalı ... A.Ş.'nin futbolcusu ...'in 2015/2016 sezonunda İtalyan Kulübü ...'ye geçici transferi karşılığında, müvekkiline hizmet bedeli ödemeyi taahhüt ettiğini, davalı tarafça borcun zamanında ödenmemesi üzerine davalı aleyhine İsviçre Lozan şehrinde bulunan Spor Tahkim Mahkemesi'nde (...) açılan alacak davasının kabulüne karar verildiğini, Türkiye Cumhuriyeti'nin Yabancı Hakem Kararlarının Tanınması ve İcrası Hakkındaki New York Sözleşmesi'ne taraf olduğunu, anılan kararın, Türkiye'de icra edilebilmesi için tenfizine karar verilmesi gerektiğini ileri sürerek dilekçesinde bildirdiği diğer nedenlerle ... (...) 04/01/2018 tarihli ve 2017/O/5261 sayılı hakem kararının tenfizine karar verilmesini talep ve dava etmiştir.
 
 CEVAP Davalı vekili cevap dilekçesinde özetle; görev itirazında bulunduklarını ve MÖHUK 51.madde uyarınca görevli mahkemenin Asliye Hukuk Mahkemeleri olduğunu, New York Sözleşmesi'nin V/I-A maddesi uyarınca taraflar arasında geçerli bir tahkim sözleşmesi bulunmadığını, müvekkilinin çift imza ile temsil edildiğini, kabul anlamına gelmemek kaydıyla, imzanın tek bir yönetim kurulu üyesi tarafından atılmış olması nedeniyle taraflar arasındaki uyuşmazlığın ticari olmadığının kabulü gerekeceğini, bu doğrultuda söz konusu hakem kararının New York Sözleşmesi'nin I/3.maddesi gereğince tenfizinin mümkün olmadığını ayrıca kararın kesinleşmiş olması gerektiğini ileri sürerek dilekçesinde bildirdiği diğer nedenlerle davanın reddini savunmuştur.
@@ -111,6 +119,8 @@ HÜKÜM: Gerekçesi Yukarıda Açıklandığı Üzere 1-Davacı vekilinin istina
 
 ## İstanbul BAM 13. HD 2023/398 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/871530300)
+
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ: İlk Derece Mahkemesi 23/11/2022 tarih 2022/167 Esas 2022/1108 Karar sayılı kararında; "Her ne kadar davacı taraf, sözleşmenin 35.1 maddesinde düzenlenen tahkim şartını gerek Brezilya hukukuna gerekse Türk hukukuna göre geçersiz olduğunu iddia etmiş ise de; tahkim şartını içeren sözleşmenin 35.1 maddesinde tahkim heyetinin kaç kişiden oluşacağı, tahkimde hangi yönetmeliğin uygulanacağı ve tahkim yerinin neresi olacağının kararlaştırıldığı, bu bağlamda tarafların uyuşmazlığın tahkimle çözülmesi hususundaki iradelerini açıkça ortaya koydukları, dolayısıyla sözleşmede belirtilen tahkim şartının geçerli olduğu mahkememizce değerlendirilmiştir.
 
 …
@@ -124,6 +134,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacının istinaf başvurusunun 6
 
 ## İstanbul BAM 15. HD 2023/339 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/881979700)
+
 …
 
 ... Mahallesi, ... Sokak, ... Ada, ... Parselde kayıtlı 3 adet 1+1 dairenin tapu kaydı üzerinde teminatsız olarak ihtiyati tedbir konulmasına, ... parselde davalı adına kayıtlı herhangi bir taşınmaz bulunamaması halinde, dava konusu muaccel alacaklarının tahsilini sağlamaya yönelik olarak takdiren teminatsız, olmadığı takdirde mahkemece uygun görülecek teminat karşılığında ihtiyati haciz kararı verilmesine, müvekkillerinin taraflar arasındaki sözleşmeden kaynaklı eksik kalan hakediş bedellerine karşılık olmak üzere, davalı şirket adına kayıtlı İstanbul İli, Pendik İlçesi, ... Mahallesi ... Sokak, ... Ada, ...
@@ -135,6 +147,8 @@ devri talebinin herhangi bir dayanağının bulunmadığını, gerek taraflar ar
 
 ## İstanbul BAM 53. HD 2023/240 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/877997900)
+
 Mahkemece; taraflar arasında imzalanan Tekirdağ, Çorlu, Millet Bahçesi Alt Yüklenici Sözleşmesinin 7.3.8 nolu "İhtilafların Halli" başlıklı maddesinde "Taraflar arasında işbu Sözleşmenin bir kısmı ya da işbu Sözleşme'nin temelini etkileyen konularda ihtilaf doğması ve ihtilafların halli için taraflarca bir çözüm bulunamaması halinde Tahkim Usulü geçerli olacaktır." hükmünün bulunduğu, dava konusunun tarafların üzerinde serbestçe tasarruf edebileceği alacağa ilişkin olduğu, davalı tarafından cevap dilekçesi ile süresinde tahkim ilk itirazında bulunulduğu ve tahkime ilişkin sözleşme hükmünün hükümsüz, tesirsiz veya uygulanması imkânsız olmadığı, dolayısıyla taraflar arasındaki davaya konu uyuşmazlığın tahkim yolu ile çözülmesi gerektiği gerekçesi ile; Davanın tahkim ilk itirazı nedeniyle HMK'nın 413/1 maddesi gereğince usulden REDDİNE, karar verilmiş, karara karşı davacı vekili istinafa başvurmuştur. Davacı vekili istinaf dilekçesi ile dosyaya sundukları 31/08/2020 tarihli Alt Yüklenici Sözleşmesini ve 20/01/2021 tarihli "0001 nolu EK PROTOKOL"ü, davalı şirket adına Bakırköy ...
 Noterliği'nin 03/04/2020 tarih, ... yev.nolu vekaletnameye dayanarak imzalayan ...l'ın vekaletnamesinde tahkim sözleşmesi yapmaya açıkça yetkilendirilmediğini. bu nedenle 6098 sayılı Türk Borçlar Kanunun 504/3 ve 6100 sayılı Hukuk Muhakemeleri Kanunu 74 maddeleri uyarınca, temsilcinin temsil olunan adına tahkim anlaşması yapabilmesi için bu konuda özellikle ve açıkça yetkilendirilmesi gerektiğini, genel bir şekilde yetkilendirilen ve tahkim anlaşması yapma yetkisi açıkça ifade edilmeyen temsilcinin, temsil olunan adına tahkim anlaşması yapmasının mümkün olmadığını ve tahkim şartının geçersiz olduğunu, bu nedenle mahkeme kararının hatalı olduğunu belirterek istinaf başvurusunda bulunmuştur.Dava, dava eser sözleşmesi kapsamında bakiye iş bedeli ile sözleşme dışı yapılan işler bedelinin tahsili istemine ilişkindir. Davacı yüklenici, davalı iş sahibidir,Mahkemece taraflar arasında imzalanan sözleşmede tahkim şartı bulunduğu, davalının süresinde tahkim ilk itirazında bulunduğu gerekçesi ile davanın dava şartı yokluğu nedeniyle usulden reddine karar verilmiştir.TBK'nın 504/3 ve HMK'nın 74.
 
@@ -143,6 +157,8 @@ Noterliği'nin 03/04/2020 tarih, ... yev.nolu vekaletnameye dayanarak imzalayan 
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-Davacı vekilinin istinaf başvurusunun KABULÜNE, 2-Bakırköy 6. Asliye Ticaret Mahkemesi'nin 31/10/2022 tarih, 2022/193 Esas, 2022/962 Karar sayılı kararının KALDIRILMASINA …
 
 ## Samsun BAM 3. HD 2022/1352 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/819667700)
 
 Davacı vekilinin dava dilekçesini özetle; müvekkili şirketin 27/05/2020 tarihinde hizmet alan ''....sözleşmesi akdettiğini, bu bağlamda dava dışı hizmet alanın, davalı ile imzaladığı 23/04/2020 tarihli steril olmayan cerrahi önlük, yüz maskeleri, 3d izolasyon ve N95 maskelerinin ABD ve Kanada da satışı için münhasır distribütörlük sözleşmesi gereğince ödediği 675.000USD bedelin davalı yanca sözleşme şartlarının yerine getirilmemesi nedeniyle iadesi hakkında müvekkili şirketin finansal danışmanlık ve alacak yönetim hizmeti gereğince devir aldığı sözleşmesel hakların tahsilinin yapılacağını, müvekkili şirket tarafından davalı şirkete ihtarname gönderildiğini, taraflar arasında yapılan şifahi sulh ve uzlaşma görüşmelerinden sonuç alınamadığını, uyuşmazlık hakkında arabulucuya başvuru yapıldığını ancak buradan da sonuç alınamadığını, dava dışı firma tarafından davalıya ödeme yapıldığını ancak sözleşme kapsamında davalının edimini yerine getirmediğini, sözleşmede kararlaştırılan ürünlerin eksik ve sözleşmede belirtilen nicelik ve niteliklerde gönderilmediğini, davalının bu süreçler sırasında kendilerine 25 yıllık firmasının itibarını zedelememek adına gerekirse başka bir firma kurarak
 uluslararası ticaretinde devam edeceğini bildirdiğini, bu nedenle dava ıslah edilene kadar geçecek olan sürede hak kaybı yaşanmaması ve tahsil kabiliyetinin kaybolması ihtimaline binaen için davalının banka hesaplarına, şirketin adına kayıtlı menkul, gayrimenkul üzerine, şirket limited şirket olması nedeniyle ve şirket ortaklarının şahsen de hisseleri oranında sorumlu olduğundan ortakların banka hesapları ile menkul gayrimenkul malları üzerine teminatsız olarak ihtiyati tedbir konulmasını, iş bu talebin reddedilmesi halinde TBK 76. madde gereğince davalının 675.000USD üzerinden müvekkiline geçici bedel ödenmesine karar verilmesini ve fazlaya ilişkin hakları saklı kalmak kaydıyla 1000USD'nin dava tarihinden itibaren işleyecek dövize uygulanan en yüksek faiz ile davalıdan tahsiline, yargılama gideri ve vekalet ücretinin davalıya yüklenilmesine karar verilmesini talep ettiği anlaşılmıştır.
@@ -162,6 +178,8 @@ Davalı vekilinin cevap dilekçesinde özetle; davacının temlik aldığını i
 Dosyadaki belgelere, kararın dayandığı delillerle, usul ve yasaya uygun gerektirici nedenlere ve özellikle davalı tarafça süresinde verilen cevap dilekçesi ile tahkim ilk itirazının yapılmış olmasına, dava konusu sözleşmenin 13.maddesinde tahkim şartının bulunmasına, yerel mahkemece tahkim şartı nedeniyle davanın usulden reddine karar verilmesinde bir isabetsizlik bulunmamasına göre; kanunun olaya uygulanmasında ve gerekçede hata edilmediği, ihtilafın doğru olarak tanımlandığı, inceleme konusu kararın usul ve esas yönünden hukuka uygun olduğu anlaşıldığından, davacı vekilinin yerinde bulunmayan istinaf kanun yolu başvurusunun 6100 sayılı HMK'nın 353/(1)-b-1. maddesi gereğince esastan reddine karar vermek gerekmiş …
 
 ## İstanbul BAM 14. HD 2022/722 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/786706000)
 
 …
 

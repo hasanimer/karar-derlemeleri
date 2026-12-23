@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İzmir BAM 20. HD 2024/1436 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1072550000)
+
 Davalı vekili cevap dilekçesinde özetle; kaza tarihinin 06.03.2020 olup davaya konu taleplerin zamanaşımına uğradığını işbu davanın zamanaşımı yönünden reddinin gerektiğini, Karayolları Motorlu Araçlar Zorunlu Mali Mesuliyet Sigortası Ek 6. maddesi gereğince müvekkili şirkete başvuru yapılması esnasında davacı tarafça ibrazı zorunlu olan belgelerin dosyaya ibraz edilmediğini, davayı kabul anlamına gelmemek kaydıyla müvekkili şirketin sorumluluğunun sigortalısının kusuru oranında olduğunu, mahkemece bilirkişi marifeti ile yaptırılacak hasar incelemesinde, aracın tamirinin ekonomik olup olmadığının belirlenmesi, aracın tamirinin ekonomik olmadığının anlaşılması halinde, aracın “trafikten çekilme belgesi” alınarak hurdaya ayrılmasını ve bu belgenin ibrazı şartıyla aracın rayiç değerinden hurda bedelinin mahsup edilerek bulunacak tazminat değerinin ödenmesi gerekeceğini, poliçede sigorta bedellerine KDV dahil olduğuna dair bir ifade bulunmadığını, davacıya ait aracın davaya konu kazadan önceki tüm hasarlarının mahkemece tespitinin gerektiğini, açıklanan nedenlerle; karşı tarafın haksız ve yersiz davasının reddi ile yargılama giderleri ve vekalet ücretinin karşı yan üzerinde bırakılması
 yönünde karar verilmesini talep ve beyan etmiştir.
 
@@ -44,6 +46,8 @@ Davacı vekilinin İzmir 4. Asliye Ticaret Mahkemesi'nin 2023/358 Esas - 2023/94
 
 ## Ankara BAM 35. HD 2023/1678 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/980910900)
+
 Davacı vekili dava dilekçesinde; 20/09/2008 tarihinde sürücü ... tarafından sevk ve idare edilen araçla sürücü ...’ın sevk ve idaresindeki aracın çarpışmasıyla meydana gelen kazada sürücü ...’in aracında yolcu olan davacının yaralandığını belirterek, fazlaya ilişkin hakları saklı kalmak kaydı ile 500,00TL geçici ve 9.000,00 TL sürekli iş gücü kaybı ile 500,00 TL iyileşme süresince bakıcı gideri olmak üzere toplam 10.000,00 TL tazminatın temerrüt tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiş, ıslah dilekçesi ile dava değerini 125.000,00TL olarak arttırmıştır.
 
 Davalı vekili cevap dilekçesinde, davacı tarafından davalı şirket aleyhine Sigorta Tahkim Komisyonu'nun 2017/21867 esas sayılı dosyası ile açılan davanın zamanaşımı sebebi ile reddedildiğini belirterek, davanın reddine karar verilmesini talep etmiştir.
@@ -61,6 +65,8 @@ Mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne, 123.933,06 TL
 Davalı vekilinin istinaf başvurusunun KABULÜ ile; Ankara 14. Asliye Ticaret Mahkemesi tarafından verilen 15/09/2021 tarihli, 2017/608 Esas - 2021/554 Karar sayılı kararın, HMK’nın 353/1-a-6. maddesi gereğince KALDIRILMASINA …
 
 ## Ankara BAM 35. HD 2023/127 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/869713500)
 
 Davacı vekili dava dilekçesinde; 01/10/2019 tarihinde müvekkilinin aracı ile davalı tarafından ZMMS sigorta poliçesi ile sigortalanan aracın yapmış olduğu trafik kazasında müvekkilinin aracının tali, davalı sigorta şirketine ait aracın asli kusurlu olduğunu, kaza nedeniyle müvekkilinin aracında hasar meydana geldiğini, zararının karşılanması için davalıya müracaat ettiğini, zararının karşılanmadığını, bunun üzerine 15/11/2021 tarihinde Sigorta Tahkim Komisyonuna müracaat ettiğini, Sigorta Tahkim Komisyonu Uyuşmazlık Hakeminin 14/04/2022 tarihli kararı kararı ile "tahkim yargılama koşuları ve yetkileri sağlıklı bir yargılama yapılmasının mümkün olmaması ve dolayısı ile yargılamanın sürdürülmesinin imkansız bulunması, mevcut koşullara ve yargılama usulüne göre sağlıklı karar verilemeyeceği" gerekçesi ile dosyadan el çekilmesine karar verildiğini, tarafların sonrasında arabuluculuk yolu ile de anlaşamadıklarını, davalının zararlarından sorumlu olduğunu ileri sürerek, fazlaya ilişkin haklarını saklı tutarak, 1.000,00 TL hasar tazminatının 17/09/2021 tarihinden itibaren işleyecek avans faizi ile davalıdan tahsilini istemiştir.
 
@@ -82,6 +88,8 @@ Davacı vekilinin istinaf başvurusunun KABULÜ ile Ankara 10. Asliye Ticaret Ma
 
 ## Ankara BAM 21. HD 2022/1700 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/847438200)
+
 Davalı vekili cevap dilekçesinde özetle; açılan davayı kabul etmediklerini, Sigorta Tahkim Komisyonundaki davaya konu kaza ile dava dosyasındaki kazanın aynı olay olduğunu, kaza tarihinin 12/01/2017 olup 2 yıllık zaman aşımı söz konusu ve dolduğunu belirterek, davanın zaman aşımından reddini istemiştir.
 
 …
@@ -97,6 +105,8 @@ Mahkemece; dava konusu rizikonun 12.01.2017 tarihinde gerçekleştiği, davacın
 Ankara 10. Asliye Ticaret Mahkemesi'nin 24/06/2021 tarih ve 2020/639 Esas 2021/424 Kararsayılı Kararının KALDIRILMASINA …
 
 ## İzmir BAM 14. HD 2022/1190 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/810032800)
 
 İlk derece mahkemesinin 04.03.2021 tarih ve 2020/542 Esas, 2021/245 Karar sayılı kararı ile özetle; ''...Davacı tarafça taraflar arasında imza altına alınan 27/05/2015 tarihli Taşeron Sözleşmesi ' ndeki ihtilafların halli için hakem seçilmesine yönelik olarak davalı hakkında Mahkememize dava açıldığı ve talepte bulunulduğu, taraflar arasında imza altına alınan 27/05/2015 tarihli Taşeron Sözleşmesi 'nin 22. Maddesinde sözleşme ile ilgili olarak taraflar arasında ortaya çıkabilecek herhangi bir anlaşmazlığın sulhen halledilmediği takdirde bu anlaşmazlıkların Türkiye'deki tahkim mevzuatına göre yapılacak tahkim yolu ile halledilebileceğinin belirtildiği, davalı tarafça sözleşme ve sözleşmenin fesih tarihi 2015 yılı olduğundan talebin zamanaşımı sebebiyle reddinin gerektiğinin belirtildiği ancak zamanaşımı definin hakem yargılaması aşamasında ileri sürüleceği bu aşamada zamanaşımı defi ile ilgili karar verilmesine yer olmadığı, sözleşmede hakem seçiminin yöntemi ile ilgili herhangi bir düzenleme yapılmadığı, hakem seçiminin HMK 415 ve 416. Maddeleri hükümleri doğrultusunda yapılmasının gerektiği, HMK'nun 415. Maddesinde "(1) Taraflar, hakemin sayısını belirlemekte serbesttir.
 Ancak, bu sayı tek olmalıdır.
@@ -117,6 +127,8 @@ Toplanan tüm delillerin değerlendirilmesi sonucunda; davacı tarafça, tarafla
 
 ## İstanbul BAM 14. HD 2021/1668 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/713007000)
+
 Karşı taraf dosyaya sunmuş olduğu itiraz dilekçesinde zamanaşımı yönünden de itirazda bulunmuştur. İki tarafın da kabulünde olduğu üzere dava konusu uyuşmazlık hakkında tahkim yoluna başvurulduğu, bu kapsamda tahkimde esas yargılamanın devam ettiği, talep eden tarafından dosyaya sunulan talep dilekçesi ve ekinde alacağın zamanaşımına uğramadığına dair görüşün sunulduğu, tüm bu sayılan hususlar kapsamında zamanaşımı yönünden tahkim yargılamasında tahkim mahkemesinin değerlendirme yapacağı ve uygulanacak hukuk bakımından da tespit yapılacağından karşı tarafın zamanaşımına yönelik itirazının Mahkememizin geçici hukuki korumada görevli mahkeme olduğundan reddine karar verilmiştir. Tüm bu sayılan hususlar değerlendirildiğinde Mahkememizin 09/09/2021 tarihli ihtiyati haciz kararının kaldırılmasını gerektirir karşı tarafın itirazları yerinde görülmediğinden ve Mahkememizin 09/09/2021 tarihli ihtiyati haciz kararının gerekçesi yerinde olduğu anlaşıldığından..." gerekçesiyle, ihtiyati hacze itirazın reddine karar verilmiştir. Bu ek karara karşı, ihtiyati hacze itiraz eden borçlu vekili tarafından istinaf kanun yoluna başvurulmuştur.
 
 …
@@ -129,6 +141,8 @@ Dosyaya sunulan çarter partiler, uzlaşma ve ibra sözleşmesi, devir temlik s�
 KARAR: Gerekçesi yukarıda açıklandığı üzere; 1- HMK'nın 353/1.b.1 ve İİK'nın 265/5 maddeleri uyarınca borçlu vekilinin istinaf başvurusunun esastan reddine …
 
 ## İstanbul BAM 8. HD 2018/943 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/435179600)
 
 Davacı vekili dava dilekçesi ile; 15/06/2009 tarihinde sürücü ...'nın sevk ve idaresindeki... plakalı araç ile ...'ın sevk ve idaresindeki ... plakalı aracın çarpışması şeklinde meydana gelen kazada davacının murisi ...'nın vefat ettiğini, kazaya karışan ... plakalı aracın ZMMS poliçesinin ...tarafından, ... plakalı aracın ZMMS poliçesinin ... Sigorta tarafından düzenlenmiş olduğunu, davacının destekten yoksun kalma tazminatı talebinin davalı ... şirketlerince karşılanmadığını belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik, 5.000,00-TL destekten yoksun kalma tazminatının davalı ... şirketlerinden müştereken ve müteselsilen tahsiline karar verilmesini talep etmiş, itiraz hakem heyetince yapılan yargılama sırasında dosyaya sunduğu 05/04/2017 tarihli ıslah dilekçesi ile talebini 228.011,74-TL'ye yükseltmiştir.
 
@@ -147,6 +161,8 @@ Davacı vekilinin istinaf başvurusunun KABULÜ ile, Sigorta Tahkim Komisyonu İ
 
 ## İstanbul BAM 8. HD 2018/491 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/403550700)
+
 Davacı vekili Sigorta Tahkim Komisyonuna sunmuş olduğu dava dilekçesi ile; 17/10/2005 tarihinde meydana gelen tek taraflı trafik kazasında ... plakalı araç sürücüsü olan davacının eşi ...'nin vefat ettiğini, davacının eşinin ölümü nedeniyle onun desteğinden yoksun kaldığını belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik 40.001,00-TL. tazminatın davalı ... şirketinden tahsiline karar verilmesini talep etmiş, 07/04/2016 tarihli ıslah dilekçesi ile talebini 50.000,00-TL.'ye yükseltmiştir.
 
 Davalı ... şirketi vekili cevap dilekçesi ile; talebin zamanaşımına uğramış olması nedeniyle reddine karar verilmesi gerektiğini belirtmiştir.
@@ -158,6 +174,8 @@ Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyetince; olayda uygulanması gerek
 Usul ve esas yönünden hukuka uygun bulunan 09/09/2016 tarih ve 2016/İ.1815-2016/İHK-2366 sayılı Sigorta Tahkim Komisyonu İtiraz Hakem Heyeti kararına yönelik olarak davalı ... A. Ş. vekili tarafından yapılan istinaf başvurusunun HMK. 353/1-b/1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 8. HD 2018/490 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/403548500)
 
 Davacı vekili Sigorta Tahkim Komisyonuna sunmuş olduğu dava dilekçesi ile; 16/10/2006 tarihinde davacının eşinin sevk ve idaresinde bulunan... plakalı aracın karışmış olduğu tek taraflı kaza sonucu araç sürücüsü olan davacının eşi ...'nun hayatını kaybettiğini, davacının eşinin vefatı nedeniyle onun desteğinden yoksun kaldığını, sigorta şirketine yapılan başvurunun sonuçsuz kaldığını belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik 20.000,00-TL. maddi tazminatın olay tarihinden itibaren işleyecek avans faizi ile birlikte davalı ... şirketinden tahsiline karar verilmesi talep etmiş, 18/10/2016 tarihli ıslah dilekçesi ile talebini 57.500,00-TL. ye yükseltmiştir.
 

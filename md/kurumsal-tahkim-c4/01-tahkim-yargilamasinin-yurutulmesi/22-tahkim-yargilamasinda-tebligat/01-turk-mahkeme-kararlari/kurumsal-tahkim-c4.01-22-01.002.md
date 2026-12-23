@@ -22,12 +22,16 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 15. HD 2016/3324 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/333704500)
+
 Hakem kararı ve ekleri Ankara 5. Asliye Ticaret Mahkemesi'ne verilmiş; anılan bu mahkemece, 2016/119 Değişik iş ve Karar sayılı kararla hakem kurulunca verilen kararın mahkemede saklanmasına karar verilmiş; ancak yapılması gereken diğer işlemler yapılmamıştır.
 
 Somut olayda; uygulanması gereken 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 532. maddesindeki düzenlemeye göre hakemler, kararlarını yetkili ve görevli mahkeme kalemine verirler. Hakem kararı mahkeme kalemince, evrak mahzeninde saklanır ve isteyen tarafa bir sureti verilir. Hakem kararı kendisine verilen mahkeme, hakem kararının kendisine verildiğini ve kararın neden ibaret olduğunu iki tarafa yazılı olarak tebliğ eder. Karar, iki taraf hakkında ancak bu tebliğ tarihinde mevcut sayılır. Temyiz süresi de tebliğ tarihinden itibaren başlar. Aynı Kanun'un 536. maddesi gereğince, hakem kararları, temyiz süresi geçince mahkeme başkanı veya hakim tarafından tasdik edilir. Temyiz edilmeksizin kesinleşen bu kararların tasdiki, yalnızca kararın kesinleştiğini tespit eden bir şerh niteliğinde olmayıp; aynı zamanda hakem kararının usule, şekle ve kamu düzenine uygunluğunu tespit eden ve bu karara kesin hüküm ve icra edilebilir olma niteliğini veren yargısal bir karardır. Hakem veya hakem kurulu kararının tebliği üzerine taraflarca ya da taraflardan biri tarafından temyiz edilmiş olması durumunda ise; kararın onaylanmasına gerek kalmaz.
 Bu durumda, hakem kurulu kararı ve bağlı dosyasının temyiz incelemesi için Yargıtay'a gönderilmesi gerekir. Yukarıda açıklanan yasal nedenle, mahkemece hakem kurulu kararının taraflara tebliğ edilerek, temyiz süresinin geçmesinden sonra tüm dosyası kapsamı ile birlikte temyiz incelemesi yapılmak üzere Dairemize gönderilmesi gerekmektedir.
 
 ## Yargıtay 19. HD 2015/14419 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/139259400)
 
 Davacı vekili, müvekkili ile davalı B..B..Tic. AŞ. arasında, diğer davalı A.. K..' nin de garantör olduğu 30/11/2006 tarihli "Garanti Mektubu" nun imzalandığını, bu mektubun 4. maddesindeki tahkim şartı doğrultusunda müvekkilinin yazılı tahkim başvurusu yaptığını, tahkim komisyonunun usul ve yasaya uygun olarak karar verdiğini, verilen kararda davalı B.. B.. Tic. A.Ş.' nin müvekkiline 170.463,07- USD ürün bedeli ödemesi, bu miktar üzerinden davalı kefil A.. K..' nin de sorumluluğu üstlenmesi, davalı A.. K..' nin müvekkiline 136.370,46-USD gecikme cezası da ödemesi gerektiği, avukatlık ücreti olarak 3.068,34-USD ve tahkim ücreti olan 74.233,00-Yuan' ın da davalılar tarafından ödenmesi gerektiğini, bu tahkim kararında, …
 
@@ -47,9 +51,13 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün davalılar yararına BOZULMASI
 
 ## Yargıtay 15. HD 2015/1177 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/180663700)
+
 Mahkemece verilen kararın kesinleşmesinden sonra, hakem tarafından verilen kararın mahkemece HUMK'nın 532. maddesi uyarınca taraflara tebliğ edilmesine ve temyiz edilmesi halinde gerekli işlemlerin tamamlanarak temyiz incelemesi yapılmak üzere hakem dava dosyasının Dairemize GÖNDERİLMESİNE, 05.03.2015 gününde oybirliğiyle karar verildi.
 
 ## Yargıtay 11. HD 2014/14133 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/102104900)
 
 Davacı vekili, müvekkilinin donatanı olduğu ..........gemisinin 29.08.2011 tarihli Charter Party sözleşmesi tahtında davalı Y. Deniz İşletmeciliği Gemi İnşa Ltd Şti.nce dökme kil yükünün Ukrayna’dan Tunus’a taşınması işi için kiralandığını, Charter Party sözleşmesinin Gengon 94 sefer Charteri sözleşmesi yükümlerine atıf yaptığını, bu sözleşmenin 19. maddesi ile Charter Party sözleşmesinin İngiliz Hukukuna tabii olacağı ve her türlü uyuşmazlığın Londra’da yapılacak olan tahkim yargılaması ile çözümleneceğinin kararlaştırıldığını, Charter Party sözleşmesi tahtında yükün gemiyi yüklenmesi esnasında müvekkilinin toplam 67.584 USD tutarında demuraj alacağı doğduğunu, davalı şirket tarafından müvekkile ödeme yapılmadığını, sözleşmedeki tahkim şartı gereğince 10.01.2012 tarihinde Londra’da tahkim yargılamasına başvurulduğunu, Londra Deniz Ticareti Tahkim Kuruluşu’nun yetkili hakemi “B.J.
 
@@ -69,6 +77,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davalı Y.Deniz İşletmeciliği Gemi �
 
 ## Yargıtay 19. HD 2014/4182 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/370181200)
+
 Davacı vekili,taraflar arasında pamuk alım satımına ilişkin 10/03/2011 tarihli bir sözleşme akdedildiğini, sözleşmede uyuşmazlıkların uluslararası Pamuk Birliği Hakem Mahkemesi tarafından karara bağlanacağının kararlaştırıldığını, davalı tarafça mal bedelinin ödenmemesi ve bu suretle sözleşmenin ihlal edilmesi üzerine zararın tazmininin sağlanabilmesi için müvekkilinin tahkim başvurusunda bulunduğunu, tahkim yargılaması neticesinde müvekkilinin talebinin kabulüne ve 657.409,08 USD'nin faiz ve masraflarla birlikte müvekkiline ödenmesine karar verildiğini ve kararın kesinleştiğini, İngiltere ve Türkiye'nin Yabancı Hakem Kararlarının Tenfizi Hakkındaki New York Anlaşması'na taraf olduklarını, tahkim kararının bu anlaşma hükümlerine uygun olduğunu belirterek 06/02/2012 tarihli kesinleşmiş hakem kararının Hakem Kararlarının Tenfizi Hakkındaki New York Anlaşması'na göre aynen tenfizine karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, öncelikle davacının tahkim yoluna başvuramayacağını, zira sözleşmenin uyuşmazlıkların tahkim yoluyla çözüleceğine ilişkin şartlarının geçersiz olduğunu, bunun yanında tahkime başvurulduğuna ilişkin müvekkiline usulüne uygun olarak herhangi bir tebligat yapılmadığını ve müvekkilinin savunma hakkının kısıtlandığını, hakem kararının dahi müvekkiline usulüne uygun tebliğ edilmediğini ve temyiz yoluna başvuru hakkının engellendiğini, bu yön itibariyle tenfizi istenilen yabancı hakem kararının tenfizin istenildiği devletin kamu düzenine aykırı olduğunu, ayrıca kesinleşme şerhinin de hakem mahkemesi tarafından verilmesi gerekirken sekreterlikçe verilmesinin usule aykırı olduğunu, kaldı ki müvekkilinin 145.500,00 USD ön ödemede bulunmasına rağmen herhangi bir mal almadığını, kararın ticari iş ve hukuki yaptırımlarının da MK'nın 2.maddesi açısından denetlenmesi gerektiğini, müvekkili şirketin 2008 yılından itibaren kayyım denetiminde olduğunu ve 29/05/2012 tarihinde 1 yıl iflasın ertelenmesi kararı verildiğini, yapılan sözleşmelerin de kayyım denetimine tabi olduğunu savunarak davanın reddini istemiştir.
@@ -80,9 +90,13 @@ Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, deli
 
 ## Yargıtay 15. HD 2014/1779 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/291649900)
+
 Hakem heyeti kararının taraf vekillerine tebliğ edildiğine dair tebliğ evrakı dosya içerisinde bulunmadığından, 6100 Sayılı HMK’nın 436/3. maddesi hükmü gereğince hakem heyeti tarafından gerekçeli kararın taraf vekillerine tebliği sağlanarak tebligat evrakının, 2-Hakem heyeti kararını temyiz eden davacı ve karşı davalı ... Ortaklığı’ndan nispi temyiz harcı alınması gerekirken, yalnızca maktu temyiz harcı alındığı anlaşıldığından, temyiz edilen miktara göre nispi temyiz harcının tahsili ile buna ilişkin makbuz ya da belgesinin, 3-Davalı ve karşı davacı DSİ Genel Müdürlüğü adına tebligatların yapıldığı ve temyize cevap dilekçesi sunan Av. .... ile Av....’ye ait vekâletnamelerin dosyada bulunmadığı anlaşıldığından vekâletnamelerden birer örneğinin, …
 
 ## Yargıtay 11. HD 2013/23261 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/571644400)
 
 Davacı vekili, müvekkilinin borç sözleşmeleri ve bunları takip eden garanti sözleşmelerinden doğan alacaklarına yönelik olarak Sofya' da bulunan Bulgaristan Ticaret Sanayi Odası Hakem Mahkemesi'ne başvurusu üzerine görülen uluslararası hakem davası üzerine verilen ve kesinleşen 23.02.2010 tarihli 14/2009 sayılı Sofya'daki Bulgaristan Ticaret Sanayi Odası Hakem Mahkemesi kararına istinaden alacağının tahsiline karar verildiğini, hakem kararının 23.03.2010 tarihinde kesinleştiğini ileri sürerek, Bulgaristan Ticaret Sanayi Odası Hakem Mahkemesi'nin 23.02.2010 tarih 14/2009 sayılı kesinleşmiş kararının tenfizini talep ve dava etmiştir.
 
@@ -93,6 +107,8 @@ Davalı ... vekili, hakem mahkemesince müvekkiline yapılan tebligatların usul
 Mahkemece, hakem mahkemesince davalılara çıkan tebligatların Bulgar kanunlarına göre doğru olabileceği, ancak ülkemizdeki uygulamalara göre davalılara yapılan tebligatların usulsüz olup, savunma haklarının engellendiği gerekçesiyle davanın reddine dair verilen kararın davacı vekili tarafından temyiz edilmesi üzerine karar Dairemizin 08.04.2013 günlü ilamında açıklanan nedenlerle davacı yararına bozulmuştur.
 
 ## Yargıtay 11. HD 2013/7002 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/497083400)
 
 Davacı vekili, müvekkilinin borç sözleşmeleri ve bunları takip eden garanti sözleşmelerinden doğan alacaklarına yönelik olarak Sofya' da bulunan Bulgaristan Ticaret Sanayi Odası Hakem Mahkemesi'ne başvurusu üzerine görülen uluslararası hakem davası üzerine verilen ve kesinleşen 23.02.2010 tarihli 14/2009 sayılı Sofya'daki Bulgaristan Ticaret Sanayi Odası Hakem Mahkemesi kararına istinaden alacağının tahsiline karar verildiğini, hakem mahkemesi kararına konu borç sözleşmelerinde ve ek olarak davalıların imzaladıkları garanti sözleşmelerinde hakem şartı öngörüldüğünü, borçluların borçlarını ödemediklerini, ayrıca davalıların sahibi ve ortağı oldukları Bulgaristan kökenli Ace İnternatıonel ODD şirketinin hakem kararında 3. borçlu konumunda olup şirketin iflasına karar verildiği için bu şirketten alacaklarının tahsil imkanı kalmadığını, hakem kararının 23.03.2010 tarihinde kesinleştiğini, ileri sürerek Bulgaristan Ticaret Sanayi Odası Hakem Mahkemesi'nin 23.02.2010 tarih 14/2009 sayılı kesinleşmiş kararının tenfizini ve borca yetecek miktarda davalıların mallarına ihtiyati haciz konulmasını, talep ve dava etmiştir.
 
@@ -119,9 +135,13 @@ SONUÇ: Yukarda açıklanan nedenlerle, davacı vekilinin temyiz itirazlarının
 
 ## Yargıtay 15. HD 2012/1656 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/477359600)
+
 Hakem kararı taraf vekillerince temyiz edilmiştir. Kararın davalı ... vekili Av....’a tebliğ edildiğine dair dosyadaki tebligat parçasında hangi tarihte tebligatın yapıldığı yazılmadığından, temyiz isteminin süresinde olup olmadığı anlaşılamamaktadır. Ayrıca davacı vekilinin temyiz dilekçesinin davalı ...’ye tebliğine dair belgeye de dosyada rastlanmamıştır. Bu durumda mahkemece hakem kararı davalı ... vekiline tebliğ edilmiş ise hangi tarihte tebliğ edildiğinin belgelenmesi, davacı vekilinin temyiz dilekçesinin davalı vekiline tebliğine dair belgenin araştırılarak eklenmesi ya da kayıtlara göre tebliğ tarihinin tesbit edilmesi ile 2 klasörün davalı vekiline verildiğine dair açıklama karşısında hakem kararı ile ilgili noksan evrak bulunuyorsa bunlar da eklendikten sonra dosyanın yeniden Dairemize gönderilmesi bakımından mahalline GERİ ÇEVRİLMESİNE, 15.03.2012 gününde oybirliğiyle karar verildi.
 
 ## İstanbul BAM 14. HD 2024/322 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1042793100)
 
 Davalı vekili, savunmasında özetle; ... ve ... isimli iki ayrı gemiye ilişkin hakem kararlarının farklı yargılamalar sonucunda verilmesi, aralarında iki yıl gibi bir sürenin olması sebebiyle HMK'nın 167. maddesine göre davaların ayrılması gerektiğini, taraflar arasında MÖHUK'un 62.maddesi uyarınca yapılmış geçerli bir tahkim sözleşmesi bulunmadığını, müvekkilinin hakem seçiminden usulüne uygun olarak haberdar edilmediğini ve bu şekilde savunma hakkının ihlal edildiğini, ayrıca müvekkiline nihai hakem kararlarının tebliğ edilmediğini, müvekkili şirketin hakem önünde usulüne uygun olarak temsil edilemediğini, hakem tarafından yapılan işlemlerin de sonradan kabul edilmediğini savunarak, davanın reddini istemiştir.İlk derece mahkemesinin 05.02.2020 tarihli duruşmasında verilen ara kararı ile hakem kararlarının farklı gemi kira sözleşmelerinden kaynaklanması ve farklı gemilere ilişkin olması nedeniyle HMK'nın 167.maddesi uyarınca 03.08.2015 tarihli hakem kararına ilişkin davanın ayrılmasına, bu davanın 03.07.2013 tarihli hakem kararı yönünden yürütülmesine karar verilmiştir.
 
@@ -140,6 +160,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-HMK'nın 353/1.b.1. mad
 
 ## İstanbul BAM 53. HD 2024/306 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1014613400)
+
 …
 
 davacı tarafın taleplerinin hukuki dayanaktan yoksun olduğunu, davacı tarafın dava konusu kararlar bakımından tenfiz edilebilme şartlarının oluştuğuna ilişkin beyanlarının gerçeği yansıtmadığını, tenfizi talep edilen hakem kararının henüz kesinleşmediği gibi icra edilebilirlik şerhi de söz konusu olmadığını, yabancı hakem kararlarının Türkiye'de tanınması ve tenfizi ile ilgili temel mevzuat olan 5718 sayılı milletlerarası özel hukuk ve usul hukuku hakkındaki kanun olduğunu, tenfiz talebi için öncelikle MÖHUK 60 ve devamı maddelerinde yer alan düzenlemelerdeki şartların yerine getirilmesi gerektiğini, hakem kararının tenfizi için dava dilekçesine eklenmesi gereken belgeler tek tek sayılmış olup, kanun metninde yer alan tenfiz talebi ile birlikte sunulması gereken belgelerin davacı tarafından dosyaya sunulmadığını, davacı yanca kesinleştiği belirtilen tenfize konu hakem kararı müvekkili şirkete tebliğ edilmediğini, şayet yurt dışında yapılmış bir tebligat söz konusu ise müvekkili şirketin bu durumdan haberi olmadığını, davacı tarafından müvekkil şirketler hakkında ihtiyati haciz talep edilmesinin koşullarının oluşmadığını, müvekkil ...
@@ -152,6 +174,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1-Davalılar vekilinin ist
 
 ## İstanbul BAM 14. HD 2023/1522 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/947384900)
+
 Davalı şirketin sözleşmenin ifasına yönelik yazışmaları, tahkim yargılamasındaki savunmaları dikkate alındığında, sözleşmeyi imzalayan kişinin yetkisiz olduğu bir an için kabul edilse dahi devam eden süreç sonucunda örtülü olarak hukuki işlemin onandığı ve davalıyı bağlayacağının kabulü isabetlidir. Yargıtay 11.
 Hukuk Dairesinin 2003/6774 Esas, 2004/3751 Karar ve 09.04.2004 tarihli emsal kararında, davalı adına tahkim şartını da içeren sözleşmeyi imzalayan vekile verilen vekaletnamede tahkim şartı veya sözleşmeyi imzalama yetkisi mevcut değilse de davalının hakemde defalarca kendisine yapılan tebligata rağmen tahkim şartının kendisi yönünden bu nedene dayalı olarak geçersiz olduğu yönünde bir itirazda bulunmadığı, şayet davalının hakem yargılaması sırasında böyle bir savunmada bulunsa idi davacının bu savunmayı yerinde görerek uyuşmazlığın mahkemede çözümlenmesi cihetine gidebileceği veya tahkim şartının geçerli olduğu yönünde savunma yapabileceği, böylece gereksiz zaman ve masraf kaybını önleyeceği, tahkim şartını içeren sözleşme hükümlerinin davacı tarafından ifasına başlanmasından sonra ve tahkim yargılamasında böyle bir savunmada bulunmayan davalının tenfiz sırasında böyle bir savunmada bulunmasının TMK'nın 2. maddesinde yazılı dürüstlük kuralına aykırı olduğu belirtilmiştir. Yukarıdaki açıklamalar ve emsal içtihat ışığında, davalılar vekilinin tahkim sözleşmesinin geçersiz olduğuna ve imza incelemesi yapılması gerektiğine dair istinaf nedeni yerinde görülmemiştir.
 
@@ -160,6 +184,8 @@ Hukuk Dairesinin 2003/6774 Esas, 2004/3751 Karar ve 09.04.2004 tarihli emsal kar
 KARAR: Yukarıda açıklanan gerekçelerle;1-HMK'nın 353/1.b.1 maddesi uyarınca, davalılar vekilinin istinaf başvurusunun esastan reddine …
 
 ## İstanbul BAM 13. HD 2019/1444 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/536697100)
 
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ:İlk derece Mahkemesi 28/11/2018 tarih 2018/53 Esas - 2018/1331 Karar sayılı kararında;''.. Letonya mevzuatında yer alan Tebligat Kanunun 31.maddesinde tahkim mahkemesinde görülen davalarda tebligatların ne şekilde yapılacağının açıkça düzenlendiği, yasal düzenlemeye göre tebliğ işleminin "postayla veya elektronik posta yolu ile iadeli taahhütlü olarak ve muhataba şahsen tebliğ edilmesinin ön görüldüğü", davacı tarafından dosyaya sunulan tebliğ evrakına göre tahkim mahkemesinin yapmış olduğu yargılamada tebliğ işlemini posta yoluyla yapılmadığı, ... isimli firma(kargo şirketi) aracılığı ile ve kurye vasıtasıyla davalı adına ... isimli şahsa yapıldığı dosya kapsamıyla sabittir.
 

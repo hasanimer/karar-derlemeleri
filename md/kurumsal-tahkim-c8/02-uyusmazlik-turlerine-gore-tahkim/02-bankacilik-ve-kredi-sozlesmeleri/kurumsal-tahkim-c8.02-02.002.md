@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 4. HD 2023/7815 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1006596700)
+
 Davacı vekili dava dilekçesinde; 12.11.2017 tarihinde davacının sevk ve idaresindeki araç ile davalı nezdinde ... poliçesi olan aracın karıştığı çift taraflı trafik kazasında davacının yaralanarak malul kaldığını belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla belirsiz alacak olarak 5.000,00 TL sürekli iş göremezlik tazminatının temerrüt tarihinden itibaren işleyecek yasal faiziyle birlikte davalıdan tahsilini talep etmiş; artırım dilekçesi ile talebini 69.924,00 TL'ye yükseltmiştir.
 
 …
@@ -40,6 +42,8 @@ Değerlendirme bölümünün (2) ve (3) numaralı bentlerinde açıklanan sebepl
 
 ## Yargıtay 11. HD 2023/513 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/899834300)
+
 Davacılar vekili dava dilekçesinde; davalı şirketin... 2.
 
 …
@@ -56,6 +60,8 @@ gerekçesi yönünden kabulüne, öteki istinaf sebeplerinin reddine, İlk Derec
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2023/501 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/882848300)
 
 İlk Derece Mahkemesince bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın kabulüne karar verilmiştir.
 
@@ -77,6 +83,8 @@ Davalı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usu
 
 ## Yargıtay 4. HD 2022/9174 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/803111100)
+
 Davalı vekili davanın reddini savunmuştur.
 
 Uyuşmazlık Hakem Heyetince,başvurunun kısmen kabulü ile 90.000,00TL maddi tazmitaın davalıdan alınarak davacıya ödenmesine,bakiye tutar 20.000,00 TL'nin reddine karar verilmiş,davalı vekili karara itiraz etmiştir. İtiraz Hakem Heyetince başvuranın 10 günlük kesin süre içerisnde dain mürtehin bankanın davaya muvafakatını sunmadığından, aktif husumet yokluğundan davanın reddine karar vermiştir. Davacı vekili kararı temyiz etmiştir. Hakem kararını saklayan İstanbul Anadolu 6. Asliye Ticaret Mahkemesince, temyiz eden davacı vekiline eksik temyiz yoluna başvurma harcı, nisbi harç ve gider avansını tamamlaması için muhtıra gönderilmiş, verilen 1 haftalık kesin süre zarfında eksiklik tamamlanmadığından İstanbul Anadolu 6. Asliye Ticaret Mahkemesince kararın temyiz edilmemiş sayılmasına karar verilmiş,davacı vekili tarafından ek karar süresinde temyiz edilmiştir.
@@ -86,6 +94,8 @@ Uyuşmazlık Hakem Heyetince,başvurunun kısmen kabulü ile 90.000,00TL maddi t
 SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz taleplerinin reddi ile İstanbul Anadolu 6. Asliye Ticaret Mahkemesince temyiz talebinin reddine dair 07/01/2021 tarihli ek kararın ONANMASINA …
 
 ## Yargıtay 11. HD 2022/8276 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/868479700)
 
 Bölge Adliye Mahkemesince, ilk derece mahkemesi sıfatıyla yapılan yargılama, iddia, savunma ve tüm dosya kapsamına göre, davacının imzaladığı Şahsi Garanti Anlaşmasının Süresinin Uzatılması başlıklı belgenin 5. maddesinde “Şahsi garanti anlaşmasının 16. maddesi aşağıdaki şekilde değiştirilmiştir. Bu sözleşmeden doğan ya da bu sözleşme ile ilgili olarak tüm ihtilaflar Milletlerarası Ticaret Odası (ICC) Tahkim Kuralları uyarınca, bu kurallara göre atanan bir veya birden fazla hakem tarafından çözümlenir. Tahkim Yeri İstanbul, Türkiye'dir.
 Yargılamanın dili İngilizcedir” hükmüne yer verildiğini, tahkim düzenlemesinin davalı bankanın davacı ile paylaştığı uzatma taslağına dahil edildiği, şahsi garanti anlaşmasının süresinin uzatılması başlıklı tahkim düzenlemesinin yer aldığı süre uzatım belgesinin 15.03.2020 tarihinde davacı yanca imzalandığı, tahkim düzenlemesini içeren belgenin imzalanmış elektronik halinin 15.03.2020 tarihinde ve ardından da orjinalinin 18.03.2020 tarihinde davalı (temlik eden) bankaya iletildiği, tahkim sözleşmesini içerir belgenin MTK’nın 4/2. maddesi uyarınca değiş-tokuş edildiği, bu hali ile tahkim anlaşmasının geçerli olduğu, tahkim anlaşmasının esası yönünden bağlantılı Alman Hukukunun usulen uygulanmasında MTK’ya aykırılık görülmediği, hakemin, itirazın iptaline ve icra inkar tazminatına hükmetme yetkisi ve vekalet ücretine ilişkin kısmın iptal edilmesi gerektiği yönündeki iptal sebeplerinin kamu düzenine aykırılık teşkil etmediği, hakemin alacak miktarını ispatlaması için davalıya yardım etmesinin hakemin tarafsızlığına aykırı olduğu yönünde tahkim yargılaması sırasında itiraz olmadığı gibi delil de bulunmadığı, uyuşmazlığın niteliği itibariyle Türk hukukuna göre tahkime elverişli olduğu,
@@ -97,6 +107,8 @@ SONUÇ: Yukarda açıklanan nedenlerle, davacı vekilinin temyiz isteminin reddi
 
 ## Yargıtay 6. HD 2022/4699 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/839164900)
+
 İlk derece mahkemesince tedbir kararı verilmesinin ardından, taraflar arasındaki sözleşme ile belirlendiği şekilde Milletlerarası Ticaret Odası (ICC) Uluslararası Tahkim Mahkemesinde (International Court Of Arbitration) dava açılmıştır. İhtiyati tedbir talebine itiraz edilmesi üzerine, mahkemece itirazın asıl uyuşmazlığa bakan yabancı hakem heyeti tarafından değerlendirilmesi gerektiğine karar verilmiştir.
 
 …
@@ -105,6 +117,8 @@ SONUÇ: Yukarda açıklanan nedenlerle, davacı vekilinin temyiz isteminin reddi
 53-69).
 
 ## Yargıtay 11. HD 2021/4112 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/670724900)
 
 Davacı vekili, davacı ... ile davalı arasında kredi sözleşmesinden kaynaklı ihtilaf ile ilgili Letonya Ticari Bankalar Birliği Tahkim Mahkemesi tarafından 27.04.2015 tarihinde 4000374639 sayılı kararın verildiğini, söz konusu kararın kesinleştiğini belirterek, kesinleşen kararın davacı ... lehine tenfizine karar verilmesini talep etmiştir.
 
@@ -120,6 +134,8 @@ SONUÇ: Yukarda açıklanan nedenlerle, davacının temyiz isteminin kabulü ile
 
 ## Yargıtay 17. HD 2020/7791 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/647540400)
+
 Davacı vekili, davacıya ait aracın davalı nezdinde kasko poliçesiyle sigortalı olduğunu, aracın yaptığı kaza sonucu pert olduğunu, davalının yapılan görüşmelerde 38.000,00 TL. ödeyebileceğini belirttikten sonra, yarı oranında ödemenin araç hurdasının satımından sonra gerçekleştireceğini bildirdiğini ve davacının bunu kabul etmediğini, davalının ödeme yapmaması nedeniyle banka kredi taksitlerini ödemeye devam etmek zorunda kalan davacının bu sebeple de zarar gördüğünü, sigortalı araç yerine kiralanan ikame araç nedeniyle 4.200,00 TL. ödeme yaptıklarını belirterek, 45.719,00 TL araç bedeli, 4.200,00 TL. ikame araç bedeli ve 1.178,69 TL. kredi faiz bedelinin davalıdan tahsilini talep etmiştir.
 
 Davalı vekili, aracın Yapı ...,...Şubesi'ne rehinli olduğunu ve davacının aktif dava ehliyeti bulunmadığını, 38.000,00 TL. pert bedelinde mutabık kaldıklarını, ancak rehin nedeniyle aracın çekme belgesi ibraz edilemediği için hasar ödemesi yapılmadığını belirterek davanın reddini savunmuştur.
@@ -133,6 +149,8 @@ Davalı vekili, aracın Yapı ...,...Şubesi'ne rehinli olduğunu ve davacının
 SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle, İstanbul Bölge Adliye Mahkemesi 9. Hukuk Dairesi'nin 07.06.2018 tarih, 2017/1172 E.-2018/883 K. sayılı ilamının KALDIRILMASINA; (2) nolu bentte açıklanan nedenlerle …
 
 ## Yargıtay 15. HD 2019/3335 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/527191300)
 
 Davacı iş sahibi vekili dava dilekçesinde özetle; taraflar arasında 01.11.2012 tarihinde “... Eğitim ve Sağlık Kampüsü Lösemili Çocuklar Kenti Projesinin Gerçekleştirilmesi Sözleşmesi” düzenlendiğini, sözleşmenin 9. maddesine göre davalının sözleşme konusu işi 18 ayda tamamlaması gerekirken, işin belirtilen sürede bitirilemediğini, bunun üzerine taraflar arasında işin süresinde bitirilememesi nedeniyle ortaya çıkan uyuşmazlığın hakem heyetince çözümlendiğini, hakem heyeti kararının müvekkili vakıf aleyhine olan kısımlarının somut gerçekliğe ve hukuka aykırı olduğunu, hakem heyetinin bu hususlara ilişkin değerlendirme yaparken müvekkili vakfın hukuki dinlenilme hakkını ihlâl ettiği gibi, taraflara eşit davranma ilkesine de aykırı davrandığını, bu kararın iptâline yönelik usule ilişkin iptâl sebeplerinin; a)Hakem heyetinin, yetkisini aşarak ...
 
@@ -149,6 +167,8 @@ Dr. ...’in muhalefeti ile oy çokluğuyla karar verilmiştir...” kararı ver
 
 ## Yargıtay 11. HD 2017/2570 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/359168600)
+
 Davacı vekili, müvekkili ile davalı arasında arasında Çalışan Güvence Sigorta Poliçesi düzenlendiğini, müvekkilinin 31.07.2014 tarihinden itibaren işsiz olduğunu, başvuruya kadar geçen süre için 10.415,00 TL'nin müvekkili lehine hükmedilmesini talep ettiğini, Uyuşmazlık Hakem Heyeti'nin zararı 13.817,23TL olarak hesapladığını, taleple bağlılık ilkesi neticesinde 10.415,00 TL'ye hükmedildiğini, kalan 3.402,00 TL'ye de hükmedilmesini talep etmiştir.
 
 Davalı vekili; teminatın sadece ekonomik nedenlerle işten çıkarılma halinde ... Bank A.Ş'den alınan kredi ve kredi kartları borcunun ödenmesi için verildiğini, davalının bu bankaya borcu bulunmadığını, bu nedenlerle poliçe kapsamında bir hasarın olmadığını beyanla istemin reddini talep etmiştir.
@@ -156,6 +176,8 @@ Davalı vekili; teminatın sadece ekonomik nedenlerle işten çıkarılma halind
 Sigorta Tahkim Komisyonu Uyuzmazlık Hakemi'nce poliçenin sadece bankadan kullanılan krediyi teminat altına almadığı, ayrıca işsiz kalınan süreyi de teminat altına aldığı gerekçesiyle istemin kabulüne karar verilmiştir.
 
 ## Yargıtay 17. HD 2014/10106 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/364329900)
 
 Davacı vekili başvuru dilekçesinde, müvekkiline ait davalı ... şirtetine kasko sigorta sözleşmesi ile sigortalı araç kaza sonucu hasarlandığını, pert total kabul edilerek 18.000,00.- TL değerindeki araç için 9.000,00.-TL ödendiğini, bakiye kısmın ödenmediğini belirterek 9.000,00.-TL hasar bedeli ile 250,00.-TL başvuru masrafı toplam 9.250,00.-TL maddi tazminatın avans faizi ile tahsilini talep etmiştir.
 
@@ -165,6 +187,8 @@ Sigorta Tahkim Komisyonu Hakemince, iddia, savunma ve toplanan kanıtlara göre;
 
 ## Yargıtay 15. HD 2014/1376 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/105875900)
+
 Bu durumda mahkemece yapılacak iş; yukarıda belirtilen Uluslararası Tahkim Mahkemesince taraflar lehine hükmedilen miktarlar üzerinden karşılıklı olarak harç ve vekalet ücretinin Türkiye Cumhuriyet Merkez Bankasınca alım satımı yapılan dövizin tenfiz dava tarihindeki efektif satış kuru, satışı bulunmayan dövizin ise Türkiye Cumhuriyet Merkez Bankasınca Alım Satıma Konu Olmayan Dövizler Bilgi Amaçlı Kur Tablosunda belirtilen tenfiz dava tarihindeki kur üzerinden, tenfiz karar tarihindeki harç ve vekalet ücreti tarifesindeki oranlar ile hesaplanması, yine yargılama giderlerinin de tarafların yaptığı giderler gözetilerek kabul ve ret oranlarına göre hesaplanmak suretiyle tarafların sorumlu olacağı harç, vekalet ücreti ve yargılama giderlerine hükmedilmesinden ibarettir.
 
 …
@@ -172,6 +196,8 @@ Bu durumda mahkemece yapılacak iş; yukarıda belirtilen Uluslararası Tahkim M
 SONUÇ: Yukarıda (1.) bentte açıklanan nedenlerle davalı vekilinin sair temyiz itirazlarının reddine, (2.) bent uyarınca kabulü ile Dairemizin 06.06.2013 gün ve 2012/5481 esas, 2013/3678 karar sayılı onama ilâmının kaldırılarak kararın davalı yararına BOZULMASINA …
 
 ## Yargıtay 18. HD 2008/7536 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/876935700)
 
 Davacı, dava dilekçesinde T.C.Merkez Bankası Mensupları Sosyal Güvenlik ve Yardımlaşma Sandığı Vakfı üyesi olduğunu ve anılan vakfın Sosyal Güvenlik Yardımları Yönetmeliğinin 23. maddesinde "Vakıf ile üye arasında vakıf senedi ile yönetmeliğin uygulanmasından doğacak uyuşmazlıklar tahkim yolu ile halledilir.
 
@@ -186,6 +212,8 @@ Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı 
 
 ## Yargıtay 15. HD 2007/986 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/885293800)
+
 Davacı, davalının da aralarında bulunduğu arsa sahipleriyle oluşturulan ... ortaklığı uyarınca inşa olunup üçüncü kişilere satılan bağımsız bölümler için tahakkuk eden tapu harcını davalının ödemediğini ileri sürerek davalının %30 arsa payına isabet eden 206.156,55 YTL.nin ticari reeskont faiziyle birlikte davalıdan tahsilini talep ve dava etmiştir.
 
 …
@@ -198,6 +226,8 @@ SONUÇ:Yukarıda 1.bentte yazılı nedenlerle davalı ... Turizm A.Ş.nin tüm, 
 
 ## Yargıtay 18. HD 2006/10656 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/884082900)
+
 Davacı, dava dilekçesinde; üyesi olduğu T.C.Merkez Bankası Mensupları Sosyal Güvenlik ve Yardımlaşma Sandığı Vakfının senedine göre ek emeklilik aylığı için gerekli süreyi doldurmadan bankadan emekli olduğundan vakıf üyeliğinin hariç üye olarak devam ettiğini ileri sürerek, on yıllık prim ödeme sonunda kendisine ek emeklilik aylığı bağlanması gerektiğine karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, 06.04.2005 günlü cevap dilekçesiyle, davacı hakkında yapılan işlemlerin senet ve yönetmelik hükümlerine uygun olduğunu davacının on yıllık üyelik süresini doldurmadan bankadan emekli olduğunu iddia ederek davanın reddini istemiştir.
@@ -209,6 +239,8 @@ Tahkim heyetince, emekli olmak suretiyle bankadan ayrılmış bulunan davacını
 doğru değil ise de; bu hususun düzeltilmesi yeniden yargılama yapılmasını gerektirmediğinden, hüküm fıkrasının beşinci paragrafının yedinci ve sekizinci satırlarındaki "hükmün verildiği tarihteki Avukatlık Asgari Ücret Tarifesi uyarınca 350 YTL. vekalet ücretinin davalıdan alınarak davacıya verilmesine" sözcüklerinin metinden çıkartılmak suretiyle düzeltilemsine ve düzeltilmiş bu şekli ile hükmün ONANMASINA …
 
 ## Yargıtay 19. HD 2004/2603 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16382700)
 
 Davacı vekili, müvekkili ile davalı M.... Enerji AŞ. arasında alım-satım sözleşmesi imzalandığını, diğer davalı şirketin projenin finansmanı ve koordinasyonunu yüklendiğini, yapılacak üretimin ve garantisini teşkil etmek üzere müvekkili lehine düzenlenen kesin teminat mektuplarının davalı M.... Enerji AŞ'ye teslim edilip ayrıca her biri 75.000 USD olan (3) adet garanti çekinin de müvekkili tarafından davalı bankaya teslim edildiğini, davalı M....
 
@@ -229,6 +261,8 @@ Tahkim şartı bir sözleşmenin taraflarının bu sözleşmeden kaynaklanabilec
 Sonuç: Yukarıda (1) nolu bentte açıklanan nedenlerle davacı vekilinin davalı M.... Enerji AŞ.ye yönelik temyiz itirazlarının reddine, (2) nolu bentte açıklanan nedenlerle davacı vekilinin diğer davalılara yönelik temyiz itirazları ile davalı İ... Bankası vekilinin temyiz itirazlarının kabulü ile hükmün (BOZULMASINA)
 
 ## Ankara BAM 21. HD 2025/1321 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182233300)
 
 Davalı vekili cevap dilekçesinde özetle; davanın belirsiz alacak davası yoluyla açılamayacağını, zaman aşımı ve husumet itirazlarında bulunduklarını, davalı Bankanın teminat mektubundan kaynaklı sorumluluğunun teminat mektubunun iadesi, Bankanın ibrası, vadenin sona ermesi ve teminat mektubunun hükümsüz kalması durumlarında bir tazmin gerekmeksizin sona ereceğini, dava konusu edilen teminat mektubu incelendiğinde ilk yazılı talepte bulunulması için bir vade öngörülmüş olduğunu, bu vade tarihi teminat mektubunun 6. paragrafından da açıkça anlaşılacağı üzere en geç 29/03/2016 tarihi olduğunu, ancak bu tarihte teminat mektubu hükümsüz kalmadığını, müvekkili Bankanın teminat mektubundan kaynaklı sorumluluğunun 20/07/2016 tarihine kadar devam ettiğini, yani dava konusu edilen teminat mektubunun 20/07/2016 tarihinde hükümsüz hale geldiğinin teminat mektubu metninden açıkça anlaşıldığını, her ne kadar davacı tarafından muhatabın teminat mektubunu iade etmemesi üzerine Uyuşmazlık Çözüm Kurulu'na başvurularak mektubun iadesine ilişkin kesin karar alındığını ve bunun da Bankanın ...
 

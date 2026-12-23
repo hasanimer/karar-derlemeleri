@@ -20,6 +20,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2013/16901 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1042316300)
+
 Davacı vekili, taraflar arasında 04/04/2008 tarihli sözleşmenin 19. maddesi gereği aradaki sözleşmeden kaynaklanan ihtilafın hallini iki tarafın uygun göreceği hakem heyeti ile halledilmesinin kararlaştırıldığını, müvekkilinin aradaki borç alacak ilişkisinin halli için kendi hakemini tayin ettiğini, davalılara da hakemlerini tayin etmeleri için 1 aylık süre verildiğini, ancak davalıların kendi hakemlerini seçmediğini, ihtarnamelerine cevap vermediklerini ileri sürerek, iki hakem tayini taleplerinin kabulü hususunda karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, 04/04/2008 tarihli sözleşmenin 19. maddesinde belirtilen hakem heyetine başvurulacağı yönündeki hükmün tarafların iradelerinin hiçbir tereddüte yer vermeyecek şekilde açık ve kesin düzenlenmemiş olduğunu, 20. madde de İstanbul Mahkemelerinin yetkisinin açıkça ifade edilmesi sebebiyle ihtilafın hakem heyeti yerine İstanbul Mahkemelerince karara bağlanması gerektiğini savunarak davanın reddine karar verilmesini talep etmiştir.
@@ -34,6 +36,8 @@ O halde sözkonusu tahkim şartı geçersiz olup, mahkemece re’sen gözetilip 
 SONUÇ:Yukarıda açıklanan nedenlerle davalılar vekilinin temyiz itirazının kabulü ile kararın davalılar yararına BOZULMASINA …
 
 ## Yargıtay 15. HD 2008/4439 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/857846100)
 
 Dava HUMK 520. maddesi uyarınca Hakem Tayini istemiyle açılmış davalılar, taraflar arasında halen ... 2. Asliye Ticaret Mahkemesinde görülmekte olan derdest dava bulunduğunu, bu ihtilaf sona ermeden hakem davasının başlayamayacağını belirterek davanın reddini savunmuştur. Mahkemece davanın kabulüyle, Borçlar Hukuku kürsüsünden öğretim görevlisi Profesör Doktor ... , İnşaat Mühendisi ... ve ...'nın re'sen hakem olarak seçilmelerine karar verilmiş, karar davalılar tarafından temyiz edilmiştir.
 
@@ -71,6 +75,8 @@ Taraflarca iddia ve ispat edilecek tenfiz engelleri ise 1- Tahkim anlaşmasını
 Davalı ve davacı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ayrı ayrı ESASTAN REDDİNE …
 
 ## Ankara BAM 27. HD 2022/773 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/783941700)
 
 Davacı vekili; müvekkili ile ... Evleri ... ada, ... parsel, ... ada, ... parsel, ... ada, ... parseldeki arsaların malikleri arasında temsilcileri vasıtasıyla Ankara 24. Noterliği'nin 11.10.2017 tarih, ... yevmiye numaralı inşaat yapım sözleşmesi imzalandığını, buna istinaden sözleşme gereğince müvekkilinin gerekli blokları yaparak teslim ettiğini ve blokların geçici kabullerinin yapıldığını, müvekkilinin sözleşme kapsamında alacaklı olduğu miktarların ödenmesi için blok yönetimlerine ve ... Kooperatifi başkanlığına kesin hesaplamalarla birlikte birçok kez sözlü ve yazılı olarak bildirimde bulunduğunu ancak bu bildirimlere müvekkilinin olumlu yanıt alamadığını, bunun üzerine itirazın iptali ve alacağın tahsili için Ankara 16.İcra Müdürlüğü'nün 2021/3703 sayılı dava dosyasıyla icra takibi başlatıldığını, davalıların itirazı üzerine takibin durduğunu ve itirazın iptali ile alacağın tahsili için sözleşmenin 16.4. Maddesindeki tahkim şartı gereğince 6100 sayılı HMK'daki tahkim çözüm yoluna başvurulduğunu, bu kapsamda tahkim yargılaması için taraflarınca Prof.
 Dr. ...'in hakem olarak seçildiğini, bu hususun ve "1 ay içinde hakeminizi seçip tarafımıza bildirmenizi, aksi halte hakeminizin mahkeme tarafından seçileceğini..." şerhinin davalılara Ankara 16. Noterliği'nin 07.04.2021 tarih, ... yevmiye numaralı ihtarnamesi ile bildirildiğini, davalıların bir kısmı tarafından verilen ihtarname cevabına göre ...'ın ikinci hakim olarak seçildiğini ancak davalılardan 16 kişinin ihtarnameye cevap vermediğini veya hakem seçimi yapmayacağını beyan ettiğini, bu nedenle tüm davalılar için ortak bir hakem seçimi yapılamadığını, sonuç olarak taraflar arasında yürütülecek tahkim yargılaması için HMK'nın 416 maddesi gereğince davalılar adına ikinci hakem tayin edilmesine karar verilmesini talep ve dava etmiştir.

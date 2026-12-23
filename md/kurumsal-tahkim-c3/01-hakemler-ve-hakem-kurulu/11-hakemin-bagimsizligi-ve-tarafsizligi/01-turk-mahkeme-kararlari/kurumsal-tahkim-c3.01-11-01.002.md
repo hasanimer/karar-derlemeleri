@@ -40,6 +40,8 @@ Bölge Adliye Mahkemesi kararının 6100 sayılı Kanunun 370/1 maddesi uyarınc
 
 ## Yargıtay 3. HD 2026/129 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1193824100)
+
 Davacı vekili; müvekkilinin davalı ...'i Ankara 4.
 Asliye Ticaret Mahkemesi'nin 2022/223 E. sayılı dosyasında vekil olarak temsil ettiğini, vekalet ücreti alacaklarının tahsili talebi ile açılan icra dosyaları nedeniyle borçlu olunmadığının tespiti ve avukatlık ücret sözleşmesinde belirlenen vekalet ücreti ile avansın iadesi talebiyle davalı tarafından müvekkili aleyhine Türkiye Barolar Birliği Tahkim Merkezi'ne başvurulduğunu, taraflar arasındaki 01.03.2022 tarihli sözleşmeden kaynaklanan ve Ereğli (Konya) İcra Müdürlüğünün 2023/4402 Esas sayılı dosyası ile icra takibine konu edilen uyuşmazlık yönünden tahkim anlaşmasının geçerli ve hakemin yetkili olduğu kabul edilerek, davanın kısmen kabulüne karar verildiğini, menfi tespit talebiyle açılan davada uyuşmazlığın çözümünde Ankara Mahkemelerinin görevli olduğunu, tahkim süresinin üç ay olarak belirlenmesine rağmen belirlenen sürede uyuşmazlığın çözülmediğini, tahkim süresinin aşıldığını, tahkim yargılamasında tarafların eşitliği ve adil yargılanma ilkelerine aykırı hareket edildiğini, hakemin taraflı davrandığını, 1136 sayılı Avukatlık Kanunu'nun 174/2 maddesine ve Yargıtay kararlarına aykırı olarak vekalet ücreti alacağının tamamına hak kazanamadığının kabul edildiğini, eşitlik,
 hakkaniyet, silahların eşitliği ilkelerine aykırı davranıldığını, hakem kararının hukuka aykırı olduğunu ileri sürerek; hakem kararının iptaline karar verilmesini talep etmiştir.
@@ -59,6 +61,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemele
 
 ## Yargıtay 4. HD 2025/8505 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1177510400)
+
 Davacı vekili dava dilekçesinde; davalı tarafından Zorunlu Mali Sorumluluk Sigortası (ZMSS) poliçesi ile sigortalanan aracın, davacının içerisinde bulunduğu park halindeki araca çarptığını ve bu aracın da çarpmanın etkisiyle diğer bir araca çarpması sonucunda 30.11.2021 tarihinde üç taraflı trafik kazasının meydana geldiğini ve kaza nedeniyle davacının malul kaldığını, davalı tarafa başvuru yapılsa da davalı tarafça ödeme yapılmadığını beyanla fazlaya ilişkin hakların saklı kalması kaydıyla şimdilik 8.000,00 TL sürekli iş göremezlik tazminatı ve 25,00 TL geçici iş göremezlik tazminatı olmak üzere toplam 8.025,00 TL tazminatın temerrüt tarihinden itibaren işleyecek avans faizi ile birlikte tahsilini talep etmiştir.
 
 …
@@ -74,6 +78,8 @@ Uyuşmazlık Hakem Heyetinin yukarıda belirtilen kararına karşı süresi içi
 Davalı vekilinin temyiz itirazlarının reddiyle temyiz olunan İtiraz Hakem Heyeti kararının ONANMASINA …
 
 ## Yargıtay 3. HD 2025/6343 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207749800)
 
 Bölge Adliye Mahkemesi kararı (İlk Derece Mahkemesi sıfatıyla), asıl ve birleşen davalarda taraf vekillerince temyiz edilmekle; temyiz incelemesinin duruşmalı olarak yapılması asıl ve birleşen 2024/9 Esas sayılı davalarda davalılar vekili tarafından istenilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, 23.12.2025 tarihinde duruşma yapılmasına ve duruşma gününün taraflara davetiye ile bildirilmesine karar verilmiştir.
 
@@ -97,6 +103,8 @@ Temyiz olunan asıl ve birleşen 2024/9 E. sayılı davalarda Bölge Adliye Mahk
 
 ## Yargıtay 11. HD 2025/4081 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1164142100)
+
 Davacı vekili dava dilekçesinde; hakem veya hakem kurulunun tahkim anlaşması dışında kalan bir konuda karar vermesi veya istemin tamamı hakkında karar vermemesi ya da yetkisini aşmasının hakem kararının iptali sebeplerinden olduğunu, taraflar arasındaki protokolün 18.2. maddesi ile taraflar arasındaki anlaşma tahtında çıkacak tüm uyuşmazlıklar için tahkim şartının kabul edildiğini, sözleşmeden kaynaklanmayan diğer hususlara ilişkin hakem heyetinin yetkisinin bulunmadığını, davalı tarafından tahkim yargılamasında talep edilen ödemenin sözleşmeden kaynaklanmadığını, sebepsiz zenginleşmeye dayalı uyuşmazlıkların tahkim anlaşmasının kapsamında olmadığını, yargılama süreci boyunca hakem heyeti tarafından hukuki dinlenilme hakkına riayet edilmediğini, hakem heyetinin davayı aydınlatma görevini yerine getirmek yerine varsayımlara dayanarak karar verdiğini, davacının tahkim dilekçesinde dayanmadığı hukuki sebep ve vakıaların hakem heyetince re'sen nazara alındığını, gerekli belgelerin temin edilmediğini, kusur oranlarının tespiti bakımından bilirkişi atanmamış olmasının müvekkili şirketin hukuki dinlenilme hakkının ihlali niteliği taşıdığını, hakem heyetinin sürpriz karar verme yasağını
 ihlâl ettiğini, herhangi bir gerekçe olmaksızın verilen kararın hem adil yargılanma hakkına, hem de kamu düzenine aykırı olduğunu ileri sürerek İstanbul Tahkim Merkezinde (ISTAC) 2023/DA-1180 dava numarasıyla görülen davaya ilişkin olarak 22 Ekim 2024 tarihinde verilen nihai hakem kararının iptaline karar verilmesini talep etmiştir.
 
@@ -115,6 +123,8 @@ V. SONUÇ: Davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının re
 
 ## Yargıtay 3. HD 2025/670 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1125100900)
+
 Davacı vekili; müvekkili ile davalı arasında 25.12.2018 tarihinde "Sertifikalı Yonca Tohumluk Üretim Sözleşmesi" imzalandığını, müvekkili tarafından 2022 hasat sezonuna kadar sözleşmede belirtilen şartlara uygun olarak yonca tohumunun yetiştirildiğini ve davalı tarafından satın alındığını, 2022 yılında ise davalı şirket yetkililerinin sözleşme hükümlerine uymadığını, taraflar arasındaki sözleşmede tahkim şartı bulunduğundan, yetiştirilen yonca tohumlarının davalı tarafından usulüne uygun şekilde sözleşmede belirtilen miktar üzerinden satın alınması için Türkiye Tohumcular Birliği Hakem Kuruluna başvurulduğunu, sözleşmede yazılı olarak ürün fiyatı kararlaştırılmasına rağmen Hakem Kurulunca re'sen fiyat araştırması yoluna gidildiğini, hakemlerin yetkisinin dışına çıkarak karar verdiğini, Hakem Kurulu tarafından verilen kararın tahkim taleplerinin tamamını kapsamadığını, yonca tohumlarının sözleşmeye uygun üretildiği yolundaki kararın rapora dayalı olduğunu ve yerinde olduğunu, taraflar arasında fiyat anlaşmazlığı bulunsa dahi esas alınması gerekenin sözleşme hükümleri olduğunu belirterek, Türkiye Tohumcular Birliği Hakem Kurulu tarafından 2022/07 E. sayılı dosyadan 10.05.2023
 tarihinde verilen kararın HMK'nın 439/3. maddesi uyarınca, yonca tohumu fiyatı, tahkim ücreti, yargılama gideri ve vekalet ücreti yönünden iptalini istemiştir.
 
@@ -132,6 +142,8 @@ karara karşı, süresi içinde davacı vekili temyiz isteminde bulunmuştur.
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 370. maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2025/620 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1148058300)
 
 Davacılar vekili dava dilekçesinde; müvekkilleri ile davalı arasında 17.03.2010 tarihinde ... Petrol Ticaret ve Nakliyat A.Ş.'nin hisselerinin tamamının davalıya devredilmesine ilişkin Hisse Alım Satım Sözleşmesi imzalandığını, ... A.Ş.'nin gaz markasının ... olduğunu, bu sözleşme çerçevesinde müvekkillerinin, ... A.Ş.'deki paylarını (...'ı) davalı ...Ş.'ye devrettiklerini, ...'ın hisse devir sözleşmesinden önce piyasa araştırması yaptığını, bu sözleşmelerdeki temel amacın, ... ve ...'ın sahip oldukları akaryakıt ve gaz markaları ile işbirliği yapmak, hedeflenen bayi sayısına ulaşmak ve gaz satışından elde edilen karı paylaşmak olduğunu, payları devredilen ... A.Ş. ile dava dışı ... Petrol ve Tic. A.Ş.
 (...) arasında da bir sözleşme yapıldığını, bu sözleşmede münhasırlık kaydının da sadece ... açısından öngörüldüğünü, taraflar arasında tek amaca hizmet eden 2 sözleşmeden bahsedilebileceğini, 17.03.2010 tarihli sözleşmede öngörülen sayılara ulaşılamaması üzerine taraflar arasında ihtilaf çıktığını, ... tarafından 24.02.2022 tarihli ihtarname ile uyuşmazlığın çözümü için 4686 sayılı Milletlerarası Tahkim Kanunu'nun (MTK) 10. maddesi uyarınca “tahkim talebi” ihtar edildiğini, tahkim yargılamasında ...'ın Hisse Alım Satım Sözleşmesinin 7(g) hükmüne göre cezai şart ve sair taleplerde bulunduğunu, müvekkillerinin de karşı dava açarak uğradıkları zararın tazminini talep ettiklerini, davalının hakem olarak ...'yı, müvekkillerinin de ...'ı tayin ettiğini, Başhakem olarak ...'ın belirlendiğini, Hakem heyetinin, davacının taleplerini oy çokluğu ile kısmen kabul ettiğini, müvekkillerinin karşı davasını ise oy çokluğu ile reddettiğini, hakemlerden birinin kararların tamamına muhalefeti bulunduğunu, Hakem kararındaki çoğunluk görüş sahibi hakemlerin tarafsızlığını ve bağımsızlığını yitirdiğini, kararın MTK'nın 15/a/1/b hükmü uyarınca iptali gerektiğini, tahkimde davacı hakemi ile başhakem,

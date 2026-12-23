@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay İDDK 2021/2112 E., 2022/578 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/798657700)
+
 …
 
 c) Sigorta hukukunda en az beş yıl veya sigortacılıkta en az on yıl deneyimi olması gerektiği, Müsteşarlığın bu fıkra uyarınca aranacak deneyim ve bu deneyime esas teşkil eden bilginin tespitine ilişkin ölçütleri belirlemeye yetkili olduğu; 19. fıkrasında, sigorta hakemleri ve raportörlerin tarafsız olmak zorunda olduğu, sigorta şirketlerinin, reasürans şirketlerinin, sigortacılık yapan diğer kuruluşların, sigorta eksperlerinin, sigorta acentelerinin ve brokerlerin ortaklarının, yönetim ve denetiminde bulunan kişiler ve bunlar adına imza atmaya yetkili olanlar ile tüm bu kuruluşlarda meslekî faaliyette bulunanlar ve sigorta eksperleri, sigorta acenteleri ve brokerlerin sigorta hakemliği yapamayacağı, bu sınırlandırmaların söz konusu kimselerin eş ve çocukları için de geçerli olduğu; 23. fıkrasında, bu Kanun'da hüküm bulunmayan hallerde Hukuk Usûlü Muhakemeleri Kanunu hükümlerinin, sigortacılıktaki tahkim hakkında da kıyasen uygulanacağı hükümlerine yer verildiği, …
@@ -30,6 +32,8 @@ c) Sigorta hukukunda en az beş yıl veya sigortacılıkta en az on yıl deneyim
 Davanın kısmen reddine, kısmen iptale, kısmen karar verilmesine yer olmadığına ilişkin Danıştay Onuncu Dairesinin temyize konu 05/10/2020 tarih ve E:2016/456, K:2020/3447 sayılı kararının ONANMASINA …
 
 ## Danıştay 10. D. 2016/13780 E., 2021/4716 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/722670400)
 
 Davacı Baro tarafından, Sigorta Tahkim Komisyonu Nezdinde Bilirkişilik Yapacaklara İlişkin Usul ve Esasların 5. maddesinde bilirkişi atanacak kişilerin uzmanlık alanları belirlendikten sonra bu alanlarda yalnız aktüer, yardımcı aktüer, sigorta eksperi, meslek odasına kayıtlı mühendis, Devlete ait kurumlarda veya Üniversite hastanelerinde görev yapan doktorların bilirkişi olarak görevlendirileceği yolunda getirilen düzenlemenin Sigortacılık Kanununa ve Hukuk Usulü Muhakemeleri Kanunu'na aykırı olduğu, aktüer ve sigorta eksperlerinin ödemelerini uygulamada sigorta şirketlerinden aldıkları, bu nedenle hazırlayacakları bilirkişi raporlarında tarafsızlıklarının tartışmalı olacağı; dava konusu düzenlemenin 4. maddesinin 3. fıkrasında yer alan “Hukuk öğrenimi görmüş kişiler, hukuk alanı dışında ayrı bir uzmanlığa sahip olduğunu ve birinci fıkradaki şartları taşıdığını belgelendirmediği takdirde, bilirkişilik listesine kaydedilemez." şeklindeki düzenlemenin hukukçuların ve avukatların bilirkişilik yapmalarını engellemeye yönelik olması nedeniyle hukuka aykırı olduğu ileri sürülmektedir.
 
@@ -47,6 +51,8 @@ Uyuşmazlığın çözümü bakımından, Yönetmelikle yapılan düzenlemenin �
 Dava konusu Sigorta Tahkim Komisyonu Nezdinde Bilirkişilik Yapacaklara İlişkin Usul ve Esasların, 4. maddesinin 3. fıkrası ile 5. maddesinin 1. fıkrasının İPTALİNE …
 
 ## Yargıtay HGK 2012/550 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/77284200)
 
 Özel Dairece; dava konusu olayda, davacı E.. Ltd. Şti. ile davalı H.. AG.yi temsilen acente H.. A.Ş. arasında yapılan tahkim sözleşmesi E.. Ltd. Şti.'nin tahkim yapma yetkisinin bulunmaması nedeniyle geçersizdir. Bu durumda mahkemece, geçersiz tahkim şartına dayalı olarak verilen H.. A.G.’ye izafeten H.. A.Ş. yönünden tahkim şartı sebebiyle dava dilekçesinin görev yönünden reddi kararı doğru olmadığı, gerekçesiyle karar bozulmuştur.
 
@@ -88,6 +94,8 @@ VI. SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazlar
 
 ## Yargıtay 11. HD 2025/4562 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1165450800)
+
 Davacı vekili dava dilekçesinde; davalının sözleşmeye aykırı hileli işlemleri nedeniyle token bedellerinde değişiklik yapması sonucu zarara uğradığını ileri sürerek fazla hakları saklı kalmak kaydıyla şimdilik 1.000,00 TL alacağının davalıdan tahsilini talep etmiştir.
 
 …
@@ -101,6 +109,8 @@ Sözleşmeye uygulanacak hukuk, metodolojik belirlenmelidir. Ancak somut olayda 
 V. SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile Bölge Adliye Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 4. HD 2024/6196 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1107958000)
 
 Davacı vekili dava dilekçesinde; davalı ... şirketi nezdinde Kasko Sigorta poliçesi ile teminat altına alınan müvekkiline ait araç ile olay yerini terk eden ve plakası bilinmeyen bir araç arasında 20.05.2021 tarihinde meydana gelen trafik kazası sonucunda müvekkiline ait sigortalı araçta 45.105,71 TL tutarında hasar meydana geldiğinin tespit edildiğini, ödeme için sigorta şirketine başvuruda bulunulduğunu ancak yasal sürede herhangi bir ödeme alınamadığını belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik 5.000,00 TL tazminatın temerrüt tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsiline karar verilmesini, 798,36 TL ekspertiz ücretinin yargılama gideri olarak hükmedilmesini talep etmiş; 14.01.2022 tarihli ıslah dilekçesiyle talebini 43.205,91 TL'ye yükseltmiştir.
 
@@ -119,6 +129,8 @@ Davalı vekilinin tüm temyiz itirazlarının reddi ile temyiz olunan İtiraz Ha
 
 ## Yargıtay 4. HD 2024/244 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1104779000)
+
 Davacı vekili dava dilekçesinde; müvekkiline ait NPR kamyon ve tankeri ile tanker içindeki 3900 Litre mazot bulunmakta iken 19.02.2021 tarihinde hasara uğradığını, davalıya başvuru yaptıklarını ancak primlerin zamanında ödenmediğinden bahisle taleplerinin reddedildiğini, davacıya ait grup şirketler adına 250'den fazla poliçe tanzim edildiğini ve poliçeyi tanzim eden acentenin primlerin ödendiğine dair yazı verdiğini beyanla fazlaya ilişkin hakları saklı kalmak kaydı ile şimdilik 15.000,00 TL hasar bedeli, 7.500,00 TL tanker bedeli, 7.500,00 TL mazot bedeli olmak üzere toplam 30.000,00 TL'nin 19.02.2021 tarihinden itibaren aksi halde 06.04.2021 tarihinden itibaren işleyecek bankalarca mevduata uygulanan en yüksek faiz ile birlikte davalıdan tahsilini talep etmiştir.
 
 …
@@ -134,6 +146,8 @@ Davalı vekili cevap dilekçesinde; prim borçları ödenmediğinden sorumlulukl
 Değerlendirme bölümünün (2) numaralı bendinde açıklanan sebeplerle davalı vekilinin temyiz itirazının kabulü ile Uyuşmazlık Hakem Heyeti kararının 3. bendinde yer alan " 15.540,00 TL" ibaresi çıkartılarak yerine "5.100,00 TL" ibaresinin yazılmasına ve kararın bu şekliyle DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 4. HD 2023/1566 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/982516700)
 
 Davacı vekili dava dilekçesinde ; davalıya İşler Rayında Kobi Sigorta Poliçesi ile sigortalı müvekkiline ait işyerinde 30.10.2013-04.11.2013 tarihleri arasında hırsızlık olduğunu, davalıya yapılan başvurunun sigorta kapsamında bir zarar olmadığı gerekçesiyle reddedildiğini, taraflar arasındaki poliçenin mutabakatlı poliçe olup 14.08.2013 tarihinde davalının acentesi tarafından işyerinde demirbaşlar ile 29.07.2013 tarihli 2 adet ve 01.08.2013 tarihli bir adet faturaya konu malların görülerek poliçenin 4. sahifesine dercedildiğini, davalı tarafça yaptırılan ekspertiz raporunda müvekkilinin zararının eksik hesaplandığını, işyerinden saf arı sütü, propolis, ginko biloba, red ginseng ürünlerinin hırsızlandığını, işyerinde bu ürünlerin muhafazası için klima ve buzdolabı bulunduğunu, çalınan hammaddelerin karışım macun çeşitleri haline getirilmek için dava dışı ... Elektrik Ltd.
 
@@ -152,6 +166,8 @@ Değerlendirme bölümünün (2) numaralı bendinde açıklanan sebeplerle daval
 
 ## Yargıtay 11. HD 2022/3672 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/790336600)
+
 Davacı vekili, müvekkili şirket ile ilgili davalı borçlu Cosco Shıppıng Co. Ltd. arasında Deniz Nakliye Anlaşması imzalandığını ve imzalanan sözleşme kapsamında müvekkili şirkete ait yüklerin belirlenen varış yerlerine teslimi konusunda anlaşmaya varıldığını, Limak İskenderun Ulus.
 
 …
@@ -168,6 +184,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz isteminin kab
 
 ## Yargıtay 4. HD 2021/3121 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/685176100)
+
 Davacı vekili 01.05.2017 tarihli Sigorta Tahkim Komisyonuna başvurusunda; 04.04.2017 tarihinde davalının sigortacısı olduğu aracın davacıların eş ve babaları yaya ...'e çarpması sonucu ...'in hayatını kaybettiğini belirterek fazlaya ilişkin haklar saklı kalmak kaydıyla her bir davacı için 2.000,00 TL maddi tazminatın temerrüt tarihinden itibaren faizi ile davalı ... şirketinden tahsiline karar verilmesini talep etmiş, dava değerini 129.811,40 TL'ye yükseltmiştir.
 
 Davalı vekili; başvurunun reddini talep etmiştir.
@@ -182,6 +200,8 @@ SONUÇ : Yukarıda (1) nolu bentte açıklanan nedenlerle davalı vekilinin dava
 
 ## Yargıtay 11. HD 2020/5293 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/619271000)
+
 Mahkemece, tüm dosya kapsamına göre; taraflar arasında 03.03.2010 tarihli Yolcu Bileti Satış Acentesi Sözleşmesinin imzalandığı, Sözleşmenin 14. maddesi ile tahkim şartının düzenlendiği, taraflar arasında düzenlenen sözleşmenin davalı IATA tarafından düzenlenen Seyahat Acentesi El Kitabına tabi olarak kabul gördüğü, tahkim şartının geçerli olduğu, taraflar arasında düzenlenen 03/03/2010 tarihli sözleşmenin uygulanmasından çıkan uyuşmazlıkların Seyahat Acenteleri El Kitabı'nın 812 nolu kararının 12.2.3 bölümündeki düzenlemeye göre, davacı şirketin 2. bölgede bulunması nedeni ile Türkiye'deki acenteler için Cenevre veya İsviçre Tahkim merkezleri görevli ve yetkili kılındığı, davalıların da ilk itiraz olarak tahkim itirazında bulunduğu gerekçesiyle HMK'nun 413'üncü m. uyarınca tahkim itirazı sebebi ile HMK'nun 116/1-b bendi uyarınca uyuşmazlığın tahkim yolu ile çözülmesi gerekeceğinden 413/1 m. gereğince asıl ve birleşen davanın usulden reddine karar verilmiş, karara karşı asıl ve birleşen davanın davacı vekili tarafından istinaf kanun yoluna başvurulmuştur.
 
 Bölge Adliye Mahkemesince, dosya üzerinden yapılan istinaf incelemesinde; davacı ile davalı IATA arasında akdedilen 03.03.2010 tarihli Yolcu Bileti Satış Acentesi Anlaşması uyarınca bir havayolu şirketi olup IATA üyesi olan davalı KLM Royal Duch Airlines’ın da bu Anlaşmanın tarafı olduğu, anlaşmanın 14. maddesi ile, bir konunun Satış Acentesi Kuralları uyarınca tahkime götürülmek istenmesi durumunda, acentenin bu kurallar uyarınca tahkime başvurmayı ve tahkim prosedürlerine uygun davranmayı ve ayrıca verilen tahkim kararına bağlı kalmayı kabul ettiği hüküm altına alınmış, 2.1.a maddesi ile bu anlaşmaya eklenen Seyahat Acentesi El Kitabındaki (ve bu el kitabından alınan diğer hükümlerde) hükümlerin bu anlaşmanın bir parçası kılındığının kabul edileceği anlaşılmış olup, Seyahat Acentesi El Kitabı’na göre somut uyuşmazlığın öncelikle seyahat acentesi komiseri tarafından çözümlenmesi, aksi halde tahkim yoluyla çözümlenmesi kabul edilmiş olup tahkime başvurulmadan önce komisere başvurulması tahkim iradesini ortadan kaldırmacağı, seyahat acentesi komiserinin hangi uyuşmazlıkları çözeceği açıklanmış olup, komiserin aldığı bir karardan doğan veya onunla bağlantılı olarak ortaya çıkacak tüm
@@ -193,6 +213,8 @@ SONUÇ: Yukarda açıklanan nedenlerle, asıl ve birleşen davada davacı vekili
 
 ## Yargıtay 11. HD 2016/3248 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/218299100)
+
 Davacılar vekili, müvekkilinin 2.860 mt. dökme arpa yükünün....'dan....'ya taşınması amacı ile... isimli gemiyi davalı gemi donatanı ....&... şirketinden kiraladığını ve yükün ...isimli gemiye yüklendiğini, navlun ödemesi yapıldıktan sonra geminin .... geçişinde teknik arızalar nedeniyle gecikme yaşandığını ve bir süre sonra geminin bulunduğu mevki ile ilgili haber alınamadığı taşıma nedeniyle uğradığı zararların tazmini amacıyla ....'de.... Hakemleri Birliği'ne müracaat ettiğini, yabancı hakem kararı gereğince, müvekkili lehine 340.960,92... Doları ve 10.099,04 EURO'nun 15 Eylül 2013 tarihinden itibaren ödeme gününe kadar üç ayda bir taahhuk edecek şekilde yıllık %5 oranında işlemiş bileşik faizi ile birlikte ve müvekkili şirket tarafından tahkim yargılaması için ödenen 3.085,00...
 
 …
@@ -202,6 +224,8 @@ Dava, yabancı hakem kararının tanıma ve tenfizine ilişkin olup, mahkemece a
 SONUÇ: Yukarıdaki bentte açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile kararın davacı yararına BOZULMASINA …
 
 ## Yargıtay 17. HD 2013/17301 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/526521700)
 
 Davacı, müvekkilinin işleteni olduğu aracın jantlarının yolun bozukluğundan ötürü hasarlandığını belirterek 22.429,44.-TL maddi tazminatın tahsilini talep etmiştir.
 

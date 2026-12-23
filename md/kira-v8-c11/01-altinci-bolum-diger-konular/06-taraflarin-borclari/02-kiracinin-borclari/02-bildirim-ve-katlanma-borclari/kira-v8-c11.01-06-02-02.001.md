@@ -27,13 +27,19 @@ Davacı tarafça dava açılmazdan önce arabuluculuğa başvurduğuna dair zoru
 
 ## Yargıtay 3. HD 2025/1441 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1155476400)
+
 … Sulh Hukuk Mahkemesinin 2023/676 E. sayılı dosyasında; davacı tarafından, satışa çıkarılan kiralananın gösterilmesine davalının izin vermediğinden bahisle kiralananın gösterilmesine izin verilmesine ilişkin ihtiyati tedbir talepli dava açıldığı, İlk Derece Mahkemesince 08.05.2023 tarihli ara karar ile ihtiyati tedbir talebinin reddine karar verildiği, karara karşı davacı tarafından istinaf yoluna başvurulması üzerine Ankara Bölge Adliye Mahkemesi 15. Hukuk Dairesinin yukarıda belirtilen kararıyla; “TBK'nın 319. maddesi gereğince; kiracı, bakım, satış ya da sonraki kiralama için zorunlu olduğu ölçüde, kiraya verenin ve onun belirlediği üçüncü kişinin kiralananı gezip görmesine izin vermekle yükümlüdür. Ancak bu yapılırken kiracıya en uygun zaman seçilmeli, bu bağlamda kiracının çıkarları hakkaniyete uygun olarak göz önünde bulundurulmalıdır. Bu itibarla kiracıya yüklenecek bu yükümlülüğün tarafların yararları ve hakkaniyete uygun olarak saptanması zorunludur. Mahkemece, sahip olunan hakların iki tarafın da menfaatleri korunarak hukuka ve hakkaniyete uygun bir biçimde karar verilmesi gerekir. …
 
 ## Yargıtay 4. HD 2024/2285 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1115270800)
+
 Davaya konu zararın kaynağı ayaklı lavabonun bataryasına su taşıyan boruların patlaması ile ilgili olduğu davacının dava konusu yeri 12.11.2009 yılında kiraladığı ve olayın 16.11.2011 yılında yani davacının kiralanan yeri kullanmaya başladıktan iki yıl sonra gerçekleştiği kiracının kullanılmakla eskiyen ve aşınan boruların kiracı tarafından değiştirilmesi gerekir. Türk Borçlar Kanunu 317. maddesi uyarınca kiracı bu tür bakım giderlerinden kendisi sorumludur. İki yıl bu borularda bir problem olmadığına göre ve iki yıldır davacı kiracının bu lavaboyu kullandığına göre bu boruların sağlam teslim edildiği noktasında tereddüt bulunmamaktadır. Kiracı kullanılmakla eskiyen parçaları zaman zaman inceleyerek yenisi ile değiştirmesi gerekirken bunu ihmal etmesi sonucu zarar ortaya çıkmıştır. Burada davalı malikin bir sorumluluğu olmadığından kararın bu gerekçeler ile bozulması gerekirken çoğunluğun onama kararına katılmıyorum.
 
 ## Yargıtay 4. HD 2022/39 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/777655700)
 
 … Böylece kiralayan/araç maliki söz konusu ödemeleri yaparak sözleşme hükümleri uyarınca kiracıya rücu etme imkanına sahip olabilmektedir.
 
@@ -47,10 +53,14 @@ O halde, davaya konu ihlalli geçişten kaynaklı alacak yönünden husumetin ar
 
 ## Yargıtay 3. HD 2019/439 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/474160500)
+
 … 6100 Sayılı HMK'nun 114. maddesinde dava şartları, aynı kanunun 116.maddesinde ise ilk itirazlar düzenlenmiştir. Zamanaşımı, 6100 Sayılı HMK'da dava şartı olarak düzenlenmediğinden HMK'nın 115.md.göre mahkemenin kendiliğinden araştıracağı hususlardan olmadığı gibi HMK 116.md. ve 319.
 Maddesine göre de cevap dilekçesinde ileri sürülmesi gereken ilk itirazlardan da değildir.Bu durumda kural olarak (davacının süresinde yapılmamasına rağmen açık muvafakatının bulunduğu haller ile davacının mazeretsiz olarak ön inceleme duruşmasına katılmadığı ön inceleme duruşmasında savunmasını genişletebildiği durumlar hariç olmak üzere) zamanaşımı savunması yazılı yargılama usulünün uygulandığı davalarda en geç HMK 141.md. göre ikinci cevap dilekçesinin verildiği aşamada, Basit yargılama usulünün uygulandığı davalarda ise, HMK 319.md. göre, cevap dilekçesinin mahkemeye verilmesine kadar yapılması gerekir.Ancak borçlunun itirazının hükümden düşürülerek takibin devamını sağlamayı amaçlayan itirazın iptali davası 2004 sayılı İcra ve İflas Kanunu (İİK)’nun 67.maddesinde düzenlenmiş olup bu davanın hukuki niteliği konusunda farklı görüşler bulunmaktadır.Bir görüşe göre; itirazın iptali talebi zorunlu olarak alacağın tahsili talebini de kapsadığından bu dava normal bir eda (tahsil) davasıdır (Baki Kuru, İcra ve İflas Hukuku El Kitabı, 2004, s. 221; İlhan Postacıoğlu- Sümer Altay, İcra Hukuku Esasları, 5. Bası, 2010, s. …
 
 ## Yargıtay 3. HD 2018/12636 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/467730000)
 
 … Bu iki madde birlikte değerlendirildiğinde, kiralananın aynından doğan giderlere kiralayanın katlanacağı tartışmasızdır. Diğer taraftan, TBK'nun 317. maddesinde de; “Kiracı, kiralananın olağan kullanımı için gerekli temizlik ve bakım giderlerini ödemekle yükümlüdür. Bu konuda yerel adete bakılır.” şeklinde hüküm konularak, kiracının kiralananı kullanmasından kaynaklı giderlerine katlanması gerektiğine vurgu yapılmıştır.Emlak vergisi; konusu, bina ve arazi olan ve bu bina veya arazinin maliki, intifa hakkı sahibi; her ikisi de yoksa, malik gibi tasarruf eden kimsenin ödediği ve matrahı bina ve arazinin değeri olan ve oranı yasada ayrı ayrı gösterilmiş bulunan bir vergidir. Emlak Vergisi Kanunu gereğince tahsil edilir.
 
@@ -62,9 +72,13 @@ Davacı kiralayan, emlak vergisi alacağı ile birlikte, çevre temizlik vergisi
 
 ## Yargıtay 3. HD 2018/2526 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/419652700)
+
 Türk Borçlar Kanununun 97. maddesi hükmü uyarınca; karşılıklı borç yükleyen bir sözleşmenin ifası isteminde bulunan tarafın, sözleşmenin koşullarına ve özelliklerine göre daha sonra ifa etme hakkı olmadıkça, kendi borcunu ifa etmiş ya da ifasını önermiş olması gerekir. Aynı kanunun 319. maddesinde kiracının, kiralananın ayıplarının giderilmesine yada zararların önlenmesine yönelik çalışmalara katlanmakla yükümlü olduğu, 320. Maddesinde ise kiraya verenin kiralananda, kira sözleşmesinin feshini gerektirmeyen ve kiracıdan katlanması beklenebilecek olan yenilik ve değişiklikleri yapabileceği düzenlenmiştir. Davalı/karşı davacı kiracı, taşınmazda yapılacak bu zorunlu tadilata katlanmak zorundadır. Bu nedenle davalı/karşı davacı kiracı kanundan doğan yükümlülüğünü yerine getirmeden önce bu davayı açmakta haklı değildir. Mahkemece davalı/karşı davacı kiracının dava açmakta haksız olduğu gözetilerek davacı/karşı davalı lehine yargılama gideri ve vekalet ücretine hükmedilmesi gerekirken, yazılı şekilde davacı/karşı davalının yargılama giderlerinden sorumlu tutularak karar verilmesi doğru değildir.
 
 ## Yargıtay 3. HD 2017/4570 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/360222500)
 
 … Davalı vekili, cevap dilekçesinde; müvekkili şirketin, davacıya ait taşınmazda 01.07.1996 tarihinden itibaren Ford bayii olarak yaklaşık 20 yıldır kiracı olarak bulunduğunu; sözleşmenin belirli sürelerde yenilendiğini, son olarak 01.03.2014 tarihinde yenilenen sözleşmenin süresinin 19 yıl olarak kararlaştırıldığını; davacı ile yapılan uzun süreli yeni kira sözleşmesi gereği müvekkili şirketin yeni ve maliyeti büyük yatırımlar yaptığını; davacı ile yaptığı kira sözleşmesi gereği tüm yükümlülüklerini bugüne kadar eksiksiz olarak yerine getirdiğini; 1996 yılından itibaren davacı ile olan kira ilişkisinde icra takibine konu vergilerin müvekkilince ödenmediğini ve davacı ile müvekkili şirket arasında bu durumun bir teamül oluşturduğunu; ayrıca, davacı ile aktedilen sözleşmede belirtilen bina vergisinin de müvekkilince ödendiğini savunarak; haksız ve mesnetsiz açılan davanın reddi ile kötüniyet tazminatına hükmedilmesini dilemiştir.
 
@@ -73,9 +87,13 @@ Buna göre çevre ve temizlik vergisinin ödenmesinde kiralayanın menfaatinin b
 
 ## Yargıtay 6. HD 2016/6889 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/326665900)
+
 … Buna göre itirazın iptali davasına konu olacak ve tartışılması gerekecek kısım 73.159TL’dir. Buna göre icra takibinde talep edilen tutarın tamamı itiraza konu edilmiş gibi değerlendirilerek karar verilmiş olması doğru değildir. …
 
 ## Yargıtay 6. HD 2015/6125 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/135655000)
 
 … Türk Borçlar Kanunu'nda kiracının borçları başlığındaki düzenlemede, kiralananın gösterilmesine katlanma borcunun varlığından bahsedilerek, bu husus T.B.K.'nun 319.maddesinde açıklanmıştır. T.B.K. 319/2.fıkrasında "Kiracı, bakım, satış ya da sonraki kiralama için zorunlu olduğu ölçüde, kiraya verenin ve onun belirlediği üçüncü kişinin kiralananı gezip görmesine izin vermekle yükümlü olduğu, T.B.K.'nun 319/3 fıkrasında ise "Kiraya verenin, çalışmaları ve kiralananın gezilip görüleceğini uygun bir süre önce kiracıya bildirmek ve bunların yapıldığı sırada kiracının yararlarını gözönünde tutmak zorunda" olduğu belirtilmiştir.
 
@@ -83,10 +101,14 @@ Davalı vekili yargılama sırasında, davalı ve eşinin çalışan kişiler ol
 
 ## Yargıtay 6. HD 2014/14669 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/97563300)
+
 … Nitekim sigorta ekspertiz raporunda da benzer değerlendirmelerde bulunulmuştur. Kiracının mevcut koşullar çerçevesinde ıslanan ürüne müdahale imkanının bulunup bulunmadığı, çatı kaplamasında oluşan hasarın TBK 318.maddesi uyarınca kiralayana süresinde ihbar edilmesi halinde zararın daha az boyutta gerçekleşip gerçekleşmeyeceği, bu çerçevede davacının zararın artmasına etki edip etmediğinin somut veriler çerçevesinde yeniden tartışılıp değerlendirilmesinde zorunluluk bulunmaktadır.
 Öte yandan ürün hasarının salt izolasyon yetersizliğine bağlı tutulması da yerinde olmayıp fırtınada kırılan eternitler, dış duvar ve zemin yalıtımlarının yetersiz oluşu gibi faktörlerin zarara ne oranda etki ettiklerinin tespit edilerek zarara etki eden her bir unsur açısından tarafların sorumluluğunun ve nihai kusur durumlarının da TBK’nun 52.maddesi çerçevesinde uzman bilirkişiler kurulu marifetiyle belirlenmesi keza zarar gören ürünün gıda maddesi olarak tüketimi dışında başka şekillerde değerlendirilmesinin mümkün olup olmadığı bu yönü ile ekonomik değer ifade edip etmediğinin de belirlenerek sonucu dairesinde bir karar verilmesi gerekirken eksik inceleme ile yazılı şekilde hüküm tesisi doğru değildir.
 
 ## Yargıtay 6. HD 2013/12087 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/536970300)
 
 üzerinde bir takım restore ve yenileme çalışmaları yapmış ise de, 6098 Sayılı Türk Borçlar Kanunu'nun 334. maddesi ( Mülga 818 Sayılı Borçlar Kanunu'nun 266. maddesi ) hükmü gereği kiracı kiralananı ne durumda teslim almışsa, kira sözleşmesinin bitiminde o durumda geri vermekle yükümlüdür. Aksi halde sözleşmeye aykırı kullanmadan doğacak zararları gidermesi gerekir. Yine 6098 Sayılı Türk Borçlar Kanunu'nun 318. maddesine göre kiracının kendisinin gidermekle yükümlü olmadığı ayıpları kiraya verene gecikmeksizin bildirmesi gerekir. Aksi takdirde bundan doğan zararlardan sorumludur. Uzun kiracılık süreci içinde eskiyen malzemelerin davalı tarafından değiştirilmesi ve yenilenmesi yapılmakla birlikte dosyada davalının zamanında bunların değiştirilmesi konusunda davacıya bir başvurusu olduğuna dair bir kanıt bulunmamaktadır. Eskiyen malzemelerin kiracı tarafından değiştirilmesi ya da restore edilmesi kira süresinin sonunda bunları olduğu gibi alma hakkını kendisine vermez. Bu durumda kiracının yukarıda açıklanan yasa hükümleri gereği kiralananı teslim aldığı şekliyle iade etmesi gerekir.
 Yargılama sırasında alınan bilirkişi raporunda kapı, pencere ve camdan oluşan camekan bedeli 2.178.51 TL olarak tespit edildiğine göre, davalı kiracının bu bedeli tazmin etmesi yönünden davalı ... hakkındaki davanın da bu miktar itibariyle kabulü gerekirken, söz konusu malzemelerin kiralandığı dönem nazara alınarak ekonomik ömrünü tamamladığından söz edilerek bu davalı hakkında davanın reddine karar verilmesi doğru görülmediğinden hükmün bozulması gerekmiştir.

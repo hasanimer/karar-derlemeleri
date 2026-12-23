@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2019/4259 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/517252400)
+
 Davalı vekili, davaya konu hakem kararının sadece hakem heyetinin kendi yetkisine dair vermiş olduğu bir karar olup, bu karar taraflar arasındaki uyuşmazlığın esasına dair bir hüküm içermediğinden kesin delil veya hüküm etkisi yaratacak ve dolayısıyla tanımaya konu olabilecek bir karar olmadığını, başka bir ifadeyle kararın ara kararı niteliğinde olup, nihai karar olmadığı, davacının davada hukuki yararının bulunmadığını, tahkim incelemesinin sona ermeyip devam ettiğini ve tahkim yargılaması sonucunda davacının tüm taleplerinin reddedildiğini savunarak, davanın reddini istemiştir.
 
 İlk derece mahkemesince iddia, savunma ve tüm dosya kapsamına göre, davaya konu hakem kararı nihai bir karar olmayıp, ara karar niteliğinde olduğu, nitekim tahkimin bu ara karardan sonra devam ettiği, ara kararların tanınamayacağı, davacının nihai amacının birinci tahkim yargılaması sonunda verilen kararın icra edilmesini önlemek olduğu, oysa birinci tahkim kararının ülkemizde uygulanabilmesi için de tenfizinin gerektiği, tenfizi için karşı taraf dava açtığında, davacı tarafça ara kararlardaki tespitlere dayanılarak davaya karşı konabileceği, ilk tahkim kararının Türkiye'de tanınması ya da tenfizi için bir dava açılmadığı, herhangi bir şekilde işleme konulmadığı, bu haliyle hukuki menfaatin bulunmadığı gerekçesiyle, HMK'nın 114. m. uyarınca, davanın usulden reddine karar verilmiştir.
@@ -43,6 +45,8 @@ SONUÇ: Yukarda açıklanan nedenlerle, davacı vekilinin temyiz itirazlarının
 
 ## Yargıtay 15. HD 2019/3335 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/527191300)
+
 Davacı iş sahibi vekili dava dilekçesinde özetle; taraflar arasında 01.11.2012 tarihinde “... Eğitim ve Sağlık Kampüsü Lösemili Çocuklar Kenti Projesinin Gerçekleştirilmesi Sözleşmesi” düzenlendiğini, sözleşmenin 9. maddesine göre davalının sözleşme konusu işi 18 ayda tamamlaması gerekirken, işin belirtilen sürede bitirilemediğini, bunun üzerine taraflar arasında işin süresinde bitirilememesi nedeniyle ortaya çıkan uyuşmazlığın hakem heyetince çözümlendiğini, hakem heyeti kararının müvekkili vakıf aleyhine olan kısımlarının somut gerçekliğe ve hukuka aykırı olduğunu, hakem heyetinin bu hususlara ilişkin değerlendirme yaparken müvekkili vakfın hukuki dinlenilme hakkını ihlâl ettiği gibi, taraflara eşit davranma ilkesine de aykırı davrandığını, bu kararın iptâline yönelik usule ilişkin iptâl sebeplerinin; a)Hakem heyetinin, yetkisini aşarak ...
 
 …
@@ -58,9 +62,13 @@ Dr. ...’in muhalefeti ile oy çokluğuyla karar verilmiştir...” kararı ver
 
 ## Yargıtay 19. HD 2018/3430 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/430362500)
+
 Somut olayda New York Sözleşmesi hükümlerinin uygulanması gerektiği, buna göre yabancı hakem kararının tenfizi için sözleşmenin V-1-e maddesi gereğince hakem kararının bağlayıcı (vacibürriaye) olması ve iptal edilmiş olmaması gerekmektedir. Dava konusu hakem kararının bağlayıcı (vacibürriaye) olduğu anlaşılıyor ise de hakem kararının iptali için davalı tarafça ICC'ye itiraz edildiği anlaşılmakta ve mahkemece de kabul edilmektedir. Bu durumda mahkemece New York Sözleşmesinin VI. maddesi gereğince davalı tarafından ICC nezdinde yapılan itirazın sonuçlanmasına kadar davacının tenfiz talebinin karara bağlanmasını ileriye bırakılması ve davacının talebi halinde davalının uygun bir teminat göstermesine karar verilmesi gerekirken, bu husus değerlendirme dışı tutularak yazılı şekilde karar verilmesi doğru olmamıştır.
 
 ## Yargıtay 20. HD 2017/7167 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/369785000)
 
 4\) 01.10.2011 tarihinde yürürlüğe giren 6100 sayılı Hukuk Muhakemeleri Kanununun 410. maddesinde “Tahkim yargılamasında, mahkeme tarafından yapılacağı belirtilen işlerde görevli ve yetkili mahkeme tahkim yeri bölge adliye mahkemesidir. Tahkim yeri belirlenmemiş ise görevli ve yetkili mahkeme, davalının Türkiye’deki yerleşim yeri, oturduğu yer veya işyeri bölge adliye mahkemesidir.” ifadelerine yer verilmiştir.
 
@@ -70,6 +78,8 @@ Bu kapsamda yabancı hakem kararlarının tenfizinde görevli ve yetkili mahkeme
 
 ## Yargıtay 15. HD 2017/3986 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/392336600)
+
 Mahkemece, hakem kararın iptâli talebiyle açılan davada asliye ticaret mahkemesinin değil bölge adliye (istinaf) mahkemesinin görevli olduğundan bahisle dava dilekçesinin görev yönünden reddine karar verilmiştir. Uyuşmazlık hakem kararının iptâli talebiyle açılan davada asliye ticaret mahkemesinin mi bölge adliye (istinaf) mahkemesinin mi görevli olduğu noktasında toplanmaktadır.
 
 …
@@ -78,6 +88,8 @@ değerlendirilmeden bu değişikliklerin alelacele yapılabilmesidir. Kanaatimce
 Ayrıca istinaf yoluna başvurulduğunda, iptâl davası sonunda verilen hüküm bölge adliye mahkemesinde kaldırılarak yeniden bir yargılama yapılırsa daha fazla bir zaman kaybına ve masrafa neden olacaktır. Hukuk Muhakemeleri Kanunu'nun 439. maddesinin 6. fıkrasında ifade edilen "İptâl davası hakkında verilen kararlara karşı temyiz yoluna başvurulabilir" hükmünün bugün için halâ geçerli olduğunu söylemek mümkün değildir. Zira bu fıkra hükmü bölge adliye mahkemelerinin tahkimde ilk derece mahkemesi olarak görev yapacağını esas alarak düzenlenmiştir. Bu nedenle bu hüküm gerekçe gösterilerek bir sonuca varılması mümkün değildir. Bununla birlikte hakem kararlarına karşı iptâl davasından sonra istinaf ve ardından temyiz yoluna başvurulması tahkimin tercih edilmesini engelleyecektir. Kanaatimizce bu nedenlerle iptâl davasının açılacağı asliye ticaret mahkemelerinden verilen kararlara karşı doğrudan temyiz yoluna başvurulmalıdır (2. cilt sayfa 2625 ve devamı)." şeklinde görüşünü ortaya koymuş bulunmaktadır.
 
 ## Yargıtay 15. HD 2017/3777 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/392296900)
 
 Dava, yabancı hakem kararının tenfizi istemine ilişkindir.
 
@@ -100,6 +112,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle kararın davalı belediye yararına BOZ
 
 ## Yargıtay 15. HD 2017/2355 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/359690700)
+
 Mahkemece, hakem kararın iptâli talebiyle açılan davada asliye ticaret mahkemesinin değil bölge adliye (istinaf) mahkemesinin görevli olduğundan bahisle dava dilekçesinin görev yönünden reddine karar verilmiştir. Uyuşmazlık hakem kararının iptâli talebiyle açılan davada asliye ticaret mahkemesinin mi? bölge adliye (istinaf) mahkemesinin mi? görevli olduğu noktasında toplanmaktadır.
 
 …
@@ -110,13 +124,19 @@ Uyuşmazlığın tahkim yolu ile çözümünü …
 
 ## Yargıtay 8. HD 2017/1699 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/298724900)
+
 Hakem kararının icrası için kesinleşme şartı olmadığından, tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, temyiz olunan kararda yazılı gerekçelere göre yerinde bulunmayan temyiz itirazlarının reddiyle usul ve kanuna uygun Mahkeme kararının İİK'nun 366. ve HUMK'nun 428. maddeleri uyarınca ONANMASINA, taraflarca İİK'nun 366/3. maddesi gereğince Yargıtay Daire ilamının tebliğinden itibaren ilama karşı 10 gün içinde karar düzeltme isteğinde bulunulabileceğine ve 25,20 TL peşin harcın onama harcına mahsubu ile kalan 6,20 TL'nin temyiz edenden alınmasına, 13.02.2017 tarihinde oybirliğiyle karar verildi.
 
 ## Yargıtay 15. HD 2017/314 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/295730100)
+
 Heyetçe incelemesine gerek görüldüğü ve tanıma ile tenfizi istenen yabancı hakem kararının iptali için iptâl davası açıldığı anlaşıldığı ve taraflarca bu davanın da sonuçlandığı ileri sürüldüğünden mahkemece taraflardan ayrı ayrı açılan tenfizi istenen hakem kararının iptâl davasıyla ilgili verilen kararın kesinleşme ya da icra edilebilirlik şerhini taşıyan ve şerhi bulunan aslı ve tasdikli tercümesi istenip temin edildikten sonra dosyanın Dairemize gönderilmesi için mahalline GERİ ÇEVRİLMESİNE, 26.01.2017 gününde oybirliğiyle karar verildi.
 
 ## Yargıtay 19. HD 2016/10981 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/217729900)
 
 Davacı vekili, taraflar arasında akdedilen distribütörlük sözleşmesi uyarınca davalıya gönderilen ürünlerin bedellerinin ödenmediğini, bunun üzerine müvekkili tarafından sözleşmedeki tahkim şartına istinaden uyuşmazlığın çözümü için...'ne davalı aleyhine tahkim talebinde bulunulduğunu, tahkim yargılaması sonucunda davalının toplamda 300.693,55 ABD doları ile 2.381 İngiliz Sterlini ve son masrafları ödemesine karar verildiğinin nihai ve tarafları bağlayıcı söz konusu kararın Türk hukukuna göre hüküm doğura bilmesi için tenfizi gerektiğini belirterek 12 Aralık 2013 tarihli nihai hakem kararın tanınması ve tenfizine,....Amerikan Doları (USD) ile 2.381 İngiliz Sterlinin (GBP) davalıdan tahkim giderlerini ve faizi ile birlikte tahsiline karar verilmesini talep ve dava etmiştir.
 
@@ -128,6 +148,8 @@ Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, deli
 
 ## Yargıtay 12. HD 2016/10243 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/227175300)
+
 Alacaklı tarafından ...... Hakem Heyeti Kararı'na dayalı olarak genel haciz yolu ile ilamsız icra takibine başlandığı, borçlunun, icra mahkemesine başvurusunda kesinleşmeyen, tanıma ve tenfiz edilmeyen kararların takibe konulamayacağını ileri sürerek takibin ve ödeme emrinin iptalini talep ettiği, mahkemece istemin reddine karar verildiği anlaşılmıştır.
 
 …
@@ -135,6 +157,8 @@ Alacaklı tarafından ...... Hakem Heyeti Kararı'na dayalı olarak genel haciz 
 SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 19. HD 2016/9679 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/222159900)
 
 Davacı vekili,müvekkili şirket ile davalı şirket arasında 1500 ton demir madeninin satışı ile ilgili sözleşme çerçevesinde ticari ilişki kurulduğunu, sözleşme gereği taraflar arasındaki ihtilafların tahkim marifetiyle çözülmesinin kesin olarak kararlaştırıldığını, sözleşmede, müvekkili şirketin sözleşmenin imzalanmasından itibaren en geç iki gün içinde satış bedelinin %15'i oranında depozito ödenmesi, …
 
@@ -147,6 +171,8 @@ Mahkemece,dava konusu tahkim kararının usulüne uygun kesinleşmiş ve tarafla
 Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere göre, davalı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 11. HD 2016/8701 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/277203100)
 
 Davacı vekili, müvekkili ile davalı arasında Milletler Arası Ticaret Odası Arabuluculuk ve Tahkim Kuralları Çerçevesinde tek hakem tarafından görülen tahkim yargılaması sonucunda 18681/MHM/EMT dava numaralı ve ... Nisan 2014 tarihli karar verildiğini, yabancı hakem kararının tenfizine yasal engel bulunmadığını, taraflar arasındaki tedarik sözleşmesinin ....maddesine göre tarafların tedarik sözleşmesinden doğan uyuşmazlıkların .... tahkim kurallarına uygun şekilde yürütülecek bir tahkim yargılaması ile çözüleceği konusunda anlaştıklarını, yabancı hakem kararlarının tenfizine ilişkin şartların .....
 
@@ -164,6 +190,8 @@ SONUÇ :Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarını
 
 ## Yargıtay 13. HD 2016/5292 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/219324000)
+
 Davacılar, davalı şirket ile imzalanan “GSM Mobil Telefon Sistemi Kurulması ve İşletilmesi ile İlgili Lisans Verilmesine İlişkin İmtiyaz Sözleşmesi”nin, 8. maddesi gereğince, aylık brüt satışların %15’inin her ay Hazineye ödenmesi gerektiğini, davalı tarafından “bağlayıcı tarife belirleme işlemleri nedeniyle işletmecilere iade edilen bedeller üzerinden Hazine payı ve kurum masraflarına katkı payı ödenmemesi gerektiğine ve bu nedenle yapılan ödemelerin iadesine” ilişkin olarak, kendileri, Hazine Müsteşarlığı ve Ulaştırma Bakanlığı aleyhine Milletlerarası Ticaret Odası Tahkim Mahkemesinde (ICC) 17314/GZ Referans numarası ile dava açıldığını, Hakem Heyetince talebin kabul edildiğini, söz konusu kararın Kurumlar aleyhine olan kısımlarının 4686 sayılı Milletlerarası Tahkim Kanunu'nun 15. maddesinin, başta “kamu düzeni” olmak üzere ilgili maddeleri gereğince iptal edilmesi gerektiğini ileri sürerek, 24.2.2012 tarih ve 17314/GZ Referans numaralı ICC (Uluslararası Tahkim Mahkemesi) tahkim kararının Kurumlar aleyhine verilmiş olan hükümlerinin iptal edilmesine karar verilmesini istemişler, birleşen davada da davacı ..., aynı davalıya karşı açmış olduğu davada, söz konusu tahkim kararının
 aynı gerekçelerle aleyhe olan kısımlarının iptalini talep etmiştir.
 
@@ -180,6 +208,8 @@ SONUÇ: Yukarda açıklanan nedenlerle, temyiz edilen hükmün, temyiz eden ası
 
 ## Yargıtay 19. HD 2015/14419 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/139259400)
+
 Davacı vekili, müvekkili ile davalı B..B..Tic. AŞ. arasında, diğer davalı A.. K..' nin de garantör olduğu 30/11/2006 tarihli "Garanti Mektubu" nun imzalandığını, bu mektubun 4. maddesindeki tahkim şartı doğrultusunda müvekkilinin yazılı tahkim başvurusu yaptığını, tahkim komisyonunun usul ve yasaya uygun olarak karar verdiğini, verilen kararda davalı B.. B.. Tic. A.Ş.' nin müvekkiline 170.463,07- USD ürün bedeli ödemesi, bu miktar üzerinden davalı kefil A.. K..' nin de sorumluluğu üstlenmesi, davalı A.. K..' nin müvekkiline 136.370,46-USD gecikme cezası da ödemesi gerektiği, avukatlık ücreti olarak 3.068,34-USD ve tahkim ücreti olan 74.233,00-Yuan' ın da davalılar tarafından ödenmesi gerektiğini, bu tahkim kararında, …
 
 …
@@ -194,6 +224,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün davalılar yararına BOZULMASI
 
 ## Yargıtay 19. HD 2015/12330 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/191462200)
+
 Davalı şirketçe cevap dilekçesi sunulmamıştır.
 
 Mahkemece, tahkim şartını içeren sözleşme, hakem kararının usulen kesinleşmiş, icra kabiliyeti kazanmış örneğinin sunulduğu, kararın tabi olduğu hukuka göre icra kabiliyeti kazandığı gerekçesiyle davanın kabulüne kararın tenfizine karar verilmiş, hüküm davalı vekilince temyiz edilmiştir.
@@ -206,8 +238,12 @@ SONUÇ: Yukarıda açıklanan nedenlerle (1) nolu bent yönünden temyiz talebin
 
 ## Yargıtay 11. HD 2015/9730 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/125955900)
+
 Bu durum karşısında, ICC Uluslararası Tahkim Mahkemesi tarafından verilen 27 Ekim 2011 tarih 16864/Z dosya nolu kesinleşmiş hakem kararı ve ekinin tanınma ve tenfizine ilişkin mahkemece verilen kararın temyiz incelemesi sonucunda verilen Dairemiz ilamına karşı karar düzeltme istenemeyeceğinden, karar düzeltme talep eden davalı A.. Ş.. vekilinin karar düzeltme dilekçesinin reddine karar vermek gerekmiştir.
 
 ## Yargıtay 19. HD 2015/8560 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/193084800)
 
 5718 sayılı Milletlerarası Özel Hukuk ve Usul Hukuku Hakkında Kanunu'nun 61. maddesinin 1/b ve c bendi hükmü uyarınca; hakem kararının usulen kesinleşmiş ve icra kabiliyeti kazanmış veya taraflar için bağlayıcılık kazanmış aslı veya usulüne göre onanmış örneği ile tercüme edilmiş ve usulen onanmış örneklerine dosya kapsamında rastlanılmamış olup söz konusu belgelerin eklenerek birlikte gönderilmesi için dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, 10.06.2015 gününde oybirliğiyle karar verildi.

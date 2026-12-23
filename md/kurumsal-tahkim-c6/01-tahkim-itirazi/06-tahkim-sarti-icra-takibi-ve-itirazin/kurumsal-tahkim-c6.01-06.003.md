@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2019/7059 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/692071500)
+
 Davacı vekili; davalı ... ile müvekkili arasında konusu İntrend Tekstil San. Ve Tic. Ltd. Şti nin işlettiği Suadiye'deki mağazayla ilgili tüm çekişmelerin çözümlenmesine dair tahkim sözleşmesi akdedildiğini, hakem olarak Av. ...un tayin edildiğini ve hakem tarafından tahkim sözleşmesine uygun bir şekilde yürütülen yargılama sonuncunda 19.11.2013 tarihinde nihai karar verildiğini ve borçlu ... ...'ın müvekkiline 293.021,00 TL ödenmesine ve 04.11.2013 tarihinden itibaren yasal faiz işletilmesine karar verildiğini, kararın infazı için İstanbul 3. İcra Müdürlüğünün 2013/30229 E. sayılı dosyalı ile ilamsız takip yapıldığını, borçlu tarafından borcun tamamına itiraz edildiğini, tahkim yargılaması sonucunda verilen hakem kararına karşı kanun yolları sınırlı olduğundan, borçlu tarafından yapılan itirazın reddi gerektiğini, ayrıca karşı tarafça tahkim yargılaması sonucu verilen hakem kararına karşı İstanbul 14.
 Asliye Hukuk Mahkemesi 2013/481 E. sayılı dosyasında hakem kararının iptalinin istendiğini ve talebin reddedildiğini, bu nedenle borçlunun icra takibine yaptığı itirazın iptali ile takip konusu alacağın % 20'sinden az olmamak üzere tazminata mahkum edilmesine, karar verilmesini talep etmiştir.
 
@@ -41,6 +43,8 @@ SONUÇ: Yukarıda (1) no'lu bentte açıklanan nedenle, davacı vekilinin sair t
 
 ## Yargıtay 15. HD 2019/2891 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/519747500)
+
 Hakem kararının iptâlinden sonra başhakem ... tarafından iş sahibi BOTAŞ aleyhine ... 3. Asliye Hukuk Mahkemesi'nin 2011/224 Esas sayılı dosyasında açılan hakem ücretinin tahsili davası sonucunda 13.12.2012 gün 2011/224 Esas, 2012/648 Karar sayılı ilamla 115.102,03 TL üzerinden davanın kısmen kabulüne karar verilmiş, iş sahibince bu kararın temyizi üzerine Yargıtay 4. Hukuk Dairesi'nin 01.04.2014 gün 2013/6770 Esas, 2014/555 Karar sayılı ilamı ile onanmak ve 21.10.2014 gün 2014/10278 Esas, 2014/13527 Karar sayılı ilamı ile karar düzeltme talebi reddedilmek suretiyle verilen karar kesinleşmiştir. İş sahibi BOTAŞ tarafından hakem tarafından yapılan icra takibi üzerine ... 7. İcra Müdürlüğü'nün 2012/19659 sayılı takip dosyasına toplam 210.102,38 TL ödenmiştir.
 
 …
@@ -48,6 +52,8 @@ Hakem kararının iptâlinden sonra başhakem ... tarafından iş sahibi BOTAŞ 
 SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davalıların tüm temyiz itirazlarının reddine, 2. bent uyarınca davacının temyiz itirazlarının kabulü ile hükmün davacı yararına BOZULMASINA …
 
 ## Yargıtay 12. HD 2018/9774 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/462980200)
 
 Alacaklı tarafından 19/03/2013 tarihli Hakem Heyeti kararına dayalı ilamlı icra takibi başlatıldığı, borçlu vekilinin icra mahkemesine başvurusunda; Hakem Heyeti kararının 3.maddesinin mahiyeti itibari ile bir tespit hükmü olup ilamlı icra takibine konu edilebilmesinin mümkün olmadığını, Hakem Heyeti kararının bu hali ile icra edilebilirliğinin olmadığını ileri sürerek takibin iptalini talep ettiği, mahkemece; takibe konu hakem heyeti kararının para alacağına ilişkin olup HMK 367. maddesi gereğince kesinleşmesinin gerekmediği, ilam hükmü niteliğinde olduğu gerekçesiyle davanın reddine karar verildiği görülmektedir.
 
@@ -59,10 +65,14 @@ SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukar
 
 ## Yargıtay 15. HD 2018/1717 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/420684900)
+
 Kararın istinafı üzerine ... Bölge Adliye Mahkemesi 27. Hukuk Dairesi'nin 14.02.2018 tarih, 2018/61 Esas, 2018/124 Karar sayılı kararı ile verilen karara karşı istinaf değil temyiz kanun yolunun açık olduğundan bahisle geri çevirme kararı verilmiş ve karar üzerine ilk derece mahkemesince dosya temyiz incelemesi için dairemize gönderilmiştir.6100 sayılı HMK'nın 361. maddesinde “Bölge adliye mahkemesi hukuk dairelerinden verilen temyizi kabil nihai kararlar ile hakem kararlarının iptâli talebi üzerine verilen kararlara karşı tebliğ tarihinden itibaren bir ay içinde temyiz yoluna başvurulabilir.” hükmü bulunmaktadır. Bu hükme göre ilk derece mahkemesinden verilen karara karşı sıçramalı temyiz yolu ile temyiz incelemesine gelmesi gereken kararlar, hakem kararının iptaline ilişkin kararlardır. Eldeki dosyada ise genel hükümlere göre açılmış bulunan itirazın iptâli davasında; davalının hakem itirazının kabulüne ilişkin usulden red kararı verilmiş olup, gidilebilecek kanun yolu istinaf kanun yoludur. Aksi yönde verilen ... Bölge Adliye Mahkemesi 27. Hukuk Dairesi'nin 14.02.2018 tarih, 2018/61 Esas, 2018/124 Karar sayılı kararı isabetli olmamıştır.
 Kararın istinaf incelemesine tabi olması nedeniyle görevli ve yetkili dosyanın ... Bölge Adliye Mahkemesi 27. Hukuk Dairesi'ne gönderilmesi için mahalline geri çevrilmesine karar vermek gerekmiştir.
 
 ## Yargıtay 8. HD 2017/8827 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/352131100)
 
 Borçlu vekili, müvekkili aleyhine ilamlı icra takibi yapıldığını ancak dayanak gösterilen hakem heyeti kararının kesinleşmediğini, kesinleşmeden takibe konu edilmesinin mümkün olmadığını belirterek takibin iptalini talep etmiştir.
 
@@ -78,6 +88,8 @@ SONUÇ: Borçlu vekilinin temyiz itirazlarının kabulü ile mahkeme kararının
 
 ## Yargıtay 19. HD 2017/5594 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/353775200)
+
 Davacı vekili, davalının müvekkil bankaya olan kredi kartı borcunu ödemeyince ihtar keşide edilerek icra takibine geçildiğini, davalının açılan bu icra takibine haksız olarak itiraz ettiğini belirterek itirazın iptali ile %20 icra inkar tazminatına karar verilmesini talep ve dava etmiştir.
 
 Mahkemece dosya üzerinden yapılan inceleme neticesinde, davaya ve icra takibine konu alacağın değerinin 2.547,09 TL olduğu, dava tarihi itibariyle 6502 Sayılı Yasa’nın 68/1,70/1. maddesine göre uyuşmazlık konusunda öncelikle hakem heyetine başvuru zorunluluğu olduğu, davacının alacağıyla ilgili hakem heyetinden ilam niteliğinde karar almadan doğrudan icra takibi yapmakta ve dava açmakta hukuki yararı bulunmadığı gerekçesiyle davanın dava şartı yokluğundan usulden reddine karar verilmiş, hüküm davacı vekilince temyiz edilmiştir.
@@ -85,6 +97,8 @@ Mahkemece dosya üzerinden yapılan inceleme neticesinde, davaya ve icra takibin
 Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere göre, davacı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 12. HD 2016/25581 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/331134700)
 
 Birleşen ... 7. İcra Mahkemesi’nin 2015/919 Esas sayılı şikayet dosyasında; söz konusu Hakem Heyeti kararına istinaden hem ... 2. İcra Müdürlüğü’nün 2003/9496 Esas sayılı dosyasından hem de ... 2. İcra Müdürlüğü’nün 2015/17164 Esas sayılı dosyasından mükerrer olarak icra emri gönderildiğini, bunun yanında hakem heyeti kararının itirazın iptali davasına ilişkin karar mahiyetinde olmadığından hükmedilen kalemlerin ... 2. İcra Müdürlüğü’nün 2003/9496 Esas sayılı dosyasından talep edilemeyeceğini, icra emrinde belirtilen asıl alacak ve fer’ilerini kabul etmediklerini kaldı ki hakem heyetinde olmayan bazı kalemlerin icra emri ile talep edildiğini belirterek, ... 2. İcra Müdürlüğü’nün 2003/9496 Esas sayılı dosyasından gönderilen icra emrinin iptali talebinde bulunmuştur.
 
@@ -102,6 +116,8 @@ SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukar
 
 ## Yargıtay 12. HD 2016/10243 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/227175300)
+
 Alacaklı tarafından ...... Hakem Heyeti Kararı'na dayalı olarak genel haciz yolu ile ilamsız icra takibine başlandığı, borçlunun, icra mahkemesine başvurusunda kesinleşmeyen, tanıma ve tenfiz edilmeyen kararların takibe konulamayacağını ileri sürerek takibin ve ödeme emrinin iptalini talep ettiği, mahkemece istemin reddine karar verildiği anlaşılmıştır.
 
 Somut olayda, borçlunun icra mahkemesine başvurusu, takibe dayanak yapılan yabancı hakem heyeti tarafından verilen kararın tanınmadan ve tenfiz edilmeden, ayrıca kesinleşmeden icraya konulamayacağına ilişkin şikayet niteliğindedir.
@@ -111,6 +127,8 @@ Somut olayda, borçlunun icra mahkemesine başvurusu, takibe dayanak yapılan ya
 SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 8. HD 2015/19388 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/131039700)
 
 Alacaklı tarafından borçlu aleyhine başlatılan ilamlı takipte borçlu vekili İcra Mahkemesi'ne başvurusunda; takibin dayanağı olan hakem kararının infaz edilebilmesi için 4686 sayılı Yasa'nın 15. maddesi hükmü gereğince Asliye Hukuk Mahkemesi'nden karar alınması gerektiğini, ayrıca ilgili hakem kararının iptali için İstanbul 24. Asliye Hukuk Mahkeme'sinin 2013/476 Esas sayılı dosyasında açtıkları davanın derdest olduğunu açıklayarak takibin iptaline karar verilmesini talep etmiştir.
 
@@ -124,6 +142,8 @@ SONUÇ: Borçlu vekilinin temyiz itirazlarının kabulü ile Mahkeme kararının
 
 ## Yargıtay 8. HD 2015/17688 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/129232800)
+
 Mahkemece, taraflar arasında akdedilen tahkim şartını taşıyan sözleşme tarihi, tahkim şartına dair düzenlemeyi içeren sözleşmedeki 17.madde içeriği, tahkim heyetinin oluşturulma tarihi, tahkim yargılamasına başlanılma tarihi dikkate alındığında tarafların serbest iradeleri ile belirledikleri tahkim yargılamasında sözleşmenin yürürlük tarihinde geçerli olan maddi hukuk anlamında da sonuç doğuracağı anlaşılan 1086 sayılı HUMK'nun hükümlerinin uygulanması gerektiğinin kabulü ile HUMK'nun ilgili hükümleri çerçevesinde verilen hakem kararının taraflara tebliği ve temyiz süreleri tasdik işlemleri tamamlanmadan 1086 sayılı HUMK'nun hükümlerine göre icrai işleme konulabilecek hale gelmeden ilamlı icra yolu ile icra takibine konu edilmesi doğru görülmeyerek takibin iptaline karar verilmiştir.
 
 …
@@ -136,9 +156,13 @@ SONUÇ: Alacaklı vekilinin karar düzeltme talebinin kabulü ile Dairemizin 19.
 
 ## Yargıtay 11. HD 2015/13332 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/152625300)
+
 Hukuk Usulü Muhakemeleri Kanun’nun 440.maddesinin 3.fıkrasının 4 numaralı bendi uyarınca hakemlerin verdiği hükümlerin ve bu Kanun’un tahkim hükümlerine göre mahkemece verilecek kararların onanması veya bozulması kararına karşı karar düzeltme isteminde bulunulamaz. Davacı vekilinin karar düzeltme istemi; mahkemenin 19.06.2014 tarihli davalının tahkim itirazının yerinde olduğu, her ne kadar davacı kanuni rehin hakkı istemine ilişkin davada mahkeme'nin görevli olduğu ileri sürülmüşse de davada asıl talebin itirazın iptali olduğu gerekçesiyle tahkim itirazının kabulü ile dava dilekçesinin görev yönünden reddine dair kararına ilişkin olduğundan, anılan Yasa hükmü gereğince davacı vekilinin dilekçesinin reddine karar vermek gerekmiştir.
 
 ## Yargıtay 10. HD 2015/4246 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/162291200)
 
 Mahkeme, davacının avukatının davanın takibinden/dava konusunun tahsilinden vazgeçildiği beyanı doğrultusunda davanın reddine karar vermiştir.
 
@@ -151,6 +175,8 @@ Mahkeme, davacının avukatının davanın takibinden/dava konusunun tahsilinden
 SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 11. HD 2014/300 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/345577100)
 
 Davacı vekili, davacının uluslararası nakliye faaliyeti yürüttüğünü ve 1.150 çuval pirinç yükünün transit olarak Hindistan'dan Dohuk/Irak'a taşınması işini üstlendiğini, Mersin Limanı'na gelen emtianın karayolu ile Irak'a taşınması gerektiğini, akdedilen sözleşmeye göre davalının emtiayı iki parçaya bölüp konteynerle gemiye yükleyerek Mersin'e taşıdığını, Mersin Limanı'nda liman görevlileri tarafından emtia boşaltılması sırasında konteynerlerden birinin üst kısmının delindiğini ve delikten suyun akarak emtianın 379 çuvallık kısmının tamamen ıslanarak tam olarak hasarlandığının belirlendiğini, hasarın 16.827,00 USD olduğunu ve bu bedelin davacı şirketten tahsil edildiğini, hasardan tamamen davalının kusurlu olduğunu, bedelin ödenmesi için davalı şirkete ihtarname gönderildiğini, ancak ödeme yapılmaması üzerine Mersin 4.
 
@@ -172,6 +198,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarını
 
 ## Yargıtay 15. HD 2013/2794 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/257723200)
+
 …
 
 ve davayı usulden reddeder. Davacının dava tarihinden önce alacağının tahsili için ilâmsız icra takibinde bulunması tahkim şartının uygulanmasından vazgeçildiği ve tahkim şartının uygulama olanağının ortadan kalktığı anlamına gelmeyeceğinden ve itirazın iptâli davalarına bakmaya hakemlerin de yetkili oldukları Dairemizin yerleşik içtihatları gereği olduğundan bu gerekçeyle davanın reddine karar verilmesi doğru olmamış, mahkemece işin esasına girilerek davacı talepleri yönünden hüküm kurulmak üzere kararın bozulması gerekmiştir.
@@ -179,6 +207,8 @@ ve davayı usulden reddeder. Davacının dava tarihinden önce alacağının tah
 SONUÇ: Yukarıda açıklanan nedenlerle temyiz olunan kararın BOZULMASINA …
 
 ## Yargıtay 13. HD 2012/10192 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/749647700)
 
 Davacı, yeminli mali müşavir olduğunu, davalı ile yeminli mali müşavirlik denetim ve tasdik sözleşmesi bulunduğunu, sözleşmesinin haksız olarak feshedildiğini,uzayan dönem için sözleşme bedelinin ödenmediğini bildirerek tahsili için başlattığı icra takibine yapılan itirazın iptali ile icra inkar tazminatına hükmedilmesini talep etmiştir.
 
@@ -191,6 +221,8 @@ Taraflar arasındaki sözleşmenin 7.maddesinde tahkim şartı kararlaştırılm
 SONUÇ:Yukarıda açıklanan nedenle kararın davacı yararına BOZULMASINA …
 
 ## Yargıtay 19. HD 2012/3046 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/811385400)
 
 Davacı vekili, müvekkilinin Kamu İktisadi Devlet Teşekkülü olduğunu, ... Limanının özelleştirme kapsamında işletme hakkı devir yöntemiyle özelleştirildiğini, müvekkili ile davalı arasında imzalanan 1997 tarihli İşletme Hakkı Devir Sözleşmesinde TDİ payı, ödenme şekli ve süresinin belirlendiğini, müvekkili kuruluş tarafından yapılan incelemede 2007 yılına ait TDİ payının hesaplanmasında eksiklik olduğunun raporla tespit edildiğini, eksik kalan miktarın ödenmesi için davalıya bildirimde bulunduklarını, ancak davalının ödeme yapmaması üzerine icra takibi başlattıklarını, davalının takibe itiraz ettiğini, davalının başta hakem yoluna gidilmesini önerdiğini, ancak daha sonra vazgeçerek konunun sulhen çözümlenmesini, sulhle çözümlenmediği takdirde daha önceki ihtilaflarda olduğu gibi hukuk mahkemelerinde çözümlenmesini kabul ettiklerini bildirdiklerini, sulh yoluyla bir çözüm alınamadığından müvekkili adına dava açtıklarını, bu nedenlerle itirazın iptali ile %40 kötüniyet tazminatına karar verilmesini talep ve dava etmiştir.
 
@@ -208,6 +240,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle davacının temyiz itirazlarının kabul
 
 ## Yargıtay 19. HD 2011/6187 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/812405600)
+
 Davacı vekili, yetkili satıcı olan davalının müvekkilinden satın aldığı ürünlerin bedellerini ödemede temerrüde düştüğünü, ipoteğin paraya çevrilmesi yoluyla yapılan takibin vaki itiraz üzerine durduğunu belirterek, itirazın iptaline, takibin devamına, davalıların alacağın %40’ından az olmamak koşuluyla icra inkar tazminatına mahkum edilmesine karar verilmesini talep etmiştir.
 
 Davalı vekili, MK’nun 887.maddesi uyarınca takipten önce muacceliyet ihbarında bulunulması gerektiğini, ancak bu yasal zorunluluğa uymadığını belirterek davanın reddini savunmuştur.
@@ -220,17 +254,23 @@ SONUÇ:Yukarıda açıklanan nedenlerle davalılar vekilinin temyiz itirazların
 
 ## Yargıtay 15. HD 2011/5055 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/763833800)
+
 Bu durumda davacı şirketin sözleşmedeki tahkim şartına rağmen nihai karardan önce genel mahkemede dava açmış olması ve davalının da tahkim şartının geçersizliğini ileri sürmesi karşısında tarafların tahkim şartının uygulanmasından vazgeçtiklerinin kabulü gerektiği, (Yargıtay 15 H.D'nin 23.03.2010 gün 2010/1581 Esas 2010/1652 Karar sayılı ilamı) gibi icra takibinde borçlu gösterilen şirket ile yetkilisi haklarında hakem ve genel mahkemelerde ayrı dava açılması yargılamanın hızlı bir şekilde yapılıp bitirilmesini engelleyeceği ve birbirine aykırı kararların verilmesine de neden olabileceğinden davanın tümden reddi yerine, yanlış değerlendirme sonucu yazılı şekilde karar verilmesi doğru olmamış bozulması gerekmiştir.
 
 SONUÇ:Yukarıda açıklanan nedenlerle taraf vekillerinin temyiz itirazlarının kabulü ile kararın taraflar yararına BOZULMASINA …
 
 ## Yargıtay 15. HD 2011/2941 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/763363300)
+
 Yanlar arasında imzalanan 03.09.2007 tarihli sözleşmenin 7. maddesinde sözleşmeden kaynaklanan ihtilâfların hakemde görüleceği hükmüne yer verilmiştir. Davalı süresinde davaya verdiği cevabında davanın hakemde görülmesi gerektiğini belirterek tahkim itirazında bulunmuştur. Dava İİK'nın 67. maddesinden kaynaklanan itirazın iptâli niteliğinde olup, kamu düzeniyle alâkalı değildir. Tarafların iradelerine tâbi olmayan hususları da ihtiva etmediğinden ihtilâfın tahkimde görülmesine yasal bir engel yoktur. Bu durumda mahkemece davaya hakemde bakılmak üzere görevsizlik kararı verilmesi gerekirken, sözleşmenin feshedilmesi sebebiyle tahkime gidilmesi koşulundan vazgeçildiği gerekçesiyle işin esası hakkında hüküm kurulması doğru olmamış, kararın bozulması gerekmiştir.
 
 SONUÇ:Yukarıda açıklanan sebeplerle hükmün BOZULMASINA …
 
 ## Yargıtay 15. HD 2008/2138 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/856882400)
 
 Sözleşmenin 15.8. maddesinde “hisse devri veya ihracı (ekte sayılan hissedarlara mevcut hisseleri oranında yeni hisse ihracı hariç) ve bu hisselere bağlı haklardaki değişiklikler lisans verenin ön yazılı onayına tâbi olacaktır.” düzenlemesine yer verilmiştir. Sözleşmenin 15.8. maddesindeki bu düzenleme davalı şirket ortakları arasındaki pay devirlerini de içerir. Bu nedenle davalı şirketin ortakları arasındaki pay devri de sözleşmenin 16. (XVI.) maddesine göre fesih nedenidir. Davacı tarafın onayını almadan davalı şirketin ortakları arasındaki pay devri nedeniyle davacı tarafça sözleşme feshedildiğinden, davacı şirket fesihte haklıdır. Yapılan pay devrinin daha sonra eski hale döndürülmüş olması sözleşmenin feshini ve davacının haklılığını etkilemez. Hakemlerce bu devrin ve sözleşmenin 15.8. maddesi yanlış değerlendirilerek davacı şirketin fesihte kusurlu kabul edilmesi doğru olmamıştır.
 
@@ -241,6 +281,8 @@ Hakem Heyeti adli mercilerin üzerinde yetkili bir mercii olmadıkları gerekçe
 SONUÇ:Yukarıda 1. bentte yazılı nedenlerle davalıların tüm, davacının sair temyiz itirazlarının reddine, 2. ve 3. bentlerde yazılı sebeplerle temyiz olunan hakem kararının davacı yararına BOZULMASINA …
 
 ## Yargıtay 19. HD 2007/2844 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/890467400)
 
 Davalı vekili, taraflar arasında imzalanan sözleşmenin 7. maddesinde tahkim şartı bulunduğunu, bu nedenle görev yönünden davanın reddini savunmuştur.
 

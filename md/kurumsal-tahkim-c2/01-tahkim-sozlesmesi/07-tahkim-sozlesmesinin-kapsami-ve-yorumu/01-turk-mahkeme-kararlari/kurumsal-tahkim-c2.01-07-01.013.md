@@ -131,6 +131,8 @@ Davacı . . vekilinin istinaf başvurusunun HMK'nın 353/1-b,1 maddesi uyarınca
 
 ## İstanbul BAM 53. HD 2026/601 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1206595400)
+
 Davacı ile davalı şirket arasında Atık su, ... İnşaat işine dair eser sözleşmesi ilişkisi bulunduğu, sözleşmenin 31.maddesinde tahkim şartının kararlaştırıldığı, davalı taşeronun işin ifası sırasında dava dışı ...'a ait alt yapı tesislerine zarar verdiği, ... tarafından açılan dava sonucunda davacı idarenin ödeme yaptığı ileri sürülmüştür.
 
 …
@@ -141,6 +143,8 @@ Açıklanan nedenlerle, 6100 sayılı HMK'nın 355. madde hükmü uyarınca isti
 
 ## İstanbul BAM 53. HD 2026/590 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1206580200)
+
 Talep, inşaat ve montaj işleri konu alan eser sözleşmeleri kapsamında talep eden taşeron şirket tarafından karşı taraf yüklenici şirkete verilen kesin teminat mektuplarının( tadil edilmiştir) paraya çevrilmesinin önlenmesine yönelik ihtiyati tedbir kararı verilmesine ilişkindir. Dosya kapsamı, taraf beyanları ve sözleşme hükümlerine göre somut uyuşmazlığa konu sözleşmelerde tahkim şartının bulunduğu anlaşılmaktadır.
 
 …
@@ -148,6 +152,8 @@ Talep, inşaat ve montaj işleri konu alan eser sözleşmeleri kapsamında talep
 İSTANBUL 16. ASLİYE TİCARET MAHKEMESİ'nin 19/02/2026 tarih, 2025/676 Esas, 2025/691 Karar sayılı kararının KALDIRILMASINA …
 
 ## Kayseri BAM 3. HD 2026/503 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1199964200)
 
 Davacı vekili dava dilekçesinde özetle; Sürücü ..., ... tarihinde 09:45 civarında yönetimindeki ... plakalı minibüs nitelikli aracı aracı ile Kayseri ili ... İlçesi ... Mahallesi istikametinden ...
 
@@ -170,6 +176,8 @@ Davanın esasına girilmesine engel olacak nitelikteki dava şartı eksiğinin g
 
 ## İstanbul BAM 16. HD 2026/469 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1201661000)
+
 Davalı vekili cevap dilekçesinde özetle; Taraflar arasındaki sözleşmede hangi şartların gerçekleşmesi halinde tahkim yoluna başvurulabileceği ve başvuru usulünün nasıl olacağı belirlendiğini, davanın bu şartlar gerçekleşmeden ikame edildiğini, davacının, tahkim itirazından zımnen feragat edildiği ve tahkim iradesinin kesin olmadığına ilişkin beyanlarını kabul etmediklerini savunarak tahkim itirazlarının kabulü ile davanın usulden reddine aksi halde davanın esastan da reddine karar verilmesini talep etmiştir.
 
 …
@@ -182,6 +190,8 @@ Maddesindeki ihtiyati tedbire ve icraya ilişkin düzenlemelerin tahkim şartın
 Davacı vekilinin istinaf talebinin HMK'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 53. HD 2026/391 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204143400)
 
 Davacı vekili dava dilekçesinde; müvekkil ile davalı şirket arasında düzenlenen 20.01.2021 tarihli sözleşme ile Millet Bahçesi yapım işi kapsamında Sert Zemin Doğal Taş İşlerinin ve 01.10.2021 tarihli sözleşme ile ...
 
@@ -203,6 +213,8 @@ BAKIRKÖY 5. ASLİYE TİCARET MAHKEMESİ'nin 27/11/2023 tarih, 2023/624 Esas, 20
 
 ## İstanbul BAM 15. HD 2026/367 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1201481500)
+
 Davalı vekili; Davanın yetkili mahkemede açılmaması bir yana, esasen davanın Devlet Mahkemelerinde görülmesinin de mümkün olmadığını, davacı ile müvekkili arasındaki 27.10.2021 tarihli Müteahhit Çerçeve Sözleşmesinin (kısaca "Sözleşme") 25.2. maddesi ve özellikle c bendinde tahkim anlaşması mevcut olduğunu, anılan maddede Müteahhit Davacı ile İş Sahibi Müvekkil Şirket arasında ortaya çıkacak uyuşmazlıklarda ... (...) hakemlik yapacağı ve ...'nin vereceği kararların her iki taraf için de nihai ve bağlayıcı olacağı açıkça ifade edilmiş durumda olduğunu, HMK m.
 
 …
@@ -215,6 +227,8 @@ BAKIRKÖY 2. ASLİYE TİCARET MAHKEMESİ'nin 23/09/2025 tarih, 2025/496 Esas, 20
 
 ## Ankara BAM 31. HD 2026/259 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1199431300)
+
 Davacı vekili; Davacı vekili; taraflar arasında aktedilen 09/10/2019 tarihli sözleşmenin 18. maddesinde sözleşme kapsamındaki uyuşmazlıkların çözümünde Viyana'da bulunan Federal Ekonomi/Ticaret Odası'nın, Uluslarası Tahkim Heyeti tarafından çözüleceğinin kararlaştırıldığını, sözleşme kapsamında ortaya çıkabilecek uyuşmazlıkların çözümü için Viyana'da bulunan Avusturya Federal Ticaret Odası Uluslarası Tahkim Merkezi'nin (VIAC) yetkili kılındığını, davalı tarafça başvurulan tahkim neticesinde oluşan hakem heyeti tarafından verilen 22/12/2023 tarihli karar ile davanın yetkisizlikle reddedildiğini, lehlerine tahkim masrafları ile yargılama giderine hükmedildiğini ve kararın 23/04/2024 tarihinde kesinleştiğini. İş bu hakem heyeti kararı ile kesinleşme şerhinin apostil onaylı belgelerinin yeminli tercüman ... tarafından tercüme edilerek, Ankara 6.
 
 …
@@ -222,6 +236,8 @@ Davacı vekili; Davacı vekili; taraflar arasında aktedilen 09/10/2019 tarihli 
 Mahkememizce taraf delileri toplanarak yapılan yargılama neticesinde 15/11/2024 tarih ve 2024/447E. 2024/677K sayılı ilamıyla; "......Tüm dosya kapsamı dava, cevap Avusturya Federal Ekonomi Odası Uluslararası Tahkim Merkezi'nin 22/12/2023 tarihli karar ve kesinleşe şerhinin noter yeminli tercümanınca yapılmış Türkçe çevrileri ile onanmış aslıları yukarıda yazılı yasal düzenleme birlikte değerlendirildiğinde; Avusturya Federal Ekonomi Odası Uluslararası Tahkim Merkezi'nin 22/12/ 2023 tarihli yukarıda belirtilen kararının tenfiz şartlarının mevcut olduğu anlaşılmakla, davanın kabulüne ve kararın tenfizine karar vermek gerekmiştir.
 
 ## İstanbul BAM 12. HD 2026/214 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1191861400)
 
 GEREKÇE:Dava, yabancı hakem kararının tenfizi istemine ilişkindir.Davacı ile davalı şirketler itibariyle Ukrayna ve Türkiye New York Sözleşmesine taraf olduğundan, hakem kararının tenfizi bakımından New York Sözleşmesi hükümlerinin uygulanması gerekir.Tenfizi engelleyen haller New York Sözleşmesi'nin V. maddesinde düzenlenmiştir. Şartlardan bir kısmını tenfiz mahkemesi re'sen dikkate almak zorundadır. Diğer şartları ise tarafların iddia ve ispat etmesi gerekir. Mahkemece kendiliğinden dikkate alınacak şartlar; hakem kararının konusunu teşkil eden uyuşmazlığın tanıma veya tenfiz istenilen ülkenin hukukuna göre tahkim yoluyla çözümünün mümkün olmaması ve hakem kararının kamu düzenine aykırı olmasıdır.
 Taraflarca iddia ve ispat edilecek tenfiz engelleri ise; tahkim anlaşmasının taraflarının ehliyetsiz olması veya tahkim anlaşmasının geçersiz olması, hakkında hakem kararının tenfizi istenen tarafın hakem seçiminden veya tahkim yargılamasından usulen haberdar edilmemiş olması veya delillerini sunma imkânından mahrum edilmesi, hakem kararının tahkim anlaşmasında yer almayan bir hususa ilişkin olması veya tahkim anlaşmasının sınırlarını aşması, hakemlerin seçimi veya hakemlerin uyguladıkları usulün, tarafların anlaşmasına, böyle bir anlaşma yok ise hakem hükmünün verildiği yer hukukuna aykırı olması, hakem kararının tabi olduğu veya verildiği yer hukuku hükümlerine göre kesinleşmemiş veya icra kabiliyeti kazanmamış veya verildiği yer mahkemesi tarafından iptal edilmiş olması koşullarıdır.Somut olayda; taraflar arasında Davacı ile davalı arasında 11 Mart 2022 tarihli satış sözleşmesi akdedilmiş olup, sözleşmenin 12.1 maddesinde; sözleşmenin yorumlanması yada uygulanması hakkında taraflar arasında her hangi bir uyuşmazlığın mevcut olması halinde tarafların birer hakem atayacağı ve her iki hakem ile birlikte uyuşmazlıkları çözümlemeye çalışacağı, 12.2 maddesinde uyuşmazlığa yol açan bir
@@ -231,6 +247,8 @@ Kararda Türk kamu düzenine aykırılık da bulunmamaktadır.Açıklanan nedenl
 HÜKÜM:Yukarıda açıklanan nedenlerle: Davalı vekilinin istinaf başvurusunun HMK'nun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 14. HD 2026/159 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194873600)
 
 İlk Derece Mahkemesince yapılan yargılama sonucunda; "...Somut olayda; İcra edilebilirliğine ilişkin Mahkememizden belge verilmesi istenilen talep konusu Milletlerarası Ticaret Odası Tahkim Divanı tarafından ... ...numaralı dosyasının tahkim yargılaması sonucunda 26 Ekim 2023 tarihli hakem kararına karşı iptal talebi ile karşı tarafın başvuru yaptığı ve yargılama sonucu İstanbul Bölge Adliye Mahkemesi 14. Hukuk Dairesi 2023/5 Esas, 2024/5 Karar sayılı dosyası ile davanın reddine karar verildiği, karşı tarafın bu sefer temyiz yoluna başvurduğunu ve bu temyiz incelemesi sonucu Yargıtay 11.
 

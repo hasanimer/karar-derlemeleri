@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 40. HD 2019/743 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/578060600)
+
 Ayrıca, Hazine Müsteşarlığınca çıkarılan 19/01/2016 tarihli "Sigortacılıkta Tahkim'e İlişkin Yönetmelikte Değişiklik Yapılmasına Dair Yönetmeliğin" 6. maddesiyle, Sigortacılıkta Tahkim'e İlişkin Yönetmeliğin 16/13. maddesine eklenen "tarafların avukat ile temsil edildiği hallerde, taraflar aleyhine hükmedilecek vekalet ücreti her iki taraf için de Avukatlık Asgari Ücret Tarifesinde yer alan asliye mahkemelerinde görülen işler için hesaplanan vekalet ücretinin beşte biridir." şeklindeki düzenleme, Sigortacılıkta Tahkim sisteminin amacıyla ve 6327 sayılı Kanun ile getirilen "talebi kısmen ya da tamamen reddedilenler aleyhine hükmolunacak vekalet ücreti, Avukatlık Asagari Ücret Tarifesi'nde belirlenen vekalet ücretinin beşte biridir." şeklindeki maddenin gerekçesiyle bağdaşmamaktadır. Çünkü, 6327 sayılı Kanunla Sigortacılık Kanunu'nda yapılan değişikliklerin genel gerekçelerinden birisi "Sigortacılıkta tahkim sisteminin işlerliliğinin artırılabilmesi amacıyla yeni düzenlemelere gidildiği" şeklinde belirtilmiştir. 5684 sayılı Sigortacılık Kanunu'nun 30/17. maddesinin gerekçesi de "Sigorta Tahkim Komisyonuna genellikle düşük meblağlar için başvurulmaktadır.
 Bu durumda talebi kısmen veya tamamen reddedilen taraf için yargılama gideri arasında yer alan avukatlık ücretinin uyuşmazlık konusu miktarla karşılaştırıldığında yüksek kalabildiği dikkate alınarak gerekli düzenleme yapılmıştır." şeklinde açıklanmıştır. Kaldı ki, beşte bir oranındaki vekalet ücretinin uyuşmazlığın her iki tarafı için öngörüldüğünün amaçlanmış olması halinde "talebi kısmen ya da tamamen reddedilenler" şeklindeki ifade yerine davacı ve davalı ayrımı yapılmayacak ve tereddüt oluşturmayacak biçimde "taraflar" sözcüğünün neden tercih edilmediği de izaha muhtaçtır. Dolayısıyla, kanun koyucunun buradaki açık ve asıl amacı, Sigorta Tahkim Komisyonuna yapılan başvuruların tek taraflı olduğu gerçeğinden hareketle, daima davacı tarafta yer alan sigortalılar ve sigortadan faydalananları korumaktır. Başka bir deyişle, "talebi kısmen ya da tamamen reddedilenler" ifadesi, aleyhine başvuru yapılan davalı konumundaki sigortacıyı içermemektedir.
 
@@ -31,9 +33,13 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere: A-)Davalı vekili tarafınd
 
 ## İstanbul BAM 15. HD 2019/742 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/506194800)
+
 Dosyanın Dairemiz kararına uygun şekilde yeniden bir karar verilmek üzere mahalli mahkemesine GÖNDERİLMESİNE, 4-Davacı tarafından yatırılan istinaf karar harcının istek halinde kendisine iadesine,5-Davacı tarafça yapılan istinaf yargılama giderinin ilk derece mahkemesince yeniden verilecek kararda dikkate alınmasına,6-İstinaf yargılaması sırasında duruşma açılmadığından davacı yararına vekalet ücreti takdirine yer olmadığına,Dair, dosya üzerinden yapılan inceleme sonucunda, 6100 sayılı Hukuk Muhakemeleri Kanununun 353/1-a-6 maddesi gereğince KESİN olmak üzere 11/06/2019 tarihinde oy birliğiyle karar verildi.
 
 ## İstanbul BAM 8. HD 2019/86 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/463558700)
 
 Davacılar vekili Sigorta Tahkim Komisyonuna sunduğu dava dilekçesi ile; davacıların oğlu ...'ın 16/05/2011 tarihinde sevk ve idaresindeki ... plâkalı motosikletle yapmış olduğu kaza sonucu vefat ettiğini, motosikletin ZMMS poliçesini düzenleyen davalı ... şirketine yapılan başvurunun sürücünün kazanın meydana gelmesinde tam kusurlu olduğu gerekçesiyle reddedildiğini belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla her bir davacı için ayrı ayrı 8.500,00-TL olmak üzere toplam 17.000,00-TL destekten yoksun kalma tazminatının davalı ... şirketinden tahsiline karar verilmesini talep etmiş, 02/12/2016 tarihli bedel artırım dilekçesi ile talebini davacı ... için 54.110,40-TL'ye, davacı ... için 53.427,43-TL'ye yükseltmiştir.
 
@@ -48,6 +54,8 @@ Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyetince; kazanın meydana gelmesin
 
 ## İstanbul BAM 17. HD 2019/37 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/465307500)
+
 Yargıtay 17.
 Hukuk Dairesinin, 2018/1726 Esas, 2018/8853 Karar ve 09.10.2018 tarihli ilamı ile, Dairemizin, HMK 353. maddesi kapsamında, sigorta tahkim komisyonu itiraz hakem heyeti kararının kaldırılarak onun yerine geçip hüküm tesisinin mümkün olmayacağı, yalnızca kararın kaldırılmasına ve esasa ilişkin sebepler incelenmeksizin başvurunun kısmen kabulüne karar verildiği belirtildikten sonra, 6100 sayılı Hukuk Muhakemeleri Kanunun 353.maddesinin tamamı yazılmış, Dairemizin gerekçesi tekrar edilerek ve Sigortacılık Yasasının 30.maddesine göre, Sigortacılık Yasasında hüküm bulunmayan hallerde HMK hükümlerinin uygulanacağı, HMK 353. madde kapsamında değerlendirilmesinin mümkün görülmediği gerekçesi ile kararın kaldırılarak dosyanın sigorta tahkim komisyonuna gönderilmesinin doğru olmadığı, davalı vekilinin istinaf sebeplerinin başlıklar halinde belirtilmiş olduğu, kararın esasına yönelik itirazlar değerlendirilmeden yalnızca vekalet ücreti yönünden kaldırılmasının usule uygun olmadığı, esasa ve tazminat miktarına ilişkin sebepler değerlendirilmeksizin vekalet ücretinin belirlenmesinin hataya neden olduğu, Bölge Adliye Mahkemesi’nce işin esasına girilerek bir değerlendirme yapılarak, istinaf
 sebeplerinin yerinde olup olmadığının tespit edilip sonucuna göre bir karar verilmesi gerektiği gerekçesi ile bozularak dosya, 6100 sayılı Hukuk Muhakemeleri Kanunun 373/2. fıkrası gereğince mahkememize gönderilmiştir.
@@ -58,6 +66,8 @@ a)İstanbul Anadolu 1. Asliye Ticaret Mahkemesinin 2016/3359 D.İş Esas, 2016/3
 
 ## İstanbul BAM 9. HD 2018/1792 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/457626000)
+
 Dava, trafik kazasından kaynaklanan sürekli ve geçici iş göremezlik tazminatına ilişkindir.
 
 …
@@ -65,6 +75,8 @@ Dava, trafik kazasından kaynaklanan sürekli ve geçici iş göremezlik tazmina
 İlgili yönetmelik iptal edilmemiş olduğundan ve yönetmeliğin açıkca yasaya aykırı olduğunu kabul edebilme imkanı da bulunmadığından, İtiraz Hakem Heyetince itiraz üzerine verilen kararda davacı lehine hükmedilecek vekalet ücreti için Sigortacılıkta Tahkime İlişkin Yönetmeliğin 16.13 maddesinin uygulanması gerektiği gözönüne alınarak AAÜT'nin 13. maddesi gereğince hesaplanan vekalet ücretinin 1/5'i oranında hükmedilmesinde isabetsizlik bulunmadığı anlaşıldığından, davacı tarafın istinaf başvurusunun reddi yönünde aşağıdaki hüküm kurulmuştur.
 
 ## İstanbul BAM 17. HD 2018/1640 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/446060100)
 
 Dava, "Süper Kobim Paket Sigorta Poliçesi" kapsamında hasar bedelinin tazmini istemine ilişkindir.
 
@@ -81,6 +93,8 @@ belirlenen vekalet ücretinin 1/5 olması ve hükmedilecek vekalet ücretinin he
 İstanbul Anadolu 7. Asliye Ticaret Mahkemesinin 2017/3009 D.İş Esas, 2017/3009 D.İş Karar ve 07/07/2017 tarihli kararı ile saklanmasına karar verilen, Sigorta Tahkim Komisyonu İtiraz Hakem Heyetinin 11/06/2017 tarih ve 2017/İHK-2046 sayılı kararının usul ve esas yönünden hukuka uygun bulunması nedeniyle davalı ... şirketi vekilinin istinaf başvurusunun 6100 Sayılı Hukuk Muhakemeleri Kanunun 353/1-b -1 bendi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 8. HD 2018/1625 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/457270200)
 
 Davalı sigorta şirketi vekili cevabında özetle; başvuruya konu olan trafik kazasına karışan aracın vekil edeni şirket nezdinde ZMM sigorta poliçesi ile sigortalı bulunduğunu, davacının davadan önce yaptığı başvuru sonucunda hasar dosyası açıldığını, talebe dayanak olan maluliyet ilişkin raporun teyidi amacıyla ... firmasından görüş alındığını, eksper raporunda davacının dayanağı olan raporun yetersiz olduğunun belirtilmesi nedeniyle itiraz prosedürünün başlatıldığını ve bu nedenle ödeme yapılmadığını, davacının ise itiraz prosedürü beklemeksizin görülmekte olan davayı açması nedeniyle, başvurusunun reddi gerektiğini savunmuştur.
 
@@ -99,6 +113,8 @@ Usul ve esas yönünden hukuka uygun bulunan 02/05/2017 gün ve 2017/İ.1118-201
 
 ## İstanbul BAM 9. HD 2018/1539 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/457392900)
+
 Davalı vekilinin istinaf istemi, eksik evrakla başvuru yapılması nedeniyle dava şartı yerine getirilmediğinden talebin reddinin gerektiği, kaza ve poliçe tarihi itibariyle 01/06/2015 tarihli zorunlu trafik sigortası genel şartlarının uygulanması gerektiği, başvuru sahibinin daimi maluliyetinin tespitine ilişkin karara dayanak raporun Özürlülük Ölçütüne göre belirlenmesi gerektiği, sigorta şirketinin özür oranına göre ödeme yaparak sorumluluğunu yerine getirdiği, Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası Genel Şartları gereğince hesaplamada TRH 2010 yaşam tablosu ve iskonto oranı yerine PMF tablosuna göre hesap yapılması ve 1/5 vekalet ücreti yerine tam vekalet ücreti verilmesinin hatalı olduğu yönlerine ilişkindir.
 
 Dava, çift trafik kazasından kaynaklanan yaralanma nedeniyle maddi tazminat istemine ilişkindir.
@@ -108,6 +124,8 @@ Dava, çift trafik kazasından kaynaklanan yaralanma nedeniyle maddi tazminat is
 İlgili yönetmelik iptal edilmemiş olduğundan ve yönetmeliğin açıkça yasaya aykırı olduğunu kabul edebilme imkanı da bulunmadığından, Tahkim heyetince verilen kararlarda davacı lehine hükmedilecek vekalet ücreti için Sigortacılıkta Tahkime İlişkin Yönetmeliğin 16.13 maddesinin uygulanması gerektiği göz önüne alınarak, AAÜT'nin 13. maddesi gereğince hesaplanan vekalet ücretinin 1/5'i oranında vekalet ücretine hükmedilmesi gerekirken tam nispi vekalet ücretine hükmedilmesinin doğru olmadığı kabul edilmekle, davalı tarafın bu yöne değinen istinaf başvurusunun kabulüne, HMK'nın 353/1-b/2.maddesi gereğince hükmün kaldırılarak esas hakkında yeniden kurulmasına karar vermek gerekmiş ve aşağıdaki şekilde hüküm kurulmuştur.
 
 ## İstanbul BAM 9. HD 2018/1363 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/449858500)
 
 Davacı vekili, başvuru dilekçesinde, fazlaya ilişkin haklarının saklı tutulması koşuluyla, 100,00 TL değer kaybı tazminatı ve 295,00 TL ekspertiz tespit masrafının davalıdan tahsiline karar verilmesini talep etmiştir.
 
@@ -120,6 +138,8 @@ Dosyadaki deliller birlikte değerlendirildiğinde, istinaf talebine konu Uyuşm
 HMK'nın 353/1-b-1 maddesi gereğince, davacı vekilinin istinaf başvurusunun ESASTAN REDDİNE …
 
 ## İstanbul BAM 8. HD 2018/139 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/389750300)
 
 Davalı ...Ş. vekili cevap dilekçesi ile, 25/07/2017 tarihinde 1.331,00-TL değer kaybının başvurana ödendiğinden talebin reddini istemiştir.
 

@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 6. HD 2023/3348 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/982947400)
+
 Davacı vekili dava dilekçesinde özetle; davacı vekili, taraflar arasında 13.05.2008 tarihinde akdedilen sözleşme ile davalının Demirpark Alışveriş Merkezi ve Dedeman Zonguldak Otelinin mekanik tesisat işlerini işlerinin yapımını üstlenen davalı tarafça sözleşmeden doğan alacaklara ilişkin anlaşmazlık yaşandığını, davalının tahkim yoluna başvurduğunu, hakem kurulu anlaşmazlığına ilişkin 02/12/2022 tarihli hakem kararı ve 20/02/2023 tarihli Hakem Heyeti Kararı'nın tavzihi, düzeltilmesini ve tamamlanmasına ilişkin ek karar verdiğini, oyçokluğu ile alınmış bir karar bulunmadığını, heyetin hakediş hesaplamasını sözleşme hükümlerine göre yapacağına ilişkin tutanağa rağmen yetkinin aşıldığını, geçici kabul ve kesin hakediş yapılmadığını, ilave iş hesaplama yönteminin yanlış olduğunu, tarafların eşitliği ilkesine riayet edilmediğini, ispat yükü karşı tarafta olmasına rağmen kendilerinde bilgi ve belge bulunmaması sebebiyle davacının iddialarının doğru kabul edildiğini, davacının hazırlamış olduğu hakediş taslağı üzerinden karar verilmesinin hatalı olduğunu, denetime elverişli hesap raporu alınmadan karar verildiğini, üç heyet üyesinin mutabık kaldığının teknik rapor bulunmadığını, hakediş
 hesaplamaları nihai kararla gönderildiğini, taraflarınca sözleşme kapsamında yapılan ödemenin 1.443.171,53 TL olduğunu, ödemelerin hakem kararında 1.395.000 TL olarak dikkate alındığını, ek kararda ise 1.388.000 TL olarak kabul edildiğini, hesaplamada gecikme bedeli kesintisi yapılması gerektiğini, yüklenicinin teknik yeterlilikte personelin bulunmama sebebiyle hakedişinden kesinti yapılmasının gerektiğini, mimari, statik ve mekanik, elektrik ve peyzaj projelerinin tamamı dava dışı firmaya fatura karşılığı yaptırılmasına rağmen bu bedelin hakedişten düşülmesi gerektiğini, sözleşmede sabit fiyat esası belirlendiğini, yeni birim fiyat belirlemesi üzerinden hesaplama yapılmasının doğru olmadığını, daha önceki hakem heyeti dosyasında teknik bilirkişi raporuyla davacının hakedişi 120.165,16 TL belirlenmişken, heyet raporu bağlayıcı iken bu raporun dikkate alınmadığını, fazi başlangıç tarihinin yanlış belirlendiğini, hakem heyeti kararının ve ek kararın iptaline karar verilmesini talep ve dava etmiştir.
 
@@ -36,6 +38,8 @@ davası kapsamında denetlenmesinin mümkün olmadığı, faize ve faizin başla
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanunun 370 nci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2023/3008 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/987479900)
 
 Davacı; kendisinin menajer, davalının ise profesyonel futbolcu olduğunu, taraflar arasında 05.05.2021 tarihli 24 ay süreli menajerlik sözleşmesi imzalandığını, sözleşmeyle münhasır yetkisi kabul edilmiş olmasına rağmen, menajerlik ilişkisi devam ederken ve bu ilişki kapsamında sözleşmeden doğan yükümlülüklerini yerine getirmekteyken, davalı futbolcunun kendisini devre dışı bırakarak Kasımpaşaspordan Trabzonspora transfer olduğunu ve böylece ücrete hak kazandığını, bunun üzerine ... Federasyonu Uyuşmazlık Çözüm Kuruluna 23.05.2022 tarihinde başvuru yapılarak menajerlik ücreti olan 2.450.000,00 TL'nin davalıdan tahsilini talep ettiğini, ancak talebin reddine karar verildiğini, bu karara karşı ...
 
@@ -54,6 +58,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının ONANMASINA …
 
 ## Yargıtay 6. HD 2023/2915 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/951162200)
+
 Davalı vekili cevap dilekçesinde özetle; davacının sözleşmesel yükümlülüklerini zamanında sonuçlandırmadığını, bu nedenle müvekkili tarafından sözleşme uyarınca gecikme cezası uygulandığını, ödenecek tutarda gecikme oranında kesinti yapıldığını, davacının sözleşmesel yükümlülüğü kapsamında Türkiye içerisinden temin edilen ürünleri gümrükten geçirmek suretiyle ülke dışına çıkardığını ve hizmetin yurt dışında gerçekleştiğini, söz konusu hususun KDV muafiyeti teşkil ettiğini, hakem kararlarının iptalinin ancak MTK'da sınırlı sayı ilkesi uyarınca belirlenmiş usulü nedenlerin varlığı halinde mümkün olduğunu, kararın esasının incelenmesinin mümkün olmadığını, kararın tahkim süresi içerisinde verildiğini, iptal sebebinin mevcut olmadığını, hakem tarafından yanlızca uyuşmazlık konularında ve tahkim şartına uygun şekilde karar verildiğini, hakemin taraflar arasında kararlaştırılan herhangi bir usul anlaşması olmadığından milletlerarası tahkim alanındaki ilgili hukuki düzenlemelere göre yargılamayı yürüttüğünü ve karara bağladığını, MTK 15/A-f hükmü uyarınca da herhangi bir iptal sebebi bulunmadığını, tarafların eşitliği ve hukuki dinlenilme hakkının tahkim yargılamasının bütün süreçlerinde
 gözetildiğini, hakem tarafından taraflara eşit sayıda söz verilerek, eşit sürelerle dinlenerek, herhangi birinin cevap hakkı doğması halinde buna uygun hareket edilerek ve tarafların karşılıklı talepleri göz önünde bulundurularak sürecin sonuçlandırıldığını, taraflar arasındaki uyuşmazlığın bedelinin 11.185,00 USD yani yaklaşık 153.234,00 TL olup ISTAC tahkim kurallarına göre değeri 300.000,00 TL'nin altında olan taleplerin çözümünde seri tahkim kuralları uygulandığını, bu hususta tarafların bilgilendirildiğini, tarafların hakem ile birlikte vaka yönetim konferansı (case management congerence) gerçekleştirerek sürecin ne şekilde işleyeceğine ortaklaşa karar verdiklerini, Usuli Talimatlar No.1 ve Usuli Zaman Çizelgesi incelendiğinde tarafların usul konusunda anlaşmaya vardıkları ve sürecin başından itibaren bildiklerinin görüleceğini, bu çerçevede davacının cevaba cevap sunmadığı için hakemin eşitlik ilkesini ihlal ettiğini iddia etmesinin açıkça kötüniyetli olduğunu, taraflarına da ikinci dilekçe teatisi hakkı verilmediğini, bu durumun seri tahkim uygulaması gereği olup, usulüne uygun olduğunu, davacı tarafından dosyaya sunulan çevirilerde hatalar bulunduğunu, tahkim dosyasının
 tamamının celbine ve davanın reddine karar verilmesini talep etmiştir.
@@ -67,6 +73,8 @@ Tahkim dosyasının incelenmesinde, hakemin taraflara tahkim yargılaması süre
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2023/1467 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/964687700)
 
 Davacılar vekili; taraflar arasında imzalanan avukatlık ücret sözleşmesi uyarınca davalıların vekilliğini üstlendiklerini, sözleşmeden kaynaklı vekalet ücretine yönelik uyuşmazlığın çözümü için tahkim yoluna başvurduklarını, tahkim yargılaması neticesinde hakem heyeti üyeleri için belirlenen ücret avansının ödenmemesi sebebiyle tahkim yargılamasının sona erdirilmesine karar verildiğini ancak 22.03.2021 tarihli Hakem Heyeti ilk toplantı tutanağında tavsiye edilen hakem heyeti üyeleri için 100.000 TL baş hakem için 110.000 TL olmak üzere toplam 310.000 TL ücret konusunda karşı taraf ile anlaşılamadığını, bu durumda Hakem Kuruluna ödenecek ücretin 6100 Sayılı Hukuk Muhakemeleri Kanunun Hakem Heyeti Ücret Tarifesi uyarınca kademeli olarak hesaplanacağını, ilk gelen 500.000 TL için % 8, sonra gelen 500.000 TL için %7, sonra gelen 1.000.000 TL için % 6, sonra gelen 3.000.000 TL için % 4 ten fazla olamayacakken bu usule aykırı şekilde ücret belirlendiğini ileri sürerek ücret avansı yatırılmadığından bahisle yargılamanın sona erdirilmesi şeklindeki tahkim kararının iptaline karar verilmesini talep etmiştir.
 
@@ -86,6 +94,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının ONANMASINA …
 
 ## Yargıtay 6. HD 2023/1241 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/891230600)
+
 Davalı vekili cevap dilekçesinde özetle; iptali istenen hakem heyeti kararının usul ve yasaya uygun olduğunu, tarafların özgür iradeleri ile imzaladıkları yazılı sözleşmede İZTO Hakem Heyetini yetkili kıldıklarını, Hakem Heyetinin bağımsız ve tarafsız hakemlerden oluştuğunu, karar yönünden de İzmir Ticaret Odasından tamamen bağımsız bir kurum olduğunu, hakem heyetinin taraflardan her birinin birer hakem seçmesiyle oluştuğunu, tacir olan davacının uyuşmazlığın hakem yolu ile çözümleneceğini kabul edip, hiçbir ihtirazı kayıt koymadan hakemini seçerek davasını açtığını, davacının hakem yargılaması aşamasında HMK’nın 409., 412/3. ve 422/3. maddesinde öngörülen sürede hiçbir itirazda bulunmadığından itiraz hakkından feragat etmiş sayılması gerektiğini, kural olarak hakem kararlarının iptal sebeplerinin sadece usule ilişkin hususlar olduğunu, iptal davalarında içerik ve esas denetimi yapılamayacağını, HMK’nın 439. maddesinde düzenlenen iptal nedenlerinin sınırlı sayıda olduğunu ve davada ileri sürülen iddiaların hiçbirinin iptal sebeplerinden olmadığını, iptal hakkının dürüstlük kuralına uygun olarak kullanılması gerektiğini belirterek davanın reddini istemiştir.
 
 …
@@ -98,6 +108,8 @@ Somut olayda, davacı iddiaları; HMK 439/2-b bendinde düzenlenen hakem veya ha
 Temyiz olunan Bölge Adliye Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 3. HD 2023/562 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/897381800)
 
 Davacı vekili birleşen İstanbul Bölge Adliye Mahkemesi 45. Hukuk Dairesinin 2021/1 Esas sayılı dava dosyasında; davalı vekilinin 14.12.2020 tarihinde Hakem Kurulundan tavzih ve tamamlama talebinde bulunduğunu, itiraz ettiklerini, buna rağmen Hakem Kurulu tarafından ek kararla faiz konusunda karar verdiğini, hukukçu olmayan Hakem Kurulunun hem asıl hem de birleşen dosyada böyle bir yargılama yetkilerinin bulunmadığını, dosyadan el çekilmesine rağmen tavzih kararı verdiğini belirterek ek kararın iptalini talep etmiştir.
 
@@ -117,6 +129,8 @@ Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, uy
 
 ## Yargıtay 6. HD 2023/544 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/885888500)
+
 Davacı vekili dava dilekçesinde özetle; davalının fatura alacağı talebiyle toplam 56.143,18 TL'nin tahsili için müvekkili aleyhine icra takibi başlattığını, müvekkili şirketin takibe itirazı üzerine takibin durduğunu, davalının İstanbul Tahkim Merkezine başvurduğunu, tahkim yargılamasından hakemin takibe itirazın kısmen iptaline karar verdiğini, uyuşmazlığın tahkimde görülemeyeceğini, tek hakemin yetkili olmadığını, davalı lehine icra inkar tazminatına hükmetmesinin ve müvekkili lehine ise kötüniyet tazminatına hükmetmemesinin hatalı olduğunu, hakemin vekalet ücretini kabul ve ret oranına göre belirlemesine rağmen kabul ve ret oranına göre yargılama giderine hükmedilmediğini, davalının tahkim yargılamasında iddiasını genişlettiğini, hakemin bilirkişi incelemesi yapmadığını, tarafların eşitliği ilkesinin gözetilmediğini ileri sürerek İstanbul Tahkim Merkezi'nin 2021/DA-650 Esas ve 17/02/2022 tarihli hakem kararının iptalini talep etmiştir.
 
 …
@@ -133,6 +147,8 @@ Somut olayda; davacı, diğer tarafla aralarındaki tahkim sözleşmesine rağme
 
 ## Yargıtay 11. HD 2022/6806 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/850813600)
+
 Davalı vekili; Hakem Heyetinin tarafsız ve bağımsız olmadığı yönündeki iddiasının gerçeği yansıtmadığını, Hakem Heyeti üyelerinden herhangi biri ile müvekkili arasında herhangi bir ilişki ispat edilemediğini, davacının hakem heyetinin teşekkülüne herhangi bir itirazda bulunulmadığını, davalının 4875 sayılı Doğrudan Yabancı Yatırımlar Kanunu kapsamında kaldığını, davalı ile Gazprom arasında görülen tahkim yargılaması neticesinde tesis edilen kararın takdiri delil olarak değerlendirildiğini, kararın yabancı hakem kararına dayanılarak tesis edilmediğini, mahkeme tarafından Tahkim'e konu uyuşmazlığın esasına ilişkin bir inceleme yapılması mümkün olmayıp, 20/06/2016 tarihli zeyilnamenin yorumlanmasının iptal sebebi olmadığını belirterek davanın reddini talep etmiştir.
 
 Bölge Adliye Mahkemesince, ilk derece mahkemesi sıfatıyla yapılan yargılamada; hakem heyetinin teşekkülü sırasında davacının hakemlere ilişkin herhangi bir itirazı bulunmadığı, hakemlerin geçmiş bir dönemde aynı avukatlık bürosunda iş ortaklığının bulunması tarafsızlık ilkesini tek başına zedeleyici nitelikte olmadığı gibi taraflarla ve dava ile ilgili olmayan geçmişteki iş ilişkilerini açıklama zorunlulukları da bulunmadığı, hakem heyetince 17/05/2019 tarihinde hakem yargılamasında usule uygulanacak hukuk bakımından HMK'nın uygulanmasına karar verildiği, davalının tahkim yargılamasına HMK'nın değil MTK'nın uygulanması gerektiğine dair itirazı üzerine ise yapılan incelemede davalı şirketin hissedarlık yapısı nedeniyle olayda MTK m.2/3 uyarınca yabancılık unsuru tespit edildiği gibi gerçekleştirilen işlemler bakımından MTK ve HMK hükümleri arasında fark bulunmadığı, hakem heyeti tarafından davalı ile dava dışı Gazprom arasındaki tahkim yargılaması sonucunda verilen karar delil olarak değerlendirilmiş, ayrıca iptal edilen indirim nedeniyle davacıya geçmişe dönük fiyat farkı yansıtma yapılmasına engel bir sözleşme hükmü bulunmadığı belirtilmiş olup, davacının fiyat farkına ilişkin
@@ -144,6 +160,8 @@ SONUÇ: Yukarda açıklanan nedenlerle, davacı vekilinin temyiz isteminin reddi
 
 ## Yargıtay 6. HD 2022/4699 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/839164900)
+
 İlk derece mahkemesince tedbir kararı verilmesinin ardından, taraflar arasındaki sözleşme ile belirlendiği şekilde Milletlerarası Ticaret Odası (ICC) Uluslararası Tahkim Mahkemesinde (International Court Of Arbitration) dava açılmıştır. İhtiyati tedbir talebine itiraz edilmesi üzerine, mahkemece itirazın asıl uyuşmazlığa bakan yabancı hakem heyeti tarafından değerlendirilmesi gerektiğine karar verilmiştir.
 
 …
@@ -151,6 +169,8 @@ SONUÇ: Yukarda açıklanan nedenlerle, davacı vekilinin temyiz isteminin reddi
 Milletlerarası tahkim açısından, tahkim yerine bağlanan çok daha önemli hüküm ve sonuçlar bulunmaktadır. Uyuşmazlığa Milletlerarası Tahkim Kanunu’nun uygulanması açısından tahkim yeri, belirleyici kıstaslardan birisidir (MTK m.1). Tahkim anlaşmasının geçerliliği, tahkime elverişlilik, tahkim usulüne uygulanacak hukukun seçilmesi, hakem kararına karşı iptal davasının açılacağı mahkemenin belirlenmesi, hakem kararının tenfizi engellerinin bulunup bulunmadığının tespiti gibi birçok konuda tahkim yeri doğrudan veya dolaylı olarak belirleyici konuma sahiptir.(Akıncı, Ziya; Milletlerarası Tahkim, Vedat Kitapçılık, İstanbul-2020, s. 237).
 
 ## Yargıtay 11. HD 2022/3708 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/792163100)
 
 Davalı vekili, Covid-19 salgının sözleşmenin ifasının imkansız hale getiren mücbir sebep olduğu, EPDK'nın 02.04.2020 tarihli kararı ile Elektrik Piyasası Yönetmeliğinin 35. Maddesi ve Elektrik Piyasasında Lisansız Elektrik Üretim Yönetmeliğinin 19. maddesi kapsamında salgının mücbir sebep olarak kabul edilmesinin zorunlu olduğu, bu nedenle sözleşmenin mücbir sebebe dayalı olarak haklı nedenle feshedildiğini savunarak davanın reddini istemiştir.
 
@@ -165,6 +185,8 @@ yerinde olup olmadığı veya hukukun doğru uygulanıp uygulanmadığı hususla
 SONUÇ: Yukarda açıklanan nedenlerle, davacının temyiz isteminin reddi ile Bölge Adliye Mahkemesince verilen kararın ONANMASINA …
 
 ## Yargıtay 11. HD 2022/3672 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/790336600)
 
 Davacı vekili, müvekkili şirket ile ilgili davalı borçlu Cosco Shıppıng Co. Ltd. arasında Deniz Nakliye Anlaşması imzalandığını ve imzalanan sözleşme kapsamında müvekkili şirkete ait yüklerin belirlenen varış yerlerine teslimi konusunda anlaşmaya varıldığını, Limak İskenderun Ulus.
 

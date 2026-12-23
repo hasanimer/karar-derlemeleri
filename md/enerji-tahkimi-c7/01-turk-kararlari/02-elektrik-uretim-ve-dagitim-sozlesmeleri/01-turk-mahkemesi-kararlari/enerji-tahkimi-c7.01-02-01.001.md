@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2006/74 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/76628300)
+
 Davacı Türk Telekomünikasyon A.Ş. vekili; 13.01.2003 tarihinde davalı kuruma ait yüksek gelirim hattının müvekkiline ait kabloların üzerine düşmesi sonucu 5.159.219.431 TL. zarara uğradığını iddia ederek, zararın tahsilini talep etmiştir.
 
 …
@@ -39,6 +41,8 @@ Türkiye Elektrik Kurumu 233 sayılı KHK.nin verdiği yetki ile Resmi Gazetenin
 TEDAŞ Ana Statüsünün 4.maddesinde, bu Teşekkülün elektrik dağıtımı yanında, faaliyet konuları ile ilgili menkul, gayrimenkul almak ayni ve fikri haklara tasarruf etmek için işletme, iştirak kurarak çalıştırabileceği ve bütün bunları bir ticari işletme kurup işleten tacir gibi verimlilik ve karlılık esaslarına göre yapabileceği belirtilmiştir. 29.2.1984 gün ve 2983 sayılı Kanun ile bu teşebbüs ve müesseselerin hisse senedi çıkarabileceği benimsenmiş ve bu Kanunun Anayasaya aykırı olmadığı Anayasa Mahkemesinin 18.2.1985 gün E:1984/9, K:1985/4 sayılı kararı ile kabul edilmiştir.
 
 ## Yargıtay HGK 2005/587 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16433000)
 
 Davacı Giresun İl Özel İdare Müdürlüğü vekili; davalının, davacıya ait taşınmazda 28.3.1983 tarihli sözleşmeye istinaden kiracı olduğunu, sözleşmedeki artış kuralı uyarınca 2001 yılındaki aylık kira bedelinin 3.000.000 TL. ye ulaştığını, ancak, kira başlangıcı üzerinden geçen sürede değişen ekonomik koşullar ve paranın alım gücü karşısında, sözleşmedeki artış hükmüne göre ulaşılan bu miktarın düşük kaldığını ileri sürerek, kira bedelinin 1.9.2001 tarihinden itibaren aylık 165.000.000 TL. olarak tespitine karar verilmesini istemiştir.
 
@@ -58,6 +62,8 @@ TEDAŞ Ana Statüsünün 4. maddesinde, bu Teşekkülün elektrik dağılımı y
 
 ## Yargıtay 11. HD 2025/7649 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1199933400)
+
 Davalı vekili cevap dilekçesinde; davanın yetkisiz mahkemede açıldığını, taraflar arasında imzalanan sözleşme uyarınca uyuşmazlığın Uluslararası Ticaret Odası'nın tahkim kuralları uyarınca İsviçre'nin ... şehrinde görülmesi gerektiğini, sigortalının tazminat alacağının hukuki temelinin haksız eylemden, kanundan veya sözleşmeden kaynaklanmış olması arasında hiçbir fark olmadığını, 6102 sayılı Türk Ticaret Kanunu'nun 1472. maddesinden kaynaklanan halefiyet hakkının sigortacıya, zarar sorumlusundan, sigortalısına ödediği sigorta bedeli kadar talep hakkı …
 
 …
@@ -73,6 +79,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile ta
 VI. SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının reddi ile Bölge Adliye Mahkemesince verilen kararın HMK'nın 370/1 hükmü uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2024/7148 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1078660400)
 
 Davacı vekili dava dilekçesinde; davalının, müvekkili şirkete sözleşmeye konu olan panelleri gerek ana sözleşmede kararlaştırılan tarih aralığında gerekse ek sözleşmede kararlaştırılan tarihler itibariyle teslim etmemesi nedeniyle müvekkilinin güneş enerji santralinin devreye giremediğini, müvekkilinin bu sözleşmenin yerine getirilmesine güvenerek güneş enerji santralinin ödemeleri ile kredilerini planladığını ancak teslimatların gecikmesi ve santralin açılışının sürüncemede kalması sebebiyle müvekkili şirketin kredi ödemelerinde gecikmeler meydana geldiğini, santralin devreye girmemesi sebebiyle meydana gelen zarar ve yoksun kalınan kârdan davalının sorumlu olduğunu, Tahkim Heyetinin, taraflar arasındaki uyuşmazlığın çözümü adına, hukuk dışında özel veya teknik bilgi gerektiren konularda herhangi bir inceleme ve değerlendirmede bulunmadığını, bu konuda bilirkişi incelemesine başvurmadığını, keşif deliline başvurmalarına rağmen bu konuda herhangi bir olumlu/olumsuz bir değerlendirme yapılmadığını, Tahkim Heyeti tarafından 20.07.2022 tarihi itibariyle karar verileceği kararlaştırılmasına rağmen dosyanın 21.07.2022 tarihinde karara çıktığını ileri sürerek İstanbul Tahkim Merkezi'nin
 20.07.2022 tarihli ve 2021/DA-530 sayılı kararının iptaline karar verilmesini talep etmiştir.
@@ -91,6 +99,8 @@ Davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usu
 
 ## Yargıtay 6. HD 2023/4010 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/989657900)
+
 Davacı vekilince, hakem heyeti tarafından yasada belirtilen sürelere uyulmadığı ileri sürülmüş ise de, davalının (tahkim davacısı) tahkime başvuru tarihinin 25.08.2021, baş hakemin atanma tarihinin 10.11.2021, bunun baş hakeme tebliğ tarihinin 01.12.2021, Görev Belgesi sürecinin tamamlanması için Divan tarafından Hakem Kurulu'na verilen verilen sürenin bitiş tarihinin 15.01.2022 olduğu, HMK'nın 427/1. maddesinde öngörülen 1 yıllık sürenin başlangıç tarihinin de bu tarih olduğu, bu tarihten itibaren 1 yıllık sürenin dolması üzerine, Hakem Heyeti tarafından HMK'nın 427/2. maddesi kapsamında talep edilen 15 günlük ek sürenin taraf vekillerince yerinde görüldüğüne dair 16/01/2023 tarihli onay e-maillerinin dosya içinde mevcut olduğu, hakem heyeti kararının bu 15 günlük ek sürenin dolduğu son gün olan 31/01/2023 tarihinde verilmiş olduğu, davacı vekilinin buna ilişkin iptal talebinin de yerinde olmadığı anlaşılmıştır.
 
 …
@@ -103,6 +113,8 @@ davacının delillerin toplanmadığı ve bilirkişi ile incelemesine yönelik i
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanunun 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2022/4035 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/792159500)
 
 Davalı vekili; hakem kurulu kararının sözleşmeye ve kamu düzenine uygun olduğu, 6592 sayılı Kanun ile ek maliyetlerin hesaplanmasının ve kime yükleneceğinin belli olduğu, sözleşmenin 11/a maddesi greği de maliyet artışlarının fiyatların revize edilmesinde dikkate alınacağını savunarak davanın reddini istemiştir.
 
@@ -120,6 +132,8 @@ Mahkemece; tüm dosya kapsamına göre; hakem kararına konu uyuşmazlığın T�
 SONUÇ: Yukarda açıklanan nedenlerle, davacı vekilinin temyiz isteminin reddi ile Bölge Adliye Mahkemesince verilen kararın ONANMASINA …
 
 ## Yargıtay 11. HD 2022/3980 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/790616300)
 
 Davalı vekili, davacının halefiyet ilkesi gereği ödeme yaptığı sigortalının yerine geçtiğini, bu nedenle sigortalıya karşı ileri sürülebilecek tüm itiraz ve def'ilerin halef olan sigortacıya karşı da ileri sürülebileceğini, davanın rüzgar türübinli jeneratörlerin satışı, nakliyesi, hizmete alınması ve bakım işlerini düzenleyen sözleşmeye dayalı açıldığını, 07.10.2010 tarihli sigortalı ile Gomesa Eolica şirketi arasında düzenlenen tedarik sözleşmesinin 18. maddesinde de sözleşmeden kaynaklanacak tüm uyuşmazlıkların ICC tahkime tabi olduğunun kabul edildiğini, aynı şekilde Siemens Gomesa Turkey Yenilenebilir Enerji Ltd. Şti. ile dava dışı sigortalı arasında düzenlenen rüzgar türbinli jeneratörlerin nakliyesi, montajı ve çalıştırılması ve test edilmesine ilişkin 07.10.2010 tarihli hizmet sözleşmesinin uyuşmazlıkların çözümü başlıklı 1. maddesinde de sözleşmeden doğacak tüm uyuşmazlıkların ICC tahkimine tabi olduğunun kabul edildiğini, aynı şekilde Siemens Gomesa Turkey şirketi ile dava dışı sigortalı arasında düzenlenen rüzgar türbinlerinin bakımına ilişkin 01.10.2010 tarihli sözleşmenin 18. maddesinde de uyuşmazlıkların ICC tahkime tabi olduğunun kabul edildiğini, …
 
@@ -139,6 +153,8 @@ SONUÇ: Yukarda açıklanan nedenlerle, davacı vekilinin temyiz isteminin reddi
 
 ## Yargıtay 11. HD 2022/3708 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/792163100)
+
 Davalı vekili, Covid-19 salgının sözleşmenin ifasının imkansız hale getiren mücbir sebep olduğu, EPDK'nın 02.04.2020 tarihli kararı ile Elektrik Piyasası Yönetmeliğinin 35. Maddesi ve Elektrik Piyasasında Lisansız Elektrik Üretim Yönetmeliğinin 19. maddesi kapsamında salgının mücbir sebep olarak kabul edilmesinin zorunlu olduğu, bu nedenle sözleşmenin mücbir sebebe dayalı olarak haklı nedenle feshedildiğini savunarak davanın reddini istemiştir.
 
 …
@@ -157,6 +173,8 @@ yerinde olup olmadığı veya hukukun doğru uygulanıp uygulanmadığı hususla
 SONUÇ: Yukarda açıklanan nedenlerle, davacının temyiz isteminin reddi ile Bölge Adliye Mahkemesince verilen kararın ONANMASINA …
 
 ## Yargıtay 19. HD 2019/331 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/525458600)
 
 Davacı vekili, taraflar arasında 390.000 ton taş kömürü satışı hususunda anlaşmaya varılmasına rağmen davalının malı teslim etmemesi nedeniyle davacının daha yüksek fiyatla başka firmalardan kömür temin etmek zorunda kaldığından zarara uğradığını ileri sürerek 500.000 USD'nin davalıdan USD'ye uygulanan en yüksek banka mevduat faiziyle tahsiline karar verilmesini talep ve dava etmiştir.
 
@@ -178,6 +196,8 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davalı vekilinin sair 
 
 ## Yargıtay 15. HD 2007/5035 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16615100)
+
 Maddi vakıalar bu şekilde açıklandıktan sonra ifanın imkansız hale gelmesinde tarafların kusurlu olup olmadıklarının yasa ve sözleşme hükümlerine göre belirlenmesi gerekir. Yanlar arasındaki 21.9.1995 tarihli sözleşmenin "tanımlar" başlıklı 1. maddesinde Bakanlık kusuru "şirket kusuru ve mücbir sebepler dışında bu sözleşme hükümleri çerçevesinde Bakanlığın yükümlülüğü altında bulunan hususların Bakanlık tarafından yerine getirilmemesi", Şirket kusuru da "Bakanlık kusuru ve mücbir sebepler dışında bu sözleşme ve eklerinde yer alan esaslar çerçevesinde şirketin yükümlülüklerini yerine getirmemesi" olarak tanımlanmış, taraflarca mücbir sebep sayılan haller de 9. maddede sayılmıştır.
 Yine sözleşmenin 34.(ii) maddesinde alınması gereken bütün yetki ve izinlerin davacı şirket tarafından alınacağı, 2. maddesinde bütün resmi izinleri almak için davacı yüklenicinin zamanında müracaat edeceği, bakanlığın kendi yetkisi dahilinde olan izinleri vereceği, diğer devlet kuruluşlarından alınması gereken yetki ve izinlerin temin edilmesinde ise davacı şirkete yardımcı olma konusunda azami çabayı sarf edeceği, 33/f maddesinde de sözleşme kapsamında bakanlık tarafından şirkete verilen taahhütlerin veya sağlanacak yardımların bakanlığın yasal yetkileri çerçevesinde yerine getirileceği ve sağlanacağı kararlaştırılmıştır. Görüldüğü gibi sözleşme hükümleri ile işin yürütülmesi için gerekli tüm yetki ve izinleri alma yükümlülüğü davacı yükleniciye bırakılmış, diğer kuruluşlardan alınacak izinler konusunda davalının sağlayacağı yardım yasal yetkileri ile sınırlandırılmıştır. Davalı bakanlığın projenin hiçbir aşamasında hukukî ve fiili bir engelle karşılaşmamayı sağlama şeklinde davacıya karşı bir taahhüdü veya garantisi bulunmamaktadır.
 İfanın imkansız hale gelmesi projenin yürütülmesi için zorunlu olan çed olumlu belgesinin ve orman tahsis kararının idarî yargı yerince iptâl edilmesinden kaynaklanmaktadır. İptâlin gerekçesi de uyuşmazlık konusu enerji santralının I, II. ve III. derece doğal sit alanında kalması nedeniyle yapımına hukuken olanak bulunmamasıdır. Davalı bakanlığın mahkemelerin ve üst derece mahkemelerin kararlarını etkilemesi veya bağımsız yargı mercilerine müdahalesi Anayasa ve diğer kanunlar mucibince mümkün değildir. Kesinleşmiş yargı kararları idarî merciiler de dahil olmak üzere herkesi bağlar (Anayasa m.138, İYUK.m.28). Yargı kararları ile oluşan imkansızlıktan dolayı davalı bakanlığa kusur atfetmek mümkün değildir. Hakem kurulu çoğunluğunun davalıya kusur atfeden görüşleri sözleşme hükümlerine ve sözleşmede öngörülen bakanlık kusuru tanımına uygun düşmemektedir. Sözleşmenin 9.1.i maddesinde, sözleşmenin imza tarihinden sonra mevzuat hükümlerinde meydana gelecek değişiklikler mücbir sebep olarak kabul edilmiştir.
@@ -196,6 +216,8 @@ O halde hakem kurulunca yapılacak işlem yeniden oluşturulacak bilirkişi kuru
 SONUÇ:Yukarıda 1. bentte yazılı nedenlerle tarafların sair temyiz itirazlarının reddine, temyiz olunan hakem kurulu kararının 2. bentte yazılı nedenlerle davalı bakanlık, 3. bentte yazılı nedenlerle de taraflar yararına BOZULMASINA …
 
 ## Ankara BAM 27. HD 2026/412 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203478600)
 
 Davalı vekili, taraflar arasında akdedilen sözleşmenin 18. maddesinde uyuşmazlık halinde başvurulacak çözüm yolunun tahkim olarak belirlendiğini, bu nedenle tahkim itirazında bulunduklarını, sözleşmeden kaynaklı cezai şart talebinin belirli/belirlenebilir olduğunu bu nedenle de belirsiz alacak veya kısmi dava olarak talep edilemeyeceğini, devreye alma ve teslim süresinin son tarihinin 19.01.2017 olarak iddia edilmesine karşın bu tarihin 04.02.2017 tarihi olduğunu, sözleşmede sadece son teslimin süresinin belirtildiğini, yan işlerin tamamlanma sürelerinin belirtilmediğini, müvekkili şirketin sözleşme gereği son teslim tarihine uygun davrandığını ve sonuç olarak nihai işin teslim ve tamamlanma süresinde gecikme yaşanmadığını, diğer yan işlerin süreye ve cezaya bağlanmadığını, süreye ve cezaya bağlanan işlerin sözleşmeye uygun şekilde ifa edildiğini savunarak, davanın reddini talep etmiştir.
 

@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2015/2020 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/114692000)
+
 Davalı, Hakem Heyetince verilmiş olan kararın iptalini gerektirecek şartların mevcut olmadığını, kararda kamu düzenine aykırı bir hususun da bulunmadığını, Tahkim Heyeti üyelerinin dallarında uzman kişiler olduğunu, tarafların uyuşmazlığın çözümünde devlet yargısı yerine milletlerarası tahkimi seçmiş olmaları nedeniyle davacının, karara bağlanmış bir uyuşmazlığı yeniden yargılama konusu yapamayacağını savunarak, Milletlerarası Ticaret Odası Tahkim Kararının iptaline yönelik talebin reddini dilemiştir.
 
 Mahkemece, "tahkim kararının kamu düzenine aykırı olduğuna ilişkin davacıların soyut iddialarından başka her türlü şüpheden uzak kesin ve inandırıcı deliller elde edilemediği, taraflarca bu hususta herhangi bir bilgi ve belge ibraz olunamadığı, ispat külfetinin davacılara ait olduğu, Tahkim Kurulu tarafından verilen kararın, tarafları bağlayıcı nitelik taşıdığı, olayda 4686 sayılı "Milletlerarası Tahkim Kanunu"nun 15. maddesinin şartlarının oluşmadığı, kararın usul ve yasaya uygun olduğu hususunda tam ve sağlam bir vicdani kanaat hasıl olduğu" gerekçesiyle davanın reddine karar verilmiş, hüküm, asıl ve birleşen davanın davacıları tarafından ayrı ayrı temyiz edilmiştir.
@@ -168,6 +170,8 @@ Temyiz olunan Bölge Adliye Mahkemesi (İlk Derece) kararının HMK'nın 370/1 m
 
 ## Yargıtay 6. HD 2023/3348 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/982947400)
+
 Davacı vekili dava dilekçesinde özetle; davacı vekili, taraflar arasında 13.05.2008 tarihinde akdedilen sözleşme ile davalının Demirpark Alışveriş Merkezi ve Dedeman Zonguldak Otelinin mekanik tesisat işlerini işlerinin yapımını üstlenen davalı tarafça sözleşmeden doğan alacaklara ilişkin anlaşmazlık yaşandığını, davalının tahkim yoluna başvurduğunu, hakem kurulu anlaşmazlığına ilişkin 02/12/2022 tarihli hakem kararı ve 20/02/2023 tarihli Hakem Heyeti Kararı'nın tavzihi, düzeltilmesini ve tamamlanmasına ilişkin ek karar verdiğini, oyçokluğu ile alınmış bir karar bulunmadığını, heyetin hakediş hesaplamasını sözleşme hükümlerine göre yapacağına ilişkin tutanağa rağmen yetkinin aşıldığını, geçici kabul ve kesin hakediş yapılmadığını, ilave iş hesaplama yönteminin yanlış olduğunu, tarafların eşitliği ilkesine riayet edilmediğini, ispat yükü karşı tarafta olmasına rağmen kendilerinde bilgi ve belge bulunmaması sebebiyle davacının iddialarının doğru kabul edildiğini, davacının hazırlamış olduğu hakediş taslağı üzerinden karar verilmesinin hatalı olduğunu, denetime elverişli hesap raporu alınmadan karar verildiğini, üç heyet üyesinin mutabık kaldığının teknik rapor bulunmadığını, hakediş
 hesaplamaları nihai kararla gönderildiğini, taraflarınca sözleşme kapsamında yapılan ödemenin 1.443.171,53 TL olduğunu, ödemelerin hakem kararında 1.395.000 TL olarak dikkate alındığını, ek kararda ise 1.388.000 TL olarak kabul edildiğini, hesaplamada gecikme bedeli kesintisi yapılması gerektiğini, yüklenicinin teknik yeterlilikte personelin bulunmama sebebiyle hakedişinden kesinti yapılmasının gerektiğini, mimari, statik ve mekanik, elektrik ve peyzaj projelerinin tamamı dava dışı firmaya fatura karşılığı yaptırılmasına rağmen bu bedelin hakedişten düşülmesi gerektiğini, sözleşmede sabit fiyat esası belirlendiğini, yeni birim fiyat belirlemesi üzerinden hesaplama yapılmasının doğru olmadığını, daha önceki hakem heyeti dosyasında teknik bilirkişi raporuyla davacının hakedişi 120.165,16 TL belirlenmişken, heyet raporu bağlayıcı iken bu raporun dikkate alınmadığını, fazi başlangıç tarihinin yanlış belirlendiğini, hakem heyeti kararının ve ek kararın iptaline karar verilmesini talep ve dava etmiştir.
 
@@ -181,6 +185,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanunun 370 nci 
 
 ## Yargıtay 13. HD 2009/8769 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/834529000)
+
 Tüketicinin korunmasını amaçlayan 4077 sayılı kanunun kamu düzeni ile ilgili özel bir kanun olması, bu yasanın 22.maddesi ile tüketici sorunları hakem heyeti olarak bir hakem heyeti oluşturulmasından, yasa koyucunun böylece zımnen özel tahkim yolunu kapadığı, 23.maddesindeki bu kanunun uygulaması ile ilgili her türlü ihtilafların tüketici mahkemelerinde görüleceği şeklindeki hükmünden, görevli mahkemenin yasa ile açıkça belirlendiği ve bu kanunun uygulanmasından çıkan ihtilafların mutlaka tüketici mahkemelerinde veya miktara göre tüketici hakem heyetlerinde bakılması gerektiği, tahkim yolu ile özel hakemler önünde görülemeyeceğinin kabulü gerekir.
 
 Somut olayda, taraflar arasındaki paket tur tatil sözleşmesinden doğan ihtilaf, 4077 sayılı kanunun 6/c ve 23.maddeleri nazara alındığına bu yasa kapsamında kalmakta ve ihtilafı çözmede tüketici mahkemeleri görevli olduğundan, sözleşmedeki tahkim şartı geçersizdir. Uyuşmazlığın hakemler vasıtası ile çözümlenme olanağı yoktur. Öyle olunca hakem kurulunca açıklanan bu hususlar göz ardı edilerek, görevleri kapsamında olmayan dava hakkında verdikleri, usul ve yasaya aykırı karar HUMK 533/3 maddesi hükmü gereği bozulmalıdır.
@@ -188,6 +194,8 @@ Somut olayda, taraflar arasındaki paket tur tatil sözleşmesinden doğan ihtil
 SONUÇ: Yukarıda açıklanan nedenlerle kararın BOZULMASINA …
 
 ## Yargıtay 13. HD 2008/11075 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/838513200)
 
 Davacılar vekili, müvekkillerinin davalılardan 3 günlük Yılbaşı- Kurban Bayramı için tur satın aldıklarını, ancak gittiklerinde termal otelin çok soğuk olduğunu, giriş yaptıkları gün öğle yemeği verilmediğini, ertesi günüde aynı aksaklıkların devam ettiğini, yılbaşını paltolarla geçirip sabaha hasta olduklarını, Tüketici Mahkemesine açtıkları davanın tahkim kurulunun görevli olduğu gerekçesi ile reddedilmesi üzerine Tahkim Kurulundan ödedikleri tur bedeli olan 1.163.00 YTL ile her bir müvekkili için ayrı ayrı 2.500.00 YTL den olmak üzere toplam 10.000.00 YTL manevi tazminatın davalılardan tahsiline karar verilmesini istemiştir.
 
@@ -203,6 +211,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle kararın BOZULMASINA …
 
 ## Yargıtay 13. HD 2007/8383 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/839278000)
+
 Davacı, davalı ... şirketinin inşaa etmekte olduğu binalardan 135 ada B/04 nolu taşınmazı, aralarında düzenlenen 3.6.1998 tarihli sözleşme ile satın aldığını,ayıplı teslimden dolayı Tüketici Mahkemesi’nde açtığı davanın sözleşmenin 10. maddesi gereğince tahkim yoluyla çüzümlenmesi gerekçesiyle reddine karar verildiğini,... oğlu ... ...’ı hakem olarak tayin ettiğini ileri sürerek,davalıya tebliği ile davalının da kendi hakemini tayin ile 3. hakemin mahkemece tayin edilmesine karar verilmesini istemiştir.
 
 …
@@ -214,6 +224,8 @@ Somut olayda, taraflar arasındaki daire satışına dair sözleşmeden doğan i
 SONUÇ: Yukarıda açıklanan nedenlerle kararın BOZULMASINA …
 
 ## Yargıtay 13. HD 2006/12276 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/841529800)
 
 Davacılar, davalının düzenlediği ...-2 adlı geziye 23-30 ... 2003 tarihinde katılmak üzere sözleşme yapıldığını, ancak gezide ayıplı hizmet verildiğini ileri sürerek, ödenen tur bedeli 1732 dolar ile 50’şer YTL. manevi tazminata karar verilmesini istemiştir.
 

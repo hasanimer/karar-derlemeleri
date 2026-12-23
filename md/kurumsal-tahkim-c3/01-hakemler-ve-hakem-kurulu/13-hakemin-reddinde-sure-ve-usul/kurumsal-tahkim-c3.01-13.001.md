@@ -78,6 +78,8 @@ V. SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davacı vekilin
 
 ## Yargıtay 6. HD 2023/2839 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/958250700)
+
 İlk Derece Mahkemesi kararı davalılar vekili tarafından duruşma istemli temyiz edilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, 19.09.2023 tarihinde duruşma yapılmasına ve duruşma gününün taraflara davetiye ile bildirilmesine karar verilmiştir.
 
 …
@@ -104,6 +106,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanunun 370 nci 
 
 ## Yargıtay 15. HD 2014/5858 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/469977400)
+
 Davalı, asıl davadaki talep bakımından hak düşürücü sürenin geçirildiğini, birleşen davadaki hakem kararının iptaline ilişkin talebin ise yasada sayılan nedenlere dayanmadığını savunarak davanın reddine karar verilmesini talep etmiştir.
 
 Mahkemece asıl dava bakımından yapılan yargılama sonunda, davacı tarafından hakemin reddi hakkında 6100 sayılı HMK'nın 418/2. maddesinde öngörülen iki haftalık süre içerisinde dava açılmadığı gerekçesiyle talebin reddine; birleşen dava bakımından yapılan yargılama sonunda ise 6100 sayılı HMK'nın 439. maddesinin 2. fıkrasında hakem kararına karşı iptâl sebeplerinin açıkça gösterildiği, davada istenilen iptâl sebeplerinin bunlar arasında bulunmayıp esasa ilişkin olduğu gerekçesiyle dosya üzerinde yapılan inceleme sonucu talebin reddine karar verilmiş, karar davacı vekili ile davacı kooperatif yanında fer'i müdahil ... tarafından temyiz edilmiştir.
@@ -114,9 +118,13 @@ SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle feri müdahil ...'in temyiz i
 
 ## Yargıtay 20. HD 2012/11014 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/623721700)
+
 Mahkeme hükmü davacı vekiline 26/07/2012 tarihinde tebliğ edilmiş, temyiz dilekçesi ise, 6100 sayılı Yasanın geçici 3. maddesi göndermesiyle H.Y.U.Y.’nın 432. maddesinde öngörülen 7 günlük yasal süre geçirildikten sonra davacı vekili tarafından 09/08/2012 tarihinde verilmiştir. HMUK 521 .maddesi uyarınca hakemin reddi, usulü hâkimin reddi hükümlerine tâbidir. Süresinden sonra yapılan temyiz istemleri hakkında mahkemece bir karar verilebileceği gibi, 01.06.1990 gün ve 3/4 sayılı İnançları Birleştirme Kararı uyarınca Yargıtayca da bu yolda karar verilebileceğinden, süresinden sonra yapılan temyiz isteminin reddi gerekmiştir.
 
 ## Yargıtay 15. HD 2012/2429 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/515915200)
 
 Hakem kuruluna açılan davada, hakemin reddi davası da 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun yürürlükte bulunduğu dönemde açılmış ve karara bağlanmıştır. 6100 Sayılı HMK'nın 448. maddesi hükmü gereğince anılan usul yasası hükümleri tamamlanmış işlemlere uygulanamayacağından hakem kurulu kararının HUMK'nın 516 ve izleyen maddeleri hükümleriyle yanlar arasındaki sözleşmenin 13. maddesi hükmü uyarınca 28.01.1994 tarih, 1993/4 Esas 1994/1 Karar sayılı Yargıtay İçtihadı Birleştirme Kararı uygulanarak temyiz incelemesinin yapılması gerekmektedir.
 
@@ -127,6 +135,8 @@ Somut olayda hakem kurulunca uyuşmazlığın esası hakkında karar verilmeden 
 SONUÇ: Yukarıda açıklanan sebeplerle davalı vekilinin temyiz itirazının kabulüne, hakem kurulu kararının BOZULMASINA, bozma sebebine göre diğer temyiz itirazlarının şimdilik incelenmesine yer olmadığına, fazla alınan temyiz peşin harcının istek halinde temyiz eden davalıya geri verilmesine, 12.04.2012 gününde oybirliğiyle karar verildi.
 
 ## İstanbul BAM 14. HD 2025/626 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1132934500)
 
 Taraflar arasında görülen hakemin reddi talebinin hakem heyetince reddine dair kararın kaldırılması talebinin ilk derece mahkemesince yapılan yargılaması sonucunda talebin reddine dair verilen karara karşı, davacı vekili tarafından istinaf kanun yoluna başvurulması üzerine Dairemize gönderilmiş olan talep dosyası incelendi.
 
@@ -152,5 +162,7 @@ Dava, tahkim yargılamasında, hakem heyetinin reddi istemine ilişkindir.
 Anılan yasal düzenlemelerde de açıkça izah edildiği üzere, gerek 4686 sayılı Yasa’nın 7/D fıkrasındaki “ Seçilen hakemin veya hakem kurulunun tümünün ya da karar çoğunluğunu ortadan kaldıracak sayıda hakemin reddi için ancak asliye hukuk mahkemesine başvurulabilir. Asliye hukuk mahkemesinin bu fıkra uyarınca vereceği kararlar kesindir...” gerekse, 6100 sayılı HMK'nun 418/4. maddesi gereğince" Seçilen hakemin veya hakem kurulunun tümünün ya da karar çoğunluğunu ortadan kaldıracak sayıda hakemin reddi için ancak asliye hukuk mahkemesine başvurulabilir. Mahkemesinin bu fıkra uyarınca vereceği kararlara karşı kanun yoluna başvurulamaz (değişik 7101 sayılı yasanın 59. Maddesi) hükmü nazara alındığında yerel mahkemenin 08/11/2019 tarih ve 2014/1484 - 2015/195 sayılı ek kararı kesin niteliktedir.
 
 ## İstanbul BAM 12. HD 2019/648 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/497066900)
 
 GEREĞİ DÜŞÜNÜLDÜ : Ilk Derece Mahkemesince hakemin reddi davasında davanın reddine HMK 418/4 maddesi gereğince kesin olarak karar verilmiştir. Bu karar aleyhine davacı vekili tarafından istinaf kanun yoluna başvurulmuştur.Mahkemece HMK 346/1 maddesi gereği kesin karara karşı yapılan istinaf başvurusunun reddine karar verilmeksizin dosya istinaf incelemesi için Dairemize gönderilmiştir. HMK 418/4 maddesinde seçilen hakemin veya hakem kurulunun tümünün ya da karar çoğunluğunu ortadan kaldıracak sayıda hakemin reddi için ancak mahkemeye başvurulabileceği, mahkemenin bu fıkra uyarınca vereceği kararlara karşı temyiz yoluna başvurulamayacağı düzenlenmiştir. Açıklanan nedenlerle, kesin nitelikteki ilk derece mahkemesi kararına karşı istinaf kanun yoluna başvurulması mümkün olmadığından davacı vekilinin istinaf başvurusunun HMK 346/1 gereği usulden reddine karar verilmiştir.

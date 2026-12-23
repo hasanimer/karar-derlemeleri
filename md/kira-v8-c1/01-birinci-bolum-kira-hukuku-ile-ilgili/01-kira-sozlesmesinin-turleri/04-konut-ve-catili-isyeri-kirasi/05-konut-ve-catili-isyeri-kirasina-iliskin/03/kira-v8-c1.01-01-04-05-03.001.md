@@ -23,10 +23,14 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 3. HD 2018/10414 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/470268800)
+
 Davada dayanılan ve hükme esas alınan 15/05/2007 tarihli ve beş yıl süreli kira sözleşmesi konusunda taraflar arasında uyuşmazlık bulunmamaktadır. Kira sözleşmesinde, taşınmazın, ... ekipmanları kurulması amacıyla kiralandığı, hükme esas alınan bilirkişi raporunda ise kiralananın Borçlar Kanununun genel hükümlerine tabi olduğunun ifade edildiği, böylelikle kiralananın musakkaf yapıda olmadığı anlaşılmaktadır. Bu niteliği itibariyle kiralanan Türk Borçlar Kanunu'nun genel hükümlerine tabi olup hakkında Türk Borçlar Kanunu'nun Konut ve Çatılı İşyeri Kiraları hakkındaki hükümleri uygulanamaz. TBK’nun 344. ve devamı maddeleri gereği kira bedelinin tespiti talebinin ancak konut ve çatılı işyeri kiralarından kaynaklanan uyuşmazlıklarda uygulanabileceği, bunun haricinde kalan yerler ile ilgili kira bedelinin tespitinin istenemeyeceği gözetilerek davanın reddine karar verilmesi gerekirken yazılı şekilde kısmen kabulüne karar verilmesi usul ve yasaya aykırı olup, bozmayı gerektirmiştir.SONUÇ:
 Yukarıda birinci bentte açıklanan nedenler ile davacı tarafın temyiz itirazlarının reddine, ikinci bentte açıklanan nedenlerle temyiz itirazlarının yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince davalı yararına BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine, 6100 sayılı HMK'nun geçici madde 3 atfıyla 1086 sayılı HUMK.nun 440.maddesi gereğince karar düzeltme yolu kapalı olmak üzere, 23.10.2018 tarihinde oy birliğiyle karar verildi.
 
 ## Yargıtay 3. HD 2018/666 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/406155600)
 
 Davacı, 01/04/2013 tarihli kira sözleşmesi ile davalıya ait taşınmazı kiraladığını, bunun karşılığında ise depozito bedeli olarak 3.800,00-TL bedelli bono ile nakit 1.900,00 TL verdiğini, taşınmazı 31.01.2015 tarihinde boş ve hasarsız olarak davalıya teslim etmiş olmasına rağmen davalının depozito bedelini iade etmediğini, bu nedenle davalı hakkında takip başlatıldığını ancak itiraz üzerine takibin durduğunu belirterek davalının itirazının iptaline karar verilmesini talep etmiştir. …
 
@@ -37,6 +41,8 @@ Somut olayda uyuşmazlık, kira ilişkisi nedeniyle kiracının kiraya verene ö
 … SONUÇ: Yukarıda açıklanan nedenlerle hükmün HUMK.nun 428. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay 6. HD 2014/5314 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/97374900)
 
 01/10/2011 tarihinde yürürlüğe giren 6100 sayılı HMK.'nun 4/1-a maddesine göre "Kiralananın taşınmazların, 09/06/1932 tarihli ve 2001 sayılı İcra ve İflas Kanununa göre ilamsız icra yoluyla tahliyesine ilişkin hükümler ayrık olmak üzere, kira ilişkisinden doğan alacak davaları da dahil olmak üzere tüm uyuşmazlıklar konu alan davalar ile bu davalara karşı açılan davalarda" Sulh Hukuk Mahkemesi görevlidir. Mahkemelerin görevi kamu düzenine ilişkin kurallardan olup, yargılamanın her aşamasında istek üzerine ya da re'sen gözetilmesi gerekir.
 
@@ -66,6 +72,8 @@ Somut olayda; dava konusu kambiyo senedinin, davacı ... ile davalılardan ... a
 
 ## Ankara BAM 26. HD 2024/620 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1031735000)
+
 Davacı vekili, 08.10.2018 tarihinde davalı sürücü ...'ın idaresindeki ve davacı ... Araç Kiralama ….Tic.Ltd.Şti'den kiraladığı ... plakalı araç ile Keşan Orhaniye Köyü yönünden İpsala yönünde seyir halinde iken, diğer davalı şirket tarafından enine olarak yolda yapılan kanal çalışması nedeniyle yol üzerinde bulunan toprak yığınına çarpması sonucu meydana gelen trafik kazasında davacının aracının hasar gördüğünü, hasar nedeniyle araçta değer kaybı oluştuğunu, davacının tamir süresince araçtan yararlanamadığını belirterek HMK.m.107 gereğince belirsiz alacak davası olarak fazlaya dair talep ve dava hakları saklı kalmak kaydıyla 8.019,00 TL değer kaybı ve 1.350,00 TL yoksun kalınan kar olmak üzere toplam 9.369,00 TL maddi tazminatın kaza tarihinden itibaren işleyecek faizi ile birlikte davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep etmiştir. …
 
 … 01.10.2011 tarihinde yürürlüğe giren 6100 sayılı HMK’nın 4/1-a maddesine göre; “Sulh Hukuk Mahkemeleri, dava konusunun değer veya tutarına bakılmaksızın; a) Kiralanan taşınmazların 2004 sayılı İcra ve İflas Kanununa göre ilamsız icra yoluyla tahliyesine ilişkin hükümler ayrık olmak üzere, kira ilişkisinden doğan alacak davaları da dahil olmak üzere tüm uyuşmazlıkları konu alan davalar ile bu davalara karşı açılan davaları.. görürler.” HMK'nın 1. maddesinde ise görev hususunun kamu düzenine ilişkin olduğu, mahkemece yargılamanın her aşamasında resen gözetileceği belirtilmiştir. Ayrıca HMK'nın 114/1-c maddesi gereğince mahkemenin görevli olması dava şartları arasında sayılmış olup, HMK'nın 115. maddesi hükümleri gereğince dava şartlarının mevcut olup olmadığı, yargılamanın her aşamasında mahkemece re'sen dikkate alınması gereken hususlardandır.
@@ -84,11 +92,15 @@ Somut olayda, kazaya karışan davacıya ait ... plakalı araç 08.10.2018 tarih
 
 ## Ankara BAM 15. HD 2023/414 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/871417100)
+
 Mahkemelerin görevi, ancak kanunla düzenlenir. Göreve ilişkin kurallar, kamu düzenindendir. (6100 Sayılı HMK 1.madde) Nitekim Hukuk Muhakemeleri Kanunu'nun 114/1-c maddesi görevi dava şartları arasında saymıştır. Bu itibarla görev kuralları tarafların ileri sürmesine gerek olmaksızın hâkim tarafından ve yargılamanın her aşamasında resen gözetilir. 01/10/2011 tarihinde yürürlüğe giren 6100 Sayılı HMK'nun 4/1-a maddesine göre “Kiralanan taşınmazların, 09.06.1932 tarihli ve 2004 sayılı İİK'na göre ilamsız icra yoluyla tahliyesine ilişkin hükümler ayrık olmak üzere, kira ilişkisinden doğan alacak davaları da dâhil olmak üzere tüm uyuşmazlıkları konu alan davalarla bu davalara karşı açılan davalarda” Sulh Hukuk Mahkemesi görevlidir …
 
 Dava ,davacı ile davalılardan .... Şti. arasında düzenlenmiş olan 17.10.2017 tarihli "...'ne Ait ...'in Kiralanmasına İlişkin Sözleşme" isimli kira sözleşmesi uyarınca ödenmeyen kira bedellerinin tahsili için başlatılan Ankara 2. İcra Müdürlüğü'nün 2021/8809 E. Sayılı icra dosyası ile kesinleşen alacaklarının davalı ... Şti. tarafından ödenmemesi nedeniyle davalı şirketlerin iç içe birlikte faaliyette bulundukları ve alacaklılardan mal kaçırma amacıyla tüzel kişilik perdesinden yararlanmaya çalıştıklarından davalı şirketler arasındaki çapraz tüzel kişilik perdesinin kaldırılması ve davacının Ankara 2. İcra Müdürlüğü'nün 2021/8809 E. Sayılı dosyası ile Ankara 16. İcra Hukuk Mahkemesi'nin 2021/696E. Sayılı itirazın kaldırılması dosyası ile sabit olan alacağından davalıların müştereken ve müteselsilen sorumlu olduklarının tespiti istemine ilişkin olup, borcun kaynağı ve temel ilişki kira sözleşmesinden kaynaklanması nedeniyle 6100 sayılı ...nun 4/1-a maddesi gereğince Sulh Hukuk Mahkemeleri görevlidir. Bu nedenle davacı vekilinin istinaf kanun yolu başvurusunun esastan reddine dair aşağıdaki şekilde hüküm kurulmuştur.
 
 ## Ankara BAM 15. HD 2023/374 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/870314500)
 
 … Mahkemelerin görevi, ancak kanunla düzenlenir. Göreve ilişkin kurallar kamu düzenine ilişkindir. (HMK 1 m.) Nitekim Hukuk Muhakemeleri Kanunu'nun 114/1-c maddesi görevi dava şartları arasında saymıştır. Bu itibarla görev kuralları tarafların ileri sürmesine gerek olmaksızın hâkim tarafından ve yargılamanın her aşamasında resen gözetilir.
 
@@ -98,6 +110,8 @@ Somut olayda; taraflar arasında imzalanan29.08.2019 tarihli asıl sözleşmenin
 Bu durumda; uyuşmazlık, 153.784 Euro +KDV satış bedelinin tahsili istemine ilişkin olduğuna göre dava tacirler arası satış sözleşmesine dayalı olduğundan davaya bakma görevi asliye ticaret mahkemesine aittir. Taraflar arasında kira ilişkisi bulunmadığından sulh hukuk mahkemesinin görevli olduğu kabul edilemez. Bu durumda mahkemece esasa ilişkin değerlendirme yapılarak karar verilmesi gerekirken yazılı gerekçeyle davanın usulden reddine karar verilmesi hatalı olduğundan istinaf kanun yolu başvurusunun kabulü ile aşağıdaki hüküm kurulmuştur. …
 
 ## Ankara BAM 37. HD 2023/86 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/939506200)
 
 … Kira sözleşmesi 6098 sayılı TBK.nun 299 vd. maddelerinde düzenlemiş olup, 339. maddesinde; "Konut ve çatılı işyeri kiralarına ilişkin hükümler, bunlarla birlikte kullanımı kiracıya bırakılan eşya hakkında da uygulanır. Ancak bu hükümler, niteliği gereği geçici kullanıma özgülenmiş taşınmazların altı ay ve daha kısa süreyle kiralanmalarında uygulanmaz." şeklinde kira sözleşmesinin kapsamı belirlenmiştir.
 
@@ -112,6 +126,8 @@ Somut olayda; davacı vekili dava dilekçesinde; iş makinesinin davalıya kiral
 
 ## Ankara BAM 15. HD 2022/2874 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/848783800)
+
 … Maddi olayları ileri sürmek taraflara, hukuki nitelendirme yapmak ve uygulanacak kanun maddelerini belirlemek hakime aittir.(6100 sayılı HMK m.33).
 
 Mahkemelerin görevi, ancak kanunla düzenlenir. Göreve ilişkin kurallar kamu düzenine ilişkindir. (HMK 1 m.) Nitekim Hukuk Muhakemeleri Kanunu'nun 114/1-c maddesi görevi dava şartları arasında saymıştır. Bu itibarla görev kuralları tarafların ileri sürmesine gerek olmaksızın hâkim tarafından ve yargılamanın her aşamasında resen gözetilir.
@@ -122,6 +138,8 @@ Somut olayda; davacı vekili dava dilekçesinde; 2 adet beton mikseri ve 1 adet 
 İş makinelerinin, şoförlü olarak davacının kullanımına bırakıldığının iddia edilmesi durumunda; hizmet sözleşmesi hükümlerine göre, iş makinelerinin şoförsüz olarak davacının kullanımına bırakılması durumunda ise, kira sözleşmesi hükümlerine göre uyuşmazlığın çözülmesi ve kira sözleşmelerinden kaynaklanan her türlü uyuşmazlıklarda HMK 4/1-a maddesine göre Sulh Hukuk Mahkemesi görevli olduğundan görev yönünden davanın reddine karar verilmesi gerekir. …
 
 ## İstanbul BAM 2. HD 2022/237 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/728069600)
 
 Bu durumda dava açılmakla muvafakatin geri alındığı ve BK’nın 304. maddesi (6098 Sayılı TBK’nın 384. maddesi) gereğince de akdin feshedildiği kabul edilmelidir...” (Yargıtay 1. Hukuk Dairesi E. 2012/13603 K. 2013/1519 T. 7.2.2013) Somut olayda; dava konusu taşınmazın Ataköy Marina Park alanı olduğu, davacı şirket ile davalı şirketin burada 108,00 m2'lik konteynır alanı için distribütörlük sözleşmesi yaptığı sözleşmenin 2005 yılında başlayıp 2 kere yinelendiği, son sözleşmenin bitiş tarihinin 28/02/2010 olduğu ancak ...' ının yenilenmesi ve taşınması faaliyeti nedeniyle davalı şirkete ... binasında bulunan Burgaz Toplantı odasının geçici kullanımı için imkan sağlandığı, bu konuda 21/04/2011 tarihli tutanak düzenlendiği, tutanak ile yeni alanın kiralanmasına kadar toplantı odasının bila bedel kullanılacağının belirtildiği, tarafların karşılıklı yazışmaları ve görüşmeleri sonucunda yeni alan için kira sözleşmesi yapılamadığı, davacının Bakırköy ...
 Noterliğinin 13/03/2012 tarihli ve ... yevmiye nolu ihtarnamesi ile davalıdan geçici kullanıma verilen yeri tahliye etmesini istediği, ihtarnamenin muhataba 15/03/2012 tarihinde tebliğ edildiği, ihtarnamede 15 günlük süre ön görüldüğü, bu haliyle davacının TBK 379 ve 383. Maddeleri uyarınca geçici kullanımı sonlandırdığı, davalının taşınmazı 06/11/2018 tarihinde tahliye ettiği, bilirkişi raporunun denetime ve hüküm kurmaya elverişli olduğu, davalının ihtarname tebliği tarihinden sonraki kullanımının akdi veya kanuni dayanağının bulunmadığı, davalının meni müdahale yönünden istinafının olmadığı, mahkemenin kabul ve ret oranına göre yaptığı yargılama gideri ve vekalet ücreti hesaplamasının hukuk kurallarına uygun olduğu anlaşılmıştır.

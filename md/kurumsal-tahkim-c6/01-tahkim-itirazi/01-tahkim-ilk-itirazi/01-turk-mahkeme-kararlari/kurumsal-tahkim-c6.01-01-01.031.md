@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 14. HD 2018/1434 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/456946400)
+
 Davacı vekili dava dilekçesinde özetle; müvekkil şirketin, ... ve ...markalarının Türkiye işletmecisi olduğunu, davalılar ile 25/09/2014 tarihli Franchise Sözleşmesi akdederek müvekkil şirketin sahip olduğu ... ve ... markaların Karabük ilinde kullanım hakkını 10 yıl süreyle kullanmaları için davalıları yetkili kılındığını, sözleşme uyarınca satış yapılan tüm ürünler üzerinden hesaplanan brüt cironun aylık %5 + KDV aylık Franchising bedelini müvekkil şirkete ödenmesi gerektiğini, ancak ödeme yapılmadığını, ayrıca gizli müşteri yoluyla sisteme bir kısım satışların girilmediğinin tespiti üzerine, sözleşmeye aykırılık nedeniyle davalılara sözleşmenin feshedileceğinin bildirilip sözleşmeye aykırılık nedeniyle 10.000 USD cezai şart bedelinin ödenmesinin talep edildiğini ancak cezai şart ve cari hesap borcunun ödenmemesi nedeniyle İstanbul ....
 
 …
@@ -38,9 +40,13 @@ HMK'nın 353/1.a.4. maddesi uyarınca, ilk derece mahkemesinin istinafa konu kar
 
 ## İstanbul BAM 15. HD 2018/1097 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/428305700)
+
 Tüm bu açıklamalar kapsamında istinafa konu dosyanın incelenmesinde taraflar arasındaki sözleşmenin "ihtilafların çözümü" başlıklı 46. Ve "tahkim" başlıklı 47.maddesi düzenlemeleri değerlendirildiğinde, "anlaşmazlığın nihai olarak Türkiye Odalar ve Borsalar Birliği (TOBB) tahkim tüzüğü hükümlerine göre TOBB'un tahkim heyeti tarafından karara bağlanacağını" kabul edildiği görülmüştür. Taraflar arasındaki sözleşmede tahkim şartının kesin olarak kararlaştırıldığı, sözleşmenin eser sözleşmesi niteliğinde olduğu, talebin de sözleşme kapsamında hakediş alacağının tahsiline yönelik olduğu görülmüş olmakla tahkime elverişli olduğu davalı tarafça da dava dilekçesinin tebliği üzerine yasal süresi içerisinde tahkim itirazında bulunduğu tespit edilmiş olmakla mahkemesince davanın hakem şartı nedeniyle usulden reddine karar verilmiş olması, taraflar arasındaki sözleşmeye, dosya kapsamına, usul ve yasaya uygun olduğu kanaatine varılmış, davacı vekilinin istinaf talebinin reddine karar verilmesi gerekmiştir.
 
 ## İstanbul BAM 17. HD 2018/676 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/400136900)
 
 Davacı vekili 08.04.2016 tarihli dava dilekçesinde, müvekkili şirket tarafından, İstanbul ... İcra Müdürlüğünün... Esas sayılı dosyasında yapılan 38.344,52 TL meblağlı icra takibine karşı davalının itiraz ettiğini, takibin durduğunu , taraflar arasındaki mevcut cari hesap ilişkisine göre 25.01.2016 tarihli faturadan kaynaklanan bakiye alacağın tahsili için iş bu davayı açma zaruretinin hasıl olduğunu, davalının icra takibine karşı İtirazının haksız ve mesnetsiz olduğunu iddia ederek, icra takibine yapılan İtirazın iptali ile takibin 38.344,52 TL ve ferileri üzerinden devamına , %20 den aşağı olmamak üzere icra inkar tazminatına karar verilmesini talep ve dava etmiştir.
 
@@ -65,6 +71,8 @@ Mahkemece, öncelikle davalı tarafın Tahkim ilk itirazına ilişkin savunması
 
 ## İstanbul BAM 14. HD 2018/617 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/409709500)
+
 Davalılar vekili savunmasında özetle; davacı tarafın genel mahkemelerde dava ikame edebilmesi için ilk önce tahkim yolunu tüketerek iddia ettiği demuraj alacağını ve bunun miktarını evvela sözleşmede belirlenen tahkim usulüne uygun olarak İngiliz Hukuku mucibince tespit ettirilmesi gerektiğini, talep edilen demuraj alacağının fahiş olduğunu, doğru hesaplanmadığını, davacı ile bir nolu davalı Mekong arasında akdedilen bağlama notunun hava müsaadeli olduğunu, ne müvekkil şirket ne de kiracı tarafından davacıya herhangi bir ibranamenin tanzim edilmediğini belirterek davanın husumet itirazları doğrultusunda usulden ve esasa ilişkin itirazlar doğrultusunda esastan reddine, yargılama giderleri ve vekalet ücretinin davacı tarafa yükletilmesine karar verilmesini talep etmiştir.
 
 …
@@ -77,6 +85,8 @@ hava muhalefeti nedeniyle tahliyesinin durdurulduğu saatlerin olgular tutanağ�
 Tefrik sonrasında 2014/1400 Esas sayılı dosyası üzerinden davalı ... aleyhindeki dava da, 20.11.2013 tarihli bağlama notundaki (Recaptaki) tahkim klozu nedeniyle davalının tahkim ilk itirazının kabulüne karar verilip mahkemenin görevsizliğine dair 18.02.2016 tarihli karar verilmiş olup o karar kesinleşmiştir.
 
 ## İstanbul BAM 18. HD 2018/272 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/395333300)
 
 Davacı vekili; dava dışı ... ile davalı ... arasından futbolcu ....’un transferi sebebi ile 12.6.2012 tarihinde “....CONTRACT” başlıklı sözleşme imzalandığını, söz konusu sözleşmenin 2. maddesinde ...’un ...’da 2012/2013 sezonunda oynaması nedeniyle verilmiş olan hizmet karşılığı ödenmesi kararlaştırılan toplam 350.000 Euro ücretin davalı tarafından ödendiğini, aynı sözleşmenin 3. maddesi uyarınca da davalı tarafından futbolcu ..’u kiralık dönemini takip eden 2013/2014 sezonunda satın alma opsiyonunun kullanılması ve futbolcu ile ... arasında kiralık sözleşmesinden sonra transfer sözleşmesi imzalanması halinde ise, ayrıca 200.000 Euro'nun sözleşmenin imza tarihinde, …
 

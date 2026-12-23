@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 14. HD 2023/1559 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/948489500)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ İlk Derece Mahkemesince yapılan yargılama sonucunda; "... Somut olayımızda hakem İsviçre Hukukuna göre yetki sınırlarını belirlerken ihtilafın aslına ilişkin inceleme yapılması gerektiği gerekçesiyle yetki itirazını esas ile birlikte görmeye ara karar ile karar vererek esas ile birlikte bu hususta karar verilmiş olup, hakem kararı incelendiğinde uyuşmazlığın özelliklerine göre yetki itirazının esas ile birlikte görülmesinin gerektiği buna göre davalı tarafın savunma hakkının kısıtlandığı itirazının yerinde olmadığı anlaşılmıştır.
 
 …
@@ -31,6 +33,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; HMK'nın 33, 355 ve 353/1
 TL istinaf peşin karar harçlarının, karar kesinleştiğinde ve talep hâlinde, ilk derece mahkemesince davalılara iadesine, c-Davalılar tarafından yapılan kanun yolu giderlerinin, kararımızın mahiyetine göre takdiren davalılar üzerinde bırakılmasına, 8-Gerekçeli kararın, Dairemiz Yazı İşleri Müdürlüğünce taraf vekillerine tebliğine dair; HMK'nın 353/1.b.2 maddesi uyarınca dosya üzerinde yapılan inceleme sonucunda, 05.10.2023 tarihinde, oybirliğiyle ve temyizi kabil olmak üzere karar verildi.
 
 ## Ankara BAM 31. HD 2023/528 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/884886500)
 
 Davacı vekili tarafından verilen 28/04/2022 tarihli dava dilekçesinde özetle; taraflar arasındaki uyuşmazlıkla ilgili İstanbul Ticaret Odası Tahkim ve Arabuluculuk Merkezi nezdinde verilen 04/03/2022 tarih 2019/8 sayılı Hakem Kararına İcra Edilebilirlik Belgesi Düzenlenmesi gerektiğini belirtmiş ve 4686 Sayılı Milletlerarası Tahkim Kanunu'nun 15 B maddesi uyarınca icra edilebilirlik belgesi verilmesini talep etmiştir.
 
@@ -77,6 +81,8 @@ Karşı taraf vekilinin istinaf başvurusunun HMK'nın 353/1-b-1 maddesi gereği
 
 ## Ankara BAM 27. HD 2022/361 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/750047700)
+
 Davalı ......Ltd. Şti. vekili özetle; sözleşmede her türlü uyuşmazlığın tahkim yoluyla çözüleceğinin kararlaştırıldığını, davaya konu uyuşmazlık da tahkim şartı gereğince yürütülmüş olan hakem yargılamasından doğduğundan tahkimde görülmesi ve bu nedenle davanın usulden reddine karar verilmesi gerektiğini, müvekkiline husumet yöneltilemeyeceğini, talebin hakeme yöneltilmesi gerektiğini, hakem kararının iptali üzerine taraflarca yeniden tahkim yargılaması başlatıldığını, hakem heyetinin Ankara 10.
 
 …
@@ -89,6 +95,8 @@ Somut olayda davacı ... iş sahibi, davalılar adi ortaklığı oluşturan yük
 Asliye Hukuk Mahkemesinin 2011/54 esas-2012/130 karar sayılı davada verilen 102.582,43 TL'nin müteselsilen sorumlu olmak üzere davalılardan tahsiline dair kararın Yargıtay 15. Hukuk Dairesi tarafından davalı ... lehine bozulmasına karar verildiği, bozma sonrasında 2014/22 esasa kaydedilen davada mahkemece bozmaya uyularak davanın kısmen kabulü ile 86.938,50 TL'nin davalı ...'dan 27.02.2010 tarihinde itibaren yasal faiziyle tahsiline karar verildiği, kararın onanmak ve karar düzeltme talebinin reddine karar verilmekle 02.03.2015 tarihinde kesinleştiği, ilamın Ankara 28. İcra Müdürlüğünün 2012/4671 sayılı dosyasında takibe konulduğu, ... tarafından icra dosyasına ve serbest meslek makbuzuyla alacaklıya yapılan ödemelerle takibe konu borcun ödendiği, eldeki davada ...'ın belirtilen kesinleşmiş mahkeme kararı gereğince icra dosyasına ve alacaklıya yaptığı ödemeler ile mahkeme karar harcı, onama harcı ve karar düzeltme para cezası için yaptığı ödemelerin tahsilinin talep edildiği, taraflar arasında akdedilen sözleşmenin …
 
 ## İstanbul BAM 15. HD 2021/1283 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/670712900)
 
 Görüşme yolu ile çözülmeyen ihtilaf ve tartışmalar, Rusya Federasyonu'nun yürürlükteki mevzuatına uygun olarak Moskova Şehri Tahkim Mahkemesi'ne sevk edilmesine tabidir..." hükmünün yer aldığı, sözleşme gereğince taraflar arasındaki uyuşmazlık hakkında Moskova Şehri Tahkim Mahkemesinin ... numaralı dosyasında 05/03/2015 tarihinde karar verildiği, kararın kesinleştiği, tenfiz şartlarının gerçekleştiği gerekçesiyle davanın kabulüne, Moskova Şehri Tahkim Mahkemesi'nin A40-197200/14 dosya numaralı 05/03/2015 tarihli kararının tenfizine karar verilmiştir.
 Davalı vekili istinaf dilekçesiyle, davanın görevsiz mahkemede açıldığını, davanın görevli olan asliye hukuk mahkemesinde görülmesi gerektiğini, MÖHUK m.51 uyarınca tanıma ve tenfiz davalarında görevli mahkemenin asliye mahkemeleri olduğunu, asliye mahkemeleri tabirinden kastedilenin de asliye hukuk mahkemeleri olduğunu, hukuk sistemimizde revizyon yasağı olduğu için tenfiz davalarında esasa girilemeyeceğinden, tenfiz hâkiminin karara konu teşkil eden ticari uyuşmazlık üzerinde durmasının söz konusu olmadığını, bu nedenle tenfiz davalarında yabancı karara konu teşkil eden uyuşmazlık ticari de olsa ticaret mahkemelerinin kurulmasına sebep teşkil eden ihtisası gerektiren bir yön bulunmadığını, bundan dolayı ticari konulara ilişkin tenfiz davaları asliye hukuk mahkemesi tarafından görülmesi gerektiğini, yabancı makamlarca verilen kararın kamu düzenine uygun olup olmadığı incelenmeksizin tenfiz kararı verilmesinin hukuka aykırı olduğunu belirterek, yerel mahkeme kararının kaldırılması için istinaf kanun yoluna başvurmuştur. Uyuşmazlık, 6098 sayılı Türk Borçlar Kanunu'nun 470. ve devamı maddelerinde düzenlenen eser sözleşmesinden kaynaklanmaktadır.
@@ -138,6 +146,8 @@ Hukuk Dairesi'nin 16.11.2017 tarih, ....K. sayılı ilamı ile Yargıtay 11. Huk
 
 ## İzmir BAM 14. HD 2021/400 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/640104600)
+
 Davacı avukatı tarafından verilen 22.10.2015 tarihli dava dilekçesinde özetle; davalı .... şirketi ile İş sahibi .... şirketinin Libya'da Sirte ve Bingazi şehirleri arasındaki 554 km demiryolu inşaatının yapımını üstlendiğini, iş sahibi firma işin belli bölümlerini yaptırmak için alt yüklenici müvekkili .... firması ile 29/04/2010 tarihinde 122.669.738,66 Euro değerinde inşaat yapım sözleşmesi ve 26/08/2010 tarihinde 17.167.704,97 Euro değerinde proje tasarım sözleşmesi olmak üzere 2 adet sözleşme imzalandığını, müvekkilinin anılan sözleşmeler kapsamında davalı işveren firmadan 25/11/2010 tarihinde avans teminat mektupları karşılığında 2 proje kapsamında toplam 27.817.524,64 Euro avans aldığını, bu gelişmelerin akabinde 16/02/2011 tarihinde Libya'da iç savaş başladığı ve arkasında BM Güvenlik Konseyinin kararı ile askeri müdahale yapıldığını, davalı iş sahibinin müvekkiline tüm çalışmalarını durdurma talimatı verdiğini ve işin durdurulduğunu, bu süreçte alınan avanstan daha fazla hakediş yapıldığı ve böylece verilen teminat mektuplarından dolayı herhangi bir riskin kalmamış olduğunu, ancak teminat mektuplarının iade edilmediği, müvekkili şirketin 2012 yılından bu yana bankada bloke
 edilen parasını kullanamaz durumda bırakıldığını, bu meyanda müvekkili firma hakkında İzmir 2.
 
@@ -157,17 +167,25 @@ Bilirkişi raporunun belirttiği ilkeler hukuki yönden uygun olup, davanın iç
 
 ## İstanbul BAM 40. HD 2020/2258 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/583484900)
+
 GEREĞİ DÜŞÜNÜLDÜ: Yargıtay İçtihadı Birleştirme Hukuk Genel Kurulunun 19/06/2020 tarih ve 2019/4 (E) - 2020/1 (K) sayılı kararı ile Sigortacılık Kanunu'nun 30. maddesi ile kurulan Sigorta Tahkim Komisyonu Uyuşmazlık/İtiraz Hakem Heyeti kararlarına karşı Bölge Adliye Mahkemelerine istinaf başvurusunda bulunulamayacağına, doğrudan Yargıtaya temyiz kanun yoluna gidilebileceğine dair içtihadı birleştirme yoluyla karar verilmiştir. Anılan karar doğrultusunda somut uyuşmazlıkta Sigorta Tahkim Komisyonu Uyuşmazlık/İtiraz Hakem Heyeti kararına karşı istinaf incelemesi yapılamayacağından ve yasa yolu incelemesi bakımından temyize ilişkin hükümlerin uygulanması gerektiğinden, dosyanın temyiz incelemesi için Yargıtaya gönderilmek üzere geri çevrilmesine karar vermek gerekmiştir.
 
 ## İstanbul BAM 8. HD 2020/2014 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/583426900)
 
 GEREĞİ DÜŞÜNÜLDÜ: Sigorta Tahkim Komisyonu İtiraz Hakem Heyetince verilen karara karşı İstinaf yasa yoluna başvurulması üzerine dosya dairemize gönderilmiş ise de; Yargıtay İçtihadı Birleştirme Hukuk Genel Kurulunun 19/06/2020 tarih ve 2019/4 Esas - 2020/1 Karar sayılı Kararı gereğince, Sigortacılık Kanununu 30. Maddesi ile kurulan Sigorta Tahkim Komisyonu İtiraz Hakem Heyeti kararlarına karşı yasa yolu olarak Bölge Adliye Mahkemelerine gidilemeyeceği, doğrudan Yargıtay'a Temyiz Kanun yoluna başvurulması gerektiğine içtihadı birleştirme yoluyla karar verilmiştir. Bu durumda söz konusu Yargıtay İçtihadı Birleştirme Hukuk Genel Kurulu Kararı gereğince; dairemizce istinaf incelemesi yapılamayacağından ve yasa yolu incelemesi bakımından temyize ilişkin hükümlerin uygulanması gerektiği anlaşıldığından aşağıdaki biçimde karar vermek gerekmiştir.
 
 ## İstanbul BAM 9. HD 2020/1493 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/583912300)
+
 Bu nedenle her ne kadar Sigorta Tahkim Komisyonu dosyası istinaf incelemesi için dairemize gönderilmiş ise de bahsedilen yasal düzenleme ve Yargıtay İçtihadı Birleştirme Hukuk Genel Kurul kararı gereğince verilen kararın temyiz incelemesine tabii olduğu anlaşıldığından dosyanın temyiz incelemesi yapılmak üzere Yargıtay İlgili Hukuk Dairesine gönderilmesi için geri çevrilmesine karar verilmiştir.
 
 ## İstanbul BAM 13. HD 2020/248 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/577134900)
 
 Bahis konusu ICC kararı incelendiğinde taraflar arasında tahkim şartının olduğu ve verilen kararın emredici hukuk kaidelerine, kanun düzenine aykırı bir durumun olmadığı, kararın kesin nitelikte olup tenfiz şartlarınında olduğu anlaşılmakla asıl davanın Reddine, Birleşen Bursa 2 Asliye Ticaret Mahkemesi' nin 2017/689 Esas sayılı davanın kabulüne ... " karar verilmesi gerektiği gerekçeleri ile;
 
@@ -177,6 +195,8 @@ Bahis konusu ICC kararı incelendiğinde taraflar arasında tahkim şartının o
 
 ## İstanbul BAM 5. HD 2019/917 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/499848600)
+
 Bununla birlikte asliye mahkemelerinden sayılan ticaret mahkemelerinin görev alanına 6545 sayılı Yasa ile değişik 5235 sayılı yasanın 5/4 maddesi ile ekleme yapılmıştır. İş bu 5/4.madde "12/1/2011 tarihli ve 6100 sayılı Hukuk Muhakemeleri yasanına ve 21/6/2001 tarihli ve 4686 sayılı Milletlerarası Tahkim yasasına göre yapılan tahkim yargılamasında; tahkim şartına ilişkin itirazlara, iptal davalarına, hakemlerin seçimi ve reddine yönelik davalar ile yabancı hakem kararlarının tanıma ve tenfizine yönelik davalara, ilişkin tüm yargılama safhaları, bir başkan ve iki üye ile toplanacak heyetçe yürütülür ve sonuçlandırılır..." hükmünü içermektedir.Böylelikle 5235 sayılı yasanın 5/4 maddesi ile MÖHUK 51 kapsamına göre görevli ve yetkili mahkemenin İstanbul Anadolu 9. Asliye Ticaret Mahkemesi olduğu anlaşıldığından, ilgili mahkemece yargılamaya devam edilmesi gerekirken, yazılı şekilde karar verildiğinden, davalı ... Sistemleri İnş.San. ve Tic.Ltd.Şti. Adına ...'nun istinaf itirazının kabulüne dair aşağıdaki şekilde karar verilmiştir.
 
 …
@@ -184,6 +204,8 @@ Bununla birlikte asliye mahkemelerinden sayılan ticaret mahkemelerinin görev a
 2-6100 sayılı HMK 353/1-a-3. maddesi uyarınca İstanbul 9. Asliye Ticaret Mahkemesinin 07/09/2017 tarih ve 2017/898-688 sayılı görevsizlik kararının KALDIRILMASINA …
 
 ## İstanbul BAM 12. HD 2019/537 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/503001000)
 
 İLK DERECE MAHKEMESİ KARARI:Mahkemece; mahkemenin 28/05/2018 günlü celsesine mazeret bildirmeksizin katılmadığından, dava dosyasının HMK.150.maddesi gereğince işlemden kaldırıdığı, dosya işlemden kaldırıldıktan sonra HMK.nun 150/4,5.maddesi gereğince taraflarca usülüne uygun olarak 3 aylık yasal süre içerisinde yenilenmediğinden, HMK.nun 150/5 maddeleri uyarınca, davanın açılmamış sayılmasına karar verilmiştir.
 
@@ -199,6 +221,8 @@ HÜKÜM :Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusun
 
 ## İstanbul BAM 19. HD 2018/1670 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/437043500)
+
 Davalı vekili cevap dilekçesinde özetle; görevli mahkemenin asliye hukuk mahkemesi olduğunu ve öncelikle davanın görev yönünden reddi gerektiğini, ayrıca müvekkili tarafından aynı hakem heyeti kararının iptali için farklı gerekçelere dayalı olarak İstanbul 1. Asliye Hukuk Mahkemesinin 2017/223 E. sayılı dosyasında iptal davası açıldığını belirterek davanın esastan reddine ve bu dosyanın İstanbul 1.
 
 …
@@ -211,10 +235,14 @@ Davalı vekili cevap dilekçesinde özetle; görevli mahkemenin asliye hukuk mah
 
 ## İstanbul BAM 17. HD 2018/758 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/401628700)
+
 5235 sayılı Adli Yargı İlk Derece Mahkemeleri İle Bölge Adliye Mahkemelerinin Kuruluş, Görev ve Yetkileri Hakkında Kanunun 7035 sayılı kanun İle değişik 35. maddesi uyarınca, hukuk ve ceza dairelerinin numaraları İle aralarındaki iş bölümünün belirlenmesine ilişkin Hakimler ve Savcılar Kurulu Birinci Dairesinin 13.02.2018 tarihli ve 208 sayılı kararı gereğince, “ İşin niteliği ve tarafların sıfatına bakılmaksızın eser ( istisna ) sözleşmelerinden kaynaklanan davalar sonucu verilen hüküm ve kararlar “ a yönelik istinaf kanun yolu başvurularını İnceleme görevi İstanbul Bölge Adliye Mahkemesi 15.Hukuk Dairesine verilmiştir.Aynı kararda, “Tacirler arası hizmet alım sözleşmesinden kaynaklanan her türlü davalar ( rücu dahil ) sonucu verilen hüküm kararlar “ a yönelik istinaf kanun yolu başvurularını inceleme görevi İstanbul Bölge Adliye Mahkemesi 17 . Hukuk Dairesine verilmiştir. Somut olayda, yukarıda açıklandığı gibi, uyuşmazlığa konu sözleşme eser sözleşmesidir.
 Hukuk Daireleri arasındaki iş bölümü kriterlerine ait düzenlemenin (b) ortak hükümlerinin “7” ci bendinde “.... hakemlerce ve hakemlere ilişkin her türlü işlerle ilgili hüküm ve kararların incelenmesi, esas davaya ait hükmü incelemekle görevli daire tarafından yapılır” hükmüne yer verilmiştir.
 
 ## İstanbul BAM 12. HD 2018/703 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/409745200)
 
 GEREKÇE: Görevsizliğe ilişkin hükmün temyizi üzerine Yargıtay 11.HD 20173116 esas ,2017/4895 karar sayılı ilamıyla "HMK nun 361/1. ve 439/6. maddeleri uyarınca hakem kararının iptali istemli davalarda ilk derece mahkemelerinden verilen kararlara karşı istinaf değil, temyiz kanun yoluna başvurulması mümkündür. Gerek iç tahkim gerekse 4686 sayılı Milletlerarası Tahkim Kanunu kapsamında verilen hakem kararlarına karşı açılan hakem kararının iptali talepli davalarda ilk derece mahkemelerinden verilen kararlar, bölge adliye mahkemesi denetiminden geçmeksizin doğrudan temyiz incelemesi yapılmak üzere Yargıtay’a gönderilecektir.Hakem kararının iptaline ilişkin kararlarda istinaf yolu atlanmak suretiyle temyiz yoluna başvurulması gerekecek ve ayrıca Yargıtay tarafından verilen karara karşı da karar düzeltme yoluna gidilemeyecek ve bu şekilde kanun yolu tamamlanmış olacaktır.
 

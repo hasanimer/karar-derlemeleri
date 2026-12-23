@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Samsun BAM 3. HD 2025/1825 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184246100)
+
 Davacı vekilinin 30/08/2024 tarihli dava dilekçesinde özetle; davalı ile 09/10/2019 tarihli İnşaat ve Tünel İşleri Hidromekanik Tedarik HES Kuyuma/ Türkiye Ana sözleşmesi kapsamında eserin tamamlanarak teslim edildiği, kesilen faturalara yasal 8 günlük süre içerisinde ve sonrasında itiraz edilmediği, borcun ödenmemesi üzerine Samsun 6.noterliğinin 29/06/2021 tarihli ihtarnamenin keşide edildiğini, bunun üzerine davalı tarafın iade faturası düzenleyerek müvekkiline tebliğ ettiğini, müvekkilinin de iade faturasına noter kanalıyla itiraz ederek kabul etmediğini, davalı hakkında Vezirköprü icra müdürlüğünün .... esas sayılı dosya ile "iflas yolu ile adi takip" başlattığını, davalı takibe karşı itiraz ederek takibi durduğunu, işin DSİ genel müdürlüğü tarafından 23/10/2020 tarihinde geçici kabulünün yapıldığını, ....arafından 30/10/2020 tarihli tutanakla enerjiye uygun olduğunun onaylandığını, eksik ve ayıplı ifa iddiasının gerçeği yansıtmadığı gibi süresi içerisinde bildirilen eksik ve ayıpların tamamlandığını, esasen davalının sözleşmeyi feshetmediğini, müvekkili nam ve hesabına işlerin ikmalini sağlamadığını, patlayan boru sebebiyle müvekkilinin sorumluluğunun olmadığını, bu süreçte
 üretim kaybının olmadığını, takibe konu alacağın daha önce itirazın iptali davasına konu olduğunu, İstanbul Anadolu 3.asliye ticaret mahkemesinin .... sayılı dosyasında usulden red kararı verildiğini sonrasında hakem mahkemesince de yetkisizlik kararı verildiğini, bu davanın dayanağının yargıtay hukuk genel kurulunun .... esas .... karar sayılı ilamı olduğunu, bu karara göre tahkim sözleşmesinin bulunmasına rağmen iflas yoluyla ilamsız takip yapılmasını mümkün olduğunu beyanla Vezirköprü icra müdürlüğünün.... esas sayılı dosyasında davalının itirazının kaldırılarak depo kararı verilmesini ve gereği yerine getirilmez ise iflasına karar verilmesini talep ve dava ettiği anlaşılmıştır.
 
@@ -31,12 +33,16 @@ Böylece taraflar arasındaki tahkim şartına rağmen bu şartın uygulanabilir
 
 ## İstanbul BAM 8. HD 2025/1253 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1165644100)
+
 …
 
 -MUHALEFET ŞERHİ- Bilindiği ve yargısal içtihatlarla artık yerleşik hale geldiği üzere, 5684 sayılı yasanın 30/12.maddesine göre, Sigorta Tahkim Komisyonu'nca verilen kararlara karşı, koşullarının bulunması halinde temyiz kanun yoluna başvurulabilir. HMK'nın 439.maddesine atıf yapılmadığından, hakem kararına karşı HMK'nın 439.maddesine dayanılarak iptal davası açılmasına yasal olanak bulunmamaktadır. (-bkz..Yargıtay 4. HD'nin 2021/14096 E 2022/7999 K sayılı kararı-)Ne var ki; somut olayda, davacı vekilinin talebi hakem kararının iptaline ilişkin olmayıp, hakem yargılamasının yenilenmesi istemine ilişkindir. Bu doğrultuda yapılan incelemede;
 6100 sayılı HMK'nın 443/2.maddesinde hakem kararları için yargılamanın iadesi davasının mahkemede görüleceğinin belirtildiği, yine sigorta tahkim kararları dışındaki hakem kararlarının iptali davaları bakımından öngörülen ve kıyasen yargılamanın iadesini yapacak mahkeme yönünden de uygulanması gereken aynı kanunun 439/1.maddesinde tahkim yeri bölge adliye mahkemesinden söz edildiği, dolayısıyla yargılamanın iadesi davasında bölge adliye mahkemesinin ilk derece mahkemesi sıfatıyla görevli olduğu sonucuna varılmış olup, açıklanan yasal hükümler çerçevesinde bu hususta tereddütte bulunmamaktadır. Bu durumda; yargılamanın iadesi talebinin ilk derece mahkemesi sıfatıyla Bölge Adliye Mahkemesince görülerek sonuçlandırılması gerekmektedir.Hal böyle olunca, mahkemece verilen görevsizlik kararına karşı istinaf başvurusunun reddi ile dava dosyasının Dairemizin ilk derece mahkemesi ekranına kaydının yapılarak yargılamaya devamla esas hakkında bir karar verilmesi gerekirken karara karşı yasa yolunun temyiz olduğu görüşünden hareketle dosyanın geri çevrilmesi yönündeki sayın çoğunluk görüşünü benimsemiyorum.12/09/2025 …
 
 ## İstanbul BAM 15. HD 2024/268 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1013418900)
 
 HMK’nın 414/3. maddesine göre, hakem veya hakem kurulunun ya da taraflarca görevlendirilecek bir kişinin zamanında veya etkin olarak hareket edemeyecek olduğu hallerde, taraflardan biri ihtiyati tedbir veya delil tespiti için mahkemeye başvurabilir. Görüldüğü üzere, milli tahkimde geçici hukuki koruma tedbirleri için mahkemeye başvuru oldukça sınırlanmış durumdadır. Kanun koyucu bu sınırlamayı yapmakla yetinmemiş ve maddenin devamında da, bu hallerin mevcut olmaması durumunda mahkemeye başvuru, sadece hakem veya hakem kurulunun izni veya tarafların bu konudaki yazılı sözleşmesine bağlı kılınmıştır. MTK’nın 6/3. maddesi gereğince, hakem veya hakem kurulu, cebrî icra organları tarafından icrası ya da diğer resmî makamlar tarafından yerine getirilmesi gereken ihtiyatî tedbir veya ihtiyatî haciz kararı veremez. HMK’da ise böyle bir sınırlama bulunmamaktadır. HMK’nın 414/1. maddesi gereğince, tahkim yargılaması sırasında hakem veya hakem kurulunun ihtiyati tedbire veya ihtiyati hacze karar vermesi mümkündür. Yalnızca hakem kurulunca verilen ihtiyati tedbir veya ihtiyati haciz kararının icrası açısından mahkemeden yardım alınması yeterli olacaktır.
 Üçüncü kişilerin durumunu etkileyecek tedbirler açısından da yine, HMK'nın aksine, MTK’da sınırlama getirildiği görülmektedir. MTK’nın 6. Maddesi gereğince, hakem veya hakem kurulunun, üçüncü kişileri bağlayan ihtiyatî tedbir veya ihtiyatî haciz kararı vermesi mümkün değildir. Uyuşmazlık konusu olayda da banka teminat mektubunun paraya çevrilmesinin önlenmesine ilişkin karar verilmesi söz konusu olup, bir yönüyle bankaya ilişkin bir karar verilmektedir. Bu durumda tahkim sözleşmesinin tarafı olmayan ve üçüncü kişi konumunda olan bankaya yönelik karar verilmesi de MTK’nın 6. maddesinin yukarıda belirtilen hükmüne aykırılık teşkil edecektir. Genel tahkim hukuku doktrinine göre de tahkim yargılaması nispilik niteliği taşımakta olup, hakem kurulunun yetkisi taraflarla sınırlıdır.
@@ -52,6 +58,8 @@ Bu konuda aksine bir düzenlemede bulunmadığından HMK’nın bu hükmünün t
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1-Karşı taraf vekilinin istinaf başvurusunun KABULÜNE, 2-İstanbul 10. Asliye Ticaret Mahkemesi'nin 20/12/2023 tarih, 2023/154 D.iş, 2023/174 Esas sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 44. HD 2023/1612 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/975185500)
 
 GEREKÇE; İstinaf başvurusuna konu kararın İstanbul 7. Asliye Ticaret Mahkemesi'nin 12/09/2022 tarihli 2022/171 E- 2022/277 K sayılı istinaf başvurusunun reddine ilişkin, mahkeme kararı olduğu anlaşılmaktadır. Davalı ... A.Ş. vekilinin 25/08/2023 tarihli dilekçesinin, İstanbul Bölge Adliye Mahkemesi'ne hitaben hazırlandığı, dilekçe içeriğinde 11/08/2023 tarihli hakem heyeti kararına itirazların ileri sürülerek, Hakem Heyeti kararının kaldırılmasının ve davanın reddinin talep edildiği anlaşılmakla, ilk derece mahkemesince, kesin nitelikte bulunan hakem tayini kararının istinaf edildiği şeklinde değerlendirme ile istinaf başvurusunun reddine karar verilmesi yerinde değilse de; HMK 439/1 maddesi gereğince esasen hakem kararlarına karşı yalnızca tahkim yeri bölge adliye mahkemesinde iptal davası açılacağından, istinaf başvurusu üzerine Dairemize gelen dosyanın esas numarası aldığı anlaşıldığından, esasın kapatılarak ilk derece mahkemesi sıfatıyla hakem kararının iptali davası olarak bakılmak üzere, tevzi sırasına göre tevzi edilmek üzere İstanbul Bölge Adliye Mahkemesi Hukuk Tevzi Bürosuna gönderilmesine karar verilmiştir.
 
@@ -72,6 +80,8 @@ Sayılı), İstanbul Bölge Adliye Mahkemesi 14.Hukuk Dairesi'nin 11/10/2018 tar
 
 ## Ankara BAM 21. HD 2023/648 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/899060000)
+
 Davacı vekili dava dilekçesinde özetle; müvekkili .... A.Ş ile .... Şti. arasında bir taşıma işi gerçekleştirilmesi için sözleşme akdedildiğini, sözleşme çerçevesinde ......Ltd Şti'nin ...
 
 …
@@ -87,6 +97,8 @@ Davalı vekili cevap dilekçesinde özetle; açılan davayı kabul etmediklerini
 Davacı vekilinin istinaf başvurusunun HMK'nın 353/(1)-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Ankara BAM 31. HD 2023/528 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/884886500)
 
 Davacı vekili tarafından verilen 28/04/2022 tarihli dava dilekçesinde özetle; taraflar arasındaki uyuşmazlıkla ilgili İstanbul Ticaret Odası Tahkim ve Arabuluculuk Merkezi nezdinde verilen 04/03/2022 tarih 2019/8 sayılı Hakem Kararına İcra Edilebilirlik Belgesi Düzenlenmesi gerektiğini belirtmiş ve 4686 Sayılı Milletlerarası Tahkim Kanunu'nun 15 B maddesi uyarınca icra edilebilirlik belgesi verilmesini talep etmiştir.
 
@@ -108,9 +120,13 @@ Ankara 2. Asliye Ticaret Mahkemesi'nin 06/09/2022 tarihli ve 2022/334 Esas 2022/
 
 ## İstanbul BAM 40. HD 2022/1901 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/828041800)
+
 KARAR: Yukarıda açıklanan gerekçe ile;1-Hukuk mahkemeleri esası üzerinden açılması gerekirken istinaf yoluyla Daire esası üzerinden açılan işbu hakem kararının iptaline ilişkin istinaf daire esasının kapatılmasına,2-İstinaf başvurusu yoluyla daire esasına kaydedilen işbu hakem kararının iptaline ilişkin davanın bölge adliye mahkemesi hukuk mahkemeleri esasına kaydına yapılmasına, açılan davaya ilişkin değerlendirmenin davanın kaydedileceği hukuk mahkemeleri esas kaydı üzerinden yapılmasına,Dair, dosya üzerinde yapılan inceleme sonucunda, kesin olarak oy birliğiyle karar verildi. 01/11/2022 …
 
 ## Sakarya BAM 5. HD 2022/1478 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/826541500)
 
 Hakem Kararının İptali talebine ilişkin dilekçesinin, yerel mahkeme tarafından Değişik İş dosya numarası alınarak kaydedildiği ve istinaf formu düzenlenerek Dairemize gönderildiği anlaşılmıştır.
 
@@ -143,6 +159,8 @@ Karşı taraf vekilinin istinaf başvurusunun HMK'nın 353/1-b-1 maddesi gereği
 
 ## Sakarya BAM 3. HD 2022/347 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/733921200)
+
 Davacı vekili dava dilekçesinde, Kocaeli Hal Hakem Heyeti tarafından, Mersin BB Kontrol ve Denetim Ekiplerince 06/06/2021 tarih ve 1809 nolu tutanakla düzenlenen ve Mersin Büyükşehir Belediye Encümenince 09/06/2021 tarih ve 1652 sayılı karara bağlanan 13.000,00 TL cezalı hal rüsum tutanağının iptal edildiğini, Hal Hakem Heyetinin kesilen idari cezanın iptalini doğuracak şekilde karar alma görev ve yetkisi olmadığını beyan ederek Kocaeli Hal Hakem Heyeti Başkanlığının 2021-41-00436 karar sayılı 01/07/2021 tarihli kararının iptaline karar verilmesini talep etmiştir.
 
 Davalı vekili cevap dilekçesinde, 5957 sayılı Sebze ve Meyveler ile Yerli Arz ve Talep Derinliği Bulunan Diğer Malların Ticareti Hakkında Kanunun 10/5 madde ve fıkrası uyarınca 50.000,00 TL altındaki uyuşmazlıklarda hal hakem heyetine başvurulmasının zorunlu olduğunu, heyetin vereceği kararların ilam hükmünde olduğunu beyan ederek davanın reddini talep etmiştir.
@@ -155,6 +173,8 @@ Davalı vekili cevap dilekçesinde, 5957 sayılı Sebze ve Meyveler ile Yerli Ar
 
 ## İstanbul BAM 44. HD 2021/1047 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/691430000)
+
 …
 
 geçiş hükmü düzenlenmediği, 6100 sayılı HMK’nın geçici 1/1. maddesinde “Bu Kanunun yargı yolu ve göreve ilişkin hükümleri Kanunun yürürlüğe girmesinden önceki tarihte açılmış davalarda uygulanmaz.” düzenlemesi ile aynı Kanunun geçici 3/3. maddesinde yer alan, “Bu Kanunda bölge adliye mahkemelerine görev verilen hâllerde bu mahkemelerin göreve başlama tarihine kadar 1086 sayılı Kanunun bu Kanuna aykırı olmayan hükümleri uygulanır.” hükmü yer almakta ise de, bu maddeler 6100 Sayılı Kanun ile yapılan düzenlemelere ilişkin olup, 6100 sayılı Kanun'da değişiklik yapan 7101 sayılı Kanun hükümlerini de kapsadığının kabul edilemeyeceği, görevle ilgili düzenlemelerin kamu düzenine ilişkin olup, taraflar ileri sürmese dahi yargılamanın her aşamasında resen gözetilieceği, görev konusunda taraflar için kazanılmış hak söz konusu olmayacağı, bu nedenle yeni bir kanunla kabul edilen görev kurallarının geçmişe de etkili olduğu, yani davanın açıldığı andaki kurallara göre görevli olan mahkeme, yeni bir kanun ile görevsiz hâle gelmiş ise (davanın açıldığı anda görevli olan fakat yeni kanuna göre görevsiz hâle gelen) mahkemece görevsizlik kararı verilmesi gerektiği ( Kuru B.:
@@ -165,6 +185,8 @@ Hukuk Muhakemeleri Usulü, 6. Baskı, Cilt 1, İstanbul 2001, s.310) yönünde k
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1- Usûl ve yasaya uygun Bakırköy 2. Asliye Ticaret Mahkemesi'nin 23/06/2021 tarih ve 2021/443 E. 2021/625 K. Sayılı kararına karşı davacılar vekili tarafından yapılan istinaf talebinin 6100 Sayılı HMK'nın 353/1-b/1. maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 43. HD 2020/55 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/597004800)
 
 İLK DERECE MAHKEMESİ KARARI ÖZETİ: Mahkemece;15/03/2018 tarihinde yayımlanarak yürürlüğe giren 7101 sayılı yasayla değişik 6100 sayılı HMK'nın 410. Maddesi, aynı yasanın 60.
 
@@ -179,10 +201,14 @@ HÜKÜM: Yukarıda açıklanan nedenlerle: 1-Davacı vekilinin istinaf başvurus
 
 ## İstanbul BAM 15. HD 2019/1530 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/547298300)
+
 GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ : Dava, hakem kurulu kararının iptali istemine ilişkin olup, mahkemece 7101 Sayılı Kanun ile değişik 6100 Sayılı HMK'nın 410, 439, 114/1-b ve 115/2 maddeleri gereğince hakem kurulu kararına karşı açılan iptal davalarında bölge adliye mahkemelerinin görevli olduğundan davanın usul yönünden reddine karar verilmiş, karara karşı, davacı vekilince istinaf talebinde bulunulmuştur.Hakem kurulu kararının iptali davalarının 7101 Sayılı Yasa ile değişik HMK 439/1 maddesine göre Bölge Adliye Mahkemesinde görülmesi gerekir. Bu nedenlerle, mahkemece davanın usul yönünden reddine karar verilmesi yerinde olmuştur. Mahkemece, dosyanın görevli bölge adliye mahkemesine gönderilmesine dair ayrıca karar verilmemiş ise de, görevsizlik kararının doğal sonucu olarak dosyanın mahkemenin yargı çevresinde bulunduğu İstanbul Bölge Adliye Mahkemesi'ne gönderilmesi gerektiğinden, bu husus istinaf sebebi yapılmamış, eleştirmekle yetinilmiştir.
 Açıklanan nedenlerle, 6100 sayılı HMK'nın 355. madde hükmü uyarınca istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak ve kamu düzeni gözetilerek yapılan istinaf incelemesi sonucunda, dosya kapsamına, kararın dayandığı delillerle yasaya uygun gerektirici nedenler ve ileri sürülen istinaf sebeplerine göre, mahkeme kararında usul ve esas yönünden yasaya aykırılık bulunmadığı anlaşılmakla, davacı vekilinin istinaf başvurusunun HMK'nın 353/1-b-1. bendi gereğince esastan reddine karar verilmesi gerekmiştir.
 
 ## İstanbul BAM 19. HD 2018/2256 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/456479000)
 
 Davacı vekili dava dilekçesinde, 3568 Sayılı Kanun ve bu kanuna ilişkin yönetmelik ve tebliğler uyarınca davalı ile 2015 yılında Kurumlar Vergisi tam tasdik sözleşmesi düzenlenmiş ve sözleşmeler gereğini vekiledeni Yeminli Mali Müşavir ... tarafından yerine getirildiğini, sözleşmelerden doğan YMM ücretleri tam olarak ödenmediğini ve sözleşmenin 8/1 maddesinde yer alan ‘’ bu sözleşme 01 Ocak 2015 tarihinden itibaren en az bir yıl süre ile geçerli olmak üzere düzenlendiğini, sözleşmenin sona erdiği tarihten en az bir ay önce yazılı ihbarda bulunulmaması halinde, …
 
@@ -197,6 +223,8 @@ Davacının istinaf taleplerinin incelenmesinde, mahkemece hakem kararının ipt
 Davacının İstinaf kanun yolu başvurusunun ESASTAN REDDİNE …
 
 ## İstanbul BAM 17. HD 2018/2255 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/457447000)
 
 Davacılar vekili dava dilekçesinde özetle; müvekkillerinin murisi olan ...ün ... Bankası Atisan Şubesinden 110.000,00 TL kredi kullandığını, kredi için 51.000,00 TL bedelli "Hayat Sigortasi Poliçesi" düzenlendiğini, murisin 07/08/2016 tarihinde öldüğünü, davalı sigorta şirketinin poliçe gereği müvekkili mirasçılara ödeme yapmaması üzerine müvekkillerinin sigorta tahkim kuruluna başvurduklarını, sigorta tahkim komisyonunun söz konusu parayı bankanın alması gerektiğini belirterek taleplerini reddettiğini; oysa sigorta tahkim komisyonunun bankanın onayını sorarak buna göre bir karar vermesi gerekirken, araştırma yapmadan verilen sigorta tahkim komisyonu kararının hatalı olduğunu belirterek 11/08/2017 tarihli, 2017/İHK - 2481 sayılı sigorta tahkim kurulu itiraz hakem heyeti kararının iptalini talep ve dava etmiştir.
 
@@ -218,6 +246,8 @@ Sonuç olarak, yukarıda yapılan açıklamalar ışığında, ilk derece mahkem
 
 ## İstanbul BAM 12. HD 2018/796 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/415544000)
+
 İLK DERECE MAHKEMESİ KARARI: Mahkemece, somut olayda deniz kazasında tahakkuk eden ücret alacağına ilişkin yabancı hakem kararının tenfizinin talep edildiği ,alacağın kurtarma faaliyetinden kaynaklandığı,İst. 17.
 
 …
@@ -229,6 +259,8 @@ Sonuç olarak, yukarıda yapılan açıklamalar ışığında, ilk derece mahkem
 Taraf vekillerinin istinaf başvurusunun HMK 'nun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 19. HD 2018/677 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/400243500)
 
 Davalı vekili sunduğu cevap dilekçesi ile; Mahkememizin işbu davada görevsiz olduğunu, hakem heyeti kararlarının iptali davalarıdna Asliye Ticaret Mahkemeleri'nin görevli olduğunu, söz konusu hakem kararının iptali için taraflarınca İstanbul 1. Asliye Ticaret Mahkemesi'nin 2017/478 Esas sayılı dosyası ile işbu davadan önce iptal davası açıldığından derdestlik itirazları bulunduğunu beyanla, davanın görevsizlik, derdestlik ve esastan reddine karar verilmesini talep etmiştir.
 

@@ -38,6 +38,8 @@ Bu açıklamalar ışığında yabancı hukukun hangi hâllerde milli kamu düze
 
 ## Yargıtay HGK 2025/388 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1163414300)
+
 Davacılar vekili dava dilekçesinde; müvekkillerinin Ağrı ili Tutak ilçesi ... köyü 109 ada 7 parsel ve 109 ada 23 parsel sayılı taşınmazların maliki olduğunu, Murat Nehrinin sularının bahar aylarında yükselmesi ve taşması sonucunda dava konusu taşınmazların büyük bir kısmının kullanılamayacak şekilde dere yatağı hâline geldiğini, davalı Kurumun sorumluluğunun bulunduğunu ileri sürerek fazlaya ilişkin hakları saklı kalmak kaydıyla 1.500,00 TL kamulaştırmasız el atma bedeli ve 500,00 TL ecrimisil bedeli olmak üzere toplam 2.000,00 TL’nin el atma tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsilini talep etmiş, ıslah dilekçesi ile de davacı ... için 427.198,57 TL, ... için 25.764,40 TL'nin davalıdan tahsiline karar verilmesini talep etmiştir.
 
 Davalı idare vekili cevap dilekçesinde; teknik ve bilimsel verilere göre taşınmazların barajdan etkilenmesinin mümkün olmadığını belirterek davanın reddini savunmuştur.
@@ -51,6 +53,8 @@ Hukuk Usulü Muhakemeleri Kanunu’nun yürürlükte olduğu dönemde çıkarıl
 Asıl ve birleşen davada davacılar vekilinin temyiz itirazlarının kabulüyle direnme kararının Özel Daire bozma kararında ve yukarıda açıklanan genişletilmiş gerekçe ve nedenlerden dolayı HMK'nın 371. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2023/1066 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/978424300)
 
 Mahkemece, 13.12.2012 tarihli hakem kararının Türk mahkemelerince verilmiş ve kesinleşmiş mahkeme kararı ile çeliştiği, 19.12.2013 (doğrusu 19.06.2013) tarihli kararın ise adil yargılanma hakkının ihlali suretiyle yapılan tahkim yargılaması sonucu verildiği ve kamu düzenine aykırı olduğu gerekçesi ile davanın reddine karar verilmiştir.
 
@@ -66,6 +70,8 @@ Yukarıda (B) bendinde (§17-43) belirtilen gerekçeyle MTO hakem heyetinin 13.1
 
 ## Yargıtay HGK 2023/567 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/919425200)
+
 Davacı vekili asıl dava dilekçesinde; müvekkilinin arsa paylı bağımsız bölüm maliki olduğu ... ili, Konak ilçesi, Göztepe Mahallesinde bulunan 703 ada 17 parselde kayıtlı kat mülkiyetine tâbi apartman vasfındaki taşınmaza davalı ... belediyesi tarafından yol yapılmak suretiyle el atıldığını ileri sürerek fazlaya ilişkin hakları saklı kalmak koşuluyla 10.000,00 TL tazminatın dava tarihinden itibaren yasal faiziyle birlikte davalıdan tahsiline karar verilmesini talep etmiş, 04.03.2014 tarihli ıslah dilekçesi ile talebini 34.597,28 TL olarak ıslah etmiştir.
 
 …
@@ -79,6 +85,8 @@ ekli krokide A ve B harfleri ile gösterilen toplam 131 m²'lik kısım yönünd
 Asıl ve birleşen dosyada davalı idare vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında gösterilen nedenlerle 6100 sayılı Hukuk Muhakemeleri Kanunu'nun Geçici 3 üncü maddesine göre uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 429 uncu maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2022/1021 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/794742700)
 
 Davacı vekili; davalı şirketin müvekkilinden para tahsil ettiğini ve bu paranın geri ödenmediğini, bunun üzerine müvekkili tarafından davalı şirket aleyhine açılan davada Biefeld Asliye Hukuk Mahkemesince müvekkili için 11.491,26Euro anapara ve 1.090,98Euro mahkeme dışı ihtar masraflarının 13.12.2005 tarihinden itibaren baz faiz oranında %5 puan fazlası ile birlikte müteselsil borçlu davalılar tarafından, 3.825,49Euro’nun 16.08.2007 tarihinden itibaren işlemek üzere baz faiz oranından %5 tutarında puan fazlası ile ödenmesine karar verildiğini, kararın 11.11.2013 tarihinde kesinleşerek apostil şerhi ile onandığını, anılan karar ile bu karara ilişkin verilen Almanya Hamm Yüksek Eyalet Mahkemesinin 1-34 U 134/15 sayılı kararının kesinleştiğini, Türkçe’ye çevirisinin T.C.
 
@@ -102,6 +110,8 @@ Davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının yukarı
 
 ## Yargıtay HGK 2022/943 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/790217800)
+
 Davacı vekili; müvekkili tarafından davalı aleyhine açılan alacak davasında Federal Almanya Cumhuriyeti Almanya Stuttgart Eyalet Mahkemesinin 8 O 30/14 sayılı kararı ile davalının 51.129,19Euro anaparayı 12.06.2014 tarihinden itibaren ve 2.994,04Euro tutarında ek meblağı 12.06.2014 tarihinden itibaren %5 faizle ödemesine hükmedildiğini, söz konusu kararın davalıya tebliğ edildiğini, yabancı mahkeme kararının temyiz edilmeyerek kesinleştiğini ileri sürerek Federal Almanya Cumhuriyeti Almanya Stuttgart Eyalet Mahkemesinin 8 O 30/14 numaralı dosyasında verilen kararın tenfizine karar verilmesini talep etmiştir.
 
 …
@@ -123,6 +133,8 @@ aykırılığından söz edilemeyeceği, davaya konu yabancı mahkeme kararını
 Davalı vekilinin temyiz itirazlarının kabulü ile direnme kararının yukarıda belirtilen nedenlerden dolayı 6100 sayılı Hukuk Muhakemeleri Kanunu’nun 371. maddesi gereğince usulden BOZULMASINA …
 
 ## Yargıtay HGK 2019/1394 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/579490500)
 
 Davalı vekili, davanın reddini istemiştir.
 
@@ -146,6 +158,8 @@ SONUÇ: Davalı vekilinin temyiz itirazlarının kabulü ile direnme kararının
 …
 
 ## Yargıtay HGK 2012/47 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/61177900)
 
 (“Davacı D. C.-A. Ortak Girişimi, davalı tarafından başlatılan, “Marmara Depremi Acil Yeniden Yapılandırma Projesi”ne (MEER Projesi) ilişkin olarak davalı ile 18.8.2000 tarihinde “İzmit, Körfez ve Gebze İnşaat Sözleşme Paketleri Kapsamında İskan Birimlerinin Yeniden Yapılandırılmasının Denetimi İçin Danışmanlık Hizmetleri Sözleşmesi” imzaladıklarını, sözleşmenin tahkim şartını düzenleyen 8.2. maddesinde, …
 

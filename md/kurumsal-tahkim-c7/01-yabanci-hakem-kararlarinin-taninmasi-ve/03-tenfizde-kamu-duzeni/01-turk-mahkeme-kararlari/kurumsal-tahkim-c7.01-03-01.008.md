@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 43. HD 2024/255 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1043069800)
+
 DAVA: Davacı vekili dava dilekçesinde özetle; ... (“...” veya “Davacı”), Cayman Adaları Ticaret Sicili'ne ... sicil numarası ile kayıtlı, Cayman Adaları adresinde bulunan yabancı bir tüzel kişi olduğunu, davacının tek pay sahibi olduğu, dava dışı ... Sanayi ve Dış Ticaret Anonim Şirketi' (“...”) ile davalılar arasında 9 Mart 2012 tarihinde bir Hisse Alım Sözleşmesi (“HAS”) imzalandığını ve davalılarınn dava ve uyuşmazlık dışı ... Anonim Şirketi ile ... İnşaat Petrol Gaz Ticaret Nakliyat Sanayi ve Ticaret Anonim Şirketi'ndeki hisselerinin ... tarafından devralındığını, ancak HAS'ın imzalanmasını takiben, davalıların hisse devri sürecinde, …
 
 …
@@ -49,6 +51,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle: Davacı vekilinin İstinaf başvurusun
 
 ## İstanbul BAM 45. HD 2023/1885 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/984799200)
+
 İLK DERECE MAHKEMESİ KARARI Mahkemece; "...Eldeki davada davalı hakkında verilen iflas kararının tanınması talep edilmekte olup, iflas kararının tanınması için davanın kesin yetkili mahkemede görülmesi, iflasına karar verilen kişinin tacir olduğunun tespit edilmesi şarttır. Davalının ticaret sicilindeki kaydına göre muamele merkezinin "Sarıyer/İstanbul" olduğu anlaşılmaktadır.
 
 …
@@ -64,6 +68,8 @@ H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere;1-Davalı vekilinin isti
 
 ## Ankara BAM 21. HD 2023/1460 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/951534200)
+
 Mahkemece 07/07/2023 tarihli ara kararı ile davacı tarafça onaylı örnekleri sunulan Suudi Arabistan ülkesi mahkeme kararının ve bu karara karşı istinaf yoluna başvurulması üzerine alınan istinaf mahkemesi kararının kesinleştiği, kesinleşmeye dair apostil şerhlerinin mevcut olduğu, her ne kadar yabancı mahkeme kararının henüz tenfiz edilmediği görülmekte ise de; İİK'nun 257. maddesinde yabancı mahkeme kararlarının tenfiz edilmesi koşulunun açıkça aranmadığı mahkememizce kabul edildiğinden, (benzer kararlar için Y.11.HD. 11.01/2016T., 2015/14304E., 2016/49K.
 
 …
@@ -77,6 +83,8 @@ belirtilmiştir.
 İhtiyati hacize itiraz eden davalı vekilinin istinaf başvurusunun 6100 Sayılı HMK'nın 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Ankara BAM 21. HD 2023/1322 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/954050500)
 
 Davacı vekili dava dilekçesinde özetle; müvekkili ... şirketinin Umman Sultanlığı ticaret siciline kayıtlı olduğunu, müvekkili ile ... arasında imzalanan 17/05/2013 tarihli sözleşmeyle başta Katar ve Umman olmak üzere körfez ülkeleri için Havelsanın üreteceği simülatör projelerinin pazarlanması ve tanıtımı konusunda ...'ın satış temsilcisi ve bu işteki danışmanı olarak belirlendiğini, son ödemeye ait 259.652,35 USD’nin ödenmediğini ve sözleşmenin 11.maddesi gereğince Uluslararası Ticaret Odası Uluslararası Tahkim Mahkemesine (ICC) başvurulduğunu, yargılama sonunda, 03/06/2019 tarih ve CASE No.23574/AYZ numaralı kararın İngilizce aslının Kadıköy 32.Noterliğinin 09/08/2019 tarih ve 25602 yevmiye numaralı ile onaylandığını iddia ederek bu kararın MÖHUH 60 ve devamı maddeleri ile Yabancı Hakem Kararlarının Tanınması ve İcrası Hakkındaki 10 Haziran 1958 tarihli New York Sözleşmesinin ilgili maddeleri uyarınca tanınmasına ve tenfizine karar verilmesini talep ve dava etmiştir.
 
@@ -98,6 +106,8 @@ Davalı vekilinin istinaf başvurusunun HMK'nın 353/(1)-b.1 maddesi gereğince 
 
 ## İstanbul BAM 45. HD 2023/1115 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/919427400)
+
 Dava, yabancı mahkeme kararının tenfizi istemine ilişkindir.
 
 …
@@ -114,6 +124,8 @@ H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davalı vekilinin ist
 
 ## İstanbul BAM 43. HD 2023/724 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/916305400)
+
 İLK DERECE MAHKEMESİ KARARI: İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, "tüm dosya kapsamına göre; taraflar arasındaki iş bu dava yabancı mahkeme kararının tenfizine ilişkin olduğu, tenfiz davalarının 5718 sayılı Milletlerarası Özel Hukuk ve Usul Hukuku Hakkındaki Kanununun 51.maddesi uyarınca tenfiz kararları hakkında görevli mahkemenin Asliye Mahkemeleri olduğu;
 6102 sayılı TTK.nun 5.maddesi uyarınca bir yerde Asliye Ticaret Mahkemesi varsa aynı yasanın 4.maddesi gereği ticari sayılan davalar ile özel hükümlere göre Asliye Ticaret Mahkemelerinde görülecek diğer işlere bu mahkemelerde bakılması gerektiği, TTK.nun 4.maddesinde Ticari davaların sayıldığı; somut olayda davacı tarafça Rusya Federasyonu Omsk Bölgesi Tahkim Mahkemesin ... numaralı dava ve 25.08.2022 tarihli kararının tenfizi talep edilmekte olup; tenfiz davaları 6102 sayılı TTK.nun 4.maddesinde sayılan işler arasında bulunmadığı, tenfizi istenen yabancı mahkeme kararında da " Kiralanan aracın kira bedelinin ve ferilerinin tahsili" yönünde karar verildiği; bu durumda tenfiz davasına bakma görevinin Asliye Hukuk Mahkemesinin görev alanında kapsamı kaldığı, bu açıklamalar karşısında mahkememizin iş bu davada görevsiz olduğu (İstanbul BAM 35.
 
@@ -127,6 +139,8 @@ KARAR: Yukarıda ayrıntısı ile açıklanan nedenlerle; 1-Davalı vekilinin is
 
 ## İstanbul BAM 43. HD 2023/538 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/896639200)
+
 İLK DERECE MAHKEMESİ KARARI: Mahkemece "Her ne kadar davacı alacağının ilama dayandığını beyan etmekte ise de; yabancı mahkeme kararlarının Türkiye'de ilam hükmünde kabul edilebilmesi için öncelikle tanıma ve tenfiz kararı verilmiş olması gerekmektedir. Bu nedenle davanın dayanağı Bulgaristan Yetkili Mahkemesi'nce yapılan yargılama sonucu verilen kararın ilam hükmünde olmadığı anlaşılmıştır.İhtiyati haciz kararı verilebilmesi için İİK'nun 257.
 
 …
@@ -138,6 +152,8 @@ Bu hale göre ihtiyati haczin şartlarının oluşmadığının kabulü gerekti�
 KARAR: Yukarıda ayrıntısı ile açıklanan nedenlerle;1-İhtiyati haciz talep eden davacı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Ankara BAM 31. HD 2023/9 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/861188100)
 
 Davacı vekili tarafından verilen 31/01/2020 havale tarihli dava dilekçesinde özetle; işbu davanın, Moskova Bölge Arbitraj (Ticaret) Mahkemesi'nin A41-79068/17 numaralı dosya üzerinden verdiği 26.09.2018 tarihli ve 12.12.2018 tarihinde kesinleşmiş yabancı mahkeme kararının tenfizine ilişkin olduğunu, müvekkili ... A.Ş. ile davalının, 07.11.2012 tarih ve 552y/90 no.lu Genel Taahhüt Sözleşmesi'ni imzaladığını, bu sözleşmeye göre davalının, Rusya'nın Nizhniy Tagil şehri Dzerzhinskiy ilçesinde yeni polikliniğin "anahtar teslimi" donatılması ve bununla ilgili işlerin ifasını taahhüt ettiğini, davalının sözleşme tahtında ifa etmesi gereken bazı yükümlülüklerini ifa etmemesi üzerine ...
 

@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 23. HD 2012/1405 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/530459700)
+
 Davacı vekili, müvekkili ile davalı arasındaki distribütörlük sözleşmesi gereği satılan mal bedelinin ödenmemesi üzerine, 3.327.014,66 USD alacağın tahsili amacıyla davalı aleyhine iflas yolu ile takip yaptıklarını, davalının haksız itiraz ettiğini ileri sürerek, davalının itirazının kaldırılarak depo kararı çıkartılmasına, alacağın ödememesi halinde davalının iflasına karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, taraflar arasındaki distribütörlük sözleşmesi gereğince, taraflar arasındaki ihtilafların tahkim kurallarına uygun olarak üç hakemden oluşacak tahkim heyeti tarafından çözümleneceği, İngiltere ve Galler yasalarının uygulanacağı, ayrıca, davacı şirketin taraflar arasındaki sözleşme şartlarına uymaması nedeniyle müvekkili şirketin zarara uğradığını, bu nedenle de İngiltere'de tahkim prosüdürüne başvurulduğunu ve müvekkilinin uğradığı zararın mahsup edilmesi gerektiğini savunarak, davanın reddini istemiştir.
@@ -117,6 +119,8 @@ Açıklanan nedenlerle, ilk derece mahkemesi kararı esas ve usul yönünden huk
 
 ## İstanbul BAM 45. HD 2026/300 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1197495000)
+
 GEREĞİ DÜŞÜNÜLDÜ:DAVA:Davacı vekili dava dilekçesinde özetle; Borçluya karşı Ankara 23. İcra Müdürlüğü ... dosya numaralı ilamlı icra yolu ile icra takibi başlatıldığını, güncel borç tutarının 16.252,67 TL olduğunu, başlatılan icra takiplerine rağmen borçlar halen daha ödenmediğini, borçlunun mal kaçırma ihtimali de göz önünde bulundurularak, borçluların iflasına karar verilmesi isteminde bulunulmasına lüzum görüldüğünü, açıklanan sebeplerle başvuruda bulunarak borçlunun iflasına karar verilmesini talep etme zarureti hasıl olduğunu belirterek talebinin kabulü ile borçlunun (itirazının kaldırılmasına) (herhangi bir itirazda bulunmadığı ve borcu ödemediği anlaşıldığından) ve davalının iflasına karar verilmesini talep etmiştir.
 
 …
@@ -159,6 +163,8 @@ Davacının öncelikle tahkime başvurarak alacağın varlığını ve miktarın
 
 ## İstanbul BAM 8. HD 2026/84 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1192449900)
+
 İlk derece mahkemesince; davacının davasının zaman aşımı nedeniyle reddine karar verilmiş, karara karşı davacı vekili tarafından istinaf yasa yoluna başvurulmuştur.
 
 …
@@ -174,6 +180,8 @@ Alacaklının bir mahkemede alacağıyla ilgili dava açması zamanaşımının 
 1/Davaca vekilinin istinaf başvurusunun kabulü ile, İstanbul Anadolu 2. Asliye Ticaret Mahkemesi'nin 17/06/2025 tarih, 2025/136 Esas, 2025/434 Karar sayılı kararının HMK'nın 353/1-a/6.maddesi hükmü uyarınca kaldırılmasına …
 
 ## Samsun BAM 3. HD 2025/1825 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184246100)
 
 Davacı vekilinin 30/08/2024 tarihli dava dilekçesinde özetle; davalı ile 09/10/2019 tarihli İnşaat ve Tünel İşleri Hidromekanik Tedarik HES Kuyuma/ Türkiye Ana sözleşmesi kapsamında eserin tamamlanarak teslim edildiği, kesilen faturalara yasal 8 günlük süre içerisinde ve sonrasında itiraz edilmediği, borcun ödenmemesi üzerine Samsun 6.noterliğinin 29/06/2021 tarihli ihtarnamenin keşide edildiğini, bunun üzerine davalı tarafın iade faturası düzenleyerek müvekkiline tebliğ ettiğini, müvekkilinin de iade faturasına noter kanalıyla itiraz ederek kabul etmediğini, davalı hakkında Vezirköprü icra müdürlüğünün .... esas sayılı dosya ile "iflas yolu ile adi takip" başlattığını, davalı takibe karşı itiraz ederek takibi durduğunu, işin DSİ genel müdürlüğü tarafından 23/10/2020 tarihinde geçici kabulünün yapıldığını, ....arafından 30/10/2020 tarihli tutanakla enerjiye uygun olduğunun onaylandığını, eksik ve ayıplı ifa iddiasının gerçeği yansıtmadığı gibi süresi içerisinde bildirilen eksik ve ayıpların tamamlandığını, esasen davalının sözleşmeyi feshetmediğini, müvekkili nam ve hesabına işlerin ikmalini sağlamadığını, patlayan boru sebebiyle müvekkilinin sorumluluğunun olmadığını, bu süreçte
 üretim kaybının olmadığını, takibe konu alacağın daha önce itirazın iptali davasına konu olduğunu, İstanbul Anadolu 3.asliye ticaret mahkemesinin .... sayılı dosyasında usulden red kararı verildiğini sonrasında hakem mahkemesince de yetkisizlik kararı verildiğini, bu davanın dayanağının yargıtay hukuk genel kurulunun .... esas .... karar sayılı ilamı olduğunu, bu karara göre tahkim sözleşmesinin bulunmasına rağmen iflas yoluyla ilamsız takip yapılmasını mümkün olduğunu beyanla Vezirköprü icra müdürlüğünün.... esas sayılı dosyasında davalının itirazının kaldırılarak depo kararı verilmesini ve gereği yerine getirilmez ise iflasına karar verilmesini talep ve dava ettiği anlaşılmıştır.

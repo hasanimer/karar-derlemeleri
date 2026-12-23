@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 13. HD 2023/398 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/871530300)
+
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ: İlk Derece Mahkemesi 23/11/2022 tarih 2022/167 Esas 2022/1108 Karar sayılı kararında; "Her ne kadar davacı taraf, sözleşmenin 35.1 maddesinde düzenlenen tahkim şartını gerek Brezilya hukukuna gerekse Türk hukukuna göre geçersiz olduğunu iddia etmiş ise de; tahkim şartını içeren sözleşmenin 35.1 maddesinde tahkim heyetinin kaç kişiden oluşacağı, tahkimde hangi yönetmeliğin uygulanacağı ve tahkim yerinin neresi olacağının kararlaştırıldığı, bu bağlamda tarafların uyuşmazlığın tahkimle çözülmesi hususundaki iradelerini açıkça ortaya koydukları, dolayısıyla sözleşmede belirtilen tahkim şartının geçerli olduğu mahkememizce değerlendirilmiştir.
 
 …
@@ -33,6 +35,8 @@ Brezilya Tahkim Kanunu'nun (9.307/1996 sayılı Kanun) 4. maddesinin 2. fıkras�
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacının istinaf başvurusunun 6100 sayılı HMK' nın 353/1-b-1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Ankara BAM 21. HD 2022/1700 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/847438200)
 
 Davalı vekili cevap dilekçesinde özetle; açılan davayı kabul etmediklerini, Sigorta Tahkim Komisyonundaki davaya konu kaza ile dava dosyasındaki kazanın aynı olay olduğunu, kaza tarihinin 12/01/2017 olup 2 yıllık zaman aşımı söz konusu ve dolduğunu belirterek, davanın zaman aşımından reddini istemiştir.
 
@@ -49,6 +53,8 @@ Sigorta tahkime başvurunun ve tahkimde geçen sürenin zaman aşımını kesmed
 Ankara 10. Asliye Ticaret Mahkemesi'nin 24/06/2021 tarih ve 2020/639 Esas 2021/424 Kararsayılı Kararının KALDIRILMASINA …
 
 ## İstanbul BAM 12. HD 2022/1427 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/815622100)
 
 İLK DERECE MAHKEMESİ KARARI: Mahkemece ilk olarak 13/02/2020 tarihli kararıyla, tenfizi talep olunan yabancı tahkim ilamının ülkemiz kamu düzenine aykırı bir yönünün bulunmadığı, yargılama sırasında tenfizi talep olunan kararın verildiği ülkenin usul hükümlerinin uygulanmasının doğal olduğu, yargılama safhasında adil yargılama hakkının ihlal edilmediği, usulüne uygun kesinleştiği, 5718 Sayılı Kanunu'nun 54. maddesinde belirtilen tüm tenfiz şartlarının bulunduğu gerekçesiyle davanın kabulüne, Kore Tahkim Kurulu'nun 17/05/2018 tarihli ... numaralı kararının tenfizine karar verilmiştir.
 
@@ -68,6 +74,8 @@ Karar sayılı ilamından da anlaşılacağı üzere, yabancı hakem kararların
 HÜKÜM: Yukarıda açıklanan nedenlerle:Davalı vekilinin istinaf başvurusunun KABULÜNE, Bakırköy 7. Asliye Ticaret Mahkemesi'nin 2021/947 Esas - 2022/502 Karar sayılı 12/05/2022 tarihli kararının, HMK.'nun 353(1)b-2 gereği KALDIRILMASINA; "Davanın kabulü ile …
 
 ## İzmir BAM 14. HD 2022/1190 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/810032800)
 
 Davalı vekili cevap dilekçesinde; Davalı ... A.Ş ile talepte bulunan arasında, 27.05.2015 tarihli taşeron sözleşmesi imzalandığını, 04.08.2015 tarihinde ise sözleşmenin davalı şirket tarafından haklı sebeple feshedildiğini, taraflar arasında bu sözleşme kapsamında hukuki ilişki bulunduğunu ancak talepte bulunanın gerek ihtarname gerekse dava dilekçesinde belirttiği gibi; sözleşmenin haksız olarak değil aksine haklı olarak feshedildiğini ,27.05.2015 tarihinde imzalanan Taşeron Sözleşmesinin, Karşıyaka 5.
 
@@ -103,6 +111,8 @@ Asliye Ticaret Mahkemesi'nin...Esas sayılı dava dosyası getirtilip incelenere
 
 ## İstanbul BAM 16. HD 2021/443 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/636068000)
+
 DELİLLER; TPMK ya yazılan müzekkere cevabından ... tescil nolu "..." ibareli markanın 09, 16, 35, 38. Sınıflarda ... tescil nolu "... tr" ibareli markanın 09, 16, 35, 38. Sınıflarda ... tescil nolu markanın 09, 16, 35, 38. Sınıflarda davalı adına tescilli olduğu, dava tarihi itibariyle de hak sahipliğinin devam ettiği anlaşılmıştır. Dosyaya tercümesi sunulan, Wipo arabuluculuk ve tahkim merkezi idari hakem kararından, davalı ... tarafından, davacı ...'ın aleyhine başvuruda bulunduğu, tahkim süreci başlatıldığı, 2 Mayıs 2016 tarihli kararda, "...com" ve "...org" alan adlı internet sitelerinin dürüstlük kuralına aykırı olarak kötüniyetle tescil ettirilip kullanıldığı gerekçesiyle, başvuruda bulunan Üniversite adına devredilmesine karar verilmiştir.
 
 …
@@ -110,6 +120,8 @@ DELİLLER; TPMK ya yazılan müzekkere cevabından ... tescil nolu "..." ibareli
 H Ü K Ü M: Yukarıda açıklanan nedenlerle: 1-Davacı vekilinin istinaf isteminin kabulü ile, 6100 sayılı HMK'nın 353/1-a-6 maddesi gereğince, BAKIRKÖY 2. FİKRİ VE SINAÎ HAKLAR HUKUK MAHKEMESİ'nin 19/04/2017 tarihli 2017/1 E. - 2017/107 K. sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 16. HD 2020/1183 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/583810900)
 
 İsviçre Dairelerinin Tahkim Kurumu'nun 13/01/2015 tarihli 600378-2014 dava nosu olan kesin kararın incelenmesinde, davacının ... A.Ş, davalının ise ... olduğu, davacının kendisine davalı tarafça teslim edilen çelik hurdanın mutabık kalınan kalitede olmadığını, tarafların mutabakata vardığı, davalının davacıya 160.000 USD ödediğini kabul ettiğini, 65.000 USD'nin ödendiğini, 95.000 USD'nin ödenmediğini belirterek bu tutarın ödenmesini istediği, hakemin davacının taleplerini reddettiği, davacının davalıya, davalının tahkim süresince hukuki temsil nedeniyle maruz kaldığı maliyetleri konusunda tazminat olarak 24.405,05 İsviçre Frangı ödenmesine karar verildiği, davacının kararın düzeltilmesi talebinin de 02/02/2015'te reddedildiği görülmüştür. Taraflar arasındaki satım sözleşmesinde tahkimin kararlaştırıldığı, tek hakemli Zürih'de yapılacağının ve İsviçre maddi hukukunun geçerli olduğunun hükme bağlandığı görülmüştür.
 
@@ -121,6 +133,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davalı vekilinin istinaf talebinin
 
 ## İstanbul BAM 8. HD 2019/3949 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/542501600)
+
 Davalı ... şirketi vekili cevap dilekçesi ile; davanın reddini talep etmiştir. Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyetince; talebin kabulüyle 40.000,00-TL tazminatın 04/10/2018 tarihinden itibaren işleyecek yasal faizi ile birlikte davalı ... şirketinden alınarak başvuru sahibine ödenmesine karar verilmiştir.
 
 …
@@ -130,6 +144,8 @@ Dava trafik kazasından kaynaklanan tazminat isteğine ilişkindir.6456 sayılı
 
 ## İstanbul BAM 16. HD 2019/1188 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/505107300)
+
 G E R E K Ç E :Davacının 21/03/2015 tarihli kazada, davalı sigorta şirketi tarafından ZMMS sigorta poliçesiyle sigortalanan aracın akaryakıt pompalarına çarpması sonucunda 29.073,00 TL hasar meydana geldiğinden bahisle sigorta şirketinden zararının tazminini talep ettiği, Uyuşmazlık Hakem Heyetinin 04/07/2016 tarihli kararıyla davacı talebinin kısmen kabulü ile 24.585,13 TL hasar bedelinin 28/01/2016 tarihinden itibaren yasal faiziyle davalıdan tahsiline karar verdiği, davalı sigorta şirketinin 03/03/2016 tarihinde başvuran hesabına 24.585,13 TL ödeme yapıldığından bahisle ve ayrıca tahsiline karar verilen vekalet ücreti miktarına itiraz ettiği, ödeme belgesi ve ibraname sunduğu, İtiraz Hakem Heyetinin 04/07/2016 tarihli kararıyla işyeri paket sigortacısı ...
 Sigorta'nın 349,00 TL ödemesi çıkarıldıktan sonra kalan 24.585,13 TL'nin ... tarafından ödenmesine karar verdiği, vekalet ücretine yönelik itirazı da reddettiği ancak itiraz edenin sunduğu ödeme belgelerinin incelenmediği ve ödeme itirazı konusunda karar verilmediği görülmüştür.Sigortacılık Kanunu 30/12 maddesi gereğince başvuru konusunun miktar itibariyle kesinlik sınırı altında kaldığı anlaşılmışsa da, Kanunun 30/12 maddesinde " tahkim süresinin sona ermesinden sonra karar verilmiş olması, talep edilmemiş bir şey hakkında karar verilmiş olması, Hakemlerin yetkileri dahilinde olmayan konularda karar vermesi ve Hakemlerin, tarafların iddiaları hakkında karar vermemesi durumlarında her halükarda temyiz yolunun açık olduğu" düzenlenmekle, İtiraz Hakem Heyeti tarafından incelenmeyen ödeme itirazı Dairemizce incelenerek ,davalı tarafça 03/03/2016 tarihinde davacı ... hesabına 24.585,00 TL ödeme yapıldığı, taraflar arasında ibraname düzenlendiği, ibranamede "21/03/2015 hasar tarihli hasar bedeli karşılığında" ödendiğinin ve sigorta şirketinin ibra edildiğinin beyan edildiği anlaşılmakla, Hakem heyeti tarafından tahsiline karar verilen tazminat miktarı davalı ... sigorta tarafından
 ödendiğinden, davalı vekilinin istinaf başvurusunun kabulüne, İstanbul Anadolu 8. Asliye Ticaret Mahkemesi'nin 07/11/2016 tarihli, 2016/4025 D.İş sayılı kararının kaldırılmasına, itiraz Hakem Heyetinin 04/07/2016 tarihli K-2016/19206 sayılı kararının kaldırılarak, davalının itirazının kabulüne, davalının ödemesi nedeniyle konusuz kalan dava hakkında karar verilmesine yer olmadığına ancak davalının ödeme belgesini Uyuşmazlık Hakem Heyetinin yargılaması sırasında sunmadığı anlaşılmakla, yargılama giderlerinin davalı üzerinde bırakılmasında karar vermek gerekmiştir.
@@ -138,17 +154,23 @@ H Ü K Ü M : Yukarıda açıklanan gerekçe ile :1-Davalı vekilinin istinaf ta
 
 ## İstanbul BAM 15. HD 2018/1749 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/457091400)
+
 Mahkemenin 16/02/2018 tarih ve 2017/7491 D.iş sayılı Ek Kararı ile, ihtiyati tedbir talep edenin sunduğu belgelerden taraflar arasında akdedilen 26/07/2013 tarihli sözleşmeden doğan uyuşmazlık nedeniyle 12/01/2018 tarihinde tahkim başvurusunun yapıldığı, başvurunun Tahkim Divanı tarafından kabul edildiği, tahkim sürecinin TOBB Tahkim Kuralları uyarınca devam ettiğinin anlaşıldığı, bu durumda ihtiyati tedbir kararına itirazın asıl uyuşmazlığın görüldüğü tahkim yeri olan TOBB Hakem Heyeti tarafından değerlendirilmesi gerektiği gerekçesiyle, ihtiyati tedbire itirazın değerlendirilmesi bakımından dosyanın Türkiye Odalar Borsalar Birliği'ne gönderilmesine karar verilmiştir.
 
 Karşı taraf vekilince sunulan istinaf dilekçesinde, tedbir isteyen şirketin adresinin Kartal olup tedbir kararının Anadolu Adliyesinde alındığını, ancak karara süresinde görev ve yetki yönünden itiraz ettiklerini, HMK'nın 410. Maddesine göre tahkim yargılamasında mahkemenin yapacağı işlerde görevli ve yetkili mahkemenin tahkim yeri bölge adliye mahkemesi olduğunu, taraflar arasındaki sözleşmenin 3.1 maddesinde tahkim yerinin Ankara olarak belirlendiğini, HMK'nın 390. Maddesine göre ihtiyati tedbirin dava açılmadan önce esas hakkında görevli mahkemeden ; dava açıldıktan sonra ise ancak asıl davanın görüldüğü mahkemeden talep edilebileceğini, buna göre yetki itirazı üzerine mahkemenin yetkisizliğine ve tedbir kararının kaldırılmasına karar verilmesi gerektiğini …
 
 ## İstanbul BAM 8. HD 2018/1586 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/457284100)
+
 5684 sayılı Sigortacılık Yasasının 30/12 maddesi gereği sigorta itiraz hakem heyetinin 40.000-TL yi geçmeyen kararı her iki taraf içinde kesindir. Ancak tahkim süresinin sona ermesinden sonra karar verilmiş olması, talep edilmemiş bir şey hakkında karar verilmiş olması, hakemlerin yetkileri dahilinde olamayan konularda karar verilmesi ve hakemlerin, tarafların iddiaları hakkında karar vermemesi durumlarında, her halükarda yasa yolu açıktır.
 
 Kesin olan kararların istinaf istemleri hakkında mahkemece (somut olayda tahkim komisyonunca) bir karar verilebileceği gibi, 01/06/1990 gün ve 89/03-90/04 sayılı içtihadı birleştirme kararı uyarınca; istinaf mahkemesince de, istinaf isteğinin miktar nedeniyle reddine karar verilebilir. Bu nedenle uyuşmazlık hakem heyetince verilen karar taraflar bakımından miktar itibariyle kesin olup, hakem kararının istinaf yolu ile incelenmesini gerektirir 5684 sayılı Sigortacılık Kanununun 30/12 fıkrasında tahdidi şekilde belirtilen nedenlerin de gerçekleşmediği anlaşıldığından davacı vekilinin istinaf isteminin reddine karar vermek gerekmiştir.
 
 ## İstanbul BAM 17. HD 2018/1480 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/438365100)
 
 Davalı vekili cevabında; müteveffa sigortalının, 23/05/2014 tarihinde sigorta poliçesi tanzim edilirken sağlığı ile ilgili sorulara "hayır" yanıtı vererek sağlık sorunu olmadığını beyan ettiğini, oysa poliçe tanzim tarihinden önce KOAH ve Serebrovasküler (Beyin Damar Hastalığı) rahatsızlığı bulunması nedeniyle tedavi gördüğünün öğrenildiğini, düzenli olarak ilaç kullandığının tespit edildiğini, sigortalının bu hastalıklarını beyan etmeyerek TTK.nun 1435.maddesine ve beyan yükümlülüğüne aykırı hareket ettiğini, bu nedenle başvurunun reddi gerektiğini savunmuştur.
 
@@ -157,6 +179,8 @@ Davalı vekili cevabında; müteveffa sigortalının, 23/05/2014 tarihinde sigor
 5684 sayılı Sigortacılık Kanununun 30/12.maddesi gereğince, kararın verildiği 25/04/2018 tarihi itibariyle dava değeri 47.530,00.-TL'yi geçmeyen itiraz hakem heyeti kararları kesin ise de tahkim süresinin sona ermesinden sonra karar verilmiş olması, talep edilmemiş bir şey hakkında karar verilmiş olması, hakemlerin yetkileri dahilinde olmayan konularda karar vermesi ve hakemlerin, tarafların iddiaları hakkında karar vermemesi durumlarında her hâlükarda temyiz yolu açıktır. Temyize ilişkin usûl ve esaslar hakkında Hukuk Usûlü Muhakemeleri Kanunu uygulanır.
 
 ## İstanbul BAM 9. HD 2018/1348 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/448417100)
 
 Dosyadaki deliller birlikte değerlendirildiğinde, 5684 sayılı Sigortacılık Kanunu'nun 30/12.maddesinde sayılan " tahkim süresinin sona ermesinden sonra karar verilmiş olması, hakemlerin yetkileri dahilinde olmayan konularda karar vermesi ve hakemlerin, tarafların iddiaları hakkında karar vermemesi" şeklindeki istisnai hallerin ihlal edilmediği, Uyuşmazlık Hakem kararının usul ve yasaya uygun olduğu anlaşılmıştır.
 

@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 8. HD 2024/1486 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1066511900)
+
 Dava, kasko poliçesi kapsamında sigortalıya ödenen hasar bedelinin rücuen tahsili için başlatılan takibe yapılan itirazın iptali istemine ilişkindir.
 
 …
@@ -42,6 +44,8 @@ GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca, 1/Başlıkta bilgileri yazılı bul
 
 ## İstanbul BAM 14. HD 2024/1442 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1079872700)
+
 Şirketin sicil kaydına göre bu iki ortak, aynı zamanda şirketi tek başına (münferiden) temsile yetkili müdürleridir.Anılan hissedarlar sözleşmesinin 10. maddesinde şirketin yönetimi, diğer maddelerde ise şirketin faaliyet konusu, gelirleri ve ortakların yükümlülükleri düzenlenmiştir. Sözleşmedeki tahkim şartında açıkça, şirketle ilgili olarak iki taraf arasında çıkacak uyuşmazlıkların hakemde çözüleceği kararlaştırılmış olup, şirketin yönetimi konusu, açıkça hissedarlar sözleşmesinin konusudur ve bu nedenle şirket müdürünün azli talebi, hissedarlar sözleşmesindeki tahkim koşulunun kapsamında kalmaktadır.Tahkim şartının mutlaka şirket ana sözleşmesinde yer alması gerekmez. Şirketin kuruluşundan önce taraflar arasında ortaklığın esasını düzenleyen bir hissedarlar sözleşmesi yapılması halinde, bu sözleşmeye de ortaklar arasında çıkacak uyuşmazlıkların, tahkim yoluyla çözülmesine ilişkin bir hüküm konabilir. Bu hükmün geçerli olması için, sonradan düzenlenecek şirket esas sözleşmesine de aynı hükmün eklenmesi zorunluluğu bulunmamaktadır. Aşağıda şirket uyuşmazlıklarının tahkime elverişliliği bağlamında açıklanacağı üzere; Yargıtay 11.
 HD'nin 2011/13485 E- 2012/19915 K sayılı, 05.12.2012 tarihli kararında, şirket esas sözleşmelerinde yer alan tahkim koşunun geçersiz olduğuna hükmetmiş ise de aynı Dairenin 2012/17087 E- 2013/749 K sayılı, 15.01.2013 tarihli kararında, hissedarlar sözleşmelerine konulan tahkim şartının geçerli olduğu benimsenmiş ve iptal davası hakkında verilen kararın esası incelenmiştir.Bu açıklamalara göre, taraflar arasında, eldeki davaya konu uyuşmazlığı kapsayan yazılı bir tahkim sözleşmesinin bulunduğu ve geçerlilik bakımından yazılılık koşulunun sağlandığı belirlenmiştir.İkinci olarak; anılan 22. maddedeki tahkim koşulunun iki aşamalı olduğu anlaşılmaktadır.Tahkim şartındaki düzenlemeye göre taraflar, öncelikle arabulucuya başvuracaktır.
 
@@ -56,6 +60,8 @@ Daha somut ifadesiyle; davanın ancak taraflarca açılacağı, davanın konusun
 HÜKÜM:Yukarıda açıklanan gerekçelerle; 1-HMK'nın 353/1.b.1 maddesi uyarınca, asıl davada davacı vekilinin istinaf başvurusunun esastan reddine …
 
 ## İzmir BAM 20. HD 2024/1436 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1072550000)
 
 Davalı vekili cevap dilekçesinde özetle; kaza tarihinin 06.03.2020 olup davaya konu taleplerin zamanaşımına uğradığını işbu davanın zamanaşımı yönünden reddinin gerektiğini, Karayolları Motorlu Araçlar Zorunlu Mali Mesuliyet Sigortası Ek 6. maddesi gereğince müvekkili şirkete başvuru yapılması esnasında davacı tarafça ibrazı zorunlu olan belgelerin dosyaya ibraz edilmediğini, davayı kabul anlamına gelmemek kaydıyla müvekkili şirketin sorumluluğunun sigortalısının kusuru oranında olduğunu, mahkemece bilirkişi marifeti ile yaptırılacak hasar incelemesinde, aracın tamirinin ekonomik olup olmadığının belirlenmesi, aracın tamirinin ekonomik olmadığının anlaşılması halinde, aracın “trafikten çekilme belgesi” alınarak hurdaya ayrılmasını ve bu belgenin ibrazı şartıyla aracın rayiç değerinden hurda bedelinin mahsup edilerek bulunacak tazminat değerinin ödenmesi gerekeceğini, poliçede sigorta bedellerine KDV dahil olduğuna dair bir ifade bulunmadığını, davacıya ait aracın davaya konu kazadan önceki tüm hasarlarının mahkemece tespitinin gerektiğini, açıklanan nedenlerle; karşı tarafın haksız ve yersiz davasının reddi ile yargılama giderleri ve vekalet ücretinin karşı yan üzerinde bırakılması
 yönünde karar verilmesini talep ve beyan etmiştir.
@@ -81,6 +87,8 @@ Davacı vekilinin İzmir 4. Asliye Ticaret Mahkemesi'nin 2023/358 Esas - 2023/94
 
 ## Ankara BAM 22. HD 2024/816 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1043189200)
+
 Mahkemece dava; sözleşmenin haksız feshi sebebiyle maddi ve manevi tazminat talebine ilişkin olduğu, taraflar arasında akdedilen distribütörlük sözleşmeleri her iki tarafında kabulünde olan davaya konu 2017 Tarihli Sözleşmenin 11.3. maddesine göre; tahkim şartı içeren ve yabancı dilde düzenlenen sözleşmenin ve tahkim şartının da geçerli olduğu anlaşılmakla davanın da bu sözleşmeye dayanılarak açıldığı, davanın 6100 Sayılı HMK'nun 413'üncü maddesi uyarınca Tahkim İlk İtirazı sebebi ile HMK'nun 116/1-b bendi uyarınca uyuşmazlığın tahkim yolu ile çözülmesi gerektiği, 413/1 Maddesi uyarınca davanın usulden reddine karar verildiği, davalı tarafça cevap dilekçesinde Arabuluculuk tutanağı ve işlemin geçersiz olduğu iddia edilse de tutanağa ilişkin açılmış bir iptal davası olduğu yönünde bilgi verilmediği tutanak içeriği doğru kabul edilerek yargılama gideri, vekalet ücreti ve Arabulucuk ücretine ilişkin tutanak içeriği ve Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu'nun 18/A-11maddesi gereği karar verildiği gerekçesiyle 6100 Sayılı HMK'nun 413'üncü maddesi uyarınca Tahkim İlk İtirazı sebebi ile HMK'nun 116/1-b bendi uyarınca uyuşmazlığın tahkim yolu ile çözülmesi gerektiğinden, 413/1
 maddesi uyarınca davanın usulden reddine karar verilmiş, hükme karşı taraf vekillerince istinaf yasa yoluna başvurulmuştur.
 
@@ -94,6 +102,8 @@ II-)Davalı vekilinin istinaf itirazlarının incelenmesine gelince; dava şart�
 
 ## İstanbul BAM 13. HD 2024/432 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1009886100)
+
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ: İlk Derece Mahkemesi 13/04/2021 tarih ve 2020/167 Esas - 2021/333 Karar sayılı kararı ile; " Dava ayıplı mal nedeniyle satın alan tarafından yapılan masrafların tazmini ile değer kaybı tazminatının tahsiline ilişkin tazminat davasıdır. Davacı vekilinin 23/03/2021 tarihli beyan dilekçesi ile birlikte belirsiz alacak davası olarak talepte bulunduğu değer kaybı tazminatı yönünden talep artırım dilekçesi sunduğu ve talebini bu tazminat alacağı yönünden 3.000,00 TL'ye çıkarmış olduğu ve bu alacak kalemi yönünden dava dilekçesi ile talep artırım dilekçesinde faiz talep etmemiş olduğu görüldü.
 
 …
@@ -105,6 +115,8 @@ II-)Davalı vekilinin istinaf itirazlarının incelenmesine gelince; dava şart�
 HÜKÜM : Yukarıda açıklanan nedenlerle; 1-Davalının istinaf başvurusunun 6100 sayılı HMK' nın 353/1-b1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 17. HD 2024/376 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1018947600)
 
 İLK DERECE MAHKEMESİ KARARI Mahkemece; dosya kapsamındaki fatura örneğinden ve sözleşmeye göre taraflar arasında ticari ilişki olduğu, sözleşme ile davacı tarafından düzenlenen faturaların birbirleriyle uyumlu olduğu, davacının ticari defter ve kayıtlarına göre 7.005,08 TL davalıdan alacaklı olduğu, davalı, davacının edimlerini yerine getirmediğini savunmuşsa da buna dayanak bilgi ve belge sunamadığı gerekçesiyle davanın kabulü ile davalının takibe itirazının iptaline, takibin devamına, asıl alacağın % 20'si oranında icra inkar tazminatının davalıdan alınarak davacıya verilmesine karar verilmiştir.
 
@@ -120,6 +132,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere, 1-Davalı vekilinin istin
 
 ## İstanbul BAM 17. HD 2024/294 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1007429700)
+
 Bu durumda hakem heyetinin seçilmesi tamamlandıktan sonra hakem kurulunun olayın özeliliğine göre tahkim yerini belirleyeceği anlaşıldığından, davacının tahkim yerinin belli olmadığına dair itirazı yerinde görülmemiştir.Bunun yanında tahkim şartında tahkim yargılamasının kurumsal tahkim merkezinde yapılması değil, tarafların kendi iradeleri ile seçtikleri hakemler vasıtası ile yapılması kararlaştırıldığından, davacının tahkim merkezinin belli olmadığı gerekçesiyle tahkim şartının geçersiz olduğuna yönelik itirazı yerinde değildir. Ayrıca HMK'nın 416. maddesi uyarınca taraflar, hakem veya hakemlerin seçim usulünü kararlaştırmakta serbesttir. (Benzer şekilde Milletlerarası Tahkim Kanununun 7. maddesi) Davayı konu tahkim şartında hakemlerin seçim usulü de belirlenmiş olup, davacının hakem heyetinin belli ya da belirlenebilir olmadığına dair itirazı da yerinde görülmemiştir. 2-Davacı vekili, tahkim şartında uyuşmazlığın esasına ve usulüne uygulanacak hukukun belli olmadığını, tahkim yolunda hangi dilin kullanılacağının da belirlenmediğini, bu nedenle tahkim şartının geçerli olmadığını ileri sürmüştür. HMK'nın 424. maddesi;
 "Taraflar, hakem veya hakem kurulunun uygulayacağı yargılama usulüne ilişkin kuralları, bu Kısmın emredici hükümleri saklı kalmak kaydıyla, serbestçe kararlaştırabilir ya da tahkim kurallarına yollama yaparak belirleyebilirler. Taraflar arasında böyle bir sözleşme yoksa hakem veya hakem kurulu, tahkim yargılamasını, bu Kısmın hükümlerini gözeterek uygun bulduğu bir şekilde yürütür" hükmünü düzenlemektedir. Milletlerarası Tahkim Kanunun 8. maddesinde de; "Taraflar, hakem veya hakem kurulunun uygulayacağı yargılama kurallarını, bu Kanunun emredici hükümleri saklı kalmak kaydıyla, serbestçe kararlaştırabilir ya da bir kanuna, milletlerarası veya kurumsal tahkim kurallarına yollama yaparak belirleyebilirler. Taraflar arasında böyle bir anlaşma yoksa hakem veya hakem kurulu, tahkim yargılamasını bu Kanun hükümlerine göre yürütür" hükmü yer almaktadır.
 
@@ -127,6 +141,8 @@ Aynı yasanın 12. maddesi ise; "Tarafların uyuşmazlığın esasına uygulanac
 3-Davacı vekili ayrıca, davalının aynı sözleşmeden kaynaklı alacağın tahsili için icra takibi yaptığını ve takibe itiraz üzerine zorunlu arabulucuya başvurduğunu, arabuluculuk tutanağında, itirazın iptali davası açılması için arabulucuya başvurulduğu beyan ettiğinden tarafların uyuşmazlığın tahkim yolu çözülmesine yönelik iradesinin ortadan kalktığını ileri sürmüştür. Davalının aynı sözleşmelerden kaynaklı alacağı için icra takibi başlatması, tahkim şartından vazgeçildiği olarak değerlendirilemez. Tahkim anlaşması alacaklının icra takibi başlatmasına engel değildir. Öte yandan zorunlu arabulucuk, uyuşmazlığın esasının çözülmesi için yapılan bir yargılama olmayıp, zorunlu arabulucuya başvurulması da tahkim iradesinde vazgeçilmesi ve tahkim şartından vazgeçildiği olarak değerlendirilemeyeceğinden, davacının tarafların tahkim iradesinden vazgeçtiğine yönelik itirazının da reddi gerekmiştir.
 
 ## İstanbul BAM 12. HD 2023/1921 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/972893800)
 
 Ana/ Çatı Sözleşme'nin 15/1. maddesinde; "...Bu sözleşmeden veya bu sözleşmenin ihlalinden kaynaklanan veya bunlarla ilgili herhangi bir ihtilaf veya talep olması durumunda, taraflar öncelikle ihtilafı Arabuluculuk Kuralları uyarınca Uluslararası Uyuşmazlık Çözüm Merkezi tarafından yönetilen arabuluculuk yoluyla çözmeye çalışmayı kabul ederler. Arabuluculuk için yazılı talebin tebliğinden sonra 60 gün içinde çözüme ulaşılamazsa, bu sözleşmeden kaynaklanan veya bu sözleşmeyle ilgili olarak çözülmemiş herhangi bir ihtilaf veya talep, uluslararası Uyuşmazlık çözüm merkezinin uluslararası Tahkim Kurallarına uygun olarak, söz konusu Kurallara uygun olarak atanan bir veya daha fazla hakem tarafından nihai ve bağlayıcı tahkim yoluyla çözülecektir. Tahkim merkezi veya yer, London, İngiltere olacak, dil İngilizce olacak ve hakemler tarafından verilen karara ilişkin hüküm, bu konuda yargı yetkisine sahip herhangi bir mahkemede verilebilir..." şeklinde tahkim şartı öngörülmüştür.Ana Sözleşmenin eki niteliğinde olan Distribütör Atama Sözleşmesi'nin Ürünler ve Hizmetlerin Satışına İlişkin Koşul ve Şartlar Form ES104(Rev4) başlıklı Standart Taban Hüküm ve Koşullarının 16.2 maddesinde;
 "... taraflardan herhangi biri, Alıcının konumuna bağlı olarak aşağıdakilere uygun olarak tahkim veya mahkeme işlemlerini başlatabilir: (a) Alıcının ilgili iş yerinin ABD'de olması durumunda, yasal işlem ..., ... veya Alıcının ana iş yerinin bulunduğu yerdeki yargı yetkisine sahip federal mahkemede veya eyalet mahkemesinde başlatılacaktır; veya (b) Alıcının ilgili iş yerinin ABD dışında olması durumunda, anlaşmazlık Uluslararası Ticaret Odası Tahkim Kuralları ("'ICC") uyarınca tahkime sunulacak tahkim yoluyla çözülecektir. Hakem sayısı, uyuşmazlık konusu miktar 5.000.000 ABD Doları eşdeğerini aşmadığı sürece, ICC kurallarına uygun olarak seçilen bir hakem olacaktır, ...

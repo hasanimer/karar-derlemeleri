@@ -71,6 +71,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 3. HD 2026/129 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1193824100)
+
 Davacı vekili; müvekkilinin davalı ...'i Ankara 4.
 
 …
@@ -90,6 +92,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemele
 
 ## Yargıtay 6. HD 2025/2795 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1176481500)
+
 Davacı vekili dava dilekçesinde; davaya konu hakem kurulu kararın HMK' nın 349/ğ maddesine aykırı olduğunu, karar ile ihale sonrası imzalanan 28.09.2017 tarihli Uygulama Sözleşmesinin 37. maddesinin (g) bendi gereği Teklif Verme Şartnamesinin bir parçası olan ve sözleşmeyle birlikte uygulanması zorunlu olan EK:4 Teknik Değerlendirme Tablosunun yok sayıldığını, bu durumun ise ihaleye katılan diğer tüm isteklilerin ve sonuç olarak da kamunun haklarının gaspı sonucunu doğurduğundan kamu düzenine aykırılık teşkil etmekte olduğunu öne sürerek hakem heyeti kararın iptaline karar verilmesini talep etmiştir.
 
 …
@@ -108,6 +112,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemele
 
 ## Yargıtay 3. HD 2025/2164 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1162710500)
+
 Davacı vekili; davalı ...'ı Ankara 4. Asliye Ticaret Mahkemesinin 2022/223 Esas sayılı dosyasında vekil olarak temsil ettiğini, vekalet ücreti alacaklarının tahsili talebi ile açılan icra dosyaları nedeniyle borçlu olunmadığının tespiti ve avukatlık ücret sözleşmesinde belirlenen vekalet ücreti ile avansın iadesi talebiyle davalı tarafından aleyhine Türkiye Barolar Birliği Tahkim Merkezine başvurulduğunu, taraflar arasındaki 01.03.2022 tarihli sözleşmeden kaynaklanan ve ... (Konya) İcra Müdürlüğünün ...
 
 …
@@ -123,6 +129,8 @@ Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu'nun (6325 sayılı Kanun) 3. madd
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 371. maddesi uyarınca BOZULMASINA …
 
 ## Yargıtay 11. HD 2024/7556 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1098082000)
 
 Davacı vekili dava dilekçesinde; öncelikle usulü açıdan hakem kararının kendilerine tebliğ edilmediğini, zira müvekkilinin dava açıldıktan sonra işyeri ve tebligat adresini, mevcut adresinin yanına taşıdığını, bu durumun ... Tahkim Divanına 19.06.2023 tarihinde bildirilmesine rağmen, tebligatın eski adrese çıkarıldığını, gerekçeli kararın da çok daha sonra ve haricen öğrenildiğini, bu nedenle eski adrese çıkarılan tebligatın geçersiz sayılmasının gerektiğini, esasa yönelik ise kimsenin kendi davasının yargıcı olamayacağını, davalının da kendi davasında hakem (veya hakem heyeti) tayin etme yetkisi tanınmış bir kuruluş olarak, her ne kadar kendince tahkim yargılamasına müdahale etmese bile atanmış hakemin, kendisini atayan kuruluş / kişi aleyhine bağımsız veya tarafsız hareket edemeyeceğini, nitekim bu davada da öyle olduğunu, sözleşmedeki "Tahkim" şartı geçerli ise de uyuşmazlık çıktığı takdirde hakemin "... Tahkim Divanı" tarafından atanmasına dair ...
 Tahkim Kurallarının, TBK'nın 27. maddesi uyarınca kamu düzenine açıkça aykırılık teşkil ettiğinden, ...'un taraf olduğu uyuşmazlıklar yönünden geçersiz sayılmasının gerektiğini, somut uyuşmazlıkta da karar veren hakemin tarafsız davranmayarak, 2023 yılında karara bağlanan çok sayıda "Covid" ve "Rusya/Ukrayna" savaşını konu alan uyarlama davalarının kabullerini ve bunun Yargıtay tarafından onanmasına ilişkin yargı içtihatlarını görmezden geldiğini, müvekkilinin sözleşmenin imza anında değil, bir buçuk yıl sonra tahkime başvurmasını zorlama bir yorumla dürüstlük kuralına aykırı bulduğunu, oysa uyarlama koşullarının sözleşmenin başında değil, ancak sözleşme koşullarının ağırlaşması ve ifanın çekilemez hale gelmesi anında doğacağını, dolayısıyla HMK'nın 439/2-ğ hükmü uyarınca hakem kararının iptalinin gerektiğini, kararın ayrıca hakem seçimi konusunda "Tarafların Eşitliği" ve "Adil Yargılanma" ilkelerine açıkça aykırı olduğundan, HMK'nın 439/2-f hükmü uyarınca da iptal edilmesinin gerektiğini, Covid sebebiyle Dünya'da çip krizi oluştuğunu ve araç fiyatlarının döviz bazında da olağanüstü artış gösterdiğini, Covid nedeniyle yaşanan kapanma yüzünden işgücü maliyetlerinin de olağanüstü
@@ -149,6 +157,8 @@ Bölge Adliye Mahkemesi'nce İlk Derece Mahkemesi sıfatıyla yapılan yargılam
 Davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 11. HD 2024/4403 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1075687400)
 
 Davacılar vekili dava dilekçesinde; taraflar arasında davalının müvekkiline ait ürünleri Türkiye pazarında, müvekkilinin mensup bulunduğu Visko Teepak Group'un Genel Satış Hüküm ve Koşulları uyarınca satışına dair sözleşme ilişkisi bulunduğunu, sözleşmede taraflar arasındaki ihtilafların tahkim yoluyla halline ilişkin hüküm yer aldığını, tahkim yargılaması sırasında davalının tek hakemin görev yetkisini kabul ettiğini ileri sürerek taraflar arasındaki ihtilaf ile ilgili Finlandiya Ticaret Odası Tahkim Enstitüsü'nün 09/2018 dava no.lu nihai kararının tenfizine karar verilmesini talep ve dava etmiştir.
 

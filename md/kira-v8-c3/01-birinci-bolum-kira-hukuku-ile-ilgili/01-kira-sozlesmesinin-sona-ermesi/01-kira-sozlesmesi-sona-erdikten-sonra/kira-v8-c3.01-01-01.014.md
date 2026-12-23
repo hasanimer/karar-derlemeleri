@@ -23,18 +23,26 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 1. HD 2017/2988 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/359281000)
+
 Davanın kabulüne ilişkin verilen karar, Dairece; ‘’ Hemen belirtmek gerekir ki, çekişme konusu taşınmazda haksız işgalci olduğu belirlenen davalının ecrimisilden sorumlu tutulmuş olmasında kural olarak bir isabetsizlik yoktur. Davalı vekilinin bu yöne ilişkin temyiz itirazları yerinde değildir. Reddine. Davalının ecrimisilin hesaplanmasına ilişkin temyiz itirazlarına gelince; … Somut olayda; mahkemece hükme yeterli araştırma ve inceleme yapıldığı söylenemeyeceği gibi, esas alınan bilirkişi raporununda belirtilen ilke ve usullere uygun olarak düzenlendiği de söylenemez. Şöyle ki; taraflardan taşınmaza emsal olabilecek kira sözleşmelerinin istenmediği, benzer nitelikli yerlerin işgal tarihindeki kira bedelleri araştırılıp, varsa emsal kira sözleşmelerinin getirtilmediği, teknik bilirkişilerce çekişme konusu yerin ecrimil istenen dönemlerdeki durumu ve özelliklerinin değerlendirilmediği, öte yandan, taşınmazda Hazine'nin paydaş olduğu dönem için davalının Hazine'ye ecrimisil ödediği de anlaşıldığı ve en iyi emsal taşınmazın kendisi olduğu halde, Hazine tarafından düzenlenen ecrimisil ihbarnamelerindeki ecrimisil miktarlarının da bilirkişilerce irdelenmediği görülmektedir.
 Hâl böyle olunca; taraflardan emsal kira sözleşmeleri istenip, konusunda uzman bilirkişi heyeti marifetiyle mahallinde yeniden keşif yapılması, yukarıda belirtilen ilkeler de gözetilerek dava konusu taşınmazın ecrimisil istenen tarihlerdeki konum ve özellikleri, Hazine tarafından düzenlenen ecrimisil ihbarnamelerindeki miktarlar ve sunulan emsal taşınmazlara ait kira sözleşmelerini de değerlendirecek şekilde bilimsel verilere uygun denetime elverişli ecrimisil hesabını içeren bilirkişi raporu alınması, ondan sonra hasıl olacak sonuca göre bir karar verilmesi gerekirken, eksik inceleme ve yetersiz bilirkişi raporu ile yetinilerek yazılı olduğu üzere karar verilmiş olması doğru değildir. ‘’ gerekçesiyle bozulmuş, Mahkemece bozma ilamına uyularak yapılan yargılama neticesinde davanın kısmen kabulü ile toplamda 107.654,10 TL’nin yasal faizi ile birlikte davalıdan tahsiline karar verilmiştir.
 
 ## Yargıtay 1. HD 2017/2933 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/358814500)
+
 Diğer davacılar... ve ...'nın temyiz itirazlarına gelince; miras bırakanları ... 03.04.2006 tarihinde ölmüş olup tapuda elbirliği halinde maliktirler. Miras bırakanlarının ölüm tarihine göre tereke elbirliği halinde mülkiyet hükümlerine tabidir. Bilindiği üzere elbirliği halinde mülkiyette geçerli bir kira ilişkisinin varlığının kabul edilebilmesi için Türk Medeni Kanununun 702 vd.maddeleri uyarınca tüm paydaşların sözleşmeye katılımı zorunludur. Paylı mülkiyette ise kira sözleşmesinin TMK'nin 691. maddesi hükmü ve 06.05.1955 tarih ve 12/18 sayılı İçtihadı Birleştirme Kararı uyarınca pay ve paydaş çoğunluğunca gerçekleştirilmesi gerekir..Aksi halde kira sözleşmesinin hukuken geçerli olamayacağı tartışmasızdır. İştirakçilerden birisinin onayı ile taşınmazın kullanılması diğer iştirakçilerin davalının kullanımına zimnen muvafakat ettikleri yönünde yorumlanamaz. Çekişmeli taşınmazda elbirliği halinde malik olan...'in onayı ve rızasıyla taşınmazın kullanılması TMK'nin 691/1 ve 702/2. maddeleri karşısında hukuken değer taşımaz. Bu durumda davalı haksız işgalci konumunda olup ecrimisil ödemekle yükümlüdür.
 
 ## Yargıtay 1. HD 2017/2608 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/358173300)
+
 Her ne kadar, mahkemece geçerli bir kira sözleşmesi bulunmadığından bahisle elatmanın önlenmesi isteğinin kabulüne ve ecrimisil isteğinin ise kısmen kabulüne karar verilmiş ise de, gerek davalı gerekse kiralayan olduğu iddia edilen önceki taşınmaz maliki şirket olup; şirketler yaptıkları kira sözleşmelerini Maliye'ye ibrazla yükümlüdürler. Bu nedenle, davalı şirket ve kiralayan olduğu iddia edilen taşınmazın önceki maliki şirket tarafından Maliye'ye ibraz edilmiş bir kira sözleşmesi bulunup bulunmadığı araştırılıp, halen geçerliliğini koruyan bir kira sözleşmesinin varlığı tespit edilmediği takdirde taşınmazda fuzuli şagil konumunda olan davalılar aleyhine geriye doğru 5 yıllık ecrimisile hükmedilmesi gerekirken, eksik araştırmayla yetinilerek ihtarnameyle verilen süre sonundan dava tarihine kadar ecrimisile hükmedilmesi isabetli olmamıştır.
 
 ## Yargıtay 1. HD 2017/2516 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/358274100)
 
 … 25.05.1938 tarih ve 29/10 sayılı Yargıtay İçtihadı Birleştirme Kararı ve Yargıtay'ın aynı yoldaki yerleşmiş içtihatları uyarınca ecrimisil davaları beş yıllık zaman aşımına tabi olup bu beş yıllık süre dava tarihinden geriye doğru işlemeye başlar.
 
@@ -48,11 +56,15 @@ Ne var ki,mahkemece, hükme elverişli olacak nitelikte bir inceleme, irdeleme v
 
 ## Yargıtay 1. HD 2017/2509 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/358213200)
+
 … Öte yandan; ecrimisil, hak sahibi zilyedin, kötüniyetli zilyetten isteyebileceği tazminattır. Bir başka deyişle; kötüniyetli zilyedin geri vermekle yükümlü olduğu bir şeyi haksız olarak alıkoyması nedeniyle kayıt malikine ödemekle yükümlü olduğu en azı kira geliri, en çoğu ise mahrum kalınan gelir kaybı olan bir tür haksız kullanım tazminatıdır. Açıklanan bu tanıma göre, bir taşınmazı haksız olarak kullanan ya da başkasına kullandıran kişinin ecrimisilden sorumlu olacağı açıktır.
 
 O halde, taşınmazı haksız olarak kullanan davalıların ecrimisilden sorumlu olacağı belirlenmek ve bu olgu benimsenmek suretiyle işin esası hakkında yazılı olduğu üzere karar verilmiş olmasında kural olarak bir isabetsizlik yoktur. …
 
 ## Yargıtay 1. HD 2017/2317 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/358070200)
 
 … Eğer, özellikle arsa ve binalarda kira esasına göre talep varsa, taraflardan emsal kira sözleşmeleri istenmeli, gerekirse benzer nitelikli yerlerin işgal tarihindeki kira bedelleri araştırılıp, varsa emsal kira sözleşmeleri de getirtilmeli, dava konusu taşınmaz ile emsalin somut karşılaştırması yapılmalı, üstün veya eksik tarafları belirlenmelidir.
 
@@ -66,14 +78,20 @@ Hal böyle olunca, yukarda belirtilen ilkeler çerçevesinde emsaller de incelen
 
 ## Yargıtay 1. HD 2017/2151 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/357521800)
+
 Öte yandan, gerek öğretide ve gerekse yargısal uygulamalarda ifade edildiği üzere ecrimisil, diğer bir deyişle haksız işgal tazminatı, zilyet olmayan malikin, malik olmayan kötüniyetli zilyetten isteyebileceği bir tazminat olup, 08.03.1950 tarih 22/4 sayılı İçtihadı Birleştirme Kararında; fuzuli işgalin tarafların karşılıklı birbirine uygun iradeleri ile kurduğu kira sözleşmesine benzetilemeyeceği, niteliği itibarı ile haksız bir eylem sayılması gerektiği, haksız işgal nedeniyle oluşan zararın tazmin edilmesi gerekeceği vurgulanmıştır. Ecrimisil, haksız işgal nedeniyle tazminat olarak nitelendirilen özel bir zarar giderim biçimi olması nedeniyle, en azı kira geliri karşılığı zarardır. Bu nedenle, haksız işgalden doğan normal kullanma sonucu eskime şeklinde oluşan olumlu zarar ile kullanmadan kaynaklanan olumlu zarar ile malik ya da zilyedin yoksun kaldığı fayda (olumsuz zarar) ecrimisilin kapsamını belirler. Haksız işgal, haksız eylem niteliğindedir.
 (YHGK'nun 25.02.2004 gün ve 2004/1-120-96 sayılı kararı) 25.05.1938 tarih ve 29/10 sayılı Yargıtay İçtihadı Birleştirme Kararı ve Yargıtay'ın aynı yoldaki yerleşmiş içtihatları uyarınca ecrimisil davaları beş yıllık zamanaşımına tabi olup bu beş yıllık süre dava tarihinden geriye doğru işlemeye başlar.
 
 ## Yargıtay 1. HD 2017/1703 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/356668400)
+
 Kabule göre de; elatmanın önlenmesi talebi yönünden harcın tamamlanması halinde davalıların kiracılık savunması ve ihtardan sonra taşınmazı boşaltıp boşaltmadıklarının araştırılmasının gerekeceği kuşkusuzdur. Öte yandan, davacının 10.04.2012 ve 01.07.2013 tarihleri arasındaki dönem için ecrimisil talep ettiği gözetilerek davalının savunması, kira sözleşmesi içeriği ve kiralayanla ilgili bilgiler dikkate alınarak ecrimisil talebinin değerlendirilmesi gerekirken bu yönler göz ardı edilerek yazılı şekilde hüküm kurulması da isabetsizdir.
 
 ## Yargıtay 1. HD 2017/1440 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/355960800)
 
 … Alınan bilirkişi raporu, somut bilgi ve belgeye dayanmalı, tarafların ve hakimin denetimine açık olmalı ve değerlendirmenin gerekçelerinin bilimsel verilere ve HMK'nın 266 vd. maddelerine uygun olarak açıklanması gereklidir.
 
@@ -89,6 +107,8 @@ Hal böyle olunca; davalının toplulaştırma sonrasında kesinleşen kullanım
 
 ## Yargıtay 1. HD 2017/483 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/318083900)
+
 … Ecrimisil, haksız işgal nedeniyle tazminat olarak nitelendirilen özel bir zarar giderim biçimi olması nedeniyle, en azı kira geliri karşılığı zarardır. Bu nedenle, haksız işgalden doğan normal kullanma sonucu eskime şeklinde oluşan olumlu zarar ile kullanmadan kaynaklanan olumlu zarar ile malik ya da zilyedin yoksun kaldığı fayda (olumsuz zarar) ecrimisilin kapsamını belirler. Haksız işgal, haksız eylem niteliğindedir. (YHGK'nin 25.02.2004 gün ve 2004/1-120-96 sayılı kararı)
 
 ./..
@@ -103,38 +123,56 @@ Ne var ki, Mahkemece ecrimisil isteği kısmen kabul edilmiş ise de; ecrimisil 
 
 ## Yargıtay 5. HD 2017/455 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/295805600)
+
 Bu durumda; dava konusu taşınmazın bulunduğu bölgede arsaların dava tarihinden geriye doğru ecrimisil istenen süre içinde kiraya verilip verilmedikleri, veriliyorsa nasıl ve ne şekilde kiralandıklarının taraflardan delilleri sorulmak suretiyle tespit edilmesi, taraflara emsal kira sözleşmeleri ibraz etmeleri için süre verilmesi, emsal kira sözleşmelerinin ibrazı halinde ecrimisil miktarının tespiti için mahallinde bilirkişi heyeti eşliğinde keşif yapılıp, alınacak rapor sunucuna göre karar verilmesi gerekirken, taşınmazın arazi olarak kabulü ile ecrimisil bedeli belirleyen rapor esas alınmak suretiyle yazılı şekilde hüküm kurulması,…
 
 ## Yargıtay 1. HD 2017/283 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/317920700)
 
 Bilindiği gibi, gerek öğretide ve gerekse yargısal uygulamalarda ifade edildiği üzere ecrimisil, diğer bir deyişle haksız işgal tazminatı, zilyet olmayan malikin, malik olmayan kötüniyetli zilyetten isteyebileceği bir tazminat olup, 08.03.1950 tarih 22/4 sayılı İçtihadı Birleştirme Kararında; fuzuli işgalin tarafların karşılıklı birbirine uygun iradeleri ile kurduğu kira sözleşmesine benzetilemeyeceği, niteliği itibarı ile haksız bir eylem sayılması gerektiği, haksız işgal nedeniyle oluşan zararın tazmin edilmesi gerekeceği vurgulanmıştır. Ecrimisil, haksız işgal nedeniyle tazminat olarak nitelendirilen özel bir zarar giderim biçimi olması nedeniyle, en azı kira geliri karşılığı zarardır. Bu nedenle, haksız işgalden doğan normal kullanma sonucu eskime şeklinde oluşan ve kullanmadan kaynaklanan olumlu zarar ile malik ya da zilyedin yoksun kaldığı fayda (olumsuz zarar) ecrimisilin kapsamını belirler. Haksız işgal, haksız eylem niteliğindedir.
 (YHGK'nun 25.02.2004 gün ve 2004/1-120-96 sayılı kararı)25.05.1938 tarih ve 29/10 sayılı Yargıtay İçtihadı Birleştirme Kararı ve Yargıtay'ın aynı yoldaki yerleşmiş içtihatları uyarınca ecrimisil davaları beş yıllık zamanaşımına tabi olup bu beş yıllık süre dava tarihinden geriye doğru işlemeye başlar.
 
 ## Yargıtay 5. HD 2017/100 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/294534400)
+
 Bu itibarla, arsalarda ecrimisile hükmedilebilmesi için taşınmazın bulunduğu mevkide arsaların dava tarihinden geriye doğru ecrimisil istenen süre içinde kiraya verilip verilmedikleri, veriliyorsa nasıl ve ne şekilde kiralandıklarının taraflardan delilleri sorulmak suretiyle tespit edilmesi, varsa emsal kira sözleşmesinin ibraz ettirilerek, mahallinde keşif yapılıp alınacak rapora göre hüküm kurmak gerekirken, eksik araştırma ile yazılı şekilde karar verilmesi,…
 
 ## Yargıtay 5. HD 2016/17956 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/270399600)
 
 Bu itibarla, arsalarda ecrimisile hükmedilebilmesi için taşınmazın bulunduğu mevkide arasaların dava tarihinden geriye doğru ecrimisil istenen süre içinde kiraya verilip verilmedikleri, veriliyorsa nasıl ve ne şekilde kiralandıklarının taraflardan delilleri sorulmak suretiyle tespit edilmesi, varsa emsal kira sözleşmesinin ibraz ettirilerek, mahalinde keşif yapılıp alınacak rapora göre hüküm kurmak gerekirken, yetersiz araştırma ile denetime elverişli olmayan rapora göre karar verilmesi,…
 
 ## Yargıtay 5. HD 2016/17806 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/278496700)
+
 Arsa niteliğindeki taşınmazlara ecrimisil belirlenirken taşınmazın bulunduğu bölgede arsa niteliğindeki benzer taşınmazların ne şekilde kullanıldığı, kira gelirine ilişkin var ise emsal kira sözleşmeleri de getirtilerek elde edilecek kiranın somut bulgularla tesbit edilmesi gerektiğinden, davacı tarafa, emsal arsa kira sözleşmelerini ibraz etmesi için süre verilerek, sonucta, ibrazı halinde bu sözleşmelere göre ecrimisil belirlenmesi gerektiği gözetilmeden, yazılı şekilde taşınmazlara tarla niteliği ile ecrimisil belirleyen bilirkişi kurulu raporunun hükme esas alınarak eksik inceleme ile karar verilmesi…
 
 ## Yargıtay 5. HD 2016/17769 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/278005900)
 
 Taşınmazların arsa olması halinde; ecrimisil belirlenirken taşınmazın bulunduğu bölgedeki diğer arsaların dava tarihinden geriye doğru ecrimisil istenen süre içinde kiraya verilip verilmedikleri, veriliyorsa nasıl ve ne şekilde kiralandıklarının taraflardan delilleri sorulmak suretiyle tespit edilmesi, davacı tarafa emsal kira sözleşmeleri ibraz etmesi için süre verilmesi, emsal kira sözleşmelerinin ibrazı halinde ecrimisil bedelinin tespiti gerekirken, varsayıma dayanarak hesaplama yapan bilirkişi raporu esas alınarak karar verilmesi,…
 
 ## Yargıtay 5. HD 2016/17425 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/266622400)
+
 Davacıların taşınmazın zeminine malik oldukları, yapıların davalı idarece yapılmış olduğu da nazara alınarak, arsa niteliğindeki taşınmaza ecrimisil belirlenirken taşınmazın bulunduğu bölgede arsa niteliğindeki benzer taşınmazların ne şekilde kullanıldığı, kira gelirine ilişkin var ise emsal kira sözleşmeleri de getirtilerek elde edilecek kiranın somut bulgularla tesbit edilmesi gerektiğinden, davacı tarafa, emsal kira sözleşmelerini ibraz etmesi için süre verilerek, sonucta, ibrazı halinde bu sözleşmelere göre ecrimisil belirlenmesi, ibraz edilememesi halinde ise ecrimisil talebi yönünden davanın reddedilmesi gerektiği gözetilmeden, yazılı şekilde eksik inceleme ile yapı kira bedeli üzerinden ecrimisil hesaplaması yapan bilirkişi kurulu raporunun hükme esas alınarak eksik inceleme ile karar verilmesi,…
 
 ## Yargıtay 5. HD 2016/15883 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/256354300)
+
 Bu durumda; dava konusu taşınmazın bulunduğu bölgede arsaların dava tarihinden geriye doğru ecrimisil istenen süre içinde kiraya verilip verilmedikleri, veriliyorsa nasıl ve ne şekilde kiralandıklarının taraflardan delilleri sorulmak suretiyle tespit edilmesi, taraflara emsal kira sözleşmeleri ibraz etmeleri için süre verilmesi, emsal kira sözleşmelerinin ibrazı halinde ecrimisil miktarının tespiti için mahallinde bilirkişi heyeti eşliğinde keşif yapılıp, alınacak rapor sunucuna göre karar verilmesi gerekirken, taşınmazın arazi olarak kubulü ile ecrimisil bedeli belirleyen rapor esas alınmak suretiyle yazılı şekilde hüküm kurulması,…
 
 ## Yargıtay 5. HD 2016/14861 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/253401300)
 
 … 1-Ecrimisil talebi, diğer bir deyişle haksız işgal tazminatı, zilyet olmayan malikin, malik olmayan kötüniyetli zilyetten isteyebileceği bir tazminat olup, 08.03.1950 tarih 22/4 sayılı İçtihadı Birleştirme Kararında; "fuzuli işgalin tarafların karşılıklı birbirine uygun iradeleri ile kurduğu kira sözleşmesine benzetilemeyeceği, niteliği itibarı ile haksız bir eylem sayılması ve haksız işgal nedeniyle oluşan zararın tazmin edilmesi gerekeceği" vurgulanmıştır. Ecrimisil, haksız işgal nedeniyle tazminat olarak nitelendirilen özel bir zarar giderim biçimi olması nedeniyle, en azı kira geliri karşılığı zarardır. Bu nedenle, haksız işgalden doğan normal kullanma ve eskime şeklinde oluşan olumlu zarar ile malik ya da zilyedin yoksun kaldığı fayda (olumsuz zarar) ecrimisilin kapsamını belirler. Haksız işgal, haksız eylem niteliğindedir. (YHGK'nun 25.02.2004 gün ve 2004/1-120-96 sayılı kararı)Ecrimisil hesabı uzmanlık gerektiren bir husus olup, taşınmazın niteliğine uygun bilirkişi marifetiyle keşif ve inceleme yapılarak ve taleple bağlı kalınarak haksız işgal tazminatı miktarı belirlenmelidir.
 Alınan bilirkişi raporu, somut bilgi ve belgeye dayanmalı, tarafların ve hakimin denetimine açık olmalı ve değerlendirmenin gerekçelerinin bilimsel verilere uygun şekilde HMK'nın 266 vd. maddelerine uygun olarak açıklanması gereklidir.
@@ -147,23 +185,33 @@ Bu ilkelerin ışığında somut olay değerlendirildiğinde; gerekli inceleme v
 
 ## Yargıtay 18. HD 2016/12709 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/394797400)
+
 … 2-Ecrimisile hükmedilebilmesi için taşınmazın bulunduğu mevkideki diğer arsaların kiraya verilip verilmedikleri, veriliyor iseler nasıl ve ne şekilde kiraya verildiklerinin taraflardan delilleri sorulmak suretiyle tespit edilmesi, varsa emsal kira sözleşmeleri ibraz ettirilerek, buna göre düzenlenecek bilirkişi raporu sonucuna göre karar verilmesi gerektiği düşünülmeden, soyut ifadelerle ecrimisil bedeli tespit eden rapora göre eksik inceleme ile hüküm kurulması,
 
 Doğru görülmemiştir. …
 
 ## Yargıtay 18. HD 2016/12070 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/394790700)
+
 Arsa niteliğindeki bir taşınmaz için ecrimisil bedeli hesaplanırken, bulunduğu mevkideki diğer arsaların dava tarihinden geriye doğru ecrimisil istenen süre içinde kiraya verilip verilmedikleri, veriliyor ise nasıl ve ne şekilde kiralandıkları taraflardan delilleri sorulmak suretiyle tespit edilip, emsal kira sözleşmeleri ibraz ettirilerek emsal karşılaştırması yapılmak suretiyle bedel tespit edilmesi gerekir. Mahkemece, yukarıda belirtilen şekilde inceleme ve araştırma yapılarak bilirkişi raporu alınıp sonucuna göre hüküm kurulması gerekirken, taşınmaza el atma tarihinin tespit edilemediği gerekçesiyle ecrimisil talebinin reddine karar verilmesi,…
 
 ## Yargıtay 20. HD 2016/11920 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/280960300)
 
 Tüm dosya kapsamından, davanın 23.05.2011 tarihinde, 6100 sayılı HMK'nın yürürlük tarihinden önce açıldığı, davacı ile davalılar arasında akdedilmiş yazılı veya sözlü bir kira sözleşmesi bulunmadığı, uyuşmazlığın kira sözleşmesinden değil haksız işgalden kaynaklanan ecrimisil istemine ilişkin olduğu ve talep edilen ecrimisil bedelinin 4.104,68.- TL olduğunun anlaşılmasına göre, malvarlığına ilişkin olan davanın sulh hukuk mahkemesinde görülüp, sonuçlandırılması gerekmektedir.
 
 ## Yargıtay 18. HD 2016/11777 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/276783800)
+
 Arsa niteliğindeki bir taşınmaz için ecrimisil hesaplanırken, bulunduğu mevkideki diğer arsaların dava tarihinden geriye doğru ecrimisil istenen süre içinde kiraya verilip verilmedikleri, veriliyor ise nasıl ve ne şekilde kiralandıkları taraflardan delilleri sorulmak suretiyle tespit edilip kira sözleşmeleri ibraz ettirilerek emsal karşılaştırması yapılmak suretiyle bedel tespiti gerekir. Mahkemece, yukarıda belirtilen şekilde inceleme ve araştırma yapılarak hazırlanan bilirkişi raporuna göre hüküm kurulması gerekirken, herhangi bir emsal kira sözleşmesi esas alınmadan düzenlenen bilirkişi raporuna göre karar verilmesi,…
 
 ## Yargıtay 5. HD 2016/11678 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/202110800)
 
 … Ecrimisile hükmedilmesi için taşınmazın bulunduğu mevkideki diğer arsaların dava tarihinden geriye doğru ecrimisil istenen süre içinde kiraya verilip verilmedikleri veriliyor iseler nasıl ve ne şekilde kiralandıklarının taraflardan delilleri sorulmak suretiyle tespit edilmesi varsa emsal kira sözleşmeleri ibraz ettirilerek yalnız bu yönden mahallinde keşif yapılıp alınacak rapor doğrultusunda hüküm kurulması gerektiği düşünülmeden, varsayıma dayalı olarak ecrimisil hesabı yapan rapor eses alınarak hüküm kurulması,
 
@@ -171,13 +219,19 @@ Doğru görülmemiştir. …
 
 ## Yargıtay 5. HD 2016/11594 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/203664900)
+
 Arsa niteliğindeki taşınmaza ecrimisil belirlenirken, taşınmazın bulunduğu bölgede benzer taşınmazların ne şekilde kullanıldığı, kira gelirine ilişkin var ise emsal kira sözleşmeleri de getirtilerek elde edilecek kiranın somut bulgularla tesbit edilmesi gerektiğinden, taraflara emsal kira sözleşmelerini ibraz etmesi için süre verilerek, gerektiğinde resen emsal kirası sözleşmesi temin edilip, bu sözleşmelere göre ecrimisil belirlenmesi, gerektiği gözetilmeden, eksik inceleme ile hüküm kurulması,…
 
 ## Yargıtay 18. HD 2016/10980 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/276797400)
+
 Ecrimisil bedeli tayin edilebilmesi için el atma nedeniyle davacıların bu yeri kullanamamasından dolayı kazanç kaybına uğraması gerekmektedir. Arsa niteliğindeki bir taşınmaz için ecrimisil bedeli hesaplanırken taşınmazın bulunduğu mevkideki diğer arsaların dava tarihinden geriye doğru ecrimisil istenen süre içinde kiraya verilip verilmedikleri, veriliyor ise nasıl ve ne şekilde kiralandıklarının taraflardan delilleri sorulmak suretiyle tespit edilip, emsal kira sözleşmeleri ibraz ettirilerek buna göre düzenlenecek bilirkişi raporu sonucuna göre karar verilmesi gerektiği düşünülmeden, soyut ifadelerle ecrimisil bedeli tespit eden raporlara göre eksik inceleme ile hüküm kurulması,…
 
 ## Yargıtay 1. HD 2016/10902 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/395996900)
 
 … Hemen belirtilmelidir ki, ecrimisil hesabı uzmanlık gerektiren bir husus olup, taşınmazın niteliğine uygun bilirkişi marifetiyle keşif ve inceleme yapılarak ve taleple bağlı kalınarak haksız işgal tazminatı miktarı belirlenmelidir. Alınan bilirkişi raporu, somut bilgi ve belgeye dayanmalı, tarafların ve hakimin denetimine açık, değerlendirmenin gerekçelerinin bilimsel verilere ve HMK'nın 266 vd. maddelerine uygun olmalıdır.
 
@@ -191,6 +245,8 @@ Somut olaya gelince; dava konusu 1 parsel sayılı taşınmaz yönünden davacı
 
 ## Yargıtay 1. HD 2016/10870 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/327423400)
+
 … Bilindiği üzere, gerek öğretide ve gerekse yargısal uygulamalarda ifade edildiği gibi ecrimisil (diğer bir deyişle haksız işgal tazminatı), zilyet olmayan malikin malik olmayan kötüniyetli zilyetten isteyebileceği bir tazminat olup, 08.03.1950 tarih 22/4 sayılı İçtihadı Birleştirme Kararında; fuzuli işgalin tarafların karşılıklı birbirine uygun iradeleri ile kurduğu kira sözleşmesine benzetilemeyeceği, niteliği itibarı ile haksız bir eylem sayılması gerektiği ve haksız işgal nedeniyle oluşan zararın tazmin edilmesi gerekeceği vurgulanmıştır. Haksız işgalin haksız eylem niteliğinde olduğu YHGK'nun 25.02.2004 günlü ve 2004/1-120-96 sayılı kararında da belirtilmiştir.
 
 Açıklanan ilkeler karşısında, ecrimisilden sorumlu tutulabilmek için öncelikle haksız eylem niteliğindeki işgalin saptanması gerekeceği kuşkusuzdur.
@@ -203,6 +259,8 @@ Hâl böyle olunca, iddialarını ispat açısından davacı tarafa tanıkların
 
 ## Yargıtay 1. HD 2016/10660 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/329586200)
+
 … Bilindiği gibi, gerek öğretide ve gerekse yargısal uygulamalarda ifade edildiği üzere ecrimisil, diğer bir deyişle haksız işgal tazminatı, zilyet olmayan malikin, malik olmayan kötü niyetli zilyetten isteyebileceği bir tazminat olup, 08.03.1950 tarihli 22/4 sayılı İçtihadı Birleştirme Kararında; fuzuli işgalin tarafların karşılıklı birbirine uygun iradeleri ile kurdukları kira sözleşmesine benzetilemeyeceği, niteliği itibarı ile haksız bir eylem sayılması gerektiği, haksız işgal nedeniyle oluşan zararın tazmin edilmesi gerekeceği vurgulanmıştır. Ecrimisil, haksız işgal nedeniyle tazminat olarak nitelendirilen özel bir zarar giderim biçimi olması nedeniyle, en azı kira bedeli, en fazlası mahrum kalınan gelir kaybı karşılığı zarardır. Bu nedenle, haksız işgalden doğan normal kullanma sonucu eskime şeklinde oluşan ve kullanmadan kaynaklanan olumlu zarar ile malik ya da zilyedin yoksun kaldığı fayda (olumsuz zarar) ecrimisilin kapsamını belirler. Haksız işgal, haksız eylem niteliğindedir (Yargıtay Hukuk Genel Kurulu'nun 25.02.2004 günlü ve 2004/1-120-96 sayılı kararı).
 
 Hemen belirtilmelidir ki, yukarıda açıklandığı üzere ecrimisil en azı kira bedeli, en fazlası mahrum kalınan gelir kaybı olduğu gözetildiğinde ve davalıların çekişme konusu taşınmazı depo olarak kullandığı tespit edildiğine göre, taşınmazın depo olarak kullanılması nedeniyle mahrum kalınan miktar üzerinden ecrimisile hükmedilmesi gerektiği açıktır.
@@ -212,6 +270,8 @@ Ancak, mahkemece yanılgılı değerlendirme ile dava konusu taşınmazın bağ 
 Hâl böyle olunca, çekişme konusu taşınmazın depo olarak kullanılması nedeniyle mahrum kalınan miktarın tespit edilerek bu miktar üzerinden ecrimisile hükmedilmesi gerekirken yanılgılı değerlendirme ile yazılı şekilde karar verilmesi hatalıdır. …
 
 ## Yargıtay 1. HD 2016/10569 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/329420300)
 
 … Bilindiği üzere, elatmanın önlenmesi ve ecrimisil davaları taşınmazı kullanan kişi ya da kişiler aleyhine açılır. Nitekim, eldeki dava da bu iddia ile açılmıştır. Bu durumda, kira ilişkisinin varlığının kanıtlanması halinde haksız işgalden söz edilemeyeceği açıktır.
 

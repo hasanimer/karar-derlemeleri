@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 14. HD 2023/1522 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/947384900)
+
 Ancak davalı taraf, tahkim yargılamasında bu hususu ileri sürmediği gibi taraf beyanları ve taraflar arası yazışmalardan taraflarca sözleşmenin benimsendiği, bu nedenle taraflarca benimsenen sözleşmedeki tahkim şartının geçerli olmadığı yönündeki savunmanın Medenin Kanunun 2. Maddesindeki dürüstlük kurallarına aykırı görülmüştür. Biran için bu geçersizliğin ileri sürülmesi hakkın kötüye kullanımı olarak görülmese dahi; 4686 Sayılı Yasanın 4. maddesinde, tahkim sözleşmesinin veya şartının yazılı olması gerektiği ve bu yazılı olma koşulunun bir belgeyle ya da dava dilekçesinde yazılı bir tahkim anlaşmasının varlığının iddia edilmesine, davalının verdiği cevap dilekçesinde itiraz edilmemiş olması halinde gerçekleştiğinin kabulü gerekmektedir.
 Somut olayda, taraflar arasındaki e-posta yazışmaları incelendiğinde davalı tarafın tahkimden haberdar olduğu ve davalı tarafın tahkim yargılamasında tahkim şartının geçersiz olduğunu ileri sürmediği, dolayısıyla New York Sözleşmesi’nin 2. maddesi uyarınca taraflar arasında geçerli bir tahkim sözleşmesi kurulduğu kabul edilmiş ve davalının bu yöndeki itirazları kabul görmemiştir.Öte yandan davalı taralın uyuşmazlığın esasına ilişkin itirazları da incelenmiştir. Türk tenfiz hakimi kural olarak yabancı hakem kararının doğruluğunu inceleyemez. Zira aksinin kabulü, aynı davanın Türk mahkemesinde tekrar görülmesi ve yeni bir Türk mahkemesi kararının ortaya çıkması sonucunu doğuracaktır.
 
@@ -34,6 +36,8 @@ Hakem heyetinin, yargılama sırasında sunulan delilleri değerlendirip bir hü
 KARAR: Yukarıda açıklanan gerekçelerle;1-HMK'nın 353/1.b.1 maddesi uyarınca, davalılar vekilinin istinaf başvurusunun esastan reddine …
 
 ## İzmir BAM 14. HD 2022/1532 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/831601600)
 
 İlk derece mahkemesinin 03.06.2022 tarih ve 2022/119 Esas, 2022/545 Karar sayılı kararı ile özetle; ''...Davanın kabulüne, Çin Uluslararası Ekonomi ve Ticari Tahkim Heyeti’nin P20130375 numaralı davada davalı şirket hakkında verdiği (2015) CIETAC-BJ 1435 numaralı ve 23/12/2015 tarihli kararın tenfizine'' dair karar verilmiştir.
 
@@ -52,6 +56,8 @@ Davacı vekili kaldırma kararı sonrasındaki 15/04/2022 tarihli yerel mahkeme 
 İzmir 4. Asliye Ticaret Mahkemesi'nin 03.06.2022 tarih ve 2022/119 Esas, 2022/545 Karar sayılı kararı, usul ve esas yönünden hukuka uygun bulunduğundan davalı avukatının bu karara karşı yapmış olduğu istinaf kanun yoluna başvurusunun, 6100 sayılı HMK'nın 353/(1)-b-1. maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2019/717 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/503021500)
 
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ:İstanbul 17. Asliye Ticaret Mahkemesi 14/05/2018 tarih 2014/945 Esas - 2018/190 Karar sayılı kararında;"..Taşımaya ilişkin çarter partinin bağlantı özetinde, atıf yapılan ... 94 'ün 19.maddesinde uyuşmazlık halinde Londra'da tahkim yoluna gidileceğinin kaydı ile tahkim şartının yer aldığı, dolasıyla çarter partinin tarafları arasında atıf yolu ile geçerli bir tahkim sözleşmesinin akdedildiğinin değerlendirildiği,Tahkim sözleşmesinin geçerliliğinin aksi taraflarca kararlaştırılmadığı takdirde tahkim yeri hukukuna tabi olduğu, bu bağlamda tahkim sözleşmesinin üçüncü kişiye teşmil edilip edilemeyeceği hususunun da tahkim yeri hukukuna göre belirlenmesinin gerektiği, atıf yolu ile çarter sözleşmesinin bir parçası haline gelen ... 94 19.maddesinde tahkimin Londra'da yapılacağının öngörüldüğü, …
 

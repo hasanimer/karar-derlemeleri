@@ -44,6 +44,8 @@ VI. SONUÇ: Açıklanan sebeplerle davacı vekilinin yerinde görülmeyen tüm t
 
 ## Yargıtay 11. HD 2025/4837 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1177512800)
+
 Davacı vekili dava dilekçesinde; davalı firma ile temsilci .. arasında, .. markasının ülkemizde ... tarafından kullanılacağına dair herhangi bir anlaşma ya da yazılı bir mutabakatın mevcut olmadığını, yine ... tarafından Türk Patent ve Marka Kurumu nezdinde yapılmış bir başvuru bulunmadığını, .. markasının Türkiye'de ciddi bir kullanımına dair de herhangi bir ispat sunulamadığını, itiraz dosyasında sunulan markaların birçoğunun, .... ve ... firmalarına ait olmadığını ve ... ve ...'ın doğrudan bağlantılı olmadığını, delil gösterilen bu ürünlerin davalı firma ile herhangi bir ticari bağının da bulunmadığını ileri sürerek müvekkiline ait alan adının davalıya devrini öngören İstanbul Tahkim Merkezi'nin 20.09.2024 tarih Referans No : .. Dava Dosya No : ... nihai hakem kararının iptalini talep etmiştir.
 
 …
@@ -59,6 +61,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile ip
 V. SONUÇ: Davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 11. HD 2025/306 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1116549900)
 
 Davacı vekili dava dilekçesinde; davalının taraflar arasındaki distribütörlük sözleşmesinde yer alan tahkim şartına rağmen ilamsız icra takibi başlattığını, itirazın iptali davalarının tahkime elverişli olmadıklarını, bu nedenle hakem kararının kamu düzenine aykırı olduğu ve iptali gerektiğini, davalının ilamsız takipte alacağının dayanağı olarak yalnızca ... Noterliği'nin 07.11.2022 tarihli ihtarnamesi ile ödeneceği belirtilen 20.000,00 Euro'nun iadesi talebi açıklamasını yaptığı, …
 
@@ -76,6 +80,8 @@ ve bunun iptal sebebi teşkil ettiği yönündeki davacı iddiasının da yerind
 Davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 11. HD 2024/9274 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1112297100)
 
 Davacı vekili dava dilekçesinde; tahkim şartına itiraz edildiğini, tahkim şartına ilişkin itirazlarının kabul görmemesi üzerine tahkim yargılaması sürecinde davalının, müvekkili şirkete teslim edildiği iddia edilen ürünler karşılığında 5 adet faturanın vade tarihinde ödenmediğini iddia ederek sözleşme hükümleri uyarınca fatura bedellerinin faiziyle birlikte ve ödeme yapılmayan her gün için %0,2 oranında cezai şartın müvekkili şirketten tahsilini talep ettiğini, davalının sözleşmeye aykırı hareket etmiş olması sebebiyle fatura bedellerinin haklı olarak ödenmediği hususunun tahkim yargılamasında kendileri tarafından detaylı olarak tüm delilleri ile birlikte şüpheye mahal bırakmayacak şekilde izah olunduğunu, ancak ayıp iddiasının kanıtlanamadığı belirtilerek müvekkili şirketin sorumlu tutulması gerektiği sonucuna varıldığını, tahkim şartının geçersiz olduğunu, hakem kararının hukuka ve kamu düzenine aykırı olduğunu, davalı tarafından teslim edilen ürünlerin ayıplı olduğunu, teslimatın geç yapıldığını, sözleşme ilişkisi kapsamında esas maddi ve manevi zarara uğrayan tarafın müvekkili şirket olduğunu, müvekkili şirket tarafından gönderilen e-postalara davalı tarafından verilen
 yanıtlarda da ürünlerin ayıplı olduğunun kabul edildiğini, davalı üzerine düşen yükümlülükleri yerine getirmemesine rağmen müvekkili şirket aleyhine fatura bedellerine, faize, cezai şarta ve tahkim giderlerine hükmedilmesinin hukuka aykırı olduğunu, verilen kararın adil yargılanma hakkı ve hukuki dinlenilme hakkını ihlal ettiğini iddia ederek davanın kabulüne, ... Odası Tahkim ve Arabuluculuk Merkezi nezdinde görülen 2022/5 sayılı tahkim davasında verilen 26.12.2023 tarihli hakem kararının iptaline karar verilmesini talep etmiştir.
@@ -95,6 +101,8 @@ V. SONUÇ: Davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının re
 
 ## Yargıtay 11. HD 2024/1139 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1018349200)
+
 Davacı vekili dava dilekçesinde;
 ICC Tahkim Merkezi tarafından verilen 25426/IYZ/ELU sayılı 05.08.2022 tarihli hakem kararının tarafların eşitliği ve kamu düzeni ilkesine aykırılık teşkil ettiğini, müvekkili şirketin verdiği hizmetlerin kamu hizmeti niteliğinde olduğunu, aynı hasara ilişkin olarak birlikte sigorta yapan dava dışı yirmibeş adet sigorta şirketinin hasar bedelini ödediklerini, davalının ise rizikonun teminat dışı olduğunu iddia ederek tazmin talebini reddettiğini, ispat yükü uhdesinde olan davalı sigorta şirketinin bu konudaki ispat yükünü yerine getirememesine rağmen hakem heyetince de tazmin talebinin reddedildiğini, bilirkişi raporları arasında çelişki olduğunu, 02.02.2019 tarihli uydu üreticisi Melco raporunun güvenilir ve kritik bir delil olarak kabul edildiğini, Melco'nun 08.10.2021 tarihli e-postasının ise dikkate almadığını, müvekkili uzmanının raporunun dikkate alınmadığını, davalı lehine fahiş yargılama gideri belirlendiğini, davadaki talebin önemli bir oranına karşılık gelen yargılama giderine hükmedilmesinin mahkemeye erişim hakkını ihlal ettiğini, hakem heyetinin davaya konu nihai kararının usul ve yasaya aykırı olduğunu ileri sürerek hakem kararının iptaline karar verilmesini talep
 etmiştir.
@@ -108,6 +116,8 @@ Mahkemenin yukarıda tarih ve sayısı belirtilen kararı ile kamu düzenine ayk
 Davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 11. HD 2024/414 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1016926400)
 
 Davacı vekili dava dilekçesinde; taraflar arasındaki uyuşmazlık öncesinde müvekkilinin davalıdan alacaklı olduğunu, davalının bu borcunu ödememekle davacıyı tehdit etmesi sonucu müvekkili davacının tahkim yargılamasına dayanak aracılık sözleşmesini imzalamak zorunda kaldığını, davalının sözleşme uyarınca şahsi teminat vermediği satışlar bakımından komisyon alacağının doğmadığını, esasen tahkim yargılamasında çözülmesi gerekli asıl uyuşmazlığın SEBİT'e yapılan satışlar bakımından şahsi teminat vermeyen davalının komisyon alacağına hak kazanıp kazanmadığı hususu olduğunu, hakem heyeti tarafından yürütülen tahkim yargılamasında ilk etapta tanzim edilen usuli zaman çizelgesine göre davanın 05.12.2022 tarihinde sonuçlandırılmasına karar verildiğini, ancak süreç içerisinde bu tarihin defalarca ileri alınıp değiştirildiğini, nihai olarak itiraz konusu kararın verildiği tarih de dikkate alındığında tahkim sürecinin adli yargıda görülecek olağan bir dava sürecinden daha hızlı olmadığını, yargılama safahatinin en ... itibaren davaya dayanak sözleşmeden daha önce bir satış sözleşmesi yapıldığı, müvekkilinin karşı tarafa satışını yaptığı ürünlerin bedellerinin tahsil edilemediğini, bu ödemenin
 tahsil edilebilmesi için karşı tarafın davaya dayanak sözleşmeyi davacıyı imzalamaya zorladığını, müvekkilinin aracılık sözleşmesini ve devamında tahkim anlaşmasını imzalarken sadece mevcut alacağını tahsil edememe riskini ticari olarak göze alamaması nedeniyle imzaladığını, bu yöndeki savunmanın hakem heyetince hiç dikkate alınmadığını, hakem heyetinin gerekçeli kararının 23 üncü sayfasının 2 nci paragrafında bu hususun sözleşmenin geçerliliği ile ilgili bir husus olduğunu tespit ettiğini, ancak bunu esasa etkili bulmadığını, en başından itibaren tahkim anlaşmasının geçersiz olması nedeniyle devamında yapılan işlemlerin de geçersiz olduğunu, hakem heyetinin taraflar arasındaki sözleşmeyi yorumlamaya davanın sonucuna etki eden bir tezle başladığını ve bu tezi desteklemeye gayret sarf ettiğini, bunun sonucu olarak gerçeklikten uzaklaşıldığını, örnek bir çelişkinin gerekçeli kararın 21 ... sayfasının 2 nci paragrafında ve devamında yer aldığını, bu durumun hakem heyetinin tarafların eşitliği ilkesine aykırı davrandığını gösterdiğini, hakem kararının bütünü incelendiğinde çelişkili hususlar içerdiğinin görüleceğini, dahası gerekçeli kararda yapılan bu değerlendirmelerin hakem
@@ -129,6 +139,8 @@ Davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usu
 
 ## Yargıtay 3. HD 2023/3060 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/985390000)
+
 Davacı vekili; tarafların dizi demo çekimi için 06.11.2022 tarihinde ortaklık sözleşmesi imzaladıklarını, tarafların belirli edimleri üstlendiğini, kendileri tarafından tüm edimlerin yerine getirilmesine rağmen davalı tarafın sözleşmenin 9 uncu maddesinde yer alan "reji ekibi, kurgu, montaj, color, efektler, ses tasarımı, …
 
 …
@@ -141,6 +153,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının gerekçesinin DEĞİŞTİRİLE
 
 ## Yargıtay 15. HD 2019/5138 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/566984500)
+
 1-6100 sayılı HMK'nın 429/1 md'ne göre "Hakem veya hakem kurulu, delillerin ikamesi, sözlü beyanlarda bulunulması veya bilirkişiden açıklama istenmesi gibi sebeplerle duruşma yapılmasına karar verebileceği gibi; yargılamanın dosya üzerinden yürütülmesine de karar verebilir. Taraflar, aksini kararlaştırmadıkça, hakem veya hakem kurulu, taraflardan birinin talebi üzerine yargılamanın uygun aşamasında duruşma yapılmasına karar verir." hükmü bulunmakta olup somut olayda davacı tarafından hakem yargılaması sırasında duruşma talebinde bulunulduğu konusunda dosya kapsamında bir delil bulunmadığından duruşma yapılamamış olmasının iptâl sebebi olarak kabulünün mümkün olmadığı anlaşılmaktadır. Diğer taraftan toplantı tutanaklarının tebliğ edilmediği iddia edilmişse de; taraflarca tüm ara kararlarının yerine getirildiği, keşif kararının tebliğ edilmediği iddia edilmesine rağmen tarafların keşifte hazır bulunduğu, sonuçta tebligatların yapılmamış olmasının sonuca etkili olmadığı anlaşıldığından mahkemenin bu hususlara ilişkin iptâl gerekçesinin de yerinde olmadığı açıktır.
 Ancak 6100 sayılı HMK'nın 429/2 md'nde "Hakem veya hakem kurulu, dava ile ilgili her türlü keşif tarihini, bilirkişi incelemesini veya diğer delillerin incelenmesi için yapacağı toplantı ve duruşmalar ile tarafların gelmemeleri hâlinde bunun sonuçlarını uygun bir süre önce taraflara bildirir. " hükmü bulunmakta olup bu hükme göre alınan bilirkişi raporunun usulüne uygun şekilde taraflara tebliğ edilmesi zorunludur.
 
@@ -151,6 +165,8 @@ Yine 6100 sayılı HMK'nın 442/ 4 maddesinde " Taraflar aksini kararlaştırmad
 SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davalının tüm, davacının diğer temyiz itirazlarının reddine, 2. bentte açıklanan nedenlerle davacının temyiz itirazlarının kabulüyle Bölge Adliye Mahkemesi kararının temyiz eden davacı yararına BOZULMASINA …
 
 ## Yargıtay 11. HD 2017/414 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/296066500)
 
 Davacı vekili; limanların özelleştirilmesi için yapılan ilk uygulama kapsamında olan ve ... İşletmeleri A.Ş. ait ... Limanı'nın 17.06.1997 tarihinde imzalanan işletme hakkı devir sözleşmesi ile işletme hakkının 30 yıl süreyle davalıya devredildiğini, ödeme planının limanda yapılmakta olan yatırımlar sebebiyle davalı talebi doğrultusunda üç kez değiştirildiğini, 17.06.2010 vadeli taksit bedelinin ödenmemesi üzerine teminat mektuplarının nakde çevrildiğini ve kalan tutar için hakeme gidildiğini, hakem heyeti tarafından bakiye 6.096.899,91 USD’nin 17.06.2010 tarihinden itibaren faiziyle müvekkiline ödenmesine karar verildiğini, daha sonra davalı tarafından 06.02.2012 tarihinde müvekkili idareye yapılan başvuruda ... Limanı'nın bu şartlar altında yönetilemeyeceğini ve sözleşmenin ifasının imkansız hale geldiğini belirtilerek limanın ... İşletmeleri A.Ş’ye iadesi için gereken işlemlerin yapılmasının istendiğini, bunun üzerine sözleşmenin müvekkili idarenin ve ... İşletmeleri A.Ş’nin tazmin hakları saklı kalmak üzere feshedilmesine ve limanın ...
 İşletmeleri A.Ş. tarafından geri alınmasının uygun görüldüğünü, davalının ödemesi gereken taksitler ve faizlerin toplam 74.673.983 USD olduğunu, bu bedelin tahsili için hakeme gittiklerini, hakem heyetinin kararında taraflar arasındaki sözleşme ilişkisinin işletme izni alınamaması sebebiyle 01.11.2010 tarihi itibariyle kusursuz ifa imkansızlığı nedeniyle sona erdiğini belirterek taleplerinin reddedildiğini, limanın işletilmesinin kamu düzenine ilişkin olup işletilmemesinden dolayı kamu zararı oluştuğunu, liman yeri incelenerek, konuya ilişkin rapor alınmadan ve keşif yapılmadan verilen hakem kararının HMK’nın 439. maddesi uyarınca kamu düzenine aykırılık taşıdığını ileri sürerek hakem kararının iptaline karar verilmesini talep ve dava etmiştir.

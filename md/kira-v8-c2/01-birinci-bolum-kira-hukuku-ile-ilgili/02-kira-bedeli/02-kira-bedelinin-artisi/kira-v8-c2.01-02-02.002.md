@@ -22,11 +22,15 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 6. HD 2014/7217 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/306641800)
+
 … Mütakip yıllar için artış bedeli ilk yıl sözleşme bedeline Devlet istatistik enstitüsünce yayımlanan Üfe oranında artırılması sureti ile bulunacak bedeldir." Özel şartların 2 /0 maddesinde "firma sahibi inşa edeceği tesisleri en geç 25.7.2009 tarihine kadar tamamlayacak ve bu tarih kira başlangıcı olarak esas alınacaktır.Yüklenici bu tarihe kadar söz konusu tesisleri her hangi bir nedenle inşa etmediği takdirde veya inşa süresi bu tarihi aştığı takdirde kira başlangıç tarihi değişmeyecektir.kiralama süresi 01.06.2014 tarihinde sona erecektir" hükmüne yer verilmiştir.Taraflar arasında yapılan yap işlet devret modeli karma bir sözleşme olup kiralananın ihale ile kiraya verildiği dosya kapsamından anlaşılmaktadır. Sözleşmede inşaat süresi belirlenmiş ve kira sözleşmesinin başlangıç tarihi 25.7.2009 olup, sözleşmesinin bitiş tarihi 1.6.2014 tarihi olarak belirtilmiştir.
 Bu sözleşmenin 4 maddesinde belirlenen 12 aylık kira bedelinin belirlenmesi için kira sözleşmesinin her yıl yeniden düzenlendiği buna göre ilk yıl 30.000 TL, 6.maddesinde belirtilen artış şartına göre de 2.yıl 25.07.2010 başlangıç tarihli ve bir yıl süreli yıllık kira bedeli 32.280 TL, 3.yıl 25.07.2011 başlangıç tarihli ve bir yıl süreli yıllık kira bedeli 35.570 TL olarak kararlaştırıldığı anlaşılmaktadır. İlk sözleşmeden sonra yapılan birer yıllık sözleşmelerin yıllık kira bedellerinin belirtilmesi için yapılan sözleşmeler olduğu dosya kapsamından ve ... Kaymakamlığı ilçe milli eğitim müdürlüğünün 18.1.2013 tarih ve 78520003.165.01-250 sayılı yazılarından anlaşılmaktadır.Taşınmaz 2886 Sayılı kanuna göre ihale ile kiraya verildiğine ve ilk sözleşmeye göre kira sözleşme süresinin 1.6.2014 tarihinde sona ereceğinin kabulü gerekir. 9.2.2012 tarih ve 28189 sayılı resmi gazetede yayınlanarak yürürlüğe giren yeni okul aile birliği yönetmeliğinin geçici birinci maddesinin uygulanabilmesi için bu tarih yani 1.6.2014 tarihinin esas alınması gerekir.
 Bu durumda dava tarihi itibariyle ihale ile kiraya verilen kiralananın kira süresinin sona ermediğine göre davanın kabulüne karar verilmesi gerekirken yazılı şekilde davanın reddine karar verilmesi doğru değildir. …
 
 ## Yargıtay 6. HD 2014/4173 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/97230900)
 
 Davacı vekili dilekçesinde davalı şirketin 01.08.2005 tarihinden beri kullandığı taşınmaz için aylık 4.813 ABD doları karşılığı 8.105 TL kira bedeli ödeyerek oturduğunu, taşınmazın ödenen kira bedeli, kiralanan taşınmazın konumu, çevresi ve özellikleri dikkate alındığında emsal ve rayiç kira bedellerinin altında kaldığını, 01.08.2011-31.07.2012 tarihlerini kapsayan yeni kira dönemi için, günün rayici ve emsal kira bedelleri dikkate alınarak hak ve nesafete göre aylık KDV dahil 6.124,20 EURO karşılığı (dava tarihindeki 2,58 kur üzerinden) 15.800 TL olarak tespitini talep etmiştir. …
 
@@ -49,6 +53,8 @@ Taraflarca bu konuda bir anlaşma yapılıp yapılmadığına bakılmaksızın, 
 Taraflarca bu konuda bir anlaşıma yapılıp yapılmadığına bakılmaksızın, beş yıldan uzun süreli veya beş yıldan sonra yenilenen kira sözleşmelerinde ve bundan sonraki her beş yılın sonunda, yeni kira yılında uygulanacak kira bedeli, hakim tarafından (tüketici fiyat endeksindeki oniki aylık ortalamalara göre değişim oranı, kiralananın durumu ve emsal kira bedelleri göz önünde tutularak hakkaniyete uygun biçimde belirlenir. …
 
 ## Samsun BAM 5. HD 2022/1380 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/819728400)
 
 … Sözleşmenin 5/C maddesinde ödeme zamanı düzenlenmiş olup, buna göre irtifak bedelleri her yıl en geç irtifak hakkının tapuya tescil edildiği tarihe tekabül edene tarihte yatırılır(dosya kapsamından irtifak hakkının 04/09/2006 tarihinde tapuya tescil edildiği tespit edilmiştir). ''Sözleşmenin bedellerin süresinde ödenmemesinde yapılacak işlem başlıklı'' 5/D maddesinde ise süresi içinde ödenmeyen irtifak hakkı bedelleri, kira payları hakkında 6183 sayılı Yasa'nın 51. maddesinde yazılı nispette gecikme zammı uygulanacağı düzenlenmiştir.
 

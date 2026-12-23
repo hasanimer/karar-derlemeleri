@@ -41,6 +41,8 @@ Davalı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESA
 
 ## İstanbul BAM 45. HD 2023/1162 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/916330400)
+
 28.3.23 tarihinde ise davalı ve ... arasında “Charter Contract” imzalandığı ve bu sözleşmede 30.3.23 tarihinde ... (...)- ... (...) ve ... (...)- ... (...) uçuşlarının yapılması konusunda mutabık kaldıklarını, davalının Beyoğlu ...
 Noterliği 8.03.23 tarihli ve ... yevmiyeli ihtarında belirttiği sözleşmeden dönme gerçekleşmemiş aksine Anlaşmaya uygun olarak yeni sözleşmeler akdedilmiş ve uçuşlar gerçekleştirildiğini, anlaşmanın geçerli ve yürürlükte olduğu davalının anlaşma’nın yerine getirilmesine yönelik Wetlease uçuşunun gerçekleşmesi ile sabit olduğunu, ...'nin anlaşma gereği mali yükümlülüklerini yerine getirdiğini, davalıdan uçağın mailler ile mutabık kalınan uçuş planına uygun şekilde tahsisini talep ettiğini, davalının uçağı ...’ye ne olduğu bilinmeyen bir nedenden dolayı tahsis ve teslim etmediğini, bu anlaşmazlık nedeni ile taraflar arasındaki anlaşma kapsamındaki ihtilafların sona erdirilmesi ve anlaşmanın uygulanabilmesi için çeşitli görüşmeler yapıldığını, anlaşma’nın 8.3 ve 8.4 maddesi uyarınca taraflar arasında Tahkim Sözleşmesi mevcut olduğu için ve tahkime İSTAC Tahkim Kuralları uygulanacağı hususunda anlaşıldığı için 25.04.23 tarihinde anlaşmanın geçerli olarak kurulduğunun ve hali hazırda yürürlükte olduğunun tespiti ile bu tespite binaen Uçak’ın Kuveyt, Suudi Arabistan, Çin, Hong Kong, Moğolistan, Kazakistan, Mısır, Birleşik Arap Emirlikleri, Irak, Güney Sudan, Sudan, Etiyopya, Somali,
 Kenya, Nijer, Fas, Cezayir, Senegal, Gambia, Gine Bissau, Filipinler ve Siri Lanka’dan ibaret 22 ülkelik münhasırlık bölgesinde işletilmek üzere ...’ye tahsisi için taraflar arasındaki tahkim anlaşması uyarınca tahkim yargılamasının başlatılmasını talep edildiğini, İSTAC Tahkim kuralları (Delil:
@@ -52,6 +54,8 @@ dışındaki üçüncü kişilere, davacının münhasırlığı bulunan 22 ülk
 H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davacının istinaf başvurusunun 6100 sayılı HMK'nin 353/1-b1. maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 12. HD 2022/399 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/739502900)
 
 TALEP: Alacaklılar vekili; müvekkil şirketleri ile karşı taraf arasında 17.07.2020 tarihli Elektriğin Teslimi ve Kabulüne İlişkin Genel Sözleşme ve eki niteliğindeki EFET Avrupa Enerji Tacirleri Federasyonu Genel Sözleşme’ye Ait Seçim Listesi imzalandığını ve Seçim Listesi ile Genel Sözleşme hükümleri bu seçim listesi ile tadil edildiğini, ayrıca taraflar arasında münferit sözleşmeler imzalandığını ve Münferit Sözleşmeler’de elektrik tedarikine ilişkin özel ticari koşullar belirlendiğini, sözleşmeler uyarınca Müvekkil ...
 Şirketlerinin alıcı, karşı tarafın ise satıcı konumda olduğunu, karşı tarafın elektrik satış fiyatının uyarlanmasını, aksi halde elektrik tedarikini sürdüremeyeceğini beyan ettiğini, uyarlama talebinin sözleşmeler kapsamında kabul edilebilir olmadığının ihtar edildiğini, karşı tarafın müvekkili şirketlere 15 gün boyunca elektrik vermediğinden müvekkilinin haklı sebeple sözleşmeyi feshettiğini, karşı tarafın teminat mektuplarını iade etmediğini, teminat mektuplarının bankalara ibrazı halinde teminat altına alınan tutarların haksız şekilde karşı tarafa ödenmesi riskine yol açtığını, yaklaşık ispatın sağlandığını, teminat mektuplarının tazmin edilmesinin esas hakkında verilecek nihai karar kesinleşinceye kadar önlenmesi yönünde ihtiyati tedbir kararı verilmesini talep etmiştir.
@@ -68,6 +72,8 @@ Maddede " taraflarca aksi kararlaştırılmadıkça tahkim yargılaması sıras�
 HÜKÜM:Yukarıda açıklanan nedenlerle: İhtiyati tedbire itiraz eden borçlu vekilinin istinaf başvurusunun HMK'nun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 40. HD 2021/1346 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/694087300)
 
 …
 

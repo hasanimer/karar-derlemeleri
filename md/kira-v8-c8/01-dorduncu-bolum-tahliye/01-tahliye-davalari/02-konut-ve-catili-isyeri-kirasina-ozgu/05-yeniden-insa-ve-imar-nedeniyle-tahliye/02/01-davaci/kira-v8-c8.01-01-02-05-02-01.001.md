@@ -24,5 +24,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 3. HD 2025/3048 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1155987500)
+
 … Belirli süreli kira sözleşmelerinde, sözleşme süresi sona ermeden, belirsiz süreli sözleşmelerde ise kiraya ilişkin genel hükümlere göre fesih dönemine ve fesih bildirimi için öngörülen sürelere uyularak belirlenecek tarihten önce kiraya veren kiracıdan dava yolu ile ihtiyaç nedeniyle tahliye isteminde bulunulamayacağı halde bu süreler öncesinde açılacak bir dava, süresinde açılmış bir dava olarak kabul edilmeyeceğine göre, dava şartı olarak arabuluculuğa başvuruda bulunabilmek için de öncelikle uyuşmazlığın doğması, yani kira sözleşmesinin süresinin sona ermesi ve kiraya verenin tahliye davası yolu ile tahliye isteminde bulunma hakkının doğması gerekir.
 Aksi takdirde henüz tahliye davası açma hakkı bulunmayan kiraya verenin kira süresinin sona ermesinden çok öncesinde dava şartı arabuluculuk başvurusunda bulunduğu durumda bu başvuru tarihi itibariyle şartlarına göre tahliye etmeyi kabul etmeyen kiracının anlaşmamaya ilişkin son tutanağın düzenlenmesi sonrasında sürenin sona ermesine kadar aradan geçen sürede şartlarının değişmesiyle süre bitimi itibariyle tahliyeyi gerçekleştirdiğinde dava açma hakkı doğmadan erken yapılan ve olumsuz olarak neticelenen dava şartı arabuluculuk faaliyeti işlevsiz hale gelecektir. …

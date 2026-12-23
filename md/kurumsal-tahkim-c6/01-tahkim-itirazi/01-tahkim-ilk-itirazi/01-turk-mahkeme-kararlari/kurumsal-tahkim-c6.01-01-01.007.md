@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2022/8232 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/871496300)
+
 Davacı vekili; müvekkili şirketin Almanya'da mukim bir sigorta şirketi olduğunu, Stahlrohr GmbH adlı firmanın ise müvekkilinin sigortalısı olduğunu, davacı müvekkili ile sigotalısı arasında nakliyat sigortası mevcut olup, sigortalı firma tarafından davalı ... şirketinden çelik borular satın aldığını ve bu malların bedelini-semeni ödediğini, çelik boruların 21.02.2014 tarihinde davalı ... tarafından Mersin Limanı'nda davalı ... ...'ın gemisine yüklendiğini, Mersin Limanı'nda çelik boruların yüklenmesi esnasında davalı ... firmasının gemi kaptanı tarafından mallarda 6 adet boruda deformasyonlar tespit edildiğini, tutanak tutulduğunu, emtianın Hollanda'nın Moerdijk limanına hasarlı teslim edildiğini, malın varışından itibaren ekspertiz incelemeleri yapıldığı ve akabinde hasarlı boruların mümkün olan en iyi şekilde değerlendirilmesine çalışıldığını, müvekkili tarafından sigortalının zararının karşılandığını ve alacağın temlik alındığını, Battermann&Tillery ekspertiz şirketinin eksper raporuna göre hasarın sebebinin yetersiz yük emniyeti ve istif hatası olduğu ve göndericinin sorumlu olduğu gibi ayrıca taşıyıcının da yüke nezaret yükümü bulunduğunu, zarardan davalıların müteselsilen
 sorumlu olduğunu ileri sürerek davalıların icra takibine haksız itirazlarının iptaline ve 94.215,5 Euro asıl alacak ve sigortacı olan müvekkilinin ödeme tarihi olan 22.01.2015 tarihinden işlemiş faiz 831,16 Euro olmak üzere toplam 95.046,66 Euro'nun davalılardan icra takibi tarihinden itibaren işleyecek kamu bankaları tarafından uygulanan en yüksek Euro faizi ile müteselsilen tahsiline, alacağın %20'sinden az olmamak üzere icra inkar tazminatına hükmedilmesine karar verilmesini talep ve dava etmiştir.
 
@@ -43,6 +45,8 @@ Daire Bozma ilamının 1 no'lu bendindeki tahkim şartının konişmento hamili 
 
 ## Yargıtay 4. HD 2022/7298 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/799093300)
+
 Davacı vekili, müvekkilinin yolcu olarak bulunduğu kaza tarihinde ... sigortası olmayan, telcilsiz ve plakasız motosiklet ile başka bir aracın karıştığı çift taraflı trafik kazasında müvekkilinin yaralanarak malul kaldığını belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik 50,00 TL sürekli işgöremezlik tazminatının temerrüt tarihinden itibaren işleyecek faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiş, ıslah dilekçesi ile talebini 70.609,40 TL’ye yükseltmiştir.
 
 Davalı vekili, talebin reddini savunmuştur.
@@ -53,6 +57,8 @@ sonuçlandırılmasının mümkün olmadığı, uyuşmazlığın görevli ve yet
 Dosya içerisindeki bilgi ve belgelere, kararın gerekçesinde, dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan kararın ONANMASINA ve aşağıda dökümü yazılı 36 …
 
 ## Yargıtay 11. HD 2022/5153 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/793067200)
 
 Davacı vekili; müvekkili ile davalı arasında Münhasır Yetkili Distribütörlük Sözleşmesi imzalandığını, 2016 yılına kadar süren bir ticari ilişkinin bulunduğunu, ancak davalının ticari ilişkinin gereklerine basiretli tacir yükümlülüğüne ve özen yükümlülüğüne aykırı davranması sebebiyle müvekkilinin sorunlar yaşadığını, bu nedenle de müvekkilinin sözleşmeyi haklı sebeplerle feshettiğini, bu kapsamda müvekkilinin yoksun kaldığı ve kalacağı kâr bedelinden şimdilik 10.000.-TL portföy tazminatının dava tarihinden itibaren işleyecek avans faiziyle birlikte davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
 
@@ -67,6 +73,8 @@ SONUÇ: Yukarda açıklanan nedenlerle, davacı vekilinin temyiz isteminin reddi
 …
 
 ## Yargıtay 11. HD 2022/4492 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/793053500)
 
 Davalı vekili, 12.06.2008 tarihli sözleşmenin 18/1 maddesinde tarafların arasındaki uyuşmazlığın tahkim yolu ile çözüleceğinin ve tahkim yerinin İsveç olduğunun, tahkimin Stockholm Ticaret Odası Tahkim Merkezinde gerçekleştireceğinin kararlaştırıldığını, 4686 sayılı Yasanın Milletlerarası Tahkim Kanunu kapsamında yabancılık unsurunun olduğunu, ilk itiraz olarak tahkimin ileri sürülmesi halinde davanın usulden reddedileceğini, zaman aşımının da geçtiğini, olaya Çin Halk Cumhuriyeti hukukunun uygulanacağını belirterek davanın usulden reddini istemiştir.
 
@@ -83,6 +91,8 @@ SONUÇ: Yukarda açıklanan nedenlerle, davacı vekilinin temyiz isteminin reddi
 …
 
 ## Yargıtay 11. HD 2022/3672 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/790336600)
 
 Davacı vekili, müvekkili şirket ile ilgili davalı borçlu Cosco Shıppıng Co. Ltd. arasında Deniz Nakliye Anlaşması imzalandığını ve imzalanan sözleşme kapsamında müvekkili şirkete ait yüklerin belirlenen varış yerlerine teslimi konusunda anlaşmaya varıldığını, Limak İskenderun Ulus.
 
@@ -104,6 +114,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz isteminin kab
 
 ## Yargıtay 11. HD 2022/1742 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/760967600)
+
 Electronic Inc iddiasına göre taraflarınca haklı nedenle fesih tarihi olan 26.04.2017 tarihine kadar kesintisiz sürdürüldüğünün dosya kapsamıyla sabit olduğu, ilk derece yargılamasında, davacı tarafça sözleşmenin süresinin sona ermesinden sonra ilişkinin fiili duruma göre devam ettiğinden süresi sona eren sözleşmedeki tahkim şartına gidilemeyeceğinden bahisle davalının süresi içerisinde ileri sürdüğü tahkim itirazına karşı beyanda bulunulmuş olduğu, bu itibarla, sözleşmenin imzasız olduğu ve/veya yetkili kişi ya da kişilerce imzalanmadığı şeklindeki iddiaların istinaf aşamasında ilk kez ileri sürüldüğü, HMK'nın 357. maddesi uyarınca, ilk derece mahkemesinde ileri sürülmemiş olan iddia ve savunmaların dinlenemeyeceği, diğer taraftan, sözleşmedeki edimlerin ifasından sonra sözleşmenin bu nedenle geçersizliğinin ileri sürülmesinin de çelişkili davranış yasağı ve dürüstlük kuralı ile bağdaşmayacağı, açıklanan sebeplerle davacının bu yöne ilişen istinaf sebeplerinin reddi gerektiği, tahkim koşulu içeren sözleşmenin geçerliliği yazılı şekilde yapılmasına bağlı olup, dosyaya orijinal dilde ve tercüme yazılı sözleşme örneklerinin sunulduğu, davacı vekilinin, taraflar arasında bu
 sözleşmelerin imzalandığını iddia ve açıklamalarında açıkça beyan ettiği, yazılı sözleşme süresinin dolmasından sonra, fiili ilişkinin devam ettiğini ileri sürdüğü, bu sözleşmenin süresi dolduktan sonra davalının önerdiği yeni sözleşmenin davacı tarafından imzalanmadığı gerekçesiyle geçerli bir tahkim şartının bulunmadığını iddia ettiği (27.12.2018 tarihli davacı vekilinin beyan dilekçesi), davalı tarafın tahkim itirazının, bu imzalanmayan taslağa değil, imzalandığı davacının kabulünde olan ve süresi dolan ancak süresinin uzadığı iddia edilen sözleşmeye dayandığı, davacı vekilinin, süresi dolan sözleşmenin de imzalı olmadığını, yetkili kişilerce imzalanmadığını ilk kez istinaf aşamasında ileri sürdüğü, bu iddianın HMK'nın 357. maddesi uyarınca dinlenemeyeceği, kaldı ki tahkim koşulu içeren sözleşmenin mutlaka ıslak imzalı olmasının zorunlu olmadığı, bu hususun 4686 sayılı MTK'nun 4. maddesinin 2. fıkrasında açıklandığı, somut olayda da davalının tahkim itirazına konu sözleşmenin sıhhatine yönelik bir itirazın davacı tarafından yapılmadığı, sadece süresinin dolduğu, yeni bir sözleşme imzalanmadığı iddiasının ileri sürüldüğü, bu açıklamalara göre davacının bu yönlere ilişkin istinaf
 nedenlerinin yerinde görülmediği, bu durumda, yazılı sözleşmenin süresi dolmadan önce veya dolduğunda, taraflarca yenilenip yenilenmediği, yani sözleşme süresinin uzatılıp uzatılmadığı, buna göre yazılı sözleşmedeki tahkim koşulunun eldeki davada uygulanıp uygulanmayacağının açıklığa kavuşturulması gerektiği, dosyaya hem orijinal (İngilizce) dilinde hem de Türkçeye tercüme edilmiş olarak sunulan ve taraflarca itiraz edilmeyen 01 Ocak 2008 tarihli sözleşmenin “Süre” başlıklı 15.1 maddesinde, “İşbu sözleşme, yürürlük tarihinden itibaren iki (2) yıl boyunca tam olarak yürürlükte kalacaktır.
@@ -116,6 +128,8 @@ Her iki taraf da, sona erme tarihinden en az otuz (30) gün önce yenilemeyi kab
 SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle birleşen (tefrik edilen) dosyadaki davacı Alerta Elektronik ve Mühendislik Taahhüt Tic. A.Ş.’nin temyiz itirazlarının REDDİNE, (2) nolu bentte açıklanan nedenlerle davacı Alerta Elektronik ve Güvenlik Sistemleri San. ve Tic. Ltd. Şti.’nin temyiz isteminin kabulü ile İlk Derece Mahkemesince verilen karara yönelik istinaf başvurusunun esastan reddine ilişkin Bölge Adliye Mahkemesi kararının BOZULARAK KALDIRILMASINA …
 
 ## Yargıtay 11. HD 2022/1197 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/748892400)
 
 Davacı vekili, davalılardan... Savunma Sanayi İç ve Dış Tic. Ltd. Şti. ve Tesmin Trading Ltd. Şti. ile dava dışı Solex Plus Ltd. ve Standart-Trade Ltd arasında imzalanan 01.08.2014 tarihli sözleşmeden doğmuş ve doğacak alacakların 15.06.2016 tarihli "Temlik Sözleşmesi" ile müvekkili şirkete devredildiğini, davalı şirketler arasında imzalanan 01.08.2014 tarihli sözleşme uyarınca, 09.10.2014 tarihli proforma fatura ile 06.04.2015 tarihli faturada belirtilen malzemelerin müvekkiline teslim edilmediğini, 10.07.2014 tarihli proforma faturada belirtilen silahlar için İsviçre menşeli el kundağı yerine İsrail menşeli el kundağı gönderildiğini, aradaki farktan kaynaklanan 110.000,00 USD'nin iadesi talep edilmesine rağmen davalılar tarafından bu farkın ödenmediğini, müvekkili şirket tarafından alacağın temliki ile birlikte davalı şirkete Ankara 54. Noterliği'nin 11.07.2016 tarih ve 32052 yevmiye nolu ihtarnamesi keşide edilerek temlik alınan alacakların 3 gün içerisinde ödenmesinin ihtar edildiğini, ihtarnamenin davalı... Savunma...Ltd. Şti'ye 12.07.2016 tarihinde tebliğ edilmesine rağmen herhangi bir ödeme yapılmadığını, davalı gerçek kişilerin diğer davalı... Savunma...Ltd.
 Şti'nin ortağı olduklarını, davalı ...'un aynı zamanda davalı ... Ltd. Şti'nin sahibi olduğunu, davalı ...'in kuruluş amacının davalı... Savunma Sanayi...Ltd. Şti'nin yapmış olduğu satışlarda "Finansal Operatör" sıfatıyla sözleşme bedellerinin tahsilini gerçekleştirmek olduğunu, her iki şirketin herhangi bir mal varlığının bulunmadığını belirterek "Limited Şirketlerde Perdenin Aralanması Kuramı" gereği davalılardan ... ve ...'nın yargılama süresince mal kaçırmasını önlemek amacı ile şahsi menkul ve gayrimenkullerine ve banka hesaplarına ihtiyati tedbir konulmasını, fazlaya ilişkin talep ve dava hakları saklı kalmak üzere şimdilik 160.000,00 USD tutarındaki alacağın ödeme tarihlerinden itibaren işleyecek yasal faizi ile birlikte davalılardan tahsilini talep ve dava etmiştir.
@@ -134,6 +148,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle İlk Derece Mahkem
 
 ## Yargıtay 11. HD 2022/648 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/731806500)
+
 Davacı vekili, müvekkilinin 03.03.2010 tarihinde davalı IATA acenteliğine kabul edildiğini ve bu tarihten itibaren uçak bileti düzenleme yetkisine sahip olduğunu, müvekkilinin IATA’ya üyelik başvurusunda havayolu şirketlerine karşı olası borçlarının teminatı için 23.02.2010 tarihli 261.000-USD bedelli bir teminat mektubunu IATA’ya teslim ettiğini, müvekkilinin düzenlenen biletlere ilişkin olarak havayolu şirketleri ile arasındaki hesabını sadece BSP elektronik platformu üzerinden gerçekleştirebilmekte olduğunu, bu kapsamda havayolu şirketinin acentenin hesabı ile kendi hesabı arasında bir fark görmesi halinde bu platform üzerinden acente borç dekontu veya acente alacak dekontu düzenlemekte olduğunu, havayolu şirketlerinin alacaklı görünmesi durumunda ise davalı IATA’nın herhangi bir inceleme yapmadan acentelerin sundukları banka teminat mektuplarını nakde çevirerek havayolu şirketine ödeme yapmakta olduğunu, müvekkilinin yaklaşık 8 yıldır kredi kartı ile satış yapmamakta sadece nakit satış yapmakta olduğunu, ancak müvekkilinin bilgisi ve onayı olmadan kredi kartı ile bilet satış işlem kaydı yapıldığını ve davalı IATA’dan bu kaydın düzeltilmesinin istenildiğini, ancak davalı
 havayolu şirketinin basiretli bir tacir gibi davranmadığını ve bu kredi kartı satış işlemleri nedeniyle müvekkilinin cari hesabına borç kaydettiğini, platform üzerinden de müvekkiline acente borç dekontu(ADM) düzenlediğini, bu nedenle müvekkilinin uçak bileti düzenleme yetkisinin sonlandırıldığını ve IATA üyeliğinin askıya alındığını, cari hesap farkının kapatılması için 31.12.2018 tarihine kadar süre tanındığını, aksi halde teminat mektubunun paraya çevrileceğini ileri sürerek müvekkilinin haksız ve hukuka aykırı düzenlenen 159.676,64.-TL tutarındaki acente borç dekontları nedeniyle davalılara borçlu olmadığının tespitine karar verilmesini talep ve dava etmiştir.
 
@@ -150,6 +166,8 @@ Davalı IATA vekili, taraflar arasındaki tahkim sözleşmesi uyarınca uyuşmaz
 SONUÇ: Yukarda açıklanan nedenlerle, asıl ve birleşen davada davacı vekilinin temyiz isteminin reddi ile Bölge Adliye Mahkemesince verilen kararın HMK'nın 370/1. maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2022/618 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/729418000)
 
 Davacı vekili, ... biriminin ihtiyacı olan geniş Hat Akülü Lokomotiflerin Phs Storojarne A.Ş. isimli şirketten temin edildiğini, Kozlu müessesesinin lokomotif garajında bulunan Akdeniz ve Ege adlı lokomotiflerin arıza ve noksanlıkları giderilemediğinden geçici kabul işlemlerini yapamadığını, davalı şirketten temsilcisi Labristen Firması aracılığı ile sözleşmeye uygun biçimde temin edilemeyen 2 adet lokomotifin ücreti ve masraflarının yasal faizleri ile birlikte talep edildiğini, ancak süresi içerisinde bir cevap alınamadığını, bu nedenle dava açılma zorunluluğu doğduğunu ileri sürerek sözleşmenin feshi nedeniyle müvekkil idarenin uğradığı (06.02.2013 tarihli T.C. M. B. Döviz alış kuruna göre hesaplanan 704.600,16 Euro’nun karşılığı olan) 1.674.411,82 TL zararın temerrüt tarihi olan 06.02.2013 tarihinden itibaren işleyecek reeskont faizi ile birlikte tahsilini talep ve dava etmiştir.
 
@@ -168,6 +186,8 @@ SONUÇ: Yukarda açıklanan nedenlerle, davacı vekilinin temyiz isteminin reddi
 …
 
 ## Yargıtay 11. HD 2021/4218 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/665691100)
 
 Davacı-karşı davalı vekili; davalıların müvekkilinin pay sahibi olduğu Dentistanbul Sağlık Hizmetleri ve Ticaret A.Ş'de 01.01.2006-31.12.2006 faaliyet yılı ile 01.01.2007-28.02.2007 tarihleri arasında yönetim kurulu üyeleri ve denetçi olarak görev yaptıklarını, davalıların görevleri sırasında görevlerini kötüye kullanarak anılan şirketi çok büyük zarara uğrattıklarını ileri sürerek fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik 10.000,00 TL şirket zararının avans faiziyle birlikte davalılardan müştereken ve müteselsilen tahsili ile Dentistanbul Sağlık Hizmetleri ve Ticaret A.Ş’ye ödenmesine karar verilmesini talep ve dava etmiş, taraflar arasında düzenlenen 1.3.2007 tarihli hisse devir sözleşmesinde tahkim şartı bulunduğunu, uyuşmazlığın çözümünde sözleşme hükmü gereği İngiltere/Londra’da oluşturulacak hakem heyetinin yetkili olduğunu, ayrıca karşı davacıların aynı davayı daha önce açtıklarını ve davanın reddedildiğini savunarak karşı davanın reddini istemiştir.
 

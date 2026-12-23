@@ -30,6 +30,8 @@ Buna göre hukuk ve/veya idare mahkemelerinde açılan ya da açılacak tazminat
 
 ## Danıştay 13. D. 2023/3623 E., 2025/1917 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182783800)
+
 İmtiyaz Sözleşmesi'nin 34. maddesinde Sözleşme'nin imzalandığı tarihten itibaren 12 ay, süre uzatımları ile birlikte toplam 24 ay içinde davacı şirketin finans bulması gerektiği ifade edilirken, 15. maddesinde ise ESA, GSA, EEF, Bağımsız Danışman ve Kredi anlaşmaları, sigorta, inşaat sözleşmeleri yapılması gerektiğinin açıkça hüküm altına alındığı, ancak, davacı tarafından yalnızca BOTAŞ ile Gaz Satış Anlaşması'nın (GSA) imzalandığı, diğer yükümlülüklerin yerine getirilmediği, yine İmtiyaz Sözleşmesi'nin 3. maddesine göre sözleşmenin imzalanmasından sonra 3 ay içinde kurulması gereken yeni şirketin 1 yıl 5 ay sonra kurulduğu, İmtiyaz Sözleşmesi'nde tahkime ilişkin herhangi bir hüküm bulunmadığı halde, davacı şirket tarafından 11/02/1999 tarihli yazısı ile uluslararası tahkim konusunda çalışma yapıldığı bildirilerek, 4501 sayılı Kanun yayımlanmadan yaklaşık 1 yıl önce imtiyaz şartları dışında farklı şartlarda sözleşme arayışları içerisine girildiği ve projenin gerçekleştirilmesi konusunda gerekli özen ve çabanın gösterilmediğinin görüldüğü, söz konusu yazı tarihinde henüz 4628 sayılı Kanun'un Geçici 8. maddesi ve buna istinaden hazırlanan protokol olmadığı için Hazine Garantisi
 konusunda belirsizliğin bu dönem için söz konusu olmadığı, davacı şirketçe sözleşme şartlarında devam edilmesi düşünülseydi 4628 sayılı Elektrik Piyasası Kanunu'nun Geçici 8. maddesinin yayımlanmasından önce ve iptalinden sonra da uyuşmazlık yaşanmayacağı, İmtiyaz Sözleşmesi'nin 34. maddesine göre davacı şirketin tamamlamayı taahhüt ettiği işler için 12 aylık sürenin 28/10/1999 tarihinde, yani 4501 sayılı Kanun'un yayımlanmasından 3 ay önce sona erdiği, Bakanlığa sunulan teminat mektubunun süresi 19/04/2001 tarihinde sona ermesine rağmen, süre uzatımı yapılmadığı, davacı şirketin TEAŞ tarafından ESA ile alım garantisi verilmesini yeterli görmeyip Hazine Garantisi ve tahkim konusunda ısrar ederek sözleşme imza tarihinden itibaren 4628 sayılı Kanun'un yayımlandığı tarihe kadar geçen süre içerisinde sözleşmeden doğan yükümlülüklerini çeşitli bahanelerle yerine getirmediği, inşaat süresi kısa olduğu için önce 29 proje arasına giren, daha sonra 4628 sayılı Kanun'da yer alan 31 adet mevcut sözleşmeler arasında olan projede, davacı şirketin 4628 sayılı Kanun'un yayımlanmasından sonra lisans alarak projeyi gerçekleştirmediği, şirketin, dava dilekçesi ekinde sunulan Danıştay kararlarına
 konu davalarda da projenin gerçekleştirilemediğini teyit ettiği, projeyle ilgili yatırım harcaması beyan etmemesi sebebiyle yatırım teşvik belgesinin iptal edildiği savunulmuştur.
@@ -52,6 +54,8 @@ Davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının yukarı
 
 ## Yargıtay HGK 2023/1348 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/984243600)
+
 Davalı vekili cevap dilekçesinde; davacının İstanbul 15.
 
 …
@@ -63,6 +67,8 @@ Hakem dosyasının incelenmesinde; davacı yüklenici ... İnşaat Savunma Sanay
 Hukuk Dairesi vermiş olduğu kararda özetle ... ... taraf sıfatı bulunmadığı, taraf sıfatının bulunmamasının da kamu düzenine ilişkin olduğu bu nedenle de davanın kabulüne karar verilmesi gerektiği gerekçesiyle davanın reddine karar veren Bölge Adliye Mahkemesi kararını bozmuştur ve bu karara direnilmiştir.
 
 ## Yargıtay HGK 2023/1136 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/976309900)
 
 İlk Derece Mahkemesince verilen kararın taraf vekilleri tarafından istinaf edilmesi üzerine, Bölge Adliye Mahkemesince taraf vekillerinin istinaf başvurularının ayrı ayrı kabulüne, İlk Derece Mahkemesi kararının kaldırılmasına, el atmanın önlenmesi, ecrimisil ve tazminat talebinin reddine, tapu kaydındaki şerhin terkini talebi hakkında karar verilmesine yer olmadığına, dava dilekçesinde talep edilen miktar üzerinden vekâlet ücretine karar verilmiştir.
 
@@ -84,6 +90,8 @@ B) bendinde (§1-11) belirtilen nedenlerle davalı vekilinin temyiz itirazların
 
 ## Yargıtay HGK 2022/1844 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/863720900)
+
 Davalı vekili cevap dilekçesinde; iptali istenen hakem heyeti kararının usul ve yasaya uygun olduğunu, tarafların özgür iradeleri ile imzaladıkları yazılı sözleşmede ...
 
 …
@@ -98,6 +106,8 @@ yasal sürede söz konusu hakem kararının iptalinin talep edildiği anlaşılm
 Somut olayda; Bölge Adliye Mahkemesince ilk derece mahkemesi sıfatıyla yapılan yargılama sonucu davanın kabulüne, HMK’nın 439/2-a maddesinde düzenlenen “Tahkim sözleşmesinin taraflarından birinin ehliyetsiz ya da tahkim sözleşmesinin geçersiz olduğu” ve 439/2-f maddesinde düzenlenen “Tarafların eşitliği ilkesi ve hukuki dinlenilme hakkına riayet edilmediği” gerekçesiyle ... Ticaret Odası Hakem Heyetinin 2019/2 ve birleşen 2019/3 Tahkim sayılı dosyalarına ilişkin 05.03.2021 tarihli kararının iptaline dair verilen karar davalı vekilinin temyizi üzerine …
 
 ## Yargıtay HGK 2022/1516 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/858794600)
 
 4\.
 
@@ -115,6 +125,8 @@ Davacı vekilinin temyiz itirazlarının reddi ile direnme kararının GENİŞLE
 
 ## Yargıtay HGK 2022/129 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/757615900)
+
 4\.
 
 …
@@ -130,6 +142,8 @@ Somut olaya gelince, her ne kadar taraflar arasında eser sözleşmesinden kayna
 Davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 371. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2021/1710 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/736943200)
 
 4\.
 
@@ -148,6 +162,8 @@ Asliye ticaret mahkemesi iflas davasını basit yargılama usulüne göre incele
 …
 
 ## Yargıtay HGK 2007/554 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/76592000)
 
 İş sahibinin bu meblağı ödememesi üzerine yüklenici firma Ankara 26. İcra Müdürlüğünde 2001/7239 (yenilenmekle 2002/9898) esas sayılı dosya ile idare aleyhine 114.907.275.000 TL takip talebinde bulunmuştur. İş sahibi, bu takibe karşı Ankara 18. Asliye Hukuk Mahkemesinde menfi tespit ve alacak davası açmış ise de sözleşmedeki tahkim şartı nedeniyle dava usulden reddedilmiş ve karar 15. Hukuk Dairesi tarafından onanmıştır.
 
@@ -212,6 +228,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 6. HD 2026/210 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207422400)
+
 Davalılar vekili cevap dilekçesinde; davanın reddini istemiştir.
 
 …
@@ -224,6 +242,8 @@ bozulmuştur.
 Davacılar vekilinin temyiz itirazlarının reddi ile usul ve yasaya uygun olan kararın ONANMASINA …
 
 ## Yargıtay 11. HD 2025/5299 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1186855300)
 
 Davacı vekili dava dilekçesinde; müvekkiline ait inşaatın davalı tarafından inşaat all risk sigorta poliçesi ile teminat altına alındığını, 06.02.2023 tarihinde meydana gelen depremde inşaatın ağır hasarlı hale geldiğinin tespit edildiğini, sigorta bedelinin tahsili için davalıya yapılan başvurunun reddedildiğini ileri sürerek hasar nedeniyle gerekli yasal kesinti ve muafiyetler uygulandıktan sonra kalan 15.680.000,00 TL hasar bedelinin temerrüt tarihinden itibaren işleyecek avans faiziyle birlikte davalıdan tahsilini talep etmiştir.
 
@@ -241,6 +261,8 @@ Yukarıda açıklanan nedenlerle, temyiz olunan Sigorta Tahkim Komisyonu İtiraz
 
 ## Yargıtay 6. HD 2025/4452 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1200458000)
+
 Davacı vekili dava dilekçesinde; müvekkili idare ile davalı yükleniciler arasındaki "... İstasyonu ve ...
 
 …
@@ -256,6 +278,8 @@ Taraflar arasındaki sözleşmenin feshine dayalı tazminat istemi, sözleşmede
 Davalılar vekillerinin temyiz itirazlarının kabulü ile temyiz olunan Bölge Adliye Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 6. HD 2025/3795 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182212600)
 
 Davalı vekili cevap dilekçesinde; davacının tahkim yargılamasında asıl davaya dayanak olduğunu iddia ettiği Anayasa Mahkemesi kararlarının somut uyuşmazlık için emsal teşkil etmediklerini, emsal Yargıtay kararlarının da munzam zararı olduğunu iddia eden davacının genel ekonomik durum ve enflasyon gibi soyut vakıalara dayanamayacağını, zararını somut olarak ispat etmesi gerektiği yönünde olduğunu, davacının tahkim yargılamasında iddialarına dayanak teşkil eden delillerini sunduğunu, davacının beyan dilekçelerindeki ifadelerinde alacağının soyut ve somut yönteme göre ispat ettiğini ifade edip daha sonra somut yönteme göre hiçbir inceleme yapılmadığını iddia ederek mahkemeyi yanılttığını, gerek MTK'da gerek ise HMK'da hakem kararının iptal davasında inceleme kapsamının kısıtlılığı ve esasa girme yasağı olduğunu, davacının hukuki güvenlik hakkına ve buna bağlı olarak dile getirdiği sürpriz karar yasağına ilişkin iddialarının da ciddiyetten uzak olduğunu belirterek, davanın reddini istemiştir.
 

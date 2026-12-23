@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 6. HD 2022/2948 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/780996200)
+
 Davacı vekili, dava dilekçesinde özetle, davalı yüklenici ile aralarında sağlık ve turizm tesisi inşaatına ilişkin eser sözleşmesi nedeniyle alacak uyuşmazlıkları bulunduğunu, tahkim heyetine başvurduklarını, tahkim yargılaması sırasında bilirkişi incelemesi yapıldığını, bilirkişi raporunun tebliğinden sonra itiraz süresinin dolması beklenmeksizin tahkim heyetince esastan karar verildiğini, savunma haklarının kısıtlandığını, tarafların eşitliği ve hukuki dinlenilme haklarının ihlal edildiğini, verilen kararın usul ve yasaya aykırı olduğunu belirterek İZTO Tahkim Heyetinin 2019/6 Tahkim 2021/4 K ve 04.05.2021 tarihli kararının iptaline karar verilmesini talep etmiştir.
 
 Davalı vekili, cevap dilekçesinde özetle, tahkim heyeti kararının usul ve yasaya uygun olduğunu, hakem heyeti dosyasına sunulan bilirkişi raporuna davacı tarafça itiraz edildiğini, davacının savunma hakkının kısıtlanmasının söz konusu olmadığını belirterek davanın reddini savunmuştur.
@@ -41,6 +43,8 @@ Somut olayda dosyanın incelemesinden; hakem yargılaması sırasında alınan b
 SONUÇ: Yukarda açıklanan nedenlerle davalının temyiz itirazlarının kabulü ile İzmir Bölge Adliye Mahkemesi 14. Hukuk Dairesinin ilk derece mahkemesi sıfatıyla verdiği kararın davalı yararına BOZULMASINA …
 
 ## Yargıtay 11. HD 2022/2796 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/767155900)
 
 Davacı vekili, müvekkili şirket ile davalı şirketin 20 Mart 2018 tarihinde rus menşeili buğday emtiası için satış sözleşmesi akdettiğini, sözleşmenin davalı tarafça fesih edilmesi ve sözleşme yükümlülüklerinin yerine getirilmemesi sonucu İskenderun Limanına taşınmış olan 9.000 tonu aşkın buğday emtiasının müvekkilince 3. kişilere düşük fiyattan satılmak zorunda kaldığını, tahliye ardiye ücretleri gibi zararların doğduğunu, taraflar arasında anlaşma sağlanamadığından Londra'da tahkime gidildiğini, Tahkim mahkemesinin, davalının müvekkiline 131.072,67 ABD Doları tutarında tazminat ödeme yükümlülüğünün bulunduğunu karara bağladığını, Tahkim Kararı’nda hükmedilen tutarların ödenmesi için davalıya gönderilen ihtarın ve akabinde başlatılan arabuluculuk sürecinin sonuçsuz kaldığını ileri sürerek 29 Ocak 2019 tarihli Gafta Tahkim Kararı'nın tenfizine karar verilmesini talep ve dava etmiştir.
 
@@ -62,6 +66,8 @@ SONUÇ: Yukarda açıklanan nedenlerle, davalı vekilinin temyiz isteminin reddi
 
 ## Yargıtay 11. HD 2021/1051 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/659936000)
+
 Davalı vekili, davanın reddini istemiştir.
 
 …
@@ -70,6 +76,8 @@ Bunun yanında hukuki dinlenilme hakkının temel dayanağını Anayasa’nın 3
 Bu açıklamalardan sonra somut olaya gelindiğinde, Hakem Heyeti tarafından da onaylanan usul uyarınca, belirli bir takvim içerisinde, taraflara davacının zararının miktarına ilişkin delillerinin bir suretini Hakem Heyetine ve bir suretini de karşı tarafa sunmaları, eş zamanlı olarak her birinin diğer tarafın iddiasına konu delilleri ve yargılama sırasında karşı tarafça alınan bilirkişi raporlarını inceleme ve cevap sunma, rapor sunan bilirkişileri çapraz sorguya alma hakkı tanınmıştır. Davalı tarafın sunmuş olduğu rapor yanında, davacı taraf dava dışı şirketin mali yapısı yönünden 2008, 2009 ve 2010 yıllarında özel olarak alınan inceleme raporuna dayanmış ve davacının dayandığı bu raporun ilgili kısımlarının davalı vekilleri ve şirket değerleme uzmanları tarafından incelenmesine olanak sağlanırken, davalı asılın incelenmesine yasak getirilmiştir. Bunun yanında Hakem Heyetince davalının raporunun kabul edilmeme, davacının dayandığı özel raporun kabul edilme nedeni de kararda açıklanmıştır.
 
 ## Yargıtay 15. HD 2019/3335 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/527191300)
 
 Davacı iş sahibi vekili dava dilekçesinde özetle; taraflar arasında 01.11.2012 tarihinde “... Eğitim ve Sağlık Kampüsü Lösemili Çocuklar Kenti Projesinin Gerçekleştirilmesi Sözleşmesi” düzenlendiğini, sözleşmenin 9. maddesine göre davalının sözleşme konusu işi 18 ayda tamamlaması gerekirken, işin belirtilen sürede bitirilemediğini, bunun üzerine taraflar arasında işin süresinde bitirilememesi nedeniyle ortaya çıkan uyuşmazlığın hakem heyetince çözümlendiğini, hakem heyeti kararının müvekkili vakıf aleyhine olan kısımlarının somut gerçekliğe ve hukuka aykırı olduğunu, hakem heyetinin bu hususlara ilişkin değerlendirme yaparken müvekkili vakfın hukuki dinlenilme hakkını ihlâl ettiği gibi, taraflara eşit davranma ilkesine de aykırı davrandığını, bu kararın iptâline yönelik usule ilişkin iptâl sebeplerinin; a)Hakem heyetinin, yetkisini aşarak ... A.Ş.’nin talebinden fazlasına hükmetmesi: Tahkim yargılamasında davacı ... ...
 A.Ş.’nin asıl davanın devamı sırasında hakem heyetine sunduğu 11.02.2015 tarihli dilekçe ile muaccel olmayan alacaklarını da ifade eder şekilde, uyuşmazlığa ilişkin tüm alacaklarının tahsilini talep ettiğini, aynı şekilde karşı dava niteliğindeki 10.07.2015 tarihli dilekçesinde de 24-25-26-27-28-29 ve 30 nolu hakkedişler için toplam 7.000.000,00 TL talep ederken, 31 nolu hakedişinin ise daha sonra muaccel hale geleceğini belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla 1.000.000,00 TL tutarındaki sabit genel gider ve sabit kârın faiziyle birlikte tahsilini talep ettiğini, hakem heyetinin ise kararında; tahkim yargılamasında tarafların iddia ve savunmalarını değiştirip genişletebileceklerinin HMK’nın 428/3 maddesi ile hüküm altına alındığı, ... ve ... A.Ş.'nin fesih hakkına sahip oldukları halde kendilerini sözleşme ile bağlı tutarak 16.09.2015 tarihinde geçici kabulü imza altına aldıkları, dahası yargılamanın devamında zaman zaman muaccel olan alacakları karşılıklı ifa ettikleri gerekçelerine dayanarak ... A.Ş.'nin 11.02.2015 ve 10.07.2015 tarihli dilekçelerindeki taleplerinin HMK’nın 428/3 maddesi uyarınca kabul ettiğini, hakem heyetince talebe bağlı kalınmayarak, ...
@@ -103,6 +111,8 @@ SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle iptâl davası davacısının
 
 ## Yargıtay 15. HD 2019/2896 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/519761900)
+
 Yüklenici şirket tarafından 25.02.2015 tarihli hakem kurulu kararının iptâli istemiyle dava açılması üzerine Bölge Adliye Mahkemesi’nce “Hakem kurulu tarafından kararın verildiği 25.02.2015 tarihi itibariyle, hakem kurulunun dayanak olarak aldığı 27.02.2014 tarihli (ilk) hakem kurulu kararına karşı açılmış ve sonuçlanmamış iptâl davaları bulunduğu, muacceliyet ve temerrüt olgularının cezai şart başlangıcına esas alınan hususlardan olup, bu olguların 27.02.2014 tarihli ilk hakem kararında değerlendirilip, oluştukları sonucuna varılarak ilk hakem kurulu kararında temerrüt tarihinden dava tarihine kadar cezai şartın hesaplanıp hüküm altına alındığı, ancak 27.02.2014 tarihli ilk hakem kurulu kararına karşı taraflarca iptâl davası açıldığından hakem kurulu kararının ve dolayısıyla temerrüt konusunun kesinleşmediği, iptâli istenen 25.02.2015 tarihli hakem kurulu kararında ise henüz kesinleşmeyen bir hakem kararına (27.02.2014 tarihli ilk hakem kurulu kararına) dayanıldığı, hakemde görülen davanın davalısı yüklenici şirket tarafından ilk hakem kurulu kararının bekletici mesele yapılması istenmesine rağmen bu talebin hakemlerce kabul edilmediği, oysa henüz kesinleşmemiş olan temerrüt
 hususundaki değerlendirmenin daha sonra açılan davada hakem kurulunu bağlayacağından söz edilemeyeceği, aksinin kabulünün HMK’nın 439/2-e bendinde belirtilen ‘tahkim yargılamasının usul hükümlerine uygun yürütülmemesi ve bu durumun esasa etkili olması’ ve HMK’nın 439/2-f bendinde belirtilen ‘hukuki dinlenilme hakkının ihlâli’ sonucunu doğuracağı, her iki bendin de hakem kararının iptâli nedeni olduğu, hakem kurulunca kesinleşmemiş hakem kararı esas alınarak yazılı şekilde davanın kabulüne karar verilmesinin doğru olmadığı” gerekçesiyle 25.02.2015 tarihli hakem kurulu kararının HMK’nın 439/2-e ve 439/2-f bentleri gereğince iptâline karar verilmiştir.
 
@@ -115,6 +125,8 @@ Açıklanan nedenlerle hakem heyetinin tahkim yargılaması sürecini yürütür
 SONUÇ: Yukarıda açıklanan nedenlerle davalının temyiz itirazlarının kabulü ile Bölge Adliye Mahkemesi kararının temyiz eden davalı yararına BOZULMASINA …
 
 ## Yargıtay 15. HD 2019/2725 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/519726000)
 
 Dava, 6100 sayılı HMK'nın 439. ve devamı maddeleri uyarınca hakem kararının iptâli istemine ilişkindir. Bölge Adliye Mahkemesince davanın kabulü ile hakemler Prof. Dr. ..., Prof. Dr. ... ile Prof. Dr...ndan oluşan hakem heyetinin 10.07.2018 tarihli kararının HMK'nın 439/2-f maddesi gereğince iptâline dair verilen karar, hakem davasının davacısı, iptâl davasının davalısı yüklenici vekilince temyiz edilmiştir.
 

@@ -20,9 +20,13 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 13. HD 2024/1230 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1048333300)
+
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacının istinaf başvurusunun 6100 sayılı HMK' nın 353/1-b1 maddesi gereğince ESASTAN REDDİNE, 2-Harçlar Kanunu gereğince istinaf eden tarafından yatırılan istinaf kanun yoluna başvurma harcının hazineye gelir kaydına, 3-Karar tarihi itibariyle Harçlar Kanunu gereğince alınması gereken 427,60-TL istinaf karar harcı istinaf eden davacı tarafından peşin olarak yatırıldığından yeniden harç alınmasına yer olmadığına, yatırılan harcın hazineye gelir kaydına, 4-İstinaf yargılama giderlerinin istinaf talep eden üzerinde bırakılmasına, 5-Artan gider avansı bulunması ve talep halinde yatıran tarafa iadesine, Dosya üzerinde yapılan inceleme sonucunda HMK'nın 361/1. maddesi gereğince kararın taraflara tebliğ tarihinden itibaren iki haftalık yasal süre içerisinde Yargıtay temyiz yasa yolu açık olmak üzere 12/07/2024 tarihinde oy birliği ile karar verildi.
 
 ## İstanbul BAM 16. HD 2020/1183 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/583810900)
 
 GEREĞİ DÜŞÜNÜLDÜ: Davacı vekili, müvekkilinin davalıya hurda satışı yaptığını, istenen kalitede olmadığı gerekçesiyle davalı tarafından 95.000 USD'nin tahsili için tahkime başvurulduğunu, davalının talebinin reddedildiğini ve müvekkiline 24.450,05 İsviçre Frangı ödemesine karar verildiğini, kararın kesinleştiğini belirterek 13/01/2015 tarihli İsviçre Dairelerinin Tahkim Kurumunun kararının tenfizine, bu tutarın kararın verildiği tarihten itibaren işlemiş faiziyle davalıdan tahsiline karar verilmesini talep ve dava etmiştir. Davalı vekili, hakem kararının kamu düzenine aykırı olduğunu bildirerek davanın reddini istemiştir. Mahkemece, taraflar arasında düzenlenen tahkim şartı hükümlerine göre Zürih'de taraflarca belirlenen kuralları çerçevesinde tahkim yargılaması yapıldığı, kararın Türk kamu düzenine ve genel ahlaka aykırı olmadığı, dava konusunun tahkime tabi olduğu, savunma hakkının kısıtlanmadığı, kararın usulüne uygun olarak kesinleştiği tenfizinin mümkün olduğu gerekçeleriyle hakem kararının tenfizine karar verilmiş, kararı davalı vekili istinaf etmiştir.
 Davalı vekili istinaf sebebi olarak; tarafların uygulanacak hukuk olarak İsviçre maddi hukukunu seçtiklerini, İsviçre maddi hukukunda yabancılık içeren satış sözleşmelerine, Milletlerarası Mal Satımına İlişkin Sözleşmeler Hakkında Birleşmiş Milletler Antlaşmasının (CISG) uygulandığı ve bu kanunun İsviçre Hukukunun bir parçası olduğunun belirtildiği, hakemin ise uygulanacak hukuk kendisi belirleyip uluslararası hukuka ve İsviçre Hukukuna aykırı karar verdiğini, müvekkilinin savunma haklarının kısıtlandığını, hakemin, müvekkilinin sunduğu 12/11/2014 tarihli dilekçeyi hukuki dayanaktan yoksun olarak reddettiğini, hakemin karşı tarafın savunmasına ilişkin olarak müvekkilinin 12/11/2014 tarihinde dilekçe ibraz ettiğini, ancak hakemin dilekçeyi süresinde almadığı ve Intergate'nin bu savunma dilekçesinde ileri sürdüğü iddialardan vazgeçtiği gerekçesiyle tamamen hukuksuz olarak reddettiğini, oysa müvekkilinin bu dilekçede taraflar arasındaki mutabakat ile 160.000 USD tazminat alacağından sadece 65.000 USD'lik kısmın ödendiğine ve ödemeyi Intergate adına kabul eden Metkim şirketinin, karşı tarafın Türkiye acentesi olduğunu ve onun adına hareket ettiğinin ispatına ilişkin belgeleri
@@ -53,6 +57,8 @@ Davalı vekilinin milletlerarası yetki itirazının kabulü ile mahkememizin ye
 
 ## Yargıtay 19. HD 2020/154 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/581699400)
+
 Davacı vekili, taraflar arasındaki uyuşmazlıkla ilgili olarak ...
 
 …
@@ -64,6 +70,8 @@ Davalı vekili,ilk açılan 2010/6 sayılı kısmi dava ile verilen karar kesinl
 SONUÇ: Yukarıda açıklanan gerekçe doğrultusunda ve dosyadaki yazılara, kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, Yargıtay duruşmasında hazır bulunan davalı yararına 2.540,00 TL vekalet ücretinin davacıdan alınmasına, aşağıda yazılı onama harcının temyiz eden davacıdan alınmasına, 30.01.2020 gününde oybirliğiyle karar verildi.
 
 ## Yargıtay 11. HD 2025/2304 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1144521200)
 
 Davacı vekili dava dilekçesinde; müvekkili ile davalı ... Industries (Yeni unvanı ... Industries) arasında imzalanan "Satış Sözleşmesi başlıklı 12.12.2014 tarihli sözleşmenin 12. maddesinde ve davalı ... ... ile imzalanan "Satış Sözleşmesi" başlıklı aynı tarihli sözleşmenin 11. maddesinde yer alan tahkim şartı uyarınca taraflar arasında çıkan ihtilaf nedeniyle ... ... ile ...
 
@@ -101,6 +109,8 @@ Esasen tanıma ve tenfiz davalarında taraflar, maddi vakıaların yeniden tart�
 "...Tanıma ve tenfiz hakiminin prensip olarak yabancı hakem kararının doğruluğunu inceleyemeyeceği, gerek yabancı karara uygulanmış usul, gerekse kararda yer alan maddi ve hukuki tespitlerin tanıma ve tenfiz hükmünün inceleme konusu dışında olduğu, bu sistemin (revision au fond) yasağı olarak ifade edildiği, usulde veya kararın hükmünde yapılmış olan hataların tanıma ve tenfiz kararına kural olarak etkili olamayacağı..." şeklinde ifade edilmiştir.
 
 ## İstanbul BAM 14. HD 2022/379 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/749783000)
 
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; Davalı vekilinin istinaf başvurusunun HMK'nın 353/1.b.2 maddesi uyarınca kısmen kabulü ile ilk derece mahkemesinin istinafa konu kararının kaldırılmasına, davanın esası hakkında Dairemizce yeniden hüküm kurulmasına, bu doğrultuda;
 1-Davanın kabulü ile 64.250-Euro’nun 06.02.2012 tarihinden itibaren işleyecek 3095 sayılı Kanun'un 4/a maddesi uyarınca Devlet bankalarınca bir yıl vadeli Euro cinsi mevduata uygulanan en yüksek faizi ile birlikte, 14.750 Euro’nun ve 36.672,15 TL’nın ise faizsiz olarak davalı ...’den alınarak davacıya verilmesine; birlikte ifa kuralı gereğince sözleşme konusu V 10 model toz ve pelleti aynı kapsüle dozajlayan otomatik kapsül makinesinin davacıdan alınarak davalıya iadesine, edimlerin birlikte ifasına, 2-Harçlar Kanunu gereğince alınması gereken 15.240,79 TL harçtan, peşin alınan 2.272,00 TL başvurma harcı, 1.878,96 TL ıslah harcı olmak üzere toplam 4.150,96 TL harcın mahsubu ile bakiye 11.089,83 TL harcın davalı ...'den tahsili ile Hazineye gelir kaydına, 3-Karar tarihinde yürürlükte bulunan A.A.Ü.T gereğince taktir edilen 19.336,73 TL vekalet ücretinin davalı ...'den alınarak davacıya verilmesine, 4-Davacı tarafından yapılan 21,15 TL başvurma harcı, 2.272,00-TL peşin harç gideri, 1.878,96 TL ıslah harcı, 9.998,55 TL bilirkişi, tebligat ve müzekkere giderleri olmak üzere toplam 14.170,66 TL yargılama giderlerinin davalı ...'den alınarak davacıya verilmesine, 5-Davalı ...'ye izafeten

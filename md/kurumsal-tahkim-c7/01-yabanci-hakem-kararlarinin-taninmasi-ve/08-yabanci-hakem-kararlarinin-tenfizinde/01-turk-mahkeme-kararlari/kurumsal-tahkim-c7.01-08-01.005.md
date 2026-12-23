@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İzmir BAM 17. HD 2024/1434 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1059980500)
+
 Davacı vekili 08/04/2024 tarihli dilekçesi ile; mahkemenin 2024/302 E. sayılı dosyası üzerinden görülen davada, 18.03.2024 tarihli dava dilekçemiz ile ihtiyati haciz kararı verilmesi talep edildiği, bunun üzerine mahkemece 27.03.2024 tarihinde onaylanan ihtiyati haciz kararının (3) numaralı hükmü ile ihtiyati haciz taleplerinin talebin %15’i oranında teminat yatırılması suretiyle kabulüne karar verildiği, öte yandan, öngörülen teminata ilişkin olarak, müvekkilinin İtalya’da mukim bir şirket olması, banka hesaplarının ve çalıştığı bankaların İtalya'da olması, muhabir bankalar aracılığıyla teminat mektubu alınması/ yurt dışı nakit transferi gibi süreçlerin zaman alması nedeniyle Mahkemenizin 27.03.2024 onay tarihli kararı ile öngörülen teminatın, süresi içerisinde mahkemeye depo edilemediği, mahkemece bilindiği üzere, her ne kadar ihtiyati haciz kararı ile öngörülen teminatın süresi içerisinde yatırılıp infaz işlemlerine geçilemediğinden ihtiyati haciz kararı kendiliğinden ortadan kalksa da, teminat şartı yerine getirilmek suretiyle bir kez daha ihtiyati haciz kararı talep etmenin önünde bir engel bulunmadığını, nitekim bu hususun Bölge Adliye Mahkemesi kararları ile sabit olduğunu,
 açıklanan sebeplerle, 2004 sayılı İcra İflas Kanunu 257/1 maddesinin bir para borcunun vadesi gelmiş, borç muaccel olmuş, fakat buna rağmen ödenmemişse ve rehinle de temin edilmemiş ise ihtiyati haciz istenebilecektir, düzenlemesi ışığında, müvekkilinin Milletlerarası Ticaret Odası Milletlerarası Tahkim Divanı'nın 22515/GR numaralı ve 15 Şubat 2021 tarihli nihai ve bağlayıcı yabancı hakem kararı ile vadesi gelen, muaccel olan ve rehinle de temin edilmemiş, 315.272,45-EURO alacak; 80.000,00-EURO ve 84.000,00-USD masraf ve vekalet ücreti alacağına istinaden ihtiyati haciz kararı verilmesini talep etmiştir.
 
@@ -46,6 +48,8 @@ Adana 1. Asliye Ticaret Mahkemesi'nin 15/12/2021 tarih ve ... Esas, ... Karar sa
 
 ## İstanbul BAM 45. HD 2023/910 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/913258600)
+
 İLK DERECE MAHKEMESİ KARARI Mahkemece; "Dava konusu somut uyuşmazlıkta yabancı hakem kararının konusunun taraflar arasında yapılmış geçici transfere ilişkin düzenlenen sözleşmeden kaynaklandığı, bu bilgiler ışığında Yargıtayın (19. Hukuk Dairesinin 26/01/2007 tarih, 2016/11095 Esas, 2007/451 Karar) yerleşik içtihat ve uygulamaları ile esas uyuşmazlığın konusuna göre mahkememiz işbu davaya bakmaya görevli olduğu anlaşıldığından, davalı tarafın görev itirazının reddine karar verilmiştir.
 
 …
@@ -64,6 +68,8 @@ A.Ş.nin taraf olduğu TFF tarafından tescil edilmiş olan 6 adet profesyonel f
 HÜKÜM: Gerekçesi Yukarıda Açıklandığı Üzere 1-Davacı vekilinin istinaf talebinin 6100 sayılı HMK'nın 353/1.b.2 maddesi uyarınca KABULÜNE, 2-İstanbul 11. Asliye Ticaret Mahkemesi'nin 21/11/2019 tarihli 2018/987 E. 2019/927 K. sayılı kararının KALDIRILMASINA ve DAİREMİZCE YENİDEN HÜKÜM TESİS EDİLMESİNE …
 
 ## İstanbul BAM 43. HD 2023/724 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/916305400)
 
 DAVA: Davacı vekili dava dilekçesinde özetle;
 Rusya Federasyonu Omsk Bölgesi Tahkim Mahkemesinde görülen alacak konulu davada ilgili mahkemenin ... numaralı dava ve 25.08.2022 tarihli kararı ile müvekkili şirket lehine 9.663.537 ruble 75 k.'nın borçludan tahsil edilmesine hükmedildiğini, şirket lehine verilmiş ve kesinleşmiş yabancı mahkeme kararının MÖHUK m.50 vd. hükümleri uyarınca Türkiye'de tanınması ve müvekkil şirketin alacağının tahsil edilmesine ilişkin hükmün cebri icraya konu edilebilmesi için tenfizine karar verilmesi gerektiğini, MÖHUK m.50 vd. hükümleri gereği yasal şartları haiz tanıma ve tenfiz talebimizin kabulüne karar verilmesini talep ettiklerini, müvekkil Şirketin 24.08.2018 tarihli 17 numaralı "Kiralama sözleşmesi"ne istinaden motorlu taşıt hizmetleri için genel borcu, 01.01.2019 tarihli 005 numaralı "Kiralama sözleşmesi"ne istinaden motorlu taşıt hizmetleri için 4.363.800 ruble ve 22.08.2018-31.03.2022 tarihleri arasında yerine getirilmeyen yükümlülüklerden dolayı oluşan cezai yaptırım miktarı olan 5.763.605 ruble 85 k. 'dan oluşan toplam 9.663.537 ruble 75 k. tutarındaki alacağını tahsil edebilmek amacıyla dava açtığını, Rusya Federasyonu Omsk Bölgesi Tahkim Mahkemesi'nin... numaralı dava ve 25.08.2022
@@ -87,6 +93,8 @@ KARAR: Yukarıda ayrıntısı ile açıklanan nedenlerle; 1-Davalı vekilinin is
 
 ## Ankara BAM 31. HD 2023/9 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/861188100)
+
 Davacı vekili tarafından verilen 31/01/2020 havale tarihli dava dilekçesinde özetle; işbu davanın, Moskova Bölge Arbitraj (Ticaret) Mahkemesi'nin A41-79068/17 numaralı dosya üzerinden verdiği 26.09.2018 tarihli ve 12.12.2018 tarihinde kesinleşmiş yabancı mahkeme kararının tenfizine ilişkin olduğunu, müvekkili ... A.Ş. ile davalının, 07.11.2012 tarih ve 552y/90 no.lu Genel Taahhüt Sözleşmesi'ni imzaladığını, bu sözleşmeye göre davalının, Rusya'nın Nizhniy Tagil şehri Dzerzhinskiy ilçesinde yeni polikliniğin "anahtar teslimi" donatılması ve bununla ilgili işlerin ifasını taahhüt ettiğini, davalının sözleşme tahtında ifa etmesi gereken bazı yükümlülüklerini ifa etmemesi üzerine ...
 
 …
@@ -101,6 +109,8 @@ Rusya Ticari Kanunu 244. maddesinde de yabancı mahkeme kararlarının tanınmas
 
 ## İstanbul BAM 45. HD 2022/592 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/763487800)
+
 İLK DERECE MAHKEMESİ KARARI Dava Ankara 4. Asliye Ticaret Mahkemesinde açılmıştır.
 
 …
@@ -113,6 +123,8 @@ DELİLLERİN DEĞERLENDİRİLMESİ VE GEREKÇE İstinaf kanun yolu başvurusuna 
 H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davalı vekilinin istinaf başvurusunun KABULÜ ile İstanbul Anadolu 11. Asliye Ticaret Mahkemesinin 2021/493 E. 2021/850 K. sayılı 24/11/2021 tarihli kararının 6100 sayılı HMK'nın 353/1.a.3 bendi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 12. HD 2021/1546 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/695874100)
 
 İLK DERECE MAHKEMESİ KARARI: Mahkemece, tenfizi talep olunan yabancı tahkim ilamının kamu düzenine aykırı bir yönünün bulunmadığı, yargılama sırasında tenfizi talep olunan kararın verildiği ülkenin usul hükümlerinin uygulanmasının doğal olduğu, yargılama safhasında adil yargılama hakkının ihlal edilmediği, usulüne uygun kesinleştiği, 5718 Sayılı Kanunu'nun 54. maddesinde belirtilen tüm tenfiz şartlarının bulunduğu gerekçesiyle davanın kabulüne, Kore Tahkim Kurulu'nun 17/05/2018 tarihli KCAB/IA No.17113-0011 numaralı kararının tenfizine karar verilmiştir.
 

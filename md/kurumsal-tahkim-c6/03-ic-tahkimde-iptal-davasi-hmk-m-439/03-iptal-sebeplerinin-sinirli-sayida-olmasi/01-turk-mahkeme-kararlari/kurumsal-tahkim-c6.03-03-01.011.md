@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 15. HD 2017/3883 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/392311400)
+
 Prof. Dr. Baki Kuru İstinaf Sistemine Göre Yazılmış Medeni Usul Hukuk adlı eserinde (Legal Yayınları Ağustos-2016) hakem kararlarının iptâli davası sonucu verilen kararların istinaf edilemeyeceğini (sayfa 669), doğrudan doğruya temyiz edilebileceğini (sayfa 702) belirttikten sonra Hakem Kararlarına Karşı Kanun Yolları başlığı altında yaptığı incelemede iptâl davasının tahkim yerindeki toplu asliye ticaret mahkemesinde açılacağını ve bu mahkemelerce öncelikle ve ivedilikle görüleceğini belirtmiştir (sayfa 949).
 
 …
@@ -41,6 +43,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulüne, Hükm
 
 ## Yargıtay 15. HD 2015/5374 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/128179500)
+
 Dava, yanlar arasında 24.10.2008 tarihinde imzalanan sözleşmede özel tüketim vergisinde meydana gelen artışın yansıtılması nedeniyle ortaya çıkan uyuşmazlık nedeniyle hakem kararının iptâli istemine ilişkindir. Mahkemece görevli ve yetkili mahkemenin Ankara mahkemeleri olduğu gerekçesi ile verilen yetkisizlik kararı, hakem davasının davacısı vekilince temyiz edilmiştir.
 
 Sözleşmenin yapıldığı tarihte yürürükte bulunan 1086 sayılı HUMK'nın 516 ve devamı maddelerinde bu kanuna göre verilecek hakem kararına karşı temyiz kanun yoluna başvurabileceği kabul edilerek bozma sebepleri düzenlenmiştir. 01.10.2011 tarihinde yürürlüğe giren 6100 sayılı HMK'nın 439. maddesinde hakem kararına karşı yanlızca iptâl davası açılabileceği hükmü getirilmiş ve iptâl sebepleri tahdidi olarak sayılmıştır. Tahkim şartını düzenleyen sözleşmenin 24.2. maddesinde uyuşmazlıkların iyiniyetle çözülememesi halinde hakeme gidileceği, kabul edilmiştir. Bu düzenleme dışında tahkimle ilgili taraflar arasında yeni bir sözleşme ve ihtilâfın HMK'ya göre çözümlenmesini kabul ettiklerine dair bir anlaşmanın varlığı da ileri sürülmemiştir. Hakem kararında 6100 sayılı HMK'nın 448. maddesinde düzenlenen derhal uygulanır kuralı gereğince aynı Kanun'un 439. maddesinde öngörülen kanun yolu açık olmak üzere karar verildiği belirtilmiş ise de bu hakemin yorumu olup tek başına hakem kararına karşı iptâl davası açılabileceği sonucunu doğurmaz.
@@ -52,6 +56,8 @@ Her ne kadar tahkim şartı ya da sözleşmesi yargılamanın devlet mahkemeleri
 SONUÇ: Yukarıda açıklanan nedenlerle hakem kararının davacısının temyiz itirazlarının kabulüyle mahkeme kararının BOZULMASINA …
 
 ## Yargıtay 15. HD 2014/5270 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/291733900)
 
 Dava hakem kararının iptâli istemine ilişkindir. Mahkemece davanın reddine dair verilen karar davacı vekili tarafından temyiz edilmiştir.
 
@@ -69,6 +75,8 @@ Mahkemece iptâl davasının reddine karar verilmesi sonucu itibariyle doğru ol
 
 ## Yargıtay 23. HD 2014/3361 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/114294300)
+
 Davacı vekili, müvekkili yüklenici ile davalı arsa sahibi arasında düzenlenen arsa payı karşılığı inşaat sözleşmesi gereğince müvekkilinin anılan binayı yapıp arsa sahiplerine teslim ettiğini, arsa sahibi vekilinin hakem heyetine müracaat ettiğini, hakem heyetinin 09.03.2013 gün 2012/1 E., 2013/1 K. sayılı kararı ile sözleşmede yer alıp almadığına bakmaksızın geçici kabul tarihini 30.09.2012 tarihi olarak tespit ettiğini, arsa sahibine ait daireler için aylık 200 Euro'dan 11 aylık gecikme karşılığında (8 adet daire için) 17.600 Euro kira bedeli ile sözleşmede hiç yer almadığı halde dükkan için 6.400 Euro kira bedelinin belirlendiğini, aynı şekilde mesken ruhsatı alınması, masraflarının kooperatifçe karşılanmasına karar verildiğini, öncelikle itirazları doğrultusunda hakem heyeti kararının yoklukla malul olduğunu, bu taleplerinin kabul görmemesi halinde ise itirazlarının kabulü ile hakem heyeti kararının iptaline karar verilmesini istemiştir.
 
 Davalı vekili, davalı yüklenicinin inşaatı süresinde ve eksiksiz olarak teslim etmediğini, verilen kararın hukuka uygun olduğunu savunarak, davanın reddini istemiştir.
@@ -81,6 +89,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, mahkeme kararının gerekçesi değiş
 
 ## Yargıtay 11. HD 2013/16449 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1041476000)
+
 Davacı vekili, Sigorta Tahkim Komisyonu'nun 13.12.2011 tarih K-2011/1062 sayılı Hakem Kararının poliçe özel şartlarının ilgili hükümleri değerlendirilmeksizin verildiğini ileri sürerek hakem kararının iptaline karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili HMK'nın iptal davası başlıklı 439.maddesine göre hakem kararına karşı yalnızca iptal davası açılıp bu davanın tahkim yerindeki mahkemede görülmesi gerektiğini savunarak davanın reddini istemiştir.
@@ -92,6 +102,8 @@ Mahkemece iddia, savunma ve tüm dosya kapsamına göre; davacının miktar itib
 SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 11. HD 2013/11486 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/451038300)
 
 Davacı vekili, müvekkili şirket ile sigortalı arasında 20.04.2010 başlangıç tarihli işsizlik teminatını da içerir poliçe düzenlendiğini, sigortalının iş akdine son verildiğinden bahisle müvekkiline başvurduğunu, yapılan araştırma sonunda .. Poliçesi Özel Şartları'nın “sigorta yapılırken sigortalı tarafından bilinen veya bilinmesi gereken nedene bağlı işsizlik süresinde işsizlik teminatı ödenmez” hükmü gereği davalının tazmin talebinin reddedildiğini, davalının müvekkili şirket aleyhine ... Tahkim Komisyonu'na başvurduğunu, komisyonca ... Poliçesi Özel Şartları'nın 8/2b hükmünün dikkate alınmadan şikayetin kabulüne karar verildiğini, ... Tahkim Komisyonu'nun 17.02.2012 tarih 2012/207 sayılı kararının iptalini talep ve dava etmiştir. Mahkemece, iddia, savunma ve tüm dosya kapsamına göre, hakem kararlarının iptal sebeplerinin HMK'nın 439/2 maddesinde tahdidi nitelikte sayıldığı, mahkemenin görevinin iptal sebepleri ile sınırlı olduğu, davacı tarafın dava dilekçesinde gösterdiği hususların iptal sebeplerinden olmadığı gerekçesi ile davanın reddine karar verilmiştir.
 
@@ -114,6 +126,8 @@ Hukuk Dairesinin (İlk Derece Mahkemesi sıfatı ile) ...Hakem Esas ...karar say
 
 ## İstanbul BAM 14. HD 2024/1036 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1049593800)
+
 22.01.2021 tarihli bilirkişi raporunda sonuç olarak; New York Konvansiyonu md. V(1) (e) New York Konvansivonu'nun V(1). maddesinin (e) bendi uyarınca hakem kararının, taraflar için bağlayıcılık kazanmamış veya verildiği yer kanunu veya tabi olduğu kanun bakımından yetkili bir makam tarafından iptal edilmiş veya hükmün icrasının geri bırakılmış olmasının bir tenfiz engeli olduğu, ancak bu engelin devreye girebilmesi için tenfiz davasının davalısı tarafından bu yönde bir itirazın olması gerektiği, davalı ... Lid. hakem kararının kesinleşmediğini ve icra kabiliyeti kazanmadığını öne sürdüğü, davacı tarafın hakem kararının kesinleşmiş olduğuna dair Ukrayna Temyiz Mahkemesince verilen kararı ve usulüne uygun tercümesini dosyaya ibraz ettiği, tıpkı Türk Hukukunda olduğu gibi Ukrayna Hukukunda da hakem kararına karşı yalnızca iptal davası açılabileceği, nitekim somut olayda da 217/2018 sayılı ve 10.9.2019 tarilili hakem kararının iptali için Ukrayna Temyiz Mahkemesi'nde dava açıldığı, hakem kararına karşı davalı ...
 
 Ltd avukatı aracılığıyla Kiev Temyiz Mahkemesi'ne başvurarak söz konusu hakem kararının iptalinin istendiği, İptal davasına cevap veren ...AŞ iptal sebeplerinin bulunmadığını öne sürdüğü ve davanın reddini talep ettiği, Kiev Temyiz Mahkemesi'nin 6.8.2020 tarihli ve 22-sk/824/1/2020 dosyaya ilişkin kararında ...AŞ ile ...Ltd. arasındaki uyuşmazlığa ilişkin olarak verilen hakem kararının, iptali sebeplerinin Ukrayna Hukuk Muhakemeleri Kanunu'nun 459. maddesinde ve Uluslararası Ticari Tahkim Mahkemeleri Hakkında Kanun'un 3. maddesinde tahdidi olarak sayıldığı, iptal sebeplerinin bulunmaması nedeniyle iptal isteminin reddedildiğinin ifade edildiği, dolayısıyla, Ukrayna Temyiz Mahkemesince verilen kararın kesinleşmesi üzerine hakem kararına karşı başvurulacak başka bir yol kalmadığından hakem kararı kesinleşmiş ve bağlayıcılık kazandığı, 217/2018 sayılı ve 10.9.2019 tarihli hakem kararı Ukrayna da iptal edilmediği, icrası geri bırakılmadığı, dolayısıyla New York Konvansiyonu nun V(1)(e) maddesi uyarınca hakem karanın tenfizine engel bir durum olmadığı, Türkiye ile Ukrayna arasında Hukuki Konularda Adli Yardımlaşma Anlaşması nın 14 maddesinde âkit devlet vatandaşlarının teminat
@@ -127,6 +141,8 @@ New York Konvansiyonunun V. maddesinde yer alan tenfiz engellerinden herhangi bi
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1-HMK'nın 353/1.b.1 maddesi uyarınca, davalı vekilinin istinaf başvurusunun esastan reddine …
 
 ## İstanbul BAM 15. HD 2021/981 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/662692900)
 
 Mahkemece dosya üzerinde yapılan inceleme sonucunda;
 "HMK'nın 435/2.maddesinde hakem kurulunun yetkisinin yargılamanın sona ermesiyle ortadan kalkacağının düzenlendiği, oysa ki mevcut hakem kurulu kararının iptali neticesinde yargılamanın sona erdiğinden söz etmenin mümkün olmadığı, yine davalı tarafın HMK'nın 439/7 ve 439/2-e maddeleri uyarınca üçüncü hakem seçiminin mümkün bulunmadığı yönündeki iddiasının da bahsi geçen yasa hükümlerinin somut olayda gerçekleşmemesi nedeni ile yersiz olduğu, HMK'nın 421/3.maddesi gereğince tahkim yargılamasının sona erdiği yönündeki savunmanın da söz konusu maddenin hakem kurulunun karar çoğunluğunu ortadan kaldıracak sayıda hakemin görevinin herhangi bir sebeple sona ermesi hâlinde uygulanabileceği ancak 3 kişilik hakem kurulunda tek hakemin istifası sonrasında geriye iki hakem kaldığından ve karar çoğunluğunun görevi devam ettiğinden bu yöndeki savunmanın da yersiz olduğu, netice itibariyle iptal kararı sonrasında tahkim yargılamasının sürdüğü, istifa eden hakemin yerine mahkememizce Doç.Dr.... tayin edildiği, dolayısıyla sözleşme gereği geçerli bir tahkim ilişkisi halen devam ettiğinden HMK'nın 411. maddesi uyarınca tespit talebi konusunda mahkemenin yetkisi bulunmadığı" gerekçesi ile davacının

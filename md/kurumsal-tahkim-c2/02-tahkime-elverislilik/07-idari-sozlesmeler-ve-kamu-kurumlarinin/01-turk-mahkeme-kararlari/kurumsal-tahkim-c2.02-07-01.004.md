@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 13. HD 2016/5292 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/219324000)
+
 Davacılar, davalı şirket ile imzalanan “GSM Mobil Telefon Sistemi Kurulması ve İşletilmesi ile İlgili Lisans Verilmesine İlişkin İmtiyaz Sözleşmesi”nin, 8. maddesi gereğince, aylık brüt satışların %15’inin her ay Hazineye ödenmesi gerektiğini, davalı tarafından “bağlayıcı tarife belirleme işlemleri nedeniyle işletmecilere iade edilen bedeller üzerinden Hazine payı ve kurum masraflarına katkı payı ödenmemesi gerektiğine ve bu nedenle yapılan ödemelerin iadesine” ilişkin olarak, kendileri, Hazine Müsteşarlığı ve Ulaştırma Bakanlığı aleyhine Milletlerarası Ticaret Odası Tahkim Mahkemesinde (ICC) 17314/GZ Referans numarası ile dava açıldığını, Hakem Heyetince talebin kabul edildiğini, söz konusu kararın Kurumlar aleyhine olan kısımlarının 4686 sayılı Milletlerarası Tahkim Kanunu'nun 15. maddesinin, başta “kamu düzeni” olmak üzere ilgili maddeleri gereğince iptal edilmesi gerektiğini ileri sürerek, 24.2.2012 tarih ve 17314/GZ Referans numaralı ICC (Uluslararası Tahkim Mahkemesi) tahkim kararının Kurumlar aleyhine verilmiş olan hükümlerinin iptal edilmesine karar verilmesini istemişler, birleşen davada da davacı ..., aynı davalıya karşı açmış olduğu davada, söz konusu tahkim kararının
 aynı gerekçelerle aleyhe olan kısımlarının iptalini talep etmiştir.
 
@@ -43,6 +45,8 @@ SONUÇ: Yukarda açıklanan nedenlerle, temyiz edilen hükmün, temyiz eden ası
 
 ## Yargıtay 11. HD 2015/8707 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/135490400)
+
 Davacılar vekili, davalı tarafça müvekkilleri ile dava dışı BTK aleyhine Uluslararası Ticaret Odası Uluslararası Tahkim Divanı nezdinde dava açıldığını, bu davada verilen kararın 4686 sayılı Kanun uyarınca iptalinin gerektiğini, zira kararda kamu düzenine aykırılık ve yetki aşımının bulunduğunu, tahkim şartı ile bağlı olmayan müvekkilleri hakkında karar verilmesinin yetki aşımı oluşturduğunu, öte yandan kesinleşmiş karar ve Yargıtay ilamları ile çelişkili olması karşısında kararın kamu düzenine de aykırılık teşkil ettiğini ileri sürerek, Uluslararası Tahkim Mahkemesi tarafından verilen 12.04.2013 tarihli kararın iptaline karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, tahkim kararının iptali için yasada sayılan koşulların oluşmadığını, davacıların tahkim şartı ile bağlı bulunduklarını savunarak, davanın reddini istemiştir.
@@ -56,6 +60,8 @@ Tahkim yargılamasına konu olan imtiyaz sözleşmesinin konusu kamu hizmeti, ta
 Tüm bu nedenlerle yerel mahkeme kararının onanmasına karar verilmesi görüşümde olduğumdan Daire çoğunluğunun bozma görüşüne katılamıyorum.
 
 ## Yargıtay 14. HD 2012/2097 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/670712600)
 
 Davacı, davalı köy tüzel kişiliğine tahsisli genel su isale hattından yararlanmasına engel olunmak amacıyla 3091 sayılı yasa uyarınca alınan men kararı nedeniyle taraflar arasında çıkan muarazanın giderilmesini istemiştir.
 
@@ -73,6 +79,8 @@ SONUÇ : Yukarıda açıklanan nedenlerle temyiz olunan hükmün BOZULMASINA …
 
 ## Yargıtay 11. HD 2012/330 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1021371100)
+
 Davacı vekili, Türkiye Denizcilik İşletmeleri A.Ş.'ne ait Antalya Limanının işletme hakkının 31/08/1998 tarihinde Ortadoğu Antalya Liman İşletmeleri A.Ş.'ne devredildiğini, devralan şirketin 31/08/2001 vadeli, toplam 6.960.000 USD'lik üçüncü taksidi süresinde ödenmediğini, bu nedenle bankanın 31.8.2001 tarihinden teminat mektubunun tazminin talep edildiğini, 26.10.2001 tarihine kadar geçen süre için gecikme faizi ve aylık %1,5 cezai şartı ödediğini fakat 26.10.2001 tarihinde yapılması gereken ödemenin 7.11.2011 ve bir kısmının ise 9.11.2001 tarihinde idare hesaplarına intikal ettirildiğini, ödeme tarihine kadar geçen süre için tahakkuk eden gecikme faizi ve cezai şart tutarı olan toplam 78.868 USD’nin tazmin edilmediğini, alacağın tahsili amacıyla başlatılan takibin itiraz üzerine durduğunu ileri sürerek davalının itirazının iptaline, takibin devamına, davalının icra inkar tazminatına mahkumiyetine karar verilmesini talep ve dava etmiştir.
 
 Davalı ...Ş. vekili, davacıya teminat mektubu nedeniyle ödeme yapıldığını, davacı idarenin 30/10/2001 tarihinde tebliğ edilen teminat mektubu tazmin talebinde yer alan 4.140.400 USD bedelin 08/11/2001 tarihinde davacı idareye ödendiğini, talep ve tazmin tarihi arasında cezai şart ve faiz ödeneceğine ilişkin hüküm bulunmadığını savunarak davanın reddini istemiştir.
@@ -88,6 +96,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin bütün temyiz itiraz
 
 ## Yargıtay 4. HD 2011/770 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1000947500)
+
 Dava, davalı idare çalışanlarının tedavi giderlerinin ödenmemesi üzerine başlatılan icra takibine itirazın iptali istemine ilişkindir.
 
 …
@@ -102,6 +112,8 @@ SONUÇ: Hukuk Usulü Muhakemeleri Yasası'nın 440-442. maddeleri gereğince dav
 
 ## Yargıtay 4. HD 2011/690 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1000776300)
+
 2577 sayılı İdari Yargılama Usulü Yasası'nın "İdari dava türleri ve idari yargı yetkisinin sınırı" başlıklı 2. maddesinde idari dava türleri; a)İdarî işlemler hakkında yetki, şekil, sebep, konu ve maksat yönlerinden biri ile hukuka aykırı olduklarından dolayı iptalleri için menfaatleri ihlâl edilenler tarafından açılan iptal davaları, b)İdari eylem ve işlemlerden dolayı kişisel hakları doğrudan zarara uğrayanlar tarafından açılan tam yargı davaları, c) Tahkim yolu öngörülen imtiyaz şartlaşma ve sözleşmelerinden ... uyuşmazlıklar hariç, kamu hizmetlerinden birinin yürütülmesi için yapılan her türlü idari sözleşmelerden dolayı taraflar arasında çıkan uyuşmazlıklara ilişkin davalar olarak sayılmış olup bunlar arasında gösterilmemiş olan İcra ve İflas Yasası'nın 67. maddesi gereğince açılan itirazın iptali davaları idari yargı yeri değil adli yargı yerinde görülüp çözümlendirilir. Ayrıca davalı ...'nin kamu hizmetini yürütmesinden ... bir kusuru bulunmamaktadır. Taraflar arasındaki uyuşmazlık özel hukuktan ... alacak istemine ilişkindir.
 
 …
@@ -109,6 +121,8 @@ SONUÇ: Hukuk Usulü Muhakemeleri Yasası'nın 440-442. maddeleri gereğince dav
 SONUÇ: Temyiz olunan kararın yukarıda gösterilen nedenlerle BOZULMASINA 26/01/2010 gününde oybirliğiyle karar verildi.
 
 ## Yargıtay 13. HD 2007/8498 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/840537400)
 
 Davacı, 29.1.2000 tarih ve 4502 sayılı Yasa ile 2813 sayılı Telsiz Kanununda yapılan değişiklikle Telekomünikasyon Kurumunun kurulduğunu, Kurumun göreve başladığı 15.8.2000 tarihinde Telsiz Genel Müdürlüğünün hukuki varlığının sona erdiğini, 4502 sayılı Yasa gereğince daha önce Telsiz Genel Müdürlüğünce yürütülmekte olan görevlerin Kuruma verildiğini, Yasanın 5. maddenin 12.fıkrasına göre de bu kanunda ve diğer mevzuatta Telsiz Genel Müdürlüğüne yapılan tüm atıfların Kuruma yapılmış sayılacağını, Ulaştırma Bakanlığı ile davalı arasında 27.4.1998 tarihli “GSM Pan Mobil Telefon Sisteminin Kurulması ve İşletilmesi ile ilgili Lisans verilmesine ilişkin imtiyaz sözleşmesi” bulunduğunu, söz konusu imtiyaz sözleşmesinin, 12.5.2001 tarih ve 4673 sayılı Kanunun geçici 2. maddesi gereğince ... ile Telsim A.Ş. arasında, Danıştay’ın da görüşü alındıktan sonra 13.2.2002 tarihinde yenilenerek yürürlüğe girdiğini, imtiyaz sözleşmelerine, 5.4.1983 tarih ve 2813 sayılı Telsiz Kanununun 5. maddesinin, kurum gelirlerinin sayıldığı 16. fıkrasının (b) bendinde yer alan “ 4.2.1924 tarihli ve 406 sayılı Telgraf ve Telefon Kanunu çerçevesinde imtiyaz sözleşmesi imzalayan ya da telekomünikasyon ruhsatı
 alan işletmecilerden aynı Kanunun ek 19. maddesi çerçevesinde alınacak ücretlerin %005’i ve ilgili imtiyaz sözleşmesi veya telekomünikasyon ruhsatında gösterilmiş olması kaydıyla işletmecilerden Kurum masraflarına katkı amacıyla alınacak diğer ücretler” hükmü gereğince Kurum masraflarına katkı payı alınmasına ilişkin madde konulduğunu, dava konusu imtiyaz sözleşmesinde de Kurum masraflarına katkı payının 9. maddede 2007/5293-8498 düzenlendiğini, bu hüküm gereğince davalının 2002 yılında elde etmiş olduğu brüt gelirden her türlü vergi, resim, harç, fon, hazine payı ve KDV düşüldükten sonra kalan miktarın %0.35’inin 2003 yılı Nisan ayının son iş gününe kadar Kurum masraflarına katkı payı olarak Kuruma ödemesi gerektiğini, bu hususun 24.4.2003 tarihli yazı ile davalıya bildirildiği halde herhangi bir ödemenin yapılmadığını ileri sürerek, fazlaya ilişkin hakları saklı kalmak kaydıyla, Kanundan ve imtiyaz sözleşmesinden doğan, 2003 yılı gelirlerine ilişkin Kurum masraflarına katkı payı olan 2.701.485.447.163 TL’nin 30.4.2003 tarihinden 1.6.2004 tarihine kadar hesaplanan 714.829.699.324 TL faizi ile birlikte toplam 3.416.315.146.487 TL’nin ödetilmesine, Ankara 24.
@@ -130,6 +144,8 @@ Nitekim imtiyaz sözleşmesinin tahkim koşulunu düzenleyen 51. maddesinde de, 
 SONUÇ: Yukarıda açıklanan nedenlerle temyiz edilen hükmün temyiz eden davacı yararına BOZULMASINA …
 
 ## Yargıtay 19. HD 2007/2844 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/890467400)
 
 Davalı vekili, taraflar arasında imzalanan sözleşmenin 7. maddesinde tahkim şartı bulunduğunu, bu nedenle görev yönünden davanın reddini savunmuştur.
 
@@ -157,6 +173,8 @@ Davalı ... Şirketi vekili cevap dilekçesinde özetle; Davacının kendisi ile
 
 ## Ankara BAM 22. HD 2024/170 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1009706300)
+
 Davalı ... Turizm San.
 
 …
@@ -172,6 +190,8 @@ Dava, ihale konusu malların teslim edilmediği iddiasına dayalı tedarikçi ş
 21.1.2000 tarihli ve 4501 sayılı Kamu Hizmetleri ile İlgili İmtiyaz Şartlaşma ve Sözleşmelerinden Doğan Uyuşmazlıklarda Tahkim Yoluna Başvurulması Halinde Uyulması Gereken İlkelere Dair Kanun uyarınca yabancılık unsurunun bulunduğu kamu hizmetleri ile ilgili imtiyaz şartlaşma ve sözleşmelerinden doğan uyuşmazlıkların milletlerarası tahkim yoluyla çözülmesi de bu Kanuna tâbidir.
 
 ## Ankara BAM 27. HD 2022/829 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/811643900)
 
 Davalı vekili özetle; müvekkili tarafından vergi mahkemesinde açılan davanın lehe sonuçlandığını ve istinaf başvurusunun reddine karar verildiğini, dosyanın temyiz aşamasında bulunduğunu, sözleşmenin yapılmasına ilişkin vergi vs. giderlerin yükleniciye ait olduğunun kararlaştırıldığını, ancak ihale karar damga vergisinden yüklenicinin sorumlu olduğuna ilişkin hüküm bulunmadığını, sözleşmenin uygulanması ile ilgili olmadığından karar pulundan davacının sorumlu olduğunu, uyuşmazlığın çözümünde idare mahkemesinin görevli bulunduğunu savunarak davanın reddine karar verilmesini talep etmiştir.
 

@@ -22,4 +22,6 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 3. HD 2018/11698 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/463331900)
+
 2-Kabule göre de,taraflar arasında düzenlenen 01.04.2005 tarihli kira sözleşmesi incelendiğinde ise,hususi şartlar başlığı altında düzenlenen 17. maddesinde ‘’kira parasını,kira akdi feshedilmediği takdirde yenilenen kira döneminde önceden hiçbir ihtar veya ihbara lüzum kalmaksızın ... Ticaret Odası veya Ticaret Bakanlığı eşya fiyat endekslerinden hangisi daha yüksek ise,endekslerdeki artış yüzdesinin tamamı kadar arttırılarak ödemeyi şimdiden kabul ve taahhüt eder’’ düzenlemesine yer verildiği anlaşılmaktadır.

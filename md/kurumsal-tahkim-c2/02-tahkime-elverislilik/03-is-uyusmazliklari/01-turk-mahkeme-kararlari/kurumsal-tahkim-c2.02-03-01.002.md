@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 9. HD 2014/34468 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/100539200)
+
 Davacı, toplu iş sözleşmesinden kaynaklanan ikramiye alacağının ödenmediğini ve kıdem tazminatının eksik ödendiğini ileri sürerek,toplu iş sözleşmesinden kaynaklanan ikramiye alacağı ile fark kıdem tazminatı talebinde bulunmuştur.
 
 …
@@ -55,6 +57,8 @@ Temyiz olunan kararın, yukarıda yazılı sebepten dolayı BOZULMASINA …
 
 ## Yargıtay 9. HD 2014/26777 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/99949100)
+
 Davacı vekili dava dilekçesinde özetle; müvekkil sendika ile davalı işverenlik arasında akdedilmiş toplu iş sözleşmesinin bulunduğunu, davalı işverenin TİS'e aykırı olarak 27/12/2013-31/12/2013 tarihlerinde iç transfer ve meslekte yükselmeye ilişkin sınav işlemleri yaptığını ve TİS'e aykırı olarak önceden belirlediği personelin haklara kavuşmasını sağladığını, işlemlerin TİS'in 17 maddesine aykırı olarak düzenlendiğini, TİS'e göre yok hükmündeki sınavlarda cevapların verilmesi, yönlendirme yapılması, kriterlerin terfii hedef alınan kişilere göre belirlenmesi gibi yöntemlerle iş barışının bozulmasına ve haksız sonuçların ortaya çıkmasına neden olduğunu belirterek davalı tarafça TİS'e aykırı olarak yapılan işlemin iptalini istemiştir.
 
 …
@@ -75,6 +79,8 @@ SONUÇ: Temyiz olunan kararın yukarıda yazılı sebepten BOZULMASINA …
 
 ## Yargıtay 7. HD 2014/20785 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/98466800)
+
 Davacı vekili, davacının davalı kulüpte antrenör olarak görev yaptığını, davacıya hak etmiş olduğu fazla mesai ve yıllık izin ücretlerinin ödenmediği belirterek söz konusu alacakların hüküm altına alınmasını talep etmiştir.
 
 Davalı vekili,taraflar arasındaki iş sözleşmesinde yer alan tahkim şartı sebebiyle görev itirazında bulunmuştur.
@@ -90,6 +96,8 @@ Ayrıca işçinin işveren karşısında ekonomik açıdan zayıf olduğu iş s�
 SONUÇ: Temyiz olunan kararın, yukarıda yazılı nedenle BOZULMASINA …
 
 ## Yargıtay 9. HD 2014/18315 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/99834100)
 
 Davacı, işyeri yetkilileri tarafından davacıya iş akdinin feshedileceği ancak yasal haklarının ödenebilmesi için bir sözleşme imzalaması gerektiğinin söylendiğini, 07/02/2013 tarihli iş sözleşmesinin mutabakat yoluyla feshi ve feshin sonuçlarına ilişkin sözlemenin baskı ve kandırma ile imzalatıldığını, hukuki bilgiye sahip olmaması ve davalı şirket yetkililerinin kötü niyetli davranacaklarını düşünmediğinden sözleşmeyi imzaladığını, iş akdi feshedilen davacının sözleşmeye şerh düşerek imza attığını, yanıldığını ve kandırıldığını anlayınca da noter aracılığı ile davalı şirkete sözleşmeyi feshettiğine dair ihtarname gönderildiğini, işverenin amacının açacağı davaları etkisiz hale getirmek olduğunu, sözleşmeyi imzaladığından dolayı işsizlik sigortasından da yararlanamadığını, ikale sözleşmesi olarak geçen bu sözleşmenin, davacının işten ayrılma iradesi yokken imzalatıldığını, yasal haklarını alabilmesi için bu sözleşmeye imza atması gerektiğinin söylendiğini, yapılan feshin anlaşmalı fesih olmadığını, iş akdinin davalı tarafından feshedildiğini belirterek, davacının iş akdinin feshinin haksız ve geçersiz olduğunun tespitine ve davacının işe iadesine, işe iade kararına rağmen davacının
 bir ay içinde işe başlatılmaması halinde ödenmesi gerekli tazminat miktarının 8 aylık ücret olarak tespitine, kararın kesinleşmesine kadar olan dönem için 4 dört aylık ücret ve diğer hakların davalıdan tahsiline karar verilmesini talep etmiştir.
@@ -115,6 +123,8 @@ Temyiz olunan kararın, yukarıda yazılı sebepten dolayı BOZULMASINA …
 
 ## Yargıtay 9. HD 2013/23578 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/490699700)
+
 Davacı vekili, davacı işçinin iş sözleşmesinin geçerli neden olmadan ve sendikal nedenle feshedildiğini belirterek 4857 sayılı İş Kanunu’nun 18 ve devamı maddeleri uyarınca feshin geçersizliğine ve işe iadesine, işe başlatmama tazminatının 2821 sayılı Sendikalar Kanunu’nun 31/6 maddesi uyarınca belirlenmesine karar verilmesini talep etmiştir.
 
 Mahkemece, tahkim şart nedeni ile davanın özel hakemde görülmesi gerektiği gerekçesi ile dava dilekçesinin görev yönünden reddine, mahkemenin görevsizliğine dair verilen kararın davacı vekili tarafından temyiz edilmesi üzerine Dairemizin 25.02.2013 gün ve 2013/1773 Esas, 2013/6664 Karar sayılı kararı ile “Somut uyuşmazlıkta, öncelikle tahkim şartını içeren belgenin, fesih bildirimi belgesi ile aynı tarihte düzenlendiği, İşçinin, halen bu tarihte işverenin denetimi altında olduğu, bu nedenle tahkim şartını içeren bu belgenin fesihten sonra düzenlendiğinden söz edilemeyeceği, diğer taraftan ibraname ve feragatname başlıklı belgenin fesih yanında, işçinin işçilik haklarının da ödenmesini içerdiği, bir bakıma bu hakların ödenmesinin tahkim şartını içeren bu sözleşmenin imzalanmasına bağlanıldığı, davacının imzalamak zorunda bırakıldığı, davalı şirketin davacı işçi üzerinde, ekonomik ve sosyal üstünlüğünü kullanarak tahkim sözleşmesinde eşitliği kendi lehine bozacak hususlar kabul ettirdiğinin anlaşıldığı, tahkim sözleşmesi veya şartının, uyuşmazlığın tahkim yolu ile çözümlenmesi yolundaki davacı işçi iradesini açık ve kesin olarak taşıdığının söylenemeyeceği, ibraname ve feragatname
@@ -126,6 +136,8 @@ Dairemizin “Somut uyuşmazlıkta, öncelikle tahkim şartını içeren belgeni
 Yargıtay’ın verdiği karar 4857 sayılı İş Kanunu’nun 20/3 maddesi uyarınca kesin olduğu(YHGK 20.10.2004 gün ve 2004/9-510E.2004/557 K) ve bu konuda değerlendirme yapmanın Hukuk Genel Kurulu’na ait olduğu anlaşıldığından, temyiz incelemesinin yapılmak üzere dosyanın 5521 sayılı İş Mahkemeleri Kanunu’nun geçici ek ikinci maddesi uyarınca yetkili ve görevli Yargıtay Hukuk Genel Kurulu’na GÖNDERİLMESİNE, 23.09.2013 tarihinde oy birliği ile karar verildi.
 
 ## Yargıtay 9. HD 2013/6664 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/524112700)
 
 DAVA : Davacı vekili, davacı işçinin iş sözleşmesinin geçerli neden olmadan ve sendikal nedenle feshedildiğini belirterek 4857 sayılı İş Kanunu'nun 18 ve devamı maddeleri uyarınca feshin geçersizliğine ve işe iadesine, işe başlatmama tazminatının 2821 sayılı Sendikalar Kanunu'nun 31/6 maddesi uyarınca belirlenmesine karar verilmesini talep etmiştir.
 
@@ -153,6 +165,8 @@ Temyiz olunan kararın, yukarıda yazılı sebepten dolayı BOZULMASINA …
 
 ## Yargıtay 22. HD 2013/3690 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/524914400)
+
 Davacı vekili, Türkiye Futbol Federasyonu (TFF) Teknik Sorumlu Sözleşmesi gereğince 01.12.2011 – 31.05.2012 tarihleri arasında teknik sorumlu olarak çalışan davacıya 15.06.2012 vadeli 20.000,00.-TL bedelli senet verildiğini ancak karşılığında herhangi bir ödeme yapılmadığını, Profesyonel Futbolcuların Statüsü ve Transferleri Talimatının (PFSTT) transfer yasağı başlıklı 12. maddesinin 1. bendi gereğince futbolcuya kesinleşmiş mahkeme kararı gereği borcu olan Kulübün yeni transfer ettiği futbolcular için lisans çıkartabilmesi ve bu futbolcuların davalı kulüp adına oynayabilmeleri için borçlarını ödemek zorunda olduğunu ileri sürerek 20.000,00 TL alacağın davalıdan tahsiline karar verilmesini istemiştir.
 
 Davalı vekili, 4857 sayılı İş Kanunu'nun 4/g maddesi kapsamında sporcu vasfında olan antrenörün alacak hakkı için iş kanunu hükümleri uygulanamayacağından genel mahkeme olan asliye hukuk mahkemesinde davanın görülmesi gerektiğini, davacı ile davalı Kulüp arasında yapılan 14.03.2012 tarihli Profesyonel Futbolcu Sözleşmesi Fesihnamesi sonucu 01.12.2011 tarihli 2011/2012 dönemini kapsayan profesyonel teknik adam sözleşmesinin sona erdirildiğini, davalı kulübün davacıya herhangi bir borcu bulunmadığını ileri sürerek davanın reddini istemiştir.
@@ -168,6 +182,8 @@ Yukarda ki tanımlar ve içtihadı birleştirme kararları ışığında sporla 
 SONUÇ: Temyiz edilen hükmün yukarıda açıklanan sebeplerle BOZULMASINA …
 
 ## Yargıtay 22. HD 2012/14852 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/82348500)
 
 Davacı işçi, iş sözleşmesinin geçerli neden olmadan feshedildiğini ileri sürerek feshin geçersizliğine ve işe iadesine karar verilmesini, işe başlatılmama halinde ödenmesi gereken tazminat ile boşta geçen süre ücret ve diğer haklarının belirlenmesini istemiştir.
 
@@ -185,6 +201,8 @@ SONUÇ: Temyiz olunan kararın yukarıda yazılı sebepten BOZULMASINA …
 
 ## Yargıtay 22. HD 2012/5291 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/78562000)
+
 Davalı vekili, davacı işçi ile yapılan iş sözleşmesinde ve ayrıca iş sözleşmesinin feshini müteakip 04.09.2009 tarihli “ibraname ve feragatname” de özel hakeme gidileceği konusunda tahkim şartı kabul edildiğini belirterek, görevsizlik savunmasında bulunmuştur.
 
 Mahkemece, iş sözleşmesinin feshinden önce iş sözleşmesi ile yapılan özel tahkime ilişkin anlaşmanın geçerli olmadığı, 04.09.2009 tarihli ibraname ve feragatname başlıklı belgede davacı özel hakem şartını kabul etmiş ise de, bu belgenin ödeme baskısı altında imzalatıldığından tahkim şartının geçerli olmadığı gerekçesiyle davanın esasına girilerek kabulüne karar verilmiştir.
@@ -198,6 +216,8 @@ Somut olayda, güvenlik görevlisi olarak çalışan davacının iş sözleşmes
 SONUÇ: Temyiz olunan kararın yukarıda yazılı sebepten BOZULMASINA …
 
 ## Yargıtay 9. HD 2011/1379 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/561388400)
 
 DAVA :Davacı vekili, davacı işçinin iş sözleşmesinin geçerli neden olmadan ve sendikal nedenle feshedildiğini belirterek feshin geçersizliğine, işe iadesine ve işe başlatmama tazminatının 2821 sayılı Sendikalar Kanunu'nun 21. Maddesi uyarınca belirlenmesine karar verilmesini hakem heyetinden talep etmiştir.
 
@@ -217,6 +237,8 @@ Anayasa Mahkemesinin iptal kararı ve Dairemiz uygulaması gereği iş sözleşm
 SONUÇ: Temyiz olunan kararın yukarıda yazılı sebepten BOZULMASINA …
 
 ## Yargıtay 9. HD 2008/29774 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16771800)
 
 Davacı, feshin geçersizliğine ve işe iadesine karar verilmesini istemiştir.
 
@@ -242,6 +264,8 @@ toplamının 36.000 EURO olduğu, bu nedenle davacı ... şirketinin tahkim kara
 
 ## Sakarya BAM 7. HD 2025/1295 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1158873400)
+
 Davalı vekili cevap dilekçesinde özetle; işbu uyuşmazlıkta Gebze Mahkemelerinin yetkili olduğunu, öncelikle ilk itirazlardan yetki itirazlarının göz önüne alınmasını talep ettiklerini, taraflarının hakemler önünde usulüne uygun bir şekilde temsil edilemediğini, müvekkilinin cevap dilekçesi sunduğunu, daha sonra hakem heyetine ulaşma çabalarının Rusya ve Ukrayna arasındaki savaş sebebiyle sekteye uğradığını, gerekçeli karar incelendiğinde müvekkili tarafından cevap ve akabinde bir adet beyan dilekçesi sunulduğunu, fakat ardından müvekkilli ile bağlantının bıçak gibi kesildiğini, bunun yanı sıra, sözlü duruşmanın Rusya sınırları içerisinde yapılmasının tek başına dinlenilme haklarının ihlal edildiğinin ispatı olduğunu, müvekkilinin yine Rusya'daki savaş yüzünden karara itiraz etme imkanını bulamadığını, davacının tenfizini istediği hakem heyeti kararı üzerinde apostil bulunmadığını, müvekkili şirketin genel müdürü olan ...'un eşinin Ukraynalı olması ve kendisinin avukat olmasına rağmen Rusya Federasyonu Ticaret Tahkim Mahkemesinde vekil olarak yer almasına izin verilmediğini, davanın İlter Makine Sanayi ve Ticaret Ltd.
 
 …
@@ -259,6 +283,8 @@ Dava tanıma ve tenfiz talebine ilişkindir.
 Uyuşmazlığın satış sözleşmesinden kaynaklanan alacağa ilişkin olup mevcut hali ile tahkime elverişli olduğu, tahkim kararının tenfizinin ülkemiz kamu düzenine aykırılık teşkil etmediği, taraflar arasında imzalanan 21.11.2018 tarihli sözleşmede Tahkim maddesinin ayrıca ve açıkça düzenlendiği, tahkim yargılaması boyunca davalı tarafın cevap dilekçesinde belirtiği adrese kurye ve posta yoluyla tebligat yapıldığı, yargılamadan haberdar edildiği, her ne kadar davalı şirket savunma haklarının sınırlandırıldığını, temel usul hukuku prensiplerine aykırı hareket edildiğini iddia etmiş ise de sözleşmede yer alan tahkim şartında tahkim yargılanmasına ilişkin tebligatların şekline ilişkin bir hüküm bulunmadığı ve tahkim yeri Rusya olarak belirlendiği, Rusya Federasyonu Tahkim Kanunu hükümlerine göre tebliğ yapılmasına ve Rusya Federasyonu Hukuk Usulünün uygulanmasına bir engel bulunmadığı, (Benzer yönde Yargıtay 19. HD 2018/3424 E. ve 2020/568 K. Sayılı ilamı, Yargıtay 11. Hukuk Dairesinin 2024/54 esas 2024/8389 karar sayılı ilamı) anlaşılmıştır.
 
 ## İstanbul BAM 53. HD 2024/451 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1020684400)
 
 Maddede "Article \[57] - Settlement of Disputes: Every dispute arises from the implementation of this Subcontract without the two parties reaching mutual settlement thereof, will be referred to the Board of Grievances for final settlement." yani "Madde \[57] - Anlaşmazlıkların Çözümü: Bu Alt Sözleşmenin uygulanmasından, iki taraf karşılıklı olarak çözüme varmadan ortaya çıkan her anlaşmazlık, nihai çözüm için Şikayetler Kurulu'na havale edilecektir." şeklinde düzenlendiğini, açıkça görüldüğü üzere sözleşmede birbiriyle çelişen tahkim ve yargılama şartları bulunduğunu, genel şartlar sözleşmesinde yer alan "Board of Grievances"ın, Suudi sisteminde bulunan bir çeşit üst kurul olduğunu ve ne mail ne telefon ne de yazışma ile ulaşılamadığını, nasıl bir yargılama yaptıkları, neye göre karar verdiklerinin çok belli olmadığını, davalının tahkim şartı olduğu iddiasının geçersiz olduğunu belirterek istinaf başvurusunda bulunmuştur.
 Dava, taraflar arasında düzenlenen eser sözleşmesinin davalı tarafından haksız feshedildiğinden, davalının haksız ve fazla cezai şart uyguladığı, teminatlara haksız olarak el konulduğundan bahisle oluşan zararın tazmini talebine ilişkin olup, davacı yüklenici davalı iş sahibidir. Davacı dava dilekçesi ile taraflar arasındaki eser sözleşmesinin davalı tarafça haksız feshedildiğini, haksız ve fazla cezai şart uygulanarak verdikleri teminat mektuplarına el konulduğunu bu nedenle uğradıkları zararın tazminini talep etmiş, davalı cevap süresi içinde tahkim ilk itirazında bulunmuş, mahkemece istinafa konu karar verilmiştir.

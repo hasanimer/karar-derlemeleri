@@ -21,9 +21,13 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 13. HD 2024/1230 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1048333300)
+
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacının istinaf başvurusunun 6100 sayılı HMK' nın 353/1-b1 maddesi gereğince ESASTAN REDDİNE, 2-Harçlar Kanunu gereğince istinaf eden tarafından yatırılan istinaf kanun yoluna başvurma harcının hazineye gelir kaydına, 3-Karar tarihi itibariyle Harçlar Kanunu gereğince alınması gereken 427,60-TL istinaf karar harcı istinaf eden davacı tarafından peşin olarak yatırıldığından yeniden harç alınmasına yer olmadığına, yatırılan harcın hazineye gelir kaydına, 4-İstinaf yargılama giderlerinin istinaf talep eden üzerinde bırakılmasına, 5-Artan gider avansı bulunması ve talep halinde yatıran tarafa iadesine, Dosya üzerinde yapılan inceleme sonucunda HMK'nın 361/1. maddesi gereğince kararın taraflara tebliğ tarihinden itibaren iki haftalık yasal süre içerisinde Yargıtay temyiz yasa yolu açık olmak üzere 12/07/2024 tarihinde oy birliği ile karar verildi.
 
 ## Yargıtay 11. HD 2018/1538 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/407856600)
 
 Davacı vekili, davacı şirketin ....’dan fasulye emtiasını ... (... Serbest Bölgede) teslimi satış biçimiyle satın aldığını, söz konusu emtiaların .... varışında taşıyıcının uhdesinde bulunan orjinal belgeler üzerinde malın alıcısı olarak davacı şirket isminin silinmiş olup malın alıcısı kısmına davalı ..... ismi yazılmak ve bu belgelerin fotokopileri .....ibraz edilmek suretiyle malın alıcısı olarak davalının gösterildiğini, emtianın davacı şirkete teslim edilmeyip .... bulunan .... gümrüklü antreposuna teslim edildiğini, .....İş sayılı dosyası ile fasulye emtialarının kime ait olduğu yönünde tespit talep edildiği, sahibinin davacı ...
 
@@ -40,6 +44,8 @@ Gerek 6098 sayılı TBK'nın 208 ve .... de tarafı olduğu Milletlerarası Mal 
 SONUÇ: Yukarıda açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile kararın davalı yararına BOZULMASINA …
 
 ## İstanbul BAM 13. HD 2021/340 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/646338000)
 
 İlk derece Mahkemesinde yapılan inceleme sonucunda verilen karara karşı istinaf kanun yoluna başvurulmuş olmakla dava dosyası incelendi:
 
@@ -107,6 +113,8 @@ Dosya kapsamında bulunan taraflar arasındaki yazışmalardan, ürünlerdeki g�
 
 ## Yargıtay HGK 2021/1153 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/713221600)
+
 Davacı vekili dava dilekçesinde; müvekkilinin davalı ... Başkanlığına (Belediye) ait işyerinde kayden diğer davalı şirket nezdinde zabıta memuru olarak çalıştığını, davalılar arasındaki asıl işveren-alt işveren ilişkisi muvazaaya dayalı olduğundan müvekkilinin baştan beri davalı Belediyenin işçisi sayılması gerektiğini, muvazaa sebebiyle eşit davranma ilkesine aykırı tutuma maruz kaldığını ileri sürerek davalılar arasındaki hizmet alım sözleşmesinin muvazaalı olduğunun ve baştan beri davalı Belediyenin işçisi olduğunun tespiti ile ücret farkları, ikramiye, ödenekler, tazminatlar, yıllık izin harçlıkları, bayram harçlıkları gibi mahrum kaldığı haklar ile eşit davranma borcuna aykırılık tazminatı, fazla çalışma, ulusal bayram ve genel tatil ücreti alacaklarının davalılardan müştereken ve müteselsilen tahsilini talep etmiştir.
 
 …
@@ -131,6 +139,8 @@ Davalı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel D
 
 ## Yargıtay HGK 2021/1025 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/709856800)
+
 4\.
 
 …
@@ -154,6 +164,8 @@ Anayasa Mahkemesine (AYM) göre; salt “eşitlik” kavramı, herhangi bir nesn
 Davalı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı 6100 sayılı Hukuk Muhakemeleri Kanunu'nun Geçici 3. maddesine göre uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 429. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay 11. HD 2025/2304 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1144521200)
 
 Davacı vekili dava dilekçesinde; müvekkili ile davalı ... Industries (Yeni unvanı ... Industries) arasında imzalanan "Satış Sözleşmesi başlıklı 12.12.2014 tarihli sözleşmenin 12. maddesinde ve davalı ... ... ile imzalanan "Satış Sözleşmesi" başlıklı aynı tarihli sözleşmenin 11. maddesinde yer alan tahkim şartı uyarınca taraflar arasında çıkan ihtilaf nedeniyle ... ... ile ...
 
@@ -181,6 +193,8 @@ Mahkememizce öncelikle, taraflar arasında, davalı tarafça, davacıya teslim 
 sözleşmenin kurulduğu kanaatine varılmıştır.
 
 ## Yargıtay HGK 2020/201 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/602264100)
 
 Davacı ... adına Tek Gıda-İş Sendikası vekili 08.10.2012 havale tarihli dava dilekçesinde; davalı işverence işyerinde çalışanların ücretlerinin son iki yıldır zamanında ödenmediğini, 2012 yılı Ocak ayından itibaren ücretlerini alamayan bir kısım işçilerin davalı aleyhine icra takibi başlattığını, davalı işverenin 17.08.2012 tarihinde işyerinde çalışıp ücret alacaklarını tahsil edebilmek için hukuki yollara başvurmayan 20 işçiye iki aylık ücretleri tutarında ücret ödemesi yaparken sekiz aydır ücretini alamadığı için yasal yollara başvuran 44 işçiye hiç ödeme yapmayarak eşit davranma ilkesine aykırı davrandığını ileri sürerek ayrımcılık tazminatının davalıdan tahsiline karar verilmesini talep etmiştir.
 

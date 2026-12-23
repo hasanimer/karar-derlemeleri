@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 15. HD 2009/2153 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16826400)
+
 Davalı cevabında, sözleşmenin 15. maddesi uyarınca davanın hakemde görülmesi gerektiğini ileri sürerek görev itirazında bulunmuştur. Mahkemece davanın tahkim yolu ile çözümlenmesi gerektiğinden bahisle dava dilekçesinin görev yönünden reddine karar verilmiş, karar davacı vekilince temyiz edil-miştir.
 
 Kişiler arasında çıkan ihtilafların kural olarak mahkemeler eliyle çö-zülmesi gerekir ise de, taraflar imzaladıkları sözleşmede ihtilafın hakemler eliyle çözümlenmesini (tahkim şartı) karariaştırabilecekleri gibi, asıl sözleş-meden müstakil olarak hakem sözleşmesi de imzalayabilirler. HUMK'nın 518. maddesi uyarınca, iki tarafın arzularına tabi olmayan mesailde tahkim cereyan etmeyeceğinden, bunun dışında kalan ihtilaflar için davanın hakemde görül-mesi karariaştınlabilir. Ancak, tahkim iradesi hiçbir tereddüde yer vermeyecek şekilde açık ve kesin olmalı, tarafların ihtilafın hakemde görülmesi iradesi kararlı bulunmalıdır. Her ne kadar davaya esas sözleşmenin 15. maddesinde, uyuşmazlık halinde ihtilafın hakem kurulunda çözümlenmesi öngörülmüşse de, aynı maddenin sonunda, ihtilaflar halinde İstanbul Mahkemelerinin yetkili bu-lunduğu kabul edilmiştir. Bu durumda kesin bir tahkim iradesinden söz edi-lemeyeceğinden ve kural olarak mahkemelerin ihtilafı çözmesi gerektiğinden, mahkemece tahkim itirazının reddi ile işin esasının incelenip davanın so-nuçlandırılması yerine, dava dilekçesinin görev yönünden reddi doğru olma-mış, kararın bozulması uygun bulunmuştur.
@@ -29,6 +31,8 @@ Kişiler arasında çıkan ihtilafların kural olarak mahkemeler eliyle çö-zü
 Sonuç: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz iti-razlarının reddi İle kararın davacı yararına (BOZULMASINA)
 
 ## Yargıtay 15. HD 2009/1024 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/853948800)
 
 Dava, eser sözleşmesinden kaynaklanan itirazın iptâli istemine ilişkin olup, mahkemece tahkim itirazı sebebiyle verilen görevsizlik kararı davacı vekili tarafından temyiz edilmiştir.
 
@@ -41,6 +45,8 @@ SONUÇ: Yukarıda açıklanan sebeplerle kararın davacı yararına BOZULMASINA 
 
 ## Yargıtay 15. HD 2008/7312 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/857375000)
+
 Dava eser sözleşmesinden kaynaklanan gecikme tazminatı, kira ve cezai şart alacağının tahsili amacıyla yüklenici aleyhine açılmış, mahkemece sözleşmenin 28. maddesindeki hükme dayanılarak ihtilâfın hakemlerce çözümlenmesi gerektiğinden bahisle görevsizlik kararı verilmiş, karar davacılar vekilince temyiz edilmiştir.
 
 Genel kural davaların mahkemelerce çözümlenmesidir. Ancak taraflar aralarındaki sözleşmenin bir maddesinde ihtilâfın hakemler eliyle çözümlenmesini kararlaştırabilecekleri (tahkim şartı) gibi müstakil bir tahkim sözleşmesi ile ihtilâfın hakemlerde çözümlenmesini öngörebilirler. Nevar ki tarafların bu konudaki tahkim iradelerinin hiçbir tereddüte yer vermeyecek şekilde kesin olması gerekir. Dava konusu olayda karara dayanak yapılan sözleşmenin 28. maddesinde öncelikle ihtilâfın hakemlerce çözümlenmeye çalışılacağı, hakemlerce çözüm sağlanamadığı takdirde ise Kadıköy icra daireleri ve mahkemelerinin yetkili olacağı açıklamasına yer verilmiştir. Bu haliyle tarafların ihtilâfın hakemde çözülmesi hakkında tutarlı bir iradesinin bulunduğundan sözedilemeyeceğinden mahkemece tahkim itirazının reddi ile işin esasının incelenerek sonucuna göre bir karar verilmesi gerekirken davanın hakemde görüleceğinden bahisle dava dilekçesinin görev nedeniyle reddedilmesi doğru olmamış kararın bozulması uygun bulunmuştur.
@@ -49,11 +55,15 @@ SONUÇ: Yukarıda açıklanan sebeplerle kararın davacılar yararına BOZULMASI
 
 ## Yargıtay 15. HD 2008/6936 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/858105400)
+
 Hakemlerce verilen kararlarda da uygulanması gereken HUMK’nın 388 ve 389. maddelerinde verilen kararda iki tarafa yükletilen ve verilen borç ve hakların birer birer açık, şüphe ve tereddüt uyandırmayacak şekilde gösterilmesi zorunludur. Hal böyle olmasına rağmen temyiz konusu hakem kararında sadece davacının davasının reddine denilmekle yetinilmiş, harç, yargılama gideri, vekâlet ücreti ve taraflara aidiyeti konusunda hüküm kurulmadığından infazda tereddüt oluşturacak biçimde verilen kararın bozulması gerekmiştir.
 
 SONUÇ:Yukarıda 1. bendde yazılı nedenlerle davacının diğer temyiz itirazlarının reddine, 2. bent uyarınca kabulü ile temyiz olunan hakem kararının BOZULMASINA …
 
 ## Yargıtay 15. HD 2008/5617 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/858134200)
 
 Dava, kat karşılığı inşaat sözleşmesinin feshi istemine ilişkin olup, mahkemece tahkim şartı nedeniyle dava dilekçesinin reddine dair verilen karar davacı vekilince temyiz edilmiştir.
 
@@ -67,6 +77,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle temyiz olunan kararın BOZULMASINA …
 
 ## Yargıtay 15. HD 2007/8164 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16705700)
+
 Mahkemece, davalı tarafından süresinde yapılan tahkim itirazının kabulü ile HUMK’nın 516-536.maddeleri gereğince davanın reddine karar verilmiş ve verilen karar, davacılar vekilince temyiz edilmiştir.
 
 …
@@ -79,12 +91,16 @@ SONUÇ:Yukarıda açıklanan sebeplerle davacılar vekilinin temyiz itirazların
 
 ## Yargıtay 15. HD 2007/8155 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/859330300)
+
 Mahkemece aslında tahkim itirazı da ileri sürülmediği halde davanın hakemde görülmesi gerektiğinden dolayı görevsizlik kararı verilmiştir. Yanlar arasında imzalanan 26.02.2003 tarihli Ek-1 sözleşmenin 4.3.b maddesinde, “bu sözleşmeden doğan bütün anlaşmazlıkların önce hakeme sunulacağı, hakem mekanizmalarının kullanılması sonucunda iki tarafı karşılıklı tatmin eden bir çözüm bulunamadığında anlaşmazlıkların ilgili Ankara Mahkemelerinde çözümleneceği ancak eğer hem işveren hem de yüklenici mutabık kalırsa herhangi bir anlaşmazlık mahkemeler yerine bir tahkim komitesine de sunulabileceği, bu durumda her iki taraf bu konuda bir protokol yapacakları” hususları düzenlenmiştir. Bir uyuşmazlığın tahkimde görülebilmesi için bu konudaki tahkim iradesinin her türlü şüphe ve tereddütü mucip olmayacak şekilde açık olması gereklidir. Dava konusu olayda tahkim iradesi sarih olmadığı gibi tahkimle ilgili sonradan yapılmış bir protokol de bulunmamaktadır.
 Bu nedenle hem davalının süresinde tahkim itirazında bulunmaması ve hem de sözleşmedeki tahkim şartının terditli bulunması nedeniyle mahkemece işin esasına girilerek oluşacak sonuç dairesinde davanın karar bağlanması gerekirken görevsizlik kararı verilmesi doğru görülmemiş, kararın bozulması uygun bulunmuştur.
 
 SONUÇ:Yukarıda 1.bentte yazılı nedenlerle davalının temyiz itirazlarının reddine, 2.bent uyarınca hükmün davacı yararına BOZULMASINA …
 
 ## Yargıtay 15. HD 2007/4389 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/863571800)
 
 Davalı taraf cevabında; hakem bildiriminin Milletlerarası Tahkim şartına uygun olarak yapıldığını, geçerli olduğunu buna yönelik itirazın ancak hakem mahkemelerinde yapılabileceğini savunarak davanın reddini istemiştir.
 
@@ -102,6 +118,8 @@ SONUÇ:Yukarıda açıklanan sebeplerle kararın temyiz eden davalı taraf yarar
 
 ## Yargıtay 15. HD 2007/4137 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16144700)
+
 Dava, eser sözleşmesinden kaynaklanan tapu iptal ve tescili ile cezai şartın tahsiline ilişkin olup, hakemlerce tapu iptal ve tescil isteminin kabulüne, cezai şart talebinin ise reddine dair verilen karar, davacı tarafından temyiz edilmiştir.
 
 Mahkemelerin görevi kamu düzeni ile ilişkin bulunduğundan, taraflarca ileri sürülmese bile kendiliğinden gözetilmesi gerekir. Tapu iptal ve tescil davaları, kamu düzenini ilgilendiren davalardan olup, hakemlerce bu davalara bakılması mümkün değildir. Nitekim gayrimenkulun aynına ilişkin olduğundan bu tür davaların taşınmazın bulunduğu yer mahkemelerinde görüleceği HUMK'nın 13. maddesinde düzenlenmiştir. Dosyada mevcut eski bir Yargıt kararında gayrimenkulun aynına ilişkin davalara hakemlerin bakabileceği belirtilmiş ise de, genel uygulama, tapu iptal ve tescil davalarının mahkemelerce çözüme bağlanacağı yolundadır. Esasen bir davanın hakemde görüleceğine dair hakem sözleşmesinin veya bir sözleşmeye eklenen tahkim şartının geçerli olabilmesi için ortaya konan tahkim iradesinin hiçbir tereddüde yer vermeyecek biçimde kesinlikte olması zorunludur. Oysa, sözleşmenin tahkim şartının düzenlendiği bölümünde, başlangıçta uyuşmazlığın tahkimde görüleceği belirtilmesine rağmen, sözleşmedeki teknik şartlar 10. maddesinde "sonuçta ihtilafın mahkemelerde çözümleneceği" açıklanmıştır.
@@ -112,6 +130,8 @@ Bir an için davaya hakemde bakılacağı varsayılsa bile, sözleşmede hakem y
 Sonuç: Yukarıda açıklanan sebeplerle temyiz itirazlarının kabulü ile hakem kararının (BOZULMASINA)
 
 ## Yargıtay 13. HD 2006/12276 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/841529800)
 
 Davacılar, davalının düzenlediği ...-2 adlı geziye 23-30 ... 2003 tarihinde katılmak üzere sözleşme yapıldığını, ancak gezide ayıplı hizmet verildiğini ileri sürerek, ödenen tur bedeli 1732 dolar ile 50’şer YTL. manevi tazminata karar verilmesini istemiştir.
 
@@ -127,6 +147,8 @@ SONUÇ : Yukarıda açıklanan nedenlerle, temyiz olunan kararın davacılar yar
 
 ## Yargıtay 13. HD 2006/9703 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/846552000)
+
 Davacılar, Club ... Tur. tarafından düzenlenen 23-30 Kasım 2003 tarihleri arasında ... ve ... Şehirlerini kapsayan tura, bedelini ödeyerek katıldıklarını, ancak hizmetin ayıplı ifa edildiğini, olaydan büyük üzüntü duyduklarını ileri sürerek, 50.000.000 Tl.den toplam 550.000.000 Tl. manevi tazminat ile tur bedeli olan 8108 Doların davalıdan tahsilini istemişlerdir.
 
 Davalı, taraflar arasındaki Seyahat sözleşmesinin 19. maddesi uyarınca doğacak uyuşmazlıklarda ... Tahkim Kurulu ve usullerinin yetkili olduğunu, takibin haksız ve fahiş olduğunu savunarak davanın reddini dilemiştir.
@@ -139,11 +161,15 @@ SONUÇ: Yukarıda açıklanan nedenlerle temyiz edilen hükmün davacılar yarar
 
 ## Yargıtay 15. HD 2006/4723 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/860618600)
+
 Yanlar arasındaki 21.05.1993 tarihli sözleşmenin “Taahhüdün yerine getirilmemesi” başlıklı 19. maddesinde “kooperatif iş bu sözleşme ve eklerinden doğan keyfiyetlerini yerine getirmediğinde, inşaatı hiç yapmadığında, yarım bıraktığında veya sözleşme hükümlerine uymadığında yer sahiplerine 5.000.000.000 TL. cezai şart ödemeyi kabul ve taahhüt eder” hükmü yazılıdır. Görülüyor ki,bu maddede de belirlenen ceza, BK.nun 158/I. maddesinde düzenlenen seçimlik cezadır. BK.nun 158/I. maddesi gereğince, aksine sözleşmede hüküm bulunmadığından alacaklı ya akdin icrasını veya cezanın ödetilmesini isteyebilir. Somut olayda davacı arsa sahibi eksik ve kusurlu işler bedelini istemekle sözleşmenin ifasını istemiş olduğundan, ayrıca seçimlik cezayı davalıdan talep edemez. O halde, bu yön gözönünde bulundurulmadan, hakemlerce cezai şarta ilişkin isteğin reddi yerine, yazılı olduğu şekilde bu isteğinde kabulü doğru olmamış, bozmayı gerektirmiştir.
 
 SONUÇ:Yukarıda 1. bentte yazılı nedenlerle davacının tüm, davalının sair temyiz itirazlarının reddine, 2. bentte yazılı nedenlerle hükmün temyiz eden davalı yararına BOZULMASINA …
 
 ## Yargıtay 15. HD 2006/2105 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/859626800)
 
 Davalının davaya hakemde bakılması gerektiği yolundaki (tahkim) itirazı mahkemece kabul edilerek görevsizlik kararı verilmiş, karar davacı vekilince temyiz edilmiştir.
 
@@ -153,6 +179,8 @@ Kabule göre de, vekâlet ücretinin tarifede kararlaştırılan miktarın üzer
 SONUÇ: Yukarıda açıklanan sebeplerle kararın temyiz eden davacı yararına BOZULMASINA …
 
 ## Yargıtay 15. HD 2006/1879 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/859141200)
 
 Taraflar arasındaki uyuşmazlık 03.11.2003 tarihli ... sözleşmesinden kaynaklanan davanın tahkimde görülüp görülemeyeceği noktasındadır. Mahkemede açılan davaya karşı verilen cevapta, davanın tahkimde görüleceği yönünde itirazda bulunulması üzerine, mahkemece görevsizlik kararı verilmiştir.
 

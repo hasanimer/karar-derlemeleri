@@ -22,9 +22,13 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2023/7250 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1054680200)
+
 Ek karara ilişkin temyiz isteminin ise, itiraz hakem heyetince esasa ilişkin karar verildikten sonra karara mesnet bilirkişi raporunun hatalı olduğundan bahisle tavzih isteminde bulunulmuş olması nedeni ile böyle bir tavzih talebinin dinlenemeyecek bulunmasına, esasa ilişkin kararın da temyiz isteminin süreden reddedilmiş olması karşısında ek karar hakkında yeniden değerlendirme yapılmasına gerek görülmemiştir.
 
 ## Yargıtay 4. HD 2023/6835 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1006865500)
 
 Davacı vekili dava dilekçesinde; 12.09.2017 tarihinde meydana gelen trafik kazasında yolcu konumundaki davacının yaralandığını belirterek, fazlaya ilişkin hakları saklı kalmak üzere toplam 10.000,00 TL tazminatın davalılardan tahsiline karar verilmesini talep etmiş, talep miktarını Ergo Sigorta A.Ş. yönünden 268.321,00 TL, davalı ... A.Ş yönünden 53.276,00 TL olarak artırmıştır.
 
@@ -42,6 +46,8 @@ Değerlendirme bölümünde açıklanan sebeplerle davacı vekili ve davalı ...
 
 ## Yargıtay 4. HD 2023/6706 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/933905400)
+
 Dosya kapsamından, İtiraz Hakem Heyeti kararının davacı vekilince temyiz edildiği, mahkemece 06.01.2022 tarihli ek karar ile “Somut olayda, Sigorta Tahkim Komisyonu İtiraz Hakem Heyeti tarafından itirazların reddine, kesin olmak üzere karar verilmiştir. Anılan karar davacı vekili tarafından temyiz edilmişse de İtiraz Hakem Heyeti tarafından verilen 5684 Sayılı Sigortacılık Kanunu'nun 30/12 maddesine göre kesin olarak verilen karara karşı temyiz başvurusunda bulunulamayacağından davacı vekilinin temyiz başvurusunun reddine karar vermek gerekmiştir.” gerekçesi ile davacı vekilinin temyiz talebinin reddine karar verildiği, davacı vekilinin ek kararı süresinde temyiz ettiği anlaşılmaktadır.
 
 …
@@ -49,6 +55,8 @@ Dosya kapsamından, İtiraz Hakem Heyeti kararının davacı vekilince temyiz ed
 Şu halde; başvuru dilekçesinde fazlaya ilişkin hakların saklı tutulduğu, bu nedenle İtiraz Hakem Heyeti kararının 5684 sayılı Kanun’un 30/12. maddesi gereğince kesin kararlardan olmadığı anlaşıldığından, bu konudaki temyiz itirazının kabulü ile ek kararın kaldırılmasına karar verilerek itiraz hakem heyeti kararının temyiz incelemesine geçilmiştir.
 
 ## Yargıtay 4. HD 2023/6612 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1013433900)
 
 Davacı vekili dava dilekçesinde; davacının eşi ve oğlunun yolcu olarak bulundukları davalıya sigortalı aracın kusurlu olarak yaptığı 02.01.2018 tarihli kazada vefat ettiklerini, davalı şirketin bir kısım ödeme yapmış ise de yeterli olmadığını, fazlaya ilişkin hakları saklı kalmak kaydı ile şimdilik eşi müteveffa ... için 10.000,00 TL, oğlu ... için 10.000,00 TL destekten yoksun kalma tazminatının kaza tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsilini talep etmiştir. Davacı vekili 09.09.2021 tarihinde toplam talebini 195.117,45 TL olarak ıslah etmiştir.
 
@@ -67,6 +75,8 @@ Değerlendirme bölümünün (2) numaralı bendinde açıklanan sebeplerle davac
 
 ## Yargıtay 4. HD 2023/6445 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1000292000)
+
 Dosya kapsamından, kararı davalı vekilinin süresi içinde temyiz ettiği, davalı vekilinin temyiz nisbi harcını eksik yatırması nedeniyle hakem kararını saklayan mahkeme tarafından davalı vekiline harcı kesin süre içinde ikmal etmesi için muhtıra gönderildiği, davalı vekilinin süresinde harcı ikmal ettiği, buna rağmen hakem kararını saklayan mahkeme tarafından davalının süresinde eksik harcı ikmal etmediği gerekçesiyle kararın temyiz edilmemiş sayılmasına karar verildiği, davalı vekilinin ek kararı süresinde temyiz ettiği anlaşılmaktadır. Davalı vekilinin süresinde eksik harcı ikmal ettiği anlaşıldığından bu konudaki temyiz itirazının kabulü ile ek kararın kaldırılmasına karar verilerek ... kararının temyiz incelemesine geçilmiştir.
 
 …
@@ -75,6 +85,8 @@ Davalı vekilinin tüm temyiz itirazlarının reddi ile temyiz olunan ... karar�
 
 ## Yargıtay 4. HD 2023/6266 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1006055100)
+
 Dosya kapsamından, davalı vekilinin temyiz nisbi harcını eksik yatırması nedeniyle hakem kararını saklayan mahkeme tarafından davalı vekiline harcı kesin süre içinde ikmal etmesi için muhtıra gönderildiği ve davalı tarafın süresi içerisinde eksik harcı tamamlamaması nedeniyle mahkemece 11.11.2021 tarihli ek karar ile kararın temyiz edilmemiş sayılmasına karar verildiği görülmektedir. Ancak mahkemece çıkarılan muhtırada dosyanın Yargıtay'a gidiş dönüş ve tebliğ giderlerinin eklenmediği ve temyiz harcının eksik yatırıldığı belirtilmişken tamamlanması gereken gider kısmında tamamlanması gereken gider olarak sadece nispi temyiz harcı miktarı gösterilmiş olup muhtıra bu yönüyle netlik içermediğinden usule uygun değildir. Anlatılan nedenlerle kararın temyiz edilmemiş sayılmasına dair 11.11.2021 tarihli ek kararın kaldırılmasına karar verilerek ... kararının temyiz incelemesine geçilmiştir.
 
 …
@@ -82,6 +94,8 @@ Dosya kapsamından, davalı vekilinin temyiz nisbi harcını eksik yatırması n
 Davalı vekilinin tüm temyiz itirazlarının reddi ile temyiz olunan ... kararının ONANMASINA …
 
 ## Yargıtay 4. HD 2023/6249 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1026283000)
 
 Davalı vekili; sorumluluklarının teminat limiti ile sınırlı olduğunu, sağlık raporunun yönetmeliğe uygun olmadığını savunarak davanın reddini istemiştir.
 
@@ -95,6 +109,8 @@ Somut olayda; Uyuşmazlık Hakem Heyetince başvurunun kabulü ile 75.456,09 TL 
 
 ## Yargıtay 4. HD 2023/4744 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/912020800) ⚠ Bedesten künyesindeki karar tarihi (31.03.2023) metindeki hüküm tarihiyle (24.01.2023) uyuşmuyor; metin bu künyeye ait olmayabilir.
+
 Dosyanın tetkikinde İstanbul Anadolu 7. Asliye Ticaret Mahkemesinin yukarıda tarih ve sayısı belirtilen kararıyla daha önce saklanmasına karar verilen İtiraz Hakem Heyetinin 22.10.2020 tarih ve 2020/İHK-22141 sayılı kararının Dairemizin 11.10.2021 tarih ve 2021/5603-2021/6492 sayılı kararı ile bozulduğu, bozma ilamı sonrası İtiraz Hakem Heyetince 06.05.2022 tarih ve 2020/İHK-22141-KIT/2022-535 sayılı yeni bir karar verildiği, ancak bozma sonrası verilen kararın davalı tarafça temyiz edilmesi üzerine hakem dosyası aslının saklanması için İstanbul Anadolu 7. Asliye Ticaret Mahkemesi yerine, bu kez İstanbul Anadolu 8. Asliye Ticaret Mahkemesi'ne gönderildiği ve İstanbul Anadolu 8. Asliye Ticaret Mahkemesi'nin 2022/457 D.İş-2022/474 sayılı saklama kararıyla dosyanın temyiz incelemesi için gönderilmesi sonucu Dairemizde 2022/11621 Esas numarasını aldığı anlaşılmıştır. Eldeki dosyada ise esasen bozma sonrası verilen İtiraz Hakem Heyetinin 06.05.2022 tarih ve 2020/İHK-22141-KIT/2022-535 sayılı kararı davalı tarafça temyiz edildiği halde, temyiz dilekçesi İstanbul Anadolu 7. Asliye Ticaret Mahkemesi'ne gönderilmiş olup İstanbul Anadolu 7.
 Asliye Ticaret Mahkemesi'nin 06.06.2022 tarihli ek kararı ile de Dairenin bozma kararı sonrası dosyanın İtiraz Hakem Heyetine iade edildiği, temyiz edilebilecek bir karar da bulunmadığı gerekçesiyle davalı vekilinin temyiz talebinin reddine karar verilmiş, mahkemenin ek kararı da davalı vekilince temyiz edilmiş ve dosya Dairemize gönderilerek yukarıdaki esasa kaydedilmiştir.
 
@@ -103,6 +119,8 @@ Asliye Ticaret Mahkemesi'nin 06.06.2022 tarihli ek kararı ile de Dairenin bozma
 Yukarıda (1) numaralı bentte açıklanan sebeplerle davalı vekilinin temyiz itirazının kabulü ile saklayan mahkemenin 06.06.2022 tarihli EK KARARININ KALDIRILMASINA …
 
 ## Yargıtay 11. HD 2023/4572 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/954484100)
 
 Davacılar vekili, davalı Betoncu Kardeşler Kollektif Şirketi ... ve Ortakları şirketinin ..., ... olmak üzere 4 ortaklı olduğunu, 1967 yılında muris ...'ın vefatıyla sağ kalan eşi ...'ın 1/4 oranında mirasçı sıfatı kazanıp 22.12.2009 tarihinde vefat ettiğini, davacıların davalı kollektif şirketin ortaklık sıfatını veraseten kazandığını, 1967'den beri ortaklıkla ilgili yükümlülüklerin yerine getirilmediğinin tespit edildiğini, murisin davalı şirketteki hissesinin akıbetinin belirsiz olduğunu, davalı şirketin ticaret sicil kaydında kuruluş ve ortak değişikliği dışında kaydı bulunmadığını, yasal mirasçılarla ortaklığın devam ettirilip ettirilmediği, genel kurul yapılıp yapılmadığı, tasfiye edilip edilmediği konusunda da kayıt olmadığını, davalı kollektif şirketin dava dışı Nuh Çimento A.Ş.'ye katılması yolunda karar alınıp alınmadığının da belli olmadığını, usulüne uygun mal paylaşımı yapılmadan davalı Kollektif şirketin yaptığı her türlü taksim ve dağıtımın yok hükmünde olduğunu, Nuh Çimento A.Ş.'nin %10 ortaklığının atıl bırakılması nedeniyle davalı kollektif şirketin tasfiye edilerek anılan payın öncelikle şirkete sonrasında da ortaklarına dağıtılması gerektiğini, her ortağın kâr
 payı alma hakkı olduğunu ileri sürerek davalı kollektif şirketin uzun süreden beri gayrı faal bırakılması, yasal mal paylaşımı yapılmaması ve davacıların da şirkete ortak olarak devam etmeyecekleri yönündeki iradeleri dikkate alınarak davalı kollektif şirketin tasfiyesine, Nuh Çimento A.Ş.'nin %10 kurucu ortağı olan davalı Kollektif Şirketten intikal etmesi gereken %10'luk hissenin tahsisi ile tüm temettü ve kâr paylarının hesaplanarak davacılara ödenmesine karar verilmesini talep etmiştir.
@@ -118,6 +136,8 @@ vekillerince temyiz edilmiştir.
 
 ## Yargıtay 10. HD 2023/4462 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/929480900)
+
 Davalı kurum vekili cevap dilekçesinde özetle; kurum işleminin yerinde olduğunu belirterek davanın reddini istemiştir.
 
 …
@@ -130,9 +150,13 @@ Temyiz olunan, İlk Derece Mahkemesi ek kararına karşı istinaf başvurusunun 
 
 ## Yargıtay 4. HD 2023/4187 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/912019700)
+
 Dosya içeriğine göre Uyuşmazlık Hakem Heyetince davacının başvurusunun kısmen kabulü ile 16.557,13 TL tazminatın tahsiline karar verilmiştir. Karara karşı davacı tarafından itiraz edilmemiş, davalının itirazı üzerine İtiraz Hakem Heyetince davalının itirazlarının reddine karar verilmiş, karara karşı davalı vekili tarafından; gerekçe kısmında yapılan ödemenin dikkate alınmamış olmasının hatalı olduğu belirtilerek kararın sonuç kısmının tavzihi talebinde bulunulması üzerine İtiraz Hakem Heyetince verilen ek kararla karara vaki davalının itirazlarının kısmen kabulü ile ilk hakem kararı kaldırılarak başvurunun kısmen kabulü ile (6557,13-2359,10) 4.198,03 TL bakiye hasar ve (10000-4050) 5950,00 TL bakiye değer kaybı olmak üzere toplam 10.148,03 TL tazminatın başvurana verilmesine karar verilmiş, asıl karara karşı itiraz etmeyen davacı tarafından bu ek karara karşı temyiz isteminde bulunulmuştur. Davacı aleyhine reddedilen ve hüküm altına alınarak temyize konu edilen miktar 6.409 TL olup kesinlik sınırı olan 40.000,00 TL'nin altında kalmaktadır.
 
 ## Yargıtay 4. HD 2023/4058 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/984825300)
 
 Davacı vekili dava dilekçesinde; 16.12.2016 tarihinde davacının yolcu olarak bulunduğu davalı ... tarafından karayolları motorlu araçlar zorunlu mali sorumluluk sigortası (...) poliçesi ile teminat altına alınan araç ile davalı ...'ne sigortalı aracın karıştığı trafik kazası sonucu davacının yaralandığını belirterek, fazlaya ilişkin haklarını saklı tutarak davalı ...Ş.'den 5000 TL, davalı ...Ş.'den 5000 TL olmak üzere 10.000 TL sürekli iş göremezlik tazminatının tahsilini talep etmiş, talebini 256.624,80 TL'ye arttırmıştır.
 
@@ -149,6 +173,8 @@ Uyuşmazlık Hakem Heyetinin yukarıda belirtilen tarih ve sayılı kararı ile 
 Heyeti kararının ONANMASINA …
 
 ## Yargıtay 4. HD 2023/4045 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1108662700)
 
 Davacı vekili dava dilekçesinde; davalılardan Koru Sigorta A.Ş. tarafından Zorunlu Mali Sorumluluk Sigortası (ZMSS) ile, davalı ...Ş. tarafından İhtiyari Mali Sorumluluk Sigortası ile sigortalı olan araç ile bisiklet sürücüsü olan davacının 05.04.2013 tarihinde karıştığı trafik kazası sonucunda davacının yaralandığını ve %100 malul kaldığını, maluliyeti nedeniyle sürekli bakıma muhtaç ... geldiğini, müvekkilinin bakıcı gideri zararı hesaplandığında ZMSS limitini aşacağını, aşan kısımda ihtiyarı mali sorumluluk sigortacısının sorumlu olduğunu belirterek 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 107 nci maddesi gereğince 45.000,00 TL bakıcı giderinin Koru Sigorta A.Ş.'den, 45.000,00 TL bakıcı giderinin Sompo Sigorta A.Ş.'den sıralı sorumluluk ilkesi gereğince tahsilini talep etmiştir.
 
@@ -167,6 +193,8 @@ Değerlendirme bölümünün (1) numaralı bendinde açıklanan sebeplerle daval
 
 ## Yargıtay 5. HD 2023/3784 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/904908600)
+
 Davacı vekili dava dilekçesinde özetle; dava konusu ... ili, ... ilçesi, ... Mahallesi 117 ada 84 ve 118 parsel sayılı taşınmazların davalı idare tarafından kamulaştırma yapılmadığı halde fiilen el atıldığını bu nedenle taşınmazların bedelinin davalı idareden tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -183,6 +211,8 @@ Temsile yetkili olan kişilerin ayrı bir elektronik tebligat adreslerinin bulun
 Davalı idare vekilinin temyiz itirazları yerinde olduğundan temyiz olunan Bölge Adliye Mahkemesinin kararının BOZULMASINA …
 
 ## Yargıtay 6. HD 2023/3348 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/982947400)
 
 Davacı vekili dava dilekçesinde özetle; davacı vekili, taraflar arasında 13.05.2008 tarihinde akdedilen sözleşme ile davalının Demirpark Alışveriş Merkezi ve Dedeman Zonguldak Otelinin mekanik tesisat işlerini işlerinin yapımını üstlenen davalı tarafça sözleşmeden doğan alacaklara ilişkin anlaşmazlık yaşandığını, davalının tahkim yoluna başvurduğunu, hakem kurulu anlaşmazlığına ilişkin 02/12/2022 tarihli hakem kararı ve 20/02/2023 tarihli Hakem Heyeti Kararı'nın tavzihi, düzeltilmesini ve tamamlanmasına ilişkin ek karar verdiğini, oyçokluğu ile alınmış bir karar bulunmadığını, heyetin hakediş hesaplamasını sözleşme hükümlerine göre yapacağına ilişkin tutanağa rağmen yetkinin aşıldığını, geçici kabul ve kesin hakediş yapılmadığını, ilave iş hesaplama yönteminin yanlış olduğunu, tarafların eşitliği ilkesine riayet edilmediğini, ispat yükü karşı tarafta olmasına rağmen kendilerinde bilgi ve belge bulunmaması sebebiyle davacının iddialarının doğru kabul edildiğini, davacının hazırlamış olduğu hakediş taslağı üzerinden karar verilmesinin hatalı olduğunu, denetime elverişli hesap raporu alınmadan karar verildiğini, üç heyet üyesinin mutabık kaldığının teknik rapor bulunmadığını, hakediş
 hesaplamaları nihai kararla gönderildiğini, taraflarınca sözleşme kapsamında yapılan ödemenin 1.443.171,53 TL olduğunu, ödemelerin hakem kararında 1.395.000 TL olarak dikkate alındığını, ek kararda ise 1.388.000 TL olarak kabul edildiğini, hesaplamada gecikme bedeli kesintisi yapılması gerektiğini, yüklenicinin teknik yeterlilikte personelin bulunmama sebebiyle hakedişinden kesinti yapılmasının gerektiğini, mimari, statik ve mekanik, elektrik ve peyzaj projelerinin tamamı dava dışı firmaya fatura karşılığı yaptırılmasına rağmen bu bedelin hakedişten düşülmesi gerektiğini, sözleşmede sabit fiyat esası belirlendiğini, yeni birim fiyat belirlemesi üzerinden hesaplama yapılmasının doğru olmadığını, daha önceki hakem heyeti dosyasında teknik bilirkişi raporuyla davacının hakedişi 120.165,16 TL belirlenmişken, heyet raporu bağlayıcı iken bu raporun dikkate alınmadığını, fazi başlangıç tarihinin yanlış belirlendiğini, hakem heyeti kararının ve ek kararın iptaline karar verilmesini talep ve dava etmiştir.
@@ -216,6 +246,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanunun 370 nci 
 
 ## Yargıtay 4. HD 2023/3325 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/984624800)
+
 Davacı vekili dava dilekçesinde; 25.07.2019 tarihinde davalılara Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası (...) Poliçeleri ile sigortalı araçların karıştığı çift taraflı trafik kazası sonucu davacı yolcunun yaralanarak %25 oranında malul kaldığını, beyin kanaması, kol, kalça, bacak, omuzda parçalı kırıklar meydana geldiğini, zararın davalı ... şirketlerine sigortalı araç sürücülerinin kusurları nispetinde karşılanmasını talep ettiklerini belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla 1.000,00'er TL sürekli iş göremezlik tazminatının davalılardan ayrı ayrı faiziyle birlikte tahsilini talep etmiş; 08.02.2021 tarihli ıslah dilekçesi ile talebini davalı ...yönünden 254.189,66 TL, davalı Quıck Sigorta A.Ş yönünden 84.729,89 TL olmak üzere toplam 338.919,55 TL'ye yükseltmiştir.
 
 …
@@ -231,6 +263,8 @@ Davalı ...vekili cevap dilekçesinde; sigortalı araç sürücüsünün kusuru 
 Değerlendirme bölümünün (2) ve (3) numaralı bentlerinde açıklanan sebeplerle davalı vekilinin temyiz itirazlarının kabulü ile temyiz olunan ... kararının BOZULMASINA …
 
 ## Yargıtay 4. HD 2023/2674 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1060257600)
 
 Davacı vekili dava dilekçesinde; 01.03.2019 tarihinde ... sevk ve idaresindeki aracın yaya olan başvurana çarpması ile meydana gelen trafik kazasında başvuran ...’nun yaralanarak malul kaldığını belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik 50,00 TL geçici iş göremezlik, 50,00 TL sürekli iş göremezlik olmak üzere toplam 100,00 TL tazminatın kaza tarihinden itibaren işleyecek yasal faizi ile birlikte davalı ... kuruluşundan tahsiline karar verilmesini talep etmiş, …
 
@@ -248,9 +282,13 @@ Değerlendirme bölümünün (2) numaralı bendinde açıklanan sebeplerle daval
 
 ## Yargıtay 4. HD 2023/2557 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/983983500)
+
 İtiraz Hakem Heyetinin 12.05.2022 tarihli ek kararının 5684 sayılı Sigortacılık Kanununun 30/16 ıncı maddesi gereğince Sigorta Tahkim Komisyonunca taraflara tebliğ edildiğine ilişkin tebligat parçalarının dosya içerisinde ve UYAP kaydında yer almadığı görülmüştür. Bu durumda İtiraz Hakem Heyetinin ek kararının taraflara tebliğ edilip edilmediği belirlenerek tebliğ edilmiş ise tebligat parçaları dosya içerisine eklenilmeli, tebliğ edilmemiş ise Tebligat Kanunu hükümlerine göre usulüne uygun tebliği ile temyiz süresi beklenilmelidir.
 
 ## Yargıtay 3. HD 2023/2403 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/982030800)
 
 Açıklanan yasal düzenleme gereğince 3533 sayılı Kanun uyarınca hakem sıfatıyla verilen kararlara karşı istinaf yoluna başvurulması sonucu verilen karar kesin nitelikte olduğundan Bölge Adliye Mahkemesince verilen temyiz dilekçesinin reddine dair ek karar doğru olduğundan onanması gerekir.
 

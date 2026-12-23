@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 6. HD 2023/3991 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/989642100)
+
 Davacı vekili dava dilekçesinde özetle; müvekkilleri ile davalı şirket ve dava dışı iki kişi arasında akdedilen kat karşılığı inşaat sözleşmesinden kaynaklanan anlaşmazlıkların çözümü için sözleşmenin 18.maddesindeki tahkim şartına dayanılarak davalı şirket tarafından davacının aleyhine tahkimde açılan 2014/1, 2015/1 ve 2020/1 sayılı dosyalar ile davacılar tarafından açılan 2019/1 sayılı dosyaların birleştirilerek görüldüklerini, dört davanın da cezai şart talebine ilişkin olduğunu, tahkim yargılaması sonunda yüklenici tarafından açılan 2014/1 Esas, 2015/1 Esas ve 2020/1 Esas sayılı dosyalar için kısmi kabul kısmi ret, müvekkileri tarafından açılan 2019/1 Esas sayılı dosya için ise ret kararı verildiğini, tahkim sözleşmesinin yapılabilmesi için vekaletnamede açıkça ve özel olarak tahkim yetkisinin verilmiş olması gerektiğini, sözleşmeyi imzalayan kişilere verilen vekaletnamelerde vekillere tahkim sözleşmesi yapmak için herhangi bir özel yetki verilmediğini, bu nedenle sözleşmenin 18.maddesinde yer alan tahkim şartının geçersiz olduğunu, ayrıca HMK'nın 427.
 
 …
@@ -39,6 +41,8 @@ Maddesinde öngörülen 1'er yıllık süreler içerisinde gerekli süre uzatım
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanunun 370 nci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2023/2872 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/986068200)
 
 Davacı vekili; tarafların ... isimli profesyonel futbolcunun davacı klüpten davalı klübe gerçekleşecek kesin transferi kapsamında 10.07.2018 tarihli sözleşmeyi akdettiklerini, sözleşmenin 4. maddesinde futbolcunun davalı kulüp tarafından başka bir kulübe/şirkete kesin ve/veya geçici transferi halinde davacı kulübün elde edeceği transfer bedelinin %30’unun, takas yoluyla transferinin gerçekleşmesi halinde ise futbolcunun güncel piyasa değerinin transfer rayici olarak belirlenecek %30’unun davalı kulüp tarafından davacı kulübe ödeneceği hususlarında karşılıklı olarak mutabakata vardıklarını, davalı klübün futbolcu ile imzaladığı Profesyonel Futbolcu Sözleşmesi’nde belirlenen şartlara riayet etmeyerek futbolcunun sözleşmesini haklı nedenle feshetmesine neden olduğunu, davalının taraflar arasındaki sözleşmenin 4. maddesinde belirtilen davacı kulübün hak kazanacağı transfer ücreti ihtimalini de kendi kusuru ile ortadan kaldırdığını, davalıya bu konuda gönderilen ihtarda söz konusu bedelin davacıya ödenmesi için verilen sürenin 22.08.2019 tarihinde dolduğunu ileri sürerek futbolcunun güncel piyasa değerinin tespiti ile sonradan talebi artırma hakkı saklı kalmak kaydıyla şimdilik
 20.000,00 TL’nin 22.08.2019 tarihinden itibaren işleyecek ticari faiziyle birlikte davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
@@ -66,6 +70,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 Sayılı Hukuk Muhakemele
 
 ## Yargıtay 11. HD 2023/2504 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1109993000)
+
 Davacılar vekili dava dilekçesinde; davalının taraflar arasında akdedilen 13.05.2015 tarihli münferit hisse satış sözleşmeye aykırı davrandığını, cezai şart ödemesi gerektiğini, alacağın tahsili için başlatılan takibe itiraz ettiğini ileri sürerek itirazın iptalini istemiştir.
 
 …
@@ -86,6 +92,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 11. HD 2023/2361 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/933425200)
+
 Davacı vekili dava dilekçesinde; müvekkilinin deniz yük sigorta poliçesi ile Habaş Sınai ve Tıbbi Gazlar İstihsal Endüstrisi A.Ş. tarafından İspanya'da kurulu Aceros Jose Agustin Ormazabal SA firmasına satılan galvanizli rulo cinsi yükü nakliye rizikolarına karşı sigortaladığını, yükün alıcısına teslimi amacıyla Aliağa İzmir'den teslim yeri Bilboa İspanya'ya deniz yolu ile taşınmasının davalının donatanı olduğu M/V Polarnet gemisi aracılığıyla gerçekleştirildiğini, gemi kaptanı adına acentesi Mertaş Turizm Denizcilik İşletmeciliği Nakliyat ve Tic.
 
 …
@@ -102,6 +110,8 @@ Somut olayda Türk olan taraflar arasındaki tahkim şartını içeren çarter p
 İlk Derece Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 11. HD 2023/1786 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/931229300)
 
 Davacı vekili dava dilekçesinde; davalı şirket ile aralarındaki 29.05.2017 tarihli sözleşme yükümlülüklerinin eksiksiz yerine getirildiğini bu nedenle sözleşme teminatı olarak davalıya verilen 373.370,80 Amerikan doları tutarındaki teminat mektubunun davalı tarafından davacıya fiilen iadesine veya hükmen iptal edilmesine karar verilmesini talep etmiştir.
 
@@ -123,6 +133,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 i
 
 ## Yargıtay 11. HD 2023/1243 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/931070200)
+
 Davacı vekili dava dilekçesinde davalılardan ...Gemi Taşımacılık.. Tic. Ltd. Şti'nin "Tennur" isimli geminin işleteni, diğer davalı .....Gmbh'nin sigortacısı olduğu ve gemi ve yükün 15.03.2017 tarihli poliçe ile sigortaladığı, geminin maliki olarak gözüken Anka firmasının Off Shore olarak kurulan bir şirket olduğu, müvekkili ile davalılar arasında aktedilen sözleşme ve 02.08.2017 tarihle konişmento kapsamında 4.554.17 ton demirin İtalya'dan İzmir'e taşınarak Habaş Sanayi...A.Ş'ye teslim edilmek üzere Tennur gemisine yüklendiği, yükün İzmir limanında tahliye edildikten sonra yapılan ölçümde 401,494 ton eksik olduğunun tespit edildiği ve müvekkilinin bu şekilde zarara uğradığını belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla 107.198,90 USD zararın avans faizi ile birlikte davalılardan müteselsilen tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -139,6 +151,8 @@ Davalı ...Gemi Taşımacılık.. Ltd.Şti. vekili cevap dilekçesinde; taşıma
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2023/718 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/920589200)
 
 Davacı vekili dava dilekçesinde; müvekkilinin satın aldığı muzların M/V Nova Florida isimli gemi ile Ekvador’dan Mersin’e taşındığını, Mersin Limanındaki tahliye esnasında muzlarda bozulmalar tespit edildiğini, Mersin 1. Asliye Ticaret Mahkemesinin 2015/755 D. İş sayılı dosyasına rapor sunan bilirkişilerin raporuna göre zararın 132.147 USD olarak çıktığını, gözetim yapan SGS firmasının raporuna göre yeşil muzlar içinde esneme yapan, sertliğini kaybetmiş ve yumuşamış muzların bulunduğunu, mahkemeye ibraz edilen raporda yumuşama ve kararma oranının %30 olduğunun ifade edildiğini, bakiye 139.661 kartonun %30 uyarlanmasında mallardaki toplam hasarlı tutarın 41.898 karton ettiğini, bu iki rapora göre 41.898 kartonX9 USD hesabı ile zarar toplamının 377.082 USD ettiğini, 131 karton eksik muzun da eklenmesi ile toplam zararın 378.261 USD olduğunu, muzların gerekli ısıda tutulmadığının ve geminin taşımaya elverişli olmadığının raporlarda belirtildiğini ileri sürerek 378.261 USD’nin dava tarihinden itibaren işleyecek T.C. Merkez Bankası’nın 1 yıllık USD mevduatına uyguladığı en yüksek faizi ile birlikte davalılardan müştereken ve müteselsilen tahsilini talep etmiştir.
 
@@ -161,6 +175,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 6. HD 2023/359 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/887830900)
+
 Bölge Adliye Mahkemesi kararı davacı vekili tarafından duruşma istemli temyiz edilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, 31.01.2023 tarihinde duruşma yapılmasına ve duruşma gününün taraflara davetiye ile bildirilmesine karar verilmiştir.
 
 …
@@ -180,6 +196,8 @@ Davalı vekili cevap dilekçesinde, tahkim yoluna gidilmesi gerektiğini, tahkim
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanunun 370 nci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2022/9061 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/868133400)
 
 Davacı vekili, müvekkili şirketin Mayıs 2004’ten bu yana davalı şirket ürünlerini Türkiye Bölgesi ile sınırlı olmak kaydıyla “münhasıran yetkiyle” distribütör olarak satmak şeklinde ticari ilişkisi bulunduğunu, son zamanlarda davalıdan satın alınarak müşterilerine satılan pompalarda arızalara yönelik sayısız şikayet ve ayıp bildirimi aldığını, davalının gizli ayıplı mal satmaya devam ettiğini, ticari ilişkinin haklı nedenlerle feshedildiğini, sürekli arıza yapan ve arızaları davalı tarafından giderilmeyen uzaktan kumanda ve alıcı (reciever) arızaları aşırı ısınma (hararet) sorunlarının müvekkilinin 5 yıl boyunca uğradığı zarar tazmin edilmeksizin sadece teknik açıdan ve kısmi şekilde çözüme kavuşturulan “Pumping Piston” (Pompalama Pistonu) arızalarının fazla gürültülü çalışma ve titreme sorunlarının ortaya çıkmasına neden olduğunu, müvekkiline zararların karşılanmasına yönelik taleplere ilişkin mutabakata rağmen ödeme yapılmadığını, ayıbın bilirkişi raporu ile tespit edildiğini, Bakırköy 2. Sulh Hukuk Mahkemesi’nin 2016/71 D.
 İş sayılı dosyası ile davalının Yeşilköy CNR Expo Fuar Merkezi’nde düzenlenen Ankomak 2016 Uluslararası İş Makine ve İnşaat Teknolojileri Fuarı’nda Stetter marka beton mikserlerinin Beta İş Mak. San. ve Tic. Ltd.
@@ -201,6 +219,8 @@ Somut uyuşmazlıkta taraflar arasında teati edilen ve imza altına alınan 200
 SONUÇ: Yukarıda açıklanan nedenlerle, davacının temyiz isteminin kabulü ile İlk Derece Mahkemesince verilen karara yönelik istinaf başvurusunun esastan reddine ilişkin Bölge Adliye Mahkemesi kararının BOZULARAK KALDIRILMASINA …
 
 ## Yargıtay 11. HD 2022/8966 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/848461200)
 
 Davacı vekili, dava dışı Desiba Enerji İnşaat Gayrımenkul Sanayi ve Ticaret A.Ş. ile davacı arasında 28/02/2018 tarihinde temlik sözleşmesi akdedildiğini, davacının, temlik eden şirketin davalı şirketten alacağı olan 46.151,86-USD'yi temlik aldığını, davalı şirket ile dava dışı temlik eden şirket arasında Recom model 270 watt polkristal ürünün satımı ile ilgili 22/08/2017 tarihli satış sözleşmesi akdedildiğini, dava dışı şirket tarafından ürünlerin davalı şirkete teslim edilmesine rağmen davalı şirketin ürün bedellerini ödememesi üzerine başlatılan icra takibine davalının itiraz ettiğini ileri sürerek, itirazın iptaline, takibin devamına ve davalı aleyhine icra inkar tazminatına karar verilmesini talep ve dava etmiştir.
 

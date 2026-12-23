@@ -27,6 +27,8 @@ mahkemesine itiraz yolu kanunla düzenlenmiş bir mecburi tahkim yoludur. Mecbur
 
 ## Danıştay 2. D. 2021/16123 E., 2022/5469 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/919396200)
+
 Bölge İdare Mahkemesi Kararının Özeti : Danıştay Onuncu Dairesinin anılan bozma kararına uyularak … Bölge İdare Mahkemesi ... İdari Dava Dairesince verilen temyize konu kararla; 29/04/2015 günlü, 24535 sayılı İç Tamimin III.4 sayılı maddesi gerekçe gösterilerek Kaymakamlık tarafından düzenlenen 2886 sayılı Kanun'un 75. maddesine göre yapılan başvurunun reddine ilişkin işlem sonrası, itiraz üzerine üst mercii olan Valiliğe müracaat edilmesi üzerine tesis edilen dava konusu Valilik işleminin, "3533 sayılı Kanun uygulanacağından talebin reddi" niteliğinde olduğunun kabulü ile ortada 3533 sayılı Kanun'un kapsamı dışında, 2886 sayılı Kanun'un 75. maddesine göre yapılan bir başvurunun bulunduğu, bu başvuru üzerine tesis edilen işlemin hukuka uygunluğunun denetiminin idari yargının görev alanına gireceği gözetilerek, ilgili düzenleme gereğince bir işlem tesisi gerekirken, davacının başvurusunun reddine ilişkin işlemde hukuka uyarlık bulunmadığı gerekçesiyle istinaf başvurusunun kısmen kabulü ile mahkeme kararının İstanbul Valiliği Mahalli İdareler Müdürlüğünün … günlü, … sayılı işleminin iptali isteminin reddine ait bölümünün kaldırılarak, işlemin iptaline karar verilmiştir.
 
 …
@@ -39,6 +41,8 @@ Somut uyuşmazlıkta, İstanbul Valiliği İl Mahalli İdareler Müdürlüğün�
 2\. DAVALI İDARENİN TEMYİZ İSTEMİNİN REDDİ ile … Bölge İdare Mahkemesi ... İdari Dava Dairesince verilen … günlü, E:…, K:… sayılı kararın ONANMASINA
 
 ## Yargıtay HGK 2022/893 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/790212900)
 
 4\.
 
@@ -58,6 +62,8 @@ Somut uyuşmazlıkta, İstanbul Valiliği İl Mahalli İdareler Müdürlüğün�
 
 ## Yargıtay HGK 2007/11 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16003700)
+
 Davacı, 60 adet kayık çekek yerinin belediyenin kendi imkanları ile yaptırıldığını, bu yerlerin yapılmakta olan karayolu sahasının içinde kaldığını ve tapuda kayıtlı olmadığını ileri sürerek, sözü edilen yerlerin belediye başkanlığınca yaptırılmış olduğunun tespitine karar verilmesini istemiştir.
 
 Davalı, cevap vermemiştir.
@@ -69,6 +75,8 @@ Dava konusu kayık çekek yerlerinin bulunduğu alanın tapusuz olması dolayıs
 S O N U Ç : Davalı vekilinin temyiz itirazlarının kabulü ile mahkeme kararının Özel Daire bozma kararında ve yukarıda açıklanan nedenlerle HUMK.nun 429.maddesi gereğince BOZULMASINA
 
 ## Yargıtay HGK 2006/95 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/76662200)
 
 Davacı Orman Genel Müdürlüğü vekili; davalı şirkete ait elektrik dağıtım şebekesinin hatalı işletilmesi nedeniyle çıkan orman yangını sonucunda müvekkilinin, ağaçlandırma gideri ve yangın söndürme masrafı olmak üzere toplam 1.183.765.000 TL zarara uğradığını ileri sürerek, 1.183.765.000TL tazminatın olay tarihinden itibaren yasal faizi ile birlikte davalılardan tahsiline karar verilmesini istemiştir.
 
@@ -83,6 +91,8 @@ Bir uyuşmazlığın 3533 sayılı “Umumi Mülhak ve Hususi Bütçelerle İdar
 Yargıtay’ın kararlılık gösteren uygulamasında da, 3533 sayılı Kanun kapsamında bulunan kurumlarla KİT’ler arasında çıkan uyuşmazlıkların 3533 sayılı Kanun çerçevesinde Zorunlu Tahkimde değil, Genel mahkemelerde görüleceği benimsenmiştir (Hukuk Genel Kurulu’nun 25.2.2004 gün ve E: 2004/4-410, K: 2004/113; 19.10.2005 gün ve E: 2005/3-560, K:2005/587; 7.12.2005 gün ve E: 2005/4-650, K: 2005/711 sayılı kararları bu yöndedir).
 
 ## Yargıtay 4. HD 2025/12127 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184937600)
 
 İlk Derece Mahkemesince bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın kısmen kabulüne karar verilmiştir.
 
@@ -103,6 +113,8 @@ Kararın davacı vekili tarafından temyizi üzerine; Dairemizin 02.07.2018 tari
 Davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA
 
 ## Yargıtay 5. HD 2024/6015 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1061534000)
 
 Mahkemece bozmaya uyularak yeniden yapılan yargılama sonucunda; asıl davanın kabulüne, birleştirilen davanın ise reddine karar verilmiştir.
 
@@ -126,6 +138,8 @@ Taraf vekillerinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usu
 
 ## Yargıtay 4. HD 2023/60 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/979689700)
+
 İlk Derece Mahkemesince bozmaya uyularak yeniden yapılan yargılama sonucunda; görevsizlik nedeniyle davanın usulden reddine karar verilmiştir.
 
 …
@@ -142,6 +156,8 @@ Davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usu
 
 ## Yargıtay 4. HD 2022/12985 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/922714000)
+
 Hükmüne uyulan Yargıtay 6. Hukuk Dairesinin 13/06/2016 gün 2015/9711 E. 2016/4587 K. sayılı ilamında; “…3533 Sayılı Umumi Mülhak ve Hususi Bütçelerle İdare Edilen Daireler ve Belediyelerle Sermayesinin Tamamı Devlete veya Belediye veya Hususi İdarelere Ait Daire ve Müesseseler Arasındaki İhtilafların Tahkim Yolu ile Halli Hakkına Kanun'un 4. maddesinde katma bütçe ile idare edilen daireler, belediyeler, özel bütçe ile idare olunan veya sermayesinin tamamı Devlet, belediye veya özel idarelere ait olan daire ve müesseselerin veya bu daire ve müesseselerden biriyle ikinci maddede yazılı dairelerden biri arasında çıkan uyuşmazlıkların, bulunduğu yerin ve taşınmaza ilişkin uyuşmazlıklarda, taşınmazın aynına yönelik olanlar hariç olmak üzere o taşınmazın bulunduğu yerin ve taraflar değişik yerlerde bulunuyorlarsa davalı durumunda olan daire veya müessesenin ve davalıların birden çok olduğu takdirde bunlardan birinin bulunduğu yerin yüksek dereceli hukuk mahkemesi başkanı veya hakimi tarafından hakem sıfatıyla çözümleneceği düzenlenmiştir.
 Buna göre davacı ... ile davalı ..., Zorunlu Tahkim Yasasına tabi kuruluşlar olup, bunlar arasındaki uyuşmazlıklar zorunlu olarak 3533 sayılı Yasaya göre çözümlenir. Bu husus taraflarca ileri sürülmese bile, mahkemece re'sen gözetilmesi gereken bir konu olduğundan, Yargıtay denetimi sırasında da bu konu re'sen incelenir. İzah edildiği üzere mahkemece uyuşmazlığın 3533 sayılı kanunun 4. maddesi gereğince hakem sıfatıyla çözümlenmesi gerektiğinden bahisle görevsizlik kararı verilmesi gerekirken işin esası incelenerek karar verilmesi doğru değildir.” denilerek hükmün bozulmasına karar verilmiştir.
 
@@ -151,9 +167,13 @@ Dosyadaki yazılara, kararın bozmaya uygun olmasına, delillerin değerlendiril
 
 ## Yargıtay 3. HD 2022/4492 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/760045100)
+
 Dava; 3533 sayılı Umumi Mülhak ve Hususi Bütçelerle İdare Edilen Daireler ve Belediyelerle Sermayesinin Tamamı Devlet veya Belediye veya Hususi İdarelere Ait Daire ve Müesseseler Arasındaki İhtilafların Tahkim yolu ile Halli Hakkında Kanun'dan kaynaklanan uyuşmazlığa ilişkindir. Nitekim Yargıtay 6. Hukuk Dairesinin aynı gerekçeye dayalı olarak vermiş olduğu görev hususuna yönelik bozma ilamı üzerine Yargılamaya Hakem sıfatıyla devam olunarak hüküm kurulmuştur.
 
 ## Yargıtay 1. HD 2022/1920 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/761618700)
 
 Davacı, tapulamaca 776 ve 777 parsel sayılı taşınmazların Ziraat Mektebi Ebniyesine Havi Tarla vasfı ile Hazine adına tescil edildiğini, tapu kütüğünün beyanlar hanesinde Sultan Beyazıt Veli Vakfından şerhi bulunduğunu, beyanlar hanesine, 17.10.2006 tarihli ve 16826 yevmiye ile İstanbul 1 numaralı Kültür ve Tabiat Varlıklarını Koruma Bölge Kurulunun 14.09.2006 tarihli 183 nolu kararı ile "koruma altına alınmıştır" şerhinin bulunduğunu, 776 parsel üzerindeki binanın ise 02.04.1996 tarihli ve 415 yevmiye ile korunması gereken kültür varlığı olarak tescil edildiğini, anılan taşınmazların davacı adına olan tescil kaydının 5737 sayılı Vakıflar Kanunu'nun 30. maddesine istinaden iptal ile davalı ... adına tescil edildiğini, tescil işleminin hukuki ve fiili duruma uymadığını ileri sürerek taşınmazların tapusunun iptali ile Hazine adına tesciline karar verilmesini istemiştir.
 
@@ -175,6 +195,8 @@ Açıklanan nedenlerle; davacının yerinde bulunmayan temyiz itirazının reddi
 
 ## Yargıtay 8. HD 2021/1058 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/646268600)
+
 Davacı idare vekili, vekil edeninin dava konusu 9 ve 5 parsel sayılı taşınmazların maliki olduğunu, davalıların herhangi bir hakka dayanmaksızın taşınmaz üzerine imam hatip lisesi yaptıklarını açıklayarak, 01.04.2009 tarihinden 31.12.2012 tarihine kadar tahakkuk eden 67.199,00 TL ecrimisilin davalılardan alınmasına karar verilmesini istemiştir.
 
 Davalılar davanın reddini savunmuştur.
@@ -187,6 +209,8 @@ SONUÇ: Yukarıda 1.bentte açıklanan nedenlerle, davacı vekilinin ...hakkınd
 
 ## Yargıtay 13. HD 2019/8662 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/555273200)
+
 Davalı, davanın reddini dilemiştir.
 
 Mahkemece, davanın kabulüne karar verilmiş; hükme karşı davalı ... 30 günlük süre içerisinde hükmü veren mahkemeye itiraz etmiş ve mahkemenin 08/07/2015 ek kararıyla davalının itirazının reddine karar verilmiş, ek karar davalı vekili tarafından temyiz edilmiştir.
@@ -194,6 +218,8 @@ Mahkemece, davanın kabulüne karar verilmiş; hükme karşı davalı ... 30 gü
 Taraflar sıfatları itibariyle 3533 sayılı Umumi, Mülhak ve Hususi Bütçelerle İdare Edilen Daireler ve Belediyelerle Sermayesi Devlete veya Belediyeye veya Hususi İdarelere Ait Daire ve Müesseseler Arasındaki İhtilafların Tahkim Yolu ile Halli Hakkındaki Kanuna tabi kuruluşlardandır. Mahkemece, uyuşmazlığa 3533 sayılı Yasa gereği hakem sıfatı ile bakılıp davanın kabulüne karar verilmiştir. Bilindiği gibi, hakem sıfatı ile verilen kararların temyizen incelenmesine yasal olanak yoktur. Anılan kararlara karşı, ancak hükmü veren mahkemeye itiraz olunabilir ve itiraz üzerine verilecek kararlar da kesindir. (3533 Sayılı Kanun md. 4,6). Davalı tarafça verilen hükme karşı itiraz edilmekle itiraz üzerine verilen karar kesin olup, temyiz yasa yolu açık olmadığından, kesin karara karşı davalının temyiz dilekçesinin reddine karar vermek gerekmiştir.
 
 ## Yargıtay 20. HD 2019/4349 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/520382000)
 
 Davacı vekili 21/10/2014 harç tarihli dava dilekçesinde özetle; tapuda 553/3337 hisse oranında müvekkili adına kayıtlı bulunan ... ilçesi, ... mahallesi 426 ada 7 parsel sayılı taşınmazın kıyı kenar çizgisi içinde kalması ve bu nedenle tapu kaydının iptali istemi ile Hazine tarafından açılan dava sonunda ... 2. Asliye Hukuk Mahkemesinin 2005/965 Esas sayılı karar ile taşınmazın tapudan terkinine dair verilen kararın kesinleştiğini, tapu kaydının iptali nedeniyle hak kayıplarının olduğunu ileri sürerek davalı Hazineden fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik 20.000 TL tazminatın tapu kaydının iptal edildiği tarihten itibaren reeskont faizi ile birlikte alınarak müvekkiline ödenmesine karar verilmesini talep etmiştir.
 
@@ -206,6 +232,8 @@ Tarafların anılan kanun hükmüne tâbi kurumlar oldukları açıktır. Görev
 SONUÇ: Yukarıda açıklanan nedenlerle; davacı vekilinin temyiz itirazının kabulü ile hükmün BOZULMASINA
 
 ## Yargıtay 13. HD 2019/1807 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/486963100)
 
 Davacı; davalı çalışanlarına ve yakınlarına sağlık hizmeti sunulduğunu, davalının sunulan sağlık hizmet bedellerini ödenmediğini, davalı hakkında alacağın tahsili amacıyla ilamsız icra takibine başlandığını, davalının borca itiraz ederek icra takibini durdurduğunu, davalının itirazının haksız olduğunu ileri sürerek, itirazın iptali ile takibin devamına ve davalı aleyhine icra inkar tazminatına hükmedilmesine karar verilmesini istemiştir.
 
@@ -221,6 +249,8 @@ Anılan yasanın gerekçesindeki sözlere ve bilimsel görüşlere göre; 3533 s
 SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle temyiz edilen hükmün BOZULMASINA
 
 ## Yargıtay 15. HD 2019/950 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/487198500)
 
 Davacılar vekili, müvekkili davacılar ile yüklenici davalı şirket arasında 19.04.2011 tarih ve ... yevmiye numaralı “Düzenleme Şeklinde Gayrimenkul Satış Vaadi ve Kat Karşılığı İnşaat Sözleşmesi” imzalandığını, davacıların büyük hissedarları olduğu arsa üzerine teknik şartnameye uygun şekilde anahtar teslim iş merkezinin yapılmasının üstlenildiğini, tesliminin ruhsattan itibaren 24 ay olarak kararlaştırıldığını, ruhsatın ise, …
 
@@ -247,9 +277,13 @@ SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarını
 
 ## Yargıtay 22. HD 2018/17523 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/435096700)
+
 Taraflar arasındaki uyuşmazlığın niteliğine ve Yargıtay Büyük Genel Kurulunun anılan kararına göre, iş mahkemesi hakimi tarafından hakem sıfatı ile bakılan somut dava bakımından, 3533 sayılı Umumi Mülhak ve Hususi Bütçelerle İdare Edilen Daireler ve Belediyelerle Sermayesinin Tamamı Devlete veya Belediye veya Hususi İdarelere Aid Daire ve Müesseseler Arasındaki İhtilafların Tahkim Yolu ile Halli Hakkında Kanun’dan kaynaklanan uyuşmazlıklar nedeniyle verilen hüküm ve kararların temyiz incelemesi Yargıtay 4. Hukuk Dairesinin görev alanı içerisine girmektedir.
 
 ## Yargıtay 4. HD 2018/6420 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/451255800)
 
 Davacı, davanın 3533 sayılı Kanun kapsamında çözümlenmesi gerektiğini, dava dışı ...'ın ... Hastanesinde hasta bakıcı olarak çalışmaya başladığını, hastanenin önce 2001’de ...'ya, ardından ise 19/01/2005 tarihinde ise 5283 sayılı Kanun ile Sağlık Bakanlığına devredildiğini, ...’ın kıdem tazminatı ve işçi alacakları için açtığı dava sonucunda verilen ilamın takibe konulduğunu ve ödeme yapıldığını belirterek ödenen bedelin davalıdan tahsilini istemiştir.
 
@@ -267,6 +301,8 @@ SONUÇ: Temyiz edilen kararın yukarıda açıklanan nedenle BOZULMASINA
 
 ## Yargıtay 13. HD 2018/4860 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/425312800)
+
 Davacı, davalı ile 30.12.2009 tarihinde imzalanan protokol gereğince ... İli, ... İlçesi, ...
 
 …
@@ -282,6 +318,8 @@ Mahkemece, davanın 3533 sayılı kanun hükümlerine göre zorunlu tahkime tabi
 SONUÇ: Yukarıda açıklanan nedenlerle temyiz olunan hükmün BOZULMASINA
 
 ## Yargıtay 3. HD 2018/487 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/403789500)
 
 Davacı; mülkiyeti hazineye ait ve ... Genel Müdürlüğüne tahsisli 9 adet taşınmazın kiralama işleminin hazinece yapılması gerektiği halde, davalı tarafça yapıldığını, kiralama tarihi olan 08/06/2006 - 02/11/2011 tarihleri arasındaki dönem içerisinde tahsil edilen toplam 425.078,00 TL kira bedelinin sebepsiz zenginleşme hükümleri çerçevesinde kira gelirlerinden her birinin elde edildiği tarihten itibaren işleyecek yasal faizi ile birlikte davalıdan tahsiline karar verilmesini istemiştir.
 

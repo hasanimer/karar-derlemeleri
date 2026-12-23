@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 6. HD 2025/3478 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182185300)
+
 Davacı vekili dava dilekçesinde; taraflar arasında düzenlenen Ortak Transit Sistemi Sözleşmesi kapsamında davalının taşıyıcı müvekkiline ücreti mukabilinde kendi sisteminde üzerinden Ortak Transit Sistemini kullanmasına izin verdiğini, müvekkilinin dava dışı gönderici ile taşıma anlaşması yaptığını, emtiaları belirlenen şart ve koşullarda İspanya’daki alıcısına teslim ettiğini, davalının dava dışı İspanya Gümrük Müdürlüğü’ne yaptığı ödemelerden müvekkiline husumet yöneltilemeyeceğini, taşıyıcı müvekkilinin gümrük işlemlerini yapmadığını bu işlemlerin gönderici ve alıcı tarafından yapıldığını, hakem kurulu kararının kamu düzenine aykırı olduğunu, tahkim davasına konu talebin zamanaşımına uğradığını, itirazın iptali davasının tahkim yargılamasına konu edilemeyeceğini, itirazın iptali olarak açılan davada talep sonucunun değiştirilmesinin mümkün olmadığını, davalı hakkında kötüniyet tazminatına hükmedilmesi gerekirken reddedilmesinin hatalı olduğunu, bilirkişi raporunda yapılan hesaplamalarda hatalar yapıldığını, davalının sigorta şirketinden tüm zararını tazmin etmesine rağmen aynı bedelleri hakkı olmamasına rağmen mükerrer olarak talep ettiğini ileri sürerek; ....
 Tahkim Merkezi’nin 04.06.2024 tarihli nihai hakem kararının iptali ile %20’den aşağı olmamak üzere icra inkar tazminatına hükmedilmesine karar verilmesini talep etmiştir.
 
@@ -44,6 +46,8 @@ Davalı vekilinin temyiz itirazlarının kabulü ile temyiz olunan Bölge Adliye
 
 ## Yargıtay 8. HD 2015/22651 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/157090600)
+
 Borçlu vekili, müvekkili hakkında Uluslararası Tahkim Mahkemesi'nin 05.01.2004 tarihli 12174 sayılı kararına dayanılarak takip başlatıldığını, Milletlerarası Tahkim Kanunu'na göre verilen hakem kararlarının icrasının, karar hakkında iptal davası açılıp açılmadığına göre değiştiğini, iptal davası açılmaz ise veya iptal davası açılmaktan vazgeçilmesi halinde tahkim kararının kesinleşeceğini, dolayısıyla kesin olarak verilen tahkim kararı için asliye hukuk mahkemesince talep üzerine taraflara hakem kararının icra edilebilirliğine ilişkin belge verildiğini, iptal davası açılması halinde ise bu dava sonucunda verilecek kararın kesinleşmesi halinde belge verildiğini, bu belgenin harca tabi olmadığını, ancak hakem kararının icrası halinde Harçlar Kanunu hükümlerinin uygulandığını, somut olayda müvekkili şirket tarafından aleyhine olan kısımlar için iptal davası açıldığını, dava sonucu tahkim kararının bir kısmının iptaline karar verildiğini, alacaklı tarafından iptal davasının ve tahkim kararının icra edilebilirliğine ilişkin belge icra dosyasına sunulmadığından, karar ilam niteliğinde olmadığı gibi, bu belgenin dosyaya sunulmaması nedeniyle, anılan tahkim kararının icraya konulmasının da
 mümkün olmadığını, bu nedenle takibin iptali gerektiğini; kabul anlamına gelmemek kaydı ile takipte talep edilen alacak ve işleyecek faizin de yanlış hesaplandığını, icra emrine konu tahkim kararının Türkçe tercümesinin de hatalı olduğunu, hatalı tercümeye dayanarak hükmedilen tutarın yanlış yorumlanmasının Yasa'ya açıkça aykırılık teşkil ettiğini, öncelikle takibin durdurularak taleplerinin kabulü ile takibin ve icra emrinin iptaline karar verilmesini talep etmiştir.
 
@@ -59,6 +63,8 @@ SONUÇ: Borçlu vekilinin temyiz itirazının kabulü ile Mahkeme kararının yu
 
 ## Yargıtay 15. HD 2011/2857 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/763887200)
+
 Dava, hakem kararının iptâli istemiyle açılmış, mahkemece davanın reddine karar verilmiş, karar davacılar vekili tarafından temyiz edilmiştir.
 
 Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle taraflar arasındaki 02.01.2006 tarihli “128 adet konteyner tesisi ve 2.131 km FO kablo tesisi alt yüklenici genel sözleşmesi”'nin 12. maddesinin e bendinde “taraflar kanun 15/a hükmü kapsamında iptâl davası açma haklarından tamamen koşulsuz ve gayrikabili rücu şekilde feragat ederler” hükmüne yer verilmiş ise de, 4686 Sayılı Milletlerarası Tahkim Kanunu'nun 15. maddesinin A fıkrasının 5. bendi uyarınca, tarafların tahkim anlaşmasına koyacakları bir beyanla iptâl davası açma haklarından feragat edebilmeleri için “her iki tarafın yerleşim yerleri veya olağan oturma yerlerinin Türkiye dışında” bulunması şart olup, sözleşme ve dosya kapsamından tarafların yerleşim yerlerinin Türkiye olduğu anlaşıldığından, sözleşmede kararlaştırılan iptâl davası açma hakkından feragata ilişkin düzenlemenin bağlayıcılığının bulunmamasına, mahkemece bu konunun da red gerekçesi yapılması doğru değilse de, bu yanlışlığın sonuca etkili olmamasına göre davacıların aşağıdaki bentlerin kapsamı dışında kalan temyiz itirazlarının reddi gerekmiştir.
@@ -68,6 +74,8 @@ Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici n
 SONUÇ:Yukarıda 1. bentte açıklanan nedenlerle davacılar vekilinin sair temyiz itirazlarının reddine, 2, 3, ve 4. bentler uyarınca kararın davacılar yararına BOZULMASINA …
 
 ## İstanbul BAM 14. HD 2026/159 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194873600)
 
 Karşı taraf ... AŞ vekili, savunmasında özetle; icra edilebilirlik başvurusuna dayanak yapılan ... ...numaralı kararının iptali için dava açıldığını, davanın reddine ilişkin kararın kesinleşmesi üzerine bu kez yargılamanın iadesinin talep edildiğini, İstanbul Bölge Adliye Mahkemesi 14. HD'nin 2025/6 Esas 2025/4 Karar sayılı kararı ile reddedilen talebe karşı temyiz kanun yoluna başvurulacağını, icra edilebilirlik şerhi talebinin değerlendirilebilmesi için temyiz incelemesinin sonucunun beklenilmesi gerektiğini, MÖHUK'un 48/1. maddesindeki teminat düzenlemesi karşısında, …
 
@@ -85,6 +93,8 @@ Buna karşılık, hakem kararına karşı iptal davası açılıp iptal davasın
 HMK'nın 353/1.b.1 maddesi uyarınca, karşı taraf ... AŞ vekilinin istinaf başvurusunun esastan reddine …
 
 ## İstanbul BAM 14. HD 2025/1293 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1159300900)
 
 Bu belgenin verilmesi harca tâbi değildir. Hakem kararının icraya konulması hâlinde Harçlar Kanunu hükümleri uygulanır." hükmünü içermektedir. Kanun hükmünden de anlaşılacağı üzere 4686 sayılı MTK'ya tabi olarak verilen hakem kararlarının, icra edilebilir olduğunda dair belge verilmesinde ikili ayrım benimsenmiştir. İptal davası için öngörülen sürenin geçmesi veya tarafların iptal davası açmaktan feragat ettiği hâllerde, mahkeme hakem kararının icra edilebilir olduğuna dair belge verilip verilmeyeceğini incelerken hakem kararının Türk hukukuna göre tahkime elverişli olup olmadığını ve kararın kamu düzenine aykırı olup olmadığını re’sen araştıracaktır. Buna karşılık hakem kararına karşı iptal davası açılabilmesi için öngörülen sürenin geçmesi veya tarafların iptal davası açmaktan feragat ettiği haller dışında mahkemenin icra edilebilirlik belgesini verirken hakem kararının Türk hukukuna göre tahkime elverişliliğini ve kamu düzenine aykırı olup olmadığını araştırması hususunda bir yükümlülük getirilmemiştir.Somut olayda, davalılar tarafından hakem kararının iptali için açılan davada İstanbul Bölge Adliye Mahkemesi 14.
 Hukuk Dairesinin (İlk derece) 27.09.2024 tarih ve 2023/5 E., 2014/5 K. sayılı kararı ile hakem kararının iptali davasının reddine karar verildiği ve davalılarca yapılan temyiz başvurusu üzerine kararın Yargıtay 11. Hukuk Dairesi'nin 10.04.2025 tarih ve 2024/6541 E., 2025/2304 K. sayılı ilamı ile onanarak kesinleştiği anlaşılmıştır.

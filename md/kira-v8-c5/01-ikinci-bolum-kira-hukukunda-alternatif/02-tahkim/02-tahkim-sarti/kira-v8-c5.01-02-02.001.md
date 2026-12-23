@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2023/4104 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/966149500)
+
 … Şti. Vekilinin hem süre uzatım dilekçesinde hem de cevap dilekçesinde taraflar arasında akdedilmiş olan çarter partide tahkim şartı bulunması nedeniyle yapılan yetki itirazının usulüne uygun olarak tahkim itirazında bulunulmadığı ve çarter partide de herhangi bir yetki şartıda bulunmadığından yetki itirazının reddine karar verilmiş ise de, dosyada bulunan taraflar arasında akdedilmiş 19.03.2014 tarihli 48 sayfadan oluşan ''Charter Party'' sözleşmesinin olduğu, söz konusu sözleşmenin 20 nci sayfasında yer alan 73 üncü maddesine göre ''The Cahrt Party shall be governed by the English law, arbitration in London'' tercümesine göre "Çarter Parti, İngiliz Hukuku uyarınca uygulanacaktır, tahkim Londra'da gerçekleştirilecektir" şeklinde olduğu, dolayısıyla çarter partide tahkim şartının kabul edildiği, davalı Emco Ltd. Şti.
 Vekilince de gerek süre uzatım dilekçesinde gerek de cevap dilekçesinde usulüne uygun yetki itirazında bulunduğu anlaşıldığından Mahkemece öncelikle usulüne uygun yetki itirazını değerlendirmek suretiyle sonucuna göre karar verilmesi gerekirken hatalı değerlendirmeyle işin esasına girilerek yazılı olduğu şekilde karar verilmesi doğru olmamış, kararın bozulmasını gerektirmiştir.
 
@@ -31,6 +33,8 @@ Açıklanan sebeplerle;
 Mahkeme kararının BOZULMASINA, …
 
 ## Yargıtay 3. HD 2023/1009 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/964413600)
 
 … C. Gerekçe
 
@@ -66,6 +70,8 @@ tespit edilirse, hakem kararları iptal edilebilir.
 
 ## Yargıtay 23. HD 2015/809 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/201569900)
+
 … 2) Asıl ve birleşen davada davalılar vekilinin temyizi yönünden;
 
 Asıl ve birleşen dava, kooperatif üyeliğine bağlı olarak maddi ve manevi tazminat istemine ilişkindir.
@@ -75,29 +81,41 @@ Dairelerin teslim edildiği tarih ve teslim edilme anındaki niteliği eşitlik 
 
 ## İstanbul BAM 14. HD 2026/126 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194466700)
+
 … 1238 uyarınca konişmentoyu taşıyan sıfatıyla imzalayan veya konişmento kendi ad ve hesabına imzalanan kişinin, taşıyan sayılacağı, bu bağlamda dosyada mevcut konişmento incelendiğinde konişmentonun 1 numaralı davalı ....... Gemisi Donatanı ...Ltd. tarafından veya onun adına imzalandığının görüldüğü, şu halde TTK'nın 1238'de yer alan açık hükmü uyarında işbu davalının taşıyan ve keza donatan olması münasebetiyle de asıl taşıyan sıfatına haiz olduğu; dolayısıyla pasif husumet ehliyetine haiz bulunduğu, 2 numaralı davalı ... Hizmetleri Ltd. Şti.'nin Pasif Husumet Ehliyeti yönünden: 1 numaralı davalı için yapılan ve konişmentonun adına düzenlenmiş olması sebebiyle taşıyan ve pasif husumet ehliyetinin bulunduğuna yönelik aynı gerekçelerle 2 numaralı davalı ... Hizmetleri Ltd.
 Şti.'nin de taşıyan sıfatına haiz olacağını sözleşmek mümkün olmadığı, zira 2 numaralı davalının konişmentoda taşıyan olarak görünmediği, ancak hemen yukarıdaki genel açıklamalar birlikte düşünüldüğünde, gerek aynı yükün taşınması için birden fazla navlun sözleşmesinin düzenlenmiş olması ve buna bağlı olarak birden fazla taşıyan sıfatının bulunacak olması gerekse, konişmentonun taşıyan sıfatını tayinde yegane belge olmaması hususları birlikte değerlendirildiğinde; işbu davalının taşıyan ve pasif husumet ehliyetini tayinde, konişmento dışındaki bilgi ve belgelere bakmak gerekeceği, nitekim bu bağlamda dosya incelendiğinde 19.04 2017 tarihli mail yazışması, 20.04.2017 tarihli taşıma sözleşmesi ve keza ... Hizmetleri Ltd. …
 
 ## İstanbul BAM 13. HD 2024/1693 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1088050500)
 
 New York Konvansiyonu'nun V(1)(a) maddesinde yer alan bu engelin dikkate alınabilmesi için tenfiz davasında davalı tarafından öne sürülmesi ve ispatlanması gerekmektedir.Eldeki dosyada davalı, usulüne uygun tebligata rağmen duruşmalara katılmadığı gibi davayada cevap vermemiştir.New York Konvansiyonunun V(2).maddesinde hakem kararının tenfizin de mahkemece resen dikkate alınacak koşullar ise Hakem kararının, tenfiz devletinin hukukuna göre tahkim yolu ile çözümünün mümkün olması ile kararın tenfiz devletinin kamu düzenine aykırı olmaması şeklinde düzenlenmiştir.Dava dosyasında tenfizi istenilen hakem kararlarına konu uyuşmazlık, gemi kiralama sözleşmesinden doğan alacağa ilişkin olduğundan Türk hukukuna göre tahkime elverişlidir.New York Konvansiyonu'nun V/2. maddesinin (b) bendi uyarınca hakem kararının tenfiz devletinin kamu düzenine aykırı olması bir tenfiz engelidir. Taraflarca ileri sürülmese dahi hakem kararının kamu düzenine aykırı olup olmadığı mahkemece resen dikkate almalıdır. Tenfiz talebine konu Londra'da verilen iki...hakem kararından 02.07.2020 tarihli birinci hakem kararı uyuşmazlığın esasına, 28.08.2020 tarihli ikinci karar ise yargılama masraflarına ilişkindir.
 Dava dosyasına sunulan belgelerden, davacı ... Ltd.'nin donatanı olduğu... nolu ... isimli geminin Tunus'dan Kongo'ya yapılacak bir zaman çarteri için davalı ... ve ... Ltd. Şti'ye kiralandığı, davacı donatanın 24 Ocak 2019 tarihli bağlama özetinde kabul edilen tahkim şartına dayanarak zaman çarterinden kaynaklanan alacağının tahsili için tahkime başvurduğu, anlaşılmaktadır.
 
 ## İstanbul BAM 14. HD 2024/881 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1036121400)
+
 Ancak mahkemece, yukarıda belirtilen yaklaşık ispat ölçüsünden hareketle dosyada bulunan ödeme makbuzları ve dekontları değerlendirilerek, bu kalem yönünden davacının alacağının niteliğini ve miktarını yaklaşık ispat ölçüsünde kanıtlayıp kanıtlamadığı, denetime elverişli şekilde değerlendirilmelidir. Diğer yandan, alacak kalemleri bakımından geminin çatma sonucu kira dışı bırakıldığı dönem yönünden peşin ödenen kira nedeniyle alacak talebi bakımından; dosyaya sunulan kira ödemesine ilişkin dekont ve belgeler ile çatmaya dair dosyaya sunulan belgeler, sözleşmesinin 9. maddesi ile ilgili diğer maddeleri kapsamında değerlendirilerek, bu kalem yönünden talep edilen alacağın niteliğinin ve miktarının yaklaşık ispat ölçüsünde kanıtlanıp kanıtlanmadığı değerlendirilmelidir. Talepte bulunanın bir diğer talebi, sözleşmenin haksız feshi sonucu, bakiye kira dönemi için mahrum kalınan kâra ilişkin olup kira sözleşmesinin haksız şekilde feshi nedeniyle uğranılan zarara ilişkindir. Bu istek kalemi yönünden talebin yargılamayı gerektirdiği, tahkim şartı nedeniyle Londra Yüksek Mahkemesinde dava açılacağı gerekçesi ile talep reddedilmiştir.
 Oysa TTK'nın 1356. maddesinde, "İlgili sözleşmeye konulmuş bir yetki veya tahkim kaydına ya da ayrıca yapılmış olan bir yetki yahut tahkim sözleşmesine göre, hakkında ihtiyati haciz kararı uygulanacak olan deniz alacağının esası hakkında hüküm vermeye bir hakem kurulu veya yabancı mahkeme yetkili olsa yahut deniz alacağının esasına yabancı bir devletin hukuku uygulansa bile, 1354 ve 1355 inci maddelere göre yetkili olan mahkemeler, bir deniz alacağı için teminat elde edilmesini sağlamak üzere ihtiyati haciz kararı vermeye yetkilidir. "hükmü karşısında, ihtiyati haciz bakımından tahkim yargılamasının sonucunun beklenmesine gerek bulunmamaktadır. Dosyaya sunulan deliller değerlendirilerek, bu talep hakkında TTK'nın 1362.maddesindeki yaklaşık ispatın gerçekleşip gerçekleşmediği somut gerekçelerle ortaya konulmalıdır.
 
 ## Adana BAM 9. HD 2023/1452 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/985081800)
+
 Dosya kapsamı, mevcut delil durumu ve ileri sürülen istinaf sebepleri dikkate alındığında mahkemenin vakıa ve hukuki değerlendirmesinde usul ve esas yönünden yasaya aykırılık bulunmadığı, davalı ... ... Ltd Şti'nin sadece İskenderun tahliye limanı acentası olması sebebiyle tahliye limanı acentasına bir kusur atfedilemeyeceği, TTK 1110/1 maddesine göre "taşıyan ile gönderilen arasındaki hukuki münasebetlerde konşimento esas tutulur" şeklinde düzenlenme gereğince Çarterpartinin konşimentonun eki niteliğinde olduğundan çarterpartide düzenlenen tahkim şartının davada uygulama yeri bulunduğuna dair mahkemenin yerinde bir değerlendirme yaptığı anlaşılmakla, mahkemece verilen davalı ... ... Tic. Ltd Şti. açısından davanın husumetten reddine ve davalı ... Lojistik AŞ'nin tahkim itirazının kabulü ile bu davalı açısından görevsizlik nedeniyle davanın reddine dair kararların usul ve yasaya uygun olduğu kanaatiyle davacı yanın yapmış olduğu istinaf başvurusunun reddine dair aşağıdaki şekilde karar vermek gerekmiştir.
 
 ## İstanbul BAM 14. HD 2020/498 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/581675000)
 
 Gemisi kaptanı tarafından imzalanıp kaşelenmiştir. Her ne kadar konşimentonun ön yüzünde ''taşıma koşulları için arka sayfaya bakınız'' şeklinde ibare olsa da dosya içerisinde konşimento formunun arka yüzü bulunmamaktadır. Dosya içerisinde Çarter sözleşmesinin aslı veya onaylı sureti bulunmamakla birlikte dava konusu konşimentonun ön yüzünde ''navlun 16.04.18 tarihli gemi kiralama sözleşmesine göre ödenecek'' şeklinde ibarenin bulunduğu, 16.04.2018 tarihli fixture recap şeklindeki bağlantı özetinin yer aldığı görülmektedir. Fixture recap adlı geçerli kanunlar ve tahkim başlıklı belgesinin 14.maddesinde ''iş bu sözleşme İngiliz Hukuk uyarınca yorumlanacaktır. Tahkim, BIMCO Standart Tahkim Madde 1998 Uyarınca uygulanacak adi tazminat talebi usulü de dahil olmak üzere Londra ve L.M.A.A'da olacaktır. 1994 York Antwerp kurallarına göre genel avarya'' şeklinde ibarenin yazıldığı görülmektedir. 6102 sayılı TTK'nın 1237. maddesinde ''Taşıyan ile konişmento hamili arasındaki hukuki ilişkilerde konişmento esas alınır. Taşıyan ile taşıtan arasındaki hukuki ilişkiler navlun sözleşmesinin hükümlerine bağlı kalır.
 Konişmentoda, yolculuk çarteri sözleşmesine gönderme varsa, konişmento devredilirken çarter partinin bir suretinin de yeni hamile ibraz edilmesi gerekir. Bu takdirde çarter partide yer alan hükümler, nitelikleri elverdiği ölçüde konişmento hamiline karşı da ileri sürülebilir. Ancak, 1245 inci maddenin birinci fıkrasının ikinci cümlesi hükmü saklıdır.'' düzenlemesi bulunmaktadır. Somut uyuşmazlıkta davalı taraf vekili her ne Fixture Recap sözleşmesindeki tahkim şartına dayanmış, davacı taraf ise kendisine sadece konişmentonun bir suretinin verildiğini, çarter partinin bir suretinin verilmediğini savunmuş ise de dava dışı sigortalı zaten navlun sözleşmesinin tarafı olmakla, somut olayda Fixture Recap' ın bir suretinin dava dışı sigortalıya teslim edilmemesi sonuca etkili değildir.
 
 ## İstanbul BAM 14. HD 2018/617 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/409709500)
 
 … İNCELEME VE GEREKÇE
 

@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 7. HD 2014/405 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/307571000)
+
 Davacı tarafın hakem kararında hükmedilen yargılama giderinin tenfizi istemine yönelik temyiz itirazlarına gelince; mahkemece hakem kararında hükmedilen yargılama giderinin bölünemeyeceği gerekçesiyle tenfiz isteminin reddine karar verildiği anlaşılmaktadır.
 
 Hemen belirtmek gerekir ki tahkim sözleşmesi istisnai bir nitelikte olup sözleşmenin taraflarını bağlar. Yine MÖHUK 62/1-g maddesi uyarınca “hakem kararı hakem sözleşmesinde veya şartında yer almayan bir hususa ilişkin ise veya sözleşme veya şartın sınırlarını aşıyor ise bu kısım hakkında yabancı mahkeme kararının tenfiz istemi reddedilir.” kısmi tenfize olanak tanıyan bu ilke haricinde uygulamada ve Yargıtay kararlarında kararlılık kazanan görüşlere göre; tenfiz talebini inceleyen mahkeme uyuşmazlığın esasına giremeyeceği gibi, hakem kararında yer almayan bir bedelin tenfizine de hükmedemez. Gerçekten bu olgu mahkemenin de kabulündedir. Ne var ki mahkemenin ileride rücu alacağına (ilişkisine) konu olabilecek yargılama giderine yönelik tenfiz istemini de aynı ilkeye dayanarak kabul etmesi gerekirken, yazılı gerekçeyle reddetmesi doğru görülmemiş, davacının temyiz itirazının bu yönden kabulüne karar vermek gerekmiştir.
@@ -90,6 +92,8 @@ HMK'nın 353/1.b.1. maddesi uyarınca, davalı vekilinin istinaf başvurusunun e
 
 ## Ankara BAM 24. HD 2026/848 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1209859500)
+
 TALEP: Davacı vekili; davalı ... İnşaat ile Ankara Büyükşehir Belediyesine ait M2 Kızılay-Çayyolu ve M3 Batıkent-Sincan metro projeleri kapsamında kurulan adi ortaklık ilişkisi çerçevesinde taraflar arasında yapılan tasfiye ve hisse devri sözleşmelerine rağmen davalının ödeme yükümlülüklerini yerine getirmediğini, bu kapsamda taraflar arasındaki sözleşmeler uyarınca uyuşmazlığın ICC tahkimi yoluyla çözümlendiğini ve verilen hakem kararı ile davalının toplam 2.961.200 Euro ödeme yükümlülüğü altına girdiğini, ayrıca teminat amacıyla düzenlenen ve davalı tarafından verilen 436.660 Euro ve 263.340 Euro bedelli iki adet bono (toplam 700.000 Euro) bulunduğunu, davalının bu borçları ödemekten kaçındığını ileri sürerek, 06/03/2023 tarihli hakem kararının 5718 sayılı MÖHUK hükümleri uyarınca Türkiye'de aynen tanınması ve tenfizi ile icra kabiliyeti kazanmasına karar verilmesini talep etmiştir.
 
 CEVAP:Davalı vekili; hakem kararının iptali için İstanbul Bölge Adliye Mahkemesinde dava açıldığını, bu nedenle eldeki davada bekletici mesele yapılması gerektiğini, ayrıca uyuşmazlık konusu 700.000 Euro tutarlı bonoların teminat senedi niteliğinde olduğunu, buna rağmen hakem kararında bu hususun yeterince değerlendirilmediğini, kararın bu haliyle uygulanması halinde davalının aynı borcu iki kez ödeme riskiyle karşı karşıya kalacağını, tahkim yargılamasında taraf eşitliğini ve hukuki dinlenilme hakkının ihlal edildiğini, hakemlerin tüm talepler hakkında karar vermediğini savunarak, davanın reddini istemiştir.
@@ -109,6 +113,8 @@ Davalının istinaf talebinin HMK.'nın 353/1/b-1.maddesi gereğince ESASTAN RED
 …
 
 ## Adana BAM 9. HD 2025/1862 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1174279800)
 
 Davacı vekili dava dilekçesinde özetle;
 Davanın maktu harca tabi olduğunu, davacı şirketin gıda hammadde ve tarım ürünleri alım satım ve sair ticari alanlarda faaliyet gösteren gösteren bir şirket olduğunu, davacı şirket ile davalı arasında Ukrayna menşeli 30.000 (+/- %100)mt pro buğday emtiasının satışına yönelik anlaşma akdedildiğini, taraflara arası anlaşmanın Gafta Form no.48 ve Gafta Tahkim kurlları no.125 belgelerini referans yoluyla içerdiğini, GAFTA (grain and feed trade association), hububat ve yem ticari ile uğraşan tacirler tarafından kurulmuş olan Londra merkezli uluslarası bir ticaret birliği olduğunu, bünyesinde münferit ve kurumsal bir tahkim merkezi barındırmakta olduğunu uluslararası tahıl ve yem ticari işlerinde uyuşmalıkların çözümü için sıklıkla tercih edilen bir tahkim merkezi olduğunu, davanın tarafları da aralarındaki yüksek hacimli ticarete ilişkin tahkim dahil çeşitli konularda GAFTA kurallarını atıf yapmak suretiyle kabul ettiklerini, davalı tarafın temerrüde düşmesi, anlaşmayı ihlal etmesi uğradığı zararların tazmini için davacı şikret tahkim yoluna başvurduğunu, davalının da avukatları aracılığı ile her aşamada temsil edildiği tahkim yargılamasında davacı şirketin tazminat talepleri Hakem
@@ -130,6 +136,8 @@ Somut olayda tenfiz istemi yönünden kamu düzenine bir aykırılık bulunmadı
 
 ## İzmir BAM 17. HD 2024/619 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1009925600)
+
 DAVA:
 Davacı vekili dava dilekçesinde özetle; davacının Almanya'da faaliyet gösteren bir banka olduğunu, davalının bankadan kendisine ait işyeri için ticari işletme kredisi kullandığını, bu kredinin ödenmediğini, davalının kredinin kullanımını sağlamak amacı ile nitelikli dolandırıcılık suçunu işlediğini, bu haksız fiile dayalı olarak bankanın alacağının oluştuğunu, davacı tarafından davalıya karşı Würzburg Asliye Hukuk Mahkemesi'nin İN 618/07 sayılı dosyası ile haksız fiilden doğan alacak davasının açıldığını, bilahare müvekkilince davalı hakkında Würzburg Sulh Hukuk Mahkemesi İflas Mahkemesi'nin 1 IN 618/07 sayılı dosyası ile iflas davası açıldığını, yapılan yargılama sonucunda ...'ın iflasına hükmedildiğini, kararın kesinleştiğini, müvekkili tarafından iflas masasına kredi sözleşmesinden ve kasten işlenen haksız fiilden dolayı 2.341.915,47-EURO alacak bildirildiğini, ancak iflas memuru tarafından icra edilebilir alacak miktarı olan 1.345.759,87-EURO olarak tespit edildiğini, geri kalan talebin müvekkili tarafından çekilmek zorunda kalındığını, sonuç olarak müvekkilinin 1.345.759,87-EURO alacağı olduğuna hükmedildiğini bu alacağın kesinleştiğini, ancak icra dairesine başvurulmadan önce
 tenfiz davasının açılmasının gerektiğini, taraflarınca Würzburg Sulh hukuk Mahkemesinin 1 IN 618/07 sayılı dosyası ile hükmedilen iflas kararı ile kesinleşen 1.345.759,87-EURO alacaklarının tahsili için icra müdürlüğüne başvurması gerekeceğinden, Würzburg Sulh Hukuk Mahkemesi İflas Mahkemesi'nin 1 IN 618/07 sayılı dosyasının 01.01.2008 tarihli kararının tenfizine karar verilmesini talep etmiştir …
@@ -148,15 +156,21 @@ Davacının istinaf kanun yolu başvurusunun kabulü ile İzmir 3. Asliye Ticare
 
 ## İstanbul BAM 15. HD 2023/1087 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/951593800)
+
 Mahkemece 24/06/2021 tarihli karar ile, MÖHUK'un 54/1-a. maddesi anlamında Türkiye Cumhuriyeti ile Rusya Federasyonu arasında fiili uygulama sonucu oluşan mütekabiliyetin bulunmadığı, bu itibarla davada MÖHUK'un 54/1-a. maddesinde açıklanan mütekabiliyet/karşılıklılık yasal koşulunun gerçekleşmediği gerekçesiyle davanın reddine karar verilmiştir. Mahkeme kararına karşı davacı vekilince istinaf kanun yoluna başvurulması akabinde Dairemizce 18/01/2022 tarih, 2021/3417 Esas, 2022/80 Karar sayılı kararı ile, kararda yazılı Yargıtay kararlarından Rusya Federasyonu ile Türkiye Cumhuriyeti arasında fiili mütekabiliyetin varlığının bulunduğunun Yargıtay'ca kabul edildiği sonucuna varıldığının tespit edildiği belirtilerek mahkemece, iki devlet arasında tanıma ve tenfiz konusunda fiili karşılıklılık bulunduğu kabul edilerek işin esastan incelenmesi ve taraf delillerin değerlendirilmesi ile sonucuna göre karar verilmesi gerektiği gerekçesiyle mahkeme kararı kaldırılarak dosya yerel mahkemesine gönderilmiştir.
 Dairemizin kaldırma kararı sonrasında yerel mahkemece verilen 21/04/2022 tarihli karar ile, Dairemiz kaldırma kararı doğrultusunda Rusya Federasyonu Sankt-Petersburg Şehri Leningard Bölgesi Ticaret Mahkemesi’nin (“Rusya Mahkemesi”) No... sayılı dosyasından verilen 20/12/2018 tarihli kararın 5718 Sayılı Milletlerarası Özel Hukuk ve Usul Hukuku hakkındaki Kanunun (MÖHUK) 50-54. maddesi uyarınca tanınması ve tenfizine karar verilmiştir.
 
 ## İstanbul BAM 15. HD 2023/1086 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/951610900)
+
 MÖHUK' un 54.maddesinin a bendinde düzenlenen ve tenfizin birinci kriteri olan iki ülke arasındaki mütekabiliyet kriterinin sağlanmadığı durumlarda aynı maddenin devamında sayılan ve ikincil kriterlerin incelenmesi mümkün görünmemektedir ( bkz. Yargıtay 11.HD, 29/05/2014 tarih, 2014/2883 Esas, 2014/10015 Karar sayılı kararı, Yargıtay 13. HD, 06/03/2012 tarih, 2011/12027 Esas, 2012/5468 Karar sayılı kararı) Dolayısıyla Yargıtay'ın bu kararlardan da Rusya Federasyonu ile Türkiye Cumhuriyeti arasında fiili mütekabiliyetin varlığının bulunduğunu kabul ettiği sonucuna varılmaktadır.
 O halde yapılan bu açıklamalar Yargıtay kararları ışığında mahkemece, iki devlet arasında tanıma ve tenfiz konusunda fiili karşılıklılık bulunduğu kabul edilerek işin esastan incelenmesi ve taraf delillerin değerlendirilmesi ile sonucuna göre karar verilmesi gerekirken hatalı değerlendirme ile yazılı şekilde karar verilmesi isabetsiz olmuştur..." açıklamalarına yer verilerek Rusya Federasyonu ile Türkiye Cumhuriyeti arasında fiili mütekabiliyetin bulunduğunun kabul edildiği, olaya uygulanan hükmün Türk kamu düzenine aykırılık teşkil etmediği, mahkeme kararında tanıma ve tenfiz koşullarının oluştuğu gerekçesiyle davanın kabulüne, Rusya Federasyonu Sankt-Petersburg şehri Leningrad bölgesi Ticaret Mahkemesinin 24/12/2018 tarih ve No:... sayılı kararının 5718 sayılı MÖHUK'un 50. ve devamı maddeleri gereği tanınmasına ve tenfizine karar verilmiştir.
 
 ## İstanbul BAM 13. HD 2022/1533 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/832558900)
 
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ: İlk Derece Mahkemesi 19/12/2019 tarih 2019/388 Esas - 2019/608 Karar sayılı kararında; "...Tüm dosya kapsamı birlikte değerlendirildiğinde, Yabancı Hakem Kararlarının Tanınması ve İcrası Hakkındaki 10 Haziran 1958 tarihli New York Sözleşmesi ile 5718 sayılı Milletlerarası Özel Hukuk ve Usul Hukuk Hakkında Kanun uyarınca 1958 tarihli Yabancı Hakem Kararlarının Tanınması ve Tenfizine İlişkin Birleşmiş Milletler Konvansiyonu 60. Maddesine aranmış olduğu Yabancı Hakem Kararının Tenfizi için gerekli olan şartlardan tahkim şartını içeren sözleşmenin aslı hakem kararının kesinleşmiş ve onanmış örneğinin sunulduğu, yine bu kararların Türkçe diline tercümesinin yapılmış olduğu ve şekil şartlarının yerine getirildiği,
 
@@ -172,6 +186,8 @@ Buna göre, yabancı mahkeme kararının verilmesinde uygulanan hukuk ve bunun h
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davalılar vekilinin istinaf başvurusunun KISMEN KABULÜ ile; İstanbul 19. Asliye Ticaret Mahkemesi'nin 19/12/2019 tarih ve 2019/388 Esas - 2019/608 Karar sayılı kararının HMK'nın 353/1-b-2 maddesi uyarınca KALDIRILMASINA, Dairemizce yeniden hüküm kurularak; Davacı tarafından davalılar aleyhine açılan davanın KABULÜNE; Milletlerarası Ticaret Odası (" MTO" yada "ICC" ) nezdinde görülmüş olan ... numaralı tahkim yargılaması çerçevesinde verilen 06/02/2017 tarihli hakem kararının MÖHUK'nın 60. ve devamı maddeleri uyarınca ve yine Newyork sözleşmesi uyarınca TENFİZİNE, …
 
 ## İstanbul BAM 12. HD 2021/1829 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/717374000)
 
 DAVA: Davacı vekili;müvekkilinin davalıya benzin alırken veya yük taşımacılığına ilişkin diğer hizmetlerden yararlanması için özel bir kart verdiğini bu nedenle davalıdan alacağın bulunduğunu, bu borç nedeniyle ... Asliye Hukuk Mahkemesi'nin 7 O 129/10 Nolu dosyası tahtında dava konusu yapıldığını, mahkemenin 162.385,85-euro tutarındaki ana paranın faizi ve vekalet ücreti ile birlikte ödenmesine karar verildiğini, yargılama giderine dair 7.145,60-euro tutarındaki yargılama giderinin de davacıya ödemesine karar verildiğini, söz konusu hükümlerin kesinleştiğini, davalının bu borcu ödemediğini, bu nedenle davalının Türkiye'de bulunan malvarlığında tahsil edilebilmesi için iş bu tenfiz davasının açıldığını belirterek ... Asliye Hukuk Mahkemesi'nin 7 O 129/10 Nolu dosyası tahtında verilen kesinleşmiş 14.10.2011 tarihli mahkeme hükmü ile 29/03/2012 tarihli yargılama giderine dair hükmün MÖHUK uyarınca Türkiye'de tenfizine karar verilmesini talep etmiştir.
 

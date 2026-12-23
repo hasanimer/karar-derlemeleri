@@ -40,6 +40,8 @@ Türkiye'nin de tarafı olduğu Milletlerarası Mal Satımına İlişkin Sözle�
 
 ## İzmir BAM 17. HD 2022/1145 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/784927300)
+
 Davacı vekili birleşen İzmir 4. ATM'nin 2016/876 Esas sayılı dosyasına sunduğu dava dilekçesinde; davacının davalı şirketten Hıg Glass Akrilik Yüzey Kaplama Malzemesi satın alınmak istendiğini ve yapılan anlaşma gereğince davalının numune örnekleri gönderdiğini, gönderilen numune örneklerinin onaylanması ile beraber toplamda üç konteyner mal sipariş edildiğini, taraflar arasındaki sözleşme uyarınca davacı tarafından ... Bankası Torbalı Şubesinin 1117Z00242 referans nolu akreditif açma talebinde bulunulduğunu, daha sonraki sipariş nedeniyle ...
 
 …

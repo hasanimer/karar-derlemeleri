@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İzmir BAM 14. HD 2024/69 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/981800700)
+
 Davalılar ... ve ... vekili tarafından verilen cevap dilekçesi ile özetle; Müvekkilleri ... ile ...Şti. kendi aralarında iş ortaklığı kurduklarını, kurulmuş olan ...-... Şti Ortak Girişim Ortaklığı ile ... Cemiyeti arasında 06.09.2004 tarihli .../... Huzurevi,Geriatri, Fizik Tedavi ve Rehabilitasyon Hastanesi İnşaatının yapılması için sözleşme imzaladıklarını, söz konusu sözleşme uyarınca müvekkillerince inşaatın yapımına başlandığını, müvekkillerince inşasına başlanan A,B ve C bloklara ait Mekanik Tesisat İşlerinin yapılması için davacı ... A.Ş, ile 08.09.2004 tarihinde sözleşme imzalandığını, davacı tarafça keşide edilen faturalar sonucunda taraflar arasında yapılan görüşmeler sonucunda 10.11.2006 tarihinde KDV dahil kesin alacak belirlendiğini ve bu konuda temlik sözleşmesi yapıldığını, bu temlik sözleşmesine göre; müvekkillerinin işveren ... Cemiyetinden olan alacaklarının KDV dahil 576.599,00.-YTLlik kısmını davacı firmaya temlik ettiğini, müvekkili firmalar ile davacı firma arasında imzalanan 08.09.2004 tarihli sözleşme konusunda taraflar arasında her hangi bir ihtilaf bulunmadığını, söz konusu sözleşme içeriğinde yer alan sözleşme ekleri bölümüne göre ; “...
 Cemiyeti ile ...-... Şti arasında yapılan sözleşme olduğunu, bu sözleşmedeki bütün şartların taşeron firmayı da bağladığını, taşeron firmanın sözleşmede kendisini ilgilendiren ve yukarıdaki bahsi gecen maddeler ve istisnalar ile kapsam dışı kalan iş ve malzemelerin dışında kalan maddeleri aynen uygulamak zorundadır.
 
@@ -53,9 +55,13 @@ bulunmadığı hususunda inceleme yaptırılması gerekirken yalnızca davalı .
 
 ## Sakarya BAM 7. HD 2023/2206 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/985192600)
+
 Somut olayda, incelenen dosya kapsamına göre; dava dosyasına sunulan kanıtlara, ihtiyati tedbir talep eden tarafından ileri sürülen dava konusu olaylara ve iddialara, sunulan 08/01/2021 tarihli protokole göre, davacı tarafından talep edilen ihtiyati tedbir yönünden tedbire konu şirket hisselerinin uyuşmazlık konusu olduğu ve bu hisselerin yargılamanın devamı sırasında devrinin gerçekleşebileceği anlaşılmakla, bu aşamada ilk derece mahkemesince ihtiyati tedbir için gerekli yaklaşık ispat koşulunun da somut davada gerçekleştiği gözetilerek %40 oranındaki hisselerin 3. kişilere devrinin önlenmesine karar verilmesinde, yine teminat miktarının belirlenmesinde usul ve yasaya aykırı bir yön bulunmadığı ,davalının tahkim şartına itirazlarının ise yargılama sırasında incelenip değerlendirilebileceği anlaşılmıştır.
 
 ## İzmir BAM 14. HD 2023/1971 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/977439400)
 
 Somut olayda, 4686 Sayılı Yasa'nın 2. maddesi gereğince taraflar arasındaki uyuşmazlığın yabancılık unsuru taşımasına, 4686 Sayılı Yasa'nın 3. fıkrasında bu kanunun 5 ve 6.maddeleri hükümlerinin tahkim yerinin Türkiye dışında belirlendiği durumlarda da uygulanacağının hüküm altına alınmasına, sözkonusu yasanın 6.maddesine göre de taraflardan birinin tahkim yargılamasından önce mahkemeden ihtiyati tedbir veya ihtiyati haciz istemesinin ve bu kapsamda mahkemenin böyle bir tedbir kararı vermesinin tahkim anlaşmasına aykırılık teşkil etmeyeceğinin düzenlenmesine, 4686 Sayılı yasanın 3.maddesine göre bu kanunda mahkeme tarafından yapılacağı belirtilen işlerde davalının yerleşim yeri veya olağan oturma yeri veya iş yerinin bulunduğu yer Asliye Hukuk Mahkemesi, davalının Türkiye'de yerleşim yeri, olağan oturma yeri veya iş yeri yoksa İstanbul Asliye Hukuk Mahkemesi görevli ve yetkili olduğunun düzenlenmesine göre mahkemeden talep edilebilecek ihtiyati tedbirin bu kapsamda aleyhine ihtiyati tedbir talep edilenin yerleşim yeri, olağan oturma yeri yada işyerinin bulunduğu yerin İzmir mahkemeleri yargı alanı içerisinde bulunmamasına göre işin ticari nitelikte bulunması nedeni ile aynı yasaya
 28/02/2018 tarih ve 7101 sayılı yasanın 54.maddesi ile eklenen Ek -1 maddesi gereğince görevli ve yetkili mahkemelerin İstanbul Asliye Ticaret Mahkemeleri olması nedeniyle mahkemece verilen kararda usule ve yasaya aykırı bir yön bulunmadığından aleyhine tedbir kararı verilen ... A.S. vekilinin istinaf istemi yerinde görülmemiştir.
@@ -95,6 +101,8 @@ Sayılı), İstanbul Bölge Adliye Mahkemesi 14.Hukuk Dairesi'nin 11/10/2018 tar
 
 ## İstanbul BAM 14. HD 2023/1559 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/948489500)
+
 Taraflar arasındaki yabancı hakem kararının tenfizi davasının ilk derece mahkemesince yapılan yargılaması sonunda ilamda yazılı nedenlerle davanın kabulüne dair verilen karara karşı, davalılar tarafından istinaf yoluna başvurulması üzerine Dairemize gönderilmiş olan dava dosyası incelendi, gereği konuşulup düşünüldü.
 
 …
@@ -109,10 +117,14 @@ Kaldı ki MTK'da da tahkime ilişkin sürelerin belli koşullarda uzatılabilece
 
 ## İstanbul BAM 44. HD 2023/1459 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/970163300)
+
 Muhalefet Şerhi: Taraflar arasında 21/01/2019 tarihli Lisans Sözleşmesi imzalandığı ve sözleşmenin 13.2 maddesinde; "İşbu Sözleşmeden ya da işbu Sözleşmenin müzakere edilmesinden, yorumlanmasından, geçerliliğinden, ihlalinden veya feshinden kaynaklanan ya da bunlarla bağlantılı olan ve tarafların ilk bildirimin gönderildiği tarihi izleyen 60 (atmış) gün içerisinde dostane yollarla çözüme kavuşturamadıkları bir anlaşmazlık, fikir ayrılığı ya da dava, kesin ve münhasır olarak tahkim yoluyla çözüme kavuşturulacaktır. Taraflar, savunma için başvurabilecekleri diğer yargılama yerlerini veya mahkeme yerlerini kapsam dışı bırakmakta ve bunlardan feragat etmektedirler. Ayrıca Taraflar, tahkim kararına itiraz etme hakkını kapsam dışı bırakmakta ve bu haktan feragat etmektedirler." hükmünün düzenlendiği anlaşılmaktadır. Dosya kapsamına sunulan delillerden, davacı tarafça davalıya 11/03/2021 tarihinde sözleşmeye aykırılık nedeniyle mail gönderildiği, 25/03/2021 tarihinde de ihtarname gönderilerek sözleşmenin feshedildiği anlaşılmıştır.
 Davacı vekilinin davada, lisans sözleşmesinin feshine taraflar arasında geçerli bir sözleşme bulunmamasına rağmen, davalı tarafça ...'deki ... mağazalarında, lisanssız ve izinsiz olarak davacıya ait repertuvarın kullanıldığından bahisle FSEK 68/1 maddesi uyarınca telif tazminatına hükmedilmesinin talep edildiği, uyuşmazlığın sözleşmenin 13.2 maddesi kapsamına dahil olan tahkimde çözümü gereken (sözleşmenin yorumu, geçerliliği, ihlali yada feshine bağlanan sonuçlardan kaynaklanmadığı) uyuşmazlıklardan bulunmadığı, ihlale konu fiilin Türkiye'de gerçekleştiği, davalının Türkiye'de yerleşik bir şirket olduğu uyuşmazlığın çözümünde Türk mahkemeleri ve yargısının görevli olduğu, mahkemece davalı tarafça ileri sürülen tahkim ilk itirazının reddi ile yargılamaya devam edilmesi gerekirken, davanın reddine karar verilmesinin usul ve yasaya aykırı olduğu kanaatinde olduğumdan, sayın çoğunluğun görüşüne katılmıyorum. 23/11/2023 …
 
 ## Adana BAM 9. HD 2023/1452 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/985081800)
 
 Davalı ... Lojistik A.Ş. vekili cevap dilekçesi ile; müvekkili şirketin taşıma işini gerçekleştiren taşıyan/donatan/ileten firmalar tarafından değil yükün satıcısı ve geminin kiracısı olan ... ...
 
@@ -129,6 +141,8 @@ DAVACI TARAFINDAN İLERİ SÜRÜLEN İSTİNAF SEBEPLERİ :
 Dosya kapsamı, mevcut delil durumu ve ileri sürülen istinaf sebepleri dikkate alındığında mahkemenin vakıa ve hukuki değerlendirmesinde usul ve esas yönünden yasaya aykırılık bulunmadığı, davalı ... ... Ltd Şti'nin sadece İskenderun tahliye limanı acentası olması sebebiyle tahliye limanı acentasına bir kusur atfedilemeyeceği, TTK 1110/1 maddesine göre "taşıyan ile gönderilen arasındaki hukuki münasebetlerde konşimento esas tutulur" şeklinde düzenlenme gereğince Çarterpartinin konşimentonun eki niteliğinde olduğundan çarterpartide düzenlenen tahkim şartının davada uygulama yeri bulunduğuna dair mahkemenin yerinde bir değerlendirme yaptığı anlaşılmakla, mahkemece verilen davalı ... ... Tic. Ltd Şti. açısından davanın husumetten reddine ve davalı ... Lojistik AŞ'nin tahkim itirazının kabulü ile bu davalı açısından görevsizlik nedeniyle davanın reddine dair kararların usul ve yasaya uygun olduğu kanaatiyle davacı yanın yapmış olduğu istinaf başvurusunun reddine dair aşağıdaki şekilde karar vermek gerekmiştir.
 
 ## İstanbul BAM 19. HD 2023/1419 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/911485000)
 
 GEREKÇE: Dava, Türkiye Barolar birliği tahkim merkezinin 2021/47 numaralı dosyasında verilen hakem heyeti kararının iptali talebine ilişkindir. Mahkemece yargılama sonucunda ''Yargı sistemimizde mahkemeler ilk derece mahkemesi ve yüksek yargı olmak üzere derecelendirmeye tabi tutulmuş olup, 6100 Sayılı HMK'nın 114/1-c bendi uyarınca görevsizlik kararı verilerek HMK 20. maddesi uygulanmak suretiyle görevli mahkemeye gönderme kararı verilebilmesi için, görevsiz mahkemede açılan davanın aynı derecede bulunan bir başka mahkemede görülebilmesi gerekir. HMK 114/1- b bendindeki görevsiz olma durumunda ise mevcut davanın aynı derecedeki mahkeme dışında bir başka yargı merciinde görülecek olması veya yargı yolunun hiç açık olmaması gerekir. 6100 Sayılı HMK'nın 114/1-c bendi uyarınca görevsizlik kararı verildiğinde 6100 Sayılı HMK'nın 331.maddesi uyarınca yargılama giderlerinin görevli mahkemece nazara alınmasına karar verilir iken, 6100 Sayılı HMK'nın 114/1- b bendindeki görevsiz olma durumunda ise mahkeme yargılama giderleri dahil hüküm kurulmak zorundadır.
 Her iki kararda teknik anlamda görevsizlik sebebiyle dava şartı eksikliği olmakla birlikte HMK 114/1- b bendindeki yargı yolu yönünden görevsiz olma durumunda görevli mahkeme aynı derecedeki mahkeme olmadığından, HMK 20. maddesi uygulanmak suretiyle görevli mahkemeye gönderme kararı verilemeyeceğinden, mahkememizce 6100 Sayılı HMK'nın 114/1- b bendindeki yargı yolu yönünden görevsiz olma sebebiyle dava reddedilmiştir...'' gerekçesiyle davanın usulden reddine karar verildiği görülmüştür. Dosya kapsamındaki yazı, belge ve bilgilere, yasaya uygun gerektirici nedenlere, İlk Derece Mahkemesi kararının gerekçesinde hukuki değerlendirmede usul ve yasaya aykırı bir yön bulunmamasına; incelemenin istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak yapılıp, kamu düzenine herhangi bir aykırılığın da bulunmamasına, tüm dosya kapsamıyla anlaşılmış olup, mahkemece verilen kararın yerinde bulunduğu anlaşılmakla davacının tüm istinaf itirazları yerinde görülmediğinden istinaf başvurusunun esastan reddine ilişkin aşağıdaki hüküm kurulmuştur.
@@ -153,6 +167,8 @@ Mahkemece yapılan yargılama neticesinde; davacı adına vekili tarafından, da
 
 ## İstanbul BAM 44. HD 2023/1404 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/964555300)
+
 MAHKEME KARARI; İstanbul 4.
 Fikri ve Sınai Haklar Hukuk Mahkemesi'nin 15/12/2022 tarihli 2022/85 E-2022/165 K sayılı kararıyla; somut olay nezdinde HMK ve MTK bakımından klasik tahkim yargılamasının mevcut olmadığı, taraflar arasında da iradi bir tahkim sözleşmesine dayalı herhangi bir uyuşmazlığın bulunmadığının anlaşıldığı, ICANN kuralları uyarınca alan adının tescili ile birlikte alan adı sahibinin zımni olarak ICANN tahkim usulünü zorunlu olarak kabul ettiği, bu usulden ayrıca haberi olma şartı aranmadan ICANN tahkim usulü kurallarına göre ilerideki ihtilafların çözümleneceği sonucu doğduğu, (Savaş Bozbel, İnternet Alan Adlarının Korunmasında ICANN Tahkim Usulü, sf. 59) ancak yukarıda da ifade olunduğu üzere, tahkim sözleşmesine dayanan ve ancak verilen kararın iptale götürülebildiği klasik tahkim usulünden farklı olarak yine ICANN kuralları uyarınca, bu zorunlu tahkim yoluna başvurulması ve/veya tebliğden itibaren 10 günlük süre içerisinde olması şartıyla verilen karardan sonra taraflardan herhangi birinin milli mahkemelerde işin esası hakkında dava açmasını engellemediği, bu nedenlerle ICANN kuralları altında yürütülen tahkim sürecine istinaden verilen İdari Hakem Heyeti kararı hakkında iptal davası
 prosedürü uygulanması ve bu yönde bir inceleme yapılmasının hukuken mümkün olmadığı, HMK 114/1-h maddesi uyarınca davada hukuki yarar dava şartı olup, dava şartlarının her zaman için mahkemelerce re’sen gözetilmesi gerektiği, bu kapsamda davacı tarafından İdari Hakem Heyeti Kararı'nın İptali” talebi ile açılan davanın hukuki yarar yokluğundan usulden reddine karar verilmiştir.
@@ -162,6 +178,8 @@ prosedürü uygulanması ve bu yönde bir inceleme yapılmasının hukuken mümk
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1- Davacı vekilinin istinaf isteminin KABULÜ ile; 2- İstanbul 4. Fikrî ve Sınaî Haklar Hukuk Mahkemesi'nin 15/12/2022 tarih, 2022/85 E. 2022/165 K. Sayılı Kararının 6100 Sayılı HMK'nın 353/1-a-4-6 maddesi gereğince KALDIRILMASINA …
 
 ## Ankara BAM 21. HD 2023/1322 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/954050500)
 
 Davacı vekili dava dilekçesinde özetle; müvekkili ... şirketinin Umman Sultanlığı ticaret siciline kayıtlı olduğunu, müvekkili ile ... arasında imzalanan 17/05/2013 tarihli sözleşmeyle başta Katar ve Umman olmak üzere körfez ülkeleri için Havelsanın üreteceği simülatör projelerinin pazarlanması ve tanıtımı konusunda ...'ın satış temsilcisi ve bu işteki danışmanı olarak belirlendiğini, son ödemeye ait 259.652,35 USD’nin ödenmediğini ve sözleşmenin 11.maddesi gereğince Uluslararası Ticaret Odası Uluslararası Tahkim Mahkemesine (ICC) başvurulduğunu, yargılama sonunda, 03/06/2019 tarih ve CASE No.23574/AYZ numaralı kararın İngilizce aslının Kadıköy 32.Noterliğinin 09/08/2019 tarih ve 25602 yevmiye numaralı ile onaylandığını iddia ederek bu kararın MÖHUH 60 ve devamı maddeleri ile Yabancı Hakem Kararlarının Tanınması ve İcrası Hakkındaki 10 Haziran 1958 tarihli New York Sözleşmesinin ilgili maddeleri uyarınca tanınmasına ve tenfizine karar verilmesini talep ve dava etmiştir.
 
@@ -183,6 +201,8 @@ Davalı vekilinin istinaf başvurusunun HMK'nın 353/(1)-b.1 maddesi gereğince 
 
 ## İzmir BAM 14. HD 2023/1230 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/929859100)
+
 Davalı vekili tarafından verilen yanıt dilekçesi ile özetle; Davacı ile müvekkili şirket arasında akdedilmiş olunan 21.10.2021 tarihli Mimarlık Sözleşmesinin "Uyuşmazlıkların Çözümü" başlıklı 13.
 
 …
@@ -201,6 +221,8 @@ Muğla Asliye Ticaret Mahkemesi'nin 11.10.2022 tarih ve 2022/648 Esas, 2022/865 
 
 ## İzmir BAM 14. HD 2023/1229 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/929861700)
+
 Davacı yüklenici, davacının eser sözleşmesi kapsamında işi tam ve zamanında teslim ettiği halde davalının iş bedelini eksik ödediği iddiasıyla eksik ödemenin tahsili istemiyle dava açtığı; davalı iş sahibi ise davacının tahkime başvurmadan dava açtığını, sözleşmedeki yetki şartı nedeniyle Mahkemenin yetkisiz olduğunu, davanın belirsiz alacak davası olarak açılamayacağını, iş bedelinin davacı tarafa eksiksiz ödendiğini, davacının 2016 ve 2017 yıllarında taahhuk ettiğini iddia ettiği alacakların zamanaşımına uğradığını savunmuştur.
 
 …
@@ -214,6 +236,8 @@ Muğla Asliye Ticaret Mahkemesi'nin 06.10.2022 tarih ve 2022/861 Esas, 2022/856 
 …
 
 ## İstanbul BAM 12. HD 2023/1009 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/912067700)
 
 İTİRAZ ÜZERİNE VERİLEN ARA KARAR:
 Mahkemece; taraflar arasında düzenlenen rehin sözleşmesi kapsamındaki hisselerin muvafakat olmaksızın satılmış olduğu iddiası kapsamında rehnedilen hisselerin onay olmadan satılıp satılamayacağı, hesap üzerinde kontrol haklarının kullanılıp kullanılmamasının mümkün olup olmadığı, kredi kullandırma borcunun ifa edilip edilmediği, kredi müşterisi ...'in ödeme borcunun doğup doğmadığı hususlarının yargılamayı gerektirdiği, ihtiyati tedbir talep eden tarafça borcun ifa edilmediği, itiraz eden tarafça da sözleşmenin vaktinden önce feshedildiğine yönelik iddia ve savunmalarının yargılama sonucunda açıklığa kavuşacağı, kredi işleminin teminatını teşkil eden ve tedbire konu olan rehinli hisselerin satılması durumunda hisselerin geri alınma imkanı kalmayacağı, hisse senetlerinin borsada görülen işlemler nedeniyle değerlerinin değişeceği ve tam olarak yukarıda yapılan açıklamalarda belirtildiği üzere ihtiyati tedbirin, zorlukla telafi edilebilecek bir zararın meydana gelmesini önlemeye yönelik olduğu, gecikme sebebiyle bir sakıncanın yahut ciddi bir zararın doğacağından endişe edilmesi hâllerinde ihtiyati tedbir kararı alınabileceği, bu nedenle ihtiyati tedbir kararına itirazın yerinde

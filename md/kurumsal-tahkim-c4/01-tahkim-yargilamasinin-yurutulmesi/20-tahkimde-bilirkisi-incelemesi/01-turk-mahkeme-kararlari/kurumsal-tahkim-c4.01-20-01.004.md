@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 15. HD 2016/354 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/225242900)
+
 Davalı ... vekili hakediş bedellerinin itirazî kayıt ileri sürülmeden tahsil edilmesi, GOS ve TL olarak yapılan ödemelerin kabul görüp taahhütler verilmesi, keşif artışı nedeniyle uzayan sürede davacı girişimin zarar değil aksine kazanç sağlamış olması, sözleşmede hakedişlerin ödenmesi için kesin vade kararlaştırılmamış olması, davacının sözleşmeyi fesih hakkını da kullanmadan işe devam etmesi gibi nedenlerle herhangi bir talep hakkının bulunmadığını ileri sürerek davanın reddi gerektiğini savunmuştur.
 
 …
@@ -40,9 +42,13 @@ SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davacı ortak girişimin düz
 
 ## Yargıtay 22. HD 2015/33587 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/132134800)
+
 Bilirkişi tarafından incelendiği belirtilen ancak dosya kapsamında bulunmayan ücret bordrolarının, toplu iş sözleşmelerinin, hizmet alım sözleşmelerinin, hakem kurulu kararlarının, puantaj kayıtlarının, vardiya çizelgeleri ve olurlarının incelenmesine ihtiyaç duyulduğundan eksikliklerin giderilmesi için 02.04.2015 tarihinde Dairemizce dosyanın geri çevirilmesine dair karar verilmiş ise de toplu iş sözleşmelerinin ve hakem kurulu kararlarının gönderilmediği anlaşılmıştır. Bu sebeple bilirkişi tarafından incelendiği belirtilen ancak dosyada bulunmayan T....ile T. Turizm Temizlik Gıda ve Taşımacılık Anonim Şirketi arasında düzenlenen toplu iş sözleşmelerinin ve hakem kurulu kararlarının getirtilip eklendikten sonra gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 03.12 .2015 gününde oybirliğiyle karar verildi.
 
 ## Yargıtay 13. HD 2015/23707 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/175624200)
 
 Davacı ..., davalı tarafından başlatılan, “...”ne (...) ilişkin olarak davalı ile 18.8.2000 tarihinde “... İnşaat Sözleşme Paketleri Kapsamında İskan Birimlerinin Yeniden Yapılandırılmasının Denetimi İçin Danışmanlık Hizmetleri Sözleşmesi” imzaladıklarını, sözleşmenin tahkim şartını düzenleyen 8.2. maddesinde, taraflar arasında doğacak uyuşmazlıkların çözümünde Milletlerarası Ticaret Odası kurallarının uygulanacağının kararlaştırıldığını, davalı ile “sözleşme bedelinin ödenmesi” konusunda ortaya çıkan uyuşmazlık nedeniyle 8.11.2004 tarihinde Milletlerarası Ticaret Odası (MTO) Uluslararası Tahkim Divanına başvurduklarını, oluşturulan Tahkim Kurulu tarafından yapılan yargılama sonucunda, …
 
@@ -57,6 +63,8 @@ SONUÇ : Yukarda açıklanan nedenlerle, temyiz edilen hükmün, davalı yararı
 
 ## Yargıtay 19. HD 2015/4744 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/198187300) ⚠ Bedesten künyesindeki karar tarihi (02.04.2015) metindeki hüküm tarihiyle (01.04.2015) uyuşmuyor; metin bu künyeye ait olmayabilir.
+
 Davacı vekili, davalının satın aldığı çelik hurda yükünü piyasa koşullarını bahane ederek artık istemediğini bildirdiğini, yapılan tahkim yargılaması neticesinde yasa hükümleri gözetilmeden çelişkili davranış yasağı gibi ilkeler çerçevesinde değerlendirme yapılarak davanın reddedildiğini, bazı delillerin gözden kaçırıldığını belirterek oy çokluğuyla verilen hakem heyeti kararının iptaline karar verilmesini talep ve dava etmiştir.
 
 …
@@ -66,6 +74,8 @@ Mahkemece, davanın 4686 sayılı Yasanın 15.maddesine göre açılan hakem kar
 Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 17. HD 2015/870 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/185049700)
 
 Davacı vekili başvuru dilekçesinde, müvekkiline ait konutun 09.11.2011 tarihli ... merkezli depremde ağır hasar gördüğünü ve yıkım kararı verildiğini, 23.10.2011 talihli .../... merkezli ilk depremde müvekkiline ait konutun bulunduğu binanın hasarsız ya da az hasarlı olduğunun tespit edildiğini ve deprem teminatlı poliçe tanzim edildiğini belirterek 94.400,00.-TL maddi tazminatın işleyecek faiziyle tahsilini talep etmiştir.
 
@@ -78,6 +88,8 @@ Hakem Heyetince, ilk depremdeki hasarın Poliçe Genel Şartları C.2 maddesi h�
 Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde, dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına, özellikle TTK 1282. maddesi uyarınca, sigortacı, geçerli bir sigorta ilişkisi kurulduktan sonra oluşan rizikolardan sorumlu olduğu gibi aynı Yasa'nın 1281. maddesi hükmüne göre, kural olarak rizikonun teminat dışında kaldığına ilişkin iddianın sigortacı tarafından kanıtlanması gerekmekte olup davalı sigorta şirketinin rizikonun teminat kapsamı dışında kaldığına dair somut delil ortaya koyamamış olmasına göre davalı ... vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 17. HD 2014/19534 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/106818000)
 
 Davacılar vekili, müvekkillerinin desteğinin sürücüsü olduğu davalıya zorunlu mali sorumluluk sigortalı aracın sebep olduğu kazada öldüğünü açıklayıp fazlaya dair hakları saklı kalmak kaydı ile 20.500,00 TL maddi tazminatın tahsilini talep etmiştir.
 
@@ -92,6 +104,8 @@ Somut olayda, Hakem Heyeti'nce hükme esas alınan bilirkişi raporunda, davacı
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 23. HD 2014/4043 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/114174300)
 
 Davacı vekili, müvekilili arsa sahibi ile davalılardan yüklenici L.. Ş.. arasında arsa payı karşılığı inşaat sözleşmesi yapıldığını, yüklenicinin süresinde inşaatı teslim etmediği gibi, sözleşme gereği kendisine düşecek olan ancak henüz haketmediği 2847, 2851 ve 2852 parsel sayılı taşınmazları diğer davalılara haricen sattığını ileri sürerek, fazlaya ilişkin hakları saklı kalmak kaydıyla 7.000,00 TL kâr mahrumiyeti, 1.000,00 TL eksik işler bedeli, 1.000,00 TL cezai şart ve 1.000,00 TL manevi tazminatın davalı L.. Ş..'dan tahsilini, aylık 250,00 TL ecrimisil bedelinin diğer davalardan tahsili ile taşınmaza olan müdahalelerinin men'ini talep ve dava etmiştir.
 
@@ -111,6 +125,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, davalı Z.. K.. v
 
 ## Yargıtay 17. HD 2013/13037 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/790272300)
+
 Davacı vekili, müvekkiline ait, davalıya kasko sigortalı aracın, park halinde iken yandığını, başvuruya rağmen davalı ... şirketinin hasar bedelini ödemediğini belirterek 89.550,00 TL'nin davalıdan tahsiline karar verilmesini talep etmiştir.
 
 Davalı vekili, sigortalı aracın, davacını eşi tarafından yakıldığına dair şüpheler bulunduğunu ileri sürerek davanın reddini savunmuştur.
@@ -122,6 +138,8 @@ Hakem Heyetince, toplanan deliller ve benimsenen bilirkişi raporuna göre; ara�
 SONUÇ: Yukarıda açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 15. HD 2012/2983 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/732547900)
 
 Davalı ... vekili hakediş bedellerinin itirazî kayıt ileri sürülmeden tahsil edilmesi, ... ve TL olarak yapılan ödemelerin kabul görüp taahhütler verilmesi, keşif artışı nedeniyle uzayan sürede davacı girişimin zarar değil aksine kazanç sağlamış olması, sözleşmede hakedişlerin ödenmesi için kesin vade kararlaştırılmış olması, davacının sözleşmeyi fesih hakkını da kullanmadan işe devam etmesi gibi nedenlerle herhangi bir talep hakkının bulunmadığını ileri sürerek davanın reddini savunmuştur.
 
@@ -144,6 +162,8 @@ SONUÇ:Yukarıda birinci bentte açıklanan nedenlerle davacının diğer temyiz
 
 ## Yargıtay 13. HD 2011/16751 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/760379800)
+
 Davacı, davalıdan ... takımını 22.5.2009 tarihinde satın aldığını, bir süre sonra takımın kullanılmış ve defolu olduğunun kumaşlarında renk farklarının bulunduğunun anlaşıldığını, hakem heyetinin lehine verdiği karardan da sonuç alamadığını belirterek, ayıplı olan ürünlerin iadesi ile ödediği 2.100 TL.nin faizi ile ödetilmesine karar verilmesini istemiştir.
 
 Davalı , ürünlerde üretimden kaynaklanan ayıp ve hata bulunmadığını, davacının kanepenin sırt kısmındaki potluk şikayetinin yetkili servise yönlendirilerek giderildiğini savunarak, davanın reddini dilemiştir.
@@ -156,6 +176,8 @@ O halde, konusunda uzman tekstil mühendisi ve mobilyacıdan oluşan bilirkişi 
 SONUÇ:Yukarıda açıklanan nedenlerle, temyiz olunan kararın davacı yararına BOZULMASINA …
 
 ## Yargıtay 15. HD 2011/2978 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/763346300)
 
 Davacı ortak girişim tarafından hakem kuruluna verilen dava dilekçesinde; hakediş ödemelerinin kısmen TL cinsinden yapılmış olması nedeniyle fazla ödeme kesintilerinin de TL cinsinden yapılması gerektiğinin tespitine, davalı idareye 33.064.051,92 ... doları borçlu bulunmadığının tespitine, ara hakedişlerden yapılan toplam 20.992.692,90 ... doları kesintinin kesinti tarihlerinden itibaren devlet bankalarınca bir yıl vadeli döviz hesabına uygulanan en yüksek faiziyle tahsiline karar verilmesi istenmiş, hakem kurulunca; davacının 8.403.122 ... doları dışında borçlu bulunmadığının tespitine, fazla istemin reddine dair verilen 02.01.2006 tarihli karar taraf vekillerinin temyizi üzerine Dairemizin 06.10.2006 tarih 2006/3496 esas – 2006/5635 karar sayılı ilamı ile taraflar yararına bozulmuştur.
 
@@ -170,6 +192,8 @@ SONUÇ :Yukarıda açıklanan nedenlerle tarafların temyiz itirazlarının kabu
 
 ## Yargıtay 19. HD 2010/2844 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/811410600)
+
 Davacı vekili, müvekkili ile davalı arasında 1.5.1993 ile 5.11.1993 tarihleri arasında geçerli acentalık sözleşmesi imzalandığını ve akdin sona erdiğinin ihbar edilmemiş olması nedeniyle müteakip yıllar için uzadığını ve süresiz akit haline dönüştüğünü, ancak davalının 7.1.1994 tarihli yazısı ile akdi tek yanlı feshettiğini, bu feshin haksız olduğunu iddia ederek fazlaya dair hakları saklı kalmak kaydı ile 100.000 İngiliz Sterlini zararın tahsilini talep ve dava etmiştir.
 
 …
@@ -182,6 +206,8 @@ SONUÇ : Yukarıda (1) sayılı bentte açıklanan nedenle davacının temyiz is
 
 ## Yargıtay 15. HD 2010/2504 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/775502800)
+
 Görüldüğü gibi anılan maddede malzeme veya kira bedellerinin “mahalli rayiçlere göre” belirlenmesi kararlaştırılmıştır. Hakem heyetince hükme esas alınan bilirkişi raporlarında ise “ocağın malzeme alınmadan önceki kamulaştırma bedeli ile malzeme alındıktan sonraki kamulaştırma bedeli arasındaki farkının alınan malzeme miktarına bölünmesi suretiyle rayiç fiyat tesbiti yöntemi” kullanılarak malzemelerin rayiç bedeli belirlenmiş ve yüklenicinin hakedişlerinden yapılan fazla kesinti tutarı bu yöntem kullanılarak hesaplanmıştır. Bilirkişilerce devlet ocaklarından alınan malzemelerin rayiç bedellerinin tesbitinde izlenen bu yöntem hatalı olup, bu yöntemle yapılan hesaplama sonucu bulunan miktar üzerinden hüküm kurulması doğru olmamıştır. Bu durumda, hakemlerce bilirkişilerden ek rapor alınarak, malzeme alınan ocakların çevresinde şahıslara ait ocakların mevcut olup olmadığı araştırılıp, onların satış bedelleri de gözönünde bulundurulmak suretiyle alınan malzemelerin “mahalli rayiç bedelleri”nin belirlenmesi ve oluşacak sonuca göre karar verilmesi gerekirken yazılı şekilde karar verilmesi doğru görülmemiştir.
 
 Dava dilekçesinin (N) bendinde, “hakedişlerin idarece geç ödenmesi nedeniyle hazırlanan kur farkı faturalarında idarenin uygulamasına göre iç yüzde metoduyla KDV hesaplaması yapıldığından, ilave KDV ödemeleri şeklinde oluşan KDV kur kayıplarından doğan alacak” olarak 9.708.606 Doların davalı idareden tahsili istenilmiş, hakem kurulunca oyçokluğu ile yüklenicinin talebi aynen kabul edilerek “yükleniciye eksik ödenen 9.708.606 Dolar” alacağın eksik ödeme tarihinden itibaren 3095 sayılı Yasanın 4/a maddesi uyarınca davalıdan tahsiline” karar verilmiştir.
@@ -192,9 +218,13 @@ SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle tarafların sair temyiz itira
 
 ## Yargıtay 15. HD 2010/2052 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/774421500)
+
 Dairemizin 15.07.2009 gün 2009/801 Esas 2009/4392 Karar sayılı geri çevirme ilâmı ile 02.01.2006 tarihli hakem yargılamasına ilişkin dosyanın içindeki tüm belgelerle birlikte gönderilmesi istendiği halde, mahkemece eklenerek gönderilen Ankara 8. Asliye Ticaret Mahkemesinin 2006/92 D.İş sayılı dosyasında 02.01.2006 tarihli hakem kurulu kararı, taraflara ait temyiz dilekçeleri ve Dairemize ait 06.10.2006 tarihli bozma ilâmı ile karar düzeltme talebinin reddine dair 12.03.2007 tarihli ilâmı dışında başka bir belge bulunmadığından, bozmadan önceki hakem yargılamasına ilişkin dava, cevap, replik, düplik ve diğer dilekçelerle, bilirkişi kurulu raporları, yargılama tutanakları, yazışmalar vs. tüm belgelerin temin edilerek birlikte gönderilmesi için dosyanın yeniden mahalline GERİ ÇEVRİLMESİNE, 12.04.2010 gününde oybirliğiyle karar verildi.
 
 ## Yargıtay 15. HD 2009/7185 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/859604500) ⚠ Bedesten künyesindeki karar tarihi (28.12.2009) metindeki hüküm tarihiyle (27.12.2009) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 21.09.1995 tarihli sözleşmenin (uygulanabilir hukuk) başlıklı 28. maddesinde, uyuşmazlığın Türk Maddi ve Usul Hukukuna tâbi olduğu belirtildiğinden ve Yargıtay İçtihadı Birleştirme Hukuk Genel Kurulu’nun 28.01.1994 gün ve 1993/4 Esas, 1994/1 Karar sayılı kararında, tarafların tahkim sözleşmesi veya şartında, hakemlerin uyuşmazlığı maddi hukuk kurallarına göre çözümlenmesini öngördükleri takdirde buna aykırı karar verilmesinin temyiz nedeni oluşturacağı kabul edildiğinden hakem kararı HUMK’nın 533. maddesinde sayılan nedenler dışında yasa ve sözleşme hükümlerine aykırılık olması durumunda da bozulabileceğinden dosya ve temyiz nedenleri bu doğrultuda incelenmiştir.
 
@@ -205,8 +235,12 @@ SONUÇ: Yukarıda açıklanan nedenlerle tarafların temyiz itirazlarının kabu
 
 ## Yargıtay 15. HD 2009/6745 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/856389400)
+
 Dosya ekleri arasında bulunmayan, bilirkişiler Y. Doç. Dr. ..., İnş. Y. Müh. ... ve İnş. Müh. ... tarafından, Hakem heyetinin 10.10.2008 tarihli toplantısında tarafların itirazları doğrultusunda ek rapor alınmasına yönelik karar uyarınca 19.12.2008 tarihinde düzenlendiği anlaşılan ek raporun bulunduğu klasör veya dosyanın eklenerek birlikte gönderilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 11.12.2009 gününde oybirliğiyle karar verildi.
 
 ## Yargıtay 15. HD 2009/2555 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/853951800)
 
 Daire’miz bozma kararından önce hakem heyetince bilirkişi olarak tayin edilen Prof. Dr. ... , Prof. Dr. ... ve İnşaat Mühendisi ... tarafından düzenlenen bilirkişi kurulu asıl ve ek raporuna dosya içerisinde rastlanmamıştır. Hakem kurulunun bozulan kararın içeriğinden bilirkişi kurulu raporunun 108 sayfadan oluştuğu ve tarihsiz olduğu, ek raporun ise 15.02.2005 tarihinde düzenlendiği anlaşılmaktadır. İncelenmesine gerek görüldüğünden yukarıda sözü edilen bilirkişi kurulunun 108 sayfalık, tarihsiz asıl ve 15.02.2005 tarihli ek raporun temin edilerek birlikte gönderilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 30.04.2008 gününde oybirliğiyle karar verildi.

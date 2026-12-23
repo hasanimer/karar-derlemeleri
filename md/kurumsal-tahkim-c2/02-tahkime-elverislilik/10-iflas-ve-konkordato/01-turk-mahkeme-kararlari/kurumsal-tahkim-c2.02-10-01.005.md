@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 45. HD 2023/504 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/886611500)
+
 DAVA Davacı vekili dava dilekçesinde özetle; Uluslararası Tahkim Divanı'nın ... dava numaralı ve 21/03/2006 tarihli tahkim kararı ile davalı şirketin müvekkili şirkete 50.000-USD komisyon alacağı ve 14.000USD tahkim masrafı ödemesine karar verilmiş olduğunu, kararın kesinleşmiş olduğunu, Yargıtay 1. Hukuk Dairesi'nin 22/11/2010 tarihli 2009/5690 Esas 2010/11752 Karar sayılı kararı ile onanmış olduğunu, tarafların karar düzeltme talebinde bulunmamaları nedeniyle 26/01/2011 tarihinde kesinleşmiş olduğunu, açılan işbu davada İİK m.154/3 hükmü gereğince mahkemenin görevli ve yetkili olduğunu, davalının iflasa tabi olduğunu, aleyhinde yapılan ilamlı icra takibine rağmen borcun ödenmediğini, İİK m.177/4 hükmü gereğince doğrudan doğruya iflasın şartlarının oluşmuş olduğunu, İİK m.177/4. maddesi gereğince doğrudan doğruya iflas talebinin kabulü ile borçlu şirketin iflasına karar verilmesini talep etmiştir.
 
 CEVAP Davalı vekili cevap dilekçesinde özetle; İngiliz Virgin Adalarında yerleşik davacı firmanın takip ve dava açabilmesi için takip ve dava şartı olan teminat yatırma mükellefiyetinin, davacı tarafça yerine getirilmesini, bu çerçevede gerekli ve yeterli miktarda teminat belirlenerek davacı tarafa depo ettirilmesi zorunlu olduğunu, açıklanan nedenlerle davanın reddine karar verilmesini savunmuştur.
@@ -38,6 +40,8 @@ A.Ş., Uluslararası Ticaret Odası Mahkemesince USD 14.000 olarak belirlenen (v
 H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davacı tarafın istinaf başvurusunun KABULÜNE,2-İstanbul 2. Asliye Ticaret Mahkemesi'nin, 2020/766 Esas, 2021/728 Karar sayılı ve 04/11/2021 tarihli kararının HMK'nin 353/1a.6 maddesi uyarınca KALDIRILMASINA …
 
 ## Ankara BAM 35. HD 2023/127 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/869713500)
 
 Davacı vekili dava dilekçesinde; 01/10/2019 tarihinde müvekkilinin aracı ile davalı tarafından ZMMS sigorta poliçesi ile sigortalanan aracın yapmış olduğu trafik kazasında müvekkilinin aracının tali, davalı sigorta şirketine ait aracın asli kusurlu olduğunu, kaza nedeniyle müvekkilinin aracında hasar meydana geldiğini, zararının karşılanması için davalıya müracaat ettiğini, zararının karşılanmadığını, bunun üzerine 15/11/2021 tarihinde Sigorta Tahkim Komisyonuna müracaat ettiğini, Sigorta Tahkim Komisyonu Uyuşmazlık Hakeminin 14/04/2022 tarihli kararı kararı ile "tahkim yargılama koşuları ve yetkileri sağlıklı bir yargılama yapılmasının mümkün olmaması ve dolayısı ile yargılamanın sürdürülmesinin imkansız bulunması, mevcut koşullara ve yargılama usulüne göre sağlıklı karar verilemeyeceği" gerekçesi ile dosyadan el çekilmesine karar verildiğini, tarafların sonrasında arabuluculuk yolu ile de anlaşamadıklarını, davalının zararlarından sorumlu olduğunu ileri sürerek, fazlaya ilişkin haklarını saklı tutarak, 1.000,00 TL hasar tazminatının 17/09/2021 tarihinden itibaren işleyecek avans faizi ile davalıdan tahsilini istemiştir.
 
@@ -68,6 +72,8 @@ Davacı vekilinin istinaf başvurusunun KABULÜ ile Ankara 10. Asliye Ticaret Ma
 
 ## İstanbul BAM 17. HD 2021/1231 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/700030700)
+
 Bir hak üzerinde uyuşmazlığa düşmüş olan iki tarafın anlaşarak, bu uyuşmazlığın çözümlenmesini özel kişi veya kişilere bırakmalarına ve uyuşmazlığın bu özel kişi veya kişiler tarafından incelenip karara bağlanmasına tahkim denir. Burada söz konusu olan ihtiyari tahkim, yani tarafların rızaları ile başvurabilecekleri tahkim yoludur. Tahkim sözleşmesinin tanımı ve şekli HMK 412. maddede düzenlenmiş, yasa da tahkim Sözleşmesi, tarafların, sözleşme veya sözleşme dışı bir hukuki ilişkiden doğmuş veya doğabilecek uyuşmazlıkların tamamı veya bir kısmının çözümünün hakem veya hakem kuruluna bırakılması hususunda yaptıkları anlaşma olarak ifade edilmiştir. İkinci fıkrada, tahkim sözleşmesinin taraflar arasındaki sözleşmenin bir şartı veya ayrı bir sözleşme şeklinde yapılabileceğine yer verilmiştir. Somut davada, tahkim şartı taraflar arasında düzenlenen sözleşmenin içindeki addeler arasında düzenlenmiştir.
 Tahkim itirazı ise aynı yasanın 413. maddesinde düzenlenmiş, tahkim sözleşmesinin konusunu oluşturan bir uyuşmazlığın çözümü için mahkemede dava açılmışsa karşı tarafın ilk itirazda bulunabileceği ve tahkim sözleşmesi, hükümsüz, tesirsiz veya uygulanması imkansız değilse mahkemenin tahkim itirazını kabul edeceği ve davayı usulden reddeceği belirtilmiştir. Somut davada açıklandığı gibi, taraflar arasında oluşturulan sözleşmenin 35.maddesinde, uyuşmazlıkların çözümü, tahkime bırakılmıştır. 4686 sayılı Milletlerarası Tahkim Kanunu ‘nun 1. maddesinde amaç ve kapsam düzenlenmiştir. İflas yoluyla takipte, 2004 sayılı İİK’nın 156. maddesi gereğince Takip talebine itiraz edilen alacaklı, itirazın tebliği tarihinden itibaren bir sene içinde mahkemeye başvurarak, alacağının varlığını ispat suretiyle itirazın kaldırılmasını ve borçlunun iflasını talep edebilecektir. 6100 sayılı HMK'nın 116.maddesinde ilk itirazlar düzenlenmiştir. 116/1-b bendinde uyuşmazlığın tahkim yoluyla çözümlenmesi gerektiği itirazın ilk itirazlar arasında sayılmıştır. Davalı, yasal süre içerisinde tahkim ilk itirazında bulunmuştur.
 Borçlunun doğrudan iflasını gerektiren bir durum olmadığı için İİK.nun 155. maddesi hükmüne göre adi takip yolu ile başlatılan iflas prosedüründe tahkim şartı geçerlidir.
@@ -75,6 +81,8 @@ Borçlunun doğrudan iflasını gerektiren bir durum olmadığı için İİK.nun
 Bu nedenle de söz konusu uyuşmazlık hakem tarafından çözümlenip kesin hükme bağlanmadığı sürece tahkim sözleşmesi tarafı olan alacaklının iflas yolu ile adi takip başlatamaz. Zira, iflâs davalarında tahkim şartının uygulanamayacağına ilişkin kural, alacağın tespiti aşamasına ilişkin olmayıp, iflas kararı verilmesi aşamasında devlet egemenliği açısından hüküm ifade eder. Bu durumda davacının öncelikle hakem önünde alacağın varlığını ispatlayarak bir karar alması ve bununla borçlu aleyhine iflâs yolu ile takip yapması ve sonrasında iflâs davası açması gerekir. (Emsal; Yargıtay 23.HD.nin 02/10/2015 tarih ve 2014/9602 E. 2015/6987 K. vb)
 
 ## İstanbul BAM 16. HD 2021/268 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/629839900)
 
 Fakat her emredici hükmün ihlali hâlinde veya her emredici hükmü ihlal eden bir yabancı kararın Türk kamu düzenine aykırı bulunduğunu söylemek olanaklı değildir. İç hukuktaki kamu düzeninin çerçevesi, Türk hukukunun temel değerlerine, Türk genel adap ve ahlak anlayışına, Türk kanunlarının dayandığı temel adalet anlayışına, Anayasada yer alan temel hak ve özgürlüklere, milletlerarası alanda geçerli ortak prensiplere, medeni toplulukların müştereken benimsedikleri ahlak ilkeleri ve adalet anlayışının ifadesi olan hukuk prensiplerine, toplumun medeniyet seviyesine, siyasi ve ekonomik rejimine, insan hak ve özgürlüklerine aykırılık şeklinde çizilebilir. Yabancı mahkeme kararının Türk kamu düzenine aykırı olup olmadığının denetlenmesi sırasında içeriği tetkik yasağı devreye girmekte olup, bu yasağın takdir hakkı ile ortadan kaldıramayacağı açıktır. MÖHUK’da kabul edilen sisteme göre, tenfiz hâkimince, yabancı mahkeme kararı esastan incelenemez ve hukuka uygunluğu denetlenemez. Şu durumda tenfiz hâkiminin, tenfiz şartları dışında, ilamın içeriği üzerinde incelemede bulunma hak ve yetkisi bulunmamaktadır.
 Aksi hâlin kabulü, tenfiz hâkimini, üst mahkeme görevini kendinde bulması şeklindeki bir sonuca götürecektir. Tanıma ve tenfiz talebine konu yabancı mahkeme kararının Türk kamu düzenine aykırı olup olmadığının tespiti, esas itibariyle hâkimin takdirine bırakılmıştır. Ancak hâkim, takdir yetkisini kullanırken milletlerarası özel hukukun varlık sebebini ve bu hukukun genel prensiplerini dikkate almak durumundadır. Bu itibarla tenfiz hâkimi, sırf Türk hukukundakinden farklı maddi ve usul kuralları uygulanarak verildiği için yabancı bir kararı kamu düzenine aykırı sayıp tenfizini ret edemez. Yabancı bir kararın Türk kamu düzenine açıkça aykırı sayılabilmesi için, kararda yer alan hüküm fıkrasının Anayasanın veya hukuk sisteminin temel ilkelerine (vazgeçilmez prensiplerine), Türk toplumunun genel örf-adet ve ahlak telakkilerine aykırı olması gerekir (Şanlı, Cemal: Milletlerarası Özel Hukuk, İstanbul 2013, s. 486).
@@ -90,6 +98,8 @@ Tarafların karşılıklı iddia ve savunmalarına, dosyadaki tutanak ve kanıtl
 H Ü K Ü M: 1 - Davacı yanın istinaf başvurusunun HMK 353/1-b-1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 45. HD 2021/226 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/642883900)
 
 GEREĞİ DÜŞÜNÜLDÜ: İhtiyati tedbir talep eden vekili dilekçesinde özetle; müvekkili şirket ile merkezi İtalya'da bulunan ... şirketi arasında 15/04/2019 tarihinde Tasarım Sözleşmesi akdedildiğini, sözleşme uyarınca müvekkilinin Belarus Cumhuriyeti'nde, …
 
@@ -108,9 +118,13 @@ H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-İhtiyati tedbire iti
 
 ## İstanbul BAM 17. HD 2020/745 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/577061600)
+
 İLK DERECE MAHKEME KARARI:Mahkemece, taraflar arasındaki hukuk ve yetkili yargı yeri seçimini ortadan kaldıracak şekilde davacı tarafça borçlu aleyhine doğrudan iflas takibi yapılması ve buna dayanak eldeki davanın açılması yerinde görülmediğinden tahkim şartı nedeniyle davanın reddine karar verilmiştir.
 
 ## İstanbul BAM 17. HD 2019/903 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/506851500)
 
 CEVAP: Davalı vekili cevabında; taraflar arasında akdedilen 19/08/2016 tarihli sözleşmenin 47/1.maddesinde, ihtilaf halinde tahkim yoluna başvurulacağının kararlaştırıldığını, davanın bu nedenle usulden reddi gerektiğini, esas yönünden ise davacının hak ediş alacağının bulunmadığını belirterek davanın esastan de reddini savunmuştur.
 
@@ -125,6 +139,8 @@ Maddesinde yazılı hallerde sözleşmenin Yüklenici tarafından tek taraflı f
 
 ## İstanbul BAM 17. HD 2019/689 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/496413100)
+
 İLK DERECE MAHKEME KARARI:Mahkemece, şirketin dava açmadan önce borca batık durumda olduğu, geçici mühlet süresi içinde borca batıklığının arttığı , şirketin öz kaynak tutarının hızla azaldığı, yurt dışındaki İnşaat maliyetlerinin şirketin ticari defterlerinde yer almadığı, şirketin 2019 yılına kadar yurt dışı işlerden sağlamayı planladığı gelirle ilgili hiçbir belge sunmadığı, her ne kadar ön projesinde Beykozdaki konut ve Çekmeköydeki işyerinin satışı planlanarak tenzilat ve indirimli konkordato talep edilmiş ise de bu taşınmazların şirket adına kayıtlı olmadıkları ve şirkete ait Türkiye sınırları içinde herhangi bir taşınmaz bulunmadığı, …
 
 …
@@ -133,6 +149,8 @@ Maddesinde yazılı hallerde sözleşmenin Yüklenici tarafından tek taraflı f
 Ağustos 2018 aylarında verilen tekliflerin bir kaçının olumlu sonuçlanmasına, şirketin yeni taahhüt işlerine başlamasına bağlı olduğu, şirket yetkilisine bilgi olarak verildiği belirtilmiştir.02.11.2018 tarihli 3. konkordato ara raporunda, 30.09.2018 tarihi itibarı ile şirketin borçlarının 34.406.954,15 TL olduğu, şirketin ... işinin dava aşamasında olduğu, …
 
 ## İstanbul BAM 17. HD 2018/2176 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/457110100)
 
 Davacı vekili dava dilekçesinde özetle; Ordu Limanı'nın müvekkili tarafından işletilmekte iken 4046 sayılı kanun kapsamında yapılan ihale sonucu Özelleştirme Yüksek Kurulunca alınan 07/04/1997 tarih ve 1997/13 sayılı karar ile limanın işletme hakkının davalı şirkete verildiğini, davalı şirket ile müvekkili arasında 30/06/1997 tarihli Ordu Limanı İşletme ... Sözleşmesi'nin imzalandığını, işletme hakkı devir sözleşmesinin 4. Maddesi ile davalı şirketin faaliyetlerinden elde etmiş olduğu gelirlerinden bir kısmının müvekkiline ödenmesinin kararlaştırıldığını, anılan madde hükmü gereği tahakkuk eden 2012 yılı TDİ payı 151.589,75-USD asıl alacak, 19.049,78-USD 06/06/2014 takip tarihine kadar işlemiş faiz olmak üzere 170.639,53-USD'nin tahsili için İstanbul ....
 İcra Müdürlüğü'nün ... sayılı dosyasında borçluya 11 örnek iflas yolu ile adi takip ve ödeme emri gönderildiğini, ödeme emrine tahkim şartı nedeni ile itiraz edildiğini, davalının tahkim itirazının yerinde olmadığını, iflas kararının tarafın iradelerine bağlı işlerden olmadığını, bu nedenle iflas davasına hakemlerce bakılamayacağını belirterek İİK.nun 155 vd. maddeleri uyarınca davalının ödeme emrine haksız itirazının kaldırılmasına ve davalının iflasına karar verilmesini talep ve dava etmiştir.

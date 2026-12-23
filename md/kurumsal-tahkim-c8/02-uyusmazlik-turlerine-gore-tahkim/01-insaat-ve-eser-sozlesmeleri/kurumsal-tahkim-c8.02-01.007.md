@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 12. HD 2024/534 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1020233300)
+
 İLK DERECE MAHKEME KARARI:
 Mahkemece; davalı tarafça göreve yönelik itirazda bulunulmuş ise de dava konusu ihtilafın davacı sigorta şirketinin sigortalısı ile davalı arasındaki gemi bakım onarım sözleşmesinden kaynaklandığı, geminin deniz taşıması sırasında değil limanda bağlı olduğu sırada hasara uğraması nedeniyle eser sözleşmesine dayalı davaya bakma görevinin Denizcilik İhtisas Mahkemelerine değil, genel görevli asliye ticaret mahkemelerine ait olduğunu, davalı tarafça sunulan cevap dilekçesi ile mahkemenin yetkisine yönelik itirazda bulunulmuş ise de davalı tarafın yetki itirazında HMK 19/2 maddesi gereği seçtiği yetkili mahkemeyi bildirmediğinden yetki itirazının geçerli olmadığı, davacının eldeki davayı sigortalısının haklarına halef olarak açtığı, halefiyet ilkesi gereğince davacı sigorta şirketinin sigortalısının yaptığı tahkim anlaşmasının onun halefi olan sigorta şirketini de bağlayacağı, sözleşmenin 23. maddesine göre sözleşmeden kaynaklanan veya sözleşmeyle bağlı olarak ortaya çıkan tüm anlaşmazlıkların İstanbul Tahkim Merkezinde uluslararası tahkim kurallarına uygun olarak tahkim yoluyla çözüleceğinin belirtildiği, davacı tarafça söz konusu sözleşmeye ilişkin tahkim konusunda kesin irade
 mutabakatını gösterir imzalı bir sözleşme bulunmadığı yönünde itirazda bulunulmuş ise de tahkim şartının geçerliliği için yazılı olmasının yeterli olduğu, dava konusu eser sözleşmesinin kurulması ve geçerli olması için imzalı olmasının şart olmadığı, davalı tarafça sunulan belgeler ile davacının sigortalısı ile davalı şirket arasındaki e-posta yazışmaları ile sözleşmenin kurulduğu, davacının sigortalısının davalının sunduğu sözleşme ve teklife onay vermesi ve gemiyi davalıya teslim etmesi ile de sözleşmenin geçerli şekilde kurularak sigortalı tarafından kabul edildiği, bu haliyle sözleşmenin geçerli olduğu ve tahkim şartının da yazılı yapılmış olması nedeniyle tarafları bağladığı, davalı tarafça süresinde sunulan cevap dilekçesi ile geçerli tahkim ilk itirazında bulunulduğu gerekçesiyle davanın tahkimde çözülmesi gerektiğinden usulden reddine karar verilmiştir.
@@ -31,6 +33,8 @@ mutabakatını gösterir imzalı bir sözleşme bulunmadığı yönünde itirazd
 HÜKÜM:Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusunun HMK'nun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Ankara BAM 22. HD 2024/170 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1009706300)
 
 Davalı ... Turizm San.
 
@@ -55,6 +59,8 @@ davacının sözleşme dışı imalat bedelinden dolayı varsa alacağının ne 
 
 ## Ankara BAM 31. HD 2023/528 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/884886500)
+
 Davacı vekili tarafından verilen 28/04/2022 tarihli dava dilekçesinde özetle; taraflar arasındaki uyuşmazlıkla ilgili İstanbul Ticaret Odası Tahkim ve Arabuluculuk Merkezi nezdinde verilen 04/03/2022 tarih 2019/8 sayılı Hakem Kararına İcra Edilebilirlik Belgesi Düzenlenmesi gerektiğini belirtmiş ve 4686 Sayılı Milletlerarası Tahkim Kanunu'nun 15 B maddesi uyarınca icra edilebilirlik belgesi verilmesini talep etmiştir.
 
 …
@@ -74,6 +80,8 @@ Yukarıda yapılan açıklama ve sözü edilen kurallarla birlikte somut olay de
 Ankara 2. Asliye Ticaret Mahkemesi'nin 06/09/2022 tarihli ve 2022/334 Esas 2022/519 Karar sayılı kararının 6100 sayılı HMK’nun 353/1-a.3 maddesi gereğince KALDIRILMASINA …
 
 ## İzmir BAM 14. HD 2023/353 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/871928500)
 
 Davacı vekili dava dilekçesinde özetle;"Rus şirketi ile İş sahibi ... şirketinin Libya'da Sirte ve Bingazi şehirleri arasındaki 554 km demiryolu inşaatının yapımını üstlendiğini, iş sahibi firmanın işin belli bölümlerini yaptırmak için alt yüklenici müvekkili ... firması ile 29/04/2010 tarihinde 122.669.738,66 Euro değerinde inşaat yapım sözleşmesi ve 26/08/2010 tarihinde 17.167.704,97 Euro değerinde proje tasarım sözleşmesi olmak üzere 2 adet sözleşme imzalandığını, müvekkilinin anılan sözleşmeler kapsamında davalı işveren firmadan 25/11/2010 tarihinde avans teminat mektupları karşılığında 2 proje kapsamında toplam 27.817.524,64 Euro avans aldığını, bu gelişmelerin akabinde 16/02/2011 tarihinde Libya'da iç savaş başladığını ve arkasından BM Güvenlik Konseyinin kararı ile askeri müdahale yapıldığını, davalı iş sahibinin müvekkiline tüm çalışmalarını durdurma talimatı verdiğini ve işin durdurulduğunu, bu süreçte alınan avanstan daha fazla hakediş yapıldığını ve böylece verilen teminat mektuplarından dolayı herhangi bir riskin kalmamış olduğunu, ancak teminat mektuplarının iade edilmediğini, müvekkili şirketin 2012 yılından bu yana bankada bloke edilen parasını kullanamaz durumda
 bırakıldığını, bu meyanda müvekkili firma hakkında İzmir 2.
@@ -96,6 +104,8 @@ Mahkeme kararı istinaf sebepleri ile dosyadaki tüm bilgi ve belgeler çerçeve
 
 ## Ankara BAM 31. HD 2023/72 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/862085200)
+
 Mahkemece; taraflar arasında tanzim edilen taşeronluk sözleşmesine istinaden davacının, davalının dava dışı idare ile yaptığı eser sözleşmesi uyarınca yüklendiği yol yapım işinin stabilize malzeme serim ve sıkıştırma işini yüklendiği, işin yapılarak teslim edilmesine rağmen bedelin bir kısmının ödenmediği iddiasıyla ödenmeyen bedelin faiziyle birlikte tahsili talebiyle derdest davanın açıldığı, taraflar arasındaki sözleşme tespit dosyası, istihkak evrakları, bilirkişi raporu hep birlikte değerlendirildiğinde, davacının sözleşme kapsamında belirlenen işin %73,6334 oranındaki kısmını yapmış olduğu, buna göre sözleşme bedeli olan 1.500.000,00-TL bedelden işin ifa edilen kısmına tekabül eden miktarı davacının davalıdan talep etme hakkının bulunduğu, bu miktara KDV ilave edilerek ve KDV Tevkifatı ile taraflarca kabul edilen yine belgeye dayanan davalı ödemeleri tenzil edildiğinde davacının 345.496,50-TL alacağı bulunduğu belirtilerek bu bedelin icra takip tarihi itibariyle davalı tarafın temerrüde düşmüş olması nedeniyle icra takip tarihi olan 26/07/2010 tarihinden itibaren işleyecek ticari faiziyle birlikte davalıdan tahsili ile davacıya verilmesine karar verilmiştir.
 
 …
@@ -103,6 +113,8 @@ Mahkemece; taraflar arasında tanzim edilen taşeronluk sözleşmesine istinaden
 3- 4721 sayılı Türk Medeni Kanunu'nun 6. ve 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 190. maddeleri uyarınca taraflardan her biri, hakkını dayandırdığı olguların varlığını ispatla yükümlüdür. Yine, gerek doktrinde gerekse Yargıtay içtihatlarında kabul edildiği üzere; ispat yükü, hayatın olağan akışına aykırı durumu iddia eden ya da savunmada bulunan kişiye düşer. Bu kabul, adi karine niteliğindedir. Nitekim; Yargıtay 6. Hukuk Dairesi'nin istikrar bulmuş içtihatlarında kabul edildiği üzere, bir sözleşme fesih ya da başka bir nedenle ortadan kaldırılmadıkça, o sözleşme kapsamında kalan işlerin, o sözleşmenin yüklenicisi tarafından yapıldığı kabul edilir. Ancak, sözleşme feshedilmiş ve işin üçüncü kişiye yaptırıldığı ileri sürülmüşse, bu kez karine, üçüncü kişi yararına oluşmaktadır. Elbette, her iki durumda da, bu karinelerin aksini ileri süren tarafın, bu savunmasını kanıtlanması mümkündür. (Yargıtay 6. Hukuk Dairesi, 2021/423 Esas, 2021/1860 Karar).
 
 ## Ankara BAM 31. HD 2022/1242 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/849894900)
 
 Davacı iş ortaklığı ile ... arasında 21.01.2009 tarihinde 5.674.000,00 ABD bedelli "Türkiye Elektrik Dağıtım Şebekeleri Rehabilitasyon Projesi 2. Safha 1.
 
@@ -122,6 +134,8 @@ Sözleşme kapsamında davacı yüklenici iş ortaklığı tarafından yapılan 
 
 ## İzmir BAM 14. HD 2022/981 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/782493500)
+
 Davanın konusu, taraflar arasında akdedilen eser sözleşmesinden ötürü davalının tam kusurlu olduğunun tespiti ile, eser sözleşmesinin feshedilmesinin davalının kusuru nedeniyle sorumluluk anlaşmasının hükümsüz olduğunun tespiti ve yapılan işin değerinin resmi kurumdan alınacak raporla tespit edilerek geçici ödeme yapılması ve davalı tarafın aleyhine ihtiyati haciz kararı verilmesi ile hakem heyetinin teşekkül ettirilmesinden ibaret olup, tazminat ve alacak davası niteliğinde olmadığı, bu husus gözetildiğinde TBK 76. maddesinde belirtilen geçici ödeme talebinin yasal koşulları oluşmadığı, aksinin kabulü halinde dahi varsa alacağın varlığı ve miktarının yargılamayı gerektirdiği, dosyada mevcut dava dilekçesi ekinde deliller nazara alındığında ihtiyati haciz yasal koşullarının da oluşmadığından, yerel mahkemenin aynı yöndeki ara kararı usul ve yasaya uygun olduğundan davacının istinaf talebinin 6100 Sayılı HMK'nın 353/(1)-b-1. maddesi gereğince esastan reddine karar verilmesi gerekmiş olup aşağıdaki şekilde hüküm kurulmuştur.
 
 …
@@ -129,6 +143,8 @@ Davanın konusu, taraflar arasında akdedilen eser sözleşmesinden ötürü dav
 İzmir 1. Asliye Ticaret Mahkemesi'nin 2022/114 Esas sayılı dosyasından verilen 22.03.2022 tarihli ara kararı usul ve esas yönünden hukuka uygun bulunduğundan davacının bu ara karara karşı yapmış olduğu istinaf kanun yoluna başvurusunun 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 353/(1)-b-1.maddesi gereğince ESASTAN REDDİNE …
 
 ## Ankara BAM 27. HD 2022/361 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/750047700)
 
 Davalı ......Ltd. Şti. vekili özetle; sözleşmede her türlü uyuşmazlığın tahkim yoluyla çözüleceğinin kararlaştırıldığını, davaya konu uyuşmazlık da tahkim şartı gereğince yürütülmüş olan hakem yargılamasından doğduğundan tahkimde görülmesi ve bu nedenle davanın usulden reddine karar verilmesi gerektiğini, müvekkiline husumet yöneltilemeyeceğini, talebin hakeme yöneltilmesi gerektiğini, hakem kararının iptali üzerine taraflarca yeniden tahkim yargılaması başlatıldığını, hakem heyetinin Ankara 10.
 

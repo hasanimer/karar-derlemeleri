@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Ankara BAM 21. HD 2023/428 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/882174200)
+
 Davacı vekili dava dilekçesinde özetle; taraflar arasında 18.11.2013 tarihinde ....Ltd Şti'nin ortaklığının giderilmesi ve tasfiyesine ilişkin protokol imzalandığını, müvekkilinin protokolün tarafların hak ve yükümlülüklerini düzenleyen 3/B-a maddesindeki hisse devri yükümlülüğünü yerine getirdiğini, davalının ise ödemekle yükümlü olduğu 1.800.000,00 TL'nin ilk 4 taksitini ödemek dışında yükümlülüğünü yerine getirmediğini, Ankara 44. Noterliğinin 16.04.2015 tarihli ve ... yevmiye numaralı ihtarnamesi ile temerrüte düştüğünü, ihtilafın halli için hakem Av. ...'e hakemlik görevini yerine getirmesi için Ankara 35. Noterliğinin 03.11.2016 tarihli ve ... yevmiye numaralı ihtarnamesinin gönderildiğini, bu ihtarnameye rağmen hakem ...'in protokolün 6. maddesine göre 3 aylık süre içerisinde herhangi bir işlem yapmadığını, müvekkili tarafından Ankara 35.
 Noterliğinin 03.11.2016 tarihli ve... yevmiye nolu ihtarname ile davalıya, hakem ...'in halen avukatı olması nedeniyle bu hukuka aykırılık giderilmesi için muvafakat edilmesi, aksi halde adli yargı yoluna başvurulacağının bildirildiğini, davalının bu ihtarnameye cevap vermediğini, tahkim şartının geçersiz hale geldiğini, davalı borçlu hakkında Ankara 7. İcra Dairesinin 2017/12501 Esas sayılı dosyası ile başlatılan icra takibinin itiraz üzerine durduğunu belirterek itirazın iptaline karar verilmesini talep ve dava etmiştir.
 
@@ -41,6 +43,8 @@ Mahkemece; taraflar arasında imzalanan 18.11.2013 tarihli protokolde, hisse dev
 Maddi Hukuku Kurallarına göre çözeceğini, hakemin vereceği karara taraflarca uyulacağı da kabul ve taahhüt edilmiştir... ”, …
 
 ## İstanbul BAM 53. HD 2023/388 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/896730200)
 
 …
 

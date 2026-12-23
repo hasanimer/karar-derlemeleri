@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 7. HD 2025/433 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1122643500)
+
 İLK DERECE MAHKEMESİ ARA KARARININ ÖZETİ : Bakırköy 7.Asliye Ticaret Mahkemesi’nin 2021/702 E, 2021/1027 K sayılı kararı ile, tenfiz kararı istemine konu olan hakem kararı yabancı hakem kararı olmadığı, bir Türk hakem kararı olduğu ve milli hakem kararlarına ilişkin hükümlere göre infaz edilebileceği bu nedenle tenfizi mümkün olmadığı belirtilerek davanın hukuki yarar yokluğu nedeniyle reddine karar verilmiştir.
 
 …
@@ -57,12 +59,16 @@ Maddi Hukuku Kurallarına göre çözeceğini, hakemin vereceği karara taraflar
 
 ## İstanbul BAM 3. HD 2024/3550 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1101514100)
+
 …
 
 ... Projesi kapsamındaki faaliyetlere tüm hisselerin resmi ve gerçek sahibi olarak devam ettiğini, 10.04.2013 tarihinde proje kapsamında inşa edilmiş olan AVM açılmışsa da Kırgız İmar Bakanlığı tarafından iskan ruhsatı olmadığı gerekçesiyle projenin mühürlenmesi sebebiyle AVM üzerinde inşa edilen rezidans dairelerinin satışının durduğunu, yine, davacı ve dava dışı ... tarafından 2013 tarihli protokol ile aylık 550.000 USD olmak üzere taahhüt etmiş olunan kira gelirleri de 30.09.2013 ve 30.09.2014 tarihleri arasında taahhüt edilenin çok altında gerçekleştirildiğini, dava dilekçesinde belirtilen 2014 tarihli protokol taslağı yalnızca görüşme aşamasında kalmış olup, yürürlüğe de girmediğini, davacının sunduğu suret üzerindeki müvekkilinin imzası ile ilgili de ciddi şüpheler bulunmakta olup, kuvvetle muhtemel imzanın müvekkile ait olmadığını, 27.09.2018 tarihinde ... ve dava dışı ..., müvekkilinin 21.02.2013 tarihli Protokoldeki yükümlülüklerini yerine getirmemesi iddiası ile tek hakem olarak belirlenen Av. ...'na başvurduğunu, 22.10.2018 tarihinde hakemin reddi davası ikame ettiklerini, İstanbul 8.Asliye Ticaret Mahkemesi'nin 2018/998 E. 2018/1200 K.
 Sayılı 13.12.2018 tarihli karan ile hakemin reddi dava kabul edilerek mahkeme tarafından hakem sürecinin sona erdirildiğini, davaya konu edilen tüm alacaklar ın zamanaşımına uğradıklarını, zamanaşımı definde bulunduklarını beyanla davacı tarafın haksız ve mesnetsiz taleplerinin reddine karar verilmesini talep etmiştir. Birleşen Dava İstanbul 6. Asliye Ticaret Mahkemesinin 2021/819 ESAS sayılı dava dosyasında;
 
 ## İstanbul BAM 14. HD 2019/1169 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/529800700)
 
 İSTİNAF SEBEPLERİ Davacı vekilinin istinaf dilekçesinde özetle; davadan önce hakeme başvuruda bulunulduğunu ancak hakemin hakemlik görevini iş yoğunluğu nedeniyle kabul etmediğini, dolayısıyla tahkimin de sona erdiğini, avukatlık ücret tarifesine göre davalı yaraına fazladan vekalet ücretine hükmedildiğini belirterek ilk derece mahkemesinin kararının kaldırılmasına karar verilmesini istemiştir.
 

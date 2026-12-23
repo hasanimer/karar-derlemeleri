@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 14. HD 2020/883 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/590666000)
+
 İNCELEME VE GEREKÇE Dava, davacı sigortacı tarafından makine kırılması sigorta poliçesi kapsamında sigortalıya yapılan ödemenin rucuan tahsili amacıyla başlatılan takibe vaki itirazın iptali istemine ilişkindir.Davalılar vekili cevap dilekçesinde, tahkim itirazında bulunmuş olup mahkemece yukarıda yazılı gerekçe ile tahkim itirazının kabulü ile davanın usulden reddine karar verilmiştir. İstinaf incelemesi, HMK'nın 355. maddesi uyarınca, istinaf başvuru nedenleri ve kamu düzenine aykırılık yönüyle sınırlı olarak yapılmıştır. Cevap dilekçesi ekinde ayrı bir klasör içinde sunulan davalı delilleri arasında bulunan alıcı-dava dışı sigortalı ... A.Ş ile satıcı-... arasında düzenlenen 07.10.2010 tarihli "Rüzgar Türbin ve Jeneratörü İçin Tedarik Sözleşmesi"nin incelenmesinde; sözleşmenin uyuşmazlıkların çözümü başlıklı 18. maddesinde, sözleşmeden kaynaklı uyuşmazlık halinde taraflarca teknik uzmanlar eliyle 15 gün içinde çözüm arayacakları, ardından tarafların üst yönetimlerinin 30 gün içinde uyuşmazlığı çözmek için makul çabayı gösterecekleri düzenlenmiştir.
 Otuz günlük süre içinde uyuşmazlığın çözülmemesi halinde Uluslararası Ticaret Odası'nın tahkim kuralları uyarınca bağlayıcı tahkime sunulacağı ve tüm tahkim sürecinin Paris şehrinde İngilizce dilinde olacağı, hakem tarafından verilecek kararın nihai ve bağlayıcı olduğu belirlenmiştir.
 
@@ -29,6 +31,8 @@ Otuz günlük süre içinde uyuşmazlığın çözülmemesi halinde Uluslararas�
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-HMK'nın 353/1.b.1. maddesi uyarınca davacının istinaf başvurusunun esastan reddine …
 
 ## İstanbul BAM 13. HD 2020/705 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/582694100)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ :İlk derece mahkemesi 16/03/2017 tarih 2016/551 Esas 2017/212 sayılı kararı ile;"Tüm deliller ve dosya kapsamının birlikte değerlendirilmesi sonucu, davacı şirket ile davalı şirket arasında acentalık sözleşmesi bulunduğu, bu sözleşme kapsamında davalının donatanı bulunduğu geminin tamirat bedelinden takip konusu edilen faturalar karşılığında davacı şirketin dava dışı tamirat işini yapan ... şirketine bilirkişi raporları ile de tespit edildiği üzere 371.666,90 USD ödeme yaptığı, incelenen davacı şirket ticari defterleri ile dava dışı ... şirketinin ticari defterlerinin birbirini teyit ettiği, davacı şirketin acenta olarak davalı donatanın gemisinin tamiri için ödediği bedeli davacıdan talep edebileceği, esasen davalının da borcu kabul ederek ödeme savunmasında bulunduğu, …
 
@@ -43,6 +47,8 @@ HÜKÜM:Yukarıda açıklandığı üzere; A-Davalının istinaf talebinin HMK'n
 
 ## İstanbul BAM 13. HD 2019/1571 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/542847700)
+
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ: İlk Derece Mahkemesi 04/07/2019 tarih ve 2018/515 Esas - 2019/319 Karar sayılı kararında; " ... İstanbul .... İcra Müdürlüğünün ... esas sayılı icra dosyasının incelemesinde; alacaklısının ... AŞ olduğu, borçlusunun ... AŞ olduğu ve ödeme emrinin 02/10/2018 tarihinde tebliğ edildiği, 05/10/2018 tarihinde davalı borçlu tarafından İcra Müdürlüğü'ne hitaben düzenledikleri itiraz dilekçesi ile milletlerarası yetki itirazı ile iç hukuk gereği icra dairesi yetkisine ve borca itiraz edildiği, davanın 25/12/2018 tarihinde İİK nun 67. maddesi gereğince davanın bir yıllık hak düşürücü sürede açılmış olduğu anlaşılmıştır.
 
 …
@@ -56,6 +62,8 @@ HÜKÜM : Yukarıda açıklanan nedenlerle; 1-Davacının istinaf başvurusunun 
 
 ## İstanbul BAM 12. HD 2019/1505 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/547060200)
+
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ:İlk derece mahkemesince yapılan yargılama sonucunda, davacı tarafın asıl alacaklı olduğu geminin önceki malikinin iflasına karar verilmiş olduğu; 6 Ekim 2014 tarihli alım satım anlaşması ile Bölge Mahkemesi tarafından atanan iflas idaresi tarafından gerçekleştirilen açık arttırma sonucunda davalının gemiyi satın aldığı, oysa ki TTK’nun 1350. m. uyarınca satış tarihinde İzmir limanında bulunan dava konusu yabancı uyruklu gemi hakkında Litvanya Hukuku’na göre, Litvanya makamlarınca ne surette olursa olsun yapılmış olan bir satış muamelesinin, Türk Hukuku açısından cebri icranın sonuçlarını doğuramayacağı, mahkemenin 2015/142 esas sayılı değişik iş dosyasında verilen ihtiyati haciz kararında da gerekçe olarak bu hususun belirtildiği ve kararın Yargıtay 11.
 
 …
@@ -68,6 +76,8 @@ Ancak, böyle bir cebri icranın Türk hukukunda göre geçerli olması gerekir.
 HÜKÜM: Yukarıda açıklanan nedenlerle;Davalı vekilinin istinaf başvurusunun HMK 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 17. HD 2019/850 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/498061500)
 
 GEREĞİ DÜŞÜNÜLDÜ:İDDİA:Davacı vekili, 08.02.2018 tarihli dava dilekçesinde, müvekkili şirkete ait Çukurambar / Ankara adresindeki ... isimli işyerinin Kobi Paket Sigortası ile sigortalandığını, sigortalı işyerinde 27.05.2013 tarihinde yapılan tamir ve işlemleri nedeniyle kaynak makinasından çıkan kıvılcım sonucu yangın meydana geldiğini, işyerinin kullanılamaz hale geldiğini, davacı müvekkili yetkilisinin Hollanda‘da ikamet ediyor olması nedeniyle Ankara’da olmadığını, ekspertiz raporu sonucunda toplam 181.557,85 TL zarar tespit edildiğini, müvekkilinin yurt dışında yaşıyor olması, 2009 yılında düşen Hollanda uçağında bulunması nedeniyle yaşadığı sağlık sorunları ve Türkiye’ye gelemiyor olması, …
 
@@ -84,9 +94,13 @@ Bu durumda, davalı tarafın zamanaşımı def’inin kabulü İle davanın zama
 
 ## İstanbul BAM 14. HD 2019/301 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/483616200)
+
 GEREKÇE Davacı, dava konusu ilamlı icra takibine konu edilen hakem kararının usule ve yasaya aykırı olduğunu, ortada nihai verilmiş bir hakem kararının bulunmadığını iddia ederek icra takibine konu hakem kararından dolayı borçlu olmadığının tespitine ve takibin iptaline karar verilmesini istemiştir.İstanbul 8. Asliye Ticaret Mahkemesinin 24.11.2106 tarih, 2016/741 Esas-2016/870 sayılı Kararı ile, dava konusu hakem kararının iptali davasının reddine karar verildiği, kararın temyiz edilmesi üzerine, Yargıtay 11. HD, 19.10.2017 tarih, 2017/1992 Esas-2017/5518 Karar sayılı ilamıyla, “... HMK'nın 439/4. maddesi uyarınca 10/03/2014 tarihli hakem kararının iptali davasının adı geçen kararın tebliğinden itibaren 1 ay içerisinde açılması gerekmekte olup, davacılara işbu hakem kararının 01/04/2014 tarihine tebliğ edilmesine rağmen iptal davasının 1 aylık süreden sonra 18/11/2015 tarihinde açıldığı, yani hak düşürücü sürede açılmadığı, davanın bu nedenle reddine karar verilmesi gerektiği anlaşılmaktadır.
 
 ## İstanbul BAM 17. HD 2018/2176 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/457110100)
 
 Davacı vekili dava dilekçesinde özetle; Ordu Limanı'nın müvekkili tarafından işletilmekte iken 4046 sayılı kanun kapsamında yapılan ihale sonucu Özelleştirme Yüksek Kurulunca alınan 07/04/1997 tarih ve 1997/13 sayılı karar ile limanın işletme hakkının davalı şirkete verildiğini, davalı şirket ile müvekkili arasında 30/06/1997 tarihli Ordu Limanı İşletme ... Sözleşmesi'nin imzalandığını, işletme hakkı devir sözleşmesinin 4. Maddesi ile davalı şirketin faaliyetlerinden elde etmiş olduğu gelirlerinden bir kısmının müvekkiline ödenmesinin kararlaştırıldığını, anılan madde hükmü gereği tahakkuk eden 2012 yılı TDİ payı 151.589,75-USD asıl alacak, 19.049,78-USD 06/06/2014 takip tarihine kadar işlemiş faiz olmak üzere 170.639,53-USD'nin tahsili için İstanbul ....
 İcra Müdürlüğü'nün ... sayılı dosyasında borçluya 11 örnek iflas yolu ile adi takip ve ödeme emri gönderildiğini, ödeme emrine tahkim şartı nedeni ile itiraz edildiğini, davalının tahkim itirazının yerinde olmadığını, iflas kararının tarafın iradelerine bağlı işlerden olmadığını, bu nedenle iflas davasına hakemlerce bakılamayacağını belirterek İİK.nun 155 vd. maddeleri uyarınca davalının ödeme emrine haksız itirazının kaldırılmasına ve davalının iflasına karar verilmesini talep ve dava etmiştir.
@@ -110,6 +124,8 @@ Asliye Ticaret Mahkemesi'nin 2014/85 esas sırasında açılan davada, 2014/85 K
 
 ## İstanbul BAM 16. HD 2018/2046 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/435556400)
+
 Davacı vekili dava dilekçesinde; davalı ... . ile müvekkili arasında konusu ... Tekstil San. Ve Tic. Ltd. Şti deki ortaklığın işletildiği Suadiyedeki mağazacılık işletilmesi ile ilgili ilişkin ortaklık hukukuna ilişkin tüm çekişmelerin çözümlenmesi olan tahkim sözleşmesi akdedildiğini, hakem olarak Av. ... un tayin edildiğini ve hakem tarafından tahkim sözleşmesine uygun bir şekilde yürütülen yargılama sonuncunda 19/11/2013 tarihinde nihai karar verildiğini ve borçlu...'ın müvekkiline 293.021,00 TL ödenmesine ve 04/11/2013 tarihinden itibaren yasal faiz işletilmesine karar verildiğini, kararın infazı için İstanbul ...İcra Müdürlüğünün...E. Sayılı dosyalı ile ilamsız takip yapıldığını, borçlu tarafından borcun tamamına itiraz edildiğini, tahkim yargılaması sonucunda verilen hakem kararına karşı kanun yolları sınırlı olduğundan, borçlu tarafından yapılan itirazın reddi gerektiğini, ayrıca karşı tarafça tahkim yargılama sonucu verilen hakem kararına karşı İstanbul 14. Asliye Hukuk Mahkemesi 2013/481 E.
 Sayılı dosyası ile hakem kararının iptali konulu davanın reddedildiğini, bu nedenle borçlunun icra takibine yaptığı itirazın iptali ile takip konusu alacağın % 20'sinden az olmamak üzere tazminata mahkum edilmesine, karar verilmesini talep ve dava etmiştir.
 
@@ -132,6 +148,8 @@ Davacının ilam mahiyetindeki hakem kararına dayalı alacağının tahsili iç
 6100 sayılı HMK.'nın 353/1-b-1 maddesi gereğince yerinde görülmeyen istinaf isteminin ESASTAN REDDİNE …
 
 ## İstanbul BAM 18. HD 2018/272 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/395333300)
 
 Davalı vekili; yabancı uyruklu olması nedeniyle MÖHÜK m.
 

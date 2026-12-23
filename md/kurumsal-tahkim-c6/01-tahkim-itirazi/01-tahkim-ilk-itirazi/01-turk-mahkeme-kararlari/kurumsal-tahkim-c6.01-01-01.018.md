@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 13. HD 2025/2182 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1186813000)
+
 Davacı vekili dava dilekçesinde özetle; davacı şirketin 27/04/2023 tarihinde Kazakistan merkezli "... ... Service LLC" firması ile forwarding sözleşmesi akdedildiğini, bu sözleşme kapsamında 14.408,20 USD taşıma bedeli karşılığında malların Almanya'dan Kazakistan'ın Uralsk şehrine taşınması hususunda anlaşıldığını, taşınacak ürün kodları ...olduğunu, anlaşmada malların Türkiye'den transit olarak geçeceğini, sözleşme gereğince malların taşınması için davalı ... firması ile 24/11/2022 tarihinde sözleşme akdedildiğini, malların tırlara yüklenerek İstanbul'daki depoya sağlam bir şekilde teslim edildiğini, ...
 
 …
@@ -38,6 +40,8 @@ Mahkemece yapılacak iş, tahkim itirazının tüm davalılar yönünden geçerl
 
 ## İstanbul BAM 14. HD 2025/1915 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188102000)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ:İlk Derece Mahkemesince yapılan yargılama sonucunda; "...Dava 6098 sayılı TBK'nın 212/2. maddesinde göre ticari satım sözleşmesinde satıcının temerrüdü iddiasına dayalı tazminatın tahsili amacıyla başlatılan ilamsız icra takibine vaki itirazın İİK 67. Maddesine göre iptali talebidir.Taraflara usulüne uygun davetiyeler tebliğ edilmiş olup, ... sayılı takip dosya UYAP sureti dosyamız içerisine alınmıştır.... sayılı takip dosyası incelendiğinde; davacı tarafından davalı şirketinde içerisinde bulunduğu borçlular aleyhine toplam 4.796.498,27 USD üzerinden takip başlattığı, borçluların itirazı üzerine takibin durdurulduğu anlaşılmıştır.
 
 …
@@ -52,6 +56,8 @@ KARAR:Yukarıda açıklanan gerekçelerle;1-HMK'nın 353/1.a.6. maddesi uyarınc
 
 ## Samsun BAM 3. HD 2025/1825 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184246100)
+
 Davacı vekilinin 30/08/2024 tarihli dava dilekçesinde özetle; davalı ile 09/10/2019 tarihli İnşaat ve Tünel İşleri Hidromekanik Tedarik HES Kuyuma/ Türkiye Ana sözleşmesi kapsamında eserin tamamlanarak teslim edildiği, kesilen faturalara yasal 8 günlük süre içerisinde ve sonrasında itiraz edilmediği, borcun ödenmemesi üzerine Samsun 6.noterliğinin 29/06/2021 tarihli ihtarnamenin keşide edildiğini, bunun üzerine davalı tarafın iade faturası düzenleyerek müvekkiline tebliğ ettiğini, müvekkilinin de iade faturasına noter kanalıyla itiraz ederek kabul etmediğini, davalı hakkında Vezirköprü icra müdürlüğünün .... esas sayılı dosya ile "iflas yolu ile adi takip" başlattığını, davalı takibe karşı itiraz ederek takibi durduğunu, işin DSİ genel müdürlüğü tarafından 23/10/2020 tarihinde geçici kabulünün yapıldığını, ....arafından 30/10/2020 tarihli tutanakla enerjiye uygun olduğunun onaylandığını, eksik ve ayıplı ifa iddiasının gerçeği yansıtmadığı gibi süresi içerisinde bildirilen eksik ve ayıpların tamamlandığını, esasen davalının sözleşmeyi feshetmediğini, müvekkili nam ve hesabına işlerin ikmalini sağlamadığını, patlayan boru sebebiyle müvekkilinin sorumluluğunun olmadığını, bu süreçte
 üretim kaybının olmadığını, takibe konu alacağın daha önce itirazın iptali davasına konu olduğunu, İstanbul Anadolu 3.asliye ticaret mahkemesinin .... sayılı dosyasında usulden red kararı verildiğini sonrasında hakem mahkemesince de yetkisizlik kararı verildiğini, bu davanın dayanağının yargıtay hukuk genel kurulunun .... esas .... karar sayılı ilamı olduğunu, bu karara göre tahkim sözleşmesinin bulunmasına rağmen iflas yoluyla ilamsız takip yapılmasını mümkün olduğunu beyanla Vezirköprü icra müdürlüğünün.... esas sayılı dosyasında davalının itirazının kaldırılarak depo kararı verilmesini ve gereği yerine getirilmez ise iflasına karar verilmesini talep ve dava ettiği anlaşılmıştır.
 
@@ -60,6 +66,8 @@ Davacı vekilinin 30/08/2024 tarihli dava dilekçesinde özetle; davalı ile 09/
 Böylece taraflar arasındaki tahkim şartına rağmen bu şartın uygulanabilir olmaktan çıkarılması sonucunu doğuracak şekilde genel iflas yoluyla takip yapılması HMK 2.maddesinde düzenlenen dürüstlük kurallarına aykırı olacağı gibi ahde vefa ilkesine de aykırılık teşkil edeceği açıktır. Somut olayda davacının uyuşmazlık konusuyla ilgili daha önceden yaptığı takip sonucu açtığı davanın tahkim ilk itirazı sebebiyle usulden reddedildiği bilahare sözleşme hükümlerine göre tahkime başvurduğu ancak bu talebininde iki aşamalı tahkim prosedürünün izlenmemesi sebebiyle yetkisizlik ile sonuçlandığı nazara alındığında tahkim şartını etkisiz hale getirmek, dolanmak amacıyla iflas yoluyla takip yapmasının dürüstlük kurallarına ve sözleşmeyle bağlılık kurallarına aykırı olacağı kanaatine varılmıştır. Kaldı ki bu tür uyuşmazlıklara bakan özel daire olan Yargıtay 6.HD.'nin (.... esas .... karar) ve öncesinde bu tür uyuşmazlıkları çözümlemekle görevli 23.HD.'nin görüşleri de aynı yöndedir. (Yargıtay 23.HD'nin .... esas.... karar sayılı ilamı,)" şeklindeki gerekçe ile tahkim ilk itirazı sebebiyle davanın usulden reddine dair karar verildiği anlaşılmıştır.
 
 ## İstanbul BAM 13. HD 2025/1645 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1180264500)
 
 Davacı vekili dava dilekçesinde özetle; Müvekkillerine ait 2.813,114 Kg mermer ve traverten emtiasının Aliağa İzmir Limanı'ndan, Port ... Miami ABD Limanı'na ... isimli gemi ile taşınması için müvekkilleri ile dava dışı akdi taşıyanlar ... Lojistik Ltd Şti. ve ... ...
 
@@ -74,6 +82,8 @@ Davacıların istinaf başvurusunun KABULÜ ile; İstanbul 17. Asliye Ticaret Ma
 
 ## Adana BAM 9. HD 2025/1315 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1156346700)
+
 Davacı tarafından, taraflar arasında 250.000 Kg Kanada Menşeli yeşil mercimeğin 232.500 USD bedelli satışı konusunda sözleşme imzalandığı, davalı ile yapılan bu sözleşmeye dayanarak emtianın toplam 387.500 USD bedelle dava dışı ... satışı hususunda anlaşma sağlandığı, davalının, sözleşmeye göre 05 Ekim 2023 - 05 Kasım 2023 tarihleri arasında emtiayı teslim etmesi gerekirken teslim etmediği gbi, bu hususta verilen ek süreye rağmen edimin ifa edilmediği, bu nedenle dava dışı şirketle imzalanan sözleşmeye konu malın teslimini yapamadığı ve zarara uğradığı iddia edilerek, toplam 4.867.500.TL alacağın davalıdan tahsili talep edilmiş, davalı ise, taraflar arasındaki sözleşmede tahkim şartı bulunduğunu, taraflar arasındaki sözleşmenin Türkçe olmaması nedeniyle geçersiz olduğunu, dava dışı şirketle olduğu iddia edilen ticari ilişkinin gerçekte var olmadığını, davanın usulden ve esastan reddini savunmuş, mahkemece yazılı gerekçe ile tahkim itirazının kabulü ile davanın dava şartı yokluğundan usulden reddine karar verilmiştir.
 
 …
@@ -86,6 +96,8 @@ Tahkim heyetince çözümleneceğine dair hükmün İngilizce dilinde kaleme al�
 2)-Mersin 1. Asliye Ticaret Mahkemesi'nin 20/12/2024 tarih ve 2024/631 esas 2024/1071 kararının HMK.'nun 353/1-a-6 maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 16. HD 2025/1190 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1179210500)
 
 Davalı vekili cevap dilekçesinde özetle; davacı tarafın taleplerini dayandırdığı sözleşmede açık ve kesin bir tahkim şartının bulunduğunu, öncelikle tahkim itirazları nedeniyle usulden reddi gerektiğini, müvekkili şirketin sözleşme konusu yazılım ve sistemlerin teslimi ve kullandırılması hususunda sözleşmesel yükümlülüklerini tümüyle ve eksiksiz şekilde yerine getirmiş olmasına karşın davacı şirketin tümüyle haksız ve mesnetsiz iddialarla sözleşmeyi haksız şekilde feshettiğini savunarak davanın usulden reddini, aksi halde esastan reddini istemiştir.
 
@@ -106,6 +118,8 @@ Dava, ... ve Lisans Kullanım sözleşmesine dayalı tazminat talebine ilişkind
 Davacı vekilinin istinaf talebinin HMK'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 12. HD 2025/1045 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1154027300)
 
 İLK DERECE MAHKEME KARARI: Mahkemece; asıl ve birleşen dosyalarda davalılara izafeten dava yöneltilen ...Ltd. Şti. vekili cevap dilekçelerinde, uyuşmazlığa konu gemi donatanları ve taşıyıcının acentesi olmadığını, bu nedenle müvekkili şirkete yapılan tebligatı kabul etmediklerini ileri sürmüş ise de; ... vekilinin tüm davalara ilişkin olarak sunulan 14.12.2023 tarihli dilekçesinde ... Denizciliğin yükün tahliye işlemlerini gerçekleştirmek üzere atandığını beyan etmesinden dolayı TTK'nın 103. Maddesi gereğince acentelik hükümlerine tabi olduğu, tüm dosyalar bakımından taraf teşkilinin sağlandığının kabul edildiği, tüm davalara ilişkin cevap dilekçelerinde konişmentoda atıf yapılan çarter parti hükümleri gereğince tahkim ilk itirazında bulunulduğundan, tahkimin göreve ilişkin olması nedeniyle öncelikle tahkim itirazı değerlendirilmesi gerektiğini;
 15.06.2022 tarihli ... nolu konişmento ile tercümesi incelendiğinde, ön yüzde "çarter parti ile birlikte kullanılacaktır" ibaresinin yer aldığı ve ayrıca "taşıma şartları için arka sayfaya bakınız" kaydı bulunduğunu, söz konusu kayıtlar nedeniyle atıf yapılan çarter partinin konişmentonun eki olduğu kabul edildiğini, Çarter partinin(Gemi Bağlama notunun) 19. maddesinde; "tahkim Hong Kong'da yapılacak ve İngiliz Hukuku uygulanacaktır" şartı düzenlendiğini, sigortalının konişmentoyu ibraz ederek malı teslim aldığı sabit olduğundan, konişmento kayıtları ve konişmentoda atıf yapılan çarter partideki tahkim klozu onun yönünden geçerli hale geldiğini, tahkim şartı halefiyet hükümleri gereğince davacı sigorta şirketi de bağlayacağından davanın tahkimde görülmesi gerektiğinden, bu doğrultuda asıl ve birleşen davalarda davalılara izafeten ... Lojistik vekilinin ileri sürdüğü milletlerarası tahkim itirazının kabulü ile, asıl ve birleşen davaların görevsizlik nedeniyle usulden reddine karar verilmiştir.
@@ -137,6 +151,8 @@ Davacı vekilinin istinaf başvurusunun ESASTAN REDDİNE …
 
 ## Ankara BAM 23. HD 2025/992 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1181941400)
+
 Davacı vekili özetle; taraflar arasında satış ve eser sözleşmesi imzalandığını, davalının sözleşme tarihinden kısa süre sonra teslim tarihini ötelemeye çalıştığını, ekipmanın zamanında teslim edilmemesi halinde YEKDEM teşviklerinden yararlanma imkanlarının ortadan kalkma riski bulunduğundan zarara uğrayacaklarını değerlendirerek davalının süre uzatım taleplerinin kabul edilmediğini, davalının sözleşmeyi eylemli ve haksız olarak 2019 yılında feshettiğini, buna rağmen bir yıl sonra ihtarname göndererek cezai şart talebinde bulunduğunu, müvekkilinin de cevabi ihtarname ile cezai şart talebinde bulunduğunu ve Bakırköy 2. Asliye Ticaret Mahkemesi'nin 2024/993 esas sayılı itirazın kaldırılması ve iflas talepli davayı açtığını, müvekkilinin cezai şart alacağının tahsili için başlattığı Ankara 5.
 
 …
@@ -159,6 +175,8 @@ HMK m. 353/1.a.4 gereğince, Ankara 3. Asliye Ticaret Mahkemesi'nin 2025/164 E.,
 
 ## İstanbul BAM 15. HD 2025/953 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1170728000)
+
 Davacı vekili, davalı tarafından müvekkili şirket aleyhine İstanbul Anadolu 14. İcra Md. ... E. sayılı dosya ile takip başlatıldığını, takibe konu faturalardan dolayı müvekkilinin davalıya herhangi bir borcu bulunmadığını, zira 3. Boğaz Köprüsü İnşaat Yapım Faaliyeti kapsamında kullanılmak üzere taraflar arasında imzalanan 12/03/2015 tarihli sözleşme gereğince davalının ... isimli yüzer vinç segmentlerinin boşaltma işlemini yaparken söz konusu yüzer vinci sabitlemek, demirleme işini yürütmek için ... gemi tedarik etme işini üstlendiğini, "..." isimli ... geminin işe başlamak üzere operasyonun yapılacağı bölgeye getirildiğini ancak davalıya ait "...
 Gemi" nin kapasitesinin yetersizliği ve mürettebatın deneyimsiz olması gibi birtakım eksikliklerden dolayı "..." isimli yüzer vince yanaşamamış dolayısıyla demirleme işlemi yapılamamış olup, bu hizmetin Kıyı Emniyeti Genel Müdürlüğünden kılavuzluk römorkaj gibi hizmetler alınarak sağlandığını, bu hizmeti karşılığı Kıyı Emniyeti Genel Md. tarafından 96.774 USD fatura kesildiğini, müvekkilininde bu fatura bedellerini ödemek zorunda kaldığını, müvekkilinin aksaklıklardan dolayı davalıya yazılı bildirimde bulunarak sözleşmeden kaynaklanan edimlerini tam ve eksiksiz olarak yerine getirmesini istediğini, ancak davalının edimlerini yerine getirmediğinden sözleşmenin sürdürülmesi halinde 3. Boğaz Köprüsü yapımının sekteye uğrayacağından sözleşmenin müvekkili şirketçe 03/04/2015 tarihinde tek taraflı olarak feshedildiğini, davalının ise sözleşme feshedilmesine rağmen iş tamamlanmış gibi müvekkili şirket aleyhine kötüniyetli olarak düzenlenmiş 06/04/2015 tarihli 466658 nolu 708.590,00 USD bedelli ve 06/04/2015 tarih 466659 nolu 251.985,00 USD bedelli 2 adet faturayı Üsküdar 2.
 Noterliği 06/04/2015 tarih ... y. sayılı ihtarnamesi ile müvekkili şirkete tebliğ ettiğini, müvekkili şirketçe de 13/04/2015 tarih, 7006 y. sayılı ihtarname keşide edilerek faturaların iade edildiğini, belirterek davalı tarafın akdedilmiş sözleşmeye aykırı davranması nedeniyle, davalının müvekkili hakkında bu faturalara dayalı olarak başlatılan ilamsız takibin haksız olması nedeniyle takipten dolayı borçlu olmadığının tespitine, takibin iptaline, yargılama gideri ve vekalet ücretinin karşı tarafa yükletilmesine karar verilmesini talep ve dava etmiştir.Davalı vekili, taraflar arasında yapılmış sözleşme uyarınca müvekkili tarafından tedarik edilen ... geminin kapasitesi ve iş için gerekli uzman mürettebat donatıldığını, davacı iddialarının aksine projedeki gecikmenin müvekkilinden değil davacının projeyi hatalı olarak yönetmesinden ve ... isimli vinçten kaynaklandığını, taraflar arasında imzalanan 12 Mart 2015 tarihli "Çapa Tutma Çekici Teknesi" (AHTS) sözleşmesi" nin 9.3. md. açık hükmü karşısında tahkim itirazında bulunduklarını, tahkim maddesi uyarınca davanın reddini, ayrıca davanın Deniz İhtisas Mahkemesinin görevi içerisinde bulunduğunu, zira taraflar arasında imzalanmış
@@ -169,6 +187,8 @@ Noterliği 06/04/2015 tarih ... y. sayılı ihtarnamesi ile müvekkili şirkete 
 Davacı vekilinin istinaf başvurusunun KABULÜNE,2-İstanbul Anadolu 3. Asliye Ticaret Mahkemesi'nin 15/12/2021 tarih, 2017/571 Esas, 2021/1388 Karar sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 43. HD 2025/901 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1156002600)
 
 GEREKÇE:Dava, taraflar arasında yürürlükte bulunan sözleşmelerin davalı tarafça haksız olarak feshedilmesi ve davalı çalışanının davacıyı kötülemiş olması nedeniyle haksız rekabetin tespiti ile maddi ve manevi tazminat istemlerine ilişkindir. Mahkemece; davalının tahkim itirazlarının kabulü ile davanın HMK 116 ve 413 maddeleri gereği usulden reddine karar verilmiş, karara karşı davacı vekilince istinaf yoluna başvurulmuştur.İstinafa gelen uyuşmazlık temelde, uyuşmazlığın tahkim itirazının yerinde olup olmadığı noktasındadır.Davacı şirket ve dava dışı ... şirketler grubu arasında 01.08.2016 tarihli distribution agreement SSD (micro) sözleşmesi ve 01.02.2020 tarihli distribution agreement MEA sözleşmeleri imzalanarak davacı şirkete distribütörlük verildiği, daha sonra ... şirketler grubu tarafından sözleşmesel yükümlülüklerinin davalı şirkete devredildiği, devir sözleşmesinin yürürlük tarihinin 15.02.2022 olduğu, davalı şirketçe her iki sözleşmenin feshedildiği, taraflar arasındaki Mikroskopi sözleşmesinin 15.8 maddesi ile endüstriyel sözleşmesinin 14.8.
 Maddesinde: ''Taraflar, iş bu sözleşmenin imzalanması, ifası, yorumlanması, hükümsüz kılınması, feshedilmesi, veya geçersiz kılınmasından kaynaklanan veya herhangi bir şekilde bu sözleşmeyle (özellikle sözleşme kapsamında akdedilen münferit siparişlerle) ilgili olan her türlü ihtilafın tahkim yolu ile çözümleneceğini kabul ederler.'' hakemlerin atanması da dahil olmak üzere tahkim işlemleri Dubai Uluslararası Tahkim Merkezi (DIAC) kurallarına uygun olarak yürütülecektir." hükmünün yer aldığı görülmektedir. Davacı tarafın; haksız rekabet oluşturan eylemler olarak; taraflar arasındaki sözleşmenin davalı tarafça haksız olarak feshedildiği, bu nedenle maddi ve manevi zarar gördüğü, satış ilişkisi kurduğu müşterilerine malları teslim edemediği, bir kısım çalışanının davalı tarafça ayartılarak yeni distribütör şirkette çalışmasının sağlandığı, davalı çalışanı .. 'nın davacı şirketi davacının müşterisine kötülediği bu nedenlerle haksız rekabetin oluştuğuna yöneliktir. Davada vakaların anlatımı taraflara talebinin hukuki niteliğini tavsif mahkemeye aittir.

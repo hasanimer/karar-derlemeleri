@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2024/4865 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1075950600)
+
 Davacı vekili dava dilekçesinde; müvekkiline ait gemi ile taşınmış olan toplam 7.216,85 m/ton ağırlığındaki yük üzerinde ödenmemiş navlun ve navlun teferruatından olan masrafları ve sürastarya alacakları üzerinde 6762 sayılı Türk Ticaret Kanunu'nun (6762 sayılı Kanun) 1069 ve 1077 nci maddeleri uyarınca söz konusu olan kanuni ve akdi rehin hakkı bulunduğunu ileri sürerek şimdilik 62.011,55 USD tutarında rehin tesis edilmesini talep etmiştir.
 
 …
@@ -46,6 +48,8 @@ Davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usu
 
 ## Yargıtay 11. HD 2024/4144 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1063801700)
+
 Davacı vekili dava dilekçesinde; davacı şirket tarafından dava dışı sigortalı ... Çelik San. ve Tic. A.Ş.’ye ait sigortalı emtianın taşınmasına ilişkin 16.08.2018-16.08.2019 tarihleri arası dönem için nakliyat abonman sigorta poliçesi düzenlendiğini, Antwerp/Belçika’da yerleşik tedarikçi Thyssenkrupp Steel Heavy Plate Antwerp N.V. tarafından hazırlanan 30 kap ve 137 plaka emtianın, Antwerp Limanından forwarder firma Normed Belgium organizasyonunda başka firmalara ait ürünlerle birlikte M/V BURHAN DIZMAN 3 gemisine yüklenerek İskenderun Limanına sevk edildiğini, varış limanında tahliye sırasında, …
 
 …
@@ -65,6 +69,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile da
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2024/2039 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1051151000)
 
 Davacı vekili dava dilekçesinde; müvekkilinin satın aldığı hayvan yeminin davalıya ait gemiye Rusya'dan hasarsız şekilde yüklendiğini, temiz konişmento düzenlendiğini, yükün Samsun Limanı'nda tahliyesi anında kullanılmaz halde hasarlandığının tespit edildiğini, hasarın taşıma esnasında meydana geldiğini, yükün hasarlı şekilde satıldığını, müvekkilinin 210.391,40 USD zarara uğradığını, hasar nedeniyle oluşan zararın tahsili için başlatılan takibe davalının itiraz ettiğini ileri sürerek itirazın iptaline, inkar tazminatına hükmedilmesine karar verilmesini talep etmiştir.
 
@@ -87,6 +93,8 @@ Davalı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usu
 
 ## Yargıtay 11. HD 2023/4926 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/954584100)
+
 Davacı vekili dava dilekçesinde; müvekkilinin sigortalısı Ereğli Demir ve Çelik Fabrikaları A.Ş. tarafından İsviçre'de yerleşik Novex Trading SA adlı firmadan satın alınan demir emtiasının davalıların acentesi olduğu 9549657 IMO no.lu M/V Nephrite gemisi ile Rusya'dan Ereğli Limanına taşındığını, emtianın gemiden tahliyesinden sonra alıcının deposunda yapılan incelemede paslanma hasarı tespit edildiğini, ekspertiz çalışmaları sonucunda tespit edilen 200.530,29 USD hasar bedelinin 14.08.2018 tarihinde sigortalıya ödenerek sigortalının haklarına halef olunduğunu, davalıların Türk Ticaret Kanunu'nun (6102 sayılı Kanun) 1178 inci maddesi gereğince yükteki hasarından sorumlu olmaları nedeniyle sigortalıya ödenen hasar bedelinin rücusu amacıyla başlatılan takibe yönelik davalıların itirazının haksız olduğunu ileri sürerek davalıların takibe itirazının iptali ile takibinin devamına, % 20'den az olmamak üzere icra inkar tazminatının davalılardan tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -107,6 +115,8 @@ tahkim şartının matbu şekilde düzenlenmesinin teamül olan deniz konşiment
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2023/4104 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/966149500)
 
 İlk Derece Mahkemesince bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın kabulüne karar verilmiştir.
 
@@ -130,6 +140,8 @@ Mahkeme kararının BOZULMASINA …
 
 ## Yargıtay 11. HD 2023/2377 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/932737000)
+
 Davacı vekili asıl dava dilekçesinde: müvekkilinin Libya Devletinden aldığı ihale uyarınca Libya pazarı için özel küçük boy ekmek yapımında kullanılmak amacıyla hazırlanmış unları 29.07.2009 tarih ve 52/2009 sayılı şartnameye uygun olarak unların çuvala konulduğu tarihi içeren ve üzeri Arapça yazılı beheri 50 kg. polipropilen ve pamuk çuvallı buğday ununun içine Mersin Limanından Libya- Benghazi Limanına taşınmak üzere 08.09.2009 tarihinde Zelek Star gemisine yüklendiği; yüklemenin akabinde 08.09.2009 tarihli temiz konişmento tanzim edilerek yükün gemiye temiz ve sağlam olarak yüklendiğinin kaptan tarafından teyit edildiği; malın satış bedelinin 862.875,00 Euro olduğu; çarter parti uyarınca tahliyenin taşıyanın yükümlülüğünde olduğu;
 
 …
@@ -151,6 +163,8 @@ Yetki şartı uyarınca işbu haksız davanın görülmesinde bir diğer yetkili
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2023/2361 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/933425200)
 
 Davacı vekili dava dilekçesinde; müvekkilinin deniz yük sigorta poliçesi ile Habaş Sınai ve Tıbbi Gazlar İstihsal Endüstrisi A.Ş. tarafından İspanya'da kurulu Aceros Jose Agustin Ormazabal SA firmasına satılan galvanizli rulo cinsi yükü nakliye rizikolarına karşı sigortaladığını, yükün alıcısına teslimi amacıyla Aliağa İzmir'den teslim yeri Bilboa İspanya'ya deniz yolu ile taşınmasının davalının donatanı olduğu M/V Polarnet gemisi aracılığıyla gerçekleştirildiğini, gemi kaptanı adına acentesi Mertaş Turizm Denizcilik İşletmeciliği Nakliyat ve Tic.
 A.Ş. tarafından konişmentonun düzenlendiğini, sigorta konusu yükün taşıma sonrası alıcısına teslim edildiğinde tahliye sırasında yapılan kontrollerde taşınan 172 bobin galvanizli rulodan bir kısmının paslanmış olduğunun ve hasarlandığının tespit edildiğini, tahliye gözetim raporunda bobinlerin gümüş nitrat testine tabi tutulduğunu ve gümüş nitrat testinin pozitif çıktığını, sözkonusu hasar nedeniyle müvekkilinin sigortalısına 45.346,82 euro sigorta ödemesinde bulunduğunu, hasarın tazmini için müvekkilinin gönderdiği ihtarnamelerin sonuçsuz kaldığını, bu nedenle davalıya yönelik icra takibinin ikame edildiğini, ancak davalının itirazı üzerine takibin durduğunu belirterek haksız itirazın iptaline ve takibin devamına, alacağın % 20'sinden az olmamak üzere hükmedilecek tazminatın davalıdan tahsiline karar verilmesini talep etmiştir.
@@ -181,6 +195,8 @@ Somut olayda Türk olan taraflar arasındaki tahkim şartını içeren çarter p
 İlk Derece Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 11. HD 2023/1243 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/931070200)
 
 Davacı vekili dava dilekçesinde davalılardan ...Gemi Taşımacılık.. Tic. Ltd. Şti'nin "Tennur" isimli geminin işleteni, diğer davalı .....Gmbh'nin sigortacısı olduğu ve gemi ve yükün 15.03.2017 tarihli poliçe ile sigortaladığı, geminin maliki olarak gözüken Anka firmasının Off Shore olarak kurulan bir şirket olduğu, müvekkili ile davalılar arasında aktedilen sözleşme ve 02.08.2017 tarihle konişmento kapsamında 4.554.17 ton demirin İtalya'dan İzmir'e taşınarak Habaş Sanayi...A.Ş'ye teslim edilmek üzere Tennur gemisine yüklendiği, yükün İzmir limanında tahliye edildikten sonra yapılan ölçümde 401,494 ton eksik olduğunun tespit edildiği ve müvekkilinin bu şekilde zarara uğradığını belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla 107.198,90 USD zararın avans faizi ile birlikte davalılardan müteselsilen tahsiline karar verilmesini talep etmiştir.
 

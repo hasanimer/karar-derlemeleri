@@ -43,6 +43,8 @@ Ankara 11. Asliye ... Mahkemesi'nin ........ sayılı dava dosyasında verdiği 
 
 ## İstanbul BAM 43. HD 2021/1629 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/722256400)
+
 DAVA: Davacı vekili dava dilekçesiyle; müvekkili ile dava dışı ... AŞ arasında imzalanan temlik sözleşmesiyle adı geçen dava dışı firmanın davalıdan olan alacağının temlik alındığı, davalı ile dava dışı şirket arasında akdedilen satış sözleşmesine göre satım konusu ürünlerin davalıya teslim edilmesine rağmen bedelinin ödenmediği, bu nedenle alacağın tahsili amacıyla davalıya karşı yapılan icra takibine haksız olarak itiraz edildiğini belirterek davalının itirazının iptaline, takibin devamına, %20'si oranındaki icra inkar tazminatının davalıdan tahsiline karar verilmesini talep etmiştir.
 
 CEVAP: Davalı vekili cevap dilekçesiyle; temlike esas sözleşmenin yeni bir sözleşmenin imzalanmasıyla ortadan kaldırıldığı dolayısıyla temlik sözleşmesinin geçersiz olduğu bununla birlikte hem davacının dayandığı sözleşmenin hem de sonradan akdedilen sözleşmenin 5.maddesinde, uyuşmazlığın tahkimde çözümleneceğinin kararlaştırıldığı, buna göre davanın tahkimde görülmesi gerektiği ayrıca mahkemenin yetkisiz olduğu zira müvekkili şirketin kurulu olduğu adrese göre Ankara Mahkemelerinin yetkili bulunduğunu belirterek davanın usulden reddine olmadığı takdirde esastan reddine karar verilmesini savunmuştur.
@@ -59,6 +61,8 @@ GEREKÇE: Dava, temlik sözleşmesine konu alacağın tahsili amacıyla yapılan
 HÜKÜM: Yukarıda açıklanan nedenlerle: Taraf vekillerinin istinaf başvurularının KABULÜNE, istinaf incelemesine konu ilk derece mahkemesi kararının, HMK.'nun 353(1)a-3 uyarınca usulden KALDIRILMASINA …
 
 ## İstanbul BAM 13. HD 2021/1140 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/677653500)
 
 Davacı vekili dava dilekçesi ile, müvekkili ile davalı arasında ticari olarak metal satın alınmasına ilişkin bir mutabakat sağlandığını, mutabakat doğrultusunda müvekkili şirketin toplamda 90.100,22 Amerikan Doları tutarı karşılığında davalıdan metal satın alacağını, söz konusu metal alımı için davalı tarafından düzenlenen proforma faturaya istinaden %90'a tekabül eden 81.090,20 Amerikan Doları tutarında bir avans ödemesi gerçekleştiğini, ancak yüklemenin dokuz ayı aşkın bir süre geçmesine rağmen bir türlü gerçekleşmediğini, davalı tarafından her seferinde farklı bahaneler sunulduğunu, güvenini yitiren müvekkilinin derhal avans ödemesinin iadesini talep etmişse de davalı tarafından ödemenin iadesi için herhangi bir adım atılmadığını, 09/02/2018 tarihinde Üsküdar 9. Noterliği'nin ... yevmiye numarası ile davalıya ihtar gönderildiğini, alacağın tahsili için son çare olarak da İstanbul 11. İcra Müdürlüğü'nün ... E.sayılı dosyası ile takip başlatıldığını, davalının yetki itirazı üzerine dosyanın İstanbul Anadolu 18. İcra Müdürlüğü'ne gönderilerek ...
 E. sayılı dosya numarası ile yeni bir ödeme emri çıkarıldığını, davalının haksız ve kötü niyetli olarak icra takibine itirazı ile takibin durduğunu, davalının borca, faize ve fer'ilere itirazının iptali ile takibin devamına, alacağın %20'sinden az olmamak üzere icra inkar tazminatına mahkum edilmesine, davalının borcun tahsili amacıyla tüm alacak ve mal varlıklarıyla birlikte doğrudan sorumlu tutulmasına, yargılama gideri ile vekalet ücretinin karşı tarafa yükletilmesine karar verilmesini talep etmiştir.Davalı vekili cevap dilekçesi ile, müvekkili ile davacı arasında sözleşmeler bulunmaktaysada bu sözleşmelerin metal alım satımına ilişkin olmadığını, davacı şirketin göstermiş olduğu merkez adresinin Türkiye Cumhuriyeti sınırları içerisinde olmadığını, Hindistan Cumhuriyeti sınırları içerisinde olduğunu, bu sebeple yabancılık unsurunun oluştuğunu, icra dairesi tarafından haksız ve hukuka aykırı biçimde teminat yatırılmasına ilişkin bir karar alınmadığını ve usule aykırı şekilde takibin teminata ilişkin karar alınmadan devam ettirildiğini, açılan davanın devamı için uygun bir teminat belirlenmesini, davacının bu teminatı yatırmadığı takdirde davanın usulden reddini talep ettiklerini,
@@ -104,6 +108,8 @@ Tefrik edilerek mahkemenin .... Esasına kaydedilen davada yapılan yargılama s
 
 ## İstanbul BAM 12. HD 2020/184 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/569654100)
+
 DAVA : Davacı vekili dava dilekçesinde; dava dışı ... AŞ ile müvekkili arasında akdedilen finansal kiralama sözleşmesine istinaden 1 nolu davalının distribütörü olduğu, 2 nolu davalı tarafından ithal edilen ve 1 nolu davalı tarafça ithal işlemleri ile montaj ve bakımı gerçekleştirilen, yine bir kısım ekipmanların da 1 nolu davalı tarafından temin edilen makine ve ekipmanın dava dışı finansal kiralama şirketinden alınan muvafakatnameye istinaden ayıplı olması nedeniyle;
 
 …
@@ -126,6 +132,8 @@ HÜKÜM : Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusu
 
 ## İstanbul BAM 19. HD 2020/103 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/561143200)
+
 Davalı vekili cevabı ile davacının açmış olduğu davanın kredi sözleşmesinden kaynaklandığını borcun varlığını kabul etmemek ile beraber davacı ile olan aralarındaki sözleşmenin 13.maddesinde tahkim şartının bulunduğu, bu nedenle HMK 413.
 Maddesi gereğince davanın usulden reddine, yine sözleşmenin 13. maddesinde yetkili mahkemenin Manamandaki ticari tahkim merkezi olduğu belirtilerek yetkisizlik sebebi ile usulden reddine, davacının yabancılık teminatı yatırması gerektiğinin MÖHUK 48/2 maddesi gereğince emredici hüküm olduğunu, müvekkilinin davacı ile imzaladığı bu sözleşme ile dava dışı ...Bank A.Ş. ile İş Sözleşmesi ile doğrudan bağlantılı olup, davalı ile dava dışı şirket arasındaki organik bağın da bulunduğunu, bu nedenle husumet yöneltilemeyeceğini kredi sözleşmesinin kesin hükümsüz olduğunu, zira aylık net ücretler toplamının 5 katını aşmamak üzere verilecek kredilerin ifade edilmekle maaşın tam 10 katı kredi kullandırıldığını, böyle bir kredi sözleşmesinin kesin hükümsüz olduğunu, yine davacıya sözleşme gereği borçlarınında bulunmadığını, müvekkilinin bankaya getirdiği işlevin primleri hesaplandığında borçlu değil aksine alacaklı olacağını bu nedenle davanın reddine, %20 kötü niyet tazminatına hükmedilmesi istenmiştir.
 
@@ -134,6 +142,8 @@ Maddesi gereğince davanın usulden reddine, yine sözleşmenin 13. maddesinde y
 HÜKÜM: Yukarıda açıklanan nedenlerle:Dairemiz ilk derece mahkemesi kararını hem maddi olay hem de hukuka uygunluk bakımından incelemeye tabii tutarak yapmış olduğu istinaf incelemesinde; İstinafa konu kararın usul ve esas yönünden hukuka uygun olduğu anlaşıldığından HMK 353/1-b maddesi gereğince istinaf kanun yolu başvurusunun ESASTAN REDDİNE …
 
 ## İstanbul BAM 17. HD 2019/1795 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/542404800)
 
 GEREĞİ DÜŞÜNÜLDÜ: DAVA:Davacılar vekili dava dilekçesi ile; müvekkil şirket ile ... Ltd Şti adına Y.M. müşavir ... arasında 2011 yılı için 03/01/2011, 2012 yılı için 20/01/2012 tarihinde yıllık kurumlar vergisi beyannamesi tasdiki kapsamlı ''denetim ve tasdik sözleşmeleri" imzalandığını, ancak davalı ... şirket tarafından istenen tasdik raporlarını vermediğini, eksik inceleme ve özensiz çalışması sebebiyle sözleşmesi 2014 yılında feshedildiğini, bunun üzerine vergi dairesine şikayette bulunduğunu, 184.427,00 TL maddi zararın kendilerine ödenme tarihinden itibaren işleyecek ticari avans faizi ile birlikte istirdatı ile müvekkile ödenmesini, şirketin ticari itibar kaybı ve manevi zararları için 20.000,00 TL manevi tazminatın ödenmesini, davalıların aktif mal varlığı üzerine davalılar dinlenmeden üçüncü kişilere devri engellenecek şekilde teminatsız olarak ihtiyati tedbir konulmasını, kabul görmemesi durumunda teminatlı olarak tedbir konulmasını, yargılama gideri ve vekalet ücretinin karşı tarafa yükletilmesini talep ve dava etmiştir.
 
@@ -157,6 +167,8 @@ Bu durumda davalı şirketin yasal sürede yapmış olduğu tahkim ilk itirazın
 HÜKÜM : Gerekçesi Yukarıda Açıklandığı Üzere 1-Davacı vekilinin istinaf başvurusunun REDDİNE 2-Davalılar vekilinin istinaf başvurusunun KISMEN KABUL KISMEN REDDİ İLE, HMK' nın 353/1-b-2 maddesi uyarınca İstanbul Anadolu 2. Asliye Ticaret Mahkemesi 2017/1443 Esas, 2018/804 Karar ve 17.07.2018 tarihli ilamının KALDIRILMASINA ve YENİDEN HÜKÜM TESİSİNE 2-a Davacı ... Tic. Ltd. Şti. yönünden davalı .... Ltd. Şti. aleyhine açılan davanın tahkim itirazı nedeniyle HMK 413/1 maddesi uyarınca USULDEN REDDİNE 2-b Davacı ... San ve Dış. Tic. Ltd. Şti. yönünden davalı ... aleyhine açılan davanın pasif husumet yokluğu nedeniyle REDDİNE 2-c Davacı ... tarafından açılan davanın aktif husumet yokluğu nedeniyle REDDİNE 2-ç Maddi ve manevi Tazminat talepleri yönünden ayrı ayrı olmak üzere hüküm tarihinde yürürlükte bulunan Harçlar Kanunu'na bağlı tarife gereğince alınması gereken 71 …
 
 ## İstanbul BAM 14. HD 2018/1434 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/456946400)
 
 Davacı vekili dava dilekçesinde özetle; müvekkil şirketin, ... ve ...markalarının Türkiye işletmecisi olduğunu, davalılar ile 25/09/2014 tarihli Franchise Sözleşmesi akdederek müvekkil şirketin sahip olduğu ... ve ... markaların Karabük ilinde kullanım hakkını 10 yıl süreyle kullanmaları için davalıları yetkili kılındığını, sözleşme uyarınca satış yapılan tüm ürünler üzerinden hesaplanan brüt cironun aylık %5 + KDV aylık Franchising bedelini müvekkil şirkete ödenmesi gerektiğini, ancak ödeme yapılmadığını, ayrıca gizli müşteri yoluyla sisteme bir kısım satışların girilmediğinin tespiti üzerine, sözleşmeye aykırılık nedeniyle davalılara sözleşmenin feshedileceğinin bildirilip sözleşmeye aykırılık nedeniyle 10.000 USD cezai şart bedelinin ödenmesinin talep edildiğini ancak cezai şart ve cari hesap borcunun ödenmemesi nedeniyle İstanbul .... İcra Müdürlüğünün ...Esas sayılı dosyasıyla icra takibi başlatıldığı, davalıların takibe haksız itirazları ile takibin durduğunu ileri sürerek, İİK'nın 67. maddesi uyarınca davalıların itirazının iptali ile takibin devamına, %20 oranındaki icra inkar tazminatının davalılardan tahsiline karar verilmesini istemiştir.
 

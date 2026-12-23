@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Ankara BAM 23. HD 2025/992 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1181941400)
+
 Davacı vekili özetle; taraflar arasında satış ve eser sözleşmesi imzalandığını, davalının sözleşme tarihinden kısa süre sonra teslim tarihini ötelemeye çalıştığını, ekipmanın zamanında teslim edilmemesi halinde YEKDEM teşviklerinden yararlanma imkanlarının ortadan kalkma riski bulunduğundan zarara uğrayacaklarını değerlendirerek davalının süre uzatım taleplerinin kabul edilmediğini, davalının sözleşmeyi eylemli ve haksız olarak 2019 yılında feshettiğini, buna rağmen bir yıl sonra ihtarname göndererek cezai şart talebinde bulunduğunu, müvekkilinin de cevabi ihtarname ile cezai şart talebinde bulunduğunu ve Bakırköy 2. Asliye Ticaret Mahkemesi'nin 2024/993 esas sayılı itirazın kaldırılması ve iflas talepli davayı açtığını, müvekkilinin cezai şart alacağının tahsili için başlattığı Ankara 5. Genel İcra Dairesi'nin 2024/87253 sayılı iflas yolu ile takibin davalının haksız itirazı üzerine durduğunu ileri sürerek davaların birleştirilmesine ve davalının icra takibine vaki itirazın kaldırılması ile iflasına karar verilmesini talep etmiştir.
 
 Davalı vekili özetle, tahkim itirazında bulunduklarını, taraflar arasındaki sözleşmeye aykırı olarak davacının avans ödeme ve akreditif açma yükümlülüğünü yerine getirmediğini, müvekkilinin ifa için hazırlık yapmasına rağmen başka bir tedarikçi ile anlaşma yaptığını, bunun üzerine müvekkili tarafından gönderilen ihtarname ile cayma nedeni ile cezai şart alacağının tahsilinin talep edildiğini, ödenmemesi üzerine icra takibi başlatıldığını, davacının haksız itirazı üzerine Bakırköy 2. Asliye Ticaret Mahkemesi'nin 2024/993 esas sayılı davasının açıldığını, müvekkilinin borçlu değil alacaklı olduğunu savunarak davanın reddine karar verilmesini talep etmiştir.
@@ -41,6 +43,8 @@ HMK m. 353/1.a.4 gereğince, Ankara 3. Asliye Ticaret Mahkemesi'nin 2025/164 E.,
 
 ## İstanbul BAM 43. HD 2025/506 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1142307100)
+
 İLK DERECE MAHKEMESİ KARARI:İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda,"... ... İnşaatı, ... işi için davacı kurum ile ...-...
 
 …
@@ -55,6 +59,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle: 1-Davalılar vekillerinin istinaf baş
 
 ## Sakarya BAM 7. HD 2025/371 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1129137500)
+
 Dava müşterek avarya dispeç raporunun onaylanması talebine ilişkindir.
 
 …
@@ -62,6 +68,8 @@ Dava müşterek avarya dispeç raporunun onaylanması talebine ilişkindir.
 6100 sayılı yasanın 408/1.maddesine göre; taşınmaz mallar üzerindeki ayni haklardan veya iki tarafın iradelerine tabi olmayan işlerden kaynaklanan uyuşmazlıklar tahkime elverişli değildir. Eldeki olayda dispeç raporunun onaylanması işi 6100 sayılı yasanın 382.maddesinde sayılan çekişmesiz yargı işlerinden olup, tarafların dava konusu üzerinde kabul veya sulh yolu ile serbestçe tasarruf edemeyecekleri hallerde, tahkim mümkün değildir. (Yargıtay 15. Hukuk Dairesinin 29.06.2020 tarihli ve 2019/3450 E., 2020/1932 K. sayılı kararı) Bu nedenle eldeki olayda tahkime yönelik itirazların yerinde olmadığı anlaşılmıştır.
 
 ## Ankara BAM 31. HD 2025/206 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1126672000)
 
 Davalı vekili tarafından verilen cevap dilekçesinde özetle; Müvekkili kurum aleyhine açılmış olan hukuka aykırı davanın reddi gerektiğini, davanın zamanaşımı süresinden sonra açılmış olması nedeniyle zamanaşımı nedeniyle reddi gerektiğini, davacının sözleşme gereği yapımını üstlendiği işin yapımını; sözleşmeye, eklerine, projesine, iş programına ve işin devamında ...
 
@@ -79,6 +87,8 @@ Ankara 4. Asliye Ticaret Mahkemesi'nin 28/09/2022 tarihli ve 2016/254 Esas 2022/
 
 ## İstanbul BAM 13. HD 2024/2018 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1096097000)
+
 Somut olayda talep eden tarafından, hakem tarafından verilen tedbir kararına icra edilebilirlik şerhi verilmesi talebinde bulunulduğu, HMK'nın 414/2. maddesi uyarınca, hakem veya hakem kurulunca verilen tedbir kararının, geçerli bir tahkim sözleşmesinin var olması kaydıyla taraflardan birinin talebi üzerine icra edilebilirliğine dair mahkemece karar verileceği, geçerli bir tahkim sözleşmesinin varlığından söz edebilmek için; tahkim sözleşmesinin yazılı şekilde yapılmış olması, tarafların tahkim iradesinin tahkim sözleşmesinde tereddüde yer vermeyecek derecede açık bir şekilde tecelli etmiş olması ve uyuşmazlık konusunun tahkime elverişli olması gerektiği, taraflar arasında akdedilen 01/01/2016 tarihli sözleşmenin 16. maddesinde uyuşmazlıkların çözümü konusunda İstanbul Ticaret Odası Tahkim Merkezi'nin yetkili kılındığı, tarafların bu sözleşmeyle ilgili olarak ortaya çıkacak uyuşmazlıkların tahkim yoluyla çözüleceğine dair açık ve kesin iradelerini ortaya koydukları, uyuşmazlık konusunun tahkime elverişli olduğu, sunulan kayıt ve belgeler ile taraflar arasında geçerli bir tahkim sözleşmesinin bulunduğu anlaşıldığından HMK.'nın 414/2. maddesi hükmü gereği acil durum hakemi tarafından
 İTOTAM hakem heyetinin 2024/804 esas sayılı dosyası üzerinden 1 nolu ara karar ile verilen 16/07/2024 tarihli tedbir kararının icra edilebilir olduğuna karar verilmiştir.Yargılama sırasında dava dışı ... A.Ş. vekilleri tarafından 11/09/2024 tarihli dilekçe ile dosyaya davalı yanında feri müdahil olarak katılma talebinde bulunulmuş ise de talep doğrultusunda mahkememizce teminat mektuplarının içeriğine ya da tedbir kararının içeriğine ilişkin bir değerlendirme yapılmayacak olup, yalnızca HMK 414/2 maddesi gereğince değerlendirme yapılacağından icra edilebilirlik şerhi verilmesine ilişkin talep çekişmesiz yargı işi olup, çekişmesiz yargıda feri müdahale olmadığından, talebin reddine, karar verilmiştir. ...
 
@@ -87,6 +97,8 @@ Somut olayda talep eden tarafından, hakem tarafından verilen tedbir kararına 
 HÜKÜM:Yukarıda açıklanan nedenlerle; 1-Karşı taraf vekilinin istinaf başvurusunun 6100 Sayılı HMK' nın 353/1-b-1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Kayseri BAM 6. HD 2024/1956 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1080816600)
 
 Davalı vekili cevap dilekçesinde özetle;
 Yabancı hakem kararının tanınması ve tenfiz edilebilmesi için gerekli belgelerin usulünce onaylanmış suretinin sunulmadığını, tenfiz aşamasına kadar ki süreç içinde tüm aşamalarda müvekkili tarafından tahkim şartı içeren sözleşmenin müvekkili tarafından imzalanmadığın, davacının iddiasına konu sözleşmenin aslının sunulması gerektiğini ve yetkisine itiraz edildiğini, davacının tahkim şartı içerdiği iddia edilen sözleşme aslını tenfiz davasına kadar olan aşamada ICA tahkime sunulmadığını, davacı tarafından dosyaya sunulan fotokopi belge üzerindeki imzanın müvekkiline ait olmadığını, imza itirazını tahkim aşamasında ileri sürdüklerini ancak ICA tahkim tarafından fotokopi belge ile karar verildiğini, sözleşme aslının dava taraftan talep edilmediğini, dava tarafından aslına uygunluğu tasdik edilmiş hakem şartı içeren sözleşme suretinin sunulmadığını, hakem kararının dayandığı tahkim şartı veya sözleşmesinin aslını veya aslına uygunluğu onaylanmış suretinin, hakem kararının onaylanmış aslını veya aslına uygunluğu onaylanmış bir suretinin, hakem kararı ve tahkim şartı veya sözleşmesinin uygun ve onaylı tercümelerinin sunulması nedeniyle mesnetsiz davanını reddine, yargılama giderleri ve
@@ -108,6 +120,8 @@ KAYSERİ 2. ASLİYE TİCARET MAHKEMESİ'nin istinafa konu edilen 11/06/2024 tari
 
 ## İstanbul BAM 14. HD 2024/1442 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1079872700)
+
 Tebligat yapılan çalışanın adının gerekçeli kararda, maddi hata sonucu farklı yazılmasının tebligatın geçersizliğine bir etkisi bulunmamaktadır.Taraflar arasında düzenlenen ve onaylı tercümesi dosya içerisinde bulunan 02.10.2017 tarihli ''... Şirketi Kurmaya Anlaşma Sözleşmesi'' başlıklı belge incelendiğinde; taraflarının davacı ile davalı olduğu, sözleşme ile tarafların dava dışı şirketi kurmak konusunda mutabık kaldıkları ve şirketin Türkiye ve çevre ülkelerdeki yabancılara danışmanlık ve hukuki konularda arabuluculuk vermek üzere kurulduğu, şirket süresinin on yıl olduğu belirlenmiştir.Taraflarca kabul edilen sözleşmenin "Şirketten doğan anlaşmazlıkların çözümü" başlıklı 22. maddesinde, "Bu şirketten ve bu sözleşmeden doğacak olan anlaşmazlıklardan arabuluculağa başvurulur. Her taraf bir kişi belirler ve o kişiler üçüncü kişi seçerek tahkim heyeti oluşturur ve bu heyetin kararlarına iki taraf da kabul edeceğini taahhüt eder." düzenlemesi yer almaktadır.Taraflar arasında, tarafların ortağı olduğu dava dışı şirketin kuruluşundan önce 02.10.2017 tarihli ön sözleşmenin imzalandığı ve sözleşmenin 22. maddesinde tahkim şartı bulunduğu tarafların kabulündedir.
 İstinaf başvurusunda uyuşmazlığa kanu tahkim şartının geçerli olup olmadığı ve bu şartın bu sözleşmenin yanı sıra kurulan limited şirketin ana sözleşmesinde de yer almasının zorunlu olup olmadığı, tahkim sözleşmesinin açık ve davaya konu uyuşmazlığı kapsayıp kapsamadığı noktasındadır. Bir uyuşmazlığın tarafları, üzerinde serbestçe tasarruf edebilecekleri (tahkime elverişli) bir uyuşmazlığın hakem veya hakem heyeti tarafından çözümlenmesini kararlaştırabilirler.Bir uyuşmazlığın hakemde görüleceğine ilişkin sözleşmeye tahkim sözleşmesi denir. Tahkim sözleşmesi, temel ilişkiyi düzenleyen sözleşmeden ayrı bir tahkim sözleşmesi olarak düzenlenebileceği gibi, temel ilişkiyi düzenleyen sözleşmeye konulacak bir tahkim şartı şeklinde de yapılabilir. HMK'nın 412/1. maddesi uyarınca, "Tahkim sözleşmesi, tarafların, sözleşme veya sözleşme dışı bir hukuki ilişkiden doğmuş veya doğabilecek uyuşmazlıkların tamamı veya bir kısmının çözümünün hakem veya hakem kuruluna bırakılması hususunda yaptıkları anlaşmadır".
 
@@ -122,6 +136,8 @@ HD'nin 2011/13485 E- 2012/19915 K sayılı, 05.12.2012 tarihli kararında, şirk
 HÜKÜM:Yukarıda açıklanan gerekçelerle; 1-HMK'nın 353/1.b.1 maddesi uyarınca, asıl davada davacı vekilinin istinaf başvurusunun esastan reddine …
 
 ## İzmir BAM 14. HD 2024/788 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1031001800)
 
 Davalı vekili tarafından verilen cevap dilekçesi ile özetle; Davacının dava dilekçesinden anlaşıldığı üzere, uyuşmazlığın konusu, ... Ada, ... parselde kayıtlı ... Bölgesi ... Sk.
 
@@ -141,6 +157,8 @@ Bu kapsamda tacir olan tarafların imzaladıkları 12.10.2015 tarihli sözleşme
 
 ## İstanbul BAM 12. HD 2023/1921 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/972893800)
+
 İLK DERECE MAHKEME KARARI:Mahkemece; 13/08/2013 tarihli sözleşmenin 15. maddesinde;sözleşmenin ihlalinden veya bunlarla ilgili ihtilaf veya talep olması durumunda bunların çözümü için tahkim şartı öngörüldüğü, davalı vekili tarafından tahkim ilk itirazının cevap dilekçesinde ve süresinde ileri sürüldüğü, uyuşmazlığın tahkime elverişli olduğu ve tahkim şartının geçerli olduğu,, davalı tarafça sözleşmenin 805 sayılı Kanuna aykırı düzenlenmesi sebebiyle geçersiz olduğunun ileri sürüldüğü, ancak 6100 Sayılı HMK'nun 412/4 maddesi uyarınca tahkim sözleşmesine karşı, asıl sözleşmenin geçerli olmadığı veya tahkim sözleşmesinin henüz doğmamış olan bir uyuşmazlığa ilişkin olduğu itirazında bulunulamayacağı gerekçesiyle davalı vekilinin tahkim ilk itirazının kabulü ile usulden reddine karar verilmiştir.
 
 …
@@ -148,6 +166,8 @@ Bu kapsamda tacir olan tarafların imzaladıkları 12.10.2015 tarihli sözleşme
 HÜKÜM:Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusunun kabulüne; Bakırköy 4. Asliye Ticaret Mahkemesi'nin 13/06/2023 tarih 2021/135 Esas - 2023/539 Karar sayılı kararın HMK.'nın 353(1)a-6 gereği KALDIRILMASINA; "Davanın yeniden görülmek üzere dosyanın kararı veren mahkemeye GÖNDERİLMESİNE"Yatırılan 269 …
 
 ## İzmir BAM 14. HD 2023/1871 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/977826000)
 
 Davalı vekili tarafından verilen cevap dilekçesi ile özetle; Taraflar arasındaki sözleşmenin 18. Maddesi uyarınca; Sözleşmeden doğan uyuşmazlıkların tahkim yolu ile çözülmesi kararlaştırılmış olup, İzmir Ticaret Odası tahkim merkezi olarak belirlendiği, davacı tarafça da tahkim yoluna gidilmiş ve İzmir Ticaret Odası Uzlaştırma ve Tahkim Merkezince, taraflardan birinin oda üyesi olmaması nedeniyle tahkim başvurusu reddedildiği, söz konusu karara karşı davacı tarafça İzmir 5.
 
@@ -161,6 +181,8 @@ Bu kapsamda tacir olan tarafların imzaladıkları 29.06.2013 tarihli sözleşme
 
 ## İstanbul BAM 14. HD 2023/1559 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/948489500)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ İlk Derece Mahkemesince yapılan yargılama sonucunda; "... Somut olayımızda hakem İsviçre Hukukuna göre yetki sınırlarını belirlerken ihtilafın aslına ilişkin inceleme yapılması gerektiği gerekçesiyle yetki itirazını esas ile birlikte görmeye ara karar ile karar vererek esas ile birlikte bu hususta karar verilmiş olup, hakem kararı incelendiğinde uyuşmazlığın özelliklerine göre yetki itirazının esas ile birlikte görülmesinin gerektiği buna göre davalı tarafın savunma hakkının kısıtlandığı itirazının yerinde olmadığı anlaşılmıştır.
 
 …
@@ -173,6 +195,8 @@ Mahkemece daha önce verilen karar harç yönünden Dairemizce kaldırılmış i
 
 ## İzmir BAM 11. HD 2023/1459 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/966186200)
+
 Öncelikle yanlar arasında akdedilen 04.08.2016 tarihli iş ortaklığı sözleşmesinin 17.maddesi ile 14.10.2017 tarihli iş ortaklığı sözleşmesinin 16.maddesinde yer alan tahkim şartı açısından asıl davanın tapu iptal ve tescile yönelik olmasına nazaran, HMK 408. maddesi dikkate alındığında tahkime tabi olmadığından asıl dava yönünden tahkim itirazının yerinde bulunmadığı, birleşen dava yönünden asıl dava ve birleşen davanın aynı sözleşmeden kaynaklandığı, adi ortaklık hükümlerinin uygulanması gerektiği, tapu iptal tescil davasının mahkemede görülür iken alacak davasının tahkime tabi tutulmasının delillerin değerlendirilmesi ve tarafların menfaatlerine uygun olmadığı dikkate alınarak her iki davanın birlikte görülmesi gerektiği yönündeki İDM kararının usul ve yasaya uygun bulunduğu değerlendirilmekle, davalı tarafın tahkim itirazının reddine karar verilmesi yerindedir, davacı vekilinin aksi yöndeki istinaf nedenleri isabetli görülmemiştir.
 
 …
@@ -180,6 +204,8 @@ Mahkemece daha önce verilen karar harç yönünden Dairemizce kaldırılmış i
 Asıl ve birleşen dosya davacı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Ankara BAM 21. HD 2023/1322 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/954050500)
 
 Davacı vekili dava dilekçesinde özetle; müvekkili ... şirketinin Umman Sultanlığı ticaret siciline kayıtlı olduğunu, müvekkili ile ... arasında imzalanan 17/05/2013 tarihli sözleşmeyle başta Katar ve Umman olmak üzere körfez ülkeleri için Havelsanın üreteceği simülatör projelerinin pazarlanması ve tanıtımı konusunda ...'ın satış temsilcisi ve bu işteki danışmanı olarak belirlendiğini, son ödemeye ait 259.652,35 USD’nin ödenmediğini ve sözleşmenin 11.maddesi gereğince Uluslararası Ticaret Odası Uluslararası Tahkim Mahkemesine (ICC) başvurulduğunu, yargılama sonunda, 03/06/2019 tarih ve CASE No.23574/AYZ numaralı kararın İngilizce aslının Kadıköy 32.Noterliğinin 09/08/2019 tarih ve 25602 yevmiye numaralı ile onaylandığını iddia ederek bu kararın MÖHUH 60 ve devamı maddeleri ile Yabancı Hakem Kararlarının Tanınması ve İcrası Hakkındaki 10 Haziran 1958 tarihli New York Sözleşmesinin ilgili maddeleri uyarınca tanınmasına ve tenfizine karar verilmesini talep ve dava etmiştir.
 

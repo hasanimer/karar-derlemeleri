@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2023/989 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/978385800)
+
 … 18. Türk Borçlar Kanunu’nun 313 üncü maddesine göre; “Kiracı, kira bedelini ödemekle yükümlüdür”. Kira bedeli kiraya veren için bir semere olup kiracının, kiralananı kullanmasına karşılık olarak, belirli tarihlerde kiraya verene ifa etmeyi taahhüt ettiği bir edimdir. Kiracı, aksine sözleşme ve yerel âdet olmadıkça, kira bedelini ve gerekiyorsa yan giderleri, her ayın sonunda ve en geç kira süresinin bitiminde ödemekle yükümlüdür. Kira bedelinin ödenmesi konusunda sözleşmede bir hüküm bulunması hâlinde sözleşmedeki hükme göre hareket edilir.
 
 19\. Kira sözleşmesine ilişin bu açıklamalardan sonra "kira süresi" konusuna kısaca değinmek yerinde olacaktır.
@@ -36,6 +38,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 23\. Kiracının sözleşme süresine veya fesih dönemine uymaksızın kiralananı erken tahliye ettiği duruma ilişkin TBK'nın 325 inci maddesinde "Kiracı, sözleşme süresine veya fesih dönemine uymaksızın kiralananı geri verdiği takdirde, kira sözleşmesinden ... borçları, kiralananın benzer koşullarla kiraya verilebileceği makul bir süre için devam eder. …
 
 ## Yargıtay HGK 2022/242 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/780389600)
 
 … 16. 6098 sayılı Türk Borçlar Kanunu’nun (TBK) 313. maddesine göre; “Kiracı, kira bedelini ödemekle yükümlüdür”. Kira bedeli kiraya veren için bir semere olup, kiracının, kiralananı kullanmasına karşılık olarak, belirli tarihlerde kiraya verene ifa etmeyi taahhüt ettiği bir edimdir. Kiracı, aksine sözleşme ve yerel âdet olmadıkça, kira bedelini ve gerekiyorsa yan giderleri, her ayın sonunda ve en geç kira süresinin bitiminde ödemekle yükümlüdür. Kira bedelinin ödenmesi konusunda sözleşmede bir hüküm bulunması hâlinde sözleşmedeki hükme göre hareket edilir.
 
@@ -57,10 +61,14 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 12. HD 2025/1619 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1123187000)
+
 Somut olayda; davacı/alacaklı tarafından Bakırköy 12. İcra Müdürlüğünün 202/11476 Esas sayılı dosyasında davalı/kiracı aleyhine kira alacağı yan giderler ve işlemiş faiz alacağı olarak toplam 473.516,47 TL tutarlı haciz ve tahliye talepli örnek 13 nolu ilamsız icra takibi yapıldığı, ödeme emrinin borçluya 16.11.2020 tarihinde tebliğ edildiği, şikayetçinin 23.11.2020 tarihinde borca ve fer’ilerine itirazda bulunduğu, itiraz nedeniyle takibin durdurulmasına karar verildiği, davacı/alacaklı tarafından 29.12.2020 tarihinde eldeki itirazın kaldırılması ve tahliye davasının açıldığı, İlk Derece Mahkemesince davanın kabulü ile    itirazın kaldırılmasına, takibin devamına, asıl alacak miktarının %20’si oranında icra inkar tazminatının davalıdan alınarak davacıya verilmesine ve sözleşmeye konu taşınmazdan davalının tahliyesine karar verildiği, bu kararın davalı tarafından istinafı üzerine Bölge Adliye Mahkemesince; “…Somut olayda, takip dayanağı kira sözleşmesinin incelenmesinde, 03/07/2018 düzenlenme tarihli kira sözleşmesinin 5.3 maddesinde "Kiracının ödemekle yükümlü olduğu kira bedelleri Alışveriş Merkezi'nin açılacağı belirtilen tarihten itibaren işlemeye başlar.
 Kiracı AVM'nin açılacağı 28/06/2018 tarihinden itibaren ilk 12 ay için kira bedeli ödemeyecektir. Ancak AVM'nin açılış tarihinden itibaren bu dönemde kiracı ortak alan gideri ile kendi mağazasının tüketim bedelini ödeyecektir." düzenlenmesine yer verildiği, 5.1 maddesinde "aylık kira bedelini ve işbu kira sözleşmesi tahtında avro olarak saptanan bütün ödemeleri avro cinsinden yapılacaktır. …
 
 ## Yargıtay 12. HD 2023/4007 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/947917600)
 
 Davacı alacaklı vekili dava dilekçesinde;
 Kira sözleşmesinde kararlaştırılan kira bedeli 1 Ağustos 2016 - 31 Ocak 2019 tarihleri arası 30.000,00 ABD Doları 1 Şubat 2019- 31 Ocak 2024 tarihleri arasında 35.000,00 ABD Doları olduğunu, borçlu kiracı 1 Mart 2019 ve 1 Nisan 2019 tarihinde kira sözleşmesi 9/b maddesi gereğince ödemesi gereken 35.000,00 ABD doları kira karşılığı olan ayrı ayrı 201.486,18 TL kira bedeline itiraz ettiğini her iki ay için aylık 41.856,22 TL den toplam fark 83.712,44 TL’yi ödemediğini, dosyasıyla eksik ödenen 1 Mart 2019 ve 1 Nisan 2019 ayları kira bedellerinin toplamı olan 83.712,44 TL’nin tahsili için takip başlatıldığını, 30 gün içerisinde ödenmediği takdirde temerrüt nedeniyle kiralananın kira sözleşmesinin fesih edileceği tebliğ edildiğini, borçlu kira sözleşmesini kabul ettiği için, 1 Mart 2019 ve 1 Nisan 2019 tarihlerinde kira bedelinin 35.000,00 ABD doları olduğunu, kira bedelinin 30.000,00 ABD Doları değil, 35.000,00 ABD Doları olduğunu, 1 Ekim 2018 tarihinden itibaren aynı miktarda kabul edildiği iddiasının gerçek dışı olduğunu belirterek itirazın kaldırılmasına, takibin devamına, temerrüdünde direndiğinde kira sözleşmesinin feshiyle borçlunun kiralanandan tahliyesine karar verilmesini
@@ -74,9 +82,13 @@ Yine, 04.07.2012 tarihli 6353 Sayılı Kanun'un 53. maddesi ile değiştirilen 3
 
 ## Yargıtay 3. HD 2023/369 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/885449700)
+
 Temerrüt nedeniyle tahliyeye karar verilebilmesi için; istenen kira parasının veya yan giderin muaccel (istenebilir) olması ve kira bedeli ile yan giderin verilen sürede ödenmemiş bulunması, ihtarnamede verilen süre içerisinde kira parasının ödenmemesi halinde akdin feshedileceğinin açıkça belirtilmesi gerekir. Kiracıya verilecek süre ürün kiralarında en az altmış gündür. Kira parası götürülüp ödenmesi gereken borçlardan olduğundan, kiralayana elden ödenmesi veya gideri kiracıya ait olmak koşuluyla konutta ödemeli olarak PTT kanalıyla gönderilmesi gerekir. Bundan ayrı, sözleşmede özel bir koşul kabul edilmişse bu hususta gözönünde tutulmalıdır. Açıklanan şekilde yapılmayan ödemeler yasal ödeme olarak kabul edilemez. Ancak teamül haline gelmiş bir ödeme şekli varsa bu şekilde yapılan ödemede geçerlidir.
 
 ## Yargıtay 3. HD 2019/2478 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/522914500)
 
 … Kiracı aleyhine düzenleme yasağı başlıklı 6098 Sayılı Türk Borçlar Kanununun 346. maddesinde; kiracıya kira bedeli ve yan giderler dışında başka bir ödeme yükümlülüğü getirilemeyeceği, özellikle kira bedelinin zamanında ödenmemesi halinde ceza koşulu ödeneceğine veya sonraki kira bedellerinin muaccel olacağına ilişkin anlaşmaların geçersiz olduğu, 6101 Sayılı Türk Borçlar Kanununun Yürürlüğü ve Uygulama Şekli Hakkında Kanunun Geçmişe etkili olma başlıklı 2. maddesinde; Türk Borçlar Kanununun kamu düzenine ve genel ahlaka ilişkin kurallarının gerçekleştikleri tarihe bakılmaksızın bütün fiil ve işlemlere uygulanacağı, aynı kanunun görülmekte olan davalara ilişkin uygulama başlıklı 7.maddesinde de; Türk Borçlar Kanununun kamu düzenine ve genel ahlaka ilişkin kuralları ile geçici ödemelere ilişkin 76'ncı, faize ilişkin 88'nci, temerrüt faizine ilişkin 120'nci ve aşırı ifa güçlüğüne ilişkin 138'nci maddesinin görülmekte olan davalara da uygulanacağı hüküm altına alınmıştır.
 
@@ -88,6 +100,8 @@ Bu durumda; tarafların tacir olup sözleşmede muacceliyet şartı kararlaştı
 
 ## Yargıtay 3. HD 2019/1215 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/500466800)
+
 … Kiracıyı koruma amacıyla getirilen TBK'nun 346.maddesindeki bu yasal düzenlemenin kamu düzenine ilişkin olduğu kuşkusuzdur. Bununla birlikte 6217 Sayılı Yasanın geçici 2.maddesinde değişiklik yapan 6353 Sayılı Yasanın 53.maddesine göre; kiracının Türk Ticaret Kanunun'da tacir olarak sayılan kişiler ile özel hukuk ve kamu hukuku tüzel kişileri olduğu işyeri kiralarında 6098 Sayılı Türk Borçlar Kanununun 323, 325, 331, 340, 343, 344, 346 ve 354'ncü maddelerinin 01.07.2012 tarihinden itibaren sekiz yıl süreyle uygulanamayacağı, bu halde kira sözleşmelerinde bu maddelerde belirtilmiş olan konulara ilişkin olarak sözleşme serbestisi gereği kira sözleşmesi hükümlerinin tatbik olunacağı da öngörülmektedir.
 
 Bu durumda; kira sözleşmesinin 14. maddesindeki düzenleme, her iki tarafa borç yükleyen ön sözleşme ( kira sözleşmesi yapma vaadi) mahiyetinde olup, geçerlidir. Ön sözleşmeyle, tarafların serbest iradeleriyle kararlaştırılan cezai şart da geçerli olup, tarafları bağlar. Taraflarca cezai şart kararlaştırılmış olması halinde, alacaklı hiçbir zarara uğramamış olsa bile TBK.nın 180. maddesi gereğince kararlaştırılan cezanın ifasını talep edebilir. Nitekim, davalı kiracının tacir olması nedeniyle TBK'nın 346. maddesinin hakkında uygulanması, 8 yıl süreyle ertelenmiştir.
@@ -95,6 +109,8 @@ Bu durumda; kira sözleşmesinin 14. maddesindeki düzenleme, her iki tarafa bor
 Hal böyle olunca; yukarıda açıklanan maddi ve hukuki olgular çerçevesinde, taraflar arasında düzenlenen 09.09.2014 tarihli ön sözleşme gereği, davacı kiraya verenin cezai şart isteminde bulunabileceği nazara alınarak, davanın kabulüne karar verilmesi gerekirken, yanılgılı değerlendirme sonucu yazılı şekilde hüküm tesisi doğru görülmemiş, bozmayı gerektirmiştir. …
 
 ## Yargıtay 8. HD 2018/12230 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/423048100)
 
 Davacı alacaklı vekili 01.05.2012 başlangıç tarihli yazılı kira sözleşmesine dayanılarak 19.11.2012 tarihinde başlattığı icra takibi ile aylık 4.000-TL üzerinden muaccel hale gelen 2012 yılı mayıs, haziran, temmuz, ağustos, eylül, ekim ve kasım ayları ile sözleşmedeki muacceliyet şartı gereği 2012 yılı aralık, 2013 yılı ocak, şubat, mart ve nisan ayları kira bedelleri ile 1.331,92 TL damga vergisinin tahsili ile tahliye talep etmiştir. Ödeme emrinin davalı borçlulara tebliği üzerine borçlular borçlarının olmadığından bahisle takibe itiraz etmişlerdir. İtiraz üzerine davacı vekili icra mahkemesine başvurarak itirazın kaldırılması talebinde bulunmuştur. …
 
@@ -107,6 +123,8 @@ Ticaret siciline ya da Oda'ya kayıtlı olmamak da tacir olmamanın kesin bir ka
 … SONUÇ: Yukarıda (2) nolu maddenin (A) bendinde açıklanan nedenler ile temyiz itirazlarının reddine, (1) ve (2) nolu maddenin (B) bendinde açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 sayılı HMK'ya 6217 sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK'nın 428.maddesi uyarınca hükmün BOZULMASINA …
 
 ## Yargıtay 3. HD 2018/11485 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/462965200)
 
 … Ayrıca TTK’nun 1463.maddesinde de, önce 17.maddeye gönderme yapılarak, Bakanlar Kurulunun bu konuda kararname çıkarması halinde onlarda gösterilen miktardan aşağı gayrisafi geliri bulunan sanat ve ticaret erbabından başka hiç kimse kanunun 17.maddesinde tarif edilen esnaftan sayılamaz denmek suretiyle tacir veya esnafın hangi kriterlere göre saptanacağı açık bir biçimde gösterilmiştir.
 
@@ -122,21 +140,31 @@ muaccelliyet kesbedeceği kararlaştırılmıştır. …
 
 ## Yargıtay 3. HD 2018/7367 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/429879600)
+
 6098 sayılı Türk Borçlar Kanunu'nun 315. maddesi hükmü uyarınca temerrüt nedeniyle tahliyeye karar verilebilmesi için istenen kira parasının veya yan giderin muaccel (istenebilir) olması ve kira bedeli ile yan giderin verilen sürede ödenmemiş bulunması, ihtarnamede verilen süre içerisinde kira parasının ödenmemesi halinde akdin feshedileceğinin açıkça belirtilmesi gerekir. Kiracıya verilecek süre konut ve çatılı işyeri kiralarında en az otuz gün, ürün kiralarında en az altmış gün, diğer kira ilişkilerinde ise en az on gündür. Kira parası götürülüp ödenmesi gereken borçlardan olduğundan kiraya verene götürülüp elden ödenmesi veya gideri kiracıya ait olmak koşuluyla konutta ödemeli olarak ... kanalıyla gönderilmesi gerekir. Bundan ayrı, sözleşmede özel bir koşul kabul edilmişse bu husus da göz önünde tutulmalıdır. Açıklanan şekilde yapılmayan ödemeler yasal ödeme olarak kabul edilemez. Ancak teamül haline gelmiş bir ödeme şekli varsa bu şekilde yapılan ödemede geçerlidir.
 
 ## Yargıtay 3. HD 2018/2523 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/419643900)
 
 Türk Borçlar Kanun'unun 310. maddesinde sözleşmenin kurulmasından sonra kiralanan herhangi bir sebeple el değiştirirse, yeni malik kira sözleşmesinin tarafı olur düzenlemesi bulunmaktadır. Aynı kanun'un 315. maddesi hükmü uyarınca temerrüt nedeniyle tahliyeye karar verilebilmesi için istenen kira parasının veya yan giderin muaccel (istenebilir) olması ve kira bedeli ile yan giderin verilen sürede ödenmemiş bulunması, ihtarnamede verilen süre içerisinde kira parasının ödenmemesi halinde akdin feshedileceğinin açıkça belirtilmesi gerekir. Kiracıya verilecek süre konut ve çatılı işyeri kiralarında en az otuz gün, ürün kiralarında en az altmış gün, diğer kira ilişkilerinde ise en az on gündür. Kira parası götürülüp ödenmesi gereken borçlardan olduğundan kiralayana götürülüp elden ödenmesi veya gideri kiracıya ait olmak koşuluyla konutta ödemeli olarak PTT kanalıyla gönderilmesi gerekir. Bundan ayrı, sözleşmede özel bir koşul kabul edilmişse bu hususta gözönünde tutulmalıdır. Açıklanan şekilde yapılmayan ödemeler yasal ödeme olarak kabul edilemez. Ancak teamül haline gelmiş bir ödeme şekli varsa bu şekilde yapılan ödemede geçerlidir.
 
 ## Yargıtay 3. HD 2018/460 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/405811700)
+
 Türk Borçlar Kanununun 315. maddesi hükmü uyarınca temerrüt nedeniyle tahliyeye karar verilebilmesi için istenen kira parasının veya yan giderin muaccel (istenebilir) olması ve kira bedeli ile yan giderin verilen sürede ödenmemiş bulunması, ihtarnamede verilen süre içerisinde kira parasının ödenmemesi halinde akdin feshedileceğinin açıkça belirtilmesi gerekir. Kiracıya verilecek süre konut ve çatılı işyeri kiralarında en az otuz gün, ürün kiralarında en az altmış gün, diğer kira ilişkilerinde ise en az on gündür. Icra takinde gönderilen süreli ödeme emride ihtar yerine geçer. Kira parası götürülüp ödenmesi gereken borçlardan olduğundan kiraya verene götürülüp elden ödenmesi veya gideri kiracıya ait olmak koşuluyla konutta ödemeli olarak ... kanalıyla gönderilmesi gerekir. Bundan ayrı, sözleşmede özel bir koşul kabul edilmişse bu hususta gözönünde tutulmalıdır. Açıklanan şekilde yapılmayan ödemeler yasal ödeme olarak kabul edilemez. Ancak teamül haline gelmiş bir ödeme şekli varsa bu şekilde yapılan ödemede geçerlidir.
 
 ## Yargıtay 3. HD 2017/15177 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/385799700)
+
 Türk Borçlar Kanun'unun 315.maddesi hükmü uyarınca temerrüt nedeniyle tahliyeye karar verilebilmesi için istenen kira parasının veya yan giderin muaccel (istenebilir) olması ve kira bedeli ile yan giderin verilen sürede ödenmemiş bulunması, ihtarnamede verilen süre içerisinde kira parasının ödenmemesi halinde akdin feshedileceğinin açıkça belirtilmesi gerekir. Kiracıya verilecek süre konut ve çatılı işyeri kiralarında en az otuz gün, ürün kiralarında en az altmış gün, diğer kira ilişkilerinde ise en az on gündür. Kira parası götürülüp ödenmesi gereken borçlardan olduğundan kiraya verene götürülüp elden ödenmesi veya gideri kiracıya ait olmak koşuluyla konutta ödemeli olarak ... kanalıyla gönderilmesi gerekir. Bundan ayrı, sözleşmede özel bir koşul kabul edilmişse bu husus da göz önünde tutulmalıdır. Açıklanan şekilde yapılmayan ödemeler yasal ödeme olarak kabul edilemez. Ancak teamül haline gelmiş bir ödeme şekli varsa bu şekilde yapılan ödemede geçerlidir.
 
 ## Yargıtay 8. HD 2017/11154 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/369182400)
 
 … 6098 Sayılı Türk Borçlar Kanun'unun Kiracı Aleyhine Düzenleme Yasağı başlıklı 346.maddesinde; Kiracıya kira bedeli ve yan giderler dışında başka bir ödeme yükümlülüğü getirilemeyeceği, özellikle kira bedelinin zamanında ödenmemesi halinde ceza koşulu ödeneceğine veya sonraki kira bedellerinin muaccel olacağına ilişkin anlaşmaların geçersiz olduğu, 6101 Sayılı Türk Borçlar Kanun'unun Yürürlüğü ve Uygulama Şekli Hakkında
 
@@ -147,6 +175,8 @@ Bununla birlikte 6217 Sayılı Yasa'nın geçici 2.maddesinde değişiklik yapan
 Bu durumda Mahkemece kiracının tacir olup olmadığı araştırılarak, tacir olması durumunda hakkında TBK.nun 346. maddesinin 1.7.2012 tarihinden itibaren 8 yıl süre ile uygulanamayacağı gözetilmeli, tacir olmadığının anlaşılması halinde ise; yeni yasal düzenleme karşısında bu koşulun davalı kiracı yönünden geçersiz hale geldiği kabul edilerek değerlendirmenin takip tarihi itibariyle ödenmemiş muaccel kira alacağına göre yapılması gerekirken, eksik incelemeye dayalı olarak yazılı şekilde karar verilmesi doğru değildir. …
 
 ## Yargıtay 6. HD 2016/6048 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/270030800)
 
 … Ayrıca ....’nun 1463.maddesinde de, önce ....maddeye gönderme yapılarak, Bakanlar Kurulunun bu konuda kararname çıkarması halinde onlarda gösterilen miktardan aşağı gayrisafi geliri bulunan sanat ve ticaret erbabından başka hiç kimse kanunun ....maddesinde tarif edilen esnaftan sayılamaz denmek suretiyle tacir veya esnafın hangi kriterlere göre saptanacağı açık bir biçimde gösterilmiştir.
 
@@ -160,29 +190,43 @@ Bu durumda mahkemece, yukarıda açıklanan hususlar göz önünde bulundurulara
 
 ## Yargıtay 6. HD 2016/1954 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/209727300)
+
 Yine aynı kanun maddesi uyarınca temerrüt nedeniyle tahliyeye karar verilebilmesi için; istenen kira parasının veya yan giderin muaccel (istenebilir) olması ve kira bedeli ile yan giderin verilen sürede ödenmemiş bulunması, ihtarnamede verilen süre içerisinde kira parası veya yan giderin ödenmemesi halinde akdin feshedileceğinin açıkça belirtilmesi gerekir. Kiracıya verilecek süre konut ve çatılı işyeri kiralarında en az otuz gün, ürün kiralarında en az altmış gün, diğer kira ilişkilerinde ise en az on gündür. Kira parası götürülüp ödenmesi gereken borçlardan olduğundan kiralayana götürülüp elden ödenmesi veya gideri kiracıya ait olmak koşuluyla konutta ödemeli olarak PTT kanalıyla gönderilmesi gerekir. Bundan ayrı, sözleşmede özel bir koşul kabul edilmişse bu hususta göz önünde tutulmalıdır. Açıklanan şekilde yapılmayan ödemeler yasal ödeme olarak kabul edilemez. Ancak teamül haline gelmiş bir ödeme şekli varsa bu şekilde yapılan ödemede geçerlidir.
 
 ## Yargıtay 6. HD 2016/1450 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/214657100)
+
 01.07.2012 tarihinde yürürlüğe giren 6098 sayılı Türk Borçlar Kanunu'nun 346.maddesinde “kiracıya kira bedeli ve yan giderler dışında başka bir ödeme yükümlülüğü getirilemez. Özellikle, kira bedelinin zamanında ödenmemesi hâlinde ceza koşulu ödeneceğine veya sonraki kira bedellerinin muaccel olacağına ilişkin anlaşmalar geçersizdir” hükmüne yer verilmiştir. Yine aynı yasanın 120.maddesinde “Uygulanacak yıllık temerrüt faiz oranı, sözleşmede kararlaştırılmamışsa, faiz borcunun doğduğu tarihte yürürlükte olan mevzuat hükümlerine göre belirlenir. Sözleşme ile kararlaştırılacak yıllık temerrüt faizi oranı, birinci fıkra uyarınca belirlenen yıllık faiz oranının yüzde yüz fazlasını aşamaz. Akdi faiz oranı kararlaştırılmakla birlikte sözleşmede temerrüt faizi kararlaştırılmamışsa ve yıllık akdi faiz oranı da birinci fıkrada belirtilen faiz oranından fazla ise, temerrüt faiz oranı hakkında akdi faiz oranı geçerli olur” düzenlemesine yer verilmiştir.
 
 ## Yargıtay 6. HD 2016/1367 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/214543300)
 
 6098 Sayılı Türk Borçlar Kanun'unun kiracı aleyhine düzenleme yasağı başlıklı 346.maddesinde; Kiracıya kira bedeli ve yan giderler dışında başka bir ödeme yükümlülüğü getirilemeyeceği, özellikle kira bedelinin zamanında ödenmemesi halinde ceza koşulu ödeneceğine veya sonraki kira bedellerinin muaccel olacağına ilişkin anlaşmaların geçersiz olduğu, düzenlenmiş olup kiracıyı koruma amacıyla getirilen TBK.nun 346.maddesindeki bu yasal düzenlemenin kamu düzenine ilişkin olduğu kuşkusuzdur. Bununla birlikte 6217 Sayılı Yasanın geçici 2.maddesinde değişiklik yapan 6353 Sayılı Yasanın 53.maddesine göre; kiracının Türk Ticaret Kanun'unda tacir olarak sayılan kişiler ile özel hukuk ve kamu hukuku tüzel kişileri olduğu işyeri kiralarında 6098 Sayılı Türk Borçlar Kanun'unun 323, 325, 331, 340, 343, 344, 346 ve 354'ncü maddelerinin 01.07.2012 tarihinden itibaren 8 yıl süreyle uygulanamayacağı, bu halde kira sözleşmelerinde bu maddelerde belirtilmiş olan konulara ilişkin olarak sözleşme serbestisi gereği kira sözleşmesi hükümlerinin tatbik olunacağı da öngörülmektedir. Davalı kiracı ...
 Şti. tacir ve özel hukuk tüzel kişisi olduğundan TBK'nun 346. maddesi davalı kiracı hakkında 01.07.2012 tarihinden itibaren 8 yıl süreyle uygulanamayacaktır. Açıklanan yasal düzenleme gereğince kira sözleşmesindeki muacceliyete ilişkin hüküm geçerli olup tarafları bağlar. Mahkemece muacceliyet şartının Türk Borçlar Kanunu gereğince hukuken geçerli olmadığı belirtilerek yazılı şekilde davalı kiracı hakkındaki davanın reddine karar verilmesi doğru görülmemiştir.
 
 ## Yargıtay 6. HD 2016/667 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/207991800)
+
 Davalılar ... ve ...'ın tahliye isteminin kabulüne ilişkin verilen hükme yönelik temyiz itirazlarına gelince; Türk Borçlar Kanunu'nun 315.maddesi hükmü uyarınca temerrüt nedeniyle tahliyeye karar verilebilmesi için istenen kira parasının veya yan giderin muaccel (istenebilir) olması ve kira bedeli ile yan giderin verilen sürede ödenmemiş bulunması, ihtarnamede verilen süre içerisinde kira parasının ödenmemesi halinde akdin feshedileceğinin açıkça belirtilmesi gerekir. Kiracıya verilecek süre konut ve çatılı işyeri kiralarında en az otuz gün, ürün kiralarında en az altmış gün, diğer kira ilişkilerinde ise en az on gündür. Kira parası götürülüp ödenmesi gereken borçlardan olduğundan kiraya verene götürülüp elden ödenmesi veya gideri kiracıya ait olmak koşuluyla konutta ödemeli olarak PTT kanalıyla gönderilmesi gerekir. Bundan ayrı, sözleşmede özel bir koşul kabul edilmişse bu hususta göz önünde tutulmalıdır. Açıklanan şekilde yapılmayan ödemeler yasal ödeme olarak kabul edilemez. Ancak teamül haline gelmiş bir ödeme şekli varsa bu şekilde yapılan ödemede geçerlidir.
 
 ## Yargıtay 6. HD 2015/11096 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/148876900)
 
 01.07.2012 tarihinde yürürlüğe giren 6098 sayılı Türk Borçlar Kanunu'nun 346.maddesinde “Kiracıya, kira bedeli ve yan giderler dışında başka bir ödeme yükümlülüğü getirilemez. Özelikle, kira bedelinin zamanında ödenmemesi halinde ceza koşulu ödeneceğine veya sonraki kira bedellerinin muaccel olacağına ilişkin anlaşmalar geçersizdir.” hükmüne yer verilmiştir. TBK.nun 120. maddesinde temerrüt faizi düzenlenmiştir. Anılan madde hükmüne göre; "Uygulanacak yıllık temerrüt faiz oranı, sözleşmede kararlaştırılmamışsa, faiz borcunun doğduğu tarihte yürürlükte olan mevzuat hükümlerine göre belirlenir. Sözleşme ile kararlaştırılacak yıllık temerrüt faizi oranı, birinci fıkra uyarınca belirlenen yıllık faiz oranının yüzde yüz fazlasını aşamaz. Akdi faiz oranı kararlaştırılmakla birlikte sözleşmede temerrüt faizi kararlaştırılmamışsa ve yıllık akdi faiz oranı da birinci fıkrada belirtilen faiz oranından fazla ise, temerrüt faiz oranı hakkında akdi faiz oranı geçerlidir.
 
 ## Yargıtay 6. HD 2015/11020 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/149451200)
+
 01.07.2012 tarihinde yürürlüğe giren 6098 sayılı Türk Borçlar Kanunu'nun 346.maddesinde "kiracıya kira bedeli ve yan giderler dışında başka bir ödeme yükümlülüğü getirilemez. Özellikle, kira bedelinin zamanında ödenmemesi hâlinde ceza koşulu ödeneceğine veya sonraki kira bedellerinin muaccel olacağına ilişkin anlaşmalar geçersizdir.’’ hükmüne yer verilmiştir. Öte yandan 6101 sayılı Türk Borçlar Kanunu'nun Yürürlüğü ve Uygulama Şekli Hakkında Kanun'un “Geçmişe Etkili Olma” başlıklı 2.maddesinde Türk Borçlar Kanunu'nun kamu düzenine ve genel ahlâka ilişkin kuralları gerçekleştikleri tarihe bakılmaksızın bütün fiil ve işlemlere uygulanacağı , “Görülmekte Olan Davalara İlişkin Uygulama” başlıklı 7. maddesinde de Türk Borçlar Kanunu'nun; kamu düzenine ve genel ahlaka ilişkin kuralları ile geçici ödemelere ilişkin 76., faize ilişkin 88. temerrüt faizine ilişkin 120. aşırı ifa güçlüğüne ilişkin 138. maddesinin, görülmekte olan davalarda da uygulanacağı öngörülmüştür.
 
 ## Yargıtay 6. HD 2015/11012 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/149507200)
 
 01.07.2012 tarihinde yürürlüğe giren 6098 sayılı Türk Borçlar Kanunu'nun 346.maddesinde ‘’ kiracıya kira bedeli ve yan giderler dışında başka bir ödeme yükümlülüğü getirilemez. Özellikle, kira bedelinin zamanında ödenmemesi hâlinde ceza koşulu ödeneceğine veya sonraki kira bedellerinin muaccel olacağına ilişkin anlaşmalar geçersizdir.’’ hükmüne yer verilmiştir. Yine aynı yasanın 344. maddesi gereği '' Tarafların…

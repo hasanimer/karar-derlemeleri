@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 16. HD 2019/632 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/485018100)
+
 GEREKÇE; Davanın 6361 Sayılı Finansal Kiralama Factoring ve Finansman Şirketleri Kanunu'nun 31. ve 33. maddesi hükümlerine dayalı olarak açıldığı, ... ili, ... İlçesi, ... Mahallesi, ... mevki, ... Parselde kayıtlı beş adet , finansal kiralama konusu taşınmazların davalı kiracıdan alınarak davacı kiralayana iade ve teslimi ile taşınmazların beyanlar hanesine düşülen şerhin terkininin talep edildiği ,07/06/2016 tarihli Finansal kiralama sözleşmesi 6. Ve 7. maddesinde, sözleşme süresi boyunca davalı kiracının, taşınmazdan sözleşme ve zilyetlik hükümlerine göre yararlanması, sözleşme süresi sonunda da 18. Madde hükümlerine göre mülkiyetinin devrini talep etme hakkının bulunduğunun düzenlendiği anlaşılmıştır.
 HMK 12. maddesinde, ''Taşınmaz üzerindeki ayni hakka ilişkin veya ayni hak sahipliğinde değişikliğe yol açabilecek davalar ile taşınmazın zilyetliğine yahut alıkoyma hakkına ilişkin davalarda, taşınmazın bulunduğu yer mahkemesi kesin yetkilidir'' şeklinde düzenleme yapılmıştır.6100 sayılı HMK’nın 12. maddesinde, taşınmaz üzerindeki ayni hakka ilişkin veya ayni hak sahipliğinde değişikliğe yol açabilecek davalar ile taşınmazın zilyetliğine yahut alıkoymaya ilişkin davalarda taşınmazın bulunduğu yer mahkemesinin kesin yetkili olduğunun belirtildiği, davanın , 6361 Sayılı Finansal Kiralama Faktoring ve Finansman Şirketleri Kanunu'nun hükümlerine dayalı olarak açıldığı, finansal kiralama konusu taşınmazların davalı kiracıdan alınarak davacı kiralayana verilmesinin ve tapuda beyanlar hanesine konulan şerhin terkininin talep edildiği, davanın davacı üzerinde bulunan, mülkiyet hakkının kullanılması niteliğinde olduğu, bununla ilgili taleplerin gayrimenkullerin bulunduğu yer mahkemesinde görülmesi gerektiği ( benzer bir davada Yargıtay 17.Hukuk Dairesi'nin 21/03/2017 tarihli 2016/9510 Esas-2017/2268 Karar sayılı kararında da talebin ayni hakkın kullanılması niteliğinde bulunduğu ve HMK 12.
 Maddesi gereğince taşınmazın bulunduğu yer mahkemesinin kesin yetkili olduğu belirtilmiştir) ilk derece mahkemesinin kararında dayandığı yasa maddesinin hatalı olduğu, anlaşılmışsa da , görevsizlik kararının sonuç itibariyle doğru olduğu kanaatiyle, istinaf talebinin esastan reddine karar verilmiştir.
@@ -28,6 +30,8 @@ Maddesi gereğince taşınmazın bulunduğu yer mahkemesinin kesin yetkili oldu�
 H Ü K Ü M : Yukarıda açıklanan gerekçe ile:6100 sayılı HMK.'nın 353/1-b-1 maddesi gereğince davalı vekilinin yerinde görülmeyen istinaf isteminin ESASTAN REDDİNE …
 
 ## İstanbul BAM 16. HD 2019/383 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/478584200)
 
 GEREKÇE : Davacı vekilinin taraflar arasındaki 15/07/2015 tarihli finansal kiralama sözleşmesinin feshedildiğini beyanla, sözleşmeye konu taşınmaz malların iadesini ve taşınmazın tapu kaydına konulan şerhin fek edilmesini talep etmiştir. 15/07/2015 tarihli Finansal kiralama sözleşmesi 6. maddesinde, sözleşme süresi boyunca davalı kiracının, taşınmazdan sözleşme ve zilyetlik hükümlerine göre yararlanması sözleşme süresi sonunda da 18. madde hükümlerine göre mülkiyetinin devrini talep etme hakkının bulunduğu düzenlenmiştir.
 6100 sayılı HMK’nın 12. maddesinde, taşınmaz üzerindeki ayni hakka ilişkin veya ayni hak sahipliğinde değişikliğe yol açabilecek davalar ile taşınmazın zilyetliğine yahut alıkoymaya ilişkin davalarda taşınmazın bulunduğu yer mahkemesinin kesin yetkili olduğunun belirtildiği, davanın, 6361 Sayılı Finansal Kiralama Faktoring ve Finansman Şirketleri Kanunu'nun hükümlerine dayalı olarak açıldığı, finansal kiralama konusu taşınmazların davalı kiracıdan alınarak davacı kiralayana verilmesinin ve tapu kaydındaki şerhin fekkinin talep edildiği, davanın davacı üzerinde bulunan, mülkiyet hakkının kullanılması niteliğinde olduğu, bununla ilgili taleplerin gayrimenkullerin bulunduğu yer mahkemesinde görülmesi gerektiği (benzer bir davada Yargıtay 17.Hukuk Dairesi'nin 21/03/2017 tarihli 2016/9510 Esas-2017/2268 Karar sayılı kararında da talebin ayni hakkın kullanılması niteliğinde bulunduğu ve HMK 12.
@@ -37,6 +41,8 @@ H Ü K Ü M : Yukarıda açıklanan gerekçe ile: 1-6100 sayılı HMK.'nın 353/
 
 ## İstanbul BAM 16. HD 2018/2666 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/456475200)
+
 Davacı vekili taraflar arasındaki 05/12/2013 tarihli finansal kiralama sözleşmesinin feshedildiğini beyanla, sözleşmeye konu taşınmaz malların iadesini talep etmiştir. …
 
 … 6100 sayılı HMK’nın 12. maddesinde, taşınmaz üzerindeki ayni hakka ilişkin veya ayni hak sahipliğinde değişikliğe yol açabilecek davalar ile taşınmazın zilyetliğine yahut alıkoymaya ilişkin davalarda taşınmazın bulunduğu yer mahkemesinin kesin yetkili olduğunun belirtildiği, davanın , 6361 Sayılı Finansal Kiralama Faktoring ve Finansman Şirketleri Kanunu'nun hükümlerine dayalı olarak açıldığı, finansal kiralama konusu taşınmazların davalı kiracıdan alınarak davacı kiralayana verilmesinin talep edildiği, davanın davacı üzerinde bulunan, mülkiyet hakkının kullanılması niteliğinde olduğu, bununla ilgili taleplerin gayrimenkullerin bulunduğu yer mahkemesinde görülmesi gerektiği, ilk derece mahkemesinin kararının usule uygun olduğu kanaatiyle, istinaf talebinin esastan reddine karar verilmiştir. …
@@ -45,8 +51,12 @@ Davacı vekili taraflar arasındaki 05/12/2013 tarihli finansal kiralama sözle�
 
 ## İstanbul BAM 16. HD 2018/1615 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/413997900)
+
 Finansal kiralama sözleşmesi kapsamında teslim edilen gayrimenkulün teslimi ve taşınmazın tapu kaydında şerhin kaldırılması talep edilmiştir. HMK 12.maddesine göre taşınmaz üzerindeki ayni hakka veya taşınmaz zilyetliğine ilişkin davalarda taşınmazın bulunduğu yer mahkemesi yetkili olur. Söz konusu yetki kesin olup mahkemece resen dikkate alınması gerektiğinden mahkeme kararı yerinde olmakla istinaf talebinin reddine karar verilerek aşağıdaki hüküm kurulmuştur.
 
 ## İstanbul BAM 17. HD 2018/375 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/395174900)
 
 Zira , finansal kiralama sözleşmesine konu malların aynen iadesi davalarında, davalı şirketin iflas erteleme talebinde bulunmuş olması halinde, aynen iade davalarının görülmeye devam edilip mahkemece karar verilebileceği, fakat, sözleşme konusu malların finansal kiralama şirketine iadesine karar verilmesi halinde, kararın infazının, iflas erteleme davasının sonuna kadar duracağı Yargıtayın yerleşik uygulaması haline gelmiştir.

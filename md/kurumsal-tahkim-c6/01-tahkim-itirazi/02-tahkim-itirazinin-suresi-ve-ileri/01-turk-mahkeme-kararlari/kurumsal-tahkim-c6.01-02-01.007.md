@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2011/6831 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1028175100)
+
 Davacı vekili, müvekkili tarafından nakliyat sigorta poliçesi ile sigortalı emtianın davalıya ait gemiyle Ukrayna’dan Dilovası’na taşındığını, emtianın varma yerinde yapılan tespitte eksik çıktığını, hasarın sigortalıya ödendiğini ileri sürerek, 5.822,00 TL'nın tahsilini talep ve dava etmiştir.
 
 Davalı vekili, konşimento ve ekindeki charter party şartlarıyla taraflar arasındaki uyuşmazlığın Londra Hakem Mahkemesinde görülmesi gerektiğini savunarak, davanın görev yönünden reddini istemiştir.
@@ -39,11 +41,15 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle kararın re’sen BOZUL
 
 ## Yargıtay 15. HD 2011/2941 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/763363300)
+
 Yanlar arasında imzalanan 03.09.2007 tarihli sözleşmenin 7. maddesinde sözleşmeden kaynaklanan ihtilâfların hakemde görüleceği hükmüne yer verilmiştir. Davalı süresinde davaya verdiği cevabında davanın hakemde görülmesi gerektiğini belirterek tahkim itirazında bulunmuştur. Dava İİK'nın 67. maddesinden kaynaklanan itirazın iptâli niteliğinde olup, kamu düzeniyle alâkalı değildir. Tarafların iradelerine tâbi olmayan hususları da ihtiva etmediğinden ihtilâfın tahkimde görülmesine yasal bir engel yoktur. Bu durumda mahkemece davaya hakemde bakılmak üzere görevsizlik kararı verilmesi gerekirken, sözleşmenin feshedilmesi sebebiyle tahkime gidilmesi koşulundan vazgeçildiği gerekçesiyle işin esası hakkında hüküm kurulması doğru olmamış, kararın bozulması gerekmiştir.
 
 SONUÇ:Yukarıda açıklanan sebeplerle hükmün BOZULMASINA …
 
 ## Yargıtay 11. HD 2011/1675 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1014625400)
 
 Davacılar vekili, müvekkillerinin donatanı ve işleteni bulunduğu SC Sara isimli tankerin 25.11.2007 tarihinde Çanakkale Boğaz geçişi müsait olmadığından Bozcaada açıklarında demirlendiğini, 26.11.2007 tarihinde fırtınalı deniz koşulları nedeniyle kaptanın römorkör talebinde bulunduğunu, davalıya ait iki adet römorkörün “kurtarma yardım sözleşmesi” imzalanmadan yardımda bulunamayacaklarını bildirdiğini, geminin tabanının karaya temas etmesinden sonra kaptanın 27.11.2007 tarihinde sözleşmeyi imzalamak zorunda kaldığını, römorkörlerin bu sefer hava koşullarının uygun olmadığını bildirip kurtarma hizmeti vermediğini ve geminin karaya oturduğunu, hava koşulları düzelince bu kez de dalgıç incelemesi ve planlama yapılmadan kurtarma hizmetine başladığını, bu nedenle tankerin zarar gördüğünü, ayrıca davalının talebi üzerine alınan ihtiyati tedbir kararı ile davalının (13.000.000) ABD Doları alacağının temini için seferden men kararı verildiğini, bunun üzerine de müvekkillerince davalıya aynı meblağda teminat mektubu verildiğini ileri sürerek, şimdilik (50.000) ABD Doları’nın temerrüt faiziyle birlikte davalıdan tahsilini, davalının hizmetinin çeki hizmeti olarak saptanması halinde hizmet
 bedelinin (150.000) ABD Doları, kurtarma ve yardım hizmeti olarak saptanması halinde (400.000) ABD Doları olarak tespitini, davalıya verilen teminat tutarının (1.000.000) ABD Doları’na indirilmesini talep ve dava etmiştir.
@@ -62,6 +68,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davacılar vekilin
 
 ## Yargıtay 19. HD 2010/5119 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/813740700)
+
 Davalı vekili, husumet yetki ve görev itirazında bulunarak, taraflar arasındaki sözleşmede tahkim şartının yer aldığından davanın reddi gerektiğini savunmuştur.
 
 Mahkemece, her iki tarafında kabulünde olan 1.2.1991 tarihli yetkili dağıtımcılık sözleşmesinin 17. maddesinde tahkim şartının bulunuğu, davalı vekilinin cevap süresi içerisinde tahkim itirazını ileri sürdüğü tahkimle ilgili sözleşme hükmünün 4686 Sayılı Milletlerarası Tahkim Kanunu hükümlerine ve tahkime ilişkin HUMK.nun 516.vd. maddelerindeki yasal düzenlemelere uygun olduğu gerekçesiyle tahkim itirazının kabulü ile davanın hakemde görülmesi gerektiğinden dava dilekçesinin bu nedenle reddine karar verilmiş, hüküm davacı vekilince temyiz edilmiştir.
@@ -70,6 +78,8 @@ Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere göre
 
 ## Yargıtay 15. HD 2010/4827 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/775140700)
+
 Davada; yemek alımına ilişkin düzenlenen sözleşmeden kaynaklanan alacağın tahsili istenmiş, mahkemece davaya hakemde bakılacağından bahisle dava dilekçesinin görev yönünden reddine dair verilen karar davacı vekilince temyiz edilmiştir.
 
 Mahkemeye açılan bir davada eğer sözleşmede tahkim şartı varsa veya ayrı bir tahkim sözleşmesinin varlığı ileri sürülüyor ise davalı tarafından ilk itiraz olarak davaya hakemde bakılması gerektiği ileri sürülmelidir. Tahkim itirazında bulunulmaması halinde mahkemenin kendiliğinden tahkim itirazını gözetip görevsizlik kararı vermesi mümkün değildir. Dava konusu olayda davalı davaya cevap vermemiş, duruşmalara katılmamış olup, tahkim itirazında bulunmamıştır. Tahkim itirazının varlığı kabul edilse dahi yanlar arasında imzalanan sözleşmenin 38. maddesinde düzenlenen tahkim şartı kesin nitelikte diğildir. Tahkim iradesinin hiçbir tereddüte yol açmayacak şekilde kesin olması gerekir. Bazı haller dışında ihtilâfın mahkemelerde görüleceğine dair açıklama kesin bir tahkim iradesini ortaya koymamaktadır. Bu durumda mahkemece verilen görevsizlik kararı usul ve yasaya uygun görülmemiştir. Yapılacak iş davanın esasının incelenerek sonucuna uygun karar vermekten ibarettir. Mahkemece tahkim itirazı olmadığı halde re'sen verilen görevsizlik kararının bozulması gerekir.
@@ -77,6 +87,8 @@ Mahkemeye açılan bir davada eğer sözleşmede tahkim şartı varsa veya ayrı
 SONUÇ:Yukarıda açıklanan nedenlerle kararın BOZULMASINA …
 
 ## Yargıtay 11. HD 2010/1648 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1008673000)
 
 Davacı vekili, müvekkilinin dava dışı Teknik 20 Makine San. Ltd.
 
@@ -96,6 +108,8 @@ SONUÇ: Yukarıda (1) no’lu bentte açıklanan nedenle davacı vekilinin temyi
 
 ## Yargıtay 11. HD 2010/697 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1008497600)
+
 Davacı vekili, müvekkili ile davalı ...'ın müdürü olduğu diğer davalı şirket arasında yeminli mali müşavirlik sözleşmesi imzalandığını, davalıların 2002 yılı hesaplarında "Barter Gelirleri" olarak kaydedilen gelirlerin RTÜK payı beyannamelerine dahil etmemeleri dolayısıyla müvekkilinin (56.143,87) YTL gecikme faizi ödemek zorunda kaldığını, 3984 SK'nun 12. maddesi uyarınca bu meblağdan davalıların da müteselsilen sorumlu bulunduğunu ileri sürerek anılan meblağın temerrüt faiziyle birlikte davalılardan tahsilini talep ve dava etmiştir.
 
 Davalılar vekili, süresinde sunduğu cevap dilekçesi ile işbölümü husumet ve tahkim itirazında bulunulmuş, esas yönünden de davanın reddi istenmiştir.
@@ -114,6 +128,8 @@ SONUÇ: Yukarıda (1) no’lu bentte açıklanan nedenlerle davacı vekilinin te
 
 ## Yargıtay 19. HD 2009/5522 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/886792000)
+
 Davalı temsilcisi cevap dilekçesinde davanın reddi gerektiğini savunmuş, davalı vekili düplik dilekçesi ile taraflar arasındaki sözleşme hükmü gereğince uyuşmazlığın tahkim yolu ile çözümlenmesi gerektiğini belirterek davanın görev yönünden reddini istemiştir.
 
 Mahkemece davalı yanın tahkim itirazı davacı vekilince kabul edilmediğinden reddedilmiş, bunun üzerine davalı vekili cevap dilekçesini ıslah ederek yetkisi olmayan kişi tarafından takip edilen davanın açılmamış sayılmasına, bu talepleri kabul edilmediği takdirde tahkim itirazlarının kabulü ile davanın reddine dair karar verilmesini istemiştir. Mahkemece davacı taraf vekilinin davaya vekalet ehliyetinin bulunduğu, ıslah yolu ile davalı yanın ileri sürdüğü tahkim itirazının yerinde olduğu gerekçeleriyle davanın reddine karar verilmiş, hüküm taraf vekillerince temyiz edilmiştir.
@@ -123,6 +139,8 @@ Mahkemece davalı yanın tahkim itirazı davacı vekilince kabul edilmediğinden
 HUMK.nun 195 ve 202/1.maddeleri uyarınca 10 günlük cevap süresi içerisinde tahkim itirazında bulunulmaması halinde davanın mahkemede görülmesi konusunda davacı taraf yararına usuli kazanılmış hak oluşur. Islahla ancak usule ilişkin bir işlemin düzeltilmesi amaçlanabilir. Somut olayda davalının cevap süresinde tahkim itirazını ileri sürmeyi unutmuş olması ve sonradan ıslah yolu ile tahkim itirazında bulunması usule ilişkin olmayıp davalının buradaki amacı savunmanın niteliğinde herhangi bir değişiklik yapmaksızın sadece cevap dilekçesinde ileri sürülmesi unutulmuş bulunan tahkim itirazını eklemek suretiyle savunmayı genişletip davanın bu nedenle reddini sağlamak ve böylece davacı yararına oluşmuş bulunan kazanılmış hakkı ortadan kaldırmaktır.Buna usulen olanak bulunmamaktadır.
 
 ## Yargıtay 15. HD 2008/2429 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/857135000)
 
 Taraflar arasındaki uyuşmazlık 16.03.1998 tarihli kat karşılığı inşaat yapım sözleşmesinden kaynaklanmaktadır. Davacı arsa malikleri, bu davalarında sözleşme gereğince kendilerine isabet edecek olan bağımsız bölümlerin tapu kayıtlarının iptâli ile adlarına tesciline karar verilmesini talep ve dava etmişlerdir. Mahkemece tahkim itirazının kabulü ile davanın hakemlerde görülmek üzere (görevsizlik nedeniyle) reddine karar verilmiş, hüküm davacılar vekilince temyiz edilmiştir.
 
@@ -134,11 +152,15 @@ SONUÇ:Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının
 
 ## Yargıtay 19. HD 2008/998 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/886044700)
+
 Mahkemece, davacı tarafından açılmış davalarda, tahkim itirazları kabul edilerek her iki davanın hakemde görülmesi gerektiğinden dava dilekçelerinin bu nedenle reddine karar verilmiş, davacı vekilinin temyizi üzerine görevsizlik kararı niteliğindeki bu hüküm (... İstanbul 2001 Cilt I.367,5978-5979 Syf) yapılan temyiz incelemesi sonucunda; Dairemizin 2006/10027 Esas, 2007/3197 Karar sayılı ilamı ile onanmıştır.
 
 Davacı vekili Türk Mahkemelerinin yetkili olduğu gerekçesiyle karar düzeltme talebinde bulunmuş ise de, HUMK'nun 440/III-3. maddesi hükmü gereğince, mahkemece verilen görevsizlik kararlarının onanması ve bozulmasına ilişkin Yargıtay kararlarına karşı karar düzeltme yoluna başvurulamayacağından karar düzeltme isteminin REDDİNE …
 
 ## Yargıtay 19. HD 2007/3197 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/891712800)
 
 Davalılardan Nokia corporation vekili taraflar arasındaki distribütörlük sözleşmesinin 20.maddesinde tahkim şartı bulunduğunu bu şarta göre dava konusu uyuşmazlığın mahkemede görülemeyeceğini tahkime ilişkin itirazları saklı kalmak kaydı ile müvekkili hakkında açılan davanın tefriki gerektiğini sözleşmedeki ilişkinin haksız fiil gibi nitelendirilerek tahkim itirazının bertaraf edilmeye çalışıldığını belirterek davanın reddini istemiştir.
 
@@ -154,6 +176,8 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davacı vekilinin diğe
 
 ## Yargıtay 19. HD 2007/2844 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/890467400)
+
 Davalı vekili, taraflar arasında imzalanan sözleşmenin 7. maddesinde tahkim şartı bulunduğunu, bu nedenle görev yönünden davanın reddini savunmuştur.
 
 …
@@ -164,6 +188,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 19. HD 2007/2843 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/890460300)
+
 Davalı vekili, taraflar arasında imzalanan sözleşmenin 7. maddesinde tahkim şartı bulunduğunu, bu nedenle görev yönünden davanın reddini savunmuştur.
 
 Mahkeme YMM’lık görevinin kamu hizmeti niteliğinde bulunduğu ve YMM’lık ücretinin kanunla belirlendiği gerekçesi ile tahkim itirazının reddine, işin esasına girilerek itirazın iptali ile takibin 9.120.000.000 TL. üzerinden devamına, takip tarihinden itibaren avans faizi yürütülmesine karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
@@ -173,6 +199,8 @@ Taraflar arasında imzalanan sözleşmenin 7. maddesinde “... bu sözleşmeden
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 11. HD 2004/9234 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16350600)
 
 Davacı vekili, müvekkili şirkete sigortalı film emtiasının, İzmir'den Amerika'ya denizyolu ile taşınması işini davalının üstlendiğini, varma yerinde malların nemli olduğunun belirlendiğini, müvekkilince sigortalısına 39.128.100.000-TL ödeme yapıldığını ileri sürerek, bu meblağın temerrüt faiziyle birlikte rücuan tahsilini talep ve dava etmiştir.
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 3. HD 2025/3205 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1158814600)
+
 Davacı vekili; davacının, davalıya ait taşınmazda 15.02.2019 tarihli kira sözleşmesi uyarınca kiracı olduğunu, davalının 14.02.2024 tarihinde İstanbul Tahkim Merkezine yaptığı başvuru ile 6098 sayılı Türk Borçlar Kanunu’nun (6098 sayılı Kanun) 344. maddesi uyarınca 34.087,50 TL + KDV olarak ödenmekte olan aylık kira bedelinin, 15.02.2024 tarihi itibariyle aylık 150.000,00 TL + KDV olacak şekilde arttırılmasını talep ettiğini, tahkim dosyasında yargılama sonucunda 29.07.2024 tarihli karar ile kiralananın aylık kira bedelinin 15.02.2024 tarihi itibariyle 110.700,00 TL + KDV olarak tespitine karar verildiğini, hakem kararına konu uyuşmazlığın tahkime elverişli olmadığını, tarafların dava konusu üzerinde serbestçe tasarruf edemeyeceklerini, kira bedelinin hakkaniyete uygun belirlenmediğini, tarafların eşitliği ilkesi ve hukuki dinlenilme hakkına riayet edilmediğini, kararın kamu düzenine aykırı olduğunu ileri sürerek, hakem kararının iptaline karar verilmesini talep etmiştir.
 
 …
@@ -37,6 +39,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararıyla; ta
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri Kanunu’nun 370. maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2025/2244 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1150034600)
 
 Davacı; davalının, azlettiği dava dışı vekili tarafından, azlettikten sonra ... ve onayı olmadan eski tarihli sözleşme ile avukat olarak tayin edilen kişi olduğunu, davalı her ne kadar tahkimde kendisinden avukatlık ücreti talep etmişse de davalıyı vekil olarak tayin etmediğini, 28.07.2017 tarihli avukatlık sözleşmesinin azil tarihinden sona düzenlendiğinin yapılacak araştırma sonucu ortaya çıkacağını, vekaletin kötüye kullanıldığını, vekalet sözleşmesinin tarihi eski de olsa azilden sonra düzenlendiğini, azlettiği dava dışı vekil ve onun vekil olarak tayin ettiği avukatların işbirliği içerisinde kendisini mağdur etmek adına böyle bir sürece başladıklarını, hiçbir şekilde sözleşmede tahkim şartını kabul etmediği halde davalının, kendisinin vekilinin azlinden sonra kendileri ile kurduğu sözleşmeye tahkim şartını koyarak kendisini mağdur ettiğini, vekilinin görevi son bulduktan sonra avukat tayin edildiği sabit olduğundan sözleşmedeki tahkim şartının da geçersiz olduğunu, bilgisizliğinden yararlanılarak hakem tayin edildiğini, seçiminde öngörülen usule uygun hareket edilmediğinden yapılan yargılamanın iptale tabi olduğunu, tahkim süresinin aşıldığını, ortada gerçek bir sözleşme
 varmış gibi aleyhine karar verildiğini, tahkim kurulu gerekli tahkikatı yapacak bilgi, birikim ve donanıma sahip olmadığı için iddiaları görmezden gelinerek tahkim yargılamasında karşı taraf lehine kabul kararı verildiğini, hakemlerin öngörülen usule uygun bir yargılama yapmadığını, tüm delil ve tanıklarının dinlenilmediğini, savunmalarının göz ardı edildiğini, bu durumun açıkça mağduriyetine sebebiyet verdiğini, tarafların eşitliği ve adil yargılama ilkelerine aykırı hareket edildiğini belirterek, ISTAC Tahkim Merkezinin 2023/DA-360 nolu ve 10.01.2024 tarihli kararının iptalini istemiştir.
@@ -55,6 +59,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemele
 
 ## Yargıtay 6. HD 2025/2054 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1157179300)
+
 Davalı iş sahibi idare vekili cevap dilekçesinde özetle; davacı şirketin idarece verilen ek süre sonunda da işi tamamlayamadığını ve yapım işini durdurduğunu, bu hususun müvekkilince tespitinden sonra işin bitirilmesi yönünde davacıya ihtarda bulunulduğunu, yapılan ihtara rağmen yüklenicinin taahhüdünü süresinde yerine getirmediğini, müvekkili idarece sözleşmenin haklı nedenle feshedildiğini, müvekkili idarece fesih nedeni ile, önce ISTAC 2023/DA-300 sayılı dava, daha sonrasında ise ISTAC 2023/DA-380 sayılı davaların açıldığını, bu davalarda güncellenmiş kesin teminat alacakları ile hesap kesin hakedişine ilişkin alacaklarının tahsilinin talep edildiğini, hakem heyetince taleplerinin kabulüne dair verilen kararda bir isabetsizlik bulunmadığını belirterek davanın reddine karar verilmesini talep etmiştir.
 
 …
@@ -66,6 +72,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile ha
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 370/1. maddesi hükmü uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2025/1519 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1163482600)
 
 Bölge Adliye Mahkemesi kararı davacı vekilince duruşmalı olarak temyiz edilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, 04.03.2025 tarihinde duruşma yapılmasına ve duruşma gününün taraflara davetiye ile bildirilmesine karar verilmiştir.
 
@@ -97,6 +105,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 371. ma
 
 ## Yargıtay 6. HD 2025/518 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1139588900)
+
 Asıl dava davacı vekili dava dilekçesinde davalı yüklenici ile Afad lojistik Depolarının işletilmesine dair sözleşme imzalandığını, 2018 yılı Mart ve Nisan ayları hakedişlerinin incelenmesi neticesinde yapılmayan bakım ve arızaların ve elektrik firmasına borçlarının bulunduğu görülerek eksikliklerin giderilmesinin istenildiği halde giderilmediği, bunun tutulan tutanaklar ile sabit olduğu, teknik şartnameye aykırı davranıldığı belirtilerek, İstanbul Tahkim Merkezi'nin 2023/DA-I160 Esas sayılı hakem kurulu nihai kararının lehlerine iptaline karar verilmesini talep etmiştir.
 
 …
@@ -112,6 +122,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile HM
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 370/1. maddesi hükmü uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2024/8652 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1104127500)
 
 Davacı vekili dava dilekçesinde; müvekkili ile davalı arasındaki uyuşmalığa dayalı olarak İstanbul Tahkim Merkezi tarafından müvekkili şirket aleyhine karar verildiğini, her ne kadar düzeltme için talepde bulunulmuşsa da düzeltme kararında uyuşmazlığın esası ile ilgili lehlerinde bir düzeltme olmadığını, müvekkili Kahramanmaraş merkezli bir şirket olup, şirket merkezinin depremde yıkıldığını ve depoda bulunan tüm ticari ürünlerinin ziyan olduğunu, taraflar arasında Tahkim yetkisine dair bir anlaşma bulunmadığından ve karşı tarafça sunulan elektronik veriler taraflarınca kabul edilmediğinden uyuşmazlığın İstanbul Tahkim Merkezinde görülemeyeceğini, müvekkili aleyhine yöneltilecek uyuşmazlıkların Kahramanmaraş Asliye Ticaret Mahkemesi ve Kahramanmaraş İcra Dairelerinde görülmesi gerektiğini, iddia edilen uyuşmazlığın tarafının müvekkili şirket olmadığını, davalının müvekkiline herhangi bir ödeme yapmadığını, dosyaya sunulan banka kayıtları ve diğer evrakın müvekkili ile ilgili olmadığını, kabul etmemekle beraber dosyaya sunulan banka dekontları ve diğer belgelerde ... ismi geçmekte olup ilgili belgelerin müvekkili ile bir ilişiği bulunmadığını, bu sebeple davanın husumet yönünden
 reddi gerektiğini, kararın tahkim süresi içerisinde verilmediğini, hakem kararı 29.12.2023 tarihine kadar karar verilmesi gerekirken 19.01.2024 tarihinde verildiğini, dosyaya sunulan belgelerin müvekkili ile ilgisinin bulunmadığını, davalı şirketin müvekkili ile 26.000 litre olmak üzere Rafineri Ayçiçek Yağı ürününün satışı hakkında anlaşma sağlandığını iddia ettiğini, bu anlaşma kapsamında müvekkiline 49.542,19 USD (Amerikan Doları) tutarında ödeme yapıldığının iddia edildiğini, işbu iddiaların müvekkili ile bir ilgisi bulunmadığını, dosyaya sunulan belgelerde yer alan imzaların müvekkili yetkililerine ait olmadığını, davalı tarafından sunulan banka dekontu incelendiğinde işlem tarihinde müvekkili şirketin kurulmadığını ileri sürerek hakem kararının iptalini talep etmiştir.
@@ -132,6 +144,8 @@ Davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usu
 
 ## Yargıtay 11. HD 2024/8385 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1112751200)
+
 Davalı vekili cevap dilekçesinde; dava 1 aylık hak düşürücü süre içinde ikame edilmediğinden reddi gerektiğini, davacı tarafça hakem kararlarına riayet edilmediğini, hiçbir şekilde kabul anlamına gelmemekle beraber aksinin kabulü halinde dahi davacı vekili lehine ancak dilekçe yazım ücretine hükmedilebileceğini, hiçbir şekilde kabul anlamına gelmemekle beraber aksinin kabulü halinde dahi dava konusu işlemin tahkim hakemi kararından kaynaklı olup kendilerinin davanın açılmasına sebebiyet vermemesi ve kusurlu olmaması sebebiyle aleyhe vekâlet ücreti ve yargılama giderine hükmedilemeyeceğini savunarak davanın reddini istemiştir.
 
 …
@@ -144,6 +158,8 @@ hakem tarafından takdir hakkının kullanılarak ve tarafların yargılama sır
 Davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 11. HD 2024/7826 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1108573900)
 
 Davacı vekili dava dilekçesinde; taraflar arasındaki uyuşmazlığın hakem heyeti kararıyla neticelendirildiğini ancak hakem heyetinin görev sınırlarını aştığını, uyuşmazlığın arabuluculuk nezdinde çözümü noktasında tahkim yargılamasını beklettiğini, arabuluculuk nezdinde anlaşmanın sağlanamaması ihtimalinde ise yeniden (aynı ya da başka hakem heyeti) hakem heyeti teşekkül ettirilerek ve usulü anlamda yeni bir dava açılmak sureti ile sonuca varılması biçiminde olması gerektiğini, tahkim heyetinin derdest davayı görmeye muktedir olup olmamasına ilişkin problemin kamu düzenine ilişkin olduğunu, taraflar arasındaki sözleşmenin 13.1 ve 13.2 maddeleri birlikte incelendiğinde İstanbul Tahkim Kurulunun yetkili olarak tespit edildiğini, davanın "İstanbul Tahkim Merkezi"nde değil, "İstanbul Tahkim Kurulu"nda görülmesi gerektiğini, hakem heyetinin davacının sözleşme ihlallerini dikkate almadığını, sözleşme ekindeki takvime göre 4. ve son teslimat 2016 Ocak ayı başında tamamlanması gerektiğini, teslimatlarda büyük gecikmeler yaşandığını, gecikmenin varlığını ve gecikmenin davacının kusurundan kaynaklandığını ortaya koyduğunu, davacının hiçbir alacak talebi kabul edilmemekle birlikte yapılan
 açıklamaların dışında, davacı yan, müvekkile gönderdiği yazı ile akreditifli alacağından feragat ettiğini, feragat edilen hakkın dava konusu edilmesinin mümkün olmadığını, taraflar arasındaki sözleşmede ya da sair bir belgede ölçüm işlerinin sorumluluğunun müvekkilde olduğunu gösteren hiçbir açıklama olmadığını, müvekkil şirket yetkilisi ...'ya ait olduğu iddia edilen parafın da kendisine ait olmadığını, somut olayda imza bile olmadığından, tanık beyanı ile müvekkil aleyhine borç yaratılamayacağını ileri sürerek hakem heyeti kararının iptaline karar verilmesini talep etmiştir.
@@ -162,6 +178,8 @@ V. SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazlar�
 
 ## Yargıtay 3. HD 2024/4521 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1117327200)
+
 Davalı vekili; taraflar arasındaki işbirliği sözleşmesi gereğince uyuşmazlığın tahkim yoluyla çözülmesi gerektiğini, 5718 sayılı MÖHUK uyarınca davacının teminat yatırma yükümlülüğünün bulunduğunu, işbirliği sözleşmesi kapsamında alınan 31.10.2022 tarihli kararın ve izlenen sürecin hukuka ve sözleşmeye uygun olduğunu, işbirliği sözleşmesi kapsamında taraflar arasındaki ilişkinin 6102 sayılı Türk Ticaret Kanunu (6102 sayılı Kanun) anlamında ticari işletmeye veya ticari ilişkiye vücut vermediğini, davanın bu kanun hükümleri çerçevesinde görülmesinin hukuken mümkün olmadığını savunarak, davanın reddini istemiştir.
 
 …
@@ -177,6 +195,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararıyla; ta
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2024/4208 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1109146700)
 
 Bölge Adliye Mahkemesi kararı davacı vekili tarafından duruşma istemli temyiz edilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, 10.12.2024 tarihinde duruşma yapılmasına ve duruşma gününün taraflara davetiye ile bildirilmesine karar verilmiştir.
 
@@ -198,6 +218,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemele
 
 ## Yargıtay 6. HD 2024/3423 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1109295900)
+
 İlk Derece Mahkemesince itirazın iptali istemli davada, taraflar arasındaki 06/02/2020 tarihli sözleşmenin, Yargı Yeri ve Uygulanacak Hukuk Başlıklı 10. maddesinde; bu sözleşmeden kaynaklanan veya bu sözleşmeyle ilişkili olan tüm uyuşmazlıkların İstanbul Tahkim Merkezi Tahkim Kuralları Uyarınca nihai olarak tahkim yoluyla çözümleneceğinin kararlaştırıldığı, tahkim şartının yasada aranan şekil şartlarını taşıdığı, davalının yasal süresi içerisinde tahkim ilk itirazında bulunduğu gerekçesiyle HMK 413/1 maddesi gereğince tahkim itirazının kabulü ile davanın usulden reddine karar verilmiştir.
 
 …
@@ -205,6 +227,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemele
 SONUÇ: Yukarıda açıklanan nedenlerle Ankara Bölge Adliye Mahkemesi 23. Hukuk Dairesi kararına ilişkin davacı vekilinin tüm temyiz sebeplerinin reddiyle usul ve kanuna uygun bulunan kararın ONANMASINA …
 
 ## Yargıtay 5. HD 2024/3223 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1028074900)
 
 Somut olayda taraflar arasındaki sözleşmenin 42.1.1 maddesi ile 42.2.1 maddesinde sözleşme ve eklerinin uygulanmasından doğabilecek her türlü uyuşmazlık hakkında İstanbul Tahkim Merkezi Tahkim Kurulları uyarınca çözümleneceği ve tahkim yerinin Gaziantep olduğunun düzenlendiği, taraflar arasındaki niza belirtilen sözleşme hükümleri uyarınca İstanbul Tahkim Merkezi (ISTAC) tarafından çözümlendiği, taraflar arasındaki sözleşmede tahkim yeri Gaziantep olarak belirtilmiş ise de; buradaki yetki kaydının 6100 sayılı Hukuk Muhakemeleri Kanunu’nun (6100 sayılı Kanun) 410 uncu maddesinde belirtilen hususlara ilişkin bir yetki kaydı olup, hakem kararının iptalinde yetkiyi düzenleyen 6100 sayılı Kanun'un 439 uncu maddesinin 1 inci fıkrası kamu düzenine ilişkin amir hüküm olup, tahkimin yapıldığı yerin ISTAC olduğu gözetildiğinde belirtilen hüküm uyarınca hakem kararının iptali talebinin değerlendirilmesi bakımından yetkili yer İstanbul Bölge Adliye Mahkemesi olduğu gerekçesiyle yetkisizlik kararı verilmiştir.
 

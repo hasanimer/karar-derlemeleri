@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 12. HD 2022/1090 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/785163500)
+
 İLK DERECE MAHKEMESİ KARARI: Mahkemece; henüz dava dilekçesi davalıya tebliğ edilmeden davalı tarafın vekili aracılığı ile cevap dilekçesi sunduğu,cevap dilekçesinin süresinde olduğu, tasfiye sözleşmesinin geçerli kanun ve tahkim başlıklı 15. maddesinde "İşbu Sözleşme Türkiye kanunlarına uygun olarak yönetilecektir. İşbu Sözleşmeden doğan ya da Sözleşme ile bağlantılı olarak ortaya çıkan tüm ihtilaflar Uluslararası Ticaret Odası Tahkim Kuralları çerçevesinde söz konusu Kurallara bağlı olarak tayin edilen üç (3) hakem tarafından nihai olarak çözümlenecektir.
 
 …
@@ -42,6 +44,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle: Davacı ve davalı vekilinin istinaf 
 
 ## İstanbul BAM 15. HD 2022/765 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/755889800)
+
 3.kişi şirketin, ...’ın teminat mektubu altında talep ettiği 879.556.259,57 Ruble tutarındaki ödemeyi yaptığı, daha sonra ... ile ... arasında, EPC Sözleşmesi’nden doğan bir uyuşmazlık meydana geldiği, bu uyuşmazlıktan doğan davanın, EPC Sözleşmesi’nin ilgili maddeleri gereğince ICC Tahkim Kuralları çerçevesinde, 26475/HBH dosya numarasıyla tahkim heyetince görüldüğü ve tahkim davasının bu aşamada derdest olduğu ve menfaati ihlal edildiği ileri sürülen 3.kişi şirket tarafından eldeki dosyadan kontrgaranti üzerine mahkemece 05/08/2021 tarihinde konulan ihtiyati tedbirin kaldırılmasının talep edildiği, mahkemece bu talebin esas davanın görüldüğü tahkim mahkemesince değerlendirilmesi gerektiği gerekçesiyle reddedildiği anlaşılmaktadır. Türk Hukukunda 4686 sayılı Milletlerarası Tahkim Kanunu'nun 6/2. ve HMK'nın 414. Maddesi ile hakemlerin geçici hukuki koruma kararı verebilecekleri düzenleme altına alınmıştır. HMK'nın 414/5.maddesinde; mahkeme tarafından verilen ihtiyati tedbir kararının hakem veya hakem kurulu tarafından değiştirilebileceği veya ortadan kaldırılabileceği düzenlenmiştir.
 MTK 6/1.maddesine göre de; taraflardan birinin tahkim yargılamasından önce veya tahkim yargılaması sırasında mahkemeden ihtiyati tedbir veya ihtiyati haciz istemesi ve mahkemenin böyle bir tedbire veya hacze karar vermesi, tahkim anlaşmasına aykırılık teşkil etmez. Anılan kanun maddeleri kapsamında somut olayda; Türk hukukunda milletlerarası tahkimi düzenleyen temel düzenleme niteliğinde olan MTK'nın 6 maddesi ve iç tahkimi düzenleyen HMK'nın 414/1.maddesi ile hakemlere geçici koruma tedbiri kararı verme yetkisinin tanındığı, MTK uygulamasında tahkimin yabancılık unsuru içermesinin yeterli olduğu, tahkim davasından önce Türk Mahkemeleri nezdinde tedbir talep edilebileceği ve mahkemece bu hususun değerlendirilebileceği açıktır. HMK'nın 390. maddesi uyarınca ihtiyati tedbir dava açıldıktan sonra ancak asıl davanın görüldüğü mahkemeden talep edilebileceğine göre, ihtiyati tedbire ilişkin diğer taleplerin de dava açıldıktan sonra ancak asıl davanın görüldüğü mahkemeden talep edileceği kabul edilmelidir.
 
@@ -55,6 +59,8 @@ Dosya kapsamının incelenmesinde ilk derece mahkemesi gerekçesinde; "davacı t
 
 ## İstanbul BAM 15. HD 2022/613 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/746851700)
+
 …
 
 ihtiyati tedbir talep eden şirket ile diğer davalı şirket olan ... Şirketi arasında imzalanan eser sözleşmesine istinaden müvekkilinin, ... şirketi lehine EURO ve DZD cinsinden iki adet kesin teminat mektubu düzenlediğini, müvekkili bankanın, söz konusu teminat mektuplarından doğan riskini karşılamak üzere ... İstanbul Anadolu Kurumsal Şubesinin ... referans numaralı 10.917.081,45 DZD ve ... referans numaralı 490.829,10 Euro tutarındaki kontr-garantileri verdiğini, ... Şirketinin sözleşme uyarınca işi tamamlayamaması üzerine müvekkili bankanın yükümlülüklerine uygun olarak 13.09.2017 tarihinde kendisine yöneltilen tazmin talebini yerine getirerek .... Şirketine her iki teminat mektubuna istinaden toplam 76.073.036,69 DZD tutarında ödeme yaptığını, ancak talepte bulunulmuş olmasına rağmen ...'in, müvekkili bankaya kontgaranti olarak verdiği teminat mektuplarının karşılığını ödemediğini, ... Şirketi ile ...
@@ -67,6 +73,8 @@ ihtiyati tedbir talep eden şirket ile diğer davalı şirket olan ... Şirketi 
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-İhtiyati tedbirin kaldırılmasına talep eden ... vekilinin istinaf kanun yoluna başvurma talebinin …
 
 ## İstanbul BAM 12. HD 2022/399 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/739502900)
 
 TALEP: Alacaklılar vekili; müvekkil şirketleri ile karşı taraf arasında 17.07.2020 tarihli Elektriğin Teslimi ve Kabulüne İlişkin Genel Sözleşme ve eki niteliğindeki EFET Avrupa Enerji Tacirleri Federasyonu Genel Sözleşme’ye Ait Seçim Listesi imzalandığını ve Seçim Listesi ile Genel Sözleşme hükümleri bu seçim listesi ile tadil edildiğini, ayrıca taraflar arasında münferit sözleşmeler imzalandığını ve Münferit Sözleşmeler’de elektrik tedarikine ilişkin özel ticari koşullar belirlendiğini, sözleşmeler uyarınca Müvekkil ...
 Şirketlerinin alıcı, karşı tarafın ise satıcı konumda olduğunu, karşı tarafın elektrik satış fiyatının uyarlanmasını, aksi halde elektrik tedarikini sürdüremeyeceğini beyan ettiğini, uyarlama talebinin sözleşmeler kapsamında kabul edilebilir olmadığının ihtar edildiğini, karşı tarafın müvekkili şirketlere 15 gün boyunca elektrik vermediğinden müvekkilinin haklı sebeple sözleşmeyi feshettiğini, karşı tarafın teminat mektuplarını iade etmediğini, teminat mektuplarının bankalara ibrazı halinde teminat altına alınan tutarların haksız şekilde karşı tarafa ödenmesi riskine yol açtığını, yaklaşık ispatın sağlandığını, teminat mektuplarının tazmin edilmesinin esas hakkında verilecek nihai karar kesinleşinceye kadar önlenmesi yönünde ihtiyati tedbir kararı verilmesini talep etmiştir.
@@ -88,6 +96,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle: İhtiyati tedbire itiraz eden borçlu 
 
 ## İstanbul BAM 53. HD 2022/238 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/831088300)
+
 Davacı vekilinin ihtiyati haciz talebinin takdiren %20 teminat mukabilinde kabulü ile dava değerinin %20 si oranında nakdi teminat yatırılması ya da muteber bir bankanın kesin ve süresiz teminat mektubunun sunulması durumunda davalı şirketin TOKİ'den olan alacaklarının dava değeri olan 354.130,00 TL kadarına İHTİYATİ HACİZ KONULMASINA, karar verilmiş, karara karşı davalı vekili istinafa başvurmuştur.İhtiyati hacze itiraz eden davalı vekili istinaf dilekçesi ile, taraflar arasında imzalanan sözleşmede tahkim kaydı bulunduğundan mahkemenin, hem davacı şirketin ihtiyati tedbir talebi hakkında hem de uyuşmazlığın esası hakkında iş bölümü yönünden yetkisiz olduğunu, davacı tarafın alacağına dayanak olarak gösterdiği Çorlu 1.
 Asliye Hukuk Mahkemesinin 2021/34 D.iş dosyasına sunulan bilirkişi raporu ile Tekirdağ Asliye Ticaret Mahkemesinin 2021/78 D.iş dosyasına sunulan bilirkişi raporunun müvekkili yönünden herhangi bir bağlayıcılığı bulunmadığı gibi şartları gerçekleşmediği halde müvekkilinin yokluğunda gerçekleştirilen keşif ve bilirkişi incelemesi neticesinde hazırlanan raporlarda aleyhe tespit edilen hususların kabulünün mümkün olmadığını, davacının vadesi gelmiş alacağı olduğunu, bunun ödenmediğini yahut müvekkili şirketin söz konusu sözde alacağı kaçırma kastının bulunduğunu hiçbir somut delille ispatlayamadığını, dosyada mübrez 17.06.2021 tarihli tutanakta da açıkça ifade edildiği üzere davacı şirketin her türlü bildirime rağmen taahhüt ettiği işi taahhüt ettiği kesin vadede tamamlamadığını, bunun üzerine 21.05.2021 tarihinde müvekkili tarafından davacıya ihtarname keşide edilerek işlerin eksiksiz bir şekilde tamamlanması için 15.06.2021 tarihine kadar kesin süre verildiğini, ne var ki davacının söz konusu kesin vadeye rağmen sözleşmeden doğan edimlerini tamamlamadığını ve mevcut durumun fotoğrafları çekilerek 17.06.2021 tarihli tutanak tutulduğunu, bu haliyle davacının 15.06.2021 tarihinden bu
 yana temerrüde düştüğünü, sözleşmenin eki niteliğindeki şartname uyarınca bitkilerin sulanması ve sulama takibinin yapılmasının davacı sorumluluğunda olduğunu, ne var ki tarafların birlikte katılımlarıyla teyit ettikleri ve taraflarca kabul edildiği üzere 86 (seksen altı) adet ağacın, davacının kusurlu iş ve eylemleri nedeniyle kuruduğunu, bu hususun davacıya sözlü ve yazılı olarak defalarca bildirilmesine rağmen herhangi bir işlem ve eylemde bulunulmadığını, bunun üzerine müvekkili tarafından keşide edilen Bakırköy .... Noterliğinin 27.10.2021 tarihli ve ... yevmiye numaralı ihtarnamesi ile fazlaya ve faize ilişkin hakları saklı kalmak kaydıyla taraflar arasında imzalanan 31.08.2020 tarihli Tekirdağ Çorlu Millet Bahçesi Bitkisel Peyzaj Alt Yüklenici Sözleşmesi uyarınca iş sahasında bulunan kurumuş 86 adet ağacın ihtarnamenin tebliğini izleyen en geç ...
@@ -99,6 +109,8 @@ anılan sözleşmedeki iş ve edimlerin ifası için gerekli çalışmaları, ç
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-Davalı vekilinin istinaf başvurusunun KABULÜNE, 2-Bakırköy 6. Asliye Ticaret Mahkemesi'nin 31/10/2022 tarih, 2022/193 Esas sayılı ara kararının KALDIRILMASINA …
 
 ## Adana BAM 9. HD 2022/58 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/729118200)
 
 Yukarıda açıklandığı üzere, iptali talep edilen Hal Hakem Kararı 31.650,00.TL değerinde olup, İlk Derece Mahkemesi'nin yargılama sonucunda uyuşmazlığın esasına ilişkin olarak vereceği kararının 6100 Sayılı HMK'nun 341/2 maddesi uyarınca kesin nitelikte bir karar olacağı, nihai olarak verilecek karara karşı istinaf yolu kapalı olduğundan, ihtiyati tedbire ilişkin olarak verilen ara kararın da kesin nitelikte olduğu, bu nedenle davacı tarafça kesin nitelikte bir karara karşı istinaf kanun yoluna başvurduğu anlaşıldığından, esasa ilişkin herhangi bir inceleme ve değerlendirme yapılmadan 6100 Sayılı HMK'nın 341/2 maddesi ve 352/1-b maddesi gereğince istinaf başvurunun usulden reddine karar verilmesi gerektiği sonuç ve kanaatine varılarak aşağıdaki şekilde hüküm kurulmuştur.
 
@@ -116,10 +128,14 @@ Davacı vekilinin tüm istinaf nedenleri yerinde görülmediğinden istinaf iste
 
 ## İstanbul BAM 43. HD 2021/1321 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/695670900)
+
 GEREĞİ DÜŞÜNÜLDÜ;Talep Hal Hakem Heyet Kararına itiraza ilişkin derdest davada ihtiyati tedbirin reddi ara kararına itiraz talebine ilişkindir.5957 sayılı Kanun'un 10/5. maddesine göre “Değeri (01.01.2021 tarihinden itibaren) 128.088,94 TL'nin altında bulunan uyuşmazlıklarda, hal hakem heyetlerine başvuru zorunludur. Bu uyuşmazlıklarda heyetin vereceği kararlar ilam hükmündedir. Bu kararlar 9/6/1932 tarihli ve 2004 sayılı İcra ve İflas Kanunu'nun ilamların yerine getirilmesi hakkındaki hükümlerine göre yerine getirilir. Taraflar, bu kararlara karşı on beş gün içinde hal hakem heyetinin bulunduğu yerde ticarî davalara bakmakla görevli asliye ticaret mahkemesine itiraz edebilir. İtiraz, hal hakem heyeti kararının icrasını durdurmaz. Ancak, talep edilmesi şartıyla hâkim, hal hakem heyeti kararının icrasını tedbir yoluyla durdurabilir.
 Hal hakem heyeti kararlarına yapılan itiraz üzerine asliye ticaret mahkemesinin vereceği karar kesindir” hükmü düzenlenmiştir.Somut olayda davaya konu uyuşmazlık miktarı 128.088,94 TL'nin altında olduğundan, hal hakem heyeti tarafından verilen karara karşı yapılan itiraz üzerine mahkemece verilecek karar kesin niteliktedir.Hükmün esası için kanun yolu öngörülmeyen davada; ihtiyati tedbire ilişkin ara kararına da kanun yolu da açık olmadığından muteriz vekilinin istinaf başvurunun usulden reddine karar verilmiştir.
 
 ## İzmir BAM 11. HD 2021/948 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/675724400)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece, duruşma açılarak yapılan inceleme neticesinde, tedbir kararında bir isabetsizlik bulunmadığı, ancak teminat miktarının 3.317,14 TL olması gerekirken sehven 1.990,30 TL olarak belirlendiği gerekçesiyle ihtiyati tedbirin kaldırılmasına yönelik itirazın reddine, teminata ilişkin itirazın kabulü ile eksik yatan 1.326,84 TL teminatın mahkeme veznesine 1 hafta içinde yatırılmasına karar verilmiştir.
 
@@ -134,6 +150,8 @@ Dosyadaki fotoğraflar, kaza tespit tutanağı, tahkim komisyonu kararları dikk
 İhtiyati tedbire itiraz eden davalı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanununun 353/1-b-1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 45. HD 2021/934 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/686840100)
 
 İstanbul 18. Asliye Ticaret Mahkemesinin 2020/291 D.İş 2020/280 K. sayılı 10/09/2020 tarihli ek kararı ile; "...ihtiyati tedbire itirazın asıl uyuşmazlığı gören Yabancı Hakem Kurulu tarafından değerlendirilmesi gerektiğinden aşağıdaki şekilde karar vermek gerekmiştir..." gerekçesiyle "İhtiyati Tedbire karşı yapılan itirazın, asıl uyuşmazlığın görüldüğü tahkim merkezi olan, Merkezi ... Paris Fransa'da bulunan Milletlerarası Ticaret Odası (ICC) Uluslararası Tahkim Mahkemesinin (International Court Of Arbitration)'nın .. nolu dosyasından değerlendirilmesi gerektiğinden, ihtiyati tedbire itiraz dosyasının belirtilen tahkim merkezine gönderilmesine" karar verilmiştir. İhtiyati tedbire itiraz eden vekili istinaf dilekçesinde özetle;
 Mahkemece verilen ihtiyati tedbir kararı MTK'nun 6.maddesi uyarınca şeklen hukuka uygun ise de, itiraz hakkında karar verme yetkisinin hakem heyetine tevdi edilmesinin hukuka aykırı olduğunu, kararın hangi kanun hükmüne istinaden verildiğinin açık bir şekilde belirtilmesi gerektiğini, 6100 sayılı HMK'nun 414 maddesi uyarınca karar oluşturulmuş ise bu hükmün yabancılık unsuru içeren tahkim yargılamaları bakımından uygulanma imkanı bulunmadığının HMK 407. maddesinde açıkça ifade edildiğini, Türk Mahkemelerince verilmiş bir ihtiyati tedbir kararınının, yabancı bir hakem heyeti tarafından kaldırılmasının mümkün olmadığını belirterek kararın kaldırılmasını talep etmiştir. Dairemizin 03/03/2021 tarihli 2020/2281E.
@@ -152,9 +170,13 @@ Talep dilekçesi ve ekindeki hakem kurulu kararı ile Ankara BAM 27.H.D. İlamı
 
 ## İstanbul BAM 12. HD 2021/730 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/661508300)
+
 GEREĞİ DÜŞÜNÜLDÜ:Davalı vekili tarafından istinaf dilekçesinde her ne kadar tahkim itirazı reddedilmiş ise de sözleşmenin 21-22 maddeleri gereğince İsviçre Tahkim kurallarına tabi olduğundan mahkemece verilen kararın görev dava şartı yokluğundan kaldırılması talep edilmiştir.Mahkemece 06.10.2010 tarihli ara kararı ile tahkim itirazının reddine karar verilerek davalının yetki itirazın kabulüne karar verilmiş ,davalı vekili tarafından yetkisizliğe ilişkin karara değil,tahkim ilk itirazının reddine ilişkin ara karar aleyhine başvuru da bulunulmuştur.HMK.'nın 341/1. maddesi "İlk Derece Mahkemelerinden verilen nihai kararlar ile ihtiyati tedbir, ihtiyati haciz taleplerinin reddi ve bu taleplerin kabulü halinde, itiraz üzerine verilecek kararlara karşı istinaf yoluna başvurulabilir" hükmünü içermektedir.Mahkemece verilen tahkim ilk itirazının reddine ilişkin karar bir ara karar niteliğinde olup ,ancak nihai hükümle birlikte istinaf edilebilir niteliktedir.Yetki itirazının kabulüne ilişkin hükme yönelik bir talep olmadığından davalı vekilinin başvurusunun usulden reddine karar verilmiştir.
 
 ## İstanbul BAM 15. HD 2021/606 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/643531300)
 
 Karşı taraf .... vekili, ihtiyati tedbir koşullarının oluşmadığını, teminat mektuplarının güvenceye aldığı riskin sona ermediğini belirterek, itirazlarının kabulü ile ihtiyati tedbir kararının kaldırılmasını istemiştir. Mahkemece verilen 19/11/2020 tarihli ek karar ile; ihtiyati tedbir istenen uyuşmazlığın esası tahkim yargılamasına tabi olduğundan ve ihtiyati tedbir kararı verildikten sonra International Chamber Of Commerce ("ICC") Uluslararası Ticaret Odası nezdinde tahkim davası açılmış bulunduğundan, itirazın tahkim yargılamasına bakan merci tarafından değerlendirilip incelenmesi gerektiği gerekçesiyle karar verilmesine yer olmadığına karar verilmiştir. Karşı taraf .... vekili istinaf dilekçesinde, ihtiyati tedbir kararı verilmesi için kanunda öngörülen koşulların gerçekleşmediğini, zira mektupların güvence altına aldığı riskin devam ettiğini, avans niteliğinde olan üçüncü teminat mektubuna ilişkin olarak ise ödeme yapılmadığını, ihtiyati tedbir kararı nedeniyle müvekkilinin telafisi imkansız zararları doğacağını belirterek ek kararın kaldırılmasını, itirazlarının kabulüne karar verilmesini istemiştir.
 Talep, altyüklenici sözleşmesinin sulh ve feshine ilişkin sözleşme uyarınca verilen teminat mektuplarının nakde çevrilmesinin ve ödenmesinin önlenmesi yönünde ihtiyati tedbir kararı verilmesi istemine ilişkin olup, yerel mahkemece talep uygun görülerek ihtiyati tedbir kararı verilmiş, bu karara itiraz edilmiş ve yukarıda açıklanan gerekçelerle itiraz hakkında karar verilmesine yer olmadığına dair karar verilmiştir.
@@ -164,6 +186,8 @@ Talep, altyüklenici sözleşmesinin sulh ve feshine ilişkin sözleşme uyarın
 ihtiyati tedbir veya ihtiyati haciz istemesi ve mahkemenin böyle bir tedbire veya hacze karar vermesi, tahkim anlaşmasına aykırılık teşkil etmeyeceği düzenlemesine yer verilmiştir. Tahkim davasından önce Türk Mahkemeleri nezdinde tedbir talep edilebileceği ve mahkemece bu hususun değerlendirilebileceği yasal mevzuat gereğidir. Ancak ihtiyati tedbir kararına itiraz edilmesinden önce süresi içinde 13/10/2020 tarihinde Uluslararası Tahkim Mahkemesinde(International Court of Arbitration) tahkim davasının açıldığı anlaşılmakla, dava açıldıktan sonra tedbire itiraz, davanın esasını inceleyecek mahkeme/hakem heyetince değerlendirilebilecek olup, yerel mahkeme kararında isabetsizlik bulunmamaktadır. 6100 sayılı HMK'nın 355. madde hükmü uyarınca istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak ve kamu düzeni gözetilerek yapılan istinaf incelemesi sonucunda, karşı taraf .... vekilinin ihtiyati tedbire itirazın reddine ilişkin mahkeme kararında, ileri sürülen istinaf sebeplerine göre usul ve esas yönünden yasaya aykırılık bulunmadığı göz önüne alındığında, karşı taraf .... vekilinin istinaf başvurusunun HMK'nın 353/1-b-1. bendi gereğince esastan reddine karar verilmesi gerekmiştir.
 
 ## İzmir BAM 11. HD 2021/331 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/637852900)
 
 5235 sayılı Kanun’un 5. maddesinin üçüncü fıkrasının ikinci cümlesinde konusu parayla ölçülebilen uyuşmazlıklarda dava değeri üç yüz bin Türk lirasının üzerinde olan dava ve işler ile dava değerine bakılmaksızın; (1) iflas, iflasın kaldırılması, iflasın kapatılması, konkordato ve yeniden yapılandırmadan kaynaklanan iş ve davalara, (2) 6102 sayılı Kanun’da hâkimin kesin olarak karara bağlayacağı işler ile davalara, (3) şirketler ve kooperatifler hukukundan kaynaklanan genel kurul kararlarının iptali ve butlanına ilişkin davalara, yönetim organları ve denetim organları aleyhine açılacak sorumluluk davalarına, organların azline ve geçici organ atanmasına ilişkin davalara, fesih, infisah ve tasfiyeye yönelik davalara, (4) 12/1/2011 tarihli ve 6100 sayılı Hukuk Muhakemeleri Kanunu’na ve 21/6/2001 tarihli ve 4686 sayılı Milletlerarası Tahkim Kanunu’na göre yapılan tahkim yargılamasında; tahkim şartına ilişkin itirazlara, hakemlerin seçimi ve reddine yönelik davalar ile yabancı hakem kararlarının tanıma ve tenfizine yönelik davalara ilişkin tüm yargılama safhalarının, bir başkan ve iki üye ile toplanacak heyetçe yürütülüp sonuçlandırılacağı hükme bağlanmıştır.
 Aynı fıkranın üçüncü cümlesinde ise heyet hâlinde bakılacak davalarla ilgili olmak üzere dava açılmadan önce veya açıldıktan sonra talep edilen ihtiyati haciz ve ihtiyati tedbirlerin de heyet tarafından incelenip karara bağlanacağı düzenlenmiştir.

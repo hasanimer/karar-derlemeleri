@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 12. HD 2022/1090 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/785163500)
+
 DAVA: Davacı vekili; taraflar arasında 24.11.2017 tarihli temel mutabakat anlaşmasının uygulama ve detaylarını belirlemek üzere 21.12.2017 tarihinde hisse alım sözleşmesi, hissedarlar sözleşmesi ve tasfiye sözleşmesi başlığı altında sözleşmeler akdedildiğini, sözleşmelerde; belirlenen bedelin müvekkili tarafından ödenmesi kaydıyla, tarafların iş ortaklığı olarak devam ettikleri Ankara metrolarına yönelik işlerin iç ilişkide tasfiyesi, …
 
 …
@@ -48,6 +50,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle: Davacı ve davalı vekilinin istinaf 
 
 ## İstanbul BAM 15. HD 2022/940 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/770415600)
+
 Başarılı olunamaması durumda Türkiye Cumhuriyeti yasaları uygulanır ve hususlarda İstanbul Mahkemeleri ve İcra Daireleri yetkilidir." denilmekte olduğunu, bu hükme rağmen davacı tarafın tahkim yoluna başvurmaksızın işbu davayı açmış olması sebebiyle davanın usulden reddini, davacı tarafın dava açmadan önce tahkime başvurmuş olsaydı dahi sözleşmedeki yetki anlaşması uyarınca davanın İstanbul Asliye Ticaret Mahkemelerinde açmış olması gerekeceğini, bu yönden de davanın usulden reddi gerektiğini belirterek taraflar arasındaki sözleşmede tahkim şartı bulunması sebebiyle davanın usulden reddine, aksi halde yine taraflar arasındaki sözleşmede uyuşmazlık durumunda İstanbul Mahkemelerinin yetkili olduğu kararlaştırıldığından dolayı davanın usulden reddine, davanın haksız ve mesnetsiz olması sebebiyle esastan reddine karar verilmesini talep etmiştir. Mahkemece;
 02.07.2019 tarihli "Su Yalıtımı Tapılması Sözleşmesi"nin taraflar arasında imzalandığı, Sözleşmenin Anlaşmazlıkların Çözümü başlıklı 17/1 maddesinde doğan ihtilafların öncelikle karşılıklı tayin edilecek hakemler tarafından tahkim yoluyla çözülmeye çalışılacağının hüküm altına alındığı, davalı vekilince ilk itiraz olarak tahkim ilk itirazında bulunulduğu, davanın HMK hükümlerine göre tahkime elverişli davalardan olduğu, HMK 413üncü maddesine göre tahkimin ilk itirazlardan olduğu ve somut olayda davalı vekilince tahkim ilk itirazında bulunulmasından dolayı davacı tarafça açılan davanın HMK'nın 116/1-b bendi uyarınca tahkim itirazı nedeniyle uyuşmazlığın tahkim yolu ile çözülmesi gerektiği gerekçesiyle HMK 413üncü maddesi gereğince davanın usulden reddine karar verilmiştir. Davacı vekili istinafında; tahkim şartının geçerli olmadığını, mahkemelerin de yetkili kılındığını belirterek kararın kaldırılmasını talep etmiştir. Tahkim sözleşmesi, tarafların iradesine tabi olan uyuşmazlıklar için mümkündür (6100 sayılı HMK m. 408/I). Başka bir deyişle, tarafların dava konusu üzerinde kabul veya sulh yolu ile serbestçe tasarruf edemeyecekleri hallerde, tahkim mümkün değildir.
 Örneğin, boşanma ve ayrılık davaları, iflas davaları ve çekişmesiz yargı işleri için tahkim sözleşmesi yapılamaz.
@@ -60,6 +64,8 @@ Taraflar, sözleşmeden kaynaklanan uyuşmazlıkların tümünün tahkim yoluyla
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-Davacı vekilinin istinaf başvurusunun KABULÜNE, 2-İstanbul 4. Asliye Ticaret Mahkemesi'nin 10/11/2021 tarih, 2021/719 Esas, 2021/783 Karar sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 45. HD 2022/754 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/782626400)
 
 DAVA Davacı vekili dava dilekçesinde özetle; taraflar arasında 30/11/2011 tarihinde ... Müşteri/Kontrat numaralı 'Reuters Servisleri Kontratı düzenlenerek taraflarca imza altına alındığı ve davacı şirket tarafından işbu kontrat ile kararlaştırılan ilgili hizmetlerin (uydu sinyalleri ve data hatları aracılığıyla özel bilgisayar sistemleri ve bunlara bağlı ekranlar vasıtası ile seçili haber ve ekonomik veriler ve müşteri tarafından seçilen bilgi iletişimine ilişkin diğer hizmetler) davalı şirkete verildiğini, verilen hizmetlerin karşılığı olarak düzenlenen fatura bedellerinin (02/07/2013 tarihli faturanın 202,00 TL kısmi ödemesi dışında) ödenmediğini, davalı şirketin 42.774,02 TL bakiye borcunun yanında taraflar arasında imzalanan Kontratın 15.7. maddesi uyarınca;
 
@@ -80,6 +86,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacı vekilinin ve davalı vekili
 
 ## Adana BAM 9. HD 2022/724 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/768220900)
+
 Davalı ... Lojistik A.Ş. vekili cevap dilekçesi ile; müvekkili şirketin taşıma işini gerçekleştiren taşıyan/donatan/ileten firmalar tarafından değil yükün satıcısı ve geminin kiracısı olan ... ...
 
 …
@@ -89,6 +97,8 @@ Lojistik A.Ş. ilk itiraz olarak tahkim itirazında bulunduğu, dava dosyası i�
 12.01.2017 tarih 2015/12971 E-2017/240 K) görüldüğünden davalı ... Lojistik A.Ş.'nin tahkim itirazının kabulü ile davacının davasının mahkemenin görevsizliği nedeniyle bu davalı yönünden reddine karar verildiği anlaşılmıştır.
 
 ## İstanbul BAM 14. HD 2022/707 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/776556500)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ İlk Derece Mahkemesince yapılan yargılama sonucunda; "... Mahkememizce verilen davanın usulden reddine ilişkin karar davacı vekili ve davalılar vekili tarafından İstinaf edilmiş, dosya İstanbul Bölge Adliye Mahkemesi 14. Hukuk Dairesi'nin 2020/1399 , 2020/1308 K. Sayılı ilamı ile 'davanın iş akdinin sona ermesinden sonraki döneme ilişkin rekabet yasağına aykırılık iddialarıyla açılmış olup TTK'nın 4/1.c maddesi uyarınca görevli olduğu da gözetildiğinde tahkim ilk itirazının reddine karar vermesi gerekirken, aksi yönde davanın usulden reddine karar verilmesi usul ve yasaya aykırı bulunmuştur' gerekçesi ile hükmün kaldırılmasına karar verilmiş ve dosya makhememize gönderilerek yukarıdaki esasa kaydedilmiştir. İstanbul Bölge Adliye Mahkemesince mahkememizin önceki görevsizlik kararının kaldırılmasından sonra yapılan mevzuat ve içtihat değişikliği uyarınca Yargıtay 9. H.D.'nin 01/06/2021 tarihli 2021/3076 E. - 9789 ilamı ile İstanbul BAM 13. H.D'nin 2021/1283 E. 1153 K.
 Sayılı ilamlarında belirtildiği gibi İş Mahkemelerinin görevli olduğu, mahkememizce esasa alınan Yargıtay içtihatı uyarınca görevsizlik kararı verilmesi gerektiği, görevin kamu düzenine ilişkin olduğu, usuli kazanılmış hak doğurmayacağı ve resen değerlendirilmesi gerektiği ..." gerekçesiyle göreve ilişkin dava şartı yokluğu nedeniyle davanın usulden reddine, görevli mahkemenin İstanbul iş mahkemesi olduğunun tespitine, karar verilmiştir. Bu karara karşı, davalılar vekili ve katılma yoluyla davacı vekili vekilince istinaf başvurusunda bulunulmuştur.
@@ -104,6 +114,8 @@ KARAR: Yukarıda açıklanan gerekçelerle; 1-Görevsizlik kararı veren mahkeme
 
 ## İstanbul BAM 13. HD 2022/610 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/750157800)
+
 TC kimlik nolu ... tarafından imzalanmış olduğunu, 23/03/2021 tarihli sözleşmede davalı şirket kaşesi üstüne atılan imza incelendiğinde bu imzanın açık ve gözle görülür bir şeklide ...'a ait olmadığının görüldüğünü, Her iki imza karşılaştırıldığında 23/03/2021 tarihli sözleşmede davalı şirket adına kaşe üzerine imzasını atan kişinin ... olmadığı, sözleşmenin davalı şirket adına imza yetkilisi olmayan kişi tarafından imzalandığının görüleceğini, Sonuç olarak davalı taraf adına sözleşmeyi imzalayan kişinin yetkisiz olması göz önüne alındığında 23/03/2021 tarihli sözleşmenin X.maddesinde yer alan Tahkim Anlaşmasının da geçersiz olduğunun ortaya çıktığını, Tahkim anlaşmasında tarafların tahkim iradeleri açık ve net olmadığını, Yüksek mahkeme ve içtihatlarına göre taraflar arasında kurulacak tahkim anlaşmasının karışıklığa neden olmayacak biçimde açık ve kesin olarak belirtilmesi gerektiğini, bu vesileyle, uyuşmazlığa hangi tahkim yargılama usul kurallarının uygulanacağı, hakem veya hakemlerin seçimlerinin nasıl olacağı, tahkim yeri gibi hususlar da tahkim iradesinin kurucu ve zorunlu unsurlarından olduğunu, bu hususların belli veya belirlenebilir olmaması halinde taraflar arasında
 tahkim yargılamasının gerçekleşmesi imkansız hale gelmekte ve bu vesileyle tahkim anlaşması geçersiz hale gelmekte olduğunu, Taraflar arasında kurulacak Tahkim anlaşmasının karışıklığa neden olmayacak biçimde açık ve kesin olarak belirtilmesinin zorunlu olduğu Yargıtay kararları ile de sabit olduğun, (Yargıtay 13. H.D. 2018/2348 E. 2019/10372 K. sayılı 23.10.2019 tarihli karar) 23.03.2021 tarihli Sözleşmenin X maddesinin Türkçe tercümesinin; "Sözleşenin akdedilmesi, yorumlanması, ifa edilmesi, ihlali, feshi veya geçersizliği dahil olmak üzere bu sözleşmeyle ilgili olarak ortaya çıkan herhangi bir anlaşmazlık, ihtilaf veya iddia, nihai olarak Tahkim kuralları çerçevesinde ve söz konusu kurallara uygun olarak atanan tek hakem tarafından çözülecektir. Tahkim yeri karşılıklı olarak kararlaştırılacaktır, Tahkim dili İngilizce olacaktır." şeklinde olduğunu, Sözleşmenin X.
 
@@ -118,6 +130,8 @@ E. sayılı dosyası üzerinden başlatılan icra takibine davalı / takip borç
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacının istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 12. HD 2022/529 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1046200200)
 
 DAVA: Davacı vekili;müvekkili şirketin lojistik sektöründe faaliyet gösteren merkezi Çin Halk Cumhuriyeti'nde bulunan , davalının da uluslararası taşımacılık işleriyle iştigal eden forwarder sıfatına sahip bir firma olduğunu,davalı ile alacağı temlik eden ... Limited7in 2015 yılında bir takım emtianın Zhangjiagang Limanı'ndan Türkiye Ambarlı Limanı'na deniz yolu ile taşınması işini organize ettiğini, Çin'de mukim davadışı ...
 Ltd. firmasının emtianın satıcısı ve göndericisi olduğunu, emtianın Türkiye'de ki alıcısının ise ... olduğunu, temlik edenin davalıya söz konusu yüklerin ithalatçı ödeme belgesini sunmadan teslim edilmemesi yönünde ... isimli çalışan 10.7.2015 tarihinde e-posta yoluyla davalı genel müdür yardımcısı ... talimat verdiğini, davalının da aynı gün içinde 10.7.2015 tarihli e-posta ile emtiayı orjinal konşimento teslim edilmeden alıcıya teslim edilmeyeceğini teyit ettiğini, ancak emtianın davalı tarafından orjinal konşimentolar teslim alınmadan yüklerin konşimentosuz olarak alıcısına teslim edildiğini,emtianın satıcısı ve göndericisinin mal bedelini tahsil edememesi nedeniyle maddi zarara uğradığını iddia ederek temlik eden şirkete karşı dava açtığını, Çin'de gerçekleşen yargılama sürecinde temlik eden şirketin temsili için davalı tarafından kabul edilen avukat için temlik eden tarafından ödenmek durumunda kalınan vekalet ücretinin davalıdan tahsili talep edilmesine rağmen davalı tarafından vekalet ücretinin ödenmediğini, vekalet ücretinden kaynaklanan bu alacağın müvekkili tarafından temlik alındığını, avukatlık ücretinin rücuen tahsili amacıyla işbu davanın açıldığını belirterek
@@ -135,6 +149,8 @@ Bu durumda uyuşmazlık deniz taşıması ile ilgili olup işbu uyuşmazlıkta g
 HÜKÜM :Yukarıda açıklanan nedenlerle: Davalı vekilinin istinaf başvurusunun KABULÜNE, İstanbul 17. Asliye Ticaret Mahkemesi'nin 2021/262 Esas - 2021/445 Karar sayılı 18/11/2021 tarihli kararının, HMK.'nun 353(1)a-3 gereği KALDIRILMASINA;"Davanın yeniden görülmek üzere dosyanın kararı veren mahkemeye GÖNDERİLMESİNE"Davalı tarafından yatırılan 59 …
 
 ## İstanbul BAM 12. HD 2022/320 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/738547500)
 
 Tahkim itirazının kabulüne ilişkin kararın davacı vekili tarafından istinaf edilmesi üzerine düzenlenen rapor ve dosya kapsamı incelenip gereği görüşülüp düşünüldü;
 

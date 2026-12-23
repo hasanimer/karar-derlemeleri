@@ -128,6 +128,8 @@ Dairemizin 14/01/2026 tarih 2025/1470 E. 2026/44 K. Sayılı ilamı ile; "İlam 
 
 ## Ankara BAM 24. HD 2026/848 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1209859500)
+
 TALEP: Davacı vekili; davalı ... İnşaat ile Ankara Büyükşehir Belediyesine ait M2 Kızılay-Çayyolu ve M3 Batıkent-Sincan metro projeleri kapsamında kurulan adi ortaklık ilişkisi çerçevesinde taraflar arasında yapılan tasfiye ve hisse devri sözleşmelerine rağmen davalının ödeme yükümlülüklerini yerine getirmediğini, bu kapsamda taraflar arasındaki sözleşmeler uyarınca uyuşmazlığın ICC tahkimi yoluyla çözümlendiğini ve verilen hakem kararı ile davalının toplam 2.961.200 Euro ödeme yükümlülüğü altına girdiğini, ayrıca teminat amacıyla düzenlenen ve davalı tarafından verilen 436.660 Euro ve 263.340 Euro bedelli iki adet bono (toplam 700.000 Euro) bulunduğunu, davalının bu borçları ödemekten kaçındığını ileri sürerek, 06/03/2023 tarihli hakem kararının 5718 sayılı MÖHUK hükümleri uyarınca Türkiye'de aynen tanınması ve tenfizi ile icra kabiliyeti kazanmasına karar verilmesini talep etmiştir.
 
 CEVAP:Davalı vekili; hakem kararının iptali için İstanbul Bölge Adliye Mahkemesinde dava açıldığını, bu nedenle eldeki davada bekletici mesele yapılması gerektiğini, ayrıca uyuşmazlık konusu 700.000 Euro tutarlı bonoların teminat senedi niteliğinde olduğunu, buna rağmen hakem kararında bu hususun yeterince değerlendirilmediğini, kararın bu haliyle uygulanması halinde davalının aynı borcu iki kez ödeme riskiyle karşı karşıya kalacağını, tahkim yargılamasında taraf eşitliğini ve hukuki dinlenilme hakkının ihlal edildiğini, hakemlerin tüm talepler hakkında karar vermediğini savunarak, davanın reddini istemiştir.
@@ -147,6 +149,8 @@ Davalının istinaf talebinin HMK.'nın 353/1/b-1.maddesi gereğince ESASTAN RED
 …
 
 ## İstanbul BAM 45. HD 2026/300 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1197495000)
 
 İLK DERECE MAHKEMESİ KARARI:Mahkemece; "Davacı vekili tarafından icra takibine dayanak belge olarak sunulan tüketici hakem heyeti kararının İİK'nın 177 nci maddesinin birinci fıkrasının 4 ncü bendinde belirtilen ilamlardan olmadığı anlaşıldığından davanın dayanak belgeye ilişkin özel dava şartı noksanlığı nedeniyle İİK'nın 177/4 ncü maddesi yollamasıyla HMK'nın 114/2 ve 115/2.maddeleri uyarınca usulden reddine" karar verilmiştir.
 

@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 43. HD 2024/893 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1058568600)
+
 DAVA: Davacı vekili asıl dava dilekçesinde özetle; Müvekkili sigorta şirketi nezdinde ... nolu ... Sigorta Poliçesi ile sigortalı bulunan ... San. Tic. A.Ş. Ve ... Tic. A.Ş.nin Endonezya'da mukim ... firması tarafından ithal ettiği bitkisel yağ emtiasını ...'in donatanı ve taşıyanı bulunduğu ... gemisi ile taşındığını ve Kocaeli Körfez Evyap Limanında ... İnş. A.Ş. Ye ait kıyı tanklarına boşaltıldığını, geminin yaptığı boşaltma sırasında gerekli dikkatin gösterilmemesi nedeni ile mallarda hasar meydana geldiğini, maliyet hesaplamalı sonucu 51.084,16EURO hasar bedelinden muafiyet tenzili ile kalan 48.584,16.EURO hasar bedelinin müşterek sigortadaki %20 hissesine isabet eden 9.716,23.EURO nun müvekkili şirketin sigortalısına 06/08/2013 tarihinde ödendiğini, TTK1472/1 maddesi gereğince sigortalısının haklarına halef olduklarını beyanla, davanın kabulü ile 24.925,04.TL'nin ödeme tarihi 06/08/2013 tarihinden itibaren işleyecek avans faizi ile birlikte davalılardan tahsiline karar verilmesini talep ve dava etmiştir.
 
 …
@@ -40,6 +42,8 @@ tarafların beyan ve itirazları üzerine dosya bilirkişi kuruluna yeniden tevd
 
 ## İstanbul BAM 12. HD 2024/842 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1038685400)
+
 DAVA: Davacı vekili; müvekkili şirket tarafından dava dışı sigortalısı ... Tic. A.Ş. adına düzenlenen Nakliyat Abonman Sigorta Poliçesi ile sigortalıya ait emtiaların, deniz yolu ile nakliyesinde sigorta himayesine alındığını, sigortalı firma ile davalı arasında, …
 
 …
@@ -56,6 +60,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusunu
 
 ## İstanbul BAM 12. HD 2024/797 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1035749800)
+
 İTİRAZ ÜZERİNE VERİLEN ARA KARAR: Mahkemece; davalı vekili tarafından yetki itirazında bulunulmuş ise de ihtiyati haczin esas dava ile birlikte talep edilmesi nedeniyle mahkemenin yetkili olduğu, dosyada mübrez 16/04/2022 tarihli çarterparti ile hakem kararının Türkçe tercümesi incelendiğinde, davacı ile davalı arasında Singapur bayraklı, ...
 IMO nolu M/V "..." isimli geminin kiralanması hususunda anlaşıldığı, 09/10/2023 tarihli hakem kararı ile 510.269,30-USD tutarındaki sürastarya ücretinin davacı donatana ödenmesine, söz konusu alacağa 30/09/2022 tarihinden itibaren üç aylık dönemler halinde yıllık %6,0 oranında bileşik faiz uygulanmasına karar verildiği, MTK'nın 6.maddesine göre tahkim yargılamasından önce ve sonra ihtiyati haciz kararı verilmesinin mümkün olduğu, tedbir niteliğinde bulunan ihtiyati haciz kararı verilebilmesi için yabancı hakem kararının tenfiz edilmesi koşulunun aranmasına gerek bulunmadığı, dosya kapsamına göre tenfiz talebine konu hakem kararında hüküm altına alınan alacak yönünden İİK'nun 257 vd. maddelerindeki ihtiyati haciz koşullarının mevcut olduğu, takdir edilen teminatın uygun olduğu gerekçesiyle ihtiyati haciz kararına itirazın reddine karar verilmiştir.
 
@@ -64,6 +70,8 @@ IMO nolu M/V "..." isimli geminin kiralanması hususunda anlaşıldığı, 09/10
 HÜKÜM: Yukarıda açıklanan nedenlerle: İhtiyati hacze itiraz eden vekilinin istinaf başvurusunun HMK'nun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 43. HD 2024/363 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1019769800)
 
 DAVA:
 Davacı vekili dava dilekçesinde özetle; müvekkili ile davalı şirket arasında "..." ve "..." isimli gemiler için kira sözleşmeleri yapıldığını, bu sözleşmelerden kaynaklanan navlun ve demuraj alacaklarının ödenmemesi üzerine bağlama özetinde yer alan tahkim şartına göre Londra'da tahkim yoluna başvurulduğunu, tahkim yargılaması sonucunda verilen iki ayrı hakem kararında kabul edilen alacakların ödenmesi için davalıya Beyoğlu ...Noterliğinden 28/09/2016 tarihli ihtarname çekildiğini, ihtarnameye rağmen ödeme yapılmadığını, bu nedenle hakem kararlarının tenfizi için tenfiz davası açılması zarureti hasıl olduğunu, tenfiz davasında gerek İngiltere gerekse Türkiye'nin yabancı hakem kararlarının tanınması ve tenfizine ilişkin New York Konvansiyonuna taraf olmaları sebebiyle davadan New York Konvansiyonunun uygulanması gerektiğini, söz konusu konvansiyonda aranılan tenfize ilişkin şartların her iki hakem kararı yönünden de gerçekleştiğini, hakem kararlarının tenfizine herhangi bir engel bulunmadığını ileri sürerek kesinleşen 3 Temmuz 2013 ve 3 Ağustos 2015 tarihli İngiliz Hakem Kararlarının tenfizine, 150.731,13 ABD Doları ile 7.375,00 İngiliz Sterlini anapara alacağının, 3 Temmuz 2013
@@ -86,6 +94,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle: 1-Davalı vekilinin istinaf başvurusu
 
 ## Adana BAM 9. HD 2023/1452 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/985081800)
+
 Davacı vekili dava dilekçesi ile; müvekkili davacı şirketin dava dışı ... Çelik Hasar ve ... Mam. San. Tic. A.Ş.'nin ... İnt.
 
 …
@@ -98,6 +108,8 @@ Davalı ... Lojistik A.Ş. vekili cevap dilekçesi ile; müvekkili şirketin ta�
 Dosya kapsamı, mevcut delil durumu ve ileri sürülen istinaf sebepleri dikkate alındığında mahkemenin vakıa ve hukuki değerlendirmesinde usul ve esas yönünden yasaya aykırılık bulunmadığı, davalı ... ... Ltd Şti'nin sadece İskenderun tahliye limanı acentası olması sebebiyle tahliye limanı acentasına bir kusur atfedilemeyeceği, TTK 1110/1 maddesine göre "taşıyan ile gönderilen arasındaki hukuki münasebetlerde konşimento esas tutulur" şeklinde düzenlenme gereğince Çarterpartinin konşimentonun eki niteliğinde olduğundan çarterpartide düzenlenen tahkim şartının davada uygulama yeri bulunduğuna dair mahkemenin yerinde bir değerlendirme yaptığı anlaşılmakla, mahkemece verilen davalı ... ... Tic. Ltd Şti. açısından davanın husumetten reddine ve davalı ... Lojistik AŞ'nin tahkim itirazının kabulü ile bu davalı açısından görevsizlik nedeniyle davanın reddine dair kararların usul ve yasaya uygun olduğu kanaatiyle davacı yanın yapmış olduğu istinaf başvurusunun reddine dair aşağıdaki şekilde karar vermek gerekmiştir.
 
 ## Adana BAM 9. HD 2023/1240 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/976037300)
 
 Davalı vekili cevap dilekçesinde özetle; davalı ... Lojistik ... ....
 
@@ -115,6 +127,8 @@ Bu itibarla, dava konusu uyuşmazlığın yabancılık unsur taşıdığı, mahk
 
 ## İstanbul BAM 43. HD 2022/1406 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1047686800)
+
 DAVA: Davacı vekili dava dilekçesinde özetle; müvekkilinin sigortalısı ... A.Ş.ne ait 3.211,740 kg dökme pirinç kepeği emtiasının Temryuk/Rusya'dan TCDD/İzmir Limanına taşınması için yüklerin ... isimli gemiye tam, sağlam ve hasarsız olarak yüklendiğini, taşıma işinin davalılar tarafından yapıldığını, yüklerin İzmir Limanında tahliye işlemleri esnasında yükün 22.390 kg eksik olduğunun tespit edildiğini, müvekkilinin sigorta poliçesi kapsamında sigortalısının zararının tazmin ettiğini, 891,28USD tazminat ödemesi gerçekleştirerek ve sigortalısının haklarına halef olduğunu, yapılan görüşmelerde anlaşma sağlanamaması üzerine İstanbul Anadolu .. İcra Müdürlüğünün ... Esas sayılı dosyası ile icra takibine başlandığını, davalının itirazı üzerine takibin durduğunu beyanla İstanbul Anadolu .. İcra Müdürlüğünün ... Esas sayılı dosyasına yapılan itirazın iptaline ve %20 den aşağı olmamak üzere icra inkar tazminatına hükmedilmesini talep ve dava etmiştir.
 
 CEVAP: Davalılar vekili cevap dilekçesinde özetle; dava konusu uyuşmazlığın tahkim yargılamasına tabii olduğunu, bu nedenle tahkim itirazlarının bulunduğunu, müvekkili ... yönünden Mahkemenin yetkili olmadığını, yetkili Mahkemelerin Bandırma/Balıkesir Mahkemeleri olduğunu, arabuluculuk dava şartının yerine getirilmediğini, varlığı iddia edilen fire oranının, Olağan Fire Oranının altında kaldığını, fire oranının %5 olarak belirlendiğini, Çarter Sözleşmesi ve Recap kapsamında müvekkili şirketlerin herhangi bir sorumluluğunun bulunmadığını beyanla öncelikle her iki müvekkilini yönünden açılan davanın usulden reddine ve nihayetinde davanın esastan da reddine karar verilmesini talep etmiştir.
@@ -128,6 +142,8 @@ KARAR: Yukarıda ayrıntısı ile açıklanan nedenlerle; 1-Davacı vekilinin is
 
 ## Adana BAM 9. HD 2022/724 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/768220900)
+
 Davalı ... Lojistik A.Ş. vekili cevap dilekçesi ile; müvekkili şirketin taşıma işini gerçekleştiren taşıyan/donatan/ileten firmalar tarafından değil yükün satıcısı ve geminin kiracısı olan ... ...
 
 …
@@ -137,6 +153,8 @@ Lojistik A.Ş. ilk itiraz olarak tahkim itirazında bulunduğu, dava dosyası i�
 12.01.2017 tarih 2015/12971 E-2017/240 K) görüldüğünden davalı ... Lojistik A.Ş.'nin tahkim itirazının kabulü ile davacının davasının mahkemenin görevsizliği nedeniyle bu davalı yönünden reddine karar verildiği anlaşılmıştır.
 
 ## İstanbul BAM 13. HD 2022/378 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1045816900)
 
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ: İlk Derece Mahkemesi tarafından ( Denizcilik İhtisas Mahkemesi Sıfatıyla ) verilen 08/06/2021 tarih ve 2021/115 Esas - 2021/259 Karar sayılı kararı ile; " ....Eldeki dosyada somut uyuşmazlığın yabancılık unsuru taşıdığı, dava konusunun Türk mahkemelerinin yetkisinin münhasır yetki esasına göre düzenlenmiş bir konuya ilişkin olmadığı, (Yargıtay 11 Hukuk Dairesi'nin, 22/06/2020 tarihli, 2019/3799 Esas ve 2020/3051 Karar sayılı ilamına karşılık taşıma akdine davalının Türkiye acentesinin aracılık ettiğine ilişkin dosyada herhangi bir delil bulunmadığından) deniz taşımasından yani akdi ilişkinden kaynaklandığı, konişmentonun 26. maddesinde düzenlenen yetki klozunun gönderilen sıfatını haiz davacıyı bağladığı, konişmentodaki yetki şartına göre somut uyuşmazlık yönünden Londra'da bulunan İngiliz Yüksek Adalet Mahkemesinin yetkili olduğu kanaatine varıldığından, davalı vekilinin milletlerarası yetki itirazının kabulü ile davanın yetkisizlik nedeniyle reddine karar vermek gerekmiştir.
 
@@ -148,6 +166,8 @@ Sonuç olarak, ilk derece mahkemesi kararı usul ve yasaya uygun olup, kamu düz
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacının istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2022/309 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/733087800)
 
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ: İlk Derece Mahkemesi 18/06/2019 tarih ve 2014/1189 Esas 2019/282 Karar sayılı Kararı ile; " …. Mahkememizce yapılan yargılama, aldırılan bilirkişi raporları ve tüm dosya kapsamı deliller birlikte incelendiğinde, davalı ... tarafından toplam 215 parçada 2.824,255 metrikton rulo sac yükünün Zonguldak, Ereğli Erdemir Limanfndan İskenderun İsdemir Limanı' na nakliyesi için tahsis edilen davalı ...' ya ait ... isimli kuru yük gemisinin 17.06.2013 tarihinde saat 06:00’da Erdemir Limanı açığına gelerek demirlediği, saat 15:15’te geminin Erdemir Limanı’na girerek 2 numaralı rıhtıma yanaştığı, yapılan kontrollerin ardından saat 19:05’te yükleme operasyonunun başladığı, yükleme işleminin ...’in sorumluluğunda bir adet sahil vinci ile yapıldığı, …
 
@@ -161,6 +181,8 @@ Uyuşmazlık geminin hangi nedenle battığı, hasardan davalı donatanın ve da
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacı vekilinin ve davalı “...” Gemisi Donatanı ... Ltd. Şti. vekilinin istinaf başvurularının 6100 sayılı HMK'nın 353/1-b1 maddesi gereğince ayrı ayrı ESASTAN REDDİNE …
 
 ## İstanbul BAM 12. HD 2022/282 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1045822500)
 
 CEVAP: Davalı ... A.Ş ile ... AŞ vekilleri cevap dilekçesinde;
 Davacı şirketin gemi maliki ile birlikte dispeç raporunun tasdikini talep etmesinin yasal dayanağını açıklanması gerektiğini, sigorta şirketleri müşterek avarya ilgilisi olarak sayılmadığından müvekkilinin pasif husumet ehliyeti bulunmadığını, raporda bahsi geçen sarf belgelerinin, faturaların, imzalı asıllarının dosyaya sunulması gerektiğini, davacıların mali defter ve kayıtları ile Vergi Dairesi beyanlarının incelenmesini talep ettiklerini, davacının ağır kusuru ile seferin başında denize ve yola elverişsiz olan gemisini sefere çıkardığı için talep hakkı bulunmadığını, makina arızası için Vigo Limanında yaklaşık 6 aylık bekleme ve bu sürede yapılan acentelik masraflarının makul gider olarak kabul edilemeyeceğini, yine bekleme süresi için belirlenen iaşe bedelleri ile personel maaşlarına da gerek süre yönünden gerekse tutarların yüksek olması nedeniyle itiraz ettiklerini, yakıt bedelinin fahiş olduğunu, danışmanlık bedeli olarak müşterek avarya gideri içinde gösterilen 10.000 ABD Dolarına da itiraz ettiklerini, davacı tarafın harcamalarını müvekkili sigorta şirketinden tekne makina sigorta poliçesi tahtında tamamen tahsil ettiğini, bu nedenle yeniden talepte bulunulmasının haksız
@@ -182,6 +204,8 @@ girdiği barınma limanındaki masrafları kapsamaktadır.Somut olayda ;
 HÜKÜM :Yukarıda açıklanan nedenlerle: Davalılar/itiraz edenler vekillerinin istinaf başvurularının HMK'nun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 14. HD 2021/1383 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1047176800)
 
 İstinaf incelemesi, HMK'nın 355.maddesi uyarınca, taraflarca ileri sürülmüş olan istinaf başvuru nedenleriyle ve kamu düzeni yönüyle sınırlı olarak yapılmıştır.Dava dilekçesi ve dosya kapsamındaki delillerin incelenmesinde, davacının sigortalısı ... AŞ.'ye ait emtiaların Derince Limanı'ndan Türkmenistan'a nakliyesini dava dışı ... Ltd.Şti.'nin akdi taşıyıcı olarak üstlendiği, emtianın bu taşıma sözleşmesi kapsamında fiilen taşınmasının akdi taşıyıcı tarafından davalı ... Ltd. Şirketine yaptırıldığı, yükün limanda gemiye yüklendiği, gemi hareket etmeden yükün sabitlenmesi sırasında çıkan yangında emtianın hasar gördüğü, davacı tarafça sigorta poliçesi kapsamında ödeme yapılarak sigortalının haklarına halef olunduğu anlaşılmaktadır. Dosya kapsamında bulunan konşimentonun ve davalılardan ... Ltd. Şti.'nin tahkim ve yetkili hukuk itirazını dayandırdığı ...'nin tercümesi bulunmamaktadır.
 İlk derece mahkemesince bilirkişi görüşü doğrultusunda çarter partide imza bulunmaması nedeniyle tahkim ve yetkili hukuk seçimine ilişkin itiraz yerinde görülmemiştir.Somut olayda TTK'nın 1138. maddesinde düzenlenen yolculuk çarteri türündeki navlun sözleşmesi ile davalı taşıyan, sigortalıya ait emtiayı taşımayı üstlenmiştir. TTK'nın 1237. maddesinde "Taşıyan ile konşimento hamili arasındaki hukuki ilişkilerde konşimento esas alınır.Taşıyan ile taşıtan arasındaki hukuki ilişkiler navlun sözleşmesinin hükümlerine bağlı kalır. Konşimentoda yolculuk çarter partisine gönderme varsa, konşimento devredilirken, çarter partinin bir suretinin de yeni hamile ibraz edilmesi gerekir.

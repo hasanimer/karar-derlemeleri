@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2025/584 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1179690000)
+
 Davacı vekili; müvekkili ile ... Limited arasında imzalanan 25.06.1985 tarihli tek satıcılık sözleşmesi ile müvekkilinin ... markalı araçların Türkiye bölgesinde satışı hususunda münhasır yetkili kılındığını, 25.02.2013 tarihli sözleşme ile davalı ...’in ...
 Limited’in 25.06.1985 tarihli sözleşme ile üstlendiği borçları devraldığını, ... grubunun 21.08.2012 tarihli fesih bildirimi ile tek satıcılık sözleşmesini 20.08.2014 tarihi itibariyle şeklen sona erdirmişse de müvekkiliyle 2014-2015 yıllarına ilişkin projeksiyonları paylaşıp markanın Türkiye’deki geleceği hakkında görüş alışverişinde bulunmak gibi eylemleriyle müvekkiliyle çalışmaya devam edeceği yönünde güven oluşturduğunu ve müvekkilinin bu nedenle yatırım yapmaya devam ettiğini, ancak tek satıcılık yetkisini dava dışı şirkete verdiğini, sulh görüşmelerinde müvekkilinin haklı talepleri kabul edilmediği gibi International Council For Commercial Arbitration (ICCA) nezdinde bir tahkim davası açılıp Türk Mahkemelerinde de iki ayrı tedbir talep edildiğini, taraflar arasında tahkim sözleşmesi yapma iradelerinin olmadığını, sözleşmenin sadece İngilizce yapıldığını, tahkim şartının tahkim iradesinin açık ve kesin ortaya konulmamış olması nedeniyle geçersiz olduğunu, zira tahkim şartının hemen akabindeki maddede İngiliz mahkemelerinin yetkisi tanındığından tahkim şartının açık ve tereddütsüz olmadığını ve geçerli kabul edilemeyeceğini, tahkim itirazında amacın müvekkilini denkleştirme
 tazminatı hakkından mahrum bırakmak olduğunu, 5718 sayılı Milletlerarası Özel Hukuk ve Usul Hukuku Hakkında Kanun'un (MÖHUK) 6. maddesi gereğince de 6102 sayılı Türk Ticaret Kanunu'nun (TTK)’nın 122. maddesinin uygulanmaması sonucunu doğuracak tahkim şartının geçersiz olacağını, müvekkilinin denkleştirme tazminatına hak kazandığını ileri sürerek şimdilik; TTK’nın 122. maddesi uyarınca 100.000,00 TL’nin tahsiline, müvekkilinin ödemek zorunda kaldığı ve hâlen yükümlülük tehlikesi altında bulunduğu tazminatlar sebebiyle rücuen ödenmesi gereken tazminat miktarının tespiti ile 100.000,00 TL’sinin tahsiline, yedek parça stokunun davalı yanca geri alınması gerektiğinin tespiti ile 23.314,00 İngiliz Sterlininin tahsiline, anılan meblağlara davalıya gönderilen 01.10.2014 ihtarname tarihinden itibaren 3095 sayılı Kanuni Faiz ve Temerrüt Faizine İlişkin Kanun'un (3095 sayılı Kanun) 2/2 ve 4/A maddeleri gereğince temerrüt faizi işletilmesine karar verilmesini talep etmiştir.
@@ -46,6 +48,8 @@ Davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının yukarı
 
 ## Yargıtay HGK 2023/1066 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/978424300)
+
 Mahkemece, 13.12.2012 tarihli hakem kararının Türk mahkemelerince verilmiş ve kesinleşmiş mahkeme kararı ile çeliştiği, 19.12.2013 (doğrusu 19.06.2013) tarihli kararın ise adil yargılanma hakkının ihlali suretiyle yapılan tahkim yargılaması sonucu verildiği ve kamu düzenine aykırı olduğu gerekçesi ile davanın reddine karar verilmiştir.
 
 …
@@ -60,9 +64,13 @@ Yukarıda (B) bendinde (§17-43) belirtilen gerekçeyle MTO hakem heyetinin 13.1
 
 ## Yargıtay HGK 2007/554 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/76592000)
+
 Sözleşmenin “İhtilafların Halli” ana “İhtilafların Halli, Hakeme Başvurma” alt başlıklı 67.maddesinde, ihtilaf konusu hususların Uluslararası Ticaret Odası’nın anlaşma ve tahkim kurallarına göre ve seçilmiş üç hakem tarafından çözümleneceği kabul edilmiş, aynı maddenin devamında “Hakemler Türk Yasalarına tabi olacaklardır” hükmüne yer verilmiştir.
 
 ## Yargıtay 11. HD 2025/7649 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1199933400)
 
 Davalı vekili cevap dilekçesinde; davanın yetkisiz mahkemede açıldığını, taraflar arasında imzalanan sözleşme uyarınca uyuşmazlığın Uluslararası Ticaret Odası'nın tahkim kuralları uyarınca İsviçre'nin ... şehrinde görülmesi gerektiğini, sigortalının tazminat alacağının hukuki temelinin haksız eylemden, kanundan veya sözleşmeden kaynaklanmış olması arasında hiçbir fark olmadığını, 6102 sayılı Türk Ticaret Kanunu'nun 1472. maddesinden kaynaklanan halefiyet hakkının sigortacıya, zarar sorumlusundan, sigortalısına ödediği sigorta bedeli kadar talep hakkı …
 
@@ -75,6 +83,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile ta
 VI. SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının reddi ile Bölge Adliye Mahkemesince verilen kararın HMK'nın 370/1 hükmü uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2025/4827 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1177477600)
 
 Davalı vekili cevap dilekçesinde; müvekkili şirket ile ... Cars ...
 
@@ -90,6 +100,8 @@ VI.SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazlar�
 
 ## Yargıtay 11. HD 2025/3578 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1160338100)
+
 Davacı vekili dava dilekçesinde; taraflar arasında düzenlenen 06.12.2022 tarihli ... Test Hizmetleri Ticaret ve Sanayi A.Ş Hisselerinin %100'ünün Satışı ve Alımı Sözleşmesine dair 2 numaralı yan sözleşmeyi baskı, tehdit, şantaj ve korkutma sonucunda imzalayan müvekkilinin, 12.12.2022 tarihinde anılan sözleşmenin geçersizliğini, ana sözleşmenin ise geçerli olduğunu ihtaren davalıya bildirdiğini, iptalini istedikleri sözleşmenin imzalanmasından önce davacıya makul bir süre tanınmadığını ileri sürerek anılan sözleşmenin iptaline, bunun mümkün olmaması durumunda feshine, fazlaya ilişkin hakları saklı kalmak şartıyla davacının elde etmesi gereken alacak yönünden şimdilik 5.000,00 TL maddi, 500.000,00 TL manevi tazminatın faizi ile birlikte davalılardan tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -102,6 +114,8 @@ olmaksızın iddia edilmesi halinde dahi tahkim yoluna başvurulacağının aşi
 VI. SONUÇ: Yukarda açıklanan nedenlerle, davacı vekilinin temyiz itirazlarının reddi ile Bölge Adliye Mahkemesince verilen kararın HMK'nın 370/1 hükmü uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2025/3000 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1157232700)
 
 Davacı; avukat olduğunu, 1998 yılından itibaren önce TOKİ daha sonra Proje Uygulama Birimi (PUB)’ın ve en sonunda söz konusu görevlerin TOKİ’ye devredilmesi ile TOKİ’nin vekilliğini yaptığını, vekalet ilişkisinin halen devam ettiğini, TOKİ'nin hukuki uyuşmazlıklarına bakmak ve hukuki konularda danışmanlık yapmak üzere yetkilendirildiğini, Avukatlık Kanununun 164/4 maddesi gereğince dava konusu edilen ICC Hakem kararı ve bu kararın infazı için kesinleşen tenfiz kararı çerçevesinde ücret alacağının 9.654.985,00 TL olduğunu, Avukatlık Kanunu’nun 164/4 maddesi gereğince dava konusunun %20'si üzerinden vekalet ücreti alacağı olduğunu belirterek şimdilik 25.000,00 TL'nin davalıdan tahsiline karar verilmesini istemiş, 18.12.2023 tarihli ıslah dilekçesi ile dava değerini 1.448.247,75 TL'ye yükseltmiştir.
 
@@ -118,6 +132,8 @@ Mahkemenin 16.04.2019 tarihli kararıyla; davacının vekil olarak takip ettiği
 Temyiz olunan Mahkeme kararının ONANMASINA …
 
 ## Yargıtay 6. HD 2025/1529 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1168112600)
 
 Bölge Adliye Mahkemesi kararı asıl ve birleşen davalarda davacı vekilince duruşmasız, asıl ve birleşen davalarda davalı vekilince duruşmalı olarak temyiz edilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, 19.12.2023 tarihinde duruşma yapılmasına ve duruşma gününün taraflara davetiye ile bildirilmesine karar verilmiştir.
 
@@ -140,6 +156,8 @@ Kadıköy Şubesine ait 18.02.2008 düzenleme tarihli Seri A No.... sayılı 200
 
 ## Yargıtay 11. HD 2024/6919 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1088067800)
+
 Davacı vekili dava dilekçesinde; müvekkili ile davalılar arasında 05.10.2018 tarihinde mısır alım satım sözleşmesinin imzalandığını, avans olarak 700.000,00 euro tutarında ön ödeme karşılığında müvekkiline sözleşme uyarınca ürün teslimatı yapılmadığı gibi avans bedelinin de iade edilmediğini ileri sürerek müvekkili tarafından teslim alınan yaklaşık 133 ton kanola bedelinin mahsup edilerek davalılardan Tarbigem’e ödenmiş olan bedel ile haksız fiil neticesinde müvekkilinin uğramış olduğu zarar ve yoksun kalınan kara karşılık olarak şimdilik 250.000,00 TL’nin, haksız fiilin gerçekleştiği tarihten itibaren işleyecek ticari temerrüt faizi ile birlikte davalılardan müştereken ve müteselsilen tahsiline, bunun mümkün olmaması halinde, …
 
 …
@@ -161,6 +179,8 @@ VI. SONUÇ: Yukarda (1) numaralı bentte açıklanan nedenlerle davacı vekilini
 
 ## Yargıtay 3. HD 2024/3865 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1107810700)
+
 Davalı vekili; tahkim yargılamasında gerek taraflar arasındaki anlaşma hükmüne gerekse kanuna sıkı sıkıya uyulduğunu, tahkim dosyasında kapsamlı bir inceleme yapıldığı, iptal sebeplerinin olmadığını savunarak, davanın reddini istemiştir.
 
 …
@@ -172,6 +192,8 @@ Bozmaya uyan Bölge Adliye Mahkemesinin, ilam başlığında tarih ve sayısı b
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 6. HD 2024/3178 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1109127200)
 
 Dava, hakem kurulu kararının iptali istemine ilişkindir.
 

@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 43. HD 2022/24 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1045946400)
+
 DAVA:Davacı vekili, müvekkili sigorta şirketi tarafından ... AŞ’ye ait “...” cinsi emtianın, taşıma sırasında oluşabilecek rizikolara karşı Nakliyat Emtia Sigorta Poliçesi ile teminat altına alındığını, müvekkili şirket sigortalısı, …
 
 …
@@ -40,6 +42,8 @@ KARAR: Yukarıda ayrıntısı ile açıklanan nedenlerle; 1-Davacı vekilinin is
 
 ## İstanbul BAM 15. HD 2021/2437 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/717608100)
+
 4686 sayılı yasanın 1.maddesinde "bu kanun, yabancılık unsuru taşıyan ve tahkim yerinin Türkiye olarak belirlendiği veya bu kanun hükümlerinin taraflar yada hakem veya hakem kurulunca seçildiği uyuşmazlıklar hakkında uygulanır."; 1/4 maddesinde "Bu Kanun, Türkiyede bulunan taşınmaz mallar üzerindeki ayni haklara ilişkin uyuşmazlıklar ile iki tarafın iradelerine tabi olmayan uyuşmazlıklarda uygulanmaz." düzenlemesi ve aynı kanunun 2.maddesinde hangi hallerin yabancılık unsuru taşıdığının belirlendiği; dosya kapsamındaki deliller dikkate alındığında her iki tarafın Türk şirketi olması, sözleşmenin ifa yerinin Türkiye olması, taşınmaz mülkiyetinden kaynaklı bir alacak ve haktan doğması nedeniyle anılan uyuşmazlığın yabancılık unsuru içermediğini; 4686 sayılı yasanın 1/4 maddesi ve TMK 12 .maddesi hükmü dikkate alındığında kesin yetki oluşturan ve taşınmazın aynından kaynaklı bu davada taşınmazın bulunduğu yer mahkemesinin yetkili olduğunu; davanın konusunun tarafların üzerinde serbestçe tasarruf edemeyecekleri konuya ilişkin olduğundan tahkim kaydının geçersiz olduğu;
 İstanbul Anadolu 6.Asliye Ticaret Mahkemesinin 2014/1205 esas sayılı dosyasında da tahkim kaydının geçersiz olduğunun belirtildiğini; her iki davanın konusu farklı olduğu gibi davalı şirketin İstanbul Anadolu 6.Asliye Ticaret Mahkemesinin 2014/1205 esas sayılı dosyasında tahkim ilk itirazında bulunduğu halde SGK dan kaynaklı alacağın tahsili için Ankara 1.
 
@@ -47,6 +51,8 @@ Asliye Ticaret Mahkemesinin 2012/459 esas sayılı dosyasında dava açtığı, 
 açısından bekletici mesele yapılmasına, her iki dosyanın birleştirilmesine karar verilmesini talep etmiştir. Davacı yüklenici tarafından taraflar arasında imzalanan 30.11.2010 tarihi öncesi başlayan ve 5 adet sözleşmeye konu olan imalat işlerinin 30.11.2010 tarihli sözleşme ile bitirilmesine ve bu kapsamda 21.03.2011 tarihine kadar İstanbul İli Pendik İlçesi ..., ... ve ... nolu parsellerde yaptığı inşaat işlerinden doğan alacaklarının tespiti ile işleyecek ticari avans faizi ile USD üzerinden davalıdan tahsili talebine ilişkin açılan davada, davalı sözleşmede tahkim şartının bulunduğunu savunmuş; mahkemece davanın tahkim şartı yokluğundan reddine karar verilmesi üzerine davacı tarafça istinaf yoluna başvurulmuştur.Taraflar arasında düzenlenen 30.11.2010 tarihli sözleşmenin eski ünvanı ... Turizm A.Ş olan davalı ... şirketi "..." sıfatıyla, ... "..." sıfatıyla, ... "..."sıfatıyla, davacı ... Ltd.Şti ile...
 
 ## İstanbul BAM 43. HD 2021/603 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/657832400)
 
 DAVA: Davacı vekili dava dilekçesiyle; davalılardan ... Tic.Ltd.Şti'nin "..." isimli geminin işleteni, diğer davalı ...'nin sigortacısı olduğu ve gemi ve yükün 15/03/2017 tarihli poliçe ile sigortaladığı, geminin maliki olarak gözüken ... firmasının Off Shore olarak kurulan bir şirket olduğu, müvekkili ile davalılar arasında aktedilen sözleşme ve 02/08/2017 tarihle konişmento kapsamında 4.554.17 ton demirin İtalya'dan İzmir'e taşınarak ...A.Ş'ye teslim edilmek üzere ... gemisine yüklendiği, yükün İzmir limanında tahliye edildikten sonra yapılan ölçümde 401,494 ton eksik olduğunun tespit edildiği ve müvekkilinin bu şekilde zarara uğradığını belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla 107.198,90 USD zararın avans faizi ile birlikte davalılardan müteselsilen tahsiline karar verilmesini talep etmiştir.
 
@@ -67,6 +73,8 @@ KARAR: Yukarıda ayrıntısı ile açıklanan nedenlerle; 1-Davacı vekilinin is
 
 ## İzmir BAM 14. HD 2021/400 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/640104600)
+
 Davacı avukatı tarafından verilen 22.10.2015 tarihli dava dilekçesinde özetle; davalı .... şirketi ile İş sahibi .... şirketinin Libya'da Sirte ve Bingazi şehirleri arasındaki 554 km demiryolu inşaatının yapımını üstlendiğini, iş sahibi firma işin belli bölümlerini yaptırmak için alt yüklenici müvekkili .... firması ile 29/04/2010 tarihinde 122.669.738,66 Euro değerinde inşaat yapım sözleşmesi ve 26/08/2010 tarihinde 17.167.704,97 Euro değerinde proje tasarım sözleşmesi olmak üzere 2 adet sözleşme imzalandığını, müvekkilinin anılan sözleşmeler kapsamında davalı işveren firmadan 25/11/2010 tarihinde avans teminat mektupları karşılığında 2 proje kapsamında toplam 27.817.524,64 Euro avans aldığını, bu gelişmelerin akabinde 16/02/2011 tarihinde Libya'da iç savaş başladığı ve arkasında BM Güvenlik Konseyinin kararı ile askeri müdahale yapıldığını, davalı iş sahibinin müvekkiline tüm çalışmalarını durdurma talimatı verdiğini ve işin durdurulduğunu, bu süreçte alınan avanstan daha fazla hakediş yapıldığı ve böylece verilen teminat mektuplarından dolayı herhangi bir riskin kalmamış olduğunu, ancak teminat mektuplarının iade edilmediği, müvekkili şirketin 2012 yılından bu yana bankada bloke
 edilen parasını kullanamaz durumda bırakıldığını, bu meyanda müvekkili firma hakkında İzmir 2.
 
@@ -86,6 +94,8 @@ Davalı ... avukatı tarafından verilen 10.03.2016 tarihli yanıt dilekçesinde
 
 ## İstanbul BAM 45. HD 2021/226 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/642883900)
+
 İLK DERECE MAHKEMESİ KARARI İstanbul 18. Asliye Ticaret Mahkemesinin 2020/291 D.İş 2020/280 K. sayılı 10/09/2020 tarihli ek kararı ile; "...Mahkememizce verilen ihtiyati tedbir kararından sonra, itiraz tarihinden önce esas hakkında dava açılması ya da iş bu dosyada olduğu gibi taraflar arasında tahkim şartının kararlaştırılması halinde süresinde tahkime asıl uyuşmazlıklka ilgili müracaat edilmesi halinde, ihtiyati tedbire itirazın asıl davanın görüldüğü mahkemece ya da tahkime başvurulmuş ise tahkim tarafından değerlendirilmesi gerekmektedir.
 
 …
@@ -102,6 +112,8 @@ H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-İhtiyati tedbire iti
 
 ## İstanbul BAM 15. HD 2020/606 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/585571400)
+
 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 407. maddesine göre, Milletlerarası Tahkim Kanununun tanımladığı anlamda yabancılık unsuru içermeyen ve tahkim yeri Türkiye olarak belirlenen uyuşmazlıklarda, kural olarak HMK'nın tahkime ilişkin 407-444 maddeleri arasındaki hükümleri uygulanır.4686 sayılı MTK'nın 5. maddesinde, tahkim anlaşmasının konusunu oluşturan bir uyuşmazlıkta dava mahkemede açılmışsa karşı tarafın tahkim itirazında bulunabileceği, tahkim itirazının ileri sürülmesi ve tahkim anlaşmasının geçerliliğine ilikin uyuşmazlıkların çözülmesinin Hukuk Usulü Muhakemeleri Kanunu'nun ilk itirazlara ilişkin hükümlerine tabi olduğu, tahkim itirazının kabulü halinde mahkemenin davayı usulden reddedeceği düzenlenmiş; HMK'nın 413. maddesinde de benzer düzenleme yer almıştır.805 sayılı İktisadi Müesseselerde Mecburi Türkçe Kullanılması Hakkındaki Kanun’un 1.maddesi gereğince Türk tabiiyetindeki her nevi şirket ve müesseselerin her nevi işlem, sözleşme, yazışma, hesap ve defterlerinin Türkçe tutulması zorunluluğu bulunmaktadır.
 Aynı yasanın 4. maddesinde sözleşmelerin Türkçe düzenlenmesi konusundaki gerekliliğe uyulmamasının müeyyidesi yer almaktadır.Somut olayda, Milletlerarası Tahkim Kanunu'nun (MTK) 2. maddesinde belirtildiği şekilde, uyuşmazlığın yabancılık unsuru içermediği, davanın her iki yanının da Türkiye Cumhuriyeti tabiyetinde bulunan şirketler olduğu, aralarındaki varlığı ihtilafsız sözleşmelerin ifa yerlerinin Türkiye dahilinde olduğu, sözleşme ile tahkim şartının 805 sayılı Yasa’nın 1. maddesi uyarınca Türkçe olması zorunlu iken İngilizce düzenlendiği anlaşılmaktadır.
 
@@ -109,6 +121,8 @@ Söz konusu yasa hükümleri nazara alındığında ve taraflar arasındaki söz
 O halde, mahkemece taraflar arasındaki sözleşmenin tahkim ile ilgili hükümlerine değer izafe olunarak davalının tahkim itirazının kabulüne karar verilmesi isabetli olmuştur.Açıklanan nedenlerle, 6100 sayılı HMK'nın 355. madde hükmü uyarınca istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak ve kamu düzeni gözetilerek yapılan istinaf incelemesi sonucunda, dosya kapsamına, kararın dayandığı delillerle yasaya uygun gerektirici nedenler ve ileri sürülen istinaf sebeplerine göre, mahkeme kararında usul ve esas yönünden yasaya aykırılık bulunmadığı anlaşılmakla, davacı vekilinin istinaf başvurusunun HMK'nın 353/1-b-1. bendi gereğince esastan reddine karar verilmesi gerekmiştir.
 
 ## İstanbul BAM 13. HD 2019/830 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/508599800)
 
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ: İstanbul 15. Asliye Ticaret Mahkemesi 27/09/2018 tarih 2017/912 Esas 2018/992 Karar sayılı kararında; " ... Taraflar, tahkim sözleşmesi ile aralarındaki bir uyuşmazlığın çözümlenmesi için tahkim yoluna başvurmayı kararlaştırabilirler. Milletler Arası Tahkim Kanunu' nun 4/2 fıkrasında " Tahkim anlaşması yazılı şekilde yapılır.
 
@@ -121,6 +135,8 @@ DELİLLERİN DEĞERLENDİRİLMESİ: HMK'nın 355. maddesine göre istinaf incele
 HÜKÜM : Gerekçesi yukarıda açıklandığı üzere; Davacı vekilinin istinaf başvurusunun KABULÜ ile, İstanbul 15. Asliye Ticaret Mahkemesi' nin 27/09/2018 tarih ve 2017/912 Esas - 2018/992 Karar sayılı kararının HMK 353/1-a3, HMK 353/1-a6 ve HMK 353/1-b2 maddeleri uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 18. HD 2018/272 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/395333300)
 
 Davacı vekili; dava dışı ... ile davalı ... arasından futbolcu ....’un transferi sebebi ile 12.6.2012 tarihinde “....CONTRACT” başlıklı sözleşme imzalandığını, söz konusu sözleşmenin 2. maddesinde ...’un ...’da 2012/2013 sezonunda oynaması nedeniyle verilmiş olan hizmet karşılığı ödenmesi kararlaştırılan toplam 350.000 Euro ücretin davalı tarafından ödendiğini, aynı sözleşmenin 3. maddesi uyarınca da davalı tarafından futbolcu ..’u kiralık dönemini takip eden 2013/2014 sezonunda satın alma opsiyonunun kullanılması ve futbolcu ile ... arasında kiralık sözleşmesinden sonra transfer sözleşmesi imzalanması halinde ise, ayrıca 200.000 Euro'nun sözleşmenin imza tarihinde, …
 

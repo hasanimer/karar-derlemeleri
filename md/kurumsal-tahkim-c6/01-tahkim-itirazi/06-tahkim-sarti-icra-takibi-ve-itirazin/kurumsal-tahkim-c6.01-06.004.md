@@ -69,6 +69,8 @@ Yargıtay 6. Hukuk Dairesi'nin 12/02/2026 tarihli 2026/529 E. 2026/517 K. sayıl
 
 ## İstanbul BAM 12. HD 2026/649 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1205052800)
+
 DAVA: Davacılar vekili; müvekkillerinin davalıdan olan alacağının tahsili için İstanbul 1. İcra Dairesinin ... esas sayılı dosyası ile takibe başlandığını, davalının takibe haksız olarak itirazda bulunarak takibi durdurduğunu, taraflar arasında yapılan 13/05/2015 tarihli münferit hisse satış sözleşmesinin cezai hüküm başlıklı 8.1 maddesinde "taraflardan biri bu sözleşme kapsamındaki yükümlülüğünü yerine getirmezse diğer tarafa cezai şart ödeyeceğinin" belirtildiğini, taraflar arasında yapılan 13/05/2015 tarihli hisse satış sözleşmesinin 9.2 maddesinde de "taraflardan biri bu sözleşme kapsamındaki yükümlülüğünü yerine getirmezse ihlal eden tarafın diğer tarafa cezai şart ödeyeceğinin" belirtildiğini, davalı tarafın hisse satış bedelini ödemediğini, ... ... şirketini geliştirmek için yapılandırma yapmadığını, projenin geliştirilmesi için şirkete kredi niteliğinde borç vermediğini, genel kurulu toplamadığını, sözleşmedeki yükümlülükleri yerine getirmediğini, bu nedenle kararlaştırılan cezai şartı davalı tarafın ödemekle yükümlü olduğunu belirterek, davalının itirazının iptali ile müvekkili lehine icra inkar tazminatına karar verilmesini talep etmiştir.
 
 CEVAP: Davalı vekili; yabancı uyruklu davacılar bakımından teminat alınması gerektiğini, davanın hak düşürücü süre içerisinde açılmadığını, münferit hisse satış sözleşmesinin 9.1 maddesi uyarınca davanın tahkim şartı nedeniyle reddi gerektiğini, münferit hisse satış sözleşmesinin 10. maddesinde yargı yeri Zürih Mahkemesi olduğu gibi hisse satış sözleşmesinin 10. maddesinde de Londra Mahkemelerinin yetkili kılındığını, bu nedenle davanın yetki şartı nedeniyle reddi gerektiğini, davacıların davaya konu sözleşmeler evvelinde ... ...'nın tüm hisselerinin sahibi olduklarını, adı geçen şirketin tek faaliyet konusu ve mal varlığının ...
@@ -89,6 +91,8 @@ Davacılar vekilinin istinaf başvurusunun kabulüne, İstanbul 20. Asliye Ticar
 
 ## İstanbul BAM 13. HD 2025/2217 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187007700)
+
 Davacı vekili dava dilekçesinde özetle; Davalı (borçlu) şirket ile müvekkili arasında ticari faaliyetler yapıldığını, yapılan bu faaliyetler faturalandırıldığını, ( müvekkil şirket, davalı tarafa endüstriyel mutfak ürünleri - soğuk pasta dolabı, soğuk pasta vitrin, hamur yoğurma makinası v.d. - ürünlerinin satışını yapmıştır.), fatura alacağının tahsili amacıyla İstanbul 8. İcra Dairesi'nin ... Esas sayılı icra dosyasında takip başlatıldığını ancak davalı tarafça takibe haksız ve hukuka aykırı olarak itiraz edildiğini, haksız itirazın iptalini, takibin devamını ve davalı aleyhine %20'den aşağı olmamak üzere icra inkar tazminatına hükmedilmesini talep etmiştir.
 
 …
@@ -102,6 +106,8 @@ Davalının istinaf başvurusunun 6100 sayılı HMK' nın 353/1-b-1 maddesi gere
 
 ## İstanbul BAM 14. HD 2025/1252 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1160155000)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ İlk Derece Mahkemesince yapılan yargılama sonucunda; "...Dava; yükte meydana gelen eksiklik nedeniyle nakliyat sigorta poliçesi kapsamında sigortalıya ödenen hasar bedelinin davalıya rücu edilmesi istemiyle başlatılan icra takibine itirazın iptali davasıdır. Davalı vekili cevap süresi içerisinde milletlerarası tahkim itirazında bulunmuş olduğundan tahkim ilk itirazının öncelikle değerlendirilmesi gerekmektedir. Dava dışı sigortalı ...Sanayi ve Ticaret Anonim Şirketi tarafından Letonya'da mukim ...'dan satın alınan Potasyum Klorür emtiasının Norossiysk Limanı'nında Samsun Limanına 14/02/2022 tarihli konişmento tahtında ... gemisi ile taşındığı, konişmento kayıtlarına göre sigortalının gönderilen konumunda olduğu anlaşılmaktadır. Konişmentonun ön yüzünde 25/01/20222 tarihli çarter partiye atıf yapıldığı, atıf yapılan çarter partide İngiliz Hukuku'nun uygulanacağı ve ihtilafların çözümü için İngiltere Londra'da tahkime gidileceğinin kararlaştırılmış olduğu görülmektedir.
 Dava dışı sigortalının yükü teslim aldığı anlaşıldığından konişmento kayıtları ve çarter partide kabul edilen tahkim şartı ile bağlı olup bu durumda dava konusu uyuşmazlığın İngiliz Hukuku'na göre Londra'da tahkime tabi olması nedeniyle Türk Mahkemelerinin görevli olmadığı anlaşıldığından tahkim şartına göre mahkememizin görevsizliği nedeniyle davanın usulden reddine dair aşağıdaki şekilde karar vermek gerekmiştir." gerekçesiyle, davalı vekilinin tahkim itirazının kabulü ile mahkemenin görevsizliği nedeniyle davanın usulden reddine karar verilmiştir. Bu karara karşı, davacı vekilince istinaf başvurusunda bulunulmuştur.
 
@@ -110,6 +116,8 @@ Dava dışı sigortalının yükü teslim aldığı anlaşıldığından konişm
 HÜKÜM:Yukarıda açıklanan gerekçelerle; 1-HMK'nın 353/1.b.1. maddesi uyarınca, davacı vekilinin istinaf başvurusunun esastan reddine …
 
 ## İstanbul BAM 15. HD 2025/972 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1173589100)
 
 …
 
@@ -122,6 +130,8 @@ Tuqquality kapsamında herhangi bir devlet desteği almadığını, dolayısıyl
 gözüktüğü, davacının 06.11.2017 tarihli ihtarname ile 642.683,33TL alacağın davalı ... şirketinden talep edildiği, davacının 2013 yılında ... şirketi adına tanzim ettiği 7 adet toplam 219.480TL değerindeki faturaların davacının 2013 yılı yasal defter kayıtlarını ibraz etmemiş olması sebebi ile bu faturaların defter kayıtlarında tespitinin yapılamadığı gibi tüm hususların bilirkişi raporunda incelendiği, HMK 222 kapsamında açılış ve kapanış onayları bulunmayan ve içerdiği kayıtlar birbirini doğrulamayan ticari defter kayıtlarının sahibi aleyhine delil olabileceği, Somut olayda davacının defterlerinin açılış tasdiklerinn yasaya uygun yapıldığı fakat kapanış tasdiklerinin yapılmadığı, dolayısıyla defter kayıtlarının davacı lehine delil olamayacağı, kaldı ki davacının ticari defterlerine göre davacının davalı ... şirketinden alacaklı gözükmediği, davacının, adına fatura tanzim ettiği ve tefrik edilmiş olan dava dışı ... şirketinden alacaklı olduğuna dair borç kaydettiği, ispat yükü üzerinde olan davacının , davalı ... firmasından alacaklı olduğunu davada ispat edemediği gerekçesiyle davanın reddine karar verilmiştir.Davacı vekili istinafında; dava konusu uyuşmazlığın hukuki olduğunu …
 
 ## İstanbul BAM 13. HD 2025/726 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1144824000)
 
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ:İlk Derece Mahkemesi 15/01/2025 tarih ve 2024/873 Esas - 2025/37 Karar sayılı kararında; "Dava, taşımadan kaynaklı sigorta tarafından ödenen bedelinin davalıdan rücuen tahsili istemine ilişkin itirazın iptali davası olduğu tespit edilmiştir.Taraflar arasındaki uyuşmazlığın davacı tarafın sigortalısına ait emtianın Çek Cumhuriyeti ülkesinden Ülkemize Karayolu ile taşınmasına ilişkin olarak; a) davacı tarafın iddialarının; ... plakalı araca parsiyel yük olarak yüklendiği, 20.11.2015 tarihli tutanakta 22 kap emtiadan 4 kabın hasarlı olarak teslim edildiği, sigorta eksperinin inceleme yaptığı, 19.476,54 TL hasar tespit edildiği, hasarların emtialar üzerine başka bir emtianın düzensiz şekilde yerleştirilmesi, ambalajın kırılarak içerisindeki emtiaların çatlamasından kaynaklı olduğu, …
 
@@ -136,6 +146,8 @@ göstermesi, alacaklının talebini dava veya def'i yoluyla mahkemeye veya hakem
 HÜKÜM:Yukarıda açıklanan nedenlerle;1-Davacının istinaf başvurusunun 6100 sayılı HMK' nın 353/1-b1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 43. HD 2024/1513 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1085217200)
 
 DAVA: Davacı vekili dava dilekçesinde özetle; Ankara 2. Ticaret Mahkemesi'nin 2010/96 E. ve 2013/576 karar sayılı dosyasında davacının ... San. ve Tic. Ltd.
 Şti., davalısının müvekkili şirket olduğunu, muhtelif tarihlerde müvekkiline ciro edilen çek ve senetlerin bedelsiz olduğu gerekçesiyle iptallerine ve taraflarına teslimine karar verilmesi talepli davanın, davacının davasını ispat edemediğinden ve iki taraf defterlerinde de bono ve çeklerin hatır amacıyla verildiğine dair kayıt bulunmadığından reddedildiğini, yapılan defter incelemesinde davalının müvekkiline 785.886,36 TL borçlu bulunduğunun tespit edildiğini, alacak miktarının faiziyle 1.708.208,87 TL'yi bulduğunu, bunun üzerine borçlu hakkında ilamsız icra takibi başlatıldığını, borçlunun itirazı nedeniyle takibin durduğunu, ticari defter ve kayıtlar usulüne uygun tutulmasa dahi sahibi aleyhine kesin delil niteliğinde olduğu ve defter incelemesi yapıldığı taktirde davalının müvekkiline borçlu olduğunun ortaya çıkacağını, borçlunun iddiasının tamamıyla haksız ve kötü niyetli olduğunu belirterek, Ankara Batı İcra Müdürlüğünün ... esas sayılı takip dosyasında yapılan itirazının iptaline, icra takibinin devamına, davalının %20'den aşağı olmamak üzere icra inkar tazminatına mahkum edilmesine karar verilmesini talep ve dava etmiştir.
@@ -157,6 +169,8 @@ KARAR:Yukarıda açıklanan nedenlerle: 1-Davacı vekilinin istinaf başvurusunu
 
 ## İstanbul BAM 13. HD 2024/1227 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1047837500)
+
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ: İlk Derece Mahkemesi 23/05/2024 tarih 2024/93 Esas- 2024/560 Karar sayılı kararında;"...Taraflar arasında imzalanan Ticari Şartlar Anlaşması'nın 30. Maddesinde; " Bu Sözleşme'nin gerçekleştirilmesinde uygulanacak hukuk Türk Hukuku olup; işbu sözleşme 'den ve taraflar arasındaki her türlü ticari ilişkiden kaynaklanan tüm ihtilaflar İstanbul Tahkim Markezi Tahkim Kuralları uyarınca tahkim yoluyla çözümlenerek karara bağlanacaktır." denmektedir.
 
 …
@@ -169,6 +183,8 @@ Tedarik Sistemi Çerçeve Tedarik Sözleşmesinin 2.2. Maddesinde;'' Bu Sözleş
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacının istinaf başvurusunun KABULÜ ile; Bakırköy 5. Asliye Ticaret Mahkemesi'nin 23/05/2024 tarih ve 2024/93 Esas- 2024/560 Karar sayılı kararının HMK'nın 353/1-a.4 maddesi uyarınca KALDIRILMASINA …
 
 ## Ankara BAM 23. HD 2024/1038 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1050638700)
 
 Davalı vekili, davaya konu sözleşmenin tipik bir avukatlık sözleşmesi olduğunu, davalı adına dava dışı Ankara Barosu Avukatı ... aracılığıyla vergi davaları açılması, bunun karşılığında ücret alınması, davalar kazanılarak tahsilat yapılması halinde ise başarı primi alınmasına yönelik düzenleme yapıldığını, sözleşmenin fotokopi olduğunu, davalı tarafından kabul edilmediğini, sözleşme imzalayan şirketin ticaret sicilden terkin edildiğini, iddiaya konu sözleşmenin avukat açısından ceza yaptırımını gerektirdiğini ve geçersiz olduğunu, uyuşmazlığın Avukatlık Kanunu çerçevesinde çözümlenmesinin gerekeceğini, ayrıca bir bedele hükmedilecekse dahi ilgili avukatın kur farkına neden olması sonucu uğranılan zararın bedelden mahsubu gerektiğini, vekalet ücreli alacaklarında zamanaşımının 5 yıl olduğunu, zamanaşımı süresinin dolduğunu, sözleşmeyi kabul anlamına gelmemek üzere sözleşmede TAHKİM şartı bulunduğunu savunarak, davanın reddini istemiştir.
 

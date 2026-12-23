@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 15. HD 2017/3986 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/392336600)
+
 Dava, hakem kararının iptâli davasıdır. Davacı vekili; müvekkili davacı şirket ile davalı arasında 26.04.2011 tarihli "saha kiralama-kadastro/aplikasyon" işlerinin yapımına ilişkin sözleşme düzenlendiğini ve bu sözleşmeden kaynaklanan uyuşmazlık hakkında 26.07.2016 tarihli hakem kararının iptâline karar verilmesini talep ve dava etmiş, davalıya tebligat yapılmaksızın tensiple birlikte mahkemece bölge adliye mahkemesinin görevli olduğundan bahisle görevsizlik kararı verilmiş, verilen karar davacı vekili tarafından yasal süresi içerisinde temyiz edilmiştir.
 
 Mahkemece verilen hükümde kanun yolu istinaf olarak gösterilmiş ve davacı vekilince karara karşı istinaf yoluna başvurulmuş ve mahkemece dosya temyiz incelemesi için dairemize gönderilmiştir. Öncelikle bu karara karşı istinaf yolunun mu yoksa temyiz yolunun mu mümkün olduğu ve kanun yolunun yanlış gösterilmiş olması halinde nasıl bir uygulama yapılacağı hususlarının açıklığa kavuşturulması gerekmektedir. Bu noktada hakem kararının iptâli talebi ile açılan dava sonucu verilecek karara karşı istinaf yolunun mu yoksa temyiz yolunun mu açık olduğu belirlenmelidir. 6100 sayılı Hukuk Muhakemeleri Kanunu’nun 361/1. ve 439/6. maddeleri uyarınca hakem kararının iptâli istemli davalarda ilk derece mahkemelerinden verilen kararlara karşı istinaf değil, temyiz kanun yoluna başvurulması mümkündür. Gerek iç tahkim gerekse 4686 sayılı Milletlerarası Tahkim Kanunu kapsamında verilen hakem kararlarına karşı açılan hakem kararının iptâli talepli davalarda ilk derece mahkemelerinden verilen kararlar, bölge adliye mahkemesi denetiminden geçmeksizin doğrudan temyiz incelemesi yapılmak üzere Yargıtay’a gönderilecektir.
@@ -37,6 +39,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle kararın davacı yararına BOZULMASINA 
 
 ## Yargıtay 23. HD 2017/2438 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/372732500)
+
 Davacı vekili, arsa payı karşılığı inşaat sözleşmesindeki tahkim şartının geçersiz olduğunu ileri sürerek, 25.11.2014 tarihli hakem heyeti kararının iptalini talep ve dava etmiş, mahkemece davanın reddine karar verilmiş, hükmün davacı vekilince süresi içersinde temyiz edilmesi üzerine Dairemizin 22.05.2016 tarih ve 2015/9138 esas, 2017/1524 karar sayılı ilamı ile hükmün onanmasına karar verilmiştir.
 
 …
@@ -44,6 +48,8 @@ Davacı vekili, arsa payı karşılığı inşaat sözleşmesindeki tahkim şart
 HUMK'nın 440/4. maddesi gereğince hakemlerin verdiği hükümlerin ve tahkim hükümlerine göre mahkemece verilecek kararların onanmasına veya bozulmasına ilişkin kararlara karşı karar düzeltme yoluna başvurulamayacağı ifade edilmiştir. Dairemizin onama ilamında maddi hata sonucu karar düzeltme yoluna başvurulabileceği belirtilmiş ise de, maddi hata müktesep hak kazandırmayacağı gibi kanunun vermediği bir hakkın Dairece verilmesi de mümkün olmayacağından, davacı vekilinin karar düzeltme dilekçesinin reddine karar vermek gerekmiştir.
 
 ## Yargıtay 11. HD 2016/8221 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/274439900)
 
 Davacı vekili, ... gemisi donatanı ... Tic. Ltd. Şti. ile davalı arasında ortaya çıkan uyuşmazlığın çözümü için hakeme başvurulduğunu ve hakem heyeti tarafından verilen karara karşı da müvekkilinin tavzih talebinde bulunduğunu ancak, bu talebin reddedildiğini, müvekkilinin talebini kanıtlayan tüm deliller sunulduğu halde hakem heyetinin davayı reddetmesinin usul ve yasaya aykırı olduğunu ileri sürerek, hakem kararının iptalini, bu talebin kabul edilmemesi halinde hakem ücretlerine ilişkin yeniden değerlendirme yapılarak ücretlerin mevzuata ve hukuka uygun hale getirilmesini, fazladan ödenen 10.498,00 TL ile yargılamanın başında hakem heyeti başvuru ücreti olarak ödenmiş olan 600,00 TL'nin iadesini talep ve dava etmiştir.
 
@@ -57,15 +63,21 @@ SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin bütün tem
 
 ## Yargıtay 11. HD 2016/5034 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/217210000)
+
 Taraflar arasındaki Franchising sözleşmesi kapsamında aralarında çıkan uyuşmazlığın halli için mahkemece üç kişilik hakem heyeti tayin edilmiş, Hakem Heyeti tarafından verilen 23.08.2015 tarihli karar taraflara tebliğ edildikten sonra kararın aslı ile dosyanın tamamı HMK’nın 436/3. maddesi uyarınca saklanmak üzere mahkemeye teslim edilmiş, ancak davalı tarafça Hakem Heyeti Kararında hatalı olarak HMK'nın 439. maddesinde düzenlenen iptal davası yolunun gösterildiği, taraflar arasındaki sözleşmede uyuşmazlığın hallinde HUMK hükümlerinin uygulanacağı yönünde iradelerin uyuşmuş olduğunu savunarak Hakem Heyeti Kararının tavzihini talep etmiş, Hakem Heyetince 15.09.2013 tarihli ek karar ile davalının talebi reddedilmiştir.
 
 Taraflar arasındaki sözleşmenin düzenlenme tarihi itibariyle 1086 sayılı HUMK yürürlükte olup Kanunun 516. vd. maddelerinde hakem kararlarının temyizinin kabil olduğu düzenlemesi yer alsa da; tahkim sürecinin başladığı tarih itibariyle 6100 sayılı HMK yürülüğe girmiş ve 6100 sayılı HMK’nın 439. madde hükmünde hakem kararlarına karşı yalnızca mahkemede iptal davası açılabileceği düzenlenmiş olup, buna göre Hakem Heyeti kararında da ifade edildiği üzere verilen karara karşı yalnızca iptal davası açılması mümkün olduğundan davalı vekilinin temyiz isteminin reddine karar vermek gerekmiştir.
 
 ## Yargıtay 11. HD 2016/3036 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/218203200)
+
 Hukuk Usulü Muhakemeleri Kanun'un 440. maddesinin 3. fıkrasının 4 numaralı bendi uyarınca hakemlerin verdiği hükümlerin ve bu Kanun'un tahkim hükümlerine göre mahkemece verilecek kararların onanması veya bozulması kararına karşı karar düzeltme isteminde bulunulamaz. Mahkemenin 16.09.2014 tarihli kararı ile davalı ... şirketi dışındaki diğer davalıların tahkim itirazının yerinde olması gerekçesi ile bu davalılar bakımından davanın usulden reddine karar verilmiş, Dairemizin yukarıda belirtilen ilamı ile onanmıştır. Anılan Yasa hükmü gereğince davacı vekilinin karar düzeltme dilekçesinin reddine karar vermek gerekmiştir.
 
 ## Yargıtay 4. HD 2015/4724 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/153943000)
 
 Dava, haksız fiil nedeni ile manevi tazminat istemine ilişkindir.
 
@@ -86,13 +98,19 @@ SONUÇ: Temyiz olunan kararın yukarıda gösterilen nedenle BOZULMASINA …
 
 ## Yargıtay 11. HD 2015/1747 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/171981100)
+
 Somut olayda, davalı vekilinin karar düzeltme istemi . Asliye Hukuk Mahkemesi'nin 15/05/2014 tarihli hakem kararının tavzihine karar verilmesi talebinin, tahkim şartının geçersizliğinin tesbiti/iptali ve tazminat talebi ile açılan davayı sonuçlandıran Asliye Ticaret Mahkemesi'nde sonuçlandırıldığı gözetildiğinde görevli mahkemelerin Asliye Ticaret Mahkemesi olduğu gerektiği gerekçesiyle dava dilekçesinin görev yönünden reddine, görevli mahkemenin Asliye Ticaret Mahkemesi olduğuna dair verilen kararın onanmasına ilişkin 03/11/2014 tarihli Dairemiz kararına karşı yapılmış olması nedeniyle anılan Kanun hükmü gereğince davalı vekilinin karar düzeltme dilekçesinin reddine karar vermek gerekmiştir.
 
 ## Yargıtay 11. HD 2013/19980 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/642112700)
+
 HUMK'nun 440/3-4 maddesinde, hakemlerin verdiği hükümlerin ve bu Kanun’un tahkim hükümlerine göre, mahkemece verilecek kararların onanmasına veya bozulmasına ilişkin kararlar aleyhine karar düzeltilmesi yoluna gidilemeyeceği öngörülmüştür. Düzeltilmesi istenen Dairemiz kararı Sigorta Tahkim Komisyonu Uyuşmazlık Hakem kararının iptali istemini reddeden mahkeme kararının onanmasına ilişkin olduğundan davacı tarafın karar düzeltme isteminin reddine karar vermek gerekmiştir.
 
 ## Yargıtay 11. HD 2013/14021 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1040311700)
 
 Mahkemece, HMK'nın 439/1. maddesine göre hakem kararlarına karşı yanlızca tahkim yerindeki mahkemede iptal davası açılabileceği, hakem kararının temyizinin mümkün olmadığı, dava dosyasının HMK'nın 436/3. maddesi uyarınca saklanmak üzere mahkemeye gönderildiği gerekçesiyle davalı vekilinin temyiz isteminin reddine karar verilmiştir.
 
@@ -105,6 +123,8 @@ Dava, sigorta tahkimine ilişkin olup, her ne kadar mahkemece, 03.09.2012 tarihl
 SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle mahkemenin temyiz isteminin reddine ilişkin 03.09.2012 tarihli ek kararının bozularak ortadan kaldırılmasına …
 
 ## Yargıtay 15. HD 2013/3184 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/258362200)
 
 Taraflarca, Hakem Kurulu'nca verilen 18.10.2011 tarihli karar ile 13.01.2012 tarihli tavzih kararı temyiz edilmiştir.
 
@@ -119,6 +139,8 @@ Yukarıda açıklanan yasal nedenle, hakem kararının saklanmasında ve tarafla
 
 ## Yargıtay 15. HD 2012/1724 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/475947200)
+
 Dava, yanlar arasında imzalanan protokolden kaynaklanan Hazine alacağının tahsili istemine ilişkindir.
 
 …
@@ -129,9 +151,13 @@ Buna göre hakem sıfatıyla verilen kararın itirazı kabil olup, temyiz yolu k
 
 ## Yargıtay 11. HD 2011/9240 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1030613700)
+
 HUMK.'nun 440/3-4 maddesinde, hakemlerin verdiği hükümlerin ve bu Kanun'un tahkim hükümlerine göre, mahkemece verilecek kararların onanmasına veya bozulmasına ilişkin kararlar aleyhine karar düzeltilmesi yoluna gidilemeyeceği öngörülmüştür. Düzeltilmesi istenen Dairemiz kararı hakem kararının iptali istemini reddeden mahkeme kararının onanmasına ilişkin olduğundan davalı tarafın karar düzeltim isteminin reddine karar vermek gerekmiştir.
 
 ## Yargıtay 15. HD 2011/5502 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/765453000)
 
 Davanın esası ve yargılama giderleri hakkındaki karar ile yargılama giderlerinin miktarı ve bu arada vekâlet ücreti yargılama masraflarına dahil olup, 29.05.1957 tarih 4/16 sayılı Yargıtay İçtihadı Birleştirme kararında karşı tarafa yüklenmesi gereken yargılama giderinden olan vekâlet ücretine diğer yargılama giderlerinde olduğu gibi mahkemece kendiliğinden hükmedileceği belirtildiğinden davalı kooperatif vekilinin vekâlet ücretine yönelik temyiz itirazlarının incelenmesi sonucu; karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi'nin 7. maddesi uyarınca görevsizlik, yetkisizlik, dava ön şartlarının yokluğu veya somut olayda olduğu gibi davalı belediye yönünden husumet nedeniyle davanın reddinde delillerin toplanmasına ilişkin ara kararı gereğinin yerine getirilmesinden önce karar verilmesi durumunda tarifede yazılı ücretinin yarısına, karar gereğinin yerine getirilmesinden sonraki aşamada ise tamamına hükmolunacağından, ancak davanın görüldüğü mahkemeye göre hükmolunacak avukatlık ücreti ikinci kısmın ikinci bölümünde yazılı miktarı geçemeyeceğinden hakkındaki dava husumetten reddedilen davalı ... için 575,00 TL maktu vekâlet ücretine hükmedilmesi gerekirken tarife
 uyarınca hesaplandığı belirtilen 20.844,00 TL vekâlet ücretinin, davacı taraftan alınıp davalılara verilmesine dair hüküm kurulması usul ve yasaya aykırı görülmüş, karar bu yönden bozmayı gerektirmiş ise de değinilen bu yanlışlığın giderilmesi yeniden yargılamayı gerektirmediğinden HUMK'nın 438/VII. maddesi uyarınca hakem kararının düzeltilerek onanması uygun görülmüştür.
@@ -139,6 +165,8 @@ uyarınca hesaplandığı belirtilen 20.844,00 TL vekâlet ücretinin, davacı t
 SONUÇ: Yukarıda açıklanan nedenlerle 02.04.2009 günlü hakem heyeti kararının hüküm fıkrası dördüncü bendinde yer alan “tarifesi gereğince hesap edilen 20.844,00 TL vekâlet ücretinin davacı taraftan alınıp, davalılara verilmesine” cümlesinin hüküm fıkrasından çıkartılmasına, yerine “tarifesi gereğince hesap edilen 20.844,00 TL vekâlet ücretinin davacılardan alınarak 575,00 TL'sinin davalı ...'ne, kalan 20.269,00 TL'sinin ise davalı kooperatife verilmesine” cümlesinin yazılmasına, hakem kararının değiştirilmiş bu şekli ile DÜZELTİLEREK ONANMASINA, ödediği temyiz peşin harcının …
 
 ## Yargıtay 15. HD 2011/2149 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/765429900)
 
 Hakem kararının bozulması üzerine yeni seçilen hakemlerin bakacakları dava, eski hakemlerde açılmış olan davanın devamıdır. Bu durum dikkate alınarak yargılama giderlerinden olan vekâlet ücretinin Avukatlık Asgari Ücret Tarifesi uyarınca hakemlerce hüküm altına alınması gerekir. Daire'mizin 25.11.2008 tarihli bozma ilâmı üzerine seçilen hakem heyetince görülen davanın, bozma ilâmından önceki hakem heyetinde görülen davanın devamı olduğu dikkate alınmaksızın, sanki iki ayrı dava varmışcasına bozma ilâmından önceki hakem heyetince verilen karar için de ayrı bir vekâlet ücretine hükmedilmesi de usul ve yasaya aykırı olmuştur.
 
@@ -148,9 +176,13 @@ SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davacı yüklenici iş ortakl
 
 ## Yargıtay 11. HD 2010/5838 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1018663000)
+
 Hukuk Usulü Muhakemeleri Kanun’nun 440.maddesinin 3.fıkrasının 3 numaralı bendi uyarınca görevsizlik kararları ile 4 numaralı bendi uyarınca hakemlerin verdiği hükümlerin ve bu Kanunun tahkim hükümlerine göre mahkemece verilecek kararların bozulması veya onanması kararına karşı karar düzeltme isteminde bulunulamaz. 11.03.2004 tarihli taraflar arasında yapılan taşıma sözleşmesinde yer alan ve bu sözleşmenin konişmento içeriğine dahil edilmesi suretiyle konişmentoda da yer alan geçerli tahkim şartı nedeniyle davanın Londra'da tahkime müracaat ile halledilmesi gerektiğinden, dava dilekçesinin görev bakımından reddine dair verilen kararın onanmasına ilişkin 13.11.2009 tarihli Dairemizin kararına yönelik davacı vekilinin karar düzeltme istemli dilekçesinin reddine karar vermek gerekmiştir.
 
 ## Yargıtay 15. HD 2010/5637 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/778053700)
 
 Dosyadaki bilgilere, toplanan delillere sözleşme ve yasa hükümlerine, hakemlerce yapılan yargılama sonucunda verilen kararda bir isabetsizlik bulunmamasına göre davalı idarenin aşağıdaki bendin kapsamı dışında kalan diğer temyiz itirazları yerinde görülmemiş reddi gerekmiştir.
 
@@ -163,6 +195,8 @@ itibariyle 107.224,40 TL olarak bilirkişilerce hesaplanıp tespit edildiğinden
 
 ## Yargıtay 11. HD 2010/4904 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1018858100)
+
 Davacı vekili, Dentistanbul Sağlık Hizmetleri ve Tic.A.Ş.'nin kurucu hissedarı olan müvekkiline ait 25.000 adet A ve 916.600 adet B grubu hisseye tekabül eden toplam 941.600-YTL. değerinde nama yazılı hisse ilmühaberlerinin gabin ve haksız metotlarla davalı yabancı şirket ve temsilcilerinin eline geçtiğini, davalıların kötüniyetli olup 01.03.2007 tarihli hisse devrine ait ödeme taahhüdünü ihlal ettiklerinden müvekkilinin haklı nedenlerle sözleşmeden rücu ettiğini ileri sürerek, anılan hisse ilmühaberlerinin aynen iadesine, müvekkilinin hissedarlığının devam ettiğinin tespitine, davalı yabacı şirketin yapmış olduğu alt devirlerin, genel kurullarının ve sermaye artırım işlemlerinin iptaline, pay defterinin düzeltilmesine, şirket yönetiminin kayyum heyetine devrine karar verilmesini talep ve dava etmiştir.
 
 Mahkemece, 01.03.2007 tarihli hisse devir sözleşmesinin davacı ile davalılardan Global Envıronmet Emergıng Markets Fund III arasında imzalandığı, uygulanacak kanun ve yetkili mahkeme başlıklı 10.13 numaralı maddesinde tahkim şartının bulunduğu, anonim şirket hisse alım-satım sözleşmesinin kamu düzeni ile ilgili bulunmadığından sözleşmede yer alan tahkim şartının geçerli kabul edildiği, diğer davalılar yönünden ise yazılı bir tahkim sözleşmesi bulunmadığı gerekçeleriyle, davalı ... Envıronmet Emergıng Markets Fund III hakkında açılan davada uyuşmazlığın çözümü hakem heyetine ait olduğundan bu davalı yönünden dava dilekçesinin reddine, diğer davalılar hakkındaki davanın bu dosyadan tefriki ile ayrı bir esasa kaydına dair verilen karar, davacı vekilinin temyizi üzerine onanmıştır.
@@ -171,13 +205,19 @@ Davacı vekili, karar düzeltme isteminde bulunmuş ise de, Hukuk Usulü Muhakem
 
 ## Yargıtay 11. HD 2010/3315 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1014009700)
+
 HUMK' nun 440.maddesinin 3.fıkrasının 3 numaralı bendi uyarınca görevsizlik kararları ile 4.numaralı bendi uyarınca hakemlerin verdiği hükümlerin ve bu Kanun' un tahkim hükümlerine göre mahkemece verilecek kararların bozulması ve onanması kararına karşı karar düzeltme isteminde bulunulamaz. Davacı vekilinin karar düzeltme istemi ise;mahkemenin 17.02.2009 tarihli "geçirli tahkim şartı nedeniyle davanın hakemde görülmesi gerektiğinden, dava dilekçesinin reddine" dair verilen kararın onanmasına ilişkin 14.09.2009 tarihli Dairemizin kararına karşı olduğundan, anılan Yasa hükümleri gereğince davacı vekilinin dilekçesinin reddine karar vermek gerekmiştir.
 
 ## Yargıtay 15. HD 2010/26 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/658770100)
+
 Tahkim hükümleri gereğince verilen kararın temyizi üzerine kararın onanmasından sonra davacı tarafından karar düzeltme isteminde bulunulmuş, mahkemece bu karara karşı, karar düzeltme yolunun mümkün bulunmadığı gerekçesi ile istemin reddine karar verilmiş, karara karşı temyiz isteminde bulunulmuştur.Mahkemelerce verilen kararların temyiz kabiliyetinin bulunmaması veya temyiz süresinin geçmiş olması halinde mahkemesince temyiz isteminin reddine karar verilmesi imkân dahilinde ise de, tashihi karar isteminin incelenmesi görevi Yargıtay’ın ilgili dairesine ait bulunduğundan mahkemenin karar düzeltme isteminin reddine karar verme yetkisi bulunmadığından ve ancak HUMK’nın 440/III-4 maddesi uyarınca hakemlerin verdiği hükümlerin ve bu Kanunun tahkim hükümlerine göre mahkemece verilecek kararların onanmasına veya bozulmasına ilişkin kararların düzeltilmesi mümkün bulunmadığından, mahkemesince verilen ek kararın kaldırılarak davacının tashihi karar isteminin REDDİNE, 07.01.2010 gününde oybirliğiyle karar verildi.
 
 ## Yargıtay 13. HD 2008/9059 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/839986500)
 
 Davacı ..., Türkiye Futbol Federasyonu (TFF) na yaptığı başvurusunda; davalı ... ın 26.06.2002 – 31.05.2004 dönemi için profesyonel futbolcusu olduğunu, 14.12.2003 tarihinde düzenlenen protokol gereğince 2004-2005 ve 2005-2006 sezonları için iki yıl süre ile yıllık 500.000.Euro transfer ücreti karşılığı tip sözleşme imzalanmasıyla taahhüt ettiğini, protokol gereği menajerine 75.000 Euro avans ödemesi yapılmasına rağmen ...'ın protokol hükümlerine uymadığını, 2004-2005 sezonu için Fenerbahçe Spor Kulübü ile sözleşme imzaladığını ileri sürerek, protokolde öngörülen 1.000.000 Euro ceza-i şartın tahsiline karar verilmesini istemiştir.
 
@@ -192,6 +232,8 @@ Tahkim kurulu, önüne gelen uyuşmazlık kendi görevi kapsamında kalmadığı
 SONUÇ: Yukarıda 1 ve 2 nolu bentlerde yazılı nedenlerle T.F.F. Ve ...'nün temyiz dilekçelerinin reddine, 3 nolu bentte açıklanan nedenlerle hükmün temyiz eden ... yararına BOZULMASINA …
 
 ## Yargıtay 14. HD 2007/2826 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/850172800)
 
 Kısaca idareler arasındaki ihtilafların tahkim yoluyla halli hakkındaki 3533 sayılı kanunun 6. maddesi uyarınca hakemler tarafından verilecek kararlar kati olup, aleyhine hiçbir makam veya mahkemeye müracaat edilemez. Ancak yine aynı hüküm gereği hakem tarafından verilmiş olan karara karşı yeniden tetkiki icap ettirecek haklı sebepler varsa, kararın tebliğ tarihinden itibaren otuz gün içinde kararı veren hakeme itiraz olunabilir. Soruna bu çerçevede bakılırsa davacı sadece itirazı mümkün, temyizi kabil olmayan bir karara karşı temyiz isteminde bulunduğundan davacının temyiz isteminin reddi gerekmiştir.
 

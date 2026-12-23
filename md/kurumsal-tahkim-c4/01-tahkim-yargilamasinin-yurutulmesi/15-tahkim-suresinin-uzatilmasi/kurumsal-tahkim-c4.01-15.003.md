@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2022/8276 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/868479700)
+
 Davacı vekili, ...Bank’ın müvekkili aleyhine Milletlerarası Ticaret Odası nezdinde başlattığı tahkim yargılamasında iddia ettiği alacağı davalı ...’a devrettiğini, 2014 yılında bankanın dava dışı Armada Holding ile imzaladığı kredi sözleşmesine müvekkilinin kefil olduğunu, bankanın zamanaşımına uğramış kredi sözleşmesi için kefaletin uzatılmasını istediğini, bu çerçevede devam eden müzakerelerde paraflanan bir belgede yer alan tahkim anlaşmasına istinaden bankanın tahkim yargılamasına başvurduğunu, tarafların uygulanacak hukuku seçmediklerini, bu durumda Türk Hukukunun uygulanması gerektiği halde tahkimin Alman Hukukunun uyguladığını, hakemin Milletlerarası Tahkim Kanununun 15/A/1/d bendine aykırı olarak yetkili olduğuna karar verdiğini, Alman Hukukunun uygulanmasının MTK’nın 15/A/1-e bendi uyarınca hakemin yetkisini aşması anlamına geldiğini, sürpriz karar yasağının delindiğini, müvekkilinin Alman Hukukuna göre ispat hakkından mahrum kaldığını, hukuki dinlenilme hakkına aykırılık teşkil eden bu halin de MTK’nın 15/A/1-f ve 15/A/2-b bentleri uyarınca hakem kararının iptalini gerektirdiğini, müvekkilinin tahkim anlaşmasına rızasının bulunmadığını, zira tahkimin kefalet süresinin
 uzatımına ilişkin uzatma anlaşmasının 5. maddesine göre kendini yetkili gördüğünü, ancak bu taslakta kefilin sorumluluğunun üst sınırının yazmadığını, tarihin el ile değil bilgisayarda oluşturulduğunu, uzatma anlaşmasının fiilen imzalanacağı tarihi yansıtmadığını, dolayısıyla kefalet sözleşmesinin süresinin uzatılması için geçerli şartları taşımadığını, müvekkilinin kendisine gönderilen taslağı bağlayıcı olmadığını bilerek parafladığını, elektronik belge olarak karşı tarafa gönderdiğini, bu taslak üzerinden krediye ilişkin müzakerelerin devamını hedeflediğini, davalının temsilcilerinin bu elektronik taslağı görünce aslını e-maille istediklerini, düzeltilmesini ve kefilin sorumluluğu ile tarihin el yazısıyla imzalanarak tekrar gönderilmesini talep ettiklerini, müvekkilinin ise bu belgeyi imzalamadığını, dolayısıyla iradelerin uyuşmadığını, nitekim davalının da tahkim ile mahkeme başvurularından hangisinin daha doğru olduğunu değerlendirdiğini, tahkim anlaşmasının banka tarafından hiç imzalanmadığını, yazılı şekil şartını taşımadığını, müvekkili adına e-posta yazışmalarını yapanların da müvekkili adına tahkim anlaşması aktedebilmesi için yetkilerinin bulunmadığını, itirazın iptali
 davalarının devlet mahkemelerinin münhasır yetkisine girdiğini, buna rağmen ve her ne kadar icra inkar tazminatı talebi reddedilmişse de hakemlerin kendilerini yetkili görmelerinin hukuka aykırılık taşıdığını, Avukatlık Asgari Ücret Tarifesinin dikkate alınması gerektiğini, zira MTK’nın 16/B maddesinde yargılama giderleri arasında ancak avukatlık asgari ücreti tarifesine göre takdir edilen vekalet ücretlerinin sayıldığını, Türk Hukukunda da emredici olarak asgari ücret tarifesine göre vekalet ücreti taktir edileceğinin düzenlendiğini, kamu düzeninden olduğunu, hakemin davalıya alacağını ispatlaması yönünde yardım ettiğini, tarafsızlığına gölge düşürdüğünü, tarafların eşitliği ilkesine aykırı hareket edildiğini, bunun da kamu düzenine aykırılık taşıdığını ileri sürerek tahkim anlaşmasının geçersizliği, hakemin yetkisizliği, eşitlik ilkesinin ihlali, kamu düzenine aykırılık, yetkinin aşılması, yargılamanın tahkim usulüne aykırı yapılması nedenleriyle hakem kararının iptalini, kararın tamamen iptal edilmemesi halinde hakemin icra takibine itirazın iptaline, takibin devamına, icra inkar tazminatına karar verme yetkisinin olduğuna ilişkin kısım ile vekalet ücretine ilişkin kısmın
@@ -41,6 +43,8 @@ SONUÇ: Yukarda açıklanan nedenlerle, davacı vekilinin temyiz isteminin reddi
 
 ## Yargıtay 6. HD 2022/6179 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/864971000)
+
 Mahkemece bozmaya uyularak yapılan yargılama sonucunda, asıl dava ve birleşen 2019/520 esas sayılı dava ile birleşen 2017/43 esas sayılı davanın kısmen kabulüne, birleşen 2015/133 esas sayılı davanın reddine karar verilmiştir.
 
 …
@@ -52,6 +56,8 @@ Davacı yüklenicinin dosyaya sunduğu belgelerden, temyize konu davaların aç�
 SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle asıl ve birleşen 2017/43 esas sayılı davada davacı, birleşen 2019/520 esas ve 2015/133 esas sayılı davada davalı olan iş sahibinin tüm, asıl ve birleşen 2017/43 esas sayılı davada davalı, birleşen 2019/520 esas ve 2015/133 esas sayılı davada davacı olan yüklenicinin diğer temyiz itirazlarının reddine, 2. bent uyarınca asıl ve birleşen 2017/43 esas sayılı davada davalı ve birleşen 2019/520 esas ve 2013/133 esas sayılı davada davacı olan yüklenicinin temyiz itirazlarınnı kabulü ile hükmün yüklenici yararına BOZULMASINA …
 
 ## Yargıtay 11. HD 2022/6134 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/838267600)
 
 Davacı vekili; müvekkili ile davalılarla arasında görülen tahkim davasında verilen kararın 6100 sayılı HMK'nın 439. maddesi ve ilgili diğer maddeleri gereğince iptali gerektiğini ileri sürmüş, tahkim süresi sona erdikten sonra verildiğini, tahkim süresinin uzatılmasına ilişkin ...'in talebinin mahkeme tarafından reddedilmesinden ve dolayısıyla tahkim yargılamasının sona ererek hakem heyetinin yetkisinin ortadan kalkmasından sonra verilen çoğunluk kararının HMK 439/2-c maddesi gereğince iptali gerektiğini, ayrıca dava dilekçesinde yazılı diğer hususlar yönünden de kararın iptal edilmesi gerektiğini ileri sürmüştür.
 
@@ -79,11 +85,15 @@ SONUÇ: Yukarıda açıklanan nedenlerle davalılar vekilinin temyizi itirazın�
 
 ## Yargıtay 11. HD 2022/5256 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/792004000)
+
 Davacı vekili, davacının borçlular ... ve ... ile imzaladığı Garanti Sözleşmesinde taraflar arasındaki uyuşmazlıkların tahkim yoluyla çözüleceğinin kararlaştırıldığını, davacının bu sözleşme uyarınca dava dışı ... Private'ye ödediği tutarın borçlularca ödenmemesi üzerine başlattığı icra takibinin borçluların itirazı sonucu durduğunu, itirazın iptalini temin için tahkim yargılaması başlatıldığını, 09.06.2014 tarihli hakem heyeti 9. toplantı tutanağının 5. maddesi ile tahkim yargılamasının, tahkim süresinin sona erme tarihi olan 20.06.2014 tarihine kadar bitirilmesinin olanaksız olduğunun ve nedenle tahkim süresinin uzatılması gerektiğinin taraflara hatırlatılmasına " karar verildiğini, hakem heyetinin 20.06.2014 tarihine kadar karar vermeyeceğinin taraflara bildirilmesi üzerine tahkim yargılması süresinin uzatılmasına ilişkin olarak borçlu vekili ile anlaşması teklifine olumsuz yanıt verildiğini belirterek tahkim yargılamasının 20.06.2014 tarihine kadar bitirilmesinin imkansız olması nedeni ile 4686 sayılı Milletlerarası Tahkim Kanunu'nun 10/B-2. maddesi gereğince 20.06.2014 tarihinden itibaren 3 ay süre ile uzatılmasına karar verilmesini talep ve dava etmiştir.
 
 Mahkemece bozma ilamına uyularak yapılan yargılama ve tüm dosya kapsamına göre, davacının 13.06.2014 tarihli dilekçesi üzerine 4686 sayılı Yasa'nın 10B-2 fıkrası gereğince tahkim süresinin 20.06.2014 tarihinden itibaren 3 ay süre ile uzatılmasına kesin olarak karar verildiği, 4686 Sayılı Milletlerarası Tahkim Kanunun 10/B maddesi uyarınca tahkim süresinin uzatılmasına yönelik taleplerin hasımlı dava şeklinde açılması gerektiği, görülen davada hasım gösterilmediğinden diğer tarafın savunma hakkının kısıtlanmış sayılacağı gerekçesiyle davanın reddine dair verilen karar davacı vekilince temyiz edilmesi üzerine dairemizce onanmıştır.
 
 ## Yargıtay 4. HD 2022/5181 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/798595500)
 
 Davacı vekili; 24/04/2014 tarihinde yolcu olarak bulunduğu davalıya sigortalı aracın karıştığı kazadan dolayı mücekkilinin yaralandığını belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla 20.000,00 TL maddi tazminatın davalıdan temerrüt tarihinden itibaren işyleyecek yasal faizi ile tahsilini talep etmiş, 01/08/2017 tarihli dilekçesi ile talebini toplam 58.700,16 TL’ye yükseltmiştir.
 
@@ -98,6 +108,8 @@ Somut olayda; davacının maluliyetinin tespiti için esas alınan yönetmeliği
 SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazlarının kabulü ile İtiraz Hakem Heyeti kararının BOZULMASINA; dosyanın …
 
 ## Yargıtay 11. HD 2022/5142 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/794732100)
 
 Davacı vekili (tahkim dosyasında davalı);
 HMK'nın 439. maddesinde hakem kararının iptali sebeplerinin sayıldığını maddenin ikinci fıkrasının (ğ) bendinde, kararın kamu düzenine aykırı olmasının iptal sebepleri arasında sayıldığını, ......A.Ş. vekilinin tahkim talebinin 17.01.2019 tarihinde sunmasıyla tahkim sürecinin başladığını, ... vekilinin 08.01.2020 tarihinde hukukçu uzman görüşünü dosyaya sunduğu ve 08.01.2020 tarihinde başhakem ve taraf hakemine yönelik reddi hakem talebini hakem heyetine sunduğunu ve red talebi karara bağlanana kadar yargılamanın durdurulmasını talep ettiğini, hakem heyetinin 09.01.2020 tarihli ve 9 numaralı ara kararıyla red talebinin mahkemeye yöneltilmesi gerektiğinin bildirildiğini, bunun üzerine ... vekili tarafından 14.01.2020 tarihinde hakemin reddi davasının açıldığını buna dair derkenarın hakem heyetine verilmesi üzerine, hakem heyetinin 15.01.2020 tarihli 10 numaralı ara kararıyla 16.01.2020 tarihli duruşmanın iptaline ve hakemin reddi davası sonuçlanıncaya kadar yargılamanın bekletilmesine karar verildiğini, mahkemece hakemin reddi sebepleri oluşmadığından red talebinin reddine karar verildiği ve bu kararın 12.03.2021 tarihinde hakem sekreterliğine bildirildiğini, hakem heyetinin
@@ -115,6 +127,8 @@ SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin bütün tem
 
 ## Yargıtay 11. HD 2022/4033 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/792156400)
+
 Davacı vekili; davalı Ayyıl Ltd.
 Şti. tarafından geçersiz hakem sözleşmesine istinaden hakem tayini talebiyle mahkemeye başvurulduğunu, hakem tayinine muvafakatlerinin bulunmadığı halde İstanbul 18.Asliye Ticaret Mahkemesi'nin 20/06/2019 tarihli ve 2019/21 E., 2019/612 K. sayılı kararıyla mahkemece re'sen belirlenen 3 kişilik hakem heyetinin atanmasına karar verildiğini, ancak hakem sözleşmesinin geçersiz olduğunu, hakem sözleşmesinin geçerli olabilmesi için tarafların hakem iradelerinin karşılıklı olarak açık ve kesin olması gerektiğini, hakem iradesinin varlığının hakem sözleşmesinin esaslı unsuru olduğunu, davacı ile davalı arasında imzalanan 20/11/2013 tarihli Acentelik Sözleşmesi'nde hakem tayinine yönelik bir madde ve taraf iradesinin bulunmadığını, taraflar arasında imzalı ek protokoldeki hakeme ilişkin hükümlerin, HMK md.407 ve devamındaki düzenleme kapsamda bir hakem sözleşmesini içermediğini, dolayısıyla ortada geçerli bir hakem sözleşmesi bulunmadığını, hakemlerin görevi kabul etmemeleri nedeniyle HMK md.421 uyarınca hakem yargılaması yapılamayacağını, hakem kararının tahkim süresi içerisinde verilmediğini, HMK md.439/2-c uyarınca kararın iptali gerektiğini, hukuki dinlenilme hakkının ihlal edildiğini,
 mahkemece tarafların eşitliği ilkesine aykırı yargılama yapılarak hakem kararı verildiğini, hakem kararının kamu düzenine aykırı olduğunu bu nedenle teminat şartı aranmaksızın teminatsız, talebin kabul görmemesi halinde mahkemece tayin edilecek teminat mukabilinde 14/06/2021 tefhim ve tebliğ tarihli hakem heyeti kararının icrasının durdurulmasını, İstanbul 18. Asliye Ticaret Mahkemesi'nin 20/06/2019 tarihli ve 2019/21 E., 2019/612 K. sayılı kararıyla atanmış hakemler ..., ... ve ... 'ten müteşekkil hakem heyetince verilmiş olan 14/06/02021 tarihli kararın HMK md.439 uyarınca iptaline hakem kararı ile müvekkili şirket aleyhine hükmedilen yargılama gideri, bilirkişi ücreti, hakem ücreti ve vekalet ücretinin karşı tarafa yükletilmesine, işbu davadaki yargılama giderlerinin de karşı tarafa yükletilmesine karar verilmesini talep ve dava etmiştir.
@@ -131,6 +145,8 @@ SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin bütün tem
 
 ## Yargıtay 11. HD 2022/1703 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/748881500)
+
 Davalı-karşı davacı vekili, asıl davanın reddini, karşı davada ise işletme sözleşmesinin haksız feshi nedeniyle cezai şart alacağı ve cari hesaba dayalı takibe yapılan itirazın iptalini talep etmiştir.
 
 …
@@ -145,6 +161,8 @@ SONUÇ: Yukarda açıklanan nedenlerle, davalı-karşı davacı vekilinin temyiz
 
 ## Yargıtay 4. HD 2021/3380 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/697751200)
+
 Davacı vekili 16.12.2016 tarihinde müvekkiline ait aracın maddi hasarlı trafik kazası neticesinde hasarlandığını, davalı kasko sigortasının kasko poliçe priminin ödenmediğinden bahisle hasarın teminat dışı olduğunu değerlendirmesinin kabul edilemeyeceğini belirterek KDV dahil 53.803,19 TL hasar tutarının 354,00 TL eksper ücreti ve 350,00 TL çekme kurtarma bedelinin toplamı 54.507,19 TL hasar tazminatının temerrüt tarihinden itibaren işleyecek faizi, yargılama gideri ve vekalet ücreti ile birlikte ... Sigorta A.Ş'den tahsiline karar verilmesini talep etmiştir.
 
 Davalı vekili, başvurunun reddini savunmuştur.
@@ -158,6 +176,8 @@ Uyuşmazlık Hakem Heyetince davacının talebinin kabulüne karar verilmiş, da
 SONUÇ:Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazlarının kabulü ile kararın BOZULMASINA …
 
 ## Yargıtay 4. HD 2021/3125 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/667445800)
 
 Davacı vekili 17.07.2017 tarihli Sigorta Tahkim Komisyonuna başvurusunda; 24.10.2014 kaza tarihi itibariyle geçerli trafik sigortası bulunmayan aracın karıştığı tek taraflı kazada araçta yolcu olarak bulunan davacının yaralanması sonucu malul kaldığını belirterek fazlaya ilişkin haklar saklı kalmak kaydıyla şimdilik 10.000,00 TL bakiye sürekli işgöremezlik tazminatı, 5.500,00 TL sürekli bakıcı gideri tazminatı ve 500,00 TL geçici bakıcı gideri tazminatı olmak üzere 16.000,00 TL maddi tazminatın temerrüt tarihinden itibaren avans faizi ile davalı sigorta şirketinden tahsiline karar verilmesini talep etmiştir.
 

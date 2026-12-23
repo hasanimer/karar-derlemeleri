@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2024/365 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1016887000)
+
 Davacı vekili dava dilekçesinde; taraflar arasında 07.05.2008 tarihinde imzalanan 7000 metrik tonluk ... hurdasının Ukrayna'dan Türkiye'ye teslimini öngören 08/07/HAB/03 numaralı satış sözleşmesinin ifası sırasında çıkan uyuşmazlık üzerine sözleşmedeki tahkim şartı uyarınca uyuşmazlığın Londra ... Hakemleri Birliği (LDHB) nezdinde tahkim yoluyla çözümlenmesi yoluna gidildiğini, LDHB bünyesinde görülen tahkim yargılamasında hakem Clive H. Aston tarafından verilen 03.10.2016 tarihli kararın temyiz edilmesi sonrasında 18.07.2017 tarihinde verilen ve 08.09.2017 tarihinde kesinleşen karar ile davalının müvekkiline ödemede bulunmasına karar verildiğini ileri sürerek, Londra ... Hakemleri Birliği hakemi Clive H.Aston tarafından 18.07.2017 tarihinde verilen ve 08.09.2017 tarihinde kesinleşen hakem kararının Türkiye'de tanınması ve tenfizine karar verilmesini talep etmiştir.
 
 …
@@ -44,6 +46,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 .
 
 ## Yargıtay 11. HD 2023/6518 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/981191300)
+
 Davacı vekili dava dilekçesinde; taraflar arasında düzenlenen 29.08.2008 tarihli alım satım sözleşmesi uyarınca müvekkilinin davalıya dökme paletli buğday kepeği sattığını, 1.638.008,10 USD tutarlı faturanın 909.826,10 USD’lik kısmının ödenmediğini ayrıca 62.011,55 USD demuraj ve navlun masrafı doğduğunu, müvekkilinin sözleşmedeki atıf uyarınca Gafta Tahkim ve Temyiz Kuralları No: 125 uyarınca İngiltere’de tahkim yargılaması başlattığını, usulüne uygun bildirimlere rağmen davalının yargılamaya katılmadığını, Tahkimin 11.06.2010 tarihli kararıyla davalının 909.826,10 USD fatura alacağını, 62.011,55 USD demuraj ve navlun alacağını ayrıca hakem ücretleri ile tahkim masraflarını ödemesine karar verdiğini, kararın davalıya tebliğ edilmesinden sonra temyiz yoluna başvurulmadığından tahkim kararının kesinleştiğini ileri sürerek 11.06.2010 tarihli Hakem Kararının tenfizini talep etmiştir.
 
 …
@@ -56,6 +60,8 @@ Mahkemenin yukarıda tarih ve sayısı belirtilen kararı ile yabancılık temin
 Asliye Hukuk Mahkemesinde 2008/455 E. sayılı dosyası ile tespit davası açtığı, bu davada tahkim ilk itirazının ileri sürülmediği, taraflar arasında geçerli bir tahkim sözleşmesi bulunmasına rağmen, bizzat davacının uyuşmazlığın çözümü konusunda tercihini Türk yargısı yönünde kullandığı, Türk yargısının yetkisinin kesinleştiği, davacının bu iradesinin, tahkim şartından feragat ettiği yönünde değerlendirilmesi gerektiği, davacının aynı sözleşmeden kaynaklanan bir uyuşmazlık için (tespit davası) Türk Devlet yargısına başvurduktan sonra, aynı sözleşmeden kaynaklanan başka bir uyuşmazlık için (eda davası) tahkim yoluna başvuramayacağı, sözleşmedeki tahkim kaydının bu sözleşmeden kaynaklanan bütün uyuşmazlıklara uygulanmak üzere genel bir ifade şeklinde yer aldığı, aksi bir düşüncenin kabulünün tahkim şartının kayıtsız şartsız olma unsuru ile de çelişeceği gerekçesiyle davanın reddine karar verilmiştir.
 
 ## Yargıtay 11. HD 2023/104 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/894607300)
 
 Davacı vekili dava dilekçesinde; taraflar arasında dökme ay çiçek küspesi satışına ilişkin 19.12.2012 tarihli sözleşme akdedildiğini, ancak davalının mal bedelini 85.552,82 USD eksik ödediğini, sözleşmede yer alan tahkim kuralları uyarınca davacının GAFTA Tahkimine başvurmak durumunda kaldığını, tahkim sonunda davacının taleplerinde haklı olduğu gerekçesiyle davalının davacıya 85.552,82 USD mal bedeli, 11.617,50 USD sürastarya ücreti ve davacının davalı tarafından Türk Mahkemesinde başlatılan davada savunma yapmak amacıyla harcadığı 8.305,66 USD'nin faiziyle ödenmesine karar verildiğini, hakem kararının davalıya tebliğ edildiğini ve temyiz edilmeksizin kesinleştiğini, ancak davalının davacıya hiçbir ödeme yapmadığını, bu nedenle kararın Türkiye'de icra olunabilmesi için tenfizini istemek durumunda kaldıklarını ileri sürerek 30.10.2015 tarihli, 14-783 sayılı GAFTA hakem kararının tenfizine karar verilmesini talep etmiştir.
 
@@ -74,6 +80,8 @@ Davalı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usu
 
 ## Yargıtay 6. HD 2022/4699 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/839164900)
+
 İlk derece mahkemesince tedbir kararı verilmesinin ardından, taraflar arasındaki sözleşme ile belirlendiği şekilde Milletlerarası Ticaret Odası (ICC) Uluslararası Tahkim Mahkemesinde (International Court Of Arbitration) dava açılmıştır. İhtiyati tedbir talebine itiraz edilmesi üzerine, mahkemece itirazın asıl uyuşmazlığa bakan yabancı hakem heyeti tarafından değerlendirilmesi gerektiğine karar verilmiştir.
 
 …
@@ -82,6 +90,8 @@ Davalı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usu
 53-69).
 
 ## Yargıtay 3. HD 2022/2175 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/742734400)
 
 Davacı avukat olduğunu, 1998 yılından itibaren önce TOKİ daha sonra ... (...)’ın ve en sonunda söz konusu görevlerin TOKİ’ye devredilmesi ile TOKİ’nin vekilliğini yaptığını, vekalet ilişkisinin halen devam ettiğini, TOKİ'nin hukuki uyuşmazlıklarına bakmak ve hukuki konularda danışmanlık yapmak üzere yetkilendirildiğini, Avukatlık Kanunu’nun 164/4 maddesi gereğince dava konusu edilen ICC Hakem kararı ve bu kararın infazı için kesinleşen tenfiz kararı çerçevesinde ücret alacağının 9.654.985,00 TL olduğunu, Avukatlık Kanunu’nun 164/4 maddesi gereğince dava konusunun %20'si üzerinden vekalet ücreti alacağı olduğunu belirterek şimdilik 25.000,00-TL'nin davalıdan tahsiline karar verilmesini istemiştir.
 
@@ -98,6 +108,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle temyiz olunan hükmün davacı yararın
 
 ## Yargıtay 11. HD 2022/1276 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/755706200)
+
 Davalılar vekili, tahkim yargılamasında hükmedilen tahkim gideri ve masrafların dayanaklarının gösterilmediğini, tahkim heyetince belirlenen miktarların geçerliliği ve kanıtlanabilir tarafının olmadığını, yabancı hakem kararının tenfizinin Türk ekonomisine veya Türk kamu kurumlarına tahammülü güç mali bir yük getirmiş olmasının kamu düzenine aykırılık teşkil ettiğini savunarak, davanın reddine karar verilmesini istemiştir.
 
 İlk derece mahkemesince, tenfizi talep edilen ilamın Türk kamu düzenine aykırılık teşkil ettiği iddiasının soyut ve dayanaksız olduğu, hakem heyeti kararında, talep edilen masrafların ICC Tahkim Kurallarının 37. maddesine uygun olduğunun tespit edildiği, kaldı ki hakem kararlarının maddi hukuk bakımından içeriği ve doğruluğunun tenfiz mahkemesi tarafından incelenemeyeceği gerekçesiyle, Milletlerarası Ticaret Odası (MTD/ICC) nezdinde görülmüş olan 19755/GFG/ZF/AYZ numaralı tahkim yargılaması çerçevesinde verilen 09.03.2018 tarihli yabancı hakem kararının MÖHUK'un 60 vd. maddeleri uyarınca ve New York Sözleşmesi uyarınca tenfizine karar verilmiş; bu karara karşı davalılar vekili tarafından istinaf başvurusunda bulunulmuştur.
@@ -109,6 +121,8 @@ Bölge Adliye Mahkemesince, HMK'nın 353/1.b.2. maddesi uyarınca, dosya üzerin
 SONUÇ: Yukarda açıklanan nedenlerle, davalılar vekillerinin temyiz istemlerinin reddi ile Bölge Adliye Mahkemesince verilen kararın HMK'nın 370/1. maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2021/6853 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/716935700)
 
 Davacı vekili, taraflar arasında 25/09/2014 tarihinde ticari sözleşme yapıldığını, davalının sözleşmeye aykırı hareket etmesi sebebiyle sözleşmede bulunan kural gereğince İngiltere Londra' da bulunan kurumsal tahkim merkezi olan GAFTA ( Hububat ve Yem Ticaret Birliği Tahkim Mahkemesi )' ya müracaat edildiğini, hakem heyetinin sözleşmeye ve kanuna uygun olarak tahkim yaptığını ileri sürerek, belirtilen hakem heyeti kararının tenfizine karar verilmesini istemiştir.
 
@@ -128,6 +142,8 @@ SONUÇ: Yukarda açıklanan nedenlerle, davalı vekilinin temyiz isteminin reddi
 
 ## Yargıtay 19. HD 2020/253 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/582708500)
+
 Davacı vekili, davacı ile davalı arasında mercimek alım satımına ilişkin sözleşme imzalandığını, bu sözleşmeden doğan uyuşmazlık nedeniyle İngiltere’de yerleşik Hububat ve Yem Ticaret Birliği nezdinde tahkim yoluna gidildiğini, tahkim kararı ile davalının davacıya 525.658,48 ABD doları asıl alacak, bu asıl alacağa 28 Ocak 2011 tarihinden itibaren fiili ödeme gününe kadar her üç ayda bir bileşik olarak hesap edilecek yıllık % 4 faiz ve 10.592,00 İngiliz Sterlini yargılama gideri ödemesine karar verildiğini, davalıya söz konusu hakem kararına konu borcu ödemesinin bildirilmesine karşılık davalı tarafından borcun ödenmediğini ileri sürerek, söz konusu kesinleşmiş hakem kararının tanıma ve tenfizine karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, davanın nisbi harca tabi olduğunu, MÖHUK’un 53. maddesi gereği, yabancı hakem kararının aslı ibraz edilmediği gibi ilamın kesinleştiğini gösteren o ülke mercilerince usulen onanmış tercümesinin de bulunmadığını, tarafların tahkim yolunu seçebilmeleri için MÖHUK’un 62/a maddesi uyarınca tahkim sözleşmesi yapmaları gerektiği, …
@@ -145,6 +161,8 @@ görülmediği gerekçesiyle davanın kabulüne, Tahıl ve Yem Ticareti Birliği
 SONUÇ:Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 19. HD 2019/5237 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/559133900)
 
 Davacı vekili, taraflar arasındaki 11/02/2011 ve 01/08/2011 tarihli sözleşmeler uyarınca davalıya satılan ... bedelinin ödenmemesi üzerine anlaşmazlığın çözümü için Uluslararası ... Birliği Takhim Heyetine başvurduğunu, Uluslararası ... Birliği Tahkim Heyeti tarafından davacının haklı bulunmasına yönelik verilen kararın davalının temyizi üzerine Uluslararası ... Birliği Tahkim Heyeti Teknik Temyiz Heyeti tarafından verilen 12/06/2013 tarihli kararın taraflara tebliğ edilerek kesinleştiğini ileri sürerek, Uluslararası ... Birliği Tahkim Heyeti Teknik Temyiz Heyeti kararının tenfizine karar verilmesini talep ve dava etmiştir.
 
@@ -165,6 +183,8 @@ Bu durumda, Türkiye'de verilen hakem kararlarında nispi harç alınmayacağı 
 Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre davalı vekilinin işin esasına yönelik diğer temyiz itirazları da yerinde görülmediğinden reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 11. HD 2019/4264 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/517265600)
 
 Davacı vekili, müvekkili ile davalı Essentium Grupo SL arasında 12/01/2010 tarihli hisse alım anlaşması imzalandığını ve bu anlaşmada tahkim şartına ilişkin düzenleme bulunduğunu, yine müvekkili ile davalı Esentium GrupoSL, ..., ... ..., ... ... ve Essentium Enerji Yatırımları A.Ş. arasında imzalanan 12/01/2010 tarihli hissedarlar sözleşmesinin 13. maddesinde tahkim şartı düzenlendiğini, müvekkili ile davalı Essentium Grupo SL, ..., ... ... ve Redaş Elektrik ..
 A.Ş. arasında imzalanan 12/01/2010 tarihli hissedarlar sözleşmesinin tahkim şartı ihtiva ettiğini, bu kapsamda tahkim yargılamasının yapıldığı ICC Milletler Arası Ticaret Odası Tahkim Divanın 30/06/2014 tarihli ve ICC 018050/FM/MHM/EMT nolu davaya ilişkin kesin kararının verildiğini, davalı Essentium Grupo SL tarafından 1998 tarihli ICC Tahkim Kurallarının 29/2. maddesi tahtında düzeltilmesi için başvuruda bulunulduğunu, yine müvekkilinin 31/07/2014 tarihli yazıyla ICC Sekreterliğine kesin kararın düzeltilmesi için başvuruda bulunduğunu, ICC Milletler Arası Ticaret Odası Tahkim Divanının, ICC 018050/FM/MHM/EMT nolu davaya ilişkin 03/11/2014 tarihli ek karar uyarınca hüküm tesis ettiğini ve hükmün kesinleştiğini ileri sürerek ICC Milletlerarası Tahkim Divanının 30/06/2014 tarihli ve 08050/FM/MHM/EMT dava nolu dosyasında verdiği karar ile işbu kesin karara ek olan 03/11/2014 tarihli ek kararın MÖHUK ve Newyork Sözleşmesi uyarınca tenfizine karar verilmesini talep ve dava etmiştir.

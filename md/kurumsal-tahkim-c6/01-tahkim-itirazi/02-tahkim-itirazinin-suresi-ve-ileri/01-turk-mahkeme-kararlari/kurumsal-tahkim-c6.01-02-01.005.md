@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2018/146 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/403672200)
+
 Davacı vekili, müvekkili şirketin ... dışından hayvan yemi ihracat-ithalat eden bir firma olduğunu, yükün Rusya Limanından yüklendiğini, yükü gemi kaptanının hasarsız olarak teslim aldığını, söz konusu yükün ... limanında tahliyesi anında yükün kullanılmaz hale geldiğinin görüldüğünü, müvekkili şirketin davalıdan ... 1352/1-h maddesi gereği deniz alacağı bulunduğunu, yükün taşıma sırasında kullanılmaz hale geldiğini, yükün bu hale gelmesinde davalının sorumlu olduğunu ileri sürerek başlatılan icra takibine vaki haksız itirazın iptalini, karşı tarafın %20 inkar tazminatına mahkum edilmesini talep ve dava etmiştir.
 
 Davalı vekili, tarafların makul bir anlaşmaya varamamaları halinde Londra'da öngörülen arabuluculuk prosedürü uyarınca uyuşmazlıklarını arabulucuya götürecekleri hususunda anlaşacaklarına dair sözleşme metni uyarınca davanın reddini savunmuştur.
@@ -39,6 +41,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazların�
 
 ## Yargıtay 17. HD 2017/9754 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/389335500)
+
 Davacı vekili, davacının konutunu ... sigortası kapsamında ... ettirdiğini, konutun bulunduğu ilçede meydana gelen deprem sonucu sigortalı konutun ağır hasara uğradığını, davalıya yapılan başvuruya rağmen ödeme yapılmadığını belirterek ... bedeli olan 45.430,00 TL'nin temerrüt tarihinden işleyecek avans faiziyle birlikte davalıdan tahsilini talep etmiştir.
 
 Davalı vekili, ... Poliçesi Genel Şartları'nda tahkim yolu öngörüldüğü halde davacının bu yola başvurmadan dava açması nedeniyle davanın reddinin gerektiğini, davacının başvurusu üzerine açılan hasar dosyasında, davacının binanın yapı malzemesi hakkında gerçeğe aykırı beyanda bulunduğunun tespit edildiğini, eksper tarafından yapılan incelemede de binanın hafif hasarlı olduğu ve onarımının mümkün olduğu yönünde görüş bildirildiğini, tespit edilen 2.729,71 TL. hasar bedeline davacının itiraz etmesi nedeniyle ödeme yapmadıklarını belirterek davanın reddini savunmuştur.
@@ -50,6 +54,8 @@ Mahkemece, iddia, savunma, yapılan yargılama ve toplanan delillere göre; tara
 SONUÇ : Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA;
 
 ## Yargıtay 11. HD 2017/7240 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/391944400)
 
 Davacı vekili 19/11/2008 tarihli çarter (navlun) sözleşmesine göre dava dışı ...'in mülkiyetinde bulunan ... Akdeniz isimli gemiyle ...'ye ait malların ... Limanından Dammam, ... ve ... Limanlarına, ... Limanından ...'ye taşınması işini taahhüt edildiğini müvekkilinin ...’in sahibi ve tek ortağı olduğunu,... Akdeniz isimli geminin yükünü aldıktan sonra sefere çıktığını ancak kötü hava koşulları sebebiyle iki defa karaya oturduğunu bir römorkörle ... ... Limanına çekildiğini ve tüm yüklerin ... ... Gümrük alanına 09/03/2008 tarihinde boşaltıldığını, müşterek avarya ilanı sonucu yük alıcısı dahil davalı sigortacı ... A.Ş'nin yükleri teslim almadığını, yüklerin korunması ve bakımı konusunda üzerine düşen sorumlulukları yerine getirmediğini, 19/01/2009 tarihinde müşterek avarya ilan edildiğini, dispeç raporuna göre müvekkiline ait ... adına müşterek avarya garame alacağı doğduğunu, müşterek avarya ilanından sonra davalı ... şirketi ...
 A.Ş, alıcı ve gönderilen sıfatını haiz ...'e sigorta tazminatı ödediğini, böylece yük alıcısının halefi haline geldiğini, ileri sürerek davalıdan garame payı alacağının müşterek avarya olayının meydana geldiği tarihten itibaren işleyecek avans faiziyle birlikte davalı ...Ş.'den tahsiline, yargılama harç ve giderleriyle avukatlık ücretinin davalılar üzerinde bırakılmasına karar verilmesini talep etmiştir.
@@ -63,6 +69,8 @@ Mahkemece, iddia, savunma, toplanan deliller ve tüm dosya kapsamına göre; dav
 SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacının bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 11. HD 2017/5688 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/387072400)
 
 Davacı vekili; müvekkilleri ile davalılar arasında “şirket harici devir ön sözleşmesi” imzalandığını, müvekkillerinin sözleşme ile yüklenmiş oldukları edimleri yerine getirmelerine rağmen davalıların edimlerini ifa etmediklerini, taraflar arasındaki sözleşmede tahkim şartı olmakla birlikte sözleşme ile belirlenen hakemlerin tarafsız olmadıklarını ileri sürerek sözleşmeden doğan alacakların ödenmesine karar verilmesini talep ve dava etmiştir.
 
@@ -80,9 +88,13 @@ SONUÇ: Yukarıda (1) ve (2) nolu bentlerde açıklanan nedenlerle kararın dava
 
 ## Yargıtay 15. HD 2017/2874 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/351597400)
+
 Davacı şirket vekili Avukat ...'ın davacıyı temsile yetkili olduğuna ilişkin onaylı vekâletnamesinin, 3-Davalıların cevap dilekçesi ve varsa eklerinin, 4-Tenfiz istemine konu "Amerikan Tahkim Merkezi Uluslararası Uyuşmazlık Çözüm Merkezi nezdinde teşekkül eden hakim heyetinin verdiği 50-198-T-00004-08 dava sayılı ve 14 Nisan 2010 tarihli Hakem Kararının aslına uygun onaylı suretinin, 5-Mahkemenin 03.06.2016 günlü Dosya Gönderme Formunda "Ekleri: 6 adet klasör" yazılı olduğu halde, Dairemiz'e toplam 2 adet klasör gönderildiğinden, 4 adet klasörün dosyada bulunmadığı anlaşıldığından, mahkemece tüm bu noksan belgelerin yeniden geri çevirmeye mahal vermeyecek biçimde tamamlanarak Dairemiz'e gönderilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 13.07.2017 gününde oybirliğiyle karar verildi.
 
 ## Yargıtay 11. HD 2017/2824 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/359618800)
 
 Davacı vekili, müvekkilinin donatanı olduğu ... Gemisi’nin ...’nın ... Limanı’ndan ...’e “dökme buğday kepeği” yükü taşımak üzere taşıtan ...
 
@@ -101,6 +113,8 @@ SONUÇ : Yukarıda açıklanan nedenlerle Dairemizin 25/06/2014 gün ve 2014/616
 
 ## Yargıtay 23. HD 2017/1073 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/352708600)
+
 Mahkemenin 16.12.2003 tarihli ilamında, sözleşmedeki açık düzenlemede öngörülen hakeme başvuru şartının yerine gelmediği, süresinde yapılan ilk itirazın yerinde olduğu gerekçesiyle, Hakem itirazının kabulüne dair verilen karar Yargıtay 11.
 Hukuk Dairesi'nin 12/04/2005 tarih ve 2004/6686 esas, 2005/3600 karar sayılı ilamı ile taraflar arasındaki 14.01.1995 tarihli sözleşmeye göre uyuşmazlığın çözümü olarak tek yetkilinin hakem kararı olarak öngörülmediği, açıklık ve kesinlik unsuru taşımadığı, taraflar arasındaki uyuşmazlığın çözüm yeri mahkeme olduğundan hakem itirazının kabulüne ve davanın reddine ilişkin verilen kararın isabetli olmadığı gerekçesiyle bozulmasına dair verilen karar uyarınca mahkemece yapılan yargılamada iddia, savunma, bozma ilamı ve tüm dosya kapsamına göre, tarafların uyuşan ortak iradeleri ile sözleşmenin münfesih olduğu, fesih tarihi itibariyle inşaat oranına göre feshin geriye etkili sonuç doğurduğu, Kooperatifler Kanunu 56/6 düzenlemesine şeklen uyulmamış olmakla birlikte yüklenicinin ortakların ödemesi aksadığında bile inşaatın ilerletilmesine imkan tanıyacak şekilde iyi niyetli olarak hareket edildiği gerekçesiyle, asıl davanın reddine, Birleşen davanın kısmen kabulü ile 95.627,46 YTL'nin 28.01.2001 tarihinden itibaren ticari faizi ile birlikte davalıdan tahsiline, karar verilmiştir.
 
@@ -109,6 +123,8 @@ Hukuk Dairesi'nin 12/04/2005 tarih ve 2004/6686 esas, 2005/3600 karar sayılı i
 SONUÇ: Yukarıda açıklanan nedenlerle, asıl davada davacılar vekili ile birleşen davada davalı vekilinin tüm temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 22. HD 2016/17467 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/219509400)
 
 Davacı vekili, müvekkilinin ...... Belediyesi Anka Spor Klubü Derneğinde voleybol antrönörü olarak çalıştığını, ücretlerinin ödenmemesi sebebi ile, tahsili için, aralarında organik bağ bulunan ...... Spor Klubü Derneği ve ... aleyhine yaptıkları icra takibine davalı ... tarafından itiraz edildiğini belirterek itirazın iptali ve icra takibinin devamına karar verilmesini talep etmiştir.
 
@@ -125,6 +141,8 @@ Tahkim sözleşmesi, taraflar arasındaki sözleşmenin bir şartı veya ayrı b
 SONUÇ: Hükmün yukarıda açıklanan sebepten BOZULMASINA …
 
 ## Yargıtay 22. HD 2016/11095 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/197304300)
 
 Davacı işçi, iş sözleşmesinin geçerli sebep olmadan işverence feshedildiğini ileri sürerek feshin geçersizliğine ve işe iadesine karar verilmesini, boşta geçen süre ücret ve diğer haklar ile işe başlatılmama halinde ödenmesi gereken tazminatın belirlenmesini istemiştir.
 
@@ -146,6 +164,8 @@ SONUÇ:Hükmün yukarıda açıklanan sebeplerden BOZULMASINA …
 
 ## Yargıtay 11. HD 2016/8732 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/277490700)
+
 Davacı vekili, müvekkili şirketin .........'da bulunan yabancı firmadan 01.08.2014 tarihinde .../2317 faturayla toplam 328 adet çelik saç emtiası satın aldığını, bu emtiaların....'dan ...'ye...... No:... ..... ... .... nolu ... ..... isimli gemi vasıtasıyla taşındığını, emtianın gemiden tahliye edilmesi sırasında bir kısmının hasarlandığını, bu konuda liman puantörünün ve acentenin tutanak tanzim ettiğini, bu hususta mahkeme kanalıyla tespit yaptırıldığını ileri sürerek, ....807,00 TL hasar bedelinin 08.08.2014 tarihinden itibaren işleyecek reeskont faizi ile birlikte davalılardan tahsilini talep ve dava etmiştir.
 
 Davalı... ....Gemisi .... ..... ve tasfiye halindeki .... ....k Ltd. Şti. vekili, davanın taraflar arasındaki bağlama notunun 28. maddesine göre .... ...da tahkimle çözüleceğini ve İngiliz hukukunun uygulanacağının kararlaştırıldığını, TTK m.
@@ -160,6 +180,8 @@ SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin bütün tem
 
 ## Yargıtay 11. HD 2015/9845 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/126910800)
+
 Mahkemece, iddia, savunma ve dosya kapsamına göre; davalılardan K. B.
 
 …
@@ -169,6 +191,8 @@ Dava; anonim şirket hisse devrinin iptali, olmadığı taktirde hisse bedelleri
 SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davacılar vekilinin sair temyiz itirazlarının reddine, (2) numaralı bentte açıklanan nedenlerle davacılar vekilinin temyiz itirazının kabulü ile kararın davacılar S.. B.. ve M.. B.. yararına BOZULMASINA …
 
 ## Yargıtay 11. HD 2015/6696 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/137191600)
 
 Davacı vekili, müvekkili ile davalı arasında taşımadan kaynakla cari hesap ilişkisinin bulunduğunu, müvekkilinin davalıdaki alacağının tahsili için Bakırköy 5. İcra Müdürlüğü'nün 2012/20739 esas sayılı dosyasında takip başlattığını, davalının borca itirazı nedeniyle takibin durduğunu ileri sürerek davalının icra takibine yaptığı itirazın iptaline ve takibin devamına, asıl alacağın % 40'ından aşağı olmamak üzere icra inkar tazminatına hükmedilmesine karar verilmesini talep ve dava etmiştir.
 
@@ -192,6 +216,8 @@ SONUÇ:Yukarıda (1) numaralı bentte açıklanan nedenlerle davalı vekilinin t
 
 ## Yargıtay 9. HD 2014/26890 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/99956200)
+
 Davacı, toplu iş sözleşmesinden kaynaklanan ikramiye alacağının ödenmediğini ileri sürerek,toplu iş sözleşmesinden kaynaklanan ikramiye alacağı talebinde bulunmuştur.
 
 …
@@ -209,6 +235,8 @@ Temyiz olunan kararın, yukarıda yazılı sebepten dolayı BOZULMASINA …
 
 ## Yargıtay 11. HD 2014/13934 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/102035100)
+
 Davalı vekili, konişmentoya göre söz konusu bir ihtilafın doğması halinde uyuşmazlıkta Londra hakem kurulunun görevli olduğunun belirtildiğini, taşımaya ilişkin 27/08/2010 tarihli konişmentonun Tahkim başlıklı 8. maddesinde bu konişmentoya ilişkin bütün taleplerin Londra'da hakem huzurunda İngiliz Hukuku uygulanmak suretiyle çözüleceğini, mahkemenin görev ve yetkisine itiraz ettiklerini, belirterek davanın usulden ve esastan reddini talep etmiştir.
 
 …
@@ -217,6 +245,8 @@ Dava deniz taşıması sırasında yükte meydana gelen hasar sebebi ile oluşan
 Bu nedenle asıl talep için kabul edilecek tahkim itirazının fer’i nitelikte bulunan kanuni rehin hakkı talebi sebebi ile kabul edilmemesinin doğru olmadığı, mahkemenin tahkim itirazının kabulü ile dava dilekçesinin görevsizlik sebebi ile reddine karar verilmiş olmasının isabetli olduğu ve kararın onanması görüşündeyim. Aksi yöndeki Sayın Daire çoğunluğunun bozma yönündeki gerekçesine bu nedenlerle katılmıyorum.17.09.2014 …
 
 ## Yargıtay 11. HD 2014/12530 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/345755400)
 
 Davacı vekili; müvekkili ile davalı arasında imzalanan 6.8.1997 tarihli anlaşma ile Rize Limanı işletme hakkının davalıya devredildiğini, davalının sözleşmenin 4. maddesi uyarınca işletme devrinden kaynaklı 2009 yılına ilişkin ödemesi gerekli miktarı eksik ödediğini, bu durumun Teftiş Kurulu Başkanlığı müfettişlerince hazırlanan raporlarla ortaya çıktığını, davalıya eksik ödediği miktarı yatırması için ihtarda bulunulduğunu ancak davalının ödemeye yanışmadığını ileri sürerek 40357.34 USD ve ihtar tarihine kadar aylık % 1 işlemiş faizi olan 8004.21 USD'nin toplamı olan 48361.55 USD'nin davalıdan tahsiline, asıl alacağı % 1 sözleşme faizinin uygulanılmasına karar verilmesini talep ve dava etmiştir.
 
@@ -231,6 +261,8 @@ Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesind
 SONUÇ: Yukarıda açıklanan nedenlerle davalı vekilinin temyiz itirazlarının reddi ile hükmün ONANMASINA …
 
 ## Yargıtay 13. HD 2014/6016 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/102811900)
 
 Davacı, davalı K. A.'nın 2007 yılında kurulan işletmelerinin yönetim kurulu başkanı olduğunu, diğer davalılar H. T. ve A.'ın da mali müşavir olduğunu, davalı ...'ın, üyelere işletmenin 2007-2008 yıllarında faaliyet göstermediğini söylemesine rağmen işletmenin faaliyette bulunduğunu, vergi dairesine yatırılması gereken KDV'nin yatırılmadığını, diğer davalılarla birlikte sahte raporlar düzenlenerek elde edilen paraları davalı ...'ın zimmetine geçirdiğini ileri sürerek oluşan 179.406.71.TL zararın davalılardan tahsiline karar verilmesini istemiştir.
 

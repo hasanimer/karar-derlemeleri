@@ -113,6 +113,8 @@ Diğer yandan Mülga HUMK m. 536’ya göre, hakem kararının icra edilebilir h
 
 ## Ankara BAM 24. HD 2026/848 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1209859500)
+
 Yabancı hakem kararının Türk kamu düzenine aykırı olup olmadığının denetlenmesi sırasında kararın içeriğinin kamu düzenine aykırı olup olmadığı değil, kararın ülkemizde icra edilmesinin ve kararın icrasının sonuçlarının Türk kamu düzenine aykırı olup olmadığı incelenmelidir. Zira tenfiz hâkimince, yabancı hakem kararı esastan incelenemez ve hukuka uygunluğu denetlenemez. Şu durumda tenfiz hâkiminin, tenfiz şartları dışında, kararın içeriği üzerinde incelemede bulunma hak ve yetkisi bulunmamaktadır. Aksi hâlin kabulü, tenfiz hâkimini üst mahkeme görevini kendinde bulması şeklindeki bir sonuca götürecektir. (Yargıtay Hukuk Genel Kurulunun 2022/11-660 e., 2023/1066 k. sayılı ilamı)
 
 …
@@ -122,6 +124,8 @@ Davalının istinaf talebinin HMK.'nın 353/1/b-1.maddesi gereğince ESASTAN RED
 …
 
 ## İstanbul BAM 17. HD 2026/290 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1198151200)
 
 Davacı vekili dava dilekçesinde özetle; müvekkilinin, İngiltere'de paket tur satışı yapan bir turizim şirket olduğunu, davalının ise Fethiye'de bulunan ... ...Hotel isimli otelin işleteni olduğunu, taraflar arasında imzalanan sözleşme ile davalı şirketin ücreti mukabilinde, müvekkilinin paket tur sattığı müşterilerine konaklama, yeme, …
 
@@ -139,6 +143,8 @@ Uyuşmazlık, tenfize konu kararın, tenfizinin olanaklı olup olmadığı nokta
 "denilmiştir.Tenfize konu ... ... -... dava nolu, 09.07.2020 tarihli kararı:"Davacı Avukatı dinlendikten sonra davalının yokluğunda şu karar alınmıştır:
 
 ## İstanbul BAM 14. HD 2026/159 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194873600)
 
 İlk Derece Mahkemesince yapılan yargılama sonucunda; "...Somut olayda; İcra edilebilirliğine ilişkin Mahkememizden belge verilmesi istenilen talep konusu Milletlerarası Ticaret Odası Tahkim Divanı tarafından ... ...numaralı dosyasının tahkim yargılaması sonucunda 26 Ekim 2023 tarihli hakem kararına karşı iptal talebi ile karşı tarafın başvuru yaptığı ve yargılama sonucu İstanbul Bölge Adliye Mahkemesi 14. Hukuk Dairesi 2023/5 Esas, 2024/5 Karar sayılı dosyası ile davanın reddine karar verildiği, karşı tarafın bu sefer temyiz yoluna başvurduğunu ve bu temyiz incelemesi sonucu Yargıtay 11.
 
@@ -167,6 +173,8 @@ Davacı vekili istinafa cevap dilekçesinde özetle: ... İcra Müdürlüğü ..
 İİK'nın 177/1.4 maddesi gereğince doğrudan doğruya iflas davası açmak için kural olarak ilamın kesinleşmesine gerek yoktur. Ancak borçlu icranın geri bırakılması kararı alıp, ibraz etmesi halinde mahkeme hükmün kesinleşmesini HMK'nın 165. maddesi uyarınca bekletici mesele yapar. Hükmün onanması halinde iflasa karar verilir, borçlunun borcu olmadığına ilişkin bozma kararı verilmesi halinde ise davanın reddine karar verilir. Somut dava dosyasında, davalı borçlu kooperatif tarafından icra dosyasına dayanak Hakem kararına ilişkin açılan iptal davasında alınmış bir "icranın geri bırakılması" kararı da bulunmadığından davacı tarafça ilgili Hakem kararının henüz kesinleşmeden ilamlı icraya konu edilmesinde bir usulsüzlük bulunmamaktadır. Davalının bu yöndeki istinaf başvurusu yerinde değildir.
 
 ## İstanbul BAM 17. HD 2025/1607 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1185323500)
 
 Davacı vekili dava dilekçesinde özetle; müvekkili ile davalı arasında Hollanda'da açılacak Word Eye göz kliniği için 2015 yılında hizmet sözleşmesi imzalandığını, sözleşme kapsamında davalının, müvekkilinin vereceği danışmanlık hizmetine karşılık 300.936,00 Euro ödemeyi taahhüt ettiğini, davalının danışmanlık hizmet bedelinin yarısı olan 150.468,00 Euro'luk ilk taksidi ödediğini, bakiye ikinci taksidi ödemediğini, bunun üzerine müvekkili tarafından Amsterdam Mahkemelerinde alacak davası açıldığını, ilk derece Mahkemesinin davayı kabul ederek taraflar arasındaki sözleşme hükümlerine istinaden 150.936,00 Euro (faiz ve yargılama giderleri hariç)ödenmesine karar verdiğini, davalının asıl davaya karşılık Amsterdam Mahkelerinde müvekkili aleyhine açılan davasını ispatlayamadığından reddedildiğini, davalının itirazı üzerine Amsterdam Bölge Adliye Mahkemesi tarafından ilk derece Mahkemesi kararının onandığını ve kararın 05.04.2022 tarihinde kesinleştiğini belirterek Hollanda Ticaret Mahkemesi kararının tanınması ve tenfizi ile fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik 400.000,00 Euro'nun faiziyle birlikte davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
 

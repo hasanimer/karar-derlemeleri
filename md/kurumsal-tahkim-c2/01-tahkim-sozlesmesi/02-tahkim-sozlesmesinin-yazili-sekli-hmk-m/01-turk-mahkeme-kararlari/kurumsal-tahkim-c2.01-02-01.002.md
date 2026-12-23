@@ -139,6 +139,8 @@ Davacı vekilinin temyiz itirazlarının kabulü ile temyiz olunan Bölge Adliye
 
 ## Yargıtay 3. HD 2026/129 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1193824100)
+
 Davacı vekili; müvekkilinin davalı ...'i Ankara 4.
 
 …
@@ -155,6 +157,8 @@ Arabuluculuk masraflarına taraflar eşit olarak katlanacaktır. Arabuluculuk gi
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 370/1 ve 373/5 maddeleri uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2025/7649 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1199933400)
 
 Davacı dava dilekçesinde; dava dışı ... Üretim ve Ticaret Anonim Şirketi'ne ait ... İli, ...
 İlçesi, ... mevkinde bulunan...santralinin, müvekkili şirket tarafından 24.07.2021-24.07.2022 vadeli, ... numaralı kâr kaybı sigorta poliçesi ile sigorta örtüsü altına alındığını, elektrik santralinde ... numaralı türbinlerde rulman arızası meydana gelmesi nedeniyle türbinlerin tamamen durması sonucu enerji üretilemediğini veya limitli üretim yapıldığından bu süre içerisinde kâr kaybı zararı oluştuğunu, 01.06.2022 tarihinde ... numaralı türbinin vibrasyon uyarısı vererek stop ettiğini, türbinde main bearing rulmanında hasar tespit edildiğini, rulmanın bilya ve kafesinden parçaların koptuğunun belirtildiğini, değişime karar verildiğini ve diğer 9 türbinin kontrol edildiğini, vibrasyon değerlerinin incelendiğini, ... numaralı türbinlerde bulunan rulmanlarda hasar başlangıç bulgusuna rastlandığını, türbinlerin durması sonucu enerji üretimi azaldığından dolayı kâr kaybı zararı oluştuğunu, kâr kaybı zararının ... klozu kapsamında müvekkili şirketçe karşılanması talebi ile hasarın taraflarına ihbar edilmesi üzerine gecikmeksizin hasar dosyalarının açıldığını, müvekkili şirket tarafından yaptırılan ekspertiz incelemeleri sonucunda zarar miktarlarının tespit edildiğini, 06.12.20 22...
@@ -182,6 +186,8 @@ VI. SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlar�
 
 ## Yargıtay 11. HD 2025/5885 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182961300)
+
 Davacı vekili dava dilekçesinde; davalı ... . Muhasebeci Mali Müşavirlik A.Ş.'nin Türkiye'de bağımsız denetim, bilgi sistemleri denetimi, iç denetim ve muhasebe hizmetlerini sunduğunu, ... Hizmetleri A.Ş.'nin ise...
 
 …
@@ -198,6 +204,8 @@ edilmiştir.
 VI.SONUÇ: Yukarda açıklanan nedenlerle, davacı vekilinin temyiz itirazlarının reddi ile Bölge Adliye Mahkemesince verilen kararın HMK'nın 370/1 hükmü uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2025/4916 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1177966000)
 
 Davacı vekili dava dilekçesinde, davalının dünya çapındaki kulüplerle anlaşarak taraftar tokeni çıkaran .... Türkiye'deki temsilcisi/şubesi olduğunu, davalının zaman içerisinde token bedellerinde değişiklikler yaparak davacıyı zarara uğrattığını ileri sürerek şimdilik 1.000 TL'nin tahsilini talep etmiştir.
 

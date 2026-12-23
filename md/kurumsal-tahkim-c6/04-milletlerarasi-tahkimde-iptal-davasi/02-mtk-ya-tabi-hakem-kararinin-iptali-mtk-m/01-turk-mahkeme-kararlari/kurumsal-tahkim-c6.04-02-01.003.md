@@ -73,6 +73,8 @@ Temyiz olunan Bölge Adliye Mahkemesi (İlk Derece) kararının davacı yararın
 
 ## Yargıtay 11. HD 2026/1114 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203229400)
+
 Davacılar vekili dava dilekçesinde; müvekkillerinin ortağı ve yöneticisi oldukları ...Telekomünikasyon A.Ş.'nin %100 hissesinin davalıya devri konusunda sözleşme imzalanmasının kararlaştırıldığını, 13.06.2020 tarihinde sözleşme imzalanmadan şirket sistemine siber saldırı gerçekleştirildiğini, siber saldırıdan davalının bilgilendirildiğini, imza sürecinin durdurulduğunu, sistemin güvenli hale gelmesi ile hisse devri sürecinin devam ettiğini, satış sözleşmesinin 16.06.2020 tarihinde imzalandığını, şirketin davalıya devrinden sonra bir kez daha siber saldırıya uğradığını, Şirket, siber saldırının arkasındaki Hacker'i sistemden kendi çabalarıyla çıkaramayınca ... şirketinden hizmet aldığını ve saldırganın 07.11.2020 tarihinde sistemden çıkartıldığını, bu süreçte 5 senelik abonelikler içeren siber güvenlik yazılımı, güvenlik duvarı satın alındığı, kriz yönetimi, sosyal medya PR danışmanlığı, hukuki danışmanlık gibi yüklü miktarda hizmet satın alındığını, akabinde hisse devir sözleşmesinde yer alan garantilere dayanılarak 07.11.2020 tarihinde sona eren siber saldırı nedeniyle Şirketin zarara uğradığı, satış sözleşmesindeki maddelerin gerçeği yansıtmadığı ileri sürülerek alıcı ...NV
 tarafından tahkime başvurulduğunu, sözleşmedeki taahhütler gerçek olsaydı bu zararın oluşmayacağını, Kasım saldırganının 5 aydır sistemde olduğunu ve veri sızdırdığını Haziran ve Kasım saldırısının bağlantılı olduğunu, veri koruma yasalarına riayet edilmeyerek daha önce kredi kartı verilerinin depolandığını, kişisel verilerde ihlalin meydana gelmesinin sözleşmenin 12.9.1 maddesi kapsamında ihlal niteliğinde olduğunu, Kişisel Verilerin Korunması Kurumu (KVKK) tarafından 07.06.2022 tarihinde verilen idari para cezasından müvekkilleri davacıların sorumlu olduğunu, sözleşmede sınırsız olduğu belirtilen Nutanix adlı yazılımın abonelik temelli olduğunun anlaşıldığını ve bu durumun sözleşmeye aykırılık teşkil ettiği ileri sürülerek 1.700.000,00 euro talep edildiğini, Hakem Heyeti tarafından 602.375,00 euro +130.909,00 GBP+ 588.605,00 USD+2.504.764,00 TL olmak üzere ...'nin taleplerinin kabul edildiğini, hakem heyetinin tamamının hukukçulardan oluştuğunu, siber güvenlik gibi uzman olmadıkları bir konuda bilirkişi raporu almadan ... tarafından sunulan "Deloitte" raporunu esas alarak karar verildiğini, bilirkişi raporu alınmasından feragat etmedikleri halde feragat ettiklerinin yazıldığını,
 tazminata konu taleplerin tamamı siber güvenlik hizmetleri ve bedellerinden oluştuğu halde teknik inceleme yaptırılmadan adil yargılanma hakkının ihlal edildiğini, tazminata konu avukatlık ücretlerinin makul piyasa koşullarına uygun olup olmadığı, siber saldırı ile illiyet bağı olup olmadığı, her iki saldırı arasında illiyet bağı olup olmadığı, saldırıdan sonra alınan hizmetlerin davacıyı zenginleştirip zenginleştirmediği, alınan sistemlerin siber saldırı sonrasında alınmasının gerekip gerekmediği hususları aydınlatılmadan karar verildiğini, hakem heyetinin kasım saldırısında kredi kartı verilerine erişildiği hususundaki tek verinin hacker ile yapılan mail yazışmaları olduğunu, hackerin kredi kartı verilerine eriştiği hususunda delil bulunmadığını, Kasım 2020 saldırısında tüm idarenin davalı şirkette olduğunu, Haziran saldırısı ile ilgili olarak para cezası uygulanmadığını, ...
@@ -133,6 +135,8 @@ Hakem kararlarının infazı lazım geldiğine dair şerh verilmesi iç tahkim k
 
 ## Yargıtay 3. HD 2026/129 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1193824100)
+
 Davacı vekili; müvekkilinin davalı ...'i Ankara 4.
 
 …
@@ -152,6 +156,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemele
 
 ## Yargıtay 11. HD 2025/6398 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184906800)
+
 Davacı vekili dava dilekçesinde; ...
 
 …
@@ -165,6 +171,8 @@ Taraflar arasındaki tahkim yargılamasının konusu, ticari satıma dair yapıl
 VI. SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazlarının reddi ile Bölge Adliye Mahkemesince verilen kararın HMK'nın 370/4 hükmü uyarınca gerekçesi DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 3. HD 2025/6353 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207692200)
 
 Davacı vekili; davalının, müvekkilinin avukatlık işlerinin yürüttüğünü, aralarında yazılı sözleşme bulunduğunu, vekalet ücreti alacağına ilişkin hakeme başvurulup karar verildiğini, ancak tahkim yerinin yetkisiz olduğunu, uyuşmazlığın konusunu oluşturan Avukatlık Sözleşmesinin hukuka aykırı olduğunu, sözleşmenin 2. bendinde bedele ve cezai şarta ilişkin hüküm kurulduğunu, ancak tahkime başvuran tarafın sözleşmeye koyduğu bu hükmün talep ettiği vekalet ücreti için geçerli olmadığını, zira sözleşmedeki hüküm gereği başvurucunun ücrete hak kazanabilmesi için kendi müvekkili lehine bir sonuç çıkarması gerektiğini, dava konusu olayda böyle bir durumun gerçekleşmediğini, zira dava sonuçlanmadan vekalet ilişkisinin sona erdiğini, azil söz konusu olduğunda bu talebini isteyebileceğine dair olan sözleşme şartının da geçerli olmadığını, sözleşmenin tahkime elverişli olmasının mümkün olmadığını, ayrıca kendisinin okuma yazma bilmediğini belirterek, tahkim kararının iptaline karar verilmesini talep etmiştir.
 
@@ -182,6 +190,8 @@ Temyiz olunan Bölge Adliye Mahkemesi (İlk Derece) kararının davacı yararın
 
 ## Yargıtay 3. HD 2025/5792 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204751900)
+
 Davacı vekili; müvekkili Kulübün Türkiye .... Basketbol Süper Liginde kadın basketbol branşında 2012/2013 sezonundan 2020/2021 sezonuna kadar 9 yıl boyunca mücadele ettiğini, davalı tarafından 2020/2021 sezonu için 75.714,29 TL tutarında yayın geliri makbuzu kesmesinin istenmesi üzerine müvekkili Kulübün 30.10.2020 tarihli ve 587 nolu makbuzu keserek gönderdiğini, davalı tarafından bu bedelin ödendiğini, bunun dışında başka bir yayın gelir makbuzu kesmelerinin talep edilmediğini, ödenen yayın geliri ücretinin sponsor firma tarafından verilen yayın geliri ücreti ile karşılaştırıldığında hakkaniyet ölçüsüne aykırı olduğunu belirterek, şimdilik 1.000,00 TL alacağın davalıdan tahsilini talep etmiştir.
 
 …
@@ -194,6 +204,8 @@ Kanun teklifini ilişkin Adalet Komisyon raporuna göre ise; “Teklifin 1 inci 
 Bu düzenleme karşısında kulüp, sporcu, teknik adam, sağlık personeli, menajer ve maç organizatörü gibi sporla ilgili kişilerin kendi aralarında imzaladıkları transfer, geçici transfer, menajerlik, hizmet, vekalet ve maç organizatörlüğü gibi tüm sözleşmelerden kaynaklanan alacak iddia ve talepleri ile mali haklar, sporun yönetilmesi ve disiplinine ilişkin olmadığından bu kapsam dışındadır. Bu çerçevedeki uyuşmazlıklar ya yargı mercileri nezdinde dava yoluyla ya da tarafların tercihine göre, karşılıklı yazılı mutabakatları ile yargı denetimine tabi olmak üzere spor federasyonlarının kurulları önünde de çözülebilecektir. Benimsenen önerge doğrultusunda Teklifin 1 inci Maddesi Komisyonumuzca oy birliği ile kabul edilmiştir.”
 
 ## Yargıtay 11. HD 2025/4837 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1177512800)
 
 Davacı vekili dava dilekçesinde; davalı firma ile temsilci .. arasında, .. markasının ülkemizde ... tarafından kullanılacağına dair herhangi bir anlaşma ya da yazılı bir mutabakatın mevcut olmadığını, yine ... tarafından Türk Patent ve Marka Kurumu nezdinde yapılmış bir başvuru bulunmadığını, .. markasının Türkiye'de ciddi bir kullanımına dair de herhangi bir ispat sunulamadığını, itiraz dosyasında sunulan markaların birçoğunun, .... ve ... firmalarına ait olmadığını ve ... ve ...'ın doğrudan bağlantılı olmadığını, delil gösterilen bu ürünlerin davalı firma ile herhangi bir ticari bağının da bulunmadığını ileri sürerek müvekkiline ait alan adının davalıya devrini öngören İstanbul Tahkim Merkezi'nin 20.09.2024 tarih Referans No : .. Dava Dosya No : ... nihai hakem kararının iptalini talep etmiştir.
 
@@ -210,6 +222,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile ip
 V. SONUÇ: Davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 6. HD 2025/4452 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1200458000)
 
 Davacı vekili dava dilekçesinde; müvekkili idare ile davalı yükleniciler arasındaki "... İstasyonu ve ...
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 15. HD 2018/1749 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/457091400)
+
 İhtiyati tedbir talep eden vekili, müvekkili ile karşı taraf arasında imzalanan 26/07/2013 tarihli sözleşme uyarınca müvekkilinin işin yapımına devam ederken karşı tarafça sözleşmenin askıya alındığı ve mücbir sebep ilan edildiği, müvekkilince iadesi istenen teminat mektuplarının iade edilmediği, yapılan görüşmeler neticesinde kesin teminat mektubunun kademeli olarak 100.000 USD'ye, avans teminat mektubunun ise 953.000 USD'ye düşürüldüğünü, 3 yılı aşkın süredir mücbir sebebin ortadan kalkmadığını, müvekkilinin yaptığı harcamaların ödenmediğini, taraflar arasında imzalanan sözleşme gereğince uyuşmazlıkların tahkim yoluyla çözülmesinin kararlaştırıldığını, ancak henüz tahkim yargılamasına başlanmadığını ileri sürerek, teminat mektuplarının vadesinin 29/12/2017 ve karşı tarafın adresinin Channel Adaları olduğu dikkate alındığında telafisi güç zararların meydana gelmemesi bakımından halen karşı taraf uhdesinde bulunan .. .
 
 …
@@ -43,6 +45,8 @@ Taraflar arasında düzenlenen 26/07/2013 tarihli sözleşmenin Ek (C) kısmın�
 Talep eden tarafça ihtiyati tedbir istenildiği aşamada henüz tahkim yargılaması başlatılmamış ise de, itiraz incelemesinin yapıldığı aşamada dava açılarak TOBB Tahkim Divanı'nda tahkim yargılaması başlatıldığı ve yargılamanın devam etmekte olduğu anlaşılmaktadır. HMK'nın 390. Maddesine göre ihtiyati tedbire ilişkin taleplerin dava açıldıktan sonra davanın açıldığı mahkemede karara bağlanması gerekir. Bu durumda, karşı tarafça yapılan itirazın TOBB Tahkim Divanı bünyesinde asıl yargılamayı yapan Hakem Kurulu tarafından verilecek karar ile sonuca bağlanması gerektiğinden, yerel mahkemece itirazın değerlendirilmesi için dosyanın TOBB Tahkim Divanı'na gönderilmesine dair 16/02/2018 tarihli ek kararı yerinde olmuştur.
 
 ## İstanbul BAM 19. HD 2018/1670 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/437043500)
 
 Davacı vekili dava dilekçesinde özetle;
 3568 Sayılı Kanun ve bu kanuna ilişkin Yönetmelik ve Tebliğler uyarınca davalı ile 2015 yılında kurumlar Vergisi Tam Tasdik Sözleşmesi düzenlendiğini ve sözleşmelerin gereğinin müvekkili tarafından ifa edildiğini, sözleşmeden doğan YMM ücretlerinin tam olarak ödenmediğini ve sözleşmenin feshine ilişkin 8/1. maddesine rağmen davalı tarafından bildirimsiz ve feshe ilişkin düzenlemeye rağmen aykırı olarak davacı tarafça tek taraflı olarak feshedildiğini, müvekkilince İstanbul Yeminli Mali Müşavirler Odası Hakem Heyetine başvuru yapılarak sözleşmenin usulüne uygun olarak feshedilmemesi nedeniyle 2015 yılı için eksik ödenen ücretin, 2016 yılına ilişkin bir yıllık ücretin talep edildiğini, İstanbul Yeminli Mali Müşavirler Odası Hakem Heyetince 2016/3 sayılı 21.03.2017 tarihli kararla 2015 yılı için eksik ödenen 3.367,32 TL ücret farkı talebinin müvekkilince 7 ay hizmet belirtilerek reddedildiği, 2016 yılında herhangi bir hizmet verilmemesi nedeniyle bu yıla ilişkin bir ücret talebinin de yerinde görülmeyip reddedildiği, ancak 2015 yılına ilişkin sözleşmenin usulüne uygun olarak feshedilmemesi nedeniyle 4 ayılık gelir tutarı olan 5.000,00 TL'nin davalıdan alınarak müvekkiline ödenmesine
@@ -68,6 +72,8 @@ Anılan maddenin 1 nci fıkrasındaki yasal değişiklikten önce, iptal davası
 
 ## İstanbul BAM 14. HD 2018/1042 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/437464300)
+
 Davacı vekili dava dilekçesinde özetle; müvekkili ile davalı ... arasında 12/01/2010 tarihli hisse alım anlaşması imzalandığını ve bu anlaşmada tahkim şartına ilişkin düzenleme bulunduğunu, yine müvekkili ile davalı ... ..., ... . ....... ve ... A.Ş. arasında imzalanan 12/01/2010 tarihli hissedarlar sözleşmesinin 13. maddesinde tahkim şartı düzenlendiğini, müvekkili ile davalı .. ..., .. . ve ... Elektrik ..
 A.Ş. arasında imzalanan 12/01/2010 tarihli hissedarlar sözleşmesinin tahkim şartı ihtiva ettiğini, bu kapsamda tahkim yargılamasının yapıldığı ICC Milletler Arası Ticaret Odası Tahkim Divanın 30/06/2014 tarihli ve ICC 018050/FM/MHM/EMT nolu davaya ilişkin kesin kararının verildiğini, davalı ... tarafından 1998 tarihli ICC Tahkim Kurallarının 29/2. maddesi tahtında düzeltilmesi için başvuruda bulunulduğunu, yine müvekkilinin 31/07/2014 tarihli yazıyla ICC Sekreterliğine kesin kararın düzeltilmesi için başvuruda bulunduğunu, ICC Milletler Arası Ticaret Odası Tahkim Divanının, ICC 018050/FM/MHM/EMT nolu davaya ilişkin 03/11/2014 tarihli ek karar uyarınca hüküm tesis ettiğini ve hükmün kesinleştiğini belirterek sonuçta, ICC Milletlerarası Tahkim Divanının 30/06/2014 tarihli ve 08050/FM/MHM/EMT dava nolu dosyasında verdiği karar ile iş bu kesin karara ek olan 03/11/2014 tarihli ek kararın MÖHUK ve Newyork Sözleşmesi uyarınca tenfizine karar verilmesini talep ve dava etmiştir.
 
@@ -90,6 +96,8 @@ Hakem kararının düzeltilmesi, hesap, yazı ve benzeri maddi hataların düzel
 HMK 353/1.b.1.maddesi uyarınca, tüm davalılar vekillerinin ve davacı vekilinin istinaf başvurularının esastan reddine …
 
 ## İstanbul BAM 12. HD 2018/443 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/400144800)
 
 GEREĞİ DÜŞÜNÜLDÜ : Davacı vekili; müvekkilinin davalı şirkette 10 adet taşınmazı satın aldığını, aralarında gayrimenkul satış vaadi sözleşmesi imzalandığını, sözleşmede tahkim şartı olduğunu, tahkim yoluna başvurduklarını, hakem heyetinin göreve başladığını, ancak 15 Temmuz darbe girişimi sonrasında müvekili şirket vekilinin yurt dışına yerleşmesi nedeniyle sürecin uzadığını ve süresinde karar verilmediğini belirterek HMK 427/2 maddesi gereğince tahkim süresinin 1 yıl süre uzatılmasına karar verilmesini talep etmiştir.
 

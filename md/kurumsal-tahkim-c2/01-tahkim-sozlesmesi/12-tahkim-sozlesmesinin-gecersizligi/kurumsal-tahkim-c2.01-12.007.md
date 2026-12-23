@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2010/3203 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1013688600)
+
 Davalı ...A.G.’yi izafeten... A.Ş. vekili, taraflara arasında navlun sözleşmesi niteliğindeki bağlantı metninde ihtilaf halinde İngiliz hukukunun uygulanacağı, uyuşmazlığın Londra’da tahkim yolu ile çözüleceğinin kararlaştırıldığını, mahkemenin bu davayı görmeye yetkili ve görevli olmadığını, TTK.nun 1069. maddesi hükmüne göre gönderilenin sürestarya ücreti ile sorumlu olduğunu, gemilerin gecikmesine davacı neden olduğunu savunarak, davanın reddine karar verilmesini talep etmiştir.
 
 …
@@ -36,11 +38,15 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davacı Admiral Inc. Ş
 
 ## Yargıtay 13. HD 2009/8769 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/834529000)
+
 Somut olayda, taraflar arasındaki paket tur tatil sözleşmesinden doğan ihtilaf, 4077 sayılı kanunun 6/c ve 23.maddeleri nazara alındığına bu yasa kapsamında kalmakta ve ihtilafı çözmede tüketici mahkemeleri görevli olduğundan, sözleşmedeki tahkim şartı geçersizdir. Uyuşmazlığın hakemler vasıtası ile çözümlenme olanağı yoktur. Öyle olunca hakem kurulunca açıklanan bu hususlar göz ardı edilerek, görevleri kapsamında olmayan dava hakkında verdikleri, usul ve yasaya aykırı karar HUMK 533/3 maddesi hükmü gereği bozulmalıdır.
 
 SONUÇ: Yukarıda açıklanan nedenlerle kararın BOZULMASINA …
 
 ## Yargıtay 15. HD 2009/2571 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/854280600)
 
 HUMK’nın 516. maddesi uyarınca iki tarafın aralarındaki uyuşmazlığın çözümü için hakem tayin etmeleri mümkündür. Tahkime gidileceği özel bir sözleşmede kararlaştırılabileceği gibi, asıl sözleşmeye tahkim şartı da konulabilir. Yine aynı Yasa’nın 517. maddesine göre, tahkimin yazılı olması gerekir. Tahkim sözleşmesi ve şartı yazılı olarak yapılmadıkça geçersizdir. Bunların yanında tahkim şartı ya da hakem sözleşmesinin geçerli olabilmesi için açık ve kuşkuya yer vermeyecek şekilde kararlaştırılması gereklidir. Eldeki davada yanlar arasında imzalanan tarihsiz sözleşmenin 27. maddesinin 2. cümlesinde “anlaşmazlık halinde ... ve eşi hakem olacaklardır” yazılı olup bundan başka tahkimle ilgili bir hüküm bulunmamaktadır. Sözleşmede uyuşmazlığın hakemde bakılarak çözümleneceği açık ve kesin biçimde kabul edilmediği gibi, hakemlerin açık kimlikleri de belirtilmediğinden geçerli bir tahkim şartının varlığının kabulü mümkün değildir.
 
@@ -50,11 +56,15 @@ SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile karar
 
 ## Yargıtay 15. HD 2009/2429 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/854167300)
+
 Hakem heyeti işin esasını incelemeksizin, taraflar arasındaki sözleşmenin 15. maddesine göre tahkim şartının geçersiz olduğu, yargılamanın genel mahkemelerde çözümlenmesi gerektiğinden bahisle görevsizlik kararı verdiğine göre, Avukatlık Asgari Ücret Tarifesinin 7/2 maddesi gereğince maktu vekâlet ücreti tayini yerine, nispî vekâlet ücretine hükmetmesi doğru görülmediğinden kararın bozulması gerekir ise de, düşülen bu hatanın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden, HUMK’nın 438/VII. maddesi gereğince kararın düzeltilerek onanması uygun görülmüştür.
 
 SONUÇ: Yukarıda 1. bendde yazılı nedenlerle davacı vekilinin sair temyiz itirazlarının reddine, 2. bent uyarınca kabulü ile kararın hüküm kısmının 2. bendinin, 2. satırında yazılı “5.180,00 YTL” rakamının çıkarılmasına, yerine “500,00 TL” rakamının yazılmasına, hükmün değişik bu şekliyle DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 15. HD 2009/2082 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16804300)
 
 Mahkemece davalı S..’ın hakemlikten memnu olduğunun tespitine karar verilmekle beraber sözleşmenin geçersizliği isteminin reddine karar verilmiş, karar taraflarca temyiz edilmiştir.
 
@@ -65,6 +75,8 @@ taraftan birinin vekili sıfatıyla hareket eden kişinin davaya hakem olarak ba
 SONUÇ: Yukarıda (1.) bendde yazılı nedenlerle davalıların temyiz itirazlarının reddine, (2.) bent uyarınca davacının temyiz itirazlarının kabulüyle kararın davacı yararına BOZULMASINA …
 
 ## Yargıtay 9. HD 2009/536 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16772600)
 
 Davacı, işe iadesine karar verilmesini istemiştir.
 
@@ -80,6 +92,8 @@ SONUÇ: Temyiz olunan kararın yukarıda yazılı sebepten BOZULMASINA …
 
 ## Yargıtay 13. HD 2008/11075 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/838513200)
+
 Davacılar vekili, müvekkillerinin davalılardan 3 günlük Yılbaşı- Kurban Bayramı için tur satın aldıklarını, ancak gittiklerinde termal otelin çok soğuk olduğunu, giriş yaptıkları gün öğle yemeği verilmediğini, ertesi günüde aynı aksaklıkların devam ettiğini, yılbaşını paltolarla geçirip sabaha hasta olduklarını, Tüketici Mahkemesine açtıkları davanın tahkim kurulunun görevli olduğu gerekçesi ile reddedilmesi üzerine Tahkim Kurulundan ödedikleri tur bedeli olan 1.163.00 YTL ile her bir müvekkili için ayrı ayrı 2.500.00 YTL den olmak üzere toplam 10.000.00 YTL manevi tazminatın davalılardan tahsiline karar verilmesini istemiştir.
 
 Davalı ... Lt Şt sadece otel rezervasyonu yapıldığını, davalı ...
@@ -94,6 +108,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle kararın BOZULMASINA …
 
 ## Yargıtay 15. HD 2008/5617 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/858134200)
+
 Tarafların, aralarında düzenledikleri sözleşmenin bir maddesi ile (tahkim şartı) veya müstakil bir anlaşma ile (tahkim sözleşmesi) kamu düzenine ilişkin bulunmayan bir ihtilâfın hakemlerce çözümlenmesini kararlaştırmaları mümkündür. Ancak, ihtilâfın kural olarak mahkemelerde çözümlenmesi esas olduğundan, tahkim düzenlemesinin de bu doğrultuda tereddüte yer vermeyecek şekilde belirgin olması gerekir. Dava konusu 15.06.2004 tarihli ...13. Noterliği’nin 009094 yevmiye sayısı ile düzenlenen kat karşılığı inşaat sözleşmesinin “Hakem Tayini” başlıklı 25. maddesinde taraflar sözleşmenin uygulanmasında çıkabilecek sorunların çözümünde hakem olarak ...’in kabul edildiği, sorunlarında çözüm sağlanamadığı takdirde mahkemeye gidileceğini kararlaştırmış oldukları için tahkim şartı kesinlik taşımadığından geçersizdir.
 
 …
@@ -101,6 +117,8 @@ Tarafların, aralarında düzenledikleri sözleşmenin bir maddesi ile (tahkim �
 SONUÇ: Yukarıda açıklanan nedenlerle temyiz olunan kararın BOZULMASINA …
 
 ## Yargıtay 19. HD 2007/10941 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/888960800)
 
 Hakem Heyetince davacının sözleşmenin devam edilmesine karar verilmesini istemiş ise de, bu talebini fesih bildiriminin geçersizliğine dayandırmadığı, sözleşmeye göre davalının neden göstermeden sözleşmeyi feshedebileceği, feshin MK.nun 2.maddesindeki dürüstlük kuralına aykırı olmadığı, sözleşme yapma zorunluluğunun piyasa ekonomisinin hakim olduğu hukuk sistemlerinde bu yapıdan doğabilecek bazı sakıncaları ve özellikle ekonomik gücün kötüye kullanılmasını engellemek amacıyla öngörüldüğü, sözleşme yapma zorunluluğunun mevcut olduğu hallerde sözleşme yapmaktan kaçınmanın hukuka aykırı davranış olduğu, doğalgaz satışının söz konusu olduğu yerde başka bir arz bulunmadığı ve 12 km uzunluğundaki boru hattı davalıya ait olması nedeniyle sözleşme yapma zorunluluğu bulunsa bile davalının sözleşme yapmaktan kaçınmadığı, davacıya imzalanmak üzere yeni sözleşme gönderdiği yeni sözleşme imzalanmadığından hakemin sözleşmeye müdahalesinin söz konusu olamayacağı, doğalgaz satış fiyatının normatif kurallara aykırı bir fiyat üzerinden davalının sözleşme yapmaya zorlanamayacağı, davalının sözleşmeyi geçerli bir fesih beyanıyla sonlandırdığı gerekçesiyle 6.9.1996 tarihli sözleşmenin 24.2.2007 tarihi
 itibariyle sona ermiş bulunduğuna, davalının sözleşme yapma zorunluluğunun olmadığına, sözleşmenin tekrar oluşturulması talebinin yerinde bulunmadığına, davalının hakemine ve üçüncü hakeme ödediği 15.400 YTL’nin davacıdan alınıp davalıya verilmesine karar verilmiş, karar davacı vekili tarafından temyiz edilmiştir.
@@ -111,6 +129,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 15. HD 2007/7754 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/859349200)
+
 …
 
 maliklere 3.100.000 USD ödemeyi taahhüt ve kabul etmiştir. Sözleşmenin bu hükmü ile birlikte tamamı dikkate alındığında davacıların satın alıp inşaat yapacakları taşınmazdaki bağımsız bölümlerin 1/2’sinin alım hakkının davalıya tanınması amaçlanmıştır. Adi yazılı şekilde düzenlendiğinden alım sözleşmesi geçersizdir. Sözleşmede, asıl sözleşmenin geçersizliğinin tahkim şartını ortadan kaldırmayacağına dair hüküm bulunmamaktadır. Alım (iştira) sözleşmesinin resmi şekilde yapılmasına ilişkin hüküm kamu düzenine ilişkindir. Mahkeme olarak kabulü mümkün olmayan hakem kararıyla tapuda taşınmaz mal payının devri sağlanamaz. Bu nedenledir ki tapuda pay devrini gerektiren sözleşmelerde tahkim usulü cereyan etmeyeceğinden sözleşmeye konulan tahkim şartı da geçersizdir.
@@ -120,6 +140,8 @@ maliklere 3.100.000 USD ödemeyi taahhüt ve kabul etmiştir. Sözleşmenin bu h
 SONUÇ:Yukarıda açıklanan nedenlerle davacıların temyiz itirazlarının kabulü ile kararın BOZULMASINA …
 
 ## Yargıtay 15. HD 2007/4389 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/863571800)
 
 Davalı taraf cevabında; hakem bildiriminin Milletlerarası Tahkim şartına uygun olarak yapıldığını, geçerli olduğunu buna yönelik itirazın ancak hakem mahkemelerinde yapılabileceğini savunarak davanın reddini istemiştir.
 
@@ -135,6 +157,8 @@ SONUÇ:Yukarıda açıklanan sebeplerle kararın temyiz eden davalı taraf yarar
 
 ## Yargıtay 15. HD 2007/3494 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/859528000)
+
 Davacı (taşınmazın paydaşı), sözleşmenin ilk aşamasını yani imâr plânlarının hazırlanması ve onaylatılması işlerini davalı yapmadığı halde, yapmış gibi gösterdiğini, yapıldığı kabul edilse bile taşınmazlardan %40 yerine %52 oranında kesinti yapıldığından işin ayıplı olduğunu, bu konuda imâr planlarının iptâli için dava açtığını vs. ileri sürerek fesih hakkını kullandığını belirterek 06.05.2002 tarihinde noterde düzenlenen 20528 ve 20529 No’lu iki adet sözleşmenin feshini talep ve dava etmiştir.
 
 Davalı cevabında, fesih şartlarının oluşmadığını savunarak davanın reddini istemiştir.
@@ -149,6 +173,8 @@ Yine 21.06.2001 tarih ve 4686 sayılı Milletlerarası Tahkim Kanunu’nun 4/son
 SONUÇ: Yukarıda açıklanan sebeplerle davacının temyiz itirazlarının kabulüyle hakem kararının BOZULMASINA …
 
 ## Yargıtay 13. HD 2006/12276 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/841529800)
 
 Davacılar, davalının düzenlediği ...-2 adlı geziye 23-30 ... 2003 tarihinde katılmak üzere sözleşme yapıldığını, ancak gezide ayıplı hizmet verildiğini ileri sürerek, ödenen tur bedeli 1732 dolar ile 50’şer YTL. manevi tazminata karar verilmesini istemiştir.
 
@@ -166,6 +192,8 @@ SONUÇ : Yukarıda açıklanan nedenlerle, temyiz olunan kararın davacılar yar
 
 ## Yargıtay 13. HD 2006/9703 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/846552000)
+
 Davacılar, Club ... Tur. tarafından düzenlenen 23-30 Kasım 2003 tarihleri arasında ... ve ... Şehirlerini kapsayan tura, bedelini ödeyerek katıldıklarını, ancak hizmetin ayıplı ifa edildiğini, olaydan büyük üzüntü duyduklarını ileri sürerek, 50.000.000 Tl.den toplam 550.000.000 Tl. manevi tazminat ile tur bedeli olan 8108 Doların davalıdan tahsilini istemişlerdir.
 
 Davalı, taraflar arasındaki Seyahat sözleşmesinin 19. maddesi uyarınca doğacak uyuşmazlıklarda ... Tahkim Kurulu ve usullerinin yetkili olduğunu, takibin haksız ve fahiş olduğunu savunarak davanın reddini dilemiştir.
@@ -178,6 +206,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle temyiz edilen hükmün davacılar yarar
 
 ## Yargıtay 15. HD 2006/2105 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/859626800)
+
 Yanlar arasında imzalanan 17.10.2003 tarihli sözleşmenin 33. maddesinde; bu sözleşmeden doğacak ihtilafların İzmir Ticaret Odası Tahkim Yönetmeliğine göre çözüleceği kabul edilmiştir. Davalı ... ile İzmir Ticaret Odası arasında organik bağ bulunmaktadır. Ticaret odasının başkanı aynı zamanda Organize Sanayi Bölgesinin başkanlığını yapmaktadır. Organize Sanayi Bölgesi İzmir Ticaret Odasının bünyesinde oluşturulan bir kuruluştur. Öte yandan dosyada mevcut (İzmir Ticaret Tahkim-Uzlaştırma-Hakem Bilirkişilik) Yönetmeliği İzmir Ticaret Odasınca hazırlanmış olup bu yönetmelikte hakemlerin listeden sırasıyla seçileceği, liste dışından seçilen hakemlerin vazife görmelerinin Oda Meclisinin onayına bağlı olduğu 17. maddede hüküm altına alınmıştır. Bu durumda tahkim şartının geçersiz olduğu kabul edilmelidir. Esasen ihtilafların çözümü kural olarak mahkemelerin görevinde olduğundan kesin tahkim iradesini yansıtmayan ya da açıkça yanlı olduğu gözlenen durumlarda tahkim şartının bağlayıcı bulunmadığı kabul edilmelidir. Bu durumda mahkemece tahkim …
 
 …
@@ -185,6 +215,8 @@ Yanlar arasında imzalanan 17.10.2003 tarihli sözleşmenin 33. maddesinde; bu s
 SONUÇ: Yukarıda açıklanan sebeplerle kararın temyiz eden davacı yararına BOZULMASINA …
 
 ## Yargıtay 11. HD 2003/3012 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16316900)
 
 Davacı A.... Turizm Seyahat Ticaret Ltd.Şti., davalıyla aralarında imzalanan "ihracat işbirliği Sözleşmesi" uyarınca, sözleşmeyle belirlenen hizmet bedelinin tahsili, teminat senetlerinin kendilerine verilmesi, imalatçıya ait olan navlun ve sigorta bedellerinin imalatçı tarafından nakliyeciye ödenmesini teminen, hakeme müracaatla, anılan hususlarda bir karar verilmesini istemiştir.
 

@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 3. HD 2024/4521 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1117327200)
+
 Davalı vekili; taraflar arasındaki işbirliği sözleşmesi gereğince uyuşmazlığın tahkim yoluyla çözülmesi gerektiğini, 5718 sayılı MÖHUK uyarınca davacının teminat yatırma yükümlülüğünün bulunduğunu, işbirliği sözleşmesi kapsamında alınan 31.10.2022 tarihli kararın ve izlenen sürecin hukuka ve sözleşmeye uygun olduğunu, işbirliği sözleşmesi kapsamında taraflar arasındaki ilişkinin 6102 sayılı Türk Ticaret Kanunu (6102 sayılı Kanun) anlamında ticari işletmeye veya ticari ilişkiye vücut vermediğini, davanın bu kanun hükümleri çerçevesinde görülmesinin hukuken mümkün olmadığını savunarak, davanın reddini istemiştir.
 
 …
@@ -39,6 +41,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inc
 
 ## Yargıtay 6. HD 2024/4510 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1112662900)
+
 İlk Derece Mahkemesince, eser sözleşmesinin uyarlanması talepli davada dava konusu uyuşmazlığın sözleşme ilişkisinden kaynaklandığı, sözleşmenin taraflarca imzalandığı ve sözleşmede tahkime ilişkin şart bulunduğu, davacının sözleşmedeki dava şartını yerine getirmediği, davalı tarafından tahkim ilk itirazının usulünce ileri sürüldüğü gerekçesiyle, davanın usulden reddine karar verilmiştir.
 
 …
@@ -48,6 +52,8 @@ Kamu düzenine aykırılık hallerinin re'sen gözetildiği, istinaf nedenleriyl
 SONUÇ: Yukarıda açıklanan nedenlerle Ankara Bölge Adliye Mahkemesi 27. Hukuk Dairesi kararına ilişkin davacı vekilinin tüm temyiz istemlerinin reddiyle usul ve kanuna uygun bulunan kararın ONANMASINA …
 
 ## Yargıtay 11. HD 2024/3861 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1053513200)
 
 Davacı vekili dava dilekçesinde; taraflar arasındaki ham petrol alım-satım anlaşması uyarınca İstanbul Ticaret Odası Tahkim Heyetinin yetkilendirildiğini, bu nedenle açılacak davalarda dava şartı olarak arabulucuya başvurma zorunluluğu bulunmadığını, ancak dava konusu uyuşmazlığın esasının Anayasa'ya aykırılık itirazı içermesi nedeniyle konunun tahkim usulü ile çözülmesinin de mümkün olmadığını, taraflar arasındaki sözleşmenin 8 inci maddesinde fiyat düzenlenirken 5015 sayılı Petrol Piyasası Kanun'un 10 uncu maddesine atıf yapıldığını ve kanundaki değişikliklerin sözleşmeye aynen yansıtılacağının belirtilerek bunun kanundan kaynaklı bir zorunluluk olarak sözleşmeye eklendiğini, ancak kanunda değişiklik yapıldığını, fiyat hesaplanmasına yönelik sözleşmedeki menfaat dengesinin temelden sarsıldığını, özelleştirme yapıldığında şirketi satın alanların uygulanmakta olan yerli ham petrol sözleşmelerini o günün koşullarında kabul ettiklerini, ancak son dönemde yapılan değişikliklerin özelleştirmede var olan şartları esaslı biçimde değiştirdiğini ve hukukun öngörülebilirlik ilkesini ciddi biçimde zedelediğini belirterek, kanun değişikliğinin Anayasa'ya aykırılığı nedeniyle Anayasa
 Mahkemesine başvurularak ilgili maddelerin iptalinin istenilmesine ve kanun değişikliği nedeniyle fazladan ödemek zorunda kaldıkları şimdilik 10.000,00 TL'nin ödeme tarihinden itibaren avans faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
@@ -65,6 +71,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile ta
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 6. HD 2024/3457 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1109179200)
 
 Davacılar vekili; müvekkilleri ile yüklenici dava dışı ... İnşaat Nakliye Gıda Turz. San. ve Tic. Ltd. Şti. arasında arsa payı karşılığı inşaat sözleşmesi imzalandığını, yüklenici olarak sözleşmeyi akdeden ... İnş. Nak. Gıda Turz.
 
@@ -95,6 +103,8 @@ SONUÇ: Yukarıda (1) numaralı paragrafta açıklanan nedenlerle, davalılar ve
 
 ## Yargıtay 6. HD 2024/3430 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1109185500)
+
 İlk Derece Mahkemesince, taraflar arasındaki sözleşmede tahkim şartının yer aldığı, davalının da tahkim ilk itirazında bulunduğu, her ne kadar sözleşmede iş bedelinin taşınmaz devri suretiyle yapılacağı kararlaştırılmış ise de resmi şekilde yapılmadığından, taşınmazın aynına ilişkin sözleşmenin bu hükümlerinin geçerliliğinin bulunmadığı, bu itibarla tahkime elverişlilik yönünden bir engeli olmadığı gerekçesiyle, asıl ve birleşen davada tahkim itirazının kabulü ile davaların usulden reddine karar verilmiştir.
 
 …
@@ -104,6 +114,8 @@ Bu durumda, mahkemece, somut uyuşmazlığın tahkime elverişli olmadığı gö
 SONUÇ: Yukarıda açıklanan nedenlerle ilk derece mahkemesi kararı ile bu karara karşı yapılan istinaf başvurusunun esastan reddine ilişkin kararın usul ve yasaya aykırı olması nedeniyle HMK'nın 373/1. maddesi gereğince İstanbul Bölge Adliye Mahkemesi 53. Hukuk Dairesi kararı KALDIRILARAK; İstanbul Anadolu 6. Asliye Ticaret Mahkemesi’nin 27.04.2022 tarihli …
 
 ## Yargıtay 3. HD 2024/3407 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1107601500)
 
 Davacılar vekili; davalı ile davacılar arasında 27.04.2018 tarihli vekalet sözleşmesi imzalandığını, konkordatoya yönelik işlemlerinin takibinde davalı vekilin özensiz davranması üzerine, 14.07.2020 tarihinde haklı olarak azlettiklerini, azil üzerine davalının İzmir 3. Asliye Ticaret Mahkemesinde açılan ve devam eden konkordatoya ilişkin davada alacak talebinde bulunduğunu, bu alacağa itiraz ettiklerini, davacılardan ... Kimya Şirketi ile ... yönünden konkordato talebinin tasdik edilmesi üzerine davalının, bu kez aleyhlerine İzmir 20.
 
@@ -122,6 +134,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemele
 
 ## Yargıtay 6. HD 2024/2987 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1086634700)
+
 İlk derece mahkemesince, eser sözleşmesine dayalı tazminat davasında davacı ile davalı tarafından devralınan şirket arasındaki sözleşmede tahkim şartı olduğu, davalının süresinde tahkim ilk itirazında bulunduğu, tahkim sözleşmesinin hükümsüz, tesirsiz veya uygulanmasının imkansız olmadığı gerekçesiyle davanın usulden reddine karar verilmiştir.
 
 …
@@ -131,6 +145,8 @@ Kamu düzenine aykırılık hallerinin resen gözetildiği, istinaf nedenleriyle
 SONUÇ: Yukarıda açıklanan nedenlerle İzmir Bölge Adliye Mahkemesi 14. Hukuk Dairesi kararına ilişkin davacı vekilinin tüm temyiz sebeplerinin reddiyle usul ve kanuna uygun bulunan kararın ONANMASINA …
 
 ## Yargıtay 6. HD 2024/2901 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1086526300)
 
 İlk Derece Mahkemesi kararı asıl davada davacılar-birleşen davada davalılar vekilince duruşmalı, asıl davada davalı-birleşen davada davacı vekilince duruşmasız olarak temyiz edilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, 24.09.2024 tarihinde duruşma yapılmasına ve duruşma gününün taraflara davetiye ile bildirilmesine karar verilmiştir.
 
@@ -144,6 +160,8 @@ Yukarıda yer verilen açıklamalara, dava dosyası içindeki bilgi ve belgelere
 
 ## Yargıtay 4. HD 2024/2756 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1106434400)
+
 Davalı vekili cevap dilekçesinde; dava konusu poliçelerde yer alan dain-i mürtehin sıfatına sahip olan bankanın ödemeye muvafakat etmesi gerektiğini, murisin kanser tedavisi gördüğünü, sigorta poliçesinden önce bu konuda bilgilendirme yapmadığını, ölüm ile bu hastalık arasında illiyet bağı olduğundan talebin teminat kapsamında olmadığını belirterek davanın reddini istemiştir.
 
 …
@@ -155,6 +173,8 @@ Davalı vekili cevap dilekçesinde; dava konusu poliçelerde yer alan dain-i mü
 Davacıların tüm temyiz itirazlarının reddi ile temyiz olunan İtiraz Hakem Heyeti kararının ONANMASINA …
 
 ## Yargıtay 3. HD 2024/2195 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1088793000)
 
 Davacı vekili; müvekkili davacının serbest avukat olduğu ve davalıların vekili olarak aralarında yapılan yazılı avukatlık sözleşmesi gereğince konkordato talebi davasını açıp takip ettiğini bunun yanında pekçok dava ve işlerini yürüttüğünü ancak davalıların müvekkili vekillikten haksız olarak azlettiklerini ileri sürerek müvekkilinin vekillikten doğan 84.975,37 TL alacağının ve konkordato ödeme planına dahil edilmesi gereken 71.919,65 USD ve 515.715,95 TL.nin fazlaya ilişkin hakları saklı kalmak kaydıyla, her bir alacak kaleminin doğduğu tarihten itibaren işleyecek avans faiziyle birlikte davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep ve dava etmiştir.
 
@@ -171,6 +191,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararıyla; ta
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inci maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2024/2189 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1082750300)
 
 Davacı vekili dava dilekçesinde; taraflar arasındaki işlem anlaşmalarına göre, sözleşme eki şeklinde teminat maksatlı tanzim edilmiş 21.12.2017 keşide tarihli 436.660 (dörtyüzotuzaltıbinaltıyüzaltmış) euro tutarlı ve 21.12.2017 keşide tarihli 236.340,00 euro tutarlı bonoların, kamu düzenine ilişkin ve tarafların üzerinde serbestçe tasarrufta bulunamayacakları kambiyo vasfına yönelik olarak;
 
@@ -189,6 +211,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 i
 
 ## Yargıtay 11. HD 2024/2039 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1051151000)
+
 Davacı vekili dava dilekçesinde; müvekkilinin satın aldığı hayvan yeminin davalıya ait gemiye Rusya'dan hasarsız şekilde yüklendiğini, temiz konişmento düzenlendiğini, yükün Samsun Limanı'nda tahliyesi anında kullanılmaz halde hasarlandığının tespit edildiğini, hasarın taşıma esnasında meydana geldiğini, yükün hasarlı şekilde satıldığını, müvekkilinin 210.391,40 USD zarara uğradığını, hasar nedeniyle oluşan zararın tahsili için başlatılan takibe davalının itiraz ettiğini ileri sürerek itirazın iptaline, inkar tazminatına hükmedilmesine karar verilmesini talep etmiştir.
 
 …
@@ -204,6 +228,8 @@ Mahkemenin 24.02.2016 tarihli 2015/712 E., 2016/166 K. sayılı kararı ile dava
 Davalı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 11. HD 2024/1641 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1020423500)
 
 Davacı vekili dava dilekçesinde; eski unvanı Çiçeksepeti Çiçekçilik San. ve Tic. Ltd. Şti. olan dava dışı A100 Tur. Tic. Ltd. Şti. (A100) ile dava dışı ....
 
@@ -228,6 +254,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile ta
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 ... maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2024/721 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1017328900)
 
 Davacı vekili dava dilekçesinde; sigortalısı dava dışı ... Export şirketi tarafından Almanya’da yerleşik Caterpillar Flobal Mınıng Europe ... firmasından, 09.02.2015 tarih ve R619144-T120 no.lu fatura ile olarak satın alınan emtianın müvekkil şirketçe nakliyat sigorta poliçesi ile sigortalandığını, sigortalı emtianın Çin’den İzmir’e gemi yolu ile ve İzmir’den Soma’ya karayolu ile taşınmak üzere ... ve ... yolu ile kombine nakliyesi ve teslimatı için taşıma işini 09.02.2015 tarihli ve 4812-1582-502-125 sayılı konişmento tahtında davalı ... firmasına izafeten Kuehne+Nagel Nak. Ltd. Şti.nin yüklendiğini, sigortalı emtianın İzmir Alsancak Limanına varışını müteakip 31.03.2015 tarihinde ithalat işlemleri tamamlanıp 01.04.2015 tarihinde Soma-Manisa’ya teslim edilmek üzere diğer davalı ... Lojistik Nak. San. ve Tic. Ltd.
 Şti.’ne ait araca yüklendiğini, aynı gün aracın yola çıktığını ve saat 03.25 sularında Bergama çıkışında devrilerek taşınan sigortalı emtiada hasar meydana gelmesi üzerine sigorta eksperince 67.418,93 USD hasar tazminatının müvekkili şirketçe sigortalısına ödendiğini, müvekkili şirketin 6102 sayılı Türk Ticaret Kanunu'nun (6102 sayılı Kanun) 1472 nci ve 1481 ... maddeleri gereği sigortalısının haklarına halef olduğunu, davalı ... şirketine izafeten Kuehne+Nagel Nak. Ltd. Şti.ne 6102 sayılı Kanun'un 105 ve devamı gereği taşıyıcı firmanın acentesi sıfatıyla husumet yöneltildiğini, taşıyıcının 6102 sayılı Kanun'un 1178 ... maddesi uyarınca sorumlu olduğunu, diğer davalı ... Lojistik Nak. San. ve Tic. Ltd.

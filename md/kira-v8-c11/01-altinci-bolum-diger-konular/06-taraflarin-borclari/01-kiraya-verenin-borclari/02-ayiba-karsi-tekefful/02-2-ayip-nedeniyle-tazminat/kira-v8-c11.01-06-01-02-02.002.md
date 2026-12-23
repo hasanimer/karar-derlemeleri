@@ -25,9 +25,13 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 15. HD 2017/118 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/295713000)
+
 Yukarıda yapılan açıklama ve sözü edilen kurallarla birlikte somut olay değerlendirildiğinde; mahkeme kararının gerekçesinde; "bilirkişi raporuna göre davacının inşaatın teslim tarihi olan 30/05/2010 tarihinden dava tarihine kadarki dönem için talep edebileceği kira tazminat bedelinin 4.094,00 TL olduğunu yine eksik ve ayıplı imalâtlar ile kira kaybı bedelinin 5.465,40 TL olacağının beyan edilmesi karşısında bu zararın davalı tarafça davacılara ödendiğine ilişkin dosyaya herhangi bir kayıt ve belge ibraz edilmemesi karşısında davacının davasının bu kısım yönünden kabulüne karar vermek, fazlaya ilişkin talebi reddetmek gerekmiş" ibarelerine yer verildiği halde hüküm kısmında "davacının davasının kısmen kabul kısmen reddine, kira kayıp bedeli 4.094,00 TL ayıplı imalat bedeli 6.136,74 TL olmak üzere toplam 10.230,74 TL'nin dava tarihinden itibaren yasal faizi ile birlikte davalılardan alınıp davacıya verilmesine, fazlaya ilişkin talebin reddine" şeklinde hüküm kurulmuştur.
 
 ## Yargıtay 23. HD 2016/3163 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/233093000)
 
 … Gecikme tazminatı kural olarak sözleşmede kararlaştırılan teslim tarihinden, (teslim edilmesi gereken tarihten) eserin eksiksiz ve ayıpsız olarak sözleşmeye uygun biçimde fiilen teslim edildiği tarihe kadar ya da iş sahibinin bağımsız bölümü fiilen kullanmaya başladığı veya üçüncü kişiye oturulabilir şekilde kiraya verdiği ya da (teslim edilmesi gereken tarihten sonra) sattığı tarihe kadar istenebilir. Kiraya vermek suretiyle ekonomik yarar sağlandığında gecikme tazminatı istenemez. Davalının teslim edilmesi gereken tarihe uymayıp temerrüde .../...
 
@@ -39,28 +43,40 @@ Taraflar arasındaki arsa payı karşılığı inşaat sözleşmesinin işin tes
 
 ## Yargıtay 23. HD 2016/2951 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/233114800)
+
 … Diğer taraftan gecikme tazminatı, kural olarak sözleşmede kararlaştırılan teslim tarihinden, (teslim edilmesi gereken tarihten) eserin eksiksiz ve ayıpsız olarak sözleşmeye uygun biçimde fiilen teslim edildiği tarihe kadar ya da iş sahibinin bağımsız bölümü fiilen kullanmaya başladığı veya üçüncü kişiye oturulabilir şekilde kiraya verdiği ya da (teslim edilmesi gereken tarihten sonra) sattığı tarihe kadar istenebilir. Somut olayda, birleşen davada davacılardan ...'ın, kendisine düşen zemin kat 17 nolu bağımsız bölümü 24.01.2013 tarihinde sattığı anlaşılmış olup, mahkemece bu tarihten sonra anılan bağımsız bölüm için gecikme tazminatı istenemeyeceğinin gözetilmemesi hatalı olmuştur.
 
 Bu durumda, mahkemece, inşaatın teslimi gereken 29.09.2012 tarihinden, asıl davanın açıldığı 05.02.2013 tarihi itibariyle, sözleşmenin 6. maddesinde belirtilen 6 aylık maktu kira tazminatına ve 7. ayda ödenecek tazminata ilişkin süreler henüz dolmadığından, rayiç kira bedelleri üzerinden gecikme tazminatına yönelik istemin tümüyle reddine, birleşen davada ise 29.04.2013 tarihi ile birleşen davanın açıldığı 27.05.2013 tarihleri arasındaki dönem için rayiç kira bedelleri üzerinden gecikme tazminatına hükmedilebileceği gözetilerek, bu döneme ilişkin rayiç kira bedelleri ile ilgili bilirkişiden ek rapor alınması ve sonucuna göre bir karar verilmesi gerekirken, yanılgılı gerekçeyle yazılı şekilde hüküm kurulması doğru olmamıştır. …
 
 ## Yargıtay 23. HD 2016/382 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/237062400)
+
 Gecikme tazminatı kural olarak sözleşmede kararlaştırılan teslim tarihinden, eserin eksiksiz ve ayıpsız olarak sözleşmeye uygun biçimde teslim edildiği tarihe kadar ya da iş sahibinin teslimden önce bağımsız bölümü fiilen kullanmaya başladığı veya üçüncü kişiye kiraya verdiği ya da sattığı tarihe kadar istenebilir. Gecikme tazminatı, sözleşmede kararlaştırılmamış olsa bile, zararın kanıtlanması koşuluyla, zamanaşımı süresi içerisinde, her zaman, râyiç kira üzerinden istenebilir; sözleşmede kararlaştırılmışsa, ayrıca zararın kanıtlanmasına gerek yoktur; çünkü, taraflar gecikme zararını baştan kabul ettikleri için, bu kabul hükmü tarafları bağlar. Sözleşmede kira ödeneceğine dair hüküm yoksa veya miktar gösterilmeden rayiç kira ödeneceği kararlaştırılmışsa, mahalli rayiçlere uygun olan kira bedelinin bilirkişiye hesaplattırılması gerekir.
 
 ## Yargıtay 23. HD 2015/6699 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/118748200)
 
 Öte yandan, 6098 sayılı TBK'nın 470. vd. (BK'nın 355. vd.) maddelerinde yer alan eser sözleşmesinin bir türü olan arsa payı karşılığı inşaat sözleşmelerinde, inşaatın kararlaştırılan tarihte tesliminin gerçekleştirilememesi durumunda yüklenici borçlu temerrüdüne düşer ve arsa sahibinin TBK'nın 125. (BK'nın 106/2.) maddesince seçimlik hakkı doğar. Arsa sahibi bu seçimlik hakkını, geciken ifayı beklemek ve gecikme tazminatını istemek olarak kullanmış ise sözleşmeyi feshetmeden, ileride olası eksik-ayıplı işlere ilişkin alacağının muacceliyetini fiili teslime erteleyerek, gecikme tazminatı alacağını her ay sonu itibariyle talep veya dava ederek, eserin teslimini bekleyebilir. Gecikme tazminatı kural olarak sözleşmede kararlaştırılan teslim tarihinden, eserin eksiksiz ve ayıpsız olarak sözleşmeye uygun biçimde teslim edildiği tarihe kadar ya da iş sahibinin teslimden önce bağımsız bölümü fiilen kullanmaya başladığı veya üçüncü kişiye kiraya verdiği ya da sattığı tarihe kadar istenebilir.
 Gecikme tazminatı, sözleşmede kararlaştırılmamış olsa bile, zararın kanıtlanması koşuluyla, zamanaşımı süresi içerisinde, her zaman, râyiç kira üzerinden istenebilir; sözleşmede kararlaştırılmışsa, ayrıca zararın kanıtlanmasına gerek yoktur; çünkü, taraflar gecikme zararını baştan kabul ettikleri için, bu kabul hükmü tarafları bağlar. Sözleşmede kira ödeneceğine dair hüküm yoksa veya miktar gösterilmeden rayiç kira ödeneceği kararlaştırılmışsa, mahalli rayiçlere uygun olan kira bedelinin bilirkişiye hesaplattırılması gerekir. Somut uyuşmazlıkta, asıl davada davacı, gecikme tazminatı talebinde de bulunmuş olup, mahkemece yüklenicinin edimini yerine getirip getirmediği hususu araştırılmaksızın hüküm tesis edilmesi doğru olmamış bozmayı gerektirmiştir.
 
 ## Yargıtay 6. HD 2015/6648 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/137491300)
+
 Kiralanan şeyin ayıpları kiralayanın (davalının) tekeffülü altındadır. Bu ayıplar, kiralananın sözleşme ile güdülen amaca uygun biçimde kullanılmasını veya işletilmesini imkânsız kılacak yahut da bu kullanım ve işletmeyi önemli surette azaltacak çeşitten olmalıdır. Kiracı (davacı) kira parasının indirilmesini isteyebileceği gibi sözleşmeden dönme hakkını da kullanabilir. Kiracının iki seçimlik hakkı vardır. Ya akdi fesih eder ve akdin feshi nedeniyle maruz kaldığı zararının tazminini ister, ya da ücretten uygun bir miktar indirilmesini ister. (BK. md. 249/2) 6098 sayılı Türk Borçlar Kanunu'nun 301. maddesinde de kiraya verenin, kiralananı kararlaştırılan tarihte, sözleşmede amaçlanan kullanıma elverişli bir durumda teslim etmek ve sözleşme süresince bu durumda bulundurmakla yükümlü olduğu düzenlenmiştir. Kiralananın ayıplı olarak teslimi nedeniyle kiralananın kullanılmasında imkânsızlık veya derecesinde düşüklük meydana gelmiş ise bu durumda kiracının TBK’nun 123. ve 125.maddeleri dairesinde hareket ederek mevcut ayıbı uygun bir sürede kiraya verene ihbar etmesi beklenir.
 
 ## Yargıtay 6. HD 2015/6647 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/137493000)
+
 Kiralanan şeyin ayıpları kiralayanın (davalının) tekeffülü altındadır. Bu ayıplar, kiralananın sözleşme ile güdülen amaca uygun biçimde kullanılmasını veya işletilmesini imkânsız kılacak yahut da bu kullanım ve işletmeyi önemli surette azaltacak çeşitten olmalıdır. Kiracı (davacı) kira parasının indirilmesini isteyebileceği gibi sözleşmeden dönme hakkını da kullanabilir. Kiracının iki seçimlik hakkı vardır. Ya akdi fesih eder ve akdin feshi nedeniyle maruz kaldığı zararının tazminini ister, ya da ücretten uygun bir miktar indirilmesini ister. (BK. md. 249/2) 6098 sayılı Türk Borçlar Kanunu'nun 301. maddesinde de kiraya verenin, kiralananı kararlaştırılan tarihte, sözleşmede amaçlanan kullanıma elverişli bir durumda teslim etmek ve sözleşme süresince bu durumda bulundurmakla yükümlü olduğu düzenlenmiştir. Kiralananın ayıplı olarak teslimi nedeniyle kiralananın…
 
 ## Yargıtay 23. HD 2015/5375 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/201592400)
 
 Diğer yandan, gecikme tazminatı kural olarak sözleşmede kararlaştırılan teslim tarihinden, eserin eksiksiz ve ayıpsız olarak sözleşmeye uygun biçimde teslim edildiği tarihe kadar ya da iş sahibinin teslimden önce bağımsız bölümü fiilen kullanmaya başladığı veya üçüncü kişiye kiraya verdiği ya da sattığı tarihe kadar istenebilir.
 
@@ -70,9 +86,13 @@ Adı geçen davalı taraf, davacıya isabet eden bağımsız bölümlerin daha �
 
 ## Yargıtay 20. HD 2015/5005 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/195492000)
+
 Bu duruma göre davalar, karma sözleşme (satım+eser) niteliğindeki kat karşılığı inşaat sözleşmesi gereğince taraflara bırakılan bağımsız bölümlerin ve eksik ve ayıplı imalatlar nedeniyle değer kaybı ve kira kaybı tazminat istemlerine ilişkin olup, anılan bu tür uyuşmazlıklar 6102 sayılı TTK'nın 4. maddesinde tahdidi olarak sayılan ticari davalardan olmadığı gibi dava her iki tarafın ticari işletmesi ile ilgili hususlardan doğan bir hukuk davası da olmadığından, uyuşmazlığın davanın ilk açıldığı .... Asliye Hukuk Mahkemesinde görülüp sonuçlandırılması gerekmektedir.
 
 ## Yargıtay 6. HD 2015/1749 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/147479000)
 
 … 6098 Sayılı Türk Borçlar Kanunu'nun 301. maddesi hükmü ( mülga 818 Sayılı Borçlar Kanunu'nun 249 / 1 maddesi) gereği kiraya veren kiralananı kararlaştırılan tarihte, sözleşmede amaçlanan kullanıma elverişli durumda teslim etmek ve sözleşme süresince bu durumda bulundurmakla yükümlüdür. Kira, sürekli bir akit olduğundan hem sözleşmenin kurulmasından önce var olan, hem de akdin devamı süresince kiracının bir kusuru olmaksızın ortaya çıkan ayıplar kiraya verenin tekeffülü altındadır. Diğer bir anlatımla, kiraya veren sözleşme süresince kiralananın kullanmaya elverişli halde bulunması için gerekli önlemleri almak durumundadır. Bu yükümlülüğe aykırı davranıldığı takdirde kiracının bu nedenle oluşan zararının tazmini sorumluluğu gündeme gelir.
 
@@ -82,11 +102,15 @@ teslim edememiş durumda olduğunu, sözleşmeyi ihlal ettiğini, sözleşmenin 
 
 ## Yargıtay 6. HD 2014/9462 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/97174900)
+
 … 6098 Sayılı Türk Borçlar Kanunu'nun 301. maddesi hükmü ( mülga 818 Sayılı Borçlar Kanunu'nun 249 / 1 maddesi ) gereği kiraya veren kiralananı kararlaştırılan tarihte, sözleşmede amaçlanan kullanıma elverişli bir durumda teslim etmek ve sözleşme süresince bu durumda bulundurmakla yükümlüdür. Kira, sürekli bir akit olduğundan hem sözleşmenin kurulmasından önce var olan, hem de akdin devamı süresince kiracının bir kusuru olmaksızın ortaya çıkan ayıplar kiraya verenin tekeffülü altındadır. Diğer bir anlatımla, kiraya verenin sözleşme süresince kiralananın kullanmaya elverişli halde bulunması için gerekli önlemleri almak durumundadır. Bu yükümlülüğe aykırı davranıldığı takdirde kiracının bu nedenle oluşan zararının tazmini sorumluluğu gündeme gelir. Teslim borcunu gereği şekilde yerine getirmeyen ya da kiralananı tahsis amacıma uygun surette arz etmeyen kira verene karşı borçlunun temerrütü hükümleri uygulanabileceği gibi, bundan dolayı doğan bir zarar varsa bunun da tazmini yoluna gidilebilir.
 
 Dava konusu olayda; davalı kiraya veren sözleşme ile yüklendiği edimleri yine sözleşmede kararlaştırılan zamanlarda yerine getirmediğinden davacı kiracının sözleşmeyi akdin 44.3 maddesi gereğince feshetmesinde bir usulsüzlük bulunmamaktadır. Bu durumda mahkemece asıl ve birleşen davada davacının talepleri üzerinde durularak sonucuna göre bir karar verilmesi gerekirken, yazılı şekilde her iki davanın da reddine karar verilmesi doğru görülmediğinden hükmün bozulması gerekmiştir. …
 
 ## Yargıtay 6. HD 2013/14848 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/521676900)
 
 … 6098 Sayılı Türk Borçlar Kanunu'nun 301. maddesi (mülga 818 Sayılı Borçlar Kanunu'nun 249/1 maddesi) hükmü gereği kiraya veren kiralananı kararlaştırılan tarihte, sözleşmede amaçlanan kullanıma elverişli bir durumda teslim etmek ve sözleşme süresince bu durumda bulundurmakla yükümlüdür. Kira, sürekli bir akit olduğundan hem sözleşmenin kurulmasından önce var olan, hem de akdin devamı süresince kiracının bir kusuru olmaksızın ortaya çıkan ayıplar kiralayanın tekeffülü altındadır. Diğer bir anlatımla kiralayan sözleşme süresince kiralananın kullanmaya elverişli halde bulunması için gerekli önlemleri almak durumundadır. Bu yükümlülüğe aykırı davranıldığı takdirde kiracının bu nedenle oluşan zararının tazmini sorumluluğu gündeme gelir. Teslim borcunu gereği şekilde yerine getirmeyen ya da kiralananı tahsis amacına uygun surette arz etmeyen kiraya verene
 
@@ -95,18 +119,26 @@ Tacir olan davacının basiretli davranarak pasta ve gıda imalatı işi için k
 
 ## Yargıtay 6. HD 2013/14847 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/521674500)
+
 6098 Sayılı Türk Borçlar Kanunu'nun 301. maddesi ( mülga 818 Sayılı Borçlar Kanunu'nun 249/1 maddesi ) hükmü gereği kiraya veren kiralananı kararlaştırılan tarihte, sözleşmede amaçlanan kullanıma elverişli bir durumda teslim etmek ve sözleşme süresince bu durumda bulundurmakla yükümlüdür. Kira, sürekli bir akit olduğundan hem sözleşmenin kurulmasından önce var olan, hem de akdin devamı süresince kiracının bir kusuru olmaksızın ortaya çıkan ayıplar kiralayanın tekeffülü altındadır. Diğer bir anlatımla, kiraya veren sözleşme süresince kiralananın kullanmaya elverişli halde bulunması için gerekli önlemleri almak durumundadır. Bu yükümlülüğe aykırı davranıldığı takdirde kiracının bu nedenle oluşan zararının tazmini sorumluluğu gündeme gelir. Teslim borcunu gereği şekilde yerine getirmeyen ya da kiralananı tahsis amacına uygun surette arz etmeyen kiraya verene karşı borçlunun temerrütü hükümleri uygulanabileceği gibi, bundan dolayı doğan bir zarar varsa bunun da tazmini yoluna gidilebilir.
 Davacı kiracı, davada sözleşme gereği ödemiş olduğu kira bedelleri ile kiralanana yapılan imalat bedellerinin tahsilini istediğine göre 6098 Sayılı Türk Borçlar Kanunu'nun 125. maddesindeki (mülga 818 Sayılı Borçlar Kanunu'nun106. maddesi)seçimlik hakkını sözleşmeden dönme yolunda kullandığının kabulü gerekir. Kiracı…
 
 ## Yargıtay 23. HD 2013/2900 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/487462900)
+
 HUMK 74., 75. ve 76.maddeleri gereğince hakim tarafların ileri sürdükleri maddi vakıalar ve bunlara bağlı netice-i taleplerle bağlı ve fakat hukuki tavsiflerle bağlı olmayıp kanunları resen uygulamakta ve neticeye vardırmakla yükümlüdür. Davacı talepleri dava dilekçesinde ....07.2005 tarihli sözleşme ....madde gereğince, müvekkillerine ... daire düşeceği belirtilirek geç teslimden doğan kira tazminat istenmiş, davacı vekili ........2011 tarihli keşifte kira istemini C Blok ... no'lu bağımsız bölüme hasretmiştir. Her iki talebin kira başlangıcı yönünden sonuçları farklı olmakla öncelikle talebin sözleşme gereği geç teslimden doğan kira (cezai şart) istemi mi, yoksa ...'e ruhsat tarihinden itibaren oturmak için tahsis edilen dairenin kira bedeli mi olduğu tereddüte yer vermeyecek şekilde belirlenerek ve tarafların ileri sürdüğü deliller de sözleşme kapsamına göre değerlendirilerek, sonucuna göre bir hüküm kurulması gerekirken, bu hususlar üzerinde yeterince durulmadan sözleşmenin .../son maddesine göre hukuki tavsifle hüküm kurulması doğru görülmemiştir.
 
 ## Yargıtay 23. HD 2013/2425 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/452208100)
+
 Gecikme tazminatı kural olarak sözleşmede kararlaştırılan teslim tarihinden, eserin eksiksiz ve ayıpsız olarak teslim edildiği tarihe kadar ya da iş sahibinin teslimden önce bağımsız bölümü fiilen kullanmaya başladığı veya üçüncü kişiye kiraya verdiği tarihe kadar istenebilir. Mahkemece, davacıya isabet eden bağımsız bölümlere ilişkin, teslim edilmesi gereken tarih olan 17.07.2010'dan dava tarihine kadar kira tazminatı hesaplanarak sonuca gidilmiş ise de, davalı tarafça bilirkişi raporuna itiraz dilekçesinde dairelerde kiracıların bulunduğunun savunulmuş ve gerekçeli kararda bazı dairelerde oturanların olduğunun açıklanmış olmasına rağmen davacıya teslimi gereken dairelerden hangilerinin ve hangi tarihte fiilen teslim edildiği konusunda herhangi bir araştırma ve inceleme yapılmamıştır. Bu durumda, mahkemece, dava konusu bağımsız bölümlerin davacıya fiilen teslim edildiği tarih ya da dairelerin 3. kişilere kiraya verildiği tarihler araştırılarak, sonucuna göre bir karar verilmesi gerekirken, eksik incelemeye dayalı olarak yazılı şekilde hüküm tesisi doğru olmamıştır.
 
 ## Yargıtay 11. HD 2010/5076 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1020645200)
 
 … Asıl ve birleşen dava, kooperatif ortaklığına dayalı tapu iptal ve tescil, ayıplı ve eksik imalat ile konut teslim edilmemesi nedeniyle kira kaybı tazminatlarının tahsili istemlerine ilişkindir. Davacının, davalı kooperatifte iki ortaklığının bulunduğu, davanın bu iki ortaklığa dayalı olarak açıldığı ve yargılama sırasında bir ortaklık dolayısıyla anlaşmanın sağlandığı hususları uyuşmazlık konusu değildir. Yapılan yargılama sonucunda davacının uyuşmazlığa konu ortaklıklarına ilişkin olarak halen bir takım akçalı yükümlülüklerini yerine getirmediği, aidat borcunun bulunduğu tespit edilmiştir. Esasen, bu yön davacı tarafın da kabulündedir. Ayrıca, uyuşmazlığa konu taşınmazda keşif tarihi itibariyle ayıplı veya eksik imalat tespit edilmemiştir. Esasen, davacı vekilinin ayıplı ve eksik imalata yönelik temyiz itirazı da bulunmamaktadır.
 
@@ -116,19 +148,27 @@ Yapı kooperatifi ortaklığındaki asıl amaç, ödenen aidatlar karşılığı
 
 ## Yargıtay 13. HD 2009/6001 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/831847200)
+
 4077 sayılı yasanın 4/2 maddesi ayıplı malın neden olduğu zararlardan satıcıyı sorumlu tutmuştur. Aynı yasanın 30.maddesi bu kanunda hüküm bulunmayan hallerde genel hükümlerin uygulanacağını öngörmüştür. BK. 202 maddesi yollamasıyla BK.nun 205.maddesinin 2.fıkrası; ".... Satıcı, bunlardan maada alıcıya ayıplı mal teslim etmesinden doğrudan doğruya tevellüt etmiş olan zararıda ayrıca tazmin etmeye mecburdur", 3.fıkrası "Satıcı kendisine hiçbir kusur isnat edilemeyeceğini ispat etmedikçe, alıcının diğer her türlü zararlarını tazmin etmeye mecburdur." düzenlemesini getirmiştir. Bu yasal düzenleme doğrultusunda davalı hiçbir kusuru olmadığını kanıtlamadıkça oluşan davacı zararından sorumludur. Davalılar, toplanan delillerle kusurlu olmadıklarını kanıtlamayadıklarından tüketicinin ihtiyacını karşılamak için araç kiralamak zorunda kalmasından doğan zararıda karşılamakla yükümlüdür. (Tüketicinin Korunması Hukuku Prof. Aydan .... Görevlisi ... 2004 Baskı sayfa 133.) Bu bağlamda davacı aracın ayıplı olması ve kullanamaması nedeniyle uğradığı zararı, isteyebilir.
 Mahkemece, öncelikle davacıdan araç yoksunluğu nedeniyle yapmak zorunda kaldığı masraflara ilişkin delilleri sorulup, toplanarak sonucuna uygun bir karar verilmesi gerekirken, yazılı gerekçe ile davanın reddine karar verilmesi usul ve yasaya aykırı olup, bozma nedenidir.
 
 ## Yargıtay 15. HD 2009/21 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/853443200)
 
 Sözleşmenin 9. maddesinde düzenlenen hüküm, hukuki niteliği itibariyle BK’nın 158/II. maddesinde belirtilen ifaya ekli cezai şart olmayıp, dayanağını BK’nın 106/II. maddesinden alan ve gecikme sebebiyle oluşan zarar ve ziyanın tazminini amaçlayan bir hükümdür. Bu itibarla gecikme tazminatı mahiyetindeki bu istemin teslimde itirazî kayıt ileri sürülmesine gerek olmadan sözleşme uyarınca teslimi gereken tarihten, inşaatın sözleşme koşullarına uygun şekilde bitirilip teslim edildiği tarihe kadarki dönem için ve zamanaşımı süresi içinde dava konusu yapılabilmesi mümkündür. Belirtilen hukuki duruma göre yüklenicilerin geciktiği tüm süre için gecikme veya somut olaydaki özelliği dikkate alınarak adlandırılacak olursa kira tazminatına hükmedilmek gerekirken, tazminata esas sürenin eksik işlerin tamamlanabileceği süre ile sınırlandırılması doğru olmadığı gibi, cezai şart niteliği taşımayan gecikme tazminatının olayda uygulama yeri bulunmayan BK’nın 161/III. maddesi uyarınca tenkisi de usul ve yasaya aykırı olmuştur.
 Kaldı ki kabule göre de, dava konusu iş TTK’nın 12/III. maddesine göre ticari bir iş, davalı yükleniciler de dolayısıyla tacir sıfatına haiz olduklarından TTK’nın 24. maddesi uyarınca haklarında hükmedilecek cezai şartın tenkis edilemeyeceğinin nazara alınmaması da yerinde olmamıştır.
 
 ## Ankara BAM 22. HD 2026/77 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194533600)
+
 Öncelikle davacının ayıplı aracı kullanamadığı süre için tazminat talep etmesi mümkün olup, zararın varlığının kabul edilmesi için somut bir belgeye de gerek bulunmamaktadır. Emsal kiralama ücretlerine göre davacının talepte bulunulması mümkündür (Aynı yönde Yargıtay 11. Hukuk Dairesinin 26/06/2024 Tarih, 2023/3339 Esas, 2024/5266 Karar sayılı ilamı).
 
 ## İstanbul BAM 14. HD 2025/1211 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1160220800)
 
 Dosya kapsamına göre; davacının yurt dışından satın aldığı emtianın, navlun faturasına göre davacı akdi taşıyıcı tarafından taşınmasının üstlenildiği, davalının bu taşımayı dava dışı ... Logistic Taşımacılık ve Tic. Ltd. Şti.aracılığı ile gerçekleştirdiği, CMR belgesine göre emtiaların ... plakalı tıra yüklenerek taşımanın yapıldığı, .... Dış Tic. Ltd. Şti.tarafından işletilen antrepoda tutulan 22.03.2018 tarihli tutanağa göre, emtianın taşındığı tırın antrepoya mühürsüz olarak giriş yaptığı, davacıya ait olması gereken 31 kap emtianın 16 orjinal kap olarak araçtan çıktığı, 15 kabın ise eksik olduğunun tespit edildiği, antrepo işleten şirket ve gümrük memurlarınca tutanağın imzalandığı, emtianın taşındığı aracın sürücüsünün Kıraç Polis Merkezi Amirliğinde verdiği ifadesinde, 20.03.2018 günün 11.00 sularında Akaçaburgaz Mah.Hadımköy yolu üzerinde durakların olduğu yerde aracı park ettiğini, yolun karşısındaki ... firmasına evrak teslim etmek için araçtan indiğini, yaklaşık 20 dakika sonra aracın yanına geldiğini, tırın arkasındaki koruma kilidinin kırılmış olduğunu gördüğünü belirttiği anlaşılmaktadır.
 Mahkemece hükme esas alınan bilirkişi raporunda, aracın tek başına sahipsiz, korunaksız, yol üzerinde hırsızlık tehlikelerine açık şekilde, belli süre kamera ve güvenlik olmaksızın bırakıldığı, burada meydana gelen hırsızlığın uluslararası tırların sürekli geçtiği bir yol üzerinde organize hırsızlık şebekelerinin sürekli kullandığı bir yerde meydana geldiği, bu halde taşıyıcının sınırlı sorumluluktan faydalanamayacağı tespit edilmiştir. Dava konusu taşıma Hollanda-Türkiye arasında yapılmakta olup taşımanın CMR Konvansiyonu'nun 1.maddesin uyarınca, CMR Konvansiyonu hükümlerine tabi olduğu görülmektedir. CMR'nin 17/1.maddesine göre, taşımacı, yükü teslim aldığı andan, teslim edinceye kadar, bunların kısmen veya tamamen kaybından ve doğacak hasardan sorumludur. 17/2.maddesinde ise, eğer kayıp, hasar veya gecikme istek sahibinin hatası veya ihmalinden, taşımacının hatasından değil de, istek sahibinin verdiği talimattan, yüke has bir kusurdan yahut da taşımacının önlemesine olanak bulunmayan durumlardan ileri gelmiş ise, taşımacının sorumlu olmayacağı düzenlenmiştir.
@@ -147,6 +187,8 @@ Dosyadaki belgelere, mevcut delil durumuna, kararın dayandığı delillerle bel
 Alacak arsa payı karşılığı inşaat sözleşmesinden kaynaklanma olup, eserin tamamlanıp tamamlanmadığının ve rayiç kira miktarının tespiti konusunda bilirkişi ile tespit yapılması zorunlu olduğundan, alacağın likit kabul edilebilmesi mümkün değildir. Bu durumda, davacı arsa sahibinin koşulları oluşmayan icra inkar tazminatı talebinin reddi yerine, kabulüne karar verilmesi doğru olmamıştır. …
 
 ## İstanbul BAM 13. HD 2025/285 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1123064200)
 
 Nakliyat Şirketi tarafından imzalanan tutanakla vincin hasarlı şekilde teslim edildiği tespit edilmiştir. Ankara 2. Asliye Ticaret Mahkemesi'nin 2018/513 Esas sayılı dosyasında alınan bilirkişi raporları ve verilen karar ile ... Şirketine ait vincin davalı ... Nakliyat Şirketi tarafından taşınmak üzere teslim alındığında hasarsız olduğu, Özbekistan'dan Türkiye'ye karayolu ile taşındığı sırada hasara uğradığı tespit edilmiş ve bu yönde verilen karar kesinleşmiştir. Davacı, dış ilişkide davalılar ile birlikte müştereken ve müteselsilen sorumlu olduğu ... Şirketi tarafından başlatılan icra takip dosyalarına, hüküm altına alınan tüm tazminatı ödemiş olup TBK'nın 168. maddesi uyarınca alacaklının yani ... Şirketi'nin haklarına halef olarak iç ilişkide davalılara sorumlu oldukları miktar yönünden rücu etmiştir. Dava konusu taşıma uluslararası karayolunda gerçekleştiğinden uyuşmazlığa CMR hükümlerinin uygulanması gerekmektedir. Davalı ... Nakliyat Şirketi taşıma sözleşmesinin tarafı ve akdi taşıyıcı, davalı ... ise fiili taşıyıcıdır.
 CMR Konvasiyonu'nun 17. maddesi ile taşıyıcının, yükü teslim aldığı andan, teslim edinceye kadar, bunların kısmen veya tamamen kaybından ve doğacak hasardan sorumlu olduğu, eğer kayıp, hasar veya gecikme istek sahibinin hatası veya ihmalinden, taşıyıcının hatasından değil de, istek sahibinin verdiği talimattan, yüke has bir kusurdan yahut da taşıyıcının önlenmesine olanak bulunmayan durumlardan ileri gelmiş ise, taşıyıcının sorumluluğunun söz konusu olmayacağı, 18. maddesi ile sorumluluktan kurtulma hallerinden birinin gerçekleştiğini ispat külfetinin taşıyıcıda olduğu kabul edilmiştir. Davacı taşıma sözleşmesinin tarafı olmayıp taşıma konusu vinci kiralayan kişidir. Davacının hasarın meydana gelmesinde herhangi bir kusurunun bulunmadığı, davalı taşıyıcılar yönünden CMR Konvansiyonu'nda sayılan sorumluluktan kurtulma hallerinin gerçekleşmediği ve davalı taşıyıcıların meydana gelen zarardan sınırlı sorumluluk hükümleri gereği, dava konusu taşıma yönünden ... nolu nakliyat emtea taşıma sigorta poliçesini düzenleyen davalı ... Sigorta Şirketi'nin de poliçe kapsamında sorumlu oldukları kesinleşen Mahkeme kararı ile sabittir.

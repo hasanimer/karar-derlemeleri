@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2011/16592 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1040703500)
+
 Davacı vekili, dava dışı Ferco İntertrade Ltd. Şti.nin ithal ettiği demir cevherinin Gürcistan’ın Poti Limanından Türkiye’nin Nemrut Limanı'na deniz yolu ile nakliyesi işini ... adlı gemisiyle davalının üstlendiğini, emtianın Türkiye’ye vardığında yapılan ölçümde eksiklik tespit edildiğini, davacı tarafından sigortalı şirkete tazminat ödendiğini belirterek, 57.084,05 USD alacağın 27/10/2008 tarihinden itibaren işleyecek T.C.Merkez Bankası kısa vadeli yıllık döviz faizi ile birlikte aynen veya fiili ödeme günü TL karılığı olarak davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, davaya konu charter parti ile meydana gelebilecek uyuşmazlıklara İngiliz Hukuku ve Londra Tahkim Kuralları'nın uygulanacağının kararlaştırıldığını, davacının halefiyet hakkını dayandırdığı sigorta ilişkisinin tarafları ile taşıma sözleşmesinin taraflarının farklı olduğunu, sigortalı Ferco İntertrade Ltd. Şti.'nin yükün alıcısı bulunduğunu konişmentodaki ciroların varlığını ispat etmek zorunda olduğunu, aksi takdirde davcının husumet yöneltme hakkına sahip bulunmayacağını, iddia edilen yükün eksikliğinden davalının sorumlu olmadığını savunarak, davanın reddine karar verilmesini talep etmiştir.
@@ -35,6 +37,8 @@ SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin bütün tem
 
 ## Yargıtay 15. HD 2011/5502 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/765453000)
+
 Yargıtay İçtihadı Birleştirme Hukuk Genel Kurulu'nun 28.01.1994 günlü ve Esas 1993/4, Karar 1994/1 sayılı İçtihadı Birleştirme Kararında taraflar tahkim sözleşmesi veya şartında hakemlerin uyuşmazlığı maddi hukuk kurallarına göre çözümlemelerini öngördükleri takdirde buna aykırı karar verilmesinin temyiz nedeni olacağı kabul edilmiştir. Somut olayda taraflar arasındaki hakem şartında uyuşmazlığın maddi hukuk kurallarına göre çözümleneceğine dair herhangi bir hüküm bulunmadığından temyiz konusu karar HUMK'nın 533. maddesinde sayılan nedenlerle bozulabilir. Davalı kooperatif vekilince dayanılan temyiz nedenleri HUMK'nın 533. maddesinde öngörülen temyiz nedenlerine uymamakta ise de, HUMK'nın 530. maddesinde hakemlerin davanın esası ve mesarifi hakkındaki karar ile masrafın miktarını tasrih ile mükellef oldukları belirtilmiştir.
 Davanın esası ve yargılama giderleri hakkındaki karar ile yargılama giderlerinin miktarı ve bu arada vekâlet ücreti yargılama masraflarına dahil olup, 29.05.1957 tarih 4/16 sayılı Yargıtay İçtihadı Birleştirme kararında karşı tarafa yüklenmesi gereken yargılama giderinden olan vekâlet ücretine diğer yargılama giderlerinde olduğu gibi mahkemece kendiliğinden hükmedileceği belirtildiğinden davalı kooperatif vekilinin vekâlet ücretine yönelik temyiz itirazlarının incelenmesi sonucu; karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi'nin 7. maddesi uyarınca görevsizlik, yetkisizlik, dava ön şartlarının yokluğu veya somut olayda olduğu gibi davalı belediye yönünden husumet nedeniyle davanın reddinde delillerin toplanmasına ilişkin ara kararı gereğinin yerine getirilmesinden önce karar verilmesi durumunda tarifede yazılı ücretinin yarısına, karar gereğinin yerine getirilmesinden sonraki aşamada ise tamamına hükmolunacağından, ancak davanın görüldüğü mahkemeye göre hükmolunacak avukatlık ücreti ikinci kısmın ikinci bölümünde yazılı miktarı geçemeyeceğinden hakkındaki dava husumetten reddedilen davalı ... için 575,00 TL maktu vekâlet ücretine hükmedilmesi gerekirken tarife
 uyarınca hesaplandığı belirtilen 20.844,00 TL vekâlet ücretinin, davacı taraftan alınıp davalılara verilmesine dair hüküm kurulması usul ve yasaya aykırı görülmüş, karar bu yönden bozmayı gerektirmiş ise de değinilen bu yanlışlığın giderilmesi yeniden yargılamayı gerektirmediğinden HUMK'nın 438/VII. maddesi uyarınca hakem kararının düzeltilerek onanması uygun görülmüştür.
@@ -43,9 +47,13 @@ SONUÇ: Yukarıda açıklanan nedenlerle 02.04.2009 günlü hakem heyeti kararı
 
 ## Yargıtay 11. HD 2011/3698 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1018305800)
+
 Hukuk Usulü Muhakemeleri Kanun'un 440.maddesinin III.fıkrasının 3 numaralı bendi uyarınca görevsizlik kararlarının onanması veya bozulması kararına karşı karar düzeltme isteminde bulunulamaz. Davacı vekilinin karar düzeltme istemi ise; konişmento şartlarında tahkim klozuna atıf yapıldığı gerekçesiyle davalının tahkim itirazının kabulü ile davanın görev yönünden reddine dair kararın onanmasına ilişkin 05.07.2010 tarihli Dairemizin kararına karşı olduğundan, anılan Yasa hükmü gereğince davacı vekilinin dilekçesinin reddine karar vermek gerekmiştir.
 
 ## Yargıtay 11. HD 2010/11937 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1042750100)
 
 Davacı vekili, müvekkilinin satın aldığı çelik hurda emtiasının davalının acentası olduğu donatana ait gemi ile Kanada'dan İskenderun Yazıcı Limanına taşınmasının kararlaştırılmış olduğunu, düzenlenen iki adet konşimentoda söz konusu emtianın temiz ve hasarsız olarak gemiye yüklendiğinin belirtildiğini, varış limanında yapılan kontrolde ise tahliye edilen hurda çelik miktarının konşimentoda yazılı miktardan eksik olduğunun tespit edildiğini, davalının TTK’nun 1061 ve 1110 ncu maddeleri uyarınca meydana gelen eksiklikten sorumlu olduğunu ileri sürerek, müvekkili şirketin uğradığı zarardan şimdilik 120.000 USD’nin faiziyle birlikte davalıdan tahsilini talep ve dava etmiştir.
 
@@ -59,6 +67,8 @@ SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin bütün tem
 
 ## Yargıtay 15. HD 2010/5637 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/778053700)
+
 Hakem Heyetinin taraflara tebliğ edilen 09.01.2010 günlü kararında davacı iş ortaklığının tesislere atık su verilmesini bekleme dönemine ait taleplerinden ... Alarko San.Tes.Tic.A.Ş. için 502.164,13 TL KDV'si ile birlikte kabulüne bu miktarın 02.07.2007 dava tarihinden itibaren TC Merkez Bankası'nın kısa vadeli krediler için uyguladığı reeskont faizinin değişen oranlarda kademeli olarak uygulanmasına karar verilmiş, hüküm fıkrasının devamında 23.09.2009 tarihli 2. bilirkişi raporuna atıf yapılarak Alarko personeli için bekleme dönemi personel ücreti Temmuz/2003 itibariyle 107.222,60 TL olarak hesaplandığından bu meblağın Temmuz/2003’ten itibaren güvenlik gideri olarak tespit edilen 44.064,00 TL için 2004 yılı, 83.719,00 TL için 2005 yılı, 8.519,80 TL için 2006 yılı başından başlamak ve dava tarihi olan 02.07.2007 tarihine kadar işletilmek üzere reeskont faizi uygulanmasına karar verilmiştir. Temerrüt faizine hükmedilebilmesi için alacağın muaccel …
 
 …
@@ -66,6 +76,8 @@ Hakem Heyetinin taraflara tebliğ edilen 09.01.2010 günlü kararında davacı i
 itibariyle 107.224,40 TL olarak bilirkişilerce hesaplanıp tespit edildiğinden bu meblağın Temmuz/2003’den itibaren dava tarihine kadar faiz işletilmesi zorunluluğu vardır, dava dilekçesinde bekleme dönemine ait temerrüt tarihinden dava tarihine kadar ayrıca faiz talep edildiğinden davacıların tacir olması nedeniyle işin ticari iş olduğu dikkate alınarak faiz için 3095 Sayılı Kanun'un 2. maddesinde ticari işlerde temerrüt faizi olarak TC Merkez Bankası'nın kısa vadeli krediler için uyguladığı reeskont faizinin değişen oranlarda kademeli olarak uygulanmasına” kelime dizeleri ile 3. bendinde yer alan “23.09.2009 tarihli 2. bilirkişi raporunun 32. sayfasında bilirkişiler tarafından güvenlik gideri olarak tespit edilen 44.064,00 TL için 2004 yılı, 83.719,00 TL için 2005 yılı, 8.519,80 TL için 2006 yılı başından başlamak ve dava tarihi olan 02.07.2007 tarihine kadar işlemek üzere 3095 Sayılı Kanun'un 2. maddesinde yapılan işin ticari iş olması nedeniyle TC Merkez Bankası'nın kısa vadeli krediler için uyguladığı reeskont faizinin değişen oranlarda kademeli olarak uygulanmasına” kelime dizelerinin hüküm fıkrasından çıkarılmasına, hükmün değiştirilmiş bu şekliyle DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 11. HD 2010/1648 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1008673000)
 
 Davacı vekili, müvekkilinin dava dışı Teknik 20 Makine San. Ltd.
 
@@ -85,6 +97,8 @@ SONUÇ: Yukarıda (1) no’lu bentte açıklanan nedenle davacı vekilinin temyi
 
 ## Yargıtay 15. HD 2009/6133 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/855087600)
+
 Yanlar arasında imzalanan 18.09.1997 tarihli sözleşmenin 32. maddesinde, bu sözleşmeden kaynaklanacak ihtilâfların hakemlerce çözümleneceği kabul edilerek sözleşme hükümlerine atıf yapılmış, daha sonra taraflar arasında imzalanan 07.12.2001 tarihli tahkim sözleşmesinde de; tarafların sözleşme temelinde aralarında mevcut bulunan ihtilâfın İ.T.O. Tahkim Kurumu aracılığıyla çözümlenmesi hususunda mutabakata vardıkları belirtilmiştir. Hakemlerce inceleme sözleşme hükümleri ve maddi hukuk kuralları esas alınarak yapılmış ve dava bu yolla sonuçlandırılmış olup, hakemlerin uyuşmazlığı maddi hukuk kurallarına göre çözümlemelerinde herhangi bir isabetsizlik görülmemiş, davalı ve birleşen davada davacı vekilinin temyiz taleplerinin yasa ve sözleşme hükümlerine uygun bulunup bulunmadığının 28.01.1994 gün ve 4/1 Sayılı İçtihadı Birleştirme Kararı uyarınca incelenmesi gerekmiştir.
 
 Davacı yüklenici şirket tarafından açılan davada 18.09.1997 tarihli sözleşme ile yapımı yüklenilen çarşı kompleksi inşaatının 66.000 m2’lik kısmının yaptırılmayarak davalı tarafından sözleşmenin feshedilmesi nedeniyle uğranılan kâr kaybına ilişkin zarar ile davalı tarafından nakde çevrilen teminat mektuplarının tazmini; davalı iş sahibi tarafından açılan ve bu dava ile birleştirilen davada ise; davacı yüklenicinin sözleşme uyarınca yapımını üstlendiği çarşı kompleksi inşaatının yapımının tamamlanmaması nedeniyle sözleşmenin feshi sonucu uğranılan zararın tazmini, eksik işler bedeli vs. istenilmiş, hakem kurulunca yüklenici tarafından açılan davanın kısmen kabulüne, iş sahibi tarafından açılan davanın reddine karar verilmiş, karar davalı ve birleşen davanın davacısı iş sahibi tarafından temyiz edilmiştir.
@@ -95,6 +109,8 @@ SONUÇ:Yukarıda 1. bendde yazılı nedenlerle davalı ve birleşen davada davac
 
 ## Yargıtay 15. HD 2009/1372 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/854974700)
+
 28.01.1994 gün ve 4/1 sayılı İçtihadı Birleştirme Kararında “tahkim sözleşmesi veya şartında hakemlerin uyuşmazlığı maddî hukuk kurallarına göre çözümlemelerini öngördükleri takdirde hakemlerin bu kurallar çerçevesinde karar vermek zorunda oldukları, aykırı karar vermenin temyiz sebebi oluşturacağı” kabul edilmiştir. Taraflar arasındaki 01.10.1993 tarihli sözleşmenin Cilt II. Genel Şartname (İdari) 45. maddesinde hakem heyetinin kararlarını verirken öncelikle bu sözleşme hükümleri ile Türk Kanuni Mevzuatına dayanacakları hükme bağlandığından davalı ve karşı davacının hakem kararına yönelik temyiz itirazları HUMK’nın 533. maddesinde belirtilen temyiz sebeplerine bağlı kalınmadan incelenmiş ve değerlendirilmiştir.
 
 …
@@ -103,12 +119,16 @@ SONUÇ: Yukarıda 1. bendde yazılı nedenlerle davalı ve karşı davacı iş s
 
 ## Yargıtay 15. HD 2009/1024 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/853948800)
+
 Somut olayda, taraflar arasındaki 07.10.1998 tarihli sözleşmenin genel şartları 46. maddesi tahkim şartına ilişkin olup, sözleşmeden kaynaklanan ihtilâfların üç kişilik hakem heyeti tarafından halledileceği düzenlenmiştir. Fakat sözleşmenin genel şartları 18.1 maddesinde “Sözleşme bir Türk sözleşmesidir ve Türkiye Cumhuriyeti’nde yürürlükte bulunan yasalara göre yorumlanacaktır ve idare edilecektir. Bu şartnamenin 46. maddesinde belirtilen tahkim usulüyle ortadan kaldırılacak anlaşmazlıklardan kaynaklanan hakem mahkemesi kararlarının tatbikiyle ilgili fiil ve davaları dinlemek ve karar vermek konusunda ve tarafların tahkim usulü ile çözümlenmesine ve karar verdikleri anlaşmazlıklardan kaynaklanan tüm fiil ve davalar konusunda yargı hakkı münhasıran Türk Mahkemelerine aittir. Müteahhit, bu tür fiil ve davalar konusunda Türk Mahkemelerinin iradesini tanıyacağını kabul eder.” denilmiştir. Aynı sözleşmede yer alan bu iki hüküm çelişkili olup, tarafların istisnai bir yol olan tahkim usulunü tercih ettikleri, uyuşmazlıklarını hakeme götürme iradelerini açık ve kesin olarak ortaya koydukları kabul edilemez.
 Sözleşme maddelerindeki tahkime ilişkin şart açıklık ve kesinlik göstermediğinden tarafların iradelerinin tahkim usulünde birleştiğinden sözedilemez. Mahkemece işin esasına girilerek sonucuna göre bir karar verilmesi gerekirken tahkim şartı geçerli kabul edilerek görevsizlik kararı verilmesi doğru olmamış, kararın bozulması gerekmiştir.
 
 SONUÇ: Yukarıda açıklanan sebeplerle kararın davacı yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2007/8498 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/840537400)
 
 Davalı, Ulaştırma Bakanlığı ile yapılan Lisans Sözleşmesine, 4501 sayılı Kanunun geçici 1. maddesi ve Danıştay İdari İşler Kurulunun 5.4.2001 tarihli 2001/51 sayılı kararı gereğince bir ek maddenin eklenmesi hususunda taraflarca anlaşmaya varıldığını, 22.5.2001 tarihinde imzalanan ek sözleşme ile tarafların bu sözleşmenin kapsamı, uygulanması ve feshi ile ilgili konularda çıkan uyuşmazlıkları Tahkim yolu ile çözümlemeyi kabul ettiklerini, yenilenen sözleşmenin 51. maddesi gereğince lisans sözleşmesinden doğan uyuşmazlıkların ICC (Uluslararası Ticaret Odası) Tahkim kuralları çerçevesinde aynı kurallara göre seçilecek üç hakem tarafından tahkim yoluyla çözümlenmesi gerektiğini, bu nedenle davanın sözleşmede yazılı tahkim şartına göre Hakemde açılması gerektiğini, mahkemenin görevsiz olduğunu ileri sürerek, davanın öncelikle görev, kabul edilmediği takdirde ise esastan reddini savunmuş, %40 inkar tazminatının ödetilmesini talep etmiştir.
 
@@ -125,6 +145,8 @@ konusu imtiyaz sözleşmesinin, 12.5.2001 tarih ve 4673 sayılı Kanunun geçici
 SONUÇ: Yukarıda açıklanan nedenlerle temyiz edilen hükmün temyiz eden davacı yararına BOZULMASINA …
 
 ## Yargıtay 15. HD 2006/5205 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/859975100)
 
 …
 

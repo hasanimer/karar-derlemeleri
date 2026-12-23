@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 43. HD 2024/1396 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1072092900)
+
 DAVA:
 Davacı vekili dava dilekçesinde özetle; müvekkili ve üçüncü bir ortağın daha bulunduğu ve daha önce Suudi Arabistan’da kurulan bir şirkette davalının, müvekkili ile birlikte ortak olarak yer aldığını, müvekkilinin söz konusu şirketin finansal durumunun kötüye gittiğini, davalının şirketten haksız yere para alarak şirkete para kaybettirdiğini fark etmesi üzerine şirketin finansal işlerini yürütmekte olan davalı ile görüştüğünü, şirketin işlerinin iyi gittiğine ve kendisinin şirkete zarar vermediğine yönelik herhangi bir ispat sunamadığını, bu durum neticesinde müvekkilinin, davalıya karşı dava açacağını belirterek davalıdan işi durdurmasını istediğini, şirketin finansal durumundan bizzat sorumlu olan davalı aleyhine dava açılması riskini bertaraf etmek için şirketten haksız yere aldığı paraların geri ödeneceğine ilişkin müvekkiline 6 adet borç senedi verdiğini ve dava konusu borcun dayanağı olan 01/09/2015 tarihli Ortaklığın Feshi Sözleşmesi ile taraflar arasındaki ortaklık sonlandırıldığını, davalı ...’in Türk vatandaşlığı kazanmadan önceki adı ... olduğunu, taraflar arasında düzenlenen tüm belgelerde ismi bu şekilde geçtiğini, sözleşme ile birlikte davalı aynı zamanda, müvekkili
 ve şirketin diğer ortağı dava dışı ...’e toplam 1.007.000,00 SAR ödemeyi taahhüt ettiğini, sözleşmeye göre, davalının yılda ortalama 120.000,00 SAR tutarında ödeme yapması gerektiğini ve ilk ödemenin 01/09/2016 tarihinden önce yapılacağının kararlaştırıldığını, sözleşmede kararlaştırılan tutarın davalının müvekkiline ödemesi gereken tutar 478.500,00 SAR olduğunu, davalı söz konusu borcunu halen daha müvekkiline ödemediğini, müvekkili daha önce gerek taraflar arasında düzenlenen senetler gerekse Sözleşmeden kaynaklanan alacağını tahsil etmek için davalıya başvurmuşsa da davalı ödemeden imtina ederek Suudi Arabistan’dan Çin’e kaçtığını, davalı daha sonra Çin’de de çeşitli dolandırıcılıklar yaparak Türkiye’ye kaçtığını, 2019 yılında burada ... Sigorta Aracılık Hizmetleri Limited Şirketi (kurulduğu tarihteki eski unvanı: ...
@@ -46,9 +48,13 @@ KARAR:Yukarıda açıklanan nedenlerle: 1-Davacı vekilinin istinaf başvurusunu
 
 ## İzmir BAM 17. HD 2024/1059 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1039584200)
+
 Tedbirin kaldırılmasını isteyen tarafın dilekçesinde belirttiği üzere bu kararın kesinleşmiş örneğinin sunulması olması halinde tedbirin kaldırılmasını isteyen tarafın bildirdiği üzere bu kararın mahkememizce TAKDİRİ DELİL olarak kabul edilmesi mümkündür. Bu halde tedbirin kaldırılıp kaldırılamayacağı konusunda mahkememizce bir karar verilecektir. Ancak tedbirin kaldırılmış olmasının mahkememizde devam eden 2016/1234 E sayılı dosyada davanın konusunu ortadan kaldıracaktır. Bu halde Kore Ticari Tahkim Kurulunun vermiş olduğu kararının Türkiye’de tanınması veya tenfiz kararı verilmesi halinde kesin hüküm etkisi ortaya çıkacaktır. Aksi halde 2016/1117 D.İş sayılı tedbir kararına istinaden açılan ve halen 2016/1234 E sayılı dosyada devam eden davanın devamı söz konusu olacaktır.
 
 ## İstanbul BAM 40. HD 2024/971 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1051261000)
 
 GEREĞİ DÜŞÜNÜLDÜ: Davacı vekili dava dilekçesinde özetle; davalıya trafik sigortasıyla sigortalı ... plaka sayılı aracın karıştığı tek taraflı trafik kazasında, araçta yolcu olarak bulunan müvekkilinin sakatlanarak malul kaldığını ve sigorta şirketi tarafından yapılan ödemenin yeterli olmadığını belirterek, 5.000 TL maddi tazminatın davalıdan tahsilini talep ve dava etmiştir. Davalı vekili cevap dilekçesinde, davanın reddini savunmuştur.
 İlk derece mahkemesinin 23/09/2022 tarih ve 2022/215 (E) - 2022/702 (K) sayılı kararıyla, "... davacı tarafından kendisine yapılan ödemenin eksik bulunması üzerine 2019.E.87315 sayılı dosya üzerinden tahkim başvurusu yapıldığı ve dava konusu kazaya karışan aracın gerçekte davacı şirket nezdinde sigortalı olmadığının tespit edilmesi üzerine başvurunun reddine karar verildiği, dolayısıyla dava konusu talebin tahkim yargılamasına konu edildiği" gerekçesiyle davanın derdestlik dava şartı nedeniyle usulden reddine" ilişkin kararına karşı davacı vekilinin istinaf kanun yoluna başvurması üzerine Dairemizin 26/05/2023 tarih ve 2023/209 (E) - 2023/890 (K) sayılı ilamıyla; davacı vekilinin istinaf başvurusunun kabulü ile ilk derece mahkemesi kararının HMK'nin 353/1-a/6. maddesi uyarınca kaldırılmasına, dosyanın mahkemesine gönderilmesine karar verilmiştir. İlk derece mahkemesince yeniden yapılan yargılama sonucunda; davanın pasif husumet yokluğu sebebiyle reddine karar verilmiştir.
@@ -99,9 +105,13 @@ yararına, ret edilmesi gereken 9.974,84 TL maddi tazminat yönüyle davalılar 
 
 ## İstanbul BAM 8. HD 2024/815 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1028021300)
+
 K A R A R Eldeki dava; trafik kazasından kaynaklanan maddi tazminat ile tedavi gideri ve bakım gideri istemine ilişkindir. İlk derece mahkemesince, davacının daha önce iş bu davadaki taleplerini ileri sürerek Sigorta Tahkim Komisyonu'na başvuruda bulunduğu, talebinin reddedildiği, söz konusu kararın eldeki dava yönünden HMK'nın 114/1-i maddesi kapsamında kesin hüküm oluşturduğu gerekçesiyle davanın reddine karar verilmiş, davacı vekili tarafından; hakem kararının eldeki dava yönünden kesin hüküm oluşturmayacağı iddia ve beyan edilerek istinaf yasa yoluna başvurulmuştur. Dosyada yapılan incelemede; Sigorta Tahkim Komisyonu Hakem kararının ve ait olduğu dosyanın dosya arasında bulunmadığı anlaşılmıştır. İstinaf incelemesinin usulüne uygun yapılabilmesi ve sağlıklı bir sonuca ulaşılabilmesi için hakem kararı ve ilgili dosyanın tamamının incelenmesi gerekli görülmüş olmakla, gerektiği sonuç ve kanaatine varılmıştır.
 
 ## Ankara BAM 35. HD 2024/731 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1037483400)
 
 Davacı vekili dava dilekçesinde, 23/01/2012 tarihinde dava dışı ...'in sevk ve idaresindeki ... plakalı aracın Haymana istikametinde seyir halinde iken yolun buzlu ve kaygan olmasından dolayı direksiyon hakimiyetini kaybederek yoldan çıkması ve akabinde aracın devrilmesi neticesinde tek taraflı yaralamalı ve maddi hasarlı trafik kazasının meydana geldiğini, araç içerisinde yolcu olarak bulunan davacının yaralandığını, Zorunlu Mali Mesuliyet Sigorta poliçesi kapsamında davalıya başvuruda bulunulduğunu, ancak herhangi bir ödemenin yapılmadığını, davacının ...
 
@@ -122,6 +132,8 @@ Dairemiz kaldırma kararı üzerine mahkemece yapılan araştırmada hakem karar
 Davacı vekilinin istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b-1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Ankara BAM 35. HD 2024/719 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1038995400)
 
 Davacı vekili dava dilekçesinde;
 17.03.2018 tarihinde sürücü ...'ın sevk ve idaresindeki araç ile seyri sırasında, gidiş istikametine göre yolun solundan karşıdan karşıya geçmekte olan yaya davacıya çarpması sonucu meydana gelen kazada, davacının ağır şekilde yaralandığını, kazanın oluşumunda davalı sigorta şirketine ZMM sigorta poliçesiyle sigortalı araç sürücüsü ...'ın asli kusurlu olduğunu, davalı sigorta şirketi tarafından davacıya bir miktar ödeme yapıldığını, daha sonra davacının kazaya bağlı ağrılarının ve şikâyetlerinin arttığını, Ankara Şehir Hastanesi ortopedi bölümünde muayene olduğunu, 29.01.2022 tarihinde ameliyat edildiğini, maluliyetinin arttığını, sigorta şirketi tarafından yapılan ödemenin maluliyeti karşılamaya yetmediğini, gerçek zararın karşılanması için davalı şirkete başvuru yapıldığını ancak dönüş alınamadığını belirterek, fazlaya ilişkin hakları saklı kalmak kaydıyla HMK'nın 107. maddesi uyarınca 50,00 TL geçici iş göremezlik tazminatı, 50,00 TL sürekli iş görmezlik tazminatı, 50,00 TL tedavi gideri, 50,00 TL bakıcı gideri olmak üzere toplam 200,00 TL maddi tazminatın kaza tarihinden itibaren işleyecek avans faiziyle birlikte davalıdan tahsiline karar verilmesini talep etmiş, ıslah
@@ -157,6 +169,8 @@ Sigorta tahkim komisyonunun... E .... K sayılı kararı ile davacının sürekl
 
 ## Ankara BAM 35. HD 2024/541 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1027466700)
+
 Davacı vekili dava dilekçesinde; 19.08.2019 tarihinde davalıya ZMMS ile sigortalı olan aracın, yaya olan müvekkiline karşıdan karşıya geçtiği esnada çarpması neticesinde müvekkilinin yaralanarak maluliyete uğradığını, ...
 
 …
@@ -179,6 +193,8 @@ Davacı vekilinin istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b-1 maddesi
 
 ## İzmir BAM 11. HD 2024/492 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1006418500)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma ve tüm dosya kapsamına göre, dava dışı ...'nın İzmir 1. Asliye Ticaret Mahkemesinde görülen davada feragat dilekçesi vermeden bir gün önce borcuna karşılık olmak 12.04.2017 tarihli alacağın devri sözleşmesiyle, 18.05.2015 tarihinde meydana gelen trafik kazası nedeniyle doğan tazminat alacağının 30.000,00-TL’lik kısmını davacıya devrettiği, dava dışı ...'nın tazminat alacağından feragat ettikten sonra zararın tazmini için Sigorta Tahkim Komisyonuna başvurduğu, komisyonca verilen karara itiraz edilmesi üzerine İtiraz Hakem Heyetinin kararı ile İzmir 1.
 
 …
@@ -190,6 +206,8 @@ Aynı maddi olaya konu, fakat davacıları ile dava konusu ve hukuki dayanaklar�
 Davacının istinaf başvurusunun KABULÜ ile İzmir 6.Asliye Ticaret Mahkemesinin 31.03.2021 tarih 2018/47 E. - 2021/214 K. sayılı kararının Hukuk Muhakemeleri Kanunu'nun 353/1-b-2 maddesi uyarınca KALDIRILMASINA …
 
 ## Ankara BAM 23. HD 2024/482 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1010078100)
 
 Davacı vekili, müvekkilinin uluslararası nakliyeciler derneğinin ortaklığıyla kurulmuş kamu kurumu niteliğinde meslek kuruluşu iştirakinde olduğunu, ayrıca Ortak Transit Sözleşmesi'ne taraf bir ülke sınırlarında ticari faaliyet yürüttüğünü, Tobbund, hizmetler konusunda, …
 

@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 14. HD 2025/164 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1120607500)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ İlk Derece Mahkemesince yapılan yargılama sonucunda; "...Yapılan tercüme sonunda; Davalı tarafa mahkememizce çıkarılan tebligatın 25/01/2023tarihinde yapıldığı, hir ne kadar dava dosyasına davalı adına vekaletname sunulmuş ise de davalı vekiline dava dilekçesi ve eklerinin tebligat kanunu hükümlerine göre mahkememizce tebliğ edilmediği, vekaletnamenin sunulmasıyla yasal olarak tebligatın yapılmış sayılamayacağı, vekaletnamenin sunulduğu 22/12/2022 tarihinde yasal olarak yapılan bir tebligat bulunmadığından mahkememizin davalı asile yapılan 25/01/2023 tarihyi tebligat ile bağlı olduğu, tebliğ tarihi itibariyle davalının verdiği cevap dilekçesinin ve ilk itirazın yasal süre içinde yapıldığı anlaşılmıştır.
 
 …
@@ -32,6 +34,8 @@ Söz konusu ihtilaflar ve uyuşmazlıklar, müzakereler yoluyla çözüme kavuş
 HÜKÜM: Yukarıda açıklanan gerekçelerle; 1-HMK'nın 353/1.b.1 maddesi uyarınca, davacı vekilinin istinaf başvurusunun esastan reddine …
 
 ## İstanbul BAM 12. HD 2024/534 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1020233300)
 
 DAVA: Davacı vekili; müvekkilinin sigorta poliçesi kapsamında sigortacısı olduğu ... IMO numaralı ... gemisinin kuru havuz bakım/onarım işlemlerinin yapılması için 13.11.2021 tarihinde ...
 Tersanesi iskelesine yanaştığını, 17.11.2021 tarihinde geminin yüzer havuza alındığını, havuzda gerçekleştirilen tamir işlemlerinden sonra 27.11.2021 tarihinde gemi yüzer havuzdan çıkarılarak, 28.11.2021 tarihinde yeniden tersane rıhtımına yanaştırıldığını, 29.11.2021 tarihinde bakım ve onarım işleri nedeniyle ana makinesi çalışır vaziyette olmayan ve bu nedenle de hiçbir surette denizde kendi kendine hareket kabiliyeti bulunmayan ...gemisinin hava muhalefeti nedeniyle yanaşık vaziyette bulunduğu beton iskelede rüzgâr ve dalgaların etkisiyle dövülmeye başladığını, gemiyi güvene almak için yeterli önlemler alınmadığını, geminin şiddetli bir şekilde su alması ve suyun tahliye edilememesi nedeniyle geminin batma tehlikesi ile karşı karşıya kalmasının engellenemediğini, geminin su almaya devam etmesi ve yardım çağrıları neticesinde gelen yardımların yetersiz kalması nedeniyle ... gemisinin 01.12.2021 saat 03:00 sularında iskele tarafına 30° yan yatarak su hattı çizgisine kadar denize battığını ve deniz dibine oturduğunu, bundan dolayı müvekkili sigorta şirketinin sigortalısının zararını tazmin ettiğini belirterek müvekkilinin yapmak zorunda kaldığı 2.008.397,00-USD ve 656.497,33-TL
@@ -52,10 +56,14 @@ HÜKÜM:Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusunu
 
 ## İstanbul BAM 53. HD 2024/459 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1022968900)
+
 Talep, taraflar arasında imzalandığı bahsedilen eser sözleşmesi kapsamında alacağın ödenmediğinden bahisle davadan önce ihtiyati haciz kararı verilmesine ilişkin olup, ilk derece mahkemesince 09/03/2023 tarihli karar ile talebin kabulü ile İİK 257 vd. Maddeleri gereğince borçlunun yedinde veya üçüncü şahıslarda olan taşınır ve taşınmaz malları ile diğer hakları üzerine alacak miktarı ile sınırlı olmak üzere ihtiyati haciz kararı verildiği, bu karara karşı taraf borçlunun itirazı üzerine mahkemece istinafa konu kararın verildiği anlaşılmaktadır. Taraflar arasında imzalandığı uyuşmazlık dışı olan talebe konu 07/09/2022 tarihli "Durusu Villa Tadilatı, İnşaat İşleri Yüklenici Sözleşmesi" başlıklı sözleşmenin ihtilafların halli başlıklı 7.3.8 maddesinde iş bu sözleşmeden kaynaklı ihtilaf doğması halinde uyuşmazlığın tahkimde çözüleceği düzenleme altına alınmış olup, dosyaya sunulan İstanbul Tahkim Merkezi İstac'ın 19/04/2023 tarihli yazısından talep edenin 19.04.2023 tarihinde İstac'a başvurarak tahkim davası açtığı anlaşılmıştır.
 HMK'nın 426/2 maddesinde taraflardan birinin mahkemeden ihtiyati tedbir veya ihtiyati haciz kararı almış ise iki hafta içinde tahkim davasını açmak zorunda olduğu, aksi halde ihtiyati tedbir veya ihtiyati haciz kendiliğinden kalkacağı düzenlenmiştir.
 
 ## İstanbul BAM 45. HD 2023/1162 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/916330400)
 
 28.3.23 tarihinde ise davalı ve ... arasında “Charter Contract” imzalandığı ve bu sözleşmede 30.3.23 tarihinde ... (...)- ... (...) ve ... (...)- ... (...) uçuşlarının yapılması konusunda mutabık kaldıklarını, davalının Beyoğlu ...
 Noterliği 8.03.23 tarihli ve ... yevmiyeli ihtarında belirttiği sözleşmeden dönme gerçekleşmemiş aksine Anlaşmaya uygun olarak yeni sözleşmeler akdedilmiş ve uçuşlar gerçekleştirildiğini, anlaşmanın geçerli ve yürürlükte olduğu davalının anlaşma’nın yerine getirilmesine yönelik Wetlease uçuşunun gerçekleşmesi ile sabit olduğunu, ...'nin anlaşma gereği mali yükümlülüklerini yerine getirdiğini, davalıdan uçağın mailler ile mutabık kalınan uçuş planına uygun şekilde tahsisini talep ettiğini, davalının uçağı ...’ye ne olduğu bilinmeyen bir nedenden dolayı tahsis ve teslim etmediğini, bu anlaşmazlık nedeni ile taraflar arasındaki anlaşma kapsamındaki ihtilafların sona erdirilmesi ve anlaşmanın uygulanabilmesi için çeşitli görüşmeler yapıldığını, anlaşma’nın 8.3 ve 8.4 maddesi uyarınca taraflar arasında Tahkim Sözleşmesi mevcut olduğu için ve tahkime İSTAC Tahkim Kuralları uygulanacağı hususunda anlaşıldığı için 25.04.23 tarihinde anlaşmanın geçerli olarak kurulduğunun ve hali hazırda yürürlükte olduğunun tespiti ile bu tespite binaen Uçak’ın Kuveyt, Suudi Arabistan, Çin, Hong Kong, Moğolistan, Kazakistan, Mısır, Birleşik Arap Emirlikleri, Irak, Güney Sudan, Sudan, Etiyopya, Somali,
@@ -68,6 +76,8 @@ dışındaki üçüncü kişilere, davacının münhasırlığı bulunan 22 ülk
 H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davacının istinaf başvurusunun 6100 sayılı HMK'nin 353/1-b1. maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 12. HD 2022/1310 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/807904900)
 
 TALEP: İhtiyati tedbir talep eden vekili; elektrik satışı yapan müvekkili ile elektrik üretimi yapan davalı şirket (...) arasında 31.12.2020 tarihli Genel Sözleşme, aynı tarihli Genel Sözleşme'ye Ait Seçim Listesi, …
 
@@ -86,6 +96,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle: İhtiyati tedbire itiraz eden vekilin
 
 ## İzmir BAM 17. HD 2022/1232 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/784662100)
+
 İhtiyati haciz isteyen vekili; müvekkili ihtiyati hacze konu ... model yatı satın almış ve bedelini eksiksiz ödemiş olduğunu, müvekkilinin 15.03.2021 tarihli satış sözleşmesinde de görüldüğü üzere, gebze’de ... a.ş. ile ... ... model (sıfır hiç kullanılmamış) 32.50 metre uzunluğundaki yatın satın alınması hususunda anlaştığını ve sözleşmenin ‘devir ve tescil’ başlıklı sözleşme hükmü uyarınca 15.06.2021 tarihinde 32.50 metre uzunluğundaki yatın müvekkiline tesliminin kararlaştırılmış olduğunu, müvekkilinin satış sözleşmesi uyarınca, satıcı ... şirketine 4.300.000-euro ödemede bulunmayı taahhüt etmiş olduğunu;
 
 …
@@ -99,6 +111,8 @@ Buna göre, taraflar arasında düzenlenen 15 mart 2021 tarihli sözleşmenin 5.
 Muğla Asliye Ticaret Mahkemesinin 16/02/2022 tarih ve 2022/313 Esas sayılı ara kararına karşı davalılar ..., ..., ... vekillerinin istinaf başvuru sebeplerinin HMK'nın 353/1-b-1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 12. HD 2022/399 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/739502900)
 
 TALEP: Alacaklılar vekili; müvekkil şirketleri ile karşı taraf arasında 17.07.2020 tarihli Elektriğin Teslimi ve Kabulüne İlişkin Genel Sözleşme ve eki niteliğindeki EFET Avrupa Enerji Tacirleri Federasyonu Genel Sözleşme’ye Ait Seçim Listesi imzalandığını ve Seçim Listesi ile Genel Sözleşme hükümleri bu seçim listesi ile tadil edildiğini, ayrıca taraflar arasında münferit sözleşmeler imzalandığını ve Münferit Sözleşmeler’de elektrik tedarikine ilişkin özel ticari koşullar belirlendiğini, sözleşmeler uyarınca Müvekkil ...
 Şirketlerinin alıcı, karşı tarafın ise satıcı konumda olduğunu, karşı tarafın elektrik satış fiyatının uyarlanmasını, aksi halde elektrik tedarikini sürdüremeyeceğini beyan ettiğini, uyarlama talebinin sözleşmeler kapsamında kabul edilebilir olmadığının ihtar edildiğini, karşı tarafın müvekkili şirketlere 15 gün boyunca elektrik vermediğinden müvekkilinin haklı sebeple sözleşmeyi feshettiğini, karşı tarafın teminat mektuplarını iade etmediğini, teminat mektuplarının bankalara ibrazı halinde teminat altına alınan tutarların haksız şekilde karşı tarafa ödenmesi riskine yol açtığını, yaklaşık ispatın sağlandığını, teminat mektuplarının tazmin edilmesinin esas hakkında verilecek nihai karar kesinleşinceye kadar önlenmesi yönünde ihtiyati tedbir kararı verilmesini talep etmiştir.
@@ -119,6 +133,8 @@ Ancak hakem kurulu, yeni talep sonucunda bulunulmasının diğer taraf için hak
 HÜKÜM:Yukarıda açıklanan nedenlerle: İhtiyati tedbire itiraz eden borçlu vekilinin istinaf başvurusunun HMK'nun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 15. HD 2021/2002 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/699939300)
 
 Mahkemece 20/03/2018 tarihli karar ile, bilirkişi raporunda taraflar arasındaki cari hesap farkının 43.953,08 TL olup, davalı tarafından kesilen reklamasyon faturasının davacının kayıtlarında yer almadığından, bu faturanın da taraflar arasında imzalanan 10/04/2017 tarihli fason üretim sözleşmesinden kaynaklandığı anlaşıldığından ve taraflar arasında imzalanan 10/04/2017 tarihli fason üretim sözleşmesinde tahkim şartı bulunduğundan HMK' nın 413. maddesi gereğince tahkim ilk itirazının kabulü ile, HMK' nın 115. maddesi gereğince dava şartı yokluğu nedeniyle davanın usulden reddine karar verilmiştir.
 Mahkeme kararının davacı yanca istinaf edilmesi üzerine, Dairemizin 02/10/2018 tarih, 2018/1561 Esas, 2018/1198 Karar sayılı kararı ile, taraflar arasında imzalanan sözleşmenin 10/04/2017 tarihli olduğu, sözleşmede model nosunun ..., order nosunun ..., kesim adedinin 7000, üretim teslim tarihinin 18/04/2017 olarak belirlendiği, sözleşmede düzenlenen tahkim maddesinde; bu sözleşmeden kaynaklanan ihtilaflarda İstanbul Tahkim Merkezi Tahkim Kurallarının uygulanacağının düzenlendiği, sözleşme maddeleri ve içeriğinde bu sözleşme sonrası taraflar arasında oluşacak akdi ilişkilerde de bu sözleşme hükümlerinin aynen uygulanacağına ilişkin bir düzenlemenin olmadığı, dosyaya sunulan belgelerde, bu sözleşme kapsamında davalı tarafça 10/04/2017 tarihli sevk irsaliyesi ile 3582 adet, 11/04/2017 tarihli sevk irsaliyesiyle de 3514 adet olmak üzere toplam; 7096 adet ürünün fason dikimi için davacıya teslim edildiği, …

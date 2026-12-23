@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 4. HD 2023/7204 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/999864500)
+
 Davacı vekili dava dilekçesinde; 03.03.2018 tarihinde davalı ... nezdinde trafik sigortalı araç ile davacı müvekilinin sevk ve idaresindeki aracın karıştığı çift taraflı trafik kazasında davacının yaralandığını ve %11 oranında sakat kaldığını, sigorta şirketine başvurudan sonuç alamadıklarını, belirsiz alacak olarak açtıkları davada fazlaya ilişkin hakları saklı kalmak üzere şimdilik 100,00 TL sürekli iş göremezlik ve 10,00 TL geçici iş göremezlik tazminatının davalıdan tahsilini talep etmişir. Bilirkişi raporu doğrultusunda dava değerini 46.391,00 TL'ye yükseltmiştir.
 
 …
@@ -38,6 +40,8 @@ Davalı vekili cevap dilekçesinde; kuruma başvurunun eksik evrak ile yapıldı
 Davalı vekilinin tüm temyiz itirazlarının reddi ile temyiz olunan ... kararının ONANMASINA …
 
 ## Yargıtay 11. HD 2023/7018 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1109846300)
 
 Davacı vekili dava dilekçesinde; davanın temelini oluşturan sorumlu olunan tutarın ödendiğini beyan edip bu konuda gerekirse ticari defterler üzerinde bilirkişi incelemesi yapılması istenmesine rağmen bilirkişi incelemesi talebinin reddedilip inceleme yapılması gereken konu hakkında aleyhe karar verildiğini, Bodrum'daki villalardaki gizli ayıba ilişkin Mahkeme kararını görmezden gelip bu konuda bir inceleme, keşif ve bilirkişi incelemesi yapılmadığını, bilirkişi incelemesi yapılmadığı gibi gizli ayıp iddiasının ispatlanamadığı gerekçesiyle aleyhe hüküm tesis edildiğini, davayı tamamen şekillendirecek olan ibranamenin dikkate alınmadığını ve bu ibranameye ilişkin sonuşturmanın bekletici mesele yapılmadığını, sözleşme çerçevesinde taraf sıfatı olmayan müvekkili aleyhine davanın neticelendirilmesi ve sözleşmeye göre asıl sorumlu olanı ICC adına davanın açılmadığı veya en azından bu firmanın davaya dahil edilmediğini, tanıkların dinlenmediğini, husumet itirazlarının değerlendirilmediğini, dosyada feragata ilişkin hiç bir beyan olmadığı halde aksi yönde hareket edildiğini, cezai şarta neden hükmedildiğinin taraflarınca anlaşılamadığını, kamu düzeni, tarafların eşitliği ilkesi ve hukuki
 dinlenilme hakkının ihlal edildiğini ileri sürerek usul ve yasaya aykırı 03.02.2023 tarihli 2022/DA-200 numaralı hakem kararının iptaline karar verilmesini talep etmiştir.
@@ -56,6 +60,8 @@ Davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usu
 
 ## Yargıtay 4. HD 2023/6445 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1000292000)
+
 Dosya kapsamından, kararı davalı vekilinin süresi içinde temyiz ettiği, davalı vekilinin temyiz nisbi harcını eksik yatırması nedeniyle hakem kararını saklayan mahkeme tarafından davalı vekiline harcı kesin süre içinde ikmal etmesi için muhtıra gönderildiği, davalı vekilinin süresinde harcı ikmal ettiği, buna rağmen hakem kararını saklayan mahkeme tarafından davalının süresinde eksik harcı ikmal etmediği gerekçesiyle kararın temyiz edilmemiş sayılmasına karar verildiği, davalı vekilinin ek kararı süresinde temyiz ettiği anlaşılmaktadır. Davalı vekilinin süresinde eksik harcı ikmal ettiği anlaşıldığından bu konudaki temyiz itirazının kabulü ile ek kararın kaldırılmasına karar verilerek ... kararının temyiz incelemesine geçilmiştir.
 
 …
@@ -63,6 +69,8 @@ Dosya kapsamından, kararı davalı vekilinin süresi içinde temyiz ettiği, da
 Davalı vekilinin tüm temyiz itirazlarının reddi ile temyiz olunan ... kararının ONANMASINA …
 
 ## Yargıtay 4. HD 2023/5938 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1000742700)
 
 Davacı vekili dava dilekçesinde; müvekkilinin dava dışı motosiklette yolcu olarak bulunduğunu, bu motosiklet ile davalı tarafından zorunlu mali sorumluluk ile sigortalanan araç arasında 10.11.2014 tarihinde gerçekleşen çift taraflı kazada müvekkilinin yaralandığını ve malul olduğunu beyan ederek fazlaya ilişkin hakları saklı kalmak üzere sürekli iş göremezlik tazminatı yönünden 5.000,00 TL tazminatın temerrüt tarihinden faizi ile tahsilini talep etmiştir.
 
@@ -80,6 +88,8 @@ Davacı vekilinin tüm temyiz itirazlarının reddi ile temyiz olunan ... karar�
 
 ## Yargıtay 4. HD 2023/4510 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/938393900)
+
 Davacı vekili dava dilekçesinde; davalının zorunlu trafik ve kasko sigortacısı olduğu aracın kırmızı ışıkta beklemekte olan davacının sürücüsü olduğu araca 02.06.2020 günü arkadan vurduğunu belirterek, fazlaya ilişkin hakları saklı kalmak kaydıyla araçta meydana gelen 40.001,00 TL hasar bedelinin kaza tarihinden itibaren işleyecek avans faiziyle birlikte ve 1.061,66 TL ekspertiz ücretin de davalıdan tahsiline karar verilmesini istemiştir.
 
 …
@@ -96,6 +106,8 @@ Değerlendirme bölümünün (2) numaralı bendinde açıklanan sebeplerle daval
 
 ## Yargıtay 11. HD 2023/4366 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/956334700)
+
 Davalı vekili cevap dilekçesinde; davacıların, tahkim yargılaması sürecinde hakemin şahsına ve niteliklerine yönelik herhangi bir itirazda bulunmadıklarını ve hakem seçimine ilişkin kararın kesinleştiğini, davacı yanın iddia ettiği gibi taraflar arasında çerçeve niteliğinde bir tek satıcılık sözleşmesi ve bu sözleşmeden bağımsız birel satış sözleşmeleri bulunmadığını, sadece tek satıcılık sözleşmesi bulunduğunu, ticari ilişkinin bu sözleşme tahtında kurulup sürdürüldüğünü ve uyuşmazlığın da münhasıran bu sözleşmeden kaynaklandığını, taraflar arasındaki uyuşmazlığın sınırlarının, tahkim şartının ve yargılama sürecinde dair sair hususların tek hakem tarafından tanzim edilen ve taraflarca imzalanan görev belgesiyle belirlendiğini, davacıların tahkim yargılaması sürecinde bu belgeye ilişkin olarak da herhangi bir şekilde itirazda bulunmadıklarını, davacılarca iptal sebebi olarak ileri sürülen diğer hususların ise uyuşmazlığın esasına ilişkin olup işbu iptal davasında değerlendirilemeyeceğini savunarak davanın reddini istemiştir.
 
 …
@@ -108,6 +120,8 @@ dolayısıyla iptal davasında hakemle ilgili bir red sebebinin ileri sürüleme
 Davacılar vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 6. HD 2023/3900 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/989524800)
 
 Davacı vekili dava dilekçesinde özetle; hakem heyetinin husumet itirazlarını dikkate almadığını, davalı şirket tarafmdan sunulan sözleşmede diğer davalı ...'ın imzasının bulunmadığını, bu davacı yönünden davanın aktif husumet yokluğu nedeniyle reddi gerektiğini, taraflar arasında imzalanan ve tasdik şartı öngören sözleşmenin tam tasdik sözleşmesi olduğunu, davalıların talebinin ise danışmanlık konulu alacaklara ilişkin olduğunu, davalıların sözleşme ile tarafların bağlı olmadığı bir hususta bakiye süre ücret alacağı talep ettiğini, müvekkili şirkete tam tasdik hizmeti sunulmadığını, davalı şirketin 3568 Sayılı Serbest Muhasebeci Mali Müşavirlik ve Yeminli Mali Müşavirlik Kanunu'na göre yeminli mali müşavir sıfatının bulunmaması sebebiyle yasa gereği imzalanan tam tasdik sözleşmesinin tarafı olmasının da mümkün olmadığını, Yasanın tam tasdik işlemlerini yeminli mali müşavir olan gerçek kişilerin yapabileceğini belirttiğini, bu nedenle davalı şirket tarafından talepte bulunulamayacağını, davalı gerçek kişinin de sözleşmenin tarafı olmaması sebebiyle talep hakkının olmadığını, "Danışmanlık Sözleşmesi Süre Uzatım Mutabakat Tutanağı"nın atıf yaptığı şekilde yazılı bir Danışmanlık
 Sözleşmesinin bulunmadığını ileri sürerek İstanbul Yeminli Mali Müşavirler Odası Hakem Heyeti'nin 09/06/2023 tarihli 2022/14 Esas 2023/03 Karar sayılı hakem kurulu kararının iptaline karar verilmesini talep etmiştir.
@@ -126,6 +140,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanunun 370 nci 
 
 ## Yargıtay 6. HD 2023/3789 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/985289400)
+
 Davacı vekili; müvekkili şirket ile davalı şirket arasında 10.02.2017 tarihinde turizm hizmet sözleşmesi imzalandığını, müvekkili tarafından yapılan başvurulara rağmen davalı şirketin ödeme yapmadığını, bunun üzerine davalı şirkete karşı tahkim mahkemesine başvurmak zorunda kalındığını, Ukrayna Uluslararası Ticaret Tahkim Mahkemesinin 82/2019 sayılı 17 Nisan 2020 tarihli kararı ile; müvekkilinin davalı şirketten 958.135,35 ABD dolar alacağının tahsiline kesin olarak karar verildiğini ileri sürerek alacağın tahsil edilebilmesi için Ukrayna Uluslararası Ticaret Tahkim Mahkemesi 82/2019 sayılı kararının Türkiye'de tenfizine karar verilmesini talep ve dava etmiştir.
 
 …
@@ -141,6 +157,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararıyla; te
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanunun 370 nci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 1. HD 2023/3708 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/933852200)
 
 Davacı ... vekili dava dilekçesinde; davaya konu 1900 ada 18 parsel sayılı taşınmazın yurt binası yapılması amacıyla 25/05/1970 tarihinde ... İl Özel İdaresine satıldığını, bu amacın gerçekleştirilmemesi nedeniyle davacı ... tarafından, ... İl Özel İdaresi aleyhine 3533 sayılı Kanun uyarınca ...
 
@@ -158,6 +176,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 ...
 
 ## Yargıtay 11. HD 2023/3532 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1111865100)
+
 Davacı vekili dava dilekçesinde özetle, müvekkili ile davalılar arasında görülen tahkim davasında verilen kararın 6100 sayılı Hukuk Muhakemeleri Kanunu'nun (6100 sayılı Kanun) 439 uncu maddesi ve ilgili diğer maddeleri gereğince iptali gerektiğini ileri sürmüştür …
 
 …
@@ -173,6 +193,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile ha
 Davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 3. HD 2023/3405 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1009524800)
 
 Davacı vekili; taraflar arasında menajerlik sözleşmesi imzalandığını, menajerin, futbolcunun hiçbir transferine katılım sağlamadığını, davacı adına hiçbir işlem yapmadığını, davacı futbolcunun hayatını sürdürebilmesi için kulüplerle sözleşme imzaladığını, davalı menajerin Uyuşmazlık Çözüm Kurulu (UÇK) nezdinde davacı aleyhine ikame ettiği dava ile taraflar arasında imzaladığını iddia ettiği iki ayrı sözleşme uyarınca komisyon alacağı ve ifaya ek olarak kararlaştırılan cezai şartın ödenmesini talep ettiğini, UÇK'nın görev ve yetkisine itiraz ettiklerini, UÇK tarafından, davalının menajerlik ücretine hak kazanmadığı, sözleşmedeki cezai şartın dava tarihi itibariyle muaccel olduğu gerekçesiyle taleple bağlı olarak 250.000,00 TL cezai şarta hükmedildiğini, UÇK kararına iki tarafça da itiraz edilerek TFF Tahkim Kuruluna başvurduklarını, Tahkim Kurulunca davalı menajerin itirazının kabul edildiğini, ancak davacı futbolcunun itirazının reddedildiğini, kararın Anayasa hukukuna aykırı olduğunu, HMK 439 uncu maddesi gereğince iptal edilmesi gerektiğini, Hakem Kurulunun seçiminde öngörülen usule uyulmadığını, Hakem Heyetinin tarafsız ve bağımsız olmadığını, kararın tahkim süresi içinde ve
 taleplerinin tamamı hakkında karar verilmediğini, uyuşmazlığın Türk Hukukuna göre tahkime elverişli olmadığını, cezai şartın fahiş, orantısız, hayatın olağan akışına aykırı olduğunu, kararın iptali ile birlikte esas hakkında hükmün kurulması gerektiğini belirterek, davanın kabulü ile TFF Tahkim Kurulu kararının iptaline, davalı menajer tarafından UÇK'nın 2022/61 E. sayılı dosyası nezdinde ikame edilen davanın reddine karar verilmesini talep etmiştir.
@@ -190,6 +212,8 @@ Mahkemenin yukarıda tarih ve sayısı belirtilen kararıyla; iptal davasına ko
 Temyiz olunan Bölge Adliye Mahkemesi kararının ONANMASINA …
 
 ## Yargıtay 6. HD 2023/3348 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/982947400)
 
 Davacı vekili dava dilekçesinde özetle; davacı vekili, taraflar arasında 13.05.2008 tarihinde akdedilen sözleşme ile davalının Demirpark Alışveriş Merkezi ve Dedeman Zonguldak Otelinin mekanik tesisat işlerini işlerinin yapımını üstlenen davalı tarafça sözleşmeden doğan alacaklara ilişkin anlaşmazlık yaşandığını, davalının tahkim yoluna başvurduğunu, hakem kurulu anlaşmazlığına ilişkin 02/12/2022 tarihli hakem kararı ve 20/02/2023 tarihli Hakem Heyeti Kararı'nın tavzihi, düzeltilmesini ve tamamlanmasına ilişkin ek karar verdiğini, oyçokluğu ile alınmış bir karar bulunmadığını, heyetin hakediş hesaplamasını sözleşme hükümlerine göre yapacağına ilişkin tutanağa rağmen yetkinin aşıldığını, geçici kabul ve kesin hakediş yapılmadığını, ilave iş hesaplama yönteminin yanlış olduğunu, tarafların eşitliği ilkesine riayet edilmediğini, ispat yükü karşı tarafta olmasına rağmen kendilerinde bilgi ve belge bulunmaması sebebiyle davacının iddialarının doğru kabul edildiğini, davacının hazırlamış olduğu hakediş taslağı üzerinden karar verilmesinin hatalı olduğunu, denetime elverişli hesap raporu alınmadan karar verildiğini, üç heyet üyesinin mutabık kaldığının teknik rapor bulunmadığını, hakediş
 hesaplamaları nihai kararla gönderildiğini, taraflarınca sözleşme kapsamında yapılan ödemenin 1.443.171,53 TL olduğunu, ödemelerin hakem kararında 1.395.000 TL olarak dikkate alındığını, ek kararda ise 1.388.000 TL olarak kabul edildiğini, hesaplamada gecikme bedeli kesintisi yapılması gerektiğini, yüklenicinin teknik yeterlilikte personelin bulunmama sebebiyle hakedişinden kesinti yapılmasının gerektiğini, mimari, statik ve mekanik, elektrik ve peyzaj projelerinin tamamı dava dışı firmaya fatura karşılığı yaptırılmasına rağmen bu bedelin hakedişten düşülmesi gerektiğini, sözleşmede sabit fiyat esası belirlendiğini, yeni birim fiyat belirlemesi üzerinden hesaplama yapılmasının doğru olmadığını, daha önceki hakem heyeti dosyasında teknik bilirkişi raporuyla davacının hakedişi 120.165,16 TL belirlenmişken, heyet raporu bağlayıcı iken bu raporun dikkate alınmadığını, fazi başlangıç tarihinin yanlış belirlendiğini, hakem heyeti kararının ve ek kararın iptaline karar verilmesini talep ve dava etmiştir.
@@ -216,6 +240,8 @@ HMK’nın 439. maddesinde yer alan iptal sebepleriyle sınırlı yapılan incel
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanunun 370 nci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2023/2701 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/933447400)
 
 Davacı vekili dava dilekçesinde; müvekkili ... ile davalılar ... ve ... arasında 11.11.2014 tarihli hisse alım anlaşmasının imzalandığını, bu anlaşma kapsamında ...'ın sahibi olduğu Marel Maraş Enerji Üretim A.Ş.'nin hisseleriyle birlikte söz konusu şirkete ait Keşiş çayı üzerindeki Damlasu Hes projesine ilişkin kullanım hakkının davalılar ... ve ...'a devredildiğini, bu devir kapsamında müvekkili ...'a 1.700.000,00 USD ödeme yapılmasının kararlaştırıldığı, müvekkili sözleşmeden doğan yükümlülükleri yerine getirmiş ise de davalıların hisse alım sözleşmesinden doğan yükümlülüklerini yerine getirmediği, hakem heyeti kararının usul ve yasaya aykırı olduğunu, buna ilişkin talep olmamasına rağmen şirket hisselerinin davacıya ait olduğuna karar verildiğini, tarafların eşitliği ve hukuki dinlenilme hakkına riayet edilmediğini, ... isimli hakemin Karatay Üniversitesi'nde çalıştığını, davalı ...'ın Karatay Üniversitesi yönetim kurulu üyesi olduğunu, bu hususu karardan sonra öğrendiklerini, iki teknik rapor arasında çelişki giderilmeden karar verildiğini, keşif isteminin reddedilmesinin hatalı olduğunu, hakem kararında Prof Dr.
 

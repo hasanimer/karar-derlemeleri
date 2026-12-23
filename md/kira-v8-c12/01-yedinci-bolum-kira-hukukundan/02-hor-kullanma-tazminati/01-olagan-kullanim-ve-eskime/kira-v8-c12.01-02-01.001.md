@@ -22,13 +22,19 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2022/787 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/794375900)
+
 Ne var ki bu durum yukarıda 15-30. bentler arasında ayrıntılarıyla açıklanan ilke ve kurallara uygun düşmez. Zira tespit raporunda mevcut hasarlar tek tek yazılmış ise de, davalının kullanım süresi ve sözleşme amacı gözetildiğinde; ne suretle olağan dışı ve sözleşmeye aykırı kullanım olarak nitelendirildiklerine dair açıklama yapılmaksızın taşınmazın kiraya verildiği ilk hâline döndürülmesi için yapılması gereken tüm harcamaların tazminat hesabında dikkate alındığı anlaşılmaktadır. Oysa davalı, taraflar arasındaki sözleşmede aksi öngülmediğine göre, kira süreci boyunca sözleşmenin amacına uygun hareket etmiş olmak kaydıyla, olağan kullanımın getirdiği yıpranma ve eskimelerden sorumlu tutulamaz. Üstelik söz konusu raporda taşınmazda yıllara bağlı oluşan yıpranma payı da hesaplanmış olup mahkemece bu yönün göz ardı edildiği açıktır.
 
 ## Yargıtay HGK 2022/398 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/781980800)
+
 Buna göre kiracı kiralananı ne durumda teslim almışsa, kira sözleşmesinin bitiminde o durumda geri vermelidir. Kiralananın alındığı hâliyle geri verilmemesinden zarar gören kiraya veren, kiracının kusurlu olması koşuluyla ondan tazminat talep edebilir. Ancak kiracı sözleşmeye uygun kullanma nedeniyle kiralananda meydana gelen eskimelerden ve bozulmalardan ancak kiracı sözleşmeye uygun kullanma dolayısıyla kiralanan da meydana gelen eskimelerden ve bozulmalardan sorumlu değildir (TBK 334/1). Kiracının, sözleşmenin sona ermesi hâlinde, sözleşmeye aykırı kullanmadan doğacak zararları giderme dışında, başkaca bir tazminat ödeyeceğini önceden taahhüt etmesine ilişkin antlaşmalar geçersizdir (TBK 334/2).
 
 ## Yargıtay HGK 2008/41 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/76559500)
 
 … Kira sözleşmesinin 10.maddesi " Tesise ilave niteliğinde olmayacak olağan kullanımdan meydana gelecek tamirat, onarım ve benzeri işler hariç günün şartlarına göre kamu hizmetlerinin ve veriminin arttırılması için zaruret bulunan diğer işler Belediye tarafından yapılır. Kiracının ihtarına rağmen 2 aylık süre içerisinde belediye bu işlerin yapımına başlamadığı takdirde kiracı tarafından yapılır. Fen işleri başkanlığında oluşturulacak bir komisyon ile tesbit olunan miktar kiracıdan mahsup edilir." hükmünü içermektedir.
 
@@ -56,6 +62,8 @@ Taraflar arasındaki 15.09.2013 başlangıç tarihli ve bir yıl süreli kira s�
 
 ## Yargıtay 3. HD 2025/5977 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1190104900)
+
 6098 sayılı Türk Borçlar Kanunu'nun 316. maddesi hükmü uyarınca; kiracı, kiralananı tam bir özenle kullanmak ve aynı Kanunun 334. maddesi gereğince sözleşme sonunda aldığı hali ile kiralayana teslim etmekle yükümlüdür. Ancak kiracı sözleşmeye uygun olağan kullanma dolayısıyla oluşan eskime ve bozulmalardan sorumlu olmayıp münhasıran kötü kullanım nedeniyle oluşan zarar ve hasardan sorumludur. Davalının kiralananı kullandığı süre ve kullanma amacı gözetildiğinde olağan kullanımdan kaynaklanan yıpranma ve eskimelerin olacağı kuşkusuzdur. Kiraya veren, kiracı tarafından yaptırılan, kiralananın kullanım amacına uygun ve zorunlu olan, kendisi tarafından da benimsenen imalatların eski hale getirilmesi için gereken masrafı kiracıdan talep edemez.
 
 … Kiraya veren anahtarı almaktan kaçınırsa kiracı, mahkemeden bu yolda tevdi mahalli tayinini talep ederek, tayin edilecek yere anahtarı teslim etmek ve durumu kiraya verene bildirerek tahliyeyi gerçekleştirebilir. Kiracının kiralananı iade borcu, ancak bu şekilde durumun kiraya verene bildirildiği tarihte son bulur. Aksi takdirde, kiracının, kira parasını ödemek de dahil olmak üzere, sözleşmeden kaynaklanan yükümlülükleri devam eder.
@@ -64,11 +72,15 @@ Somut olayda; davalı kiracının Kayseri 2. Sulh Hukuk Mahkemesinin 2019/32 D.i
 
 ## Yargıtay 3. HD 2025/2815 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1155287700)
+
 … 2. 6098 sayılı Türk Borçlar Kanunu'nun 316. maddesi hükmü uyarınca kiracı kiralananı tam bir özenle kullanmak ve aynı Kanun'un 334. maddesi gereğince sözleşme sonunda aldığı hali ile kiralayana teslim etmekle yükümlüdür. Ancak kiracı sözleşmeye uygun olağan kullanma dolayısıyla oluşan eskime ve bozulmalardan sorumlu olmayıp münhasıran kötü kullanım nedeniyle oluşan zarar ve hasardan sorumludur. Davalının kiralananı kullandığı süre ve kullanma amacı gözetildiğinde olağan kullanımdan kaynaklanan yıpranma ve eskimelerin olacağı kuşkusuzdur.
 
 Kiraya veren, kiracı tarafından yaptırılan, kiralananın kullanım amacına uygun ve zorunlu olan, kendisi tarafından da benimsenen imalatların eski hale getirilmesi için gereken masrafı kiracıdan talep edemez. Kiraya veren tarafından benimsenmeyerek eski hale getirilmiş olan imalatların bedelinin hüküm altına alınması gerektiği gibi, eski hale getirilmesi dava konusu edilen imalatların, kiraya veren tarafından eski hale getirilmemiş olması tek başına bu imalatların benimsendiği şeklinde kabul edilemez. Kiralananın tahliye sonrasında ne amaçla kullanıldığı gözetilerek, kullanım amacına göre imalatların sorunlu olduğunun, bu kullanım şekline göre gereklilik arzettiğinin ve davacı tarafından benimsenerek kullanılmaya devam edildiğinin tespiti halinde imalatların kaldırılmasına yönelik masraflar yönünden talebin reddine karar verilmesi gerekmektedir. …
 
 ## Yargıtay 7. HD 2025/2383 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1168421600)
 
 … Ecrimisil, haksız işgal nedeniyle tazminat olarak nitelendirilen özel bir zarar giderim biçimi olması nedeniyle, en azı kira geliri karşılığı zarardır. Bu nedenle, haksız işgalden doğan normal kullanma sonucu eskime şeklinde oluşan ve kullanmadan kaynaklanan olumlu zarar ile malik ya da zilyedin yoksun kaldığı fayda (olumsuz zarar) ecrimisilin kapsamını belirler. Haksız işgal, haksız eylem niteliğindedir (YHGK'nın 25.02.2004 gün ve 2004/1-120-96 sayılı Kararı).
 
@@ -77,11 +89,15 @@ Diğer yandan, davalı ...'in davalı şirketin imza yetkilisi olmasına rağmen
 
 ## Yargıtay 3. HD 2024/2189 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1088779400)
+
 … 2. 818 sayılı Kanun'un 256 ncı maddesi uyarınca; kiracı, kiralananı tam bir özenle kullanmak ve aynı Kanun'un 216 ncı maddesi uyarınca da, kira sözleşmesinin sonunda kiralananı aldığı hali ile kiraya verene teslim etmekle yükümlüdür. Ancak kiracının kiralananı kullandığı süre ve kullanma amacı gözetildiğinde olağan kullanımdan kaynaklanan yıpranma ve eskimelerin olacağı kuşkusuzdur. Bu doğrultuda kiracı, kiralananda sözleşmeye uygun, olağan kullanma dolayısıyla oluşan eskimelerden ve bozulmalardan sorumlu olmayıp münhasıran kötü kullanım nedeniyle oluşan zarar ve hasardan sorumludur.
 
 3\. Depozito bedelinin iadesi talebinin reddi kararına ilişkin yapılan değerlendirmede; Mahkemece bozmaya uyulduğu halde gereğinin tam olarak yerine getirilmemiştir. Bu itibarla Mahkemece; kiralananın ilk teslim anında düzenlenen 15.02.2010 tarihli protokolde belirtilen eksikliklere ilişkin eskime/hasar/yıpranma olguları üzerinden hareket edilerek yapılacak bir bilirkişi incelemesiyle, bunlardan hangilerinin olağan kullanımın dışında hor kullanıma bağlı ortaya çıktığının denetime elverişli şekilde tespit edilmesi, davacının sorumluluğunu gerektiren zararın, yıpranma payı da göz önünde bulundurularak belirlenmesi suretiyle bir karar verilmesi gerekirken, bu hususlar tartışılmaksızın yazılı şekilde karar verilmesi usul ve kanuna aykırı olduğundan hükmün bu nedenle bozulmasına karar verilmiştir. …
 
 ## Yargıtay 3. HD 2024/1592 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1086493400)
 
 … 2. Kiraya veren, kiralananı sözleşme amacına uygun şekilde teslim etmek ve kira süresi boyunca kiracının kullanımına, yararlanmasına elverişli olarak bulundurmakla, kiracı ise kiralananı özenle kullanmak ve aldığı hali ile geri vermekle yükümlüdür. Elbette kiracı, kiralananı sözleşmeye uygun kullanımından kaynaklı olağan eskime ve yıpranmalardan sorumlu değildir.
 
@@ -89,9 +105,13 @@ Diğer yandan, davalı ...'in davalı şirketin imza yetkilisi olmasına rağmen
 
 ## Yargıtay 3. HD 2024/1562 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1086433500)
+
 Bilindiği üzere; kiracı, kiralananı tam bir özenle kullanmak ve kiralananı sözleşme sonunda aldığı hali ile kiraya verene teslim etmekle yükümlüdür. Yargıtayın yerleşmiş uygulaması göre; kiracı, sözleşmeye uygun kullanma dolayısıyla oluşan eskime ve bozulmalardan sorumlu olmayıp, münhasıran kötü kullanım nedeniyle oluşan zarar ve hasardan sorumludur. Davalının kiralananı kullandığı süre ve kullanma amacı gözetildiğinde, olağan kullanımdan kaynaklanan yıpranma ve eskimelerin olacağı kuşkusuzdur.
 
 ## Yargıtay 3. HD 2023/2784 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/980205600)
 
 … D. Mahkemece Verilen Karar
 
@@ -123,6 +143,8 @@ Taraflardan yalnız birinin hükmü temyiz etmesi ve kararın Yargıtay tarafın
 
 ## Yargıtay 3. HD 2023/1814 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/965325600)
+
 Aynı Kanun’un 334 üncü maddesi "Kiracı kiralananı ne durumda teslim almışsa, kira sözleşmesinin bitiminde o durumda geri vermekle yükümlüdür. Ancak, kiracı sözleşmeye uygun kullanma dolayısıyla kiralananda meydana gelen eskimelerden ve bozulmalardan sorumlu değildir" şeklinde düzenlenmiştir.
 
 … B. Gerekçe ve Sonuç
@@ -130,6 +152,8 @@ Aynı Kanun’un 334 üncü maddesi "Kiracı kiralananı ne durumda teslim almı
 Dairenin 20.12.2022 tarihli ve 2022/5424 E., 2022/9650 K. sayılı kararıyla, tarafların sair temyiz itirazları reddedilerek, yargılama süresince Mahkemece; delil tespiti raporuna itiraz edilmiş olması da gözetilerek, üç ayrı heyetten bilirkişi raporu alındığı ancak raporların birbirleri ile çelişkili olması nedeniyle hükme esas alınmaya elverişli olmadığı, bu nedenle Mahkemece; kira sözleşmesinin 5 inci maddesi hükmü de değerlendirilerek, olağan kullanım ve hor kullanım nedeniyle oluşan hasar ve zarar ayrımı yapıldıktan sonra, hor kullanıma konu zarar ve hasarlar tek tek tespit edilerek, hor kullanma bedelinden kullanım süresi ile orantılı yıpranma payı oranında indirim yapılmak suretiyle, taraf ve Yargıtay denetimine elverişli rapor alınmak suretiyle sonuca gidilmesi gerektiğinden bahisle hükmün bozulmasına karar verilmiştir. …
 
 ## Yargıtay 3. HD 2023/1269 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/964510100)
 
 … “ düzenlemesi yer almakta, 01.07.2003 başlangıç tarihli ve 5 yıl süreli kira sözleşmesinin 9 uncu maddesinde ise; yine kiracının kiralananda, kullanım amacına uygun olarak tadilat ve dekorasyon yapabileceği, kiracısı olduğu alt kattaki mağazası ile merdiven açmak suretiyle bağlayacağı ve bu şekilde kullanacağı, sözleşme sonunda yapmış olduğu bağlantı merdivenini kaldıracak olup kiralananı aldığı şekilde teslim edeceği düzenlenmiştir.
 
@@ -141,6 +165,8 @@ Dairenin 20.12.2022 tarihli ve 2022/5424 E., 2022/9650 K. sayılı kararıyla, t
 
 ## Yargıtay 3. HD 2022/511 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/736276200)
+
 … 2- 6098 sayılı TBK’nın 316. maddesi hükmü uyarınca kiracı kiralananı tam bir özenle kullanmak ve aynı Kanunun 334. maddesi gereğince sözleşme sonunda aldığı hali ile kiraya verene teslim etmekle yükümlüdür. Buna göre, kiracı sözleşmeye uygun kullanma dolayısıyla oluşan eskime ve bozulmalardan sorumlu olmayıp münhasıran kötü kullanım nedeniyle oluşan zarar ve hasardan sorumludur. Davalı kiracının kiralananı kullandığı süre ve kullanma amacı gözetildiğinde olağan kullanımdan kaynaklanan yıpranma ve eskimelerin olacağı kuşkusuzdur.
 
 Ancak mahkemece hükme esas alınan bilirkişi raporunda; taşınmazda oluşan hasar kalemlerinin dava tarihi itibariyle değerleri açıklandıktan sonra, bu hasarın %90 oranında hor kullanımdan kaynaklandığının belirtilmesine rağmen yenilenmesi gereken hor kullanımdan kaynaklı hasar kalemlerinden kullanım süresi ile orantılı olarak olağan yıpranmaların hesaplamada dikkate alınmadığı anlaşılmaktadır.
@@ -148,6 +174,8 @@ Ancak mahkemece hükme esas alınan bilirkişi raporunda; taşınmazda oluşan h
 Hal böyle olunca ilk derece mahkemesince; hor kullanımdan kaynaklandığı tespit edilen yenilenmesi gereken kalemlerden yıpranma (eskime) payı da düşürülerek sonucuna göre bir karar verilmesi gerekirken, yazılı şekilde eksik incelemeye dayalı olarak karar verilmesi doğru görülmemiş, bozmayı gerektirmiştir. …
 
 ## Yargıtay 3. HD 2022/54 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/740878000)
 
 … 6098 sayılı Türk Borçlar Kanunu’nun 316. maddesi uyarınca; kiracı, kiralananı tam bir özenle kullanmak ve aynı Kanun'un 334. maddesi uyarınca da kira sözleşmesinin sonunda kiralananı aldığı hali ile kiraya verene teslim etmekle yükümlüdür. Ancak kiracının kiralananı kullandığı süre ve kullanma amacı gözetildiğinde olağan kullanımdan kaynaklanan yıpranma ve eskimelerin olacağı kuşkusuzdur. Bu doğrultuda kiracı, kiralananda sözleşmeye uygun, olağan kullanma dolayısıyla oluşan eskime ve bozulmalardan sorumlu olmayıp münhasıran kötü kullanım nedeniyle oluşan zarar ve hasardan sorumludur.
 
@@ -157,9 +185,13 @@ Uyuşmazlık; davalı kiracının kiralanana hangi tadilat ve değişiklikleri y
 
 ## Yargıtay 3. HD 2021/9812 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/700755900)
+
 Buna göre mahkemece; tarafların usuli kazanılmış haklarına riayet edilerek alanında uzman bilirkişilerden önceki raporlardaki tespitler incelenip kira süresi de dikkate alınmak suretiyle; bedelleri önceki bozma kararına uygun şekilde talep konusu her bir kalem bakımından hor kullanım- olağan kullanım ayrımı yapılıp, olağan kullanımdan kaynaklandığı tespit edilen kalemler ile kiralananda var olduğu ispat edilemeyen demirbaşlar ve eşyalar hesaplamaya dahil edilmeksizin hor kullanım zararının tespitine yönelik taraf ve yargı denetimine açık, hüküm kurmaya elverişli rapor alınarak sonucuna uygun karar verilmesi gerekirken, hüküm kurmaya elverişli olmayan bilirkişi raporu esas alınarak yazılı şekilde karar verilmesi usul ve kanuna aykırı olup, bozmayı gerektirmiştir.
 
 ## Yargıtay 3. HD 2021/7615 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/691156300)
 
 Davaya dayanak yapılan 05/10/2011 başlangıç tarihli 4+1 yıl süreli kira sözleşmesinin bitiminden sonra imzalanan ve hükme esas alınan 15/10/2016 başlangıç tarihli 4+1 yıl süreli, aylık KDV dahil 118.282,18 TL bedelli kira sözleşmesi konusunda, taraflar arasında bir uyuşmazlık bulunmamaktadır.
 Sözleşmenin 9/a maddesinde; kiracının kiralananın olağan kullanımından doğan tamirat, bakım ve yenileme masraflarını ödemekle yükümlü olduğu, 12/b maddesinde; kiracının kira sözleşme süresinden önce hizmet binasının taşınmasının zorunluğu olduğu durumda 6 ay önceden noter kanalıyla binanın tümü için kira fesih ihbarında bulunduğu takdirde sözleşmenin sona ereceği, 13/a maddesinde; kiralanan yerin tadilatı sırasında veya kira akdi süresince normal kullanımının gerektirdiği aşınma ve yıpranma dışında, mecurun zarara uğramaması, hasara maruz kalmaması için gerekli özen ve dikkati göstereceği, 13/b maddesinde; kiralanan yerin tahliye edilmesi halinde elektrik, mekanik ve tesisat kalemleri ile birlikte binanın tümünün yararlanması bakımından teslim edilen demirbaş eşya ve aletlerle ilgili olarak kiracıya çalışır durumda teslim edilmiş olup, kiracı tarafından kullanılan her türlü malzeme ve cihazın kiralanan yerin tahliyesi halinde çalışır vaziyette kiraya verene teslim edileceği kararlaştırılmıştır.
@@ -167,6 +199,8 @@ Davacı, dava dilekçesinde diğer talepleri yanı sıra kiralananın hor kullan
 Bu bildirim yapılmazsa kiracı her türlü sorumluluktan kurtulur. Ancak teslim alma sırasında olağan inceleme ile belirlenemeyecek olan eksikliklerin ve ayıpların varlığı halinde kiracının sorumluluğu devam eder. Kiraya veren, bu tür eksiklikleri ve ayıpları belirlediğinde, kiracıya hemen yazılı olarak bildirmek zorundadır." hükmü mevcut olup, madde ile kiracının kiralananı geri verme borcunu gereği gibi ifası konusunda kiraya veren tarafından sonradan ortaya çıkarılabilecek çekişmelerin önlenmesinin amaçlandığı tartışmasızdır. Bu çerçevede yapılan değerlendirmede; taraflar arasında 14/01/2017 tarihinde düzenlenen devir teslim tutanağı ekinde, firma yetkilisi beyanına göre kiralanandaki eksiklikler tek tek listelenmiş olup, mahkemece hükme esas alınan bilirkişi raporunda ise bu liste kapsamı dışında kalan ve ilk anda belirlenemeyen hasar ve eksiklikler yönünden, olağan inceleme ile belirlenebilecek nitelikte olup olmadıkları yönünden bir değerlendirme yapılmadığı görülmüştür.
 
 ## Yargıtay 3. HD 2021/6062 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/692299800)
 
 … Davacı'nın 28/04/2016 tarihli talebi üzerine hazırlanan raporda da kiralananın %90 oranında yıkıldığı belirtilmiş ve yine mahkemece yapılan keşif sonrası aldırılan bilirkişi raporunda da kiranan taşınmazın kullanılamaz durumda olduğu belirtilmiştir.
 
@@ -176,6 +210,8 @@ Somut olayda; kiracının tacir olduğu, kira sözleşmesinde elektrik arızası
 
 ## Yargıtay 3. HD 2021/3815 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/667618300)
+
 … 6098 sayılı T.B.K.nun 316. (B.K.nun 256) maddesi hükmü uyarınca kiracı kiralananı tam bir özenle kullanmak ve aynı kanunun 334. (B.K.nun 266) maddesi gereğince sözleşme sonunda aldığı hali ile kiralayana teslim etmekle yükümlüdür. Ancak kiracı sözleşmeye uygun olağan kullanma dolayısıyla oluşan eskime ve bozulmalardan sorumlu olmayıp münhasıran kötü kullanım nedeniyle oluşan zarar ve hasardan sorumludur. Davalının kiralananı kullandığı süre ve kullanma amacı gözetildiğinde olağan kullanımdan kaynaklanan yıpranma ve eskimelerin olacağı kuşkusuzdur.
 
 Somut olayda; taraflar, dava dışı kiracı ... Yağ San. ve Tic. A.Ş. ortakları olup, taraflar ile dava dışı kiracı şirket arasında imzalanmış olan 01.01.1998 başlangıç tarihli ve 3 yıl süreli kira sözleşmesinin varlığı hususunda herhangi bir uyuşmazlık bulunmamaktadır. Sözleşmenin 3. maddesinde "Kiracı şirket ortaklarından ... ile diğer ortaklar arasında işbu kira sözleşmesi içinde yapılan antlaşma hükümlerine göre, kiralanan her ne kadar ... Yağ Sanayi ve Ticaret A.Ş. tarafından kiralanmakta ve işletilmekte ise de, gerçekte ... Yağ Sanayi ve Ticaret A.Ş.'yi ve şirket çalışma alanına giren işleri münhasıran ortaklardan ... kendi nam ve hesabına çalıştıracaktır. Şirketin kâr ve zararı tamamen ...'a ait olup şirketin ticaret sicili ve vergi sicilindeki kaydı nedeniyle terettüp eden, her türlü hukuki, idari ve cezai sorumluluklar ...'a ait olacak..." hükmüne yer verilmiştir. Sözleşmenin 4. maddesi ise fabrikada yer alan makine, alet ve edevatlara ilişkin olarak "Teknik ve ekonomik bakımdan kullanılamaz hale gelmiş olanlarla, değişen teknoloji nedeniyle değiştirilmesi gerekenlerin yerine yenileri kiracı tarafından alınır. Eskiler olduğu şekilde belirli yerde muhafaza edilir.
@@ -183,9 +219,13 @@ Gerek alınan yenilerin gerekse değiştirilmek suretiyle hurdaya çıkarılan a
 
 ## Yargıtay 3. HD 2021/1601 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/653804600)
+
 Buna göre, 6098 sayılı T.B.K.nun 316. (B.K.nun 256) maddesi hükmü uyarınca kiracı kiralananı tam bir özenle kullanmak ve aynı kanunun 334. (B.K.nun 266) maddesi gereğince sözleşme sonunda aldığı hali ile kiralayana teslim etmekle yükümlüdür. Ancak kiracı sözleşmeye uygun olağan kullanma dolayısıyla oluşan eskime ve bozulmalardan sorumlu olmayıp münhasıran kötü kullanım nedeniyle oluşan zarar ve hasardan sorumludur. Davalı kiracının kiralananı kullandığı süre ve kullanma amacı gözetildiğinde olağan kullanımdan kaynaklanan yıpranma ve eskimelerin olacağı kuşkusuzdur. O halde mahkemece alınacak bilirkişi raporu ile hor kullanım ve olağan kullanım nedeniyle oluşan zarar ve hasar ayrımı yapıldıktan sonra kullanım süresi ile orantılı olarak yıpranma payının hesap edilip alacaktan düşülmesi gerekir. Mahkemece gerçek zararın belirtilen şekilde tespit edilerek sonucuna göre bir karar verilmesi gerekirken, eksik inceleme ile yetersiz bilirkişi raporuna dayalı olarak yazılı şekilde karar verilmesi hatalı olup bozmayı gerektirmiştir.
 
 ## Yargıtay 3. HD 2020/3600 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/598018300)
 
 … Kaldı ki davalının kiralananı kullandığı süre ve kullanma amacı gözetildiğinde olağan kullanımdan kaynaklanan yıpranma ve eskimelerin olacağı da kuşkusuzdur.
 
@@ -195,5 +235,7 @@ Buna göre mahkemece, öncelikle taşınmazın tahliye edilip edilmediğinin ve 
 İcra Müdürlüğü’nün 2010/1678 E icra dosyası ile dosyamız arasında bulunan delil tespiti raporları ayrıntılı değerlendirilmek suretiyle kira sözleşmesi doğrultusunda fabrika ile birlikte kiraya verilen makinaların tereddüte mahal bırakmayacak şekilde tespiti ve hor kullanım olağan kullanım ayrımı her bir kalem hasar için ayrı ayrı yapılarak tahliye tarihi itibariyle rayiç birim fiyatları esas alınıp kullanım süresiyle orantılı yıpranma payı hesaplanmak suretiyle hor kullanımdan kaynaklı tazminat tutarının belirlenmesi hususunda rapor alınarak hasıl olacak sonuca göre bir karar verilmesi gerekirken, yazılı şekilde davanın kısmen kabulüne karar verilmesi doğru görülmemiş, bozmayı gerektirmiştir. …
 
 ## Yargıtay 3. HD 2020/3184 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/605213200)
 
 O halde mahkemece, konusunda uzman farklı bilirkişiden Yargıtay ve taraf denetimine elverişli ve önceki bilirkişi raporları ile mukayeseli rapor alınarak, kiralananda oluşan hasarın hor kullanmadan mı yoksa olağan kullanımdan mı kaynaklandığının tereddüte yer vermeyecek ayrıntılı bir şekilde tespit edilip değerlendirilmesi, belirlenen hasarlardan hangilerinin hor kullanım hangilerinin olağan kullanımdan kaynaklandığı ayrı ayrı tespit edilmesi, hor kullanmadan kaynaklanan zarar bedelinden yıpranma payları da düşülerek hasıl olacak sonuca göre bir karar verilmesi gerekirken, eksik inceleme ve araştırma ile yazılı şekilde hüküm tesisi usul ve yasaya uygun görülmemiş, bozmayı gerektirmiştir.

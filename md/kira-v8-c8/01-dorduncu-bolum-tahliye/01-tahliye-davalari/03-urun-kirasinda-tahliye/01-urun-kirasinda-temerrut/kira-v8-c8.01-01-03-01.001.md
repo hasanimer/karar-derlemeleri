@@ -22,9 +22,13 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2021/261 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/685746400)
+
 21\. İİK’nın 269/d maddesi yollamasıyla uygulanması gereken 70. maddesi uyarınca temerrüt nedeniyle tahliye isteminin icra mahkemesince duruşma açılarak incelenmesi gerekir. İcra mahkemesince duruşma açılmasının zorunlu olması ilamsız tahliye takip talebinin kanuna uygun olup olmadığını, borçlu kiracıya gönderilen ödeme emrinin kanuna uygun olup olmadığını tahkik ederek takip talebinin ve ödeme emrinin kanuna uygun olduğu tespit edilirse bunun üzerine, borçlu kiracının süresi içinde ödeme emrine itiraz edip etmediğini araştırmak, buna göre borçlunun ödeme (ihtar) süresi içinde kira borcunu ödeyip ödemediğini incelemek içindir. Duruşma açılmasının zorunlu olması, borçlunun ödeme emrine itiraz etmediği hâlde takibin kesinleşmesinden önce kira borcunu ödediği iddiasını ileri sürebileceği sonucunu doğurmaz. Bu hâlde temerrüt ihtarının haklı olup olmadığı icra mahkemesinde inceleme konusu yapılamaz.
 
 ## Yargıtay HGK 2005/224 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/76687200)
 
 İcra Mahkemesi; “Davalı itirazında, sözleşmenin feshedilerek mecurun tahliye edildiğini bu nedenle borcunun bulunmadığını belirtmişse de, sözleşmenin feshedildiği ve mecurun tahliye edildiğine dair yazılı anlaşma ibraz etmesi gerekirken. böyle bir belgenin ibraz edilmediği. ayrıca borcun ödendiğini İİK 169/a maddesinde yazılı belgelerle ispatlaması gerekir. Bu durumda borçlu itirazının kaldırılması ile mecurun tahliyesine karar vermek gerekmiştir.” Gerekçesiyle, davalı-borçlunun İstanbul 9. İcra Müdürlüğünün 2003/14651 sayılı dosyasına yapmış olduğu itirazının 2.000.000.0000-TL üzerinden kaldırılması ile takibin devamına, İİK 269/a maddesi gereğince, temerrüt nedeni ile davalının mecurdan tahliyesine, karar vermiştir.
 
@@ -58,6 +62,8 @@ Borçlunun itirazı üzerine ... adi kiraya ve hasılat kiralarına ait (13 örn
 
 ## Yargıtay 12. HD 2025/5770 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1176530300)
+
 … İİK'nın "Takibin Durması ve Düşmesi" başlıklı 193. maddesinin 1. ve 2. fıkralarında: "İflasın açılması, borçlu aleyhine haciz yoluyla yapılan takiplerle teminat gösterilmesine ilişkin takipleri durdurur. İflas kararının kesinleşmesi ile bu takipler düşer..." düzenlemesine yer verilmiştir.
 
 Somut olayda; borçlu hakkında 07.12.2020 tarihinde adi kiraya ve hasılat kiralarına ait tahliye talepli örnek 13 ilamsız takip başlatıldığı, borçlunun itiraz etmemesi üzerine takibin kesinleştiği, İstanbul Anadolu 2. Asliye Ticaret Mahkemesinin 16.02.2022 tarih ve 2021/294 E.-2022/126 K. sayılı kararı ile borçlu şirketin iflasına, iflasın 16.02.2022 tarih ve saat 15.50 itibariyle açılmasına karar verildiği ve iflas kararının 23.02.2023 tarihinde kesinleştiği görülmüştür.
@@ -71,6 +77,8 @@ Bu durumda; iflas karar tarihinden önce borçlu hakkında başlatılan icra tak
 O halde; Bölge Adliye Mahkemesince işin esasının incelenmesi gerekirken yanılgılı değerlendirme ile dava şartı yokluğundan bahisle yazılı şekilde hüküm tesisi isabetsiz olup, Bölge Adliye Mahkemesi kararının bozulması gerekmiştir. …
 
 ## Yargıtay 12. HD 2023/5998 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/962532800)
 
 … Adi kira ve hasılat kiraları için ödeme emri ve itiraz müddeti madde başlıklı İİK’nın 269. maddesi;
 
@@ -87,6 +95,8 @@ Takibe dayanak kira sözleşmesinde on yıllık kira kontratosu imzalandığı, 
 
 ## Yargıtay 12. HD 2023/755 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/873607100)
+
 Şikayetçi alacaklılar şikayet dilekçelerinde; borçlu hakkında başlatılan adi kiraya ve hasılat kiralarına dair ilamsız icra takibinde, borçlu tarafından kira sözleşmesine karşı çıkılmadığından takip dayanağı kira sözleşmesinin İİK'nın 68. maddesi anlamında belge olduğunu ve aynı Kanun'un 269/2. maddesi gereğince kira ilişkisi ve miktarının kesinleştiğini, tahliye ihtaratı içeren ödeme emrine borçlu tarafından itiraz edilmediğinden ve ödeme emri tebliğinden itibaren 30 gün içerisinde borç da ödenmediğinden temerrüt oluştuğunu ileri sürerek borçlunun kiralanan taşınmazdan tahliyesini talep etmişlerdir.
 
 … İcra Hukuk Mahkemesi
@@ -101,15 +111,21 @@ Bölge Adliye Mahkemesi kararı şikayet edilen borçlu tarafından temyiz edilm
 
 ## Yargıtay 12. HD 2022/10008 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/819805400)
+
 … Adi kiraya ve hasılat kiralarına ait (örnek 13) ilamsız takipte,alacaklının istemi temerrüt nedeni ile kiralananın tahliyesine ilişkin olup,her ne kadar; taraflar arasında ihtilaf konusu olmayan 01/09/2018 başlangıç tarihli kira sözleşmesini kiracı sıfatıyla imzalayanın dava dışı ... olduğu görülmüşse de,takip borçlularından ...
 Pansiyon Otelcilik Hizmetleri Otomotiv Oto Kiralama Emlak İnşaat Gıda Turizm Ve Sanayi Ve Ticaret Limited Şirketi’nin takibe yasal sürede itirazının bulunmadığı,icra takibinin borçlu şirket yönünden kesinleştiği ve kira sözleşmesini kiralayan sıfatıyla imzalayan davacı ...’in sözleşmeden kaynaklı şahsi hakka dayalı ilişkiye dayanarak tahliye talep etmesinde bir usulsüzlük bulunmadığının anlaşılmasına, tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, temyiz olunan Bölge Adliye Mahkemesi kararında yazılı gerekçelere göre yerinde bulunmayan temyiz itirazlarının reddiyle usul ve kanuna uygun Bölge Adliye Mahkemesi kararının 5311 Sayılı Kanun ile değişik İİK'nin 364/2. maddesi göndermesiyle uygulanması gereken 6100 Sayılı HMK'nin 370. maddeleri uyarınca ONANMASINA, alınması gereken 80,70 TL temyiz harcından, evvelce alınan harç varsa mahsubu ile eksik harcın temyiz edenden tahsiline, 10/10/2022 gününde oy birliğiyle karar verildi.
 
 ## Yargıtay 12. HD 2021/11714 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/730524600)
+
 Her ne kadar İlk Derece Mahkemesi’nce takip konusu kira sözleşmesinin konusunun hasılat kirası olduğu belirtilmiş ve Bölge Adliye Mahkemesi’nce de bu tespitin yerinde olduğu değerlendirilmiş ise de; Bursa 2. Sulh Hukuk Mahkemesinin 11.10.2018 tarih ve 2017/700 E - 2018/2166 K. sayılı ilamıyla; alacaklı tarafından açılan temerrüt nedeniyle tahliye davasına esas olan 26.02.2009 tarihli kira sözleşmesinin konusunun hasılat kirası olduğu ve TBK’nın 362/2. maddesi gereğince kiracıya gönderilen ihtarnamelerde en az 60 günlük önel verilmeyip 30 günlük süre verildiğinden bahisle temerrüt nedeniyle tahliye şartları oluşmadığı belirtilerek tahliye davasının reddine karar verildiği, kararın davacı alacaklı tarafından istinaf edilmesi üzerine Bursa Bölge Adliye Mahkemesi 4.
 Hukuk Dairesi’nin 19.9.2019 tarih ve 2019/432 E. - 2019/1258 K. sayılı kararı ile; kira sözleşmesinde aylık kira parasının ciro esasına göre ödeneceğinin kararlaştırılmasının taraflar arasındaki kira ilişkisinin hasılat kirası olduğunu göstermeyeceği, dava konusu kira sözleşmesinin çatılı işyeri kira hükümlerine tabi olduğu ve davacı yanca gönderilen ihtarnamelerde verilen 30 günlük ödeme süresinin yerinde olduğu gerekçesiyle, davacı tarafın istinaf başvurusunun kabulüne ve İlk Derece Mahkemesi kararının kaldırılması ile yerine, davanın kabulü ile davalı kiracının dava konusu taşınmazdan temerrüt nedeniyle tahliyesine hükmedildiği, bu kararın kesin olarak verildiği, kararın davalı kiracı tarafından temyizi üzerine Bursa Bölge Adliye Mahkemesi 4. Hukuk Dairesi’nin 25.11.2019 tarih ve 2019/432 E. - 2019/1258 K. sayılı ek kararı ile kararın niteliği itibari ile kesin…
 
 ## Yargıtay 12. HD 2021/11640 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/728800900)
 
 … Kira bedellerin tahsili amacıyla başlatılan adi kira ve hasılat kiralarına ilişkin takibin kesinleşmesi üzerine borçlunun taşınmazdan temerrüt nedeniyle tahliyesine karar verilmesi talep edilmiş, ilk derece mahkemesince; takip talebinde ... Yeni Hal 28-30 nolu ... yerinin tahliyesinin talep edildiği, sunulan kira sözleşmesi örneğindeki taşınmazın Altındağ Bankalar Caddesi ... ... Hanı E Blok No:4 nolu dükkan olduğu, taşınmaz bilgilerinin uyuşmaması nedeniyle davanın reddine karar verildiği, davacı alacaklı vekilinin kararı istinaf etmesi ile Bölge Adliye Mahkemesince istinaf başvurusunun esastan reddine karar verildiği, kararın davacı alacaklı vekilince temyiz edildiği görülmüştür.
 
@@ -118,64 +134,94 @@ Bu durumda takip talebinde yazılı olan kiralanan taşınmaz bakımından borç
 
 ## Yargıtay 12. HD 2020/11323 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/627890500)
+
 Alacaklı tarafından borçlular hakkında sözlü kira akdine dayalı olarak başlatılan adi kira ve hasılat kiralarına ilişkin icra takibinde, alacaklının icra mahkemesine başvurusunda; örnek 13 numaralı ödeme emrinin tebliği üzerine borçluların yasal süresi içerisinde icra dairesine yaptıkları itirazın kaldırılması ile temerrüt nedeniyle kiralananın tahliyesinin talep edildiği, ilk derece mahkemesince davanın reddine karar verildiği, karara karşı alacaklı tarafından istinaf yoluna başvurulduğu, Bölge Adliye Mahkemesince istinaf başvurusunun HMK'nın 353/1-b-1. maddesi uyarınca esastan reddine karar verildiği görülmektedir.
 
 ## Yargıtay 12. HD 2020/10010 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/620994600)
 
 Borçlu hakkında kira sözleşmesine dayalı olarak başlatılan adi kira ve hasılat kiralarına ilişkin icra takibinde, alacaklının icra mahkemesine başvurusunda; örnek 13 numaralı ödeme emrinin tebliği üzerine borçlunun yasal süresi içerisinde icra müdürlüğüne yaptığı itirazın kaldırılması ile tahliye talebinde bulunduğu, ilk derece mahkemesince icra takip dosyasına yapılan itirazın asıl alacak ve işlemiş 935,36 TL faiz yönünden kaldırılmasına, ayrıca davalının taşınmazdan tahliyesine karar verildiği, tarafların istinaf başvurusu üzerine, Bölge Adliye Mahkemesince; tarafların istinaf başvurularının kısmen kabulü ile ilk derece mahkeme kararının H.M.K.'nın 353/1-b-2 maddesi gereğince kaldırılmasına davalının takip dosyasına yaptığı itirazın kısmen kaldırılmasına, takibin 78.885,36 TL asıl alacak ve 5.499,82 TL faiz alacağı üzerinden devamına, asıl alacak miktarı olan 78.885,36 TL üzerinden %20 oranında icra inkar tazminatının davalıdan alınarak davacıya verilmesine, davacının tahliye davasının kabulü ile davalının..
 Mahallesi,...adresindeki işyerinden temerrüt nedeniyle tahliyesine karar verildiği, kararın davalı vekili tarafından 04.11.2019 tarihinde temyiz edildiği davacı vekili tarafından dava dosyasına sunulan 21.11.2019 tarihli dilekçenin incelenmesinde borçlu ...'nin 26.05.2019 tarihinde öldüğü anlaşılmıştır.
 
 ## Yargıtay 3. HD 2019/6240 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/543618600)
+
 Somut olayda; dava konusu tarlaların kiralanmasına yönelik taraflar arasında sözleşme yapıldığı konusunda uyuşmazlık bulunmamaktadır. Kira sözleşmeleri şahsi hak doğuran sözleşmelerden olduğundan kiraya verenin malik olmasına gerek yoktur. Taraflar arasındaki kira sözleşmesi, kiralananın vasfı itibari ile hasılat kirasına ilişkin olup, TBK'nun 362/2 maddesi gereğince, hasılat kirasına konu olan dava konusu taşınmazlara ait kira alacağının tahsili için en az 60 günlük ödeme süresi verilmesi gerekirken, davalıya akdin feshedileceğine dair süreli ödeme ihtarı gönderilmediği anlaşılmaktadır. Bu haliyle açılan davada, temerrüt koşullarının gerçekleşmediği gözönünde bulundurularak tahliye isteminin bu gerekçe ile reddine karar verilmesi gerekirken yazılı gerekçe ile davanın reddine karar verilmiş olması doğru değil ise de; sonucu itibariyle karar redde ilişkin olduğundan hükmün gerekçesinin düzeltilerek onanmasına karar verilmesi gerekmiştir.
 
 ## Yargıtay 3. HD 2019/3146 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/525500200)
 
 Kiracıya verilecek süre konut ve çatılı işyeri kiralarında en az otuz gün, ürün kiralarında en az altmış gün, diğer kira ilişkilerinde ise en az on gündür. Kiracının cezai şarttan sorumlu tutulabilmesi için akdin idarece feshedilmiş olması tek şart olmayıp, haklı bir feshin de varlığı şarttır. Akdin feshi için tek başına bu koşulların bulunması yetmez. Ayrıca, bu konuda tahliye talebinin ilama bağlanması gerekir. Temerrüt nedeniyle tahliye davası açma koşullarının bulunması durumunda bile mahkeme kararı ile tahliye ilamı alınmadığı sürece akdin sona erdiğinden söz edilemez. İdare tarafından haksız bir feshin varlığı halinde davalının feshi kabul ederek kiralananı teslim etmesi, cezai şarttanda sorumlu olmasını gerektirmez. Davacı cezai şart istemini sözleşmenin feshini müteakip sözleşmenin 2. maddesi gereğince ödenmesi gereken cezai şart istemine dayandırmıştır.
 
 ## Yargıtay 3. HD 2018/5095 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/423981600)
+
 götürülüp ödenmesi gereken borçlardan olduğundan kiraya verene götürülüp elden ödenmesi veya gideri kiracıya ait olmak koşuluyla konutta ödemeli olarak PTT kanalıyla gönderilmesi gerekir. Bundan ayrı, sözleşmede özel bir koşul kabul edilmişse bu husus da göz önünde tutulmalıdır. Açıklanan şekilde yapılmayan ödemeler yasal ödeme olarak kabul edilemez. Ancak teamül haline gelmiş bir ödeme şekli varsa bu şekilde yapılan ödemede geçerlidir.Somut olayda; Davacı tarafından davalı aleyhine başlatılan ve Türk Borçlar Kanunu'nun 315. maddesinde belirlenen temerrüt ihtarı niteliğindeki takip talebinde tahliye istemi bulunmaktadır. Temerrüt nedeniyle tahliye davasının ödeme emrinin tebliğ tarihinden itibaren 30 günlük yasal ödeme süresi dolduktan sonra açılması gerekir. Ödeme emri davalı ...'a 15.08.2015 tarihinde tebliğ edilmiş olup, tahliye istemli bu dava 27.08.2015 tarihinde yasal 30 günlük ödeme süresi dolmadan açılmıştır.Yukarıda açıklanan nedenlerle tahliye isteminin reddi gerekirken kabulü doğru değildir.
 
 ## Yargıtay 3. HD 2017/18235 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/390078300) ⚠ Bedesten künyesindeki karar tarihi (26.12.2017) metindeki hüküm tarihiyle (12.12.2017) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Taraflar arasında akdedilen 07.12.2011 tarihli sözleşme, davalının net karın %12 si oranında bedeli ödeme şartı getirilmiş olması karşısında, mahkemeninde kabulünde olduğu gibi hasılat kira sözleşmesinin bir çeşidi olan rödovans sözleşmesi niteliğindedir. Davacı 16.07.2014 keşide tarihli noter ihtarı ile sözleşmeye göre ödenmesi gereken karın %12'sinin ödenmeyerek sözleşmeye aykırı davranıldığı, sözleşmenin ihlaline 10 gün içerisinde son verilmesi aksi takdirde tahliye davası açılacağını ihtar etmiş, ancak bu ihtar davalıya tebliğ edilmemiştir. Dava dilekçesinde de davayı bu ihtara dayandırarak, rödovans bedelinin ödenmediği ve sözleşmeye aykırı davranıldığı belirtilmiştir. Gerek noter ihtarı gerekse dava dilekçesindeki anlatımdan anlaşıldığı üzere davanın hukuki niteliği temerrüt nedeniyle tahliye istemine ilişkindir. Kaldı ki mahkeme gerekçesinde de, %12 rödovans bedelinin davacıya ödenmediğinden sözleşmenin feshine karar verildiği belirtilmiş ve karar davacı tarafından temyiz edilmemiştir.
 Bu durumda, TBK 362/2 gereğince ihtarlı ödeme emrinde hasılat kiralarında en az 60 günlük ödeme süresi verilmesi gerekirken hasılat kirasına konu olan dava konusu taşınmazın kira alacağının tahsili için gönderilen ödeme emrinde 60 gün yerine 10 günlük ödeme süresi verildiği gibi ihtarın dahi tebliğ edilmediği görülmektedir. Bu haliyle ihtar tahliyeye yönelik hukuki sonuç doğurmayacağından tahliye isteminin bu nedenle reddi gerekirken yazılı şekilde kabul kararı verilmesi doğru değildir.
 
 ## Yargıtay 6. HD 2016/1954 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/209727300)
+
 Türk Borçlar Kanununun 315.maddesi hükmü uyarınca; Temerrüt nedeniyle açılacak tahliye davasının kural olarak kiralayan tarafından açılması gerekir. Kiralayanlar birden fazla ise aralarında zorunlu dava arkadaşlığı bulunduğundan ihtarnameyi birlikte göndermeleri ve yine davayı da birlikte açmaları zorunludur. Kiralayan durumunda olmayan malik veya kiralananı sonradan iktisap eden yeni malikin önceden kiracıya ihbar göndererek kira paralarının kendisine ödenmesini istemesi bu ihbarın sonuçsuz kalması halinde yasal içerikli ihtarname tebliğ ettirmek suretiyle dava açması gerekir. Kiralanan paylı mülkiyete konu ise, pay ve paydaş çoğunluğunun sağlanması, elbirliği mülkiyetine tabi ise, tüm ortakların davaya katılmaları gerekir. Dava hakkına ilişkin bu husus mahkemece kendiliğinden göz önünde bulundurulmalıdır.
 
 ## Yargıtay 6. HD 2016/1068 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/208932400)
+
 Türk Borçlar Kanununun 315.maddesi hükmü uyarınca temerrüt nedeniyle açılacak tahliye davasının kural olarak kiralayan tarafından açılması gerekir. Kiralayanlar birden fazla ise aralarında zorunlu dava arkadaşlığı bulunduğundan ihtarnameyi birlikte göndermeleri ve yine davayı da birlikte açmaları zorunludur. Kiralayan durumunda olmayan malik veya kiralananı sonradan iktisap eden yeni malikin önceden kiracıya ihbar göndererek kira paralarının kendisine ödenmesini istemesi bu ihbarın sonuçsuz kalması halinde yasal içerikli ihtarname tebliğ ettirmek suretiyle dava açması gerekir. Kiralanan paylı mülkiyete konu ise, pay ve paydaş çoğunluğunun sağlanması, elbirliği mülkiyetine tabi ise, tüm ortakların davaya katılmaları gerekir. Dava hakkına ilişkin bu husus mahkemece kendiliğinden gözönünde bulundurulmalıdır.
 
 ## Yargıtay 6. HD 2014/14231 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/97486400)
 
 Olayımıza gelince; Davaya dayanak yapılan hükme esas alınan 15.10.2013 başlangıç tarihli ve bir yıl süreli kira sözleşmesi konusunda taraflar arasında uyuşmazlık bulunmamaktadır. Sözleşmede aylık kira bedeli 850 TL olarak belirlenmiş ve her ayın en geç 20'sine kadar peşin ödeneceği kararlaştırılmıştır. Davacı tarafından gönderilen 26.02.2014 keşide tarihli ihtarname ile 2014 yılı Ocak ve Şubat ayları kira bedeli toplamı 1700 TL'nin 30 gün içerisinde ödenmesi aksi taktirde tahliye davası açılacağı ihtar edilmiş, ihtarname davalı kiracıya 28.02.2014 tarihinde tebliğ edilmiştir. Davacı bu ihtarnameye dayanarak verilen yasal 30 günlük sürede kira bedellerinin ödenmediğinden bahisle temerrüt nedeniyle kiralananın tahliyesi ve kira alacağının tahsili isteminde bulunmuştur. Mahkemece ihtara konu kira bedellerinin ödenmediği ve bu hususun davalının da kabulünde olduğu gerekçesiyle alacak isteminin kabulüne karar verildiği halde tahliye isteminin 6098 sayılı TBK.nun 352/2 maddesinde düzenlenen iki haklı ihtar nedeniyle tahliye koşullarının oluşmadığından bahisle reddine karar verilmiştir. Davanın hukuksal nedeni TBK.nun 315 maddesine dayalı temerrüt nedeniyle tahliye davasdır.
 Mahkemece ödenmediği kabul edilen kira alacağı nedeniyle temerrüt gerçekleştiğinden, davacı talebi doğrultusunda temerrüt nedeniyle kiralananın tahliyesine karar verilmesi gerekirken yazılı gerekçe ile tahliye isteminin reddine karar verilmesi doğru değildir.
 
 ## Yargıtay 6. HD 2014/14230 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/97486200)
+
 Olayımıza gelince; Davaya dayanak yapılan hükme esas alınan 15.10.2013 başlangıç tarihli ve bir yıl süreli kira sözleşmesi konusunda taraflar arasında uyuşmazlık bulunmamaktadır. Sözleşmede aylık kira bedeli 1400 TL olarak belirlenmiş ve her ayın en geç 20'sine kadar peşin ödeneceği kararlaştırılmıştır. Davacı tarafından gönderilen 26.02.2014 keşide tarihli ihtarname ile 2014 yılı Ocak ve Şubat ayları kira bedeli toplamı 2800TL'nin 30 gün içerisinde ödenmesi aksi taktirde tahliye davası açılacağı ihtar edilmiş, ihtarname davalı kiracıya 28.02.2014 tarihinde tebliğ edilmiştir. Davacı bu ihtarnameye dayanarak verilen yasal 30 günlük sürede kira bedellerinin ödenmediğinden bahisle temerrüt nedeniyle kiralananın tahliyesi ve kira alacağının tahsili isteminde bulunmuştur. Mahkemece ihtara konu kira bedellerinin ödenmediği ve bu hususun davalının da kabulünde olduğu gerekçesiyle alacak isteminin kabulüne karar verildiği halde tahliye isteminin 6098 sayılı TBK.nun 352/2 maddesinde düzenlenen iki haklı ihtar nedeniyle tahliye koşullarının oluşmadığından bahisle reddine karar verilmiştir. Davanın hukuksal nedeni TBK.nun 315 maddesine dayalı temerrüt nedeniyle tahliye davasdır.
 Mahkemece ödenmediği kabul edilen kira alacağı nedeniyle temerrüt gerçekleştiğinden, davacı talebi doğrultusunda temerrüt nedeniyle kiralananın tahliyesine karar verilmesi gerekirken yazılı gerekçe ile tahliye isteminin reddine karar verilmesi doğru değildir.
 
 ## Yargıtay 6. HD 2014/1336 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/83950300)
+
 Kiralananın tahliyesi anahtar teslimi ile gerçekleşir. Tahliyenin kanıtlanması yükümlülüğü kiracıya aittir. Türk Borçlar Kanununun 315.maddesi hükmü uyarınca temerrüt nedeniyle tahliyeye karar verilebilmesi için istenen kira parasının veya yan giderin muaccel(istenebilir) olması ve kira bedeli ile yan giderin verilen sürede ödenmemiş bulunması, ihtarnamede verilen süre içerisinde kira parasının ödenmemesi halinde akdin feshedileceğinin açıkça belirtilmesi gerekir. Kiracıya verilecek süre konut ve çatılı işyeri kiralarında en az otuz gün, ürün kiralarında en az altmış gün, diğer kira ilişkilerinde ise en az on gündür. Kira parası götürülüp ödenmesi gereken borçlardan olduğundan kiralayana götürülüp elden ödenmesi veya gideri kiracıya ait olmak koşuluyla konutta ödemeli olarak PTT kanalıyla gönderilmesi gerekir. Bundan ayrı, sözleşmede özel bir koşul kabul edilmişse bu hususta gözönünde tutulmalıdır. Açıklanan şekilde yapılmayan ödemeler yasal ödeme olarak kabul edilemez. Ancak teamül haline gelmiş bir ödeme şekli varsa bu şekilde yapılan ödemede geçerlidir.
 
 ## Yargıtay 6. HD 2012/11159 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1056020600)
 
 Karara esas alınan ve takibe dayanak yapılan 1.1.2005 başlangıç tarihli ve 4 yıl süreli sözleşme konusunda taraflar arasında uyuşmazlık bulunmamaktadır. Sözleşmede kiralananın susuz tarla ve kayısı işletmesi olarak kullanılacağı belirtilmiştir. Bu durumda kira sözleşmesinin ürün kirası kapsamında olduğu anlaşılmaktadır. Ürün kirasında temerrüt ihtarında ödeme süresi olarak Borçlar Kanunun 288. maddesine göre 60 günlük süre verilmesi gerekir. Alacaklı vekili tarafından kiracı borçlunun kira borcunu ödemediğinden bahisle başlatılan icra takibinde gönderilen örnek 13 nolu ihtarlı ödeme emrinin davalı borçluya 9.7.2010 tarihinde tebliğ edildiği ve bu ödeme emri ile borçluya 60 günlük ödeme süresi yerine 30 günlük süre verildiği anlaşılmıştır. Ödeme emrinde 60 gün yerine 30 gün ödeme süresi verilmesi doğru olmadığı gibi İ.İ.K.269/1 maddesi göndermesi ile BK’nun 260.maddesi gereğince verilen 30 günlük ödeme süresinin dolması beklenmeden 22.7.2010 tarihinde icra mahkemesinden tahliye isteminde bulunulması da doğru olmadığından kararın tahliye yönünden bozulması gerekmiştir.
 
 ## Yargıtay 6. HD 2010/13145 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1111483900)
+
 Davada dayanılan ve hükme esas alınan 01.11.1993 başlangıç tarihli ve bir yıl süreli kira sözleşmesi konusunda taraflar arasında bir uyuşmazlık bulunmamaktadır. Davaya konu taşınmaz kapalı otopark olarak kiraya verilmiştir. Kiralananın niteliği itibariyle taraflar arasındaki ilişki hasılat kirası hükümlerine tabidir. Borçlar Kanunun 288. maddesinde hasılat kirasına ilişkin temerrüt ihtarında verilecek süre 60 gün olarak öngörülmüştür. Yasa hükmünde öngörülen süreden daha az süre verilmesi halinde temerrüt olgusunun gerçekleştiğinden söz edilemeyeceğinden tahliye isteminin bu nedenle reddine karar verilmesi gerekirken yazılı gerekçe ile reddine karar verilmesi doğru değil ise de sonucu itibarı ile doğru olan hükmün HUMK.'nun 438/son maddesi gereğince gerekçesinin değiştirilerek ve düzeltilerek onanması gerekmiştir.
 
 ## Yargıtay 6. HD 2010/8490 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1060211400)
+
 Davada dayanılan ve hükme esas alınan 2001 Kasım başlangıç tarihli ve 3 yıl süreli kira sözleşmesi konusunda taraflar arasında bir uyuşmazlık bulunmamaktadır. Kiralanan yer 1 adet tarladır. Davalıda bu tarlayı ürün karşılığında kiraladığını kabul etmektedir. Kiralanan tarla olup ziraat yapılmak üzere kiraya verildiğine göre taraflar arasındaki kira ilişkisinin hasılat kirası olduğunun kabulü gerekir. Borçlar Kanunun 288. maddesinde hasılat kirasına ilişkin temerrüt ihtarında verilecek süre 60 gün olarak öngörülmüştür. Yasa hükmünde öngörülen süreden daha az süre verilmesi halinde temerrüt olgusunun gerçekleştiğinden söz edilemez.Davacı tarafından davalıya 30 günlük ödeme süresi tanındığına göre tahliye isteminin reddine karar verilmesi gerekirken yazılı şekilde karar verilmesi doğru olmadığından hükmün bozulması gerekmiştir.
 
 ## Yargıtay 6. HD 2003/1890 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16310300)
 
 Borçlar Kanununun 288. maddesi uyarınca hasılat kirasında temerrüt ihtarında verilecek süre 60 gün olarak öngörülmüştür. Bundan daha az bir süre verilmesi mümkün değildir. Olayımızda; taraflar arasında sözlü olarak yapılan kira sözleşmesinin ekilip biçilerek mahsul alınan tarlaya ve bu niteliği ile hasılat kirasına ilişkin olduğu anlaşılmaktadır. Bu durumda borçluya gönderilen ödeme emrinin otuz gün süreli olması nedeni ile temerrüt olgusundan söz edilemeyeceğinden kiralananın tahliyesi isteminin reddine karar vermek gerekirken, yazılı şekilde karar verilmesi hatalı olmuştur.

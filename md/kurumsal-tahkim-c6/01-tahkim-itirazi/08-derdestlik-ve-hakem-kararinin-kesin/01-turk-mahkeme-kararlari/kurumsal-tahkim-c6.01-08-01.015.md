@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Ankara BAM 35. HD 2022/563 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/846321500)
+
 Davacı vekili asıl davaya yönelik 18/11/2019 tarihli ıslah dilekçesinde; bilirkişi tarafından bakiye iş göremezlik zararının 131.830,52 TL hesaplandığını, müvekkilinin daha önce müracaat ettiği Sigorta Tahkim Komisyonu tarafından alınan raporda sürekli maluliyeti çıkmamış ise de tedavi süreci tamamlanmadan alınan raporun hatalı olacağını, bu nedenle Hacettepe Üni. Tıp Fakültesi Adli Tıp ABD’den alınan rapora göre karar verilmesi gerektiğini, buna göre davalı ... A.Ş.'den talep ettikleri maddi tazminatı 131.830,52 TL olarak ıslah ettiklerini belirtmiştir.
 
 …
@@ -54,6 +56,8 @@ Davacı ...vekilinin yerel mahkeme kararına yönelik istinaf başvurusunun 6100
 
 ## İstanbul BAM 15. HD 2021/2345 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/716632500)
+
 Davacı vekili istinaf dilekçesiyle, müvekkili şirket ile davalı arasında imzalanan sözleşmede, ihtilafların çözümü için her ne kadar tahkim yolu kararlaştırılmış ise de bu kayıtın, ilk olarak TBK'nın 27.maddesi uyarınca ahlaka aykırı olması nedeniyle kesin hükümsüz olduğunu, davalı şirketin, yaptığı tüm sözleşmelere, meşru bir sebebi bulunmaksızın, taraflar arasında uyuşmazlık yaşanması hâlinde çözüm yolu olarak tahkim şartı koyduğunu, davalı tarafın, ekonomik ve sosyal üstünlüğünü kullanmak suretiyle sözleşme dengesini kendi lehine olacak şekilde bozduğunu ve kendine orantısız menfaatler sağladığını, her ne kadar Borçlar Hukukunda sözleşme serbestisi ilkesi hâkim olsa da, taraflar arasında imzalanan sözleşmelere tahkim şartı koyulmasının, sözleşmenin zayıf olan tarafı bakımından oldukça maliyetli bir yol olduğunun herkes tarafından bilindiğini, maliyeti yüksek olan tahkim yolunun seçilmiş olmasının, genel işlem şartında yer alan, tahkim şartının dürüstlük kuralına aykırı ve bu nedenle kesin hükümsüz olacağına imkân verdiğini, sözleşmede yer alan tahkim şartının, ahlaka aykırı olması nedeniyle kesin hükümsüz sayılmasının yanında, sözleşme hükümlerinin genel işlem koşulları
 niteliğinde olduğunu, müvekkiline sunulan sözleşmenin de genel işlem koşulları çerçevesinde hazırlanmış bir sözleşme olduğunu, sözleşmede genel işlem şartı olarak düzenlenen tahkim kaydının geçerli olmadığını,s özleşmeye konulan ve karşı tarafın menfaatine aykırılık oluşturan bir hükmün geçerli olabilmesi için, sözleşme imzalanmadan önce karşı tarafça yeterince incelenip değerlendirilmesi ve ileride doğuracağı tüm sonuçlar göz önüne alınarak imzalanması gerektiğini, ancak müvekkili şirketin, tahkim kaydı hususunda hiçbir şekilde bilgilendirilmediğini, sözleşme koşulları hakkında yeterince aydınlatılmadığını, sözleşmede belirlenen tahkim kaydının, müvekkili şirketin durumunu ağırlaştırıcı, yargıya erişimini engelleyici ve aleyhine bir düzenleme olduğunu, ayrıca mahkemenin, hüküm fıkrasının 3. ve 4. maddelerinde, her iki davalı vekili lehine ayrı ayrı vekâlet ücretine hükmedildiğini, mahkemenin, ret sebebinin her iki davalı için de aynı olduğunu, davanın reddinde, ret sebebi her iki davalı bakımından ortak olduğundan, davalılar vekili lehine ayrı ayrı olacak şekilde vekâlet ücretine hükmedilmesinin kanuna aykırı olduğunu belirterek yerel mahkama kararının kaldırılması için istinaf
 kanun yoluna başvurulmuştur.
@@ -63,6 +67,8 @@ kanun yoluna başvurulmuştur.
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; A)1-Davacı vekilinin istinaf talebinin kısmen KABULÜNE, 2-İstanbul 19. Asliye Ticaret Mahkemesi'nin 08/03/2021 tarih ve 2020/596 Esas, 2021/244 Karar sayılı kararının KALDIRILMASINA …
 
 ## Trabzon BAM 4. HD 2021/1868 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/737195800)
 
 Davalı vekili cevap dilekçesinde özetle; davanın yetkisiz mahkemede açıldığını, yetkili mahkemenin İstanbul Asliye Ticaret Mahkemesi olduğunu, kusur oranlarının tespiti bakımından ATK'dan rapor aldırılması gerektiğini, hesaplanan tazminattan hatır taşıması ve müterafık kusur nedeniyle indirim yapılıp yapılmayacağı açısından değerlendirme yapılması gerektiğini, maluliyet durumunun tespiti gerektiğini, davacıya SGK tarafından rücuya tabi ödeme yapılıp yapılmadığını, müvekkilinin sorumluluğunun belirlenmesi gerektiğini, davanın sürücü ...... ve .........'a ihbarını, davacının itirazın iptali talebinin ve icra inkar tazminatı talebinin reddi ile %20'den aşağı olmamak üzere kötü niyet tazminatına hükmedilmesini dilemiştir.
 
@@ -81,6 +87,8 @@ Davacı vekili müvekkilinin 27/07/2019 tarihinde içinde bulunduğu ......... p
 Sigorta Tahkim Komisyonunun kararı eldeki dosya için kesin hüküm değil ancak delil oluşturabilecek mahiyettedir. Ancak mahkemece davalı sigorta şirketinin tüm itirazlarına rağmen herhangi bir araştırma ve inceleme yapılmamış, Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyeti dosyasındaki aktüerya bilirkişisi raporu dikkate alınarak sonuca gidilmiştir. Sigorta Tahkim Komisyonu maluliyete ilişkin tek taraflı olarak alınan rapora itibar etmiş bu konudaki itirazları değerlendirmemiştir. Şu halde mahkemece hiçbir delil toplanmadan sadece Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyeti kararı dikkate alınarak verilen karar yerinde olmamıştır.
 
 ## İzmir BAM 11. HD 2021/1548 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/713018900)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma, bilirkişi raporları ve tüm dosya kapsamına göre, dava dışı sigortalı araç sürücüsü nün %100 oranında asli ve tam kusurlu olduğu, (ZMMS) sigortacısı sıfatına haiz olan davalının, işleten ve onun eyleminden sorumlu olduğu kişinin (sürücünün) kusuru oranında ve poliçe limiti dahilinde zarar gören davacılara karşı sorumlu olduğu gerekçesiyle davanın kabulüne karar verilmiştir.
 
@@ -137,6 +145,8 @@ Davacı vekilinin istinaf başvurusunun KABULÜ ile Ankara 1. Asliye Ticaret Mah
 
 ## İstanbul BAM 44. HD 2021/413 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/646281000)
+
 Davacı vekili istinaf dilekçesinde; İcra takibinin dayanağı olan Hakem Kararının ilam hükmünde olmadığını, mahkemece hakem kararına kesin hüküm özellikleri tanınamayacağını, bu nedenle icra takibi kapsamında borçlu olmadıklarını, Mahkemece bu hususların araştırılmadığını,Bununla birlikte, davalıların başlattığı icra takibinde takip Borçlusu ... Ltd. Şti. hakkında düzenlenen 03.12.2012 Tarihli bölünen şirketin alacaklılarının korunduğuna ve bölümlere ayrılmış malvarlığının bölümler itibari ile değerlerinin tespitine ilişkin yeminli mali müşavirlik raporu doğrultusunda, tam bölünme sonrasında borçlu ... Ltd.Şti.nin borçlarının bölünme sonucu oluşan ... Lojistik San. Tic. A.Ş. ve ... A.Ş.'ne intikal edildiği ve alacaklıların haklarının korunduğunun tespit edildiğini, Hakem kararının öğrenilmesi ile birlikte ... Lojistik San. Tic. A.Ş. Yönetim Kurulu’nun 06.05.213 tarihli kararı ile dava dışı ...’nun alacağının kesinleşmesi halinde devralan şirketlerden ... Lojistik San. Tic. A.Ş. tarafından ödeneceğinin karara bağlandığını, bu karar ile takibe konu alacağın kesinleşmesi halinde 1. Derece sorumlu şirketin ... Lojistik San. Tic.
 A.Ş. olduğunu, ancak mahkemece bu hususun değerlendirilmediğini, İstanbul 4. Fikri Sınai Haklar Hukuk Mahkemesinin gerekçeli kararı ile sabit olduğu üzere, icra takibinin dayanağı olan mimari projenin çalıntı olduğunu, bu nedenle davacının da proje bedelini ödemesinin hukuka ve hakkaniyete aykırı olacağını, söz konusu durumun ayıplı ifa olarak değerlendirilemeyeceğini, zira ortada hukuka ve yasalara aykırı bir hırsızlık yani haksız fiil bulunduğunu, TTK madde 174 kapsamında alacak olarak kabul edilebilecek bir kalem olmadığından davalı tarafın ihtarında istenilen hususları yerine getirmediklerini ve bu durumu davalı tarafa bildirdiklerini, bu bağlamda TTK madde 174 kapsamında verilen hukuki süreler geçtiğinden davacı şirketin TTK hükümleri kapsamında sorumlu olmadığını beyan ederek Mahkemece verilen kararın kaldırılmasına karar verilmesini talep etmiştir.
 
@@ -146,6 +156,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1- Usûl ve yasaya uygun 
 
 ## Trabzon BAM 4. HD 2020/351 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/701655200)
+
 Davalı vekili cevap dilekçesinde özetle; davacının ehliyetsiz araç kullandığını, bu durumun kusurlu bir davranış olduğunu, davacının kask takmak gibi koruma önlemlerine de uymadığını, müvekkiline yapılan başvuruda belgelerin tam olmaması nedeniyle başvurunun reddedildiğini, bu haliyle başvuru yapılmış kabul edilemeyeceğini bu nedenlerle öncelikle geçerli başvuru yapılmaksızın açılan davanın usulden reddine, her halükarda haksız ve mesnetsiz olarak açılan davanın esastan reddine karar verilmesini istemiştir.
 
 …
@@ -154,6 +166,8 @@ Dava konusu uyuşmazlığın trafik kazası nedeniyle iş göremezlik tazminatı
 
 ## İstanbul BAM 15. HD 2020/53 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/570631700) ⚠ Bedesten künyesindeki karar tarihi (14.01.2020) metindeki hüküm tarihiyle (15.01.2020) uyuşmuyor; metin bu künyeye ait olmayabilir.
+
 Davalı vekili, taraflar arasında yapılan 22.09.2016 tarihli Tahkim Yargılaması Hakem Kararı sonrasında 12.10.2016 tarihli Sulh Protokolü imzalanarak İstanbul 13. Asliye Ticaret Mahkemesi 2016/1556 Esas sayısına kayıtlı olduğunu, hakem kararına karşı itiraz olmadığı ve kararın kesinleştiğini, kesinleşmiş hakem kararı olan bir konuda açılan davanın reddi gerektiğini, Tahkim itirazında bulunduklarını, derdestlik ve kesin hüküm itirazlarının kabulüne, davanın belirsiz alacak davası olarak açılamayacağını, eksik harcın tamamlanması gerektiğini belirterek açılan davanın reddine karar verilmesini istemiştir. Mahkemece, taraflar arasında ihtilaf bulunması halinde hakeme gidileceği hususunda tahkim sözleşmesi yapıldığı, taraflar arasındaki sözleşmenin geçerli bulunduğu, uyuşmazlığın tahkime elverişli olduğu, taraflar arasındaki dava konusu ihtilafın anılan sözleşmeye dahil olduğu ve hakemde görülmesi gerektiği, dava konusu uyuşmazlığı da kapsar şekilde tahkim yargılamasının devam ettiği, hakemce verilen kararın henüz kesinleşmediği, derdest olduğu gerekçesiyle, davanın dava şartı yokluğu nedeniyle usulden reddine karar verilmiştir.
 
 …
@@ -161,6 +175,8 @@ Davalı vekili, taraflar arasında yapılan 22.09.2016 tarihli Tahkim Yargılama
 HÜKÜM: Gerekçesi açıklandığı üzere; 1-Davacı vekilinin istinaf başvurusunun KABULÜNE, 2-İstanbul Anadolu 3. Asliye Ticaret Mahkemesi'nin 16/07/2019 tarih, 2018/377 esas, 2019/817 karar sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 16. HD 2019/2316 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/541276700)
 
 İLK DERECE MAHKEMESİNİN KARARI:İlk derece mahkemesince yapılan yargılama sonucunda, davanın kabulü ile 6.290.-TL'nin davalılar ... olay tarihi olan 30.06.2014 tarihinden itibaren, diğer davalı ... Sigortadan ise dava tarihinden itibaren yasal faizi ile birlikte davalıdan alınıp davacıya verilmesine karar verilmiştir.
 
@@ -173,9 +189,13 @@ HÜKÜM : Gerekçesi ayrıntılı kararda açıklandığı üzere;1-Davalı ... 
 
 ## İstanbul BAM 9. HD 2019/776 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/501197700)
+
 Bu nedenlerle istinafa konu Sigorta Tahkim Komisyonu hakem kararı için Mahkemece karar numarası alındıktan sonra karar yazılması, dosyanın UYAP kaydındaki derdest durumunun kararlı olarak düzeltilmesi, yazılan kararın davacı vekiline tebliği (davalı taraf istinaf dilekçesi verdiğinden, davalı vekiline saklama kararının tebliğine yer olmadığına ), istinaf için gerekli kanuni sürenin beklenmesi ve istinaf süreci tamamlandıktan sonra dosyanın UYAP kaydındaki derdest durumunun kararlı olarak düzeltilmesi suretiyle eksiklikler giderilerek istinaf incelemesi için Dairemize gönderilmesi için dosyanın HMK'nın 352. maddesi uyarınca İlk Derece Mahkemesine geri çevrilmesine karar verilmiştir.
 
 ## İstanbul BAM 40. HD 2019/600 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/548328400)
 
 GEREĞİ DÜŞÜNÜLDÜ:Dava ve uyuşmazlık, trafik kazasından kaynaklanan güç kaybı tazminatı istemine ilişkindir.Davacı vekili, İHH kararının usul ve yasaya aykırı olduğunu iddia ederek istinaf yasa yoluna başvurmuştur.5684 sayılı Sigortacılık Kanunu'nun 30/16. maddesi ile Komisyon Müdürünce kararın aslının dosya ile birlikte Komisyonun bulunduğu yerdeki görevli mahkemeye gönderileceği ve mahkemece saklanacağı düzenlenmiştir. Bu hüküm gereğince Mahkemenin Komisyon Müdürü tarafından gönderilen Hakem kararı için işin niteliği gereği değişik iş esas numarası üzerinden bir esas ve karar numarası vererek hakem kararının dosyası ile birlikte saklamasına karar vermesi gerekmektedir. Bu şekilde uygulama yapılmaması halinde, yasa yoluna başvurunun yasal sürede olup olmadığı noktasında tereddütler yaşanmaktadır. Konuya ilişkin olarak Yargıtay uygulamasında, istinaf/temyiz süresinin Mahkeme tarafından verilecek saklama kararının taraflara tebliği tarihinden itibaren başlayacağı kabul edilmektedir.
 Bu durumda, İlk Derece Mahkemesince hakem kararının kendisine verildiği ve kararın neden ibaret olduğu iki tarafa da yazılı olarak (saklama kararı yazmaksızın) tebliğ etmeksizin istinaf işlemlerinin yapması, taraflar açısından istinaf harcının yatırılacağı ve istinaf dilekçesinin verileceği merci ile istinaf süresinin başlayacağı tarih konusunda belirsizlik doğuracaktır. Eldeki dosyada Mahkemece, Sigorta Tahkim Komisyon Müdürü tarafından gönderilen İtiraz Hakem Heyeti Kararı için saklama kararı yazılmadan ve karar tebliğ işlemleri tamamlanıp kanuni süreler beklenmeden (sadece istinaf dilekçesi karşı tarafa tebliğ edilerek) dosya, istinaf incelemesi için Dairemize gönderilmiş olup Dairemiz UYAP kaydında "derdest dosya" olarak gözükmektedir.
@@ -183,10 +203,14 @@ Bu nedenle, istinafa konu Sigorta Tahkim Komisyonu hakem kararı için Mahkemece
 
 ## İstanbul BAM 17. HD 2019/452 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/482059900)
+
 İLK DERECE MAHKEME KARARI: Mahkemece, her ne kadar 6100 sayılı HMK’nun 439. maddenin 1. bendinde hakem kararına karşı yalnızca iptal davası açılabileceğine ilişkin düzenleme mevcut ise de, sigorta sözleşmesinden doğan uyuşmazlıkların çözümlenmesine yönelik olarak sigorta tahkim sistemi ile ilgili usul ve esasları düzenleyen özel kanun niteliğindeki 5684 sayılı Sigortacılık Kanunun uygulama önceliği olduğu, esasa girilerek hakem kararının iptaline karar verilmesinin Sigorta Tahkim Komisyonu Kararına karşı Sigortacılık Kanunun 30/12 maddesine göre itiraz ve temyiz yolu açık olması karşısında iptal davası açılamayacağı ( Yargıtay 17.
 Hukuk Dairesinin 09.02.2017 tarih, 2014/14577 Esas, 2017/1239 Karar sayılı ilamı), talep konusu ile ilgili 5684 sayılı Sigortacılık Kanunu m.30/12 uyarınca verilen kararın kesin hüküm teşkil etse dahi, özel kanun niteliğindeki 5684 sayılı Kanunun uygulama önceliği bulunduğu, sigorta tahkim komisyonunun kesin hüküm niteliğindeki kararlarına karşı iptal davası açılamayacağı, verilen hakem kararının kesin niteliği taşıdığı ( Yargıtay 11.Hukuk Dairesinin 28.11.2016 tarih, 2016/43 Esas, 2016/9184 Karar sayılı ilamı ) kanaatine varıldığı gerekçesi ile davanın usülden reddine karar verilmiştir.
 
 ## İstanbul BAM 12. HD 2018/703 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/409745200)
 
 DAVA:Davacı vekili dava ilk derece mahkemesine sunduğu dava dilekçesinde; taraflar arasında 02.04.2016 tarihinde düzenlenen ve 03.04.2015 tarihinde hisse devrinde kaynaklanan ve içeriğinde bir çok hukuki ilişkiyi düzenleyen karma nitelikli bir protokol olduğunu, müvekkili bu sözleşme ile ... Tic. A.Ş ve ..... Dış Tic.A.Ş'ndeki hisselerini devrettiğini, taraflar arasında 03.04.2015 tarihli protokol başlıklı sözleşmeden kaynaklanan veya bu sözleşme ile ilgili olarak ortaya çıkabilecek ihtilafların, uyuşmazlık ve taleplerin çözümün ilişkin tahkim yolu öngörülmüş olması üzerine, davalılar tarafından hakem olarak seçilen ..., İstanbul Anadolu 1. Asliye Ticaret Mahkemesi'nin 16/03/2016 tarih, 2016/115 E. Ve 2016/250 sayılı kararı ile atanan ... ve 03/04/2015 tarihli protokolün 15.maddesi uyarınca her iki hakem tarafından 25/07/2016 tarihinde üçüncü Hakem olarak Av. ...'ın seçilmesi ile oluşan Özel Hakem Kurulu'nun tamamının reddini talep ve dava etmiştir.
 

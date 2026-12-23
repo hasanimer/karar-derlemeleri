@@ -22,9 +22,13 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2020/4486 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/616148300)
+
 5684 sayılı Sigortacılık Kanunu'nun 6327 sayılı Yasa ile değişik 30/12. maddesi ''Uyuşmazlığa düşen taraflar arasında daha yüksek bir tutar belirtilmemişse hakemin verdiği Kırkbin Türk Lirası'na kadar olan kararlar her iki taraf için kesindir. Ancak, tahkim süresinin sona ermesinden sonra karar verilmiş olması, talep edilmemiş bir şey hakkında karar verilmiş olması, hakemlerin yetkileri dahilinde olmayan konularda karar vermesi ve hakemlerin, tarafların iddiaları hakkında karar vermemesi durumlarında her halükarda temyiz yolu açıktır.'' hükmünü haiz olup, kırkbin Türk Lirası'nın altındaki alacak ile ilgili davaya konu uyuşmazlıkta hakem kararının temyizen incelenmesini gerektirir anılan nedenlerin hiçbirinin gerçekleşmediği anlaşıldığından, davalı tarafça yapılan temyiz isteminin yukarıda anılan kanun hükümleri uyarınca temyiz sınırının altında kalması nedeniyle temyiz isteminin miktar itibariyle reddine karar vermek gerekmiştir.
 
 ## Yargıtay 11. HD 2019/4259 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/517252400)
 
 Davalı vekili, davaya konu hakem kararının sadece hakem heyetinin kendi yetkisine dair vermiş olduğu bir karar olup, bu karar taraflar arasındaki uyuşmazlığın esasına dair bir hüküm içermediğinden kesin delil veya hüküm etkisi yaratacak ve dolayısıyla tanımaya konu olabilecek bir karar olmadığını, başka bir ifadeyle kararın ara kararı niteliğinde olup, nihai karar olmadığı, davacının davada hukuki yararının bulunmadığını, tahkim incelemesinin sona ermeyip devam ettiğini ve tahkim yargılaması sonucunda davacının tüm taleplerinin reddedildiğini savunarak, davanın reddini istemiştir.
 
@@ -41,6 +45,8 @@ SONUÇ: Yukarda açıklanan nedenlerle, davacı vekilinin temyiz itirazlarının
 
 ## Yargıtay 15. HD 2019/3335 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/527191300)
+
 Davacı iş sahibi vekili dava dilekçesinde özetle; taraflar arasında 01.11.2012 tarihinde “... Eğitim ve Sağlık Kampüsü Lösemili Çocuklar Kenti Projesinin Gerçekleştirilmesi Sözleşmesi” düzenlendiğini, sözleşmenin 9. maddesine göre davalının sözleşme konusu işi 18 ayda tamamlaması gerekirken, işin belirtilen sürede bitirilemediğini, bunun üzerine taraflar arasında işin süresinde bitirilememesi nedeniyle ortaya çıkan uyuşmazlığın hakem heyetince çözümlendiğini, hakem heyeti kararının müvekkili vakıf aleyhine olan kısımlarının somut gerçekliğe ve hukuka aykırı olduğunu, hakem heyetinin bu hususlara ilişkin değerlendirme yaparken müvekkili vakfın hukuki dinlenilme hakkını ihlâl ettiği gibi, taraflara eşit davranma ilkesine de aykırı davrandığını, bu kararın iptâline yönelik usule ilişkin iptâl sebeplerinin; a)Hakem heyetinin, yetkisini aşarak ...
 
 …
@@ -54,11 +60,15 @@ Hem iptâl davasını gören mahkeme hemde temyiz incelemesi yapan dairemizin bu
 
 ## Yargıtay 15. HD 2019/2725 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/519726000)
+
 Bölge Adliye Mahkemesi kararında;
 Tahkim süreciyle ilgili HMK.nun düzenlemesi açıklandıktan sonra, somut olay irdelenmiş ve tarafların iddia ve savunmaları özetlendikten sonra, “Hakem heyetince, 18.05.2018 tarihli toplantı tutanağının (1) nolu ara kararıyla taraflarca süresinde bilirkişi listesi verilmediği gerekçesiyle bilirkişi incelemesi yaptırılması kararından vazgeçildiği, dava konusu uyuşmazlığın eser sözleşmesinden kaynaklandığı, tahkim yargılamasında davacının yüklenici, davalının ise iş sahibi olup, yüklenicinin öncelikle iş sahibine karşı sözleşmeden kaynaklanan edimlerini yerine getirdiğini kanıtlamakla yükümlü olduğu, sözleşme konusu işler dikkate alındığından alanında uzman birden fazla sayıda teknik bilirkişiden oluşturulacak bilirkişi kurulundan rapor alınması gerektiği, bu yönde verilen ara arasından vazgeçilmesinin tahkim yargılamasında davalı iş sahibinin ileri sürdüğü iddialarını ispatlanmasına engel olduğu ve taraflara eşit muamele hakem heyeti huzurunda yargılama boyunca karşılıklılık esasına göre dinlenilme ve iddia ile savunmalarını her türlü delille ispatlama fırsatının verilmesi gerektiği olduğu, tarafların eşitliği ve hukuki dinlenilme haklarına riayet edilmediğinden hakem heyeti kararının
 iptâli gerektiğinden bahisle davanın kabulüne ve hakem heyetinin 10.07.2018 tarihli kararının iptâline karar verilmiştir.
 
 ## Yargıtay 19. HD 2019/1377 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/518855600)
 
 Davacı vekili, davacının davalıya teslim ettiği ürünlerin bedelinin ödenmediğini, toplam 3.433,08 TL nin tahsili amacıyla İstanbul Ticaret İl Müdürlüğü Hal Hakem Heyetine 2016/7 dosya nolu ile başvuru yaptıklarını, ancak şikayetlerinin 2016/42 sayılı Hal Hakem Heyeti Kararıyla reddedildiğini, kararın 08/03/2016 tarihinde kendilerine tebliğ edildiğini, Hal Hakem Heyeti Kararı hakkaniyete uygun olmadığı gibi hukuka da aykırı olduğunu, ödemelerin 3.kişilere yapıldığını, ancak ödemenin yapıldığı kişilerin davacı şirketin yetkilisi olmadıklarını, davalının basiretli bir tacir gibi davranmadığını, bu nedenle de iyiniyetli olarak kabul edilmesinin mümkün olmadığını ileri sürerek söz konusu kararın iptalini talep ve dava etmiştir.
 
@@ -77,9 +87,13 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 17. HD 2018/12839 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/492595400)
+
 03.06.2007 tarihinde kabul edilip 14.06.2007 tarihinde yürürlüğe giren 5684 Sayılı Sigortacılık Kanunu’nun 1. maddesinde belirtildiği gibi, bu kanunun amaçlarından birisi sigorta sözleşmesinden doğan uyuşmazlıkların çözümlenmesine yönelik olarak sigorta tahkim sistemi ile ilgili usul ve esasları düzenlemektir. Sigortacılık Kanunu'nun 30. maddesinde sigortacılık tahkiminin usul ve esasları düzenlenmiştir. Kanun'un 30/12 maddesinde “Kırkbin Türk Lirasının üzerindeki kararlar için temyize gidilebilir.” şeklinde hüküm mevcut olup 13.06.2012 tarihli 6327 Sayılı Kanun’un 58. maddesiyle bu hüküm “Kırkbin Türk Lirasının üzerindeki uyuşmazlıklar hakkında itiraz üzerine verilen kararlar için temyize gidilebilir. Ancak tahkim süresinin sona ermesinden sonra karar verilmiş olması, talep edilmemiş bir şey hakkında karar verilmiş olması, hakemlerin yetkileri dahilinde olmayan konularda karar vermesi ve hakemlerin, tarafların iddiaları hakkında karar vermemesi durumda her halükarda temyiz yolu açıktır.” şeklinde değiştirilmiştir.
 
 ## Yargıtay 19. HD 2018/5253 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/462242300)
 
 Davacı vekili, davacı ile davalı arasında gayrimenkul satış vaadi sözleşmesi akdedildiğini, davalının sözleşmede belirtilen süre içerisinde gayrimenkulün fiilen teslim edilmediği gerekçesiyle tahkim yoluna başvurduğunu, yapılan yargılamada hakem kurulunun davalı lehine kira kaybı nedeniyle tazminata hükmettiğini, ancak hakem kurulunun inşaatın iskan ruhsatının alınmasının mücbir sebepler nedeniyle gecikmesi yönünde inceleme yapmadığını, sözleşme ile vaat edilen 24 ay içerisinde gayrimenkullerin fiilen teslim edildiğini ve ... yerlerinin kullanılmaya başlandığını, bu nedenle kira alacağı kaybının olmasının mümkün olmadığını ileri sürerek hakem kararının iptalini talep ve dava etmiştir.
 
@@ -93,14 +107,20 @@ SONUÇ : Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 11. HD 2018/3206 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/421104200)
+
 Dairemizce, taraflar arasındaki sözleşmenin düzenlenme tarihi itibariyle 1086 sayılı HUMK yürürlükte olup, Kanunun 516. vd. maddelerinde hakem kararlarının temyizinin kabil olduğu düzenlemesi yer alsa da; tahkim sürecinin başladığı tarih itibariyle 6100 sayılı HMK yürürlüğe girdiği ve 6100 sayılı HMK’nın 439. madde hükmünde hakem kararlarına karşı yalnızca mahkemede iptal davası açılabileceği ve iptal davası sonucunda verilen kararlara karşı temyiz yoluna başvurulabileceğinin düzenlendiği, bu durumda ... Ticaret Odası Hakem Heyeti kararında da ifade edildiği üzere verilen karara karşı yalnızca iptal davası açılmasının mümkün olduğu gerekçesi ile davalı vekilinin temyiz isteminin reddine karar verilmiştir.
 
 ## Yargıtay 11. HD 2017/3135 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/359486400)
 
 5684 sayılı sayılı Yasa ile Değişik 30/12. maddesinde altındaki uyuşmazlıklar hakkında verilen hakem kararları kesindir ve daha üzerindeki uyuşmazlıklar hakkında verilen hakem kararlarına karşı kararın Komisyonca ilgiliye bildiriminden itibaren on gün içinde bir defaya mahsus olmak üzere Komisyon nezdinde itiraz edilebilir. İtiraz talebinde bulunmak için bu madde uyarınca belirlenen başvuru ücretinin Komisyona yatırılması şarttır. İtiraz üzerine hakem kararının icrası durur. İtiraz talebi münhasıran bu talepleri incelemek üzere Komisyon tarafından teşkil edilen hakem heyetlerince incelenir. İtiraz talebi hakkında işin heyete intikalinden itibaren iki ay içinde karar verilir ve daha üzerindeki uyuşmazlıklar hakkında verilen hakem kararları bu madde uyarınca süresinde itiraz başvurusunda bulunulmaması hâlinde kesinleşir. Bu uyuşmazlıklar hakkında bu madde uyarınca yapılan itiraz üzerine verilen karar kesindir. üzerindeki uyuşmazlıklar hakkında itiraz üzerine verilen kararlar için temyize gidilebilir.
 Ancak, tahkim süresinin sona ermesinden sonra karar verilmiş olması, talep edilmemiş bir şey hakkında karar verilmiş olması, hakemlerin yetkileri dahilinde olmayan konularda karar vermesi ve hakemlerin, tarafların iddiaları hakkında karar vermemesi durumlarında her hâlükarda temyiz yolu açıktır. Temyize ilişkin usûl ve esaslar hakkında Hukuk Usûlü Muhakemeleri Kanunu uygulanır.” şeklinde bir düzenlemeye yer verilmiştir.
 
 ## Yargıtay 11. HD 2016/9494 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/330210100)
 
 Davacı vekili, müvekkilinin kiraladığı iş makinesinin ... Sigorta A.Ş. ile düzenlenen makine kırılması sigorta poliçesi ile sigortalandığını, sigortalanan makinenin kırılması sonrası ...ye başvurduklarını, hasar dosyası açıldığı halde davalı ... şirketinin onarım ücretini ödemediğini, Sigorta Tahkim Komisyonuna başvurduklarını, başvurunun Hakem Heyetince reddedildiğini, uyuşmazlığa konu para miktarı 41.951,78 TL olmasına rağmen temyiz yolunun açık olması gerekirken yasa yolunun gösterilmediğini, sadece iptal davası açılabileceğinin belirtildiğini, bu haliyle kararın kamu düzenine aykırı olduğunu, ayrıca ilk bilirkişi raporuna itiraz etmelerine rağmen ek bilirkişi raporunun da aynı bilirkişiden alınmasının tarafların eşitliği ve hukuki dinlenilme hakkına aykırı olduğunu iddia ile Hakem Heyeti kararının iptalini talep ve dava etmiştir.
 
@@ -114,6 +134,8 @@ Temyize ilişkin usûl ve esaslar hakkında Hukuk Usûlü Muhakemeleri Kanunu uy
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün, gerekçesi değiştirilmek suretiyle ONANMASINA …
 
 ## Yargıtay 11. HD 2016/693 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/225444000)
 
 Davacı, davalı şirket tarafından kasko sigorta poliçesiyle sigortalan araçta meydana gelen hasar nedeniyle sigortalı tarafından eksper olarak atandığını, davalı ... tarafından ... sistemi üzerinden onaylanması nedeniyle davalı şirketin de eksperi sayılacağını, bu doğrultuda ekspertiz raporu düzenleyip davalı şirkete ekspertiz ücret makbuzuyla birlikte gönderdiğini, buna rağmen davalı şirketin yaptığı ekspertiz işi nedeniyle doğan ücret alacağını ödemediğini, bu nedenle davalı şirket hakkında başlatılan takibin borca itiraz nedeniyle durduğunu ileri sürerek 4.851,00 TL tutarındaki ekspertiz ücretinin davalıdan tahsiline karar verilmesini talep etmiştir.
 
@@ -129,6 +151,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davacının temyiz itirazlarının redd
 
 ## Yargıtay 19. HD 2015/15747 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/194116500)
+
 Davacı vekili, müvekkilinin borçlular ... ve ... ile imzaladığı ... Sözleşmesinde taraflar arasındaki uyuşmazlıkların tahkim yoluyla çözüleceğinin kararlaştırıldığını, müvekkilinin bu sözleşme uyarınca dava dışı ...'ye ödediği tutarın borçlularca ödenmemesi üzerine başlattığı icra takibinin borçluların itirazı sonucu durduğunu, itirazın iptalini temin için tahkim yargılaması başlatıldığını, dilekçeler aşamasının devam etmesi, hakem heyetinin reddi talebiyle açılan davanın bekletici mesele yapılması gibi nedenlerle daha önce 4 kez uzatılan tahkim süresinin, kararın İngilizce yazılacak olması ve 4 klasörden oluşan dosya kapsamına göre tahkim yargılamasının 20/12/2014 tarihine kadar yetiştirilmeyeceği ...Toplantı Tutanağı'nda da kabul edildiğinden 4686 sayılı ... Kanunu'nun 10/B-2. maddesi gereğince 20.02.2014 tarihinden itibaren 3 ay süre ile uzatılmasına karar verilmesini talep etmiştir.
 
 Mahkemece, dosya üzerinden yapılan inceleme sonucunda, tahkim süresinin uzatılmasına yönelik gösterilen nedenlerin takdirinin Hakime ait olduğu belirtilerek, kararın İngilizce olarak yazılacağı ve dört klasörden oluşan dosya kapsamı ile tahkim süresinin sona ereceği 20/12/2014 tarihine kadar kararın yetiştirilemeyeceğine ilişkin ...Toplantı Tutanağı bulunduğu gerekçesiyle 4686 sayılı ... Kanununun 10/B maddesi uyarınca tahkim süresinin 20/12/2014 tarihinden itibaren 3 (üç) ay uzatılmasına karar verilmiş, hükmün ilgili kişiler vekili tarafından temyiz edilmesi üzerine mahkemece, temyiz edenlerin dosyada sıfatı bulunmadığı ve kararın kesin olarak verildiği gerekçesiyle temyiz talebinin reddine karar verilmiş, temyiz isteminin reddi kararı ilgili kişiler vekili tarafından temyiz edilmiştir.
@@ -140,6 +164,8 @@ Mahkemece, dosya üzerinden yapılan inceleme sonucunda, tahkim süresinin uzat�
 SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle temyiz isteminin reddi kararının kaldırılmasına …
 
 ## Yargıtay 15. HD 2015/1233 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/181009300)
 
 Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle 4721 sayılı Türk Medeni Kanunu'nun 702 ile 818 sayılı Borçlar Kanunu'nun 388, 530 ve 534. maddeleri uyarınca yetkisiz ortak tarafından açılan davaya diğer ortaklarca muvafakat edildiğinden, tahkim yargılamasında aktif husumet sorununun aşılmış olmasına göre davacı karşı davalı iş sahibi idare vekilinin ve aşağıdaki bendin kapsamı dışında kalan diğer temyiz itirazları yerinde görülmemiş reddi gerekmiştir.
 
@@ -153,6 +179,8 @@ Yine 4686 sayılı Milletlerarası Tahkim Kanunu'nun 10/B maddesinde "Taraflar a
 SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davacı karşı davalı iş sahibi idarenin diğer temyiz itirazlarının reddine, 2. bent uyarınca kabulüyle hükmün davalı karşı davacı iş sahibi idare yararına BOZULMASINA …
 
 ## Yargıtay 17. HD 2013/8756 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/573986200)
 
 Davacılar vekili, müvekkillerinin murisi ...'nin sürücüsü olduğu ve davalı ...'ya ZMSS poliçesi ile sigortalı araç nedeniyle meydana gelen kazada murisin vefat ettiğini belirterek anne ve baba için poliçe limiti uyarınca 21.000'er TL.den toplam 42.000 TL destekten yoksun kalma tazminatının davalıdan tahsiline karar verilmesini talep etmiştir.
 
@@ -169,6 +197,8 @@ Hakem heyetince hak sahipleri lehine tahsiline karar verilen toplam tazminat mik
 
 ## Yargıtay 11. HD 2012/4220 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1049444000)
+
 Davacı vekili, Sigorta Tahkim Komisyonu'na açtığı davada, müvekkili şirkete ait olan 2006 model iş makinesinin, 20.02.2010 tarihinde park halinde iken elektrik kablolarının yaptığı şase sonucunda kısmen yandığını, davalı şirketin hasarın makine kırılması poliçesi kapsamında olmadığı gerekçesiyle hasarı ödemeyeceğini müvekkiline bildirdiğini, oysa yukarıda açıklandığı biçimde gerçekleşen hasarın Makine Kırılması Sigortası Genel Şartları'nın 1. maddesi uyarınca poliçe kapsamında bulunduğunu ileri sürerek, 29.058,96 EURO'nun KDV'si ile birlikte davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, davacının döviz üzerinden hakem heyeti önünde talepte bulunamayacağını, Makine Kırılması Sigortası Genel Şartları'nın 3/d maddesinde “yangın veya yangın vukuu dolayısıyla yapılan söndürme, yıkma ve kurtarma ameliyelerinin ve yıldırımın doğrudan doğruya tesirlerinden” meydana gelen hasarların teminat dışında olduğunun düzenlendiğini, poliçede yangın teminatının bulunmadığını, kabul anlamına gelmemekle birlikte talebin de fahiş olduğunu savunarak, davanın reddini istemiştir.
@@ -181,9 +211,13 @@ SONUÇ: Yukarıda açıklanan nedenlerden dolayı davalı vekilinin bütün temy
 
 ## Yargıtay 15. HD 2012/2515 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/516372500)
+
 04.07.2011 tarihli hakem kararının temyizen incelenmesi taraf vekillerince talep edilmiş ise de, hakem kararı ve ekleri ile taraf vekillerinin temyiz dilekçeleri ve ekleri dışında, tahkim süreciyle ilgili belge ve dosyaların gönderilmediği anlaşıldığı ve bunların da incelenmesinde zorunluluk bulunduğundan;
 
 ## Yargıtay 19. HD 2011/11485 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/813583500)
 
 Mahkemece, HUMK'nun 532. maddesi gereğince hakem kararını tebliğ etmekte yetinilmesi gerektiğinden ve dosyanın incelenmesinden hakem kararını, taraflara tebliğ edildiği anlaşıldığından hakem kararı davalı vekili tarafından temyiz edildiğinden dosyanın ilgili dairesine gönderilmesine ve esasın bu şekilde kapatılmasına karar verilmiş, hakem heyeti kararı davalı vekilince temyiz edilmiştir.
 
@@ -192,6 +226,8 @@ Dairemizin 14.07.2010 gün, 2010/4935.8882 Ek. Sayılı ilam ile hakem kararı �
 Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere göre, davacı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 19. HD 2010/8882 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/818742100)
 
 Davacı vekili, davalıya gönderilen mal avanslarının teminatı olarak iki adet ipotek tesis edildiğini, davalının taahhüt ettiği malları müvekkiline göndermediğini, ... 5.İcra Müdürlüğünün 2003/6029 E, ve 2003/6030 Es sayılı dosyalarından ipoteğin paraya çevrilmesi yoluyla icra takibi yapıldığını, vaki itiraz üzerine takibin durduğunu belirterek takip dosyalarında belirtilen toplam 2.300.000.TL alacağın tahsilini talep etmiştir.
 
@@ -204,6 +240,8 @@ Bu durumda somut olayda Milletlerarası Tahkim Kanununun değil, HUMK’un uygul
 SONUÇ: Yukarıda açıklanan nedenlerle davalı vekilinin temyiz isteminin kabulü ile hakem kararının BOZULMASINA …
 
 ## Yargıtay 15. HD 2010/6858 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17042900)
 
 Yargıtay İçtihadı Birleştirme Hukuk Genel Kurulu’nun 28.1.1994 günlü ve Esas: 1993/4, Karar:1994/1 Sayılı İçtihadı Birleştirme Kararında taraflar tahkim sözleşmesi veya şartında hakemlerin, uyuşmazlığı maddi hukuk kurallarına göre çözümlenmelerini öngördükleri takdirde, buna aykırı karar verilmesinin temyiz nedeni oluşturacağı kabul edilmiştir. Taraflar arasındaki hakem şartında, (sözleşmede) uyuşmazlığın Türk Maddi Hukuk kurallarına, kanunlara ve sözleşmelerine göre çözümlenmesi kabul edilmiştir. Bu nedenle temyiz konusu karar HUMK.nun 533. maddesinde sayılan nedenlerle ve yasa ve sözleşme hükümlerine aykırılıklar halinde de bozulabileceğinden dosya ve temyiz nedenlerinin bu doğrultuda incelenmesi gerekli görülmüştür;
 

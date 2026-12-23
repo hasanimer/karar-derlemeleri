@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 6. HD 2024/3264 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1109283500)
+
 Dava, yabancı hakem kararının tenfizine ilişkindir.
 
 …
@@ -38,6 +40,8 @@ Davalı cevap dilekçesinde özetle davanın reddine talep etmiştir.
 SONUÇ: Yukarıda açıklanan nedenlerle Ankara Bölge Adliye Mahkemesi 23. Hukuk Dairesinin ilk derece mahkemesince verilen kararın kaldırılarak yeniden esas hakkında verdiği karar usul ve yasaya aykırı görüldüğünden BOZULMASINA. HMK'nın 373/2. maddesi gereğince dosyanın Ankara Bölge Adliye Mahkemesi 23.Hukuk Dairesine GÖNDERİLMESİNE …
 
 ## Yargıtay 11. HD 2024/3012 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1029515900)
 
 Davacı vekili dava dilekçesinde; müvekkili ile davalının Amerikan sert kırmızı kışlık buğday alım/satımı hususunda mutabık kaldıklarını, sözleşme ile 50.000 metrik ton Amerikan 2 numara sert kışlık buğday emtiasının 01-25.03.2011 tarihleri arasında satıcı tarafından Türkiye'ye sevk edilmesi ve sözleşme konusu mal bedelinin metrik ton başına 410,00 USD üzerinden ödeneceğinin kararlaştırıldığını, sözleşme kapsamında çıkacak uyuşmazlıkların çözümü için İngiltere'de bulunan Hububat ve Yem Ticaret Birliği Tahkim Mahkemesi (GAFTA) tarafından çözülmesi konusunda tarafların anlaştıklarını, davalının sözleşmeyi ihlal etmesi nedeniyle tahkime başvuru yapıldığını, verilen kararın temyiz incelemesi sonucunda kesinleştiğini, tahkim kararı ile müvekkili Cargill'in talebinin kabulüne, 1.715.500,00 USD'nin ve 26.02.2011 tarihinden başlayarak üç aylık aralıklarla birleştirilecek şekilde yıllık %4 faiz, tahkim masrafları ve tahkim temyiz masraflarının davalı tarafından müvekkili Cargill'e ödenmesine karar verildiğini iddia ederek kesinleşen 06.11.2015 tarihli tahkim kararının Türkiye ve İngiltere'nin taraf olduğu Yabancı Hakem Kararlarının Tanınması ve Tenfizi Hakkındaki New York Anlaşmasına (New
 York Anlaşması) göre aynen tenfizine karar verilmesini talep etmiştir.
@@ -56,6 +60,8 @@ karar verilmiştir.
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2024/1567 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1030884900)
 
 Davacı vekili dava dilekçesinde; müvekkili ile davalı arasında mercimek alım satımına ilişkin sözleşme imzalandığını, bu sözleşmeden doğan uyuşmazlık nedeniyle İngiltere’de yerleşik Hububat ve Yem Ticaret Birliği nezdinde tahkim yoluna gidildiğini, tahkim kararı ile davalının davacıya 525.658,48 usd asıl alacak, bu asıl alacağa 28 Ocak 2011 tarihinden itibaren fiili ödeme gününe kadar her üç ayda bir bileşik olarak hesap edilecek yıllık % 4 faiz ve 10.592,00 İngiliz Sterlini yargılama gideri ödemesine karar verildiğini, davalıya söz konusu hakem kararına konu borcu ödemesinin bildirilmesine karşılık davalı tarafından borcun ödenmediğini ileri sürerek, söz konusu kesinleşmiş hakem kararının tanıma ve tenfizine karar verilmesini talep etmiştir.
 
@@ -77,6 +83,8 @@ Davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usu
 
 ## Yargıtay 6. HD 2024/504 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/998959700)
+
 Davalı vekili cevap dilekçesinde özetle; tenfiz isteminin 5718 sayılı ... hükümlerine aykırı olduğunu, zira; ...
 
 …
@@ -89,6 +97,8 @@ Ayrıca dostane çözümün ne şekilde olacağı sözleşmede detaylandırılma
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanunun 370 nci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2024/365 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1016887000)
 
 Davacı vekili dava dilekçesinde; taraflar arasında 07.05.2008 tarihinde imzalanan 7000 metrik tonluk ... hurdasının Ukrayna'dan Türkiye'ye teslimini öngören 08/07/HAB/03 numaralı satış sözleşmesinin ifası sırasında çıkan uyuşmazlık üzerine sözleşmedeki tahkim şartı uyarınca uyuşmazlığın Londra ... Hakemleri Birliği (LDHB) nezdinde tahkim yoluyla çözümlenmesi yoluna gidildiğini, LDHB bünyesinde görülen tahkim yargılamasında hakem Clive H. Aston tarafından verilen 03.10.2016 tarihli kararın temyiz edilmesi sonrasında 18.07.2017 tarihinde verilen ve 08.09.2017 tarihinde kesinleşen karar ile davalının müvekkiline ödemede bulunmasına karar verildiğini ileri sürerek, Londra ... Hakemleri Birliği hakemi Clive H.Aston tarafından 18.07.2017 tarihinde verilen ve 08.09.2017 tarihinde kesinleşen hakem kararının Türkiye'de tanınması ve tenfizine karar verilmesini talep etmiştir.
 
@@ -113,6 +123,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 .
 
 ## Yargıtay 6. HD 2023/4212 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/989775900)
+
 Bölge Adliye Mahkemesi kararı davalı vekili tarafından duruşmalı olarak temyiz edilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, 12.12.2023 tarihinde duruşma yapılmasına ve duruşma gününün taraflara davetiye ile bildirilmesine karar verilmiştir..
 
 …
@@ -135,6 +147,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanunun 370 nci 
 
 ## Yargıtay 6. HD 2023/3789 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/985289400)
+
 Davacı vekili; müvekkili şirket ile davalı şirket arasında 10.02.2017 tarihinde turizm hizmet sözleşmesi imzalandığını, müvekkili tarafından yapılan başvurulara rağmen davalı şirketin ödeme yapmadığını, bunun üzerine davalı şirkete karşı tahkim mahkemesine başvurmak zorunda kalındığını, Ukrayna Uluslararası Ticaret Tahkim Mahkemesinin 82/2019 sayılı 17 Nisan 2020 tarihli kararı ile; müvekkilinin davalı şirketten 958.135,35 ABD dolar alacağının tahsiline kesin olarak karar verildiğini ileri sürerek alacağın tahsil edilebilmesi için Ukrayna Uluslararası Ticaret Tahkim Mahkemesi 82/2019 sayılı kararının Türkiye'de tenfizine karar verilmesini talep ve dava etmiştir.
 
 …
@@ -154,6 +168,8 @@ Türkiye ve Ukrayna Devletleri New York Konvansiyonuna taraf olduklarından tara
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanunun 370 nci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2023/2895 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/933461000)
 
 Davacı vekili dava dilekçesinde; Çin Uluslararası Ekonomik ve Ticaret Hakemlik Komisyonu'nun 11.06.2018 tarihinde vermiş olduğu hakem kararının tenfizine karar verilmesini talep etmiştir.
 
@@ -179,6 +195,8 @@ Diğer taraftan, sözleşme metninin muhtevası, anlamı ve devam eden maddeleri
 
 ## Yargıtay 6. HD 2023/2401 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/922571300)
+
 Davacı vekili dava dilekçesinde özetle; taraflar arasındaki sözleşmeye istinaden müvekkili şirket tarafından davalıya teslim edilen ham metallerin içinde yer alan kıymetli madenlerin sözleşme ile öngörülen usullere uygun olarak müvekkili şirkete iade edilmediğini, Tahkim Divanının müvekkili şirketin maruz kaldığı toplam 542.994,12 USD tutarındaki bedelin faiziyle davalı tarafından müvekkili şirkete ödenmesine karar verildiğini ileri sürerek Milletlerarası Ticaret Odasınca (ICC) Ukrayna Ticaret Odası nezdinde teşekkül ettirilmiş Tahkim Divanı tarafından 25.05.2018 tarihinde verilen 272T/2017 numaralı kararının tenfizine karar verilmesini talep etmiştir.
 
 …
@@ -200,6 +218,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanunun 370 nci 
 
 ## Yargıtay 11. HD 2023/2088 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/932126600)
+
 Davalı vekili asıl davaya cevap dilekçesinde; asıl davada davalı tarafından henüz tanıma tenfiz talep edilmediğinden yabancı hakem kararının Türkiye'de icra edilebilirliği olmadığını, bu nedenle davacının işbu davayı açmasında hukuki yararı olmadığını savunarak davanın usulden reddini istemiştir.
 
 …
@@ -212,6 +232,8 @@ davalısına tebligatların usulüne uygun yapıldığı, davalıya savunma hakk
 Asıl davada davacı/birleşen davada davalı Aso Gıda San. Tic. ve Paz. İth. İhr. Ltd. Şti. vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 11. HD 2023/104 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/894607300)
 
 Bölge Adliye Mahkemesince bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın kısmen kabulüne karar verilmiştir.
 

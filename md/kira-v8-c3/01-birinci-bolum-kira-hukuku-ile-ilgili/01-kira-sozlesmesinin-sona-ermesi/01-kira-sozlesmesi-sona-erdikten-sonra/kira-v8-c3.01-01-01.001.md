@@ -37,9 +37,13 @@ Bu nedenle, haksız işgalden doğan normal kullanma sonucu eskime şeklinde olu
 
 ## Yargıtay HGK 2025/497 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1171874000)
+
 Takip talebinin incelenmesinde; ecrimisil alacağı, ilam vekalet ücreti, yargılama gideri ve işlemiş faizlerinin tahsili ile birlikte Kayseri ili ... ilçesi ... mahallesi 4190 ada 8 parsel sayılı taşınmaz üzerinde bulunan fen bilirkişinin rapor ve krokisinde C harfi ile gösterilen taşınmaza müdahalenin men'i ile taşınmazdan tahliye talep edildiği, örnek no:2 icra emrinin incelenmesinde; ecrimisil alacağının işleyecek faizi ile birlikte tahsili ve takip talebinde belirtilen taşınmaza müdahalenin men'i ile taşınmazdan tahliye talep edildiği,örnek no: 4-5 icra emrinin incelenmesinde ise;takip talebinde belirtilen alacak kalemlerinin tahsilde tekerrür olmamak kaydı ile tahsilinin talep edildiği anlaşılmaktadır.
 
 ## Yargıtay HGK 2025/62 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1131644100)
 
 … Hukuk Dairesinin yukarıda tarih ve sayısı belirtilen kararı ile;
 
@@ -49,6 +53,8 @@ Somut olayda, İlk Derece Mahkemesince verilen kararın, istinaf başvurusu sonu
 Asliye Hukuk Mahkemesinin 21.09.2017 tarihli ve 2011/100 Esas, 2017/213 Karar sayılı kararının HMK’nin 353/(1)-b.2 maddesi gereği kaldırılmasına, davanın kısmen kabulü ile, 12.05.2008 - 01.09.2008 tarihleri arası için toplam 59.269,42 TL’nin dava tarihinden itibaren işleyecek yasal faizi ile davalılardan müteselsilen tahsili ile mirasçılık payları oranında davacılara verilmesine, fazlaya ilişkin istemin reddine şeklinde hüküm kurulması doğru olmamış, hükmün öncelikle bu sebeple usulden bozulması gerekmiştir. …
 
 ## Yargıtay HGK 2024/355 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1055743200)
 
 … Haksız işgal, haksız eylem niteliğindedir (YHGK'nun 25.02.2004 gün ve 2004/1-120-96 sayılı kararı).
 
@@ -64,6 +70,8 @@ Eğer, özellikle arsa ve binalarda kira esasına göre talep varsa, taraflardan
 
 ## Yargıtay HGK 2024/195 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1044864600)
+
 … 16. Ecrimisil ise gerek öğretide ve gerekse yargısal uygulamalarda ifade edildiği üzere, hak sahibinin kötüniyetli zilyetten isteyebileceği bir tazminat olup 08.03.1950 tarihli ve 22/4 sayılı İçtihadı Birleştirme Kararında; fuzuli işgalin tarafların karşılıklı ve birbirine uygun iradeleri ile kurduğu kira sözleşmesine benzetilemeyeceği, niteliği itibarı ile haksız bir eylem sayılması gerektiği, haksız işgal nedeniyle oluşan zararın tazmin edilmesi gerekeceği vurgulanmıştır. Ecrimisil, haksız işgal nedeniyle tazminat olarak nitelendirilen özel bir zarar giderim biçimi olması nedeniyle, en azı kira bedeli, en fazlası mahrum kalınan gelir kaybı karşılığı zarardır. Bu nedenle, haksız işgalden doğan normal kullanma sonucu eskime şeklinde oluşan ve kullanmadan kaynaklanan olumlu zarar ile malik ya da zilyedin yoksun kaldığı fayda (olumsuz zarar) ecrimisilin kapsamını belirler.
 
 17\. Nitekim 4721 sayılı Kanun'un 995 inci maddesinin birinci fıkrasında, iyiniyetli olmayan zilyedin geri vermekle yükümlü olduğu şeyi haksız alıkoymuş olması yüzünden hak sahibine verdiği zararlar ve elde ettiği veya elde etmeyi ihmal eylediği ürünler karşılığında tazminat ödemek zorunda olduğu hüküm altına alınmıştır. Haksız işgal, haksız eylem niteliğinde olup bu durumda ecrimisilin tahsili için genel mahkemelerde genel hükümlere göre dava açılabileceğinde kuşku bulunmamaktadır.
@@ -74,18 +82,26 @@ Eğer, özellikle arsa ve binalarda kira esasına göre talep varsa, taraflardan
 
 ## Yargıtay HGK 2021/1084 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/709860700)
+
 Görüleceği üzere takip talebine konu edilen kira alacağı ile davaya konu edilen ve bir tür tazminat niteliğinde olan ecrimisil hakkı tamamen birbirinden farklı hukukî niteliğe sahiptirler. Böyle olunca, mahkemece takip dayanağı olarak gösterilen kira sözleşmesi ve kira alacağı hakkında genel hükümler dairesinde sözleşme ilişkisi ve kira alacağının var olup olmadığı incelenerek, en nihayetinde mevcut olduğu sonucuna varılması durumunda itirazın iptaline karar verilmesi olanağı bulunmamaktadır.
 
 ## Yargıtay HGK 2021/802 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/685279400)
 
 Ecrimisile gelince; gerek öğretide ve gerekse yargısal uygulamalarda ifade edildiği üzere, hak sahibinin kötü niyetli zilyetten isteyebileceği bir tazminat olup, 08.03.1950 tarihli ve 1945/22 E, 1950/4 K. sayılı İçtihadı Birleştirme Kararında; fuzuli işgalin tarafların karşılıklı ve birbirine uygun iradeleri ile kurduğu kira sözleşmesine benzetilemeyeceği, niteliği itibarı ile haksız bir eylem sayılması gerektiği, haksız işgal nedeniyle oluşan zararın tazmin edilmesi gerekeceği vurgulanmıştır. Yine bahsi geçen İçtihadı Birleştirme Kararında; başkasının gayrimenkulünü haksız olarak zaptedip kullanmış olan kötüniyetli kimsenin o gayrimenkulü elinde tutmuş olmasından doğan zararları ve elde ettiği veya elde etmeyi ihmal eylediği semereleri tazminle mükellef olduğu, bir zarara uğramamış malik veya zilyede ecrimisil adı veya başka bir ad altında herhangi bir tazminat vermekle mükellef olmadığı sonucuna varılmıştır. Ecrimisil, haksız işgal nedeniyle tazminat olarak nitelendirilen özel bir zarar giderim biçimi olması nedeniyle, en azı kira bedeli, en fazlası mahrum kalınan gelir kaybı karşılığı zarardır.
 Bu nedenle, haksız işgalden doğan normal kullanma sonucu eskime şeklinde oluşan ve kullanmadan kaynaklanan olumlu zarar ile malik ya da zilyedin yoksun kaldığı fayda (olumsuz zarar) ecrimisilin kapsamını belirler.
 
 ## Yargıtay HGK 2021/502 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/686560000)
+
 İyi niyetli olmayan zilyedin malı kullanma karşılığı ödeyeceği “kullanma tazminatı” öğreti ve uygulamada ecrimisil olarak adlandırılmaktadır. Bu kapsamda 09.12.1931 tarihli ve 23/44 sayılı İçtihadı Birleştirme Kararı ile gayrimenkuller üzerinde bir hakka dayanmayan zilyetlik (fuzuli işgal) hâlinde haksız fiil zamanaşımının cereyan etmeyeceği belirtilmiş; ancak hangi zamanaşımı süresinin uygulanacağı hakkında bir açıklama yapılmamıştır. Buna karşılık 25.05.1938 tarihli ve 29/37 sayılı İçtihadı Birleştirme Kararı ile başkasının malı üzerinde haksız zilyetlikten doğan tazminat alacağı, kira sözleşmesinden doğan alacağa benzetilmiş ve 818 sayılı BK’nin 126. (6098 sayılı TBK’nin 147.) maddesinde kira alacakları için kabul edilen beş yıllık zamanaşımı süresinin ecrimisil davalarında da uygulanacağı kabul edilmiştir. Böylece TMK’nin 995. maddesi kapsamında açılan tazminat davalarında haksız zilyet malı kullanmış ise kullanma tazminatı (ecrimisil) talebi beş yıllık zamanaşımı süresine tabi olacaktır.
 
 ## Yargıtay HGK 2021/91 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/646424400)
 
 … Bu sebeple ecrimisilde karşı tarafı temerrüde düşürmeye gerek yoktur. Ecrimisil, haksız işgal nedeniyle tazminat olarak nitelendirilen özel bir zarar giderim biçimi olması nedeniyle, en azı kira bedeli, en fazlası mahrum kalınan gelir kaybı karşılığı zarardır. Bu nedenle, haksız işgalden doğan normal kullanma sonucu eskime şeklinde oluşan ve kullanmadan kaynaklanan olumlu zarar ile malik ya da zilyedin yoksun kaldığı fayda (olumsuz zarar) ecrimisilin kapsamını belirler.
 
@@ -103,6 +119,8 @@ Bu nedenle, haksız işgalden doğan normal kullanma sonucu eskime şeklinde olu
 
 ## Yargıtay HGK 2020/713 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/638147900)
+
 … 15. Ecrimisil ise gerek öğretide ve gerekse yargısal uygulamalarda ifade edildiği üzere, hak sahibinin kötü niyetli zilyetten isteyebileceği bir tazminat olup, 08.03.1950 tarih ve 22/4 sayılı İçtihadı Birleştirme Kararında; fuzuli işgalin tarafların karşılıklı ve birbirine uygun iradeleri ile kurduğu kira sözleşmesine benzetilemeyeceği, niteliği itibarı ile haksız bir eylem sayılması gerektiği, haksız işgal nedeniyle oluşan zararın tazmin edilmesi gerekeceği vurgulanmıştır. Ecrimisil, haksız işgal nedeniyle tazminat olarak nitelendirilen özel bir zarar giderim biçimi olması nedeniyle, en azı kira bedeli, en fazlası mahrum kalınan gelir kaybı karşılığı zarardır. Bu nedenle, haksız işgalden doğan normal kullanma sonucu eskime şeklinde oluşan ve kullanmadan kaynaklanan olumlu zarar ile malik ya da zilyedin yoksun kaldığı fayda (olumsuz zarar) ecrimisilin kapsamını belirler.
 
 16\. Nitekim TMK'nın 995. maddesinin 1. fıkrasında, iyi niyetli olmayan zilyedin geri vermekle yükümlü olduğu şeyi haksız alıkoymuş olması yüzünden hak sahibine verdiği zararlar ve elde ettiği veya elde etmeyi ihmal eylediği ürünler karşılığında tazminat ödemek zorunda olduğu hüküm altına alınmıştır. Haksız işgal, haksız eylem niteliğinde olup, bu durumda ecrimisilin tahsili için genel mahkemelerde genel hükümlere göre dava açılabileceğinde kuşku bulunmamaktadır.
@@ -112,6 +130,8 @@ Bu nedenle, haksız işgalden doğan normal kullanma sonucu eskime şeklinde olu
 18\. Kira sözleşmesi, tam iki tarafa borç yükleyen rızaî bir sözleşme olup, kira sözleşmesinin meydana gelmesi için kiraya veren ile kiracının sözleşmenin esaslı noktaları üzerinde anlaşmaları, irade beyanlarının karşılıklı ve birbirine uygun olması gerekir. Sözleşmede bir şeyin kullanılmasını devretmeyi üstlenen kişiye kiraya veren, buna karşılık bir bedel ödemeyi üstlenen kişiye de kiracı denir. Kiraya veren, kiralanan şeyin maliki olabileceği gibi o şey üzerinde sınırlı bir aynî hak sahibi veya kiracı da olabilir. 6100 sayılı HMK'nın 4. maddesinde; “...kira ilişkisinden doğan alacak davalarında değerine bakılmaksızın” sulh hukuk mahkemelerinin görevli olduğu düzenlenmiştir. …
 
 ## Yargıtay HGK 2020/712 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/620783700)
 
 … 15. Ecrimisil ise gerek öğretide ve gerekse yargısal uygulamalarda ifade edildiği üzere, hak sahibinin kötü niyetli zilyetten isteyebileceği bir tazminat olup, 08.03.1950 tarihli ve 22/4 sayılı İçtihadı Birleştirme Kararında; fuzuli işgalin tarafların karşılıklı ve birbirine uygun iradeleri ile kurduğu kira sözleşmesine benzetilemeyeceği, niteliği itibarı ile haksız bir eylem sayılması gerektiği, haksız işgal nedeniyle oluşan zararın tazmin edilmesi gerekeceği vurgulanmıştır. Ecrimisil, haksız işgal nedeniyle tazminat olarak nitelendirilen özel bir zarar giderim biçimi olması nedeniyle, en azı kira bedeli, en fazlası mahrum kalınan gelir kaybı karşılığı zarardır. Bu nedenle, haksız işgalden doğan normal kullanma sonucu eskime şeklinde oluşan ve kullanmadan kaynaklanan olumlu zarar ile malik ya da zilyedin yoksun kaldığı fayda (olumsuz zarar) ecrimisilin kapsamını belirler.
 
@@ -123,6 +143,8 @@ Bu nedenle, haksız işgalden doğan normal kullanma sonucu eskime şeklinde olu
 
 ## Yargıtay HGK 2020/51 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/579540400)
+
 … 18. Bu zararın en azı kira geliri karşılığı olan zarardır. Ancak, haksız işgalden doğan zarar her zaman kira geliri karşılığı olan zarar kadar olmayıp çok daha kapsamlı olabilir. Bu nedenle, haksız işgalden doğan normal veya hor kullanma sonucu eskime şeklinde oluşan olumlu zarar ile malik ya da zilyedin yoksun kaldığı fayda şeklinde tanımlanan olumsuz zarar ecrimisilin kapsamını belirler.
 
 19\. Görüleceği üzere işgal tazminatı hakkının doğumu, başlıca iki koşulun gerçekleşmiş olmasına bağlıdır. Bunlar; işgal eylemini gerçekleştiren kişinin kötü niyetli oluşu ve işgal nedeniyle hak sahibinin zarara uğramasıdır.
@@ -132,6 +154,8 @@ Bu nedenle, haksız işgalden doğan normal kullanma sonucu eskime şeklinde olu
 21\. …
 
 ## Yargıtay HGK 2019/752 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/520428400)
 
 … Ecrimisil, haksız işgal nedeniyle tazminat olarak nitelendirilen özel bir zarar giderim biçimi olması nedeniyle, en azı kira bedeli, en fazlası mahrum kalınan gelir kaybı karşılığı zarardır.
 
@@ -149,9 +173,13 @@ Maddede görev hükümleri uygulanacak Kanuna göre belirlenmiştir. Uyuşmazlı
 
 ## Yargıtay HGK 2019/327 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/510862400)
+
 … Hâl böyle olunca; Hukuk Genel Kurulunca da benimsenen Özel Daire bozma kararına uyulmak gerekirken önceki kararda direnilmesi usul ve yasaya aykırıdır. …
 
 ## Yargıtay HGK 2018/1947 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/478956000)
 
 … Hemen belirtilmelidir ki, ecrimisil hesabı uzmanlık gerektiren bir husus olup, taşınmazın niteliğine uygun bilirkişi marifetiyle keşif ve inceleme yapılarak ve taleple bağlı kalınarak belirlenmelidir. Alınan bilirkişi raporu, somut bilgi ve belgeye dayanmalı, tarafların ve hâkimin denetimine açık olmalı ve değerlendirme gerekçelerinin bilimsel veriler ile 6100 sayılı Hukuk Muhakemeleri Kanunu'nun (HMK) 266’ncı ve devamı maddelerine uygun olarak açıklanmalıdır.
 
@@ -167,6 +195,8 @@ O hâlde, davacı malik tarafından konutun kullanımı için verilen onayın ge
 
 ## Yargıtay HGK 2015/1498 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/114719000)
+
 … Alınan bilirkişi raporu, somut bilgi ve belgeye dayanmalı, tarafların ve hâkimin denetimine açık olmalı ve değerlendirmenin gerekçelerinin bilimsel verilere uygun şekilde 6100 sayılı Hukuk Muhakemeleri Kanununun 266 vd. maddelerine uygun olarak açıklanması gereklidir.
 
 Bu nedenle, özellikle tarım arazilerinin haksız kullanımı nedeniyle ürün esasına göre talep varsa, bu konudaki resmi veriler getirtilmeli, taşınmazın bulunduğu bölgede ekilen tarım ürünlerinin neler olduğu tarım il veya ilçe müdürlüğünden sorulmalı, ekildiği bildirilen ürünlerin ecrimisil talep edilen yıllara göre birim fiyatları ve dekara verim değerleri, hal müdürlüğünden ilgili dönem için birim fiyatlar getirtilmeli, bölgede münavebeli ekim yapılıp yapılmadığı, taşınmazın nadasa bırakılıp bırakılmadığı tespit edilmelidir.
@@ -181,6 +211,8 @@ Ne var ki, talepte gözetilerek taşınmazın boş arsa vasfı ile getirebilece�
 
 ## Yargıtay HGK 2015/1061 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/112926700)
+
 … Bilindiği gibi, kanunlarımızda tanımı yapılmamakla birlikte gerek öğretide ve gerekse yargısal uygulamalarda ifade edildiği üzere ecrimisil, diğer bir deyişle işgal tazminatı, hak sahibinin kötü niyetli zilyetten isteyebileceği bir tazminat olup, 08.03.1950 tarih 22/4 sayılı İnançları Birleştirme Kararında “…fuzuli işgalin kiraya benzetilemeyeceği; …haksız bir eylem sayılması gerektiği, …bir zarar meydana gelirse bunun tazmin ettirileceği, …Medeni Kanunun (mülga 743 sayılı Türk Kanunu Medenisi) 908 inci maddesi anlamında zilyedin faydalanmasından doğan bir istem olduğu…” vurgulanmıştır.
 
 Ecrimisil, haksız işgal nedeniyle tazminat olarak nitelendirilen özel bir zarar giderim biçimi olması nedeniyle, en azı kira geliri karşılığı zarardır ve ecrimisilin tahsili için açılacak davaların genel mahkemelerde görülmesi gerekir.
@@ -193,9 +225,13 @@ Buna göre, kira alacağının müstakilen dava konusu yapılması halinde sulh 
 
 ## Yargıtay HGK 2014/496 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/84033500)
+
 Somut olayda; dava konusu 52 ada 5 parsel sayılı taşınmazda davacıların 206/1772’şer payları bulunduğu,taşınmazın arsa vasfında olup, üzerinde yapı bulunmadığı, imar planında kent meydanı olarak ayrıldığı ve fiilen de kent meydanı olarak kullanıldığı anlaşılmaktadır.Mahkemece alınan 28.10.2011 tarihli bilirkişi raporunda emsal olarak 46 m² kapalı alana, 110 m² bahçe alanına sahip çay bahçesi niteliğinde yapı esas alınarak; dava konusu taşınmaz üzerine 50 m² kapalı, 100 m² üstü kapalı yanları açık bir bahçe yapılacağı düşünülerek ecrimisil hesaplanmıştır. Oysa arsa niteliğinde olan dava konusu taşınmazda ecrimisil bedelinin hesabında mevcut hali ile kiraya verilmesi halinde belirlenecek ecrimisil bedelinin esas alınması gerekir.
 
 ## Yargıtay HGK 2008/246 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/76685800)
 
 2-Tazminat ve ecrimisil davasının birlikte açılması mümkündür. Ancak, dava konusu taşınmaza davalı idarenin ne şekilde el atmış olduğu ve fiili el atma tarihi kesin olarak tespit edilerek, taşınmaz arsa vasfında kabul edildiğine göre, ecrimisile hükmedilebilmesi için taşınmazın bulunduğu mevkiideki diğer arsaların, dava tarihinden geriye doğru ecrimisil istenen süre içerisinde kiraya verilip verilmedikleri, veriliyor iseler nasıl ve ne şekilde kiralandıklarının taraflardan delilleri sorulmak suretiyle tespit edilmesi, varsa emsal kira sözleşmeleri ibraz ettirilerek yalnız bu yönden mahallinde keşif yapılıp bilirkişi raporu sonucuna göre karar verilmesi gerektiği düşünülmeden, tazminat ya da ecrimisil istemi seçimlik olduğundan bahisle ecri misil isteminin reddine karar verilmesi, …
 
@@ -206,6 +242,8 @@ Doğru görülmemiştir...) gerekçesiyle bozularak dosya yerine geri çevrilmek
 …
 
 ## Yargıtay HGK 2008/138 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/76614800)
 
 … 0 halde ecrimisil istemi ile açılan bu davada, davalının taşınmazı kullanmasının haklı bir nedene dayanıp dayanmadığının, başka bir anlatımla kullanımın haksız olup olmadığı araştırılmalıdır. Taraflar arasında düzenlenen 9.2.1981 tarihli kira sözleşmesi, 27.12.1990 günlü yap-işlet-devret sözleşmesi ile sona erdirilmiştir. Yap-işlet-devret sözleşmesi taşınmaz pay devrini içermediğinden tek taraflı irade beyanıyla ve bu irade beyanının karşı tarafa ulaşmasıyla sona erdirilebilir. Davacı karşı yana göndermiş olduğu 3.3.1992 tarihli ihtarname ile sözleşmeyi feshettiğini ve taşınmazı tahliye etmesi için 2 aylık süre verdiğini açıkladığına göre anılan sözleşmenin de feshedildiğinin kabulü gerekir.
 

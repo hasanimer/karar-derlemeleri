@@ -35,6 +35,8 @@ Milletlerarası tahkim kanununda bu konuda bir hüküm bulunmaktadır. Milletler
 
 ## Yargıtay 12. HD 2021/4586 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/664774600)
+
 Somut olayda; takip dayanağı Hakem Heyeti Kararı’nın davacısının ... … Ltd. Şti., davalısının Türkmenistan Devleti olduğu ve davacının taleplerinin dayanağı olmadığı gerekçesiyle davanın bütünüyle reddedildiği, devamında da davacının, davalının yasal masrafları ile bilirkişi ücret ve giderlerinin karşılanması için 1.747.521,00 USD tutarı davalıya ödemesine hükmedildiği, ayrıca tarafların Kurulun ücret ve giderlerini ve ICSID tesislerinin masraflarını üstleneceğine ve eşit olarak ödeyeceklerine karar verildiği, bu kararın davalısı olan Türkmenistan Devleti tarafından kararın 411/e bendinde yazılı 1.747.521,00 USD kısmının ve karar tarihinden takip tarihine kadar hesaplanan 28.397,93 USD işlemiş faizinin, takipten önce Türkiye’de herhangi bir mercie başvurulmaksızın doğrudan ilamlı icra takibine konu edildiği anlaşılmaktadır.
 
 ICSID Ana Sözleşmesi’nin 54/1. maddesinde; her üye ülkenin bu sözleşmeye uygun olarak verilmiş her kararı bağlayıcı kabul edeceği ve kararın parasal yükümlülüklerini kendi sınırları içerisinde kendi Devletinin mahkemesinin nihaî bir kararı gibi yerine getireceği düzenlendikten sonra, aynı maddenin ikinci fıkrasında bu kararların akit ülke sınırlarında uygulanma usulü düzenlenmektedir. Buna göre; bu kararların akit ülkelerde tanınmasını ve yürütülmesini isteyen tarafın, âkit devletin bu amaçla atayacağı uygun bir mahkeme veya otoriteye başvurarak Genel Sekreterce onaylanmış kararın bir örneğini sunmaları gerekmektedir.
@@ -46,6 +48,8 @@ Her ne kadar söz konusu ICSID Ana Sözleşmesi’nin amacı; ekonomik gelişme 
 SONUÇ : Borçlunun temyiz itirazlarının kısmen kabulü ile, yukarıda yazılı nedenlerle 5311 sayılı Kanun ile değişik İİK'nun 364/2. maddesinin göndermesiyle uygulanması gereken 6100 sayılı HMK'nun 373/1. maddesi uyarınca, istinaf talebinin esastan reddine ilişkin İstanbul Bölge Adliye Mahkemesi 22. Hukuk Dairesi’nin 10.11.2020 tarih 2020/1210 E. - 2020/2487 K. sayılı kararının KALDIRILMASINA …
 
 ## Ankara BAM 27. HD 2025/166 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1119610400)
 
 Davacı vekili özetle; müvekkilinin %60 hissedarı olduğu ... (...) ile davalı .... Şirketi (...) ve bir Umman şirketi olan ...
 

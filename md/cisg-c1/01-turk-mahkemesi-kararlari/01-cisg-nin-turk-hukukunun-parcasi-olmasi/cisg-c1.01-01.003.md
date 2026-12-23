@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2021/1129 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/709861200)
+
 4\.
 
 …
@@ -58,6 +60,8 @@ a. i. (a) bendiyle 25/6/2001 tarihli ve 4688 sayılı Kamu Görevlileri Sendikal
 
 ## Yargıtay 11. HD 2023/4322 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/956723500)
+
 Davacı vekili dava dilekçesinde; müvekkili şirket ile davalı şirketin 18.06.2012 tarihinden beri İsviçre (Suisse) yetkili temsilcisi olup taraflar arasında yapılan anlaşma uyarınca, davalının üretmekte olduğu karavanların satışı ve bununla ilgili olarak işbu ürünlerin reklamı, tanıtımı, fuarlara katılımı vb hususlarda müvekkili şirketin yetkilendirildiğini, söz konusu anlaşma uyarınca müvekkili şirkete gönderilen karavanların satılabilecek durumda olmaması, hasarlı olması, onarım gerektirmesi, belirlenen şartlara uymaması, geç gönderilmesi, nitelik ve kalitelerinin satışa uygun olmaması gibi bir çok konuda uyuşmazlık çıktığını, dava dilekçesinde belirtilen karavanların müvekkili şirkete ayıplı olarak gönderilmesi nedeniyle işbu ayıp ve hasarların giderilmesi hususunda müvekkili şirket tarafından yapılan masraflara ve maliyetlere ilişkin olarak ithalat, gümrük, KDV vergisi, taşıma, park yeri, sigorta giderlerini içeren 3 adet faturanın davalıya gönderildiğini, faturalara itiraz edilmediğini ancak ödeme de yapılmaması sebebi ile davalı hakkında başlatılan icra takibine itiraz edildiğini ileri sürerek Sakarya 2.
 
 …
@@ -75,6 +79,8 @@ ayıplı olması nedeniyle, iddia olunan ayıp ve hasarların giderilmesi hususu
 İlk Derece Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay HGK 2020/202 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/602263500)
 
 Davacı ... vekili 08.10.2012 havale tarihli dava dilekçesinde; davalı işverence işyerinde çalışanların ücretlerinin son iki yıldır zamanında ödenmediğini, 2012 yılı Ocak ayından itibaren ücretlerini alamayan bir kısım işçilerin davalı aleyhine icra takibi başlattığını, davalı işverenin 17.08.2012 tarihinde işyerinde çalışıp ücret alacaklarını tahsil edebilmek için hukuki yollara başvurmayan 20 işçiye iki aylık ücretleri tutarında ücret ödemesi yaparken sekiz aydır ücretini alamadığı için yasal yollara başvuran 44 işçiye hiç ödeme yapmayarak eşit davranma ilkesine aykırı davrandığını ileri sürerek ayrımcılık tazminatının davalıdan tahsiline karar verilmesini talep etmiştir.
 
@@ -121,6 +127,8 @@ masraflardan sadece malın muhafazası için harcadığı bedel hariç bir talep
 
 ## İstanbul BAM 14. HD 2022/379 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/749783000)
+
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; Davalı vekilinin istinaf başvurusunun HMK'nın 353/1.b.2 maddesi uyarınca kısmen kabulü ile ilk derece mahkemesinin istinafa konu kararının kaldırılmasına, davanın esası hakkında Dairemizce yeniden hüküm kurulmasına, bu doğrultuda;
 1-Davanın kabulü ile 64.250-Euro’nun 06.02.2012 tarihinden itibaren işleyecek 3095 sayılı Kanun'un 4/a maddesi uyarınca Devlet bankalarınca bir yıl vadeli Euro cinsi mevduata uygulanan en yüksek faizi ile birlikte, 14.750 Euro’nun ve 36.672,15 TL’nın ise faizsiz olarak davalı ...’den alınarak davacıya verilmesine; birlikte ifa kuralı gereğince sözleşme konusu V 10 model toz ve pelleti aynı kapsüle dozajlayan otomatik kapsül makinesinin davacıdan alınarak davalıya iadesine, edimlerin birlikte ifasına, 2-Harçlar Kanunu gereğince alınması gereken 15.240,79 TL harçtan, peşin alınan 2.272,00 TL başvurma harcı, 1.878,96 TL ıslah harcı olmak üzere toplam 4.150,96 TL harcın mahsubu ile bakiye 11.089,83 TL harcın davalı ...'den tahsili ile Hazineye gelir kaydına, 3-Karar tarihinde yürürlükte bulunan A.A.Ü.T gereğince taktir edilen 19.336,73 TL vekalet ücretinin davalı ...'den alınarak davacıya verilmesine, 4-Davacı tarafından yapılan 21,15 TL başvurma harcı, 2.272,00-TL peşin harç gideri, 1.878,96 TL ıslah harcı, 9.998,55 TL bilirkişi, tebligat ve müzekkere giderleri olmak üzere toplam 14.170,66 TL yargılama giderlerinin davalı ...'den alınarak davacıya verilmesine, 5-Davalı ...'ye izafeten
 dava açılan ... Ltd.Şti. tarafından yapılan yargılama giderinin kendi üzerinde bırakılmasına, 6-Kullanılmayan gider avansının karar kesinleştiğinde ve talep halinde yatıran tarafa iadesine, 7-İstinaf aşamasındaki harç ve yargılama giderleri yönünden; a-Davalı tarafından istinaf başvurusu sırasında yatırılan 121,30 TL istinaf başvuru harcının Hazineye gelir kaydına; 3.810,20 TL istinaf peşin karar harcının, karar kesinleştiğinde ve talep halinde, ilk derece mahkemesince davalıya iadesine, b-Davalı tarafından harcanan 121,30 TL istinaf başvuru harcı gideri ile ayrıntısı UYAP'ta kayıtlı 44,50 TL posta ve tebligat gideri olmak üzere toplam 165,80 TL istinaf kanun yolu giderinin davacıdan alınarak davalıya verilmesine, 8-Gerekçeli kararın Dairemiz Yazı İşleri Müdürlüğünce taraf vekillerine tebliğine, 9-Dosyanın, karar kesinleştikten sonra, kararı veren ilk derece mahkemesine gönderilmesine dair; HMK'nın 353/1.b.2 maddesi uyarınca dosya üzerinde yapılan inceleme sonucunda, 31.03.2022 tarihinde, oybirliğiyle ve temyiz yolu açık olmak üzere karar verildi.
@@ -141,6 +149,8 @@ Dosyanın Milletlerarası Özel Hukuk ve Usul Hukuku kapsamında yapılan yenide
 1 kapsamında Milletlerarası Mal Satımına İlişkin Sözleşmeler Hakkında Birleşmiş Milletler Anlaşması-Viyana Sözleşmesi (CISG) hükümlerine göre uyuşmazlığın çözümlenmesi gerektiği, takas-mahsup defininde Türk Hukukundaki hükümlere göre çözümlenmesi gerektiği kanaatine ulaşılmıştır.
 
 ## Adana BAM 9. HD 2026/390 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1196723400)
 
 Davacı tarafından, davalı şirkete ..., ..., ... ve ... tarihlerinde toplam beş adet mal/ürün sevk edildiği, ... tarihli sevkiyatın ise 111.886,00 USD bedelli patlamış mısır olduğu, davalıya teslim edilen ürünlerin herhangi bir ayıp barındırmadığı, ancak davalı tarafından fatura bedelinin ödenmediği iddia edilmiş, davalı ise, davacı ile mısır alımı konusunda 6 adet satış sözleşmesinin imzalandığını, ilk parti malın ayıplı olduğunun davalıya ihbar edilmesi üzerine karşılıklı olarak fiyatta iskonto hususunda anlaştıklarını, parça parça gelen diğer malların da ayıplı olduğunu, toplam 124.850 USD iskonto kabul edilerek, bu miktar üzerinden iskonto faturası düzenlenip davacıya kargo ile gönderildiğini, satış bedeli konusunda, iskontolarla fiyat indirimine girişilerek karşılıklı olarak imzalı anlaşmalarla yeni satış bedeli oluşturduğunu, bu durumun maillerle teyitleşildiğini, tarafların karşılıklı hesaplarını kapattıklarını, davacıya borç kalmadığını belirterek davanın reddini savunmuş, mahkemece yazılı gerekçe ile davanın kabulüne karar verilmiştir.
 
@@ -173,6 +183,8 @@ Eser sözleşmeleri için Viyana Satım Sözleşmesi’nin uygulanabilmesi, imal
 Somut olayda davacı yabancı şirketin, malzemelerin kendisi tarafından temin edildiğine ilişkin bir iddiası olmadığına göre taraflar arasındaki sözleşmenin Türkiye Cumhuriyeti Anayasası’nın 90.maddesinin son fıkrasındaki hüküm nedeniyle Viyana Satım Sözleşmesi ( CISG)’nin 3. maddesi gereğince satım sözleşmesi olarak kabulü gerekmektedir.
 
 ## Yargıtay HGK 2020/690 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/615806900)
 
 4\.
 

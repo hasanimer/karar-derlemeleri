@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 4. HD 2024/6383 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1108210600)
+
 Davacı vekili dava dilekçesinde; davacı çocuk ...’in dedesi ... ve babaannesi ...'ın yolcu konumunda olduğu otomobil ile davalı nezdinde ZMSS poliçesi olan aracın karıştığı çift taraflı trafik kazasında, dede ve babaannenin vefat ettiğini, davacı çocuk ...’in doğuştan engelli olup özel bakıma muhtaç olduğunu, çocuğun engelli olduğuna ilişkin raporları dosyaya sunduklarını, çocuğun anne ve babasının 07.07.2017 tarihinde boşandığını, boşanma kararının 11.09.2017 tarihinde kesinleştiğini, boşanma kararı ile çocuğun velayetinin babası...’a verildiğini, çocuğun babasının çalıştığını ve özel bakıma yeterli olamayacağını, bu nedenle kaza tarihinde çocuğun bakımının dede ... ve babaanne ... tarafından üstlenildiğini, çocuğun okul ve ikametinin dede ile babaannenin ikamet adresine taşındığını, bu adresi ve ikameti gösteren davacı çocuğa ait adres bilgi raporunu dosyaya sunduklarını, dede ve babaannenin davaya konu trafik kazasında vefat etmesi sebebiyle çocuğun destekten yoksun kaldığını belirterek, fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik 5.000,00 TL destekten yoksun kalma tazminatının temerrüt tarihinden itibaren işleyecek avans faiziyle birlikte davalıdan tahsilini talep
 etmiş; ıslah dilekçesiyle talebini toplam 258.936,43 TL'ye yükseltmiştir.
 
@@ -41,6 +43,8 @@ Değerlendirme bölümünün (1) numaralı bendinde açıklanan sebeplerle daval
 
 ## Yargıtay 11. HD 2024/3377 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1053242300)
+
 Davacı vekili dava dilekçesinde; 26.10.2008 tarihinde müvekkili kızının duş alırken tüpgaz zehirlenmesinden vefat ettiğini, müvekkilinin kızının desteğinden yoksun kalması nedeni ile davalıya yöneltilen talebinin karşılıksız kaldığını, vefat sebebinin karbon monoksit zehirlenmesi sonucu meydana geldiğini, Tüpgaz Zorunlu Sorumluluk Sigorta Poliçesi kapsamında sigortalıların kusursuz sorumluluklarının bulunduğunu, genel şartlarda rizikonun teminat kapsamı dışında kalacağına ilişkin bir hükme yer verilmediğini ve teminat kapsamında olduğunu ileri sürerek fazlaya ilişkin hakları saklı kalmak kaydıyla 8.000,00 TL destekten yoksun kalma tazminatının temerrüt tarihinde itibaren avans faizi ile davalıdan tahsili ile yargılama giderleri ve vekalet ücretini davalıya tahmiline karar verilmesini talep etmiştir.
 
 …
@@ -59,10 +63,14 @@ Temyiz olunan Sigorta Tahkim Komisyonu İtiraz Hakem Heyeti kararının ONANMASI
 
 ## Yargıtay 5. HD 2024/3223 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1028074900)
+
 Taraflar arasında düzenlenen sözleşmenin 42.1.1 ve 43.2.1 maddelerine göre, doğabilecek her türlü uyuşmazlığın ISTAC Tahkim Kuralları uyarınca tahkim yoluyla çözümleneceği karara bağlandığı, maddede belirtilen ISTAC ifadesi tahkim yargılamasının yapılması için başvurulacak tahkim merkezini gösterdiği, sözleşmeye göre, tahkim yargılaması için ISTAC a başvurulacak ve tahkim yargılaması İstanbul Tahkim Merkezi (ISTAC) tarafından belirlenen kurallar çerçevesinde yapılacağı, davacı taraf buna uygun olarak tahkim yargılaması yapılması için ISTAC a başvurarak davasını açtığı, yine, sözleşmenin aynı maddelerine göre, tahkim yargılamasının yapılacağı fiziki yerleşim yeri ise taraflarca Gaziantep ili olarak belirlendiği, somut olayda da oluşturulan hakem kurulu tarafından tahkim yargılaması taraflarca tahkim yeri olarak seçilen Gaziantep ilinde yapıldığı ve hakem kurulu kararında bu hususun açıkça belirtildiği, halde, eldeki iptal davasına konu taraflar arasındaki sözleşmeye göre tahkim yeri Gaziantep ili olduğundan ve tahkim işlemleri de Gaziantep'te yapıldığından, hakem kurulu kararının iptali istemli davada yetkili mahkemenin Gaziantep Bölge Adliye Mahkemesi 17.
 Hukuk Dairesi olduğu gerekçesiyle yetkisizlik kararı verilmiştir.
 
 ## Yargıtay 4. HD 2024/2899 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1107575600)
 
 Davacı vekili dava dilekçesinde; davalıca Zorunlu Mali Sorumluluk Sigorta (ZMSS) Poliçesi ile sigortalı araçta yolcu konumunda bulunan müvekkilinin 07.12.2014 tarihinde meydana gelen trafik kazası sonucu yaralandığını belirterek sürekli iş göremezlik tazminatı ve geçici iş göremezlik tazminatının davalıdan tahsiline karar verilmesini talep etmiştir.
 
@@ -76,6 +84,8 @@ Açıklanan nedenlerle; somut olayda kazanın gerçekleştiğine ilişkin belirs
 
 ## Yargıtay 4. HD 2024/2756 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1106434400)
+
 Davalı vekili cevap dilekçesinde; dava konusu poliçelerde yer alan dain-i mürtehin sıfatına sahip olan bankanın ödemeye muvafakat etmesi gerektiğini, murisin kanser tedavisi gördüğünü, sigorta poliçesinden önce bu konuda bilgilendirme yapmadığını, ölüm ile bu hastalık arasında illiyet bağı olduğundan talebin teminat kapsamında olmadığını belirterek davanın reddini istemiştir.
 
 …
@@ -87,6 +97,8 @@ Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, uy
 Davacıların tüm temyiz itirazlarının reddi ile temyiz olunan İtiraz Hakem Heyeti kararının ONANMASINA …
 
 ## Yargıtay 4. HD 2024/2640 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1118327400)
 
 Davacı vekili dava dilekçesinde; davalıya zorunlu trafik sigortalı aracın, davacının sürücüsü olduğu araç ile çarpışmasıyla oluşan 25.10.2016 tarihli trafik kazası sonucunda davacının malul kaldığını iddia ederek fazlaya ilişkin hakları saklı kalmak kaydıyla 5.100,00 TL tazminatın avans faiziyle birlikte davalıdan tahsiline karar verilmesini talep etmiş; ıslah dilekçesiyle taleplerini 268.877,77 TL'ye yükseltmiştir.
 
@@ -103,6 +115,8 @@ Davalı vekili cevap dilekçesinde; kesin hüküm nedeni ile başvurunun usulden
 Davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile temyiz olunan İtiraz Hakem Heyeti kararının 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2024/1736 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1021567200)
 
 Davacı vekili dava dilekçesinde; müvekkilinin eşinin 28.04.2021 tarihinde bağ evindeki piknik tüpünden sızan gaz kaçağının elektriklerin kesilip gelmesi ile tetiklenerek infilak ... patlaması sonucu vefat ettiğini, tüp parçalandığından markasının tespit edilemediğini, ancak Tüpgaz Zorunlu Sorumluluk Sigortası (TZSS) Genel Şartları uyarınca müvekkilinin destekten yoksun kalma tazminatı hakkının doğduğunu, tüp markasının tespit edilememesi sebebiyle Güvence Hesabına başvurulduğunu, ancak taleplerinin reddedildiğini ileri sürerek fazlaya ilişkin hakları saklı kalmak sınırlı olarak davalıdan tahsiline karar verilmesini talep etmiştir.
 
@@ -123,6 +137,8 @@ Temyiz olunan Sigorta Tahkim Komisyonu İtiraz Hakem Heyeti kararının ONANMASI
 
 ## Yargıtay 11. HD 2024/1088 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1018134100)
+
 Davacı vekili dava dilekçesinde; müvekkilinin Norveç Bayraklı Siem Pilot isimli römorkörün maliki ve donatanı olduğunu, römorkörün 31 Ekim 2016 tarihli LOF 2000 formunda düzenlenmiş olan kurtarma sözleşmesi tahtında Bolivya Bayraklı United Ocean adlı gemiye ve içindeki 3075 mt hurda ... eşyasına Akdenizde kurtarma hizmeti verdiğini, gemi ve eşyayı emniyete alarak kurtarma ücretine hak kazandığını, kurtarma sözleşmesinde ihtilaflar için Lloyds’s Standart Kurtarma ve Tahkim Kurallarının uygulanarak Londra'da tahkim yoluyla çözüleceğinin kabul edildiğini, davalı şirketin kurtarma hizmeti verilen gemide yüklü bulunan hurda ... emtiasının gönderileni ve maliki olduğunu, müvekkilinin geminin donatanı ile gemiye isabet eden kurtarma ücretleri ve masrafından dolayı haricen sulh olunduğunu, ancak davalı ile sulh olunamadığını, bu nedenle yüke ilişkin kurtarma ücreti alacağından dolayı Londra'da tahkim davası başlatıldığının davalıya bildirildiğini, ... ...
 
 …
@@ -140,6 +156,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 .
 
 ## Yargıtay 11. HD 2024/429 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1016929900)
+
 Mahkemece 14.05.2016 tarih, 2015/95 E., 2015/459 K. sayılı kararı ile taraflar arasında davacı-karşı davalıya ait gemiye yedek parça alımına ilişkin alım satım sözleşmesi kurulduğu, genel şartların uygulanacağı ibaresinin sipariş teklif formunun içerisinde yer aldığı, genel şartların taraflar arasında kurulan sözleşmenin bir parçası olduğu, davalı-karşı davacı tarafından kendisine gönderilen sipariş formunda yer ... genel şartlara itirazının veya çekincesinin olmadığı ve kendi edimini kısmen de olsa yerine getirmesinin sözleşmenin benimsenmesi anlamını taşıdığı, böylelikle alım satım sözleşmesinin genel şartlar çerçevesinde kurulduğu, genel şartlar hükümleri arasında yer ... tahkim şartının gerek şekil gerek içerik olarak geçerli olup tarafları bağladığı, bu kapsamda davalı-karşı davacı tarafından ileri sürülen tahkim itirazının kabulü gerektiği, aynı uyuşmazlığa ilişkin karşı dava açan davalı-karşı davacının karşı davasının, asıl davayla aynı koşullarla birlikte görülmesi zorunlu olduğu gerekçesiyle asıl ve karşı davanın usulden reddine karar verilmiş, taraf vekillerince temyiz edilmiştir.
 
 …
@@ -152,6 +170,8 @@ Taraf vekillerinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile us
 
 ## Yargıtay 6. HD 2024/387 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1007238700)
+
 6100 Sayılı HMK'nın tahkim yargılamasını düzenleyen maddeleri ise 407. ve devamı maddeleridir. Yasa'nın 410. maddesinde, tahkimde görevli ve yetkili mahkeme belirtilmiş olup tahkim yargılamasında, mahkeme tarafından yapılacağı belirtilen işlerde görevli ve yetkili mahkeme; konusuna göre tahkim yeri asliye hukuk veya asliye ticaret mahkemesidir. Tahkim yeri belirlenmemiş ise görevli mahkeme, konusuna göre asliye hukuk veya asliye ticaret mahkemesi, yetkili mahkeme ise davalının Türkiye'deki yerleşim yeri, oturduğu yer veya işyeri mahkemesidir. Görüldüğü gibi, istinaf mahkemelerine tahkim yargılaması sırasında yapılacak olan işler ve verilecek kararlarla ilgili gerek ilk derece, gerekse istinaf mahkemesi sıfatıyla herhangi bir görev ve yetki verilmemiştir.
 
 …
@@ -159,6 +179,8 @@ Taraf vekillerinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile us
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanunun 370 nci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 4. HD 2023/13709 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1116960800)
 
 Davacı vekili dava dilekçesinde; 26.01.2021 tarihinde davacıya ait araç ile davalı ... şirketinin ihtiyari mali sorumluluk sigortasını yaptığı aracın karıştığı çift taraflı trafik kazasında aracında hasar oluştuğunu, karşı aracın tam kusurlu bulunduğunu, aracında oluşan hasarın giderilmesi için karşı aracın zorunlu mali sorumluluk sigortası tarafından poliçe teminatının tamamı ödenerek karşılanmak istediğini ancak bu ödemenin zararı karşılamadığından davalı ihtiyari mali sorumluluk sigortasına başvurulduğunu bu sigorta şirketi tarafından yapılan ödemenin de yetersiz kaldığını, bu nedenle bakiye zararın ödenmesi için davalı ... şirketine başvuru yapıldığını ancak sigorta şirketince talebine olumlu yanıt verilmediğini iddia ederek, fazlaya ilişkin haklarını saklı tutarak şimdilik 5.000,00 TL hasar bedelinin ve 323,91 TL ekspertiz ücretinin yargılama giderleri arasında davalıdan tahsilini talep etmiş, 20.12.2021 tarihli ıslah dilekçesi ile 83.000,00 TL'ye ıslah etmiştir.
 
@@ -176,6 +198,8 @@ Değerlendirme bölümünün (2) numaralı bendinde açıklanan sebeplerle daval
 
 ## Yargıtay 4. HD 2023/12437 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1118130900)
+
 Davacı vekili dava dilekçesinde; müvekkilinin sürücü olduğu araç ile davalıya sigortalı aracın 12.05.2018 tarihinde yaptığı kaza neticesinde davacının malul kaldığını, fazlaya ilişkin hakları saklı kalmak kaydı ile şimdilik 20.000,00 TL sürekli iş göremezlik tazminatının temerrüt tarihinden itibaren işleyecek ticari temerrüt faizi ile birlikte davalıdan tahsilini talep etmiştir.
 
 …
@@ -188,6 +212,8 @@ Uyuşmazlık Hakem Heyetince, maluliyet raporunun usulüne uygun olmadığı ger
 “...07.02.2022 tarihli maluliyet raporunun dosyaya ibraz edildiği...5684 Sayılı Sigortacılık Kanunu'nun 30/12 maddesine göre itiraz talebi hakkında heyet tarafından iki ay içinde karar verilmesi gerektiği, kanuni sürede deliller toplanamayacağı ve aktüer bilirkişi incelemesi yapılmasının gerekli olduğu, bu sebeple ek süre gerekli olduğundan 18.02.2022 tarihli ara karar ile taraflardan 3 ay ek süre talep edildiği, başvuran tarafın ek süreye yazılı olarak muvafakat ettiği, davalı tarafın ise kesin sürede herhangi bir beyanda bulunmadığı, bu nedenle 6100 sayılı Hukuk Muhakemeleri Kanunu 435'inci maddesi gereği tahkim yargılamasının sona erdirilmesine, uyuşmazlığın yetkili mahkemece halline karar verilmesi gerektiği” gerekçesiyle Uyuşmazlık Hakem Heyeti tarafından verilen karara yapılan itiraz hakkında esastan bir karar verilmesine yer olmadığına karar verilmiştir. Bozma ilamı sonrası verilen İtiraz Hakem Heyeti kararı davacı vekili tarafından temyiz edilmiştir.
 
 ## Yargıtay 4. HD 2023/11284 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1115104000)
 
 Davalı ...
 
@@ -205,6 +231,8 @@ Davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile tem
 
 ## Yargıtay 11. HD 2023/7422 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/990137900)
+
 Davalı vekili cevap dilekçesinde; Müvekkilinin restoran işletmeciliği (fastfood zinciri) sektöründe faaliyet gösteren ve Türkiye'deki en büyük aile şirketlerinden ... Holding'in sahibi olan ... ailesinden ... ...'nın torunu ...
 
 …
@@ -218,6 +246,8 @@ davalının marka ve ... adı kullanımının belli bir tanınmışlığa ulaşm
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 ... maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2023/7397 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/990132500)
 
 Davacı vekili dava dilekçesinde; davalının müvekkilini vinç operasyonları sorumluluk sigortası ile sigortaladığını, İng Leasing adına kayıtlı, Canel Tekstil İth. İhr. San. ve Tic.
 
@@ -235,6 +265,8 @@ olması ... bulunmadığı, bu durumda sigorta tahkimin yetkisinin olmadığı g
 Temyiz olunan Sigorta Tahkim Komisyonu İtiraz Hakem Heyeti kararının BOZULMASINA …
 
 ## Yargıtay 11. HD 2023/6742 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/993538700)
 
 Davacı vekili dava dilekçesinde; davalı şirket ile dava dışı temlik eden şirket arasında imzalanan satış sözleşmesi gereğince davalıya teslim edilen ürünlerin bedellerinin ödenmediğini, bu arada alacağın davacı tarafından temlik alındığını, borcun ödenmemesi üzerine başlatılan icra takibine davalı tarafça haksız olarak itiraz edildiğini belirterek, itirazın iptaline, takibin devamına ve icra inkar tazminatına hükmedilmesine karar verilmesini talep etmiştir.
 

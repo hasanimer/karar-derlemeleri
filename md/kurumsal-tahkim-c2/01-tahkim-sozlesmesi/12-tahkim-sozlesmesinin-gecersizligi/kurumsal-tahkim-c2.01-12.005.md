@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 23. HD 2019/4695 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/564944600)
+
 Davacı vekili, davalılardan ...'nin 2007 yılında davacı şirket ile temasa geçerek diğer davalı ...R.L. adına Romanya'da 2 adet fabrikanın ekipman tedarik işlerini teklif ettiğini, müvekkili şirketin, ...'ın satın alma sipariş teklifini kabul ettiğini ve tüm parçaların tedarikini sağladığını, siparişlerin tamamını davalılardan ... ....'ye teslim ettiğini, davalı tarafından siparişler geçilirken müvekkil şirket tarafından ... lehine teminat mektupları verildiğini, müvekkilinin her iki fabrikayla ilgili sözleşmelerden kaynaklanan yükümlülüklerini tamamen yerine getirdiğini ve davalı tarafa toplam 5.891.350 Euro tutarında fatura kestiğini ancak sadece 4.972.430 Euro tutarında tahsilat yaptığını ilgili şirketlerden 918.920 Euro tutarında alacaklı olduğunu ileri sürerek öncelikle teminat mektuplarının toplam bedeli olan 289.950 Euro tutarında müvekkili şirketin borçlu olmadığının tespitini ve teminat mektuplarının nakde çevrilmesinin önlenmesi için ihtiyati tedbir kararı verilmesini, fazlaya ilişkin hakları saklı kalmak kaydı ile şimdilik 200.000 Euro tutarındaki alacağın 3095 Sayılı Kanun'un 4/a maddesi gereğince Devlet Bankalarının Euro ile açılmış bir yıl vadeli mevduat hesabına
 ödediği en yüksek faizi ile birlikte davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep ve dava etmiştir.
 
@@ -41,6 +43,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazların�
 
 ## Yargıtay 15. HD 2019/3640 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/564002500)
+
 İç hukukta kamu düzenini; toplumun genel çıkarlarını gözeten, uyulmasında devlet ve toplumun menfaati bulunan, kişilerin uymak zorunda oldukları, kamu hukukundan ve özel hukuktan doğan kurallar bütünü olarak tanımlamak mümkündür. Kişilerin üzerinde serbestçe tasarruf edemeyecekleri, aksini kararlaştıramayacakları, emredici nitelikteki kurallardır. İç hukukta kamu düzeni, irade serbestisinin sınırlarını belirlemektedir (Gökyayla, Cemile Demir; Yabancı Mahkeme Kararlarının Tanınması ve Tenfizde Kamu Düzeni, Seçkin Yayınları, Ankara 2001, s.36). Bu hususta verilebilecek en iyi örnek TBK’nın 27. maddesidir. TBK’nın 27. maddesine göre; kanunun emredici hükümlerine, ahlaka, kamu düzenine, kişilik haklarına aykırı veya konusu imkânsız olan sözleşmeler kesin olarak hükümsüzdür. Bu şekilde emredici hükümlere aykırı olarak yapılan tahkim sözleşmesi de geçersiz (batıl) olacaktır.
 
 …
@@ -48,6 +52,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazların�
 SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davacının tüm temyiz itirazlarının reddine, 2. bent uyarınca davalının temyiz itirazlarının kabulü ile hükmün davalı yararına BOZULMASINA …
 
 ## Yargıtay 15. HD 2019/3335 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/527191300)
 
 Dava, eser sözleşmesine ilişkin çıkan uyuşmazlıkta verilen hakem kararının iptâli talebine ilişkindir.
 
@@ -66,6 +72,8 @@ Hem iptâl davasını gören mahkeme hemde temyiz incelemesi yapan dairemizin bu
 
 ## Yargıtay 13. HD 2019/1333 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/479706500)
+
 Davacı, davalı kulüp ile aralarında 2014/2015 basketbol sezonu için yaptıkları sözleşmeye göre, muaccel hale gelen 10.08.2014 tarihinden 10.05.2015 tarihine kadar vadelendirilmiş toplam 264.000,00 TL ücret alacağının, keşide edilen ihtarnameye rağmen, davalı kulüp tarafından ödenmediğini ileri sürerek; fazlaya dair haklar saklı tutulmak suretiyle 10.000,00 TL'nin tahsiline karar verilmesini istemiştir.
 
 Davalı kulüp vekili, sözleşmede ... Tahkim Kurulu'na ilişkin tahkim şartı bulunduğunu savunarak; davanın reddini dilemiştir.
@@ -80,6 +88,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, temyiz olunan hükmün BOZULMASINA …
 
 ## Yargıtay 11. HD 2019/842 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/485455800)
+
 Davacı vekili, davalı ile müvekkili arasında acentelik sözleşmesi olduğunu, davalının üç aylık olağan fesih hakkını kullanarak sözleşmeyi sona erdirdiğini, müvekkilinin fesihte kusuru olmadığını, ... 122. madde gereği denkleştirme alacağı alma hakkı olduğunu ileri sürerek şimdilik 200.000 ... Doları veya tahsil tarihindeki TL karşılığı tutarında denkleştirme tazminatının dava tarihinden itibaren işleyecek faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
 
 Davalı vekili, taraflar arasındaki sözleşmede tahkim şartı bulunduğunu savunarak tahkim itirazında bulunmuştur.
@@ -91,6 +101,8 @@ Somut olayda taraflar arasındaki tahkim şartını içeren acentalık sözleşm
 SONUÇ: Yukarıda açıklanan gerekçelerle, davacı vekilinin temyiz itirazının kabulü ile İlk Derece Mahkemesinin karara yönelik istinaf başvurusunun esastan reddine dair Bölge Adliye Mahkemesi kararının BOZULARAK KALDIRILMASINA …
 
 ## Yargıtay 19. HD 2018/5253 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/462242300)
 
 Davacı vekili, davacı ile davalı arasında gayrimenkul satış vaadi sözleşmesi akdedildiğini, davalının sözleşmede belirtilen süre içerisinde gayrimenkulün fiilen teslim edilmediği gerekçesiyle tahkim yoluna başvurduğunu, yapılan yargılamada hakem kurulunun davalı lehine kira kaybı nedeniyle tazminata hükmettiğini, ancak hakem kurulunun inşaatın iskan ruhsatının alınmasının mücbir sebepler nedeniyle gecikmesi yönünde inceleme yapmadığını, sözleşme ile vaat edilen 24 ay içerisinde gayrimenkullerin fiilen teslim edildiğini ve ... yerlerinin kullanılmaya başlandığını, bu nedenle kira alacağı kaybının olmasının mümkün olmadığını ileri sürerek hakem kararının iptalini talep ve dava etmiştir.
 
@@ -106,6 +118,8 @@ SONUÇ : Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 11. HD 2017/6952 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/389102300)
+
 Davacı vekili, taraflar arasındaki sözleşme kapsamında uyuşmazlık halinde 3 kişilik tahkim heyeti tarafından ihtilafın çözüme kavuşturulacağı yönünde hüküm bulunduğu, 3 kişilik hakem heyetinin kurulduğunu ancak alınan kararla HMK'nun 421/f.3. hükmü uyarınca tahkimin sona erdirildiğini ileri sürerek konunun ... Tahkim Kurulu'na havale edilmesi ve ... Tahkim Kurulu'nun uygun görülmemesi halinde sözleşmelerinin 7. maddesinde ifade edilen ihtilafın tahkim yolu ile çözülmesi maddesini uygulama imkanı kalmayacağından konunun ilgili mahkemeye taşınması yolunun açılmasına ve 81.889euro alacağının tahsiline karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili; davacının ...'ın taraflar arasındaki ihtilafın tahkim yolu ile çözümünde aracı kılınmasına yönelik talebinin yasal dayanağının bulunmadığını savunarak davanın reddini istemiştir.
@@ -120,6 +134,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazının k
 
 ## Yargıtay 15. HD 2017/3922 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/392324000)
+
 Eldeki davada kararlaştırılan tahkim şartında ... Mahkeme ve İcra Daireleri'nin yetkili olacağının belirtilmesi yanında hakemlerin uyuşmazlığı çözememeleri halinde son yol olarak mahkemelerin tercih edileceğinin ifade edildiği, bu şekliyle uyuşmazlığın çözümünde tek yetkili olarak hakem heyeti kabul edilmediği, taraflara mahkemede de dava açma yetkisi verildiği anlaşılmakta olup tahkim iradesi açık ve kesin olmadığından tahkim şartı geçersizdir.
 
 …
@@ -128,6 +144,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile kara
 
 ## Yargıtay 15. HD 2017/2981 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/366633200)
+
 Davacı, anılan protokol uyarınca yapılan kesin hakediş hesaplamaları neticesinde oluştuğunu iddia ettiği alacakları ve vade farkının ödenmemesi üzerine davacı iş sahibi aleyhine yaptığı ilâmsız icra takibine itiraz üzerine itirazın iptâli takibin devamı ve inkâr tazminatı talepli eldeki davayı açmıştır.
 
 Bu durumda mahkemece, davalının 08.05.2013 tarihli sözleşmeyi feshetmesinden sonra tarafların imzaladıkları 01.03.2014 tarihli sözleşme ile gerçekleştirilen imalat bedelleri ve fiyat farklarının ne şekilde ödeneceği kararlaştırıldığı, davacının talebinin feshedilen sözleşmeye dayalı değil, geçerli olarak düzenlenmış protokole dayalı olduğu ve protokolde açıkça bu taahhüdün daha önceki beyan ve anlaşmaları geçersiz kıldığı kabul edildiği, protokolde sadece işçi ve taşeronların proje sahasında yapacakları eylem, gösteri ve toplantılar için tahkim şartı konulmuş olup protokolde ödenmesi kararlaştırılan imalât bedeli ve vade farkı ile ilgili tahkim şartı ve ayrıca tahkim sözleşmesi bulunmadığı, feshedilen 08.05.2013 tarihli sözleşmedeki tahkim şartının protokolun uygulanmasıyla ilgili ortaya çıkan bu uyuşmazlıkta geçerli sayılması ve uygulanması mümkün olmadığından tahkim ilk itirazı reddedilip işin esası incelendikten sonra sonucuna uygun bir karar verilmesi gerekirken, yanlış değerlendirme ile davanın görevsizlik nedeniyle usulden reddi doğru olmamış, kararın bozulması gerekmiştir.
@@ -135,6 +153,8 @@ Bu durumda mahkemece, davalının 08.05.2013 tarihli sözleşmeyi feshetmesinden
 SONUÇ: Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile kararın davacı yararına BOZULMASINA …
 
 ## Yargıtay 15. HD 2017/512 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/297045800)
 
 Dava, eser sözleşmesi gereğince davacı ortak girişim tarafından davalı iş sahibine verilip haksız olarak paraya çevrilen kesin teminat ve avans teminat mektupları bedellerinin tahsili istemine ilişkindir.
 
@@ -147,6 +167,8 @@ Bu durumda mahkemece tarafların tahkim şartının uygulanmasından vazgeçmiş
 SONUÇ: Yukarıda açıklanan nedenlerle davacıların temyiz itirazlarının kabulü ile kararın BOZULMASINA …
 
 ## Yargıtay 22. HD 2016/21049 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/285437000)
 
 Davacı işçi, iş sözleşmesinin geçerli sebep olmadan işverence feshedildiğini ileri sürerek bakiye kıdem tazminatı, bakiye ihbar tazminatı, fazla mesai alacağı ve ulusal bayram ve genel tatil ücreti alacağının tahsiline karar verilmesini talep etmiştir.
 
@@ -164,6 +186,8 @@ SONUÇ: Hükmün yukarıda açıklanan sebeplerden BOZULMASINA …
 
 ## Yargıtay 19. HD 2016/10350 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/230135800)
+
 Davalı vekili, taraflar arasındaki sözleşmede kararlaştırılan hakem şartı nedeniyle davanın hakemde görülmek üzere reddi gerektiğini, davacının gönderdiği faturayı kabul etmediklerini ve malın ayıplı olduğunu, davacının hakkı olan miktarı icra dosyasına ödediklerini savunarak, davanın reddini istemiştir.
 
 Mahkemece yapılan yargılama sonunda; taraflar arasındaki sözleşme ile sözleşmeden kaynaklı uyuşmazlıkların öncelikle tahkim kuruluna başvurmak suretiyle çözümleneceği, tahkim yolu ile çözüm sağlanamaması halinde kanun yollarına başvurulacağının kararlaştırıldığı, davacının hakeme başvurmaksızın dava açtığı, tahkim yolu itirazının süresinde verilen cevap dilekçesi ile ileri sürüldüğü gerekçesi ile davanın HMK'nın 413/1 ve 116. maddeleri gereğince usulden reddine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
@@ -173,6 +197,8 @@ Bir davanın hakemde görüleceğine dair hakem sözleşmesinin veya bir sözle�
 SONUÇ:Yukarıda açıklanan sebeplerle hükmün BOZULMASINA …
 
 ## Yargıtay 19. HD 2016/2596 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/230253900)
 
 Davacı vekili, müvekkili firmanın davalının “Vizyon Park ve Kuyumcukent” isimli iş merkezi projesinden 1542 ada 14 parsel sayılı A2/5 Blok 43 nolu bağımsız bölümü satın aldığını, davalının satın alınan taşınmaz bölümlerini 24 ay içerisinde teslim edeceğini taahhüt ettiğini, dava konusu taşınmazların fiili tesliminin davalı tarafça gerçekleştirilemediğini, taraflar arasında imzalanan Satış Vaadi Sözleşmesine aykırılık nedeniyle müvekkilinin uğradığı kira kaybı ve yine sözleşmede yer alan cezai şart miktarının tahsili için davalı aleyhine girişilen icra takibinin itiraz sonucu durduğunu ileri sürerek, itirazın iptali ile takibin devamına ve icra inkar tazminatına karar verilmesini talep ve dava etmiştir.
 
@@ -185,6 +211,8 @@ Taraflar arasındaki uyuşmazlık, gayrimenkul satış vaadi ve alıcı kredisi 
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 11. HD 2016/2435 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/215298300)
 
 Davacı vekili; müvekkili şirket ile davalı arasında 28.11.2011 tarihli kargo taşıma hizmet sözleşmesi imzalandığını, müvekkilinin bu sözleşmeden kaynaklanan alacağının bulunduğunu, müvekkili şirketin alacağının ödenmemesi üzerine.... İcra Müdürlüğünün 2012/20668 esas sayılı dosyası ile 20.734,72 TL asıl alacak üzerinden icra takibi başlatıldığını, davalının bu takibe haksız olarak itiraz ettiğini ileri sürerek davalının icra dosyasına yapmış olduğu itirazının iptaline ve %20’den az olmamak üzere icra inkar tazminatına karar verilmesini talep ve dava etmiştir.
 
@@ -199,6 +227,8 @@ istisnai hallerde başvurulacak bir çözüm yolu olup, asıl olan uyuşmazlığ
 SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazının kabulü ile kararın davacı yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2016/1711 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/231430800)
 
 Davacı vekili, müvekkili ile davalı arasında 15.11.2005 tarihinde arsa payı karşılığı inşaat sözleşmesi imzalandığını, sözleşmede 89 daire yapılması kararlaştırılmış iken, imar durumunun müsait olması nedeniyle 130 daire yapıldığını, davalı arsa sahibine düşen 59 adet dairenin, belirlenen emsal dairelerden daha lüks yapıldığını, sözleşme dışı fazladan yapılan imalat bedelinin 3.474.117,00 TL olduğunu, müvekkilinin tüm işleri bitirmiş, iskân ruhsatını almış ve davalıya ait daireleri teslim edilmiş olmasına rağmen, davalının müvekkiline düşen B Blok zemin kat 1 no'lu bağımsız bölümün tapusunu halen devretmediğini, vergi mevzuatı uyarınca arsa sahibine düşen bağımsız bölümlerin teslimi nedeniyle yaklaşık 557.239,16 TL KDV doğduğunu, taraflar arasındaki sözleşmeye göre bundan davalının sorumlu olduğunu, ayrıca, inşa edilen daire sayısının artmış olması nedeniyle müvekkilince yapılan cins tashihi harcı ödemesi ve yoğunluk artışına bağlı olarak yapılan imar harcamalarından davalının da %50 oranında sorumlu olduğunu, bu kapsamda müvekkilinin 72.623,00 TL alacağı bulunduğunu ileri sürerek, B Blok zemin kat 1 no'lu bağımsız bölümün tapu kaydının iptali ile müvekkili adına tescilini, fazlaya
 ilişkin hakları saklı kalmak kaydıyla, fazladan yapılan imalat bedeli alacağı için 215.000,00 TL'nin, KDV alacağı için 50.000,00 TL'nin, daire sayısının artmasına bağlı olarak yapılan cins tashihi ve imar harcamaları için 10.000,00 TL'nin davalıdan temerrüt tarihlerinden itibaren işleyecek avans faizi ile birlikte tahsilini talep ve dava etmiş, ıslah yoluyla, fazladan yapılan imalat bedeline ilişkin istemini 2.147.813,00 TL'ye, KDV alacağına ilişkin istemini 557.239,16 TL'ye artırmıştır.
@@ -215,6 +245,8 @@ YHGK'nın 18.06.2006 tarih ve 15-609 E., 2006/656 K. sayılı ilamında da açı
 SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, davacı vekilinin karar düzeltme isteminin, (2-a) numaralı bentte açıklanan nedenlerle davalı vekilinin diğer karar düzeltme itirazlarının reddine, (2-b) numaralı bentte açıklanan nedenlerle, davalı vekilinin karar düzeltme itirazlarının kabulü ile, Dairemizin 24.10.2014 tarih ve 6098 E., 6692 K. sayılı bozma ilamına, davalı yararına olmak üzere belirtilen bozma gerekçesinin ilave edilmesi suretiyle mahkeme ilamının BOZULMASINA …
 
 ## Yargıtay 19. HD 2015/17519 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/194724200)
 
 Davacı vekili, müvekkili ile davalı şirket arasında imzalanan krom cevheri satım sözleşmesinden doğan edimlerin davalılarca ifa edilmemesi sebebiyle müvekkilinin zarara uğradığını, taraflar arasında imzalanan 16.07.2008 tarihli tahkim sözleşmesine göre uyuşmazlıkların....Uluslararası Ekonomik ve Ticaret Tahkim Komisyonunca çözümleneceğini ve tahkim kararının her iki taraf için bağlayıcı olduğunu ileri sürere... Uluslararası Ekonomik ve Ticaret Tahkim Komisyonu'nca verilen ve kesinleşen 19.02.2010 tarihli hakem kararının tenfizine karar verilmesini talep ve dava etmiştir.
 

@@ -106,6 +106,8 @@ Bu nedenle tahkim itirazına yönelik istinaf sebebinin incelenmesi mümkün gö
 
 ## İstanbul BAM 16. HD 2026/469 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1201661000)
+
 Davalı vekili cevap dilekçesinde özetle; Taraflar arasındaki sözleşmede hangi şartların gerçekleşmesi halinde tahkim yoluna başvurulabileceği ve başvuru usulünün nasıl olacağı belirlendiğini, davanın bu şartlar gerçekleşmeden ikame edildiğini, davacının, tahkim itirazından zımnen feragat edildiği ve tahkim iradesinin kesin olmadığına ilişkin beyanlarını kabul etmediklerini savunarak tahkim itirazlarının kabulü ile davanın usulden reddine aksi halde davanın esastan da reddine karar verilmesini talep etmiştir.
 
 …
@@ -151,6 +153,8 @@ HMK'nın 353/1.b.1. maddesi uyarınca, asıl ve birleşen davalarda her iki tara
 
 ## İstanbul BAM 14. HD 2026/126 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194466700)
+
 Davacı vekili dava dilekçesinde özetle; ...AŞ'ye ait emtiaları Türkiye'den İspanya'ya nakliyesi işinin davalılar tarafından üstlenildiğini, taşımaya konu emtianın ...gemisine, 29.04.2017 tarihli, 1 nolu konşimento tahtında tam ve sağlam olarak yüklendiğini, emtiaların varış adresine ulaşmasına müteakip yapılan kontrollerde kırılmak suretiyle hasarlar meydana geldiğinin tespit edildiğini ve alıcısı tarafından hasarlı olarak teslim alındığını, taşıma konusu emtiayı hasarsız olarak teslim almış olduğu sabit olan davalıların, taşıma süresinde ve sorumlulukları altında meydana gelen hasardan sorumlu olduğunu, 8.950.00 Euro toplam zararın tespit edildiğini, müvekkili şirket tarafından sigortalısına ödendiğini, sigortalının zararını tazmin etmiş olan müvekkili şirketin TTK ve poliçe hükümleri gereğince halefiyet ve temlik esasına göre sigortalısının haklarını devraldığını, İstanbul Anadolu .... İcra Müdürlüğünün ... Esas sayılı dosyası ile icra takibine geçildiğini, davalıların itirazı üzerine takibin durduğunu beyanla, İstanbul Anadolu ... İcra Müdürlüğünün ...
 Esas sayılı dosyasına yapılan itirazın iptali ile takibin devamına, %20 oranından az olmamak üzere icra inkâr tazminatının davalılardan tahsiline karar verilmesini talep ve dava etmiştir.
 
@@ -170,6 +174,8 @@ Uyuşmazlık, davalılardan bir nolu davalı hakkında tahkim ilk itirazı ve ş
 HMK'nın 353/1.b.1 maddesi uyarınca, davacı vekilinin istinaf başvurusunun esastan reddine …
 
 ## İstanbul BAM 13. HD 2025/2217 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187007700)
 
 Davacı vekili dava dilekçesinde özetle; Davalı (borçlu) şirket ile müvekkili arasında ticari faaliyetler yapıldığını, yapılan bu faaliyetler faturalandırıldığını, ( müvekkil şirket, davalı tarafa endüstriyel mutfak ürünleri - soğuk pasta dolabı, soğuk pasta vitrin, hamur yoğurma makinası v.d. - ürünlerinin satışını yapmıştır.), fatura alacağının tahsili amacıyla İstanbul 8. İcra Dairesi'nin ... Esas sayılı icra dosyasında takip başlatıldığını ancak davalı tarafça takibe haksız ve hukuka aykırı olarak itiraz edildiğini, haksız itirazın iptalini, takibin devamını ve davalı aleyhine %20'den aşağı olmamak üzere icra inkar tazminatına hükmedilmesini talep etmiştir.
 

@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 15. HD 2010/2504 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/775502800)
+
 Asıl davada, dava dilekçesinin (A7) bendinde “YFT 8a-Tünellerin tünel dışındaki bölümlerine (Portal yapılara dış yüzeyleri) su yalıtımı yapılması” işinin yeni birim fiyatının 12,43 Dolar/m2 olarak tesbiti ve bu suretle onanmış sayılmasına karar verilmesi istenmiş, 17.01.2003 tarihli cevaba cevap (replik) dilekçesinde ise, anılan yeni birim fiyata ilişkin talep 11,51 Dolar/m2'e düşürülerek 11,51 Dolar/m2 olarak yeni birim fiyatın tesbiti ve bu suretle onanmış sayılması istenilmiştir. Hakem heyetince ise YFT 8a-Tünellerin tünel dışındaki bölümlerine su yalıtımı yapılması işinin yeni birim fiyatının 12,05 Dolar/m2 olarak tesbit ve onaylanmasına karar verilmiştir. HUMK'nın 74. maddesi hükmünce, hakemler her iki tarafın iddia ve savunmaları ile bağlı olup, istekten fazlaya hükmedemezler. Yeni birim fiyatın 12,05 Dolar/m2 olarak tesbit ve onaylanmasına karar verilmesi talep aşımı niteliğinde olup HUMK'nın 74. maddesine aykırılık oluşturacak şekilde karar verilmesi de doğru olmamıştır.
 
 Asıl davada dava dilekçesinin (G) bendinde “Devlete ait ocaklardan alınan malzemeler için idarece oluşturulan komisyon tarafından belirlenen fiyatların geçerli rayiç bedellere göre çok yüksek olarak tesbit edildiği belirtilerek, bu nedenle ocak malzeme bedeli olarak hakedişlerden yapılan 563.496,59 Dolar tutarındaki fazla kesintinin davalı idareden tahsili” talep edilmiştir. Hakem heyetince oyçokluğu ile, yüklenicinin talebinin kısmen kabulüne ve fazla kesilen 427.858,98 Doların, noksan ödeme tarihinden itibaren 3095 sayılı Yasanın 4/a maddesine göre işleyecek faizi ile birlikte davalı idareden tahsiline karar verilmiştir.
@@ -42,6 +44,8 @@ SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle tarafların sair temyiz itira
 
 ## Yargıtay 20. HD 2010/843 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/819445900)
+
 Davacı Hazine 25.02.2008 tarihli dava dilekçesiyle ... Mahallesi 7588 ada 10, 11, 12, ... ada 1, 2, 3, 4, 5, 6 ve 7 parsel sayılı taşınmazların, 1947 yılında yapılıp kesinleşen orman kadastro sınırları içerisinde bırakıldığını, 1952 yılında koruma makisi olarak belirlendiğini, 1744 Sayılı Yasa ile değişik 6831 Sayılı Yasanın 2/B madde uygulaması sonucu kesinleşen işlemle Hazine adına orman sınırları dışına çıkartıldığını, hukuki dayanaktan yoksun ve yolsuz tescil niteliğindeki, davalı adına olan tapu kayıtlarının ve tapudaki payların iptali ile Hazine adına tescilini istemiş, davalı ... davayı Vakıflar Yönetimine ihbar etmiş, Vakıflar Yönetimi davanın reddini istemiştir.
 
 …
@@ -53,6 +57,8 @@ Kesinleşmiş orman kadastro haritasının uygulanmasına dayalı araştırma, i
 Yukarıda ikinci bendde açıklanan nedenlerle davalı ... Belediyesi ve ihbar edilen Vakıflar Yönetiminin temyiz itirazlarının kabulü ile çekişmeli ... Köyü ... ada 6 ve 7 sayılı parsellerin tamamı ve aynı ada 5 sayılı parselin (D1) ile gösterilen 120 m2 bölümüne ilişkin hükmün BOZULMASINA 28.01.2010 gününde oybirliği ile karar verildi.
 
 ## Yargıtay 20. HD 2009/10759 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/895409700)
 
 Davacı Hazine 27.02.2008 tarihli dava dilekçesiyle ... Mahallesi 6799 ada 2 sayılı parselin, 1947 yılında yapılıp kesinleşen orman kadastro sınırları içerisinde bırakıldığını, 1952 yılında koruma makisi olarak belirlendiğini, 1744 Sayılı Yasa ile değişik 6831 Sayılı Yasanın 2/B madde uygulaması sonucu kesinleşen işlemle Hazine adına orman sınırları dışına çıkartıldığını, hukuki dayanaktan yoksun ve yolsuz tescil niteliğindeki, davalı adına olan tapu kaydının iptalini ve Hazine adına tescilini istemiştir. Mahkemece davanın KABULÜNE, çekişmeli parselin tapu kaydının iptaline ve Hazine adına tapuya tesciline karar verilmiş, hüküm davalı gerçek kişi tarafından temyiz edilmiştir.
 
@@ -66,6 +72,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle; davalı tarafın temyiz itirazlarını
 
 ## Yargıtay 15. HD 2008/5731 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/858186000)
+
 Davacı şirket vekili, 06.05.2008 günlü temyize cevap dilekçesi ile kararın düzeltilerek onanmasını talep etmiş olup, içeriği itibariyle kararın temyizine yönelik olduğundan ve dilekçesi temyiz defterine kaydedilmediği gibi temyiz harcı da yatırılmadığından davacı vekilinin temyiz dilekçesinin reddi gerekmiştir.
 
 Hakem heyetince 02.10.2006 tarihinde verilen karar davalı vekili tarafından temyiz edilmekle Dairemizin 26.03.2007 gün 2007/215 Esas 2007/1939 Karar sayılı ilâmı ile bozulmuş, bozma ilâmında açılan dava nedeniyle davacı talebine uygun şekilde 6.960,32 YTL.nin davalının temerrüde düştüğü icra takip tarihi olan 06.10.2003 tarihinden itibaren işleyecek yasal faiziyle birlikte davalıdan tahsiline karar verilmesi gerektiği belirtilerek HUMK’nın 533/II. maddesi uyarınca hakem kararı bozulmuştur.
@@ -75,6 +83,8 @@ Hakem heyetince bozmaya uyulmuş son olarak verilen ve temyize konu olan 31.03.2
 SONUÇ:Yukarıda 1. bentte yazılı nedenlerle davacının temyiz dilekçesinin reddine, 2. bentte açıklanan nedenlerle hakemler ...l ve ... tarafından verilen 31.03.2008 günlü hakem kararının 7. sahifesi karar başlığı altında yer alan 3. ve 4. bentlerin tamamen hüküm fıkrasından çıkarılmasına, kararın değiştirilmiş bu şekliyle DÜZELTİLEREK ONANMASINA, ödediği temyiz peşin harcının istek halinde temyiz eden davalıya geri verilmesine, 26.09.2008 gününde oybirliğiyle karar verildi.
 
 ## Yargıtay 1. HD 2008/5430 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/78031200)
 
 Davacı, çekişme konusu 37 parsel sayılı taşınmazın devir amacına aykırı kullanımı nedeniyle mülkiyetin Hazineye aidiyetinin hakemde belirlendiğini ileri sürüp,tapu iptal tescil istemiştir.
 
@@ -90,9 +100,13 @@ Davalının temyiz itirazı yerindedir. Kabulüyle hükmün yukarıda açıklana
 
 ## Yargıtay 15. HD 2008/4475 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/858039800)
+
 Kıyas yoluyla Hakem yargılamasında da uygulanması gerekli HUMK’nın 152. maddesi uyarınca tutanaklar ve kararın Hakem Sekreteri (Zabıt Katibi) tarafından imzalanması zorunlu olduğundan Hakem kararında imzası bulunmayan Hakem sekreteri ...’e kararın imzalattırılarak dosyanın temyiz incelemesi yapılması için gönderilmek üzere mahalline GERİ ÇEVRİLMESİNE, 03.07.2008 gününde oybirliğiyle karar verildi.
 
 ## Yargıtay 15. HD 2008/1522 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/856694600)
 
 Hakemlerce verilen karara karşı, davalı ve karşı davacı ASAT tarafından hakem kararının iptâli için açılan davada, yanlar arasında imzalanan sözleşmenin Milletlerarası Tahkim Kanunu’nun yürürlüğe girmesinden önce imzalanması sebebiyle hakem kararının iptâl davası yoluyla değil HUMK’nın 516 ve devamı maddelerindeki hükümler dairesinde temyiz incelemesine tabi olduğu kabul edilerek iptâl davasında verilen hüküm bozulmuş ve direnme kararı da Dairenin bozma kararı doğrultusunda sonuçlanmıştır. Hukuki bu süreçten sonra hakem kararı mahkemece taraflara tebliğ edilmiş olup davalı ve karşı davacı ASAT vekilince temyiz edilmiştir. Açıklanan nedenlerle hakem kararının temyizen incelenmesi yoluna gidilmiştir.
 
@@ -101,6 +115,8 @@ Hakemlerce verilen karara karşı, davalı ve karşı davacı ASAT tarafından h
 SONUÇ:Yukarıda açıklanan nedenlerle kararın temyiz eden davalı ve karşı davacı Asat Genel Müdürlüğü yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2007/12917 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/839380200)
 
 Davacı davalı ile yapılan müşavirlik sözleşmesinin hamsız olarak feshedildiğini aslında sözleşmenin kendiliğinden 1 yıl daha uzadığını ileri sürerek, 9.666 YTL. ücretin fesih tarihinden yasal faizi ile ödetilmesini istemiştir.
 
@@ -114,11 +130,15 @@ SONUÇ: Yukarıda açıklanan 1.bent gereğince davacının tüm davalının di�
 
 ## Yargıtay 15. HD 2007/7216 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16627000)
+
 Bu ilkeler doğrultusunda temyize konu karar incelendiğinde hakemlerce verilen kararın bir bölümü bozma kapsamı dışında tutulduğundan, bu kısım dışında hakemlerce verilen ve bozma kapsamına alınmayarak kesinleşen alacak kalemleri ile ilgili hakem kararının iptali istemi reddedilmeli, Dairemizin uygun görmediği hakem kararının iptali istemine ilişkin dava ise kabul edilmelidir. Kısaca hakem kararının kısmen iptaline karar verilmelidir. Her ne kadar mahkemenin, alacak kalemlerinin birbirine girdiği hakem kararının tefrik olunamayacağı gerekçesine dayanılmış ise de, iptal kararı üzerine hakemlerce yeniden yapılacak yargılamada kesinleşen hususların ayıklanıp bu kısımlar yönünden tahsil kararı verileceği ve bunun için de gerektiğinde yeniden bilirkişi incelemesi yaptırılabileceği kuşkusuzdur. Bu durumda hakemferce kazanılmış haklar nazara altnarak yeniden karar verilmesi için hakem kararının iptaline karar verilmelidir.
 
 Sonuç: Yukarıda (1.) bentte yazılı nedenlerle tarafların sair temyiz itirazlarının reddine, (2.) bent gereğince hükmün temyiz eden taraflar yararına (BOZULMASINA)
 
 ## Yargıtay 19. HD 2007/3198 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/891725200)
 
 Davacı ..., davalı ... ve dava dışı ... arasındaki uyuşmazlıkla ilgili 10.9.2001 tarihinde hakemin karar verdiği ve ... ve ...'un imzalarının bulunduğu borcun ödenme şekli ile ilgili tarihsiz protokol imzalandığı konularında uyuşmazlık bulunmamaktadır.
 
@@ -127,6 +147,8 @@ Davacı ..., davalı ... ve dava dışı ... arasındaki uyuşmazlıkla ilgili 1
 SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenle davacı vekilinin temyiz itirazların reddine (2) nolu bentte açıklanan nedenle hükmün BOZULMASINA …
 
 ## Yargıtay 20. HD 2006/16953 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/902970400)
 
 Davacı vekili, ... köyü 547 parselin orman sınırları içinde kaldığını, bu durumun ... Asliye Hukuk Mahkemesinin hakem sıfatıyla yürüttüğü 2000/162 sayılı dosyasında da belirlendiğini, bu nedenle taşınmazın davalı adına kayıtlı tapusunun iptali ile orman niteliğiyle Hazine adına tescilini istemiştir. Mahkemece, davanın kabulü ile 547 parselin tapusunun iptaline, orman niteliğiyle Hazine adına tapuya tesciline karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
 
@@ -137,6 +159,8 @@ Sonuç olarak: her ne kadar temyize konu dosyada orman araştırması yapılmaks
 SONUÇ: Yukarıda açıklanan nedenlerle; davalı vekilinin temyiz itirazlarının kabulü ile usul ve yasaya aykırı hükmün BOZULMASINA 05/12/2006 günü oybirliği ile karar verildi.
 
 ## Yargıtay 15. HD 2006/5373 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/860065100)
 
 Dosyadaki bilgilere, toplanan delillere, sözleşme ve yasa hükümlerine, hakemlerce yapılan yargılama sonucunda verilen kararda bir isabetsizlik bulunmamasına göre davalı idarenin tüm, davacı yüklenicinin ise aşağıdaki bendin kapsamı dışında kalan diğer temyiz itirazları yerinde görülmemiştir.
 
@@ -199,6 +223,8 @@ Dairemizin 17/12/2025 tarihli 2025/197 E. 2025/1443 K. sayılı kararı; ilamın
 Bu maddedeki icra kefaletleri müteselsil kefalet hükmündedir" şeklinde düzenlendiği ancak bir belgenin ilam niteliğinde olup olmadığının yalnızca İİK hükümlerine göre değil özel kanunların da incelenmesi suretiyle tespitinin mümkün olduğu, alacaklının ilâm niteliğindeki belgelerden (İİK m.38) birine dayanarak, doğrudan doğruya iflas yoluna başvuramayacağı (Mahmut Coşkun, Konkordato ve İflas, sayfa 727), ilam mahiyetini haiz belgeler İİK'nın 38. maddesi uyarınca ilamların icrası hakkındaki hükümlere tabi ise de İİK'nın 177/4. maddesinde ilam niteliğindeki belgeden değil ilamdan bahsedildiği, hakem kararının ise ilâm değil ilam niteliğinde belge olduğu, iflas hukuku kamu düzenine ilişkin olduğundan ilam niteliğini haiz belgeye dayanarak doğrudan iflas davası açılamayacağı gerekçesiyle davalı vekilinin istinaf talebinin kabulü ile kararın kaldırılmasına ve iflas davasının dava şartı yokluğundan usulden reddine karar verilmiştir.
 
 ## Ankara BAM 31. HD 2025/1007 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1179959400)
 
 Davacı vekili; taraflar arasında aktedilen 09/10/2019 tarihli sözleşmenin 18. maddesinde sözleşme kapsamındaki uyuşmazlıkların çözümünde Viyana'da bulunan Federal Ekonomi/Ticaret Odası'nın, Uluslarası Tahkim Heyeti tarafından çözüleceğinin kararlaştırıldığını, sözleşme kapsamında ortaya çıkabilecek uyuşmazlıkların çözümü için Viyana'da bulunan Avusturya Federal Ticaret Odası Uluslarası Tahkim Merkezi'nin (VIAC) yetkili kılındığını, davalı tarafça başvurulan tahkim neticesinde oluşan hakem heyeti tarafından verilen 22/12/2023 tarihli karar ile davanın yetkisizlikle reddedildiğini, lehlerine tahkim masrafları ile yargılama giderine hükmedildiğini ve kararın 23/04/2024 tarihinde kesinleştiğini. İş bu hakem heyeti kararı ile kesinleşme şerhinin apostil onaylı belgelerinin yeminli tercüman ... tarafından tercüme edilerek, Ankara 6.
 

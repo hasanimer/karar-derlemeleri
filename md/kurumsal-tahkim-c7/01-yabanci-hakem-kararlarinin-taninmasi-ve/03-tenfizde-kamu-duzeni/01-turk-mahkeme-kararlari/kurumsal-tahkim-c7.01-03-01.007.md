@@ -62,6 +62,8 @@ Davacı vekili ve davalı vekilinin İlk Derece Mahkemesi kararına ilişkin ist
 
 ## Kayseri BAM 6. HD 2024/1956 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1080816600)
+
 Davalı vekili cevap dilekçesinde özetle;
 Yabancı hakem kararının tanınması ve tenfiz edilebilmesi için gerekli belgelerin usulünce onaylanmış suretinin sunulmadığını, tenfiz aşamasına kadar ki süreç içinde tüm aşamalarda müvekkili tarafından tahkim şartı içeren sözleşmenin müvekkili tarafından imzalanmadığın, davacının iddiasına konu sözleşmenin aslının sunulması gerektiğini ve yetkisine itiraz edildiğini, davacının tahkim şartı içerdiği iddia edilen sözleşme aslını tenfiz davasına kadar olan aşamada ICA tahkime sunulmadığını, davacı tarafından dosyaya sunulan fotokopi belge üzerindeki imzanın müvekkiline ait olmadığını, imza itirazını tahkim aşamasında ileri sürdüklerini ancak ICA tahkim tarafından fotokopi belge ile karar verildiğini, sözleşme aslının dava taraftan talep edilmediğini, dava tarafından aslına uygunluğu tasdik edilmiş hakem şartı içeren sözleşme suretinin sunulmadığını, hakem kararının dayandığı tahkim şartı veya sözleşmesinin aslını veya aslına uygunluğu onaylanmış suretinin, hakem kararının onaylanmış aslını veya aslına uygunluğu onaylanmış bir suretinin, hakem kararı ve tahkim şartı veya sözleşmesinin uygun ve onaylı tercümelerinin sunulması nedeniyle mesnetsiz davanını reddine, yargılama giderleri ve
 vekalet ücretinin davacı tarafa yükletilmesini talep etmiştir.
@@ -81,6 +83,8 @@ Kamu düzeni kavramının müdahale alanı son derece geniş ve yoruma müsaitti
 KAYSERİ 2. ASLİYE TİCARET MAHKEMESİ'nin istinafa konu edilen 11/06/2024 tarih ve 2024/345 E. - 2024/602 sayılı nihai kararının usul ve esas yönünden hukuka uygun olduğu anlaşılmakla davalı vekilinin istinaf başvurusunun HMK'nın 353/1-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2024/1791 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1093180200)
 
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ: İlk Derece Mahkemesi 19/12/2019 tarih 2019/388 Esas - 2019/608 Karar sayılı kararında; "...Tüm dosya kapsamı birlikte değerlendirildiğinde, Yabancı Hakem Kararlarının Tanınması ve İcrası Hakkındaki 10 Haziran 1958 tarihli New York Sözleşmesi ile 5718 sayılı Milletlerarası Özel Hukuk ve Usul Hukuk Hakkında Kanun uyarınca 1958 tarihli Yabancı Hakem Kararlarının Tanınması ve Tenfizine İlişkin Birleşmiş Milletler Konvansiyonu 60. Maddesine aranmış olduğu Yabancı Hakem Kararının Tenfizi için gerekli olan şartlardan tahkim şartını içeren sözleşmenin aslı hakem kararının kesinleşmiş ve onanmış örneğinin sunulduğu, yine bu kararların Türkçe diline tercümesinin yapılmış olduğu ve şekil şartlarının yerine getirildiği,
 
@@ -102,6 +106,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davalılar ..., ..., ... hakkında 
 
 ## İstanbul BAM 13. HD 2024/1693 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1088050500)
+
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ:İlk Derece Mahkemesi 02/02/2022 tarih ve 2021/178 Esas - 2022/38 Karar sayılı kararında;"Dava;Gemi kiralama sözleşmesinden kaynaklanan alacağa ilişkin olarak İngillere-Londra'da verilen 02.07.2020 ve 28.08.2020 tarihli iki ... hakem kararının Türkiye'de tenfizi istemine ilişkindir.Yabancı hakem kararlarının tenfizi 5718 sayılı MÖHÜK'de düzenlenmiştir. Bu konudaki diğer bir düzenleme ise Türkiye tarafından 1991 yılında onaylanan (RG. 25.9 1991/21002) Yabancı Hakem Kararlarının Tanınması ve Tenfizi Hakkındaki New York Konvansiyonudur.
 
 …
@@ -115,6 +121,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle; 1-Davalının istinaf başvurusunun 61
 
 ## İstanbul BAM 43. HD 2024/1536 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1087291400)
+
 İLK DERECE MAHKEMESİ KARARI: İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, "Davalı savunması karşısında tenfiz şartları incelendiğinde tahkim kararının tanıma ve tenfizine yönelik engel bulunmadığı anlaşılmış,tenfizine karar verilen hakem kararı doğrultusunda davacının ödediği tutarı geri isteminde de hukuki yararı olup kabulüne karar verilmiş ancak davalı tarafın temerrüde düşürüldüğüne ilişkin dosyaya belge sunulmadığı görülmekle, davalının dava tarihinden itibaren mütemerrit olduğu anlaşılmakla dava tarihinden itibaren işletilmek üzere faize hükmedilerek davanın kabulüne, ..." karar verilmiştir.
 
 …
@@ -125,6 +133,8 @@ Bu nedenle eldeki uyuşmazlık yönünden tüm yargılama safhalarının heyetç
 KARAR: Yukarıda açıklanan nedenlerle: 1-Davalı vekilinin istinaf başvurusunun KABULÜ İLE, istinaf incelemesine konu İlk Derece Mahkemesi kararının HMK'nın 353(1)a-6 maddesi uyarınca USULDEN KALDIRILMASINA …
 
 ## İzmir BAM 17. HD 2024/1434 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1059980500)
 
 Davacı vekili 08/04/2024 tarihli dilekçesi ile; mahkemenin 2024/302 E. sayılı dosyası üzerinden görülen davada, 18.03.2024 tarihli dava dilekçemiz ile ihtiyati haciz kararı verilmesi talep edildiği, bunun üzerine mahkemece 27.03.2024 tarihinde onaylanan ihtiyati haciz kararının (3) numaralı hükmü ile ihtiyati haciz taleplerinin talebin %15’i oranında teminat yatırılması suretiyle kabulüne karar verildiği, öte yandan, öngörülen teminata ilişkin olarak, müvekkilinin İtalya’da mukim bir şirket olması, banka hesaplarının ve çalıştığı bankaların İtalya'da olması, muhabir bankalar aracılığıyla teminat mektubu alınması/ yurt dışı nakit transferi gibi süreçlerin zaman alması nedeniyle Mahkemenizin 27.03.2024 onay tarihli kararı ile öngörülen teminatın, süresi içerisinde mahkemeye depo edilemediği, mahkemece bilindiği üzere, her ne kadar ihtiyati haciz kararı ile öngörülen teminatın süresi içerisinde yatırılıp infaz işlemlerine geçilemediğinden ihtiyati haciz kararı kendiliğinden ortadan kalksa da, teminat şartı yerine getirilmek suretiyle bir kez daha ihtiyati haciz kararı talep etmenin önünde bir engel bulunmadığını, nitekim bu hususun Bölge Adliye Mahkemesi kararları ile sabit olduğunu,
 açıklanan sebeplerle, 2004 sayılı İcra İflas Kanunu 257/1 maddesinin bir para borcunun vadesi gelmiş, borç muaccel olmuş, fakat buna rağmen ödenmemişse ve rehinle de temin edilmemiş ise ihtiyati haciz istenebilecektir, düzenlemesi ışığında, müvekkilinin Milletlerarası Ticaret Odası Milletlerarası Tahkim Divanı'nın 22515/GR numaralı ve 15 Şubat 2021 tarihli nihai ve bağlayıcı yabancı hakem kararı ile vadesi gelen, muaccel olan ve rehinle de temin edilmemiş, 315.272,45-EURO alacak; 80.000,00-EURO ve 84.000,00-USD masraf ve vekalet ücreti alacağına istinaden ihtiyati haciz kararı verilmesini talep etmiştir.
@@ -138,6 +148,8 @@ Dosya kapsamındaki yazı, belge ve bilgilere, yasaya uygun gerektirici nedenler
 Muğla Asliye Ticaret Mahkemesinin 2024/302 Esas sayılı dosyasında verilen 29/05/2024 tarihli EK KARAR, usul ve esas yönünden hukuka uygun bulunduğundan ihtiyati hacze itiraz eden davalı vekilinin istinaf kanun yolu başvurusunun HMK'nın 353/(1)-b-1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 43. HD 2024/1367 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1072270400)
 
 İLK DERECE MAHKEMESİ KARARI: İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, " ..Hakem kararında "aşırı yetki" halinin söz konusu olmadığı gibi dosyasında davalının da bu yönde itirazının bulunmadığı, Türk mahkemelerinin münhasıran yetkili olmamasını öngören şart bağlamında ise Almanya 'da görülen davanın taraflar arsındaki sözleşme kapsamında tazminat talebine ilişkin olduğu ve bu nedenle de Türk mahkemelerinin münhasır yetkisine girmediği, davalı tarafça hakem heyeti somut sorunu çözmede yetkili olmadığı, taraf temsilcilerinin tahkim sözleşmesi yapmak hususunda yetkili olmadıkları savunmasında bulunmuşsa da, taraflar arsındaki uyuşmazlığını çözümü için davalının kendisinin sözleşmedeki tahkim kaydına dayanarak tahkim yoluna başvurduğu, söz konusu hakem kararına karşı verildiği ülkede iptal davası açılmadığı düşünüldüğünde, davalı savunmasının yerinde bulunmadığı anlaşılmakla talebe konu kararın tenfizine.." karar verilmiştir.
 
@@ -153,6 +165,8 @@ Açıklanan bu gerekçelerle, HMK'nın 33, 355 ve 353/1.b.2 maddeleri uyarınca 
 HÜKÜM:Yukarıda açıklanan nedenlerle: Davalı vekilinin istinaf başvurusunun KABULÜ İLE; İstinafa konu İlk Derece Mahkemesi kararının HMK 353(1)b-2 uyarınca KALDIRILMASINA; 1-Davanın kabulü ile …
 
 ## İstanbul BAM 43. HD 2024/363 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1019769800)
 
 İLK DERECE MAHKEMESİ KARARI:
 İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, " ...dava konusunun İngiliz Hakem ... tarafından ... gemisi ile ilgili navlun ve demuraj alacağının tahsili konusunda verilen 03/07/2013 tarihli hakem kararının tahsili istemine ilişkin olduğu, kararın verildiği İngiltere ile TC'nin yabancı hakem kararlarının tanınması ve tenfizi hakkındaki New York Konvansiyonuna taraf olmaları ve MÖHUK'te milletlerarası anlaşmaların saklı tutulmuş olması nedeniyle dava konusu hakem kararının tenfizi talebinin New York Konvansiyonu hükümlerine göre değerlendirilmesi gerektiği, tahkim kararının navlun ve demuraj alacağına ilişkin olması nedeniyle Türk Hukukuna göre tahkime elverişli olduğu, hakem kararında Türk Kamu düzeni ile genel ahlaka aykırı bir durum bulunmadığı, karar içeriğinden anlaşıldığı üzere davalının hakem seçiminden usulüne uygun şekilde haberdar edildiği ve davacı vekili tarafından sunulan e-mail yazışmalarından hakem kararının tahkim sekretaryası tarafından e-mail yoluyla taraflara gönderildiği anlaşılmış olduğundan ... gemisine ilişkin hakem kararı yönünden New York Konvansiyonu hükümlerine göre herhangi bir tenfiz

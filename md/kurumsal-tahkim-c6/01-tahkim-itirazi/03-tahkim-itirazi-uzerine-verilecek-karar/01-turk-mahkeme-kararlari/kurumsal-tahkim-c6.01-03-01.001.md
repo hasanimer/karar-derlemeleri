@@ -40,6 +40,8 @@ Taşıtana ödediği hasar bedeli yönünden alacaklının haklarına halef oldu
 
 ## Yargıtay HGK 2025/591 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1180513000)
+
 İlk Derece Mahkemesince verilen kararın taraf vekilleri tarafından istinaf edilmesi üzerine, Bölge Adliye Mahkemesince istinaf başvurularının ayrı ayrı esastan reddine karar verilmiştir.
 
 …
@@ -63,6 +65,8 @@ Hukuk Genel Kurulunda yapılan görüşmeler sırasında; iflâs davalarının, 
 Davalılar vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı HMK'nın 371. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2025/584 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1179690000)
 
 Davacı vekili; müvekkili ile ... Limited arasında imzalanan 25.06.1985 tarihli tek satıcılık sözleşmesi ile müvekkilinin ... markalı araçların Türkiye bölgesinde satışı hususunda münhasır yetkili kılındığını, 25.02.2013 tarihli sözleşme ile davalı ...’in ...
 Limited’in 25.06.1985 tarihli sözleşme ile üstlendiği borçları devraldığını, ... grubunun 21.08.2012 tarihli fesih bildirimi ile tek satıcılık sözleşmesini 20.08.2014 tarihi itibariyle şeklen sona erdirmişse de müvekkiliyle 2014-2015 yıllarına ilişkin projeksiyonları paylaşıp markanın Türkiye’deki geleceği hakkında görüş alışverişinde bulunmak gibi eylemleriyle müvekkiliyle çalışmaya devam edeceği yönünde güven oluşturduğunu ve müvekkilinin bu nedenle yatırım yapmaya devam ettiğini, ancak tek satıcılık yetkisini dava dışı şirkete verdiğini, sulh görüşmelerinde müvekkilinin haklı talepleri kabul edilmediği gibi International Council For Commercial Arbitration (ICCA) nezdinde bir tahkim davası açılıp Türk Mahkemelerinde de iki ayrı tedbir talep edildiğini, taraflar arasında tahkim sözleşmesi yapma iradelerinin olmadığını, sözleşmenin sadece İngilizce yapıldığını, tahkim şartının tahkim iradesinin açık ve kesin ortaya konulmamış olması nedeniyle geçersiz olduğunu, zira tahkim şartının hemen akabindeki maddede İngiliz mahkemelerinin yetkisi tanındığından tahkim şartının açık ve tereddütsüz olmadığını ve geçerli kabul edilemeyeceğini, tahkim itirazında amacın müvekkilini denkleştirme
@@ -90,6 +94,8 @@ Tahkim yerinin Türkiye dışında belirlendiği bir uyuşmazlıkta, taraflar ve
 Davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının yukarıda açıklanan değişik gerekçe ve nedenlerden dolayı 6100 sayılı Kanun'un 371. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2012/93 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/77097100)
 
 Davalı temsilcisi cevap dilekçesinde davanın reddi gerektiğini savunmuş, davalı vekili düplik dilekçesi ile taraflar arasındaki sözleşme hükmü gereğince uyuşmazlığın tahkim yolu ile çözümlenmesi gerektiğini belirterek davanın görev yönünden reddini istemiştir.
 
@@ -145,6 +151,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemele
 
 ## Yargıtay 11. HD 2025/3436 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1166211100)
+
 Asıl davada davacı vekili dava dilekçesinde; müvekkili şirketin, 2004 yılından tek yetkili distribütörlük ilişkisinin sona erdiği tarih olan 2010 yılına kadar kesintisiz olarak davalı şirkete ait ... marka dijital fotoğraf makinesi ürünlerinin (“Ürün”) Türkiye çapında irtibat halinde olduğu firmalar kanalı ile pazarlama, satış ve dağıtımını gerçekleştirdiğini, müvekkili şirketin, davalı şirketin “Ürün” ile ilgili Türkiye çapındaki pazar payını %0,5 oranından %25 oranına, davalı şirketin ürüne ilişkin Türkiye çapındaki pazar payını 2006 yılı itibarıyla 1. sıraya yükselttiğini ve söz konusu birincilik derecesinin 2009 yılı sonuna kadar korunduğunu, müvekkili şirkete, …
 
 …
@@ -160,6 +168,8 @@ Karşı davada her ne kadar sözleşmeler arasında bağlantı var ise de; tahki
 SONUÇ:Yukarıda açıklanan (1) numaralı bentte açıklanan nedenlerle asıl davada davacı vekilinin temyiz itirazlarının kabulü ile İlk Derece Mahkemesince verilen karara yönelik istinaf başvurusunun esastan reddine ilişkin Bölge Adliye Mahkemesi kararının BOZULARAK KALDIRILMASINA …
 
 ## Yargıtay 11. HD 2024/9312 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1112308900)
 
 Davacı vekili dava dilekçesinde; davacı ve davalının arasında imzalanan lisans sözleşmesinin feshedilmesine rağmen davalının, lisans bedeli ödemeksizin, davacıya ait repertuvarı kullanmaya ve alt lisanslama yapmaya devam ettiğini, bu durumun açıkça 5846 sayılı Fikir ve Sanat Eserleri Kanunu'nun (5846 sayılı Kanun) 66 ve 68 inci maddelerine göre davacının haklarına tecavüz teşkil ettiğini ileri sürerek yapılacak yargılama sonunda davalının mevcut tecavüzünün kaldırılmasına, 5846 sayılı Kanun'un 68/1 maddesi uyarınca davacının telif hakkını ihlali nedeniyle ödenmesi gereken rayiç bedelin üç katı tazminata karşılık şimdilik 50.000,00 TL'nin ihlal tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
 
@@ -177,6 +187,8 @@ Bu durumda tahkim sözleşmesi hükümsüz, tesirsiz veya uygulanması imkansız
 VI. SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazlarının reddi ile Bölge Adliye Mahkemesince verilen kararın 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2024/3861 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1053513200)
 
 Davacı vekili dava dilekçesinde; taraflar arasındaki ham petrol alım-satım anlaşması uyarınca İstanbul Ticaret Odası Tahkim Heyetinin yetkilendirildiğini, bu nedenle açılacak davalarda dava şartı olarak arabulucuya başvurma zorunluluğu bulunmadığını, ancak dava konusu uyuşmazlığın esasının Anayasa'ya aykırılık itirazı içermesi nedeniyle konunun tahkim usulü ile çözülmesinin de mümkün olmadığını, taraflar arasındaki sözleşmenin 8 inci maddesinde fiyat düzenlenirken 5015 sayılı Petrol Piyasası Kanun'un 10 uncu maddesine atıf yapıldığını ve kanundaki değişikliklerin sözleşmeye aynen yansıtılacağının belirtilerek bunun kanundan kaynaklı bir zorunluluk olarak sözleşmeye eklendiğini, ancak kanunda değişiklik yapıldığını, fiyat hesaplanmasına yönelik sözleşmedeki menfaat dengesinin temelden sarsıldığını, özelleştirme yapıldığında şirketi satın alanların uygulanmakta olan yerli ham petrol sözleşmelerini o günün koşullarında kabul ettiklerini, ancak son dönemde yapılan değişikliklerin özelleştirmede var olan şartları esaslı biçimde değiştirdiğini ve hukukun öngörülebilirlik ilkesini ciddi biçimde zedelediğini belirterek, kanun değişikliğinin Anayasa'ya aykırılığı nedeniyle Anayasa
 Mahkemesine başvurularak ilgili maddelerin iptalinin istenilmesine ve kanun değişikliği nedeniyle fazladan ödemek zorunda kaldıkları şimdilik 10.000,00 TL'nin ödeme tarihinden itibaren avans faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
@@ -199,6 +211,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 i
 
 ## Yargıtay 3. HD 2024/2195 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1088793000)
+
 Davacı vekili; müvekkili davacının serbest avukat olduğu ve davalıların vekili olarak aralarında yapılan yazılı avukatlık sözleşmesi gereğince konkordato talebi davasını açıp takip ettiğini bunun yanında pekçok dava ve işlerini yürüttüğünü ancak davalıların müvekkili vekillikten haksız olarak azlettiklerini ileri sürerek müvekkilinin vekillikten doğan 84.975,37 TL alacağının ve konkordato ödeme planına dahil edilmesi gereken 71.919,65 USD ve 515.715,95 TL.nin fazlaya ilişkin hakları saklı kalmak kaydıyla, her bir alacak kaleminin doğduğu tarihten itibaren işleyecek avans faiziyle birlikte davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep ve dava etmiştir.
 
 …
@@ -218,6 +232,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararıyla; ta
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inci maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2024/1372 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1061078100)
 
 Davacı vekili; müvekkili, davalılar ve dava dışı şirket arasında atık su arıtma tesisi projesi işinin danışmanlık hizmetlerini üstlenmek amacıyla konsorsiyum sözleşmesi imzalandığını, TEMPO ismiyle temsile yetkili şirket olarak belirlenen davalıların işin yapılması sırasında yetkisini kötüye kullanarak hakedişlerden müvekkiline ait ortak giderlerden paylarını ödemekten imtina ettiklerini, giderler ve hakedişlere ilişkin bilgi verilmediğini ileri sürerek;
 

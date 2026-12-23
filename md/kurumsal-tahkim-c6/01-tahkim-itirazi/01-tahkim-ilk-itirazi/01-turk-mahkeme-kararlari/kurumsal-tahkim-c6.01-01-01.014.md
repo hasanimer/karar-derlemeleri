@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2012/178 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1008556900)
+
 Davacı vekili, serbest mimar olarak çalışan müvekkilinin davalı Kooperatif ile akdetmiş olduğu "Mimarlık Hizmetleri Sözleşmesi" ne uygun olarak konut projesini hazırladığını, inşaat ruhsatı verilmesi aşamasına gelinmesini sağladığını, ancak sözleşmede öngörülen 30.000 TL hizmet bedelinin ödenmediğini ileri sürerek, bu bedelin dava tarihinden itibaren yasal faiziyle davalıdan tahsilini talep ve dava etmiş, bilahare talebini 35.400 TL olarak ıslah etmiştir.
 
 Davalı vekili, tahkim itirazında bulunmuş, davacının yaptığı projeye inşaat ruhsatı verilmediğini, projenin farklı bir taşınmazda da kullanılmadığını savunarak davanın reddini istemiştir.
@@ -40,9 +42,13 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davalı vekilinin temyi
 
 ## Yargıtay 11. HD 2011/7608 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1029185200)
+
 Dosyanın heyetçe incelenmesinde, mahkemece taraflarca ibraz edilen tüm delillerin incelenmesi ve davaya konu olan taşıma ile ilgili düzenlenen konşimentonun tercüme edilmiş metni ve eklerinin incelenmesi sonucu davalı MV NAZLI N Gemisi Donatanı Pozoni Denizcilik Tic. Ltd. Şti. vekilinin tahkim itirazının haklı olduğu ayrıca, TTK'nun 1067.maddesinde düzenlenen bir yıllık hak düşürücü sürenin geçtiği gerekçesi ile davanın reddine karar verilmiş ise de, dosya içerisinde konşimentonun tercüme edilmiş metninin ve taşıma sözleşmesinin bulunmadığı anlaşılmıştır. Bu durumda, mahkemece, davaya konu taşımaya ilişkin konşimentonun tercüme edilmiş metni ile taşıma sözleşmesinin celbi ile temyiz incelemesi için gerekli olan bu belgelerin eklenerek iadesi için dosyanın mahalline gönderilmesine karar vermek gerekmiştir.
 
 ## Yargıtay 15. HD 2011/5057 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/763836100)
 
 Dava, eser sözleşmesinden doğan iş bedeli alacağının tahsili için yapılan ilâmsız icra takibine itirazın iptâli ve takibin devamı istemine ilişkindir. Mahkemece davanın hakem şartı nedeniyle reddine dair verilen karar, davacı vekilince temyiz edilmiştir.
 
@@ -51,6 +57,8 @@ Davacının açtığı dava, davalının süresinde yaptığı tahkim itirazı �
 SONUÇ:Yukarıda açıklanan nedenlerle davacının temyiz itirazlarının kabulü ile mahkeme kararının hüküm kısmı 4. bent birinci satırındaki “6.085,29 TL nispi” rakam ve sözcüğünün karar metninden çıkartılarak yerine “1.000,00 TL maktu” rakam ve kelimesinin yazılmasına, kararın değiştirilen bu şekliyle DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 11. HD 2011/1680 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1014438300)
 
 Davacı vekili, müvekkili şirketin deniz ticareti ile iştigal ettiğini, 1 nolu davalının ise M/V Seewınd gemisinin donatanı olduğunu, bu geminin donatan tarafından 25.10.2006 tarihli Cartter sözleşmesi ile davacıya kiralandığını, bu geminin carter parti sözleşmesi uyarınca İstanbul İlyiçevsk/Ukrayna seferini gerçekleştirirken 28.11.2006 tarihinde ana makinasının arızalandığını ve kilyos açıklarınnda demir attığını ve averya ilan ettiğini, donatanın davacıdan yardım istediğini, donatanın genel avarya dispetçisi atadığını ve geminin Kilyos açıklarından Derince'ye römorkor ile çektirildiğini, kiracının gemide bozulabilir yük olduğu için limanda yeni bir römorkör bulup gemiyi kendi hesabına Derince Limanına çektirdiğini, donatanın gemiyi sefere elverişli bulundurmak borcunu yerine getirmediğini, geminin başlangıçta elverişsiz olduğunu, başlagıçtan itibaren denize elverişsiz olduğundan yapılan masrafların gemi ve yükün kurtarılması niteliğinde bulunuşuna göre gemi alacaklısı ve dolayısı ile rehin hakkı verdiğini ileri sürerek, 2.350,00 USD tutarındaki sörvey raporu gideri,2.315,00 TL tutarındaki ... ile gemideki yüklerin arızalı bu gemiden başka bir gemiye aktarılması çerçevesinde
 verilen ve fakat gemi kapaklarının açılmaması sebebi ile limbo (aktarma) işlemi gerçekleştirilmeyen hizmet bedeli,367,02 TL arızalı gemi için gemi ihtiyaçlarını gidermek üzere motor servisi tarafından yapılan hizmet bedeli ve keza aynı miktarlı yani 367,02 TL tutarlı hizmet bedeli ile 70,00 er TL den 2 adet gemi taksi ücreti hizmet bedeli,ayrıca SGS Denetim firmasının yükün incelenmesine ilişkin 566,60 TL rapor bedeli ile 22.376,00 TL tutarındaki geminin Derince Liman sınırından alınıp Derince Limanı Ro Ro rıhtımına yanaştırmak için kiralanmış 3 adet römorkör gideri olmak üzere toplam 29.469,00 TL alacağın ve ferilerinin devlet bankalarının uyguladıkları en yüksek banka faizi ile birlikte davalılardan tahsilini ve bu alacağın TTK nın 1235. ve 1236. maddelerine göre rehin hakkı verdiğinden bu hususun tespitini talep ve dava etmiştir.
@@ -67,6 +75,8 @@ denize elverişliğinin yitirilmesi sebebi ile yapılmış sözleşme ile ilgisi
 SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı donatanı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 11. HD 2011/1675 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1014625400)
 
 Davacılar vekili, müvekkillerinin donatanı ve işleteni bulunduğu SC Sara isimli tankerin 25.11.2007 tarihinde Çanakkale Boğaz geçişi müsait olmadığından Bozcaada açıklarında demirlendiğini, 26.11.2007 tarihinde fırtınalı deniz koşulları nedeniyle kaptanın römorkör talebinde bulunduğunu, davalıya ait iki adet römorkörün “kurtarma yardım sözleşmesi” imzalanmadan yardımda bulunamayacaklarını bildirdiğini, geminin tabanının karaya temas etmesinden sonra kaptanın 27.11.2007 tarihinde sözleşmeyi imzalamak zorunda kaldığını, römorkörlerin bu sefer hava koşullarının uygun olmadığını bildirip kurtarma hizmeti vermediğini ve geminin karaya oturduğunu, hava koşulları düzelince bu kez de dalgıç incelemesi ve planlama yapılmadan kurtarma hizmetine başladığını, bu nedenle tankerin zarar gördüğünü, ayrıca davalının talebi üzerine alınan ihtiyati tedbir kararı ile davalının (13.000.000) ABD Doları alacağının temini için seferden men kararı verildiğini, bunun üzerine de müvekkillerince davalıya aynı meblağda teminat mektubu verildiğini ileri sürerek, şimdilik (50.000) ABD Doları’nın temerrüt faiziyle birlikte davalıdan tahsilini, davalının hizmetinin çeki hizmeti olarak saptanması halinde hizmet
 bedelinin (150.000) ABD Doları, kurtarma ve yardım hizmeti olarak saptanması halinde (400.000) ABD Doları olarak tespitini, davalıya verilen teminat tutarının (1.000.000) ABD Doları’na indirilmesini talep ve dava etmiştir.
@@ -87,6 +97,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davacılar vekilin
 
 ## Yargıtay 11. HD 2010/11704 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1034794000)
+
 Davacı vekili, davacının “Anayurt Oteli”, “Yusuf ile Kenan”, “Gizli yüz”, “Gece Yolculuğu”, “Yatık Emine” ve “Kırık Bir Aşk Hikayesi” adlı 6 adet filmin eser sahibi ve yapımcısı olduğunu, bu filmlerin kurumu sürelerinin 70 yıla çıkarıldığını belirterek, “Yusuf ile Kenan”, “Yatık Emine”, “Kırık Bir Aşk Hikayesi” adlı 3 filmin haklarının 2001 yılında yapılan yasa değişikliği ile davacıya avdet ettiğinin tespitine, “Anayurt Oteli”, “Gece Yolculuğu” ve “Gizli yüz” adlı 3 filmin de 20 yılı doldurduklarında haklarının avdet edeceğinin tespitine, davalı tarafından gelebilecek muhtemel tecavüzün men’ine karar verilmesini talep etmiştir.
 
 Davalı vekili, taraflar arasında imzalanmış ve hukuken geçerli olan sözleşmelerle filmlerin sadece fikri hakları veya bazı mali hakları değil, mülkiyet haklarının fikri hakları ile birlikte devredildiğini, aralarındaki sözleşmeler gereğince uyuşmazlığın hakem prosedürüne uygun olarak çözümlenmesi gerektiğini, davacının taleplerinin dayanağı olan hukuki düzenlemelerin Anayasa’ya aykırı olduğunu belirterek davanın reddini istemiş, karşı davada, karşı davacının dava konusu filmlerin tamamı üzerinde mülkiyet ve buna bağlı olarak çoğaltma ve temsil haklarına sahip olduğunun tespiti ile karşı davalının, müvekkilinin mülkiyet haklarına olan tecavüzlerinin men’ine karar verilmesini talep etmiştir.
@@ -96,6 +108,8 @@ Davalı vekili, taraflar arasında imzalanmış ve hukuken geçerli olan sözle�
 Mahkemece yapılan yargılama sonucunda Anayasa’ya aykırılık itirazi reddedilerek asıl davanın kabulüne, karşı davanın reddine tahkim itirazının da reddine karar verilmiş, davalı-karşı davacı vekilinin temyizi üzerine hüküm Dairemizce onanmıştır.
 
 ## Yargıtay 11. HD 2010/11525 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1043723900)
 
 Davacı vekili, müvekkiline nakliyat sigorta sözleşmesi ile sigortalı buğday kepeği emtiasının, davalı tarafından Ukrayna’dan Bandırma’ya getirildiğini, ancak emtianın gemiden indirildiğinde bozulmuş olduğunun anlaşıldığını, hasar bedelinin müvekkili tarafından sigortalısına ödendiğini ileri sürerek, 10.695,10 USD’nin temerrüt faizi ile birlikte davalıdan tahsilini talep ve dava etmiştir.
 
@@ -109,11 +123,15 @@ SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin bütün tem
 
 ## Yargıtay 15. HD 2010/4827 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/775140700)
+
 Mahkemeye açılan bir davada eğer sözleşmede tahkim şartı varsa veya ayrı bir tahkim sözleşmesinin varlığı ileri sürülüyor ise davalı tarafından ilk itiraz olarak davaya hakemde bakılması gerektiği ileri sürülmelidir. Tahkim itirazında bulunulmaması halinde mahkemenin kendiliğinden tahkim itirazını gözetip görevsizlik kararı vermesi mümkün değildir. Dava konusu olayda davalı davaya cevap vermemiş, duruşmalara katılmamış olup, tahkim itirazında bulunmamıştır. Tahkim itirazının varlığı kabul edilse dahi yanlar arasında imzalanan sözleşmenin 38. maddesinde düzenlenen tahkim şartı kesin nitelikte diğildir. Tahkim iradesinin hiçbir tereddüte yol açmayacak şekilde kesin olması gerekir. Bazı haller dışında ihtilâfın mahkemelerde görüleceğine dair açıklama kesin bir tahkim iradesini ortaya koymamaktadır. Bu durumda mahkemece verilen görevsizlik kararı usul ve yasaya uygun görülmemiştir. Yapılacak iş davanın esasının incelenerek sonucuna uygun karar vermekten ibarettir. Mahkemece tahkim itirazı olmadığı halde re'sen verilen görevsizlik kararının bozulması gerekir.
 
 SONUÇ:Yukarıda açıklanan nedenlerle kararın BOZULMASINA …
 
 ## Yargıtay 15. HD 2010/4724 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/775135300)
 
 Taraflar arasındaki uyuşmazlık 01.08.2002 tarihli sözleşmeden kaynaklanmış olup, davacı taşeron şirket, yapılan imalât bedelinin tahsilini, davalı ... karşı davanın davacısı yüklenici şirket ise davacı taşeron namına yapılan ödeme vs. giderlerin tahsilini istemiş, mahkemece verilen ilk kararın Dairemizce bozulması üzerine bozmaya uyan mahkemece asıl davanın hakemde görüleceğinden bahisle görev yönünden reddine, karşı davanın ise esastan reddine karar verilmiş, hüküm taraf vekillerince temyiz edilmiştir.
 
@@ -124,6 +142,8 @@ Bu durumda mahkemece esasen önceden reddedilmiş bulunan tahkim itirazı gözet
 SONUÇ: Yukarıda açıklanan sebeplerle kararın BOZULMASINA …
 
 ## Yargıtay 19. HD 2010/2297 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/814301500)
 
 Davacı vekili, taraflar arasında süre gelen ticari ilişkide davalının (4) adet fatura bedelinden kaynaklanan borcunu kısmen ödediğini, bakiye tutarı ödemesi için keşide edilen ihtarnameden sonuç alınamadığını belirterek, fazlaya ilişkin hak saklı kalmak kaydı ile 116.137.92 USD’nin fatura tarihlerinden işleyecek Devlet Bankalarının USD cinsinden dövize uygulanan en yüksek oranda reeskont faizi ile birlikte BK’nun 83.maddesi gereği fiili ödeme tarihindeki Merkez Bankası satış kuru üzerinden Türk Lirası karşılığının davalıdan tahsiline karar verilmesini talep ve dava etmiş, alacağın 7.2.2005 günlü belge ile ... Tohumculuk ve Tic.Ltd.Şti.’ye temlikine dair belge sunularak, temlik eden şirket davaya devam etmiştir.
 
@@ -136,6 +156,8 @@ Mahkemece, alacağın yabancı firma tarafından temliki nedeniyle teminat alın
 SONUÇ:Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 11. HD 2010/1727 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1009344700)
 
 Davacı vekili, müvekkiline ait işyerinin işletme hakkının 06.12.2005 tarihli sözleşmeyle davalıya devredildiğini, taraflar arasında anlaşmazlık çıkması üzerine de 05.02.2007 tarihli sözleşme imzalanarak önceki devir sözleşmesi feshedildiği halde davalının her iki sözleşmedeki yükümlülüklerini yerine getirmediğini ileri sürerek, 80.499,47 TL’nin davalıdan tahsilini talep ve dava etmiştir.
 
@@ -152,6 +174,8 @@ Bu itibarla mahkemece, tahkim itirazının reddiyle uyuşmazlığın esasına gi
 SONUÇ: Yukarda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulüyle kararın davacı yararına BOZULMASINA …
 
 ## Yargıtay 11. HD 2010/1648 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1008673000)
 
 Davacı vekili, müvekkilinin dava dışı Teknik 20 Makine San. Ltd. Şti'nin ortağı olduğunu, davalıların 13.09.2003 tarihli ortaklar kurulu kararı ile anılan şirkete müdür tayin edildiğini, 08.01.2004 tarihli ortaklar kurulu kararı ile de müdürlerin 01.01.2004 tarihinden itibaren aylık (2.655.000.000) TL ücret almasına karar verildiğini, bu ücretin sırasıyla 09.07.2004 ve 05.01.2006 tarihli ortaklar kurulu kararları ile (5.000.000.000) TL ve (7.775) YTL'na yükseltildiğini, müvekkilinin toplantılara çağrılmaması, anasözleşmenin 11. maddesi gereğince oybirliğiyle alınmaması ve davalılar ... ve ...'ın ortak vekili sıfatıyla toplantılara katılması nedeniyle bu ortaklar kurulu kararlarının yok hükmünde olduğunu, davalıların bu eylemiyle müvekkilinin ve şirketin zarara uğradığını ileri sürerek, şimdilik her bir davalıdan (300.000) YTL'nın temerrüt faiziyle birlikte tahsili ile anılan şirkete verilmesini talep ve dava etmiştir.
 
@@ -173,6 +197,8 @@ SONUÇ: Yukarıda (1) no’lu bentte açıklanan nedenle davacı vekilinin temyi
 
 ## Yargıtay 15. HD 2009/2571 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/854280600)
+
 HUMK’nın 516. maddesi uyarınca iki tarafın aralarındaki uyuşmazlığın çözümü için hakem tayin etmeleri mümkündür. Tahkime gidileceği özel bir sözleşmede kararlaştırılabileceği gibi, asıl sözleşmeye tahkim şartı da konulabilir. Yine aynı Yasa’nın 517. maddesine göre, tahkimin yazılı olması gerekir. Tahkim sözleşmesi ve şartı yazılı olarak yapılmadıkça geçersizdir. Bunların yanında tahkim şartı ya da hakem sözleşmesinin geçerli olabilmesi için açık ve kuşkuya yer vermeyecek şekilde kararlaştırılması gereklidir. Eldeki davada yanlar arasında imzalanan tarihsiz sözleşmenin 27. maddesinin 2. cümlesinde “anlaşmazlık halinde ... ve eşi hakem olacaklardır” yazılı olup bundan başka tahkimle ilgili bir hüküm bulunmamaktadır. Sözleşmede uyuşmazlığın hakemde bakılarak çözümleneceği açık ve kesin biçimde kabul edilmediği gibi, hakemlerin açık kimlikleri de belirtilmediğinden geçerli bir tahkim şartının varlığının kabulü mümkün değildir.
 
 Bu durumda geçerli bir tahkim sözleşmesi veya tahkim şartının bulunmaması sebebiyle davaya bakmakta genel mahkemeler görevli olduğundan davalının tahkim ilk itirazının reddedilerek işin esasının incelenip davanın sonuçlandırılması gerekirken, görev yönünden ret kararı verilmesi doğru olmamış, bozulması gerekmiştir.
@@ -181,6 +207,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile karar
 
 ## Yargıtay 15. HD 2008/4843 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/857851800)
+
 HUMK’nın 518. maddesinde “yalnız iki tarafın arzularına tâbi olmayan mesailde tahkim cereyan etmez” denilmektedir. Bu hükümle kamu düzenini ilgilendiren konularda hakemlerce karar verilemeyeceği ilkesi getirilmiştir. Davada tapu iptâli ve tescil istenmiş olup, tapuda pay devri talep edilmektedir. Taşınmazın mülkiyeti, tarafların tapu memuru huzurunda düzenleyecekleri karşılıklı rızalarını ihtiva eden resmi senet veya mahkeme kararına istinaden tapuda intikâl eder. Bu husus kamu düzeni ile ilgili olup taraflarca ileri sürülmese dahi görevi gereği mahkemelerce kendiliğinden gözönünde tutulması gerekir. Nitekim gayrimenkulün aynına ilişkin olduğundan bu tür davaların taşınmazın bulunduğu yer mahkemesinde görüleceği HUMK’nın 13. maddesinde düzenlenmiştir. Yargıtay dairelerinde genel uygulama taşınmazın aynına ilişkin davaların genel mahkemelerde çözüleceği yolundadır ((Dairemizin 18.06.2007 gün 2007/2680 Esas-2007/4137 Karar ve 17.09.1998 gün 1998/2953 Esas, 1998/3399 Karar sayılı ilâmları).
 
 Bu durumda tapu iptâl ve tescil istemiyle açılan eldeki dava genel mahkemelerde görülmesi gerektiğinden tahkim ilk itirazının reddedilip işin esasına girilerek, taraf delilleri toplanıp sonucuna göre bir karar verilmesi gerekirken davanın niteliği gözden kaçırılarak yanlış değerlendirme sonucu dava dilekçesinin görev yönünden reddi doğru olmamış, kararın bozulması gerekmiştir.
@@ -188,6 +216,8 @@ Bu durumda tapu iptâl ve tescil istemiyle açılan eldeki dava genel mahkemeler
 SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile kararın davacı yararına BOZULMASINA …
 
 ## Yargıtay 15. HD 2008/2429 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/857135000)
 
 Taraflar arasındaki uyuşmazlık 16.03.1998 tarihli kat karşılığı inşaat yapım sözleşmesinden kaynaklanmaktadır. Davacı arsa malikleri, bu davalarında sözleşme gereğince kendilerine isabet edecek olan bağımsız bölümlerin tapu kayıtlarının iptâli ile adlarına tesciline karar verilmesini talep ve dava etmişlerdir. Mahkemece tahkim itirazının kabulü ile davanın hakemlerde görülmek üzere (görevsizlik nedeniyle) reddine karar verilmiş, hüküm davacılar vekilince temyiz edilmiştir.
 
@@ -198,6 +228,8 @@ Tarafların her konuda tahkim anlaşması yapmaları mümkün değildir. İki ta
 SONUÇ:Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile kararın davacı yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2007/8498 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/840537400)
 
 Davacı, 29.1.2000 tarih ve 4502 sayılı Yasa ile 2813 sayılı Telsiz Kanununda yapılan değişiklikle Telekomünikasyon Kurumunun kurulduğunu, Kurumun göreve başladığı 15.8.2000 tarihinde Telsiz Genel Müdürlüğünün hukuki varlığının sona erdiğini, 4502 sayılı Yasa gereğince daha önce Telsiz Genel Müdürlüğünce yürütülmekte olan görevlerin Kuruma verildiğini, Yasanın 5. maddenin 12.fıkrasına göre de bu kanunda ve diğer mevzuatta Telsiz Genel Müdürlüğüne yapılan tüm atıfların Kuruma yapılmış sayılacağını, Ulaştırma Bakanlığı ile davalı arasında 27.4.1998 tarihli “GSM Pan Mobil Telefon Sisteminin Kurulması ve İşletilmesi ile ilgili Lisans verilmesine ilişkin imtiyaz sözleşmesi” bulunduğunu, söz konusu imtiyaz sözleşmesinin, 12.5.2001 tarih ve 4673 sayılı Kanunun geçici 2. maddesi gereğince ... ile Telsim A.Ş. arasında, Danıştay’ın da görüşü alındıktan sonra 13.2.2002 tarihinde yenilenerek yürürlüğe girdiğini, imtiyaz sözleşmelerine, 5.4.1983 tarih ve 2813 sayılı Telsiz Kanununun 5. maddesinin, kurum gelirlerinin sayıldığı 16. fıkrasının (b) bendinde yer alan “ 4.2.1924 tarihli ve 406 sayılı Telgraf ve Telefon Kanunu çerçevesinde imtiyaz sözleşmesi imzalayan ya da telekomünikasyon ruhsatı
 alan işletmecilerden aynı Kanunun ek 19. maddesi çerçevesinde alınacak ücretlerin %005’i ve ilgili imtiyaz sözleşmesi veya telekomünikasyon ruhsatında gösterilmiş olması kaydıyla işletmecilerden Kurum masraflarına katkı amacıyla alınacak diğer ücretler” hükmü gereğince Kurum masraflarına katkı payı alınmasına ilişkin madde konulduğunu, dava konusu imtiyaz sözleşmesinde de Kurum masraflarına katkı payının 9. maddede 2007/5293-8498 düzenlendiğini, bu hüküm gereğince davalının 2002 yılında elde etmiş olduğu brüt gelirden her türlü vergi, resim, harç, fon, hazine payı ve KDV düşüldükten sonra kalan miktarın %0.35’inin 2003 yılı Nisan ayının son iş gününe kadar Kurum masraflarına katkı payı olarak Kuruma ödemesi gerektiğini, bu hususun 24.4.2003 tarihli yazı ile davalıya bildirildiği halde herhangi bir ödemenin yapılmadığını ileri sürerek, fazlaya ilişkin hakları saklı kalmak kaydıyla, Kanundan ve imtiyaz sözleşmesinden doğan, 2003 yılı gelirlerine ilişkin Kurum masraflarına katkı payı olan 2.701.485.447.163 TL’nin 30.4.2003 tarihinden 1.6.2004 tarihine kadar hesaplanan 714.829.699.324 TL faizi ile birlikte toplam 3.416.315.146.487 TL’nin ödetilmesine, Ankara 24.
@@ -214,6 +246,8 @@ Mahkemece, takip konusu alacağın dayanağı olan taraflar arasında düzenlene
 SONUÇ: Yukarıda açıklanan nedenlerle temyiz edilen hükmün temyiz eden davacı yararına BOZULMASINA …
 
 ## Yargıtay 19. HD 2007/3197 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/891712800)
 
 Davalılardan Nokia corporation vekili taraflar arasındaki distribütörlük sözleşmesinin 20.maddesinde tahkim şartı bulunduğunu bu şarta göre dava konusu uyuşmazlığın mahkemede görülemeyeceğini tahkime ilişkin itirazları saklı kalmak kaydı ile müvekkili hakkında açılan davanın tefriki gerektiğini sözleşmedeki ilişkinin haksız fiil gibi nitelendirilerek tahkim itirazının bertaraf edilmeye çalışıldığını belirterek davanın reddini istemiştir.
 

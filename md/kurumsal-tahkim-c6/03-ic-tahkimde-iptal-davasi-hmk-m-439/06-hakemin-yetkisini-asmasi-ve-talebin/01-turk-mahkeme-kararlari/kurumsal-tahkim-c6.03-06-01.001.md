@@ -66,6 +66,8 @@ Davalı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel D
 
 ## Yargıtay HGK 2006/656 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/77077300)
+
 Dava dilekçesinin 4.sahifesinde “A)USULE İLİŞKİN İTİRAZLARIMIZ” başlığı altında “1.Tahkime uygulanacak Kanunun Tespitinde Hata Yapılmıştır” başlığı altında aynen;“..iş bu davamız, müvekkilimiz ASAT ile ANTSU arasında cereyan etmiş tahkim davasında Hakem Kurulu tarafından verilmiş olan 25 Ekim 2004 tarihli kararın iptali için açılmış bulunmaktadır. Her ne kadar iş bu iptal davamız 4686 sayılı Kanuna göre süre açısından hakkımızın zayi olmaması için ikame edilmiş ise de, Hakem kararının HUMK.nun ilgili maddeleri uyarınca taraflara yetkili mahkeme marifetiyle tebliğ edilmesi ile birlikte temyiz başvurusunda bulunmak hakkımız da mahfuzdur.” İfadelerine yer verilmiştir.
 
 Dava dilekçesinin devamında da; sözleşme hükümlerine göre sözleşmenin imzalandığı tarihte Türk Hukukunda tahkimin Hukuk Usulü Muhakemeleri Kanununun “Tahkim” başlığını taşıyan 516-536.maddeleri arasında düzenlendiğini, tarafların 25.11.1996 tarihli sözleşmede de tahkim yolu olarak buradaki tahkim usulünü benimsediklerini; daha sonra 05 Temmuz 2001 günü 21 Haziran 2001 tarih ve 4686 sayılı Milletlerarası Tahkim Kanunu’nun yürürlüğe girdiğini, hakem kurulunun davaya bu kanunu uyguladığını, ancak davanın HUMK hükümleri dairesinde görülmesi gerektiğini, Hakem Kurulunun sözleşmeyle verilen yetkiyi aştığını, tarafların sözleşmede hiç öngörmedikleri bir usulün bu uyuşmazlığa uygulanamayacağını ifadeyle öncelikle;Tahkime HUMK.nun hükümlerinin uygulanması gerektiği için Hakem Kurulu kararının denetiminin de HUMK. ilgili hükümleri uyarınca Yargıtay tarafından yapılması gerektiğinden dosyanın Temyiz Mahkemesine gönderilmesine, Tahkimin 4686 sayılı Milletlerarası Tahkim Kanunu hükümlerine göre yürümesi kanaati oluştuğu takdirde de hakem kurulu kararının iptalini karar verilmesini istemiş;usul ve esas yönünden ileri sürdüğü iptal nedenlerini dilekçesinin devamında yer alan maddelerde
@@ -166,6 +168,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 11. HD 2025/5297 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1186850800)
+
 Davacı vekili dava dilekçesinde; müvekkilinin, eski ortağı davalıya herhangi bir borcu olmamasına rağmen davalı tarafından önceden hazırlanan ve ... tarafından uygulanan plan dahilinde şirket içinde davalı tarafından kasten anlaşmazlık çıkarıldığını, ...'in planlı olarak devreye girmesi ve ... Gayrimenkul A.Ş.'nin o dönemde inşaatına başlayacağı ...
 Kentsel dönüşüm projesinin tehlikeye girmemesi bahanesi ile bu anlaşmazlığı dost meclisi ile çözmeye talip olması ve kendisinin bu tür sorunları çözmekte uzman olduğunu beyan etmesi ile sürecin başlatıldığını, müvekkiline tarihsiz belgeler imzalatılarak geçmiş tarihler atıldığını, yapılan işlere yasal kılıf bulmak amacıyla dost meclisine Tahkim Heyeti adını verilerek müvekkilinin sahibi olduğu % 50 hissenin "tedbiren" devrinin sağlandığını, akabinde excel tabloları ve sözde bilirkişi hesapları ile müvekkilinin borçlu gösterilerek teminat senetleri almaya başladıklarını, tarafların ...'ın ...'de bulunan ofisine vekilleri ile birlikte davet edildiğini, burada davalının silahlı adamları gölgesinde tehdit ve hile ile senetler aldıklarını, senetlerin müvekkilinin çocuklarına kefil olarak imzalatıldığını, yediemin olarak Avukat ...'ya teslim edilecek iken 880.000,00 euro bedelli olan senedin derhal davalıya verildiğini ve kısa süre sonra icra takibine konu edildiğini, toplantılarda yasa dışı kararlar alındığını, tahkim kararlarının iptaline ilişkin olarak açılan davanın kabulüne karar verildiğini ve kararın onandığını, iptal edilen sözde tahkim kararının iptali ile birlikte karar
 kapsamında yapılan borçlandırmaların da ortadan kalkacağını, takip konusu yapılan İstanbul 5. İcra Dairesi'nin 2018/24901 E. sayılı dosyası ile 880.000,00 euro bedelli teminat olarak alınan senet ve İstanbul 5. İcra Dairesi'nin 2018/29144 E. dosyası ile 15.000.000 TL bedelli teminat olarak alınan senedin boş kısımları doldurularak işleme konulduğunu ileri sürerek müvekkilinin davalıya borçlu olmadığının tespitine, müvekkilinden bedelsiz olarak tedbiren alınan %50 oranındaki şirket hisselerinin müvekkiline iadesine, takiplerin iptaline, müvekkili lehine %20 tazminatın tahsiline karar verilmesini talep etmiştir.
@@ -187,6 +191,8 @@ sözleşmesi dışında kalan bir konuda veya talebin tamamı hakkında karar ve
 VI. SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davacı vekilinin temyiz itirazlarının REDDİNE, (2) numaralı bentte açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile İlk Derece Mahkemesince verilen karara yönelik istinaf başvurusunun esastan reddine ilişkin Bölge Adliye Mahkemesi kararının BOZULARAK KALDIRILMASINA …
 
 ## Yargıtay 3. HD 2025/3359 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1159082000)
 
 Bölge Adliye Mahkemesi kararı davacı vekili tarafından duruşma istemli temyiz edilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, 17.06.2025 tarihinde duruşma yapılmasına ve duruşma gününün taraflara davetiye ile bildirilmesine karar verilmiştir.
 

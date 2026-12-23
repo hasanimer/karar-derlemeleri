@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2024/4865 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1075950600)
+
 Davacı vekili dava dilekçesinde; müvekkiline ait gemi ile taşınmış olan toplam 7.216,85 m/ton ağırlığındaki yük üzerinde ödenmemiş navlun ve navlun teferruatından olan masrafları ve sürastarya alacakları üzerinde 6762 sayılı Türk Ticaret Kanunu'nun (6762 sayılı Kanun) 1069 ve 1077 nci maddeleri uyarınca söz konusu olan kanuni ve akdi rehin hakkı bulunduğunu ileri sürerek şimdilik 62.011,55 USD tutarında rehin tesis edilmesini talep etmiştir.
 
 …
@@ -46,6 +48,8 @@ Davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usu
 
 ## Yargıtay 3. HD 2024/4521 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1117327200)
+
 Davacı vekili;
 Amerikan Hükümeti ve Amerikan Denizaşırı Operasyonları Bürosu (OBO) tarafından açılan projelerde birlikte çalışmak üzere müvekkili firma ile davalı firma arasında 15.07.2017 tarihinde işbirliği sözleşmesi (joınt venture) akdedildiğini, kurulan işbirliği neticesinde her iki firmanın gerçek kişi temsilcilerinden yönetim kurulu oluşturulduğunu, taraflar arasında imzalanan işbirliği sözleşmesinin konusunun Gabon'da bir, Riyad'da iki adet olmak üzere toplamda üç projeye ilişkin olup, bunların dışında tarafların işbirliğini gerektiren başka bir projenin bulunmadığını, imza tarihinden itibaren 5 yıl süre ile sözleşmenin yürürlükte kalacağının hüküm altına alındığını, 15.07.2022 tarihi itibariyle sözleşmenin artık yürürlükte olmadığını, sözleşme kapsamındaki taraflar arasındaki uyuşmazlığın Ocak 2022 tarihi itibariyle tahkim yargılamasının konusu haline gelip halen derdest olduğunu, ancak 17.10.2022 tarihinde davalı tarafından müvekkiline ihtarname keşide edildiğini ve söz konusu ihtarname ile yürürlükte olmadığı halde sözleşme dayanak yapılarak bir yönetim kurulu düzenleneceği, katılımın gerçekleşmemesi durumunda yokluklarında oy çokluğu ile karar alınabileceği hususunun ihtar edildiğini,
 15.11.2022 tarihinde yönetim kurulu toplantısının yokluklarında yapılarak yürürlükte olmayan sözleşme dayanak alınmak suretiyle davalı şirketin dahil olmadığı ve herhangi bir hakkının bulunmadığı projenin davalı şirkete taşere edilerek hak ediş bedeli tayin edildiğini ve bu bedelin 15 gün içerisinde ödenmesinin müvekkilinden istendiğini, taraflar arasındaki dava konusu işbirliği sözleşmesinin Ocak 2022 tarihi itibariyle tahkim yargılamasının konusu haline geldiği hususun müvekkili tarafından keşide edilen 21.10.2022 tarihli ihtarname ile davalı tarafa bildirildiğini, davalı şirketin salt müvekkili şirketi zarara uğratmak amacıyla taraflar arasındaki ticari işbirliğinin bitmiş olmasına rağmen müvekkilinin rızası hilafına hukuka ve kanuna aykırı şekilde yönetim kurulu tertip etmesi ve karar ihdas etmesinin hukuk düzeninde bir karşılığının bulunmadığını ileri sürerek, 15.11.2022 tarihli yönetim kurulu kararının yokluğunun tespit edilmesini, aksi kanaatte olunması halinde geçerlilik şartlarını haiz olmayan söz konusu yönetim kurulu kararının iptal edilmesini talep etmiştir.
@@ -64,6 +68,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inc
 
 ## Yargıtay 3. HD 2024/4401 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1109083700)
+
 Bölge Adliye Mahkemesi kararı davalı vekili tarafından temyiz edilmiş, incelemenin duruşmalı olarak yapılması istenilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, 17.12.2024 tarihinde duruşma yapılmasına ve duruşma gününün taraflara davetiye ile bildirilmesine karar verilmiştir.
 
 …
@@ -81,6 +87,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemele
 
 ## Yargıtay 6. HD 2024/4075 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1111713900)
+
 İlk derece mahkemesince, tazminat istemli davada tarafların sözleşmenin 31. maddesi ile aralarındaki uyuşmazlıkların tahkim yoluyla çözülmesi konusunda anlaştıkları, davalının süresi içerisinde verdiği cevap dilekçesinde tahkim ilk itirazını ileri sürdüğü, uyuşmazlığın tahkim yoluyla çözümlenmesi gerektiği gerekçesiyle, davanın usulden reddine karar verilmiştir.
 
 …
@@ -88,6 +96,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemele
 SONUÇ: Yukarıda açıklanan nedenlerle İzmir Bölge Adliye Mahkemesi 14. Hukuk Dairesi kararına ilişkin davacı vekilinin tüm temyiz sebeplerinin reddiyle usul ve kanuna uygun bulunan kararın ONANMASINA …
 
 ## Yargıtay 6. HD 2024/2987 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1086634700)
 
 İlk derece mahkemesince, eser sözleşmesine dayalı tazminat davasında davacı ile davalı tarafından devralınan şirket arasındaki sözleşmede tahkim şartı olduğu, davalının süresinde tahkim ilk itirazında bulunduğu, tahkim sözleşmesinin hükümsüz, tesirsiz veya uygulanmasının imkansız olmadığı gerekçesiyle davanın usulden reddine karar verilmiştir.
 
@@ -98,6 +108,8 @@ Kamu düzenine aykırılık hallerinin resen gözetildiği, istinaf nedenleriyle
 SONUÇ: Yukarıda açıklanan nedenlerle İzmir Bölge Adliye Mahkemesi 14. Hukuk Dairesi kararına ilişkin davacı vekilinin tüm temyiz sebeplerinin reddiyle usul ve kanuna uygun bulunan kararın ONANMASINA …
 
 ## Yargıtay 6. HD 2024/2901 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1086526300)
 
 İlk Derece Mahkemesi kararı asıl davada davacılar-birleşen davada davalılar vekilince duruşmalı, asıl davada davalı-birleşen davada davacı vekilince duruşmasız olarak temyiz edilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, 24.09.2024 tarihinde duruşma yapılmasına ve duruşma gününün taraflara davetiye ile bildirilmesine karar verilmiştir.
 
@@ -111,6 +123,8 @@ Yukarıda yer verilen açıklamalara, dava dosyası içindeki bilgi ve belgelere
 
 ## Yargıtay 6. HD 2024/1693 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1094853400)
+
 İlk derece mahkemesince, itirazın iptali davasında uyuşmazlığın HMK’nın 408. maddesi gereğince tahkime elverişli olduğu gibi sözleşmenin 19. maddesinde tereddüte yer bırakmayacak şekilde tahkim şartı getirildiği, davalı tarafça da süresinde tahkim itirazında bulunulduğu gerekçesiyle davanın tahkim şartı nedeniyle usulden reddine karar verilmiştir.
 
 …
@@ -121,6 +135,8 @@ kapsamında olduğu hususunda tereddüt bulunmadığı, Dairemizin yeknesaklık 
 SONUÇ: Yukarıda açıklanan nedenlerle Antalya Bölge Adliye Mahkemesi 7. Hukuk Dairesi kararına ilişkin davacı vekilinin tüm temyiz sebeplerinin reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 11. HD 2024/721 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1017328900)
 
 Davacı vekili dava dilekçesinde; sigortalısı dava dışı ... Export şirketi tarafından Almanya’da yerleşik Caterpillar Flobal Mınıng Europe ... firmasından, 09.02.2015 tarih ve R619144-T120 no.lu fatura ile olarak satın alınan emtianın müvekkil şirketçe nakliyat sigorta poliçesi ile sigortalandığını, sigortalı emtianın Çin’den İzmir’e gemi yolu ile ve İzmir’den Soma’ya karayolu ile taşınmak üzere ... ve ... yolu ile kombine nakliyesi ve teslimatı için taşıma işini 09.02.2015 tarihli ve 4812-1582-502-125 sayılı konişmento tahtında davalı ... firmasına izafeten Kuehne+Nagel Nak. Ltd. Şti.nin yüklendiğini, sigortalı emtianın İzmir Alsancak Limanına varışını müteakip 31.03.2015 tarihinde ithalat işlemleri tamamlanıp 01.04.2015 tarihinde Soma-Manisa’ya teslim edilmek üzere diğer davalı ... Lojistik Nak. San. ve Tic. Ltd.
 Şti.’ne ait araca yüklendiğini, aynı gün aracın yola çıktığını ve saat 03.25 sularında Bergama çıkışında devrilerek taşınan sigortalı emtiada hasar meydana gelmesi üzerine sigorta eksperince 67.418,93 USD hasar tazminatının müvekkili şirketçe sigortalısına ödendiğini, müvekkili şirketin 6102 sayılı Türk Ticaret Kanunu'nun (6102 sayılı Kanun) 1472 nci ve 1481 ... maddeleri gereği sigortalısının haklarına halef olduğunu, davalı ... şirketine izafeten Kuehne+Nagel Nak. Ltd. Şti.ne 6102 sayılı Kanun'un 105 ve devamı gereği taşıyıcı firmanın acentesi sıfatıyla husumet yöneltildiğini, taşıyıcının 6102 sayılı Kanun'un 1178 ... maddesi uyarınca sorumlu olduğunu, diğer davalı ... Lojistik Nak. San. ve Tic. Ltd.
@@ -144,6 +160,8 @@ Davalı ...'a izafeten Kühne+Nagel Nak. Ltd. Şti. vekili cevap dilekçesinde, 
 
 ## Yargıtay 11. HD 2023/6950 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/998917400)
+
 Davacı-karşı davalı vekili dava ve cevap dilekçesinde; davalıların müvekkilinin pay sahibi olduğu ... Sağlık Hizmetleri ve Ticaret A.Ş.'de 01.01.2006 - 31.12.2006 faaliyet yılı ile 01.01.2007 - 28.02.2007 tarihleri arasında yönetim kurulu üyeleri ve denetçi olarak görev yaptıklarını, davalıların görevleri sırasında görevlerini kötüye kullanarak anılan şirketi çok büyük zarara uğrattıklarını ileri sürerek fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik 10.000,00 TL şirket zararının avans faiziyle birlikte davalılardan müştereken ve müteselsilen tahsili ile ...
 
 …
@@ -165,6 +183,8 @@ Karşı davalarda davacılar vekilinin yerinde görülmeyen tüm temyiz itirazla
 
 ## Yargıtay 11. HD 2023/6742 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/993538700)
+
 Davacı vekili dava dilekçesinde; davalı şirket ile dava dışı temlik eden şirket arasında imzalanan satış sözleşmesi gereğince davalıya teslim edilen ürünlerin bedellerinin ödenmediğini, bu arada alacağın davacı tarafından temlik alındığını, borcun ödenmemesi üzerine başlatılan icra takibine davalı tarafça haksız olarak itiraz edildiğini belirterek, itirazın iptaline, takibin devamına ve icra inkar tazminatına hükmedilmesine karar verilmesini talep etmiştir.
 
 …
@@ -185,6 +205,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 i
 
 ## Yargıtay 11. HD 2023/5610 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/954656000)
+
 Davacı vekili dava dilekçesinde; müvekkili Ordu Liman İşletmesi A.Ş. ile ilgili olarak İstanbul 18. Asliye Ticaret Mahkemesinin 01.03.2018 tarih 2014/990 E. 2018/188 K. sayılı kararı ile iflas kararı verilip İstanbul 1.
 
 …
@@ -200,6 +222,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile da
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2023/4104 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/966149500)
 
 İlk Derece Mahkemesince bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın kabulüne karar verilmiştir.
 

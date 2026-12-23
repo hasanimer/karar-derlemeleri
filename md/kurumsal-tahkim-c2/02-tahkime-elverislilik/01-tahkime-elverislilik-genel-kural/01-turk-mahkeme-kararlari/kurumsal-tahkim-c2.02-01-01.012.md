@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 15. HD 2019/3335 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/527191300)
+
 Davacı iş sahibi vekili dava dilekçesinde özetle; taraflar arasında 01.11.2012 tarihinde “... Eğitim ve Sağlık Kampüsü Lösemili Çocuklar Kenti Projesinin Gerçekleştirilmesi Sözleşmesi” düzenlendiğini, sözleşmenin 9. maddesine göre davalının sözleşme konusu işi 18 ayda tamamlaması gerekirken, işin belirtilen sürede bitirilemediğini, bunun üzerine taraflar arasında işin süresinde bitirilememesi nedeniyle ortaya çıkan uyuşmazlığın hakem heyetince çözümlendiğini, hakem heyeti kararının müvekkili vakıf aleyhine olan kısımlarının somut gerçekliğe ve hukuka aykırı olduğunu, hakem heyetinin bu hususlara ilişkin değerlendirme yaparken müvekkili vakfın hukuki dinlenilme hakkını ihlâl ettiği gibi, taraflara eşit davranma ilkesine de aykırı davrandığını, bu kararın iptâline yönelik usule ilişkin iptâl sebeplerinin; a)Hakem heyetinin, yetkisini aşarak ...
 
 …
@@ -36,6 +38,8 @@ Hem iptâl davasını gören mahkeme hemde temyiz incelemesi yapan dairemizin bu
 
 ## Yargıtay 15. HD 2019/3318 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/519347800)
+
 Yukarıda yapılan açıklama ve sözü edilen kurallarla birlikte somut olay değerlendirildiğinde; gerekçeli kararda, ilgili kanun maddeleri sıralandıktan sonra iptâli istenen hakem yargılamasının aşamaları açıklanmış, hakem kararının hüküm bölümü yazılmış, hakemlerce verilen ek karar ve ek kararın gerekçesi belirtilmiş, akabinde tarafların asıl ve birleşen dava dilekçesinde dayandıkları hakem kararının iptâl sebeplerinin neler olduğu ifade edildikten sonra gerekçeleri açıklanmaksızın dayanılan iptâl sebeplerinin yerinde görülmediği sonucuna ulaşılmıştır. Ancak gerekçede bu sonuca ulaşılmasını sağlayan hususlara değinilmemiş, tarafların kesin hükme yönelik itirazlarının neden yerinde olmadığı, uyuşmazlığın tahkime elverişli bulunmadığa dair itirazın hangi sebeple haklı görülmediği, hakem kararındaki kamu düzenine aykırılığı ileri sürülen kısımların niçin aykırılık içermediğinin gerekçeleri açıklanmamıştır. Bu durumda ilk derece mahkemesi sıfatı ile yargılama yapan ... Bölge Adliye Mahkemesi 27.
 Hukuk Dairesi’nce, asıl ve birleşen dosyalarda verilen hükümlerin gerekçeleri yazılmamış olup bu haliyle verilen kararın hukuka uygunluğunun denetlenmesi mümkün olmadığı gibi usulüne uygun yazılmış bir karar bulunduğunun kabulü de mümkün değildir.
 
@@ -44,6 +48,8 @@ Hukuk Dairesi’nce, asıl ve birleşen dosyalarda verilen hükümlerin gerekçe
 SONUÇ: Yukarıda açıklanan nedenlerle taraf vekillerinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 11. HD 2017/5688 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/387072400)
 
 Davacı vekili; müvekkilleri ile davalılar arasında “şirket harici devir ön sözleşmesi” imzalandığını, müvekkillerinin sözleşme ile yüklenmiş oldukları edimleri yerine getirmelerine rağmen davalıların edimlerini ifa etmediklerini, taraflar arasındaki sözleşmede tahkim şartı olmakla birlikte sözleşme ile belirlenen hakemlerin tarafsız olmadıklarını ileri sürerek sözleşmeden doğan alacakların ödenmesine karar verilmesini talep ve dava etmiştir.
 
@@ -63,6 +69,8 @@ SONUÇ: Yukarıda (1) ve (2) nolu bentlerde açıklanan nedenlerle kararın dava
 
 ## Yargıtay 13. HD 2017/3322 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/353631000)
+
 Davacı, davalı şirket ile davacı kurum arasında 10.03.2006 TARİHLİ imtiyaz sözleşmesi imzalandığını, bu sözleşmenin bazı maddelerinin uygulanması konusunda ortaya çıkan itilaf nedeniyle davalı şirket tarafından ... nezdinde Milletlerarası Tahkim Mahkemesinde 18632/GZ/MHM numaralı dava açıldığını, hakem kararına konu olan uyuşmazlığın Danıştay'da çözümlenmesi gerektiği, bu nedenle hakem kurulunun yetkisiz olduğunu, tahkime konu alacağın ...
 
 …
@@ -81,6 +89,8 @@ SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle hükmün davacı yararı
 
 ## Yargıtay 15. HD 2017/2981 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/366633200)
+
 Uyuşmazlığın tahkim yoluyla çösülebilmesi için iki temel şart vardır. Bunlardan ilki uyuşmazlığın tahkime elverişli olması, ikincisi yanların uyuşmazlığın tahkim yoluyla çözülmesi konusunda anlaşmış olmalarıdır. Uyuşmazlığın tahkim yoluyla çözümleneceği yolunda tahkim sözleşmesi ya da tahkim şartı yoksa tahkim yoluna başvurmak mümkün değildir. Bu da asıl sözleşmeye konulan tahkim şartı ya da ayrı bir tahkim sözleşmesi ile kararlaştırılabilir. Tahkim şartı bulunan veya tahkim sözleşmesi yapılan hallerde, asıl sözleşme feshedilse dahi feshedilen sözleşmeden kaynaklanan uyuşmazlıklar tahkim şartı ya da sözleşmesi gereği hakemde görülebilecektir. Ancak burada dikkat edilmesi gereken husus uyuşmazlığın tahkim şartı bulunan sözleşmeden doğmuş olmasıdır. Feshedilen sözleşmeden doğmayan uyuşmazlıklar feshedilen sözleşmedeki tahkim şartı ya da o sözleşme ile ilgili yapılan tahkim sözleşmesi nedeniyle hakemde görülemez.
 
 …
@@ -88,6 +98,8 @@ Uyuşmazlığın tahkim yoluyla çösülebilmesi için iki temel şart vardır. 
 SONUÇ: Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile kararın davacı yararına BOZULMASINA …
 
 ## Yargıtay 9. HD 2014/26777 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/99949100)
 
 Davacı vekili dava dilekçesinde özetle; müvekkil sendika ile davalı işverenlik arasında akdedilmiş toplu iş sözleşmesinin bulunduğunu, davalı işverenin TİS'e aykırı olarak 27/12/2013-31/12/2013 tarihlerinde iç transfer ve meslekte yükselmeye ilişkin sınav işlemleri yaptığını ve TİS'e aykırı olarak önceden belirlediği personelin haklara kavuşmasını sağladığını, işlemlerin TİS'in 17 maddesine aykırı olarak düzenlendiğini, TİS'e göre yok hükmündeki sınavlarda cevapların verilmesi, yönlendirme yapılması, kriterlerin terfii hedef alınan kişilere göre belirlenmesi gibi yöntemlerle iş barışının bozulmasına ve haksız sonuçların ortaya çıkmasına neden olduğunu belirterek davalı tarafça TİS'e aykırı olarak yapılan işlemin iptalini istemiştir.
 
@@ -109,6 +121,8 @@ SONUÇ: Temyiz olunan kararın yukarıda yazılı sebepten BOZULMASINA …
 
 ## Yargıtay 11. HD 2014/6951 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/101754900)
+
 Davacılar vekili, asıl davada B ve C grubu hissedarları temsilen şirket yönetim kurulunda yer alan 4 adet yönetim kurulu üyesinin kendi aralarında anlaşarak A grubu hissedarları temsilen yönetim kurulunda yer alan üyelerin gıyaplarında şirket ana sözleşmesine ve yasal düzenlemelere aykırı olarak yönetim kurulu toplantıları yaptıklarını, karar almaları ve şirketi zarara uğratan işlemleri nedeni ile ortaklığın sürdürülemez hale geldiğini, B ve C grubu hissedarları temsilen şirket yönetim kurulunda yer alan üyelerin şirket ana sözleşmesinin 9. maddesine aykırı olarak şirket karar defterinde geçmiş tarihli boş sayfalar bırakarak usulsüz işlemlerine dayanak oluşturacak şekilde sonradan geçmiş tarihli yönetim kurulu kararları aldıklarını ve şirket mal varlığını piyasa fiyatlarının fahiş miktarda altındaki bedelle ihraç ettiklerini, bu hususların TTK'nın 531. maddesi kapsamında haklı sebep teşkil ettiğini ileri sürerek, şirketin feshine karar verilmesini talep ve dava etmiş; birleşen dosyada ise, genel kurulu yapılamayan, yasal olarak zaruri organları teşekkül edemeyen şirketin durumunun kanuna uygun hale getirilmesi için uygun bir süre verilmesine, verilecek süre zarfında şirketin
 durumunu yasal gereklere uygun hale getirememesi halinde şirketin feshine karar verilmesini istemiştir.
 
@@ -126,6 +140,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davacılar vekilinin temyiz itirazlar�
 
 ## Yargıtay 15. HD 2014/4607 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/289983300)
+
 Davalı süresinde verdiği cevap dilekçesinde, sözleşmelerdeki tahkim şartının geçerli olduğunu savunarak tahkim ilk itirazında bulunmuştur.
 
 …
@@ -135,6 +151,8 @@ Bu durumda açık ve kesin bir tahkim iradesinin varlığından söz edilemeyece
 
 ## Yargıtay 23. HD 2014/3124 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/114332500)
+
 Öte yandan, 6100 sayılı HMK'nın 408. maddesi "Taşınmaz mallar üzerindeki ayni haklardan veya iki tarafın iradelerine tabi olmayan işlerden kaynaklanan uyuşmazlıklar tahkime elverişli değildir." hükmünü içermektedir. İflas davaları, iki tarafın iradelerine tabi işlerden olmadığından, tahkime elverişli değildir.
 
 …
@@ -142,6 +160,8 @@ Bu durumda açık ve kesin bir tahkim iradesinin varlığından söz edilemeyece
 SONUÇ: Yukarıda açıklanan nedenlerle, asıl davada davacı vekilinin temyiz itirazlarının kabulü ile hükmün, asıl davada davacı yararına BOZULMASINA …
 
 ## Yargıtay 15. HD 2007/4389 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/863571800)
 
 Davalı taraf cevabında; hakem bildiriminin Milletlerarası Tahkim şartına uygun olarak yapıldığını, geçerli olduğunu buna yönelik itirazın ancak hakem mahkemelerinde yapılabileceğini savunarak davanın reddini istemiştir.
 

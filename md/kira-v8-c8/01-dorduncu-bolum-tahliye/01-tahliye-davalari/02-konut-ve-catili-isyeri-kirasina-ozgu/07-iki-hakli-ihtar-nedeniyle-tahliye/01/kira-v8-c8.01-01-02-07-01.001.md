@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2021/1314 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/720126200)
+
 … 18. Daha önce de belirtildiği gibi kira sözleşmesinde kiracının esas edimi kiralananın kullanımı karşılığında ödemeyi üstlendiği kira bedelidir. Kiracı, aksine sözleşme ve yerel âdet olmadıkça, kira bedelini ve gerekiyorsa yan giderleri, her ayın sonunda ve en geç kira süresinin bitiminde ödemekle yükümlüdür (TBK m. 314). Ödeme günü geçmesine rağmen kira bedelinin ödenmemesi hâlinde, kiraya verene TBK’nın 315. maddesi uyarınca temerrüt ihtarında bulunarak verilecek sürede ödeme yapılmadığı takdirde sözleşmeyi fesih yetkisi tanınmıştır. Kiracının bu temerrüt ihtarıyla verilen sürede ödemeyi yapması hâlinde, TBK’nın 315. maddesi gereğince kiraya verenin kira sözleşmesini fesih yetkisi yoksa da kanun koyucu, TBK’nın 352/2. maddesindeki düzenleme ile kiracının kira bedelini her defasında temerrüt ihtarıyla ödemesi durumuna karşı kiraya vereni koruyarak bu “ihtar ile ödeme” nin suistimal edilmesini önlemek istemiştir. Genel itibariyle her iki düzenlemenin (TBK m. 315 ve m. 352/2) kiracının sözleşmeyle ödemeyi üstlendiği kira parasını ödememe ya da (ihtarın tebliğinden sonra olmak üzere) geç ödeme sebebine dayandığını söyleyebiliriz.
 
 19\. İhtarın kira bedelinin belirli bir ifa zamanında ödenmemesi nedeniyle gönderilmiş olmasıyla kiraya verenin haklı sayılması gerekir. İki haklı ihtarın aynı kira süresi içinde yapılması bir ön şart olarak sayılmaktadır. Aynı kira süresinden anlaşılması gereken ise, kira sözleşmesi bir yıldan kısa süreli olduğunda taraflarca kararlaştırılmış olan bu süre, kira sözleşmesi bir yıl ise bu ilk bir yıl ve TBK’nın 347/1. maddesi uyarınca birer yıl yenilemelerde uzayan birer yıllarda, bir yıldan daha uzun süreli kiralarda ise kiranın başlangıç tarihine göre hesaplanabilecek olan birer kira yılı veya bir kira yılını aşan sürenin anlaşılması gerekir (Kanık, Hikmet: Yargıtay Uygulamasında Kira Hukuku Davaları, Ankara 2021, s. 1304-1305).
@@ -30,6 +32,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 20\. İki haklı ihtar nedeniyle tahliyeye karar verilebilmesi için, aynı süre içinde kiracının muaccel olduğu hâlde iki ayın kira bedelini ödememesi, kiraya verenin de ödenmeyen her bir ay kira bedeli için kiracıya ayrı ayrı ödeme ihtarında bulunmuş olması gerekmektedir. İhtarların kira bedellerinin muaccel olması sonrasında yapılması gerekir. Ödenmeyen aylar üst üste gelen iki ay bile olsa kiraya verenin her ay kira bedeli için ayrı ihtar çekmiş olması aranır. …
 
 ## Yargıtay 3. HD 2025/3576 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1160316700)
 
 … IV. DEĞERLENDİRME VE GEREKÇE
 
@@ -40,48 +44,70 @@ Sözleşme ile kiraya verenin aleyhine olacak şekilde süre bitiminden belli bi
 
 ## Yargıtay 3. HD 2018/1505 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/409135600)
+
 … 6098 sayılı TBK' nun "Dava süresinin uzaması" başlıklı 353. maddesinde tahliye nedenleri bakımından bir sınırlama ve tahdit getirilmemiş olup TBK' nun 350. maddesinde düzenlenen ihtiyaç nedenine, TBK' nun 352/1 maddesinde düzenlenen taahhüde, TBK' nun 352/2. maddesinde düzenlenen iki haklı ihtara dayalı tahliye davalarına, TBK' nun 352/3. maddesinde düzenlenen kiracının aynı şehirde başka konutu olması nedenlerine dayalı tahliye davalarına ilişkin dava süresinin uzamasına dair genel düzenleme yapıldığı ve yapılan düzenleme ile TBK' nun 352/1. maddelerinde düzenlenen taahhüde dayalı tahliye davaları için ayrık tutulmadığı bu defaki incelemeden anlaşılmıştır.
 
 Somut olayda; taraflar arasında imzalanan 01.01.2012 başlangıç tarihli ve 3 yıl süreli kira sözleşmesinin varlığı hususunda uyuşmazlık bulunmamaktadır. Davalı kiracı; 24.04.2012 tanzim tarihli taahhütname ile taşınmazı 31.12.2014 tarihinde tahliye edeceğini taahhüt etmiştir. …
 
 ## Yargıtay 6. HD 2015/9421 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/160337600)
+
 Türk Borçlar Kanununun 352/2. maddesi uyarınca iki haklı ihtar nedeniyle açılacak tahliye davasının kira süresinin, bir yıldan uzun süreli kiralarda ihtarların yapıldığı kira yılının bitiminden başlayarak bir ay içinde açılması zorunludur. İki haklı ihtar nedeniyle açılan davada tahliyeye karar verilebilmesi için kiracıya bir yıldan kısa süreli kira sözleşmelerinde kira süresi içinde, bir yıl ve daha uzun süreli kira sözleşmelerinde ise bir kira yılı veya bir kira yılını aşan süre içinde kira bedelini ödemediği için yazılı olarak iki haklı ihtarda bulunulması gerekir. İhtar tebliğinden sonra yapılan ödemeler iki haklı ihtarın oluşmasına engel teşkil etmez. Süresiz sözleşmelerde ve kira parasının yıllık ödenmesi gereken hallerde iki haklı ihtar oluşmaz. Kira sözleşmesinde muacceliyet koşulunun bulunması halinde muaccel hale gelen kira parasının tek ihtarla istenmesi gerektiğinden bu kira parasının bölünüp değişik ihtarlarla istenerek iki haklı ihtara konu yapılması mümkün değildir.
 
 ## Yargıtay 6. HD 2015/3140 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/151030600)
 
 Davada dayanılan ve taraflar arasında düzenlenen 01.04.2013 başlangıç tarihli kira sözleşmesinin bir yıl olan süresi 31.03.2014 tarihinde sona ermiştir. Yukarıda açıklandığı üzere; Türk Borçlar Kanununun 352/2. maddesi uyarınca iki haklı ihtar nedeniyle açılacak tahliye davasının, bir yıl ve bir yıldan uzun süreli kiralarda ihtarların yapıldığı kira yılının bitiminden başlayarak bir ay içinde açılması zorunludur. Davanın kira sözleşmesinin bitim tarihinden itibaren bir ay içinde açılması gerekirken, bu süre geçtikten sonra 20.05.2014 tarihinde açılması nedeniyle süresinde açılmadığından, mahkemece süre yönünden davanın reddine karar verilmesi gerekirken, bu husus gözetilmeyerek yazılı şekilde tahliye kararı verilmesi usul ve yasaya aykırıdır.
 
 ## Yargıtay 6. HD 2014/8454 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/97583400)
+
 Türk Borçlar Kanununun 352/2. maddesi uyarınca açılacak iki haklı ihtar nedenine dayalı tahliye davasının kiralayan tarafından açılması gerekir. Kiralayan durumunda olmayan malikin bu davayı açabilmesi için daha önce kiracıya ihtar göndererek kiraların kendisine ödenmesini istemesi ondan sonra ihtarları göndermesi gerekir. Kiralayanlar birden fazla ise ihtarları birlikte göndermeleri ve yine davayı da birlikte açmaları zorunludur. Bu hususlar dava hakkına ilişkin olup, mahkemece kendiliğinden nazara alınır.
 
 ## Yargıtay 6. HD 2014/5419 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/97407400)
 
 Türk Borçlar Kanun'unun 352/2. maddesi uyarınca açılacak iki haklı ihtar nedenine dayalı tahliye davasının kiraya veren tarafından açılması gerekir. Kiraya veren durumunda olmayan malikin bu davayı açabilmesi için daha önce kiracıya ihtar göndererek kira paralarının kendisine ödenmesini istemesi ondan sonra ihtarları göndermesi gerekir. Kiraya verenler birden fazla ise ihtarları birlikte göndermeleri ve yine davayı da birlikte açmaları zorunludur. Bu hususlar dava hakkına ilişkin olup, mahkemece kendiliğinden nazara alınır.
 
 ## Yargıtay 6. HD 2014/4780 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/307574100)
+
 Türk Borçlar Kanununun 352/.... maddesi uyarınca açılacak iki haklı ihtar nedenine dayalı tahliye davasının kiralayan tarafından açılması gerekir. Kiralayan durumunda olmayan malikin bu davayı açabilmesi için daha önce kiracıya ihtar göndererek kiraların kendisine ödenmesini istemesi ondan sonra ihtarları göndermesi gerekir. Kiralayanlar birden fazla ise ihtarları birlikte göndermeleri ve yine davayı da birlikte açmaları zorunludur. Bu hususlar dava hakkına ilişkin olup, mahkemece kendiliğinden nazara alınır.
 
 ## Yargıtay 6. HD 2013/13396 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/529662400)
 
 Türk Borçlar Kanununun 352/2. maddesi uyarınca açılacak iki haklı ihtar nedenine dayalı tahliye davasının kiralayan tarafından açılması gerekir. Kiralayan durumunda olmayan malikin bu davayı açabilmesi için daha önceden kiracıya ihtar göndererek kira paralarının kendisine ödenmesini istemesi, ondan sonra ihtarları göndermesi gerekir. Kiralayanlar birden fazla ise ihtarları birlikte göndermeleri ve yine davayı da birlikte açmaları zorunludur. Bu hususlar dava hakkına ilişkin olup, mahkemece kendiliğinden nazara alınır.
 
 ## Yargıtay 6. HD 2013/12808 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/537399100)
+
 Türk Borçlar Kanununun 352/2. maddesi uyarınca açılacak iki haklı ihtar nedenine dayalı tahliye davasının kiralayan tarafından açılması gerekir. Kiralayan durumunda olmayan malikin bu davayı açabilmesi için daha önceden kiracıya ihtar göndererek kira paralarının kendisine ödenmesini istemesi, ondan sonra ihtarları göndermesi gerekir. Kiralayanlar birden fazla ise ihtarları birlikte göndermeleri ve yine davayı da birlikte açmaları zorunludur. Bu hususlar dava hakkına ilişkin olup, mahkemece kendiliğinden nazara alınır.
 
 ## Yargıtay 6. HD 2013/12253 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/534422500)
 
 Taraflar arasında düzenlenen 1.1.2007 başlangıç tarihli ve yedi yıl süreli kira sözleşmesi konusunda bir uyuşmazlık bulunmamaktadır. 01.01.2011 başlangıç tarihli ve yedi yıl süreli kira sözleşmesiyle 500 m² yüzölçümünde arsa vasfındaki taşınmaz kiraya verilmiş olup, "boş arsa" olarak teslim edileceği kararlaştırılmıştır. Bu durumda kiralananın Türk Borçlar Kanunu'nun 299.maddesinde tanımı yapılan adi kira hükümlerine tabi olduğunun kabulü gerekir. Davacı kiralayan davalı hakkında ... 5. İcra Müdürlüğü'nün 2012/4880 sayılı, ... 3. İcra Müdürlüğü'nün 2012/5670 sayılı icra takip dosyalarında yaptığı takiplere dayanarak 6570 Sayılı Yasadan kaynaklanan iki haklı ihtar nedeniyle kiralananın tahliyesini talep etmiş, mahkemece yapılan yargılama sonunda davanın kabul edilerek taşınmazın tahliyesine karar verilmiştir. İki haklı ihtar nedeniyle tahliye davaları yürürlükten kaldırılan 6570 Sayılı Yasanın 7/e maddesi ile yürürlükte bulunan Türk Borçlar Kanunu'nun 352/2.maddesinde düzenlenmiştir. Her iki maddedeki düzenleme de konut ve çatılı işyerleri kira sözleşmelerine ilişkindir.
 Olayımızda, dava konusu kiralanan arsa vasfında olduğuna göre Türk Borçlar Kanunu'nun 352/2.maddesinin olayımızda uygulanması mümkün değildir. Bu nedenle mahkemece Türk Borçlar Kanunu'nun 352/2.maddesine dayanarak arsa vasfındaki taşınmazın tahliyesi için açılan davanın reddine karar verilmesi gerekirken, tahliyeye karar verilmesi doğru değildir.
 
 ## Yargıtay 6. HD 2013/12074 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/537377800)
+
 Türk Borçlar Kanununun 352/2. maddesi uyarınca açılacak iki haklı ihtar nedenine dayalı tahliye davasının kiraya veren tarafından açılması gerekir. Kiraya veren durumunda olmayan malikin bu davayı açabilmesi için daha önce kiracıya ihtar göndererek kiraların kendisine ödenmesini istemesi ondan sonra ihtarları göndermesi gerekir. Kiraya verenler birden fazla ise ihtarları birlikte göndermeleri ve yine davayı da birlikte açmaları zorunludur. Bu hususlar dava hakkına ilişkin olup, mahkemece kendiliğinden nazara alınır.
 
 ## Yargıtay 6. HD 2013/10526 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/573829100)
 
 Türk Borçlar Kanununun 352/2. maddesi uyarınca açılacak iki haklı ihtar nedenine dayalı tahliye davasının kiraya veren tarafından açılması gerekir. Kiraya veren durumunda olmayan malikin bu davayı açabilmesi için daha önce kiracıya ihtar göndererek kiraların kendisine ödenmesini istemesi ondan sonra ihtarları göndermesi gerekir. Kiraya verenler birden fazla ise ihtarları birlikte göndermeleri ve yine davayı da birlikte açmaları zorunludur. Bu hususlar dava hakkına ilişkin olup, mahkemece kendiliğinden nazara alınır.
 

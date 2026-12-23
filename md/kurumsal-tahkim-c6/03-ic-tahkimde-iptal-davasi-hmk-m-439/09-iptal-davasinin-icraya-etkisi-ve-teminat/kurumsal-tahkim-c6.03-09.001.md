@@ -104,6 +104,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 11. HD 2025/6277 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1181602500)
+
 Davacılar vekili dava dilekçesinde; müvekkilleri, davalı ve dava dışı kişiler arasında 12.01.2010 tarihli Hissedarlar Sözleşmesi imzalandığını, sözleşmenin 13. maddesi ile taraflar arasındaki uyuşmazlıklar bakımından tahkim şartı öngörüldüğünü, ... A.Ş. tarafından İsviçre'de bulunan ICC Milletlerarası Ticaret Odası Tahkim Divanı nezdinde müvekkilleri ve dava dışı kişiler aleyhine tahkim davası açıldığını, yargılama neticesinde ICC Tahkim Divanı'nca verilen 23.10.2018 tarihli kararın 686.b ve 687.h numaralı hükümlerinde ... A.Ş.'nin müvekkilleri ile dava dışı ...'a 133.920,28 İsviçre frangı, 17.162,19 euro ve 1.083,73 İngiliz sterlini ödemesine karar verildiğini, işbu hakem kararının niteliğine nazaran New York Sözleşmesi'nin uygulama alanına girdiğini ve sözleşmede yer alan tüm tenfız şartlarını taşıdığını ileri sürerek ICC Uluslararası Tahkim Mahkemesinin 23.10.2018 tarihli 21294/EMT/GR sayılı tahkim kararının 686.b ve 687.h hükümlerinin tenfizine karar verilmesini talep etmiştir.
 
 …
@@ -120,6 +122,8 @@ A.Ş.), 1 numaralı davalı (...) aleyhine açtığı davanın kısmen reddine i
 VI. SONUÇ: Yukarda açıklanan nedenlerle, davalı vekilinin temyiz itirazlarının reddi ile Bölge Adliye Mahkemesince verilen kararın HMK'nın 370/1 hükmü uyarınca ONANMASINA …
 
 ## Yargıtay 6. HD 2023/3348 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/982947400)
 
 Davacı vekili dava dilekçesinde özetle; davacı vekili, taraflar arasında 13.05.2008 tarihinde akdedilen sözleşme ile davalının Demirpark Alışveriş Merkezi ve Dedeman Zonguldak Otelinin mekanik tesisat işlerini işlerinin yapımını üstlenen davalı tarafça sözleşmeden doğan alacaklara ilişkin anlaşmazlık yaşandığını, davalının tahkim yoluna başvurduğunu, hakem kurulu anlaşmazlığına ilişkin 02/12/2022 tarihli hakem kararı ve 20/02/2023 tarihli Hakem Heyeti Kararı'nın tavzihi, düzeltilmesini ve tamamlanmasına ilişkin ek karar verdiğini, oyçokluğu ile alınmış bir karar bulunmadığını, heyetin hakediş hesaplamasını sözleşme hükümlerine göre yapacağına ilişkin tutanağa rağmen yetkinin aşıldığını, geçici kabul ve kesin hakediş yapılmadığını, ilave iş hesaplama yönteminin yanlış olduğunu, tarafların eşitliği ilkesine riayet edilmediğini, ispat yükü karşı tarafta olmasına rağmen kendilerinde bilgi ve belge bulunmaması sebebiyle davacının iddialarının doğru kabul edildiğini, davacının hazırlamış olduğu hakediş taslağı üzerinden karar verilmesinin hatalı olduğunu, denetime elverişli hesap raporu alınmadan karar verildiğini, üç heyet üyesinin mutabık kaldığının teknik rapor bulunmadığını, hakediş
 hesaplamaları nihai kararla gönderildiğini, taraflarınca sözleşme kapsamında yapılan ödemenin 1.443.171,53 TL olduğunu, ödemelerin hakem kararında 1.395.000 TL olarak dikkate alındığını, ek kararda ise 1.388.000 TL olarak kabul edildiğini, hesaplamada gecikme bedeli kesintisi yapılması gerektiğini, yüklenicinin teknik yeterlilikte personelin bulunmama sebebiyle hakedişinden kesinti yapılmasının gerektiğini, mimari, statik ve mekanik, elektrik ve peyzaj projelerinin tamamı dava dışı firmaya fatura karşılığı yaptırılmasına rağmen bu bedelin hakedişten düşülmesi gerektiğini, sözleşmede sabit fiyat esası belirlendiğini, yeni birim fiyat belirlemesi üzerinden hesaplama yapılmasının doğru olmadığını, daha önceki hakem heyeti dosyasında teknik bilirkişi raporuyla davacının hakedişi 120.165,16 TL belirlenmişken, heyet raporu bağlayıcı iken bu raporun dikkate alınmadığını, fazi başlangıç tarihinin yanlış belirlendiğini, hakem heyeti kararının ve ek kararın iptaline karar verilmesini talep ve dava etmiştir.
@@ -147,6 +151,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanunun 370 nci 
 
 ## Yargıtay 6. HD 2023/246 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/885439600)
+
 İlk Derece Mahkemesince bozmaya uyularak yeniden yapılan yargılama sonucunda; asıl davanın reddine, birleşen dava bakımından bozma olmadığından bu konuda yeniden karar verilmesine yer olmadığına, karar verilmiştir.
 
 …
@@ -166,6 +172,8 @@ Milletlerarası hakem kararlarının icra edilebilmesi için, hakem kararının 
 Mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına göre yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA …
 
 ## Yargıtay 6. HD 2022/1422 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/752738300)
 
 Asıl davada davacı vekili, davalı şirketin dava dışı Ukrayna Savunma Bakanlığı Girişimi Ukrayna Kargo Hava Yolları Şirketi ile aralarındaki ticari ilişki nedeniyle işbu yabancı şirkete 352.043,56 USD borçlu olduğuna dair Ukrayna Ticaret ve Sanayi Odası Uluslararası Ticari Arbitraj Mahkemesinin Hakem Kararının Isparta 2. Asliye Hukuk Mahkemesinin 2005/566 Esas - 2006/301 Karar sayılı ilamı ile tenfizine karar verildiğini, kararın kesinleştiğini, bu karar üzerine borçlu-davalı şirket aleyhine ilamlı icra takibine geçtiğini, kesinleşen takibe rağmen borcun ödenmediğini, müvekkilinin gerek Isparta 2. Asliye Hukuk Mahkemesinin dava dosyasındaki gerekse Adana 3. İcra Müdürlüğünün takip dosyasındaki tüm alacakları takip ve dava hakları ile gayri kabili rücu olmak üzere noter huzurunda temlik aldığını, temlik sözleşmesinin icra dosyasına bildirilip, muhatabı-davalı-borçluya da tebliğ edildiğini, davalının herhangi bir itirazın söz konusu olmadığını, temlik alacağının yaklaşık 13 yıldan beri ödenmediğini, Isparta 2 Asliye Hukuk Mahkemesi 2005/566 Esas, 2006/301 Karar sayılı ilamının yerine getirilmediğini, mahkemece belirlenen kesin alacağın 352.043,56 USD olduğunu ileri sürerek, davalı ...
 Tic. Ltd. Şti. İİK'nın 177. maddesi gereğince iflasına karar verilmesini talep ve dava etmiştir.

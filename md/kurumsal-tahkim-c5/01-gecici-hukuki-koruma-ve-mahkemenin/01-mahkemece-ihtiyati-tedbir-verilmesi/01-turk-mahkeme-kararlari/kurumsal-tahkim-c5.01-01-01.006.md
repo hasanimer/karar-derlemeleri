@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Ankara BAM 21. HD 2023/648 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/899060000)
+
 Davacı vekili dava dilekçesinde özetle; müvekkili .... A.Ş ile .... Şti. arasında bir taşıma işi gerçekleştirilmesi için sözleşme akdedildiğini, sözleşme çerçevesinde ......Ltd Şti'nin ... Şubesi tarafından düzenlenmiş, 100.000,00-USD bedelli 22.08.2013 tarihli, ... no.lu kesin teminat mektubunu müvekkili şirkete verdiğini, müvekkili şirket tarafından 30.12.2013 tarihinde teminat mektubunun paraya çevrilmesinin davalı bankadan talep ettiğini, davalı banka tarafından İskenderun 1. Asliye Hukuk Mahkemesi'nin 2013/150 D. İş. sayılı dosyası üzerinden teminat mektubunun paraya çevrilmemesi için ihtiyati tedbir konulduğu ifade edilerek ödeme yapılmadığını, ilerleyen süreç için müvekkili ile ......Ltd Şti arasında ... hakemliğinde yürütülen tahkim yargılamasında ......Ltd Şti'nin davasının reddedildiğini, ihtiyati tedbirin tamamlayıcı merasimi olan tahkim yargılamasının son bulduğunu, HMK m.414/4 hükmüne göre tedbir kalkmış olduğundan, müvekkili tarafından Ankara 41.
 Noterliği'nin 30.04.2015 tarihli ... yevmiye no.lu ihtarnamesi ile davalı bankaya tedbirin kalktığım gösteren hakem heyeti ve mahkeme kararlarının asılları sunularak ödeme yapılması talep edildiğini, ancak bir ödeme yapılmadığından Ankara 7. İcra Müdürlüğü nezdinde 2015/21929 E. saydı takip başlatıldığını, davalı tarafından takibe itiraz edildiğini, Ankara 10. İcra Hukuk Mahkemesi'nin 2016/174 Esas 2016/316 Karar Sayılı dosyasında; teminat mektubunun İİK m.68 anlamında belge olmadığı gerekçesi ile itirazın kaldırılması başvurularının reddedildiğini, bu sırada teminat mektubunun lehdarı ... tarafından yeniden bir tahkim yargılaması başlatıldığını ve bu kez; ...'den oluşan hakem heyeti tarafından ikinci tahkim yargılaması yürütüldüğünü ancak hakemlerin karar toplantısı yaparak bir karar veremediklerini, dolayısıyla teminat mektubunun paraya çevrilmemesine dair ihtiyati tedbir kararını ayakta tutabilecek hiçbir yargılama kalmadığını, Ankara 41. Noterliği'nin 17.12.2018 tarihli ... yev. no.lu ihtarnamesi keşide edilerek davalı ...'tan teminat mektubuna istinaden ödeme yapması talep edildiğini ancak ödeme yapılmadığını, ...
 Şubesi tarafından düzenlenmiş 100.000,00-USD bedelli 22.08.2013 tarihli, ... no.lu kesin teminat mektubundan kaynaklanan 76.347,56- USD'nin yabancı paralara uygulanacak faizi ile davalıdan alınarak müvekkiline ödenmesine karar verilmesini talep ve dava etmiştir.
@@ -49,6 +51,8 @@ Davacı vekilinin istinaf başvurusunun HMK'nın 353/(1)-b.1 maddesi gereğince 
 
 ## İstanbul BAM 53. HD 2023/420 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/905515800)
+
 Davacı vekili istinafında; yapılan ek işlerin tutarının avans tutarını karşılayamaya yetip yetmeyeceği karşı tarafın imzasıyla yapılan ek işlerin ne olduğunun ek-6 da belirtildiğini, işin karşı taraf yüzünden tamamlanamadığına ilişkin e postalar- sunulan muavin defterinin yaklaşık ispat için yeterli olduğunu, karşı tarafın işi yapmayı engellemekte olduğunu, davacının davalıya borcunun olmadığını, davalının teminat miktarını aşan borcu olduğunu, taraflar arasında yazılı sözleşme yapıldığını, %83 iş yerine getirildiğini, 199.930,00-TL tutarında ek iş yapıldığını, iş sahibi tarafnıdan hak ediş yapıldığını, davacı tarafından 472.000,00-TL'lik fatura kesildiğini, ancak karşı tarafın 407.064,00-TL'lik kısmını ödediğini, geri kalan 64.935,00-TL ile ek işler içinde KDV dahil 235.918,00-TL olmak üzere toplam 300.854,00-TL borcu olduğunu, verilen teminat mektubu işlevini yerine getirdiğini, davalı tarafından hak edişlerin haksız yere yapılmadığını, karşı tarafın kusurlu hareketlerinden işlerin tamamlanamadığını, taraflar arasında tahkim anlaşması yapılmış ise de tahkim hakem heyeti atanması zaman alacağından ihtiyati tedbir kararı verilmesi gerektiğini belirterek istinaf talebinde
 bulunmuştur. Tedbir talep eden yüklenici karşı taraf ile yaptıkları eser sözleşmesi kapsamında işi tamamlayamadığını belirterek talep eden tarafından verilen teminat mektubunun kötüniyetli olarak bozdurulacağından bahisle teminat mektubu üzerinde ihtiyati tedbir konulmasına karar verilmesini talep etmiştir.
 
@@ -57,6 +61,8 @@ bulunmuştur. Tedbir talep eden yüklenici karşı taraf ile yaptıkları eser s
 kesintisi yapılarak ödemelerin yapıldığı anlaşılmaktadır. Davacı tarafından yapılan işin bedeli ile ek işlerin ve bedelinin tespiti ile buna göre kesilecek avans tutarının belirlenmesinde toplanacak taraf delilleri doğrultusunda yapılacak yargılama sonucunda belirlenecek olup, teminat mektubunun niteliği dikkate alındığında yaklaşık ispat koşulu ve bu bağlamda HMK'nın 389. maddesindeki şartlar henüz gerçekleşmemiştir. Bu nedenle mahkemece dosya kapsamındaki delillerin değerlendirilmesi suretiyle, bu aşamada, davacı vekilinin teminat mektubunun nakde çevrilmesinin tedbiren durdurulmasına ilişkin ihtiyati tedbir talebinin reddine karar verilmiş olması yerinde olmuştur. Açıklanan nedenlerle, 6100 sayılı HMK'nın 355. madde hükmü uyarınca istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak ve kamu düzeni gözetilerek yapılan istinaf incelemesi sonucunda, dosya kapsamına, kararın dayandığı delillerle yasaya uygun gerektirici nedenler ve ileri sürülen istinaf sebeplerine göre, mahkeme ara kararında usul ve esas yönünden yasaya aykırılık bulunmadığı anlaşılmakla, davacı vekilinin istinaf başvurusunun HMK'nın 353/1-b-1. bendi gereğince esastan reddine karar verilmesi gerekmiştir.
 
 ## İzmir BAM 11. HD 2023/299 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/868813400)
 
 TALEP :
 İhtiyati tedbir isteyen davacı vekili, davalı şirket kurulmadan önce, davalı şirketin tek ortağı ve yetkili temsilcisi olan ... ile arsa sahipleri arasında 14.07.2016 tarihli düzenleme şeklinde taşınmaz satış vaadi ve arsa payı karşılığı inşaat sözleşmesi imzalandığını, davalı şirketin tüzel kişilik kazanmasından sonra bu kez arsa malikleri ile davalı şirket arasında aynı konuda noterde düzenlenen 04.01.2018 tarihli ek sözleşme bağıtlandığını, müvekkili şirket temsilcisi ... ile ... arasında 04.08.2016 tarihli "İş Ortaklığı Sözleşmesi" imza edildiğini, sözleşmenin "Amaç" başlıklı 3. maddesinde işin ortaklaşa yapılması ile iş ortaklığının yönetim usulü, kar zarar dağıtımı ve iş ortaklığının tasfiye usulünü saptamak gibi konuları ifa etmek amacıyla sözleşme yapıldığının açıklandığını, sözleşmenin 2/a maddesindeki tarafların kuracağı sermaye şirketlerinin işveren tanımında geçen gerçek kişilerin yerine geçebileceklerine dair hükmüne uygun olarak davalı şirket ile müvekkili şirket arasında 14.10.2017 tarihli iş ortaklığı sözleşmesi imzalandığını, temel sözleşme olan 04.08.2016 tarihli sözleşmenin 15. maddesinde arsa sahibi ve müteahhit firma arasında yapılan sözleşme gereğince her hak
@@ -79,6 +85,8 @@ Davalı vekili, İzmir 3. Asliye Ticaret Mahkemesinin ihtiyati tedbirin devamın
 
 ## İzmir BAM 20. HD 2022/2047 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/853201700)
+
 Mahkemece; yukarıda yazılı gerekçelerle ihtiyati tedbir talebinin kabulüne karar verildiği, davalı banka vekili tarafından yapılan itiraz üzerine 03.10.2022 tarihli ara karar ile itirazın reddine karar verildiği, bu ara karara karşı davalı banka vekili tarafından istinaf kanun yoluna başvurulduğu anlaşılmıştır.
 
 …
@@ -91,6 +99,8 @@ kuralı çerçevesinde şu aşamada mahkemece verilen tedbir kararında usul ve 
 Karşı taraf/davalı vekilinin İzmir 6. Asliye Ticaret Mahkemesi'nin 2021/437 Esas sayılı dosyasından verilen 03/10/2022 tarihli ara kararına yönelik istinaf itirazlarının HMK’nın 353/1-b.1. maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2022/1716 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/828572300)
 
 6100 sayılı HMK'nın 390. maddesi hükmü uyarınca; ihtiyati tedbir, dava açılmadan önce, esas hakkında görevli ve yetkili olan mahkemeden; dava açıldıktan sonra ise ancak asıl davanın görüldüğü mahkemeden talep edilir.
 Milletlerarası Tahkim Kanunu'nun 3. maddesi hükmü uyarınca; bu kanunda mahkeme tarafından yapılacağı belirtilen işlerde, davalının yerleşim yeri veya olağan oturma yeri ya da işyerinin bulunduğu yer asliye hukuk mahkemesi; davalının Türkiye’de yerleşim yeri, olağan oturma yeri veya işyeri yoksa İstanbul Asliye Hukuk Mahkemesi görevli ve yetkilidir.Her ne kadar itiraz eden taraf Türkiye'de yerleşim yerinin bulunmadığını ve yetkili mahkemenin HMK'nın 9. maddesi uyarınca malın bulunduğu yer olan İzmir Asliye Ticaret Mahkemeleri olduğunu beyan ederek yetki ve görev itirazında bulunmuş ise de, talep eden tarafın talebini dayandırdığı sözleşmede tahkim şartının düzenlendiği ve Mahkemece ihtiyati tedbir kararının HMK ile Milletlerarası Tahkim Kanunu'nun 6. maddesi uyarınca verildiği anlaşılmakla açıklanan yasal düzenlemeler uyarınca yetkili olduğu, yine talep konusunun dayanağının deniz alacağı olmaması sebebiyle görevli olduğu, Mahkemece verilen karar tarihi itibariyle derdest başka bir değişik iş dosyasının da bulunmadığı görülmekle itiraz edenin görev, yetki ve derdestliğe ilişkin istinaf sebepleri yerinde görülmemiştir.
@@ -105,6 +115,8 @@ A.Ş.'ye hitaben yazılan yazıda, emtiaya ilişkin mülkiyet ihtilafı bulundu�
 HÜKÜM: Yukarıda açıklanan nedenlerle; İhtiyati tedbire itiraz edenin istinaf başvurusunun KABULÜ ile; İstanbul 20. Asliye Ticaret Mahkemesi'nin 26/08/2022 tarih ve 2022/257 D. İş - 2022/256 Karar sayılı ek kararının HMK'nın 353/1-b2 maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 13. HD 2022/1533 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/832558900)
 
 Dava, yabancı hakem kararının tenfizi talebine ilişkindir.
 
@@ -122,6 +134,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davalılar vekilinin istinaf başvu
 
 ## İstanbul BAM 12. HD 2022/1310 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/807904900)
+
 TALEP: İhtiyati tedbir talep eden vekili; elektrik satışı yapan müvekkili ile elektrik üretimi yapan davalı şirket (...) arasında 31.12.2020 tarihli Genel Sözleşme, aynı tarihli Genel Sözleşme'ye Ait Seçim Listesi, …
 
 …
@@ -136,6 +150,8 @@ Açıklanan nedenlerle; ihtiyati tedbire itiraz eden vekilinin istinaf sebepleri
 HÜKÜM: Yukarıda açıklanan nedenlerle: İhtiyati tedbire itiraz eden vekilinin istinaf başvurusunun kabulüne; İstanbul 19. Asliye Ticaret Mahkemesi'nin 19/06/2022 Tarih (Ek karar) 2022/151 D.İş - 2022/151 Karar sayılı hükmün HMK.'nın 353(1)a-3 gereği KALDIRILMASINA;"İhtiyati tedbire itiraz karara bağlanmak üzere dosyanın tahkim kuruluna gönderilmesi yönünde karar verilmek üzere dosyanın mahkemesine gönderilmesine" İstinaf yoluna başvuran ihtiyati tedbire itiraz eden tarafından yatırılan 80,70-TL peşin istinaf karar harcının istek halinde kendisine iadesine, Dosya üzerinde yapılan inceleme sonunda HMK 353(1)-a maddesi uyarınca kesin olmak üzere oy birliği ile karar verildi. 29/09/2022 …
 
 ## İstanbul BAM 43. HD 2022/1238 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/829849600)
 
 İLK DERECE MAHKEMESİ KARARI: İhtiyati haciz talep eden vekili istinaf dilekçesinde özetle;
 İstinaf konusu kararda mahkemece ''Söz konusu sunulan belgelerin alacağın varlığı, muaccel olduğu konusunda yaklaşık ispata yeterli değildir.'' denilerek sunulan belgelerin yaklaşık ispata yeterli olmadığı kanısına varıldığını, ihtiyati haciz kararına ilişkin olarak Yargı içtihatlarının, alacağın varlığına kanaat getirilmesinin yeterli olduğunu, bu kanaatın oluşabilmesi için ise ''Sözleşme'' ve ''İhtarnamenin'', hatta başlı başına ''Dekontun'' yeterli olduğunu bu sebeple de ihtiyati haciz talebinin kabulüne karar verilmesi gerekliliğini dile getirmekte olduklarını, somut durumda müvekkilleri ile karşı taraf arasında ticari ilişki olduğu ve sunulmuş olan sözleşme, dekont ve ihtarname ile ticari ilişki olduğunun açık olduğunun, alacağın miktarı açısından ise taraflarca imzalanan sözleşmenin gayet açık ve ticari iş niteliğinde olduğunu, ayrıca sözleşmenin ''...' isimli bölümünde de belirtildiği üzere ifaya eklenen cezai şart yaptırımı bulunduğunu, alacağın miktarının basit bir hesaplamayla ortaya çıkacak nitelikte olduğunu, mahkemenin alacağın varlığı ve miktarına ilişkin yargılama gerektirdiği gerekçesinin yerinde olmadığını, aleyhine ihtiyati haciz kararı verilmesi istenen borçlunun

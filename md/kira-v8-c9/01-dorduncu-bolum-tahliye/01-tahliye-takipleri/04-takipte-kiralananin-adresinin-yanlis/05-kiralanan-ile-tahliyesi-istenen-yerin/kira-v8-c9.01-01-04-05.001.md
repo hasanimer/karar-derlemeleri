@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 12. HD 2021/11640 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/728800900)
+
 Takip talebinde 01/05/2004 başlangıç tarihli ve 12 ay süreli kira sözleşmesine dayalı olarak ... Yeni Hal 28-30 nolu ... yerinin tahliyesi istenmiş olup, ödeme emri ekinde ise 16.04.2002 başlangıç tarihli ve ... ... Hanı E Blok No:4 nolu dükkana ilişkin kira sözleşmesi sunulmuş olsa da, dava sırasında tahliyesi istenilen taşınmaza ilişkin yazılı kira sözleşmesi dosyaya ibraz edilmiş olup, takip talebinde tahliyesi istenilen taşınmaz ile sonradan dosyaya ibraz edilen kira sözleşmesindeki taşınmazın adresinin aynı olduğu anlaşılmıştır. Borçlu tarafından takip talebine ve ödeme emrine eklenen kira sözleşmesine karşı çıkılmamış takip talebinde tahliyesi istenilen taşınmaz adresi ile takip talebine eklenen kira sözleşmesindeki taşınmaz adresinin birbirinden farklı olduğu itirazı ileri sürülmemiştir. Davalı kiracının kira akdine itirazının bulunmadığı nazara alındığında taraflar arasındaki kiracılık ilişkisi kesinleşmiştir.
 Bu durumda takip talebinde yazılı olan kiralanan taşınmaz bakımından borçlunun temerrüdünün gerçekleşip gerçekleşmediği üzerinde durularak sonucuna göre bir karar verilmesi gerekirken ilk derece mahkemesi tarafından yazılı şekilde davanın reddine ve Bölge Adliye Mahkemesince istinaf talebinin esastan reddine karar verilmesi isabetsiz olup bozmayı gerektirmiştir.
 

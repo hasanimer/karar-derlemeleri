@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2013/15531 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1029709400)
+
 Davacılar vekili, müvekkillerinin tahkim şartı içeren 17/03/2007 tarihli sözleşme ile davalıların hissedarı olduğu ...Aktifleştirilmiş Betonit A.Ş. işletmesini ve ...A.Ş. hissedarlarının kontrolündeki maden haklarını satın aldıklarını, sonrasında meydana gelen uyuşmazlıkların çözümü için davalılar aleyhine tahkim yoluna başvurulduğunu, hakem heyeti önünde davalıların da karşı dava açtıklarını, hakem heyetinin kararını verirken 4686 sayılı Milletlerarası Tahkim Kanunu'na aykırı olarak tarafların talepleri ile ilgili hiçbir müzakere yapmadıklarını, davacıların taleplerinden sadece ilki ile ilgili sonuç oylamasına gittiklerini, çoğunluk tarafından verilen hakem kararının yer ve tarih içermediği gibi karara karşı iptal davası açılabileceğinin de belirtilmediğini, hakem heyetinin 4686 sayılı Yasa'nın 10/E maddesinde emredici olarak düzenlenen görev belgesini hazırlamadığını, dava konusu tesisin hali hazır durumunun tespiti görevinin kanuna aykırı olarak genel mahkemelere devredildiğini, 21/08/2008 tarihli ara kararı ile karşılıklı anlaşma olmaksızın kendi ücretleri hakkında karar verildiğini, bazı ara kararlarını taraf avukatlarının iştiraki ile aldığını, böyle bir usulünün Türk tahkim
 hukukunda yer almadığını ileri sürerek, hakem kararının iptalini talep ve dava etmiştir.
 
@@ -43,6 +45,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davacılar vekilin
 
 ## Yargıtay 11. HD 2013/10504 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/521787500)
+
 Davacı vekili, taraflar arasında akdedilen 09.07.2008 tarihli şirket paylaşım protokolü hakkındaki İstanbul 41. Asliye Ticaret Mahkemesi'nin 2012/270 D.İş ve 2012/277 K. numarası ile kayda alınan hakem heyetince verilen 31.05.2011 tarihli kararın esas ve usul itibariyle hukuka aykırı olduğunu ileri sürerek, hakem heyeti kararının iptalini talep ve dava etmiştir.
 
 Mahkemece, iddia ve dosya kapsamına göre, 19.09.2010 tarih UG 2010/001 E. 2010/1 K. sayılı hakem kararının iptali istenmiş ise de, İstanbul 7.
@@ -54,6 +58,8 @@ Mahkemece, iddia ve dosya kapsamına göre, 19.09.2010 tarih UG 2010/001 E. 2010
 SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazının kabulü ile kararın davacı yararına BOZULMASINA …
 
 ## Yargıtay 17. HD 2013/8981 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/573458500)
 
 Davacı başvuru dilekçesinde, davacının desteğinin davalıya zorunlu mali sorumluluk poliçesi ile sigortalı aracın sürücüsü olarak aracı sevki sırasında meydana gelen trafik kazasında vefat ettiğini belirterek, fazlaya dair haklarını saklı tutarak eş... için 89.566,00.- TL, Muhammed için 4.891,00.-TL, ... için 8.746,00.-TL olmak üzere toplam 103.203,00.- TL destek tazminatının olay tarihinden itibaren işleyecek avans faizi ile tahsilini talep etmiştir.
 
@@ -69,6 +75,8 @@ bentlerde açıklanan nedenlerle davacılar vekilinin temyiz itirazlarının kab
 
 ## Yargıtay 17. HD 2013/8323 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/599641200)
+
 …
 
 edildiği, kesinleşen Hakem kararına ve toplanan delillere göre zararın trafik sigortası teminatı kapsamında bulunmadığı gerekçesiyle birleştirilen davanın reddine, asıl davada davalı araç maliki ve sürücüsünün davacının aracındaki hasara neden olduklarını, hasar miktarına itirazları bulunmadığını beyan ettikleri gerekçesiyle 2.767,43 TL'nin davalılar ... ve ...'ten dava tarihinden yasal faizi ile tahsiline karar verilmiş; hüküm, davalılar ...,... vekili temyiz etmiştir.
@@ -76,6 +84,8 @@ edildiği, kesinleşen Hakem kararına ve toplanan delillere göre zararın traf
 Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davalılar ...,... vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan hükmün ONANMASINA ve aşağıda dökümü yazılı 141 …
 
 ## Yargıtay 11. HD 2013/7440 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/508139300)
 
 Davacı vekili, müvekkili tarafından yapımı üstlenilen ve davalı nezdinde All Risk Sigorta Poliçesi ile sigorta örtüsü altına alınan ... Üniversitesi Merkezi Araştırma Laboratuarı inşaatının tamamlanıp geçici kabulleri de yapılarak teslim edildikten sonra yapıştırma cephe seramiklerinin düştüğünü, düşerken de klima ünitesine zarar verdiğini, hasar bedeli olarak 232.271,52 TL talep edilmesine rağmen davalı ... şirketince hasarın teminat dışı olduğundan bahisle ödeme yapılmadığını ileri sürerek, anılan meblağın yasal faizi ile birlikte tahsilini talep etmiş, ıslahla alacağın ....03.2011 tarihinden itibaren avans faizi ile birlikte tahsilini talep ve dava etmiştir.
 
@@ -89,6 +99,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle mahkemenin temyiz 
 
 ## Yargıtay 15. HD 2013/5181 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/100887900)
+
 Hakemlerce verilen kararın hüküm fıkrasının “2.2.H” bendinde “1990 yılı ödeneğinin yüklenici kusuru olmaksızın yıl içinde harcanamayan kısmına davalı idare tarafından düşük fiyat farkı uygulanmasından doğan alacakların tahsili talebi” ile ilgili olarak hüküm altına alınan 6.408.944 dolar eksik ödeme tutarına temerrüt tarihi olarak gösterilen 17.08.1991 tarihinden itibaren 3095 Sayılı Yasa’nın 4/a maddesine göre faiz yürütülmesine karar verilmiştir. Hakemlerce temerrüde esas alınan 24.01.1991 tarih ve PM 189 sayılı yüklenici ortak girişim tarafından yazılan yazı sadece ödenek aktarımı talebine ilişkin olup, fiyat farkından doğan alacağın ödenmesine ilişkin olmadığından temerrüde esas alınması ve hüküm altına alınan alacağa dava tarihi yerine bu tarihten itibaren faiz yürütülmesi doğru olmamıştır.
 
 Ayrıca hakem kararının hüküm fıkrasının “2.2.L” bendinde “bazı yapım hakedişlerinde hakedişin bir kısmı için düşük kurdan ödeme yapılmasından kaynaklanan alacak talebi” ile ilgili olarak hüküm altına alınan 6.195.065 dolar alacağa 01.05.2001 tarihi temerrüt tarihi kabul edilerek bu tarihten itibaren 3095 Sayılı Yasa’nın 4/a maddesine göre faiz yürütülmesine karar verilmiştir. Hüküm altına alınan alacak yönünden temerrüde esas alınan 01.05.2001 tarihli yüklenici ortak girişim yazısında, miktarı belirtilmiş bir alacağın gösterilmemesi ve bunun ödenmesinin istenmemiş olması nedeniyle temerrüde düşürücü nitelikte olduğu kabul edilemez. Bu nedenle hüküm altına alınan alacağa dava tarihi yerine 01.05.2001 tarihinden itibaren faiz yürütülmesi de doğru olmamıştır.
@@ -101,6 +113,8 @@ SONUÇ:Yukarıda 1. bentte açıklanan nedenlerle tarafların sair temyiz itiraz
 
 ## Yargıtay 20. HD 2012/14569 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/820479200)
+
 Davacı vekili 18.01.2011 tarihli dava dilekçesi ile tapuda davacılar adlarına hisseli olarak kayıtlı Göçerler Köyü (Mahallesi), 6641 ada 7 sayılı parselin, ormanla ilgisinin olmadığı, Hazine tarafından taşınmazın 6831 sayılı Yasanın 2/B madde uygulamasıyla Hazine adına orman sınırları dışına çıkarılan yerlerden olduğu savıyla açılan tapu iptal tescil davasının reddine ilişkin Antalya Asliye 4. Hukuk Mahkemesince 30.12.2009 gün ve 2009/443 - 526 sayı ile verilen kararın kesinleştiğini, bu kararda çekişmeli parsel için 2/B şerhinin yasal dayanağı bulunmadığını iddia ederek, bu bölümün tapu kaydının beyanlar hanesinde yer alan "6831 sayılı Yasanın 2/B uygulamasıyla Hazine adına orman sınırları dışına çıkarıldığına" ilişkin şerhin silinmesi istemiyle dava açmıştır.
 
 …
@@ -111,6 +125,8 @@ Arsa niteliği ve 361 m2 yüzölçümüyle tapuda paylı olarak davalı gerçek 
 
 ## Yargıtay 20. HD 2012/2367 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/574142100)
+
 İncelenen dosya kapsamına kararın dayandığı gerekçeye ve davacıların murisi ...'in taraf olduğu tapulama mahkemesinin 23.01.1968 gün ve 1956/980-16 sayılı kararı ile ...'in ve diğer bir kısım kişilerin tutunduğu Ağustos 1324 tarih 8 sıra numaralı tapu kaydının, çekişmeli 226 sayılı parselin bir kısmını kapsadığı, ancak tapu kapsamının orman tahdidi içinde kalmakla hukuki değerini yitirdiği, Orman Yönetimi ile Vakıflar Yönetimi arasındaki hakem kararının sadece taraflarını bağlayacağı, bu kişilerin hakem kararından yararlanamayacağı gerekçesiyle davalarının reddedildiği, kararın...ve diğer bir kısım gerçek kişiler, Orman …
 
 …
@@ -119,11 +135,15 @@ sözü edilen kararının Orman Yönetimi ve Vakıflar Yönetiminin temyizi aç�
 
 ## Yargıtay 15. HD 2012/1757 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/492346700)
+
 Hâl böyle olunca, taraflar arasındaki sözleşmenin geçerliliğini etkileyebilecek ve yüklenicinin taraf ehliyeti bulunup bulunmadığı hususunun değerlendirilmesini gerektiricek nitelikte olayların varlığı iddiasıyla yürütülen ceza soruşturmasının sonucu beklenmeden hakem heyetince verilen 23.07.2010 tarihli kararın kamu düzenine aykırı olduğu gözetilerek, davacı iş sahibi Botaş tarafından açılan hakem kararının iptâli istemine ilişkin davanın mahkemece kabulüne karar verilmesi gerekirken yazılı gerekçe ile reddedilmesi doğru olmamış, kararın bozulması gerekmiştir.
 
 SONUÇ:Yukarıda 1. bentte açıklanan nedenlerle davacının sair temyiz itirazlarının reddine, 2. bent uyarınca kararın temyiz eden davacı yararına BOZULMASINA …
 
 ## Yargıtay 11. HD 2011/11638 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1032796400)
 
 Davacı vekili, davalının, müvekkiline ait Tektaş Saatçilik ve Aksesuar Tic. A.Ş.'ne ait hisseleri satın aldığını, sonradan hisse bedeline mukabil fazla ödeme yaptığından bahisle, sözleşmeye istinaden hakem nezdinde istirdat davası açtığını, oysa aralarındaki uyuşmazlığa hakemin bakması için uyuşmazlığın belirli olması gerektiğini, taraflar arasındaki her türlü uyuşmazlığın çözümüne yönelik olarak düzenlenen tahkim şartının geçerli olmadığını, ayrıca hakem olarak tayin edilen kişinin tarafsızlığından söz edilemeyeceğini ileri sürerek, istirdat davasının hakem nezdinde görülemeyeceğinin tespitini, aksi halde hakemin reddini talep ve dava etmiştir.
 
@@ -141,6 +161,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazının ka
 
 ## Yargıtay 20. HD 2011/3624 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/820705500)
+
 Davacı Hazine 22.02.2008 tarihli dava dilekçesiyle ... Mahallesi 7517 ada 5, 6, 7, 8, 7518 ada 1, 2, 3, 4, 5 ve 6 parsel sayılı taşınmazların, 1947 yılında yapılıp kesinleşen orman kadastro sınırları içerisinde bırakıldığını, 1952 yılında koruma makisi olarak belirlendiğini, 1744 Sayılı Yasa ile değişik 6831 Sayılı Yasanın 2/B madde uygulaması sonucu kesinleşen işlemle Hazine adına orman sınırları dışına çıkartıldığını, hukuki dayanaktan yoksun ve yolsuz tescil niteliğindeki, davalı adına olan tapu kayıtlarının iptalini ve Hazine adına tescilini istemiş, Davalı ... davayı Vakıflar Yönetimine ihbar etmiş, Vakıflar Yönetimi davanın reddine istemiştir. Mahkemece KISMEN KABULÜNE, ...
 
 …
@@ -154,6 +176,8 @@ Yukarıda dördüncü bendde açıklanan nedenlerle, davacı Hazine, davalı ...
 
 ## Yargıtay 20. HD 2011/1710 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/821459000)
+
 Arsa niteliğinde ve 655 m2 yüzölçümündeki çekişmeli parsel, genel kadastroda 1947 yılı orman kadastrosu sınırları içinde olduğu için tapulama dışı bırakılan ve ihdasen Hazine adına tapuya tescil edilen ... Köyü 377 sayılı parsel ile Orman Yönetimi, Vakıflar Yönetimi ve bir kısım gerçek kişilerin açtıkları dava sonunda, Tapulama Mahkemesinin 27.06.1984 gün ve 1984/1064-890 sayılı kararının kesinleşmesiyle, kesinleşmiş orman kadastrosu sınırları içindeyse de, Vakıflar Yönetiminin tutunduğu tapu kaydı ve Hakem kararı kapsamında kaldığı için orman rejimi dışında bulunduğunun saptandığı gerekçesiyle ifrazen Muratpaşa Vakfı adına tapuya tescil edilip, Antalya Belediyesine satılan, 6350 m2 yüzölçümündeki 208 sayılı parselin 2981 Sayılı Yasa hükümlerin göre tevhit ve ifrazıyla oluşmuş, 208 sayılı parseldeki payları nedeniyle ... Belediyesi ve Davalı gerçek kişiler adına tapuya kayıt edilmiştir.
 
 …
@@ -161,6 +185,8 @@ Arsa niteliğinde ve 655 m2 yüzölçümündeki çekişmeli parsel, genel kadast
 karşı kadastro mahkemeleri ile genel mahkemelerde açılan davalarda davalı aleyhine vekâlet ücreti dahil, yargılama giderine hükmolunmaz.” ve 17. maddesi ile eklenen geçici 11. maddesine göre; “bu Kanunun 36/A maddesi hükmü, henüz infaz edilmemiş yargı kararlarındaki vekâlet ücreti dâhil yargılama giderleri için de uygulanır.” hükmü gereğince davalılar aleyhine yargılama giderleri ve vekalet ücretine hükmedilmesi doğru değil ise de; davalı ... Belediyesince temyiz de bu nedene dayanılmadığına göre diğer temyiz nedenleri yerinde değildir. Ancak kesinleşen orman kadastrosu sınırları içindeyken yine kesinleşmiş 2/B uygulamasıyla Hazine adına orman sınırları dışına çıkarılan bölümün 6831 Sayılı Yasanın 2/B uygulamasıyla Hazine adına orman sınırları dışına çıkarılan yer niteliğiyle Hazine adına tapuya tesciline karar verilmesi gerekirken, nitelik belirtilmeden tesciline karar verilmesi doğru değilse de, bu husus hükmün bozulmasını ve yeniden yargılama yapılması gerektirmediğinden hükmün düzeltilerek onanması uygun görülüştür. Bu nedenle, Kararın hüküm kısmında birinci bendde dördüncü satırda yer alan “…tapusunun iptaline ve davacı adına tapuya kayıt ve tesciline” cümlesi kaldırılarak …
 
 ## Yargıtay 11. HD 2010/10562 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1031803600)
 
 Davacı vekili, 07.11.1989 tarihinde Bahçeşehir adi ortaklığı ile müteahhit olarak hareket eden müvekkili arasında inşaat sözleşmesi akdedildiğini ve 12.11.1991 tarihli protokol ile adi ortaklığın feshi sonucu 07.11.1989 tarihli adi ortaklığın yerini davalı bankanın aldığını, 03.12.1991 tarihli sözleşmeye göre arsa maliklerine verilecek oran dışında binaların satışından elde edilecek hasılatın %86’sının davalıya, %8,4’nün ... İnş. A.Ş.’ne, %2,8’nin müvekkiline ve %2,8’nin ...
 A.Ş.’ne dağıtılmasının kararlaştırıldığını, 30.08.1998 tarihinde geçici kabulü yapılan ve 27.07.1999 tarihinde onaya sunulan 2.Etap 1.kısım inşaatine ait kesin hesabın 05.09.2001 tarihli sözleşme ve Bayındırlık İşleri Genel Şartnamesi'ne aykırı olduğunu, hak edişleri alabilmek için davalı tarafa verilen teminat mektupları için masraflar yapıldığını, davalıya verilen 1.778.000 YTL bedelli teminat mektubunun haksız nakte çevrildiğini, 141 nolu hak edişten davalının haksız olarak kesinti yaptığını, şap imalatı kalınlığının Bahçeşehir koordinasyon toplantısında 3cm artırıldığını, bu nedenle taşeron firmaya ekstra para ödemek durumunda kalındığını, bundan dolayı fiyat farkından davalının sorumlu olduğunu, yapım ve iskan harçlarından davalı sorumlu olmasına rağmen müvekkilinin ödediğini, tapu devirlerinin zamanında yapılmaması nedeniyle taşınmazların emlak vergilerinin müvekkili tarafından ödenmek durumunda kalındığını ileri sürerek, Bahçeşehir projesi 2.Etap 1.kısım kesin hesabının hükmen yapılmasına, müvekkilinin kısmi kesin hak edişte davalıya 1.185.033.485.948.-TL borçlu olmadığının tesbitine, kısmi kesin hak edişten müvekkilinin alacağı olan 582.205.919.789.-TL’den fazlaya dair
@@ -179,6 +205,8 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davacı vekilinin temyi
 
 ## Yargıtay 1. HD 2010/7702 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/923508300)
+
 Davacı,1376 ve 1377 parsel sayılı taşınmazların mülkiyetinin 775 Sayılı Yasanın 3.maddesi gereğince Didim Belediyesine geçtiği iddiası ile açılan davada taşınmazların davalı kurum adına tesciline karar verilerek tescil işleminin tapuda gerçekleştirildiğini, ancak tescilden sonra taşınmazların imar durumunun devir amacı ile bağdaşmayacak şekilde değiştirilerek büyük bir kısmının toplu konut alanı olarak düzenlendiğini bunun üzerine açılan Hakem dosyasında 1376 parselin tamamının 1377 parselin 115.221.36 m²lik kısmının mülkiyetinin Hazineye ait olduğunun tespitine karar verildiğini ileri sürüp 1376 parselin tamamı ile 1377 parselin 115.221.36 m² lik kısmının ifrazı ile Hazine adına tescilini istemiştir.
 
 Davalı, Belediye Meclisinin 7.11.2005 tarih, 35 sayılı kararı ile dava konusu parsellerin yeniden gecekondu önleme bölgesi olarak belirlenerek plana işlendiğini bildirip davanın reddini savunmuştur.
@@ -191,11 +219,15 @@ Dosya içeriğine, toplanan delillere, hükmün dayandığı yasal ve hukuksal g
 
 ## Yargıtay 15. HD 2010/3865 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/775201700)
+
 Maddi hata bulunduğu ileri sürülen dosya 26.12.2009 sayılı hakem kararı olup her nekadar hakem kararına karşı karar düzeltme isteminde bulunulamayacağı HUMK'da düzenlenmiş ise de olayda harç hesabında maddi hata yapıldığı ileri sürüldüğünden ve hakem kararının hüküm fıkrasında 75.172,50 TL'nin davalılardan tahsiline karar verilmiş olup, hüküm altına alınan bu miktara göre 4.465,20 TL harç alınması gerekirken Dairemizce 8.913,35 TL ilâm harcının davalılardan alınmasına karar verilmiş olmasının yerinde olmadığı görüldüğünden maddi hataya dayalı itirazın kabulüyle Daire kararımızın harç yönünden düzeltilmesi gerekmiştir.
 
 SONUÇ: Yukarıda açıklanan sebeplerle Dairemizin onama kararının kısmen kaldırılarak, kararın onuncu satırındaki (8.913,35) rakamının çıkartılarak yerine (4.448,05) rakamının, karar altındaki davalının harcıyla ilgili bölümde yer alan (8.930,50) rakamının çıkarılarak yerine (4.465,20), (9.004,40) rakamının çıkarılarak yerine (4.539,10), (8.913,35) çıkartılarak yerine (4.448,05) rakamlarının yazılmasına ve maddi hatanın bu şekilde giderilerek Daire kararının DÜZELTİLMESİNE aşağıda yazılı bakiye 4.448 …
 
 ## Yargıtay 20. HD 2010/3439 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/824874300)
 
 Çekişmeli ... Mahallesi 6824 ada 12 sayılı parsel, Orman Yönetimi, Vakıflar Yönetimi ve bir kısım gerçek kişilerin açtıkları dava sonunda, kesinleşmiş orman kadastrosu sınırları içindeyse de, Vakıflar Yönetiminin tutunduğu tapu kaydı ve Hakem kararı kapsamında kaldığı için orman rejimi dışında bulunduğunun saptandığı gerekçesiyle Tapulama Mahkemesinin 19.11.1974 gün ve 1970/303-211 sayılı kesinleşen kararı ile ... Vakfı adına tapuya tescil edilip, ... Belediyesine satılan 388 sayılı parselin 2981 Sayılı Yasa hükümlerine göre ifrazıyla oluşmuş, 388 sayılı parselden gelen payı nedeniyle ... Belediyesi adına kayıt edilmiş, tahsis ve satış ile tamamı davalı adına tapuya tescil edilmiştir.
 

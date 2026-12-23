@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2014/10468 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/101816800)
+
 Davacı vekili, müvekkilinin sahibi olduğu dava dışı şirket hisselerini, hise devri sözleşmesi ile davalıya devrettiğini, davalının müvekkiline karşı, fazla hisse devir bedeli ödediği gerekçesiyle sözleşmedeki tahkim şartı gereği hakeme başvurduğunu, bunun üzerine müvekkili tarafından açılan davada, tahkim şartının geçersiz olduğunun ve uyuşmazlığın hakemde görülemeyeceğine ilişkin karar verildiğini, bu karar üzerine hakemin dava dilekçesinin reddine karar verdiğini, hakem tarafından verilen bu kararın süresinde verilmediğinden batıl olduğunu ayrıca hakem kararında müvekkili yararına vekalet ücretine de hükmedilmediğini ileri sürerek hakemin süresinde karar vermemesi nedeniyle kararın batıl olduğunun tespitine, aksi takdirde de vekalet ücretine hükmedilememesi nedeniyle kararın iptaline karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, dava konu hakem kararından görevsizlik kararı verildiğini, mahkeme kararı ile uyuşmazlığın hakemde görülemeyeceğinin tespiti üzreine hakem süresinin uzatılması için talepte bulunmadıklarını, görev süresinin dolmuş olmasının hakemin verdiği görevsizlik kararına bir etkisinin bulunmadığını savunarak davanın reddini istemiştir.
@@ -37,6 +39,8 @@ SONUÇ: Yukarıda açıklanan açıklanan nedenlerle davacı vekilinin temyiz it
 
 ## Yargıtay 17. HD 2014/8921 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/106274600)
+
 Davalı vekili, DASK poliçesi genel şartlarının B.2 numaralı ve hasarların tespiti maddesi uyarınca tarafların zarar miktarında anlaşamadıkları halde uygulanacak usulün belirlendiğini, davacı tarafından dava açmadan evvel müvekkili şirkete yapılmış bir müracaat ile hakem-bilirkişi müessesesinin işletilmediğini, poliçeye aykırı olan bu durum karşısında dava şartının yerine getirilmediğini savunarak davanın reddini istemiştir.
 
 Mahkemece iddia, savunma ve tüm dosya kapsamına göre; tarafların poliçenin B.2 maddesi ile hakem bilirkişiye müracaat etmeyi kararlaştırdıkları ve kabul ettikleri, poliçede yer alan hakem bilirkişiye müracaat yolunun tahkim şartı niteliği taşıdığı ve cevap süresi içerisinde davalı tarafça ilk itiraz yoluyla ileri sürüldüğü,davacı tarafça uyuşmazlık konusu ile ilgili poliçenin B.2 maddesi uyarınca hakem bilirkişi yoluna müracaat edildiğine dair ispata elverişli bir delil ibraz etmediği gerekçesiyle davanın usulden reddine karar verilmiş,hüküm davacı vekili tarafından temyiz edilmiştir.
@@ -46,6 +50,8 @@ Dava, konut sigortası poliçesinden kaynaklanan tazminat istemine ilişkindir. 
 SONUÇ:Yukarıda açıklanan nedenlerle davacılar vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 13. HD 2014/6016 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/102811900)
 
 Davacı, davalı K. A.'nın 2007 yılında kurulan işletmelerinin yönetim kurulu başkanı olduğunu, diğer davalılar H. T. ve A.'ın da mali müşavir olduğunu, davalı ...'ın, üyelere işletmenin 2007-2008 yıllarında faaliyet göstermediğini söylemesine rağmen işletmenin faaliyette bulunduğunu, vergi dairesine yatırılması gereken KDV'nin yatırılmadığını, diğer davalılarla birlikte sahte raporlar düzenlenerek elde edilen paraları davalı ...'ın zimmetine geçirdiğini ileri sürerek oluşan 179.406.71.TL zararın davalılardan tahsiline karar verilmesini istemiştir.
 
@@ -60,6 +66,8 @@ Her ne kadar Mahkemece, davanın sözleşmeye aykırı davranmak suretiyle rapor
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün davacı yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2014/4043 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/114174300)
 
 Davacı vekili, müvekilili arsa sahibi ile davalılardan yüklenici L.. Ş.. arasında arsa payı karşılığı inşaat sözleşmesi yapıldığını, yüklenicinin süresinde inşaatı teslim etmediği gibi, sözleşme gereği kendisine düşecek olan ancak henüz haketmediği 2847, 2851 ve 2852 parsel sayılı taşınmazları diğer davalılara haricen sattığını ileri sürerek, fazlaya ilişkin hakları saklı kalmak kaydıyla 7.000,00 TL kâr mahrumiyeti, 1.000,00 TL eksik işler bedeli, 1.000,00 TL cezai şart ve 1.000,00 TL manevi tazminatın davalı L.. Ş..'dan tahsilini, aylık 250,00 TL ecrimisil bedelinin diğer davalardan tahsili ile taşınmaza olan müdahalelerinin men'ini talep ve dava etmiştir.
 
@@ -77,6 +85,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, davalı Z.. K.. v
 
 ## Yargıtay 13. HD 2014/2373 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/347393800)
+
 Davacı, 27.1.2011 tarihinde davalıya ait gayrimenkulun satışı konusunda anlaştıklarını, 28.6.2011 tarihine kadar devam eden sözleşmeye istinaden 14.5.2011 tarihinde alıcı bularak bu kişi ile sözleşme imzaladıklarını, ancak davalının tüm aramalara rağmen satış işlemine gelmemesi üzerine ihtar gönderip hakkında takip başlattıklarını, takibe haksız itiraz edildiğini ileri sürerek, takibe vaki itirazın iptalini talep etmiştir.
 
 Davalı, taraflar arasında imzalanan sözleşmenin 4. maddesine göre ihtilafın ... Ticaret Odası Tahkim Uzlaştırma Hakem bilirkişilik yönetmeliği uyarınca kurulacak hakem kurulu tarafından çözülmesi gerektiğini savunarak ilk itirazda bulunmuş, esastan da davanın reddini dilemiştir.
@@ -91,6 +101,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle kararın temyiz eden davacı yararına 
 
 ## Yargıtay 23. HD 2014/1720 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/112042200)
+
 Mahkemece, HMK.'nın 408. maddesine göre, taşınmaz mallar üzerindeki ayni haklardan veya iki tarafın iradelerine tabi olmayan işlerden kaynaklanan uyuşmazlıkların tahkime elverişli olmamasına rağmen bu yönde hakem heyetince karar verilmesinin doğru olmadığı gibi karardaki red ve kabul oranlarına göre arsa sahibi H..
 
 …
@@ -102,6 +114,8 @@ Bu durumda tahkim şartını da ihtiva eden yanlar arasındaki sözleşme, maddi
 SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, taraf vekillerinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 11. HD 2013/16901 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1042316300)
 
 Davacı vekili, taraflar arasında 04/04/2008 tarihli sözleşmenin 19. maddesi gereği aradaki sözleşmeden kaynaklanan ihtilafın hallini iki tarafın uygun göreceği hakem heyeti ile halledilmesinin kararlaştırıldığını, müvekkilinin aradaki borç alacak ilişkisinin halli için kendi hakemini tayin ettiğini, davalılara da hakemlerini tayin etmeleri için 1 aylık süre verildiğini, ancak davalıların kendi hakemlerini seçmediğini, ihtarnamelerine cevap vermediklerini ileri sürerek, iki hakem tayini taleplerinin kabulü hususunda karar verilmesini talep ve dava etmiştir.
 
@@ -118,6 +132,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle davalılar vekilinin temyiz itirazının
 
 ## Yargıtay 11. HD 2013/16283 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1041241300)
+
 Davacı vekili,......Bölgesi'nde metro çalışmaları esnasında 19 Eylül 2001 tarihinde meydana gelen tünel göçmesi neticesinde göçük altında kalan araçta oluşan 4.200 TL'lik tazminatın tahsili talebi ile müvekkili aleyhine dava açıldığını, davanın 22.12.2006 tarihinde kabul edildiğini ve verilen kararın kesinleştiğini, müvekkilinin icra dosyasına 13.935,12 TL ödeme yapıldığını, ancak “İstanbul Metrosu ...- Unkapanı Arası Metro İnşaatı İşi” kapsamında müvekkili ile davalılar “...- ... - ... - ... Ortak Girişimi” arasında yapılan ihale sözleşmesinin 21.5. maddesine göre bu zarardan davalıların sorumlu bulunduğunu ileri sürerek 13.935,12 TL'nin ödeme tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep ve dava etmiştir.
 
 …
@@ -132,6 +148,8 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenle, davalı Liberty Sigorta A
 
 ## Yargıtay 8. HD 2013/15822 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/436881800)
+
 Mahkemece takip konusu belgenin yabancı memlekette o ülkenin kanunlarına göre yetkili kılınmış noter tarafından düzenlendiği.....onandığı, bu haliyle ....... noterlerince düzenlemiş resmi senet ve İİK'nun 38. maddesinde belirtilen ilam mahiyetindeki belge vasfında olduğu, ayrıca taraflar arasında yapılan tahkim sözleşmesinde ........ bağlı arabulucu mahkemesi veya.....mahkemesinin görevli ve yetkili kılınarak ikilem yaratıldığı, tahkim hususundaki iradenin kesin olarak ortaya konulması nedeniyle geçersiz bulunduğu belirtilerek itirazların ve şikayetin reddine karar verilmiştir.
 
 …
@@ -141,6 +159,8 @@ Bu durumda, Mahkemece, yukarıda açıklanan yasal düzenlemeler gereğince tara
 SONUÇ : Borçlu vekilinin temyiz isteminin kabulü ile Mahkeme kararının yukarıda yazılı nedenle İİK'nun 366 ve 6100 sayılı HMK'nun Geçici 3. maddesi yollamasıyla 1086 sayılı HUMK'nun 428. maddeleri uyarınca BOZULMASINA …
 
 ## Yargıtay 19. HD 2013/14255 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/525628700) ⚠ Bedesten künyesindeki karar tarihi (19.09.2013) metindeki hüküm tarihiyle (18.09.2013) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davalı vekili, davacı Yunan uyruklu şirket olduğundan teminat yatırmakla yükümlü olduğunu, dava konusu olayda Türk mahkemelerinin milletlerarası yetkisinin bulunmadığını, zira taraflar arasındaki münhasır ithalat sözleşmesinin (K) bendinde taraflar arasında doğabilecek her türlü uyuşmazlıkların karşılıklı anlayış içinde çözümleneceği ancak anlaşmaya varılamaması durumunda uyuşmazlığın davacının faaliyet gösterdiği mahaldeki mahkeme tarafından nihai olarak karara bağlanacağının açıkça belirtildiğini, sözleşmede mevcut tahkim şartı gereği dava konusu uyuşmazlığın tahkim usulü ile çözülmesi gerektiğini ileri sürerek davanın reddini istemiştir.
 
@@ -155,6 +175,8 @@ Ne var ki Mahkemece taraflar arasındaki sözleşmenin anılan bendinde tahkim �
 SONUÇ : Yukarıda açıklanan nedenlerle taraflar arasındaki sözleşmenin (K) bendinde tahkim şartının varlığına ilişkin gerekçesi ile hüküm fıkrasının 1 no'lu bendinde yer alan “ HMK'nın 407 md. kapsamında ve özellikle sözleşmenin 23. md. ile taraflar arasındaki ihtilafta tahkim şartının öngörüldüğü ve öncelikle ve bağlayıcı biçimde tahkim süreci tamamlandıktan sonra uygulanacak hukukun belirleneceğine ilişkin tarafların iradelerinin uyuştuğu görülmekle, HMK'nın 114. md. kapsamında mahkememizin yargı hakkının bulunmadığı tahkim şartının bulunduğu, HMK 115/2.md. uyarınca dava şartı noksanlığı nedeniyle ve bu noksanlığın giderilmesi mümkün olmamakla dava şartı yokluğundan davanın usulden reddine” kısmının hükümden çıkarılarak hükmün düzeltilmiş bu şekliyle ONANMASINA …
 
 ## Yargıtay 19. HD 2013/12455 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/528654400)
 
 Davalı vekili, dayanak alınan hakem heyeti sözleşmesindeki imzanın müvekkili şirketin yetkilisine ait olmadığını bildirerek davanın reddini istemiştir.
 
@@ -172,6 +194,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün temyiz eden taraflar yararına
 
 ## Yargıtay 11. HD 2013/7612 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/508226200)
+
 Davacı vekili, müvekkili ile davalı şirket arasında 07/09/2009 tarihli bir çarter sözleşmesi aktedildiğini, bu anlaşma sonucunda bakır yükünün İspanya Huelva’dan İskenderiye’ye taşınması işinin müvekkili tarafından üstlenildiğini, taşımanın gerçekleştirilmiş olmasına rağmen davalıların 89.976,50 USD navlun bedelini ödemediğini ileri sürerek, bu bedelin ödenmesi talebini içeren icra takibine davalı tarafından yapılan haksız itirazın iptali ile takibin devamına, davalının %40’dan aşağı olmamak üzere icra inkâr tazminatına mahkûm edilmesine karar verilmesini talep ve dava etmiştir.
 
 …
@@ -184,6 +208,8 @@ sözleşmesinin kurulmuş olduğu kabul edilerek dava konusu uyuşmazlığın ya
 SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 11. HD 2013/3570 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/487827500)
 
 Davacı vekili, müvekkili ile davalı arasında çelik hasır yükünün ...-...arası taşınması konusunda çarter yapıldığını, navlun bedelinin 60.000 USD olarak belirlendiğini, ancak davalının 9.166 USD eksik ödeme yaptığını, yine ... günlük starya süresi tayin edildiği halde boşaltmada gecikmeler olduğunu, geminin limanda beklediği günler için 30.666 USD demuraj hakları doğduğunu, yapılan takibe haksız olarak itiraz edildiğini ileri sürerek, itirazın iptalini, icra inkar tazminatının tahsilini talep ve dava etmiştir.
 
@@ -198,6 +224,8 @@ Mahkemece, iddia, savunma, bilirkişi raporu ve dosya kapsamına göre, davalın
 SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davalı vekilinin sair temyiz itirazlarının REDDİNE, (...) numaralı bentte açıklanan nedenlerle davalı vekilinin temyiz itirazının kabulü ile hükmün davalı yaranına BOZULMASINA …
 
 ## Yargıtay 19. HD 2012/17896 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/821296100)
 
 Davacı vekili, müvekkilinin donatanı olduğu “Zinnet Mete” isimli geminin “...” markalı gemi ana makinesinde çalışma probleminin ortaya çıktığını, ana makinenin bazı parçalarının kısmi değişiminin öngörüldüğünü, ilgili parçaların temini için üretici ve satıcı firma olan davalı ... Diesel ve Turbo S.E Copenhagen şirketine izafeten ... Diesel ve Turbo Satış Ltd.
 
@@ -217,6 +245,8 @@ SONUÇ: Yukarıda açıklanan nedenle kararın BOZULMASINA …
 
 ## Yargıtay 13. HD 2012/10192 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/749647700)
+
 Davacı, yeminli mali müşavir olduğunu, davalı ile yeminli mali müşavirlik denetim ve tasdik sözleşmesi bulunduğunu, sözleşmesinin haksız olarak feshedildiğini,uzayan dönem için sözleşme bedelinin ödenmediğini bildirerek tahsili için başlattığı icra takibine yapılan itirazın iptali ile icra inkar tazminatına hükmedilmesini talep etmiştir.
 
 Davalı davanın reddini dilemiştir.
@@ -229,6 +259,8 @@ SONUÇ:Yukarıda açıklanan nedenle kararın davacı yararına BOZULMASINA …
 
 ## Yargıtay 19. HD 2012/9080 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/809072700)
+
 Mahkemece, dosya kapsamına göre, davacı tarafın Sistem Kullanım Anlaşmasının 14. maddesine uygun davranmadığı ve davalının süresi içinde uyuşmazlığın hakemde çözümlenmesi gerektiğine ilişkin itirazı karşısında 413/1 maddesi uyarınca ana dava ve birleşen davanın ayrı ayrı usülden reddine karar verilmiş, hüküm asıl ve birleşen davadaki davacı vekilince temyiz edilmiştir.
 
 …
@@ -239,6 +271,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle hükmün asıl dava ve birleşen davanı
 
 ## Yargıtay 19. HD 2012/8736 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/811537200)
+
 Tenfizi talep edilen Amerikan Tahkim Kurumu’nun kararında geçerli bir tahkim sözleşmesinin mevcut olup olmadığı tartışılmış, söz konusu kararda davalı tarafın cevabi faksında tahkim kuralını tadil etmediği, reddetmediği ya da itiraz etmediği, sadece ödeme şartları ve yükleme tarihlerine ilişkin olarak sözleşme şartlarına ilavelerde bulunduğu, davalının sözleşmenin şartlarını kabul etmiş gibi göründüğü, teslim ettiği mallar karşılığında ödemeyi kabul ettiği, böylece tahkim şartı da dahil olmak üzere sözleşmeyi kendi hareketiyle onayladığı, taraflar arasında anlaşmanın bulunmasının yeterli olduğu, ayrıca imzaya gerek olmadığı, Amerikan Tahkim Kurumu Ticari Kuralları’nın 8(a) maddesine göre hakemin kendi yetkisi, tahkim sözleşmesinin varlığı ile bu sözleşmenin kapsam ve geçerliliği hakkında karar verebileceği gerekçeleriyle uyuşmazlığın esası incelenerek tenfizi talep edilen karar verilmiştir.
 
 …
@@ -246,6 +280,8 @@ Tenfizi talep edilen Amerikan Tahkim Kurumu’nun kararında geçerli bir tahkim
 SONUÇ: Yukarıda açıklanan nedenle davalı vekilinin temyiz isteminin kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 15. HD 2012/2521 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/516400100)
 
 Hakem kurulunca davanın değeri 33.514.628,00 TL kabul edilerek reddedilen 26.035.828,05 TL üzerinden davalı Bakanlık yararına 98.030,82 TL vekâlet ücretine hükmedilmiştir. Oysa dava dilekçesine göre davanın değeri 67.014.627 ,00 TL olduğundan reddedilen kısım 67.014.627,00 TL - 7.478.799,95 TL = 59.535.827,05 TL'dir. Mahkemece karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesine göre reddedilen kısmı üzerinden 131.531,00 TL vekâlet ücretine hükmedilmesi gerekirken yazılı şekilde eksik vekâlet ücretine hükmedilmesi doğru olmamıştır. Yine dava değeri olan 67.014.627,00 TL ile red ve kabul edilen miktarlar oranlandığında davanın red-kabul oranı %11,159-%88,841 olmaktadır. Yargılama giderlerinin bu orana göre paylaştırılması gerekirken hatalı olarak belirlenen red kabul oranlarına göre paylaştırılması da doğru olmamıştır.
 

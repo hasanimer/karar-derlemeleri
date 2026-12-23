@@ -20,6 +20,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 1. D. 2007/872 E., 2007/1124 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/18331600)
+
 "Sözleşmede dava konusu işin sabit fiyatla yapılacağı kabul edilmiştir. Sözleşme 12.03.1992 tarihli olup öngörülen teslim tarihi ise 5.1.1993'tür. Bir sonraki yıla taşan beş günlük süre bir yana bırakıldığında iş, sözleşme yılında bitirilecektir. Yüklenici, sözleşmedeki fiyatlarla 1992 yılı içerisinde işin tamamlanacağını serbest iradesiyle kabul etmiştir. Ne var ki, kararlaştırılan sürede iş, davalı iş sahibinden kaynaklanan nedenlerle bitirilemediğinden ve bu sebeple müteakip yıla sarkan süre uzatımına, dolayısıyla ödenek aktarımına yüklenici davacı hak kazandığına göre, aktarılan ödenek miktarı için de fiyat farkı alması hakkaniyetin ve sözleşmelerde yarar/zarar dengesi ilkesinin sonucu olarak kabul edilmelidir. Dairemizin süre gelen uygulaması da bu doğrultudadır. Bundandır ki; Mahkemenin davalının sebep olduğu süre için fiyat farkı uygulaması yerindedir. Ancak bu uygulamada ihale tarihi olan Kasım/1991 değil, sözleşmenin tarihi olan 1992 yılı ilk dönemi fiyatları baz alınarak 1993 yılı fiyat farkının bulunması gerekir.
 Bunun gibi; uyarlama yapılırken, sözleşme 2886 Sayılı Yasaya tabi olmadığından 88/1381 sayılı Kararnameye tabi değil ise de uygulamada birliğin sağlanması ve dairenin kökleşen kararları nazara alınarak anılan Kararnameyle emsallerine tanınan fiyat farkı katsayısının bu işlere de uygulanmasıyla sonuca gidilmesi yerine, çeşitli kuruluşlarca ayrı ayrı bulunan temelde döneleri inşaat dışı mal ve hizmetlere de taşan Devlet İstatistik Enstitüsü Toptan Eşya Fiyat Endeksleri esas alınarak uyarlama yapılması ve hükme varılması isabetli olmamıştır.
 
@@ -34,6 +36,8 @@ Memleketimizde en geniş alanda kullanılan Bayındırlık İşleri Genel Şartn
 
 ## Yargıtay 15. HD 2011/3715 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/763451300)
+
 Asıl dava, taraflar arasında imzalanan 12.08.1992 tarihli Adana ... Barajı ve HES İnşaatı yapımına ilişkin eser sözleşmesinden kaynaklanmış olup ödenmemiş onaylanan ve onaylanmamış hakediş bedelleri, fiyat farkı, kur farkı alacaklarının tahsili, kesin ve mobilizasyon avans teminat mektuplarının iadesi istenilmiş, yargılamanın devamı sırasında paraya çevrilen mektuplar nedeniyle bu konudaki talep istirdada dönüştürülmüştür. Birleşen 1997/629 Esas sayılı dava ise aynı sözleşmeden kaynaklanmış olup Temmuz 1994 yılına kadar yapılan 22 ve 22/A nolu hakedişlerde belirtilen ve hakedişe bağlanmayan imalât bedelleri ile geçici işlerden kalan alacak istemlerine ilişkindir. Birleşen 1999/673 Esas sayılı dava ise yine aynı sözleşmeden kaynaklanmış olup, sözleşmenin feshi nedeniyle yapılan imalâtın muhafaza ve bakım masrafları, fazladan ödenen sigorta, damga vergisi, kullanılmış projelerin maliyet bedelleri, yasa değişikliği sebebiyle fazladan ödenen vergi ve fonlar, banka teminatlarına ilişkin banka masraflarının tahsili istemiyle açılmıştır.
 İş sahibince açılan 1998/503 Esas ve 2002/1372 Esas sayılı davalar ise, yüklenici tarafından yapılan feshin haksız olduğunun tespiti ile haksız fesih nedeniyle uğranılan zararların giderilmesi istemlerine yöneliktir. Davaların birleştirilerek yapılan yargılaması sonucunda asıl ve birleşen 1997/629 ile 1999/673 Esas sayılı davaların kısmen kabulüne, iş sahibi tarafından açılıp birleşen 1998/503 ile 2002/1372 Esas sayılı davaların reddine dair verilen karar taraf vekillerince temyiz edilmiştir.
 
@@ -47,6 +51,8 @@ Bunun yanında bir ve ikinci bilirkişi kurul raporları arasında alacak kalemi
 SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile hükmün taraflar yararına BOZULMASINA …
 
 ## Yargıtay 15. HD 2009/4498 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/855864900)
 
 Davacı ... asıl dava ve birleşen 2003/743, 2005/911 ve 2004/225 Esas sayılı dava dosyalarında, yüklenici ... Ltd.Şti. ... Ltd.Şti., ...
 
@@ -63,6 +69,8 @@ Açılan davalarla ilgili olarak yargılama devam ederken taraflar arasındaki (
 Nevar ki; ihale iş ve işlemleri 2886 Sayılı Devlet İhale Kanunu’na tâbi olmadan (FIDIC) kurallarına göre gerçekleştiğinden ve işe ait sözleşmenin, Kısım II. Özel Sözleşme Şartları bölümü aylık hakedişler başlıklı 60.1. maddesi (d) bendi ile “Md. 70’de açıklanan şekilde hesaplanmış fiyat ayarlamaları neticesi ortaya çıkan artış hakedişlere eklenecektir.” hükmünün getirilmesi ve sözleşmenin 70 nci maddesinde yüklenici alacaklarının (hakedişlerin) güncelleştirilmesine ilişkin hesap yönteminin ortaya konulmuş ve formüle bağlanmış olması karşısında sözleşme hükümleri uygulanarak ve güncelleştirme suretiyle ödenmeyen tüm hakediş bedelleri ve yüklenicinin ıslah talebi gözetilerek yüklenici alacağının belirlenmesi gerektiğinden sayın çoğunluğun yüklenicinin açtığı karşı davada talebini sınırlandırdığı, davalı idarenin de kabulünün aksine güncelleştirme yapılamayacağı yolundaki görüşüne katılmıyorum.
 
 ## Ankara BAM 27. HD 2025/1297 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1185168700)
 
 Davacı vekili, duruşmada tekrar ettiği rapora karşı beyan dilekçesini tekrar ederek, bilirkişi raporundaki tespit ve varılan sonuçlar itibariyle çelişkileri belirterek beyan ve itirazda bulunduklarını, bunların öncelikle değerlendirilerek ek rapor alınması yönündeki takdiri heyete bıraktıklarını, davalı vekili ise duruşmada rapora karşı yazılı itirazlarını tekrarla, talepleri doğrultusunda davanın reddine karar verilmesini talep ettiklerini belirtmiş olup raporda bozma ilamının gereğinin yerine getirildiği, itirazların karşılandığı, bir kısım itirazların kesinleşen hususlara yönelik olması bir kısım itirazların da raporda denetlenebilir şekilde giderildiği anlaşılmakla ek rapor alınmamasına karar verilmiştir.
 
@@ -82,6 +90,8 @@ c-Ödenmeyen 12 nolu hakediş bedeline yönelik olarak 273.835,35 USD alacağın
 
 ## Ankara BAM 31. HD 2025/206 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1126672000)
+
 Davalı vekili tarafından verilen cevap dilekçesinde özetle; Müvekkili kurum aleyhine açılmış olan hukuka aykırı davanın reddi gerektiğini, davanın zamanaşımı süresinden sonra açılmış olması nedeniyle zamanaşımı nedeniyle reddi gerektiğini, davacının sözleşme gereği yapımını üstlendiği işin yapımını; sözleşmeye, eklerine, projesine, iş programına ve işin devamında ...
 
 …
@@ -93,6 +103,8 @@ Dava, taraflar arasındaki konusu "... Şebekeleri Rehabilitasyon Projesi 1. Saf
 Ankara 4. Asliye Ticaret Mahkemesi'nin 28/09/2022 tarihli ve 2016/254 Esas 2022/713 Karar sayılı kararının, 6100 sayılı HMK’nun 353/1-a-6 maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 15. HD 2018/1351 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/443377500)
 
 İstanbul Anadolu 9. Asliye Ticaret Mahkemesi'nin 14/05/2018 tarih ve 2018/3175 D.İş, 2018/3648 Karar sayılı kararında usul ve esas yönünden yasaya aykırı bir durum bulunmamasına göre, davacı vekilinin istinaf başvurusunun HMK'nın 353/1-b-1 maddesi gereğince esastan REDDİNE, …
 

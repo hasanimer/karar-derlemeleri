@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2016/8701 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/277203100)
+
 Davacı vekili, müvekkili ile davalı arasında Milletler Arası Ticaret Odası Arabuluculuk ve Tahkim Kuralları Çerçevesinde tek hakem tarafından görülen tahkim yargılaması sonucunda 18681/MHM/EMT dava numaralı ve ... Nisan 2014 tarihli karar verildiğini, yabancı hakem kararının tenfizine yasal engel bulunmadığını, taraflar arasındaki tedarik sözleşmesinin ....maddesine göre tarafların tedarik sözleşmesinden doğan uyuşmazlıkların .... tahkim kurallarına uygun şekilde yürütülecek bir tahkim yargılaması ile çözüleceği konusunda anlaştıklarını, yabancı hakem kararlarının tenfizine ilişkin şartların .....
 
 …
@@ -43,6 +45,8 @@ SONUÇ :Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarını
 
 ## Yargıtay 11. HD 2016/7620 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/329606900)
+
 Davacı vekili, müvekkili tarafından davalı ... şirketine müvekkiline ait emtiaların ...
 
 …
@@ -56,6 +60,8 @@ Sigorta Tahkim Komisyonu'nca bozma ilamına uyularak, iddia, savunma ve tüm dos
 SONUÇ:Yukarıda açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile, hükmün davalı yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2016/5292 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/219324000)
 
 Davacılar, davalı şirket ile imzalanan “GSM Mobil Telefon Sistemi Kurulması ve İşletilmesi ile İlgili Lisans Verilmesine İlişkin İmtiyaz Sözleşmesi”nin, 8. maddesi gereğince, aylık brüt satışların %15’inin her ay Hazineye ödenmesi gerektiğini, davalı tarafından “bağlayıcı tarife belirleme işlemleri nedeniyle işletmecilere iade edilen bedeller üzerinden Hazine payı ve kurum masraflarına katkı payı ödenmemesi gerektiğine ve bu nedenle yapılan ödemelerin iadesine” ilişkin olarak, kendileri, Hazine Müsteşarlığı ve Ulaştırma Bakanlığı aleyhine Milletlerarası Ticaret Odası Tahkim Mahkemesinde (ICC) 17314/GZ Referans numarası ile dava açıldığını, Hakem Heyetince talebin kabul edildiğini, söz konusu kararın Kurumlar aleyhine olan kısımlarının 4686 sayılı Milletlerarası Tahkim Kanunu'nun 15. maddesinin, başta “kamu düzeni” olmak üzere ilgili maddeleri gereğince iptal edilmesi gerektiğini ileri sürerek, 24.2.2012 tarih ve 17314/GZ Referans numaralı ICC (Uluslararası Tahkim Mahkemesi) tahkim kararının Kurumlar aleyhine verilmiş olan hükümlerinin iptal edilmesine karar verilmesini istemişler, birleşen davada da davacı ..., aynı davalıya karşı açmış olduğu davada, söz konusu tahkim kararının
 aynı gerekçelerle aleyhe olan kısımlarının iptalini talep etmiştir.
@@ -74,6 +80,8 @@ SONUÇ: Yukarda açıklanan nedenlerle, temyiz edilen hükmün, temyiz eden ası
 
 ## Yargıtay 8. HD 2015/22651 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/157090600)
+
 Mahkemece, Uluslararası Tahkim Heyeti kararının iptali için açılan davada verilen kararın temyizden feragat edilmesi nedeniyle ... tarihinde kesinleştiği, bu konudaki şikayetin yerinde olmadığı, takipte fazla talebin bulunmadığı, tahkim kararındaki eksiklik veya yanlışlıkların icra hukuk mahkemesinde ileri sürülemeyeceği, infazın da tercüme edilen evrak ile sınırlı olması gerektiği, takipte Yasa'ya ve usule aykırılık bulunmadığı gerekçesiyle şikayetin reddine karar verilmiş, hüküm borçlu vekili tarafından temyiz edilmiştir.
 
 …
@@ -84,6 +92,8 @@ SONUÇ: Borçlu vekilinin temyiz itirazının kabulü ile Mahkeme kararının yu
 
 ## Yargıtay 12. HD 2015/10027 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/397739600)
+
 Alacaklı tarafından ... 1. Asliye Hukuk Mahkemesi'nin 2014/106 D.İş sayılı ve 15.10.2014 tarihli ihtiyati haciz kararının uygulanması için aynı gün icra müdürlüğüne başvurulduğu, borçlunun talebi üzerine icra müdürlüğünce 27.10.2014 tarihinde 7 günlük süre içerisinde esas takibe geçilmediğinden ihtiyati hacizlerin kaldırılmasına karar verildiği, bu sefer alacaklının ihtiyati hacizlerin kaldırılması işleminin durdurulması ve yeniden hacizlerin konulması talebi üzerine icra müdürlüğünce 31.10.2014 tarihinde tenfizin bir dava olmadığı ve esas takibe geçilmediği nedeniyle talebin reddetmesi üzerine, alacaklının memurluk kararının iptali talebi ile icra mahkemesine başvurduğu anlaşılmıştır.
 
 İİK.nun 264. maddesi ihtiyati haczi tamamlayan merasimin koşullarını ve ihtiyati haczin düşmemesi için gerekli işlemlerin nelerden ibaret olduğunu düzenlemektedir. Bu maddenin 1.fıkrası uyarınca ihtiyati haciz dava açılmadan veya icra takibine başlanmadan evvel yaptırılmış ise alacaklının, haczin uygulanmasından, haciz gıyabında yapılmışsa haciz tutanağının kendisine tebliğinden itibaren yedi gün içinde takip talebinde bulunması ya da dava açması zorunludur.Somut olayda; ... 1. Asliye Hukuk Mahkemesi'nin 2014/106 D.İş sayılı ve 15.10.2014 tarihli ihtiyati haciz kararının 15.10.2014 tarihinde icra müdürlüğüne sunularak uygulanmasının istendiği ve alacaklı tarafından ... 1. Asliye Hukuk Mahkemesi 2014/394 Esas sayılı dosya ile Milletlerarası Ticaret Odası Arabuluculuk ve Tahkim Kuralları çerçevesinde tek hakem tarafından verilen ... numaralı ve 24.04.2014 tarihli hakem kararının tenfizi için 15.10.2014 tarihinde dava açıldığı görülmüştür.Buna göre Milletlerarası Ticaret Odası Arabuluculuk ve Tahkim Kuralları çerçevesinde verilen hakem kararının tenfizi için açılan dava, İİK. nun 264/1.maddesinde belirtilen dava kavramı içine ihtiyati haciz geçerliliğini sürdürmektedir.
@@ -92,9 +102,13 @@ O halde mahkemece şikayetin kabulü gerekirken yazılı gerekçe ile reddine ka
 
 ## Yargıtay 11. HD 2015/9730 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/125955900)
+
 Bu durum karşısında, ICC Uluslararası Tahkim Mahkemesi tarafından verilen 27 Ekim 2011 tarih 16864/Z dosya nolu kesinleşmiş hakem kararı ve ekinin tanınma ve tenfizine ilişkin mahkemece verilen kararın temyiz incelemesi sonucunda verilen Dairemiz ilamına karşı karar düzeltme istenemeyeceğinden, karar düzeltme talep eden davalı A.. Ş.. vekilinin karar düzeltme dilekçesinin reddine karar vermek gerekmiştir.
 
 ## Yargıtay 11. HD 2015/5322 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/400394900)
 
 Davacı, Tacikistan'dan ...'ya ihraç edilen pamuk emtiasının, davalı şirket tarafından nakliyat emtia sigorta poliçesi ile sigortalandığını, emtianın yüklü bulunduğu araçta çıkan yangın sonucu malın zayi olduğunu, zararın poliçe teminat kapsamında olmasına rağmen davalı tarafından ödeme talebinin reddedildiğini ileri sürerek 39.700 USD tutarındaki tazminatın davalıdan tahsiline karar verilmesini talep ve dava etmiştir …
 
@@ -107,6 +121,8 @@ Tahkim komisyonu iddia, savunma ve tüm dosya kapsamına göre; taraflar arasın
 SONUÇ: Yukarıda açıklanan nedenlerden dolayı davalı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hakem kararının ONANMASINA …
 
 ## Yargıtay 11. HD 2014/6951 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/101754900)
 
 Davacılar vekili, asıl davada B ve C grubu hissedarları temsilen şirket yönetim kurulunda yer alan 4 adet yönetim kurulu üyesinin kendi aralarında anlaşarak A grubu hissedarları temsilen yönetim kurulunda yer alan üyelerin gıyaplarında şirket ana sözleşmesine ve yasal düzenlemelere aykırı olarak yönetim kurulu toplantıları yaptıklarını, karar almaları ve şirketi zarara uğratan işlemleri nedeni ile ortaklığın sürdürülemez hale geldiğini, B ve C grubu hissedarları temsilen şirket yönetim kurulunda yer alan üyelerin şirket ana sözleşmesinin 9. maddesine aykırı olarak şirket karar defterinde geçmiş tarihli boş sayfalar bırakarak usulsüz işlemlerine dayanak oluşturacak şekilde sonradan geçmiş tarihli yönetim kurulu kararları aldıklarını ve şirket mal varlığını piyasa fiyatlarının fahiş miktarda altındaki bedelle ihraç ettiklerini, bu hususların TTK'nın 531. maddesi kapsamında haklı sebep teşkil ettiğini ileri sürerek, şirketin feshine karar verilmesini talep ve dava etmiş; birleşen dosyada ise, genel kurulu yapılamayan, yasal olarak zaruri organları teşekkül edemeyen şirketin durumunun kanuna uygun hale getirilmesi için uygun bir süre verilmesine, verilecek süre zarfında şirketin
 durumunu yasal gereklere uygun hale getirememesi halinde şirketin feshine karar verilmesini istemiştir.
@@ -125,6 +141,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davacılar vekilinin temyiz itirazlar�
 
 ## Yargıtay 15. HD 2014/113 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/105709900)
+
 Dava, yanlar arasında 04.12.2006 tarihinde imzalanıp 05.01.2007 tarihinde yürürlüğe giren Me.... Ankara Alışveriş Merkezi PP03 AVM Yapısal İnşaat İşleri Sözleşmesi ve Ek Şartnamelerin uygulanması sırasında ortaya çıkan uyuşmazlık nedeniyle sözleşmenin 67.3 maddesindeki tahkim kaydına göre oluşturulan hakem kararının iptâli istemine ilişkindir. Mahkemece davanın kabulüne dair verilen karar, hakem davasının davalı-karşı davacısı iptâl davasının davalısı vekilince temyiz edilmiştir.
 
 Sözleşmenin yapıldığı tarihte yürürükte bulunan 1086 Sayılı HUMK'nın 516 ve devamı maddelerinde bu kanuna göre verilecek hakem kararına karşı temyiz kanun yoluna başvurabileceği kabul edilerek bozma sebepleri düzenlenmiştir. 01.10.2011 tarihinde yürürlüğe giren 6100 Sayılı HMK'nın 439. maddesinde hakem kararına karşı yanlızca iptâl davası açılabileceği hükmü getirilmiş ve iptâl sebepleri tahdidi olarak sayılmıştır. Hakem davası 13.05.2010 günü açılmıştır. Tahkim şartını düzenleyen sözleşmenin 67.3. maddesinde uyuşmazlıkların Uluslararası Ticaret Odası Uzlaştırma ve Tahkim Tüzüğü hükümlerince ve bu tüzüğe göre atanan bir veya daha çok hakemce halledileceği, sözleşme özel şartlar başlıklı bölümün 4. sayfa 5.1.b. maddesinde uygulanacak kanunların, hukuken geçerli kanunlar ve Türkiye Cumhuriyetinde yürürlükte olan kanunlar olacağı kabul edilmiştir. Bu düzenleme dışında tahkimle ilgili taraflar arasında yeni bir sözleşme ve ihtilafın HMK'ya göre çözümlenmesini kabul ettiklerine dair bir anlaşmanın varlığı da ileri sürülmemiştir.
@@ -137,6 +155,8 @@ Her ne kadar tahkim şartı ya da sözleşmesi yargılamanın devlet mahkemeleri
 SONUÇ:Yukarıda açıklanan nedenlerle hakem kararının davalı-karşı davacısı ve iptâl davasının davalısı M... İnş.Turz.ve İşl.A.Ş.'nin temyiz itirazlarının kabulüyle mahkeme kararının BOZULMASINA …
 
 ## Yargıtay 19. HD 2013/9912 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/572612000)
 
 Davacı vekili, müvekkili Hong Kong uyruklu şirket ile davalı şirket arasında konsantre krom cevherinin alım satımına ilişkin imzalanan 21.04.2009 tarihli Satış ve Satın Alma Sözleşmesinde 19. maddesinde kararlaştırılan tahkim şartı uyarınca sözleşmeden doğan uyuşmazlıkların Milletlerararası Ticaret Odası Tahkim Divanınca çözümleneceğini, yapılan tahkim yargılaması sonucunda 15.02.2011 tarihli Divan toplantısında onaylanan nihai tahkim kararı ile davalı şirketin müvekkili şirkete 624.375-Amerikan Doları tazminat ödemesine, davalı şirketin ayrıca 54.000 Amerikan Doları tahkim masrafları ile 30.000 Amerikan Doları yargılama masrafları ödemesine karar verildiğini ileri sürerek Milletlerarası Ticaret Odası (ICC) Tahkim Divanı'nın 15.02.2011 tarihli ve 16960/CYK sayılı tahkim kararının tenfizine karar verilmesini talep ve dava etmiştir.
 
@@ -151,11 +171,15 @@ SONUÇ : Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 8. HD 2013/7793 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/436907000)
+
 Somut olayda, icra takibine ve takas mahsup talebine konu olan ICC No: 13910/EC sayılı 20.02.2009 tarihli ilam niteliğindeki Milletlerarası Hakem Kararı'nın 4.bendinde "a) Davacı tarafından davalıya 63.366 YTL tutarında, b) Davalı tarafından davacıya 136.556,40 ABD Doları tutarında ödeme yapılmasına" şeklinde karar verilmiştir. Hükümde yer alan bu alacakların vekalet ücreti alacağı olduğuna dair açıklık bulunmamaktadır. Bu durumda takas mahsubuna engel bir durum yoktur. Şikayetin bu nedenlerle kabulü gerekirken yazılı gerekçeyle reddi isabetsizdir.
 
 SONUÇ : Borçlu vekilinin temyiz itirazlarının kabulü ile Mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366. ve 6100 sayılı HMK'nun Geçici 3. maddesi yollamasıyla 1086 sayılı HUMK'nun 428. maddeleri uyarınca BOZULMASINA …
 
 ## Yargıtay 13. HD 2012/25406 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/642935100)
 
 Davacı, davalı ile 10.3.2006 tarihinde... Avrupa Mobil Telefon Sisteminin Kurulması ve İşletilmesi ile İlgili Lisans Verilmesine İlişkin İmtiyaz Sözleşmesi" imzalandığını, davalı şirket tarafından, "10.3.2006 ile 31.12.2007 tarihleri arasında bayilere yapılan indirimler nedeniyle sehven fazladan ödenen miktarların tahsili ve ayrıca bu konudaki muarazanın önlenmesi (Mart 2008 itibariyle Hazine payı ve kurum masraflarına katkı payı hesaplanırken, hesaplamaya esas alınan brüt satışlardan, abonelere ve üçüncü kişilere satış öncesinde fatura üzerinden uygulanan indirim tutarlarının indirilmesinin imtiyaz sözleşmesine uygun olduğunun kabul ve tespiti)" talepleri ile Kurum, ... ve Hazine Müsteşarlığı aleyhine Milletlerarası Ticaret Odası (ICC) Tahkim Mahkemesinde 16172 referans numarasına kayden dava açıldığını, yapılan yargılama sonucunda Tahkim Heyetince, (Hakem Mahkemesinin yargılama yetkisine sahip olduğuna, "bayi primleri" ve "bayi stok koruma" nın "brüt satış" kapsamına girdiğine ve davalılara ödenecek esas pay matrahına dahil olduğuna, bunun dışında, …
 
@@ -164,6 +188,8 @@ Davacı, davalı ile 10.3.2006 tarihinde... Avrupa Mobil Telefon Sisteminin Kuru
 SONUÇ: Yukarda açıklanan nedenlerle temyiz edilen hükmün, temyiz eden davacılar yararına BOZULMASINA …
 
 ## Yargıtay 19. HD 2011/10626 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/811373700)
 
 Davacı vekili, davalı ile müvekkili arasında imzalanan iş makinesi satım sözleşmesinin 20.maddesinde tahkim şartı bulunduğunu ve dahası ihtilafın ...’nin ... kentinde bulunan ... Uluslararası Ticaret Odası Tahkim Mahkemesi nezdinde atanacak tek bir hakem tarafından karara bağlanacağının öngörüldüğünü ve bu prosedürün işletildiğini ve müvekkilinin alacaklı olduğunun belirlendiğini, kararın kesinleştiğini bildirerek iş bu kararın tamamen ve aynen tenfizine karar verilmesini talep etmiştir.
 
@@ -193,9 +219,13 @@ SONUÇ:Yukarıda (1) nolu bentte açıklanan nedenlerle davacının temyiz itira
 
 ## Yargıtay 15. HD 2011/4819 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/765327500)
+
 Bu durumda uyuşmazlık ticari satım sözleşmesinden kaynaklandığından ve aynı taraflar arasındaki Kadıköy 1. Asliye Ticaret Mahkemesi'nin 2009/618 Esas, 2010/664 Karar sayılı dava dosyası da ticari satım olarak nitelendirilip sonuçlandırıldığından ICC Milletlerarası Tahkim Mahkemesi tarafından da uyuşmazlık ticari satım olarak çözümlendiğinden, dosyanın temyiz incelemesini yapma görevi Yargıtay Yüksek 19. Hukuk Dairesi'ne ait olduğundan, dosyanın anılan görevli Yüksek Daire'ye gönderilmesi gerekmiştir.
 
 ## Yargıtay 19. HD 2009/8256 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16947800)
 
 Davalı vekili, davacının yabancı uyruklu şirket olduğundan teminat yatırması gerektiği gibi sözleşmedeki hakem şartının yok hükmünde olup, tenfizinin mümkün olmadığını, ayrıca hakem kararına konu faturaların sahte olduğundan bu halin kamu düzenine de aykırı olduğunu bildirerek davanın reddi gerektiğini savunmuştur.
 

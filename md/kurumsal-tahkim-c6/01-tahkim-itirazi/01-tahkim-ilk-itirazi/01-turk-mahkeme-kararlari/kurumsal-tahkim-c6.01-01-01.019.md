@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 45. HD 2025/819 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1158679700)
+
 ASIL DAVA Davacı vekili dava dilekçesinde özetle; taraflar arasında tam tasdik ve KDV iadesine yönelik sözleşmeler yapıldığını, tam tasdik hizmetine ilişkin ödemelerin hizmet verilen yıl sonunda ödeneceği ve KDV iadesi yönünden ise iade gerçekleştikten sonra asgari ücret tarifesi oranında yüzdelik ödeme yapılacağının belirlendiğini, sözleşmeler kapsamındaki hizmetlerin davalı adına yerine getirilmesine rağmen davalı tarafın müvekkilinin hak etmiş olduğu 2017-2018-2019 yıllarına ilişkin tam tasdik, 2017-2018 yıllarına ilişkin KDV iadesine yönelik ücretlerini ödemediğini iddia ederek; müvekkilinin 2017-2018-2019 yıllarına ilişkin tam tasdik hizmet alacağı, …
 
 …
@@ -44,6 +46,8 @@ H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Taraf vekillerinin is
 
 ## İstanbul BAM 43. HD 2025/506 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1142307100)
+
 İLK DERECE MAHKEMESİ KARARI:İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda,"... ... İnşaatı, ... işi için davacı kurum ile ...-...
 
 …
@@ -60,6 +64,8 @@ Somut olayda uyuşmazlık, taraflar arasında sözleşme veya işin icrasıyla i
 HÜKÜM:Yukarıda açıklanan nedenlerle: 1-Davalılar vekillerinin istinaf başvurularının HMK'nın 353(1)b-1 maddesi uyarınca ayrı ayrı ESASTAN REDDİNE …
 
 ## Sakarya BAM 7. HD 2025/450 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1129275300)
 
 Davacı vekili dava dilekçesinde özetle;Müvekkili sigorta şirketi'nin sigortalısı Kastamonu Entegre Ağaç Sanayi ve Tic.
 A.Ş'nin AMERODA AG ünvanlı firmadan CFR bazda satın alıp ithal ettiği gübre cinsi eşyanın Abugır (Mısır) Limanından İzmit Bay Limanına, 19 Ağustos 2018 tarihli konşimentoya 5.500,00 mton hasarsız, eksiksiz ve temiz (clean on board) olduğu kayıtlanarak RİMONA isimli gemi ile taşındığını, taşıma konusu eşyanın 28/08/2018 - 30/08/2018 tarihleri arasında gemiden tahliye edildiğini, 28/08/2018 günü tahliye esnasında geminin ambar duvarlarından dökülen metal parçacıklarından dolayı eşyanın kirlendiğini ve neticeten 125 mt kirli üre tahliye ile ayrı bir yerde toplandığını, tahliye başladığında ambar duvarlarından metal parçacıklarının döküldüğünün görülmesi üzerine sigortalı tarafından yapılan ihbar üzerine görevlendirilen bağımsız sigortalı ekspertiz kuruluşu sörveyörü tahliye devam ederken 29/08/2018 günü gemiye intikal ettiğini ve raporun tanzim edildiğini, 29/08/2018 günü 100 mton ürenin hasarlı olarak tahliye edildiğini, ayrıca gemide gözetim hizmeti veren uluslararası bağımsız gözetim şirketi ARTIMET İnternational Commodity Inspectors firması da eşyanın kirli/hasarlı olarak tahliye edildiğini tespit ederek tutanağa geçirildiğini, hasarlı/kirli olarak tahliye edilen eşya sigortalı
@@ -83,6 +89,8 @@ Dosyanın incelenmesinde; davacının sigortalısının dava dışı AMERODA AG 
 
 ## İstanbul BAM 7. HD 2025/433 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1122643500)
+
 DELİLLERİN DEĞERLENDİRİLMESİ VE GEREKÇE: Milletlerarası Ticaret Odasının ... dava nolu, 07/04/2021 tarihli tahkim kararının tenfizi istemine ilişkindir. Eldeki davada, davacı ... A.Ş. ile davalı ... A. Ş. arasında, üst hakkının tesisine yönelik 26.05.2010 tarihli ve ... yevmiye numaralı Resmî Senet imzalandığı, Üst Hakkı Sözleşmesinin 12. maddesinde tahkim kaydının bulunması nedeni ile üst hakkı bedelinin davacı lehine uyarlanması için tahkim başvurusunda bulunulduğunu, söz konusu tahkim sürecinin Milletlerarası Ticaret Odası(...)'nın ... numaralı dava dosyasında yürütüldüğü, davacı tarafça Prof Dr....’ın, davalı tarafça Prof.Dr....’nin hakem olarak atandığı, Bakırköy 4.Asliye Ticaret Mahkemesi’nin 2019/568 E, 2019/916 K sayılı kararı ile Prof Dr....’ın baş hakem olarak atandığı, tahkim yerinin İstanbul/Türkiye olarak belirlendiği, sözleşmeden kaynaklanan uyuşmazlıklarda uygulanacak hukukun Türkiye Cumhuriyeti hukuku olacağı hususunda mutabık kalındığı, bu nedenle tahkim yargılamasında Türkiye Cumhuriyeti Kanunlarının yani Türk Hukukunun usul ve esaslara ilişkin kurallarının yetkili kanun olarak uygulandığı ve oyçokluğu ile karar verildiği anlaşılmıştır.
 Türk Hukukunda Yabancı Hakem Kararları'nın tenfizine ilişkin farklı düzenlemeler bulunmaktadır. Bu düzenlemelerden birisi 5718 Sayılı Milletlerarası Özel Hukuk ve Usul Hukuku Hakkında Kanun olup bu kanunun 60 ve 63. maddeleri arasında yabancı hakem kararlarının tenfizi düzenlenmiştir. İkinci düzenleme Türkiye tarafından onaylanan Yabancı Hakem Kararları'nın Tanınması ve Tenfizi Hakkında NewYork Kanvansiyonu'dur. Ayrıca Türkiye'nin bazı devletlerle yaptığı iki taraflı adli yardımlaşma anlaşmalarında hakem kararlarının tanınması ve tenfizine ilişkin hükümler yer almaktadır. 4686 Sayılı Kanunun 1. maddesinde amacının, Milletlerarası Tahkime ilişkin Usul ve Esasların düzenlenmesi olduğunun ifade edildiği, devamında da yabancılık unsuru taşıyan ve tahkim yerinin Türkiye olarak belirlendiği veya bu kanun hükümlerinin taraflar ya da hakem veya hakem kurulunca seçildiği uyuşmazlıklar hakkında uygulanacağı ifade edilmiştir. Ayrıca Tahkim Anlaşması tanımı ve şekli ile mahkemede tahkim itirazı ve anlaşması başlıklarını taşıyan 4. ve 5. maddelerinin tahkim yerinin Türkiye dışında belirlendiği durumlarda uygulanacağı açıklanmıştır.
 Bu yasal düzenlemeler ışığında somut olaya konu taraflar arasındaki uyuşmazlıkta, tahkim yeri İstanbul/Türkiye olarak belirlenmiş, sözleşmeden kaynaklanan uyuşmazlıklarda uygulanacak hukukun Türkiye Cumhuriyeti hukuku olacağı hususunda mutabık kalınarak bu nedenle tahkim yargılamasında Türkiye Cumhuriyeti Kanunları yani Türk Hukukunun usul ve esaslara ilişkin kuralları yetkili kanun olarak uygulanmıştır. Buna göre, ... hakem kararı yabancı hakem kararı olarak kabul edilemeyecektir. Bahse konu karar Türk Hakem kararı olup milli hakem kararlarına göre infaz edilebileceğinden tenfizi mümkün değildir. Dolayısıyla ilk derece mahkemesince davanın hukuki yarar yokluğu nedeni ile reddine karar verilmesinde isabetsizlik görülmemiştir. Açıklanan nedenlerle ilk derece mahkemesi kararı usul ve yasaya uygun olduğundan davacı vekilinin istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b.1 maddesi ve 362/1-a maddesi gereğince temyiz yasa yolu açık olmak üzere esastan reddine karar verilmesi gerektiği kanaatine varılmış ve açıklanan nedenlerle aşağıdaki hüküm kurulmuştur.
@@ -91,10 +99,14 @@ HÜKÜM: Gerekçesi yukarıda izah edildiği üzere; 1-Bakırköy 7.Asliye Ticar
 
 ## Ankara BAM 31. HD 2025/375 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1138205500)
+
 Ankara Batı Asliye Ticaret Mahkemesi'nin 07/01/2025 tarihli 2024/388 D.İş 2024/381 Karar sayılı ek kararında özetle;
 Dosya incelendiğinde; taraflar arasında akdedilen sözleşme, dosyaya sunulu bulunan evraklar birlikte değerlendirildiğinde, taraflar arasında imzalanan sözleşme gereğince geçici kabulün yapıldığı, talep eden tarafça sözleşmeden doğan borca yönelik takip başlatıldığı, ayrıca yine sözleşme gereğince teminat mektubunun yarı bedelinin hükümsüz kaldığının anlaşıldığı, bu haliyle teminat mektubunun paraya çevrilmesi talebinin telafisi imkansız zararlar doğurabileceği; bununla birlikte ihtiyati tedbir kararının verilmesinden itibaren 30 gün içerisinde tahkim yoluna başvurulduğu, ihtiyati tedbir kararı veren mahkemenin bu aşamada sadece yaklaşık ispat koşullarının oluşup oluşmadığının denetlemekle yükümlü olduğu, borçlu tarafça ileri sürülen tahkim itirazının açılacak davada ileri sürülmesinin gerektiği, Yargıtayın yerleşik içtihatları çerçevesinde tahkim şartının olduğu uyuşmazlılarda da ihtiyati tedbir kararı verilebileceği anlaşıldığından şimdilik teminat karşılığında teminat mektubunun paraya çevrilmesinin engellenmesi yönünde tedbir kararı verildiğinden karşı taraf vekilinin ihtiyati tedbir kararına karşı yaptığı itirazın reddine dair karar verildiği görülmüştür.
 
 ## Sakarya BAM 7. HD 2025/282 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1129273200)
 
 İlk derece mahkemesince; "... Tahkim ilk itirazının kabulü ile; 6100 Sayılı HMK'nın 413/1.
 
@@ -103,6 +115,8 @@ Dosya incelendiğinde; taraflar arasında akdedilen sözleşme, dosyaya sunulu b
 Buna göre, taraflar arasındaki Ortak Girişim Anlaşması'nda tahkim şartının bulunduğu ve tahkim şartının uygulanabilir olması nedeniyle geçerli olduğu, taraflar arasındaki tahkim şartının sadece anlaşma ile sınırlı olmayıp taraflar arasındaki ilişkiden doğacak uyuşmazlıkları da kapsadığı, davalının süresi içinde tahkim itirazında bulunması nedeniyle mahkemece tahkim şartı yokluğundan davanın usulden reddine karar verilmesinin isabetli olduğu anlaşıldığından, davacı vekilinin istinaf istemi yerinde görülmemiştir.
 
 ## Ankara BAM 31. HD 2025/206 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1126672000)
 
 Davalı vekili tarafından verilen cevap dilekçesinde özetle; Müvekkili kurum aleyhine açılmış olan hukuka aykırı davanın reddi gerektiğini, davanın zamanaşımı süresinden sonra açılmış olması nedeniyle zamanaşımı nedeniyle reddi gerektiğini, davacının sözleşme gereği yapımını üstlendiği işin yapımını; sözleşmeye, eklerine, projesine, iş programına ve işin devamında ...
 
@@ -116,6 +130,8 @@ Ankara 4. Asliye Ticaret Mahkemesi'nin 28/09/2022 tarihli ve 2016/254 Esas 2022/
 
 ## İstanbul BAM 14. HD 2025/164 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1120607500)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ İlk Derece Mahkemesince yapılan yargılama sonucunda; "...Yapılan tercüme sonunda; Davalı tarafa mahkememizce çıkarılan tebligatın 25/01/2023tarihinde yapıldığı, hir ne kadar dava dosyasına davalı adına vekaletname sunulmuş ise de davalı vekiline dava dilekçesi ve eklerinin tebligat kanunu hükümlerine göre mahkememizce tebliğ edilmediği, vekaletnamenin sunulmasıyla yasal olarak tebligatın yapılmış sayılamayacağı, vekaletnamenin sunulduğu 22/12/2022 tarihinde yasal olarak yapılan bir tebligat bulunmadığından mahkememizin davalı asile yapılan 25/01/2023 tarihyi tebligat ile bağlı olduğu, tebliğ tarihi itibariyle davalının verdiği cevap dilekçesinin ve ilk itirazın yasal süre içinde yapıldığı anlaşılmıştır.
 
 …
@@ -128,6 +144,8 @@ HÜKÜM: Yukarıda açıklanan gerekçelerle; 1-HMK'nın 353/1.b.1 maddesi uyar�
 
 ## Ankara BAM 24. HD 2025/83 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1114125000)
+
 Dava; taraflar arasında kurulan adi ortaklığın fesih ve tasfiyesi ile alacak istemine ilişkindir.
 
 …
@@ -138,6 +156,8 @@ Somut olayda; taraflar arasında düzenlendiği kabul edilen "Ortak Çalışma A
 Bu durumda, mahkemece; tahkim ilk itirazının reddi ile işin esası hakkında yapılacak yargılama neticesinde hasıl olacak sonuca göre bir karar verilmesi gerekirken, uyuşmazlığın tahkim yoluyla çözümlenmesi gerektiği gerekçe gösterilerek yazılı şekilde davanın usulden reddine karar verilmesi doğru görülmemiştir.
 
 ## Adana BAM 9. HD 2024/2058 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1096375200)
 
 Yerel mahkemece verilen karar ile; " tahkim sözleşmesinin geçerliliği bakımından bu üç koşulun gerçekleşip gerçekleşmediğinin tespiti gerekmektedir. Taraflar arasında imzalandığı ihtilafsız olan ve her iki tarafça da kabul edilen alım satıma aracılık çerçeve sözleşmesinin Hakem Sözleşmesi başlıklı 18.maddesinde, taraflar arasında bu sözleşmeden kaynaklanan uyuşmazlıkların tahkim yoluyla çözüleceği belirlenmiştir.
 
@@ -150,6 +170,8 @@ DAVACI TARAFINDAN İLERİ SÜRÜLEN İSTİNAF SEBEPLERİ :
 Somut olayda, taraflar arasındaki sözleşmede, tahkim şartından önce, ihtilaf halinde, İstanbul Mahkeme ve İcra dairelerinin yetkili olacağına dair hüküm bulunduğu, bu şekliyle uyuşmazlığın çözümünde tek yetkili olarak hakem heyetinin kabul edilmediği, taraflara mahkemede de dava açma yetkisi verildiği anlaşılmakta olup, tahkim iradesi açık ve kesin olmadığından tahkim şartının geçersiz olduğu, bu nedenle mahkemece, tahkim şartının geçersiz olması sebebiyle tahkim ilk itirazı reddedilerek, işin esasına girilip taraf delilleri toplandıktan sonra sonucuna uygun bir karar verilmesi gerekirken, davanın usulden reddine karar verilmiş olmasının usul ve yasaya aykırı olduğu anlaşılmıştır.
 
 ## Ankara BAM 20. HD 2024/1967 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1103030500)
 
 Davalı vekili, taraflar arasında akdedilen sözleşme ile; taraflar arasında uygulanacak hukuk üzerinde anlaşıldığını, yetki sözleşmesi yapıldığını, MÖHUK m.47/1 fıkrası ile HMK m.114/1-a hükümleri uyarınca Türk mahkemelerinin yargı yetkisinin bulunmadığını, , davalının taraf ve davayı takip yetkisinin bulunmadığını, teminat yatırılmadığını, belirsiz alacak olarak davayı açmasında hukuki yararının bulunmadığını, ayrıca tahkim ilk itirazında bulunduklarını, diğer taraftan 2004 yılından itibaren davacı şirketin yetkili bayisi olarak Türkiye'de faaliyet gösterdiğini ve davacı firmanın adının duyulmasını sağlayarak, davacıya ciddi miktarda para kazandırdığını, müvekkilinin hiçbir zaman sahte veya davacı markası taşımayan ürün satmadığını, davacı firmanın kendisine gönderdiği ürünlerin sadece montajını yaparak müşteriye satışını ve teslimini yaptığını, davacının bahsettiği Tarsus 1. Asliye Hukuk Mahkemesi'nin 2018/38 D. İş sayılı tespit dosyasında bulunan bilirkişi raporunda müvekkili tarafından ...
 Enstitüsü’ne satılan "Tarla Kapasitesi Solma Noktası Tayin Cihazı"nın dört üniteden oluştuğu, cihazın parçalarında ve ekipmanlarında eksiklik olmadığı, cihazın tam olduğu ve çalıştığının tespit edildiği, müvekkili tarafından satılan cihazın orijinal olduğu, davacı firma tarafından gönderildiği şekli ve parçaları ile ilgili kuruma satıldığı, parçaların üzerinde etiket olması ya da olmamasının müvekkili firmanın sorumluluğunda olmadığını, zira parçaların davacı firma tarafından gönderildiğini, cihazın içerisinde başka firmalara ait etiketlerin bulunması durumunun da müvekkilini bağlamayacağını, zira bunun davacı firmanın bu parçaları o firmalardan tedarik ettiğini gösterdiğini, davacı firmanın kompresörlerini “...” isimli firmadan aldığını, kendi üretimi olmadığını, müvekkilinin Tarsus Alata Toprak ve Su Kaynaklan Araştırma Enstitüsü’ne 09.05.2017 tarihli fatura ile cihazı sattığı, bu faturada da cihazın “...” markalı olduğunun yazılı olduğu, söz konusu Enstitünün cihazı inceleyerek teslim aldığı ve muayenesini yaptığını, sahte olsa idi kurumun cihazı teslim almasının mümkün olmadığını, müvekkili firmanın davacı firmaya ürün bedellerine karşılık 04.12.2017 tarihinde 14.889,16 USD ve

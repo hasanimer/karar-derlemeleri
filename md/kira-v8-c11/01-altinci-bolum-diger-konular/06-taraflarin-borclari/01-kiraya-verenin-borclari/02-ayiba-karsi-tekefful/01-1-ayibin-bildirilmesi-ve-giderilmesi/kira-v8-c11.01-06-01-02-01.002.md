@@ -25,6 +25,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 3. HD 2022/2852 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/781076600)
+
 Somut olayda; taraflar arasında 01/05/2008 başlangıç tarihli ve bir yıl süreli taşıma amaçlı açık alan kullanım protokolü ile 15/10/2010 başlangıç tarihli ve beş yıl süreli özel hat kullanım sözleşmesi düzenlendiği ve ilgili sözleşmelerin Yüksek Hızlı Tren çalışmaları kapsamındaki gelişmeler akabinde süresinden önce feshedilmiş olduğu hususunda uyuşmazlık bulunmamaktadır. Yapılan sözleşmeler kapsamında, kullanılan alana TCDD'nin işletme ve idari hizmetlerinden dolayı kullanma zarureti hasıl olursa, kullanıcının yazılı ihbarın yapıldığı tarihinden 30 gün içinde kullandığı alanı ihtilafsız olarak tahliye etmek zorunda olduğu, sözleşme bitiminde ya da TCDD tarafından acil ihtiyaç duyulması halinde sabit tesislere zarar vermeden açık arazi üzerindeki tesisatın sökülerek boşaltılacağı, buna karşılık TCDD'den herhangi bir hak ve ücret talep edilemeyeceği kararlaştırılmıştır.
 Davalı tarafça düzenlenen 15/05/2012 tarihli yazı ile YHT hattının dava konusu iltisak hattından geçmesi nedeniyle taşımanın geçici olarak durdurulduğunun ve durdurulan sürenin 15/10/2010 tarihli sözleşmenin süresine ekleneceğinin, 16/08/2012 tarihli yazı ile güvenlik açısından tehlike arz ettiği için iltisak hattı bağlantısının kullanılmasının uygun olmadığının, yine 20/01/2014 tarihli yazı ile de iltisak hattı kullanım protokolü ve taşıma amaçlı kiralanan açık alanda sürdürülen ticari faaliyetlerin yenileme çalışmaları nedeniyle sona erdirildiğinin, yeni iltisak hattı bağlantısı verilmesinin mümkün olmadığının bildirildiği anlaşılmaktadır. Davacı taraf, süresinden önce fesih nedeni ile sözleşmenin gereği gibi ifa edilmemesinden kaynaklanan zararları ile kar kaybını talep etmektedir. Her ne kadar mahkemece, tacir olup basiretli davranma yükümlülüğü bulunan davacı şirketin, sözleşme hükümleri gereği tek taraflı feshi kabul etmiş olduğu gerekçesiyle davanın reddine karar verilmiş ise de;
 TBK’nın 301. maddesi hükmü gereği, kiraya verenin kiralananı kararlaştırılan tarihte, sözleşmede amaçlanan kullanıma elverişli bir durumda teslim etmek ve sözleşme süresince bu durumda bulundurmakla yükümlü olduğu, hem sözleşmenin kurulmasından önce var olan, hem de akdin devamı süresince kiracının bir kusuru olmaksızın ortaya çıkan ayıpların kiraya verenin tekeffülü altında olduğu, bu yükümlülüğe aykırı davranıldığı takdirde kiracının bu nedenle oluşan zararının tazmini sorumluluğunun gündeme geleceği hususlarının değerlendirilmediği anlaşılmaktadır. Teslim borcunu gereği şekilde yerine getirmeyen ya da kiralananı tahsis amacına uygun surette arz etmeyen kiraya verene karşı, borçlunun temerrüdü hükümleri uygulanabileceği gibi, bundan dolayı doğan bir zarar varsa bunun da tazmini yoluna gidilebilir.
@@ -33,11 +35,15 @@ marifeti ile belirlenmesi ve davalı kiraya verenin bu süreye ilişkin maddi za
 
 ## Yargıtay 3. HD 2022/1692 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/748294700)
+
 … Somut olayda; her ne kadar mahkemece taşınmazın riskli yapı haline gelmesi ve kiralananın tahliyesinde davalının bir kusurunun bulunmadığına karar verilmiş ise de, kiralananın sözleşme gereğince ve sözleşme süresi boyunca, kiranın başladığı tarihte, kullanılmaya elverişli hukuki ayıptan ari bir şekilde teslim borcu kiraya veren davalıya aittir. Önemli ayıplardan sayılan riskli yapı özelliği kiralananın teslimi sırasında mevcut olan ve yapı maliki tarafından bilinmesi gereken bir ayıp olması karşısında, taşınmazının hukuki ve fiili durumundan davacının haberdar olmaması kiraya verenin sorumluluğunu ortadan kaldırmayacağından, davalının kusurlu olduğunun kabulü gerekir.
 
 Hal böyle olunca ilk derece mahkemesince; davacının kiralanana yaptığı zorunlu ve faydalı masraflar ile mahkum kaldığı kâr kaybını davalıdan istemekte haklı olduğu gözönüne alınarak, öncelikle davacının kiralanana yaptığı faydalı ve zorunlu masraflara ilişkin maddi tazminat talepleri açıklattırılarak, tarafların buna ilişkin tüm delillerinin toplanması, sözleşme hükümlerinin de değerlendirilmesi suretiyle davacı kiracı tarafından yapılan imalatların nelerden ibaret olduğu ayrıntılı ve tereddüte yer vermeyecek şekilde tek tek tespit edilip, hangilerinin zorunlu ve faydalı masraflar, hangilerinin lüks masraflar olduğunun belirlenmesi, belirlenen zorunlu ve faydalı masraf kalemlerinin imalat tarihi itibariyle yıpranma payı düşülmüş bedellerinin, kalan kira süresi ile orantılı olarak hesaplanması ve ayrıca kiracının aynı niteliklerde bir taşınmazı kiralaması için gereken makul süre tespit edilerek bu süre kadar mahrum kalınan kârın belirlenmesi, sonucuna göre bir karar verilmesi gerekirken, eksik araştırma ve yanılgılı değerlendirme ile yazılı şekilde hüküm kurulmuş olması, doğru görülmemiş bozmayı gerektirmiştir. …
 
 ## Yargıtay 3. HD 2022/1085 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/742572800)
 
 … Dosyadaki bilgi ve belgelerin; taraflarca imzalanan 01/04/2011 başlangıç tarihli ve beş yıl süreli kira sözleşmesine konu kiralananın tapu kaydına 05/12/2014 tarihinde riskli yapı şerhi konulmuş, kiraya veren davalı tarafından keşide edilen 18/12/2014 tarihli ihtarname ile kiralananın tahliye edilmesi istenilmiştir.
 
@@ -49,14 +55,20 @@ Her ne kadar, kira sözleşmesinde kiracının yapacağı her türlü dekor, dü
 
 ## Yargıtay 6. HD 2022/989 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/743804600)
+
 Gecikme tazminatı kural olarak sözleşmede kararlaştırılan teslim tarihinden, (teslim edilmesi gereken tarihten) eserin eksiksiz ve ayıpsız olarak sözleşmeye uygun biçimde fiilen teslim edildiği tarihe kadar ya da iş sahibinin bağımsız bölümü fiilen kullanmaya başladığı veya 3. kişiye oturulabilir şekilde kiraya verdiği ya da (teslim edilmesi gereken tarihten sonra) sattığı tarihe kadar istenebilir. Kiraya vermek suretiyle ekonomik yarar sağlandığında gecikme tazminatı istenemez. Bu sebeple davacının kendisine düşecek 16 dairenin 3ünü kullandığı tanık beyanları ile belirtilmiş olup doğal gaz idaresinden alınan yazıda b blok 7, 8, 18 no.lu (davacıya ait daireler) dairelere 29.08.2012 tarihinde doğal gaz arzı sağlandığı bildirilmiştir. Ancak abonelik belgeleri dosyada bulunmamaktadır.
 Bu itibarla davacının son 2-3 yıldır evinde oturduğuna ilişkin tanık beyanları üzerinde durularak, hangi tarihlerden itibaren oturmaya başladıklarının net olarak belirlenip, varsa kira sözleşmesi, su, elektrik, doğalgaz abonelikleri ile ilgili belgeler de taraflardan sorulup getirtilerek, teslim tarihleri net olarak belirlenip, gerekirse bilirkişiden davacının gecikme tazminatı nedeniyle borçlu olup olmadığı hususunda ek rapor alınarak, davalı yüklenicinin gecikme tazminatı borcu var ise borcun miktarı da belirlendikten sonra oluşacak uygun sonuç dairesinde bir karar verilmesi gerektiğinden kararın bozulması gerekmiştir.
 
 ## Yargıtay 3. HD 2021/13254 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/719493000)
+
 Kiralanan şeyin ayıpları, kiraya verenin (davalının) tekeffülü altındadır. Bu ayıplar, kiralananın sözleşme ile güdülen amaca uygun biçimde kullanılmasını veya işletilmesini imkansız kılacak yahut da bu kullanım ve işletmeyi önemli surette azaltacak çeşitten olmalıdır. Kiracı, ayıbın giderilmesi için kiraya verene uygun bir mehil vermelidir. Bu mehil içinde ayıp giderilmediği takdirde kiracı (davacı) kira parasının indirilmesini isteyebileceği gibi sözleşmeden dönme hakkını da kullanabilir. Ayıplar uygun mehil zarfında giderilmediği takdirde, kiracının iki seçimlik hakkı vardır. Ya akdi fesih eder ve akdin feshi nedeniyle maruz kaldığı zararının tazminini ister ya da ücretten uygun bir miktar indirilmesini ister (818 Sayılı Borçlar Kanunu'nun 249-250. ve 106-108.).
 
 ## Yargıtay 3. HD 2021/2820 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/670954500)
 
 … BK 249/2. (6098 Sayılı Türk Borçlar Kanunu'nun 307.) maddesinin "Kiracı, kiralananın kullanımını etkileyen ayıpların varlığı hâlinde, bu ayıpların kiraya veren tarafından öğrenilmesinden ayıbın giderilmesine kadar geçen süre için, kira bedelinden ayıpla orantılı bir indirim yapılmasını isteyebilir" hükmü gereğince, kiralanan sonradan ayıplı duruma gelirse kiracı, kiraya verenden ayıpların giderilmesini veya kira bedelinden ayıpla orantılı bir indirim yapılmasını ya da zararının giderilmesini isteyebilir. Kira, sürekli bir akit olduğundan hem sözleşmenin kurulmasından önce var olan, hem de akdin devamı süresince kiracının bir kusuru olmaksızın ortaya çıkan ayıplar kiraya verenin tekeffülü altındadır. Diğer bir anlatımla, kiraya veren sözleşme süresince kiralananın kullanmaya elverişli halde bulunması için gerekli önlemleri almak durumundadır. Kiralananın sözleşme amacına uygun kullanılamayacak olması ya da kiralanandan yararlanmanın önemli surette azalması halinde, kiracı kira sözleşmesini feshedebileceği gibi, kira bedelinde uygun bir indirim yapılmasını da isteyebilir.
 
@@ -68,9 +80,13 @@ Mahkemece, bozmaya uyulmuş ise de, bozma gereğinin yerine getirilmediği anla�
 
 ## Yargıtay 3. HD 2020/2032 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/593600600)
+
 Somut olayda; Sözleşmede de, baca yapımı konusunda kiraya verene herhangi bir yükümlülük yüklenmemiştir. Bu durumda kira sözleşmesinin daha başlangıcında kiralananın ayıplı olmadığı ve taşınmazda gizli bir ayıp da bulunmadığından, sözleşmeden dönme koşullarının oluşmadığının kabulü gerekir. Buna göre, davacı kiracının fesih bildiriminin geçmişe etkili olmayıp ancak ileriye doğru etkili olması gerekir. Başka bir anlatımla, kiracı kiralananı tahliye ettiği tarihe kadar kira sözleşmesi ile bağlıdır ve kira sözleşmesi gereğince tahliye tarihine kadar olan kira bedellerini ödemekle sorumludur. Buna göre, ihtarın davalı kiraya verene tebliğ edildiği, davaya konu kira bedellerinin fesih ihtarının muhatabınca tebliğ alınan 22/10/2009 tarihinden önceki döneme ait olduğu anlaşıldığından, kira bedelinin iadesine yönelik talebin kabulüne karar verilmesi doğru görülmemiştir.
 
 ## Yargıtay 3. HD 2019/10230 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/566299800)
 
 … Sözleşmeye bağlılık ilkesi uyarınca taraflar akdettikleri sözleşmedeki hüküm ve koşullar ile bağlıdır. Kural olarak 6098 sayılı TBK'nun 301. md. hükmü gereğince kiraya veren taşınmazı sözleşme ile amaçlanan kullanıma uygun bir halde teslim ve sözleşme süresince bu halde bulundurmakla yükümlüdür. Kira, sürekli bir akit olduğundan hem akdin kurulmasından önce mevcut hem de akdin devamı süresince kiracının bir kusuru olmaksızın ortaya çıkan ayıplar kiralayanın tekeffülü altındadır. Diğer bir anlatımla, kiraya veren sözleşme süresince kiralananda meydana gelen bozuklukları ve eksikleri kiracının bir kusuru yoksa gidermekle yükümlüdür. Ayrıca TBK'nın 319/2 maddesi gereğince kiracı bazı koşulların varlığı halinde (esaslı olmayan ufak tefek ayıplar) kiraya verenin hesabına eksiklikleri gidermekte izinlidir.
 
@@ -78,10 +94,14 @@ Dava tarihinde yürürlükte bulunan 818 sayılı BK md. 96 (T.B.K'nın 112). ma
 
 ## Yargıtay 3. HD 2019/7055 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/544660100)
+
 3- 6098 sayılı TBK'nun 301. maddesine göre “....kiralananı kullanmaya uygun tam ve eksiksiz bir şekilde kiracıya teslim etmek ve kira müddeti boyunca bu halde bulundurmak ile mükelleftir...”. Taşınmazın kiralandıktan sonra ayıplı hale gelmesi hali, TBK'nun 305. ve 306. maddelerinde düzenlenmiştir. TBK'nun 305/1 maddesinde "Kiracı, kiraya verenden kiralanandaki ayıbın uygun bir sürede giderilmesini isteyebilir; bu sürede ayıp giderilmezse kiracı, ayıbı kiraya veren hesabına gidertebilir ve bundan doğan alacağını kira bedelinden indirebilir." hükmünü getirmiştir. Bu maddeye göre kiralanan sonradan ayıplı hale gelmiş ise kiracının ayıbı kiraya veren hesabına gidertebileceği ve bundan doğan alacağını kira bedelinden indirebileceği,aynı kanunun 307. Maddesinde ise; kiracının kiralananın kullanımını etkileyen ayıpların varlığı halinde, kira bedelinden ayıpla orantılı bir indirim yapılmasını isteyebileceği düzenlenmiştir. Kiracının kira bedelinden indirim isteyebilmesi için önceden kiraya verene ihbarda bulunması gerekir.
 Somut olayda; davacı tarafından davalıya gönderilen 12/10/2012 keşide, 12/11/2012 tebliğ tarihli ihtarname ile, kiralanandaki ayıpların giderilmesi için davalıya bir aylık süre verildiği anlaşılmaktadır. Yukarıda açıklanan kanun maddeleri gereğince kira bedelinde yapılacak indirim ve tazminatın ihtar esas alınarak belirlenmesi gerekir. Bu durumda, 12/10/2012 tarihli ihtarname ile ayıpların giderilmesi için bir aylık süre verildiği dikkate alınarak bu sürenin bitiminden sonrası için tazminat ve kira bedeli indirimi hesabı yapılması gerekirken yazılı şekilde hesaplama yapılarak karar verilmesi doğru görülmemiş, bozmayı gerektirmiştir.
 
 ## Yargıtay 3. HD 2019/5617 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/519603600)
 
 Davacı, asıl davada; dava konusu taşınmazı, bilgisayar kursu-dershane olarak kullanılmak üzere davalıya 01/04/2010 başlangıç tarihli kira sözleşmesi ile kiraya verdiğini, davalının 2011 yılı Şubat ve Mart aylarına ait kiraları ödemediğini ve hakkında Konya 5.İcra Müdürlüğünün 2011/1770 Esas sayılı dosyası üzerinden icra takibine başladığını, davalının takibe itiraz ettiğini belirterek, itirazın iptali ile takibin kaldığı yerden devamına, alacağın reeskont faizi ile birlikte tahsiline, davalının %40'tan aşağı olmamak üzere icra inkar tazminatına mahkum edilmesine karar verilmesini talep ve dava etmiş, birleşen davada ise; dava konusu taşınmazın hasarlı bir şekilde tahliye edildiğinden bahisle, kiralananın sözleşmeye aykırı ve kötü kullanımı nedeniyle fazlaya ilişkin hakları saklı kalmak üzere 8.000,00 TL tazminatın avans faiziyle birlikte davalıdan tahsiline karar verilmesini istemiştir. …
 
@@ -93,6 +113,8 @@ Somut olayda, davalı kiracı 14.02.2011 tarihinde kiralananı tahliye edip, ana
 
 ## Yargıtay 3. HD 2019/3348 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/513903700)
+
 … zararlar ile 3. şahısların bu sebeple uğradığı her türlü zarardan kusuruna bakılmaksızın doğrudan doğruya sorumlu olacağı kararlaştırılmıştır. Sözleşmeye konu aracın 05/09/2008 tarihinde kiraya verene teslim edildiği tarafların kabulündedir. Aynı tarihli hasar tespit tutanağı ile araçta meydana gelen hasar kalemleri ve eksiklikler tek tek tespit edilmiş olup, davalı şirket şoförü tarafından imza altına alındığı, davalı şirket çalışanları ile elektronik ortamda yapılan 09/09/2008 tarihli yazışma ile kiralananda meydana gelen hasar ve eksikliklerin giderilmesi hususunda, davacı kiraya veren tarafından davalı şirket çalışanına bildirimde bulunulduğu, bu yazışmalardan davalı şirket genel müdürünün de bilgilendirildiği anlaşılmıştır.
 
 Bu durumda; davacı kiraya verenin, kiralananı gözden geçirme ve kiracıya bildirme yükümlülüğünü makul sürede yerine getirdiği sabit olup, sözleşme maddeleri de dikkate alındığında, kiralanan araçtaki hasarların kiracının kullanımında iken meydana geldiğinin davacı tarafından ispat edildiğinin kabulü gerekir.
@@ -101,9 +123,13 @@ Hal böyle olunca, mahkemece; davacı kiraya verenin, davalı kiracıdan kiralan
 
 ## Yargıtay 3. HD 2019/1857 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/492599000)
+
 Bundan ayrı olarak, Borçlar Kanununun 266. (TBK 334.) maddesi uyarınca, kiracının, kiralananı iade borcunu yerine getirdiğinin kabul edilebilmesi için, kiralananın fiilen boşaltılması yeterli olmayıp, anahtarın usulen kiralayana teslim edilmesi de gerekir. Kiracının bildirdiği tahliye tarihinin kiralayan tarafından kabul edilmemesi; başka bir ifadeyle, tahliye tarihinin taraflar arasında çekişmeli olması halinde; kiralananın fiilen boşaltıldığını ve anahtarın teslim edildiğini, böylece kira ilişkisinin kendisince ileri sürülen tarihte hukuken sona erdirildiğini ispatlama yükümlülüğü kiracıya aittir. Kiracı, kiralananı kendisinin ileri sürdüğü tarihte tahliye ettiğini ispatlayamazsa, kiralayanın bildirdiği tahliye tarihine itibar olunmalıdır.
 
 ## Yargıtay 3. HD 2018/9606 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/444850300)
 
 … Kiraya veren, kiralananı sözleşmenin amacına uygun surette kullanmaya ve işletmeye elverişli bir şekilde teslime ve kira süresince de kiralananı bu halde tutmaya mecburdur. Eş söyleyişle, kira sözleşmeleri iki taraflı borç doğuran ivazlı sözleşmelerdendir. O nedenle kiraya veren davacı, kiralananı da başlangıçtan itibaren sözleşmeden maksut kullanmaya salih bir halde, her türlü ayıptan salim olarak kiracıya teslim ve sözleşmenin devamı süresince de bu amacı sağlamak zorundadır (TBK. m. 301). Çünkü buradaki ifa; borçlanılan edimin kural olarak borçlu tarafından belirli bir yer ve zaman içinde ve sözleşmenin kaynağındaki esaslar altında yerine getirilmek suretiyle borçlunun borcundan kurtulmasını sağlayan eylem ve davranıştır. O halde, geçerli bir ifanın benimsenebilmesi için; ifa borçlu tarafından alacaklıya sözleşmede kararlaştırılan yer ve zamanda, kararlaştırılan nicelik ve niteliklere uygun olarak yapılmalıdır. Diğer bir anlatımla kiraya veren sözleşme süresince kiralananda meydana gelen bozuklukları ve eksikleri kiracının bir kusuru yoksa gidermekle yükümlüdür.
 
@@ -115,6 +141,8 @@ Davalı-karşı davacı kiracının yol çalışmaları nedeniyle zarara uğrad�
 
 ## Yargıtay 3. HD 2018/8801 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/452492400)
+
 Davacı; davalılara ait işyerini eczane olarak kiraladığını, tadilata başladığını, 30.000 TL nakit, 30.000TL bedelli de teminat çeki verdiğini, bu sürede işyerinin eczane olarak ruhsat alamayacağının anlaşıldığını, davalının iskan almada sorun çıkmayacağını beyan ettiğini, sağlık müdürlüğünün iskan olmadığı için işyerine ruhsat verilmeyeceğini beyan ettiğini, bu sürede çekin bankaya ibra edildiğini ve karşılıksız yazıldığını, sözleşmenin davalı kusurundan ifa edilemediğini, davalıya borçlu olmadığını ileri sürerek, çekin iptali ve davalılara borçlu olmadığının tespitine karar verilmesini istemiştir. …
 
 … Kiralananın tahliye edildiğinin (kiracının kiralananı iade borcunu yerine getirdiğinin) kabul edilebilmesi için, kiralananın fiilen boşaltılması yeterli değildir. Anahtarın da kiralayana teslim edilmesi gerekir. Kiracının bildirdiği tahliye tarihinin kiralayan tarafından kabul edilmemesi; başka bir ifadeyle, tahliye tarihinin taraflar arasında çekişmeli olması halinde; kiralananın fiilen boşaltıldığını ve anahtarın teslim edildiğini, böylece kira ilişkisinin kendisince ileri sürülen tarihte hukuken sona erdirildiğini kanıtlama yükümlülüğü, kiracıya aittir. Kiracı, kiralananı kendisinin ileri sürdüğü tarihte tahliye ettiğini ispatlayamazsa, kiralayanın bildirdiği tahliye tarihine itibar olunmalıdır. …
@@ -122,6 +150,8 @@ Davacı; davalılara ait işyerini eczane olarak kiraladığını, tadilata baş
 … SONUÇ: Yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine …
 
 ## Yargıtay 3. HD 2018/8632 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/453353400)
 
 … Sözleşmeye bağlılık ilkesi uyarınca taraflar akdettikleri sözleşmedeki hüküm ve koşullar ile bağlıdır. Kural olarak, Dava tarihinde yürürlükte bulunan 6098 sayılı TBK'nun 301.md. hükmü gereğince, kiraya veren, taşınmazı sözleşme ile amaçlanan kullanıma uygun bir halde teslim ve sözleşme süresince bu halde bulundurmakla yükümlüdür. Kira, sürekli bir akit olduğundan hem akdin kurulmasından önce mevcut hem de akdin devamı süresince kiracının bir kusuru olmaksızın ortaya çıkan ayıplar kiralayanın tekeffülü altındadır. Diğer bir anlatımla kiraya veren sözleşme süresince kiralananda meydana gelen bozuklukları ve eksikleri kiracının bir kusuru yoksa gidermekle yükümlüdür. Ayrıca TBK'nın 319/2 maddesi gereğince kiracı bazı koşulların varlığı halinde (esaslı olmayan ufak tefek ayıplar) kiralayanın hesabına eksiklikleri gidermekte izinlidir.
 
@@ -131,9 +161,13 @@ Davada dayanılan ve hükme esas alınan 23.09.2011 tanzim ve 01.02.2012 başlan
 
 ## Yargıtay 3. HD 2018/7094 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/429848500)
+
 Düzeltilmesi istenilen Yargıtay ilamında açıklanan gerekçelere ve TBK'nun 307.maddesinde yer alan kira bedelinin indirilmesine ilişkin hükmün, TBK'da kiralananın sonradan ayıplı hale gelmesinden sorumluluk başlığı altında 305., 306. ve 307.maddelerinde düzenlendiği, 307. maddenin, 305. ve 306. maddelerinin devamı niteliğinde olduğu, 305. ve 306. maddelerine göre, açıkca kiralanandaki ayıpların kiraya verene bildirilmesi gerektiği hususunun anlaşılmasına göre, düzeltme dileğinde ileri sürülen sebepler HUMK’nun 440.
 
 ## Yargıtay 3. HD 2018/2801 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/407224800)
 
 Taraflar arasında 01.06.2013 başlangıç tarihli, bir yıl süreli kira sözleşmesinin varlığı hususunda uyuşmazlık bulunmamaktadır. Kira sözleşmesinin 5. maddesinde ‘Kiraya verilen mahalde kullanıma hazır bulunan ek-1 de listelenmiş ve 14.05.2013 tarihli tutanakla imza altına alınarak kiracıya teslim edilen mallar, kira süresi boyunca kiracı tarafından kullanılacak, kira süresinin bitiminde ise aynı şekilde yerinde bırakılacak ve bu süre zarfında kiracının kullanımından kaynaklı olarak zayii olanların bedelleri depozitodan düşülecek, kalan bedel kiracıya iade edilecektir.’, 11. maddesinde ‘Kira akdine konu mekan kiracıya boyalı ve işletilmeye hazır vaziyette teslim edilmiş olup aynı şekilde teslim alınacaktır.’, 12. maddesinde ise; ‘Kira süresi boyunca zarar gören eşya araç ve gereçler onarılmış yada yenilenmiş şekilde sözleşme bitiminde kiraya verene teslim edilecektir.’ hükmüne yer verilmiştir. Kiraya veren, ... Sulh Hukuk Mahkemesinin 2014/2 D.İş sayılı tespit dosyası ile kiralananda meydana gelen hasar ve eski hale getirme bedelini tespit ettirmiş olup, tespit raporunda; taşınmazda toplam 27.605,84 TL hasar bulunduğu belirtilmiştir.
 Söz konusu rapor davacının davasını ispata yönelik delil niteliğinde olup, davacı davasının temelini delil tespitine ve bilirkişi raporuna dayandırmıştır. Her ne kadar Mahkemece; davacı tarafından davanın esasını etkileyecek ve zararını ispatlayacak herhangi bir delil sunulmadığı belirtilerek davanın reddine karar verilmiş ise de; HMK’nun 33. Maddesi gereğince, bir davada dayanılan maddi vakıaları açıklamak tarafların, bu olguları hukuken nitelendirmek, uygulanacak yasa maddelerini arayıp bulmak ve doğru olarak yorumlayıp uygulamak da hakimin görevidir. Anılan yasal düzenleme gereği davayı aydınlatma görevi mahkeme hakimine ait olduğuna göre; tespit raporunun iddiayı ve savunmayı karşılayıp karşılamadığı, hüküm kurmaya yeterli olup olmadığını denetleme işi de hakime ait bir görevdir.
@@ -141,10 +175,14 @@ O halde mahkemece yapılacak iş, tarafların tüm delillerinin toplanarak, dava
 
 ## Yargıtay 3. HD 2018/1789 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/418053300)
+
 Olayımıza gelince; Davacı akde aykırı kullanım yapılmadığını ileri sürmüş ise de davalı tarafından dosyaya ibraz edilen komisyon kararlarından, tutanak ve belgelerden, davacı tarafından denize beton dökmek suretiyle dolgu yapıldığı, basit tadil izni alındığı halde binanın yıkılıp yeniden yapıldığı, kıyı kenar çizgisinde Kıyı Kanununa aykırı kullanım yapıldığı, bu uygulamaların 2863, 3194, 2872, 3621 sayılı kanunlara aykırı olduğunun tespit edildiği bildirilmiş olup bu durumda mahkemece davalı tarafından iddia edilen bu aykırılıkların açıktan fena kullanım hali olup olmadığı hususunun araştırılarak açıktan fena kullanım durumunda önceden herhangi bir süreli ihtar olmadan da bildirimle akdin feshedileceği hususu, nazara alınarak sonucuna göre karar verilmesi gerekir. Açıktan fena kullanım hali söz konusu olmayıp akde aykırılığın varlığı halinde ise; kiraya veren tarafından konut ve çatılı işyeri kirasında kiracıya en az otuz gün süre verilerek aykırılığın giderilmesinin, aksi takdirde sözleşmeyi feshedeceğini yazılı olarak bildirmesi ve tanınan bu süre içerisinde de akde aykırılığın giderilmemiş olması gerekir. Diğer kira ilişkilerinde ise, süreli ihtara gerek bulunmamaktadır.
 Bu durumda davacının eylemlerinin kiralananın açıktan fena kullanım halini oluşturmayıp, akde aykırı olduğunun tespit edilmesi halinde kiralananın galip vasfı tespit edilip Borçlar Kanun'unun genel hükümlerine mi yoksa çatılı işyeri hükümlerine mi tabii olduğu açıkça belirlenip sonucuna göre karar verilmesi gerekirken eksik araştırma ve inceleme ile yazılı şekilde karar verilmesi doğru görülmemiş, bozmayı gerektirmiştir.
 
 ## Yargıtay 3. HD 2017/16736 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/387348700)
 
 6098 Sayılı Türk Borçlar Kanunu'nun 301. maddesi gereğince kiraya veren kiralananı kararlaştırılan tarihte, sözleşmede amaçlanan kullanıma elverişli bir durumda teslim etmek ve sözleşme süresince bu durumda bulundurmakla yükümlüdür. Yine 6098 Sayılı Türk Borçlar Kanunu'nun 304 ve 305.maddesine göre kiralananın önemli ayıplarla teslimi halinde kiracı, borçlunun temerrüdüne veya kiraya verenin kiralananın sonradan ayıplı hale gelmesinden doğan sorumluluğuna başvurabilir. Kiralanan sonradan ayıplı duruma gelirse kiracı, kiraya verenden ayıpların giderilmesini veya kira bedelinden ayıpla orantılı bir indirim yapılmasını ya da zararının giderilmesini isteyebilir. Önemli ayıp durumunda kiracının sözleşmeyi fesih hakkı saklıdır. Türk Borçlar Kanunu'nun 307. maddesinde ise kiracının, kiralananın kullanımını etkileyen ayıpların varlığı hâlinde, bu ayıpların kiraya veren tarafından öğrenilmesinden ayıbın giderilmesine kadar geçen süre için, kira bedelinden ayıpla orantılı bir indirim yapılmasını isteyebileceği düzenlenmiştir.
 Bu durumda Mahkemece öncelikle taraflar arasındaki yazışmalar da değerlendirilmek suretiyle, mahallinde yeniden keşif yapılarak, kira sözleşmesinde kiraya verilen alan ile davacının halen kullanmakta olduğu alanın açık ve tereddüde yer bırakmayacak şekilde tespit edilerek, kullanılan alanın kiralanan alandan daha az olduğunun tespit edilmesi halinde TBK’nun 307.maddesi gereği ayıpla orantılı olarak indirim yapılarak sonucuna göre karar verilmesi gerekirken eksik inceleme ile yazılı şekilde karar verilmesi doğru görülmemiş, bozmayı gerektirmiştir.

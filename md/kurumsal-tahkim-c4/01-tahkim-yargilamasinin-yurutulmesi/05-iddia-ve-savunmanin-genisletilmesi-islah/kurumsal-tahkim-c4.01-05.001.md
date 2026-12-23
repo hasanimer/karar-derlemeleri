@@ -43,9 +43,13 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 12. D. 2025/5122 E., 2025/4714 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1206821100)
+
 Bu bağlamda, dava konusu Hakem Kurulu Kararı ile ilgili olarak, hakları veya menfaatleri ihlal edilmiş kişiler ile bu kişilerin üyesi olduğu sendika tarafından dava açılabileceği dikkate alındığında, en az beş sendikanın bir araya gelerek oluşturduğu konfederasyonun, doğrudan kendi üyesi sendikalara uygulanma olanağı bulunmayan Hakem Kurulu Kararı hükümlerine karşı dava açma ehliyetinin bulunmadığı sonucuna varılmıştır.
 
 ## Yargıtay 6. HD 2025/4199 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1198717300)
 
 Davacı vekili dava dilekçesinde; davalının hakeme başvuru dilekçesinde 2024 yılı tam tasdik sözleşme bedeli olan 550.200,00 TL'nin iadesini talep etmemesine rağmen hakem heyetinin yetkisini aşarak, bedelin başvurucuya iadesine karar verdiğini, taleple bağlılık ilkesinin yok sayıldığını, bu hususun eşitlik ilkesine de aykırı olduğunu, davalı tarafça beklenmedik ve öngörülmeyen gelir kaybı yaşandığı ve güç duruma düşüldüğü iddia edilse de buna ilişkin herhangi bir maddi delil sunulmadığını, tam tasdik sözleşmesi gereği 12 eşit taksit halinde ödenmesi gereken sözleşme bedelinin hakem kararında peşin olarak ödeneceğine karar verilmesinin de sözleşmenin içeriğine aykırı olduğunu, davalıya vermediği bir hizmet için tüm yılı kapsayacak şekilde ücret tayin edilmesinin dürüstlük kuralına ve hakkaniyet ilkesine açıkça aykırı olduğunu, davalının sebepsiz zenginleşmesine neden olan, usul ve yasaya aykırı İstanbul Yeminli Mali Müşavirler Odası Hakem Heyeti tarafından verilen 24.07.2024 tarihli kararın iptaline karar verilmesini talep etmiştir.
 
@@ -67,6 +71,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının HMK m. 370/1. md. uyarınca ON
 
 ## Yargıtay 6. HD 2025/3919 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1193887700)
+
 Bölge Adliye Mahkemesi kararı (İlk Derece) taraflar vekillerince duruşma istemli temyiz edilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, 18.11.2025 tarihinde duruşma yapılmasına ve duruşma gününün taraflara davetiye ile bildirilmesine karar verilmiştir.
 
 …
@@ -87,6 +93,8 @@ kurallarının yanlış uyguladığı ileri sürülmüş ise de buna dair somut 
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 370/1. maddesi hükmü uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2024/2169 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1088172900)
 
 Davacılar vekili, geçersiz tahkim anlaşmasına rağmen uyuşmazlığın TBB Tahkim Merkezinde görüldüğünü, uyuşmazlığın kapsamı itibarıyla 3 aylık kısa sürede hükme bağlanmaya elverişli olmamasına rağmen TBB Tahkim Kurallarındaki 3 aylık süreye riayet etmek adına uyuşmazlığın kısa sürede karara bağlandığını, hakem ve bilirkişi tarafından davalının takip ettiğini iddia ettiği dosya asıllarının tahkim dosyasına celp edilmeksizin yalnızca davalının sunmuş olduğu belgeler üzerinden hazırlanan, dolayısıyla muteber olmayan rapora itibar edilerek eksik inceleme ve adil yargılanma hakkının ihlal edilerek karar verildiğini, devlet mahkemeleri tarafından yapılan yargılamalarda vekalet ücreti alanında uzman kişilerden oldukça detaylı rapor temin edilerek sonuca gidilirken işbu tahkim dosyasında bu alanda uzman olmayan bilirkişi marifetiyle ve 10 gün gibi kısa bir sürede rapor hazırlandığını, yazılı hakem önerilerinin davacı tarafa tebliğ edilmeksizin dosyaya hakem atanmış olması ve yüksek müddeabihli bir uyuşmazlık olması nedeniyle uyuşmazlığa hakem heyetinin bakmasına dair yazılı talepleri kapsamında herhangi bir karar verilmediğini, belirsiz alacak davası açılamayacak olan davada hakemin,
 davalıya davanın belirsiz alacak olarak açılamayacağını da belirterek ihsas-ı rey yasağını ihlal etmek ve davalıya yönlendirmek suretiyle davasını tam eda ya da kısmi dava olarak seçmesini talep ettiğini ve bunun ardından beyan sonrası yargılamaya devam ettiğini, dava konusu uyuşmazlık kapsamında davalı tarafından sunulan tek taraflı delillerin tarafların eşitliği ilkesini ve hukuki dinlenilme haklarını ihlal ettiği yönündeki itirazlarına rağmen delillerin gereği gibi celp edilmemesi dosyaların tek tek incelenmesini talep ettikleri halde davalı tarafından sunulan ve doğruluğu teyit edilemeyen bilgi ve belgeler üzerinden sonuca varıldığını ileri sürerek Türkiye Barolar Birliği Tahkim Merkezi'nin 2022/42 Esas ve 15.05.2023 tarihli kararının iptalini talep etmiştir.
@@ -112,6 +120,8 @@ Ankara Bölge Adliye Mahkemesi 36. Hukuk Dairesince (İlk Derece) verilen 13.12.
 
 ## Yargıtay 3. HD 2024/75 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/994801400)
+
 Asıl davada davacılar vekili; davalı ile kira ilişkisinden kaynaklanan uyuşmazlık nedeniyle, kira sözleşmesindeki tahkim şartı nedeniyle tahkim yargılama sürecini başlattıklarını, yargılamanın en başında daha tahkikat başlamadan önce taraflar olarak tahkim heyeti ile birlikte öncelikle tahkim heyeti ücreti ve sekreterya ücreti hususunda anlaştıklarını, anlaşmaya uygun olarak ücretleri peşinen taraflar olarak ödedikten sonra yargılama sürecinin başladığını ancak daha sonra yargılama sürecinde haricen sulh olduklarını, tahkim heyetine 04.04.2023 tarihinde müşterek bir dilekçe vererek sulh olunduğu ve bu nedenle yargılamayı sonlandırdıklarını bildirdiklerini, yargılamayı sonlandırdıktan sonra yokluklarında karar veren heyetin gerekçeli kararı 02.05.2023 tarihinde tebliğ ettiğini, tahkim heyetinin davanın esasına, hukuka ve hakkaniyete uygun olmayan yeni bir ücret belirlediğini ve karar altına aldığını gördüklerini, bunun üzerine tahkim heyetine hakem kararının tavzihi, düzeltilmesi ve tamamlanması talepli 15.05.2023 tarihli dilekçeyi verdiklerini ancak hakem heyeti tarafından 19.05.2023 tarihli karar ile tavzih talebinin reddine karar verildiğini, 300.000,00 TL hakem heyeti ücreti ile
 25.000,00 TL sekreterya ücretinin, bir başlangıç ücreti olmayıp tahkim yargılamasının tamamı göz önüne alınarak, heyet ile taraflarca birlikte değerlendirilerek belirlendiğini ve karar altına alındığını, dolayısıyla hakem heyeti tarafından 26.04.20213 tarihli karar ile yeniden ücret talebi ve kararının, dosya münderecatına, usul ve esas yönünden hukuka ve hakkaniyete aykırı olduğunu, Adalet Bakanlığı Hakem Heyeti Ücret Tarifesinin 5 inci maddesine göre hakem ücretinin yarısına hükmedilmesi gerektiğini, hakem heyeti kararının yeniden belirlenmiş olan hakem ve sekreterya ücretleri hususunda iptali gerektiğini, davanın tarafları olarak dava konusu uyuşmazlık hususunda 4.500.000,00 TL miktarında sulh olup anlaştıklarını, bu miktar üzerinden hakem heyeti ücret tarifesine göre ancak 235.000,00 TL hakem ücreti hesaplanabileceğini ileri sürerek; tahkim heyeti kararının 4, 5 ve 6 ncı maddelerinin iptaline karar verilmesini talep etmiştir.
 
@@ -130,6 +140,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararında; hukuki ilişkinin ve bu ilişk
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 6. HD 2023/3348 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/982947400)
 
 Davacı vekili dava dilekçesinde özetle; davacı vekili, taraflar arasında 13.05.2008 tarihinde akdedilen sözleşme ile davalının Demirpark Alışveriş Merkezi ve Dedeman Zonguldak Otelinin mekanik tesisat işlerini işlerinin yapımını üstlenen davalı tarafça sözleşmeden doğan alacaklara ilişkin anlaşmazlık yaşandığını, davalının tahkim yoluna başvurduğunu, hakem kurulu anlaşmazlığına ilişkin 02/12/2022 tarihli hakem kararı ve 20/02/2023 tarihli Hakem Heyeti Kararı'nın tavzihi, düzeltilmesini ve tamamlanmasına ilişkin ek karar verdiğini, oyçokluğu ile alınmış bir karar bulunmadığını, heyetin hakediş hesaplamasını sözleşme hükümlerine göre yapacağına ilişkin tutanağa rağmen yetkinin aşıldığını, geçici kabul ve kesin hakediş yapılmadığını, ilave iş hesaplama yönteminin yanlış olduğunu, tarafların eşitliği ilkesine riayet edilmediğini, ispat yükü karşı tarafta olmasına rağmen kendilerinde bilgi ve belge bulunmaması sebebiyle davacının iddialarının doğru kabul edildiğini, davacının hazırlamış olduğu hakediş taslağı üzerinden karar verilmesinin hatalı olduğunu, denetime elverişli hesap raporu alınmadan karar verildiğini, üç heyet üyesinin mutabık kaldığının teknik rapor bulunmadığını, hakediş
 hesaplamaları nihai kararla gönderildiğini, taraflarınca sözleşme kapsamında yapılan ödemenin 1.443.171,53 TL olduğunu, ödemelerin hakem kararında 1.395.000 TL olarak dikkate alındığını, ek kararda ise 1.388.000 TL olarak kabul edildiğini, hesaplamada gecikme bedeli kesintisi yapılması gerektiğini, yüklenicinin teknik yeterlilikte personelin bulunmama sebebiyle hakedişinden kesinti yapılmasının gerektiğini, mimari, statik ve mekanik, elektrik ve peyzaj projelerinin tamamı dava dışı firmaya fatura karşılığı yaptırılmasına rağmen bu bedelin hakedişten düşülmesi gerektiğini, sözleşmede sabit fiyat esası belirlendiğini, yeni birim fiyat belirlemesi üzerinden hesaplama yapılmasının doğru olmadığını, daha önceki hakem heyeti dosyasında teknik bilirkişi raporuyla davacının hakedişi 120.165,16 TL belirlenmişken, heyet raporu bağlayıcı iken bu raporun dikkate alınmadığını, fazi başlangıç tarihinin yanlış belirlendiğini, hakem heyeti kararının ve ek kararın iptaline karar verilmesini talep ve dava etmiştir.
@@ -157,6 +169,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanunun 370 nci 
 
 ## Yargıtay 3. HD 2023/825 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/981142300)
+
 Davacı; davalı ile arasında 28.05.2015 tarihli kira sözleşmesini düzenlediğini, sözleşme uyarınca Dalaman Havalimanı Dış Hatlar Terminali gümrük hattı dışı eşya satış mağazalarının işletme ve işlettirilme hakkını 31.12.2040 tarihine kadar davalıya devrettiğini, davalının kendisine devredilen işletme hakkı karşılığında her yıl için ayrı ayrı belirlenen asgari bir işletme ücreti ödemeyi taahhüt ettiğini, davalının koronavirüs pandemisi ile mücbir sebep gerçekleştiğini ileri sürerek;
 
 …
@@ -173,6 +187,8 @@ alan temel hak ve özgürlüklere, milletlerarası alanda geçerli ortak prensip
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2022/9039 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/854421100)
 
 Davacılar, davalı ile yapılan 01/06/2019 tarihli hibrit mısır tohumluğu üretim/yetiştirme sözleşmesi gereğince, davacılardan ... adına kayıtlı arazilere tohumluk mısır ekimi, yetiştirilmesi, satımı ve sair hususlarda anlaştıklarını, sözleşme gereği üzerlerine düşen yükümlülükleri yerine getirdiklerini, sözleşmeye konu tohumluk mısırların 2019 yılı Eylül ayında davalı tarafından eksiksiz olarak götürülmesine rağmen üretilen tohumların bedelinin kendilerine ödenmediğini, bu sebeplerle Gaziantep 11.
 Asliye Hukuk Mahkemesinde davalı aleyhine açmış oldukları davanın, sözleşmedeki hakem şartının davalı tarafından ilk itiraz olarak ileri sürüldüğü gerekçesi ile usulden reddine karar verilmesi üzerine uyuşmazlığın çözümü için Türkiye Tohumcular Birliği Hakem Kuruluna başvuru yaptıklarını, ancak hakem heyeti tarafından verilen kararın HMK’nın 439. maddesi ve ilgili yasal düzenlemelere aykırı olduğunu, gerekçenin adil yargılanma hakkının en önemli unsurlarından biri olan hukuki dinlenilme hakkının ihlali niteliğinde olduğunu, somut uyuşmazlık için araştırma ve inceleme yapılmadığını, davalı tarafın nereden aldığı belli olmayan ve yasal olarak delil kabiliyeti bulunmayan fotoğraflarına göre karar verilmesinin özellikle eşitlik ilkesi aykırı olduğunu, sözleşme gereği bu zamana kadar üretici firma tarafından mısır üretimi, yetiştiriciliği ile ilgili olarak kendilerine yazılı ya da şifahi bir bildirim yapılmadığını, hakem kurulu kararında tarlalarından fiilen ne kadar tohumluk mısır hasat edildiğine dair bilgilerinin ve kantar fişine sahip olmamalarının hayatın olağan akışına uygun olmadığının değerlendirildiğini, ürün hasat işleminin davalı tarafça yapıldığını, bu şekilde bir

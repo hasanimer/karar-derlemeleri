@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 6. HD 2024/387 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1007238700)
+
 Davacı vekili temyiz dilekçesinde özetle; hakem heyetinin mahkeme yetkisinde bulunan husus hakkında karar verme yetkisinin bulunmadığı, üçüncü kişileri etkileyecek ya da icra organlarının yetki alanına girecek tedbir kararlarının hakem kurulunca verilemeyeceğini, kamu düzenine aykırı olan kararın 4735 sayılı kanunun 26 ıncı maddesinin son fıkrası çerçevesinde uygulama kabiliyetinin bulunmadığı, tahkim yargılamasının konusu olmayan bir hususta ihtiyadi tedbir kararı verilmiş olduğunu belirterek kararın bozulmasını talep etmiştir.
 
 …
@@ -44,6 +46,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanunun 370 nci 
 
 ## Danıştay 13. D. 2020/282 E., 2021/2268 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/674836800)
+
 Davacı tarafından düzenlenen dilekçelere bakıldığında; Enerji ve Tabii Kaynaklar Bakanlığı ile 28/10/1998 tarihli İmtiyaz Sözleşmesinin; BOTAŞ ile 19/11/1999 tarihli Gaz Satış Anlaşmasının imzalandığının ve TEAŞ ile 19/11/1999 tarihli ESA'nın parafe edildiği; 4501 sayılı Kamu Hizmetleri İle İlgili İmtiyaz Şartlaşma ve Sözleşmelerinden Doğan Uyuşmazlıklarda Tahkim Yoluna Başvurulması Halinde Uyulması Gereken İlkelere Dair Kanun'un 22/01/2000 günlü, 23941 sayılı Resmî Gazete'de yayımlanarak yürürlüğe girmesi ile anılan Kanunda öngörülen şartlar dahilinde özel hukuk hükümlerine tâbi olmak için Enerji ve Tabii Kaynaklar Bakanlığına başvuru yaptıkları, adı geçen Bakanlığın özel hukuk hükümlerine göre düzenlenecek "Uygulama Sözleşmesi"ni uzunca bir süre müzakere konusu yaptığı, bu müzakerelerde davalı Bakanlığın öne sürdüğü taleplerin hepsinin taraflarınca kabul edildiği;
 28/10/2000 tarihli, 24214 sayılı Resmî Gazete'de yayımlanan 2000/1397 sayılı Bakanlar Kurulu kararıyla projenin özel hukuk hükümlerinden yararlandırılmasının onaylandığı ve Uygulama Sözleşmesi ekleri üzerinde çalışmaya başlanıldığı, Bakanlığın talepleri doğrultusunda hazırlanıp parafe edilen Bakanlar Kurulu'na da sunularak onaylanmış olan Uygulama Sözleşmesine rağmen Bakanlığın sözleşmeyi tekrar müzakereye açtığı ve mâkul ölçüleri aşan başka taleplerde bulunduğu, bu süreçte 4628 sayılı Kanun'un yürürlüğe girdiği, Bakanlığın 4501 sayılı Kanun'da sözleşmelerin müzakeresi için öngörülen üç aylık sürenin dolmasına dört gün kala daha önce üzerinde mutabık kalınan sözleşme yerine farklı hükümleri içeren yeni bir uygulama sözleşmesini parafe etmek üzere taraflarına gönderdiği, kendilerinin daha önceki hükümlerden farklı hususları içeren kısımları çıkartmak suretiyle sözleşmeyi parafe edip 27/04/2001 tarihinde Bakanlığa gönderdiklerini ancak Bakanlığın … günlü, … sayılı yazısıyla Uygulama Sözleşmesi üzerinde mutabık kalınamadığını bildirdiği; kendilerinin projenin gerçekleştirilmesi için iyi niyetli her türlü çabayı gösterdikleri, davalı idarenin 08/10/2001 tarihli Protokolden de
 anlaşılacağı üzere projenin gerçekleştirilmesi yönündeki iradesinin aslında çok uzun zaman önce ortadan kalktığından bahisle projenin davalı idarenin kusuru nedeniyle gerçekleştirilemediğinin tespitinin talep edildiği anlaşılmaktadır.
@@ -60,6 +64,8 @@ anlaşılacağı üzere projenin gerçekleştirilmesi yönündeki iradesinin asl
 ABD ile Türkiye arasındaki İkili Yatırım Anlaşması çerçevesinde, YİD projelerinin uluslararası tahkimden yararlanabilme imkânlarının araştırıldığının" belirtildiği, yine davacı şirket tarafından gerçekleştirilen faaliyetler hakkında Bakanlığa bilgi vermek için yazılan 13/08/2019 tarihli yazıda, "Bakanlığınız ile önceden mutabık olduğumuz, İmtiyaz Sözleşmesinde Danıştay'dan talep edilecek değişiklikler metnine Hazine Müsteşarlığının isteklerinin ilave edildiği, yine tahkim imkânına ilişkin birtakım görüş ve önerilere" yer verildiği, projenin davalı idare tarafından engellendiğine ilişkin bir talep ya da yakınma olmadığı gibi, re'sen yapılan incelemede de projenin davalı idare tarafından engellendiğine yönelik bir hususun olmadığı anlaşılmaktadır.
 
 ## Yargıtay 15. HD 2019/3335 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/527191300)
 
 Davacı iş sahibi vekili dava dilekçesinde özetle; taraflar arasında 01.11.2012 tarihinde “... Eğitim ve Sağlık Kampüsü Lösemili Çocuklar Kenti Projesinin Gerçekleştirilmesi Sözleşmesi” düzenlendiğini, sözleşmenin 9. maddesine göre davalının sözleşme konusu işi 18 ayda tamamlaması gerekirken, işin belirtilen sürede bitirilemediğini, bunun üzerine taraflar arasında işin süresinde bitirilememesi nedeniyle ortaya çıkan uyuşmazlığın hakem heyetince çözümlendiğini, hakem heyeti kararının müvekkili vakıf aleyhine olan kısımlarının somut gerçekliğe ve hukuka aykırı olduğunu, hakem heyetinin bu hususlara ilişkin değerlendirme yaparken müvekkili vakfın hukuki dinlenilme hakkını ihlâl ettiği gibi, taraflara eşit davranma ilkesine de aykırı davrandığını, bu kararın iptâline yönelik usule ilişkin iptâl sebeplerinin; a)Hakem heyetinin, yetkisini aşarak ...
 
@@ -82,6 +88,8 @@ Görüldüğü gibi hakimin yardımının istenebileceği haller tek tek sayılm
 
 ## Danıştay 15. D. 2018/2278 E., 2018/8005 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/467185700)
+
 Davacı tarafından hukuka aykırı olduğu iddia edilen anılan Mahkeme kararının temyizen incelenerek bozulması istenilmektedir.
 
 …
@@ -93,6 +101,8 @@ Davacı tarafından hukuka aykırı olduğu iddia edilen anılan Mahkeme kararı
 Açıklanan nedenlerle, ... Mahkemesi ... Dairesi'nin ... tarih ve E:..., K:... sayılı kararının (... İdare Mahkemesi'nin E:... sayılı esasına kaydedildikten sonra ... tarih ve K:... sayılı kararı ile Dairemize gönderilen) BOZULMASINA …
 
 ## Danıştay 15. D. 2018/2282 E., 2018/8004 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/467182300)
 
 Davacı tarafından hukuka aykırı olduğu iddia edilen anılan Mahkeme kararının temyizen incelenerek bozulması istenilmektedir.
 
@@ -106,6 +116,8 @@ Ancak, Yüksek Askerî Şûranın terfi işlemleri ile kadrosuzluk nedeniyle eme
 Açıklanan nedenlerle, .... Mahkemesi .... Dairesi'nin ... tarih ve E:...., K:... sayılı kararının (... Mahkemesi'nin E:... sayılı esasına kaydedildikten sonra ... tarih ve K:... sayılı kararı ile Dairemize gönderilen) BOZULMASINA …
 
 ## Danıştay 13. D. 2009/333 E., 2011/876 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/18456900)
 
 Davacı bu maddenin nükleer santral tipi ile bu tipte bir santral kuracak şirketin taşıması gereken şartlara ilişkin hükümler içermemesi nedeniyle yetersiz olduğunu; şirketin yeterlilik şartlarına ait düzenlemelerin şartname ve sözleşmelere bırakılmasının işin doğasına aykırı olduğunu iddia etmektedir.
 
@@ -125,6 +137,8 @@ Açıklanan nedenlerle; Yönetmeliğin 5 ve 10. maddeleri ile 7. maddesinin biri
 
 ## Danıştay 1. D. 2000/84 E., 2000/90 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17864200)
+
 Sözü edilen sözleşmelerde öngörülen süreler dolmuş olmasına karşın, Şirketlerce gerekli işlemlerin tamamlanamadığı ve süre uzatımı için sözleşme hükmüne uygun olarak Bakanlığa başvurulduğu, bu arada 21.1.2000 tarihinde 4501 sayılı Kamu Hizmetleriyle İlgili İmtiyaz Şartlaşma ve Sözleşmelerinden Doğan Uyuşmazlıklarda Tahkim Yoluna Başvurulması Halinde Uyulması Gereken İlkelere Dair Kanunun yürürlüğe girdiği ve bu Yasanın 7. maddesi ile değiştirilen 8.6.1994 tarihli ve 3996 sayılı Kanunun Geçici 1. maddesinin ikinci fıkrasında yer alan "Ancak, birinci fıkrada belirtilen proje ve işler ile 4.12.1984 tarihli ve 3096 sayılı Türkiye Elektrik Kurumu Dışındaki Kuruluşların Elektrik Üretimi, İletimi, Dağıtımı ve Ticareti ile Görevlendirilmesi Hakkında Kanun ve 28.5.1988 tarihli ve 3465 sayılı Karayolları Genel Müdürlüğü Dışındaki Kuruluşların Erişme Kontrollü Karayolu (Otoyol) Yapımı, Bakımı ve İşletilmesi ile Görevlendirilmesi Hakkında Kanuna tabi proje ve işlere de bu Kanunun 5 inci maddesi hükmünün uygulanmasına, görevli veya sermaye şirketinin, Kanunun yayım tarihinden itibaren bir ay içinde başvurusu ve ilgili idarenin müracaatı üzerine Bakanlar Kurulu karar verebilir.
 Bu durumda idare ile görevli veya sermaye şirketi arasında yapılmış olan sözleşme, uluslararası finansman temini kriterleri ve idarenin yürürlükteki benzer uygulama sözleşmeleri de dikkate alınarak, özel hukuk hükümlerine göre, Bakanlar Kurulu kararının yayımından itibaren üç ay içinde yeniden düzenlenir. Bu süre, tarafların mutabakatı ile en çok üç ay daha uzatılabilir." hükmü uyarınca, görevli şirketlerin özel hukuk hükümlerine tabi olmak için başvurdukları ancak, maddede öngörülen Bakanlar Kurulu kararının alınabilmesi için gerekli çalışmaların devam ettiği anlaşılmaktadır.
 
@@ -133,6 +147,8 @@ Bu durumda idare ile görevli veya sermaye şirketi arasında yapılmış olan s
 Bu nedenle, Bakanlığın 4501 sayılı Yasanın 7 nci maddesiyle değiştirilen ve yukarıya aynen alınan 3996 sayılı Yasanın geçici 1 inci maddesinin ikinci fıkrası uyarınca işlemlerini tamamlamasını müteakip Bakanlar Kurulu kararları çerçevesinde işlem tesis etmesi gerektiği sonucuna varılarak dosyanın Danıştay Başkanlığına sunulmasına 21.6.2000 tarihinde oybirliğiyle karar verildi.
 
 ## Danıştay 1. D. 2000/68 E., 2000/76 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17864300)
 
 İdare yazısında uygulanmasında duraksamaya düşüldüğü bildirilen 4501 sayılı Kanunun Geçici 1 inci maddesi hükmüne göre, bu Kanunun yürürlüğe girdiği 22.01.2000 tarihinden önce kamu hizmetleri ile ilgili imtiyaz şartlaşma ve sözleşmelerine göre başlatılmış projeler ve işler, tabi oldukları usul ve esaslara göre sonuçlandırılacaktır. Ancak, kesinleşmiş mahkeme kararı ile iptal edilenler hariç, birinci fıkrada belirtilen proje ve işlere de bu Kanun hükümlerinin uygulanmasına, görevli şirketin bu Kanunun yayımı tarihinden itibaren bir ay içinde başvurusu ve ilgili idarenin müracatı üzerine Bakanlar Kurulunca karar verilecektir.
 
@@ -143,6 +159,8 @@ Söz konusu bu hükmün uygulanmasında, kesinleşmiş mahkeme kararı ile iptal
 Oysa, duraksamaya konu olan ve istem yazısında belirtilen hukuksal sorun, 4501 sayılı Yasanın geçici birinci maddesinin uygulanmasına ilişkin olup, buna göre hükümden yararlanacak olan proje ve işler, esas itibariyle özel hukuk hükümlerine tabi olmayan, kamu hizmetleri ile ilgili imtiyaz şartlaşma ve sözleşmelerine göre başlatılmış olan proje ve işlerdir. Bu kapsamdaki proje ve işlerden 4501 sayılı Kanunun yürürlüğe girmesinden önce başlatılmış proje ve işlerin tahkim yoluna tabi olup olmayacağı konusundaki duraksamanın çözümlenmesinde, 3996 sayılı Kanunun geçici 1 inci maddesinin 4501 sayılı Yasayla değiştirilen ikinci fıkrasındaki özel hukuk hükümlerine geçiş hükmünün dayanak alınması hukuken mümkün olmadığı gibi, bu fıkra hükmünde "yapılmış sözleşme"nin yeniden düzenlenmesinden söz edilmekte, "başlatılmış proje ve iş" tabiri geçmemektedir.
 
 ## Danıştay 1. D. 2000/60 E., 2000/55 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/18219600)
 
 Anayasa'nın 125 inci maddesinin birinci fıkrasına eklenen hükümle, kamu hizmeti imtiyaz şartlaşma ve sözleşmelerinden doğan uyuşmazlıkların milli ve milletlerarası tahkim yoluyla çözülmesinin öngörülebileceği belirlenmiş, …
 
@@ -226,6 +244,8 @@ Bu Kanun, Türkiye’de bulunan taşınmaz mallar üzerindeki aynî haklara ili�
 Davacı vekilinin istinaf kanun yolu başvurusunun KABULÜ ile, İzmir 4. Asliye Ticaret Mahkemesi'nin 21/03/2023 tarih ve 2017/413 Esas 2023/202 Karar sayılı hükmünün 6100 sayılı HMK’nın 353/(1)-a-6. maddesi gereğince KALDIRILMASINA …
 
 ## Ankara BAM 22. HD 2024/170 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1009706300)
 
 Davacı vekili istinaf başvuru dilekçesinde özetle; mahkemece sözleşmenin hatalı yorumlandığını, sözleşmenin 42.maddesinde "4686 sayılı Milletlerarası Tahkim Kanunun 2.maddesinin 1.fıkrasının 1 nolu bendinde sayılan hallerin dışındaki tüm durumlarda; sözleşme eklerinin ugulanmasından doğabilecek her türlü uyuşmazlığın çözümünde Ankara İdare Mahkemeleri ve icra daireleri yetkilidir" şeklinde hüküm bulunduğunu, bu atıfla yabancılık unsurunun devre dışı bırakıldığını, tarafların ikemetgahlarının Ankara olduğunu, mahkemenin yetkili olduğunu, sözleşmenin devamında 2. bend yolllaması ile tarafların ikametgahının farklı devletler olması halinde tahkim hükümlerinin uygulanacağının kararlaştırıldığını, tahkim şartının açık ve kesin olması gerektiğine ilişkin şartın mahkemece yeterince değerledirilmediğini, hem tahkim hem mahkemeye ilişkin şartın bulunması halinde tahkim şartının açık ve kesin olduğundan bahsedilemeyeceğini ileri sürerek ilk derece mahkemesi kararının kaldırılmasını istemiştir.
 

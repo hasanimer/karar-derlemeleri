@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 43. HD 2026/845 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1206654400)
+
 İLK DERECE MAHKEMESİ KARARI:İstinaf incelemesine konu 25/12/2025 tarihli ek kararı veren ilk derece mahkemesi tarafından ihtiyati tedbirin kaldırılmasını talebi hakkında yapılan inceleme ve değerlendirme sonunda,"İhtiyati tedbirin kaldırılmasını isteyen taraf vekilince de, 03/11/2025 tarihli tahkim kararı sunulmuş ise de, kararın kesinleştiğine ilişkin herhangi bir belge/evrak sunulmamıştır, ayrıca hakem kararının 03/11/2025 tarihinde verilmesi nedeniyle talep tarihi olan 18/11/2025 tarihi itibari ile hakem kararının kesinleşmesinin söz konusu olmayacağı anlaşılmaktadır.
 
 …
@@ -52,6 +54,8 @@ Açıklanan sebeplerle, ilk derece mahkemesince tesis edilen kararda usul ve yas
 
 ## İstanbul BAM 53. HD 2026/590 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1206580200)
+
 Talep, inşaat ve montaj işleri konu alan eser sözleşmeleri kapsamında talep eden taşeron şirket tarafından karşı taraf yüklenici şirkete verilen kesin teminat mektuplarının( tadil edilmiştir) paraya çevrilmesinin önlenmesine yönelik ihtiyati tedbir kararı verilmesine ilişkindir. Dosya kapsamı, taraf beyanları ve sözleşme hükümlerine göre somut uyuşmazlığa konu sözleşmelerde tahkim şartının bulunduğu anlaşılmaktadır.
 
 …
@@ -59,6 +63,8 @@ Talep, inşaat ve montaj işleri konu alan eser sözleşmeleri kapsamında talep
 İSTANBUL 16. ASLİYE TİCARET MAHKEMESİ'nin 19/02/2026 tarih, 2025/676 Esas, 2025/691 Karar sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 16. HD 2026/469 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1201661000)
 
 Davalı vekili cevap dilekçesinde özetle; Taraflar arasındaki sözleşmede hangi şartların gerçekleşmesi halinde tahkim yoluna başvurulabileceği ve başvuru usulünün nasıl olacağı belirlendiğini, davanın bu şartlar gerçekleşmeden ikame edildiğini, davacının, tahkim itirazından zımnen feragat edildiği ve tahkim iradesinin kesin olmadığına ilişkin beyanlarını kabul etmediklerini savunarak tahkim itirazlarının kabulü ile davanın usulden reddine aksi halde davanın esastan da reddine karar verilmesini talep etmiştir.
 
@@ -72,6 +78,8 @@ Maddesindeki ihtiyati tedbire ve icraya ilişkin düzenlemelerin tahkim şartın
 Davacı vekilinin istinaf talebinin HMK'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 15. HD 2026/314 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1199660900)
 
 Milletlerarası tahkimden kaynaklanan sorunlar için mahkemeler, sadece bu Kanunun hükümlerine göre müdahalede bulunabilirler." hükmü düzenlendiği, davalının yabancı uyruklu olduğu, Türkiye'deki yerleşim yeri, olağan oturma yeri ve işyerinin bulunmadığı bu durumda İstanbul Asliye Ticaret Mahkemelerinin yetkili olduğu, yine aynı kanunun 6. Maddesi uyarınca tahkim yargılamasından önce veya tahkim yargılaması sırasında mahkemeden ihtiyati tedbir veya ihtiyati haciz istemesi ve mahkemenin böyle bir tedbir veya hacze karar vermesinin tahkim anlaşmasına aykırılık teşkil etmeyeceği, teminat mektuplarının hangi amaç için verilmiş ise sadece o amaç için kullanılabileceği, kesin teminat mektubunun işlerdeki gecikme nedeniyle paraya çevrilmesi mümkün ise de işlerdeki gecikme, gecikmenin kimin sorumluluğunda bulunduğu, sözleşmenin feshinin haklı olup olmadığı gibi yargılamayı gerektiren hususlar olup, henüz sözleşme feshedilmeden ve kimin alacaklı olduğu tespit edilmeden teminat mektuplarının nakde çevrilmesinin HMK'nın 389.
 Maddesi gereği davacı tarafın hakkının elde edilmesini önemli ölçüde imkansız hale getireceği, yine tedbir kararı verilmesi halinde süreli teminat mektuplarının süresinin tedbir kararının yürürlükte olduğu süre kadar uzayacağının yerleşmiş Yargıtay kararları ile de sabit olduğu, bu nedenle tedbir kararı verilmesinin aleyhine tedbir istenen yönünden herhangi bir olumsuzluk doğurmayacağı gerekçesiyle, söz konusu teminat mektuplarının paraya çevrilmesi halinde HMK'nın 389.
@@ -96,6 +104,8 @@ D.İş sayılı dosyada verilen ek karar ile daha önce tesis edilen ihtiyati te
 
 ## Adana BAM 9. HD 2025/1707 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1168988700)
+
 İlk derece mahkemesince tensip ara kararı ile Mersin İl Hal Hakem Heyeti'nin 01/10/2024 tarihli ve 2024-...sayılı kararının icrasının durdurulması talebinin kabulüne karar verildiği, akabinde davalı vekili tarafından iş bu ara karara itiraz edildiği ve mahkemece 13/12/2024 tarihli ara karar ile ihtiyati tedbire itirazın reddine karar verildiği, işbu ara karara karşı davalı vekili tarafından istinaf kanun yoluna başvurulduğu anlaşılmıştır.
 
 …
@@ -104,9 +114,13 @@ Somut olayda; Mersin İl Hal Hakem Heyeti Başkanlığı tarafından verilen kar
 
 ## Ankara BAM 24. HD 2025/1563 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1173630600)
+
 4.12/01/2011 tarihli ve 6100 sayılı Hukuk Muhakemeleri Kanununa ve 21/06/2001 tarihli ve 4686 sayılı Milletlerarası Tahkim Kanununa göre yapılan tahkim yargılamasında; tahkim şartına ilişkin itirazlara, iptal davalarına, hakemlerin seçimi ve reddine yönelik davalar ile yabancı hakem kararlarının tanıma ve tenfizine yönelik davalara ilişkin tüm yargılama safhaları, bir başkan ve iki üye ile toplanacak heyetçe yürütülür ve sonuçlandırılır. Heyet hâlinde bakılacak davalarla ilgili olmak üzere,dava açılmadan önce veya açıldıktan sonra talep edilen ihtiyati haciz ve ihtiyati tedbirler de heyet tarafından incelenir ve karara bağlanır. Bu fıkrada belirtilen dava ve işler dışında kalan uyuşmazlıklar mahkeme hâkimlerinden biri tarafından görülür ve karara bağlanır. Başkan ve üye hâkimler arasında dağılıma ilişkin esaslar, işlerde denge sağlanacak biçimde mahkeme başkanı tarafından önceden tespit edilir." hükmü düzenlenmiştir.
 
 ## İstanbul BAM 16. HD 2025/1313 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1174107100)
 
 Davanın REDDİNE,2-Mahkememizce verilen ihtiyati tedbir kararının infaz edilmemesi nedeniyle İİK.nın 72/4.maddesindeki koşullar gerçekleşmediğinden, davalı tarafın tazminat isteminin reddine," karar verildiği görülmüştür.İSTİNAF İSTEMİ: Davacılar vekilinin süresinde ibraz ettiği istinaf dilekçesinde; dava dilekçesindeki beyanlarını tekrarla, asıl davalı ...'ün davalıya borçlu olmadığının İstanbul 21. Asliye Ticaret Mahkemesinin 2021/157 Esas, 2021/965 Karar sayılı kararı ile tespit edildiğini, takibe konu senetlerin kambiyo senedi niteliğinde olmadıklarını, bu davanın halen istinaf aşamasında olduğunu, mahkemece sonucu beklenmeden karar verilmesinin usule aykırı olduğunu,Yine İstanbul 49. Asliye Ceza Mahkemesinin 2022/454 Esas sayılı davasında da tahkim komisyonu sonuç sözleşmesinin sahteliğiyle ilgili yargılama yapıldığını, bu davanın da sonucunun beklenmesi gerektiğini,İstanbul 5. İcra Müdürlüğünün... Esas ve ... Esas saylı dosyalarına düzenlenen sıra cetvellerinde davalı ...'nun sırasına itiraz eden dava dışı kişi tarafından İstanbul 35. Asliye Hukuk Mahkemesinin 2023/16 Esas sayılı davasının açıldığını, İstanbul 21.
 Asliye Ticaret Mahkemesinin 2021/157 Esas sayılı davasının sonucunun beklenmesine karar verildiğini, bu durumun yerel mahkemenin kararının hatalı olduğunu gösterdiğini,Takibe konu senetlerin teminat senedi olduklarını, Mahkemenin senetlerle ilgili hukuki nitelemesinin hatalı olduğunu, davalıdan alınan senedin tahkim heyetinde kaldığını, işbu davaya konu senetlerin ise davalıya teslim edildiğini, senetlerin teminat senedi olmaları nedeniyle Mahkemece davanın kabulüne karar verilmesi gerektiğini,Mahkemenin müvekkillerinin avalist olmaları nedeniyle borçlarının devam ettiğine dair gerekçesinin de hukuksuz olduğunu, İstanbul Bölge Adliye Mahkemesinin 14. HD'nin 2018/2 Esas, 2018/6 Karar sayılı kararı ile tahkim kararının iptal edildiğini, bu kararın Yargıtay 11.
@@ -117,6 +131,8 @@ Asliye Ticaret Mahkemesinin 2021/157 Esas sayılı davasının sonucunun beklenm
 
 ## Ankara BAM 27. HD 2025/1301 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184341700)
+
 Taraflardan birisinin kendisinin atadığı veya atanmasına katıldığı hakemi reddetmesi, yalnızca hakemin atanma tarihinden sonra öğrenilen ret sebeplerine dayanılarak yapılabilir." şeklinde düzenleme yapıldığı, ihtiyati tedbirin, 6100 sayılı HMK’nın 389 ve devamı maddelerinde düzenlendiği, davanın açılması ile hüküm arasında geçen zaman içinde müddeabihin çeşitli şekillerde istenmeyen değişikliklere maruz kalması veya maruz bırakılmasının mümkün olduğu, bu değişiklikler sonucu davanın sonunda elde edilecek hükmün icrasının, mümkün olmayabileceği veya çok güçleşebileceği, ortaya çıkan bu tehlikeyi bertaraf etmek amacıyla ihtiyati tedbir müessesesinin kabul edildiği, ihtiyati tedbirin, 6100 sayılı HMK’nin 389 - 399. maddelerinde düzenlendiği, HMK’nın 389. maddesinde ihtiyatin tedbirin şartlarının, 391. maddesinde ihtiyati tedbir kararının kapsam ve içeriğinin, 393. maddesinde ihtiyati tedbir kararının uygulanmasının, 394. maddesinde ihtiyati tedbir kararına itirazın ve uygulanacak usullerin bulunduğu, ihtiyatî tedbirde asıl olanın ihtiyatî tedbire esas hakkın bulunması ve bir ihtiyatî tedbir sebebinin ortaya çıkması olduğu, bunların ihtiyatî tedbirin temel şartlarını oluşturdukları,
 HMK 389. maddede bu iki hususa yer verildiği, ihtiyatî tedbire ilişkin hak ve özellikle ihtiyatî tedbir sebebinin genel olarak belirtildiği, burada özellikle vurgulanması gereken hususun ihtiyati tedbire esas olan hakkın iyi belirlenmesi gerektiği olduğu, tarafların arasında çekişmeli olan şey veya yargılama konusunu oluşturan hakkın, aynı zamanda tedbirin konusu hakkı da oluşturacağı, kanunun, "uyuşmazlık konusu hakkında" diyerek bu hususu öne çıkardığı (HMK m.
 
@@ -126,6 +142,8 @@ HMK 389. maddede bu iki hususa yer verildiği, ihtiyatî tedbire ilişkin hak ve
 
 ## İstanbul BAM 15. HD 2025/1004 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1169569800)
+
 Davalı vekili istinaf dilekçesinde; ihtiyati tedbir kararı verilen 4 numaralı bağımsız bölümün davalıya ait olmadığını, 27.05.2014 tarihli hakem kurulu kararındaki alacakların ödendiğini ve davanın bu sebeple konusuz kaldığını belirterek İstanbul-Sarıyer-... ... 3 Nolu parselde bulunan 2 ve 4 nolu bağımsız bölümlerdeki ihtiyati tedbir kararının kaldırılmasını talep etmiştir.Kanun koyucu, ihtiyati tedbir hakkında karar verecek olan hakime geniş bir takdir alanı bırakmışsa da; hakim, her somut olayda, ihtiyati tedbir şartlarının gerçekleşip gerçekleşmediğini dikkatlice incelemeli ve hangi yasal sebebe ve hangi somut duruma göre ihtiyati tedbir kararını verdiğini kararında belirtmelidir. İhtiyati tedbir şartları mevcut değilse, kanunun öngördüğü ölçüde ispat edilememişse veya yaklaşık da olsa ispatı yargılamayı gerektiriyorsa ihtiyati tedbir isteminin reddine karar verilmelidir.
 HMK'nın 389. maddesindeki şartların mevcut olması ve talep halinde ise hakim, ihtiyati tedbire davanın her aşamasında karar verebilir.İhtiyati tedbir talep eden, öncelikle dilekçesinde dayandığı tedbir sebebini açıkça belirtmek ve davanın esası yönünden kendisinin haklılığını yaklaşık olarak, yasal delillerle ispat etmesi gerekir. Öte yandan Anayasanın 141/3. maddesine göre mahkeme, ihtiyati tedbir talebinin kabulü ile ihtiyati tedbir kararı vermesi veya istemin reddine karar vermesi hallerinde, kararında hukuksal gerekçe göstermek zorundadır.
 
@@ -134,6 +152,8 @@ HMK'nın 389. maddesindeki şartların mevcut olması ve talep halinde ise hakim
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1- Davalı vekilinin istinaf başvurusunun KABULÜNE, 2-İSTANBUL 15. ASLİYE TİCARET MAHKEMESİ'nin 22/07/2025 tarih, 2025/535 Esas sayılı ara kararının KALDIRILMASINA …
 
 ## İstanbul BAM 13. HD 2025/968 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1153340000)
 
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ: İlk Derece Mahkemesi 10/10/2024 (Ara Karar Tarihi) ve 2024/604 Esas (Derdest Dava Dosyası) sayılı kararında; "Davacı vekili, dilekçesinde de bahsettiği üzere, daha öncede dava dilekçesiyle bereber ihtiyati haciz talebinde bulunmuş, mahkememizce 29.08.2024 tarihli kararla talebin reddine karar verilmiş, kararın gerekçesi ayrıntılı olarak açıklanmıştır. Davacı vekilinin, bu sefer 04.10.2024 tarihli yukarıda özetlenen dilekçesiyle aynı talebi yinelediği, fakat dilekçesi incelendiğinde, her hangi yeni bir sebep göstermediği, yeni bir delil sunmadığı görülmüştür.
 
@@ -153,9 +173,13 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacının istinaf başvurusunun 6
 
 ## İstanbul BAM 15. HD 2025/911 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1166766700)
+
 GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ: İhtiyati tedbir talep eden dilekçesi ile özetle: Görevlerini kötüye kullanan tahkim heyeti başkanı ... ile tahkim heyeti üyesi ... ile ilgili; davaların kabulüne, tahkim duruşmasında tarafsızlığını koruyamayarak ihsas-ı reyde bulunan tahkim heyeti başkanı ...ile tahkim heyeti üyesi ...ın hakem olarak görevlendirildikleri tahkim dosyasından el çekmelerine ve bu şekilde tahkimin sona ermesine, eğer ihsas-ı reyde bulunan tahkim heyeti başkanı ... ile tahkim heyeti üyesi ..., bu konuda bir karar oluşturup dosyadan el çekmezlerse Mahkemece reddi hakem taleplerinin kabulüne karar verilmesini, tüm yargılama giderleri ve vekâlet ücretinin karşı taraf üzerinde bırakılmasını talep etmiştir. Mahkemenin 03/06/2025 tarihli ara kararı ile; dava tahkim dosyasının devam ettirilen yargılaması hakkında tedbir kararı verilerek yargılamanın durdurulması talebiyle açılmış ve bu hususta yerel mahkemece yargılama devam ettiğinden ve talebin yargılamayı gerektirmesi nedeniyle reddine karar verilmiştir.
 
 ## İstanbul BAM 12. HD 2025/423 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1127028200)
 
 DAVA: Davacı vekili; müvekkili ile davalı ... A.Ş. arasında 01.01.2016 tarihli Doğalgaz Alımı Satımı Sözleşmesi imzalandığını, davalı ... A.Ş.'nin merkezi Rusya Federasyonu’nda bulunan dava dışı ... ile 11.09.2007 tarihli Doğalgaz İthalat Sözleşmesi imzalandığını, davalı şirkete İstanbul 6.
 Sulh Hukuk Mahkemesi'nin 23/01/2017 tarih ve 2017/232 D.iş sayılı kararıyla davalı TMSF'nin kayyım olarak atandığını, taraflar arasındaki Sözleşme'nin 8. maddesine dayalı olarak davalı şirketin dava dışı ... ile arasındaki gaz ithalat fiyatının 01.01.2017 tarihinden itibaren geçmişe yönelik olarak %10,25 artırdığını bildirerek müvekkili şirketten 5.833.577,49- USD ek alacak talebinde bulunduğunu, davalı şirketin, müvekkili tarafından ödemesi yapılan ticari ilişki sonrasında geriye dönük ücret farkı talebinde bulunduğunu, bu durumun haksız rekabet oluşturduğunu, taraflar arasındaki doğalgaz alım satım sözleşmesinin tahkim koşulu içerdiğini, müvekkili tarafından gaz satışları 01.01.2017 ile 30.10.2018 tarihleri aralığında mevcut sözleşmede yer alan cari fiyatlar ve EPDK'nın belirlediği sınırlar dahilinde yapıldığını, davalı şirketin tedarik süreci hakkında yanıltıcı beyanlarda bulunarak müvekkilinin kendisini koruyacak tedbirleri almasını veya diğer girişimlerde bulunmasını engellediğini, davalı şirketin dava dışı şirket ile gaz alım sözleşmesini gizlilik kaydı olduğu iddiasıyla paylaşmadığını ileri sürerek dilekçesinde bildirdiği diğer nedenlerle TTK 55. ve 56.maddeleri uyarınca
@@ -178,10 +202,14 @@ HÜKÜM :Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusun
 
 ## Ankara BAM 31. HD 2025/375 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1138205500)
+
 Ankara Batı Asliye Ticaret Mahkemesi'nin 07/01/2025 tarihli 2024/388 D.İş 2024/381 Karar sayılı ek kararında özetle;
 Dosya incelendiğinde; taraflar arasında akdedilen sözleşme, dosyaya sunulu bulunan evraklar birlikte değerlendirildiğinde, taraflar arasında imzalanan sözleşme gereğince geçici kabulün yapıldığı, talep eden tarafça sözleşmeden doğan borca yönelik takip başlatıldığı, ayrıca yine sözleşme gereğince teminat mektubunun yarı bedelinin hükümsüz kaldığının anlaşıldığı, bu haliyle teminat mektubunun paraya çevrilmesi talebinin telafisi imkansız zararlar doğurabileceği; bununla birlikte ihtiyati tedbir kararının verilmesinden itibaren 30 gün içerisinde tahkim yoluna başvurulduğu, ihtiyati tedbir kararı veren mahkemenin bu aşamada sadece yaklaşık ispat koşullarının oluşup oluşmadığının denetlemekle yükümlü olduğu, borçlu tarafça ileri sürülen tahkim itirazının açılacak davada ileri sürülmesinin gerektiği, Yargıtayın yerleşik içtihatları çerçevesinde tahkim şartının olduğu uyuşmazlılarda da ihtiyati tedbir kararı verilebileceği anlaşıldığından şimdilik teminat karşılığında teminat mektubunun paraya çevrilmesinin engellenmesi yönünde tedbir kararı verildiğinden karşı taraf vekilinin ihtiyati tedbir kararına karşı yaptığı itirazın reddine dair karar verildiği görülmüştür.
 
 ## İstanbul BAM 4. HD 2025/134 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1107204800)
 
 …
 

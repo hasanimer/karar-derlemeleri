@@ -29,6 +29,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 10. D. 2016/951 E., 2021/3691 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/694724600)
+
 Ülkemiz sigortacılığının geliştirilmesini sağlamak, sigorta sözleşmesinde yer alan kişilerin hak ve menfaatlerini korumak ve sigortacılık sektörünün güvenli ve istikrarlı bir ortamda etkin bir şekilde çalışmasını temin etmek üzere bu Kanuna tâbi kişi ve kuruluşların, faaliyete başlama, teşkilât, yönetim, çalışma esas ve usûlleri ile faaliyetlerinin sona ermesi ve denetlenmesine ilişkin hususlar ve sigorta sözleşmesinden doğan uyuşmazlıkların çözümlenmesine yönelik olarak sigorta tahkim sistemi ile ilgili usûl ve esasları düzenlemek amacıyla yürürlüğe giren 5684 sayılı Sigortacılık Kanunu'nun 30'uncu maddesinin 1'inci fıkrasında, sigorta ettiren veya sigorta sözleşmesinden menfaat sağlayan kişiler ile riski üstlenen taraf arasında sigorta sözleşmesinden veya hesaptan faydalanacak kişiler ile hesap arasında doğan uyuşmazlıkların çözümü amacıyla Birlik nezdinde Sigorta Tahkim Komisyonu oluşturulacağı; aynı maddenin 18'inci fıkrasında da, hakemlik ücretinin, komisyona başvuru ücreti ve üyeliğe katılma payının, komisyonun görüşü alınarak Müsteşarlıkça belirleneceği; hakem ücretinin Komisyon tarafından ödeneceği, hükümlerine yer verilmiş olup; söz konusu hükme dayanılarak yayımlanan
 Sigortacılıkta Tahkime İlişkin Yönetmeliğin "Komisyon gelir ve giderleri" başlıklı 11'inci maddesinin 3'üncü fıkrasında, Komisyon Başkanlığının görüşü alınarak Müsteşarlıkça belirlenecek başvuru ücretinin, katılım payı ile sigorta hakemlerinin ücretlerinin Ocak ve Temmuz ayları itibariyle gözden geçirilerek gerektiğinde revize edileceği, kurala bağlanmıştır.
 
@@ -41,6 +43,8 @@ Sigorta Tahkim Komisyonu başvuru ücretlerinin 13/01/2016 tarihinden itibaren a
 Sigorta Tahkim Komisyonuna; raportörler ve diğer personeli atamak, sigorta hakem başvurularını değerlendirerek uygun görülenlerin kabulü için durumu Bakanlığa bildirmek, sigorta hakem listesini tutmak, uyuşmazlığın çözümü için sigorta hakemi seçilmesi ve gerektiğinde hakem heyeti oluşturulmasının bu Yönetmelik hükümleri çerçevesinde ve doğru bir biçimde gerçekleşmesini sağlayacak mekanizmaları kurarak bunun denetimini yerine getirmek, itiraz hakem heyetlerini kurmak, hakem ücretini ödemek, büro açılmasına karar vermek gibi önemli görevler verilmiştir (SK m 30/2, Yönetmelik m 6). Komisyon Başkanlığının gerek gördüğü durumlarda, uyuşmazlık konusunda tahkime gidilmeden önce ön bilgi vermek amacıyla danışmanlık hizmeti sağlayacak bir mekanizma oluşturabilmesine imkân tanınmıştır.
 
 ## Yargıtay HGK 2023/1348 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/984243600)
 
 Davalı vekili cevap dilekçesinde; davacının İstanbul 15.
 
@@ -56,6 +60,8 @@ Hukuk Dairesi vermiş olduğu kararda özetle ... ... taraf sıfatı bulunmadı�
 
 ## Yargıtay HGK 2015/2020 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/114692000)
+
 Taraflar arasındaki “Milletlerarası Tahkim Mahkemesi (ICC) kararının iptali ” davasından dolayı yapılan yargılama sonunda; Ankara 25. Asliye Hukuk Mahkemesi tarafından asıl ve birleştirilen davanın reddine dair verilen 17.05.2011 gün ve 2010/384 E. 2011/252 K. sayılı kararın incelenmesi asıl ve birleştirilen davanın davacıları vekilleri tarafından istenilmesi üzerine, Yargıtay 13. Hukuk Dairesinin 13.11.2012 gün ve 2011/19737 E. 2012/25406 K. sayılı ilamı ile ;
 
 …
@@ -67,6 +73,8 @@ satış sırasında yapılan diğer iskontoların matraha dahil olmadığına, i
 SONUÇ: Davacılar vekillerinin temyiz itirazlarının kabulü ile, direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı BOZULMASINA …
 
 ## Yargıtay 11. HD 2025/2983 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1152765300)
 
 Davacı vekili dava dilekçesinde; davalı şirkette fabrika müdürü olarak görev yaptığını, 13.06.2022-16.09.2022 tarihleri arasında fikri mülkiyet haklarına konu buluşlar gerçekleştirdiğini, 6769 sayılı Sınai Mülkiyet Kanunu (SMK) uyarınca çalışan buluşu kapsamındaki işbu buluşlarıyla ilgili davalı ile sözlü pazarlıkların sürdüğü süreçte davalı tarafından iş akdinin tek taraflı olarak feshedildiğini, iş akdinin feshedilmesi üzerine vakit geçirmeksizin davalıya keşide ettiği ihtarname ile görev yaptığı dönemde gerçekleştirdiği buluşlarla ilgili SMK'nın 114. maddesi kapsamında gerekli bildirimlerin yapıldığını, davalının ise cevabi ihtarnamesinde bahse konu buluşlar hakkında tam hak talebinde bulunduğunu, ancak davalı tarafın tam hak talebini SMK'nın 115. maddesinde belirtilen 4 aylık sürede yapmadığını, davalının tam hak talebini zamanında yaptığında ısrarcı olması üzerine, tam hak talebinin zamanında yapılıp yapılmadığının tespiti için tahkim yargılaması yoluna gitme zaruretinin oluştuğunu, Hakem Heyetinin 6100 sayılı Hukuk Muhakemeleri Kanunu'nun (HMK) 439. maddesi kapsamına giren ve kararı etkileyen usul ihlalleri yaptığını ve sonuçta Anayasa'ya ve kanunlara aykırı karar verdiğini,
 yargılama masrafları ile ilgili karar verilmemesinin de hukuka aykırı olduğunu ileri sürerek 20.02.2024 tarihli Hakem Heyeti kararının iptaline karar verilmesini talep etmiştir.
@@ -84,6 +92,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile HM
 V. SONUÇ: Davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 6. HD 2025/1758 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1152551700)
 
 Bölge Adliye Mahkemesi (İlk Derece) kararı davalı vekilince duruşmalı olarak temyiz edilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, 29.04.2025 tarihinde duruşma yapılmasına ve duruşma gününün taraflara davetiye ile bildirilmesine karar verilmiştir.
 
@@ -107,6 +117,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının HMK’nın 370/1. maddesi uyar
 
 ## Yargıtay 6. HD 2024/1194 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1083181400)
+
 İlk derece mahkemesince, hakem kararındaki yargılama giderlerine ilişkin açılan rücuen alacak davasında 18/01/2016 tarih 2015/389 Esas ve 2016/9 Karar sayılı kararı ile davaya konu uyuşmazlık, rücuen alacak talebinden kaynaklanmakta olduğudan sözleşmenin 32.2 maddesi ve MTK'nın 5. maddesi hükümleri uyarınca uyuşmazlığın tahkim yoluyla görülmesi gerektiği, HMK'nın 116/b maddesi hükmü uyarınca tahkim itirazı ilk itirazlardan olup cevap süresi içinde usulüne uygun olarak ileri sürüldüğü anlaşılmakla, davanın usulden reddine karar verilmiştir.
 
 …
@@ -120,6 +132,8 @@ Bu durumda mahkemece davacının kesinleşen mahkeme kararına istinaden ödemek
 SONUÇ: Yukarıda açıklanan nedenlerle davalılar vekilinin tüm temyiz sebeplerinin reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 3. HD 2024/75 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/994801400)
 
 Asıl davada davacılar vekili; davalı ile kira ilişkisinden kaynaklanan uyuşmazlık nedeniyle, kira sözleşmesindeki tahkim şartı nedeniyle tahkim yargılama sürecini başlattıklarını, yargılamanın en başında daha tahkikat başlamadan önce taraflar olarak tahkim heyeti ile birlikte öncelikle tahkim heyeti ücreti ve sekreterya ücreti hususunda anlaştıklarını, anlaşmaya uygun olarak ücretleri peşinen taraflar olarak ödedikten sonra yargılama sürecinin başladığını ancak daha sonra yargılama sürecinde haricen sulh olduklarını, tahkim heyetine 04.04.2023 tarihinde müşterek bir dilekçe vererek sulh olunduğu ve bu nedenle yargılamayı sonlandırdıklarını bildirdiklerini, yargılamayı sonlandırdıktan sonra yokluklarında karar veren heyetin gerekçeli kararı 02.05.2023 tarihinde tebliğ ettiğini, tahkim heyetinin davanın esasına, hukuka ve hakkaniyete uygun olmayan yeni bir ücret belirlediğini ve karar altına aldığını gördüklerini, bunun üzerine tahkim heyetine hakem kararının tavzihi, düzeltilmesi ve tamamlanması talepli 15.05.2023 tarihli dilekçeyi verdiklerini ancak hakem heyeti tarafından 19.05.2023 tarihli karar ile tavzih talebinin reddine karar verildiğini, 300.000,00 TL hakem heyeti ücreti ile
 25.000,00 TL sekreterya ücretinin, bir başlangıç ücreti olmayıp tahkim yargılamasının tamamı göz önüne alınarak, heyet ile taraflarca birlikte değerlendirilerek belirlendiğini ve karar altına alındığını, dolayısıyla hakem heyeti tarafından 26.04.20213 tarihli karar ile yeniden ücret talebi ve kararının, dosya münderecatına, usul ve esas yönünden hukuka ve hakkaniyete aykırı olduğunu, Adalet Bakanlığı Hakem Heyeti Ücret Tarifesinin 5 inci maddesine göre hakem ücretinin yarısına hükmedilmesi gerektiğini, hakem heyeti kararının yeniden belirlenmiş olan hakem ve sekreterya ücretleri hususunda iptali gerektiğini, davanın tarafları olarak dava konusu uyuşmazlık hususunda 4.500.000,00 TL miktarında sulh olup anlaştıklarını, bu miktar üzerinden hakem heyeti ücret tarifesine göre ancak 235.000,00 TL hakem ücreti hesaplanabileceğini ileri sürerek; tahkim heyeti kararının 4, 5 ve 6 ncı maddelerinin iptaline karar verilmesini talep etmiştir.
@@ -146,6 +160,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 i
 
 ## Yargıtay 3. HD 2023/1467 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/964687700)
+
 Davacılar vekili; taraflar arasında imzalanan avukatlık ücret sözleşmesi uyarınca davalıların vekilliğini üstlendiklerini, sözleşmeden kaynaklı vekalet ücretine yönelik uyuşmazlığın çözümü için tahkim yoluna başvurduklarını, tahkim yargılaması neticesinde hakem heyeti üyeleri için belirlenen ücret avansının ödenmemesi sebebiyle tahkim yargılamasının sona erdirilmesine karar verildiğini ancak 22.03.2021 tarihli Hakem Heyeti ilk toplantı tutanağında tavsiye edilen hakem heyeti üyeleri için 100.000 TL baş hakem için 110.000 TL olmak üzere toplam 310.000 TL ücret konusunda karşı taraf ile anlaşılamadığını, bu durumda Hakem Kuruluna ödenecek ücretin 6100 Sayılı Hukuk Muhakemeleri Kanunun Hakem Heyeti Ücret Tarifesi uyarınca kademeli olarak hesaplanacağını, ilk gelen 500.000 TL için % 8, sonra gelen 500.000 TL için %7, sonra gelen 1.000.000 TL için % 6, sonra gelen 3.000.000 TL için % 4 ten fazla olamayacakken bu usule aykırı şekilde ücret belirlendiğini ileri sürerek ücret avansı yatırılmadığından bahisle yargılamanın sona erdirilmesi şeklindeki tahkim kararının iptaline karar verilmesini talep etmiştir.
 
 …
@@ -161,6 +177,8 @@ Davalılar vekili; hakem heyeti ücretinin tahkim yargılaması öncesi hazırl�
 Temyiz olunan Bölge Adliye Mahkemesi kararının ONANMASINA …
 
 ## Yargıtay 11. HD 2023/104 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/894607300)
 
 Davacı vekili dava dilekçesinde; taraflar arasında dökme ay çiçek küspesi satışına ilişkin 19.12.2012 tarihli sözleşme akdedildiğini, ancak davalının mal bedelini 85.552,82 USD eksik ödediğini, sözleşmede yer alan tahkim kuralları uyarınca davacının GAFTA Tahkimine başvurmak durumunda kaldığını, tahkim sonunda davacının taleplerinde haklı olduğu gerekçesiyle davalının davacıya 85.552,82 USD mal bedeli, 11.617,50 USD sürastarya ücreti ve davacının davalı tarafından Türk Mahkemesinde başlatılan davada savunma yapmak amacıyla harcadığı 8.305,66 USD'nin faiziyle ödenmesine karar verildiğini, hakem kararının davalıya tebliğ edildiğini ve temyiz edilmeksizin kesinleştiğini, ancak davalının davacıya hiçbir ödeme yapmadığını, bu nedenle kararın Türkiye'de icra olunabilmesi için tenfizini istemek durumunda kaldıklarını ileri sürerek 30.10.2015 tarihli, 14-783 sayılı GAFTA hakem kararının tenfizine karar verilmesini talep etmiştir.
 
@@ -179,6 +197,8 @@ Davalı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usu
 
 ## Yargıtay 6. HD 2022/1811 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/752895900)
+
 Davacı vekili dava dilekçesinde özetle; taraflar arasında akdedilen Sivas - Malatya Doğalgaz İletim Hattı işinin müvekkili tarafından üstlenildiğini, işin geçici kabulünün 29.08.2005 ve kesin kabulünün 07.05.2007 tarihinde yapıldığını, davalının 2015 yılında yaptığı akıllı pig kontrolü sonucu 122. kilometrede çentik bulunduğunun belirlendiğini, ayıbın müvekkili tarafından gizlendiğini belirterek zararın giderilmesini talep ettiğini, takiben tahkim yargılaması başlattığını, hakem heyetinin hukuka aykırı biçimde zararın 774.844,50 TL olduğunun tespitine karar verdiğini, davacının talep sonucunu değiştiremeyeceğini, davanın zamanaşımına uğradığını, müvekkilinin ağır kusurlu olarak kabul edilerek 20 yıllık zamanaşımı süresinin uygulanamayacağını, davacı tarafça zararın tazmini talep edildiği halde hakem heyetinin talep sonucunu açıklatması neticesinde davanın tespit davasına dönüştürüldüğünü, hakem heyetinin aydınlatma ödevinden bahisle ihsası reyde bulunduğunu, zararın oluşmadığını, müvekkilinin 190.000 TL mobil kompresör bedeli ve varsayıma dayanarak 417.024,50 TL havaya salınan gaz bedelinden sorumlu tutulduğunu, çentiğin gizlenmesinin mümkün olmadığını, imalatta çentik bulunması
 halinde 2005 yılında yapılan pig kontrolünde de cihazın takılması ve hattın ilerisini ölçememesi gerektiğini, sözleşmenin 46.2 maddesi gereğince taraflar kendi hakemlerinin masraflarından ve tahkim talebinde bulunan taraf 3. hakem ile tahkime ilişkin masraflardan sorumlu olduğu halde hakem heyetinin davacı hakemi ile heyet başkanının ücretinden de müvekkilini sorumlu tuttuğunu, hakem heyetinin tarafsızlığını kaybettiğini, yetkisini aştığını öne sürerek hakem heyeti kararının iptaline karar verilmesini talep etmiştir.
 
@@ -189,6 +209,8 @@ Bölge Adliye Mahkemesi ilk derece sıfatıyla yaptığı yargılama sonucunda v
 Şirketi tarafından dayanılan zamanaşımı, zararın tespit ve tazminatın belirlenmesi, hakem ücreti tayinine ilişkin nedenlerin uyuşmazlığın esasına ve hakem heyetinin takdirine ilişkin olması nedeniyle iptal davasında incelenemeyeceği, dava yargılamasından farklı olarak tahkim yargılamasında tarafların iddia ve savunmalarını değiştirebilecekleri, kaldı ki bu hususlarda değerlendirme yetkisinin de hakem heyetinde olduğu, hakem heyetinin yetkisini aşmadığı, davalı - karşı davacı ... tarafından ÖTV ve KDV talepleri hakkında karar verilmemiş olması iptal nedeni yapılmışsa da, hakem heyetince gerekçesi açıklanmak suretiyle davanın kısmen kabulüyle dava konusu diğer taleplerde zarar tespit edilmekle birlikte fazlaya ilişkin taleplerin reddine karar verilmek suretiyle karşı davaya konu taleplerin de reddine karar verildiği’’ gerekçesiyle dava ve karşı davanın reddine karar verilmiştir.
 
 ## Yargıtay 15. HD 2020/2460 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/596292100)
 
 Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle HMK 439. maddedeki düzenlemeler gözetilmek üzere hakem kararının iptali talebi, Bölge Adliye mahkemesince ilk derece mahkemesi sıfatıyla uygun biçimde inceleme yapılıp bir isabetsizlik bulunmaksızın karar verilmiş olmasına, HMK 439. maddesinde yer alan iptâl sebepleri ile sınırlı yapılan incelemede; dava şartları ve hukukun uygulanması bakımından da hükmün bozulmasını gerektirir bir neden bulunmamasına göre taraf vekillerinin aşağıdaki bendi kapsamı dışında kalan diğer temyiz itirazları yerinde görülmemiş, reddi gerekmiştir.
 

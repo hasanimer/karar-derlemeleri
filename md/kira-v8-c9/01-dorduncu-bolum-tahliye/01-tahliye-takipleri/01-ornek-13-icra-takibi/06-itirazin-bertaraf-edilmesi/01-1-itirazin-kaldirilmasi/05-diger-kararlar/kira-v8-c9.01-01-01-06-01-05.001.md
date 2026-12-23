@@ -28,13 +28,19 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2024/380 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1055797900)
+
 Buna göre; borçlunun kira ilişkisine ve kira miktarına açıkça karşı çıkmaması karşısında İİK'nun 269/2. maddesi gereğince kira ilişkisinin ve aylık kira miktarının kesinleştiğinin kabulü gerekir. Bu durumda davalı borçlu kiranın ödendiğini veya sair bir sebeple istenemeyeceğini İİK’nun 269/c maddesinde belirtilen belgelerle kanıtlamak durumunda olmakla, kira sözleşmesinin 12.maddesinde "meydana gelebilecek" bir afet durumundaki sorumluluk düzenlenmiş olup somut olayda kira sözleşmesinden sonra gerçekleşmiş bir afetten söz edilemeyeceği, sözleşmenin bu şartı ileri sürülerek kira borcunun bulunmadığına yönelik iddiaların olaya uygulanabilirliğinin mümkün olmadığı anlaşmakla mahkemece davanın kabulüne karar verilmesi gerekirken davanın reddi yönünde yazılı şekilde hüküm tesisi isabetsiz olup bozmayı gerektirmiştir...” gerekçesiyle karar bozulmuş, bozma nedenine göre borçlunun temyiz itirazlarının incelenmesine yer olmadığına karar verilmiştir.
 
 ## Yargıtay HGK 2021/1423 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/726574000)
+
 Borçlular itirazlarında takibe dayanak kira sözleşmesindeki imzalarını açık ve kesin olarak reddetmediğinden İİK’nın 269 maddesinin 2. fıkrası uyarınca kira sözleşmesinin varlığı ve içeriği, sözleşmenin özel şartlarına göre belirlenen kira alacağı takip hukuku bakımından kesinleşmiştir. Kira sözleşmesinin tam iki tarafa borç yükleyen bir sözleşme olduğu, kiralanan taşınmazın kiracılara teslim edilmediği itirazı karşısında alacağın varlığının tespitinin yargılamayı gerektirdiği ileri sürülemez. Kira sözleşmesinde kiralanan taşınmazın kiracılara teslim edilmediğine dair bir hüküm bulunmadığına göre kiralananın teslim edilmediğinin ispat külfeti kiracı borçlulara ait olup, borçlular kiralananın kendilerine teslim edilmediği iddiasını İİK’nın 269/c maddesinin 1. fıkrasında yazılı belgelerle kanıtlamak zorundadır. Borçluların itirazlarını İİK’nın 269/c maddesinin 1. fıkrasında yazılı belgelerle ispat edip edemeyeceğini incelemek ve sonuca varmak icra mahkemesinin yetkisi ve görevi içerisindedir. Bu durumda alacaklının itirazın kaldırılmasını istemesinde yargılamayı gerektir bir durum bulunmamaktadır.
 
 ## Yargıtay HGK 2013/1560 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/77579000)
 
 … 2004 sayılı İcra ve İflas Kanunu (İİK)’nun, 269/d maddesinin yollamasıyla uygulanması zorunlu olan aynı Yasa’nın 68. maddesinin son fıkrası gereğince itirazın kaldırılması talebinin esasa ilişkin nedenlerle kabulü halinde borçlu, talebin aynı nedenlerle reddi halinde ise alacaklı, diğer tarafın talebi üzerine icra inkar tazminatına mahkûm edilir.
 
@@ -43,6 +49,8 @@ Her ne kadar mahkemece verilen ilk karar, davalı-borçlunun yargılamada icra i
 Tarafların karşılıklı iddia ve savunmalarına, dosyadaki tutanak ve kanıtlara, mahkeme kararında açıklanan gerektirici nedenlere ve özellikle delillerin değerlendirilmesinde bir isabetsizlik bulunmamasına göre, usul ve yasaya uygun bulunan direnme kararının onanması gerekir. …
 
 ## Yargıtay HGK 2009/293 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/76825300)
 
 … Davalı/borçlu; borcun 58.588 YTL lik kısmını kabulle, 2007 yılının 9,10,11,12 ve 2008 yılının 1.ayına ilişkin kira paralarının alacaklı tarafından daha önce de Şişli 6.İcra Müdürlüğünün 2007/17315 esas sayılı dosyasında da takibe konu edildiğini, mükerrer takip bulunduğunu; 2008 yılının Şubat ilâ Kasım ayları arasındaki kira paralarının ise muacceliyet koşulu gerçekleşmediğinden istenemeyeceğini ifadeyle takibe konu 233.579,86 YTL lik alacağa itiraz etmiştir.
 
@@ -78,9 +86,13 @@ Somut uyuşmazlıkta, alacaklı tarafından takipte istenen kira alacağı takib
 
 ## Yargıtay 12. HD 2024/2417 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1037602900)
+
 Ayrıca; somut uyuşmazlığın değerlendirilmesinde, davacı/alacaklının talebinin esasa ilişkin nedenlerle kabul edilmesi gerektiği, bu durumda ise İİK'nın 269/d maddesi delaletiyle uygulanması gereken aynı Kanun’un 68/son maddesinin ilk cümlesinde ifade olunan; "İtirazın kaldırılması talebinin esasa ilişkin nedenlerle kabulü halinde borçlu, talebin aynı nedenlerle reddi halinde ise alacaklı, diğer tarafın talebi üzerine yüzde yirmiden aşağı olmamak üzere tazminata mahkum edilir..." hükmünün de uygulama yeri bulacağı anlaşılmaktadır.
 
 ## Yargıtay 12. HD 2023/4539 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1009490200)
 
 … Öte yandan, İİK'nın 269/d maddesi delaletiyle uygulanması gereken aynı Kanunun 68/son maddesinin ilk cümlesinde; "İtirazın kaldırılması talebinin esasa ilişkin nedenlerle kabulü halinde borçlu, talebin aynı nedenlerle reddi halinde ise alacaklı, diğer tarafın talebi üzerine yüzde yirmiden aşağı olmamak üzere tazminata mahkum edilir..." hükmüne yer verilmiştir.
 
@@ -92,9 +104,13 @@ Hal böyle olunca; İlk Derece Mahkemesince, borçlu kiracı ... İç ve Dış T
 
 ## Yargıtay 12. HD 2022/14279 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/875678700)
+
 O halde Bölge Adliye Mahkemesince, İİK'nın 269/d maddesi yollamasıyla İİK'nın 68. maddesi nazara alınarak itirazın kaldırılması talebinin reddine karar verilen kısım için borçlu lehine icra inkar tazminatına karar verilmesi gerekirken, yazılı şekilde hüküm tesisi isabetsiz olup, Bölge Adliye Mahkemesi kararının bu nedenle bozulması gerekmiştir.
 
 ## Yargıtay 12. HD 2022/13004 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/852999200)
 
 … İİK'nun 269/d maddesi delaletiyle uygulanması gereken aynı Kanun’un 68/son maddesinin ilk cümlesinde; "İtirazın kaldırılması talebinin esasa ilişkin nedenlerle kabulü halinde borçlu, talebin aynı nedenlerle reddi halinde ise alacaklı, diğer tarafın talebi üzerine yüzde yirmiden aşağı olmamak üzere tazminata mahkum edilir..." hükmüne yer verilmiştir.
 
@@ -102,29 +118,43 @@ Somut olayda, taraflarca yargılama sonuçlanıncaya kadar tazminat talep edilme
 
 ## Yargıtay 12. HD 2022/9195 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/834611200)
+
 Buna göre; borçlunun kira ilişkisine ve kira miktarına açıkça karşı çıkmaması karşısında İİK'nun 269/2. maddesi gereğince kira ilişkisinin ve aylık kira miktarının kesinleştiğinin kabulü gerekir. Bu durumda davalı borçlu kiranın ödendiğini veya sair bir sebeple istenemeyeceğini İİK’nun 269/c maddesinde belirtilen belgelerle kanıtlamak durumunda olmakla, kira sözleşmesinin 12.maddesinde "meydana gelebilecek" bir afet durumundaki sorumluluk düzenlenmiş olup somut olayda kira sözleşmesinden sonra gerçekleşmiş bir afetten söz edilemeyeceği, sözleşmenin bu şartı ileri sürülerek kira borcunun bulunmadığına yönelik iddiaların olaya uygulanabilirliğinin mümkün olmadığı anlaşmakla mahkamece davanın kabulüne karar verilmesi gerekirken davanın reddi yönünde yazılı şekilde hüküm tesisi isabetsiz olup bozmayı gerektirmiştir.
 
 ## Yargıtay 12. HD 2020/11277 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/631088700)
 
 Bu durumda, İİK.nun 269/d maddesinin yollamasıyla takip tarihi itibari ile uygulanması gereken İİK.nun 4949 Sayılı Yasayla değişik 68/son maddesine göre; “itirazın kaldırılması talebinin esasa ilişkin nedenlerle kabulü halinde borçlu, talebin aynı nedenlerle reddi halinde ise alacaklı, diğer tarafın talebi üzerine yüzde kırktan aşağı olmamak üzere tazminata mahkum edilir.” düzenlemesi yer almakta olup, mahkemece alacaklı lehine %40 oranından az olmamak üzere icra inkar tazminatına hükmedilmesi gerekirken, % 20 oranında icra inkar tazminatına hükmolunması isabetsizdir.
 
 ## Yargıtay 3. HD 2019/2612 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/498748600)
+
 Somut uyuşmazlıkta; davacı-alacaklı Sulh Hukuk Mahkemesi'nde genel hükümlere göre dava açtığına göre, İİK.'nun 269. maddesinin göndermesi ile uygulanması gerekli BK. md. 260 (TBK. md. 315) ve İİK'nun 67. maddesi uyarınca işin esasının incelemesi gerekirken, yazılı şekilde davanın İİK'nun 269. maddesi uyarınca itirazın kaldırılması davası olduğundan bahisle görev yönünden davanın reddine karar verilmesi doğru olmamış kararın bozulması gerekmiştir.
 
 ## Yargıtay 8. HD 2018/9179 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/416493200)
 
 İİK.nun 269.maddesinin yollamasıyla uygulanması zorunlu olan aynı Kanunun 68/son maddesinde "itirazın kaldırılması talebinin esasa ilişkin nedenlerle kabulü halinde borçlu, talebin aynı nedenlerle reddi halinde ise alacaklı, diğer tarafın talebi üzerine yüzde yirmiden aşağı olmamak üzere tazminata mahkum edilir." hükmü yer almaktadır. Mahkemece davalı ... yönünden dava esasa ilişkin nedenlerle reddedilmeyip, usuli nedenlerle reddedilmiştir. Bu nedenle davalı ... yararına davacı aleyhine tazminata hükmedilmesi yerinde görülmemiştir.
 
 ## Yargıtay 8. HD 2017/6676 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/339791300)
+
 Olayımızda; davacı alacaklı takip talebi ile 10.11.2008 tarihli noter ihtarnamesine dayanmış olup, davacı kiraya veren tarafından davalı kiracıya gönderilen 10.11.2008 tarihli ihtarname ile 2001 yılından bu yana kiracı olarak kullanılmakta olan taşınmazın satın alındığı ve kira bedellerinin kendisine ödenmesi, aksi halde yasal yollara başvuracağının bildirildiği anlaşılmaktadır. Davalı borçlu takibe itirazında açıkça ve ayrıca kira ilişkisine ve borç miktarına karşı çıkmamış, alacaklı görünen şahsa herhangi bir borcu olmadığını ileri sürerek takibe ve borca itiraz etmiştir. Borçlunun kira ilişkisine ve kira miktarına açıkça karşı çıkmaması karşısında İİK.nun 269/2. maddesi gereğince kira ilişkisinin ve kira miktarının kesinleştiğinin kabulü gerekir. Bu durumda davalı borçlu kiranın ödendiğini veya sair bir sebeple istenemeyeceğini İİK.’nun 269/c maddesinde belirtilen belgelerle kanıtlamak durumundadır. Davalı savunmasını İİK 269/c maddesinde belirtilen belgelerle kanıtlayamamış olduğuna göre mahkemece davanın kabulüne karar verilmesi gerekirken, uyuşmazlığın yargılamayı gerektirdiğinden bahisle istemin reddine karar verilmesi doğru değildir.
 
 ## Yargıtay 8. HD 2017/3401 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/325349400)
+
 Borçlu kiracının, kiralananın onarımı (TBK.305-306) için yaptığı giderler tutarını kira borcu ile takas edebilmesi için, bu onarımı kiralayanın muvafakatı ile yapmış olduğunu İİK’nun 269/c,I maddesindeki belgelerden biri veya kiralananın ikrarı ile İcra Mahkemesinde ispat etmesi gerekir. Davalının ibraz etmiş olduğu belgeler 269/c,I maddesinde sayılan belgelerden değildir.
 
 ## Yargıtay 6. HD 2016/4018 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/210889000)
 
 … İİK.nun 269/d maddesinin yollamasıyla uygulanması zorunlu olan İİK.nun değişik 68. maddesinin son fıkrası gereğince itirazın kaldırılması talebinin esasa ilişkin nedenlerle kabulü halinde borçlu, talebin aynı nedenlerle reddi halinde ise alacaklı, diğer tarafın talebi üzerine % 20'den aşağı olmamak üzere tazminata mahkum edilir. Davacının icra inkar tazminat talebi hakkında olumlu yada olumsuz bir karar verilmemesi hatalı olmuştur.
 
@@ -132,9 +162,13 @@ Kararın bu nedenle bozulması gerekmiştir. …
 
 ## Yargıtay 6. HD 2015/8889 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/128325600)
+
 İİK.nun 269/d maddesi yollamasıyla uygulanması gereken aynı yasanın 68. maddesine göre;iİtirazın kaldırılması talebinin esasa ilişkin nedenlerle kabulü halinde borçlu, talebin aynı nedenlerle reddi halinde ise alacaklı, diğer tarafın talebi üzerine yüzde yirmiden aşağı olmamak üzere tazminata mahkum edilir. Davalı borçlu, gerek cevap dilekçesinde gerekse duruşmadaki beyanlarında icra tazminatı talep etmemiştir. Mahkemece talep olmadığı halde davalı yararına %20 icra tazminatına hükmedilmesi doğru değildir.
 
 ## Yargıtay 6. HD 2015/1949 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/148167300)
 
 … İİK.nun 269.maddesinin yollamasıyla uygulanması zorunlu olan aynı Kanunun 68/son maddesinde "itirazın kaldırılması talebinin esasa ilişkin nedenlerle kabulü halinde borçlu, talebin aynı nedenlerle reddi halinde ise alacaklı, diğer tarafın talebi üzerine yüzde yirmiden aşağı olmamak üzere tazminata mahkum edilir." hükmü yer almaktadır. Mahkemece dava esasa ilişkin nedenlerle reddedilmeyip, usuli nedenlerle reddedilmiştir.
 
@@ -142,9 +176,13 @@ Bu nedenle davalının tazminat isteminin reddine karar verilmesi gerekirken yaz
 
 ## Yargıtay 6. HD 2015/1923 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/148053900)
+
 Öte yandan İİK'nun 269/d maddesinin yollamasıyla uygulanması gereken aynı Kanunun 68. maddesinde '' İtirazın kaldırılması talebinin esasa ilişkin nedenlerle kabulü halinde borçlu, talebin aynı nedenlerle reddi halinde ise alacaklı, diğer tarafın talebi üzerine yüzde yirmiden aşağı olmamak üzere tazminata mahkum edilir '' düzenlemesi öngörülmüştür. İtirazın kaldırılması davasında icra inkar tazminatına karar verilebilmesi için talebin esasa ilişkin nedenlerle kabulü yeterli olup ayrıca kötüniyet aranmamaktadır. O halde davacı alacaklı yararına icra inkar tazminatına da karar vermek gerekirken şartları bulunmadığından bahisle tazminat istemin reddine karar verilmesi de doğru değildir.
 
 ## Yargıtay 12. HD 2015/907 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/170950200)
 
 … Bilindiği üzere; İİK.'nun 269/d maddesinde, aynı yasanın 66. ve 68. maddeleri hükümlerinin adi kiraya ve hasılat kiralarına ait takiplere kıyas yolu ile uygulanacağı ifade edilmiştir. Buna göre, İİK.'nun 66. maddesi uyarınca, süresinde yapılan itiraz üzerine icra takibi kendiliğinden durur. Belirtilen husus, İİK.'nun 269/3. maddesinde de hüküm altına alınmıştır. Öte yandan, itiraz üzerine duran takibin devamını sağlayabilmek için alacaklı İİK.'nun 68.maddesi gereğince, icra mahkemesinden itirazın kaldırılmasını istemeli ve olumlu karar almalıdır. Ayrıca, her ne kadar, İİK.'nun 269/d maddesinde kıyasen uygulanacak hükümler arasında aynı yasanın 67. maddesi sayılmamış ise de; takibe devam edilebilmesi için alacaklı genel mahkemede kira alacağına yönelik olarak itirazın iptali isteminde bulunabilir.
 
@@ -156,11 +194,15 @@ Bu durumda, mahkemece, takiple ilgili olarak yapılan işlemlerin ve bu doğrult
 
 ## Yargıtay 6. HD 2014/9220 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/97359000)
+
 … İİK.nun 269/d maddesinin yollamasıyla uygulanması zorunlu olan İİK.nun değişik 68. maddesinin son fıkrası gereğince itirazın kaldırılması talebinin esasa ilişkin nedenlerle kabulü halinde borçlu, talebin aynı nedenlerle reddi halinde ise alacaklı, diğer tarafın talebi üzerine % 20'dan aşağı olmamak üzere tazminata mahkum edilir. Davacının itirazın kaldırılması talebinin reddine karar verilmiş olmasına, davalı vekilinin cevabında icra inkar tazminatı verilmesini istemiş olmasına göre, red edilen asıl alacak üzerinden talep doğrultusunda davalı lehine icra inkar tazminatı verilmesi gerekirken yazılı şekilde koşulları oluşmadığı gerekçesiyle icra inkar tazminatı isteğinin red edilmesi doğru değildir.
 
 Karar bu nedenle bozulmalıdır. …
 
 ## Yargıtay 6. HD 2013/1230 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/243499900)
 
 … İİK.nun 269/d maddesinin yollamasıyla uygulanması zorunlu olan İİK.nun değişik 68. maddesinin son fıkrası gereğince itirazın kaldırılması talebinin esasa ilişkin nedenlerle kabulü halinde borçlu, talebin aynı nedenlerle reddi halinde ise alacaklı, diğer tarafın talebi üzerine % 40'dan aşağı olmamak üzere tazminata mahkum edilir. Davacının itirazın kaldırılması talebinin kısmen reddine karar verilmiş olmasına, davalı vekilinin cevabında %40 icra inkar tazminatı verilmesini istemiş olmasına göre, davalının tazminat talebi konusunda olumlu-olumsuz bir karar verilmemesi doğru olmadığından kararın bozulması gerekmiştir.
 
@@ -168,13 +210,19 @@ SONUÇ;Yukarıda 2 nolu bentte yazılı nedenlerle davalı borçlunun temyiz iti
 
 ## Yargıtay 6. HD 2012/4432 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/570473100)
+
 İİK'nun 269. maddesi gereğince yapılan icra takiplerinde, alacaklının adi yazılı sözleşmeye dayanması halinde, borçlunun “açıkça ve kesin olarak” imzayı reddetmesi halinde, uyuşmazlık yargılamayı gerektirdiğinden, itirazın kaldırılması talep edilemez. İmzanın açıkça ve kesin olarak reddedilmesi gerçek kişilerde imzanın kendisine ait olmadığı net bir şekilde belirtilmesi şeklinde olması gerekirken, tüzel kişilerde, imzanın sözleşme yapıldığı tarihteki temsilcisine ait olmadığının belirtilmesi şeklinde olmalıdır. Takip tarihindeki tüzel kişi temsilcisinin imzanın “şahsına ait olmadığı” şeklinde itirazı, şirketi temsile yetkili birden fazla temsilci olması, sözleşmenin yapıldığı tarihteki temsilcinin değişmiş olması karşısında İİK'nun 269/2. maddesinde belirtilen şekilde teknik manada “imzaya itiraz” niteliğinde değildir. Dolayısı ile bu durumda alacaklının icra mahkemesinden, itirazın kaldırılmasını talep etme hakkı vardır.
 
 ## Yargıtay 6. HD 2011/14323 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1059877500)
+
 İİK'nun 269/d maddesi yollamasıyla uygulanması gereken aynı yasanın 68. maddesine göre; itirazın kaldırılması talebinin esasa ilişkin nedenlerle kabulü halinde borçlu, talebin aynı nedenlerle reddi halinde ise alacaklı, diğer tarafın talebi üzerine %40'dan aşağı olmamak üzere icra inkar tazminatına mahkum edilir.Mahkemece icra takibinin kesinleşmesi nedeniyle alacaklının itirazın kaldırılmasını talep etmesinde hukuki yararının olmadığı belirtilerek itirazın kaldırılması istemi reddedildiği halde davalı borçlu aleyhine icra inkar tazminatına karar verilmesi doğru değildir.
 
 ## Yargıtay 6. HD 2011/13393 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1061623200)
 
 … İcra İflas Kanununun 62 ve 63. maddelerinde itiraz süresi, şekli ve sebepleri düzenlenmiştir. Kural olarak borçlu itirazında bildirdiği sebeplerle bağlıdır. İİK’nun 269/d maddesinin atıfta bulunduğu aynı yasanın 63.maddesi hükmüne göre borçlu itirazın kaldırılması duruşmasında alacaklının dayandığı senet metninden anlaşılanlar dışında itiraz sebeplerini değiştiremez ve genişletemez.
 
@@ -188,9 +236,13 @@ SONUÇ: Yukarıda açıklanan nedenlerle kararın BOZULMASINA, istek halinde pe�
 
 ## Yargıtay 6. HD 2010/12616 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1064839900)
+
 İİK.'nun 269/2. maddesi hükmüne göre borçlu itirazında kira akdini ve varsa buna ait sözleşmedeki imzasını açık ve kesin olarak reddetmezse akdi kabul etmiş sayılır. İİK.'nun 63. maddesine göre de, davalı borçlu 62. maddenin dördüncü fıkrasındaki istisnalar dışında, itiraz sebeplerini değiştiremez ve genişletemez. Davalı borçlu az önce değinildiği gibi itirazında kiracılık sıfatını inkar etmeyip, borcun bulunmadığından takibin durdurulmasını talep ettiğinden kira akdinin varlığının kesinleştiğinin kabulü gerekir.Bu durumda davalı tarafından takip konusu aylara ilişkin kira borcunun ödendiği yazılı belge ile kanıtlanamadığından itirazın kaldırılmasına karar verilmesi gerekirken yazılı şekilde istemin reddine karar verilmiş olması doğru değildir.
 
 ## Yargıtay 6. HD 2010/12443 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1064652800)
 
 İİK.nun 269/d maddesi yollamasıyla uygulanması gereken İİKnun 4949 Sayılı Yasayla değişik 68/son maddesine göre; itirazın kaldırılması talebinin esasa ilişkin nedenlerle kabülü halinde borçlu, talebin aynı nedenlerle reddi halinde ise alacaklı, diğer tarafın talebi üzerine yüzde kırktan aşağı olmamak üzere tazminata mahkum edilir. Mahkemece itirazın 1000 TL üzerinden kaldırılmasına karar verildiğine göre itirazın kaldırılan miktarı üzerinden davacı alacaklı yararına icra inkar tazminatına hükmedilmesi gerekirken yazılı şekilde talebin reddine karar verilmesi doğru değildir…
 
@@ -204,6 +256,8 @@ Somut olayda; kararın gerekçe kısmında İİK.nun 269/2. maddesi gereğince k
 Kabule göre de; alacaklı kiralayan tarafından eksik kalan kira bedellerine ilişkin olarak takip yapıldığı, işyerine ilişkin 01/07/2022 başlangıç tarihli 3 ay süreli kira sözleşmesinde yeni kira döneminde TEFE+ÜFE/2 oranında artış yapılacağı, tespit edilen bu kira artış oranı ile yeni bir kira belirleneceği ve ilki 2022 yılından başlamak üzere her yıl ekim ayı 5.den itibaren zamlı olarak ödeneceği kararlaştırılmıştır. Türk Borçlar Kanunu'nun 344. maddesine göre; “Tarafların yenilenen kira dönemlerinde uygulanacak kira bedeline ilişkin anlaşmaları, 01.07.2012'den itibaren bir önceki kira yılında ÜFE - Üretici Fiyat endeksindeki oniki aylık ortalamalara göre değişim oranını geçmemek koşuluyla geçerlidir."18/01/2019 tarihli Resmi Gazete’de yayımlanan 7161 sayılı Torba Yasa’nın 59. maddesi ile; her kira yılında geçerli olacak kira bedellerinin belirlenmesi bakımından on iki aylık ortalamalara göre TÜFE değişim oranının esas alınacağına ilişkin hüküm 01/01/2019 tarihinden geçerli olmak üzere Torba Yasa’nın yayım tarihi olan 18/01/2019 tarihinde yürürlüğe girmiştir.
 
 ## İstanbul BAM 49. HD 2021/190 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/633045100)
 
 … Hukuk Dairesinin 2013/4244 Esas, 2013/6322 Karar sayılı ilamıyla onandığı, Yine taraflar arasında yargılama yapılarak karar verilen başka bir davada da, davalı ... Ltd.Şti tarafından davacı ... aleyhine 24.07.2009 tarihli eser sözleşmesi gereği alacağının tahsili için başlatılan İstanbul ... İcra Müdürlüğünün ... Esas sayılı dosyasına itirazının iptalinin talep edildiği, İstanbul 38. Asliye Ticaret Mahkemesinin 2011/217 Esas, 2012/226 Karar sayılı kararı ile davanın kısmen kabulü ile itirazın 23.570,00 TL üzerinden iptaline karar verildiği, kararın Yargıtay denetiminden geçerek kesinleştiği, Sunulan tüm deliller ve ödemeler denetlenerek rapor hazırlaması için dosyanın bilirkişiye tevdi edildiği, mali müşavir bilirkişinin kök raporunu dosyaya sunduğu, yargılama devam ederken davacının 24.03.2015 tarihli dilekçesi ile icra dosyasına ödeme yapması nedeniyle davasını istirdat davasına dönüştürdüğü, dosyanın ek rapor tanzimi için yeniden bilirkişiye tevdi edildiği, 25.07.2016 tarihli ek raporunda, istirdatı gereken tutarın 46.093,76 TL olduğunun bildirildiği, Mahkemece, davacının davalıya İstanbul ... İcra Müdürülüğünün ...
 Esas sayılı takip dosyası nedeniyle borçlu olmadığının tespitine, icraya ödenmiş olan ve istirdatı gereken 46.093,76 TL'nin 24/06/2014 tarihinden itibaren avans faizi ile davalıdan tahsiline, diğer tazminat istemlerinin koşulları bulunmadığından reddine karar verildiği, Taraflar arasında iş bu davaya konu kira sözleşmesi dışında 24.07.2009 tarihli eser sözleşmesi imzalanmış olduğu, 01.09.2009 tarihli kira sözleşmesi ve eser sözleşmesi hususunda taraflar arasında ihtilaf bulunmadığı, eser sözleşmesindeki alacak yönünden ayrı icra takibi yapıldığı ve yukarıda belirtilen İstanbul 38. …

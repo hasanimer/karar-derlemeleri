@@ -47,6 +47,8 @@ Davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel D
 
 ## Yargıtay HGK 2025/591 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1180513000)
+
 İlk Derece Mahkemesince verilen kararın taraf vekilleri tarafından istinaf edilmesi üzerine, Bölge Adliye Mahkemesince istinaf başvurularının ayrı ayrı esastan reddine karar verilmiştir.
 
 …
@@ -81,6 +83,8 @@ Davalılar vekilinin temyiz itirazlarının kabulü ile direnme kararının Öze
 
 ## Yargıtay HGK 2021/1710 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/736943200)
+
 4\.
 
 …
@@ -100,6 +104,8 @@ Asliye ticaret mahkemesi iflas davasını basit yargılama usulüne göre incele
 …
 
 ## Yargıtay HGK 2018/1365 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/457008400)
 
 “…Davacı vekili, taraflar arasında düzenlenen sözleşmede bulunan tahkim şartı sebebiyle hakem heyeti tarafından karar verildiği, ancak hakem heyetinin 6100 sayılı HMK hükümlerini uygulamasının yerinde olmadığını, müvekkil şirketin hakeminin seçilmesinde sözleşmedeki usule uyulmayıp hakemin mahkeme tarafından tayin edildiğini, genel mahkemelerde görülmekte olan dava nedeniyle derdestlik hali bulunmasına rağmen tahkimin yerinde olmayan gerekçe ile derdestlik itirazını reddettiğini ve davalının mahkemeye başvurmakla tahkimden vazgeçmiş sayıldığı halde feragate dayalı itirazın kabul edilmediğini, genel mahkemenin müvekkilinin sözleşmenin geçersizliğine ve/veya sözleşmenin haklı sebeple feshedildiğine ilişkin taleplerinin tahkimde karara bağlanmasına hükmettiği halde tahkimin müvekkilin taleplerinin genel mahkemede değerlendirildiğinden ve bu hususun kesin hüküm teşkil ettiğinden bahisle verdiği kararın yerinde bulunmadığını, HMK'nın usul hükümlerine de uyulmadığını, tarafların eşitliğine ve hukuki dinlenilme haklarına riayet edilmediğini, hakemlerin muhasebe ve mali hususlarda uzman olmadığı halde denetime elverişli bir hesap raporu alınmadan karar verdiğini, kararın kamu düzenine
 aykırılık teşkil ettiğini, BK'nın 19 ve 20. maddeleri uyarınca sözleşme geçersiz olduğu halde hakem heyetinin bunu dikkate almadığını, davalının bizzat sözleşmeyi ihlal ettiğini, müvekkilinin her hangi bir süre vermeden sözleşmeyi fesih hakkının bulunduğunu, tazminatın yanlış hesaplandığını ileri sürerek 13.01.2014 tarihli hakem heyeti kararının iptalini talep ve dava etmiştir.
@@ -144,6 +150,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 6. HD 2026/312 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207812500)
+
 Davacı vekili dava dilekçesinde; davalı ile 09.10.2019 tarihli İnşaat ve ... İşleri ... Tedarik HES Kuyuma/Türkiye Ana Sözleşmesi kapsamında eserin tamamlanarak teslim edildiğini, kesilen faturalara yasal sekiz günlük süre içerisinde ve sonrasında itiraz edilmediği, …
 
 …
@@ -159,6 +167,8 @@ Davalı vekili cevap dilekçesinde; taraflar arasında akdedilen sözleşmenin 1
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 370/1. maddesi hükmü uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2025/4218 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1165339300)
 
 Davacı vekili dava dilekçesinde; müvekkilinin dava dışı ... ile 29.11.2013 tarihli alım satım sözleşmesi imzalayarak 3.000 (üç bin) ton buğdayın “...” olarak teslimi konusunda anlaşma yaptığını, sözleşmede “...” teslim öngörüldüğünden satıcı Rusgrain firmasının kendi adına, müvekkili hesabına yük sigortası yaptırdığını, satıcı firmanın yükün “...” isimli gemiye yüklenmesini takiben poliçeyi davacı müvekkiline ilettiğini, ancak yüklemeyi müteakiben mürettebatın gemiyi terk ettiğini, geminin bir süre yüzer şekilde kaldıktan sonra yan yatmaya başladığını, jeneratör ve makine dairesine su dolduğunu, bu süre zarfında davacının, donatan ve ilgili Liman Başkanlığı nezdinde her türlü müdahalede bulunduğunu, ancak başarılı olamadığını, geminin su almaya başlamasından sonra hasar ihbarının 27.03.2014 tarihli ihtarname ile poliçe üzerinde gösterilen davalı ... hasar temsilcisine bildirildiğini, dava tarihine kadar davalı ... şirketinin yük üzerinde ekspertiz dahi yapmadığını, nihayetinde geminin ve yükün sahipsiz kaldığını, dava tarihi itibariyle geminin batmak üzere olduğunu, geminin devrolduğu iflas masası sorumlusunun yükün kısmen veya tamamen bozulmuş olmasının muhtemel olduğunu
 bildirildiğini, yine iflas idaresi sorumlusunun ekli 25.11.2014 tarihli yazısında geminin donma ile karşı karşıya olduğu ve acilen yük için önlem alınması gerektiğini bildirdiğini, geminin ambar kapaklarının açılamadığı, ambarlara su dolduğu, artık geminin yüzer hale getirilerek ambar kapaklarının açılması, geminin çekilmesi ve yükün boşaltılmasının da mümkün görülmediğini, bu durumun 17.11.2014 tarihinde davacının, davacı tarafından atanan survey şirketinin, ... limanı liman kontrol teftiş başkanının, donatan şirket iflas idaresi sorumlusunun ve davalı ... şirketi temsilcisinin katıldığı bir keşifte tespit edilerek ekli rapor ile imza altına alındığını, davalı ... şirketinin keşif faaliyetlerine katıldığı halde ihbarın gereğini yerine getirmek suretiyle davacının zararlarını tazmin etmek için gerekli adımları atmadığını, yükün ne kadarlık kısmının hasara uğradığı ise kapaklar açılınca belirleneceğini ileri sürerek fazlaya dair hakları saklı tutarak, şimdilik 10.000,00 ABD dolarının dava tarihinden itibaren işleyecek faiziyle birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
@@ -177,6 +187,8 @@ Federasyonu Deniz Sigortası Kanunu'nun 252/1-(c) bendine uyarınca deniz sigort
 VI. SONUÇ: Yukarda açıklanan nedenlerle, davacının temyiz itirazlarının reddi ile Bölge Adliye Mahkemesince verilen kararın HMK'nın 370/1 hükmü uyarınca ONANMASINA …
 
 ## Yargıtay 6. HD 2025/3478 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182185300)
 
 Davacı vekili dava dilekçesinde; taraflar arasında düzenlenen Ortak Transit Sistemi Sözleşmesi kapsamında davalının taşıyıcı müvekkiline ücreti mukabilinde kendi sisteminde üzerinden Ortak Transit Sistemini kullanmasına izin verdiğini, müvekkilinin dava dışı gönderici ile taşıma anlaşması yaptığını, emtiaları belirlenen şart ve koşullarda İspanya’daki alıcısına teslim ettiğini, davalının dava dışı İspanya Gümrük Müdürlüğü’ne yaptığı ödemelerden müvekkiline husumet yöneltilemeyeceğini, taşıyıcı müvekkilinin gümrük işlemlerini yapmadığını bu işlemlerin gönderici ve alıcı tarafından yapıldığını, hakem kurulu kararının kamu düzenine aykırı olduğunu, tahkim davasına konu talebin zamanaşımına uğradığını, itirazın iptali davasının tahkim yargılamasına konu edilemeyeceğini, itirazın iptali olarak açılan davada talep sonucunun değiştirilmesinin mümkün olmadığını, davalı hakkında kötüniyet tazminatına hükmedilmesi gerekirken reddedilmesinin hatalı olduğunu, bilirkişi raporunda yapılan hesaplamalarda hatalar yapıldığını, davalının sigorta şirketinden tüm zararını tazmin etmesine rağmen aynı bedelleri hakkı olmamasına rağmen mükerrer olarak talep ettiğini ileri sürerek; ....
 Tahkim Merkezi’nin 04.06.2024 tarihli nihai hakem kararının iptali ile %20’den aşağı olmamak üzere icra inkar tazminatına hükmedilmesine karar verilmesini talep etmiştir.

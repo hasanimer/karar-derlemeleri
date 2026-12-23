@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 6. HD 2024/542 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1008729000)
+
 Davacı vekili dava dilekçesinde; müvekkili şirketin hidroelektrik santrallerinde kullanılmak üzere elektromekanik parçalar üretip sattığı ve hidroelektrik santrallerinin elektromekanik parçalarının bakım ve onarımını yaptığını, taraflar arasında Elektromekanik Teçhizatın Temini İçin Anahtar Teslim Ticari Sözleşme imzalandığını, sözleşme gereğince davalı şirkete 100.000,00 Euro tutarlı teminat mektubu verildiğini, teminat mektubunun geçerlilik süresinin geçici kabul tutanağının verildiği tarihe müteakip sonlandığını, davalı firmanın teminat mektubunu iade etmesi gerekirken, tesiste bir takım eksiklikler olduğunu ileri sürerek teminat mektubunu iade etmekten kaçındığını ve kötü niyetli olarak paraya çevirme yoluna gittiğini, müvekkili firmanın da davalının bu tutumu karşısında uğradığı zararların tazmini talebiyle ... Konfederasyonu bünyesinde bulunan ...
 
 …
@@ -39,6 +41,8 @@ nedenlerle mahkeme kararında usul ve esas yönünden yasaya aykırılık bulunm
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanunun 370 nci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Ankara BAM 31. HD 2022/836 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/813254400)
 
 Davacı vekili tarafından verilen 05/12/2019 tarihli dava dilekçesinde özetle; müvekkili şirketin hidroelektrik santrallerinde kullanılmak üzere elektromekanik parçalar üretip sattığı ve hidroelektrik santrallerinin elektromekanik parçalarının bakım ve onarımını yaptığını, davalı şirketin inşa etmekte olduğu ... HES projesine ürün tedarik etmek üzere taraflar arasında 15/07/2013 tarihli ''Elektromekanik Teçhizatın Temini İçin Anahtar Teslim Ticari Sözleşme'''nin imzalandığını, sözleşme hükmü ile kararlaştırılan 100.000,00 Euro tutarlı teminat mektubu geçerlilik süresinin davalı tarafından geçici kabul alınması işlemi ile sınırlandırıldığını, davalı firmaca tesisin geçici kabulünün teminat mektubunun geçerlilik süresi içerisinde yapılmadığı için müvekkilinin teminat mektubu süresine 31/12/2015 tarihine kadar uzattığını, tesisin geçici kabulünün 06/08/2015 tarihinde ...
 

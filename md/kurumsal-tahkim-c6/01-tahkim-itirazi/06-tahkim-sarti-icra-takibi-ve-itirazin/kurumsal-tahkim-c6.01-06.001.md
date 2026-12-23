@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2025/618 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1186890900)
+
 Davacılar vekili; taraflar arasında yapılan 13.05.2015 tarihli "münferit hisse satış sözleşmesi"nin cezai hüküm başlıklı 8.1 maddesinde taraflardan birinin sözleşme kapsamındaki yükümlülüğünü yerine getirmemesi hâlinde diğer tarafa cezai şart ödeyeceğinin kararlaştırıldığını, yine aynı tarihli "hisse satış sözleşmesi"nin 9.2 maddesinde de cezai şart hükmüne yer verildiğini, davalı tarafın sözleşmeye aykırı davranarak hisse satış bedelini ödemediğini, hisse devrine konu ... ... Enerji Üretim Pazarlama A.Ş'yi (... A.Ş.) geliştirmek için yapılandırma yapmadığını, projenin geliştirilmesi için şirkete kredi niteliğinde borç verilmediğini, genel kurulu toplamadığını, sözleşmedeki yükümlülükleri yerine getirmediğini, bu nedenle kararlaştırılan cezai şartı davalı tarafın ödemekle yükümlü olduğunu, müvekkillerinin davalı borçludan olan cezai şart alacağının tahsili için İstanbul 1.
 
 …
@@ -34,6 +36,8 @@ gerekçesiyle yetkili icra dairesinde yapılmış geçerli bir icra takibinin va
 Direnme kararının yukarıda belirtilen değişik gerekçe ve nedenlerden dolayı 6100 sayılı Kanun’un 371. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2025/591 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1180513000)
 
 İlk Derece Mahkemesince verilen kararın taraf vekilleri tarafından istinaf edilmesi üzerine, Bölge Adliye Mahkemesince istinaf başvurularının ayrı ayrı esastan reddine karar verilmiştir.
 
@@ -54,6 +58,8 @@ Direnme yoluyla Hukuk Genel Kurulu önüne gelen uyuşmazlık; sözleşmenin 42.
 kaldırılıp işin esasının incelenmesi gerektiğinden yeniden yargılama yapılarak bir karar verilmesi için dosyanın ilk derece mahkemesine gönderilmesine karar verildiği, ilk derece mahkemesince borçlu şirketin 2.400.692,17 TL bedelli teminat mektubunu icra dosyasına sunduğundan iflâs davasının konusuz kaldığı gerekçesi ile davanın esası hakkında karar verilmesine yer olmadığına karar verildiği, karara karşı davalıların istinaf başvurusunda bulundukları iflâs yolu ile takibin teminat gösterilmesine ilişkin olup verilen süre içinde depo emri yerine getirildiğinden iflâs davasının reddine karar verilmekle birlikte istinaf eden davalının sıfatına göre istinaf başvurularının ayrı ayrı reddine karar verildiği kararın taraf vekillerince temyiz edilmesi üzerine Özel Dairece sözleşmede tahkim şartı olması nedeniyle öncelikle davacının, İstanbul Ticaret Odası Hakem Heyeti nezdinde alacağının varlığının ve miktarını ispatlayarak bir karar alması bu karara istinaden borçlu aleyhine iflâs yolu ile takip yapması gerektiği gerekçesi ile Bölge Adliye Mahkeme kararının kaldırılarak ilk derce mahkeme kararının bozulmasına karar verildiği ilk derece mahkemesinin kararında direndiği görülmektedir.
 
 ## Yargıtay HGK 2022/1844 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/863720900)
 
 Davalı vekili cevap dilekçesinde; iptali istenen hakem heyeti kararının usul ve yasaya uygun olduğunu, tarafların özgür iradeleri ile imzaladıkları yazılı sözleşmede ...
 
@@ -110,6 +116,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemele
 
 ## Yargıtay 3. HD 2026/129 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1193824100)
+
 Davacı vekili; müvekkilinin davalı ...'i Ankara 4.
 
 …
@@ -129,6 +137,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemele
 
 ## Yargıtay 6. HD 2025/3478 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182185300)
+
 Davacı vekili dava dilekçesinde; taraflar arasında düzenlenen Ortak Transit Sistemi Sözleşmesi kapsamında davalının taşıyıcı müvekkiline ücreti mukabilinde kendi sisteminde üzerinden Ortak Transit Sistemini kullanmasına izin verdiğini, müvekkilinin dava dışı gönderici ile taşıma anlaşması yaptığını, emtiaları belirlenen şart ve koşullarda İspanya’daki alıcısına teslim ettiğini, davalının dava dışı İspanya Gümrük Müdürlüğü’ne yaptığı ödemelerden müvekkiline husumet yöneltilemeyeceğini, taşıyıcı müvekkilinin gümrük işlemlerini yapmadığını bu işlemlerin gönderici ve alıcı tarafından yapıldığını, hakem kurulu kararının kamu düzenine aykırı olduğunu, tahkim davasına konu talebin zamanaşımına uğradığını, itirazın iptali davasının tahkim yargılamasına konu edilemeyeceğini, itirazın iptali olarak açılan davada talep sonucunun değiştirilmesinin mümkün olmadığını, davalı hakkında kötüniyet tazminatına hükmedilmesi gerekirken reddedilmesinin hatalı olduğunu, bilirkişi raporunda yapılan hesaplamalarda hatalar yapıldığını, davalının sigorta şirketinden tüm zararını tazmin etmesine rağmen aynı bedelleri hakkı olmamasına rağmen mükerrer olarak talep ettiğini ileri sürerek; ....
 
 …
@@ -145,6 +155,8 @@ Bu konuda ancak iflas yoluyla takipte bulunulması ve itiraz üzerine itirazın 
 Davalı vekilinin temyiz itirazlarının kabulü ile temyiz olunan Bölge Adliye Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 3. HD 2025/3410 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1159096000)
 
 Davacı vekili; müvekkili ile davalının akraba olup davacının davalıya 112.000,00 TL borç para verdiğini, davalının davacıya konfeksiyon sektöründe iş yapmayı teklif ettiğini, buradan gelecek para ile 112.000,00 TL'yi ödeyeceğini beyan edip tarafların eşleri üzerinden bir şirket kurarak konfeksiyon sektöründe işe giriştiklerini, ancak davacının konfeksiyon sektörünü bilmemesi nedeniyle gelir elde edemediklerini ve 112.000,00 TL'nin de ödenmediğini, tarafların tahkim yolunu seçtiklerini, sözleşmenin tarafların tanıdığı ve güvendiği bir avukat tarafından gerçekleştirildiğini, tahkim sözleşmesi uyarınca yapılan yargılama sırasında, davalı tarafın 04.11.2013 tarihli duruşmada imzalı beyanı ile konfeksiyon işi dışında davacıya 112.000,00 TL borcu olduğunu beyan ettiğini, yargılama sonunda 112.000,00 TL'nin tahkim sözleşmesi dışında tutularak bu hususta hüküm oluşturulmadığını, davalı tarafa çekilen ihtardan bir sonuç alınamaması üzerine başlatılan takibe davalının haksız olarak itiraz ettiğini ileri sürerek; itirazın iptali ile takibin devamına, davalı aleyhine icra inkar tazminatına hükmedilmesini talep etmiştir.
 
@@ -166,6 +178,8 @@ Temyiz olunan Mahkeme kararının 6100 sayılı Kanun'un Geçici 3. maddesi atf�
 
 ## Yargıtay 11. HD 2025/3024 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1147082900)
+
 Davacı vekili dava dilekçesinde; dava konusu hakem heyeti karanının açıkça hukuka aykırı olduğunu, ipotek veren 3. kişi ...İnş. Tur. San. ve Tic.
 
 …
@@ -184,6 +198,8 @@ V. SONUÇ: Davacının yerinde görülmeyen tüm temyiz itirazlarının reddi il
 
 ## Yargıtay 6. HD 2025/1758 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1152551700)
+
 Davalı vekili cevap dilekçesinde; müvekkilinin Libya'da mukim "Libya İdare Merkezleri Kalkındırma ve Geliştirme İdaresi" (ODAC) ile 28.8.1375 (miladi 2007) tarihli sözleşmeyi akdederek, Trablus kentindeki Al-Fateh Üniversitesi’nin bazı fakülte binalarının onarım işlerini üstlendiğini ve bu kapsamda mühendislik fakültesinin onarım işçiliğini de 15.01.2008 tarihli taşeron sözleşmesi ile davacıya verdiğini, davacının sözleşme uyarınca 28 tane işçisini 2008-2009 yıllarında Libya'da çalıştırdığını ancak, Libya'da başlayan iç karışıklıklar nedeniyle müvekkilinin şantiyelerini kapatarak Libya’yı terk etmek zorunda kaldığını, davacının işçilerinin de hizmet sözleşmelerinin son bulduğunu, bu kapsamda 17 işçi tarafından açılan davaların sonucunda başlatılan ilamlı icra takiplerine istinaden müvekkili şirketin 2019 - 2021 yılları arasında davacının 17 tane işçisine toplamda 525.770,87 TL kıdem ve ihbar tazminatı, faiz, yargılama gideri ve icra masrafı, ilam ve icra vekalet ücreti ödemek zorunda kaldığını, akabinde müvekkilinin davacı işçilerine yapmak zorunda kaldığı söz konusu ödemeleri genel hükümler ve sözleşmenin ilgili maddeleri uyarınca davalıya rücu etmek için davacı aleyhine Ankara 4.
 
 …
@@ -195,6 +211,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile, h
 Temyiz olunan Bölge Adliye Mahkemesi kararının HMK’nın 370/1. maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2025/306 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1116549900)
 
 Davacı vekili dava dilekçesinde; davalının taraflar arasındaki distribütörlük sözleşmesinde yer alan tahkim şartına rağmen ilamsız icra takibi başlattığını, itirazın iptali davalarının tahkime elverişli olmadıklarını, bu nedenle hakem kararının kamu düzenine aykırı olduğu ve iptali gerektiğini, davalının ilamsız takipte alacağının dayanağı olarak yalnızca ...
 

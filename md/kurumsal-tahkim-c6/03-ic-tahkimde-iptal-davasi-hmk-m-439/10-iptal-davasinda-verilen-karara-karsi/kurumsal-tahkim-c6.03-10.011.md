@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 4. HD 2021/3226 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/685387500)
+
 Bu durumda, söz konusu Yargıtay İçtihadı Birleştirme Hukuk Genel Kurulu Kararı gereğince; Bölge Adliye Mahkemelerince istinaf incelemesi yapılamayacağından ve yasa yolu incelemesi bakımından temyize ilişkin hükümlerin uygulanması gerektiği anlaşıldığından İstanbul Bölge Adliye Mahkemesi 40. Hukuk Dairesi 14/07/2020 gün ve 2020/1138 Esas 2020/818 Karar sayılı ek kararının kaldırılarak davacı vekilinin Sigorta Tahkim Komisyonu İtiraz Hakem Heyeti kararına yönelik temyiz isteminin incelenmesi gerekmiştir.
 
 2- 5684 sayılı Sigortacılık Yasasının 30/12.maddesi gereği sigorta tahkim komisyonlarının 40.000,00 TL'yi geçmeyen kararları kesindir. Kesin olan kararların temyiz istemleri hakkında mahkemece bir karar verilebileceği gibi, 1.6.1990 gün 3/4 sayılı İçtihadı Birleştirme Kararı uyarınca Yargıtay’ca da temyiz isteminin reddine karar verilebilir. Uyuşmazlık Hakem Heyetince başvurunun kabulü ile 61.706,06 TL’nin tahsiline dair verilen karara davalı tarafın itirazı üzerine İtiraz Hakem Heyetince davalı tarafın itirazının kısmen kabulü ile hakem kararının kaldırılarak başvurunun kısmen kabulü ile 29.786,00 TL’nin tahsiline dair verilen karar kesin niteliktedir. Bu nedenle, davacı vekilinin temyiz isteminin miktar yönünden reddine karar vermek gerekmiştir.
@@ -29,6 +31,8 @@ Bu durumda, söz konusu Yargıtay İçtihadı Birleştirme Hukuk Genel Kurulu Ka
 SONUÇ : Yukarıda (1) numaralı bentte açıklanan nedenlerle İstanbul Bölge Adliye Mahkemesi 40. Hukuk Dairesi 14/07/2020 gün ve 2020/1138 Esas 2020/818 Karar sayılı ek kararının KALDIRILMASINA; (2) numaralı bentte açıklanan nedenlerle davacı vekilinin Sigorta Tahkim Komisyonu İtiraz Hakem Heyeti kararına ilişkin temyiz dilekçesinin hakem kararının kesin olması nedeniyle REDDİNE; dosyanın hakem kararının saklanması kararını veren İstanbul Anadolu 6. Asliye Ticaret Mahkemesi'ne GÖNDERİLMESİNE; peşin alınan harcın istek halinde temyiz eden davacıya geri verilmesine …
 
 ## Yargıtay 6. HD 2021/1702 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/712419800)
 
 Davalı vekili asıl ve birleşen davalarda, taraflar arasında özgür iradeleri ile imza ettikleri yazılı sözleşme ile uyuşmazlığın çözümü için İZTO Hakem heyetinin yetkili kılındığını, davacının tacir olduğunu, uyuşmazlığın hakem yolu ile çözümleneceğini sözleşme ile kabul ettiğini, hiçbir ihtirazi kayıt koymadan hakemini seçip davasını açtığını, davacının HMK m.
 409, 412/3 ve 422/3 öngörülen sürede hiçbir itirazda bulunmadığını, davası reddedilmeden önce yargılama sırasında hiçbir şekilde dile getirmediği iddialarını, davası aleyhine sonuçlandıktan sonra belirtmesinin kötü niyetli olduğunu, davacının hakem heyetinin davalı ile organik ilişkisi olduğunu, tarafsız olmadığını, yargılama sırasındaki bilirkişinin hakemlerden birinin eski stajyeri olduğunu belirterek hakem kurulunun bağımsız ve tarafsızlığına, bilirkişi seçimine ve ara karar ile bilirkişi incelemesine yönelik iddialarının hiçbirini kesinlikle kabul etmemekle birlikte iş bu itirazların yargılama aşamasında dile getirilmediğini, davacının HMK 409, 412/3 gereği bu yöndeki itirazlarını yasa hükmü gereği yapmadığını, bu nedenle bu itiraz hakkından da feragat etmiş sayılacağını, kaldı ki bilirkişinin reddi veya çekinmesini gerektiren sebepler arasında hakemlerin yanında eskiden staj yapılmış olması gibi bir sebebin sayılmadığını, bilirkişinin reddi veya çekinmesi sebeplerinin HMK da açıkça belli olduğunu, davanın esası hakkında ise davacı ile kurum 15.11.2015 tarihinde sözleşme yapıldıktan sonra 12.05.2016 tarihinde inşaatın Balçova Belediyesi tarafından mühürlenerek durdurulduğunu,
@@ -46,11 +50,15 @@ SONUÇ: Yukarda açıklanan nedenlerle davalının temyiz itirazlarının kabul�
 
 ## Yargıtay 5. HD 2021/1066 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/634373100)
+
 Davanın 6100 sayılı HMK'nın yürürlüğe girdiği tarihten önce ya da bölge adliye mahkemelerinin faaliyete geçtiği tarihten önce açılıp açılmadığının da bir önemi bulunmamaktadır. Aynı şekilde sözleşme tarihi itibariyle hakem kararlarına karşı iptâl davası veya temyiz yollarından hangisine gidilebileceği hususundaki görüş ayrılığı da 13.04.2018 tarih ve 2016/2 E.- 2018/4 K. sayılı; Yargıtay İçtihadı Birleştirme Kararı ile giderilip sözleşme tarihine bakılmaksızın, hakem kararlarına karşı iptâl davası olarak belirlenmiştir. 6100 sayılı HMK geçici 1/1. maddede bu Kanunun yargı yolu ve göreve ilişkin hükümlerinin Kanunun yürürlüğe girmesinden önceki tarihte açılmış davalarda uygulanmayacağı düzenlemesi, geçici 3/3. maddede ise, bu Kanunda bölge adliye mahkemelerine görev verilen hallerde bu mahkemelerin göreve başlama tarihine kadar 1086 sayılı Kanunun bu Kanuna aykırı olmayan hükümlerinin uygulanacağı düzenlemeleri bulunmakta ise de bu maddeler 6100 sayılı Kanun ile yapılan düzenlemelere ilişkin olup, 6100 sayılı Kanunda değişiklik yapan 7101 sayılı Kanun hükümlerini kapsadığından söz edilemez.
 
 Yukarıda yapılan açıklama ve sözü edilen kurallarla birlikte somut olay değerlendirildiğinde 6100 sayılı Kanunun 439. maddesine göre açılmış olan hakem kurulu kararının iptâl davasının bölge adliye mahkemesinde görülmesi zorunlu hale gelmiştir. Bu nedenle, uyuşmazlığın, ... Bölge Adliye Mahkemesi 13. Hukuk Dairesi Başkanlığınca (ilk derece mahkemesi sıfatıyla) görülüp sonuçlandırılması gerekmektedir.
 
 ## Yargıtay 17. HD 2020/4028 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/603613300)
 
 Davacılar vekili, tahkim hakem heyeti kararının 17.01.2015 tarihinde müvekkillerine tebliğ edildiğini, 20.01.2015 tarihinde komisyon kararına itiraz harcının yatırıldığını, 23.01.2015 tarihinde ise itiraz dilekçesinin komisyona tebliğ edildiğini, komisyona itiraz dilekçesinin ise 29.01.2015 tarihinde ulaştığını, ancak itiraz hakem heyetine yapılan başvurunun 29.01.2015 tarihinde olduğu belirtilerek itirazın süresinde yapılmadığından itirazının değerlendirilmediğini, hukuki dinlenilme hakkının ihlal edildiğini belirterek, 18.12.2014 tarihli 2014/5551.43, K-2014/4708 sayılı uyuşmalık hakem kararı ile 30.01.2015 tarihli, 2015/5372 sayılı Sigorta Tahkim Komisyonu’nun süresinde yapılmayan itiraz başvurusunun değerlendirmeye alınmayacağı kararının iptalini talep etmiştir.
 
@@ -67,9 +75,13 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davacılar vekilinin temyiz itirazlar�
 
 ## Yargıtay 11. HD 2020/3372 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/587608400)
+
 5684 sayılı Sigortacılık Kanunu 30/12 maddesi hükmünde, Sigorta Tahkim Komisyonu Uyuşmazlık Hakemince 5.000 TL ve üzerindeki uyuşmazlıklar hakkında verilen kararlara karşı Sigorta Tahkim Komisyonu İtiraz Hakem Heyeti nezdinde itiraz edilebileceği ve itiraz üzerine Sigorta Tahkim Komisyonu İtiraz Hakem Heyetince verilen 40.000.- TL ve üzerindeki uyuşmazlıklar hakkında verilen kararların temyiz edilebileceği düzenlenmiştir. Davacı, Sigorta Tahkim Komisyonu Uyuşmazlık Hakemince verilen karara karşı itiraz yoluna başvurmamış, karara karşı doğrudan temyiz isteminde bulunmuştur. Ancak anılan madde hükmü gereği ancak itiraz üzerine verilen kararların temyizi kabil olduğundan davacı vekilinin Sigorta Tahkim Komisyonu Uyuşmazlık Hakem kararına karşı yapmış olduğu temyiz isteminin reddine karar vermek gerekmiştir.
 
 ## Yargıtay 19. HD 2020/154 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/581699400)
 
 Davacı vekili, taraflar arasındaki uyuşmazlıkla ilgili olarak ... Ticaret Odasının 2010/6 sayılı dosyası kapsamında verilen hakem heyeti kararının iptali için açılan davanın Yargıtay incelemesinden geçerek kesinleştiğini, kesinleşmiş olan karara ilişkin olarak bakiye tazminat alacağının bulunduğu iddiası ile bu kez davalı tarafından yeniden başvuru yapıldığını ve 2016/6 sayılı ve 18.04.2017 tarihli nihai hakem kararının verildiğini, ilk açılanın kısmi dava değil tam dava olduğunu, bu nedenle tahkim ile ek dava açma haklarının bulunmadığını ek dava istemli 2016/6 sayılı kararda hakem heyetince tahkim şartı yokluğuna ilişkin itirazların incelenmeden karar verildiğini, taraflar arasında ki sözleşmenin eser sözleşmesi olduğunu ve 5 yıllık zamanaşımına tabii olduğunu,temerrüt tarihinin ek dava talebini içeren 29.07.2016 tarihli ihtarname olması gerekirken dönme tarihi olan 14.04.2010 tarihinin kabul edilmesinin yasal olmadığını, tahkim şartının 2010/6 saylı kesin hakem kararı ile tüketildiğinden geriye dönük ek dava ile talep hakları olmadığını belirterek 18.04.2017 tarihli hakem heyeti kararının iptalini talep ve dava etmiştir.
 
@@ -87,11 +99,15 @@ SONUÇ: Yukarıda açıklanan gerekçe doğrultusunda ve dosyadaki yazılara, ka
 
 ## Yargıtay 17. HD 2019/8670 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/553309900)
+
 Ayrıca 28 Haziran 2014 tarihinde yürürlüğe giren 6545 sayılı Kanun'un 45. maddesi ile 5235 sayılı Adli Yargı İlk Derece Mahkemesi ile Bölge Adliye Mahkemeleri'nin Kuruluş Görev ve Yetkileri Hakkındaki Kanun'un 5. maddesinin 2. fıkrası değiştirilerek 12/01/2011 tarihli ve 6100 sayılı Hukuk Muhakemeleri Kanunu'na ve 21/6/2001 tarihli ve 4686 sayılı Milletlerarası Tahkim Kanununa göre yapılan tahkim yargılamasında; tahkim şartına ilişkin itirazlara, iptal davalarına, hakemlerin seçimi ve reddine yönelik davalar ile yabancı hakem kararlarının tanıma ve tenfizine yönelik davalara asliye ticaret mahkemesinin heyetçe karar vereceği düzenlenmiştir.
 
 Bütün bu düzenlemeler birlikte değerlendirildiğinde HMK'nun 439/1. maddesi gereği, hakem heyeti kararlarına karşı yalnız iptal davası açılabileceği anlaşılmaktadır. HMK'nın 439. maddesinin 6. fıkrasında iptal davasına karşı temyiz yolunun açık olduğu belirtilmiştir. Ancak bu düzenleme HMK'nun 410. maddesi gereği tahkim yargılamasında, mahkeme tarafından yapılacağı belirtilen işlerde görevli ve yetkili mahkeme tahkim yeri bölge adliye mahkemesine uygun olarak yapılmış bir düzenlemedir.
 
 ## Yargıtay 15. HD 2019/3987 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/541514700)
 
 Dava, 4686 sayılı Milletlerarası Tahkim Kanunu'nun 15. maddesi uyarınca açılmış olup hakem kararının iptâli istemine ilişkindir.Hakem davasının, davalı-karşı davacısı tarafından davacı-karşı davalısı aleyhine açılan hakem kararının iptâli davası sonucunda tahkim şartı geçerli kabul edilip buna yönelik iptâl istemi yerinde görülmeyerek taraflar arasındaki sözleşmenin 32.4. maddesinde tarafların hakem kararının iptâl davasından feragat etmiş olmaları gerekçesi ile iptâl davasının reddine dair verilen karar, iptâl davasını açan hakem kararı davalı-karşı davacısı vekilince temyiz edilmiştir.4686 sayılı Milletlerarası Tahkim Kanunu'nun 15/A maddesinin 5. fıkrasında tarafların iptâl davası açma hakkında kısmen veya tamamen feragat edebilecekleri belirtildikten sonra 2. cümlesinde, yerleşim yerleri veya olağan oturma yerleri Türkiye dışında bulunan taraflar, tahkim anlaşmasına koyacakları açık bir beyanla veya sonradan yazılı şekilde anlaşmak suretiyle iptâl davası açma hakkından tamamen feragat edebilecekleri gibi; yukarıda sayılan bir veya birkaç sebepten dolayı iptâl davası açmak hakkından da feragat edebilirler şeklinde düzenleme yapılmıştır.Taraflar arasında imzalanan 11.08.2011
 tarihli ... ve ...projesi 3. kısım inşaatı, 11.08.2011 tarihli... ve ... Projesi 2. kısım inşaatı, 30.01.2012 tarihli ... ve ... Projesi 1. kısım inşaatı tarihli sözleşmelerinin ihtilaflar ve hukuk başlıklı 32. 2. maddesinde tarafların bu sözleşmeden doğabilecek her türlü ihtilafı 4686 sayılı Milletlerarası Tahkim Kanunu Hükümleri uyarınca tahkim yolu ile çözeceği belirtildikten sonra 32/4. maddesinde tarafların 4686 sayılı Milletlerarası Tahkim Kanunu'nun 15/A hükmü kapsamında iptâl davası açma hakkından tamamen, koşulsuz ve gayrı kabili rücu şeklinde feragat ederler denilmek sureti ile iptâl davası açma hakkından feragat etmişlerdir.Az yukarıda açıklanan 4686 sayılı ...'nun 15/A. 5. bendi gereğince bu kanuna göre …
@@ -101,6 +117,8 @@ tarihli ... ve ...projesi 3. kısım inşaatı, 11.08.2011 tarihli... ve ... Pro
 bulunan tarafların sözleşme ya da tahkim şartında iptâl davasından feragatlarının hüküm doğurması mümkün değildir. (Yargıtay 15. Hukuk Dairesi'nin 2010/7197 Esas, 2011/2857 Karar sayılı ilamının gerekçesi, Prof. Dr. Ziya Akıncı Milletlerarası Tahkim 4. baskı, sayfa 263 ve devamı) Sözleşmeler tahkim davası ve hakem kararının iptâli davasının tarafları Türkiye'deki ticaret sicillerine kayıtlı Türk şirketleri olduğu gibi yerleşim yerleri veya olağan oturma yerlerinin Türkiye dışında olmadığı, Türkiye olduğu ihtilaf konusu değildir.Bu durumda hakem kararının iptâl davasına bakan Bölge Adliye Mahkemesince tarafların iptâl davası açma hakkından kısmen veya tamamen feragat ederler şeklindeki düzenlemenin geçersiz olup taraflar için bağlayıcılığının bulunmaması sebebi ile diğer iptâl sebepleri ile ilgili işin esası incelenip sonucuna uygun bir karar verilmesi gerekirken yanlış değerlendirme ile iptâl davasının reddi doğru olmamış, kararın bozulması uygun bulunmuştur.SONUÇ: Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile ... Bölge Adliye Mahkemesi 7. Hukuk Dairesi'nin İlk Derece Mahkemesi sıfatı ile açılan hakem kararının iptâli davasının reddine ilişkin hükmünün BOZULMASINA …
 
 ## Yargıtay 17. HD 2018/12040 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/471847800)
 
 Davacı vekili sigorta tahkim komisyonuna başvuru dilekçesinde; vekil edenine ait olan ve davalı ... şirketi nezdinde genişletilmiş kasko poliçesi ile sigortalı bulunan ... plaka sayılı aracın çalındığını belirterek, 490.000,00 TL'lik zararın giderilmesini talep etmiştir.
 
@@ -112,6 +130,8 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle, davacı vekilinin tüm
 
 ## Yargıtay 15. HD 2018/4888 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/464094400)
+
 Davanın 6100 sayılı HMK'nın yürürlüğe girdiği tarihten önce ya da bölge adliye mahkemelerinin faaliyete geçtiği tarihten önce açılıp açılmadığının da bir önemi bulunmamaktadır. Aynı şekilde sözleşme tarihi itibarıyla hakem kararlarına karşı iptal davası mı açılacağı ya da temyiz yoluna mı başvurulması gerektiği konusundaki görüş ayrılığı da 13.04.2018 tarih, ve 20162 Esas, 2018/4 Karar sayılı İçtihadı Birleştirme Kararı ile giderilip sözleşme tarihine bakılmaksızın iptâl davası olarak belirlenmiştir. 6100 sayılı HMK geçici 1/1. maddede bu Kanun'un yargı yolu ve göreve ilişkin hükümlerinin Kanun'un yürürlüğe girmesinden önceki tarihte açılmış davalarda uygulanmayacağı düzenlemesi, geçici 3/3. maddede ise, bu Kanun'da bölge adliye mahkemelerine görev verilen hallerde bu mahkemelerin göreve başlama tarihine kadar 1086 sayılı Kanun'un bu kanun'a aykırı olmayan hükümlerinin uygulanacağı düzenlemeleri bulunmakta ise de bu maddeler 6100 sayılı Kanun ile yapılan düzenlemelere ilişkin olup 6100 sayılı Kanun'da değişiklik yapan 7101 sayılı Kanun hükümlerini kapsadığından söz edilemez.
 
 …
@@ -119,6 +139,8 @@ Davanın 6100 sayılı HMK'nın yürürlüğe girdiği tarihten önce ya da böl
 SONUÇ: Yukarıda açıklanan nedenlerle Dairemizin 16.11.2017 gün, 2017/2168 Esas, 2017/3986 Karar sayılı bozma kararının kaldırılarak yerel mahkemenin direnme kararının ONANMASINA …
 
 ## Yargıtay 11. HD 2018/4000 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/425635600)
 
 Davacı vekili, müvekkilleri ile davalı arasında İşletme Devir Sözleşmesinden kaynaklanan alacak için tahkim süreci sonrasında hakem heyeti kurulunca 11/05/2017 tarihinde karar verildiğini, hakem kurulu kararının İstanbul 10. Asliye Ticaret Mahkemesinin 2017/571 D.İş sayılı dosyası ile saklama kararı verildiğini, hakem heyeti kararının tebliği talebimiz hakem kurulu tarafından tebliği gerektiği gerekçesiyle red edildiğini, İşletme Devir Sözleşmesi Ek Protokolü için ayrıca dava açıldığını, iptaline dair karar Yargıtay tarafından onandığı, tahkim sürecinin başladığı tarihte ek protokolün yürürlükte olduğu, ek protokol iptali için açılan dava sonuçlanmadan tahkim sürecinin bittiğini, sürecin erken başladığına dair itirazlarımızın red edildiğini, tahkime konu alacakların zanamaşımına uğradığını, hakem kararının kamu düzenine aykırı olduğunu iddia ederek hakem kurulu kararının iptaline karar verilmesini talep etmiştir.
 
@@ -138,9 +160,13 @@ SONUÇ: Yukarıda açıklanan nedenlerle davacılar vekilinin temyiz itirazları
 
 ## Yargıtay 15. HD 2018/3174 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/432809100) ⚠ Bedesten künyesindeki karar tarihi (11.09.2018) metindeki hüküm tarihiyle (12.09.2018) uyuşmuyor; metin bu künyeye ait olmayabilir.
+
 Yapılan bu düzenlemeler mahkemelerin görevine ilişkindir. Görev düzenlemesi yapılan 7101 sayılı Kanun'da görev kuralına ilişkin yapılan değişikliklerin eldeki davalara uygulanıp uygulanmayacağı konusunda bir hükme yer verilmemiştir. Sonuç olarak uygulanması gereken geçiş hükmü bulunmamaktadır. Usul kuralları ve bu kapsamda yer alan görev kuralları kamu düzenine ilişkin olup, aksine düzenleme yoksa derhal uygulanacağından, yapılan görev kuralı değişikliklerinin kanunda istisna niteliğinde geçiş hükümlerine yer verilmediği için eldeki davalara da uygulanması gerekir.Davanın 6100 sayılı HMK'nın yürürlüğe girdiği tarihten önce ya da bölge adliye mahkemelerinin faaliyete geçtiği tarihten önce açılıp açılmadığının da bir önemi bulunmamaktadır. Aynı şekilde sözleşme tarihi itibarıyla hakem kararlarına karşı iptâl davası mı açılacağı ya da temyiz yoluna mı başvurulması gerektiği konusundaki görüş ayrılığı da 13.04.2018 tarih ve 20162 Esas, 2018/4 Karar sayılı İçtihadı Birleştirme Kararı ile giderilip sözleşme tarihine bakılmaksızın iptâl davası olarak belirlenmiştir.
 
 ## Yargıtay 15. HD 2018/2469 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/428836100)
 
 Dairemizin içtihat ve uygulamaları 6100 sayılı HMK'nın yürürlüğe girdiği 01.10.2011 tarihinden önceki tahkim şartı ya da sözleşmesine istinaden açılacak hakem davalarında karşı 1086 sayılı HUMK'nın 516. ve devamı maddelerine göre temyiz kanun yoluna başvurulabileceği yönünde iken, Yargıtay Hukuk İçtihadı Birleştirme Genel Kurulu'nun 13.04.2018 gün 2016/2 Esas, 2018/4 Karar sayılı ilâmı ile tahkim şartı, sözleşmesi ve hakem kararının veriliş tarihine bakılmaksızın iç tahkim sonucu verilen hakem kararlarına karşı sadece HMK'nın 439. maddesi hükümce sadece iptâl davası açılabileceği kabul edildiği ve bu haliyle yerel mahkemenin 12.05.2014 ile 21.05.2014 tarihli temyiz talebinin reddi kararları usul ve yasa ile sözü edilen İçtihadı Birleştirme Kararı'na uygun olduğundan tarafların temyiz itirazlarının reddi ile onanması uygun görülmüştür.
 
@@ -149,6 +175,8 @@ Dairemizin içtihat ve uygulamaları 6100 sayılı HMK'nın yürürlüğe girdi�
 SONUÇ: Yukarıda açıklanan nedenlerle taraflar ile müdahale talebinde bulunan ... Hizmetleri A.Ş.'nin temyiz itirazlarının reddi ile ... 25. Asliye Hukuk Mahkemesi'nin 12.05.2014 ve 21.05.2014 gün 2014/17 D. iş Esas, 2014/18 D. iş Karar sayılı temyiz talebinin reddi kararlarının ONANMASINA …
 
 ## Yargıtay 15. HD 2018/2457 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/428981000)
 
 Davacı .... ile davalı ....... arasındaki davadan dolayı ... 13. Asliye Ticaret Mahkemesince verilen 24.02.2015 gün ve 2014/1490-2015/121 sayılı hükmü onayan Dairemizin 24.12.2015 gün ve 2015/5183-2015/6630 sayılı ilâmı aleyhinde davacı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
 
@@ -164,15 +192,21 @@ SONUÇ: Yukarıda açıklanan nedenlerle davacının karar düzeltme talebinin k
 
 ## Yargıtay 17. HD 2017/5141 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/361909700)
+
 5684 sayılı Sigortacılık Kanunu'nun 6327 sayılı Yasa ile Değişik 30/12. maddesi "Uyuşmazlığa düşen taraflar arasında daha ... bir tutar belirtilmemişse hakemin verdiği Kırkbin Türk Lirası'na kadar olan kararlar her iki taraf için kesindir. Ancak, tahkim süresinin sona ermesinden sonra karar verilmiş olması, talep edilmemiş bir şey hakkında karar verilmiş olması, hakemlerin yetkileri dahilinde olmayan konularda karar vermesi ve hakemlerin, tarafların iddiaları hakkında karar vermemesi durumlarında her halükarda temyiz yolu açıktır." hükmünü haiz olup, somut uyuşmazlıkta, davacı tarafından ... bedeli olan 35.406,40 TL’nin talep edildiği ve hakem heyetince 20.017,70 TL’nin davalıdan tahsiline karar verildiği, ayrıca Kırkbin Türk Lirası'nın altındaki alacak ile ilgili hakem kararının temyizen incelenmesini gerektirir 5684 sayılı Sigortacılık Kanunu'nun 30. maddesinin 12. fıkrasında tahdidi şekilde belirtilen nedenlerin de gerçekleşmediği anlaşılmaktadır. Bu durumda, davacı tarafça yapılan temyiz isteminin yukarıda anılan kanun hükümleri uyarınca miktar yönünden reddine karar vermek gerekmiştir.
 
 ## Yargıtay 11. HD 2017/4195 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/371967700)
 
 5684 sayılı Sigortacılık Kanunu'nun 30. maddesinin 16. fıkrasında "....Hakem, kararını Komisyon müdürüne tevdi eder. Komisyon Müdürünce karar en geç üç iş günü içinde taraflara bildirilir: ayrıca kararın aslı dosya ile birlikte Komisyonun bulunduğu yerdeki görevli mahkemeye gönderilir ve mahkemece saklanır." hükmü yer almakta olup Sigortacılıkta Tahkime İlişkin Yönetmelik'in 16/B maddesinde de aynı nitelikte hükümlere yer verilmiştir. 5684 sayılı Kanun'un 30. maddesinin kararın temyizine ilişkin 12. fıkrasının son cümlesinde temyize ilişkin usul ve esaslar hakkında HMK hükümlerinin uygulanacağı öngörülmüştür. Keza yine aynı maddenin 23. fıkrasında, bu kanunda hüküm bulunmayan hallerde HMK hükümlerinin sigorta tahkimi hakkında da kıyasen uygulanacağı belirtilmiş, HMK'nın 366. maddesi delaletiyle uygulanması gereken 345. madde hükmü uyarınca da temyiz başvuru süresinin hakem kararının usulen taraflara tebliğinden itibaren başlaması gerektiği hükme bağlanmış ve nihayet temyiz süresi, kararın tebliğinden itibaren 1 ay olarak belirlenmiştir.
 
 Söz konusu mevzuat hükümlerinden de anlaşılacağı üzere, 5684 sayılı Sigortacılık Kanunu ve konuyla ilgili yönetmelik hükümleri uyarınca, sigorta tahkim komisyonu itiraz hakem heyeti kararlarının tebliği ve temyizi halinde yapılması gereken tüm iş ve işlemler bakımından Sigorta Tahkim Komisyonuna verilmiş bir görev ve yetki bulunmamakta olup komisyon müdürü tarafından yapılması öngörülen "bildirimin" kararın tebliği mahiyetinde kabulü mümkün değildir. Bu itibarla, az yukarda açıklanan HMK hükümleri çerçevesinde, itiraz hakem heyetince verilen karar kendisine tevdi edilen mahkeme, itiraz hakem heyeti tarafından verilen kararı, taraflara tebliğe çıkarmakla ve müteakip işlemleri yapmakla yükümlü olup her iki taraf bakımından da temyiz süresi, hakem kararının kendilerine usulen tebliğinden itibaren işlemeye başlayacaktır.
 
 ## Yargıtay 15. HD 2017/3883 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/392311400)
 
 Prof. Dr. Baki Kuru İstinaf Sistemine Göre Yazılmış Medeni Usul Hukuk adlı eserinde (Legal Yayınları Ağustos-2016) hakem kararlarının iptâli davası sonucu verilen kararların istinaf edilemeyeceğini (sayfa 669), doğrudan doğruya temyiz edilebileceğini (sayfa 702) belirttikten sonra Hakem Kararlarına Karşı Kanun Yolları başlığı altında yaptığı incelemede iptâl davasının tahkim yerindeki toplu asliye ticaret mahkemesinde açılacağını ve bu mahkemelerce öncelikle ve ivedilikle görüleceğini belirtmiştir (sayfa 949).
 

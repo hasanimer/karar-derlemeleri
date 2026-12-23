@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2014/14133 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/102104900)
+
 Davacı vekili, müvekkilinin donatanı olduğu ..........gemisinin 29.08.2011 tarihli Charter Party sözleşmesi tahtında davalı Y. Deniz İşletmeciliği Gemi İnşa Ltd Şti.nce dökme kil yükünün Ukrayna’dan Tunus’a taşınması işi için kiralandığını, Charter Party sözleşmesinin Gengon 94 sefer Charteri sözleşmesi yükümlerine atıf yaptığını, bu sözleşmenin 19. maddesi ile Charter Party sözleşmesinin İngiliz Hukukuna tabii olacağı ve her türlü uyuşmazlığın Londra’da yapılacak olan tahkim yargılaması ile çözümleneceğinin kararlaştırıldığını, Charter Party sözleşmesi tahtında yükün gemiyi yüklenmesi esnasında müvekkilinin toplam 67.584 USD tutarında demuraj alacağı doğduğunu, davalı şirket tarafından müvekkile ödeme yapılmadığını, sözleşmedeki tahkim şartı gereğince 10.01.2012 tarihinde Londra’da tahkim yargılamasına başvurulduğunu, Londra Deniz Ticareti Tahkim Kuruluşu’nun yetkili hakemi “B.J.
 
 …
@@ -40,6 +42,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davalı Y.Deniz İşletmeciliği Gemi �
 
 ## Yargıtay 11. HD 2014/7207 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/362744400)
+
 Davacı vekili, müvekkilinin 8518560 IMO numaralı FAREWELL isimli geminin donatanı olup, gemisini davalı şirkete 26/05/2010 tarihli BALTIME 1939 Uniform Time Charter isimli sözleşme ile zaman bazlı kira ilişkisi çerçevesinde 6 ay için ve her 15 günde bir kira bedelinin ödenmesi şartı ile kiraladığını, bu ilişki kapsamında ortaya çıkan uyuşmazlık nedeniyle hakeme başvurulduğunu ve İngiliz hakeminin 19/08/2011 tarihli kararı verdiğini, kararın kesinleştiğini, Türkiye ile İngiltere arasında hakem kararlarının tenfizi konusunda mütekabiliyet esası uygulandığını, hakem kararının onaylı sureti ve Türkçe tercümesinin sunulduğunu, hakem kararına konu alacağın kamu düzenine ilişkin olmadığını, davalı tarafa usulüne uygun tebligatın yapılmış olduğunu, MÖHUK'nın 54. maddesindeki şartların mevcut olduğunu ileri sürerek, hakem heyeti tarafından 19/08/2011 tarihinde İngiltere'de verilmiş ve kesinleşmiş hakem kararının aynen tenfizi ile, davalının 285.931,13 USD ve 3.943 Euro tutarında borca yetecek kadar malvarlığı üzerine İngiltere'de yapılan hakem yargılamasının varlığı ve bu kararın kesinleşmiş olduğu dikkate alınarak takdiren teminatsız olarak ihtiyati haciz kararı tesis edilmesini, fazlaya
 dair hakları saklı kalmak kaydıyla davalıdan müvekkili şirketin hak kazandığı hasar tazminatı için 243.838,13 USD'nin tahsilini, davalıdan müvekkilinin 243.838,13 USD temerrüt zararı için 01/10/2010 tarihinden ödeme gününe kadar üç aylık bileşik yıllık %4,5 oranında faiz olarak tahsilini, yapılan masraflara dair 3.750,00 EURO'nun tahsilini ve masraf için 19/08/2011 tarihinden ödeme gününe kadar üç aylık bileşik yıllık %4,5 oranında faiz uygulanarak tahsilini talep ve dava etmiştir.
 
@@ -53,6 +57,8 @@ anlaşmalarına ya da uygulanan hukuka aykırılık bulunmadığı, hakem karar�
 SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 19. HD 2013/1310 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/254411400)
 
 Davacı vekili, taraflar arasında nikel briket maddesinin satımı için 2 ayrı sözleşme imzalandığını, çıkan uyuşmazlığın çözümü ve müvekkilinin davalıdan olan alacağını tahsil etmek üzere sözleşmelerde yer alan tahkim yoluna başvurduğunu, ... Ticari Tahkim Kurulu’nca yapılan tahkim yargılaması sonunda verilen hakem kararının kesinleştiğini belirterek, Yabancı Hakem Kararının tenfizine karar verilmesini talep ve dava etmiştir.
 
@@ -68,6 +74,8 @@ Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, deli
 
 ## Yargıtay 19. HD 2011/5397 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/811375300)
+
 Tenfiz talep eden davacı vekili, müvekkili şirket ile davalılardan ... Turz.Dış Tic.Ltd.Şti.arasında imzalanan hurda çelik satımı konusundaki sözleşmenin anılan davalı şirketin edimini yerine getirmemesi nedeniyle ihlal edildiğini, müvekkilinin oluşan zararının tazmini amacıyla sözleşmede öngörülen tahkim kaydı uyarınca davalı şirket ile garantörleri olan diğer davalılara karşı ...Sanayi ve Ticaret Odasının Tahkim Kurumunda dava açıldığını, verilen tahkim kararıyla davalıların müvekkilinin zararını gidermeye mahkum edildiğini belirterek, anılan hakem kararının MÖHUK ve New York Sözleşmesine göre Türkiye’de tenfizine karar verilmesini talep etmiştir.
 
 Aleyhine tenfiz talep edilen davalılar vekili, tenfizi talep edilen hakem kararının kesin olmadığını, usulen onanmış aslı veya tercümesinin bulunmadığını, ayrı bir kanton devlet olan ...ile Türkiye arasında ilamın tenfizini mümkün kılan bir kanun hükmü, …
@@ -80,6 +88,8 @@ Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, deli
 
 ## Yargıtay 11. HD 2010/11752 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1042521500)
+
 Davacı vekili, taraflar arasında yapılan sözleşme ile davalının dava dışı firmadan ayrılabilir yük mavnası ve açılabilir yük gemisi alım-satımı, tedariki ve diğer işlemlerin yapılması bakımından müvekkilinin aracı, danışman ve müşavir olarak atandığını, %15 komisyon alacağının hükme bağlandığını, davalının anlaşmalar yaptığını, komisyon alacağının ödenmediğini, müvekkilinin Ticaret Odası Dünya İş Örgütü, Uluslararası Tahkim Divanına müracaat ederek alacağının tahsiline karar verildiğini, bu kararın kesinleştiğini ileri sürerek, anılan kararın MÖHUK'nun 34. maddesi uyarınca tenfizine karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, yetki itirazında bulunarak, taraflar arasındaki komisyon sözleşmesinde belirlenen tahkim şartının tarafların ehliyetsizliği bakımından geçerli olmadığını, buna icazet de verilmediğini, Türk kamu düzenine aykırılık bulunduğunu, tenfiz koşullarının olmadığını savunarak, davanın reddini istemişlerdir.
@@ -91,6 +101,8 @@ Mahkemece, iddia, savunma, toplanan kanıtlar ve benimsenen bilirkişi raporuna 
 SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 15. HD 2008/5499 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/858108000)
 
 Milletlerarası Özel Hukuk ve Usul Hukuku Hakkındaki Kanunun 44. maddesine göre tenfiz davasında dava dilekçesine tahkim sözleşmesi veya şartının aslı yahut usulüne uygun biçimde onanmış örneği ile hakem kararının usulen kesinleşmiş ve icra kabiliyeti kazanmış aslı veya onanmış örneğinin tam olarak eklenmesi gerekir. Eldeki davada sözü edilen belgelerin aslı, onaylı örnekleri ve onaylı tercümelerine rastlanmamıştır. Dosyaya ibraz edilen belgelerin bir kısmı onaysız olduğu gibi metnin tamamını da içermemektedir.
 

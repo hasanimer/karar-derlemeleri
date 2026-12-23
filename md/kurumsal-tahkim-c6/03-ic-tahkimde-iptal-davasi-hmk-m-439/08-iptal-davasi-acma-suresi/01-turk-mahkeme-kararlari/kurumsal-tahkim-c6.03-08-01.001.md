@@ -26,6 +26,8 @@ Başvurucular fesih bildiriminin ardından 29/4/2008 tarihli dava dilekçesiyle,
 
 ## Danıştay 1. D. 2014/779 E., 2014/799 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/93921100)
+
 Dosyanın incelenmesinden, mülkiyeti ... Ticaret Borsasına ait ... İlçesi, ... Mahallesi, ... ada, ... parsel sayılı taşınmazın Dairemizin 29.3.2012 tarih ve E:2012/474, K:2012/526 sayılı kararı ile 2942 sayılı Kanunun 30 uncu maddesi gereğince ... Üniversitesine devrine karar verildiği, bu kararımız üzerine ... Üniversitesi tarafından ... Asliye Hukuk Mahkemesinin E:.../... sayısına kayıtlı olan kamulaştırma bedelinin tespiti ve tescil davası açıldığı, bu davanın 14.6.2012 tarihinde yapılan duruşmasında, davalı ...Ticaret Borsası vekilince kamulaştırma işleminin iptali için idari yargıda iptal davası açabileceğinin belirtilmesi üzerine, Mahkemece verilen ... tarih ve E:.../... sayılı kararla, kamulaştırma işleminin iptali için idari yargıda iptal davası açabileceğine, bunun için davalıya tensip tutanağının tebliğinden itibaren 30 gün süre verilmesine karar verildiği, bu karar da dayanak alınarak ... Ticaret Borsası tarafından taşınmazın devrine ilişkin işlemin (... Üniversitesi Mütevelli Heyetinin ... tarih ve ... sayılı kararının) iptali istemiyle ...
 İdare Mahkemesine dava açıldığı, Mahkemenin ... tarih ve E:..., K:... sayılı kararında özetle, söz konusu taşınmazın Danıştay Birinci Dairesinin 29.3.2012 tarih ve E:2012/474, K:2012/526 sayılı kararıyla 2942 sayılı Kanunun 30 uncu maddesi gereğince ... Üniversitesine devrine karar verildiği, her ne kadar ... Asliye Hukuk Mahkemesinin ... esas sayılı kararında 30 gün içinde kamulaştırma işleminin iptali için idari yargıda iptal davası açılabileceğinin belirtilmesi üzerine bakılan dava açılmış ise de, …
 
@@ -51,6 +53,8 @@ Konut veya çatılı iş yeri kira bedelinin tespitine ilişkin anlaşmazlıklar
 Bu nedenlerle İstinaf Mahkemesinin direnme kararının onanması gerekirken bozulmasına dair Sayın Çoğunluğun kararına karşıyım.
 
 ## Yargıtay HGK 2022/1844 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/863720900)
 
 Davalı vekili cevap dilekçesinde; iptali istenen hakem heyeti kararının usul ve yasaya uygun olduğunu, tarafların özgür iradeleri ile imzaladıkları yazılı sözleşmede ...
 
@@ -133,6 +137,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının ONANMASINA …
 
 ## Yargıtay 6. HD 2025/3491 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182497000)
+
 Davacı vekili dava dilekçesinde; iş sahibi dava dışı ...
 Enerji A.Ş. ile davacı arasındaki sözleşmenin davacı tarafından feshi sonrası hakem heyetince yapılan yargılamada verilen kararın kesinleştiğini, karardan doğan borcun davacı tarafından 09.10.2020 tarihinde konkordato komiseri tarafından bildirilen banka hesabına ödendiğini, asıl davada verilen karar iptal aşamasında iken davalının gönderdiği ihtarname ile asıl davadaki alacakların geç ödenmesinden ve paranın alım gücünün düşmesinden kaynaklanan munzam zararının ve asıl davada talep edilmeyen müspet zararlarının bulunduğundan bahisle dava açtığını bildirip hakemini seçtiğini, cevabi ihtarname ile asıl davada ek olarak talep edilen ancak hakem heyetince MTK’nın 10/D maddesi kapsamında reddedilen alacakların ve sözleşmeye aykırı işlemlerden ve taraflar arasındaki alt-üst işveren ilişkisi kaynaklı rücu alacaklarına dair karşı dava açtığını bildirip kendi hakemini seçtiğini, davalının ilk davada munzam zararı ile birlikte fesih nedeniyle uğradığı müspet zararı talep ettiğini, davalının yargılama sırasında taleplerinin bir kısmından feragat ettiğini, dava değeri ve yargılama giderlerinin hatalı hesaplandığını, tahkim dosyasında asıl ve karşı dava için objektif dava yığılmasının söz
 konusu olduğunu, asıl davada iki dava olduğunu, tahkim heyetinin hakem ücretlerini ve taraflarca yatırılacak yargılama masraf avanslarını tayin ederken asıl davada ve karşı davada dava değerinin aritmetik toplamını baz aldığını ancak hüküm verilmesi aşamasında yargılama giderlerinin haklılık oranına göre paylaştırılması ve vekalet ücretlerinin hesaplanması aşamasında bu tutarların dava türlerine göre ayrılarak yargılama giderlerinin paylaştırılması ve vekalet ücretlerinin ayrı ayrı hesaplanmasının gerektiğini, kararda Türk Hukuku'nda var olmayan tazminatlara hükmedildiğini, davalının vergi ve SGK borçları için faiz afları ve ödeme kolaylıklarından faydalanıp faydalanmadığının araştırılmadığını, bilirkişi raporlarında da borcun ödenip ödenmediğinin belirsiz olduğunun bildirildiğini, hakem heyetince hukuki ihtilafı bitirmeyen, sonsuz tazminat döngüsüne neden olacak şekilde karar verildiğini belirterek hakem heyeti kararının iptaline, iptal kararının sadece usuli kısımlarla ilgili kaldığı takdirde kararın düzeltilmesi şeklinde kabulüne, davalının iptal davası açtığının belirlenmesi halinde davaların birleştirilmesine karar verilmesini talep ve dava etmiştir.
@@ -157,6 +163,8 @@ Davacı vekilinin temyiz isteminin kabulü ile temyiz olunan Bölge Adliye Mahke
 
 ## Yargıtay 6. HD 2025/3291 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1180270100)
+
 Davacı yüklenici vekili dava dilekçesinde özetle; taraflar arasında "Isparta .... .... Yenileme Kamulaştırma Planı ve Arazi Edinim Planı Sözleşmesi" imzalandığını, finansmanın ....
 
 …
@@ -172,6 +180,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile da
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 370/1. maddesi hükmü uyarınca ONANMASINA …
 
 ## Yargıtay 6. HD 2025/2795 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1176481500)
 
 Davacı vekili dava dilekçesinde; davaya konu hakem kurulu kararın HMK' nın 349/ğ maddesine aykırı olduğunu, karar ile ihale sonrası imzalanan 28.09.2017 tarihli Uygulama Sözleşmesinin 37. maddesinin (g) bendi gereği Teklif Verme Şartnamesinin bir parçası olan ve sözleşmeyle birlikte uygulanması zorunlu olan EK:4 Teknik Değerlendirme Tablosunun yok sayıldığını, bu durumun ise ihaleye katılan diğer tüm isteklilerin ve sonuç olarak da kamunun haklarının gaspı sonucunu doğurduğundan kamu düzenine aykırılık teşkil etmekte olduğunu öne sürerek hakem heyeti kararın iptaline karar verilmesini talep etmiştir.
 
@@ -191,6 +201,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemele
 
 ## Yargıtay 3. HD 2025/1519 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1163482600)
+
 Davacı vekili; davacı şirket ile davalı avukat arasında 28.04.2020 tarihli tahkim-danışmanlık hizmet sözleşmesi imzalandığını, yapılan karşılıklı anlaşma ile vekalet ilişkisinin sonlandırılmasına karar verildiğini, 24.07.2020 tarihinde davalı tarafın vekillikten azledildiğini, akabinde davalı tarafça İstanbul Tahkim Merkezine yapılan başvuru neticesinde 02.03.2021 tarihinde davanın kısmen kabulüne karar verildiğini, kararın Ankara 16.
 
 …
@@ -203,6 +215,8 @@ Hakem kararı nihaidir." şeklinde düzenlemenin yer aldığı, taraflar arasın
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 371. maddesi davacı yararına BOZULMASINA …
 
 ## Yargıtay 3. HD 2025/821 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1135020900)
 
 Davacı vekili; müvekkil Kulüp aleyhine Türkiye Futbol Federasyonu Uyuşmazlık Çözüm Kuruluna başvurulduğunu, futbolcu ... ile müvekkili Kulüp arasında imzalanmış olan 25.08.2021 başlangıç, 31.05.2022 bitiş tarihli Profesyonel Futbolcu Sözleşmesi ve 05.05.2022 tarihli Ek Prim Protokolü gerekçe gösterilerek bir üst lige yükselme primi olarak 75.000,00 TL'nin müvekkili Kulüpten tahsili ile PFSTT'nin Mükerrer 22. maddesi uyarınca müvekkili Kulüp hakkında yaptırım uygulanmasının talep edildiğini, TFF Uyuşmazlık Çözüm Kurulunca; davanın kabulüne karar verildiğini ve TFF Tahkim Kurulu tarafından söz konusu kararın düzeltilerek onandığını, iptalini talep ettikleri kararın doğru olmadığını, taraflar arasında imzalanan sözleşmenin "Özel Hükümler ve Ödemeler" başlığı altında 25.000,00 TL primin "şampiyonluk primi" olarak ödeneceğinin kararlaştırıldığını, müvekkili Kulüp ilgili sezonda şampiyon olmadığından davacının şampiyonluk primine hak kazanmadığını, futbolcu sözleşmesinin 3. numaralı "Özel Hükümler" başlığı altında düzenlenen 10. maddesi uyarınca prim ödemelerinin, tamamen kulüp yönetim kurulunun insiyatifinde olduğunu, müvekkili Kulübün davacı tarafa herhangi bir borcu bulunup
 bulunmadığı hususu sabit olmadığından aleyhlerine ihtar cezası verilmeyeceğini, kurulun takdir yetkisini kullanarak ihtar cezası verdiğini belirterek, TFF Tahkim Kurulu Kararının iptalini istemiştir.

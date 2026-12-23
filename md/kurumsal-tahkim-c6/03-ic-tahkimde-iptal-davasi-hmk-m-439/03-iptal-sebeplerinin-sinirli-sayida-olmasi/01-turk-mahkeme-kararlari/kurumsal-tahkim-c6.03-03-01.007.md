@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 6. HD 2024/502 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1008171700)
+
 Bölge Adliye Mahkemesi kararı davacı vekilince duruşmalı olar... temyiz edilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, 05.02.2024 tarihinde duruşma yapılmasına ve duruşma gününün taraflara davetiye ile bildirilmesine karar verilmiştir.
 
 …
@@ -50,6 +52,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanunun 370 nci 
 
 ## Yargıtay 3. HD 2024/75 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/994801400)
+
 Kanun) yer alan hakem kararının iptaline ilişkin düzenlemelerde iptal sebeplerinin açıkça bildirilmesi ve bildirilen iptal sebebiyle sınırlı olarak inceleme yapılacağına ilişkin açık bir düzenleme bulunmamakla birlikte 4686 sayılı Milletlerarası Tahkim Kanunu'nda (4686 sayılı Kanun) belirtildiği gibi incelemenin bildirilen iptal sebebi ile sınırlı olarak yapılacağı, sadece tahkime elverişlilik ile kamu düzenine aykırılık bakımından resen değerlendirme yapılması gerektiğinin öğretide kabul edildiği, davacılar tarafından 6100 sayılı Kanun'un 439 uncu maddesinde yer alan iptal sebeplerinden hangisine dayanıldığı belirtilmediğinden incelemenin sadece tahkime elverişlilik ve kamu düzenine aykırılık ile sınırlı olarak yapılması gerektiği, kira ilişkisinden kaynaklı uyuşmazlığın tahkime elverişli olduğu, 6100 sayılı Kanun'un 439/2-ğ maddesinde hakem kararının kamu düzenine aykırı olduğunun tespiti halinde hakem kararının iptaline karar verilebileceği düzenlenmiş ise de hakem kararının kamu düzenine aykırı olup olmadığının denetlenmesinin, esasa ilişkin olarak hakemlerin doğru karar verip vermediğinin denetlenmesi anlamına gelmeyeceği, kira sözleşmesinden kaynaklı alacak ve cezai şart
 tazminatı dosyasında verilen hükmün 6100 sayılı Kanun'un 439 uncu maddesi gereğince usul ve esas yönünden hukuka uygun olduğu, iptal sebebinin yerinde olmadığı gerekçesiyle, asıl ve birleşen davanın reddine karar verilmiştir.
 
@@ -58,6 +62,8 @@ tazminatı dosyasında verilen hükmün 6100 sayılı Kanun'un 439 uncu maddesi 
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 9. HD 2023/18836 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1116458500)
 
 Davacı vekili dava dilekçesinde; davalı futbolcu ...'ın taraflar arasındaki profesyonel futbolcu sözleşmesi uyarınca müvekkili Kulüpten maç başı ücretini tahsil talebini içerir davasını 03.11.2022 tarihinde Türkiye Futbol Federasyonu (TFF) Uyuşmazlık Çözüm Kurulu nezdinde ikame ettiğini, TFF Uyuşmazlık Çözüm Kurulu tarafından verilen 2022/429 Esas, 2022/410 Karar sayılı kararı ile davacı futbolcunun talepte bulunurken para cezalarının mahsup edilmediğini, bu nedenle davanın kısmen kabulü ile 448.405,88 TL'nin müvekkili Kulüpten tahsiline karar verdiğini, taraflar arasındaki sözleşmede vadenin kararlaştırılmadığını, müvekkili Kulübe mehil süresi verilmeksizin alacağa faiz işletilmesinin sözleşmeye ve kanuna aykırılık olduğu gerekçesiyle TFF Tahkim Kuruluna itirazda bulunulduğunu, TFF Tahkim Kurulu tarafından TFF Uyuşmazlık Çözüm Kurulu kararının onandığını; ancak söz konusu TFF Tahkim Kurulu kararının iptali gerektiğini, zira ilgili kararda tarafların eşitliği ilkesi ile hukuki dinlenilme hakkına riayet edilmediğini, 6098 sayılı Türk Borçlar Kanunu (6098 sayılı Kanun) hükümleri ihlal edilerek verilen kararın kamu düzenine aykırı olduğunu, dosyada bulunan delillerin gereği gibi
 incelenmediğini, sürpriz karar verme yasağının ihlal edildiğini ileri sürerek TFF Tahkim Kurulu tarafından verilen 30.12.2022 tarihli ve 2022/529 Esas, 2022/550 Karar sayılı kararın iptaline karar verilmesini talep etmiştir.
@@ -76,6 +82,8 @@ Temyiz olunan Bölge Adliye Mahkemesi (İlk Derece Mahkemesi sıfatıyla) karar�
 
 ## Yargıtay 11. HD 2023/7517 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/990174700)
+
 Davacı vekili dava dilekçesinde; davalı ile 17.06.1997 tarihinde 30 yıllığına Hopa Limanı İşletme ... Sözleşmesi imzalandığını, sözleşmenin 4 ncü maddesinde Türkiye Denizcilik İşletmeleri (TDİ) payına ilişkin usul ve esasların belirlendiği, …
 
 …
@@ -91,6 +99,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile ha
 Temyiz olunan Bölge Adliye Mahkemesi kararının ONANMASINA …
 
 ## Yargıtay 11. HD 2023/5111 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/978934900)
 
 Asıl davada davacı vekili dava dilekçesinde; hakemin sözleşmenin niteliğinin tesbitinde hataya düştüğünü, bilirkişi raporuna itirazlarının değerlendirilmediğini ve tespitlerinin hatalı olduğunu, hakem tarafından yapılan yargılama hataları nedeniyle 6100 sayılı Hukuk Muhakemeleri Kanunu'nun (6100 sayılı Kanun) 439 uncu maddesinin (d), (e) ve (f) bentlerinin ihlal edildiğini ileri sürerek hakem kararının kabul dışında kalan, kısmen veya tamamen redde ilişkin kısımlarının iptaline karar verilmesini talep etmiştir.
 
@@ -108,6 +118,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 i
 
 ## Yargıtay 6. HD 2023/4290 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/990808900)
+
 Davalı vekili cevap dilekçesinde özetle; iptali istenen hakem heyeti kararının usul ve yasaya uygun olduğunu, tarafların özgür iradeleri ile imzaladıkları yazılı sözleşmede İZTO Hakem Heyetini yetkili kıldıklarını, Hakem Heyetinin bağımsız ve tarafsız hakemlerden oluştuğunu, karar yönünden de İzmir Ticaret Odasından tamamen bağımsız bir kurum olduğunu, hakem heyetinin taraflardan her birinin birer hakem seçmesiyle oluştuğunu, tacir olan davacının uyuşmazlığın hakem yolu ile çözümleneceğini kabul edip, hiçbir ihtirazı kayıt koymadan hakemini seçerek davasını açtığını, davacının hakem yargılaması aşamasında HMK’nın 409, 412/3 ve 422/3 üncü maddesinde öngörülen sürede hiçbir itirazda bulunmadığından itiraz hakkından feragat etmiş sayılması gerektiğini, kural olarak hakem kararlarının iptal sebeplerinin sadece usule ilişkin hususlar olduğunu, iptal davalarında içerik ve esas denetimi yapılamayacağını, HMK’nın 439 uncu maddesinde düzenlenen iptal nedenlerinin sınırlı sayıda olduğunu ve davada ileri sürülen iddiaların hiçbirinin iptal sebeplerinden olmadığını, iptal hakkının dürüstlük kuralına uygun olarak kullanılması gerektiğini belirterek davanın reddini istemiştir.
 
 …
@@ -119,6 +131,8 @@ Yargıtay Hukuk Genel Kurulu’nun 2022/6-611 Esas, 2022/1844 Karar sayılı ve 
 kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 6. HD 2023/4010 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/989657900)
 
 İptal davasında davacı vekili, davalı (tahkim davacısı) şirketin 15.01.2016 tarihli "GES EPC sözleşmesinin "11. maddesindeki tahkim şartına dayalı olarak davacı (tahkim davalısı) şirket aleyhine açmış olduğu dava neticesinde, …
 
@@ -148,6 +162,8 @@ davacının delillerin toplanmadığı ve bilirkişi ile incelemesine yönelik i
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanunun 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 6. HD 2023/3348 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/982947400)
 
 Davacı vekili dava dilekçesinde özetle; davacı vekili, taraflar arasında 13.05.2008 tarihinde akdedilen sözleşme ile davalının Demirpark Alışveriş Merkezi ve Dedeman Zonguldak Otelinin mekanik tesisat işlerini işlerinin yapımını üstlenen davalı tarafça sözleşmeden doğan alacaklara ilişkin anlaşmazlık yaşandığını, davalının tahkim yoluna başvurduğunu, hakem kurulu anlaşmazlığına ilişkin 02/12/2022 tarihli hakem kararı ve 20/02/2023 tarihli Hakem Heyeti Kararı'nın tavzihi, düzeltilmesini ve tamamlanmasına ilişkin ek karar verdiğini, oyçokluğu ile alınmış bir karar bulunmadığını, heyetin hakediş hesaplamasını sözleşme hükümlerine göre yapacağına ilişkin tutanağa rağmen yetkinin aşıldığını, geçici kabul ve kesin hakediş yapılmadığını, ilave iş hesaplama yönteminin yanlış olduğunu, tarafların eşitliği ilkesine riayet edilmediğini, ispat yükü karşı tarafta olmasına rağmen kendilerinde bilgi ve belge bulunmaması sebebiyle davacının iddialarının doğru kabul edildiğini, davacının hazırlamış olduğu hakediş taslağı üzerinden karar verilmesinin hatalı olduğunu, denetime elverişli hesap raporu alınmadan karar verildiğini, üç heyet üyesinin mutabık kaldığının teknik rapor bulunmadığını, hakediş
 hesaplamaları nihai kararla gönderildiğini, taraflarınca sözleşme kapsamında yapılan ödemenin 1.443.171,53 TL olduğunu, ödemelerin hakem kararında 1.395.000 TL olarak dikkate alındığını, ek kararda ise 1.388.000 TL olarak kabul edildiğini, hesaplamada gecikme bedeli kesintisi yapılması gerektiğini, yüklenicinin teknik yeterlilikte personelin bulunmama sebebiyle hakedişinden kesinti yapılmasının gerektiğini, mimari, statik ve mekanik, elektrik ve peyzaj projelerinin tamamı dava dışı firmaya fatura karşılığı yaptırılmasına rağmen bu bedelin hakedişten düşülmesi gerektiğini, sözleşmede sabit fiyat esası belirlendiğini, yeni birim fiyat belirlemesi üzerinden hesaplama yapılmasının doğru olmadığını, daha önceki hakem heyeti dosyasında teknik bilirkişi raporuyla davacının hakedişi 120.165,16 TL belirlenmişken, heyet raporu bağlayıcı iken bu raporun dikkate alınmadığını, fazi başlangıç tarihinin yanlış belirlendiğini, hakem heyeti kararının ve ek kararın iptaline karar verilmesini talep ve dava etmiştir.

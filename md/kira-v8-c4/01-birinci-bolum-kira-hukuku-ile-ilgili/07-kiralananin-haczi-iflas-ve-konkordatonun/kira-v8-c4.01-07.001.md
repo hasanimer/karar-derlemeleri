@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 4. HD 2025/4640 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1168791200)
+
 3.Yargıtay (Kapatılan) 17. HD 26.01.2016 tarih, 2014/10003 E-2016/944 K sayılı ilamı ile; "...davacıların alacağının ....İcra Müdürlüğünün 2011/2486 sayılı takip dosyası gereğince davacıların murisi ... tarafından dava dışı .... Sanayi ve Tic.Ltd.Şti'ne kiralanan ve davalı ...'un müştereken ve müteselsilen kefil olarak imzaladığı kira sözleşmesi gereğince ödenmeyen 01.07.2008-01.05.2011 tarihleri arasındaki 35 aylık kira alacağına ilişkin olduğu anlaşılmaktadır.
 Davalı borçlunun süresini geçirerek icra müdürlüğüne verdiği dilekçesi ile yargılama sırasındaki savunmasında takip konusu kira borcunun 28 aylık olduğunu 2009 yılı Şubat ayına kadar kira borcunun banka aracılığıyla ödendiğini savunduğunu ve bu konuda banka kayıtlarını delil olarak bildirdiği anlaşıldığından Mahkemece davalının ödemeye ilişkin savunması üzerinde durularak davacıların miras bırakanı ... ile davalı ... ve dava dışı kiracı şirketin banka kayıtları ile ticari defterleri üzerinde bilirkişi incelemesi yaptırılıp dava konusu satış işleminin yapıldığı 19.08.2008 tarihine kadar ödenmemiş kira borcu bulunup bulunmadığı hususunda rapor alınması tasarruf tarihinine kadar ödenmemiş kira borcu yok ise davanın reddine,aksi takdirde tasarruf tarihine kadar ödenmemiş kira borcu var ise bu miktar ile (11.07.2008-19.08.2008 arası kira borcu miktarı kadar) sınırlı olarak davacıya İİK'nun 283/1 madde gereğince haciz ve satış yetkisi verilmesi gerekirken yazılı şekilde hüküm tesisi isabetli görülmemiştir." gerekçesi ile bozulmasına karar verilmiştir. …
 
@@ -28,10 +30,14 @@ Davalı borçlunun süresini geçirerek icra müdürlüğüne verdiği dilekçes
 
 ## Yargıtay 3. HD 2024/819 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1016317800)
+
 Bozmaya uyan Mahkemenin ilam başlığında tarih ve sayısı belirtilen kararıyla; bozma ilamı doğrultusunda ve tarafların itirazlarının değerlendirilmesi için alınan ek raporda, asıl ve birleşen davada teminat mektubunun iade edilemeyeceği, hesaptan sehven düşüldüğü görülen depozito ile ilgili gerekli düzeltmenin yapıldığı ve 15.03.2004-31.03.2006 tarihleri arasındaki dönem için kira bedeli talep edilemeyeceği, icra takip tarihi itibariyle 545.493,88 TL, iflas tarihi itibariyle 1.073.058,18 TL kiracılar borcunun hesaplandığı yönünde görüş belirtildiği, davacının davalılardan takip tarihi itibariyle 545.493,88 TL alacaklı olduğu, iflas eden davalılar yönünden davanın kayıt kabul davasına dönüştüğü ve davacının iflas tarihi itibariyle alacağının masaya kayıt ve kabulünü talep edebileceği ancak davacının dava ve yargılama sırasındaki talepleri ile bağlılık ilkesi gereği dava değeri olarak belirtilen kısım yönünden alacağın iflas masasına kayıt ve kabulüne dair hüküm tesis edildiği gerekçesiyle; asıl davanın reddine; birleştirilen 2003/87 E. sayılı davanın reddine; birleştirilen 2006/246 E. sayılı davanın reddine; birleştirilen 2004/565 Esas sayılı davanın kısmen kabulüne, mükerrer tahsil
 oluşturmamak kaydıyla; Bayındırbank A.Ş.nin Şişli 2. İcra Müdürlüğünün 2004/1135 Esas sayılı dosyasına vaki itirazının 543.320,60 TL'si asıl alacak olmak üzere toplam 545.493,88 TL için iptaline, takibin asıl alacağa takip tarihinden itibaren değişen oranlarla yasal faiz yürütülmesine, davacının fazlaya ilişkin talebinin reddine, alacak likit ve itiraz haksız olduğundan %40 oranında 218.197,55 TL inkar tazminatının davalı ...Ş'den (Bayındırbank A.Ş) tahsili ile davacıya verilmesine, mükerrer tahsil oluşturmamak kaydıyla; 618.765,86 TL kira alacağının davalılar Bayındır Holding A.Ş. iflas masası ve Erya Radyo Televizyon Yay. A.Ş. iflas masasına davacı alacağı olarak kayıt ve kabulüne karar verilmiştir.
 
 ## Yargıtay 4. HD 2023/12130 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1118354100)
 
 Davacı vekili dava dilekçesinde; müvekkili şirket tarafından dava dışı ... ve Isı San. ve Tic. Ltd. …
 
@@ -42,6 +48,8 @@ Bu da, zararlandırıcı eylemden önceki durum ile sonrası arasındaki farktan
 
 ## Yargıtay 3. HD 2023/3688 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1000818700)
+
 Davacı vekili; dava dışı ... Tekstil San. Tic. ve Paz. …
 
 … 2. Yargıtay 4. Hukuk Dairesinin 21.01.2021 tarihli ve 2020/1514 E., 2021/161 K. sayılı kararıyla; "...Mahkemece hükme esas alınan bilirkişi raporu yetersiz kaldığından konusunda uzman bilirkişi marifetiyle, davalı şirket ile birlikte dava dışı vergi borçlusu ... şirketinin ticari defter ve kayıtlarının, kira sözleşmesinin akdedildiği tarih olan 13.01.2007 tarihinden başlayarak 2013 yılını da kapsayacak şekilde, her iki şirketin kayıtları karşılaştırılmak suretiyle incelenmesi, davalı şirketin ödediğini iddia ettiği kira bedellerinin ne zaman ve ne miktarda vergi borçlusu şirkete ödediğinin tespiti ile davacının davalıya gönderdiği haciz ihbarnamesinin tebliği tarihinden sonra davalı şirket tarafından, dava dışı vergi borçlusu şirkete herhangi bir ödeme yapılıp yapılmadığı hususunun belirlenmesi, daha sonra dosyadaki tüm bilgi, belge ve deliller birlikte değerlendirilerek ayrıntılı, tarafların, Mahkemenin ve Yargıtayın denetimine elverişli bir rapor alınıp sonucuna göre karar verilmesi gerekirken, eksik inceleme ve yetersiz bilirkişi raporuna dayalı olarak yazılı şekilde karar verilmesi usul ve kanuna uygun bulunmamıştır." gerekçesiyle karar bozulmuştur. …
@@ -50,11 +58,15 @@ Davacı vekili; dava dışı ... Tekstil San. Tic. ve Paz. …
 
 ## Yargıtay 12. HD 2023/471 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/873977000)
+
 Alacaklı, borçluya ait taşınmaz sorgusu sonucunda taşınmaza 05.09.2018 tarihinde haciz konulduğunu, haciz konulduğu sırada malikin Halk Finansal Kiralama A.Ş. ve ... İnş. Mak. Tur. Taş. San. ve Tic. A.Ş. olduğunu, icra müdürlüğü işleminin hukuka uygun olduğunu, Finansal Kiralama Kanunu'nun 8. maddesi kapsamına uygun geçerli bir kira sözleşmesinin bulunup bulunmadığının tespiti gerekirken bu tespitin yapılmadığını, finansal kiralamaya konu taşınmazla ilgili haciz uygulanmasının mümkün olduğunu, icra dosyası borçlusunun şikayetçiye ödemelerini aksatmamış olması ve bugüne kadar herhangi bir alacak takibi ikame edilmemiş olması, borçlunun ödediği paralar tutarında mülkiyete hak kazandığı hususu da dikkate alındığında şikayetçinin iddialarının haksızlığının sabit olduğunu, tapuya güven ilkesi de göz önünde bulundurularak yapılan işlemin hukuka uygun olduğuna karar verilmesi gerektiğini, delillerinin toplanmadığını, borçlu tarafından yapılan ödemelere ilişkin kayıtların bildirilen bankadan celp edilmediğini ileri sürerek kararın kaldırılmasını ve şikayetin tümden reddine karar verilmesini istedi. …
 
 … Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2018/4197 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/425616400)
 
 … ödenmeyen kira farkının sözleşmenin kendiliğinden sona erdiğinden bahisle istenemeyeceğini iddia etmenin hakkın kötüye kullanımı yasağına tabi olduğu gerekçesi de yerinde görülmemiştir. Bu suretle, mahkemece taraflar arasındaki sözleşmenin davalı şirketin iflasına karar verilmekle sona erdiği, dava konusu edilen dönem de nazara alındığında sözleşmeye dayalı eksik ödenen cironun %3'ü oranındaki kira bedelleri ile gecikme cezası taleplerinin icra takibine konu edilemeyeceği kabul edilerek varılacak sonuç çerçevesinde bir karar verilmesi gerekirken, yazılı şekilde hüküm kurulması doğru olmamış, bu nedenle kararın davalı yararına bozulması gerekmiştir. …
 
@@ -62,12 +74,16 @@ Alacaklı, borçluya ait taşınmaz sorgusu sonucunda taşınmaza 05.09.2018 tar
 
 ## Yargıtay 8. HD 2015/23345 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/146277300)
+
 Dosyanın içeriğine, toplanan deliller ve tanık ifadelerine, davalı borçlu ve daha önceki kiracılarla otelin maliki arasında yapılan kira sözleşmelerine, 22.06.2010- 23.06.2010 tarihli haciz tutanağının 14. sayfasının 11. sırasındaki mahcuza kadar olan mallar ile, 05.07.2010 tarihli haciz tutanağının 3. ve 4. sayfalarının ilk 3 sırasındaki malların, davalı alacaklı tarafından borçluya satılıp teslim edilen, montajı yapılan, kullanılan mallar olup olmadığı, montajlanan bir kısım eşyaların olası kırılma bozulma nedeniyle yedek olarak muhafaza edilip edilmediği hususlarının belirlenmesi amacıyla; sözleşmeler, faturalar, tanık ifadeleri göz önünde bulundurularak gerekirse otelde yeniden keşif yapılmak suretiyle inşaatçı ve mali müşavirden oluşan bilirkişilerden sözkonusu mahcuzların davalı alacaklı tarafından davalı borçluya satılan mallar olup olmadığı hususunda rapor düzenlenmesinin istenmesi ve bundan sonra dosyadaki tüm deliller birlikte tartışılıp değerlendirilerek davalı borçlu ile yapılan kira sözleşmesi sona ermeden haciz yapıldığı hususu da göz önünde bulundurularak ve hayatın olağan akışı da gözetilerek, sözkonusu mahcuzların, davalı borçluya mı yoksa önceki kiracılardan kalan
 eşyalar ise davacı 3. kişiye mi ait olduğunun belirlenmesi gerekir. Belirtilen bu hususlar dikkate alınmadan yazılı biçimde karar verilmesi hatalı olduğundan Dairemize ait 31.01.2014 gün, 2013/... Esas, 2014/... K. sayılı onama kararının kaldırılarak hükmün bozulması gerekmiştir.
 
 SONUÇ: Yukarıda (1) nolu açıklanan nedenlerle, davalı alacaklı vekilinin sair karar düzeltme itirazlarının reddine, (2) nolu bentte açıklanan nedenlerle karar düzeltme itirazlarının kabulü ile, Dairemize ait 31.01.2014 gün, 2013/... Esas, 2014/... K. sayılı onama kararının kaldırılarak yerel Mahkeme hükmünün BOZULMASINA …
 
 ## Yargıtay 8. HD 2015/23344 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/403286300)
 
 Davacı üçüncü kişi vekili, 22.06.2010 ve 05.06.2010 tarihlerinde yapılan hacze konu menkullerin müvekkiline ait olduğunu, borçlunun haciz adresindeki otelin kiracısı iken Mahkeme kararı ile tahliye edildiğini, aradaki sözleşme gereğince kira ilişkisinin başlangıcında teslim edilenlerle yenilenen eşyaların mülkiyetinin kiralayan müvekkili şirkete ait olduğunu belirterek istihkak iddiasının kabulü ile haczin kaldırılmasına karar verilmesi istemi ile iki ayrı hacze yönelik iki ayrı istihkak davası açmış, Mahkemece arada maddi ve hukuki bağlantı bulunduğu gerekçesi ile birleştirme kararı verilerek yargılamaya 2010/744 Esas sayılı dosya üzerinden devam edilmiştir. …
 
@@ -79,6 +95,8 @@ SONUÇ: Yukarıda (1) nolu açıklanan nedenlerle, davalı alacaklı vekilinin s
 
 ## Yargıtay 17. HD 2012/12573 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/789486900)
+
 Davacı 3.kişi vekili, ....İcra Müdürlüğü'nün 2010/26440 sayılı takip dosyasından 29.4.2011 tarihinde haczedilen menkullerin müvekkiline ait olduğunu, haczin müvekkilinin işyerinde yapıldığını ileri sürerek haczin kaldırılmasını talep etmiştir. …
 
 … Bir kısım kira bedellerinin davacı tarafından alacaklıya 4.11.2011 tarihinde ödendiğine dair banka dekontları da dosyada mevcuttur. Bu durumda, mahkemece davacı 3.kişi ile davalı alacaklı arasında akdedilen böyle bir sözleşmenin var olup olmadığı, varsa kiraya verilen adresin haciz adresi olup olmadığı, "..." adreslerinin aynı olup olmadığı, davacı tarafından ödendiği iddia edilen kira bedellerinin tarafların ticari defterlerinde kayıtlı olup olmadığı hususlarının gerekirse bilirkişiler marifetiyle tespit edilerek sonucuna göre bir karar verilmesi gerekirken eksik inceleme ile yazılı şekilde hüküm kurulması bozmayı gerektirmiştir.
@@ -87,12 +105,16 @@ SONUÇ: Yukarıda açıklanan nedenlerle davacı 3.kişi vekilinin temyiz itiraz
 
 ## Yargıtay 12. HD 2011/16072 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/63328400)
+
 3226 Sayılı Kanunun 19.maddesinde; kiracının iflası veya icra takibine uğraması halinde finansal kiralama konusu malların takibin dışında tutulmasına veya iflasta tefrikine ilgili memurca karar verileceği, bu karara karşı yedi gün içinde icra mahkemesi nezdinde şikayette bulunulabileceği öngörülmüştür. Yasada öngörülen bu düzenleme ile haczedilmezlik ve istihkak prosedüründen ayrı finansal kiralama konusu malların, haciz veya iflas dışında (takip dışında) bırakılacağı kuralı getirilmiştir. Borçlu kiracı ve finansal kiralama yapan kiralayan yasanın bu hükmünden yararlanarak icra ve iflas müdürüne başvurabilirler. Sözü edilen hükümler kiralayanın doğrudan istihkak davası açmasına engel değildir. Ayrıca, ilgili memurun 3226 Sayılı Yasanın 19.maddesi uyarınca vereceği karara karşı da, hukuki yararı bulunan alacaklının, borçlunun ve finansal malları kiralayanın, memur işleminin yanlışlığını ileri sürerek 7 gün içerisinde icra mahkemesine şikayette bulunma hakları olduğu, sözü edilen madde gereğidir.
 Bu durumda finansal malları kiralayan 3.şahsın haczedilen mallarla ilgili iddiaları, 3226 Sayılı Finansal Kiralama Kanunu çerçevesinde yöntemince incelenerek haczedilen malların Finansal Kiralama Sözleşmesi kapsamında kalıp kalmadığının ve anılan kanunun 8.maddesi gereğince sözleşmenin tescilinin gerçekleştirilip gerçekleştirilmediğinin araştırılarak sonuca gidilmesi gerekir. …
 
 … SONUÇ :Şikayetçinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK.366. ve HUMK.428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 17. HD 2011/13000 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/802365500)
 
 Davacı 3.kişi vekili, ... 1.İcra Müdürlüğü’nün 2008/13624 Takip, Şişli 5.İcra Müdürlüğünün 2009/1041 talimat sayılı dosyasından 18.5.2009 tarihinde haczedilen mahcuzların müvekkiline ait olduğunu, müvekkili ile davalı borçlunun aynı yayın grubuna ait olan şirketler olduğunu her iki şirketinde dahil olduğu yayın grubuna ... tarafından 25.5.2004 ve 18.9.2008 tarihinde el konulduğunu tüm mal varlıklarının hacizli olduğunu mahcuzların ayrıca vergi daireleri tarafından da 1.9.2004 – 2.12.2005 tarihleri arasında haczedildiğini dava konusu dekoderlerin 50.000 adedinin ... Finansal Kiralama A.Ş. ile İktisat Finansal Kiralama A.Ş. ye ait olduğunu belirterek istihkak iddiasının kabulü ile haczin kaldırılmasını dava ve talep etmiştir. …
 
@@ -110,6 +132,8 @@ birlikte değerlendirilerek davalı şirketin alacaktan sorumlu tutulup tutulama
 
 ## İstanbul BAM 44. HD 2025/1223 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1176657100)
+
 Davacı vekili dava dilekçesinde özetle; davalı ile müvekkili şirket arasında 17/12/2015 tarihli finansal kiralama sözleşmesi akdedildiğini, bu sözleşmeye ek olarak 24/09/2018 tarihli ek protokol akdedildiğini, sözleşmeye konu mallarının Finansal Kiralama Yasası hükümleri çerçevesinde kiralanması için Gebze 15. Noterliği'nin 29/03/2018 tarih ve ...yevmiye sayılı ihtarname keşide edildiği, ihtarların borçlulara tebliğini müteakip borç ödenmediği gibi, finansal kiralama konusu mallarında müvekkil şirkete iade ve teslim olunmadığı, bir yıl içinde sözleşmede yer alan kira bedellerinden üst üste ikisi zamanında ödenmediği için ihtara muhatap olunduğundan sözleşmenin feshedildiğinin bildirildiği, FKS’nin 46. …
 
 … İnceleme, 6100 Sayılı Hukuk Muhakemeleri Kanunu'nun(HMK) 355. maddesi hükmü uyarınca istinaf dilekçelerinde belirtilen sebeplerle sınırlı olarak ve kamu düzenine aykırı hususların olup olmadığı gözetilerek yapılmıştır.Dava, finansal kiralama konusu malların aynen iadesi talebine ilişkindir. Davacı vekili, taraflar arasında 17/12/2015 tarihli finansal kiralama sözleşmesi akdedildiğini, bu sözleşmeye ek olarak 24/09/2018 tarihli ek protokol akdedildiğini, borcun ödenmesinin istendiğini, aksi halde sözleşmenin feshedileceğinin bildirildiğini, süresinde ödeme yapılmaması üzerine sözleşmenin haklı nedenle feshedildiğini, sözleşmenin haklı nedenle feshedildiğinin tespitiyle, mülkiyeti davacıya ait malların aynen iadesine karar verilmesini talep etmiştir.Finansal kiralama sözleşmesinin kiralayan tarafından feshi durumunda kiracı malı iade ile yükümlüdür. (6361m.33)Finansal kiralama konusu malların mülkiyeti kiralayana ait olduğundan kural olarak konkordato durumunda olsa dahi finansal kiralama konusu malların iadesi istenebilir.
@@ -122,6 +146,8 @@ Bu nedenle Finansal kiralama konusu malların mülkiyeti kiralayana ait olduğun
 
 ## İstanbul BAM 44. HD 2025/976 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1159624600)
+
 Gerekçe ve Sonuç: HMK'nın 355. Maddesi gereği, kamu düzenine aykırılık teşkil eden hususlar hariç tutularak, istinaf neden ve gerekçeleri ile sınırlı olmak üzere yapılan incelemede; Dava Finansal Kiralamaya Konu Malın İadesi istemine ilişkindir. Davacı vekili, müvekkili şirket ile davalı arasında 13.03.2024 tarihli finansal kiralama sözleşmesi uyarınca kiralanan bir forklift aracı, bir çelik yapı profil makinesi ve bir rollform makinesinin, kira bedellerinin ödenmemesi nedeniyle 6361 sayılı Kanun kapsamında gönderilen ihtarnamelerle davalıdan geri talep edildiğini; ancak davalının bu malları iade etmediğini beyan ederek, mülkiyeti müvekkiline ait olan bu malların tedbiren ve teminatsız olarak müvekkiline teslimine, yargılama sonunda da malların kesin olarak iadesine karar verilmesini talep etmiştir. Mahkemenin 21/02/2025 tarihli ara kararı ile tedbir talebinin teminatsız olarak kabulüne karar verilmiş, itiraz üzerine 18/04/2025 tarihli ara karar ile tedbire itirazın reddine karar verilmiş, davalı vekili istinaf talep etmiştir.Taraflar arasında 13/03/2024 tarihli, ... sayılı, ... Finansal Kurumlar Birliği tescil numaralı finansal kiralama sözleşmesi düzenlendiği, Beyoğlu ....
 Noterliğinden 02/10/2024 tarihli ve ... yevmiye numaralı ihtarnamesi ile ödenmeyen kira bedellerinin ödenmesi ve kiralama konusu malların tesliminin ihtar edildiği , davalı yanın ihtara rağmen malları teslim etmediği gerekçesi ile davanın açıldığı anlaşılmaktadır. Eskişehir Asliye Ticaret Mahkemesi'nin 2024/843 Esas -2024/186 sayılı dosyasından verilen 19.03.2025 ek karar ile , Davacı borçluların elinde bulunan finansal kiralama yoluyla alınan ve halen mülkiyeti davacıya geçmemiş olan ve davacının işletme konularına ilişkin faaliyetlerinin devamı için zorunlu olan makina ve malların, mühlet süresi içinde tedbirlerin geçerli olduğu sürece, finansal kiralayana iadesinin, muhafaza altına alınmasının, başka bir yediemine veya davacı dışındaki herhangi bir ilgiliye tesliminin tedbiren önlenmesine,” karar verilmiştir. Finanasal kiralama konusu malların mülkiyeti kiralayana ait olduğundan kural olarak konkordato durumunda olsa dahi finansal kiralama konusu malların iadesi istenebilir.
 Ancak, İİK 307/3 maddesindeki yasal düzenleme ile borçlunun talebi üzerine, tasdik kararı ile finansal kiralama konusu malların iadesinin karardan itibaren 1 yılı geçmemek üzere ertelenebilme imkanı getirilmiştir. Yasal düzenlemede açıkça borçlunun talebi, yasal düzenlemede belirtilen şartların tamamının gerçekleşmesi halinde konkordato tasdik kararı ile finansal kiralama konusu malların iadesinin ertelenebileceği belirtilmiş olduğundan, bu düzenlemedeki yasal şartlara uygun mahkemece konkordato tasdik kararında finansal kiralama konusu mallara ilişkin bir tedbire hükmedilmemiş ise, konkordato projesinin başarıya ulaşmasını sağlamak için borçlunun malvarlığının korunması gerekçe gösterilerek finansal kiralama konusu malların iadesinin istenemeyeceği iddiasının kabulüne yasal olanak bulunmamaktadır.
@@ -131,6 +157,8 @@ Tedbire itirazın kabulüne, 21/02/2025 tarihli tedbir talebinin kabulüne dair 
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1- Davalı vekilinin istinaf isteminin KABULÜ ile,2- İstanbul 8. Asliye Ticaret Mahkemesinin 21/02/2025 tarih, 2025/112 E. Sayılı ara kararının 6100 Sayılı HMK'nın 353/1-b-2. maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 16. HD 2025/816 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1152650700)
 
 G E R E K Ç E: Dava, finansal kiralama sözleşmesi nedeniyle davalıya teslim edilen taşınmazların, sözleşmenin feshinden dolayı davacıya iadesi ve finansal kiralama şerhlerinin kaldırılması davasıdır.Mahkemece davanın kabulüne karar verilmiş, karara karşı davalı şirketin iflasına karar verildiğinden, iflas masası tarafından istinaf yargı yoluna başvurulmuştur.İstinaf incelemesi, HMK'nın 355. maddesi gereğince, ileri sürülen istinaf başvuru nedenleri ve kamu düzeni yönüyle sınırlı olarak yapılmıştır.Dosya incelendiğinde; taraflar arasında akdedilen 09/12/2014 tarihli, ... numaralı finansal kiralama sözleşmesinin davalı kiralayan tarafından muaccel hale gelen kira borçlarının ödenmemesi nedeniyle Sözleşmenin 6361 sayılı yasanın 31/1. maddesi uyarınca feshedildiği tespit edilmiştir.
 Aynı yasanın 32.maddesi ve 33. maddesi uyarınca, müflis davalı kiracı sözleşmeye konu malları derhal iade etmekle yükümlüdür.Her ne kadar iflas idaresi vekili, davaya konu taşınmazların iflas masası dışına çıkarıldıklarını ve davacının alacağının iflas masasına kaydı nedeniyle davaya kayıt kabul davası olarak devam edileceği ve davanın konusuz kaldığını belirterek istinaf talebinde bulunmuşsa da, davanın konusunun mülkiyeti davacıya ait olan ve sözleşme gereğince davalıya teslim edilen taşınmazların iadesine ilişkindir. Dava alacak davası olmadığından, davanın kayıt kabul davası olarak nitelendirilmesi mümkün değildir. İflas masası dışına çıkartılan taşınmazlar üzerinden iflas şerhleri kaldırılmışsa da, finansal kiralama şerhlerinin kaldırılmadığı, taşınmazların davacıya teslim edildiğine dair dosyada da bir delil bulunmadığından, davanın konusuz kaldığına karar verilemeyeceği, Mahkemece davanın kabulüne karar verilmesinde hukuka aykırılık bulunmadığı, davalı vekilinin buna ilişkin istinaf talebinin yerinde olmadığı anlaşılmıştır. Davalıyı temsilen iflas idaresi vekilinin harç ve vekalet ücretine ilişkin istinaf talepleriyle ilgili yapılan incelemede; Yargıtay 6.

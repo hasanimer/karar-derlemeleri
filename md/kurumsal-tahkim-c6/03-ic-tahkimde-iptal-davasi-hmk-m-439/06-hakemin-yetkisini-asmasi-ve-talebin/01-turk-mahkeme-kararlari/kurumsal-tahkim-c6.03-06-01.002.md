@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 3. HD 2025/1219 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1149698700)
+
 Davacı vekili; müvekkili ile aralarında profesyonel futbolcu sözleşmesi bulunan davalı futbolcunun 09.09.2022 tarihinde, 02.08.2022 tarihli ihtara rağmen alacaklarının ödenmediği ve SGK kayıtlarının eksiksiz ve usulüne uygun olarak düzeltilmediği gerekçesiyle sözleşmeyi feshettiğini oysa davalının 13.06.2022 tarihinde başka bir kulüp ile imza töreni düzenleyerek bu tarihten beri antrenmanlara ve hazırlık maçlarına çıktığını, müvekkili Kulübün antrenmanlarına katılmayıp düzenli olarak sahte sağlık raporları sunduğunu, müvekkili ile hizmet ilişkisi sonlanmadan sosyal medyada diğer Kulüpte hizmete fiilen başladığına ilişkin paylaşımlar yaptığını, bunun üzerine feshin haksız olduğuna ilişkin olarak Türkiye Futbol Federasyonu Uyuşmazlık Çözüm Kuruluna (UÇK) yaptıkları başvurunun reddedildiğini, Tahkim Kurulunun da itirazları redderek UÇK kararını onadığını, kararda davalının SGK'ya bildirilen işe giriş tarihinden daha önce fiili çalışmasının olduğu ve işe giriş kaydının 31.07.2021 tarihinde yapılması gerekirken 20.08.2021 tarihinde yapıldığı gerekçesiyle feshin haklı bulunduğunu, UÇK'nın kamu düzenini ilgilendiren hizmet tespitine ilişkin karar veremeyeceğini bu konuda karar verme
 yetkisinin iş mahkemesine ait olduğunu ileri sürerek, hakem kurulunun yetkisini aşarak karar vermesi ve verilen kararın kamu düzenine aykırı olması nedeniyle, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun (HMK) 439. maddesi gereği iptaline karar verilmesini talep etmiştir …
 
@@ -41,6 +43,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının gerekçesinin değiştirilerek
 
 ## Yargıtay 11. HD 2024/9393 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1112749700)
+
 Davacı vekili dava dilekçesinde; müvekkili ile davalı arasındaki ... Reklam ve Pazarlama Tic. A.Ş.'nin hisseleri konusunda 31.05.2021 tarihli pay sahipleri sözleşmesi imzalandığını, sözleşme uyarınca davacı ve davalının %50'şer paya sahip olduklarını, ... A.Ş.'de müvekkili adına ...'ın yönetim kurulu başkanı, davalı ...'in de yönetim kurulu üyesi olduğunu, müvekkilince İstanbul 21. Asliye Ticaret Mahkemesinin 2024/134 E. sayılı dosyasında açılan fesih davasında 17.04.2024 tarihli ara karar ile ... A.Ş.'ye yönetim kayyımı atandığını, 12.06.2023 tarihinde davalı ...'in müvekkili şirketi ve ... A.Ş.'yi hasım göstererek sözleşmede öngörülen rekabet hükümlerinin ihlal edildiği, …
 
 …
@@ -57,6 +61,8 @@ Elektronik Para A.Ş. bu durumun hukuki dinlenilme hakkını ihlal ettiğini, ka
 Davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 11. HD 2024/8366 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1103368900)
 
 Davacı vekili dava dilekçesinde; müvekkilinin elektrik üretim şirketi, davalının da elektrik dağıtım şirketi olduğunu, taraflar arasında 31.12.2020 tarihinde EFET (Avrupa Enerji Tacirleri Federasyonu) genel sözleşmesi imzalandığını, alınacak ücretin formülünün sözleşme ile belirlendiğini, sözleşme yapıldıktan sonra Ukrayna-Rusya savaşı nedeniyle dünya çapında doğalgaz ve kömürle üretim yapan elektrik santrallerinin maliyetlerinin çok arttığını, bunun üzerine 7381 sayılı Nükleer Düzenleme Kanunu'nun 27 nci maddesi ile 6446 sayılı Elektrik Piyasası Kanunu'nun (6446 sayılı Kanun) 17 nci maddesinde değişiklik yapılarak maliyeti düşük olan hidroelektrik santrallerinden doğalgaz ve kömürle üretim yapılan santrallere yönelik destekleme hususunun düzenlendiğini, bu kapsamda müvekkilinin destek primi ödediğini, davalı ile yeni duruma göre ücret artışı konusunda protokol yapıldığını, bilahare elektrik fiyatlarının fahiş oranda artması ile davalının yüksek oranda kar elde etmeye başladığını, müvekkilinin bundan yararlanamadığını, sözleşme şartlarının uyarlanması gerektiğini karşı tarafa bildirilmesine rağmen kabul edilmeyince müvekkilince sözleşmenin feshedildiğini, karşı tarafça hakeme
 başvurulması üzerine yapılan yargılama neticesinde verilen hakem kararının hukuka aykırı olduğunu, fesih nedeni kamu düzenine ilişkin olmasına karşın hakem heyetince bu husus değerlendirilmeksizin hukuka ve kamu düzenine aykırı karar verildiğini, müvekkilinin sözleşmeyi haklı nedenle feshettiğini, hakem heyetinin taraflar arasındaki ekonomik dengenin bozulduğu hususunu gözardı ettiğini, davalı tarafın zararını ispatlayamadığını, hakem heyeti kararının iptaline karar verilmesi gerektiğini, kararın kamu düzenine aykırı olduğunu, mevzuat gereği destekleme bedelinin uygulanması amacının kamu düzenini sağlamak olduğunu, olağanüstü gelişmeler meydana geldiğini, mevzuatın konuluş amacının hakem heyetince nazara alınmadığını, hakem kurulunun istemin tamamı hakkında karar vermediğini, taleplerinin 6098 sayılı Türk Borçlar Kanunu'nun (6098 sayılı Kanun) 138 inci maddesi ve 4721 sayılı Türk Medeni Kanunu'nun (4721 sayılı Kanun) 2 nci maddesi gereği haklı nedenle sözleşmenin devamının müvekkili açısından katlanılamaz hale gelmesi hususunun hakem heyetince irdelenmediğini, hakem kurulu kararının gerekçesinin bulunmadığını ileri sürerek ISTAÇ nezdindeki 2022/DA/370 no.lu dosyada 20.11.2023
@@ -77,6 +83,8 @@ Davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usu
 
 ## Yargıtay 3. HD 2024/2025 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1092702000)
+
 Davacı vekili; davalı futbolcu ve davalı Kulüp aleyhine feshin haksızlığının tespiti ile Profesyonel Futbolcuların Statüsü ve Transferleri Talimatının 30 uncu maddesi ve ilgili Talimat hükümleri doğrultusunda sportif ceza ve disiplin cezası uygulanması ve 750.000,00 TL tazminat istemleriyle Uyuşmazlık Çözüm Kuruluna başvuru yapıldığını, karşı dava olarak davalı futbolcu tarafından fesih tazminatı istemli dava açıldığını ve Uyuşmazlık Çözüm Kurulu tarafından yapılan yargılama neticesinde verilen karar ile;
 
 …
@@ -93,6 +101,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararıyla;
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 inci maddesi dördüncü fıkrası uyarınca gerekçesinin DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 3. HD 2024/1178 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1044207900)
 
 Davacı vekili; davalı ile 25.12.2018 tarihli "Sertifikalı Yonca Tohumluk Üretim Sözleşmesi" imzalandığını, sözleşme hükümleri gereğince 2022 yılı yonca tohumu hasat sezonuna kadar olan diğer sezonlarda sözleşmede belirtilen şartlara uygun şekilde yetiştirilen yonca tohumlarının davalı tarafından satın alındığını, 2022 yılına gelindiğinde yine usulüne uygun şekilde yonca tohumu yetiştirildiğini, ancak davalı tarafından sözleşme hükümlerine uyulmadığını, davalıya yapılan başvurunun sonuçsuz kaldığını, sözleşmede bulunan tahkim şartına bağlı olarak Türkiye Tohumcular Birliği Hakem Kuruluna başvurulduğunu, Aksaray İl Tarım ve Orman Müdürlüğü tarafından yapılan analiz sonucunda, …
 
@@ -118,11 +128,15 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 371 i
 
 ## Yargıtay 6. HD 2024/1040 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1084620500)
+
 Dosya kapsamı değerlendirildiğinde, hakem kurulu kararında eşitlik ilkesinin ihlal edildiğine yönelik bir hususa rastlanmadığı, taleple bağlılık ilkesine bağlı kalarak karar verildiği, HMK’nın 439.maddesinde yer alan iptal sebepleriyle sınırlı inceleme yapıldığından esasa yönelik temyiz itirazlarının incelenemeyeceği ve tahkim sözleşmesinin geçersiz olduğu iddiasına yönelik yapılan değerlendirmede ise Kooperatifler Kanunu’nun 59. maddesi, Yönetim kurulu üyeleri ve kooperatif personelinin ortaklık işlemleri dışında kendisi veya başkası namına, bizzat veya dolaylı olarak kooperatifle kooperatif konusuna giren bir ticari muamele yapamayacağı hükmüne haiz ise de, taraflar arasındaki sözleşmenin imzalandığı 06.04.2001 tarihinde davalı şirketin yetkilisi ...’in kooperatif yetkilisi olmadığı gibi çalışanı da olmadığı anlaşıldığından davacı vekilinin temyiz taleplerinin reddi gerekmiştir.
 
 Dolayısıyla dava dosyası içindeki bilgi ve belgelere, kararın dayandığı delillerle Kanuna uygun gerektirici nedenlere ve özellikle Bölge Adliye Mahkemesince İlk Derece Mahkemesi sıfatıyla yapılan yargılama ve 6100 sayılı Hukuk Muhakemeleri Kanununun hakem kararlarının iptaline ilişkin 439. maddesi hükmü gözetildiğinde, verilen kararda bir isabetsizlik olmadığının anlaşılmasına, HMK’nın 439. maddesinde yer alan iptal sebepleriyle sınırlı yapılan incelemede; dava şartları ve hukukun uygulanması bakımından da hükmün bozulmasını gerektirir usul ve yasaya aykırı bir yön bulunmamasına göre davacı vekilinin yerinde olmayan bütün temyiz istemlerinin reddiyle hükmün HMK’nın 370/1 maddesi gereğince ONANMASINA, alınması gerekli temyiz harcı davacı tarafından peşin olarak yatırıldığından yeniden harç alınmasına yer olmadığına, 6100 sayılı Kanunun 372. maddesi hüküm uyarınca işlem yapılmak üzere dosyanın İzmir Bölge Adliye Mahkemesi 14. Hukuk Dairesine gönderilmesine, 24.04.2024 tarihinde kesin olarak oy birliğiyle karar verildi.
 
 ## Yargıtay 6. HD 2024/955 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1083877800)
 
 Davacı dava dilekçesinde, hakem kararında yetkinin aşıldığı, başvuru esnasında talep edilmeyen ancak daha sonra talepte bulunulan bir konu hakkında karar verildiğini belirterek hakem kararının iptalini talep ve dava etmiştir.
 
@@ -139,6 +153,8 @@ Kamu düzenine aykırılık hallerinin resen gözetildiği, istinaf nedenleriyle
 SONUÇ: Yukarıda açıklanan nedenlerle Antalya Bölge Adliye Mahkemesi 7. Hukuk Dairesi kararına ilişkin davacı vekilinin tüm temyiz sebeplerinin reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 3. HD 2023/3067 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/970757900)
 
 Davacı vekili; davacı ile Elektrik Enerjisi Alım İhalesi sonucunda ihaleyi kazanan davalı yüklenici arasında 05.03.2021 tarihinde mal alımına ilişkin sözleşme imzalandığını, bu sözleşme uyarınca davalı tarafın 01.04.2021-31.03.2022 tarihleri arasında ihale teknik ve idari şartnamesinde yazılı koşullarla elektrik enerjisi vermeyi kabul ve taahhüt ettiğini, ilk olarak Nisan 2021 döneminde elektrik verildiğini ve ihaleye uygun şekilde hak edişlerinin kendilerine ödendiğini, sözleşmenin 14 üncü maddesinde ve ihaleye ilişkin idari şartnamenin 46 ncı maddesinde ihale konusu ... için sözleşmenin uygulanması sırasında fiyat farkı hesaplanmayacağının açıkça yazılmış olmasına rağmen davalı tarafın ilk olarak 05.08.2021 tarihinde yazılı olarak başvurarak enerji maliyetlerinin öngörülemeyecek oranda arttığını ileri sürerek fiyat farkı ödenmesini talep ettiğini, fiyat farkı uygulanmasının mümkün olmadığına dair cevap verilmesi üzerine davalı tarafın tahkim başvurusunda bulunduğunu, ...
 Tahkim Merkezi tarafından 2021/DA - 690 sayılı dosya ile tahkim yargılaması yapıldığını ve söz konusu tahkim yargılaması neticesinde haksız ve hukuka aykırı olarak aleyhine toplam 17.090.292,12 TL tutarındaki fiyat farkı, ek fiyat farkı ve arttırımlı fiyat farkı talebinin kabulüne karar verilmesi nedeniyle açıkça kamu zararına sebep olunduğunu, davalı tarafın tahkim yargılaması süresince talep sonucunu sıklıkla değiştirmiş olmasına rağmen Hakem Heyeti tarafından bu husus haklı kabul edilerek davalı lehine karar verildiğini, ayrıca başlangıçta talep edilmeyen alacak kalemlerinin bilirkişi raporunda yapılan hesaplamadan sonra talep edildiğini, yasal düzenlemelerin genişletilerek kıyasen uygulanması mümkün olmadığı, raporda bu yönde yapılan hesaplamalara taraflarınca itiraz edilmesine ve bu duruma muvafakat edilmemesine rağmen Hakem Heyeti tarafından itirazlarının dikkate alınmadığını, bu durumun 6100 sayılı Hukuk Muhakemeleri Kanunu'nun (6100 sayılı Kanun) 439 uncu maddesininde düzenlenen;
@@ -161,6 +177,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inc
 
 ## Yargıtay 6. HD 2023/2952 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/943026900)
+
 Davacı vekili dava dilekçesinde özetle; hakem Kararının kabule ilişkin oy çokluğu kararının hukuka ve kamu düzenine aykırı olduğunu, ilk olarak yüklenicinin fiyat ve kur hareketleri nedeniyle zarara uğradığını belirterek 02/08/2011 tarihinde tahkime müracaat ettiğini, gider avansı yatırılmayınca hakem heyeti tahkim yargılamasının sona erdiğini, 2013 yılında ikinci tahkim sürecinin başlatıldığını, toplam değeri 12.243.838,61 USD olan tahkim yargılamasında 897.228,55 USD üzerinden talebin kısmen kabul edildiğini, Yargıtay denetiminden geçerek 30/06/2014 tarihinde kararın kesinleştiğini, dava konusu talebin ise aynı sözleşme kapsamında nakde çevrilen teminat mektubundan kaynaklı olduğunu, Hakem Kurulunun sınırı ve yetkisini aşarak iddia ve taleplerin ötesinde karar verdiğini, talebin aşıldığını, taleple bağlılığın kamu düzenine ilişkin olduğunu, Anayasa ve Yüksek Mahkeme Kararlarının bu yönde olduğunu, teminat mektubu kapsamında inceleme yapılması gerektiğini, hakem heyeti teminat mektubunun paraya çevrilmesinin usul ve yasaya uygun bulmuş iken talebin kısmen kabulüne karar verilmesinin hatalı olduğunu, eşitlik ve kamu yararı ilkelerinin de ihlal edildiğini, elektrik tüketim bedeli
 borcunun 349.239,73 USD olmasına rağmen 557.175,53 TL olarak hesaba katılmasının hatalı olduğunu, eşit davranma, taraflarca getirilme, adil yargılanma hakkının ihlal edildiğini, Başbakanlık Teftiş Kurulu raporunda müvekkil bankanın yüklenici iş ortaklığından alacağı olduğunun tespit edildiğini, raporun gizli belge niteliğine haiz olduğunu, müvekkil bankanın özel hukuk kişileriyle bir takım hukuki ilişkiler içerisine girmesinin Hakem Kurulunca yanlış yorumlandığını, Hakem Kurulu'nun 12.116,38 USD'nin teminat mektubu kapsamında olmadığına karar verdiğini, müvekkil bankanın alacağının bu kalem yönünden hangi gerekçeyle kabul edilmediğinin açıklanamadığını, kamu menfaatinin gözetilmediğini, Hakem Heyetinin belgeler dışında inceleme ve araştırma yapmadan, örnek dosyayı temin etmeden, o dosyadaki gerekçeli kararı incelemeden, dosya hesabını değerlendirmeden karar verdiğini, nihai Hakem Kararının TBK'nın emredici kurallarına aykırı olduğunu, yüklenici ortaklığın bir kısım borçlar yönünden ikrarının değerlendirilmediğini, kararın kamu hukukuna, doktrindeki bilimsel görüşlere ve Yargıtay uygulamalarına aykırı olduğunu, hukuki dinlenilme hakkının ihlal edildiğini, ortaklık lehine hükmedilen
 faiz, sözleşme, şartname, kanun ve Yargıtay uygulamalarına aykırı olduğunu, şekli anlamda müvekkil bankanın teminat mektubunu paraya çevirmesinde Hakem Heyetince hukuka aykırılık tespit edilmediğini, çoğunluk tarafından alınan Hakem Heyeti kararının iptalini talep etmiştir.
@@ -178,6 +196,8 @@ Bölge Adliye Mahkemesi ilk derece mahkemesi sıfatıyla baktığı yukarıda ta
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanunun 370 nci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 6. HD 2023/2175 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/921057400)
 
 Davacı vekili dava dilekçesinde özetle; taraflar arasında Parça Dahil Donanım Bakım Sözleşmesi ve Yazılım Bakım Destek Sözleşmeleri imzalandığını, müvekkili şirketin 15/11/2021 tarihinde taraflar arasında imzalanan sözleşmeleri pandemi mücbir sebebine dayanarak tek taraflı feshettiğini, buna rağmen davalı şirketin müvekkili şirkete fatura düzenlemeye devam ettiğini, müvekkili şirketin davalı tarafın düzenlediği faturalara ve başlattığı icra takibine itiraz etmesi üzerine tahkim süreci başlatıldığını, davalının tahkim yargılaması sırasında sözleşmenin feshinden kaynaklı olarak uğranılan zarar ispat edilememiş olmasına, davalının ceza-i şarta dayalı bir istemde bulunmamasına ve hakem tarafından zarara ilişkin değerlendirme yapılmamasına rağmen müvekkili aleyhine hüküm tesis edildiğini, tahkim yargılamasında müvekkilinin borçlu olmadığına ilişkin 11/10/2022 tarihli ek bilirkişi raporunun hilafına hüküm tesis edildiğini, bu hususun da kamu düzenine aykırı olduğunu, Covid pandemisi göz ardı edilerek taraflarınca dosyaya sunulan "Z Raporları" yeteri kadar değerlendirilmediğini, taraflar arasındaki sözleşmelerdeki cezai şarta ilişkin 8.1. maddesi genel işlem koşulu niteliğinde olduğundan
 bu maddeye dayanarak hüküm tesis edilmesinin hukukun emredici hükümlerine aykırı olduğunu, sözleşme ilişkisi feshedildikten sonra davalının, ticari ilişki devam edercesine bakiye bedel talep edemeyeceğini ileri sürerek 19.10.2022 tarihli hakem kararının iptaline karar verilmesini talep etmiştir.

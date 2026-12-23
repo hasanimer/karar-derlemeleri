@@ -87,6 +87,8 @@ Davalı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel D
 
 ## Yargıtay HGK 2023/1185 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/984226400)
+
 Davacı vekili; müvekkili ile davalı ... Electronics Inc. arasında “... Güvenlik Sistemi Ürünleri”nin Türkiye’de dağıtımına, pazarlanmasına ilişkin ve münhasırlık esasına dayanan distribütörlük ilişkisi kurulduğunu, distribütörlük ilişkisi çerçevesinde müvekkili şirketin ilgili ürünlerin satış, pazarlama ve dağıtımını üstlendiğini, buna karşılık davalının bu ürünlere ilişkin tedarik, satış sonrası hizmetler, yedek parça temini ve ürünlerle ilgili garanti hizmetlerini sunmayı taahhüt ettiğini, müvekkili şirketin bu ticari ilişkiden kaynaklanan tüm hizmetleri büyük bir başarı ile yerine getirdiğini, ancak güvenlik sistemlerine ilişkin satış sonrası hizmetler ve özellikle yedek parça tedarik yükümlülüğünün davalı tarafından yerine getirilmediğini, buna rağmen müvekkilinin üstlenmiş olduğu yükümlülüklerini ihlâl etmemek için stoklarında bütün hâlde bulunan ve kullanıma hazır ürünleri parçalayarak yedek parça teminini sağlamak zorunda kaldığını, distribütörlük ilişkisinin devam ettiği süre zarfında ürünlerin üreticisi olan davalı tarafından uluslararası bir organizasyon olan ... üyeliğinin farklı bir yan kuruluşu olan ... ... Co.
 
 …
@@ -113,6 +115,8 @@ Davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel D
 
 ## Yargıtay HGK 2012/93 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/77097100)
+
 Davalı temsilcisi cevap dilekçesinde davanın reddi gerektiğini savunmuş, davalı vekili düplik dilekçesi ile taraflar arasındaki sözleşme hükmü gereğince uyuşmazlığın tahkim yolu ile çözümlenmesi gerektiğini belirterek davanın görev yönünden reddini istemiştir.
 
 Mahkemece davalı yanın tahkim itirazı davacı vekilince kabul edilmediğinden reddedilmiş, bunun üzerine davalı vekili cevap dilekçesini ıslah ederek yetkisi olmayan kişi tarafından takip edilen davanın açılmamış sayılmasına, bu talepleri kabul edilmediği takdirde tahkim itirazlarının kabulü ile davanın reddine dair karar verilmesini istemiştir. Mahkemece davacı taraf vekilinin davaya vekalet ehliyetinin bulunduğu, ıslah yolu ile davalı yanın ileri sürdüğü tahkim itirazının yerinde olduğu gerekçeleriyle davanın reddine karar verilmiş, hüküm taraf vekillerince temyiz edilmiştir.
@@ -122,6 +126,8 @@ Mahkemece davalı yanın tahkim itirazı davacı vekilince kabul edilmediğinden
 Tahkim sözleşmesinin hukuki niteliğine gelince; tahkim sözleşmesi ile, taraflar, aralarındaki (medeni yargıya giren) bir uyuşmazlığın çözülmesi için tahkim yoluna, yani hakeme başvurmayı (gitmeyi) kararlaştırırlar. Böylece muhakeme etme yetkisini elinde tutan devlet taraflara hakeme müracaat etmek imkanı tanımıştır. Öğretide, baskın olarak kabul edildiği üzere, tahkim sözleşmesi bu niteliği ile, bir usul hukuku sözleşmesidir; ancak, diğer sözleşmeler gibi, yapılması (inikadı), Borçlar Kanunu hükümlerine de tabidir (Baki Kuru, a.g.e., 6. Cilt, s. 5937; Saim Üstündağ, a.g.e., s. 935).
 
 ## Yargıtay HGK 2012/82 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/62466100)
 
 (…Davacı vekili, müvekkili E. Ltd.Şti.'nin deniz ticareti, gemi işletme ve taşımacılığı konularında faaliyet gösterdiğini, faaliyet sahası ile ilgili olarak yabancı uyruklu A. Shipping and Intl. Trading Inc. unvanlı firmanın gemi işletme müteahhidi olarak işletmesi altında bulunan Comoros bayraklı M.V.C... ve Malta bayraklı M.V. D… isimli gemilerin gemi yöneticiliğini, A. Shipping and Intl.
 
@@ -179,6 +185,8 @@ V. SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davacı vekilin
 
 ## Yargıtay 11. HD 2025/620 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1148058300)
+
 Davacılar vekili dava dilekçesinde; müvekkilleri ile davalı arasında 17.03.2010 tarihinde ... Petrol Ticaret ve Nakliyat A.Ş.'nin hisselerinin tamamının davalıya devredilmesine ilişkin Hisse Alım Satım Sözleşmesi imzalandığını, ... A.Ş.'nin gaz markasının ... olduğunu, bu sözleşme çerçevesinde müvekkillerinin, ...
 
 …
@@ -190,6 +198,8 @@ Yine yukarıda anılan Kanun hükümlerine bakıldığında kendisine hakemlik �
 Davalı ise, davacı iddiaların somut vakıalara dayanmadığını, hakem kararları iptalinin sınırlı sebeplere indirgendiğini, bunların hiçbirinin ispatlanamaması nedeniyle davanın reddine karar verilmesini talep etmiştir.
 
 ## Yargıtay 11. HD 2024/6919 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1088067800)
 
 Davacı vekili dava dilekçesinde; müvekkili ile davalılar arasında 05.10.2018 tarihinde mısır alım satım sözleşmesinin imzalandığını, avans olarak 700.000,00 euro tutarında ön ödeme karşılığında müvekkiline sözleşme uyarınca ürün teslimatı yapılmadığı gibi avans bedelinin de iade edilmediğini ileri sürerek müvekkili tarafından teslim alınan yaklaşık 133 ton kanola bedelinin mahsup edilerek davalılardan Tarbigem’e ödenmiş olan bedel ile haksız fiil neticesinde müvekkilinin uğramış olduğu zarar ve yoksun kalınan kara karşılık olarak şimdilik 250.000,00 TL’nin, haksız fiilin gerçekleştiği tarihten itibaren işleyecek ticari temerrüt faizi ile birlikte davalılardan müştereken ve müteselsilen tahsiline, bunun mümkün olmaması halinde, yine müvekkili tarafından teslim alınan yaklaşık 133 ton kanola bedelinin mahsubu ile müvekkili tarafından davalılardan Tarbigem’e yapılmış olan ödemelerin temerrüt faizi ile birlikte sebepsiz zenginleşme hükümleri gereğince davalıdan tahsiline karar verilmesini talep etmiştir.
 

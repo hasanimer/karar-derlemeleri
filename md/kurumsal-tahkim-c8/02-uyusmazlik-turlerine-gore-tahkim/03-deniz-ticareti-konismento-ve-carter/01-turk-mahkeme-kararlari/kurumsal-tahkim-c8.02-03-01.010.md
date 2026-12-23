@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 13. HD 2021/1223 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1046744500)
+
 İlk Derece Mahkemesince verilen 10.03.2021 tarihli karar her ne kadar TTK m.1237 f. 3 hükmüne dayandırılmakta ise de neticede konişmentoda atıf yapılan çarter parti hükümlerinde yer alan tahkim şartının gönderilen sigortalı bakımından geçerli hale geldiği ifade edilerek tahkim itirazının kabulüne karar verildiğini, söz konusu tahkim şartı her yönüyle geçersizdir ve huzurdaki uyuşmazlığa uygulanamayacağını, …
 
 …
@@ -33,6 +35,8 @@ Konişmentonun arka yüzün incelendiğinde, taşıma koşullarına yer verildi�
 Davacının istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 14. HD 2021/839 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/670753000)
 
 İLK DERECE MAHKEMESİ KARARI ÖZETİ İlk Derece Mahkemesince yapılan yargılama sonucunda; "...Davalı vekilinin 24/06/2020 tarihli dilekçesi ekinde ibraz ettiği konişmentonun arka yüzünde, taşıma şartlarının yer aldığı birinci maddede 'ön yüzde tarihi belirtilmiş olan çarter partinin tüm şartları imtiyaz ve istisnaları, hukuk ve tahkim klozu dahil olmak üzere geçerli kılınmıştır' hükmü düzenlenmiş olup, sayfa altında davacının sigortalısı ... AŞ'nin kaşe ve imzası yer almaktadır. Konişmentonun ön ve arka yüzünde atıf yapılan çarter partinin 19.maddesindeki tahkim klozunda da uyuşmazlıkların Londra'da tahkim yoluyla çözüleceği kabul edilmiştir.
 Buna göre, konişmento hükümleri ile konişmentonun arka yüzünde yer alan taşıma koşullarında açıkça atıf yapılan çarter partideki tahkim klozuna göre dava konusu uyuşmazlığın Londra'da tahkim yoluyla çözümlenmesi gerektiği, tahkim şartının davacının sigortalısı ile halefiyet koşulları gereğince davacı sigorta şirketini bağlayacağı kanaatine varıldığından, davalı vekilinin tahkim itirazının kabulü ile mahkememizin görevsizliği nedeniyle davanın usulden reddine..." gerekçesiyle, tahkim ilk itirazının kabulü ile konişmentodaki tahkim şartına göre mahkemenin görevsizliği nedeniyle davanın usulden reddine, karar verilmiştir. Bu karara karşı davacı vekili istinaf başvurusunda bulunulmuştur.
@@ -47,6 +51,8 @@ Sözleşmenin tarafları bazen bir araya gelerek ıslak imza atmak yerine bir ta
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-HMK'nın 353/1.b.1. maddesi uyarınca, davacı vekilinin istinaf başvurusunun esastan reddine …
 
 ## İzmir BAM 17. HD 2021/711 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/659650900)
 
 Davalı ..... ANONİM ŞİRKETİ; taraflar arasında akdedilen konşimentoda Londra Mahkemelerini yetkisinin kabul edildiğini, bu durumun tarafları bağladığını belirterek, davanın yetkisizlik nedeni ile, işin esasına girilmesi halinde ise esastan reddine karar verilmese gerektiğini savunmuştur.
 
@@ -68,6 +74,8 @@ Sonuç olarak, dava; deniz taşıması sırasında meydana gelen hasardan dolay�
 
 ## İstanbul BAM 14. HD 2020/1355 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/619229100)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ İlk Derece Mahkemesince, davanın tefrikinden sonra yapılan yargılama sonucunda; "... Konişmentonun incelenmesinde, yükletenin ... Limited, alıcının ...San. AŞ., yükleme limanının Chennaı- Hindistan, tahliye limanının Ambarlı, ve taşıyanın ... Ltd. olduğu anlaşılmıştır. Dava konusu taşımaya konu esas konişmentonun arka sayfasındaki 25.maddesindeki kloz ile uyuşmazlığın Hindistan' da tahkim yoluyla çözümleneceği kararlaştırılmıştır. Konşimentoda yer alan tahkim şartının davacının sigortalısı ile halefiyet koşulları gereğince davacı ... şirketini bağlayacağı, taraflar arasındaki uyuşmazlığın tahkimde çözümlenmesi gerektiği kanaatine varıldığından , davalı vekilinin tahkim itirazının kabulü ile taşıma sözleşmesindeki tahkim şartı nedeni ile davalı ... karşı açılan davada HMK'nun 116/1-b maddesi yollamasıyla aynı yasanın 117/3 maddesi gereğince usulden reddine,..." gerekçesiyle, davalının tahkim itirazının kabulü ile, uyuşmazlığın tahkim yoluyla çözümlenmesi gerektiğinden davanın usulden reddine karar verilmiştir.Bu karara karşı davacı vekili tarafından istinaf başvurusunda bulunulmuştur.
 
 …
@@ -80,6 +88,8 @@ Konşimentonun az yukarıda bahsi geçtiği üzere 1 numaralı davalı ve alıc�
 HÜKÜM Gerekçesi yukarıda açıklandığı üzere;1-HMK'nın 353/1.b.1. maddesi uyarınca davalı vekilinin istinaf başvurusunun esastan reddine …
 
 ## İstanbul BAM 13. HD 2020/908 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/595274700)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ: İlk derece Mahkemesi 09/10/2019 tarih ve 2019/23 Esas - 2019/406 Karar sayılı kararında; "Dava; İngiltere / Londra'da verilen 09/02/2017 tarihli hakem kararının Türkiye'de tenfizi istemine ilişkindir. Yabancı hakem kararlarının tanınması ve tenfizine ilişkin hükümler MÖHUK'te düzenlenmiş olup, MÖHUK 1.madde 2.fıkrada T.C.'nin taraf olduğu milletlerarası sözleşme hükümleri saklı tutulmuştur.
 
@@ -103,6 +113,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davalının istinaf başvurusunun 6
 
 ## İstanbul BAM 12. HD 2020/189 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/569939100)
+
 DAVA: Davacı vekili, dava dışı sigortalı ... A.Ş. tarafından Ukrayna'da yerleşik ... şirketine Kalsiyum Karbonot sattığını, emtianın davalı tarafından işletilen gemi ile İstendurun limanında yüklenerek Ukrayna'ya sevk edildiğini, varma yerinde emtianın hasarlı olduğu belirlenmesi üzerine sigortalıya 5.865,75-USD ödeme yapıldığını ileri sürerek ödenen miktarın halefiyet nedeni ile başlatılan takibe vaki itirazın iptaline karar verilmesini talep ve dava etmiştir.
 
 CEVAP: Davalı vekili, müvekkilinin ... isimli geminin işleteni olduğunu, davacı sigortalısı ... ile 19/10/2017 tarihinde imzalanan çarterparti gereği geminin bir sefer için davacı sigortalısına tahsis edildiğini, taraflar arasındaki sözleşme gereği tahkim anlaşmasının bulunduğunu,davacının aktif husumetini ispat edemediğini, hasara ilişkin usulüne uygun ihbarın yapılmadığını, yükün tam zayii olduğunun ispat edilemediğini , icra inkar tazminatına hükmedilemeyeceğini savunarak davanın reddine karar verilmesini talep etmiştir.
@@ -117,6 +129,8 @@ CEVAP: Davalı vekili, müvekkilinin ... isimli geminin işleteni olduğunu, dav
 HÜKÜM: Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusunun KABULÜNE; İstanbul 17. Asliye Ticaret Mahkemesi'nin 20/06/2019 Tarih, 2018/445 Esas-2019/286 Karar sayılı hükmün HMK 353(1)a-3 gereği KALDIRILMASINA; "Davanın yeniden görülmek üzere dosyanın kararı veren mahkemeye GÖNDERİLMESİNE …
 
 ## İstanbul BAM 43. HD 2020/167 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/600771900)
 
 CEVAP :Davalı vekili, müvekkili 1 nolu davalı ...'ın taşıyan sıfatına haiz olmadığını, doğrudan husumet yöneltilemeyeceğini, birinci davalının taşıyanın acentesi olarak davrandığından kendisine karşı doğrudan dava açılmasının mümkün olmadığını, birinci davalıya karşı açılan davanın pasif husumet yokluğu nedeniyle reddi gerektiğini, ikinci davalı .... LTD'ye ye karşı açılan davanın tahkim itirazları nedeniyle görevsizlik nedeniyle reddi gerektiğini, süresinde yapılmış bir hasar ihbarı veya geçerli bir sigorta hasar ekspertiz raporu bulunmadığını, davacının sigortalısına yaptığı ödemenin ex gratia ödemesi olduğunu, rücu hakkının elde etmediğini, sigorta poliçesinin geçersiz olduğunu, sigortaya süresinde bildirim ve hasara tespiti yapılmamasına rağmen sigortanın ödeme yaptığını, emtianın nakliyat genel şartlarına göre kokunun sigorta kapsamı dışında olduğunu, kaldı ki hasar bedelinin dava dışı sigortalıya ödendiğini belirterek davanın reddine karar verilmesini istemiştir.
 
@@ -133,6 +147,8 @@ Bunun altındaki herhangi bir ihtilaf veya fikir farklılığı Hindistan’da v
 HÜKÜM : Gerekçesi yukarıda açıklandığı üzere;1-Davalı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 12. HD 2019/1534 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/547761000)
 
 DAVA:Davacı vekili, müvekkilinin yasal temsilcisi olan dava dışı ... ile davalı arasında 09.09.2014 tarihinde müvekkilinin donatanı olduğu ... Gemisi marifetiyle Libya’nın Tobruk Limanından yüklenecek 27 adet konteynerin İstanbul Mardaş Limanına tahliyesi için 45.000-usd bedel karşılığı navlun sözleşmesi akdedildiğini, sözleşme gereği konteynerlerin 17.09.2014 tarihinde gemiye yüklendiğini ve 19.09.2014 tarihinde geminin yükü tahliye için İstanbul Mardaş Limanına yanaştığını, ancak davalının bakiye 35.450-usd navlun bedelini ne müvekkiline de ne de yasal temsilcisine ödemediğini, alacağın tahsili amacıyla başlatılan icra takibinin ise davalının haksız itirazı ile durduğunu ileri sürerek itirazın iptali ile takibin devamına, icra inkar tazminatına karar verilmesini talep ve dava etmiştir.
 
@@ -151,6 +167,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle;Davalı vekilinin istinaf başvurusunu
 
 ## İstanbul BAM 12. HD 2018/796 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/415544000)
+
 İLK DERECE MAHKEMESİ KARARI: Mahkemece, somut olayda deniz kazasında tahakkuk eden ücret alacağına ilişkin yabancı hakem kararının tenfizinin talep edildiği ,alacağın kurtarma faaliyetinden kaynaklandığı,İst. 17.
 
 …
@@ -162,6 +180,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle;Davalı vekilinin istinaf başvurusunu
 Taraf vekillerinin istinaf başvurusunun HMK 'nun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 14. HD 2018/129 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/393926900)
 
 Davacı vekili, uluslararası piyasada gemi işletmeciliği ile iştigal eden müvekkili şirketin davalı ile akdettiği 25.11.2010 tarihli çarter parti ile, davalı tarafından verilecek çeşitli evsaf ve miktardaki yükün İzmir’in Aliağa Limanından, Kongo’nun Matadi Limanına taşınmasını üstlendiğini, sözleşmede ihtilâfların İngiliz hukukuna tâbi olduğu ve uyuşmazlık halinde İngiltere’nin Londra kentinde tahkime gidileceğinin düzenlendiğini, ayrıca davalıya (çarterer), sözleşmede kendisi lehine öngörülen haklarını kullanması için üçüncü (sözleşme dışı) bir tarafı, kendisinin “garantör” sıfatıyla sorumluluğu devam etmek kaydı ile yetkilendirme hak ve imkânının tanındığını, bu bağlamda davalının 30.11.2010 tarihli yazısında da garantörlüğünü teyit ettiğini, davalı tarafça çarterer olarak Nevis’te kurulu .. Ltd.’yi tayin ettiğini müvekkiline bildirdiğini, müvekkilinin taşıma edimini yerine getirmesine karşın davalı ve onun tayin ettiği çarterer çarter partide düzenlenen borçlarını ifa etmediğini, bunun üzerine müvekkili şirket tarafından çarterer ... Ltd. aleyhine Londra’da tahkim yoluna başvurulduğunu, 23.05.2012 tarihli hakem kararı ile ...
 Ltd.’nin müvekkil şirkete toplam 673,240.11 USD ve 3.400 GBP tutarı işleyecek faizleri ile birlikte ödemesine karar verildiğini, ancak hakem kararında hükme bağlanan alacakların ödenmediğini, bunun üzerine davalı aleyhine çarter partideki “garantör” sıfatına binaen tahkim yoluna başvurulduğunu, 27 Mart 2013 tarihli hakem kararı ile; davalının müvekkilimize 673.240,11 USD ve 6.400 GBP ile hakem kararında hükme bağlanmayıp tarafların anlaşmasına veya müteakip bir karara bırakılan masrafları, hakem kararında belirlenen oranda işleyecek faizleri ile birlikte ödenmesine karar verildiğini, tenfiz şartlarının gerçekleşmiş olduğunu ileri sürerek 27.05.2013 tarihli hakem kararının aynen tenfizine karar verilmesini talep ve dava etmiştir.

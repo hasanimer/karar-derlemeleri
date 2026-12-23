@@ -22,10 +22,14 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 2. HD 2009/4496 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/80057400)
+
 4721 sayılı Türk Medeni Kanunu 1.1.2002 tarihinde yürürlüğe girmiş, yeni kanunun 194, 240, 254, 279, 652. maddelerinde “aile konutu” adı altında yeni bir hukuki kavram getirilmiştir. Türk Medeni Kanununun 194/1. maddesi “eşlerden biri diğer eşin açık rızası bulunmadıkça, aile konutu ile ilgili kira sözleşmesini feshedemez, aile konutunu devredemez veya aile konutu üzerindeki haklarını sınırlandıramaz” hükmünü içermektedir.Bu düzenleme ile tapu sicilinde konutun maliki olarak gözüken eşin, hukuki işlem özgürlüğü diğer eşin açık onayına bağlanmıştır. Amaç aile konutunu ve bu konutla ilgili kanuni hakları koruma altına almaktır.Bu koruma evlilik birliği devam ettiğine göre 4721 sayılı kanunun yürürlüğe girdiği 1.1.2002’den önce edinilmiş aile konutları için de geçerlidir. Toplanan delillerden dava konusu taşınmazın eşler tarafından kendilerine aile konutu olarak özgülendiği tartışmasızdır.Davalı K.. A.. evi görmeden satın almış, halen evde davacı ile davalı eş oturmakta olup, evin 59.000 TL’ye alındığı üzerinde 240.000 TL. lik ipotek bulunduğu bu durumun hayatın olağan akışına aykırı olduğu ve davalı K..
 A..’ın taşınmazı satın alırken yapılan işlemin aile konutu ile ilgili olduğunu ve işlemin tarafının evli olduğunu bildiği ve kötü niyetli olduğu anlaşılmaktadır. Bu açıklamalar karşısında davanın kabulü gerekirken yazılı şekilde reddi uygun görülmemiştir.
 
 ## Yargıtay 12. HD 2009/1557 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/67076200)
 
 … 4721 sayılı Türk Medeni Kanununun "Aile Konutu" başlıklı 194/1. maddedeki eşlerden biri, diğer eşin açık rızası bulunmadıkça aile konutu ile ilgili kira sözleşmesini feshedemez, aile konutunu devredemez veya aile konutu üzerindeki hakları sınırlayamaz hükmü karşısında tahliyeye konu taşınmazın aile konutu olup olmadığının belirlenmesi gerekecektir.
 
@@ -35,23 +39,33 @@ Mahkemece şikayetçinin öncelikle bu yerin "aile konutu olduğunun tespitine y
 
 ## Yargıtay 12. HD 2008/21472 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/69424200)
+
 İİK'nun 276. maddesinde " Tahliyesi istenen yerde kiracıdan başka bir şahıs bulunur ve işgalde haklı olduğuna dair resmi bir vesika gösteremez ise derhal tahliye olunur…”. Kural bu olmasına karşın tahliyeye konu konutun " aile konutu" olarak kullanıldığı, şikayetçi eşin halen bu yerde çocukları ile birlikte oturmaya devam ettiği ileri sürüldüğüne göre, 4721 sayılı Türk Medeni Kanununun "Aile Konutu" başlıklı 194/1. maddedeki eşlerden biri, diğer eşin açık rızası bulunmadıkça aile konutu ile ilgili kira sözleşmesini feshedemez, aile konutunu devredemez veya aile konutu üzerindeki hakları sınırlayamaz hükmü karşısında tahliyeye konu taşınmazın aile konutu olup olmadığının belirlenmesi gerekecektir. Öyleyse mahkemece şikayetçinin öncelikle bu yerin "aile konutu olduğunun tespitine yönelik olarak açılmış bir davasının ve aile mahkemesince yapılmış bir belirlemenin bulunup bulunmadığı araştırılmalı, sonucuna göre gerektiğinde şikayetçiye tahliyesi istenen taşınmazın aile konutu olduğunu ispata yönelik olarak, (HGK.26.10.2005 Tarih E. 2005/12-676 K. 2005/600) dava açma yetkisi ve olanağı verilerek sonuca gidilmesi gerekir.
 Bu husus yöntemince araştırılmadan eksik inceleme ile tahliye isteminin iptali yolunda hüküm tesisi isabetsizdir.
 
 ## Yargıtay 2. HD 2008/947 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/80144300)
+
 4721 Sayılı Türk Medeni Kanunu 01.01.2002 tarihinde yürürlüğe girmiş, yeni kanunun 194, 240, 254, 279 ve 652. maddelerinde “Aile Konutu” adı altında yeni bir hukuki kavram getirilmiştir. Türk Medeni Kanunun 194/1. maddesi “eşlerden biri diğer eşin açıkça rızası bulunmadıkça, aile konutu ile ilgili kira sözleşmesini feshedemez. aile konutunu devredemez veya aile konutu üzerindeki hakları sınırlayamaz” hükmünü içermektedir.Bu düzenleme ile tapu sicilinde konutun maliki olarak görülen eşin, hukuki işlem özgürlüğü,diğer eşin katılmasına ve onamına bağlanmıştır.Amaç, aile konutunun ve bu konutla ilgili kanuni hakların koruma altına alınmasıdır.Bu koruma, evlilik birliği devam ettiği sürece ve 4721 Sayılı Kanunun yürürlüğe giriş tarihi olan 01.01.2002 den önceki edinilmiş aile konutları içinde geçerlidir.
 
 ## Yargıtay 2. HD 2007/16938 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/462910900)
 
 4721 sayılı Türk Medenî Kanunu m. 194 hükmü ile eşlerin “fiil ehliyetinin sınırlandırılması” gerçeği ve gerekçesi “...Madde eşlerin aile konutlarıyla ilgili hukukî işlemlerde eşlerin serbestliği ilkesine istisna getirmiş ve böylece aile konutu ile ilgili bazı hukukî işlemlerin diğer eşin rızasına bağlı olduğu kabul edilmiştir. Aile konutu eşlerin bütün yaşam faaliyetlerini gerçekleştirdiği, yaşantısına buna göre yön verdiği, acı ve tatlı günleri içinde yaşadığı, anılarla dolu bir alandır. Bu nedenle bu denli önemli bir malvarlığıyla ilgili olarak eşlerin tek başlarına hukukî işlemleri yapması diğer eşin önemli yararlarını etkileyebilir. Bunun sonucu olarak madde, konutla ilgili kira sözleşmesinin feshini, bu konutun başkalarına devrini ya da konut üzerindeki hakları ve buna benzer diğer hukukî işlemlerle tamamen ya da kısmen sınırlanmasını diğer eşin rızasına bağlamıştır....” sözleriyle ifade edilmiştir.
 
 ## Yargıtay 12. HD 2006/13978 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/69466800)
+
 İİK'nun 276. maddesinde " Tahliyesi istenen yerde kiracıdan başka bir şahıs bulunur ve işgalde haklı olduğuna dair resmi bir vesika gösteremez ise derhal tahliye olunur..... "Borçlunun nesep ve sebepten usul ve füruu, karı ve kocası ikinci dereceye kadar kan ve sıhri hısımları ve iş ortakları ile borçluya tebaan mecurda oturdukları anlaşılan diğer şahıslar bu madde hükmünün tatbikinde üçüncü şahıs sayılmazlar." hükmünü içermektedir. Görüldüğü üzere kural olarak, eşlerden birisi diğerine karşı ve ona tebaen taşınmazda oturduğundan boşanma gerçekleşse bile İİK'nun 276/son madde hükmü gereğince 3. kişi konumunda değildir. Ancak; kural bu olmasına karşın tahliyeye konu konutun " aile konutu" olarak kullanıldığı, şikayetçi eşin halen bu yerde çocukları ile birlikte oturmaya devam ettiği ileri sürüldüğüne göre, 4721 sayılı Türk Medeni Kanununun " Aile Konutu" başlıklı 194/1. maddedeki eşlerden biri, diğer eşin açık rızası bulunmadıkça aile konutu ile ilgili kira sözleşmesini feshedemez, aile konutunu devredemez veya aile konutu üzerindeki hakları sınırlayamaz" hükmü karşısında tahliyeye konu taşınmazın aile konutu olup olmadığının belirlenmesi gerekecektir.
 Mahkemece HGK'nun 26.10.2005 tarih ve 2005/12-676 E. 2005/600 K. sayılı kararı da dikkate alınarak üçüncü kişinin aile mahkemesinde açmış bulunduğu bu yerin aile konutu olduğuna yönelik davanın akibetinin beklenilmesine ve o davanın sonucuna göre bir karar verilmesi gerekirken eksik inceleme ile yazılı şekilde hüküm kurulması isabetsizdir.
 
 ## Yargıtay 12. HD 2006/11221 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/74665700)
 
 İİK'nun 276. maddesinde " Tahliyesi istenen yerde kiracıdan başka bir şahıs bulunur ve işgalde haklı olduğuna dair resmi bir vesika gösteremez ise derhal tahliye olunur....." Borçlunun nesep ve sebepten usul ve füruu, karı ve kocası ikinci dereceye kadar kan ve sıhri hısımları ve iş ortakları ile borçluya tebaan mecurda oturdukları anlaşılan diğer şahıslar bu madde hükmünün tatbikinde üçüncü şahıs sayılmazlar." hükmünü içermektedir. Görüldüğü üzere kural olarak, eşlerden birisi diğerine karşı ve ona tebaen taşınmazda oturduğundan boşanma gerçekleşse bile İİK'nun 276/son madde hükmü gereğince 3. kişi konumunda değildir. Ancak; kural bu olmasına karşın tahliyeye konu konutun " aile konutu" olarak kullanıldığı, şikayetçi eşin halen bu yerde çocukları ile birlikte oturmaya devam ettiği ileri sürüldüğüne göre, 4721 sayılı Türk Medeni Kanununun " Aile Konutu" başlıklı 194/1. maddedeki eşlerden biri, diğer eşin açık rızası bulunmadıkça aile konutu ile ilgili kira sözleşmesini feshedemez, aile konutunu devredemez veya aile konutu üzerindeki hakları sınırlayamaz" hükmü karşısında tahliyeye konu taşınmazın aile konutu olup olmadığının belirlenmesi gerekecektir.
 Öyleyse mahkeme öncelikle bu yerin "aile konutu olduğunun tespitine yönelik olarak açılmış bir davasının ve aile mahkemesince yapılmış bir belirlemenin bulunup bulunmadığı araştırılmalı, sonucuna göre gerektiğinde şikayetçiye tahliyesi istenen taşınmazın aile konutu olduğunu ispata yönelik olarak, (HGK.26.10.2005 Tarih E. 2005/12-676 K. 2005/600) dava açma yetkisi ve olanağı verilerek sonuca gidilmesi gerekir. Bu husus yöntemince araştırılmadan eksik inceleme ile tahliye isteminin iptali yolunda hüküm tesisi isabetsizdir.
@@ -83,6 +97,8 @@ Mahkemece, davacı tarafından davalı aleyhine açılan davanın TBK'nun 349. m
 
 ## Ankara BAM 21. HD 2026/448 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1205373700)
+
 … TTK'nun 555/(1). maddesinde; şirketin uğradığı zararın tazminini, şirket ve her bir pay sahibi isteyebileceği, pay sahiplerinin tazminatın ancak şirkete ödenmesini isteyebilecekleri düzenlenmiştir.
 
 Davacı tarafça davalının davacı şirketi zarara uğrattığı ileri sürülerek zararın davalıdan tahsili istemi ile davalı hakkında dava konusu takip başlatılmıştır.
@@ -101,11 +117,15 @@ Bunun yanında, TMK.nun 194/4. maddesindeki düzenleme ile TMK.nun 194/1. maddes
 
 ## İzmir BAM 6. HD 2023/2165 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/970535200)
+
 … TMK' nun 194. maddesinde ''Eşlerden biri, diğer eşin açık rızası bulunmadıkça, aile konutu ile ilgili kira sözleşmesini feshedemez, aile konutunu devredemez veya aile konutu üzerindeki hakları sınırlayamaz. Rızayı sağlayamayan veya haklı bir sebep olmadan kendisine rıza verilmeyen eş, hâkimin müdahalesini isteyebilir. Aile konutu olarak özgülenen taşınmaz malın maliki olmayan eş, tapu kütüğüne konutla ilgili gerekli şerhin verilmesini tapu müdürlüğünden isteyebilir. Aile konutu eşlerden biri tarafından kira ile sağlanmışsa, sözleşmenin tarafı olmayan eş, kiralayana yapacağı bildirimle sözleşmenin tarafı hâline gelir ve bildirimde bulunan eş diğeri ile müteselsilen sorumlu olur.'' şeklinde düzenlenmiştir.
 
 Somut olayda; Dava, aile konutu üzerine konulan ipoteğin kaldırılması ve tapu kaydına aile konutu şerhi konulması istemine ilişkindir. Davacı ... ile davalı ... evlidirler. Uyuşmazlığın fiilen aile konutu olarak kullanılan taşınmaza ilişkin olduğu, davalılar arasında davacının eşinin de bulunduğu anlaşılmaktadır. 4787 sayılı Aile Mahkemelerinin Kuruluş Görev ve Yargılama Usullerine Dair Kanunu'nun, 5133 sayılı Kanunla değişik 4/1. maddesi uyarınca, 4721 sayılı Tük Medeni Kanunu'nun üçüncü kısmı hariç olmak üzere, ikinci kitabından kaynaklanan davalara aile mahkemelerinde bakılır. Buna göre uyuşmazlığın aile mahkemesince görülüp sonuçlandırılması gerekmektedir. …
 
 ## Sakarya BAM 7. HD 2023/2062 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/973892800)
 
 … Bu cümleden hareketle, aile konutunun maliki olan eş, aile konutundaki yaşantıyı güçlüğe sokacak biçimde, aile konutunun ipotek edilmesi gibi tek başına" bir hakla sınırlandıramaz. Bu sınırlandırma "ancak diğer eşin açık rızası alınarak" yapılabilir.
 
@@ -118,6 +138,8 @@ Somut olayda; Dosyaya sunulan 23.11.2021 tarihli ve 30.03.2022 tarihli fen bilir
 Mahkemece dava konusu taşınmazın aile konutu olduğu kabul edilerek ipoteğin kaldırılmasının gerektiği, ancak taşınmazın satışının yapılmış olması nedeniyle taşınmaz bedelinin davalıdan tahsiline karar verilmişse de; ipotek tesis edilen taşınmazın, dava tarihinden önce "ipoteğin paraya çevrilmesi" yolu ile yapılan takip sonucu 23.09.2020 tarihinde cebri ihale ile satıldığı, ihalenin feshi için açılan davanın reddedilerek 27.09.2021 tarihinde kesinleştiği anlaşılmaktadır. Taşınmazın mülkiyeti cebri icra ile satılmakla, tapu kütüğüne tescil edilmemiş bile olsa mülkiyet ihalenin yapıldığı andan itibaren alıcıya geçmiştir (TMK. md. …
 
 ## İstanbul BAM 16. HD 2021/847 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/648411800)
 
 G E R E K Ç E : Dava, aile konutu olduğu iddia edilen taşınmaz üzerinde tesis edilen ipoteğin geçersiz olduğundan bahisle ipoteğin terkini talebi ile açılmıştır. Mahkemece TMK 194. Maddeye dayalı olarak açılan davada, Ticaret Mahkemelerinin görevli olmadığı, Aile Mahkemelerinin görevli olduğundan bahisle, davanın usulden reddine, dosyanın İstanbul Aile Mahkemesi'ne gönderilmesine karar verilmiştir.Davacı vekili istinaf dilekçesinde, ipoteğin sadece aile hukukundan doğan sebeplerle değil ticaret hukuku ile ilgili sebeplerle de geçersiz olduğunu ileri sürdüklerini, ipoteğin teminat teşkil ettiği, Finansal Kiralama Sözleşmesinin ipotek işleminden önce feshedildiğini, yine ipoteğin teminat teşkil ettiği protokolün de noterlikte yapılmadığından geçersiz olduğunu ileri sürdüklerini, görevsizlik kararının isabetli olmadığını ileri sürmüştür.Davaya konu İstanbul ili, ... İlçesi , ..., ... ada, ... cilt, ... sahifede kayıtlı E 34 Blok,14 nolu bağımsız bölümün tapu kaydı örneğinden ... adına kayıtlı olduğu ve taşınmaz üzerine .... Adına 12/05/2011 tarihinde 450.000,00 USD bedelli ipotek tesis edildiği anlaşılmıştır.
 Dosya kapsamında bulunan 20/05/2011 tarihli protokol ve ihtarnamelerden, davacının Finansal Kiralama Sözleşmesinin ve protokolün tarafı olmadığı anlaşılmaktadır. …

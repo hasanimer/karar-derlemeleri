@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 12. HD 2019/1611 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/571743700)
+
 DAVA: Davacı vekili dava dilekçesinde; 13.11.2017 tarihinde, ... Ltd / Marshall Islands Türkiye yetkili acentesi olan müvekkil firma ile davalı arasında 13 adet patlayıcı madde yüklü konteynerin Mersin'den Djibouti limanına taşınması konusunda anlaşma imzalandığını, 13.11.2017 tarihinde ... Ltd / Marshall Islands, .... Ltd firmasının Lübnan yetkili acentesi olan ... ile müvekkil firma arasında ... isimli gemiyle 29 adet muhtelif tipte patlayıcı madde yüklü konteynerin Mersin'den Djibouti limanına parsiyel yük bazında taşınması konusunda anlaşma imzaladığını, 23/11/2017 tarihinde ... isimli geminin, yüklemeyi tamamladıktan sonra, yük evraklarının kaptan tarafından imzalandığını, Mersin - Djibouti arası Süveyş kanalı geçişi haricinde başka yere uğramadan gidilmesinin planlandığını, 24/11/2017 tarihinde navlunun ... ...
 Bankası hesabına aktarıldığını, 26.11.2017 tarihinde gemi işletmecisi olan ... isimli firma tarafından gönderilen e-mail ile bahse konu yükle alakalı navlunun alınmadığını ve ödemede gecikme olması halinde gemi üzerindeki yüklerin haczedileceğinin bildirildiğini, 01.12.2017 tarihinde ... firmasının, tüm bu gelişmelerden rahatsızlığını ifade ettiğini ve geminin ... sigortasındaki seyrüsefer sahasının genişletildiği yenilenmiş poliçeyi sunmadan, navlun ödemesini yapmak istemediğini ve kendi haklarını savunmak üzere ... avukatlık firmasını yetkilendirdiğini bildiren bir e-mail gönderdiğini, bunun üzerine ... firması avukatları tarafından konu ile alakalı olayın hızlı bir şekilde çözülmesi için üç alternatif sunulduğunu, armatörün kesmiş olduğu navlun faturasındaki miktarı, aynı gün havale ederek ödeme swiftini yollandığını, 08.12.2017 tarihinde Armatör, navlun ödemesinin hesabına ulaştığını ancak 23.257 -usd eksik ödeme yapıldığını bildirildiğini ve imzalanmış olan B/L lerin geçersiz olduğunu, 10.12.2017 tarihinde Süveyş kanal acentesi ... shipping tarafından, bir e-maille gemi kaptanından aldığı habere göre geminin GYRO pusulasının ve AIS cihazının arızalı olduğunu, bu arizalar
 giderilmeden geminin Süveyş Kanal geçişi yapamayacağını bildirildiğini, Armatör, elektrikçi ayarlaması ve gerekli tamirin yaptırılmasını istemişse de tamir için gerekli masrafları ödemeyi kabul etmediğini, 13.12.2017 tarihinde armatörün gemideki arızaların tamiri için gerekli onayı vermediğini ve ödemelerin yapılmadığını, ... acente, limandaki tamir firmasına armatörün önceki seferlerden borcu olduğunu ve firmanın gemi üzerine haciz işlemi başlatacağını, armatörün bu konuda da hiçbir ödeme girişiminde bulunmaması sebebiyle geminin Süveyş kanalı geçiş işlemlerine başlanamadığını, 18.12.2017 tarihinde armatör, günlük olarak yüklerin uygun bir antrepoya boşaltılacağını ve yüke haciz koyacağını bildiren e-mailler yollamaya devam ettiğini, tarafların sulh olması için İstanbul'da görüşme ayarlanmışsa da ... Marine firması sahibi ... tarafından, yol masrafları için parası olmadığı gerekçesiyle kendisine USD 1000 havale yapıldığı, 11.01.2018 tarihinde müvekkil firma tarafından, tüm denizcilik haber sitelerinden ...
@@ -43,6 +45,8 @@ HÜKÜM :Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusun
 
 ## İstanbul BAM 14. HD 2018/1527 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/457090000)
+
 Davacı-birleşen davanın davalısı(...l) vekili dava dilekçesinde özetle; ICC Milletlerarası Ticaret Odası Tahkim Divanının 24 Mart 2014 tarihli ve 17843/JHN/GFG Dava no'lu dosyasından verdiği karar ile yargılama masrafları ile avukatlık ve diğer tazmin edilebilir maliyetlerin davalı tarafından müvekkiline ödenmesine dair kesinleşmiş kararın (2), (4), (8) ve (9) numaralı bentlerinin 5728 sayılı MÖHUK gereğince tenfizine, yargılama giderleri ve avukatlık ücretinin davalılardan tahsiline karar verilmesini talep etmiştir.
 
 Davalı(..., ..ltd ŞTİ) vekili cevap dilekçesi ile; davanın zamanaşımına uğradığını ve ayrıca tenfiz şartlarının bulunmadığını belirterek davanın reddine karar verilmesini talep etmiştir.
@@ -56,6 +60,8 @@ Ana davada; Milletlerarası Ticaret Odası Tahkim Divanının 17842/JHN/GFG (c.1
 HMK'nın353/1.a.4-6. maddesi uyarınca, işin esasına dair istinaf sebepleri incelenmeksizin, ilk derece mahkemesinin istinafa konu kararının KALDIRILMASINA …
 
 ## İstanbul BAM 14. HD 2018/1042 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/437464300)
 
 Davalı ... vekili cevap dilekçesi ile; müvekkilinin İspanya Kanunlarına tabi bir şirket olduğunu, Türkiye'de enerji yatırımları yapmak üzere ... .. Tic.
 

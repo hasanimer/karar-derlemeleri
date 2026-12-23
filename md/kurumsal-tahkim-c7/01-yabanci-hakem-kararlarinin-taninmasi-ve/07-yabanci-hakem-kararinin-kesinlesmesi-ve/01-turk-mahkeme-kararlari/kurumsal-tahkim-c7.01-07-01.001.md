@@ -44,6 +44,8 @@ Davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının yukarı
 
 ## Yargıtay HGK 2025/584 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1179690000)
+
 Davacı vekili; tahkim şartının açık ve kesin olmaması nedeniyle geçersiz olduğunu, Özel Daire ve Mahkemece sadece tahkim şartının açık ve kesin olup olmadığı üzerinde durulduğunu, oysa denkleştirme hakkını tanımayan bir hukukun uygulanması ihtimali de gözetilerek tahkim şartının geçersizliğinin MÖHUK 6. maddesi kapsamında değerlendirilmesi gerektiğini, aksi durumun kanunun amacına aykırılık taşıyacağını, MÖHUK'un 24/4. maddesi gereğince Türk mahkemelerinde Türk hukukunun uygulanması gerektiğini, müvekkilinin tahkim şartının geçersiz olduğu kanaatiyle tahkim yargılamasına iştirak etmediğini ileri sürerek direnme kararının bozulmasını talep etmiştir.
 
 …
@@ -55,6 +57,8 @@ h) Hakem kararı tâbi olduğu veya verildiği ülke hukuku hükümlerine veya t
 Davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının yukarıda açıklanan değişik gerekçe ve nedenlerden dolayı 6100 sayılı Kanun'un 371. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2023/1066 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/978424300)
 
 Mahkemece, 13.12.2012 tarihli hakem kararının Türk mahkemelerince verilmiş ve kesinleşmiş mahkeme kararı ile çeliştiği, 19.12.2013 (doğrusu 19.06.2013) tarihli kararın ise adil yargılanma hakkının ihlali suretiyle yapılan tahkim yargılaması sonucu verildiği ve kamu düzenine aykırı olduğu gerekçesi ile davanın reddine karar verilmiştir.
 
@@ -69,6 +73,8 @@ gerekçesinin, kesinleşen ceza dosyasındaki beraat kararının gerekçesi itib
 Yukarıda (B) bendinde (§17-43) belirtilen gerekçeyle MTO hakem heyetinin 13.12.2012 tarihli kararına yönelik davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı 6217 sayılı Kanun’un 30 uncu maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu’na eklenen geçici 3 üncü maddesi atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 429 uncu maddesi gereğince BOZULMASINA oy çokluğuyla …
 
 ## Yargıtay HGK 2022/1021 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/794742700)
 
 Davacı vekili; davalı şirketin müvekkilinden para tahsil ettiğini ve bu paranın geri ödenmediğini, bunun üzerine müvekkili tarafından davalı şirket aleyhine açılan davada Biefeld Asliye Hukuk Mahkemesince müvekkili için 11.491,26Euro anapara ve 1.090,98Euro mahkeme dışı ihtar masraflarının 13.12.2005 tarihinden itibaren baz faiz oranında %5 puan fazlası ile birlikte müteselsil borçlu davalılar tarafından, 3.825,49Euro’nun 16.08.2007 tarihinden itibaren işlemek üzere baz faiz oranından %5 tutarında puan fazlası ile ödenmesine karar verildiğini, kararın 11.11.2013 tarihinde kesinleşerek apostil şerhi ile onandığını, anılan karar ile bu karara ilişkin verilen Almanya Hamm Yüksek Eyalet Mahkemesinin 1-34 U 134/15 sayılı kararının kesinleştiğini, Türkçe’ye çevirisinin T.C.
 
@@ -92,6 +98,8 @@ Davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının yukarı
 
 ## Yargıtay HGK 2019/1396 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/579498000)
+
 Davalı vekili, davanın reddini istemiştir.
 
 Mahkemece, uyulan bozma ilamı ve tüm dosya kapsamına göre, tenfizi istenen yabancı mahkeme ilamının dava tarihinden sonra 30/04/2012 tarihinde kesinleştiği, dava şartının yerine getirilmediği gerekçesi ile davanın reddine karar verilmiştir.
@@ -110,6 +118,8 @@ SONUÇ: Davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının
 
 ## Yargıtay HGK 2019/1394 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/579490500)
+
 Davalı vekili, davanın reddini istemiştir.
 
 …
@@ -123,6 +133,8 @@ SONUÇ: Davalı vekilinin temyiz itirazlarının kabulü ile direnme kararının
 …
 
 ## Yargıtay HGK 2019/812 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/520338900)
 
 Yerel Mahkemece, eldeki davada tenfiz koşullarının oluştuğu, ayrıca tenfiz davalarının eda değil tespit davası niteliğinde olması nedeniyle yargılama harcı ile vekâlet ücretinin maktu olması gerektiğinden bahisle davanın kabulüne karar verilmiştir.
 
@@ -225,6 +237,8 @@ Davalı vekili cevap dilekçesinde; tenfiz şartlarının oluşmadığını beli
 Yabancı hakem kararlarının tenfizi 5718 sayılı Milletlerarası Özel Hukuk ve Usul Hukuku Hakkında Kanunun 60... . maddelerinde düzenlenmiştir. Kanunun 60/1. madde hükmüne göre; kesinleşmiş ve icra kabiliyeti kazanmış veya taraflar için bağlayıcı olan yabancı hakem kararları tenfiz edilebilir. Tenfiz davalarında alınacak harç için ise bu Kanunda düzenleme bulunmadığından 492 sayılı Harçlar Kanunu hükümlerine bakmak gerekir.
 
 ## Yargıtay 3. HD 2025/5753 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187703900)
 
 Davacı vekili; müvekkilinin avukat olduğunu, 1998 yılından itibaren önce ...daha sonra ............(..........)’ın ve en sonunda söz konusu görevlerin .............’ye devredilmesi ile..........’nin vekilliğini yaptığını, vekalet ilişkisinin halen devam ettiğini, ...nin hukuki uyuşmazlıklarına bakmak ve hukuki konularda danışmanlık yapmak üzere yetkilendirildiğini, 1136 sayılı Avukatlık Kanunu'nun (1136 sayılı Kanun) 164/4 maddesi gereğince dava konusu edilen...Hakem kararı ve bu kararın infazı için kesinleşen tenfiz kararı çerçevesinde ücret alacağının 9.654.985,00 TL olduğunu, Avukatlık Kanunu’nun 164/4 maddesi gereğince dava konusunun %20'si üzerinden vekalet ücreti alacağı olduğunu belirterek, şimdilik 25.000,00 TL'nin davalıdan tahsiline karar verilmesini istemiş, 18.12.2023 tarihli ıslah dilekçesi ile dava değerini 1.448.247,75 TL'ye yükseltmiştir.
 

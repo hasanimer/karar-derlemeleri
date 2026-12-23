@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 17. HD 2024/294 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1007429700)
+
 GEREĞİ DÜŞÜNÜLDÜ: Davacı vekili dava dilekçesi ile; taraflar arasında 23/02/2022 tarihli "Danışmanlık Hizmetleri Sözleşmesi" ile 24/02/2022 tarihli "Banka Garantisi ve Sigorta Sertifikası Düzenleme Sözleşmesi" düzenlendiğini, tarafların bir araya gelmelerini sağlayan esas iradelerinin ortaya çıktığı ve taahhüt ve yükümlülüklerinin yer aldığı sözleşmenin, Banka Garantisi ve Sigorta Sertifikası Düzenleme Sözleşmesi olduğunu, Danışmanlık Hizmetleri Sözleşmesinin ise esas sözleşmenin bir unsuru ve ücret sözleşmesi niteliğinde olduğunu, Banka Garantisi ve Sigorta Sertifikası Düzenleme Sözleşmesi ile, davalı şirketin dava dışı ...
 Holding ile birlikte kuracakları şirketin öz sermayesine koyacağı payın müvekkili tarafından sağlanacak hizmet yardımıyla gerçekleşmesi için yapılacak işlerin düzenlendiğini, buna göre müvekkilinin davalı şirketin payına düşen öz sermayenin sağlanabilmesi için davalı lehine banka kredisi ve garantisi sağlayacağını, ancak davalı şirketin ücret sözleşmesine aykırı davrandığını, davalı şirketin müvekkili şirketten danışmanlık hizmeti alması için aracılık ettiği şirketlere danışmanlık hizmeti verdiklerini, sözleşme gereği konaklama, seyahat gibi masrafların davalı tarafından ödeneceğini, ayrıca sözleşmeye konu hizmetler için toplam yıllık 120.000,00 Euro ödeneceğini, İstanbul ... İcra Dairesi'nin ... Esas, ... Esas, ... Esas, ... Esas ve... Esas sayılı dosyalarında bu alacakları için davalı aleyhine takip başlattıklarını, davalının takiplere haksız itiraz ettiğini ileri sürerek takiplere itirazın iptali ile takibin devamına, % 20'den az olmamak üzere icra inkar tazminatına hükmedilmesine karar verilmesini talep ve dava etmiştir.
 
@@ -37,6 +39,8 @@ Taraflar arasında böyle bir anlaşma yoksa hakem veya hakem kurulu, tahkim yar
 3-Davacı vekili ayrıca, davalının aynı sözleşmeden kaynaklı alacağın tahsili için icra takibi yaptığını ve takibe itiraz üzerine zorunlu arabulucuya başvurduğunu, arabuluculuk tutanağında, itirazın iptali davası açılması için arabulucuya başvurulduğu beyan ettiğinden tarafların uyuşmazlığın tahkim yolu çözülmesine yönelik iradesinin ortadan kalktığını ileri sürmüştür.
 
 ## Adana BAM 9. HD 2023/1240 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/976037300)
 
 Davalı vekili cevap dilekçesinde özetle; davalı ... Lojistik ... ....
 
@@ -54,6 +58,8 @@ Bu itibarla, dava konusu uyuşmazlığın yabancılık unsur taşıdığı, mahk
 
 ## İstanbul BAM 45. HD 2023/910 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/913258600)
+
 İLK DERECE MAHKEMESİ KARARI Mahkemece; "Dava konusu somut uyuşmazlıkta yabancı hakem kararının konusunun taraflar arasında yapılmış geçici transfere ilişkin düzenlenen sözleşmeden kaynaklandığı, bu bilgiler ışığında Yargıtayın (19. Hukuk Dairesinin 26/01/2007 tarih, 2016/11095 Esas, 2007/451 Karar) yerleşik içtihat ve uygulamaları ile esas uyuşmazlığın konusuna göre mahkememiz işbu davaya bakmaya görevli olduğu anlaşıldığından, davalı tarafın görev itirazının reddine karar verilmiştir.
 
 …
@@ -69,6 +75,8 @@ Dolayısıyla, asıl sözleşmeden bağımsız olarak, tahkim sözleşmesi yapı
 HÜKÜM: Gerekçesi Yukarıda Açıklandığı Üzere 1-Davacı vekilinin istinaf talebinin 6100 sayılı HMK'nın 353/1.b.2 maddesi uyarınca KABULÜNE, 2-İstanbul 11. Asliye Ticaret Mahkemesi'nin 21/11/2019 tarihli 2018/987 E. 2019/927 K. sayılı kararının KALDIRILMASINA ve DAİREMİZCE YENİDEN HÜKÜM TESİS EDİLMESİNE …
 
 ## Ankara BAM 35. HD 2023/501 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/883628600)
 
 Davacı vekili dava dilekçesinde, 17.08.2014 tarihinde davacının içinde yolcu olarak bulunduğu ...'in sevk ve idaresindeki ... plakalı araç ile davalılardan .... A.Ş.’nin maliki olduğu, diğer davalı ...’ın kullanımında olan diğer davalıya sigortalı ... plakalı aracın çarpması sonucu meydana gelen trafik kazası nedeniyle davacının yaralandığını, Gölbaşı 2.
 
@@ -87,6 +95,8 @@ Davacı vekilinin istinaf başvurusunun KABULÜ ile Ankara 1. Asliye Ticaret Mah
 
 ## İstanbul BAM 12. HD 2022/1208 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/804363000)
+
 Dava, yabancı hakem kararının tenfizi istemine ilişkindir.
 
 …
@@ -103,6 +113,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle: Davacı ve davalı vekilinin istinaf 
 
 ## İstanbul BAM 13. HD 2021/1223 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1046744500)
+
 Konşimentonun ön yüzünde "Çarter Parti ile birlikte kullanılmak üzere" kaydının yer aldığı, konşimentonun arka yüzünde yer alan taşıma şartlarının 1.maddesinde de çarter partinin uygulanacak hukuk ve tahkim klozları dahil tüm hüküm ve koşullarının geçerli olduğunun belirtildiği atıf yapılan çarter partinin 42.maddesinde de taşımadan kaynaklanan ihtilafların Londra'da tahkim yoluyla çözümleneceğinin kabul edildiği tespit edilmiştir.
 
 …
@@ -110,6 +122,8 @@ Konşimentonun ön yüzünde "Çarter Parti ile birlikte kullanılmak üzere" ka
 Davacının istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 12. HD 2019/1611 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/571743700)
 
 İLK DERECE MAHKEMESİ KARARI: Mahkemece, taraflar arasında imzalanan taşıma sözleşmesinin 23. Maddesinde "Arbitrasyon gerekirse Londra da yapılacak ve İngiliz Hukuku Kuralları ana kanunlar olarak geçerli olacaktır" kaydı yer aldığını, tahkim şartının ayrılabilirliği ilkesi nedeni ile tahkim şartının geçerli olup olmadığının asıl sözleşmede değerlendirilecek olup bu konuda karar verme yetkisinin kompetenz-kompetenz ilkesi uyarınca hakem heyetinde olduğu gerekçesiyle taraflar arasında tahkim anlaşması bulunduğu kabul edilerek mahkemenin görevsizliğine karar verilmiştir.
 
@@ -123,6 +137,8 @@ HÜKÜM :Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusun
 
 ## İstanbul BAM 13. HD 2019/1586 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/544609800)
+
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ: İstanbul Anadolu 3. Asliye Ticaret Mahkemesi 19/03/2019 tarih ve 2018/20 Esas - 2019/269 Karar sayılı kararı ile; " ...
 
 …
@@ -135,6 +151,8 @@ Tahkim anlaşmasının geçersiz olması,III.(a) Tahkim anlaşmasının esasına
 HÜKÜM : Yukarıda açıklanan nedenlerle; 1-Davacının istinaf başvurusunun 6100 sayılı HMK' nun 353/1-b1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2019/830 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/508599800)
 
 Maddesinde ise " İş bu protokol kapsamında, özellikle düzenlenmeyen hususlara ilişkin olarak (gizlilik, Uygulanacak hukuk ve yetki, genel hükümler dahil ve bunlarla sınırlı olmaksızın) Temel Sözleşmenin düzenlemeleri taraflar arasında geçerli olacak ve uygulanacaktır" denmek suretiyle taraflar arasındaki uyuşmazlıklar için Almanya Düsseldorf Mahkemeleri yetkili kılındığı görülmüştür. Yabancılık unsuru taşıyan uyuşmazlıkların çözümünde yetkili kanunun tayininden önce çözümü gereken sorun açılan davada mahkemenin milletlerarası yetkisinin bulunup bulunmadığı hususuna ilişkin olduğundan (Aysel Çeliker/Bahadır Erdem, Milletlerarası Özel Hukuk) uygulanacak hukuktan önce yetki konusunun karara bağlanması gerekmektedir. MÖHUK 47.maddesinde yer itibari ile yetkinin münhasır yetki esasına göre tayin edilmediği hallerde taraflar arasında yabancılık unsuru taşıyan ve borç ilişkisinden doğan uyuşmazlığın yabancı bir devlet mahkemesinde görülmesi konusunda anlaşma yapılması mümkündür. Yetki şartı taraflar arasındaki ilişkiyi düzenleyen sözleşmeye ayrı bir madde olarak konulabileceği gibi ayrı bir sözleşme olarak da düzenlenebilecektir.
 Anılan hükme göre yetki şartının geçerli olması için uyuşmazlığın yabancılık unsuru taşıması, Türk Mahkemelerinin yetkisinin münhasır yetki esasına göre düzenlenmemiş olması ile uyuşmazlığın borç ilişkisinden doğması gerekmektedir. Eldeki dosyada yetki itirazında bulunan iki nolu davalının yabancı şirket olması nedeniyle somut uyuşmazlığın yabancılık unsuru taşıdığı, dava konusunun Türk mahkemelerinin yetkisinin münhasır yetki esasına göre düzenlenmiş bir konuya ilişkin olmadığından bu davalı vekilinin milletlerarası yetki itirazının kabulü ile davanın yetkisizlik nedeniyle reddi gerektiği kabul edildiği..."gerekçesi ile, 1-Davalı ... aleyhine açılan davanın taraflar arasında mevcut 08/08/2007 tarihli münhasır olmayan yetkili distribitörlük sözleşmesinin 19. maddesi uyarınca tahkim şartına bağlandığı görülmekle mahkememizin GÖREVSİZLİĞİNE, 2-Davalı ...Tic. Ltd.

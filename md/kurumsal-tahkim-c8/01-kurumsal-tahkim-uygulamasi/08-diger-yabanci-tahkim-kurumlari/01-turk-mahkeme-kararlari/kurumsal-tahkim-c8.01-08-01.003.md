@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2021/3904 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/659803800)
+
 Davacı vekili, taraflar arasındaki satış sözleşmesi uyarınca kendisine satılıp teslim edilen mal bedelini ödeyeceğine dair yazılı taahhüt veren davalının bu taahhüdünü ihlal ettiğini ileri sürerek 195.000 ABD Doları'nın faizi ile birlikte fiilen ödeme günündeki TL karşılığının davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, taraflar arasındaki sözleşmelerde ihtilafın Gafta 88 ticari kuralları çerçevesinde çözüleceğinin yazılı olduğunu, bu hükmün bir tahkim şartı olduğunu, dava konusu alacak yönünden Gafta'da da bir başvuru yapıldığını, davacı talebinin haksız olduğunu savunarak davanın reddini istemiştir.
@@ -42,6 +44,8 @@ SONUÇ: Yukarda açıklanan nedenlerle, davacı vekilinin temyiz isteminin reddi
 
 ## Yargıtay 11. HD 2020/5941 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/630208500)
+
 Davacı vekili, taraflar arasında 03.03.2011 tarihinde öğütülmüş Ukrayna Buğdayı alım satımı konusunda sözleşme imzalandığını, davacının tüm edimlerini yerine getirdiğini, sözleşmede çekişme halinde Gafta Tahkim Kurallarının uygulanacağının kararlaştırıldığını, davalının sözleşmeden kaynaklanan edimlerini yerine getirmemesi üzerine sözleşmedeki tahkim şartına istinaden 18.01.2012 tarihli hakem heyeti kararını temin ettiklerini, hakem kararında davacıya 202.939,71 USD anapara ve faizlerinin ve hakem yargılama masraflarının ödenmesine karar verildiğini, davalının hakem kararındaki parayı ödemediğini ve hakem kararının verildiği İngiltere ile Türkiye'nin New York Sözleşmesi’ne taraf olduklarını iddia ederek 125 Nolu Gafta Tahkim Kuralları gereğince verilmiş olan 18.01.2012 tarihli, 14-423 tahkim nolu hakem heyeti kararının tanınması ve tenfizine karar verilmesini talep ve dava etmiştir.
 
 …
@@ -54,6 +58,8 @@ Sözleşmesi’ne ülkemiz ve İngiltere taraf olduklarından dava konusu hakem 
 Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 11. HD 2020/5293 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/619271000)
 
 Asıl davada davacı vekili, müvekkilinin 03.03.2010 tarihinde davalı IATA acenteliğine kabul edildiğini ve bu tarihten itibaren uçak bileti düzenleme yetkisine sahip olduğunu, müvekkilinin IATA’ya üyelik başvurusunda havayolu şirketlerine karşı olası borçlarının teminatı için 23.02.2010 tarihli 261.000-USD bedelli bir teminat mektubunu IATA’ya teslim ettiğini, müvekkilinin yaklaşık 8 yıldır kredi kartı ile satış yapmamakta sadece nakit satış yapmakta olduğunu, ancak müvekkilinin bilgisi ve onayı olmadan kredi kartı ile bilet satış işlem kaydı yapıldığını ve davalı IATA’dan bu kaydın düzeltilmesinin istenildiğini, ancak davalı havayolu şirketinin basiretli bir tacir gibi davranmadığını ve bu kredi kartı satış işlemleri nedeniyle müvekkilinin cari hesabına borç kaydettiğini, platform üzerinden de müvekkiline acente borç dekontu (ADM) düzenlediğini, bu nedenle müvekkilinin uçak bileti düzenleme yetkisinin sonlandırıldığını ve IATA üyeliğinin askıya alındığını ileri sürerek müvekkilinin haksız ve hukuka aykırı düzenlenen 144.802,90 TL tutarındaki acente borç dekontları nedeniyle davalılara borçlu olmadığının tespitine karar verilmesini talep etmiş; birleşen davada ise aynı iddiaları
 ileri sürerek müvekkilinin 225.728,54 TL tutarındaki acente borç dekontları nedeniyle davalılara borçlu olmadığının tespitine karar verilmesini talep etmiştir.
@@ -70,6 +76,8 @@ SONUÇ: Yukarda açıklanan nedenlerle, asıl ve birleşen davada davacı vekili
 
 ## Yargıtay 19. HD 2019/5443 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/567343700)
+
 Davacı vekili, taraflar arasında 07.03.2017 tarihli ve 17.07.2017 MS nolu sözleşme ile 3.024,824 ton buğday kepeğinin 447.673,95 USD bedel karşılığında satışı konusunda anlaşma yapıldığını, malların teslim yerinin Bandırma limanı olduğunu, bu satışa karşılık 07.03.2017 tarihli faturanın düzenlendiği ve toplam 447.673,95 USD ödemenin yapıldığını, emtianın ... IMO No: ... nolu gemi ile 29.03.2017 tarihinde 4 gün gecikmeli olarak limana geldiğini, gemi kaptanı tarafından geminin limana yanaştırılmayarak liman açığında demirlettirildiğini, yükün teslim ettirilmediğini, bu sebeple yükte bozulma meydana gelme ihtimalinin bulunduğunu, bunun sonucunda telafisi güç zararların meydana gelmesi ihtimalinin bulunması nedeniyle Bandırma 1. Asliye Hukuk Mahkemesi'nin 2017/57 değişik iş esas, 2017/60 değişik iş karar sayılı dosyasında tedbir kararı aldırıldığını, alınan karar gereği yükün kendilerine teslim edildiğini, ancak bu seferde yükün millileştirilmesi için mülkiyetinin davacı şirkete ait olduğunun tespitine karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, taraflar arasındaki satış sözleşmesinin 10. maddesinde uyuşmazlığın çözümünde Stockholm/İsveç tahkim mahkemesinin yetkili ve görevli olarak belirlendiğini, dava konusu malın mülkiyetinin davalı şirkete ait olduğunu, davacının sözleşmeden kararlaştırılan malın bedelini zamanında ödemediğini ileri sürerek öncelikle görevsizlik nedeniyle davanın usulden reddine, aksi takdirde davanın esastan reddine karar verilmesini istemiştir.
@@ -82,6 +90,8 @@ Tahkim itirazının kabulü halinde, mahkeme davayı usulden reddeder." hükmün
 Dosyadaki yazılara, kararın maddi hukuka ve muhakeme hukukuna uygun olmasına göre, davacı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun Bursa Bölge Adliye Mahkemesi 5. Hukuk Dairesi’nin 2017/56 esas ve 2017/56 karar ve 29.12.2017 tarihli hükmün ONANMASINA …
 
 ## Yargıtay 13. HD 2019/1333 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/479706500)
 
 Davacı, davalı kulüp ile aralarında 2014/2015 basketbol sezonu için yaptıkları sözleşmeye göre, muaccel hale gelen 10.08.2014 tarihinden 10.05.2015 tarihine kadar vadelendirilmiş toplam 264.000,00 TL ücret alacağının, keşide edilen ihtarnameye rağmen, davalı kulüp tarafından ödenmediğini ileri sürerek; fazlaya dair haklar saklı tutulmak suretiyle 10.000,00 TL'nin tahsiline karar verilmesini istemiştir.
 
@@ -97,6 +107,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, temyiz olunan hükmün BOZULMASINA …
 
 ## Yargıtay 15. HD 2017/2874 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/351597400)
+
 Davacı ... Ltd. ile davalılar 1-...-... arasındaki davadan dolayı ...4. Asliye Ticaret Mahkemesince verilen 30.12.2015 gün ve 2015/711-853 sayılı hükmü onayan Dairemizin 12.12.2016 gün ve 2016/3023-5095 sayılı ilamı aleyhinde davalılar vekili tarafından karar düzeltilmesi isteğinde bulunulmuş olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
 
 …
@@ -104,6 +116,8 @@ Davacı ... Ltd. ile davalılar 1-...-... arasındaki davadan dolayı ...4. Asli
 Tenfiz istemine konu "Amerikan Tahkim Merkezi Uluslararası Uyuşmazlık Çözüm Merkezi nezdinde teşekkül eden hakim heyetinin verdiği 50-198-T-00004-08 dava sayılı ve 14 Nisan 2010 tarihli Hakem Kararının aslına uygun onaylı suretinin, …
 
 ## Yargıtay 13. HD 2016/22116 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/285679000)
 
 Davacı, davalı kulüp ile aralarında 27.01.2014 başlangıç, 31.05.2014 bitiş tarihli "Profosyonel Futbolcu Tip Sözleşmesi" ve bu sözleşmenin eki niteliğinde "Sözleşme" bulunduğunu, davalı kulüpte görev yaptığı dönem boyunca sözleşmeden doğan tüm yükümlülüklerini eksiksiz yerine getirdiğini, ancak davalı kulübün "ücret ödeme" yükümlülüğünü sözleşmede belirtildiği şekilde yerine getirimediğini ileri sürerek; asıl dava dosyasında 728.775,4 EURO paranın tahsiline, birleştirilen dava dosyasında ise 29.05.2014 tarih 2014/77 sayılı Yönetim Kurulu Kararı ile verilen 60.000 TL para cezasının haksız olduğunu beyanla iptaline karar verilmesini istemiştir.
 
@@ -116,6 +130,8 @@ Mahkemece, taraflar arasında düzenlenen sözleşmenin sair hükümler başlık
 SONUÇ: Yukarıda açıklanan nedenlerle, temyiz olunan kararın BOZULMASINA …
 
 ## Yargıtay 23. HD 2016/1711 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/231430800)
 
 Davacı vekili, müvekkili ile davalı arasında 15.11.2005 tarihinde arsa payı karşılığı inşaat sözleşmesi imzalandığını, sözleşmede 89 daire yapılması kararlaştırılmış iken, imar durumunun müsait olması nedeniyle 130 daire yapıldığını, davalı arsa sahibine düşen 59 adet dairenin, belirlenen emsal dairelerden daha lüks yapıldığını, sözleşme dışı fazladan yapılan imalat bedelinin 3.474.117,00 TL olduğunu, müvekkilinin tüm işleri bitirmiş, iskân ruhsatını almış ve davalıya ait daireleri teslim edilmiş olmasına rağmen, davalının müvekkiline düşen B Blok zemin kat 1 no'lu bağımsız bölümün tapusunu halen devretmediğini, vergi mevzuatı uyarınca arsa sahibine düşen bağımsız bölümlerin teslimi nedeniyle yaklaşık 557.239,16 TL KDV doğduğunu, taraflar arasındaki sözleşmeye göre bundan davalının sorumlu olduğunu, ayrıca, inşa edilen daire sayısının artmış olması nedeniyle müvekkilince yapılan cins tashihi harcı ödemesi ve yoğunluk artışına bağlı olarak yapılan imar harcamalarından davalının da %50 oranında sorumlu olduğunu, bu kapsamda müvekkilinin 72.623,00 TL alacağı bulunduğunu ileri sürerek, B Blok zemin kat 1 no'lu bağımsız bölümün tapu kaydının iptali ile müvekkili adına tescilini, fazlaya
 ilişkin hakları saklı kalmak kaydıyla, fazladan yapılan imalat bedeli alacağı için 215.000,00 TL'nin, KDV alacağı için 50.000,00 TL'nin, daire sayısının artmasına bağlı olarak yapılan cins tashihi ve imar harcamaları için 10.000,00 TL'nin davalıdan temerrüt tarihlerinden itibaren işleyecek avans faizi ile birlikte tahsilini talep ve dava etmiş, ıslah yoluyla, fazladan yapılan imalat bedeline ilişkin istemini 2.147.813,00 TL'ye, KDV alacağına ilişkin istemini 557.239,16 TL'ye artırmıştır.
@@ -133,6 +149,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, davacı vekilinin
 
 ## Yargıtay 11. HD 2014/16559 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/102100000)
+
 Davacı vekili, müvekkili şirketin alıcısı/gönderileni olduğu soya fasülyesi küspesinin M.V. P. S. gemisine K./H. limanından tam ve sağlam olarak yüklendiğini, anılan geminin Mersin limanına ulaşıp tahliyesine başlandığı sırada malın eksik olduğunun anlaşıldığını, bunun üzerine tahliyenin durdurulup eksik malın tespiti için delil tespiti yapıldığını, mahkemece seferden men kararı verilmesi üzerine davalılardan O.
 
 …
@@ -147,6 +165,8 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenle davacı vekilinin davalı 
 
 ## Yargıtay 15. HD 2014/5270 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/291733900)
+
 Taraflar arasında ........1996 tarihinde “... ... ... .... Müdürlüğü ve Su ve Atıksu İşletme Hizmetlerinin verilmesine ilişkin sözleşme” akdedilmiştir. Sözleşmenin yapıldığı tarihte yürürlükte bulunan 1086 sayılı HUMK'nın 516 ve devamı maddelerinde bu kanuna göre verilecek hakem kararına karşı temyiz yoluna başvurulabileceği kabul edilerek bozma sebepleri düzenlenmiştir. 01.....2011 tarihinde yürürlüğe giren 6100 sayılı HMK'nın 439. maddesinde hakem kararlarına karşı yalnızca iptâl davası açılabileceği hükmü getirilmiş ve iptâl sebepleri tahdidi olarak sayılmıştır. Hakem davası ....09.2002 günü açılmıştır. Tahkim şartını düzenleyen sözleşmenin “.... ....” başlığı altında ........... “Tek Kanun Yolu” başlıklı maddede “Taraflar ne olursa olsun herhangi bir sebeple bu sözleşmenin uygulanması veya yorumlanmasından çıkan ve taraflardan birinin dostane çözüm talebinin diğer tarafın eline geçmesinden itibaren 30 gün içinde madde .......'de belirtildiği gibi giderilemeyen ihtilâfların bu madde hükümlerine uygun olarak ve sadece tahkim yoluyla çözümleneceğini kabul ederler” hükmüne yer verilmiştir.
 Sözleşmenin genel hükümler bölümünün tanımlara ilişkin ....... maddesinde “Cari Kanunlar Türkiye Cumhuriyeti'nin kanunları anlamına gelir” denilmiş, aynı maddenin ....... maddesinde, uygulanacak hukukun Türkiye Cumhuriyeti kanunları olduğu, sözleşmenin Türkiye Cumhuriyeti kanunlarına göre yorumlanacağı ve her türlü ihtilâf da uygulanacağı taraflarca belirlenmiştir. Yine sözleşmenin tahkim kuralları başlıklı ........... maddesinin c bendinde “hakemler ihtilâfı cari kanunların maddi hukuk normlarını ve usul kurallarını dikkate alarak çözümleyecektir” denilmek suretiyle hakemlerin uygulaması gereken usul ve maddi hukuk kurallarını kararlaştırmışlardır. Bu düzenlemeler dışında tahkimle ilgili taraflar arasında yeni bir sözleşme ve ihtilâfın HMK'ya göre çözümlenmesini kabul ettiklerine dair bir anlaşmanın varlığı da ileri sürülmemiştir.
 
@@ -156,6 +176,8 @@ durumda tahkim şartını da ihtiva eden yanlar arasındaki sözleşme maddi huk
 Mahkemece iptâl davasının reddine karar verilmesi sonucu itibariyle doğru olduğundan 6100 sayılı HMK'nın geçici .... maddesi yollamasıyla uygulanması gerekli 1086 sayılı HUMK'nın 438/son maddesi uyarınca gerekçe bu şekilde değiştirilerek ve düzeltilerek hükmün ONANMASINA …
 
 ## Yargıtay 11. HD 2014/2037 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/343827900)
 
 Davacılar vekili, müvekkilleri aleyhine ... Ticaret Odası Tahkim Kurulu Başkanlığı'nın 2011/8 Esas 2012/1 sayılı kararı ile karar verildiğini, davalının hissedarlar sözleşmesinin 13.3 maddesi gereğince “öncelikle dostane çözüm yoluna başvurması” gerekirken doğrudan hakem heyetine başvuruda bulunduğunu, işbu yargılamanın yapılmasında ...
 

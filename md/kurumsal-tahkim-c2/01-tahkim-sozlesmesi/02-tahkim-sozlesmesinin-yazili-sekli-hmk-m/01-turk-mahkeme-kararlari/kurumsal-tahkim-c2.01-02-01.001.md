@@ -57,6 +57,8 @@ Davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının yukarı
 
 ## Yargıtay HGK 2025/591 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1180513000)
+
 İlk Derece Mahkemesince verilen kararın taraf vekilleri tarafından istinaf edilmesi üzerine, Bölge Adliye Mahkemesince istinaf başvurularının ayrı ayrı esastan reddine karar verilmiştir.
 
 …
@@ -77,6 +79,8 @@ kaldırılıp işin esasının incelenmesi gerektiğinden yeniden yargılama yap
 
 ## Yargıtay HGK 2025/584 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1179690000)
+
 Ancak sözleşmede açıkça anlaşmanın tüm hususlarda İngiliz Hukukuna tabi olacağı ve bu hukuka uygun olarak tefsir edileceği kararlaştırıldığından tahkim şartının geçerli olup olmadığının da İngiliz Hukukuna göre değerlendirilmesi gerekir. Bu bakımdan mahkemece, İngiliz Hukukunun konu ile ilgili mevzuatının yeminli mütercim tarafından tercüme edilmiş bir çevirisinin de dosya içine alınmasından sonra sözleşmede öngörülen tahkim şartının İngiliz Hukukuna göre geçerli olup olmadığının değerlendirilmesi gerekirken yazılı şekilde hüküm tesisi yerinde görülmemiş, kararın bozulmasını gerektirmiştir…” gerekçesiyle karar bozulmuştur.
 
 …
@@ -84,6 +88,8 @@ Ancak sözleşmede açıkça anlaşmanın tüm hususlarda İngiliz Hukukuna tabi
 Davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının yukarıda açıklanan değişik gerekçe ve nedenlerden dolayı 6100 sayılı Kanun'un 371. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2023/1348 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/984243600)
 
 Davacı vekili dava dilekçesinde; davalı tarafından İstanbul 15. Asliye Ticaret Mahkemesinin 2014/1571 Esas sayılı dosyasında müvekkilinin hâkim ortağı olduğu ... Grup isimli şirket ile iş geliştirme, …
 
@@ -121,6 +127,8 @@ Davacı vekilinin temyiz itirazlarının reddi ile direnme kararının yukarıda
 
 ## Yargıtay HGK 2021/1710 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/736943200)
+
 4\.
 
 …
@@ -139,6 +147,8 @@ Asliye ticaret mahkemesi iflas davasını basit yargılama usulüne göre incele
 
 ## Yargıtay HGK 2016/819 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/232751600)
+
 Mahkemece, eldeki davanın özel kanunlarda sayılan asliye ticaret mahkemelerinin bakacağı dava ve işlerden olmadığı, bilakis asliye hukuk mahkemelerinin bakacağı davalardan olduğuna ilişkin MÖHUK’un 51. maddesinin amir hükmü bulunduğu, asliye ticaret mahkemeleri ile asliye hukuk mahkemelerinin arasındaki ilişkinin görev ilişkisi olup iş bu davaya bakmaya asliye hukuk mahkemelerinin görevli olduğu gerçekleriyle talep/dava dilekçesinin görev yönünden reddi ile mahkemenin görevsizliğine, HMK’nun 20. maddesinde öngörülen iki haftalık yasal süre içinde talep edilmesi halinde dosyanın görevli Konya Nöbetçi Asliye Hukuk Mahkemesine gönderilmesine karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
 
 Taraflar arasındaki uyuşmazlık ticari satım ilişkisinden kaynaklanmaktadır. Bu durumda tarafların tacir olmasına, uyuşmazlığın da ticari işten kaynaklanmasına göre davaya bakmakla görevli mahkeme Asliye Ticaret Mahkemesidir. Öte yandan, MÖHUK’un 51. maddesinde de yabancı hakem kararlarının tenfizi ve tanınması davalarında “asliye mahkemelerinin görevli olduğu belirtilmiş olup, Asliye Ticaret Mahkemesinin de bir asliye mahkemesi olduğu gözetilmeksizin yanılgılı değerlendirme ile yazılı şekilde hüküm kurulması doğru görülmemiştir...)
@@ -149,6 +159,8 @@ kararında gösterilen nedenlerden dolayı BOZULMASINA …
 
 ## Yargıtay HGK 2012/93 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/77097100)
+
 Davalı temsilcisi cevap dilekçesinde davanın reddi gerektiğini savunmuş, davalı vekili düplik dilekçesi ile taraflar arasındaki sözleşme hükmü gereğince uyuşmazlığın tahkim yolu ile çözümlenmesi gerektiğini belirterek davanın görev yönünden reddini istemiştir.
 
 Mahkemece davalı yanın tahkim itirazı davacı vekilince kabul edilmediğinden reddedilmiş, bunun üzerine davalı vekili cevap dilekçesini ıslah ederek yetkisi olmayan kişi tarafından takip edilen davanın açılmamış sayılmasına, bu talepleri kabul edilmediği takdirde tahkim itirazlarının kabulü ile davanın reddine dair karar verilmesini istemiştir. Mahkemece davacı taraf vekilinin davaya vekalet ehliyetinin bulunduğu, ıslah yolu ile davalı yanın ileri sürdüğü tahkim itirazının yerinde olduğu gerekçeleriyle davanın reddine karar verilmiş, hüküm taraf vekillerince temyiz edilmiştir.
@@ -158,6 +170,8 @@ Mahkemece davalı yanın tahkim itirazı davacı vekilince kabul edilmediğinden
 Usuli kazanılmış hak müessesesi, usul hukukunun dayandığı vazgeçilmez ana temellerden biridir. Usulü kazanılmış hak kuralının birtakım istisnaları varsa da, ıslah bu istisnalardan biri değildir. Başka bir anlatımla usuli kazanılmış hak, ıslah yoluyda ortadan kaldırılamaz. Mahkemece belirtilen ilkeler üzerinde durulup tartışılmadan cevap dilekçesinde unutulmuş olan ve ıslah dilekçesiyle ileri sürülen tahkim itirazının kabulü ile yazılı şekilde hüküm kurulması doğru görülmemiştir…)
 
 ## Yargıtay HGK 2006/656 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/77077300)
 
 “Taraflar arasında 25.11.1996 tarihinde imzalanan sözleşmede 10/4 maddede taraflar arasındaki uyuşmazlığın tahkim yolu ile çözümleneceğinin kabul edildiği, bu tahkimin HUMK’ da düzenlenen tahkim ise de, sözleşme tarihinden sonra 4686 sayılı Kanunun yürürlüğe girdiği, uyuşmazlığın 4686 sayılı Kanunun uygulanabilecek yabancılık unsuru taşıyan nitelikte olduğu, tarafların 16 Kasım 2002 tarihli imzaladıkları görev belgesinde 4686 sayılı Milletlerarası Tahkim Kanunun uygulanmasını kabul ettiklerinin anlaşıldığı, 25.11.1996 tarihli sözleşmeden sonra taraf vekillerince yapılan ve 4686 sayılı Kanunun 10/E maddesine göre hazırlanan görev belgesinin D ve F bölümlerinde 4686 Sayılı Yasanın uygulanacağının kararlaştırılıp imzalandığı, böylece ilk sözleşmenin hükmünü değiştiren yeni bir protokol yaparak ilk sözleşmeyi yine yazılı olarak değiştirdikleri, bu nedenlerle, uygulanması gereken tahkimin HUMK’ daki tahkim olmayıp, 4686 Sayılı Kanundaki tahkim olduğu ve davanın bu Kanuna dayalı iptal davası olduğu sonucuna varılarak; iptal istemi bu çerçevede incelenmiş ve sonuçta da 4686 sayılı Yasa’nın 15. maddesine bir aykırılık bulunmadığı”
 

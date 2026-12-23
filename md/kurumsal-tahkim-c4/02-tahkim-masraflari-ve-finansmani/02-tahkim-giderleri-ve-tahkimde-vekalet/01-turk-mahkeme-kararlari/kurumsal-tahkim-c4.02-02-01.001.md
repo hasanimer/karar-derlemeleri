@@ -28,6 +28,8 @@ kararını temyiz etmiştir. Dilekçede özetle Hakem kararının başvurucu leh
 
 ## Danıştay İDDK 2021/2112 E., 2022/578 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/798657700)
+
 Daha sonra, 11. fıkradaki "Müsteşarlığın" ibaresinin "Bakanlığın" şeklinde; 12. fıkranın ise "Hakem, çözümü hukuk dışında özel veya teknik bilgiyi gerektiren hallerde, taraflardan birinin talebi üzerine yahut kendiliğinden, bilirkişinin oy ve görüşünün alınmasına karar verir. Hakemler hakkındaki yasaklılık ve ret sebepleriyle ilgili kurallar, bilirkişiler bakımından da uygulanır. Bu kapsamda, hakem ve bilirkişi ile taraf ve bilirkişi arasındaki ilişki bakımından 17 nci ve 18 inci maddeler kıyasen uygulanır. Komisyon Başkanlığı Müsteşarlığın belirleyeceği esaslar çerçevesinde her yıl hakemlerin başvuracakları bilirkişi listesini düzenler. Bakanlığın belirleyeceği esaslar doğrultusunda bilirkişiler bu listelerden seçilir. Bilirkişi ücret tarifesi Komisyon Başkanlığının görüşü alınarak Bakanlıkça belirlenir. Fiilen sigorta hakemliği ya da itiraz hakemliği yapan kişi, Komisyon tarafından oluşturulan bilirkişi listesinde yer alamaz." şeklinde değiştirildiği, …
 
 5684 sayılı Kanun'un 30. maddesinin 18. fıkrasında yer alan, hakemlik ücretinin, Komisyona başvuru ücreti ve üyeliğe katılma payının Komisyonun görüşü alınarak Müsteşarlıkça belirleneceği hükmü doğrultusunda, hakemlerin başvuracakları bilirkişilerin ücret tarifesinin Komisyon Başkanlığının görüşü alınarak Müsteşarlıkça belirlenmesinde ve fiilen sigorta hakemliği ya da itiraz hakemliği yapan kişinin, Komisyon tarafından oluşturulan bilirkişi listesinde yer alamayacağı yönündeki değişiklikler ile 5684 sayılı Kanun'un 30. maddesinin 17. fıkrasında yer alan "Talebi kısmen ya da tamamen reddedilenler aleyhine hükmolunacak vekalet ücreti, Avukatlık Asgarî Ücret Tarifesinde belirlenen vekalet ücretinin beşte biridir." hükmü doğrultusunda, hem başvurucu konumunda bulunan kişiyi hem de davalı konumunda bulunan sigortacılık yapan kuruluşu kapsar şekilde düzenleme getiren "Tarafların avukat ile temsil edildiği hallerde, taraflar aleyhine hükmedilecek vekâlet ücreti, her iki taraf için de Avukatlık Asgarî Ücret Tarifesinde yer alan asliye mahkemelerinde görülen işler için hesaplanan vekâlet ücretinin beşte biridir." şeklindeki 13. fıkrada hukuka aykırılık bulunmadığı, …
@@ -63,6 +65,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemele
 
 ## Yargıtay 3. HD 2025/5240 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204986000)
+
 Davacı vekili; taraflar arasında düzenlenen avukatlık ücret sözleşmelerinden kaynaklanan uyuşmazlıkların çözümü için Türkiye Barolar Birliği Tahkim Kuruluna başvurduklarını, ancak Hakem tarafından verilen kararın iptali gerektiğini, talep sadece 150.000,00 TL olmasına rağmen Hakem Kararında aleyhine olacak şekilde 1.150.000,00 TL üzerinden hatalı bir şekilde talebi aşar şekilde karar verildiğini, 6100 Hukuk Muhakemeleri Kanunu (6100 sayılı Kanun ) 439. maddesine göre, hakemin yetkisini aştığını, ayrıca tek hakem tarafından tesis edilen 10.11.2021 tarihli ara karar ile taraflar arasındaki 18.06.2021 tarihli sözleşmeden kaynaklanan ve Ankara 2.
 Genel İcra Müdürlüğünün 2023/210049 sayılı dosyası ile icra takibine konu edilen uyuşmazlık bakımından tahkim anlaşmasının geçersizliğine ve hakemin yetkisiz olduğuna karar verildiğini, bu durumda açıkça talebi kapsamında olmadığını belirttiği kısma dair tahkim anlaşmasının geçersiz ve Hakemin yetkisiz olduğunu, bu kalem bakımından da karar verilmesi ve yargılama masrafına karar verilmesinin hukuka aykırı olduğunu, tek Hakem kararında yapılan değerlendirmede, davalı tarafından, hakkında başlatılan Ereğli (Konya) İcra Dairesinin 2023/4402 E sayılı dosya üzerinden başlatılan 438.000,00 TL tutarındaki yasal vekalet ücreti yönünden borçlu olduğunun tespitine ve menfi tespit isteminin reddine karar verildiğini, tek hakem tarafından bu konuda yapılan hukuki değerlendirmeye katılmasa da huzurdaki iptal davasının konusu olmadığını, ancak davalının bu kapsamda talep ettiği yasal vekalet ücretine ilişkin davanın ön inceleme aşaması gerçekleşmeden dosyadan azledildiğini, bu durumda yasal vekalet ücretinin yarısına hükmedilmesi gerektiğini ileri sürerek; Türkiye Barolar Birliği Tahkim Merkezinin 2023/37 E. ve 14.02.2024 tarihli kararının iptaline karar verilmesini istemiştir.
 
@@ -81,6 +85,8 @@ Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri Kanunu’nu
 
 ## Yargıtay 11. HD 2025/4681 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1165732100)
+
 Davacı vekili dava dilekçesinde; davalının ... Tahkim Kurumu (DIS) nezdinde açtığı davanın reddedildiğini, işbu davaki tenfiz taleplerinin, tahkim kararında hükmedilen vekâlet ücreti ile yargılama giderlerine yönelik olduğunu, taraflar arasındaki uyuşmazlığın kaynaklandığı acentelik sözleşmesinde tahkim şartı bulunduğunu, yabancı hakem kararının ... Hukuku uyarınca kesinleştiğini, verildiği ülkede kararın iptali için dava açılmadığını, Türkiye'nin Yabancı Hakem Kararlarının Tenfizi Hakkındaki .. ... Sözleşmesi'ne (.. ... Sözleşmesi) taraf olduğunu, tahkim kararına konu davanın bizzat davalı tarafından açıldığını, bu sebeple davalının tahkim şartının geçerli olmadığını ileri süremeyeceğini, davalının hakem tayininden haberdar edildiğini, tahkim sözleşmesinde uyuşmazlığın DIS kurallarına göre çözümleneceğinin kararlaştırıldığını, tenfizi istenen hakem kararının Türk Hukuku'na göre aranan tenfiz şartlarını taşıdığını ileri sürerek DIS'ın 20.02.2018 tarihli ve SV-JR-623/16 sayılı dosyasından verdiği kararın tenfizine karar verilmesini talep etmiştir.
 
 …
@@ -97,6 +103,8 @@ Cumhuriyeti arasındaki sözleşmede karşılıklılık ilkesinin benimsendiği,
 VI.SONUÇ: Yukarıda açıklanan nedenlerle, davalı vekilinin temyiz itirazlarının reddi ile Bölge Adliye Mahkemesince verilen kararın HMK'nın 370/1 hükmü uyarınca ONANMASINA …
 
 ## Yargıtay 6. HD 2025/2024 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1157569200)
 
 Davacı vekili dava dilekçesinde; taraflar arasında danışmanlık sözleşmesi imzalandığını, davalının sözleşmede yer alan edimlerini yerine getirmemesi nedeniyle sözleşmenin feshedildiğini, davalı tarafından sözleşme kapsamında düzenlenen faturaya dayalı icra takibi başlatıldığını, takibe davacı tarafından itiraz edildiğini, davalı tarafından sözleşme kapsamındaki tahkim şartı nedeniyle tahkim davası açıldığını, edimin yerine getirilmediği içerikli cevap dilekçesi ile tahkim davasına cevap sunduklarını, tahkim yargılamasında düzenlenen bilirkişi raporuna karşı itirazlarının değerlendirilmediğini, sahte delil iddiasına ilişkin inceleme yapılmadığını, tahkim yargılamasında kararın sahte delile dayanmak suretiyle verildiğini, bu hususun yargılamanın yenilenmesi sebebi olduğu gibi tahkim kararının iptal sebebi de olduğunu, sözleşmedeki edimlerin yerine getirilmediği iddialarının incelenmediğini, kararda sahte delile ilişkin itirazları yönünden inceleme bulunmadığını, taraflar arasındaki sözleşmenin yetkisiz temsilci tarafından imzalandığını belirterek Hukuk Muhakemeleri Kanunu'nun 439/2-a, e, f maddeleri uyarınca İstanbul Tahkim Merkezi'nin 2024/DA-280 referans nolu dosyasında verilen
 23.08.2024 tarihli kararın iptaline karar verilmesini talep ve dava etmiştir.
@@ -116,6 +124,8 @@ Yukarıda yer alan açıklamalar dikkate alınarak; davalı - karşı davacı ta
 Yukarıda (7) no'lu bentte yazılı sebeplerle temyiz olunan Bölge Adliye Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 11. HD 2024/5831 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1065005000)
 
 Davacı vekili dava dilekçesinde; müvekkilinin Avrupa'nın lider beyaz eşya sanayi şirketi olup Almanya'da mukim bir şirket olduğunu, davalılar tarafından 07.10.2013 tarihinde müvekkili ile Almanya'da mukim Deutsche Bank AG isimli bankaya karşı Milletlerararası Ticaret Odası nezdinde bir tahkim davası ikame edildiğini, davalılar ile müvekkili arasında herhangi bir tahkim sözleşmesi yer almamakla birlikte müvekkilinin hakem heyetinin yetkisine itiraz etmediğini, uyuşmazlığın tahkim yoluyla çözümlenmesine onay verdiğini, akabinde taraflar ve hakem heyetinin tahkim görev belgesini imzaladıklarını, yapılan yargılama sonucunda 06.02.2017 tarihli kararın verildiğini, davalıların süresi içerisinde hakem kararına karşı iptal davası açmadıklarını, kararın taraflar açısından bağlayacağı hâle geldiğini, kararda davalıların, müvekkilinin tahkim davası yüzünden katlanmış olduğu toplam 544.230,00 USD ile 1.900.487,13 euro tutarındaki masrafın hakem kararının verildiği tarihten itibaren işleyecek faizi ile davalılar tarafından müvekkiline ödenmesine karar verildiğini, eda hükmü içeren kararın davalıların Türkiye'de malvarlıklarının bulunması sebebiyle tenfizinin gerektiğini, kararda hükmedilen
 masraflardan 1.637.815,00 USD'sinin davalı ...'den tahsil edildiğini, müvekkilinin davalılardan bakiye alacağının 926.940,44 euro olduğunu beyanla Milletlerarası Ticaret Odası (MTO/ICC) nezdinde görülmüş olan 19768/GFG/ZFD numaralı tahkim yargılaması çerçevesinde verilen 06.02.2017 tarihli hakem kararının, Yabancı Hakem Kararlarının Tanınması ve İcrası Hakkındaki New York Sözleşmesi (New York Sözleşmesi) ile 5718 sayılı Milletlerarası Özel Hukuk ve Usul Hukuk Hakkında Kanun (5718 sayılı Kanun) hükümleri gereğince müvekkilinin bakiye alacağı olan 926.940,44 euro anapara alacağı ve 07.02.2017 tarihinden itibaren işleyecek faizi yönünden tenfizine karar verilmesini talep etmiştir.
@@ -139,6 +149,8 @@ kamu düzenine aykırı olmadığı, davalıların kamu düzenine aykırılık s
 Davalılar ..., ... ve ... vekilinin temyiz itirazlarının kabulü ile Bölge Adliye Mahkemesinin 01.02.2023 tarihli ek kararının KALDIRILMASINA …
 
 ## Yargıtay 6. HD 2024/504 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/998959700)
 
 Bölge Adliye Mahkemesi kararı davalı vekili tarafından duruşmalı temyiz edilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, 05/02/2024 tarihinde duruşma yapılmasına ve duruşma gününün taraflara davetiye ile bildirilmesine karar verilmiştir.
 
@@ -166,6 +178,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanunun 370 nci 
 
 ## Yargıtay 11. HD 2022/2002 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/755544400)
+
 Davacı vekili, taraflar arasında akdedilen bayilik sözleşmesini davalı ihlal ettiği gibi cari hesap borcunu da ödemediğini, cari hesap alacağının ve 100.000,00 Euro cezai şart bedelinin tahsili için Milletlerarası Tahkim Kanunu'na dayalı olarak İstanbul Ticaret Odası nezdinde tahkim başvurusunda bulunulduğunu, davalının karşı davası ile 100.000,00 Euro cezai şart istediğini, tahkim yargılaması sonunda asıl davada davacının cezai şart isteminin reddine, cari hesap alacağının 16.212,267 TL yönünden kısmen kabulüne, karşı davanın reddine karar verildiğini, oysa müvekkilinin tüm taleplerinin dosya kapsamından kabulü gerektiği gibi talebe rağmen kabul edilen cari hesap alacağına ihtar tarihi olan 28.05.2013'den itibaren faize hükmolunmamasının ve yine asıl dava kısmen kabul edildiği halde müvekkili davacı yararına vekalet ücretine hükmolunmamasının doğru olmadığı ileri sürerek tahkim kararının asıl dava yönünden iptaline karar verilmesini istemiştir.
 
 …
@@ -177,6 +191,8 @@ Mahkemece, tüm dosya kapsamına göre; hakem heyeti kararında vekalet ücretin
 SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 11. HD 2020/5941 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/630208500)
 
 Davacı vekili, taraflar arasında 03.03.2011 tarihinde öğütülmüş Ukrayna Buğdayı alım satımı konusunda sözleşme imzalandığını, davacının tüm edimlerini yerine getirdiğini, sözleşmede çekişme halinde Gafta Tahkim Kurallarının uygulanacağının kararlaştırıldığını, davalının sözleşmeden kaynaklanan edimlerini yerine getirmemesi üzerine sözleşmedeki tahkim şartına istinaden 18.01.2012 tarihli hakem heyeti kararını temin ettiklerini, hakem kararında davacıya 202.939,71 USD anapara ve faizlerinin ve hakem yargılama masraflarının ödenmesine karar verildiğini, davalının hakem kararındaki parayı ödemediğini ve hakem kararının verildiği İngiltere ile Türkiye'nin New York Sözleşmesi’ne taraf olduklarını iddia ederek 125 Nolu Gafta Tahkim Kuralları gereğince verilmiş olan 18.01.2012 tarihli, 14-423 tahkim nolu hakem heyeti kararının tanınması ve tenfizine karar verilmesini talep ve dava etmiştir.
 
@@ -190,6 +206,8 @@ heyeti kararının diğer yasal koşulları içermesi halinde ülkemizde tenfiz 
 Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 15. HD 2019/5138 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/566984500)
 
 Yine 6100 sayılı HMK'nın 442/ 4 maddesinde " Taraflar aksini kararlaştırmadıkça yargılama giderleri haksız çıkan tarafa yüklenir. Davada her iki taraf da kısmen haklı çıkarsa, yargılama giderleri haklılık durumuna göre taraflar arasında paylaştırılır." hükmü bulunmakta olup, bu hükme göre iptâl davasında yapılan giderlerin davada haksız çıkan tarafa yüklenilmesi gerekir. Somut olayda; Davacı yüklenici açtığı hakem kararının iptâli davasında hakem heyeti kararının iptâline karar verilmesini istemiş, mahkemece yapılan yargılama sonucunda davanın kabulüne ve hakem kararının iptâline karar verildiğine göre yargılama giderinin davalıdan tahsiline karar verilmesi gerekirken yargılama giderlerinin davacı üzerinde bırakılmasına karar verilmesi doğru olmamış, kararın bu nedenle davacı yararana bozulması gerekmiştir.
 

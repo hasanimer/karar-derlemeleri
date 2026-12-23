@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 13. HD 2025/2182 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1186813000)
+
 Davacı vekili dava dilekçesinde özetle; davacı şirketin 27/04/2023 tarihinde Kazakistan merkezli "... ... Service LLC" firması ile forwarding sözleşmesi akdedildiğini, bu sözleşme kapsamında 14.408,20 USD taşıma bedeli karşılığında malların Almanya'dan Kazakistan'ın Uralsk şehrine taşınması hususunda anlaşıldığını, taşınacak ürün kodları ...olduğunu, anlaşmada malların Türkiye'den transit olarak geçeceğini, sözleşme gereğince malların taşınması için davalı ... firması ile 24/11/2022 tarihinde sözleşme akdedildiğini, malların tırlara yüklenerek İstanbul'daki depoya sağlam bir şekilde teslim edildiğini, ...
 
 …
@@ -37,6 +39,8 @@ Mahkemece yapılacak iş, tahkim itirazının tüm davalılar yönünden geçerl
 İstanbul 4. Asliye Ticaret Mahkemesi'nin 25/03/2025 tarih ve 2024/768 Esas ve 2025/251 Karar sayılı kararının HMK'nın 297, 353/1-a6 maddeleri uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 14. HD 2025/1915 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188102000)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ:İlk Derece Mahkemesince yapılan yargılama sonucunda; "...Dava 6098 sayılı TBK'nın 212/2. maddesinde göre ticari satım sözleşmesinde satıcının temerrüdü iddiasına dayalı tazminatın tahsili amacıyla başlatılan ilamsız icra takibine vaki itirazın İİK 67. Maddesine göre iptali talebidir.Taraflara usulüne uygun davetiyeler tebliğ edilmiş olup, ... sayılı takip dosya UYAP sureti dosyamız içerisine alınmıştır.... sayılı takip dosyası incelendiğinde; davacı tarafından davalı şirketinde içerisinde bulunduğu borçlular aleyhine toplam 4.796.498,27 USD üzerinden takip başlattığı, borçluların itirazı üzerine takibin durdurulduğu anlaşılmıştır.
 
@@ -56,6 +60,8 @@ Somu olayda davacı vekilince, dava dilekçesi ekinde sekiz adet davalı tarafı
 KARAR:Yukarıda açıklanan gerekçelerle;1-HMK'nın 353/1.a.6. maddesi uyarınca, ilk derece mahkemesinin istinafa konu kararının kaldırılmasına …
 
 ## İstanbul BAM 45. HD 2025/1536 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188179400)
 
 Davacı vekili dava dilekçesinde özetle; müvekkili firma ile davalı firma arasında 19/01/2024 tarihli 00587260 sıra nolu "Denetim ve Tasdik Sözleşmesi" akdedildiğini, müvekkili sözleşme gereği yükümlülüğünü yerine getirdiğini ve davalıya sunduğu hizmet karşılığında fatura keserek tebliğ ettiğini, faturaların ödenmemesi sebebiyle alacağın tahsili için Bakırköy İcra 16. Dairesi'nin ... E. Sayılı takibi başlatıldığını ancak davalı firma borçlu olunmadığından bahisle takibe ve ferilerine itiraz ettiğini beyan ederek, itirazın iptaline, icra inkar tazminatına hükmedilmesine karar verilmesini talep ve dava etmiştir.
 
@@ -77,6 +83,8 @@ Yalnızca iki tarafın iradeleriyle tasarrufta bulunabilecekleri konularda tahki
 Davacı vekilinin istinaf başvurusunun 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 353/1.b.l bendi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 16. HD 2025/1190 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1179210500)
 
 Davalı vekili cevap dilekçesinde özetle; davacı tarafın taleplerini dayandırdığı sözleşmede açık ve kesin bir tahkim şartının bulunduğunu, öncelikle tahkim itirazları nedeniyle usulden reddi gerektiğini, müvekkili şirketin sözleşme konusu yazılım ve sistemlerin teslimi ve kullandırılması hususunda sözleşmesel yükümlülüklerini tümüyle ve eksiksiz şekilde yerine getirmiş olmasına karşın davacı şirketin tümüyle haksız ve mesnetsiz iddialarla sözleşmeyi haksız şekilde feshettiğini savunarak davanın usulden reddini, aksi halde esastan reddini istemiştir.
 
@@ -134,6 +142,8 @@ Davacı vekilinin istinaf başvurusunun ESASTAN REDDİNE …
 
 ## Ankara BAM 23. HD 2025/992 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1181941400)
+
 Davacı vekili özetle; taraflar arasında satış ve eser sözleşmesi imzalandığını, davalının sözleşme tarihinden kısa süre sonra teslim tarihini ötelemeye çalıştığını, ekipmanın zamanında teslim edilmemesi halinde YEKDEM teşviklerinden yararlanma imkanlarının ortadan kalkma riski bulunduğundan zarara uğrayacaklarını değerlendirerek davalının süre uzatım taleplerinin kabul edilmediğini, davalının sözleşmeyi eylemli ve haksız olarak 2019 yılında feshettiğini, buna rağmen bir yıl sonra ihtarname göndererek cezai şart talebinde bulunduğunu, müvekkilinin de cevabi ihtarname ile cezai şart talebinde bulunduğunu ve Bakırköy 2. Asliye Ticaret Mahkemesi'nin 2024/993 esas sayılı itirazın kaldırılması ve iflas talepli davayı açtığını, müvekkilinin cezai şart alacağının tahsili için başlattığı Ankara 5.
 
 …
@@ -154,6 +164,8 @@ HMK m. 353/1.a.4 gereğince, Ankara 3. Asliye Ticaret Mahkemesi'nin 2025/164 E.,
 
 ## İstanbul BAM 45. HD 2025/819 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1158679700)
+
 İLK DERECE MAHKEMESİ KARARI Mahkemece; ''...Somut olayda; taraflar arasında imzalanan tasdik sözleşmesi ve KDV iadelerine yönelik sözleşmelerin incelenmesinde; Özel Hükümler başlıklı 5. Maddede; sözleşmeden doğan uyuşmazlıkların (işbu sözleşmenin 2.e maddesindeki...alacaklar için kanuni takibe geçer) hükmü hariç, Hakem Kurulunca karar bağlanacağının, Hakem Kurulunun Yeminli Mali Müşavir Odasının seçeceği bir oda üyesinin başkanlığında taraflarca seçilecek birer üye olmak üzere üç kişiden oluşacağının kararlaştırıldığı görülmekle HMK 114.
 
 …
@@ -165,6 +177,8 @@ Açıklanan nedenlerle taraf vekillerinin istinaf talebi kabul edilerek kararın
 H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Taraf vekillerinin istinaf başvurusunun KABULÜ ile İstanbul Anadolu 2. Asliye Ticaret Mahkemesi'nin 2022/248 E. 2024/1026 K. sayılı 10/12/2024 tarihli kararının 6100 sayılı HMK'nın 353/1.a.6 maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 43. HD 2025/506 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1142307100)
 
 CEVAP:Davalılar vekili cevap dilekçesinde özetle; Davalı ... AŞ ve ... AŞ vekili tarafından verilen cevap dilekçesinde özetle; ... işi adlı metro inşası yapımı taahhüdünde bulunulduğunu, bu kapsamda 01.02.2005 tarihli sözleşmenin imzalandığını, sözleşmenin 46. Md. gereğince tahkim şartı bulunduğunu, öncelikle uyuşmazlığın tahkim yoluyla çözümlenmesi gerektiğini, yüklenici tarafından yapımı üstlenilen işin işverenliğinin 30.06.2011 tarihli protokol ile ... tarafından ... Belediye Başkanlığına devredildiğini, 01.02.2005 tarihli sözleşmeye konu tüm hak ve alacakların da ...’ye devredilmiş olması nedeniyle ...’nin davacı ehliyeti bulunmadığını, görev yetki ve husumet itirazında bulunduklarını, işveren ... tarafından ihale edilen söz konusu metro inşaatı işinin ...’nin emir ve talimatı ile onun yardımcısı konumundaki müşavir firma ... Şti. nin kontrol ve denetiminde emanet usulü yürütülen bir iş olduğunu, davaya konu ...
 Yapı Kooperatifine ait istinat duvarının hasarlanmasında ortaklığın bir sorumluluğunun olmadığını, meydana gelen hasarların metro inşaası ve ortaklığın faaliyetleri sonucu oluşmadığını, duvarlardaki dizayn ve inşaat hatalarından kaynaklandığını, ... tarafından kaleme alınan 31.08.2009 tarihli yazıda hasar sebebinin detaylı açıklandığını, kamu güvenliğini temin amacıyla istinat duvarının yıkılmasını müteakip bu bölgedeki molozların kaldırtılması ve yıkılmış alanın yaya ve araç güvenliğine karşı tehdit oluşturması sebebiyle Ulaşım ve Trafik Düzenleme Kurulu kararı aldırılarak yol daraltma ve yaya kaldırımı kapatma işlemlerinin yapılmasının ... talimatı ile ortaklık sorumluluğunda olmamasına rağmen temin edildiği, açılan davanın haksız ve mesnetsiz olduğu, bunun yanı sıra 01.02.2005 tarihli sözleşmeye konu tüm hak ve alacakların 30.06.2011 tarihli protokol ile ...’ye devredildiği, bu doğrultuda ... ile ortaklık arasında imzalanan 08.08.2011 yürürlük tarihli mutabakat zaptı ile ortaklık tarafından ... aleyhine tahkim yoluyla başlatılan tüm davalardan feragat edilmiş bunun karşılığında da işin ...’ye devri öncesinde ilgili taraflar arasındaki her türlü iş ve işlemler hakkında tarafların
@@ -190,6 +204,8 @@ Somut olayda uyuşmazlık, taraflar arasında sözleşme veya işin icrasıyla i
 HÜKÜM:Yukarıda açıklanan nedenlerle: 1-Davalılar vekillerinin istinaf başvurularının HMK'nın 353(1)b-1 maddesi uyarınca ayrı ayrı ESASTAN REDDİNE …
 
 ## Ankara BAM 31. HD 2025/206 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1126672000)
 
 Davalı vekili tarafından verilen cevap dilekçesinde özetle; Müvekkili kurum aleyhine açılmış olan hukuka aykırı davanın reddi gerektiğini, davanın zamanaşımı süresinden sonra açılmış olması nedeniyle zamanaşımı nedeniyle reddi gerektiğini, davacının sözleşme gereği yapımını üstlendiği işin yapımını; sözleşmeye, eklerine, projesine, iş programına ve işin devamında ...
 

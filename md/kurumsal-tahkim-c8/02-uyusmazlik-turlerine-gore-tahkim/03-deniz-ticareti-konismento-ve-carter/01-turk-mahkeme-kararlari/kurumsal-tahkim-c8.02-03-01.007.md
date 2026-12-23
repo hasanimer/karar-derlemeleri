@@ -54,6 +54,8 @@ HMK'nın 353/1.b.1. maddesi uyarınca, asıl ve birleşen davalarda her iki tara
 
 ## İstanbul BAM 14. HD 2026/126 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194466700)
+
 Davacı vekili dava dilekçesinde özetle; ...AŞ'ye ait emtiaları Türkiye'den İspanya'ya nakliyesi işinin davalılar tarafından üstlenildiğini, taşımaya konu emtianın ...gemisine, 29.04.2017 tarihli, 1 nolu konşimento tahtında tam ve sağlam olarak yüklendiğini, emtiaların varış adresine ulaşmasına müteakip yapılan kontrollerde kırılmak suretiyle hasarlar meydana geldiğinin tespit edildiğini ve alıcısı tarafından hasarlı olarak teslim alındığını, taşıma konusu emtiayı hasarsız olarak teslim almış olduğu sabit olan davalıların, taşıma süresinde ve sorumlulukları altında meydana gelen hasardan sorumlu olduğunu, 8.950.00 Euro toplam zararın tespit edildiğini, müvekkili şirket tarafından sigortalısına ödendiğini, sigortalının zararını tazmin etmiş olan müvekkili şirketin TTK ve poliçe hükümleri gereğince halefiyet ve temlik esasına göre sigortalısının haklarını devraldığını, İstanbul Anadolu .... İcra Müdürlüğünün ... Esas sayılı dosyası ile icra takibine geçildiğini, davalıların itirazı üzerine takibin durduğunu beyanla, İstanbul Anadolu ... İcra Müdürlüğünün ...
 Esas sayılı dosyasına yapılan itirazın iptali ile takibin devamına, %20 oranından az olmamak üzere icra inkâr tazminatının davalılardan tahsiline karar verilmesini talep ve dava etmiştir.
 
@@ -79,6 +81,8 @@ HMK'nın 353/1.b.1 maddesi uyarınca, davacı vekilinin istinaf başvurusunun es
 
 ## İstanbul BAM 13. HD 2025/2181 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187018000)
+
 Esas davada davacı vekili dava dilekçesinde özetle; Müvekkili ... Sigorta A.Ş., sigortacılık işi ile iştigal eden Türkiye’nin önde gelen sigorta şirketlerinden biri olduğunu, dava dışı müvekkili sigortalısı ... ... S.A ve ... ... Sanayi A.Ş.' ye ait emtia, taşıma sırasında oluşabilecek rizikolara karşı Nakliyat Emtia Sigorta Poliçesi ve Abonman Sözleşmesi ile müvekkili tarafından teminat altına alındığını, müvekkili şirket sigortalısına ait üretim tesisi reaktörü emtiası ... numaralı konşimento tahtında Hindistan'dan Mersin'e taşınmak üzere ... IMO numaralı ... ... gemisine hasarsız bir şekilde yüklendiğini, söz konusu emtia, 11 adet sandık muhteviyetı emtia ve reaktör ünitesi Adani Hazira Limanı'ndan ... IMO numaralı ... ... gemisine yüklenmiş olup, Mersin Limanı'na doğru yola çıktığını, reaktör ünitesi emtiası, söz konusu geminin sevkiyatı sırasında Umman Denizi civarında zincirlerinden kurtularak denize düştüğünü, meydana gelen hasarın fark edilmesi akabinde, sigortalı şirket tarafından davalılara dava konusu hasara ilişkin olarak ihtarname gönderildiğini, davalı ... ... ... ... ... Ye İzafeten ... Den Taş Ve Tic.
 A.Ş ... numaralı konşimentoyu düzenlemek ve taşıma işlemini fiilen gerçekleştirmek suretiyle somut olaya konu taşımada TTK m.1191 gereğince "fiili taşıyan" olarak, davalı ... ... Gemisi Donatanı Henrıcus J Shıppıng ... Co Ya İzafeten ... Den Taş Ve Tic. A.Ş söz konusu geminin donatanı olup yine meydana gelen hasardan sorumlu olduğunu, davalı ... Logıstıcs Spaın S.l.u.
 
@@ -103,6 +107,8 @@ Asıl davada davacının ve birleşen davada davacının istinaf başvurusunun 6
 
 ## İstanbul BAM 13. HD 2025/1645 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1180264500)
+
 Davacı vekili dava dilekçesinde özetle; Müvekkillerine ait 2.813,114 Kg mermer ve traverten emtiasının Aliağa İzmir Limanı'ndan, Port ... Miami ABD Limanı'na ... isimli gemi ile taşınması için müvekkilleri ile dava dışı akdi taşıyanlar ... Lojistik Ltd Şti. ve ... ...
 
 …
@@ -115,6 +121,8 @@ GMBH'nın tahkim itirazının yerinde olduğu değerlendirilerek, bu doğrultuda
 Davacıların istinaf başvurusunun KABULÜ ile; İstanbul 17. Asliye Ticaret Mahkemesi'nin 14/05/2025 tarih ve 2023/523 Esas ve 2025/368 Karar sayılı kararının HMK'nın 353/1-a6 maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 14. HD 2025/1252 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1160155000)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ İlk Derece Mahkemesince yapılan yargılama sonucunda; "...Dava; yükte meydana gelen eksiklik nedeniyle nakliyat sigorta poliçesi kapsamında sigortalıya ödenen hasar bedelinin davalıya rücu edilmesi istemiyle başlatılan icra takibine itirazın iptali davasıdır. Davalı vekili cevap süresi içerisinde milletlerarası tahkim itirazında bulunmuş olduğundan tahkim ilk itirazının öncelikle değerlendirilmesi gerekmektedir. Dava dışı sigortalı ...Sanayi ve Ticaret Anonim Şirketi tarafından Letonya'da mukim ...'dan satın alınan Potasyum Klorür emtiasının Norossiysk Limanı'nında Samsun Limanına 14/02/2022 tarihli konişmento tahtında ... gemisi ile taşındığı, konişmento kayıtlarına göre sigortalının gönderilen konumunda olduğu anlaşılmaktadır. Konişmentonun ön yüzünde 25/01/20222 tarihli çarter partiye atıf yapıldığı, atıf yapılan çarter partide İngiliz Hukuku'nun uygulanacağı ve ihtilafların çözümü için İngiltere Londra'da tahkime gidileceğinin kararlaştırılmış olduğu görülmektedir.
 Dava dışı sigortalının yükü teslim aldığı anlaşıldığından konişmento kayıtları ve çarter partide kabul edilen tahkim şartı ile bağlı olup bu durumda dava konusu uyuşmazlığın İngiliz Hukuku'na göre Londra'da tahkime tabi olması nedeniyle Türk Mahkemelerinin görevli olmadığı anlaşıldığından tahkim şartına göre mahkememizin görevsizliği nedeniyle davanın usulden reddine dair aşağıdaki şekilde karar vermek gerekmiştir." gerekçesiyle, davalı vekilinin tahkim itirazının kabulü ile mahkemenin görevsizliği nedeniyle davanın usulden reddine karar verilmiştir. Bu karara karşı, davacı vekilince istinaf başvurusunda bulunulmuştur.

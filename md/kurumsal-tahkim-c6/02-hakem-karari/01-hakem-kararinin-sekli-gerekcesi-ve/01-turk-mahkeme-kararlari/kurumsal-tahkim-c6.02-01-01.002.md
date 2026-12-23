@@ -157,6 +157,8 @@ Temyiz olunan Bölge Adliye Mahkemesi (İlk Derece) kararının davacı yararın
 
 ## Yargıtay 4. HD 2025/17212 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204249700)
+
 Davacı vekili dava dilekçesinde; davalı tarafından Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası (ZMSS) Poliçesi ile teminat altına alınan aracın 13.08.2022 tarihinde karıştığı trafik kazası sonucu yolcu olan davacının yaralanarak malul kaldığını belirterek ve belirsiz alacak davası olarak, fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik 10.000.00 TL sürekli iş göremezlik, 100.00 TL geçici iş göremezlik, 100,00 TL geçici bakıcı gideri tazminatı ile 6.000,00 TL masrafın temerrüt tarihinden itibaren işleyecek avans faiziyle birlikte davalıdan tahsiline karar verilmesini talep etmiş; bedel artırım dilekçesiyle taleplerini geçici iş göremezlik tazminatı açısından 9.984,53 TL'ye yükseltmiştir.
 
 …
@@ -173,6 +175,8 @@ KARAR kısmının (1) no'lu bendindeki “6.390,10 TL geçici bakıcı giderinin
 Değerlendirme bölümünün (2) numaralı bendinde açıklanan sebeplerle davacı vekilinin temyiz itirazlarının kabulü ile temyiz olunan İtiraz Hakem Heyeti kararının BOZULMASINA …
 
 ## Yargıtay 4. HD 2025/15470 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188604700)
 
 Davacı vekili dava dilekçesinde; davalı ... tarafından Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası (ZMSS) Poliçesi ile teminat altına alınan aracın 15.06.2022 tarihinde karıştığı trafik kazası sonucu yolcu olan ...'ın vefat ettiğini belirterek davacı annesi için belirsiz alacak davası olarak şimdilik 15.000,00 TL destekten yoksun kalma tazminatının kaza tarihinden itibaren işleyecek avans faizi ile birlikte sigorta şirketinden tahsiline karar verilmesini talep etmiş; bedel artırım dilekçesiyle taleplerini 500.000,00 TL'ye yükseltmiştir.
 
@@ -191,6 +195,8 @@ Davalı vekilinin tüm temyiz itirazlarının reddi ile temyiz olunan İtiraz Ha
 
 ## Yargıtay 4. HD 2025/15338 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1197873500)
+
 Davacı vekili dava dilekçesinde; 16.06.2022 tarihinde davacının sevk ve idaresindeki motosiklet ile davalıya Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası (ZMSS) Poliçesi ile sigortalı aracın karıştığı çift taraflı trafik kazasında davacının yaralanarak malul kaldığını belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla belirsiz alacak olarak şimdilik 14.000,00 TL sürekli iş göremezlik tazminatı, 500,00 TL geçici iş göremezlik tazminatı ve 500,00 TL geçici bakıcı gideri tazminatı olmak üzere toplam 15.000,00 TL tazminatın temerrüt tarihinden itibaren işleyecek avans faiziyle birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -208,6 +214,8 @@ Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabul�
 
 ## Yargıtay 4. HD 2025/13859 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1186696400)
+
 Davacı vekili dava dilekçesinde; Sigorta Tahkim Komisyonu nezdinde müvekkili aleyhine açılan tazminat davasının kabul edildiğini, bu karar kesinlik sınırı altında olduğundan temyiz edilemediğini ve icra dosyasına ihtirazi kayıtla ödeme yapıldığını belirterek hakem kararının iptaline karar verilmesini talep etmiştir.
 
 …
@@ -223,6 +231,8 @@ Bölge Adliye Mahkemesinin (İlk Derece Mahkemesi Sıfatıyla) yukarıda tarih v
 Davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 4. HD 2025/12531 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187799300)
 
 Davacı vekili dava dilekçesinde; davalı tarafından düzenlenen ZMMS poliçesi ile sorumluluğu temin edilen aracın 13.11.2021 tarihinde yaya konumunda olan davacıya çarpması sonucu meydana gelen kazada davacının yaralanarak malul kaldığını, bu nedenle fazlaya ilişkin hakları saklı kalmak kaydı ile 100,00 TL sürekli iş göremezlik tazminatı, 50,00 TL geçici iş göremezlik tazminatı ve 50,00 TL geçici bakıcı gideri ile 2.040,00 TL adli rapor ücretinin kaza tarihinden itibaren işleyecek avans faizi ile davalıdan tahsilini talep etmiş, ıslah ile talebini 444.769,00 TL olarak belirlemiştir.
 

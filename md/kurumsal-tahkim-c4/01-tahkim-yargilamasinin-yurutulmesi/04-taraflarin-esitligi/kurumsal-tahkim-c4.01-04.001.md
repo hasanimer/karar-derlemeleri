@@ -70,6 +70,8 @@ Davalı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel D
 
 ## Yargıtay HGK 2023/1348 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/984243600)
+
 Davacı vekili dava dilekçesinde; davalı tarafından İstanbul 15. Asliye Ticaret Mahkemesinin 2014/1571 Esas sayılı dosyasında müvekkilinin hâkim ortağı olduğu ... Grup isimli şirket ile iş geliştirme, …
 
 …

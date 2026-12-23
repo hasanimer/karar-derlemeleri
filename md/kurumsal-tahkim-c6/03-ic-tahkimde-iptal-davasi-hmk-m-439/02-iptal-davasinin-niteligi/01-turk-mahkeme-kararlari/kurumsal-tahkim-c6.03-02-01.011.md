@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 12. HD 2022/1830 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/847352100)
+
 İLK DERECE MAHKEMESİ KARARI: Mahkemece, davalılar tarafından hakem kararının iptali için açılan davada İstanbul BAM. 14.
 
 …
@@ -40,10 +42,14 @@ HÜKÜM:Yukarıda açıklanan nedenlerle: Davalılar vekilinin istinaf başvurus
 
 ## İstanbul BAM 15. HD 2022/523 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/745499100)
+
 Hakem Prof.Dr. ... tarafından 10/07/2017 tarihli, 2016/5 sayılı karar ile, davacının davasının tümü ile reddine karar verilmiştir. Hakem kararı, hakem ve iptal davası davacısı iş sahibine 12/07/2017 tarihinde tebliğ edilmiş, davacı tarafça 10/08/2017 tarihinde istinafa konu eldeki dosya ile hakem kararının iptali davası açılmıştır. Açılan iptal davasında mahkemece 14/12/2017 tarih, 2017/1218 Karar sayılı karar ile, davaya bakmaya Bölge Adliye Mahkemelerinin görevli olduğu gerekçesiyle görevsizlik nedeniyle dava şartı yokluğundan davanın reddine karar verilmiştir. Mahkeme kararına karşı davacı tarafın istinaf kanun yoluna başvurması üzerine dosya Dairemize gönderilmiş, Dairemizin 10/07/2018 tarih, 2018/1182 Esas, 2018/952 Karar sayılı kararı ile, dosyanın temyiz kanun yoluna tabi olduğu belirtilerek temyiz incelemesi yapılmak üzere Yargıtay'a gönderilmesi için yerel mahkemesine geri çevrilmesine karar verilmiş, Yargıtay 15.Hukuk Daire'since 20/09/2018 tarihli karar ile mahkemenin görevsizlik kararı onanarak kesinleşmiştir. Yargıtay'ca dava dosyası İstanbul 4. Asliye Ticaret Mahkemesi'ne geri gönderilmiş ve Yargıtay ilamı davacıya 24/10/2018 tarihinde tebliğ edilmiştir.
 Davacı vekili 06/03/2020 tarihli dilekçesi ile, dosyanın kesinleştiğinden bahisle bakiye gider avansının taraflarına iade edilmesini istemiş, mahkemece dosya resen ele alınarak davacı tarafça yasal süresi içerisinde dosyanın görevli mahkemeye gönderilmesi talebinde bulunulmadığı gerekçesiyle 12/03/2020 tarihli ek karar ile davanın açılmamış sayılmasına karar verilmiştir.
 
 ## İstanbul BAM 13. HD 2021/1214 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/682168900)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ: İstanbul 9. Asliye Ticaret Mahkemesi' nin 13/12/2016 tarih ve 2014/1376 Esas - 2016/766 sayılı kararı ile; " İddia, savunma, alınan bilirkişi kök ve ek raporu ve tüm dosya kapsamı birlikte değerlendirildiğinde, …
 
@@ -58,6 +64,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Dairemizin 19/09/2019 tarih ve 2019
 
 ## İstanbul BAM 44. HD 2021/433 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/652842300)
+
 439 Hükmünün Amacının; tahkimde çabukluğu ( hızlılığı) temin etmek olduğunu, HMK ile tahkimin hızlılığını temin etmek için kanun koyucunun öncelikle hakem/ hakem heyeti kararlarına karşı, taraflarca sadece iptal davası (HMK m.439) açılmasını kabul ettiğini, hakem kararlarına karşı iptal sebeplerini sınırlı olarak saydığını ve hakem heyetinin hukuku doğru uygulayıp uygulamadığı meselesini iptal sebebi olarak düzenlenmediğini, mezkur kararda bu sayılı sebeplerin hiçbirisi mevcut olmadığından, davacı tarafın istinaf layihasının 1.6, 1.7, 1.8, 1.9 ve 1.10. maddelerinde ileri sürdüğü ve hukuki mesnedi bulunmayan itirazlarının reddi ile, istinaf layihasının 1.4 ve 1.5. Maddelerinde ileri sürdüğü itirazları ile 19.09.2017 tarihinde dosyaya sundukları istinaf layihasındaki tüm itirazları ve mahkemece re'sen dikkate alınacak sair nedenlerle, Yerel mahkeme kararının kaldırılmasını ve davanın reddine karar verilmesini istemiştir.İnceleme, 6100 Sayılı Hukuk Muhakemeleri Kanunu'nun (HMK)355. Maddesi hükmü uyarınca istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak kamu düzenine aykırı hususların olup olmadığı gözetilerek yapılmıştır.Davanın;
 HMK nun 439.maddesi gereğince hakem kararının iptali talebine ilişkin olduğu, davalının davacı ile aralarında bulunan 20/04/2017 tarihli sözleşmeye dayanarak geç teslimden kaynaklanan kira kaybı zararını talep ettiği, Bakırköy 10. Asliye Ticaret Mahkemesi'nin 2012/655 esas ve 2013/349 karar sayılı dosyasına kayıtlı davada, hakem heyetince talebin kısmen kabulüne karar verildiği, davacının, hakem heyetinin 22/12/2016 tarihli kararının iptalini talep ettiği tespit edilmiştir.Tahkim yargılamasında görevli mahkemeye ilişkin düzenlemeler HMK’nın 410 ve 439. maddelerinde yer almıştır. Son değişiklik öncesinde, HMK’nın 410. maddesinde tahkimde görevli ve yetkili mahkeme “Tahkim yargılamasında, mahkeme tarafından yapılacağı belirtilen işlerde görevli ve yetkili mahkeme, tahkim yeri Bölge Adliye Mahkemesi'dir.
 
@@ -71,6 +79,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1-Davalı ve davacı vekil
 
 ## İstanbul BAM 8. HD 2020/3149 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/583699800)
+
 Kırk bin Türk Lirasının üzerindeki kararlar için temyize gidilebilir” hükmü mevcuttur.
 Her ne kadar 6100 sayılı HMK'nın 439. maddesinin 1. bendinde Hakem kararına karşı yalnızca iptal davası açılabileceğine ilişkin düzenleme mevcutsa da sigorta sözleşmesinden doğan uyuşmazlıkların çözümlenmesine yönelik olarak sigorta tahkim sistemi ile ilgili usul ve esasları düzenleyen özel kanun niteliğindeki 5684 sayılı Sigortacılık Kanunu'nun uygulama önceliği olduğu gözetildiğinde, davacı vekilinin iptal talebinin usulden reddi gerekirken esasa girilerek hakem kararının iptaline karar verilmesi Sigorta Tahkim Komisyonu Kararına karşı Sigortacılık Kanunu'nun 30/12 maddesine göre itiraz ve temyiz yolu açık olup iptal davası açılamayacağına göre usul ve yasaya aykırı olup bozmayı gerektirir." şeklinde karar verilerek, İtiraz Hakem Heyeti kararının, HMK'nın 439. maddesine dayanılarak iptali istemine ilişkin davada dava şartı gerçekleşmeyeceğinden, usulden red kararı verilmesi gerektiği belirtilmiştir.Netice olarak HMK'nın 439. maddesinin 1. bendinde hakem kararına karşı yalnızca iptal davası açılabileceğine ilişkin düzenleme mevcutsa da ihtilafın çözümünde sigorta poliçesinden doğan uyuşmazlıkların çözümlenmesine yönelik olarak sigorta tahkim sistemi ile ilgili usul ve esasları
 düzenleyen özel kanun niteliğindeki 5684 sayılı Sigortacılık Kanunu'nun uygulama önceliği bulunduğu, 5684 sayılı Kanun'un 30/12.maddesi gereğince Sigorta Tahkim Komisyonunca verilen kararlar için 40.000,00 TL'nin üzerinde bulunması halinde temyiz kanun yolunun düzenlendiği, hakem kararının iptaline ilişkin HMK'nın 439. maddesine atıf yapılmadığından Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Kararına karşı HMK'nın 439. maddesine dayanılarak iptal davası açılmasının mümkün olmadığı, bu durumda sadece iptal davası açılabilecek tahkim kararlarına ilişkin olduğu belirgin bulunan HMK'nun443.maddesindek düzenlemeye dayanılarak iptal isteminde bulunulamayacağından, mahkemece açılan davanın HMK'nun 115/2 maddesi uyarınca; dava şartı yokluğunun reddine karar verilmesi gerekirken, yazılı biçim ve şekilde davanın reddine karar verilmesinde isabet bulunmamakta ise de, karar sonucu itibariyle doğru olduğundan, davacı vekilinin istinaf başvurusunun reddine karar verilmesi gerektiği sonucuna varılarak aşağıdaki biçimde hüküm tesis edilmiştir.
@@ -79,11 +89,15 @@ HÜKÜM: Gerekçe uyarınca;1-Yukarıdaki başlıkta yazılı bulunan mahkeme ka
 
 ## İstanbul BAM 14. HD 2020/917 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/597805500) ⚠ Bedesten künyesindeki karar tarihi (17.09.2020) metindeki hüküm tarihiyle (07.09.2020) uyuşmuyor; metin bu künyeye ait olmayabilir.
+
 Yukarıda açıklandığı üzere, MÖHUK'un 60. maddesine göre kesinleşmiş ve icra kabiliyetini kazanmış veya taraflar için bağlayıcı olan yabancı hakem kararları tenfiz istenebilir. MÖHUK'un 62. maddesinin 1. Fıkrasının (h) bendi uyarınca, hakem kararı tabi olduğu veya verildiği ülke hukuku hükümlerine veyahut tabi olduğu usule göre kesinleşmemiş yahut icra kabiliyeti veya bağlayıcılık kazanmamış veya verildiği yerin yetkili mercii tarafından iptâl edilmiş ise tenfiz mahkemesinin bu kararın tenfizi talebini reddetmesi gerekir. Somut olayda, dava konusu tenfizi istenen hakem kararına karşı verildiği yer ülkesinde iptal davası açıldığı iddia edilmediği gibi ICC Tahkim Kurallarına göre kararın kesin olduğu dikkate alındığında, hakem kararının infaz kabiliyeti kazandığı anlaşılmaktadır.Davalılar vekili, tenfize konu hakem kararına dayanak sözleşmedeki şirket yetkilisinin imzasına ve ICCA tahkim kararına itiraz ettiklerini ileri sürerek kararı istinaf etmiştir.
 Davalı vekilinin 2. cevap dilekçesi başlıklı sunduğu 30.03.2018 tarihli dilekçe içeriğindeki açıklamaları ile daha sonra şirket ortaklığından ayrılan ... tarafından sözleşmenin imzalandığı, şirketin eski ve yeni ortakları arasındaki sözleşmeler uyarınca bu tür tazminatlarda hukuki sorumluluğun eski ortaklarda bırakılması nedeniyle davaya bu şekilde cevap verildiği beyanları ile tenfizi istenen hakem kararına ilişkin yargılamaya davalının vekilleri aracılığı ile katıldıkları, bu yönde hakem yargılamasında bir iddiada ileri sürmedikleri gözetildiğinde, davalı vekilinin bu yöndeki istinaf nedenleri yerinde görülmemiştir. Hakem kararının ICC Tahkim kararları gereği kesin olduğu, yabancı hakem kararının kamu düzenine aykırı olmadığı ve yukarıda belirtilen tenfiz şartlarının somut olayda gerçekleştiği gözetildiğinde, ilk derece mahkemesince, hakem kararının tenfizine karar verilmesinde usule ve yasaya aykırılık görülmemiştir (Emsal Bkz.
 Yargıtay 11 HD, 16.07.2013 tarih, 2012/16024-2013/14728 E.K sayılı ilamı).Eldeki dava, yabancı hakem kararının tenfizi istemine ilişkin olup, hakem kararlarının tenfizi davalarında nispi harç alınacağına dair bir düzenleme bulunmadığından, maktu haç alınması gerekir. İlk derece mahkemesince yargılama harcı ile davacı yararına takdir edilen vekalet ücretinin, nispi değil maktu olarak belirlenmesi gereklidir. Bu durumda, ilk derece mahkemesince, nispi harç ile davacı yararına nispi vekalet ücretine hükmedilmesi doğru olmadığından, davalı vekilinin bu yöndeki istinafı yerinde olup, kararın bu yönden düzeltilmesine karar verilmiştir (Bkz. HGK, 27.06.2019 tarih, 2017/19-930 -2019/812 E.K ).Açıklanan bu gerekçelerle, HMK'nın 353/1.b.2. maddesi uyarınca, dosya üzerinde yapılan inceleme sonucunda, davalının istinaf talebinin kısmen haklı bulunduğu, harç ve vekalet ücreti konusundaki hüküm fıkrasının düzeltilmesi gerektiği kanaatine varıldığından, ilk derece mahkemesi kararının kaldırılarak yeniden hüküm verilmesine dair aşağıdaki hüküm verilmiştir.
 
 ## İstanbul BAM 17. HD 2019/2272 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/555117500)
 
 İLK DERECE MAHKEMESİ KARARI:İlk derece mahkemesince; ''..Davanın KABULÜNE,İstanbul Yeminli Mali Müşavirler Odası Hakem Heyetinin 2017/4 nolu 10.12.2017 tarihli kararının İPTALİNE,Hakem kararının icraya konulduğu İstanbul Anadolu .... İcra Dairesinin ...
 
@@ -96,10 +110,14 @@ H Ü K Ü M :Gerekçesi yukarıda izah edildiği üzere,1-Tarafların istinaf ba
 
 ## İstanbul BAM 17. HD 2019/452 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/482059900)
+
 İLK DERECE MAHKEME KARARI: Mahkemece, her ne kadar 6100 sayılı HMK’nun 439. maddenin 1. bendinde hakem kararına karşı yalnızca iptal davası açılabileceğine ilişkin düzenleme mevcut ise de, sigorta sözleşmesinden doğan uyuşmazlıkların çözümlenmesine yönelik olarak sigorta tahkim sistemi ile ilgili usul ve esasları düzenleyen özel kanun niteliğindeki 5684 sayılı Sigortacılık Kanunun uygulama önceliği olduğu, esasa girilerek hakem kararının iptaline karar verilmesinin Sigorta Tahkim Komisyonu Kararına karşı Sigortacılık Kanunun 30/12 maddesine göre itiraz ve temyiz yolu açık olması karşısında iptal davası açılamayacağı ( Yargıtay 17.
 Hukuk Dairesinin 09.02.2017 tarih, 2014/14577 Esas, 2017/1239 Karar sayılı ilamı), talep konusu ile ilgili 5684 sayılı Sigortacılık Kanunu m.30/12 uyarınca verilen kararın kesin hüküm teşkil etse dahi, özel kanun niteliğindeki 5684 sayılı Kanunun uygulama önceliği bulunduğu, sigorta tahkim komisyonunun kesin hüküm niteliğindeki kararlarına karşı iptal davası açılamayacağı, verilen hakem kararının kesin niteliği taşıdığı ( Yargıtay 11.Hukuk Dairesinin 28.11.2016 tarih, 2016/43 Esas, 2016/9184 Karar sayılı ilamı ) kanaatine varıldığı gerekçesi ile davanın usülden reddine karar verilmiştir.
 
 ## İstanbul BAM 14. HD 2019/301 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/483616200)
 
 İLK DERECE MAHKEMESİ KARAR ÖZETİ İlk derece mahkemesince yapılan yargılama sonucunda, HMK'nun 439/1. maddesi uyarınca hakem kararına karşı yalnızca iptal davası açılabileceği ön görülmüş olup, davacının hakem kararının iptali ile ilgili olarak daha önce dava açtığı, iş bu davayı açmakta hukuki yararının bulunmadığından davanın HMK'nun 114/1-(h) ve 115/2 maddeleri uyarınca hukuki yarara ilişkin dava şartı noksanlığı nedeniyle usulden reddine karar verilmiştir.Bu karara karşı davacı vekili tarafından istinaf başvurusunda bulunulmuştur.
 
@@ -114,6 +132,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1-HMK 353/1.b.1.maddesi uy
 
 ## İstanbul BAM 14. HD 2019/58 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/464292000)
+
 Özel Yasa açıkça temyiz yolundan söz etmiştir. Sigortacılık Kanunu'nun 30/12.maddesinde yer alan "Kırk bin Türk Lirasının üzerindeki uyuşmazlıklar hakkında itiraz üzerine verilen kararlar için temyize gidilebilir." düzenlemesi, 13/6/2012 tarihli, 6327 sayılı Yasa'nın 58. maddesiyle getirilmiştir. Yani, temyiz yolunu açan düzenleme, 6100 sayılı HMK'nın yürürlüğe girdiği 01.10.2011 tarihinden sonra yapılmıştır. Bu nedenle HMK'nın 341/5.maddesi hakem kararları hakkında uygulanamaz.
 
 Diğer taraftan, HMK'nın 341/5.maddesi münhasıran " İlk derece mahkemelerinin" kararlarıyla ilgilidir. Bu düzenleme, hakem kararlarını kapsamaz. Çünkü, HMK'da hakem kararlarına karşı sadece iptal davası açma hakkı getirilmiş; hakem kararına karşı doğrudan istinaf kanun yolu getirilmemiştir.
@@ -122,9 +142,13 @@ Bu sebeple talep edenlerin itiraz hakem heyeti kararına karşı yaptıkları ba
 
 ## İstanbul BAM 14. HD 2019/51 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/464291100)
+
 Diğer taraftan, HMK'nın 341/5. maddesi münhasıran " İlk derece mahkemelerinin" kararlarıyla ilgilidir. Bu düzenleme, hakem kararlarını kapsamaz. Çünkü, HMK'da hakem kararlarına karşı sadece iptal davası açma hakkı getirilmiş; hakem kararına karşı doğrudan istinaf kanun yolu getirilmemiştir.
 
 ## İstanbul BAM 17. HD 2019/37 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/465307500)
 
 6100 sayılı Hukuk Muhakemeleri Kanunun sekizinci kısım birinci bölümünde, kanun yolları üst başlığı ile istinafa yer verilmiştir. 341. maddede, istinaf yoluna başvurulabilen kararlar olarak, ilk derece mahkemelerinden verilen nihai kararlar ile İhtiyati tedbir, İhtiyati haciz taleplerinin reddi ve bu taleplerin kabulü halinde verilecek kararlara karşı istinaf yoluna başvurulabileceği, 341/5.fıkrada ise, ilk derece mahkemelerinin diğer kanunlarda temyiz edilebileceği veya haklarında Yargıtaya başvurulabileceği belirtilmiş olup da bölge adliye mahkemelerinin görev alanına giren dava ve işlere ilişkin nihai kararlara karşı, bölge adliye mahkemelerine başvurulabileceği ifade edilmiştir. Yasanın 353.maddesinde, istinaf mahkemesi tarafından duruşma açılmadan verilebilecek kararlar düzenlenmiştir. Söz konusu düzenlemede, davanın esası ile ilgili olarak, yeniden yargılama yapılmasına ihtiyaç duyulmadığı takdirde, düzeltilerek yeniden esas hakkında karar verilebileceğinede yer verilmiştir. 6100 sayılı HMK‘nun onbirinci kısmında tahkim düzenlenmiş, 407 vd maddedelerde tahkime yer verilmiştir.
 412.maddede, tahkim sözleşmesi, tarafların sözleşme veya sözleşme dışı bir hukuki ilişkiden doğmuş veya doğabilecek uyuşmazlıkların tamamı veya bir kısmının çözümünün hakem veya hakem kuruluna bırakılması hususunda yaptıkları anlaşma olarak tanımlanmıştır.Hakemlerin seçimi 416.maddede, iptal davası 439.maddede düzenlenmiştir. 439/1. fıkrada, hakem kararına karşı yalnızca iptal davası açılabileceği, iptal davasının tahkim yeri bölge adliye mahkemesinde açılacağı, öncelikle ve ivedilikle görüleceği belirtilmiştir. Diğer yandan 03.06.2007 tarihinde kabul edilerek, 14.06.2007 tarihl Resmî Gazetede yayınlanan 5684 Sigortacılık Kanunun sekizinci bölümünde, tahkim üst başlığı ile 30 vd maddelerde “ Sigortacılıkta Tahkim “ e yer verilmiştir.30/12. bentte, kırkbin Türk Lirasının üzerindeki uyuşmazlıklar hakkında itiraz üzerine verilen kararlar için temyize gidilebileceği, 30/23.maddede, bu kanunda hüküm bulunmayan hallerde usul kanunu hükümlerinin sigortacılıkta ki tahkim hakkında da kıyasan uygulanacağına yer verilmiştir.
@@ -135,6 +159,8 @@ Diğer taraftan, HMK'nın 341/5. maddesi münhasıran " İlk derece mahkemelerin
 a)İstanbul Anadolu 1. Asliye Ticaret Mahkemesinin 2016/3359 D.İş Esas, 2016/3359 D.İş Karar ve 08/11/2016 tarihli kararı ile saklanmasına karar verilen, Sigorta Tahkim Komisyonu İtiraz Hakem Heyetinin 08/08/2016 tarih ve K-itiraz hakem heyetinin 2016/İHK - 2001 sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 17. HD 2018/2255 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/457447000)
 
 Davalı tarafa, dosyada yeteri kadar gider avansı bulunmadı- ğından tebligat yapılamadığı ve bu nedenle savunma verilmediği görülmüştür.
 
@@ -151,6 +177,8 @@ Yine, HMK.’nın 439/1 maddesinde hakem kararına karşı yalnızca iptal davas
 Sonuç olarak, yukarıda yapılan açıklamalar ışığında, ilk derece mahkemesi kararının, usul yönünden hukuka uygun olduğu anlaşılmakla davacılar vekilinin istinaf başvurusunun esastan reddine karar vermek gerektiğine dair aşağıdaki karar verilmiştir.
 
 ## İstanbul BAM 19. HD 2018/1670 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/437043500)
 
 Davacı vekili dava dilekçesinde özetle;
 3568 Sayılı Kanun ve bu kanuna ilişkin Yönetmelik ve Tebliğler uyarınca davalı ile 2015 yılında kurumlar Vergisi Tam Tasdik Sözleşmesi düzenlendiğini ve sözleşmelerin gereğinin müvekkili tarafından ifa edildiğini, sözleşmeden doğan YMM ücretlerinin tam olarak ödenmediğini ve sözleşmenin feshine ilişkin 8/1. maddesine rağmen davalı tarafından bildirimsiz ve feshe ilişkin düzenlemeye rağmen aykırı olarak davacı tarafça tek taraflı olarak feshedildiğini, müvekkilince İstanbul Yeminli Mali Müşavirler Odası Hakem Heyetine başvuru yapılarak sözleşmenin usulüne uygun olarak feshedilmemesi nedeniyle 2015 yılı için eksik ödenen ücretin, 2016 yılına ilişkin bir yıllık ücretin talep edildiğini, İstanbul Yeminli Mali Müşavirler Odası Hakem Heyetince 2016/3 sayılı 21.03.2017 tarihli kararla 2015 yılı için eksik ödenen 3.367,32 TL ücret farkı talebinin müvekkilince 7 ay hizmet belirtilerek reddedildiği, 2016 yılında herhangi bir hizmet verilmemesi nedeniyle bu yıla ilişkin bir ücret talebinin de yerinde görülmeyip reddedildiği, ancak 2015 yılına ilişkin sözleşmenin usulüne uygun olarak feshedilmemesi nedeniyle 4 ayılık gelir tutarı olan 5.000,00 TL'nin davalıdan alınarak müvekkiline ödenmesine

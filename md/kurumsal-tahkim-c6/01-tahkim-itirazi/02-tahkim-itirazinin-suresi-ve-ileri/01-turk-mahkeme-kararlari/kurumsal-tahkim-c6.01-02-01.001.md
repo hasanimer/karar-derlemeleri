@@ -44,6 +44,8 @@ Davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının yukarı
 
 ## Yargıtay HGK 2025/618 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1186890900)
+
 Davacılar vekili; taraflar arasında yapılan 13.05.2015 tarihli "münferit hisse satış sözleşmesi"nin cezai hüküm başlıklı 8.1 maddesinde taraflardan birinin sözleşme kapsamındaki yükümlülüğünü yerine getirmemesi hâlinde diğer tarafa cezai şart ödeyeceğinin kararlaştırıldığını, yine aynı tarihli "hisse satış sözleşmesi"nin 9.2 maddesinde de cezai şart hükmüne yer verildiğini, davalı tarafın sözleşmeye aykırı davranarak hisse satış bedelini ödemediğini, hisse devrine konu ... ... Enerji Üretim Pazarlama A.Ş'yi (... A.Ş.) geliştirmek için yapılandırma yapmadığını, projenin geliştirilmesi için şirkete kredi niteliğinde borç verilmediğini, genel kurulu toplamadığını, sözleşmedeki yükümlülükleri yerine getirmediğini, bu nedenle kararlaştırılan cezai şartı davalı tarafın ödemekle yükümlü olduğunu, müvekkillerinin davalı borçludan olan cezai şart alacağının tahsili için İstanbul 1. İcra Müdürlüğünün 2018/17037 sayılı dosyası ile başlatılan icra takibine haksız şekilde itiraz edildiğini ileri sürerek itirazın iptali ile takibin devamına karar verilmesini talep etmiştir.
 
 …
@@ -62,6 +64,8 @@ gerekçesiyle yetkili icra dairesinde yapılmış geçerli bir icra takibinin va
 Direnme kararının yukarıda belirtilen değişik gerekçe ve nedenlerden dolayı 6100 sayılı Kanun’un 371. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2025/591 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1180513000)
 
 İlk Derece Mahkemesince verilen kararın taraf vekilleri tarafından istinaf edilmesi üzerine, Bölge Adliye Mahkemesince istinaf başvurularının ayrı ayrı esastan reddine karar verilmiştir.
 
@@ -83,6 +87,8 @@ kaldırılıp işin esasının incelenmesi gerektiğinden yeniden yargılama yap
 
 ## Yargıtay HGK 2023/1348 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/984243600)
+
 Davalı vekili cevap dilekçesinde; davacının İstanbul 15.
 
 …
@@ -94,6 +100,8 @@ Asliye Ticaret Mahkemesinde davalı olan ...’ın tahkim itirazında bulunup bu
 Hukuk Dairesi vermiş olduğu kararda özetle ... ... taraf sıfatı bulunmadığı, taraf sıfatının bulunmamasının da kamu düzenine ilişkin olduğu bu nedenle de davanın kabulüne karar verilmesi gerektiği gerekçesiyle davanın reddine karar veren Bölge Adliye Mahkemesi kararını bozmuştur ve bu karara direnilmiştir.
 
 ## Yargıtay HGK 2022/129 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/757615900)
 
 4\.
 
@@ -111,6 +119,8 @@ Davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel D
 
 ## Yargıtay HGK 2021/164 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/660788300)
+
 4\.
 
 …
@@ -127,6 +137,8 @@ HMK’nın 116. maddesinde “…İlk itirazlar aşağıdakilerden ibarettir: a)
 
 ## Yargıtay HGK 2016/96 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/210274200)
+
 Mahkemece aynı konuda daha önce açılıp kesinleşen dosyalar göz önüne alınarak davanın dinlenebilir olmadığı belirtilerek duruşma açılmadan davanın reddine karar verilmiştir.
 
 …
@@ -142,6 +154,8 @@ Hukuk Muhakemeleri Kanununun 138. maddesinde; "Mahkeme, öncelikle dava şartlar
 SONUÇ: Davacı vekilinin temyiz itirazlarının kabulü ile, direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı BOZULMASINA …
 
 ## Yargıtay HGK 2012/93 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/77097100)
 
 Davalı temsilcisi cevap dilekçesinde davanın reddi gerektiğini savunmuş, davalı vekili düplik dilekçesi ile taraflar arasındaki sözleşme hükmü gereğince uyuşmazlığın tahkim yolu ile çözümlenmesi gerektiğini belirterek davanın görev yönünden reddini istemiştir.
 
@@ -161,6 +175,8 @@ Usuli kazanılmış hak müessesesi, usul hukukunun dayandığı vazgeçilmez an
 
 ## Yargıtay HGK 2011/806 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/77317900)
+
 Davacı, Yargıtay 4. Hukuk Dairesi’ne ibraz ettiği 31.05.2011 harç tarihli dava dilekçesiyle; kamuoyunda Ergenekon adıyla bilinen ve halen yargılaması İstanbul 13.
 
 …
@@ -168,6 +184,8 @@ Davacı, Yargıtay 4. Hukuk Dairesi’ne ibraz ettiği 31.05.2011 harç tarihli 
 Buna göre, 6100 sayılı Hukuk Muhakemeleri Kanunu’nun getirdiği sistemde de kural olarak her davada duruşma yapılarak tarafların usulüne uygun biçimde duruşmaya çağırılması zorunludur. Öteden beri usul kanununda kabul edildiği gibi, ancak kanunla belirlenen istisnai durumlarda, eş söyleyişle ön incelemede dava şartları ve ilk itirazlar hakkında (HMK m.138), ihtiyati tedbirlere (HMK m.390/2), delillerin tespitine (HMK m.403), ihtiyati hacze (İİK m.258/2) duruşma yapılmadan da karar verilmesi olanaklıdır.
 
 ## Yargıtay 11. HD 2025/7649 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1199933400)
 
 Davalı vekili cevap dilekçesinde; davanın yetkisiz mahkemede açıldığını, taraflar arasında imzalanan sözleşme uyarınca uyuşmazlığın Uluslararası Ticaret Odası'nın tahkim kuralları uyarınca İsviçre'nin ... şehrinde görülmesi gerektiğini, sigortalının tazminat alacağının hukuki temelinin haksız eylemden, kanundan veya sözleşmeden kaynaklanmış olması arasında hiçbir fark olmadığını, 6102 sayılı Türk Ticaret Kanunu'nun 1472. maddesinden kaynaklanan halefiyet hakkının sigortacıya, zarar sorumlusundan, sigortalısına ödediği sigorta bedeli kadar talep hakkı …
 
@@ -180,6 +198,8 @@ gerçekleştirileceğinin, tahkim müzakerelerinin dilinin İngilizce olacağın
 VI. SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının reddi ile Bölge Adliye Mahkemesince verilen kararın HMK'nın 370/1 hükmü uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2025/5885 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182961300)
 
 Davacı vekili dava dilekçesinde; davalı ... . Muhasebeci Mali Müşavirlik A.Ş.'nin Türkiye'de bağımsız denetim, bilgi sistemleri denetimi, iç denetim ve muhasebe hizmetlerini sunduğunu, ... Hizmetleri A.Ş.'nin ise...
 
@@ -198,6 +218,8 @@ VI.SONUÇ: Yukarda açıklanan nedenlerle, davacı vekilinin temyiz itirazların
 
 ## Yargıtay 11. HD 2025/3089 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1159930300)
+
 Davacı vekili dava dilekçesinde; müvekkili ve ailesinin davalı ... İlaç Premiks San. Tic. A.Ş.'nin (... A.Ş.) %100 hissedarı konumunda olduğunu, 2015 yılında müvekkili ve ailesinin anılan şirketteki hisselerinin satışı için diğer davalı ... Veteriner Ürünleri San. Tic. A.Ş. ile hisse devir sözleşmesi imzaladıklarını, şirket değerinin %82 bedelinin peşin olarak ödendiğini, kalan tutar olan şirket değerinin %18'nin ödenmesinin ise ileri bir tarihe bırakıldığını, davalının bakiye %18'lik hisse bedelini ödemediğini, bu hissenin rehin edilerek bir yediemine bırakılmasının kararlaştırıldığını, daha sonra şirketin mevcut davalarından dolayı bu oranın %9 civarına indirildiğini, şirketin bedeli ödenmeyen %18'lik hisse kısmının %9 'unun alıcı şirkette, …
 
 …
@@ -213,6 +235,8 @@ Davalı vekili cevap dilekçesinde; davacının müvekkilinden talep edeceği bi
 VI. SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazlarının reddi ile Bölge Adliye Mahkemesince verilen kararın HMK'nın 370/1 hükmü uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2025/1584 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1163696000)
 
 Davacı vekili; müvekkili ... ile davalı arasında, müvekkilinin dava dışı profesyonel futbolcu ...'un ...'a transferi ve tescili sırasında menajerlik hizmeti vermesi ve karşılığınında da ...spor'un müvekkiline ücret ödemesi ile ilgili olarak 31.07.2017 tarihinde "Temsilcilik Sözleşmesi" imzaladığını, sözleşme uyarınca müvekkilinin futbolcunun transfer ve tescilinde menajerlik hizmeti verdiğini ve transfer işlemlerinin tamamlandığını, davalı Kulüp'ün taraflar arasında imzalanan sözleşmenin 2. maddesi uyarınca, müvekkiline toplam 150.000 Euro ödemeyi kabul ve taahhüt ettiğini, ancak davalının kendine yapılan ihtara rağmen müvekkiline ödeme yapmadığını belirterek, müvekkilinin alacağı için başlatılan icra takibine vaki itirazın iptalini ve takibin devamını, icra inkar tazminatına hükmedilmesini istemiştir.
 
@@ -230,6 +254,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370/1 m
 
 ## Yargıtay 3. HD 2025/1581 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1163670200)
+
 Davacı vekili; davalının icra takibine dayanak gösterilen 17.07.2019 tarihli danışmanlık sözleşmesine taraf olmadığını, işbu danışmanlık sözleşmesinin dava dışı ... Menajerlik Danışmanlık Tic.Ltd.Şti. ile müvekkili arasında imzalandığını, davalı takibe dayanak sözleşmede taraf sıfatını haiz olmadığından alacaklı olamayacağını, danışmanlık sözleşmesinde, 25.11.2021 vadeli 50.000 Euro danışmanlık ücretinin ödenmesinin Kulüp tarafından opsiyon kullanılması şartına bağlandığını, müvekkili ile dava dışı ...
 
 …
@@ -246,6 +272,8 @@ itirazını ileri sürmesinin dürüstlük ve hakkın kötüye kullanılması ya
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri Kanunu’nun 370. maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2024/6919 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1088067800)
 
 Davacı vekili dava dilekçesinde; müvekkili ile davalılar arasında 05.10.2018 tarihinde mısır alım satım sözleşmesinin imzalandığını, avans olarak 700.000,00 euro tutarında ön ödeme karşılığında müvekkiline sözleşme uyarınca ürün teslimatı yapılmadığı gibi avans bedelinin de iade edilmediğini ileri sürerek müvekkili tarafından teslim alınan yaklaşık 133 ton kanola bedelinin mahsup edilerek davalılardan Tarbigem’e ödenmiş olan bedel ile haksız fiil neticesinde müvekkilinin uğramış olduğu zarar ve yoksun kalınan kara karşılık olarak şimdilik 250.000,00 TL’nin, haksız fiilin gerçekleştiği tarihten itibaren işleyecek ticari temerrüt faizi ile birlikte davalılardan müştereken ve müteselsilen tahsiline, bunun mümkün olmaması halinde, yine müvekkili tarafından teslim alınan yaklaşık 133 ton kanola bedelinin mahsubu ile müvekkili tarafından davalılardan Tarbigem’e yapılmış olan ödemelerin temerrüt faizi ile birlikte sebepsiz zenginleşme hükümleri gereğince davalıdan tahsiline karar verilmesini talep etmiştir.
 

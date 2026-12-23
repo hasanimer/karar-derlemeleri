@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 8. HD 2026/84 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1192449900)
+
 İlk derece mahkemesince; davacının davasının zaman aşımı nedeniyle reddine karar verilmiş, karara karşı davacı vekili tarafından istinaf yasa yoluna başvurulmuştur.
 
 …
@@ -41,6 +43,8 @@ Sigorta Tahkim Komisyonu'na başvuru tarihi olan 10/07/2017 tarihinde zamanaşı
 
 ## Sakarya BAM 7. HD 2025/2227 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188197500)
+
 Davalı vekili cevap dilekçesinde özetle; davaya bakmakta idari yargının görevli olduğunu, davada arabuluculuğa gidilmediğini, davacının UETS adresinin 02/02/2019 tarihinde açıldığını ve halen aktif olduğunu, UETS adresinin kapatılabilmesi için Elektronik Tebligat Yönetmeliğinin 17. maddesi uyarınca ilgili bakanlıkça kurumlarına bildirim yapılması gerektiğini, şirketlere tebligat yapılmasının mevzuat uyarınca zorunluluk olduğunu, davacının adresinin kapatılması takdir ve yetkisi bakanlığa ait olup müvekkilinin aracı konumda olduğunu beyan ederek davanın reddini talep etmiştir.
 
 …
@@ -53,6 +57,8 @@ Elektronik Tebligat Yönetmeliği'nin "Tebligatın elektronik yolla yapılması 
 "(1) Aşağıda belirtilen gerçek ve tüzel kişilere tebligatın elektronik yolla yapılması zorunludur: a) 10/12/2003 tarihli ve 5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanununa ekli (I), (II), (III) ve (IV) sayılı cetvellerde yer alan kamu idareleri ile bunlara bağlı döner sermayeli kuruluşlar. b) 5018 sayılı Kanunda tanımlanan mahallî idareler. c) Özel kanunla kurulmuş diğer kamu kurum ve kuruluşları ile kanunla kurulan fonlar ve kefalet sandıkları. ç) Kamu iktisadi teşebbüsleri ile bunların bağlı ortaklıkları, müessese ve işletmeleri. d) Sermayesinin yüzde ellisinden fazlası kamuya ait diğer ortaklıklar. e) Kamu kurumu niteliğindeki meslek kuruluşları ve üst kuruluşları. f) Kanunla kurulanlar da dâhil olmak üzere tüm özel hukuk tüzel kişileri. g) Noterler. ğ) Baro levhasına yazılı avukatlar. h) Sicile kayıtlı arabulucular ve bilirkişiler.ı) İdareleri, kamu iktisadi teşebbüslerini veya sermayesinin yüzde ellisinden fazlası kamuya ait diğer ortaklıkları; adli ve idari yargı mercileri, icra müdürlükleri veya hakemler nezdinde vekil sıfatıyla temsile yetkili olan kişilerin bağlı bulunduğu birim.
 
 ## İstanbul BAM 9. HD 2025/2064 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183453400)
 
 Dava, maddi hasarlı trafik kazası nedeniyle hasar bedelinin tahsili talepli maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
@@ -67,6 +73,8 @@ A- Davalı vekilinin istinaf başvurusunun KABULÜ ile yukarıda esas ve karar n
 
 ## Samsun BAM 3. HD 2025/1928 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184109200)
+
 Davacı vekili dava dilekçesinde özetle; davalı .... idaresindeki .... plakalı aracın Atatürk bulvarı üzerinde fakülte istikametine seyir halinde iken kırmızı ışıkta durmakta olan.... plakalı araca çarptığını, çarpmanın etkisiyle .... plakalı aracın da müvekkilin içinde bulunduğu .... plakalı araca çarpmasıyla meydana gelen trafik kazasında bu araç içerisinde bulunan müvekkilinin yaralandığını, davalı ....'ın KTK 52/1-c maddesini ihlal ederek yüzde yüz kusurlu olduğunu, araç malikinin .... olduğunu, .....
 ZMSS poliçesi ile .... plakalı aracın ZMMS sigortacısı olduğunu, bahse konu kaza sonucu müvekkilin boynunda ciddi hasar meydana geldiğini, müvekkilinin boyunluk takmadan yaşamına devam edememekte olup tedavisinin halen sürdüğünü, olay neticesinde meydana gelen maluliyeti nedeniyle sürekli ve geçici olmak üzere beden ve iş gücü kaybına uğradığını, kaza sonucunda müvekkilin birçok ihtiyacını yardım alarak giderecek hale geldiğini, davalı sürücünün sorumsuzca ve trafik kurallarını ihlal ederek araç kullanmasından dolayı malul kaldığını, arabuluculuğa başvurduklarını anlaşamama ile sonuçlandığını belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik beyanla, 30.000,00 TL manevi tazminat, fazlaya ilişkin hakları saklı kalmak ve arttırılmak üzere şimdilik 100,00 TL maddi tazminatın davalılar ..... açısından olay tarihinden itibaren işleyecek yasal faizi ile davalı .... açısından olay tarihinden itibaren işleyecek en yüksek avans faizi ile birlikte tahsiline karar verilmesini talep ve dava ettiği anlaşılmıştır.
 
@@ -77,6 +85,8 @@ Davalı ..... vekili cevap dilekçesinde özetle; işbu dava konusu taleplerin s
 Dosyadaki belgelere, kararın dayandığı delillerle, usul ve yasaya uygun gerektirici nedenlere ve özellikle, yerel mahkemece davacının maluliyetine ilişkin olarak ATK 2.Üst Kurulundan alınan rapor ile davacının 2006 tarihinde geçirdiği trafik kazası sebebiyle iş göremezlik oranı %28, davaya konu kaza sebebiyle sürekli iş göremezlik oranı %38 tespit edilerek kaza sebebiyle sürekli iş göremezlik oranının %10 olduğu, geçici iş göremezlik süresinin ise 9 ay olduğuna yönelik kabulde ve davacının maluliyet oranı, kazanın oluş şekli, kaza tarihi itibariyle paranın alım gücüne göre davacı lehine takdir edilen manevi tazminat miktarında ve KTK 97. maddesi kapsamında dava tarihi öncesi sigorta şirketine başvuru yaptığı anlaşılmakla 6325 sayılı Yasanın 18/A-18. maddesine göre özel kanunlarda tahkim veya başka bir alternatif uyuşmazlık çözüm yoluna başvurma zorunluluğunun olduğu veya tahkim sözleşmesinin bulunduğu hallerde dava şartı olarak arabuluculuğa ilişkin hükümlerin uygulanmayacak olmasına göre, yargılama gideri olarak tahsili gereken arabuluculuk ücretinin davacı üzerinde bırakılmasında bir isabetsizlik bulunmaması göre davacının istinaf isteminin esastan reddine karar verilmiştir.
 
 ## İstanbul BAM 16. HD 2025/1623 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187048500)
 
 DAVA: Davacı vekili dava dilekçesinde; müvekkili ... ... ...
 E.V.'nin (Alman Otomotiv Sanayicileri Birliği) Almanya'da otomotiv endüstrisi alanında üretim yapan 620' yi aşkın şirketten oluşan ve 100 yılı aşkın geçmişi ile özellikle otomotiv endüstrisi sahasındaki faaliyetleri ve ürünleri ile ilgili olarak tüm dünyada tanındığını, müvekkilinin hak sahibi olduğu ve dünya çapında birçok ülkede yıllardır tescillerle korunan "..." ve "..." markasının TPMK nezdinde 2012 17438 ve 2004 43480 numaralı marka tescilleri ile koruma altında olduğunu, müvekkilinin "..." markasının otomotiv sektöründe SCR katalizörlerinin ürettiği gazları temizlemekte kullanıldığı ve gaz çıkışını ortalama %90 oranında azaltmakta kullanılan, zehirli gazların temizlenmesini sağladığını, bu amaçla taşıt araçlarında kullanıldığını, kamyon ve otobüs gibi ticari araçlarda "..." markalı bu ürünün kullanılabilmesi için ek tanklar konulduğunu ve ticari araçların ortalama 100 km'de 1,4 litre "..." markalı bu üründen harcadığını, sözü edilen "..." markalı ürünün, petrol firmalarının benzin istasyonlarında satılan ürün olduğunu, müvekkili tarafından yaratılmış "..." markalarının, uzun süreli yoğun, yaygın kullanım ve tanıtım faaliyetleri neticesinde tüketici nezdinde yüksek bilinirlik
@@ -107,6 +117,8 @@ Davalı vekilinin esasa ilişkin istinaf talebinin ve davacı vekilinin gerekçe
 
 ## Samsun BAM 3. HD 2025/1416 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183624300)
+
 Davacı vekili dava dilekçesinde özetle; 28/11/2023 tarihinde işleteni müvekkil .... 'ın olduğu .... plakalı araç ile davalı sigorta şirketine sigortalı işleteni .... olan .... plakalı araçların çarpışması sonucu maddi hasarlı trafik kazasının meydana geldiğini, davalı sigorta şirketine sigortalı aracın tam kusurlu olduğunu, müvekkiline ait olan araçta ortaya çıkan zararın tespiti amacıyla .... plakalı aracın kasko sigortacısı sıfatıyla Magdeburger sigorta üzerine başvuruda bulunulduğunu, dava dışı kasko şirketinin müvekkiline ait araç üzerinde oluşan hasarı kasko genel şartları uyarınca sürücünün aday sürücü olması ve 0,3 promil alkollü olması gerekçesiyle teminat dışı kaldığından bahisle ödemekten kaçındığını, Davalı .... nin kusurlu olan .... plakalı aracın trafik sigortacısı olduğunu, aracın onarımının müvekkili tarafından belirlenen anlaşmasız serviste gerçekleştiğini beyanla 100 TL araç onarım tazminatı, 100 TL araç değer kaybı tazminatının kaza tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsiline karar verilmesini talep ettiği anlaşılmıştır.
 
 Davalı cevap dilekçesinde özetle: davada arabuluculuk dava şartının yerine getirilmediğini, davanın yetkisiz mahkemede açıldığını, yetkili Mahkemenin İstanbul Anadolu Asliye Ticaret Mahkemeleri olduğunu, davanın zaman aşımına uğradığını, davacı araç sürücüsünün "aday sürücü" olup yasal sınır üzerinde alkollü olduğunu, sigortanın bu nedenle teminat dışında kaldığını, kusur durumunun bilirkişi marifeti ile tespit edilmesi gerektiğini, değer kaybın genel şartlar ekinde yer alan hesaplama yöntemi dikkate alınarak hesaplanması gerektiğini beyanla davanın reddini talep ettiği anlaşılmıştır.
@@ -121,6 +133,8 @@ Dosyadaki belgelere, kararın dayandığı delillerle, usul ve yasaya uygun gere
 alınan rapora göre, dava konusu aracın kaza tarihindeki hasarsız ikinci el piyasa değeri ile aracın onarıldıktan sonraki piyasa rayiç bedeli arasındaki farkı değer kaybı olarak belirlemesine, hasar bedelinin orijinal parça bedelleri esas alınarak ve iskonto uygulanmadan KDV dahil belirlenmesinde bir isabetsizlik bulunmamasına göre; kanunun olaya uygulanmasında ve gerekçede hata edilmediği, ihtilafın doğru olarak tanımlandığı, inceleme konusu kararın usul ve esas yönünden hukuka uygun olduğu anlaşıldığından, davalı vekili yerinde bulunmayan istinaf kanun yolu başvurularının 6100 sayılı HMK'nın 353/(1)-b-1. maddesi gereğince ayrı ayrı esastan reddine karar vermek gerekmiş, aşağıdaki şekilde hüküm kurulmuştur.
 
 ## Ankara BAM 35. HD 2025/1330 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1174743200)
 
 Davacı vekili dava dilekçesinde; müvekkiline ait araç ile davalıya sigortalı araç arasında trafik kazası meydana geldiğini, kazanın davalıya sigortalı araç sürücüsünün kusuru ile meydana geldiğini, aracın pert olduğunu, sigorta şirketine yapılan başvuru neticesinde ödeme yapılmadığını, Sigorta Tahkim Komisyonu'na yapılan başvurunun görevsizlik nedeniyle reddedildiğini belirterek, şimdilik 50.000,00 TL pert bedelinin davalıdan tahsiline karar verilmesini istemiştir.
 

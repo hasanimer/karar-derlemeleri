@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 19. HD 2019/1377 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/518855600)
+
 Davacı vekili, davacının davalıya teslim ettiği ürünlerin bedelinin ödenmediğini, toplam 3.433,08 TL nin tahsili amacıyla İstanbul Ticaret İl Müdürlüğü Hal Hakem Heyetine 2016/7 dosya nolu ile başvuru yaptıklarını, ancak şikayetlerinin 2016/42 sayılı Hal Hakem Heyeti Kararıyla reddedildiğini, kararın 08/03/2016 tarihinde kendilerine tebliğ edildiğini, Hal Hakem Heyeti Kararı hakkaniyete uygun olmadığı gibi hukuka da aykırı olduğunu, ödemelerin 3.kişilere yapıldığını, ancak ödemenin yapıldığı kişilerin davacı şirketin yetkilisi olmadıklarını, davalının basiretli bir tacir gibi davranmadığını, bu nedenle de iyiniyetli olarak kabul edilmesinin mümkün olmadığını ileri sürerek söz konusu kararın iptalini talep ve dava etmiştir.
 
 Davalı vekili, davalı şirketin aldığı ürünlerin bedellerini ödediğini ve davacıya herhangi bir borcu bulunmadığını belirterek davanın reddini savunmuştur.
@@ -40,9 +42,13 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 11. HD 2018/3206 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/421104200)
+
 Dosyadaki yazılara, Yargıtay ilamında benimsenen gerektirici sebeplere, Yargıtay İçtihadı Birleştirme Büyük Genel Kurulunun ....04.2018 tarih 2016/... Esas 2018/4 Karar sayılı kararı ile de Hakem kararlarına karşı iptal davası açılabileceği, doğrudan temyiz yoluna gidilemeyeceği benimsenmiş olmakla; anılan İçtihadı Birleştirme Kararı gereğince temyiz yolu kapalı olan karar hakkında karar düzeltme istenemeyeceğinden, davalı vekilinin karar düzeltme dilekçesinin reddi gerekmiştir.
 
 ## Yargıtay 11. HD 2018/3026 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/421224300)
 
 Davacı vekili, müvekkil şirket ile davalı arasında imzalanan .../06/2011 tarihli ... Sözleşmesinin uyuşmazlıkların çözümü ile ilgili 36. maddesinin uyuşmazlık halinde tahkim yolunu öngördüğünü, taraflar arasında çıkan uyuşmazlık nedeni ile davalının tahkim yoluna başvurduğunu, hakem heyeti tahkim yargılamasında tarafların iradelerine uygun olarak HUMK hükümlerinin uygulanacağını karar altına almışsa da, hakem heyetinin hüküm kısmında yetkisini aşarak HMK 439. madde hükmüne göre iptal davası açma kanun yolunu gösterdiğini, taraf iradelerine aykırı olarak HMK hükümlerinin uygulanmasının doğru olmadığını, hakem kararının HMK 439. maddesi d ve ğ hükümlerine aykırı olduğunu ileri sürerek, hakem kararının iptalini talep ve dava etmiştir.
 
@@ -58,9 +64,13 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davacı vekilinin 
 
 ## Yargıtay 15. HD 2018/2465 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/429118900)
+
 Yukarıda yapılan açıklama ve sözü edilen kurallarla birlikte somut olay değerlendirildiğinde hüküm verildikten sonra yapılan kanun değişikliği ve çıkarılan 13.04.2018 tarih, ve 2016/2 Esas, 2018/4 Karar sayılı İçtihadı Birleştirme Kararına göre hakem kararına karşı başvurulacak kanun yolunun temyiz olmayıp iptâl davası açılması zorunlu hale gelmiş olmakla mahkemece hakem kararının usulüne uygun şekilde tebliğe çıkarılıp 1 ay içerisinde ilgili Bölge Adliye Mahkemesinde iptal davası açılmasının temini açısından temyiz istemi reddedilerek dosyanın mahal mahkemesine geri çevrilmesine karar vermek gerekmiştir.
 
 ## Yargıtay 8. HD 2017/8827 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/352131100)
 
 Mahkemece, hakem heyeti kararının para alacağına ilişkin olduğu, HMK 367.maddesi gereğince kesinleşmeden takip konusu yapılabileceği gerekçesiyle şikayetin reddine karar verilmiş hüküm borçlu vekilince temyiz edilmiştir.
 
@@ -71,6 +81,8 @@ Mahkemece, hakem heyeti kararının para alacağına ilişkin olduğu, HMK 367.m
 SONUÇ: Borçlu vekilinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK'nun 428. maddeleri uyarınca BOZULMASINA …
 
 ## Yargıtay 11. HD 2017/5518 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/377631300)
 
 Davacılar, taraflar arasındaki uyuşmazlığın çözümü amacıyla hakeme başvurulduğunu, 10.03.2014 tarihli Hakem kararının taraflarca açıkça belirtilmediği halde hak ve nesafet kurallarına göre verildiğini, Hakemce tarafların eşitliği ve hukuki dinlenilme haklarına riayet edilmediğini, kararın HMK nın 439. maddesinde sayılan kurallara aykırı olduğunu ileri sürerek, dava konusu Hakem kararının iptaline karar verilmesini talep ve dava etmiştir.
 
@@ -90,9 +102,13 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davacıların temyiz itirazlarının r
 
 ## Yargıtay 15. HD 2017/3895 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/376153600)
+
 Hakem kararının iptâli davasına konu olan hakem kararı ve eklerinin dosyada bulunmadığının anlaşıldığı ve incelenmesine zorunluluk bulunduğundan temin edilerek birlikte gönderilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 09.11.2017 gününde oybirliğiyle karar verildi.
 
 ## Yargıtay 15. HD 2017/3883 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/392311400)
 
 Prof. Dr. Baki Kuru İstinaf Sistemine Göre Yazılmış Medeni Usul Hukuk adlı eserinde (Legal Yayınları Ağustos-2016) hakem kararlarının iptâli davası sonucu verilen kararların istinaf edilemeyeceğini (sayfa 669), doğrudan doğruya temyiz edilebileceğini (sayfa 702) belirttikten sonra Hakem Kararlarına Karşı Kanun Yolları başlığı altında yaptığı incelemede iptâl davasının tahkim yerindeki toplu asliye ticaret mahkemesinde açılacağını ve bu mahkemelerce öncelikle ve ivedilikle görüleceğini belirtmiştir (sayfa 949).
 
@@ -111,6 +127,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulüne, Hükm
 
 ## Yargıtay 15. HD 2017/2907 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/351755800)
+
 Mahkemece, hakem kararın iptâli talebiyle açılan davada asliye ticaret mahkemesinin değil bölge adliye (istinaf) mahkemesinin görevli olduğundan bahisle dava dilekçesinin görev yönünden reddine karar verilmiştir. Uyuşmazlık hakem kararının iptâli talebiyle açılan davada asliye ticaret mahkemesinin mi? bölge adliye (istinaf) mahkemesinin mi? görevli olduğu noktasında toplanmaktadır.
 
 …
@@ -118,6 +136,8 @@ Mahkemece, hakem kararın iptâli talebiyle açılan davada asliye ticaret mahke
 HMK 439. maddeye göre; hakem kararına karşı yalnızca iptal davası açılabilir. İptâl davası, tahkim yerindeki mahkemede açılır; öncelikle ve ivedilikle görülür.
 
 ## Yargıtay 23. HD 2017/1433 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/353533400)
 
 Davacı vekilince hakem kararının iptali talep edilmiş, davalı tarafça davanın reddine karar verilmesi savunulmuştur.
 
@@ -139,6 +159,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazların�
 
 ## Yargıtay 20. HD 2016/9030 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/281844300)
+
 28.05.2014 tarihinde yürürlüğe giren 6502 sayılı Kanun, tüketici hakem heyeti kararlarına itiraz davalarına ilişkin yetki konusunda 4077 sayılı Kanundan farklı bir düzenleme getirmiş; 70/3. maddesinde "Tüketici hakem heyetinin bulunduğu yerdeki tüketici mahkemesinin yetkili" olduğu kabul edilmiştir. Ancak somut olayda, dava 6502 sayılı Kanunun yürürlüğe girmesinden önce 03.04.2015 tarihinde açılmıştır.
 
 6100 sayılı HMK'nın 439. maddesinde "Hakem kararına karşı yalnızca iptal davası açılabilir. İptal davası, tahkim yerindeki mahkemede açılır; öncelikle ve ivedilikle görülür" şeklinde düzenleme getirilmiştir. Ancak maddede getirilen düzenleme kesin yetki niteliğinde olmayıp, 6100 sayılı HMK'nın 19. maddesine göre, yetkinin kesin olmadığı hallerde yetki itirazı cevap dilekçesinde ileri sürülmelidir. Davalı, süresi içinde ve usulüne uygun olarak yetki itirazında bulunmazsa, davanın açıldığı mahkeme yetkili hale gelir.
@@ -146,6 +168,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazların�
 Somut olayda; davacının ... Tüketici Sorunları Hakem Heyeti Kararının iptali istemiyle ... Tüketici Mahkemesinde dava açtığı, davalının yetki itirazı bulunmadığı halde mahkemece re'sen yetkisizlik kararı verildiği anlaşılmıştır. Bu durumda uyuşmazlığın, davanın ilk açıldığı ... 2. Asliye Hukuk (Tüketici Mahkemesi sıfatıyla) Mahkemesinde çözümlenmesi gerekmektedir.
 
 ## Yargıtay 11. HD 2016/2463 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/215375000)
 
 Davacı vekili, müvekkilinin dava dışı firmaya kiraladığı gemi ile davalı ....'ye ait malın taşındığını, dava dışı kiracı firmanın... Kanalı ücreti de dahil navlunun bir kısmını ödemeyerek ortadan kaybolduğunu, bunun üzerine zararın daha fazla artmaması için müvekkili ile davalılar arasında protokol imzalandığını, buna göre davalıların kanal geçiş ücretini ödemeyi üstlendikleri halde herhangi bir ödeme yapmadıklarını, protokol gereğince uyuşmazlığın çözümü için hakeme başvurulduğunu ancak hakem heyetinin usul ve yasaya aykırı karar verdiğini ileri sürerek hakem heyeti kararının 4686 sayılı MTK'nın 15. maddesi gereğince iptaline karar verilmesini talep ve dava etmiştir.
 
@@ -165,9 +189,13 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz isteminin kab
 
 ## Yargıtay 15. HD 2016/691 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/194978100)
+
 Taraflar arasında eser sözleşmesi ilişkisi bulunmamaktadır. Taraflar arasındaki uyuşmazlık döküm sahasını kullanma hakkının devri sözleşmesinden kaynaklanmaktadır. Sözleşmenin hukuki niteliğine göre temyiz itirazlarını inceleme görevi Dairemize ait olmayıp, Yargıtay Yüksek 11. Hukuk Dairesi'nin görev alanında kalmaktadır. Nitekim hakem kararına yönelik temyiz itirazları Yargıtay 11. Hukuk Dairesi'nce incelenmiş ve anılan Dairenin 07.05.2015 tarih 2014/17217 Esas- 2015/6520 Karar sayılı ilâmı ile hakem kararlarına karşı ancak iptâl davası açılması mümkün olduğu gereçesi ile temyiz istemi reddedilmiştir. Hakem kararına yönelik temyiz itirazları Yargıtay 11. Hukuk Dairesi'nce yapıldığından hakem kararının iptâli davasında verilen karara yönelik temyiz itirazlarının da aynı dairece incelenmesi gerekir.
 
 ## Yargıtay 8. HD 2015/22651 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/157090600)
 
 Mahkemece, Uluslararası Tahkim Heyeti kararının iptali için açılan davada verilen kararın temyizden feragat edilmesi nedeniyle ... tarihinde kesinleştiği, bu konudaki şikayetin yerinde olmadığı, takipte fazla talebin bulunmadığı, tahkim kararındaki eksiklik veya yanlışlıkların icra hukuk mahkemesinde ileri sürülemeyeceği, infazın da tercüme edilen evrak ile sınırlı olması gerektiği, takipte Yasa'ya ve usule aykırılık bulunmadığı gerekçesiyle şikayetin reddine karar verilmiş, hüküm borçlu vekili tarafından temyiz edilmiştir.
 
@@ -183,6 +211,8 @@ SONUÇ: Borçlu vekilinin temyiz itirazının kabulü ile Mahkeme kararının yu
 
 ## Yargıtay 8. HD 2015/22057 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/140641500)
+
 Borçlu vekili İcra Mahkemesi'ne başvurusunda, takip dayanağı hakem kararının kesinleşmeden ilamlı takibe konu edilemeyeceğini, kararda hüküm altına alınan alacak henüz muaccel olmadığından, takip konusu yapılamayacağını, takibin iptalini istemiş, Mahkemece şikayetin kabulü ile takibin iptaline karar verilmesi üzerine; hüküm, alacaklı vekilince temyiz edilmiştir.
 
 6100 sayılı HMK'nun 439. maddesinde "İptal davası, bir ay içinde açılabilir. Bu süre, hakem kararının veya tavzih, düzeltme ya da tamamlama kararının taraflara bildirildiği tarihten itibaren işlemeye başlar. Hakem kararına karşı iptal davası açılması kararın icrasını durdurmaz. Ancak taraflardan birinin talebi üzerine hükmolunan para veya eşyanın değerini karşılayacak bir teminat gösterilmek şartı ile kararın icrası durdurulabilir." hükmü düzenlenmiştir.
@@ -193,6 +223,8 @@ SONUÇ: Alacaklı vekilinin temyiz itirazlarının kısmen kabulü ile Mahkeme k
 
 ## Yargıtay 8. HD 2015/19388 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/131039700)
+
 Mahkeme'ce, tahkim davasının tarihi itibari ile yürürlükte olan İstanbul Ticaret Odası Tahkim...Yönetmeliği 34.maddesi, HMK'nun 439/4.maddesi hükmü gereğince hakem kararına karşı iptal davası açılmasının kararın icrasını durdurmayacağı gerekçesiyle şikayetin reddine karar verilmiş, hüküm borçlu vekili tarafından temyiz edilmiştir.
 
 …
@@ -200,6 +232,8 @@ Mahkeme'ce, tahkim davasının tarihi itibari ile yürürlükte olan İstanbul T
 SONUÇ: Borçlu vekilinin temyiz itirazlarının kabulü ile Mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve 6100 sayılı HMK'nun Geçici 3. maddesi yollamasıyla 1086 sayılı HUMK'nun 428. maddeleri uyarınca BOZULMASINA …
 
 ## Yargıtay 8. HD 2015/17688 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/129232800)
 
 Mahkemece, taraflar arasında akdedilen tahkim şartını taşıyan sözleşme tarihi, tahkim şartına dair düzenlemeyi içeren sözleşmedeki 17.madde içeriği, tahkim heyetinin oluşturulma tarihi, tahkim yargılamasına başlanılma tarihi dikkate alındığında tarafların serbest iradeleri ile belirledikleri tahkim yargılamasında sözleşmenin yürürlük tarihinde geçerli olan maddi hukuk anlamında da sonuç doğuracağı anlaşılan 1086 sayılı HUMK'nun hükümlerinin uygulanması gerektiğinin kabulü ile HUMK'nun ilgili hükümleri çerçevesinde verilen hakem kararının taraflara tebliği ve temyiz süreleri tasdik işlemleri tamamlanmadan 1086 sayılı HUMK'nun hükümlerine göre icrai işleme konulabilecek hale gelmeden ilamlı icra yolu ile icra takibine konu edilmesi doğru görülmeyerek takibin iptaline karar verilmiştir.
 

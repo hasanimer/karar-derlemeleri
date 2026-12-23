@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2024/3733 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1132148100)
+
 Davacı vekili dava dilekçesinde; davalıların sorumluluğunda taşınan emtianın hasarlanması üzerine sigortalıya ödenen sigorta bedelinin tahsili amacıyla başvurulan hakem heyeti tarafından geçerli bir tahkim anlaşması bulunmadığı gerekçesi ile hakem heyetinin uyuşmazlığın çözümünde yetkili olmadığına oy çokluğu ile karar verildiğini, oysa konişmentonun ön yüzünde yer alan "Çarter parti ile birlikte kullanılır" ve arka yüzünde yer alan "uygulanacak hukuk ve tahkim klozu dahil çarter partinin tüm hükmü konişmentoya dahil edilmiştir" klozları gereğince çarter partiye açıkça atıf yapılmış olduğundan, konişmento hamili ....
 Ltd.'nin tahkim şartı ile bağlı olduğunu, bu nedenle aksi yöndeki hakem heyeti kararının iptali gerektiğini, tahkim şartının geçersizliğinin yalnızca konişmento hamili gönderilen ....Ltd. tarafından ileri sürülebileceğini, tahkim yoluna konişmento hamilinin halefi sıfatıyla sigortacı başvurduğundan, çarter partiye atıf yapılıp yapılmadığının önemi olmadığını, taşıyanın kendi hazırladığı çarter partide yer verdiği tahkim şartının geçersizliğini iddia etmesinin dürüstlük kuralına aykırı olduğunu, hakem heyeti kararının bu sebeple iptali gerektiğini, davalı tarafın benzer carter partilerin kullanıldığı başka olaylarda hukuk mahkemeleri nezdinde açılan davalarda tahkim itirazında bulunduğunu, tahkim davası açıldığında ise tahkim şartının geçersizliğini ileri sürdüğünü, çelişkili davranış yasağına aykırı ve kötü niyetli itirazı dikkate alındığında tahkim şartının geçersiz olduğuna karar verilmesinin haksız olup iptali gerektiğini, dava konusu taşıma kapsamında tek bir çarter parti düzenlendiğinden konişmentoda çarter partinin tarihine atıf yapılmasının gerekmediğini, bu nedenle de hakem heyeti kararının iptali gerektiğini ileri sürerek hakem heyetinin 03.12.2020 tarihli kararının
 iptaline ve hakem heyetinin yetkili olduğuna karar verilmesini talep etmiştir.
@@ -42,6 +44,8 @@ Davalı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usu
 
 ## Yargıtay 6. HD 2024/2183 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1095529800)
+
 İlk derece mahkemesince, eser sözleşmesinden kaynaklanan mutabakat gereğince edimlerin aynen ifa talebi davasında taraflar arasında düzenlenen mutabakat metninde mutabakatın tatbiki ile karşılaşılan uyuşmazlıkların çözümü için uyuşmazlığın çözüm prosedürü ek 26'ya atıfta bulunulduğu ve ilgili ekte tahkim şartının kararlaştırıldığı, taraflar arasında mutabakat metninden kaynaklı uyuşmazlıklar için açıkça tahkim sözleşmesinin bulunduğu, tahkim itirazının davalı tarafça süresi içinde ileri sürüldüğü, tahkim itirazının kabulü gerektiği gerekçesiyle, davanın tahkim şartı nedeniyle usulden reddine karar verilmiştir.
 
 …
@@ -49,6 +53,8 @@ Davalı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usu
 SONUÇ: Yukarıda açıklanan nedenlerle Ankara Bölge Adliye Mahkemesi 27. Hukuk Dairesi kararına ilişkin davacı vekilinin tüm temyiz sebeplerinin reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 11. HD 2023/4926 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/954584100)
 
 Davacı vekili dava dilekçesinde; müvekkilinin sigortalısı Ereğli Demir ve Çelik Fabrikaları A.Ş. tarafından İsviçre'de yerleşik Novex Trading SA adlı firmadan satın alınan demir emtiasının davalıların acentesi olduğu 9549657 IMO no.lu M/V Nephrite gemisi ile Rusya'dan Ereğli Limanına taşındığını, emtianın gemiden tahliyesinden sonra alıcının deposunda yapılan incelemede paslanma hasarı tespit edildiğini, ekspertiz çalışmaları sonucunda tespit edilen 200.530,29 USD hasar bedelinin 14.08.2018 tarihinde sigortalıya ödenerek sigortalının haklarına halef olunduğunu, davalıların Türk Ticaret Kanunu'nun (6102 sayılı Kanun) 1178 inci maddesi gereğince yükteki hasarından sorumlu olmaları nedeniyle sigortalıya ödenen hasar bedelinin rücusu amacıyla başlatılan takibe yönelik davalıların itirazının haksız olduğunu ileri sürerek davalıların takibe itirazının iptali ile takibinin devamına, % 20'den az olmamak üzere icra inkar tazminatının davalılardan tahsiline karar verilmesini talep etmiştir.
 
@@ -67,9 +73,13 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 i
 
 ## Yargıtay 11. HD 2023/2601 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/947361600)
+
 2797 sayılı Yargıtay Kanunu’nun 40 ıncı ve Yargıtay İç Yönetmeliği’nin 18 inci maddeleri uyarınca yapılan ön incelemede, İlk Derece Mahkemesince taraflar arasındaki faturalarda atıf yapılan internet sitesindeki tahkim şartı metninin varlığından, tüm sipariş onayları ve faturalarda atıf suretiyle tahkim şartının konulduğundan bahisle davanın kabulüne karar verilmiş, kararın davalı yanca istinaf edilmesi üzerine ise bölge adliye mahkemesince bahse konu faturalarda tahkim şartının bulunmadığından bahisle istinaf isteminin kabulü ile İlk Derece Mahkemesi kararı kaldırılarak davanın reddine karar verilmiştir. Ancak faturaların Türkçe tercümelerinin dosyada olmadığı görülmüştür. Heyetçe incelenmesi gerekli görülen taraflar arasındaki faturanın tahkim klozuna atıfta bulunduğu iddia edilen maddesini de içerek şekilde Türkçe tercümesinin davacı taraftan temin edilerek dosyaya kazandırılması gerekmektedir.
 
 ## Yargıtay 6. HD 2023/2202 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/921063900)
 
 Davacı vekili dava dilekçesinde özetle; yüklenici olan davalı şirketin ihale dokümanında verilen projeler, mahal listesi ve teknik şartnamelerde eksiklikler bulunması veya doğru tanımlama yapılmaması sebebiyle uyuşmazlık oluştuğunu, genel kazı nakli tutarı, kazıdan çıkan malzemenin dökümü ve ilave iş artışları nedeniyle katlanmak durumunda kaldıkları maliyetleri belirterek talepte bulunduğunu ve 07.01.2021 tarihli dilekçesi ile uyuşmazlığın çözümü için Yüksek Fen Kurulundan görüş alınmasını talep ettiğini, talep gereğince Yüksek Fen Kuruluna başvurulduğunu, talebin reddine karar verildiğini, kurul kararlarının kesin ve yürütülebilir kararlar olduğunu, müvekkilinin kararla bağlı olduğunu, iptali için ancak idari yargıda dava açılabileceğini, hakem heyetinin yetkisi dışında karar verdiğini, sözleşmenin anahtar teslimi götürü bedelli olduğunu, yüklenicinin teklif ettiği bedelin uygulama projeleri ve mahal listelerinde yer alan işlerin tamamını kapsadığını, teknik şartnamede belirtilen tanımlara göre teklifin birim fiyatlı bir imalat gibi düşünülerek iş bedellerinin ayrı ayrı değerlendirilmesinin mümkün olmadığını öne sürerek hakem heyetinin 26.10.2022 tarihli kararının iptaline karar
 verilmesini talep etmiştir.
@@ -87,6 +97,8 @@ HMK’nın 439. maddesinde yer alan iptal sebepleriyle sınırlı yapılan incel
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 6. HD 2023/1159 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/913085200)
 
 Davacı vekili dava dilekçesinde özetle; hakem kararının HMK'nın 439/2. maddesine aykırı olduğunu ve iptaline karar verilmesi gerektiğini, tahkim şartı (anlaşması) nın geçersiz olduğunu, tahkim şartının genel işlem koşulu niteliğinde olduğunu, davalının açıkça bilgi verip bunların içeriğini öğrenme imkanı sağlamadığı, …
 
@@ -110,6 +122,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanunun 370 nci 
 
 ## Yargıtay 11. HD 2022/9061 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/868133400)
+
 Davalı vekili, davacının tüm söylemleri ve istemlerinin taraflar arasındaki sözleşme ilişkisine, maddi vakıaya, uygulanması gereken sözleşme hükümlerine ve yasal düzenlemelere aykırı olduğunu, gerek usul gerekse de esas yönünden davanın reddine karar verilmesi gerektiğini, taraflar arasındaki sözleşme gereğince davanın öncelikle tahkim şartına göre çözümlenmesi gerektiğini, davacının HMK’nın 29. maddesinde ifade edilen dürüst davranma ve doğruyu sözleşme yükümlülüğüne aykırı hareket ettiğini, ileri sürdüğü taleplerinin 6098 sayılı TBK’nın 209. maddesine ve TTK’nın 23. vd. hükümlerine aykırı olduğunu savunarak davanın reddini istemiştir.
 
 …
@@ -122,6 +136,8 @@ Somut uyuşmazlıkta taraflar arasında teati edilen ve imza altına alınan 200
 SONUÇ: Yukarıda açıklanan nedenlerle, davacının temyiz isteminin kabulü ile İlk Derece Mahkemesince verilen karara yönelik istinaf başvurusunun esastan reddine ilişkin Bölge Adliye Mahkemesi kararının BOZULARAK KALDIRILMASINA …
 
 ## Yargıtay 11. HD 2022/8232 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/871496300)
 
 Davacı vekili; müvekkili şirketin Almanya'da mukim bir sigorta şirketi olduğunu, Stahlrohr GmbH adlı firmanın ise müvekkilinin sigortalısı olduğunu, davacı müvekkili ile sigotalısı arasında nakliyat sigortası mevcut olup, sigortalı firma tarafından davalı ... şirketinden çelik borular satın aldığını ve bu malların bedelini-semeni ödediğini, çelik boruların 21.02.2014 tarihinde davalı ... tarafından Mersin Limanı'nda davalı ... ...'ın gemisine yüklendiğini, Mersin Limanı'nda çelik boruların yüklenmesi esnasında davalı ... firmasının gemi kaptanı tarafından mallarda 6 adet boruda deformasyonlar tespit edildiğini, tutanak tutulduğunu, emtianın Hollanda'nın Moerdijk limanına hasarlı teslim edildiğini, malın varışından itibaren ekspertiz incelemeleri yapıldığı ve akabinde hasarlı boruların mümkün olan en iyi şekilde değerlendirilmesine çalışıldığını, müvekkili tarafından sigortalının zararının karşılandığını ve alacağın temlik alındığını, Battermann&Tillery ekspertiz şirketinin eksper raporuna göre hasarın sebebinin yetersiz yük emniyeti ve istif hatası olduğu ve göndericinin sorumlu olduğu gibi ayrıca taşıyıcının da yüke nezaret yükümü bulunduğunu, zarardan davalıların müteselsilen
 sorumlu olduğunu ileri sürerek davalıların icra takibine haksız itirazlarının iptaline ve 94.215,5 Euro asıl alacak ve sigortacı olan müvekkilinin ödeme tarihi olan 22.01.2015 tarihinden işlemiş faiz 831,16 Euro olmak üzere toplam 95.046,66 Euro'nun davalılardan icra takibi tarihinden itibaren işleyecek kamu bankaları tarafından uygulanan en yüksek Euro faizi ile müteselsilen tahsiline, alacağın %20'sinden az olmamak üzere icra inkar tazminatına hükmedilmesine karar verilmesini talep ve dava etmiştir.
@@ -142,6 +158,8 @@ Bu durumda mahkemece davalının tahkim itirazının reddi gerekirken kabulüne 
 Daire Bozma ilamının 1 no'lu bendindeki tahkim şartının konişmento hamili tarafından donatana karşı ileri sürülebilmesi için ya tahkim şartının mutlaka konişmento metninde yer alması, ya da atıf yapılan çarterpartinin bir suretinin konişmento hamiline verildiğinin ispatı gerektiği halde ispat edilemediği ve bu nedenle 6102 sayılı TTK'nın 1237/3. maddesindeki açık düzenleme ve Dairemizin yerleşik içtihatları doğrultusunda tahkim koşulunun geçersiz olduğu, mahkemece Monteverde yönünden de işin esasının incelenerek esas hakkında karar verilmesi gerektiğine ilişkin Bozma görüşüne ben de katılıyorum. Ancak sorumluluk gerek zararın miktarı, gerekse taşıtan ... ve taşıyanın Monteverde'nin şekli ve oranı yönünden sorumluluğunun boyut ve oranının birlikte değerlendirilmesi, özellikle tamamen yükleme ve istif hatasından mı, yüklemeye nezaret borcundan mı, yoksa konişmentodaki Clean On Board kaydına ithafen tamamen taşıyıcıda mı olduğunun Monteverde hakkında görülecek davada birlikte tartışılması gerektiğini düşündüğümden, davalı ...'ı sorumlu tutan hükmün peşinen onanmasına ilişkin 2 no’lu bozma gerekçesini isabetli bulmuyorum.
 
 ## Yargıtay 11. HD 2022/6217 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/838289000)
 
 Davacı vekili, davalıların sorumluluğunda taşınan emtianın hasarlanması üzerine sigortalıya ödenen sigorta bedelinin tahsili amacıyla başvurulan hakem heyeti tarafından geçerli bir tahkim anlaşması bulunmadığı gerekçesi ile hakem heyetinin uyuşmazlığın çözümünde yetkili olmadığına oy çokluğu ile karar verildiğini, oysa konişmentonun ön yüzünde yer alan "Çarter parti ile birlikte kullanılır" ve arka yüzünde yer alan "uygulanacak hukuk ve tahkim klozu dahil çarter partinin tüm hükmü konişmentoya dahil edilmiştir" klozları gereğince çarter partiye açıkça atıf yapılmış olduğundan, konişmento hamili Sheel Processing (Midlands) Ltd.'nin tahkim şartı ile bağlı olduğunu, bu nedenle aksi yöndeki hakem heyeti kararının iptali gerektiğini, tahkim şartının geçersizliğinin yalnızca konişmento hamili gönderilen Sheel Processing (Midlands) Ltd. tarafından ileri sürülebileceğini, tahkim yoluna konişmento hamilinin halefi sıfatıyla sigortacı başvurduğundan, çarter partiye atıf yapılıp yapılmadığının önemi olmadığını, TTK 1237/3 maddesi hükmünün konişmento hamilini korumak amacıyla düzenlendiğini, taşıyanın kendi imzaladığı çarter parti hükümlerinden kurtulması için gerekçe olamayacağını, taşıyanın
 kendi hazırladığı çarter partide yer verdiği tahkim şartının geçersizliğini iddia etmesinin dürüstlük kuralının düzenlendiği MK 2. maddeye aykırı olduğunu, hakem heyeti kararının bu sebeple iptali gerektiğini, davalı tarafın benzer carter partilerin kullanıldığı başka olaylarda hukuk mahkemeleri nezdinde açılan davalarda tahkim itirazında bulunduğunu, tahkim davası açıldığında ise tahkim şartının geçersizliğini ileri sürdüğünü, çelişkili davranış yasağına aykırı ve kötü niyetli itirazı dikkate alındığında tahkim şartının geçersiz olduğuna karar verilmesinin haksız olup iptali gerektiğini, dava konusu taşıma kapsamında tek bir çarter parti düzenlendiğinden konişmentoda çarter partinin tarihine atıf yapılmasının gerekmediğini, bu nedenle de hakem heyeti kararının iptali gerektiğini ileri sürerek hakem heyetinin 03/12/2020 tarihli kararının Milletlerarası Tahkim Kanununu 15/1-d maddesi uyarınca iptaline ve hakem heyetinin yetkili olduğuna karar verilmesini talep etmiştir.
@@ -164,6 +182,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz isteminin kabu
 
 ## Yargıtay 4. HD 2020/3230 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/617205900)
+
 Davalı vekili, davacı ... Birliğinin, 5553 sayılı Kanun'un 24. maddesini ilgilendiren uyuşmazlıklarla ilgili olarak konunun Hakem Kurulu tarafından çözüleceğine ilişkin gönderilen yazıya vermiş olduğu 17/09/2013 tarih ve 213-09/3-1019 sayılı savunması ile ...
 
 …
@@ -180,6 +200,8 @@ Asıl sözleşmenin bir parçası hâline getirilmek amacıyla tahkim şartı i�
 SONUÇ: Temyiz edilen kararın yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 15. HD 2019/4456 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/549741700)
 
 Taraflar arasında 10.11.1997 tarihli sözleşme imzalanmış olup, sözleşmede davacı iş sahibi, davalı yüklenici konumundadır. Taraflar arasında imzalanan sözleşmenin 21. maddesinde tahkim şartı öngörülmüş, davalı yüklenici tarafından bu hükme dayanarak tahkim yoluna başvurulmuş, oluşturulan tahkim heyetinin yapmış olduğu yargılama neticesinde verilen hakem heyeti kararının iptâli talep edilmiştir.
 

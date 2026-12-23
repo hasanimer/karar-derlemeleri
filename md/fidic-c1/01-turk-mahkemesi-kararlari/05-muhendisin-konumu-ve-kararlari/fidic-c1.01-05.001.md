@@ -20,6 +20,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 13. D. 2015/1155 E., 2021/5412 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/789870000)
+
 ... iş ortaklığınca İdari Şartname'nin 12.2.3 maddesinde belirtilen "İhale Katılımcısı, bir ana yüklenici olarak, çevresel altyapı alanında (içme suyu tedariki, atık su, kanalizasyon, yağmur suyu) en az bir adet konstrüksiyon projesini minimum 15,000,000 AVRO veya iki adet olan ve her biri 9,000,000 AVRO veya muadili değere sahip olarak (Yüklenicinin sorumlu olduğu işlerin toplam değeri) tamamlamış olacaktır." kriteri için 21/07/2010 tarih ve 1817 sayılı Manisa Organize Sanayi Bölgesi tarafından Ecetaş şirketi adına düzenlenen iş bitirme belgesinin, "İhale Katılımcısı, bir ana yüklenici olarak, tasarım kapasitesi 10,000 m3 gün veya daha fazla kapasiteye sahip olarak bir atık su arıtma tesisinin (WWTP) konstrüksiyonu dahil olarak ve bu WWTP proses tasarımının birincil ve ikincil arıtma ve çamuru suszlaştırma tesisleri dahil olarak en az bir projeyi tamamlamış olacaktır." kriteri için 03/09/2008 tarih ve 536 sayılı Uşak Belediye Başkanlığı tarafından Cevtaş şirketi adına düzenlenen iş deneyim belgesinin, "İhale Katılımcısı, bir ana yüklenici olarak, minimum 100 km uzunlukta boru döşeme işleri konstrüksiyonu dahil olarak en az bir projeyi tamamlamış olacaktır (kanalizasyon
 şebekeri/kolektör veya içme suyu ana hatları/şebekeri veya yağmur suyu kolektörleri/şebekesi veya doğal gaz şebekesi kabul edilecektir ve tek başına ev bağlantıları kabul edilmeyecektir)." kriteri için ... tarih ve ... sayılı ...
 Bölgesi tarafından Ecetaş şirketi adına düzenlenen iş bitirme belgesinin, "İhale Katılımcısı, bir ana yüklenici olarak, İşveren tarafından Tasarlanan İnşaat ve Mühendislik îş\\eri için Koııtrat'ın FIDIC Koşulları veya Tesis ve Tasarım için Rtaffitfar'im FIDIC Koşulları'na göre (Kırmızı veya Sarı Kitap) en az bir kontratı (herhangi bir alanda) tamamlamış olacaktır." kriteri için Manisa Organize Sanayi Bölgesi tarafından ... şirketi adına düzenlenen 27/10/2011 tarih ve 3785 sayılı belgenin sunulduğu, Şartnamede belirtilen ciro kriteri için ... şirketine ait yeminli mali müşavir onaylı işletme ayrıntılı gelir tablolarının sunulduğu, 2008 yılına ilişkin 31.637.329,32.-TL, 2009 yılına ilişkin 121.739.891,97.-TL ve 2010 yılına ilişkin 51.753.095,90.-TL net satışların olduğu, 04/10/2011 tarih ve ...1247 sayılı Yapı Kredi Bankası tarafından hazırlanan toplam 43.800.341,31 AVRO bedelli banka referans mektubunun Şartname'de aranan 6.500.00 AVRO bedelini sağladığı, ihale katılımcısının geçmiş 3 yılın en az 2 yılında olumlu kâr hesabına sahip olması gerektiği şartına ilişkin olarak ... ve ... şirketleri tarafından yeminli mali müşavir onaylı işletme gelir tablolarının sunulduğu, tabloların
@@ -35,6 +37,8 @@ Davanın yukarıda özetlenen gerekçeyle reddi yolundaki .... İdare Mahkemesi'
 
 ## Danıştay 13. D. 2009/860 E., 2012/937 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/45408600)
+
 Dosyanın incelenmesinden, … Atıksu Projesi ile ilgili olarak … Genel Müdürlüğü ile...Bankası arasında 11.10.2001 tarihinde 60 milyon Euro tutarında kredi anlaşması yapıldığı, … tarafından...Bankası'ndan sağlanan kredi ile 4734 sayılı Kanun'un 3. maddesinin (c) bendi gereğince istisna kapsamında Uluslararası Müşavir Mühendisler Federasyonu (FIDIC) kurallarına göre 24.11.2006 tarihinde "… Biyolojik Atıksu Arıtma Tesisi İhalesi"nin yapılarak … tarih ve … sayılı … Yönetim Kurulu kararıyla onaylandığı, bu ihalenin iptali istemiyle bakılan davanın açıldığı anlaşılmaktadır.
 
 …
@@ -42,6 +46,8 @@ Dosyanın incelenmesinden, … Atıksu Projesi ile ilgili olarak … Genel Müd�
 Açıklanan nedenlerle, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 49. maddesinin 1. fıkrası uyarınca temyiz isteminin kabulüne, … İdare Mahkemesi'nin … tarih ve E:…, K:… sayılı kararının bozulmasına …
 
 ## Danıştay 1. D. 2007/872 E., 2007/1124 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/18331600)
 
 Dairemizce yapılan çağrı üzerine gelen Maliye Bakanlığı Başhukuk Müşavirliği ve Muhakemat Genel Müdürlüğünden Müşavir Hazine Avukatı …, Daire Başkanı …, Bütçe ve Mali Kontrol Genel Müdürlüğünden Devlet Bütçe Uzmanı …, Ulaştırma Bakanlığından 1. Hukuk Müşaviri …, Hukuk Müşaviri …, Karayolları Genel Müdürlüğünden 1. Hukuk Müşaviri …, Daire Başkanı …, Şube Müdürü F. …'ın sözlü açıklamaları dinlendikten sonra konu incelenerek;
 
@@ -51,6 +57,8 @@ Dairemizce yapılan çağrı üzerine gelen Maliye Bakanlığı Başhukuk Müşa
 
 ## Yargıtay 15. HD 2009/4498 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/855864900)
+
 Davacı ... asıl dava ve birleşen 2003/743, 2005/911 ve 2004/225 Esas sayılı dava dosyalarında, yüklenici ... Ltd.Şti. ... Ltd.Şti., ...
 
 …
@@ -58,6 +66,8 @@ Davacı ... asıl dava ve birleşen 2003/743, 2005/911 ve 2004/225 Esas sayılı
 Sözü edilen sulhname ... Hukuk Müşavirliği’nin uygun görüşü ile Maliye Bakanlığı’na sunulmuş, Maliye Bakanlığı da bizzat bakan imzası ile ve sulh anlaşmasının uygunluğunu benimseyerek Danıştay Kanunu’nun 46 ncı maddesinde öngörülen hükme dayanarak 4353 Sayılı Yasa’nın değişik 31 nci maddesine göre sulh anlaşmasını Danıştay 1. Daire Başkanlığı’na göndermiş, ilgili daire 02.09.2004 günlü kararı ile tarafların karşılıklı hak taleplerinin yargıya intikâl etmiş olması nedeniyle uygun mutalaa vermemiş, itiraz üzerine Danıştay İdari İşler Kurulu da onay vermediğinden sulhname yürürlüğe girmemiştir.
 
 ## Ankara BAM 27. HD 2025/1297 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1185168700)
 
 Davacı vekili, duruşmada tekrar ettiği rapora karşı beyan dilekçesini tekrar ederek, bilirkişi raporundaki tespit ve varılan sonuçlar itibariyle çelişkileri belirterek beyan ve itirazda bulunduklarını, bunların öncelikle değerlendirilerek ek rapor alınması yönündeki takdiri heyete bıraktıklarını, davalı vekili ise duruşmada rapora karşı yazılı itirazlarını tekrarla, talepleri doğrultusunda davanın reddine karar verilmesini talep ettiklerini belirtmiş olup raporda bozma ilamının gereğinin yerine getirildiği, itirazların karşılandığı, bir kısım itirazların kesinleşen hususlara yönelik olması bir kısım itirazların da raporda denetlenebilir şekilde giderildiği anlaşılmakla ek rapor alınmamasına karar verilmiştir.
 
@@ -71,9 +81,13 @@ BİRLEŞEN ANKARA 1. ASLİYE TİCARET MAHKEMESİ'NİN 2004/662 ESAS- 2005/220 KA
 
 ## İstanbul BAM 15. HD 2022/1881 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/834625300)
+
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-Taraf vekillerinin istinaf başvurularının KABULÜNE,2-İstanbul Anadolu 6. Asliye Ticaret Mahkemesi'nin 01/12/2021 tarih, 2019/391 Esas, 2021/1284 Karar sayılı kararının KALDIRILMASINA,3-Dosyanın Dairemiz kararına uygun şekilde inceleme yapılarak yeniden bir karar verilmek üzere yerel mahkemesine GÖNDERİLMESİNE, 4-Taraflarca yatırılan istinaf karar harcının istek halinde kendisine İADESİNE, 5-Taraflarca yapılan istinaf yargılama giderinin ilk derece mahkemesince yeniden verilecek kararda DİKKATE ALINMASINA,6-İstinaf yargılaması sırasında duruşma açılmadığından vekâlet ücreti takdirine YER OLMADIĞINA,Dair, dosya üzerinden yapılan inceleme sonucunda, 6100 sayılı HMK'nın 353/1-a-6 maddesi gereğince KESİN olmak üzere 09/11/2022 tarihinde oy birliğiyle karar verildi.
 
 ## İstanbul BAM 15. HD 2019/701 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/507366500)
 
 HÜKÜM: Gerekçesi açıklandığı üzere;1-Taraflar vekilinin istinaf başvurusunun esasa ilişkin sebepler incelenmeksizin usul yönünden KABULÜNE,2- İstanbul Anadolu 6. Asliye Ticaret Mahkemesi'nin 12/07/2017 tarih, 2014/1013 Esas, 2017/698 Karar sayılı kararının KALDIRILMASINA,3-Dosyanın Dairemiz kararına uygun şekilde inceleme yapılarak yeniden bir karar verilmek üzere yerel mahkemesine GÖNDERİLMESİNE,4-Taraflarca yatırılan istinaf karar harcının istek halinde kendisine iadesine,5-Taraflarca yapılan istinaf yargılama giderinin ilk derece mahkemesince yeniden verilecek kararda dikkate alınmasına,6-İstinaf yargılaması sırasında duruşma açılmadığından taraflar yararına vekâlet ücreti takdirine yer olmadığına,Dair, dosya üzerinden yapılan inceleme sonucunda, 6100 sayılı HMK'nın 353/1-a-6 maddesi gereğince KESİN olmak üzere 29/05/2019 tarihinde oy birliğiyle karar verildi.
 

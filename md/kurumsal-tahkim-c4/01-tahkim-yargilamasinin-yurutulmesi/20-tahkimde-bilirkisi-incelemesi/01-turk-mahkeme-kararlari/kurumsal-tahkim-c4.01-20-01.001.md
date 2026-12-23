@@ -43,6 +43,8 @@ Ankara Bölge Adliye Mahkemesi 27. Hukuk Dairesi 21/2/2019 tarihli kararı ile; 
 
 ## Yargıtay HGK 2018/1365 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/457008400)
+
 “…Davacı vekili, taraflar arasında düzenlenen sözleşmede bulunan tahkim şartı sebebiyle hakem heyeti tarafından karar verildiği, ancak hakem heyetinin 6100 sayılı HMK hükümlerini uygulamasının yerinde olmadığını, müvekkil şirketin hakeminin seçilmesinde sözleşmedeki usule uyulmayıp hakemin mahkeme tarafından tayin edildiğini, genel mahkemelerde görülmekte olan dava nedeniyle derdestlik hali bulunmasına rağmen tahkimin yerinde olmayan gerekçe ile derdestlik itirazını reddettiğini ve davalının mahkemeye başvurmakla tahkimden vazgeçmiş sayıldığı halde feragate dayalı itirazın kabul edilmediğini, genel mahkemenin müvekkilinin sözleşmenin geçersizliğine ve/veya sözleşmenin haklı sebeple feshedildiğine ilişkin taleplerinin tahkimde karara bağlanmasına hükmettiği halde tahkimin müvekkilin taleplerinin genel mahkemede değerlendirildiğinden ve bu hususun kesin hüküm teşkil ettiğinden bahisle verdiği kararın yerinde bulunmadığını, HMK'nın usul hükümlerine de uyulmadığını, tarafların eşitliğine ve hukuki dinlenilme haklarına riayet edilmediğini, hakemlerin muhasebe ve mali hususlarda uzman olmadığı halde denetime elverişli bir hesap raporu alınmadan karar verdiğini, kararın kamu düzenine
 aykırılık teşkil ettiğini, BK'nın 19 ve 20. maddeleri uyarınca sözleşme geçersiz olduğu halde hakem heyetinin bunu dikkate almadığını, davalının bizzat sözleşmeyi ihlal ettiğini, müvekkilinin her hangi bir süre vermeden sözleşmeyi fesih hakkının bulunduğunu, tazminatın yanlış hesaplandığını ileri sürerek 13.01.2014 tarihli hakem heyeti kararının iptalini talep ve dava etmiştir.
 
@@ -106,6 +108,8 @@ V. SONUÇ: Davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının re
 
 ## Yargıtay 6. HD 2025/4338 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1199424000)
+
 Bölge Adliye Mahkemesi (İlk Derece) kararı davacı vekilince duruşmalı olarak temyiz edilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, 16.12.2025 tarihinde duruşma yapılmasına ve duruşma gününün taraflara davetiye ile bildirilmesine karar verilmiştir.
 
 …
@@ -125,6 +129,8 @@ Bölge Adliye Mahkemesinin (İlk Derece Mahkemesi sıfatıyla) yukarıda tarih v
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı HMK’nın 370/1 hükmü uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2025/3522 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1159365300)
 
 Bölge Adliye Mahkemesi kararı davacı vekili tarafından duruşma istemli temyiz edilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, 24.06.2025 tarihinde duruşma yapılmasına ve duruşma gününün taraflara davetiye ile bildirilmesine karar verilmiştir.
 
@@ -149,6 +155,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanunun 370. mad
 
 ## Yargıtay 6. HD 2025/1933 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1156874900)
+
 İlk Derece Mahkemesince bozmaya uyularak verilen kararı taraf vekillerince duruşmalı olarak temyiz edilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, 08.05.2025 tarihinde duruşma yapılmasına ve duruşma gününün taraflara davetiye ile bildirilmesine karar verilmiştir.
 
 …
@@ -166,6 +174,8 @@ Hukuk Dairesi'nce, asıl ve birleşen 2017/43 Esas sayılı davada davacı, birl
 Taraf vekillerinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 11. HD 2025/1795 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1136981800)
 
 Davacı vekili dava dilekçesinde; davaya konu tutarın hisse devir bedelinden güvence olarak tutulan bedel olduğunu, taraflar arasında hisse devir sözleşmesi imzalandıktan sonra, hisseleri devir alınan şirkete ait 17 adet villanın bulunduğu Bodrum'da yer alan Vernus projesinde izolasyondan kaynaklanan gizli ayıplar ortaya çıktığını, gizli ayıpların varlığının 15.11.2021 tarihli beyanı ile devirden önceki pay sahibi ve hisseleri devredilen şirketin tüzel kişi yönetim kurulu başkanı olan...Yatırım Yönetim A.Ş. (...) tarafından ikrar edildiğini, aynı konuda tespit yaptırıldığını, karşı tarafın alacak talebi ile ihtarname gönderdiğini, müvekkilinin de cevabi ihtarname gönderdiğini ve bu cevapta 17 adet villadaki gizli ayıp nedeniyle daha fazla zararları olduğu belirtilerek alacak talebine karşı koyduklarını, karşı tarafın buna rağmen İstanbul Anadolu 19.
 İcra Müdürlüğünün 2023/2347 E. sayılı dosyası ile ilamsız icra takibini başlattığını, müvekkilinin haklı olarak itirazda bulunduğunu, bunun üzerine karşı tarafın ISTAC 2023/DA-890 E sayılı davasını açtığını, tahkimde yapılan yargılama sonucunda iş bu iptal davasına konu hakem kararının verildiğini, davaya konu hakem kararının üç nedenle iptali gerektiğini, bunlardan birincisinin, hakem heyetinin uzmanlık gerektiren bir konuda herhangi bir uzmanlığı bulunmamasına rağmen müvekkili tarafından sunulan uzman görüşü de dikkate alınmadan ve bilirkişi incelemesi yapılmadan karar verilmesi, ikincisinin, şirketin hisse devri öncesindeki yönetim kurulu başkanı ve %50 pay sahibi olan ...'nin 17 adet villanın bulunduğu Vernus projesinde yer alan gizli ayıpları ikrar etmesine rağmen bu hususun hiç değerlendirilmemiş olmasının kamu düzeni ile tarafların eşitliği ilkesine aykırı olması, bu konularda gerekçeli açıklamalar yapılmaması sebebiyle müvekkilinin hukuki dinlenilme hakkının ihlalini oluşturması, üçüncüsünün ise hakem heyetinin itirazın iptali davasına bakma yetkisi bulunmaması olduğunu, hakem kararında yapılan usule aykırılıkların davacının adil yargılanma hakkını, eşitlik ilkesini ve

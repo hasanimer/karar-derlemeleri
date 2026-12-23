@@ -22,4 +22,6 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 6. HD 2015/5107 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/148926800)
+
 Davacı tarafça,tahliyesine karar verilen kiralananın kapı numarasının kararda yanlış yazıldığı gerekçesiyle tavzih talep edilmiş,Mahkemece,26.1.2015 tarihli ek karar ile tavzih talebinin reddine karar verilmiştir. Dava dilekçesinde tahliyesi istenilen kiralananın kapı numarası “91/11” olarak yazılmış ise de davada dayanılan icra takip dosyasındaki 11.7.2014 tarihli takip talebinde tahliyesi istenilen kiralananın kapı numarası “91/14” olarak yazılmış olduğu,Mahkemece,hüküm fıkrasında “91/14” nolu taşınmazın tahliyesine karar verildiği anlaşılmıştır. Hükmün bu şekilde kesinleşmesi halinde infazda tereddüt yaratacağı açıktır. Bu nedenle,davacı tarafın tavzih talebi üzerine Mahkemece,6100 sayılı HMK'nun 305.maddesi gereğince her iki taraf da dinlenilerek tahliyesine karar verilen taşınmazın kapı numarası doğru olarak belirlenip tahliyeye karar verilmesi gereken taşınmazın kapı numarasındaki tereddüt giderilmeden infazda tereddüt yaratacak şekilde karar verilmesi doğru değildir. Bu nedenle tavzihin reddine ilişkin ek kararın bozulması gerekmiştir.

@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2024/3281 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1041162500)
+
 Davacı vekili dava dilekçesinde; müvekkilinin yasal halefi ile davalılar arasında 26.12.2011 tarihinde imzalanan vekalet anlaşmasında tahkim şartı bulunan hüküm uyarınca açtığı davanın İsviçre Odaları Tahkim Kurumu tarafından kabul edilerek tahkim yargılaması sonucunda davalıların tazminat ödemekle yükümlü tutulduklarını ancak bu ödemenin yapılmadığını, İsviçre Odaları Tahkim Kurumu’nun uyuşmazlığa ilişkin 14.10.2014 tarihli kesin kararına karşı tarafların kanun yoluna başvurmadığını, İsviçre Federal Mahkeme Şansölyeliği’nin 19.02.2015 tarihli tasdiknamesi ile söz konusu hakem kararına karşı taraflarca yapılmış bir itirazın bulunmadığının teyit edildiğini, kararın kesinleştiğini ve taraflar arasında bağlayıcı olduğunu, yabancı hakem kararlarının Türkiye’de tenfızinde uygulanmasında Yabancı Hakem Kararlarının Tanınması ve Tenfızi ve İcrası Hakkındaki New York Sözleşmesi'nin uygulanması gerektiğini, Türkiye’nin de usulüne uygun olarak onaylayıp yürürlüğe koyduğu uluslararası anlaşma koşullarının sağlandığını ileri sürerek İsviçre Odaları Tahkim Kurumu'nun 14.10.2014 tarihli hakem kararının 5718 sayılı Milletlerarası Özel Hukuk ve Usul Hukuku Hakkındaki Kanun (5718 sayılı Kanun) ve
 New York Sözleşmesi uyarınca tenfizine karar verilmesini talep etmiştir.
 
@@ -43,6 +45,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 i
 
 ## Yargıtay 3. HD 2024/2609 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1114486000)
+
 Davacı vekili, taraflar arasında imzalanan profesyonel futbolcu sözleşmesinde Türkiye Futbol Federasyonu Uyuşmazlık Çözüm Kurulu ve Tahkim Kurulunun yetkili kılınmadığını, sözleşmenin 9.maddesinde uyuşmazlığın çözümünde Şanlıurfa Mahkemeleri ve icra Dairelerinin görevli kılındığını, aynı sözleşmenin özel hükümler kısmında uyuşmazlığın Uyuşmazlık Çözüm Kurulunda görüleceğine ilişkin maddenin yer almasının bunu etkisiz hale getirmeyeceğini zira tahkim iradesinin açık ve kesin olarak ortaya koyulmasının gerektiğini, sözleşmede açık bir tahkim iradesinden bahsedilemeyeceği için tahkim kaydının geçerli olmadığını, buna rağmen Uyuşmazlık Çözüm Kurulunun dosyanın esasına girdiğini ve Tahkim Kurulunun yetkisiz olduğu halde karar verdiğini, bunun dışında, talep aşılarak karar verildiğini, dosyadaki delillerin gereği gibi incelenmeden karar verilmesi nedeniyle de hukuki dinlenilme ve adil yargılama haklarının ihlal edildiğini ileri sürerek Türkiye Futbol Federasyonu Tahkim Kurulunun 2022/578 E.
 
 …
@@ -54,6 +58,8 @@ Bölge Adliye Mahkemesinin 23.03.2023 tarih, 2023/1 E. 2023/4 K. sayılı karar�
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 6. HD 2024/2389 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1085663800)
 
 Davacı dava dilekçesinde özetle; davalı ile arasındaki taşeronluk sözleşmesine dayalı uyuşmazlığın giderilmesi amacıyla tahkim yoluna başvurduklarını, hakem heyetinin usulüne uygun tebligat yapmadan, dava dilekçesinin sunulmadığı ve masrafların yatırılmadığı gerekçesiyle, tahkim yargılamasının sonlandırılmasına karar verdiğini ileri sürerek, hakem heyeti kararının iptaline, hakem kurulunun yetkisizliğine, uyuşmazlığın İzmir 5. Asliye Ticaret Mahkemesi'nin 2022/999 Esas sayılı dosyasında açtığı davada çözümlenmesine karar verilmesini talep ve dava etmiştir.
 
@@ -70,6 +76,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile; h
 Yukarıda açıklanan nedenlerle, davacının temyiz itirazlarının reddi ile sonucu itibarıyla doğru olan Bölge Adliye Mahkemesi kararının gerekçesinin değiştirilerek ve DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 3. HD 2024/2169 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1088172900)
 
 Davacılar vekili, geçersiz tahkim anlaşmasına rağmen uyuşmazlığın TBB Tahkim Merkezinde görüldüğünü, uyuşmazlığın kapsamı itibarıyla 3 aylık kısa sürede hükme bağlanmaya elverişli olmamasına rağmen TBB Tahkim Kurallarındaki 3 aylık süreye riayet etmek adına uyuşmazlığın kısa sürede karara bağlandığını, hakem ve bilirkişi tarafından davalının takip ettiğini iddia ettiği dosya asıllarının tahkim dosyasına celp edilmeksizin yalnızca davalının sunmuş olduğu belgeler üzerinden hazırlanan, dolayısıyla muteber olmayan rapora itibar edilerek eksik inceleme ve adil yargılanma hakkının ihlal edilerek karar verildiğini, devlet mahkemeleri tarafından yapılan yargılamalarda vekalet ücreti alanında uzman kişilerden oldukça detaylı rapor temin edilerek sonuca gidilirken işbu tahkim dosyasında bu alanda uzman olmayan bilirkişi marifetiyle ve 10 gün gibi kısa bir sürede rapor hazırlandığını, yazılı hakem önerilerinin davacı tarafa tebliğ edilmeksizin dosyaya hakem atanmış olması ve yüksek müddeabihli bir uyuşmazlık olması nedeniyle uyuşmazlığa hakem heyetinin bakmasına dair yazılı talepleri kapsamında herhangi bir karar verilmediğini, belirsiz alacak davası açılamayacak olan davada hakemin,
 davalıya davanın belirsiz alacak olarak açılamayacağını da belirterek ihsas-ı rey yasağını ihlal etmek ve davalıya yönlendirmek suretiyle davasını tam eda ya da kısmi dava olarak seçmesini talep ettiğini ve bunun ardından beyan sonrası yargılamaya devam ettiğini, dava konusu uyuşmazlık kapsamında davalı tarafından sunulan tek taraflı delillerin tarafların eşitliği ilkesini ve hukuki dinlenilme haklarını ihlal ettiği yönündeki itirazlarına rağmen delillerin gereği gibi celp edilmemesi dosyaların tek tek incelenmesini talep ettikleri halde davalı tarafından sunulan ve doğruluğu teyit edilemeyen bilgi ve belgeler üzerinden sonuca varıldığını ileri sürerek Türkiye Barolar Birliği Tahkim Merkezi'nin 2022/42 Esas ve 15.05.2023 tarihli kararının iptalini talep etmiştir.
@@ -93,6 +101,8 @@ Ankara Bölge Adliye Mahkemesi 36. Hukuk Dairesince (İlk Derece) verilen 13.12.
 
 ## Yargıtay 3. HD 2024/2025 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1092702000)
+
 Davacı vekili; davalı futbolcu ve davalı Kulüp aleyhine feshin haksızlığının tespiti ile Profesyonel Futbolcuların Statüsü ve Transferleri Talimatının 30 uncu maddesi ve ilgili Talimat hükümleri doğrultusunda sportif ceza ve disiplin cezası uygulanması ve 750.000,00 TL tazminat istemleriyle Uyuşmazlık Çözüm Kuruluna başvuru yapıldığını, karşı dava olarak davalı futbolcu tarafından fesih tazminatı istemli dava açıldığını ve Uyuşmazlık Çözüm Kurulu tarafından yapılan yargılama neticesinde verilen karar ile; asıl davanın reddine, feshin haklılığının tespitine, karşı davanın kabulü ile 339.021,53 TLnin davacı/karşı davalı Kulüpten alınarak davalı/karşı davacı futbolcuya ödenmesine karar verildiğini, ilgili karara karşı Tahkim Kuruluna başvurulduğunu, Tahkim Kurulu tarafından 2022/573 E., 2023/249 K. sayılı dosyası üzerinden yapılan yargılama neticesinde Uyuşmazlık Çözüm Kurulu kararının onanmasına karar verildiğini, halbuki müvekkili tarafından düzeltmeye ilişkin işlemlerin yapıldığını ve futbolcunun alacağının ödendiğini, yapılan feshin haksız olduğunu, davalılar aleyhine sportif cezaya hükmedilmesini talep ettiklerini, bu taleplerin tazminat talebinden bağımsız talimatta
 kararlaştırılan usule göre değerlendirilmesi gerektiğini, davalı Kulüpten tüm protokol ve ödeme belgelerinin celbinin gerektiğini, ezbere bir şekilde takdiri indirim uygulanmış olmasının da kabul edilebilir olmadığını, kararın bu nedenle iptalinin gerektiğini, hukuki dinlenilme hakkının ihlal edildiğini, bu sebeplerle 6100 sayılı Hukuk Muhakemeleri Kanunu'nun (6100 sayılı Kanun) 439 uncu maddesi uyarınca kararın iptaline karar verilmesini talep etmiştir.
 
@@ -110,6 +120,8 @@ Davalı ...; davacı Kulübün kendisi hakkında SGK'ya gerekli bildirimleri yap
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 inci maddesi dördüncü fıkrası uyarınca gerekçesinin DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 11. HD 2024/1088 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1018134100)
 
 Davacı vekili dava dilekçesinde; müvekkilinin Norveç Bayraklı Siem Pilot isimli römorkörün maliki ve donatanı olduğunu, römorkörün 31 Ekim 2016 tarihli LOF 2000 formunda düzenlenmiş olan kurtarma sözleşmesi tahtında Bolivya Bayraklı ... adlı gemiye ve içindeki 3075 mt hurda ... eşyasına Akdenizde kurtarma hizmeti verdiğini, gemi ve eşyayı emniyete alarak kurtarma ücretine hak kazandığını, kurtarma sözleşmesinde ihtilaflar için Lloyds’s Standart Kurtarma ve Tahkim Kurallarının uygulanarak Londra'da tahkim yoluyla çözüleceğinin kabul edildiğini, davalı şirketin kurtarma hizmeti verilen gemide yüklü bulunan hurda ... emtiasının gönderileni ve maliki olduğunu, müvekkilinin geminin donatanı ile gemiye isabet eden kurtarma ücretleri ve masrafından dolayı haricen sulh olunduğunu, ancak davalı ile sulh olunamadığını, bu nedenle yüke ilişkin kurtarma ücreti alacağından dolayı Londra'da tahkim davası başlatıldığının davalıya bildirildiğini, ... ... Sanayi A.Ş.'nin ...
 Metalurji A.Ş. tarafından aktif ve pasifleri alacakları ile devralındığını, devralan şirket ile müvekkili arasında yapılan sulh görüşmelerinde uzlaşma sağlanamadığını ileri sürerek tahkim yargılaması sonucunda Hakem tarafından düzenlenen 11.07.2017 tarihli kesinleşmiş hakem kararının tanınması ve tenfizine karar verilmesini talep etmiştir.
@@ -133,6 +145,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 .
 
 ## Yargıtay 11. HD 2024/1041 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1124313900)
+
 Davacı vekili asıl davada dava dilekçesinde; hakem heyetince verilen kararın 6100 sayılı Hukuk Muhakemeleri Kanunu (6100 sayılı Kanun) 439 maddesinin; c, d, f, ğ bentlerine aykırılık teşkil ettiğini hakem veya hakem kurulunun, yetkisini aştığı ve Kararın kamu düzenine aykırı olduğunu, hakem heyetinin davacının talebini aşar mahiyette karar verdiğini, davacı tarafça talep edilmeyen bir hususta hüküm kurulmuş olduğunu, talep edilmemiş olmasına rağmen davalı lehine ticari temerrüt faizi yürütülmesine hükmettiğini, sürpriz karar verme yasağına aykırı ve hukuki dinlenilme hakkını ihlal edecek şekilde karar verildiğini ileri sürerek hakem kararının iptalini istemiştir.
 
 …
@@ -144,6 +158,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile ha
 Temyiz olunan Bölge Adliye Mahkemesi kararının ONANMASINA …
 
 ## Yargıtay 6. HD 2023/4290 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/990808900)
 
 Davalı vekili cevap dilekçesinde özetle; iptali istenen hakem heyeti kararının usul ve yasaya uygun olduğunu, tarafların özgür iradeleri ile imzaladıkları yazılı sözleşmede İZTO Hakem Heyetini yetkili kıldıklarını, Hakem Heyetinin bağımsız ve tarafsız hakemlerden oluştuğunu, karar yönünden de İzmir Ticaret Odasından tamamen bağımsız bir kurum olduğunu, hakem heyetinin taraflardan her birinin birer hakem seçmesiyle oluştuğunu, tacir olan davacının uyuşmazlığın hakem yolu ile çözümleneceğini kabul edip, hiçbir ihtirazı kayıt koymadan hakemini seçerek davasını açtığını, davacının hakem yargılaması aşamasında HMK’nın 409, 412/3 ve 422/3 üncü maddesinde öngörülen sürede hiçbir itirazda bulunmadığından itiraz hakkından feragat etmiş sayılması gerektiğini, kural olarak hakem kararlarının iptal sebeplerinin sadece usule ilişkin hususlar olduğunu, iptal davalarında içerik ve esas denetimi yapılamayacağını, HMK’nın 439 uncu maddesinde düzenlenen iptal nedenlerinin sınırlı sayıda olduğunu ve davada ileri sürülen iddiaların hiçbirinin iptal sebeplerinden olmadığını, iptal hakkının dürüstlük kuralına uygun olarak kullanılması gerektiğini belirterek davanın reddini istemiştir.
 
@@ -157,6 +173,8 @@ Dairemizin 28.03.2023 tarihli ve 2023/989 Esas, 2023/1241 Karar sayılı kararı
 kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 6. HD 2023/3789 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/985289400)
 
 Davacı vekili; müvekkili şirket ile davalı şirket arasında 10.02.2017 tarihinde turizm hizmet sözleşmesi imzalandığını, müvekkili tarafından yapılan başvurulara rağmen davalı şirketin ödeme yapmadığını, bunun üzerine davalı şirkete karşı tahkim mahkemesine başvurmak zorunda kalındığını, Ukrayna Uluslararası Ticaret Tahkim Mahkemesinin 82/2019 sayılı 17 Nisan 2020 tarihli kararı ile; müvekkilinin davalı şirketten 958.135,35 ABD dolar alacağının tahsiline kesin olarak karar verildiğini ileri sürerek alacağın tahsil edilebilmesi için Ukrayna Uluslararası Ticaret Tahkim Mahkemesi 82/2019 sayılı kararının Türkiye'de tenfizine karar verilmesini talep ve dava etmiştir.
 

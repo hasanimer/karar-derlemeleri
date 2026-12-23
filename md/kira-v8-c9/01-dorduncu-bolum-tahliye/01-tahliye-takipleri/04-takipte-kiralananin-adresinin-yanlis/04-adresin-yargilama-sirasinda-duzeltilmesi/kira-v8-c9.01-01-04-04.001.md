@@ -22,4 +22,6 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 12. HD 2023/2414 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/898388700)
+
 … İcra Müdürlüğünün 2019/3279 Esas sayılı dosyasına yapmış olduğu itirazın kaldırılmasına, takibin devamına, asıl alacağın (65.145,40 TL) %20'si oranında icra inkar tazminatının davalı borçludan alınarak davacı alacaklıya verilmesine, davacı alacaklının tahliyeye ilişkin davasının reddine karar verilmiştir. …

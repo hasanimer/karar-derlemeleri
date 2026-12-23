@@ -23,13 +23,19 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 12. HD 2025/2085 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1149761000)
+
 Kira sözleşmesinin, ürün kirasına ilişkin hükümlere tabi olabilmesi için kiralananın işletme ruhsatıyla birlikte işletme hakkının devredilmiş olması gerektiği hususu, kanuni bir düzenleme olmayıp Yargıtay içtihatları ile getirilmiş bir uygulamadır. Buna göre bahsi geçen hususta her somut uyuşmazlığın özelliğine göre değerlendirme yapılması gerekir.
 
 ## Yargıtay 12. HD 2024/10614 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1113891700)
+
 Kira sözleşmesinin, ürün kirasına ilişkin hükümlere tabi olabilmesi için kiralananın işletme ruhsatıyla birlikte işletme hakkının devredilmiş olması gerektiği hususu, kanuni bir düzenleme olmayıp Yargıtay içtihatları ile getirilmiş bir uygulamadır. Bu suretle de, bu hususta her somut uyuşmazlığın özelliğine göre değerlendirme yapılması gerekir.
 
 ## Yargıtay 6. HD 2024/315 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1004031100)
 
 İlk Derece Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile asıl dava yönünden; arsa sahibi davalılar ile yüklenici arasında kat karşılığı inşaat sözleşmesi akdedildiği ve sözleşme içeriğine göre dava konusu taşınmazın mahallinde yapılan keşif neticesinde aldırılan bilirkişi raporuna göre dava konusu taşınmazdaki inşaatın tamamlandığı ve fiilen kullanıldığı, ancak ... kullanma izin belgesi olmadığından istenilen belgelerin ikmal edilmesi halinde kat mülkiyetine esas olmak üzere kat irtifakının tesis edilebileceği, davalı tarafın kendisinden başka kimselerin de imza atmadığı ve eksik işler olduğunu beyan etmiş ise de davacı taraf iskan alacağı zaman belediye tarafından istenilen eksiklikleri tamamlayacağından ve başkaca imzası eksik olanlar var ise onlara ilişkin de dava açabileceğinden davalının bu savunmalarına itibar edilmediği ve davacının nama ifaya izin talebine yönelik davasının kabulüne karar verilmesi gerektiği, yapılan keşif esnasında davaya konu edilen evin yıkıldığı anlaşıldığından ve davalı tarafın beyanlarına göre dava açıldıktan sonra yıkıldığı anlaşıldığından müdahalenin men-i talebi konusunda dava konusuz kaldığından karar verilmesine yer olmadığına karar
 verilmesi gerektiği, birleşen dava yönünden; davacı ... dışındaki diğer davacıların davacı ...'in çocukları oldukları ve KKİS'nin ekindeki vaziyet planında bu davacılara verilecek dairelerin belirlendiği ve dosya kapsamında bulunan temlik sözleşmeleri ile davacı ... tarafından diğer davalılara eksik ve ayıplı işlerden kaynaklı alacak haklarını temlik ettikleri, bu davacıların da eksik ve ayıplı ... bedelinin davalı... Gayrimenkul İnşaat Gıda Kuyumculuk Taşımacılık Tarım Ve Hayvancılık Sanayi Ve Ticaret Ltd.Şti. yönünden kabulüne karar vermek gerektiği, kira bedeline yönelik yapılan incelemede; davalı ...
@@ -38,6 +44,8 @@ Gayrimenkul İnşaat Gıda Kuyumculuk Taşımacılık Tarım Ve Hayvancılık Sa
 Gayrimenkul İnşaat Gıda Kuyumculuk Taşımacılık Tarım Ve Hayvancılık Sanayi Ve Ticaret Ltd.Şti.’den alınarak davacı ...’ye verilmesine, 257.145,00 TL eksik ayıplı ... bedelinin dava tarihinden itibaren işleyecek ticari faiz ile davalı ... Ltd. Şti’den alınarak davacı ...’e verilmesine, davacı ...’in ceza-i şart ve kira alacağına ilişkin talebinin reddine, davacıların davalı ...’a yönelik davasının reddine karar verilmiştir.
 
 ## Yargıtay 3. HD 2019/8287 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/547070500)
 
 … Bilindiği üzere; Madencilik sektöründe çoğu zaman arama veya işletme ruhsatı alan gerçek veya tüzel kişiler bu ruhsatlarına göre faaliyette bulunmayıp ruhsat gereğince sahip oldukları haklarının tamamını veya bir bölümünü geçici bir süre için üçüncü kişilere devretmektedirler. Ruhsat sahibi olan madenci bu ruhsattaki işletme hakkını devretme karşılığında elde edilen cevher üzerinden veya dönemsel olarak kararlaştırılan maktu bir ücreti üçüncü kişiden almaktadır.Ruhsat sahibi ile geçici olarak maden işletme hakkını elde eden bu üçüncü kişi arasında yapılan bu sözleşme Maden işletme ruhsatı kiralama sözleşmesi olup madencilik sektöründe ve hukuksal uygulamadaki ismi ise Rödövans sözleşmesidir.
 
@@ -51,14 +59,20 @@ Somut olayda; Davacı ile davalı arasında, 01/02/2005 tarihli rödevans sözle
 
 ## Yargıtay 3. HD 2017/13159 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/390948100)
+
 Somut olayda; Dava konusu olaydaki uyuşmazlık; davacı kiracının akdin feshinde haklı olup olmadığı ve sözleşmeden dönme koşullarının gerçekleşip gerçekleşmediği hususundadır. Taşınmazın tapuda mesken vasfında kayıtlı olduğu ve davacı kiracının taşınmazın beslenme ve diyet merkezi olarak kullanılıp kullanılmayacağı konusunda gerekli araştırmayı yapmadığı, yeterince özen ve çabayı göstermediği anlaşılmaktadır. Sözleşmede ruhsat alımı konusunda davalı kiraya verene herhangi bir yükümlülük yüklenmemiştir. Bu durumda kira sözleşmesinin daha başlangıcında kiralananın ayıplı olmadığı ve taşınmazda gizli bir ayıpda bulunmadığından, sözleşmeden dönme koşullarının oluşmadığının kabulü gerekir. Bu nedenle TBK'nun 313. maddesi gereğince davacı kiracı kiralananı tahliye ettiği tarihe kadar kira bedellerinden sorumlu olup, ödediği kira bedellerinin iadesini isteyemeyeceği hususu gözetilerek Mahkemece davacının ödediği kira bedellerinin iadesine yönelik alacak talebinin reddine ve tahliye tarihine kadar olan kira bedelleri yönünden davalının takas mahsup talebi konusunda bir karar verilmesi gerekirken yazılı şekilde eksik inceleme ile kira bedellerinin iadesine karar verilmesi doğru değildir.
 
 ## Yargıtay 6. HD 2016/5194 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/305547300)
 
 6098 Sayılı TBK.nun 301. maddesine göre kiraya veren kiralananı kullanım amacına uygun tam ve eksiksiz bir şekilde kiracıya teslim etmek ve kira müddeti boyunca bu halde bulundurmakla mükelleftir. Kiraya verenin bu yükümlülüğünü yerine getirmemesi halinde kiracı TBK.nun 304, 305 ve 306 maddeleri gereğince akdi feshedebileceği gibi kira bedelinin tenzilini de isteyebilir. Ancak kiracının kiralanandaki ayıbı, eksikliği TBK.nun 123 ve 125. maddeleri gereğince uygun bir sürede kiraya verene ihbar etmesi gerekir. Davacının ise bu konularda bir dava açmadığı anlaşılmaktadır. Davacı kiralananda faaliyete başlamadığını ileri sürmekte ise de, kira sözleşmesinin imzalanması ile kiralanan yerin davacı kiracıya teslim edildiğinin kabulü gerekir. Davacı da kiralananın kendisine teslim edilmediğini savunmamış, taşınmazdaki eksiklikler nedeniyle taşınmazı kullanamadığını ifade etmiştir. Uyuşmazlık, davalı kiracının akdin feshi ve tahliye tarihine kadar olan kira bedellerinden sorumlu olup olmadığı hususunda toplanmaktadır.
 Kira sözleşmesinin hususi şartlar bölümünün 2. maddesindeki açık düzenleme ile, taşınmazın tadilata ihtiyacı olduğu ve bu sebeple de ilk 8 aylık kira bedeli olan 16.000 TL nin tahsil edilmeyeceği davalı kiracı tarafından bilinmekte olduğu, tadilat ruhsatı gibi idari işlemlerin yerine getirilmesinden kendisinin sorumlu olduğunu bile bile taşınmazı kiralandığı anlaşılmaktadır. …
 
 ## Yargıtay 14. HD 2009/11535 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/848384600)
 
 … Hâsılat kirasında kiralayanın önde gelen borcu, BK. m. 272 hükmüne göre, kiralananla birlikte kiralanmış menkul şeyler varsa bunlar dahi dahil olduğu halde kiralananı akitten maksut olan kullanmaya ve işletmeye salih bir halde kiracıya teslim borcudur. Teslim kavramı, kiralananın ve bunların içinde menkul şeyler varsa bunların da sözleşmedeki amaca uygun bir şekilde kullanılmak ve işletilmek üzere kiracıya terk edilmesini ifade eder. İşletmeye elverişli teslimden kastedilen, işletmenin varsa hukuki ve fiili ayıplardan arındırılmış, bütün malzeme, bina ve imtiyazlar ile ruhsatların noksansız teslimidir. Kiralayanın işletmeyi, hukuki ayıplı olarak veya işletme için fiili engelleri kaldırılmadan teslim etmesi demek “ teslim borcunu ifada” temerrüde düşmesi demektir. Teslim borcunda temerrüde düşen kiralayan kiracıya karşı BK. m. 272 f.2’nin yaptığı gönderme sebebiyle kiracıya karşı adi kiraya ilişkin hükümler uyarınca sorumlu olduğu gibi işletme faaliyetlerinin ayıplı teslimden kaynaklanan nedenlerle sürdürülmesi sonucu üçüncü kişilerin uğradığı zararlardan da işletmeci ile birlikte (müteselsil) sorumludur.
 Gerçekten, birden çok borçludan her birinin sözleşme veya kanun gereği alacaklıya karşı borcun tamamından sorumlu olduğu ve alacaklının borcun tamamını borçluların her birinden talep edebileceği ancak borçlulardan birinin ifası ile sona eren borç ilişkisi varsa BK. m. 50 ve 51 hükümlerine göre borçlular borçtan müteselsilen sorumlu olurlar. Eğer borçlulardan biri diğer borçluya, borcun tamamından sorumlu olacağı taahhüdünde bulunmuşsa, bu taahhüt alacaklıyı bağlamaz ve ancak borçlular arasındaki iç ilişkide dikkate alınabilir.
@@ -69,11 +83,15 @@ Dosyada yer alan bilgi ve belgelerden ve özellikle taraflar arasında yapılan 
 
 ## Yargıtay 3. HD 2009/11409 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/83962200)
+
 … Kiralananın amacına uygun kullanılabilmesi için kiralayanın ayıpsız teslim borcu vardır (BK.nun 249/1.maddesi). Kiraladığı yer için kiracının işletme ruhsatı alınması vazgeçilmez bir zorunluluk olup, kiralanan şeyin ayıpları ise kiralayanın tekeffülü altında kabul edilir. Kiralanan ayıplı ise ve bu ayıp, kiralananın; sözleşme ile güdülen amaca uygun biçimde kullanılmasını ve işletilmesini imkansız kılacak çeşitten ise, kiracı sözleşmeden dönme hakkını kullanabilir. (BK.mad. 249-250-106-108).
 
 Somut olayda, kiracı; kiralananı, işyeri açma ve çalıştırma ruhsatı olmaması nedeniyle kullanım amacına uygun işletememiş durumdadır. Bu nedenle, mahkemece; kira sözleşmesinin feshine dair hüküm kurulması isabetlidir. …
 
 ## Yargıtay 3. HD 2008/3477 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/83963600)
 
 … Kiralananın amacına uygun kullanılabilmesi için kiralayanın ayıpsız teslim borcu vardır. Kiraladığı yer için kiracının işletme ruhsatı alınması vazgeçilmez bir zorunluluk olup, kiralanan şeyin ayıpları ise kiralayanın tekeffülü altında kabul edilir. Kiralanan ayıplı ise ve bu ayıp kiralananın sözleşme ile güdülen amaca uygun biçimde kullanılmasını ve işletilmesini imkansız kılacak çeşitten ise, kiracı sözleşmeden dönme hakkını kullanabilir ( BK. mad. 249-250-106-108 ).
 
@@ -85,16 +103,22 @@ Bu durumda, kiralayanın aldığı kiraların tamamını alıkoyamayacağı, gö
 
 ## Ankara BAM 27. HD 2026/397 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1205064500)
+
 … 200 TL / 117.674 m2 = 8.98 TL/m2 fark bedel birim ücreti olarak ... İnşaat tarafından kabul edildiği, yapı ruhsatı tarihinden sonraki dönemde 01.11.2014, 25.12.2014, 25.12.2014, 26.03.2015, 27.05.2015 ve son olarak 21.09.2015 tarihlerinde kesilen kdv dahil 363.965 TL bedelli 6 adet “proje fark bedel” açıklamalı faturayı itiraz etmeden kabul ettiği ve ödediği, bu durumda davacı şirketin talep edebileceği toplam fark bedelin (proje revizyon bedeli, ruhsat tarihinden sonra ek iş olarak tanımlı) tutarının kdv dahil 363.965,00TL olduğu, yine davacı şirketin yaptığı ek işler karşılığında 12.02.2016 tarihinde kdv dahil 34.980 TL tutarında proje fark bedel faturası kestiği, faturanın davalı tarafından davacıya iade edildiği ve bedelinin ödenmediği nazara alınarak heyetçe yapılan “Kesin Hesapda"; Proje düzenleme Sözleşme bedeli:1.050.200,00TL (Kdv dahil) Proje Fark (Revizyon) bedeli (363.965+ 34.980 =)398.945,00TL(Kdv dahil) , Kapsam dışı sunum maketi, albüm vb.: (+)151.040 TL (Kdv dahil) olmak üzere toplam İş bedelinin (1.050.200 + 398.945+151.040 =)1.600.185,00 TL, ...
 İnşaat tarafından yapılan ödemenin 1.192.850,00TL (Defter kayıtları), \[‘eksik iş’ saha sondajı bedeli 7.500,00TL nin ise, ( geoteknik/geofizik raporu mevzuata uygun olarak düzenlendiği ve ruhsat aşamasında gerek 4708 sayılı yasa çerçevesinde görev alan ... Yapı denetim/Yetkin Yapı denetim şirketi, gerekse de Belediye ve diğer yetkililerce onaylandığından (ayrıca sondajlara ek olarak sözleşmesinde bulunmayan 2 adet jeofizik deneyleri yapıldığı ve raporlandığı nazara alındığından] eksik iş bedeli olarak hesaptan düşülmemesi gerektiği anlaşılmakla ... Mimarlık şirketinin “Kesin Hesaptan” kalan alacağı 399.835,00 TL olarak tespit ve hesap edildiği, ayrıca sözleşmede danışmalık yapılacağı ve bu işin ayrıca bedel ödeneceğine ilişkin herhangi bir düzenleme yer almadığı gibi danışmalık olarak adlandırılan işlerin proje hizmeti içinde yer aldığının da bu bedeli talep edemeyeceği, yine fiyat farkı sözleşmede öngörülmediğinde istenemeyeceği, bu kapsamda yalnızca proje revize bedeli ve ek iş bedeli isteyebileceği, diğer kalemlerde alacak talebinin yerinde olmadığı anlaşılmıştır. …
 
 ## Sakarya BAM 5. HD 2024/154 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/985230200)
 
 … Uygulamada genel olarak, kabul gördüğü üzere madencilik sektöründe çoğu zaman arama veya işletme ruhsatı alan gerçek veya tüzel kişiler bu ruhsatlarına göre faaliyette bulunmayıp, ruhsat gereğince sahip oldukları hakların tamamını veya bir bölümünü geçiçi bir süre üçüncü kişilere devretmektedirler. Ruhsat sahibi olan madenci bu ruhsattaki işletme hakkını devretmek karşılığında elde edilen cevher üzerinden veya dönemsel olarak kararlaştırılan maktu bir ücreti, üçüncü kişiden almaktadır. Ruhsat sahibi ile geçiçi olarak maden işletme hakkını elde eden bu üçüncü kişi arasında yapılan sözleşme maden işletme ruhsatı kiralama sözleşmesi olup, madencilik sektöründe ve uygulamada rödövans sözleşmesi olarak adlandırılmaktadır. Rödövans sözleşmesi ruhsatı alınan maden sahasının bir kısmının veya tamamının üzerindeki işletme hakkının, hak sahibi tarafından gerçek veya tüzel kişilere geçiçi bir süre için tahsisine konu olan iki taraflı ürün kira sözleşmesi niteliğine sahiptir . (Yargıtay Hukuk Genel Kurulunun 11/10/2006 tarih, 2006/11-617 E 2006/642 K) Yargıtay 3.HD 2017/6471 E- 2017/11091 K sayılı ) ilamları
 
 Somut olay incelendiğinde, taraflar arasındaki ilişkinin TBK 357 uyarınca ürün kirası niteliği olmakla, kiraya veren davacı ile davalı arasındaki ilişkinin 6100 HMK madde 4/1-a uyarınca Sulh Hukuk Mahkemesi görevli olup uyuşmazlığın Gebze 1.Sulh Hukuk Mahkemesi tarafından çözümlenmesi gerektiğinden, Gebze 1.Sulh Hukuk Mahkemesinin yargı yeri olarak belirlenmesine karar vermek gerekli ve yerinde görülmüştür. …
 
 ## Sakarya BAM 5. HD 2023/1352 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/947704500)
 
 … Yargıtayın istikrar kazanan uygulamasında (YHGK'nun 11.10.2006 Tarih E.2006/11-617 - K.2006/642, Yargıtay 3. Hukuk Dairesinin 05.07.2017 Tarih E. 2017/6471 - K.2017/11091 sayılı kararlarında da belirtildiği gibi); Rödovans sözleşmesinin tarafları arasında çıkan uyuşmazlıklarda sözleşme hükümleriyle 3213 sayılı Maden Kanunun ilgili hükümleri ve 6098 sayılı Türk Borçlar Kanunu’nun 357 ve devamı maddelerinde düzenlenen ürün kirasına ilişkin hükümlerin bünyesine uygun düştüğü ölçüde uygulanacağı kabul edilmektedir.
 
@@ -112,6 +136,8 @@ Yargıtayın istikrar kazanan uygulamasında (YHGK nun 11.10.2006 Tarih E.2006/1
 Olayımıza gelince; davacının ... Mermer San. ve Tic. Ltd. Şti. davalının ise .... Mermer Sanayi ve Ticaret Ltd. …
 
 ## İstanbul BAM 15. HD 2023/764 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/916286200)
 
 GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ: Davacı vekil, müvekkilinin İstanbul ili, Ümraniye ilçesi, ... Mahallesi, ... pafta, ... ada, ... parselde kayıtlı taşınmazın tamamını ..., ... ile ...'in mirasçıları olan ..., ... ve ...'ten 27/02/2013 günü satın aldığını, Eyüp ... Noterliği'nin 22/04/1994 tarih ve ... yevmiye nolu düzenleme şeklinde Kat Karşılığı İnşaat Sözleşmesi ve bu sözleşmeye ek olarak Üsküdar ... Noterliği'nin 15/01/2001 tarih ve ... yevmiye numaralı Düzenleme Şeklinde Kat Karşılığı İnşaat Sözleşmesi Ek Sözleşmesi ile davalı kollektif şirket ve onun halefi konumundaki ...'e sözleşme ile bir kısım edimler yüklendiğini, buna karşın 20 yıllık bir süre geçmesine rağmen bu güne kadar davalıların edimlerini yerine getirmediğini belirterek, taraflar arasında düzenlenen Düzenleme Şeklinde Kat Karşılığı İnşaat Sözleşmesinin ve Ek Sözleşmenin geriye dönük feshine, davalılar adına yapılmış olan tapu kayıtlarının iptali ile davacılar adına tesciline karar verilmesini talep ve dava etmiştir.
 Davalı ... vekili, 23.10.2017 tarihli cevap ve delil dilekçesini ıslah dilekçesi sunarak, binada çatı katı fazlalığı bulunması sebebiyle 09.09.1999 tarihinde belediyece yıkım ve para cezası verildiğini, çatı katı için geçici ruhsat almak suretiyle davacının binayı kullandığını, kat irtifaklı tapuların 15.09.2005 tarihinde verildiğini, binada çatı katı ve iskan dışında eksikliklerin bulunmadığını, davacı tarafından 01.03.2007 tarihinden itibaren kira sözleşmeleri ile fiilen binayı kullandıklarını, davacının süresinde ayıp ihbarında bulunmadığını ve davanın zamanaşımına uğradığını, ayıp ihbarının süresinde yapılmadığını, geriye etkili feshin mümkün olmadığını, binanın %100 kısmının bitmesi dikkate alındığında davanın reddi gerektiğini, harcın tamamlanması gerektiğini belirterek, davanın reddine karar verilmesini talep etmiştir.

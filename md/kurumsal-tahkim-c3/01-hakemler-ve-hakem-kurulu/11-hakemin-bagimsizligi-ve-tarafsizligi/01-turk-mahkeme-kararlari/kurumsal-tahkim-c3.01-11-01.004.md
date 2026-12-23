@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2021/1051 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/659936000)
+
 Davacı vekili, ICC Milletlerarası Ticaret Odası Tahkim Divanı'nın 17586/FM/MHM/EMT no'lu dosyasından yapılan yargılama neticesi verilen 13/12/2012 ve 19/06/2013 tarihli kararların New York Sözleşmesi uyarınca tanınmasını ve tenfizini talep ve dava etmiştir.
 
 …
@@ -37,6 +39,8 @@ Hakem heyetince, büyük ölçüde hükme esas alınan Mart 2010 tarihli raporun
 SONUÇ: Yukarıda (1) no’lu bentte yer alan sebeplerle davalı taraf vekilinin sair karar düzeltme istemlerinin REDDİNE, (2) no’lu bentte yer alan sebeplerle davalı vekilinin KARAR DÜZELTME İSTEMİNİN KABULÜ İLE, Dairemizin 29.11.2018 tarihli ve 2016/14160 E. 2018/7501 K. sayılı bozma kararının kaldırılarak DEĞİŞİK GEREKÇEYLE BOZULMASINA …
 
 ## Yargıtay 11. HD 2019/3958 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/505737100)
 
 Davacı vekili; müvekkilinin davalının ile akdettiği 25.11.2010 tarihli çarterparti uyarınca davalı tarafından verilecek yükün İzmir’den Kongo’ya taşınmasının üstlenildiğini, çarterpartinin 42. maddesindeki tahkim şartı uyarınca uyuşmazlık halinde Londra’daki tahkime gidileceğinin ve uyuşmazlığa İngiliz Hukukunun uygulancağının kararlaştırıldığını, davalının, garantör sıfatıyla sorumluluğunun devam etmesi kaydıyla, çarterpartide verilen yetkiye dayanarak 30.11.2010 tarihli ayrı bir yazı ile çarterer olarak tayin edeceği üçünü kişinin çarterpartinin, ifası çerçevesinde çarterere düşen tüm borçları garantörü olduğunu teyit ettiğini, bu kapsamda davalının müvekkiline gönderdiği 27.06.2011 tarihli yazı ile çarterer olarak dava dışı Ceteel Trading Ltd. şirketini tayin ettiğini bildirdiğini, taşımanın sözleşmeye uygun olarak ifa edildiğini, ancak davalının ve tayin ettiği çartererın borçlarını ifa etmediğini, bunun üzerinde çarterpartideki tahkim şartı uyarınca dava dışı Ceteel Trading Ltd. aleyhine Londra’da tahkime gidildiğini, hakem tarafından müvekkili lehine verilen 23.05.2012 tarihli karar ile toplam 673.240,11 USD ve 3.400 GBP’nin faiziyle dava dışı çartererdan tahsiline karar
 verildiğini, ancak dava dışı çarterer tarafından anılan bedelin ödenmemesi üzerine garantör sıfatından dolayı davalı aleyhine, çarterpartideki tahkim şartı uyarınca Londra’da tahkime başvurulduğunu, 27.03.2013 tarihli hakem kararı ile davalı aleyhine toplam 673.240,11 USD ve 3.400 GBP’nin faiziyle tahsiline karar verildiğini, her iki ülkenin de New York Konvansiyonu’na taraf olduğunu ileri sürerek hakem ... tarafından verilen 27.05.2013 tarihli hakem kararının tenfizini talep ve dava etmiştir.
@@ -58,6 +62,8 @@ SONUÇ: Yukarda açıklanan nedenlerle, davalı vekilinin temyiz isteminin reddi
 
 ## Yargıtay 15. HD 2019/2725 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/519726000)
+
 Bu açıklamalardan sonra somut olaya gelince hakem heyeti çoğunluğu tarafından taraflarca bilirkişi listesi verilmemesi sebebiyle gerekçesi de gösterilmek suretiyle bilirkişi incelemesinden vazgeçilip, ispat yükümlülüğüne ilişkin maddi ve usul hukuku kurallarına göre değerlendirme yapılarak karar verilmiş olduğundan davanın taraflarına karşı farklı davranma hali söz konusu olmayıp hakem kurulunun tarafsızlıklarını yitirdikleri somut delillerle kanıtlanmadığı ve taraflara tahkim yargılaması süresince eşit olarak iddia ve savunmalarını ve itirazlarını ileri sürme imkanı tanınıp taraflarca bu hak kullanılmış olduğundan bilirkişi incelemesi yaptırılmasından vazgeçilerek karar verilmesi nedeniyle tarafların eşitliği ilkesinin ihlâl edildiği ve hukuki dinlenilme hakkına aykırı davranılıp karar verildiğinin kabulü mümkün değildir. Hakem kararının iptâli davalarında iptâl sebepleri tahdidi olarak sayıldığından kararın esası yönünden hukuka uygun ve yerinde olup olmadığının incelenmesi mümkün değildir (Yargıtay 11. Hukuk Dairesi'nin 22.06.2016 gün 2016/4931 Esas 2016/6886 Karar sayılı ilamı). Kanunda bu hal iptâl sebebi olarak kabul edilmemiştir.
 
 Bu durumda iptâl davasına bakan yetkili ve görevli bölge adliye mahkemesince HMK 439/2-f maddesindeki iptâl koşulları gerçekleşmediği ve ileri sürülen diğer iptâl sebepleri de yerinde görülmediğinden davanın reddine karar verilmesi yerine yanlış değerlendirme sonucu kabulü doğru olmamış, kararın bozulması uygun bulunmuştur.
@@ -65,6 +71,8 @@ Bu durumda iptâl davasına bakan yetkili ve görevli bölge adliye mahkemesince
 SONUÇ: Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile Ankara Bölge Adliye Mahkemesi 27. Hukuk Dairesi'nin ilk derece mahkemesi sıfatıyla hakem kararının iptâli davası soucunda verdiği hükmün iptâl davası davalısı yüklenici şirket yararına BOZULMASINA …
 
 ## Yargıtay 11. HD 2018/7408 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/464681500)
 
 Davacı vekili, taraflar arasında akdedilen 24/01/2015 tarihli hisse alım satım sözleşmesi uyarınca uyuşmazlığın tahkim yolu ile çözümlenmesinin kararlaştırıldığını, müvekkilinin ... nezdinde tahkim yargılaması başlattığını, davalıların 10/02/2016 tarihinde vadesi gelen tutarın ödenmemesi nedeniyle müvekkili aleyhine icra takibi başlattıklarını, müvekkili tarafından itiraz edilmesi üzerine takibin durduğunu, davalıların hakemde görülen davaya verdikleri cevapla birlikte karşı dava açarak itirazın iptalini de talep ettiklerini, tek hakem tarafından karar verildiğini ancak, kararı veren hakemin tarafsızlığını yitirerek karar verdiğini, tahkim şartına göre uygulanması gereken hukukun Türk Hukuku olmasına rağmen davalının daha lehine olan ...
 Hukuku'nun uygulanması suretiyle sonuca gidilmesinin tarafların eşitliği ilkesine ve kamu düzenine aykırı olduğunu, tahkim sözleşmesi bulunmasına rağmen karşı tarafın ilamsız icra takibine giriştiğini ve karşı dava ile itirazın iptalini talep ettiklerini, hakemin de tahkime elverişli olmayan karşı dava hakkında karar verdiğini, 10.02.2017 tarihli ikinci taksitin tahkim yargılaması sonuçlanmadan önce muaccel hale geldiğini, muaccel olmayan bir alacak hakkında tahsil hükmü verilemeyeceğini, buna rağmen tahsil kararı veren hakemin talebi ve yetkisini aştığını, davalıların 10.02.2018 tarihinde muaccel alacak 3. taksit açısından her ne kadar söz konusu alacağın vadesi geldiğinde davacı şirketin uyuşmazlık çıkartmaktan kaçınması ve alacağın vadesinde ödenmesi gerektiği konusunda tespit kararı verilmesini istemiş ise de, hakemin tespit kararı vermek yerine talebi de aşarak bu taksitin vadesinde ödenmesine karar verdiğini, bu durumda tek hakemin taleple bağlılık ilkesinin dışına çıkarak yetki aşımında bulunduğunu, talepten fazlasına karar verdiğini ileri sürerek, hakem kararının iptalini talep ve dava etmiştir.
@@ -79,6 +87,8 @@ Borçlar Hukukunu uygulayarak sonuca gittiğine ve böylece yetkisini aştığı
 SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 11. HD 2016/8701 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/277203100)
 
 Davacı vekili, müvekkili ile davalı arasında Milletler Arası Ticaret Odası Arabuluculuk ve Tahkim Kuralları Çerçevesinde tek hakem tarafından görülen tahkim yargılaması sonucunda 18681/MHM/EMT dava numaralı ve ... Nisan 2014 tarihli karar verildiğini, yabancı hakem kararının tenfizine yasal engel bulunmadığını, taraflar arasındaki tedarik sözleşmesinin ....maddesine göre tarafların tedarik sözleşmesinden doğan uyuşmazlıkların .... tahkim kurallarına uygun şekilde yürütülecek bir tahkim yargılaması ile çözüleceği konusunda anlaştıklarını, yabancı hakem kararlarının tenfizine ilişkin şartların ..... Konvansiyonu çerçevesinde tahdidi olarak belirlendiğini, buna göre taraflar arasında geçerli bir tahkim anlaşması bulunduğunu, tahkim anlaşmasında ihtilafın .. kuralları uyarınca atanan bir tahkim heyeti tarafından çözümlenmesine karar verildiğini, 28 Ağustos 2012 tarihli davalı itirazı .... divanı tarafından ... Ekim 2012 tarihinde reddedilerek ...... tahkim kurallarına uygun olarak prosedür işletilip hakem belirlendiğini, kararın Türk kamu düzenine açıkça aykırı olmadığını ileri sürerek, anılan yabancı hakem kararının tenfizini talep ve dava etmiştir.
 
@@ -96,6 +106,8 @@ SONUÇ :Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarını
 
 ## Yargıtay 11. HD 2016/693 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/225444000)
+
 Davacı, davalı şirket tarafından kasko sigorta poliçesiyle sigortalan araçta meydana gelen hasar nedeniyle sigortalı tarafından eksper olarak atandığını, davalı ... tarafından ... sistemi üzerinden onaylanması nedeniyle davalı şirketin de eksperi sayılacağını, bu doğrultuda ekspertiz raporu düzenleyip davalı şirkete ekspertiz ücret makbuzuyla birlikte gönderdiğini, buna rağmen davalı şirketin yaptığı ekspertiz işi nedeniyle doğan ücret alacağını ödemediğini, bu nedenle davalı şirket hakkında başlatılan takibin borca itiraz nedeniyle durduğunu ileri sürerek 4.851,00 TL tutarındaki ekspertiz ücretinin davalıdan tahsiline karar verilmesini talep etmiştir.
 
 Davalı vekili, TTK'nın 1426. maddesi uyarınca eksper ücretine bağlı makul giderlerin sigortalı nezdinde doğduğunu, sigortalı tarafından ekspere ödeme yapılması halinde talep edilebileceğini, bu şekilde bir ödemenin varlığının belli olmadığını, davacı ile müvekkili arasında hizmet ilişkisinin bulunmadığını, talep edilen ücretin fahiş olduğunu savunarak davanın reddini istemiştir.
@@ -108,17 +120,25 @@ SONUÇ: Yukarıda açıklanan nedenlerle davacının temyiz itirazlarının redd
 
 ## Yargıtay 15. HD 2014/2138 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/347603200)
+
 4686 sayılı Milletlerarası Tahkim Kanunu'nun 7/D bendinde hakemin reddi usulüyle ilgili düzenleme yapılmış olup, eldeki davada talep, aynı bendin III. fıkrası gereğince hakem heyetince verilen kararın asliye hukuk mahkemesince iptâline ilişkindir. Anılan Yasa'nın 7. maddesinin D bendi IV. fıkrasında asliye hukuk mahkemesinin bu fıkra uyarınca vereceği kararın kesin olacağı şeklinde yazılmış ise de; önceki fıkra hükümleriyle D bendinin gerekçesi birlikte değerlendirildiğinde "çoğun içinde az da vardır" kuralı uyarınca asliye hukuk mahkemesinin hakem heyeti kararlarına karşı, kararın kaldırılması istemi üzerine III. fıkraya göre verdiği kararın da kesin olduğunun kabulü zorunludur. Kesin olan kararların temyiz istemleri hakkında mahkemece karar verilebileceği gibi 01.06.1990 gün ve 3/4 sayılı İçtihadı Birleştirme Kararına göre, Yargıtay'ca da temyiz isteminin reddine karar verilebileceği, mahkemenin kesin olan kararın temyizi kabil olduğunu belirtmiş olması temyizi kabil hale getirmeyeceğinden, temyiz isteminin reddi gerekmiştir.
 
 ## Yargıtay 20. HD 2012/11014 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/623721700)
 
 Mahkeme hükmü davacı vekiline 26/07/2012 tarihinde tebliğ edilmiş, temyiz dilekçesi ise, 6100 sayılı Yasanın geçici 3. maddesi göndermesiyle H.Y.U.Y.’nın 432. maddesinde öngörülen 7 günlük yasal süre geçirildikten sonra davacı vekili tarafından 09/08/2012 tarihinde verilmiştir. HMUK 521 .maddesi uyarınca hakemin reddi, usulü hâkimin reddi hükümlerine tâbidir. Süresinden sonra yapılan temyiz istemleri hakkında mahkemece bir karar verilebileceği gibi, 01.06.1990 gün ve 3/4 sayılı İnançları Birleştirme Kararı uyarınca Yargıtayca da bu yolda karar verilebileceğinden, süresinden sonra yapılan temyiz isteminin reddi gerekmiştir.
 
 ## Yargıtay 20. HD 2012/9645 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/815424700)
+
 Taraflar arasında Milletlerarası Tahkim Yasasından kaynaklanan ve tahkim yargılaması sırasında davacı taraf, davalı tarafça seçilen hakemin ayrı bir dava ile ilgili olarak verdiği 26.05.2010 tarihli hukuki mütalâa nedeniyle tarafsızlığından şüphe duyulduğu gerekçesiyle reddi hakem talebi ile 4686 sayılı Yasanın 7/D maddesi gereğince asliye hukuk mahkemesine dava açmış, mahkemece de red talebinde bulunulan hakemin, bilim adamı olduğu, ilmi çalışmalarını, hukukî mütalâaya konu görüşlerini çok önceden eserlerinden açıkladığı ve görüşlerinin aleniyet kazandığından, 1086 sayılı H.Y.U.Y.'nun 521. maddesi yollamasıyla aynı yasanın 28. maddesinde düzenlenen red sebeblerinin bulunmadığı gerekçesiyle talebin reddine karar verilmiştir.
 
 ## Yargıtay 11. HD 2011/16436 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1039485200)
 
 Davacı vekili, müvekkili ile davalı şirket arasında 31.01.2007 tarih ve 2007/5 sayılı Denetim ve Tam Tasdik Sözleşmesi'nin mevcut olduğunu, sözleşmenin davalı tarafça 04.01.2008 tarihinde feshedildiğini, feshin süresinde olmadığı gibi haklı bir nedene de dayanmadığını, bu nedenle Yeminli Mali Müşavirlik asgari ücret tarifesine göre 2008 yılına isabet eden 12.204,74 TL'nin taraflarına ödenmesi gerektiğini ileri sürerek, anılan bedelin yasal faizi ile birlikte davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
 
@@ -133,11 +153,15 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazların�
 
 ## Yargıtay 20. HD 2010/5661 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/823223000)
+
 Yargıçlar gibi görev yapan hakemlerin, bu görevlerini yerine getirirken tıpkı hakimler gibi tarafsız olmalarını gerektirir. Bu nedenledir ki; H.Y.U.Y.'nın 521. maddesinde de açıklandığı gibi hakemlerde red edilebilir. Red sebepleri hakimlerin red sebepleri gibidir.
 
 İncelenen dosya kapsamına göre, hakemin reddi için ileri sürülen hususlar H.Y.U.Y.nın 29. maddesinde tanımı yapılan sebeplerden değildir. Açıklanan nedenlerle yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, aşağıda ... onama harcının temyiz edene yükletilmesine 26.04.2010 günü oybirliği ile karar verildi.
 
 ## Yargıtay 15. HD 2009/787 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/853978900)
 
 Davanın dayanağını HUMK’nın 521. maddesi oluşturmaktadır. Buna göre hakemler aynı Kanun’un 28 ve devamı maddelerinde düzenlenen reddi hakim sebeplerine müsteniden reddolunabilirler. Aynı maddede, hakemlerin seçildiğine muttali olunduğu tarihten itibaren 5 gün içinde reddi hakem talebinde bulunulabileceği belirtilmiş ise de, 521. maddesinin 2. fıkrasında, Kanun’un 34 maddesinin 2. fıkrasının mahfuz olduğu belirtilmiştir. 2494 Sayılı Kanun ile 34. maddede yapılan değişiklik karşısında 2. fıkranın 1. fıkra olarak anlaşılması gerektiğinden ve davacı kendisine gönderilen 24.04.2008 tarihli faks metni ile durumu öğrenip, 29.04.2008’de davasını açmış bulunduğundan reddi hakem talebinin süresinde yapıldığının kabulü gerekir.
 
@@ -150,6 +174,8 @@ Diğer yandan HUMK’nın 522/II. maddesi uyarınca hakemlerden birinin red veya
 SONUÇ:Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile kararın davacı yararına BOZULMASINA …
 
 ## Ankara BAM 27. HD 2025/1301 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184341700)
 
 Davacı vekili; taraflar arasında Kütahya sağlık yerleşkesi yapım işleri ile ürün ve hizmetlerinin temin edilmesi işi 655 ada 17 parsel genel hastane (T1+T2 Kuleleri ) Mekanik Tesisat işleri sözleşmesi imzalandığı, davalı tarafça sözleşmeden kaynaklanan uyuşmazlığın çözümü için davalı tahkim yargılamasına başvurulduğu, davalının Ankara 20. Noterliğinin 11.10.2024 tarihli, 22738 yevmiye numaralı ihtarnamesi ile tahkim yargılaması için hakem olarak Prof. Dr. ...'i seçmiş olduğunu bildirdiği, ancak tebligatın usulsüz olduğu, …
 
@@ -167,10 +193,14 @@ Dosya kapsamına, kararın dayandığı delillerle, yasaya uygun gerektirici ned
 
 ## İstanbul BAM 46. HD 2023/1093 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/888795300)
+
 (2) Hakemlerin seçim usulünü kararlaştırmış olmalarına rağmen; a) Taraflardan biri sözleşmeye uymazsa, b) Kararlaştırılmış olan usule göre tarafların veya taraflarca seçilen hakemlerin hakem seçimi konusunda birlikte karar vermeleri gerektiği hâlde, taraflar ya da hakemler bu konuda anlaşamazlarsa, c) Hakem seçimi ile yetkilendirilen üçüncü kişi, kurum veya kuruluş, hakemi ya da hakem kurulunu seçmezse, hakem veya hakem kurulunun seçimi, taraflardan birinin talebi üzerine mahkeme tarafından yapılır. Mahkemenin, gerektiğinde tarafları dinledikten sonra bu fıkra hükümlerine göre verdiği kararlara karşı kanun yoluna başvurulamaz. Mahkeme, hakem seçiminde tarafların sözleşmesini ve hakemlerin bağımsız ve tarafsız olması ilkelerini göz önünde bulundurur. Üçten fazla hakem seçilecek hâllerde de aynı usul uygulanır." hükmünü düzenlemiştir.
 Taraflarca hakemlerin seçim usulü kararlaştırılmış ancak davalı taraf kendi belirleyeceği hakemin mahkemece seçilmesini talep ettiğinden mahkememizce hakemliğe uygun bulunan ...'nın taraflar arası uyuşmazlıkta davalı şirket için hakem seçilmesine.." gerekçesi ile, "Davanın KABULÜ ile, 6100 sayılı Hukuk Muhakemeleri Kanununun 416 (2) a) maddesi uyarınca Boğaziçi Üniversitesi Hukuk Fakültesi öğretim üyesi ... TC kimlik numaralı ...'nın davalı şirket için hakem seçilmesine," şeklinde hüküm tesis edilmiştir. İlk derece mahkemesi kararına karşı, davalı vekilince istinaf yoluna başvurulmuştur.
 
 ## İstanbul BAM 14. HD 2022/1618 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/848725600)
 
 İstinaf incelemesi bakımından uyuşmazlık, tahkim yargılamasında yer alan başhakem ile yargılamada davacı avukatının aynı Chambers’da üye olmalarının hakemin tarafsızlığına dair kuralın ihlali kabul edilip edilmeyeceği, bu hususu yargılama sonrasında fark ettiğini iddia eden davalı yönünden adil yargılama hakkının ihlali niteliğinde olup olmadığı, hakem kararının kamu düzenine aykırı olup olmadığı, yine tahkim sözleşmesini imzalayan kişinin davalı şirketi temsili yetkili olmadığının yine tahkim yargılaması sonrasında fark ettiğini iddia eden davalı şirket yönünden ehliyetsizlik ve yetkisizlik nedeniyle tahkim sözleşmesinin geçersiz olup olmadığı, tenfiz talebine konu hakem kararının kesinleşme ile şekil şartlarının mevcut olup olmadığı, New York Sözleşmesi ve ilgili mevzuata aykırı olup olmadığı, başhakem ile hakem yargılamasında davacı avukatının aynı ...’a üye olmalarının hakemin tarafsızlığı, sözleşme kapsamında hakemlerin niteliklerine aykırı olup olmadığı, tenfiz şartları yönünden alınan bilirkişi raporuna davacı vekili tarafından itiraz sonrasında ek rapor veya yeni bir rapor alınmadan rapor aksine karar verilmesinin usul ve yasaya aykırı olup olmadığı, konunun bilirkişi
 incelemesini gerektirir nitelikte uzmanlık gerektirip gerektirmediği mahkeme kararının gerekçeli olup olmadığı, bunun sonucunda ilk derece mahkemesinin istinafa konu kararının usul ve yasaya uygun olup olmadığı noktalarında toplanmaktadır.Öncelikle, bilirkişi incelemesiyle ilgili usule ilişkin olarak ileri sürülen istinaf nedeni incelenmiştir.
@@ -181,11 +211,15 @@ HÜKÜM: Yukarıda açıklanan gerekçelerle;1-HMK'nın 353/1.b.1 maddesi uyarı
 
 ## İstanbul BAM 15. HD 2022/917 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/761940700)
+
 Bir diğer ifadeyle davalı bir mahkemede tahkim şartına rağmen dava açıp, bir başka mahkemede bunu ileri sürüyor değildir. Davalının yazılı itirazları dürüstlük kuralı ile çelişmemektedir. Bu sebeple davacının itirazları isabetli olmayıp, davalının süresinde yapılmış tahkim itirazı sözleşmeye, usul ve yasaya uygun görülmüştür" ifadelerinin, İstanbul Anadolu 3. Asliye Ticaret Mahkemesi heyetinin adeta "davalı yerine geçerek gerekçeli kararda cevap vermesi" şeklinde olduğunu, bu tür bir gerekçenin ancak skandal kelimesi ile açıklanabileceğini, 6100 sayılı HMK 25.
 Maddede "(1) Kanunda öngörülen istisnalar dışında, hakim, iki taraftan birinin söylemediği şeyi veya vakıaları kendiliğinden dikkate alamaz ve onları hatırlatabilecek davranışlarda dahi bulunamaz" denildiğini, davalının dosyaya intikal eden dilekçelerinin ve beyanlarının hiç birinde, "kendisinin dürüstlük kurallarına riayet ettiği ve davacının dürüstlük kurallarına riayet etmediği" şeklinde hiç bir beyanı olmadığını, tam tersine, taraflarınca yazılan dilekçelerde dürüstlük kuralına atıfta bulunulduğunu, mahkemenin bağımsızlık ve tarafsızlık ilkesi ile HMK 25. maddesini ihlal ettiğini, taraflar arasında düzenlenen 09.10.2019 tarihli sözleşmenin 18. maddesinde de sözleşmeden kaynaklı her türlü uyuşmazlıkta tahkim yoluna başvurulacağının düzenlendiğini, ortada sözleşmeden kaynaklanan bir uyuşmazlık olmadığını, birinci sınıf yargıçların bu kadar apaçık olan cümleyi okudukları halde anlamamış olmalarının kabul edilebilir olmadığını, davanın, sadece ve sadece itirazın iptali davası olduğunu, konunun ve davanın "sözleşmeden kaynaklı uyuşmazlık olduğu" na dair dosyada tek bir satır olmadığını, mahkemenin adeta davalı yanında yer aldığını, davalının borçtan kurtulmak için İstanbul Anadolu
 ... İcra Müdürlüğü ...
 
 ## İstanbul BAM 14. HD 2018/1167 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/449977800)
 
 Davacı vekili, müvekkilinin şirket ortağı olan ... ile ticari anlaşmazlık içine düştüğünü, bunun üzerine 20.01.2018 tarihinde tahkim kurulu oluşturulmasına dair sözleşmenin imzalandığını, buna göre, iki ortak arasında meydana gelen anlaşmazlıkların çözümü için tahkim kuruluna davalıların seçildiğini, ancak kurulun çalışma yöntemi ve aldığı kararlarda tarafsız ve bağımsız olmadığını, muhtelif tarihlerde noter kanalıyla ihtarname keşide edilerek yargılama ve tutumlarının tarafsız olmasının ihtar edilmesine karşın kurulun usul ve yasaya aykırı tutumlarının devam ettiğini, bunun üzerine 29.06.2018 tarihinde noterden keşide edilen ihtarname ile heyetin tümünü reddedildiğini ileri sürerek tahkim heyetinin tüm üyelerinin reddine, red ihtarına göre hakemlerin tüm reddedilmiş sayılacağından ve tahkim de sonaereceğinden hakemlerin bu süre içinde aldığı batıl ve hükümsüz tüm kararların uygulanmaması ve bu kararlara göre tanzim edilen senetler ve mali raporlar yönünden ihtiyati tedbire hükmedilmesine karar verilmesini talep ve dava etmiştir.
 

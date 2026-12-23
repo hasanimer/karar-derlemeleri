@@ -113,11 +113,15 @@ Bölge Adliye Mahkemesi (İlk Derece) kararının 6100 sayılı Hukuk Muhakemele
 
 ## Yargıtay 3. HD 2025/3753 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1158341400)
+
 Eldeki iptal davasında hakem kararına konu uyuşmazlık, taraflar arasındaki kira sözleşmesi kapsamında 2018 yılından itibaren kira artış oranının ne şekilde belirleneceğine ilişkin olup hukukumuzda kiracının korunması amacıyla özellikle konut ve çatılı iş yeri kiralarında emredici hükümler getirilmekle özellikle kira artış oranına üst sınır getiren 6098 sayılı Türk Borçlar Kanunu'nun 344. maddesi hükmü de bu kapsamda olmakla konut ve çatılı iş yeri kiralarında yeni dönem kirası için artış oranı belirleme konusunda taraflar tamamen serbest olmayıp tasarruf yetkisi kanunla sınırlanmıştır. Bu özelliği nedeniyle konut ve çatılı iş yeri kira sözleşmelerinden kaynaklanan kira tespiti uyuşmazlıkları tahkime elverişlilik kriteri taşımamaktadır.
 
 Yukarıdaki açıklamalar ışığında; Bölge Adliye Mahkemesince öncelikle uyuşmazlığa konu kira sözleşmesinin türü belirlenip bu doğrultuda uyuşmazlığın tahkime elverişli olup olmadığı değerlendirilerek karar verilmesi gerektiği, Dairemiz kararının usul ve kanuna uygun olduğu, Bölge Adliye Mahkemesince verilen direnme kararının yerinde olmadığı anlaşıldığından dosyanın temyiz incelemesi için Yargıtay Hukuk Genel Kuruluna gönderilmesine karar verilmesi gerekmiştir.
 
 ## Yargıtay 3. HD 2025/3205 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1158814600)
 
 Davacı vekili; davacının, davalıya ait taşınmazda 15.02.2019 tarihli kira sözleşmesi uyarınca kiracı olduğunu, davalının 14.02.2024 tarihinde İstanbul Tahkim Merkezine yaptığı başvuru ile 6098 sayılı Türk Borçlar Kanunu’nun (6098 sayılı Kanun) 344. maddesi uyarınca 34.087,50 TL + KDV olarak ödenmekte olan aylık kira bedelinin, 15.02.2024 tarihi itibariyle aylık 150.000,00 TL + KDV olacak şekilde arttırılmasını talep ettiğini, tahkim dosyasında yargılama sonucunda 29.07.2024 tarihli karar ile kiralananın aylık kira bedelinin 15.02.2024 tarihi itibariyle 110.700,00 TL + KDV olarak tespitine karar verildiğini, hakem kararına konu uyuşmazlığın tahkime elverişli olmadığını, tarafların dava konusu üzerinde serbestçe tasarruf edemeyeceklerini, kira bedelinin hakkaniyete uygun belirlenmediğini, tarafların eşitliği ilkesi ve hukuki dinlenilme hakkına riayet edilmediğini, kararın kamu düzenine aykırı olduğunu ileri sürerek, hakem kararının iptaline karar verilmesini talep etmiştir.
 
@@ -144,6 +148,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemele
 
 ## Yargıtay 3. HD 2024/3865 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1107810700)
+
 Davalı vekili; tahkim yargılamasında gerek taraflar arasındaki anlaşma hükmüne gerekse kanuna sıkı sıkıya uyulduğunu, tahkim dosyasında kapsamlı bir inceleme yapıldığı, iptal sebeplerinin olmadığını savunarak, davanın reddini istemiştir.
 
 …
@@ -156,11 +162,15 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemele
 
 ## Yargıtay 3. HD 2024/1188 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1044215800)
+
 İstanbul Bölge Adliye Mahkemesi Hukuk Daireleri Başkanlar Kurulunun 12.05.2023 tarihli ve 2023/19 E. sayılı kararıyla; İstanbul Bölge Adliye Mahkemesi 13. Hukuk Dairesinin 2022/858 E., 2022/1330 K., İstanbul Bölge Adliye Mahkemesi 12. Hukuk Dairesinin 2023/60 E., 2023/370 K., İstanbul Bölge Adliye Mahkemesi 36. Hukuk Dairesinin 2022/368 E., 2022/604 K., İstanbul Bölge Adliye Mahkemesi 35. Hukuk Dairesinin 2021/617 E., 2021/841 K. sayılı kesin nitelikteki kararları ile İstanbul Bölge Adliye Mahkemesi 49.
 Hukuk Dairesinin 2023/756 E., 2023/591 K. sayılı kesin nitelikteki kararı arasında, İDTM ile ... arasında sözleşmeden kaynaklanan davalara bakma görevinin; asliye ticaret mahkemesine mi yoksa sulh hukuk mahkemesine mi ait olduğu hususunda uyuşmazlık bulunduğu; taraflarca önceden imzalanan kira sözleşmelerinin, sonradan imzalanan üst hakkı sözleşmesinin eki ve ayrılmaz bir parçası olduğunun açıkça kabul edilmesi, sözleşmelerin başlangıcından itibaren davacı şirket tarafından düzenlenen tüm faturaların "kira bedeli faturası" olarak düzenlenmesi, 2018 yılında çıkarılan Cumhurbaşkanlığı Kararnamesi ile Hazine ve Maliye Bakanlığı tarafından çıkarılan tebliğ sonrasında, davacı İDTM Yönetim Kurulu tarafından kira bedellerinin TL'ye çevrilmesi ve davalı tarafından yaklaşık iki yıl süreyle TL olarak ödenmesi, Covid salgını nedeniyle kira bedellerinden indirim yapılması gibi hususlar birlikte değerlendirildiğinde; taraflar arasındaki ihtilafın kira ilişkisinden kaynaklandığı ve 01.10.2011 tarihinde yürürlüğe giren 6100 sayılı Hukuk Muhakemeleri Kanunu’nun (6100 sayılı Kanun) 4 üncü maddesinin birinci fıkrasının (a) bendine göre, kira uyuşmazlıklarında görevli mahkemenin sulh hukuk mahkemesi
 olması nedeniyle, daireler arasındaki uyuşmazlığın 12, 13, 35 ve 36. Hukuk Dairelerinin kararları doğrultusunda giderilmesi yönündeki görüşüyle, 5235 sayılı Adli Yargı İlk Derece Mahkemeleri ile Bölge Adliye Mahkemelerinin Kuruluş Görev ve Yetkileri Hakkında Kanun'un (5235 sayılı Kanun) 35 inci maddesi uyarınca uyuşmazlığın giderilmesi talep edilmiştir.
 
 ## Yargıtay 3. HD 2024/75 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/994801400)
 
 Asıl davada davacılar vekili; davalı ile kira ilişkisinden kaynaklanan uyuşmazlık nedeniyle, kira sözleşmesindeki tahkim şartı nedeniyle tahkim yargılama sürecini başlattıklarını, yargılamanın en başında daha tahkikat başlamadan önce taraflar olarak tahkim heyeti ile birlikte öncelikle tahkim heyeti ücreti ve sekreterya ücreti hususunda anlaştıklarını, anlaşmaya uygun olarak ücretleri peşinen taraflar olarak ödedikten sonra yargılama sürecinin başladığını ancak daha sonra yargılama sürecinde haricen sulh olduklarını, tahkim heyetine 04.04.2023 tarihinde müşterek bir dilekçe vererek sulh olunduğu ve bu nedenle yargılamayı sonlandırdıklarını bildirdiklerini, yargılamayı sonlandırdıktan sonra yokluklarında karar veren heyetin gerekçeli kararı 02.05.2023 tarihinde tebliğ ettiğini, tahkim heyetinin davanın esasına, hukuka ve hakkaniyete uygun olmayan yeni bir ücret belirlediğini ve karar altına aldığını gördüklerini, bunun üzerine tahkim heyetine hakem kararının tavzihi, düzeltilmesi ve tamamlanması talepli 15.05.2023 tarihli dilekçeyi verdiklerini ancak hakem heyeti tarafından 19.05.2023 tarihli karar ile tavzih talebinin reddine karar verildiğini, 300.000,00 TL hakem heyeti ücreti ile
 25.000,00 TL sekreterya ücretinin, bir başlangıç ücreti olmayıp tahkim yargılamasının tamamı göz önüne alınarak, heyet ile taraflarca birlikte değerlendirilerek belirlendiğini ve karar altına alındığını, dolayısıyla hakem heyeti tarafından 26.04.20213 tarihli karar ile yeniden ücret talebi ve kararının, dosya münderecatına, usul ve esas yönünden hukuka ve hakkaniyete aykırı olduğunu, Adalet Bakanlığı Hakem Heyeti Ücret Tarifesinin 5 inci maddesine göre hakem ücretinin yarısına hükmedilmesi gerektiğini, hakem heyeti kararının yeniden belirlenmiş olan hakem ve sekreterya ücretleri hususunda iptali gerektiğini, davanın tarafları olarak dava konusu uyuşmazlık hususunda 4.500.000,00 TL miktarında sulh olup anlaştıklarını, bu miktar üzerinden hakem heyeti ücret tarifesine göre ancak 235.000,00 TL hakem ücreti hesaplanabileceğini ileri sürerek; tahkim heyeti kararının 4, 5 ve 6 ncı maddelerinin iptaline karar verilmesini talep etmiştir.

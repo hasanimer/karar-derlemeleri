@@ -20,6 +20,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 10. D. 2021/2955 E., 2022/1266 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/811395100)
+
 Dosyanın incelenmesinden; davacı tarafından, "İşkenceye ve Diğer Zalimane, Gayriinsani veya Küçültücü Muamele veya Cezaya Karşı Birleşmiş Milletler Sözleşmesi'ne Ek İhtiyari Protokol"de öngörülen görevleri yerine getirmek ve yetkileri kullanmak üzere Türkiye İnsan Hakları Kurumunun ulusal önleme mekanizması olarak belirlenmesine ilişkin 09/12/2013 tarih ve 2013/5711 sayılı Bakanlar Kurulu Kararnamesi ve eki kararın iptali istemiyle bu davanın açıldığı, ancak yargılama devam ederken, Türkiye İnsan Hakları Kurumunu ilga eden 6701 sayılı Kanun'un 9. maddesinin 1. fıkrasının (ı) bendi ile dava konusu işleme konu görevin yeni oluşturulan Türkiye İnsan Hakları ve Eşitlik Kurumuna verildiği, bu nedenle uygulama olanağı kalmayan bahse konu Bakanlar Kurulu Kararnamesi ile bu Kararnameye ekli kararın iptali istemiyle açılan davanın konusuz kaldığı anlaşılmaktadır.
 
 …
@@ -27,6 +29,8 @@ Dosyanın incelenmesinden; davacı tarafından, "İşkenceye ve Diğer Zalimane,
 Somut olaya bakıldığında, davacı tarafından dava konusu Bakanlar Kurulu Kararnamesinin hukuka aykırılığı iddiasında bulunulduğu, ancak sonrasında bu Kararname ile Türkiye İnsan Hakları Kurumuna verilen görevin bizatihi 6701 sayılı Kanun'un 9. maddesiyle Türkiye İnsan Hakları Kurumunun yerine oluşturulan Türkiye İnsan Hakları ve Eşitlik Kurumuna verildiği, bu suretle uygulama imkanı kalmayan dava konusu Bakanlar Kurulu Kararnamesi ile eki kararına karşı açılan davanın konusuz bırakıldığı, bu haliyle davanın açılmasına davalı idarenin sebebiyet verdiği görülmektedir.
 
 ## Danıştay İDDK 2020/637 E., 2020/1899 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/642844500)
 
 Davacı tarafından, temyize konu kararda davanın açıldığı tarihteki haklılık durumu ortaya konulmaksızın yargılama giderleri bakımından hüküm kurulduğu, davanın başından beri ulusal önleme mekanizması görevini üstlenecek olan kurumun kanunla belirlenmesi şeklindeki iddiaya istinaden dava konusu işlemin iptalini talep ettikleri, dolayısıyla davayı açmakta haklı oldukları, bu nedenle temyize konu kararın vekalet ücreti ve yargılama giderleri yönünden bozulması gerektiği ileri sürülmektedir.
 

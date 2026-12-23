@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2024/3281 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1041162500)
+
 Davacı vekili dava dilekçesinde; müvekkilinin yasal halefi ile davalılar arasında 26.12.2011 tarihinde imzalanan vekalet anlaşmasında tahkim şartı bulunan hüküm uyarınca açtığı davanın İsviçre Odaları Tahkim Kurumu tarafından kabul edilerek tahkim yargılaması sonucunda davalıların tazminat ödemekle yükümlü tutulduklarını ancak bu ödemenin yapılmadığını, İsviçre Odaları Tahkim Kurumu’nun uyuşmazlığa ilişkin 14.10.2014 tarihli kesin kararına karşı tarafların kanun yoluna başvurmadığını, İsviçre Federal Mahkeme Şansölyeliği’nin 19.02.2015 tarihli tasdiknamesi ile söz konusu hakem kararına karşı taraflarca yapılmış bir itirazın bulunmadığının teyit edildiğini, kararın kesinleştiğini ve taraflar arasında bağlayıcı olduğunu, yabancı hakem kararlarının Türkiye’de tenfızinde uygulanmasında Yabancı Hakem Kararlarının Tanınması ve Tenfızi ve İcrası Hakkındaki New York Sözleşmesi'nin uygulanması gerektiğini, Türkiye’nin de usulüne uygun olarak onaylayıp yürürlüğe koyduğu uluslararası anlaşma koşullarının sağlandığını ileri sürerek İsviçre Odaları Tahkim Kurumu'nun 14.10.2014 tarihli hakem kararının 5718 sayılı Milletlerarası Özel Hukuk ve Usul Hukuku Hakkındaki Kanun (5718 sayılı Kanun) ve
 New York Sözleşmesi uyarınca tenfizine karar verilmesini talep etmiştir.
 
@@ -42,9 +44,13 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 i
 
 ## Yargıtay 4. HD 2024/3042 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1026135700)
+
 Dosya içeriğine göre Uyuşmazlık Hakem Heyetince başvurunun kısmen kabulüne, 79.649,00 TL'nin davalıdan tahsiline karar verilmiştir. Davacı tarafından bozmadan önceki tahkim sürecinde verilen Uyuşmazlık Hakem Heyeti kararına karşı itiraz edilmemiştir. Bu durumda Uyuşmazlık Hakem Heyetinin kararında hükmedilen 79.649,00 TL davacı tarafından kabullenilmiştir. İtiraz Hakem Heyetinin kararına karşı davalı tarafından temyize başvurulmuş, karar davalı lehine bozulmuş, bozma sonrası İtiraz Hakem Heyetince davanın kısmen kabulüne, 11.789,00 TL sürekli iş göremezlik tazminatının davalıdan tahsiline karar verilmiştir. Bu karar davacı tarafından temyiz edilmiş olup, davacı tarafından ilk karar ile bozma sonrası verilen ikinci karar arasındaki 67.860,00 TL fark temyize konu edilmektedir. Bu miktar İtiraz Hakem Heyetinin karar tarihi itibari ile davacı taraf için kesinlik sınırı olan 238.730,00 TL’nin altında kalmaktadır.
 
 ## Yargıtay 11. HD 2024/2252 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1051322100)
 
 Davacı vekili dava dilekçesinde; davalı ... tarafından yaklaşık 10 yıl süreyle müvekkili şirkette çalıştığı, iş sözleşmesinin 03.01.2020 tarihinde feshedildiği, bu süre boyunca şirkette endüstriyel tasarım sorumlusu olarak çalıştığı ve bu süre boyunca 29 adet buluş gerçekleştirdiği, bu buluş ve faydalı modellerin tescil ettirildiği, …
 
@@ -72,19 +78,27 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 4. HD 2024/2012 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1010187000)
+
 Dosya içeriğine göre Sigorta Tahkim Komisyonuna yapılan başvuruda kabul edilen miktar toplam 102.693,57 TL olup, davacı tarafından önceki tahkim sürecinde verilen ... kararına karşı temyiz yoluna gidilmediği gözetildiğinde, bu miktar İtiraz Hakem Heyetinin karar tarihi itibari ile davacı taraf için kesinlik sınırı olan 238.730,00 TL’nin altında kalmaktadır.
 
 ## Yargıtay 4. HD 2024/2006 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1025450400)
+
 2797 sayılı Yargıtay Kanunu'nun 40 ıncı ve Yargıtay İç Yönetmeliği'nin 18 inci maddeleri uyarınca yapılan ön incelemede; önceki tahkim sürecine ilişkin olarak Sigorta Tahkim Komisyonunun 2020.E.65249 sayılı dosyasının incelenmesine gerek görülmüştür.
 
 ## Yargıtay 6. HD 2024/1971 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1095210300)
 
 Asıl ve birleşen davada davacı vekilinin temyiz nedenleri taraflar arasındaki sözleşmede açıkça tahkim süresi belirtilmediğinden HMK’nın 427/1. maddesindeki 1 yıllık sürenin uygulanmasının isabetli olmasına göre yerinde görülmemiştir.
 
 Dolayısıyla dava dosyası içindeki bilgi ve belgelere, kararın dayandığı delillerle Kanuna uygun gerektirici nedenlere ve özellikle Bölge Adliye Mahkemesince İlk Derece Mahkemesi sıfatıyla yapılan yargılama ve 6100 sayılı Hukuk Muhakemeleri Kanununun hakem kararlarının iptaline ilişkin 439. maddesi hükmü gözetildiğinde, verilen kararda bir isabetsizlik olmadığının anlaşılmasına, HMK’nın 439. maddesinde yer alan iptal sebepleriyle sınırlı yapılan incelemede; dava şartları ve hukukun uygulanması bakımından da hükmün bozulmasını gerektirir usul ve yasaya aykırı bir yön bulunmamasına göre yerinde olmayan bütün temyiz itirazlarının reddiyle hükmün HMK’nın 370/1 maddesi gereğince ONANMASINA, alınması gereken harç peşin olarak yatırıldığından yeniden harç alınmasına yer olmadığına, 6100 sayılı Kanunun 372. maddesi hüküm uyarınca işlem yapılmak üzere dosyanın Ankara Bölge Adliye Mahkemesi 31. Hukuk Dairesine gönderilmesine, 05.06.2024 tarihinde kesin olarak karar verildi.
 
 ## Yargıtay 4. HD 2024/1309 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1106344900)
 
 Davacı vekili dava dilekçesinde, 05.08.2019 tarihinde meydana gelen tek taraflı trafik kazası sonucunda, araçta yolcu olan müvekkilinin yaralanarak malul kaldığını, aynı olaya ilişkin olarak daha önce tahkim yargılamasına başvurulduğunu ve 20.000,00 TL'ye hükmedildiğini, ancak o aşamada ıslah hakkı kullanılamadığını belirterek bakiye 66.562,60 TL sürekli iş göremezlik tazminatı talep etmiştir.
 
@@ -101,6 +115,8 @@ Davalı vekili cevap dilekçesinde; müvekkili tarafından 20.05.2020 tarihinde 
 Değerlendirme bölümünün (3) numaralı bendinde açıklanan nedenlerle, davalı vekilinin temyiz itirazlarının kabulüne, Uyuşmazlık Hakem Heyeti kararının (3) numaralı bendinde yer alan "9.453,19 TL" ibaresinin hükümden çıkartılarak yerine “4.080,00 TL” ibaresinin yazılmasına ve kararın bu şekilde DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 4. HD 2024/1154 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1117798500)
 
 Davacı vekili dava dilekçesinde; 15.08.2017 tarihinde davacının yolcu olarak bulunduğu davalı nezdinde Zorunlu Mali Sorumluluk Sigortası (ZMSS) poliçesi olan aracın karıştığı tek taraflı trafik kazasında davacının yaralanarak malul kaldığını, davalının tahkim başvurusundan önce davacıya 05.04.2019 tarihinde 44.000,00 TL kısmi ödeme yaptığını, ödemenin eksik ve yetersiz olduğunu belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik 40,00 TL sürekli iş göremezlik tazminatı, 40,00 TL geçici iş göremezlik tazminatı ve 20,00 TL bakıcı gideri tazminatı olmak üzere toplam 100,00 TL tazminatın kaza tarihinden itibaren işleyecek faiziyle birlikte davalıdan tahsilini talep etmiş, ıslah dilekçesi ile talebini toplam 276.192,00 TL'ye yükseltmiştir.
 
@@ -120,6 +136,8 @@ Değerlendirme bölümünde açıklanan sebeplerle davacı vekilinin temyiz itir
 
 ## Yargıtay 11. HD 2024/1088 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1018134100)
+
 Davacı vekili dava dilekçesinde; müvekkilinin Norveç Bayraklı Siem Pilot isimli römorkörün maliki ve donatanı olduğunu, römorkörün 31 Ekim 2016 tarihli LOF 2000 formunda düzenlenmiş olan kurtarma sözleşmesi tahtında Bolivya Bayraklı United Ocean adlı gemiye ve içindeki 3075 mt hurda ... eşyasına Akdenizde kurtarma hizmeti verdiğini, gemi ve eşyayı emniyete alarak kurtarma ücretine hak kazandığını, kurtarma sözleşmesinde ihtilaflar için Lloyds’s Standart Kurtarma ve Tahkim Kurallarının uygulanarak Londra'da tahkim yoluyla çözüleceğinin kabul edildiğini, davalı şirketin kurtarma hizmeti verilen gemide yüklü bulunan hurda ... emtiasının gönderileni ve maliki olduğunu, müvekkilinin geminin donatanı ile gemiye isabet eden kurtarma ücretleri ve masrafından dolayı haricen sulh olunduğunu, ancak davalı ile sulh olunamadığını, bu nedenle yüke ilişkin kurtarma ücreti alacağından dolayı Londra'da tahkim davası başlatıldığının davalıya bildirildiğini, ... ...
 
 …
@@ -137,6 +155,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 .
 
 ## Yargıtay 11. HD 2024/1041 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1124313900)
+
 Davacı vekili asıl davada dava dilekçesinde; hakem heyetince verilen kararın 6100 sayılı Hukuk Muhakemeleri Kanunu (6100 sayılı Kanun) 439 maddesinin; c, d, f, ğ bentlerine aykırılık teşkil ettiğini hakem veya hakem kurulunun, yetkisini aştığı ve Kararın kamu düzenine aykırı olduğunu, hakem heyetinin davacının talebini aşar mahiyette karar verdiğini, davacı tarafça talep edilmeyen bir hususta hüküm kurulmuş olduğunu, talep edilmemiş olmasına rağmen davalı lehine ticari temerrüt faizi yürütülmesine hükmettiğini, sürpriz karar verme yasağına aykırı ve hukuki dinlenilme hakkını ihlal edecek şekilde karar verildiğini ileri sürerek hakem kararının iptalini istemiştir.
 
 …
@@ -148,6 +168,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile ha
 Temyiz olunan Bölge Adliye Mahkemesi kararının ONANMASINA …
 
 ## Yargıtay 4. HD 2023/13916 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1115095500)
 
 Davacı vekili dava dilekçesinde; davalı ... şirketinin kasko sigortacısı olduğu davacıya ait aracın tek taraflı trafik kazası sonucu hasar gördüğünü, davalının başvuruyu haksız olarak reddettiğini belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla 40.100,00 TL hasar bedeli ile 295,00 TL ekspertiz ücretinin temerrüt tarihinden itibaren işleyecek avans faizi ile davalıdan tahsilini talep etmiştir.
 
@@ -165,6 +187,8 @@ Davacı vekilinin tüm temyiz itirazlarının reddi ile temyiz olunan İtiraz Ha
 
 ## Yargıtay 4. HD 2023/12993 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1117541400)
+
 Davacı vekili dava dilekçesinde; davalının zorunlu trafik sigortacısı olduğu aracın karıştığı 11.07.2017 tarihli trafik kazası sonucunda yolcu konumundaki davacının yaralandığını, sigorta şirketine yapılan başvuru sonucu düşük oranlı maluliyet üzerinden bir miktar ödeme yapıldığını ancak davacının sol kol ve elindeki şikayetlerinin giderek artması sonucu düzenlenen 26.11.2020 tarihli maluliyet raporunda davacının maluliyet oranının belirlendiğini, rapordan anlaşıldığı üzere davacının beden gücü kaybında ciddi artış olduğu ve başvurunun maluliyet artışına ilişkin olduğunu, %33 maluliyet karşılığında fazlaya ilişkin hakları saklı kalmak kaydıyla 38.625,00 TL sürekli iş göremezlik, 1.000,00 TL faturalandıırılmayan tedavi gideri, 1.200,00 TL adli tıp ücreti ve 175,40 TL noter masrafı olmak üzere toplam 41.000,00 TL'nin davalıdan tahsiline karar verilmesini talep etmiş, ıslahla talebini 144.366,97 TL'ye arttırmıştır.
 
 …
@@ -181,6 +205,8 @@ Değerlendirme bölümünde açıklanan sebeplerle davacı vekilinin temyiz itir
 
 ## Yargıtay 4. HD 2023/8000 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1000104400)
+
 Davacı vekili dava dilekçesinde, 16.10.2018 tarihinde meydana gelen trafik kazası sonucunda müvekkilinin yaralanarak malul kaldığını belirterek bakiye sürekli ve geçici göremezlik tazminatı olarak şimdilik kaydı ile 1.000,00 TL tazminat talep etmiş, yargılama sırasında talebini toplam 56.255,48 TL'ye yükseltmiştir.
 
 …
@@ -196,6 +222,8 @@ Tarafların iddia, savunma ve dayandıkları belgelere, uyuşmazlığın hukuki 
 Değerlendirme bölümünün (2) numaralı bendinde açıklanan nedenlerle, davalı vekilinin temyiz itirazının kabulüne, ... kararının 3 numaralı bendinde yer alan "8.113,21 TL" ibaresinin hükümden çıkartılarak yerine “4.080,00 TL” ibaresinin yazılması suretiyle kararın bu şekilde DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 4. HD 2023/6101 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1006032200)
 
 Davacı vekili dava dilekçesinde; 02.03.2017 tarihinde davacının sevk ve idaresindeki araç ile davalı nezdinde Zorunlu Mali Sorumluluk Sigortası (...) Poliçesi olan aracın karıştığı çift taraflı trafik kazasında davacının yaralanarak malul kaldığını belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik 5.000,00 TL geçici ve sürekli iş göremezlik tazminatının temerrüt tarihinden itibaren işleyecek avans faiziyle birlikte davalıdan tahsilini talep etmiş; ıslah dilekçesi ile talebini 112.046,40 TL'ye yükseltmiştir.
 

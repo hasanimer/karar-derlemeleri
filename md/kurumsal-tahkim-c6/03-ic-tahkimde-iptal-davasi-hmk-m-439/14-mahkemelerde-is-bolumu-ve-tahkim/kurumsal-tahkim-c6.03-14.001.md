@@ -20,6 +20,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 20. HD 2017/7167 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/369785000)
+
 Yargıtayın ilgili Daireleri ise; ticari dava niteliğindeki yabancı mahkeme kararının tenfizinde asliye ticaret mahkemesinin görevli olduğunu kabul etmektedir. Asliye hukuk mahkemeleri ile asliye ticaret mahkemeleri arasındaki ilişki iş bölümü ilişkisi iken, 6102 sayılı Türk Ticaret Kanununda 26.6.2012 tarihli 6335 sayılı Kanunla yapılan değişiklik sonucu görev ilişkisi haline getirilmiştir. Bu durumda asliye hukuk mahkemesi ile asliye ticaret mahkemesi arasındaki ilişkide göreve ilişkin usul hükümleri uygulanacaktır.
 
 Yargıtay, asliye hukuk mahkemesi ile asliye ticaret mahkemesi arasındaki ilişkinin iş bölümü ilişkisi olarak düzenlendiği dönemde verdiği kararlarda yabancı hakem kararlarının tanınması ve tenfizinde iş bölümü itirazında bulunabileceğini kabul etmekteydi. (Yargıtay 19. HD 26.1.2007, 2006-11095/451.)
@@ -27,6 +29,8 @@ Yargıtay, asliye hukuk mahkemesi ile asliye ticaret mahkemesi arasındaki iliş
 Yabancı hakem kararlarının Türkiye’de tanınması ve tenfizinde 5235 sayılı Adli Yargı İlk Derece Mahkemeleri ile Bölge Asliye Mahkemelerinin Kuruluş, Görev ve Yetkileri Hakkında Kanunun 5. maddesinde 9.2.2011 tarihli ve 6110 sayılı Kanunla yapılan değişiklik sonucunda asliye ticaret mahkemeleri toplu mahkeme iken tek hakimli mahkeme haline getirilmiş ve asliye ticaret mahkemeleri genel mahkemeler arasında kabul edilmiştir.
 
 ## Yargıtay 17. HD 2011/11441 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/794224600)
 
 Kanunun 7/4 maddesinde, Hakemlerin seçimi usulünü kararlaştırmış olmalarına rağmen; Taraflardan biri anlaşmaya uymazsa; Kararlaştırılmış olan usule göre tarafların veya taraflarca seçilen hakemlerin hakem seçimi konusunda birlikte karar vermeleri gerektiği halde, taraflar ya da hakemler bu konuda anlaşamazlarsa; Hakem seçimi ile yetkilendirilen üçüncü kişi, kurum veya kuruluş, hakemi ya da hakem kurulunu seçmezse; Hakem veya hakem kurulunun seçimi, taraflardan birinin istemi üzerine Asliye Hukuk Mahkemesi tarafından yapılır." hükmü getirilmiştir.
 
@@ -55,18 +59,26 @@ Ayrıca, Konişmentoda yer alan yetki kaydı incelendiğinde "Tüccarın açtı�
 
 ## İstanbul BAM 45. HD 2021/188 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/633104400)
+
 GEREĞİ DÜŞÜNÜLDÜ: Dava konusu uyuşmazlık; Milletler Arası Ticaret Odası Tahkim Mahkemesi kararının tenfizinden kaynaklıdır. Dairemiz tacirler arasın hizmet alım sözleşlemelerinden kaynaklı hususlarda görevlidir. Dava konusu ihtilaf ise davacısı tacir olan, diğer tarafı tacir olmayan yabancı bir ülke, Libya hakkında Milletler Arası Ticaret Odası Tahkim Mahkemesi kararının tenfizinden kaynaklıdır. Bu durumda istinaf isteğini inceleme görevi; Hâkimler ve Savcılar Kurulu Birinci Dairesinin iş bölümündeki hukuk daireleri arasındaki iş bölümüne ilişkin ortak hükümler" Yabancı mahkeme kararlarının tanınması ve tenfizi istemli davalar sonucu verilen kararlar ile hakemlerce ve hakemlere ilişkin her türlü işlerle ilgili hüküm ve kararların incelenmesi, esas davaya ait hükmü incelemekle görevli daire tarafından yapılır." hükmü ile yine dairelerin iş bölümüne ilişkin 18,19 ve 46. Hukuk dairesinin görev tanımındaki " 6098 sayılı Türk Borçlar Kanunu’nun ikinci kısmında yer alan ve diğer dairelerin görevine girmeyen sözleşmeler ile özel kanunlara göre yapılıp diğer dairelerin görevine girmeyen sözleşmelerden kaynaklanan davalar sonucu verilen hüküm ve kararlar" hükmü uyarınca, 18,19 ve 46.
 Hukuk Dairesi görevli bulunmaktadır. Açıklanan nedenlerle, dosyanın görevli Daireye gönderilmesine karar verilmiştir.
 
 ## İstanbul BAM 40. HD 2020/3731 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/592891500)
+
 GEREĞİ DÜŞÜNÜLDÜ: Dava ve uyuşmazlık, şirket ortaklığından kaynaklanan davaya ilişkin olarak Milletlerarası Ticaret Odası nezdinde görülmüş tahkim yargılaması çerçevesinde verilen hakem kararının tenfizi istemine ilişkindir. Hâkimler ve Savcılar Kurulu'nun, İstanbul Bölge Adliye Mahkemesi Hukuk ve Ceza Daireleri arasında yapılan iş bölümüne ilişkin 25/06/2020 gün ve 2020/564-586 sayılı kararı gereğince, uyuşmazlık konusu olan şirket ortaklığından kaynaklanan davaya ilişkin olarak Milletlerarası Ticaret Odası nezdinde görülmüş tahkim yargılaması çerçevesinde verilen hakem kararının tenfizi davalarının istinaf incelemesinin İstanbul Bölge Adliye Mahkemesi 12, 13, 14 ve 43'üncü Hukuk Dairelerine ait bulunduğu anlaşılmakla, dava dosyasının görevli daireye gönderilmesine dair aşağıdaki şekilde karar verilmiştir.
 
 ## İstanbul BAM 13. HD 2019/1792 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/548758500)
+
 GEREĞİ DÜŞÜNÜLDÜ: Taraflar arasındaki uyuşmazlık; taraflar arasında imzalanan vekalet sözleşmesinden kaynaklanan alacağın tahsili hakkında verilen yabancı mahkeme ve hakem kararının tenfizi talebinden kaynaklanmaktadır. Hâkimler ve Savcılar Kurulu Birinci Dairesi' nin 21/06/2019 tarih ve 678 sayılı kararı ile düzenlenen iş bölümünün Ortak Hükümler bölümünün 7. maddesine göre; "Yabancı mahkeme kararlarının tanınması ve tenfizi istemli davalar sonucu verilen kararlar ile hakemlerce ve hakemlere ilişkin her türlü işlerle ilgili hüküm ve kararların incelenmesi, esas davaya ait hükmü incelemekle görevli daire tarafından yapılır.." hükmü ile 18 ve 19 Hukuk Daireleri iş bölümü 1. bendine göre; 6098 sayılı Türk Borçlar Kanunu’ nun ikinci kısmında yer alan ve diğer dairelerin görevine girmeyen sözleşmeler ile özel kanunlara göre yapılıp diğer dairelerin görevine girmeyen sözleşmelerden kaynaklanan davalar sonucu verilen hüküm ve kararların istinaf inceleme görevi dairemize ait olmayıp 18. ve 19. Hukuk Daireleri'ne ait olduğundan, dosyanın İstanbul Bölge Adliye Mahkemesi 18. veya 19. Hukuk Dairesi'ne gönderilmesine karar verilmiştir.
 
 ## İstanbul BAM 36. HD 2018/348 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/395478400)
 
 Davacı vekili dava dilekçesinde; taraflar arasındaki sözleşmeye göre bir cezai şartın belirlenmediğini, davalının sözleşmenin teslim kısmında değişiklik yaparak dava konusu taşınmazları geç teslim edeceğini beyan ettiğini ve belirlenen tarihte teslim olunmaması halinde satış bedelinin %0,06'sı oranında gecikme cezası ödemeyi kabul ettiğini, bu hususun ek bir sözleşme ile uygulanacağını, taşınmazların tesliminin 22 ay geciktiğini, bu nedenle kira kaybının davalı tarafından ödenmesi gerektiğini, kira kaybı alacağına ve gecikmeden doğan cezai şart alacağına davacı tarafından hak kazanıldığına dair karar verilmesini, bu nedenle itirazlarının kabulü ile 17/11/2016 tarihli Hakem Kurulu Kararı'nın iptaline karar verilmesini talep etmiştir.
 

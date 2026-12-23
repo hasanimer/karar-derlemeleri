@@ -20,6 +20,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 3. HD 2025/6381 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207703500)
+
 Davacı vekili; müvekkilinin kardeşleri ile birlikte müşterek maliki oldukları taşınmaza 2013 tarihinde hayvan çiftliği yapılıp işletilmek üzere dava dışı şirkete birlikte kiraladıklarını, dava dışı şirketin elektrik ve kira borcunu ödemediği gibi çiftiliği atıl hale getirerek bıraktığını, dava dışı şirkete 10.06.2021 tarihinde noter kanalıyla diğer malik ile birlikte gönderdiği ihtarname ile sözleşmeyi feshettiğini, bunun üzerine hayvan çiftliğini müvekkili kullanmak üzere hazır hale getirdiğini, elektrik bağlanması talebi üzerine eski kiracının kullandığı borcun ödenmesinin talep edildiğini, eski kiracı ile kira sözleşmesi dışında alakasının bulunmadığını, ihtiyati tedbir yoluyla elektriğin bağlandığını, arabuluculuk anlaşmama tutanağının mevcut olduğunu, önceki abonenin borcu nedeniyle yeni tüketici ile borç yapmaktan kaçınamayacağını ileri sürerek; davalının elektrik aboneliği sözleşmesi yapmamak suretiyle yarattığı muarazanın menine ve müvekkil ile abonelik sözleşmesi yapılmasına karar verilmesini talep etmiştir. …
 
 … Hal böyle olunca, İlk Derece Mahkemesince; yeni abonelik tesis edilmesi talebinde bulunan davacının muvazaalı hareketlerde bulunduğunun davalı şirket tarafından iddia edildiği ve dava dışı kiracı ile davacının aynı iş ile iştigal ettiği nazara alındığında, elektrik aboneliği tesis edilmesi talep edilen hayvan çiftliğine ilişkin olarak kiracı dava dışı şirketin ticari kayıtlarının incelenmesi, çiftlikte kayıtlı bulunan hayvanlar ile davacıya ait hayvanların aynı olup olmadığı hususunda ilgili kurumlardan araştırma yapılması ve davacının işlettiği çiftliğin kiraya verilen işletmenin devamı niteliğinde olup olmadığının araştırılarak sonucu dairesinde bir karar verilmesi gerekirken, eksik araştırma ve inceleme ile yazılı şekilde karar verilmesi doğru görülmemiş, bozmayı gerektirmiştir. …
@@ -27,6 +29,8 @@ Davacı vekili; müvekkilinin kardeşleri ile birlikte müşterek maliki oldukla
 … 2. İlk Derece Mahkemesi kararının aynı Kanunun 371. maddesi uyarınca davalı yararına BOZULMASINA …
 
 ## İzmir BAM 4. HD 2023/2153 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/950379500)
 
 Davacı vekili dava dilekçesinde özetle;müvekkili şirketin ... Bulvarı No: .../... ... .../... adresinde bulunan fabrika binasında 2011 yılından beri kiracı olarak faaliyet gösterdiğini, 2015 yılında fabrikanın ... …
 

@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2012/82 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/62466100)
+
 Davalı H… A.G.’yi izafeten Ha… A.Ş. vekili, taraflara arasında navlun sözleşmesi niteliğindeki bağlantı metninde ihtilaf halinde İngiliz hukukunun uygulanacağı, uyuşmazlığın Londra’da tahkim yolu ile çözüleceğinin kararlaştırıldığını, mahkemenin bu davayı görmeye yetkili ve görevli olmadığını, TTK.nun 1069. maddesi hükmüne göre gönderilenin sürestarya ücreti ile sorumlu olduğunu, gemilerin gecikmesine davacı neden olduğunu savunarak, davanın reddine karar verilmesini talep etmiştir.
 
 …
@@ -39,6 +41,8 @@ SONUÇ: Davacı A. Shipping and Intl. Trading Inc. vekilinin temyiz itirazların
 
 ## Yargıtay HGK 2012/47 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/61177900)
+
 Mahkemece, 7.10.2008 tarihli bilirkişi raporu hükme esas alınmak suretiyle, tenfiz koşullarının oluştuğu gerekçesiyle davanın kabulüne, 8.2.2007 tarihli tahkim kararının tenfizine karar verilmiş, hüküm, taraflarca temyiz edilmiştir.
 
 …
@@ -51,6 +55,8 @@ SONUÇ: Davalı vekilinin temyiz itirazlarının kabulü ile, direnme kararını
 
 ## Yargıtay HGK 2011/406 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/77057400)
+
 Davalı Halk Finansal Kiralama A.Ş. vekili, müvekkili ile davacı arasında doğrudan bir ilişki bulunmadığını, davanın öncelikle husumetten reddinin gerektiğini, müvekkili ile dava dışı T..... Denizcilik A.Ş. arasında yapılan sözleşmenin gereğinin bu şirket tarafından yerine getirilmemesi nedeniyle finansal kiralama sözleşmesinin feshedildiğini, geminin iadesi için alınan tedbir kararının geminin yurt dışına kaçırılmış olması nedeniyle uygulanmadığını, bu arada T....
 
 …
@@ -62,6 +68,8 @@ Yerel Mahkemece 17.07.2009 tarihinde verilen ek kararla, usulüne uygun vekaletn
 Hukuk Genel Kurulu’ndaki görüşmeler sırasında; işlemi yapan avukatın, Hukuk Usulü Muhakemeleri Kanunu’nun 67. maddesine göre vekaletnameyi ibraz etmemesi halinde mahkemece avukata vekaletnameyi ibraz etmesi için süre verilmesinin, muhtemel bir zararın mevcudiyeti ön şartına bağlandığı, olayda muhtemel bir zarar gerçekleşmediğinden mahkemece vekaletnamenin ibrazına dair süre verme yükümlülüğünün bulunmadığı; öte yandan, önceki tarihli yetki belgesi ile davalı Şirketçe sonradan verilen icazetnamenin her zaman düzenlenebilecek ve süreden sonra ibraz edilebilecek belgelerden olup, bunların dahi ilamın tebliğine göre yasal temyiz süresinde ibraz edilmediği ve süreden sonra ibraz edilen bu belgelere hukuki sonuç bağlanamayacağı yönünde görüşler ileri sürülmüş ise de; yukarıda açıklanan gerekçeler karşısında çoğunlukça bu görüş kabul görmemiştir.
 
 ## Yargıtay HGK 2010/663 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/77166400)
 
 Davacı vekili, “Yerel Yönetimler Görevde Yükselme Eğitimi Ders Notu” adlı kitabın mali ve manevi haklarının müvekkiline ait olduğunu, davalı Mersin Üniversitesi ile Üniversite bünyesinde Sürekli Eğitim Merkezi Müdürü olarak görev yapan G... S... tarafından “Yerel Yönetimler Temel Eğitimi II” isimli kitabın hazırlandığını, 2000 adet basıldığını, bu kitabın müvekkiline ait eserin hemen hemen aynısı olduğunu, değişikliklerin iktibas sınırlarını aştığını belirterek, ıslah dilekçesi ile 3.601.YTL maddi ve 1.YTL manevi tazminatın davalılardan müştereken ve müteselsilen tahsiline, vaki tecavüzün ref’i ve men’ine karar verilmesini istemiştir.
 
@@ -94,6 +102,8 @@ Dairemiz bozma kararına Mahkemece direnilmesi üzerine karar davacı vekili tar
 
 ## Yargıtay 3. HD 2026/129 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1193824100)
+
 Davacı vekili; müvekkilinin davalı ...'i Ankara 4.
 
 …
@@ -111,6 +121,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemele
 
 ## Yargıtay 11. HD 2025/5484 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1186944400)
+
 Davacı vekili dava dilekçesinde; taraflar arasında Abay tedarik sözleşmesi ile 29.08.2016 tarihli taahhütname akdedildiğini, davalının sözleşme ve taahhütname hükümlerini ihlal etmesi sebebiyle müvekkilinin zarara uğradığını, taahhütnameye göre anlaşmazlık halinde uygulanacak hukukun İngiliz hukuku, tahkim yerinin Londra, tahkim dilinin İngilizce ve 1996 tarihli Tahkim Yasası hükümlerinin geçerli olduğunu, müvekkili tarafından 18.10.2018 tarihinde tahkim davası açıldığını, hakem kararında davalının sözleşmeyi ihlal ettiği belirtilerek müvekkiline 767.598.000 INR ödenmesine karar verildiğini, kararın kesinleştiğini belirterek 11.10.2021 tarihli kesinleşmiş hakem kararının tenfizine karar verilmesini talep etmiştir.
 
 …
@@ -126,6 +138,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile do
 VI. SONUÇ: Yukarıda açıklanan nedenlerle, davalı vekilinin temyiz itirazlarının reddi ile Bölge Adliye Mahkemesince verilen kararın HMK'nın 370/1 hükmü uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2024/6919 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1088067800)
 
 Davacı vekili dava dilekçesinde; müvekkili ile davalılar arasında 05.10.2018 tarihinde mısır alım satım sözleşmesinin imzalandığını, avans olarak 700.000,00 euro tutarında ön ödeme karşılığında müvekkiline sözleşme uyarınca ürün teslimatı yapılmadığı gibi avans bedelinin de iade edilmediğini ileri sürerek müvekkili tarafından teslim alınan yaklaşık 133 ton kanola bedelinin mahsup edilerek davalılardan Tarbigem’e ödenmiş olan bedel ile haksız fiil neticesinde müvekkilinin uğramış olduğu zarar ve yoksun kalınan kara karşılık olarak şimdilik 250.000,00 TL’nin, haksız fiilin gerçekleştiği tarihten itibaren işleyecek ticari temerrüt faizi ile birlikte davalılardan müştereken ve müteselsilen tahsiline, bunun mümkün olmaması halinde, …
 
@@ -147,6 +161,8 @@ VI. SONUÇ: Yukarda (1) numaralı bentte açıklanan nedenlerle davacı vekilini
 
 ## Yargıtay 11. HD 2024/2691 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1038173300) ⚠ Bedesten künyesindeki karar tarihi (02.04.2024) metindeki hüküm tarihiyle (26.03.2024) uyuşmuyor; metin bu künyeye ait olmayabilir.
+
 Davacı vekili dava dilekçesinde; müvekkilinin davalı şirketin Adana Bölgesi Acentesi olduğunu, taraflar arasındaki sözleşmenin davalı şirket temsilcisi tarafından 08.07.2020 tarihinde haksız olarak feshedildiğini, 6102 sayılı Türk Ticaret Kanunu'nun 122 nci maddesi gereğince 1 yıl rekabet yasağının öngörüldüğünü, 6102 sayılı Kanun'un 123 üncü maddesi nedeni ile müvekkilinin iştigal alanından başka çalışma alanına sahip olmadığını, 1 yıl boyunca bu yasak nedeni ile çalışmasının ve gelir elde edilmesinin engellendiğini, davalının müvekkiline 6102 sayılı Kanun'un 122 nci maddesi uyarınca 50.000,00 USD'den az olmamak üzere denkleştirme tazminatı, …
 
 …
@@ -167,6 +183,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 i
 
 ## Yargıtay 6. HD 2024/504 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/998959700)
+
 Davalı vekili cevap dilekçesinde özetle; tenfiz isteminin 5718 sayılı ... hükümlerine aykırı olduğunu, zira; ...
 
 …
@@ -178,6 +196,8 @@ Zira; taraflar, aralarında mevcut olan ticari uyuşmazlığın çözümlenmesi 
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanunun 370 nci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 6. HD 2023/4290 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/990808900)
 
 Davalı vekili cevap dilekçesinde özetle; iptali istenen hakem heyeti kararının usul ve yasaya uygun olduğunu, tarafların özgür iradeleri ile imzaladıkları yazılı sözleşmede İZTO Hakem Heyetini yetkili kıldıklarını, Hakem Heyetinin bağımsız ve tarafsız hakemlerden oluştuğunu, karar yönünden de İzmir Ticaret Odasından tamamen bağımsız bir kurum olduğunu, hakem heyetinin taraflardan her birinin birer hakem seçmesiyle oluştuğunu, tacir olan davacının uyuşmazlığın hakem yolu ile çözümleneceğini kabul edip, hiçbir ihtirazı kayıt koymadan hakemini seçerek davasını açtığını, davacının hakem yargılaması aşamasında HMK’nın 409, 412/3 ve 422/3 üncü maddesinde öngörülen sürede hiçbir itirazda bulunmadığından itiraz hakkından feragat etmiş sayılması gerektiğini, kural olarak hakem kararlarının iptal sebeplerinin sadece usule ilişkin hususlar olduğunu, iptal davalarında içerik ve esas denetimi yapılamayacağını, HMK’nın 439 uncu maddesinde düzenlenen iptal nedenlerinin sınırlı sayıda olduğunu ve davada ileri sürülen iddiaların hiçbirinin iptal sebeplerinden olmadığını, iptal hakkının dürüstlük kuralına uygun olarak kullanılması gerektiğini belirterek davanın reddini istemiştir.
 
@@ -191,6 +211,8 @@ kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 3. HD 2023/3067 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/970757900)
+
 Davacı vekili; davacı ile Elektrik Enerjisi Alım İhalesi sonucunda ihaleyi kazanan davalı yüklenici arasında 05.03.2021 tarihinde mal alımına ilişkin sözleşme imzalandığını, bu sözleşme uyarınca davalı tarafın 01.04.2021-31.03.2022 tarihleri arasında ihale teknik ve idari şartnamesinde yazılı koşullarla elektrik enerjisi vermeyi kabul ve taahhüt ettiğini, ilk olarak Nisan 2021 döneminde elektrik verildiğini ve ihaleye uygun şekilde hak edişlerinin kendilerine ödendiğini, sözleşmenin 14 üncü maddesinde ve ihaleye ilişkin idari şartnamenin 46 ncı maddesinde ihale konusu ... için sözleşmenin uygulanması sırasında fiyat farkı hesaplanmayacağının açıkça yazılmış olmasına rağmen davalı tarafın ilk olarak 05.08.2021 tarihinde yazılı olarak başvurarak enerji maliyetlerinin öngörülemeyecek oranda arttığını ileri sürerek fiyat farkı ödenmesini talep ettiğini, fiyat farkı uygulanmasının mümkün olmadığına dair cevap verilmesi üzerine davalı tarafın tahkim başvurusunda bulunduğunu, ...
 
 …
@@ -202,6 +224,8 @@ Davacı vekili; davacı ile Elektrik Enerjisi Alım İhalesi sonucunda ihaleyi k
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inci maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 6. HD 2023/259 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/873131800)
 
 Davacı vekili dava dilekçesinde; davalı ile kendisinin maliki olduğu taşınmaz üzerinde arsa payı karşılığı inşaat yapılması için anlaştıklarını ancak davalı tarafından yapılan inşaatın imar mevzuatına aykırı olduğunu belirterek, imar mevzuatına aykırılıktan kaynaklanan zararın tazminini talep ve dava etmiştir.
 
@@ -224,6 +248,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inc
 
 ## Yargıtay 4. HD 2020/3230 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/617205900)
+
 Davalı vekili, davacı ... Birliğinin, 5553 sayılı Kanun'un 24. maddesini ilgilendiren uyuşmazlıklarla ilgili olarak konunun Hakem Kurulu tarafından çözüleceğine ilişkin gönderilen yazıya vermiş olduğu 17/09/2013 tarih ve 213-09/3-1019 sayılı savunması ile ...
 
 …
@@ -240,6 +266,8 @@ Dosya içeriğinden; davalı birlik yönetim kurulu başkanı tarafından 02/09/
 SONUÇ: Temyiz edilen kararın yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 15. HD 2020/2913 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/613291900)
 
 Davacı ile dava dışı ... Doğalgaz İletişim A.Ş. arasında ...-... ... Doğalgaz Boru Hattı Projesi kapsamında kompresör ve ölçüm istasyonları sözleşmesinin imzalanmasından sonra 347-TKN-SC-011 numaralı bu projenin MS2, CS5 ve CS5 Off-take kısmına ilişkin inşaat, yapı ve mimari işleri için taraflar arasında 05.11.2016 tarihli sözleşme imzalanmıştır. Sözleşme İngilizce olarak düzenlenmiş, sözleşmenin 15.3.2 maddesinde sözleşmeden kaynaklanan uyuşmazlıkların tahkim yoluyla çözümleneceği, tahkim yerinin ..., tahkim dilinin İngilizce olacağı kabul edilmiştir. 15.3.2 maddesindeki düzenleme sözleşme içerisinde yapıldığından tahkim şartı niteliğindedir. Tahkim şartı da asıl sözleşme gibi İngilizce olarak yazılmıştır.
 

@@ -22,30 +22,44 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 8. HD 2019/9194 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/648560000)
+
 TBK'nin 315. maddesi gereğince temerrüt nedeniyle tahliye davasının kural olarak kiralayan tarafından kiracıya karşı açılması gerekir. Kiralayan veya kiracının ölü olması halinde kira ilişkisi devam ettiği sürece davanın, mirasçıların tamamı tarafından, tüm mirasçılara karşı açılması gerekir.
 
 ## Yargıtay 8. HD 2019/5138 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/646838600)
+
 TBK'nin 315. maddesi gereğince temerrüt nedeniyle tahliye davasının kural olarak kiralayan tarafından kiracıya karşı açılması gerekir. Kiralayan veya kiracının ölü olması halinde kira ilişkisi devam ettiği sürece mirasçılar arasında zorunlu dava arkadaşlığı bulunduğundan davanın, mirasçıların tamamı tarafından, tüm mirasçılara karşı açılması gerekir. Bu husus kamu düzenine ilişkin bulunduğundan mahkemece kendiliğinden gözetilmesi gerekir. Olayımıza gelince; kira sözleşmesi kiraya veren ... vekili... ve kiracı ... arasında akdedilmiş olup, sözleşmenin kiraya vereninin ... olduğu,... tarafından vekil sıfatıyla imzalandığı anlaşılmaktadır. Kira sözleşmesinin kiraya vereni ... 22.03.2014 tarihinde vefat etmiş olup, geriye mirasçıları olarak davacı ... ve dava dışı ... kalmıştır. Buna göre, dava konusu taşınmaz miras bırakandan intikal etmiş olup, davacının dışında başka mirasçının da bulunduğu anlaşıldığından, davacının tek başına tahliye davası açma hakkı bulunmamaktadır. Bu durumda tahliye isteminin de reddine karar verilmesi gerekirken yazılı şekilde tahliyeye karar verilmesi doğru değildir.
 
 ## Yargıtay 6. HD 2016/293 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/160360400)
 
 Davacı tacir olup basiretli tacir gibi davranmak zorundadır. Kiralananı görerek olduğu gibi kiralamıştır. İlk kira sözleşmesi yapıldıktan sonra taraflar arasında 30.05.2007 tarihli ihtirazı kayıtsız bir sözleşme yapılması davacının ilk sözleşmedeki haklarından vaz geçtiğini gösterir. Bu durum mahkemenin de kabulündedir. Her ne kadar davacı ikinci sözleşmeye konu yerin kendilerine teslim edilmediğini iddia etmekte ise de 30.05.2007 tanzim tarihli sözleşmenin 3.sayfasında “Kiracı bu sözleşmenin imzalanması ile birlikte,kiralamış olduğu alanı teslim almış sayılır” düzenlemesine göre sözleşmenin imzalandığı tarih olan 30.05.2007 tarihinde kiralanan yerin davacı tarafından teslim alındığının kabulü gerekir. Öte yandan kira bedellerinin ödenmemesi nedeniyle sözleşmenin nasıl fesh edileceği TBK.nun 315. (BK.nun 260.) maddesinde belirtilmiştir. Davalı kiraya verenin kira bedelinin ödenmemesinden dolayı TBK.nun 315. (BK.nun 260.) maddesindeki sürelere riayet etmeden sözleşmeyi feshetmesi doğru değildir. O nedenle fesih geçersiz olup sözleşme geçerliliğini korumaktadır.
 Ne var ki davacı dava dilekçesi ile birlikte ödemiş olduğu kira bedellerinin tahsilini istemiş olmakla dava dilekçesinin davalıya tebliğ tarihi itibariyle sözleşmenin feshedildiğinin kabulü gerekir. Davacı yukarıda belirtildiği gibi kiralanan yeri ikinci sözleşmenin imzalanması ile birlikte teslim aldığına göre kira bedellerini ödemek zorundadır. Bu nedenle kira alacağına ilişkin davanın reddi gerekirken kabulüne karar verilmesi doğru olmadığı gibi, öte yandan davalı şirketin kişilik haklarına ilişkin bir saldırı olmadığı gibi ticari itibarının da zedelendiğinden bahsedilemeyeceğinden manevi tazminat talebinin de reddine karar verilmesi gerekirken yazılı şekilde kabul kararı verilmesi doğru değildir.
 
 ## Yargıtay 6. HD 2015/3434 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/147358000)
+
 TBK.nun 315.maddesine göre temerrüt sebebiyle açılacak tahliye davasının kiraya veren tarafından açılması ve İİK.nun 269.maddesine göre de icra takibinin kiraya veren tarafından yapılması düzenlendiğinden, bu husus takip borçlusu tarafından bidayette ileri sürülmemiş olsa bile mahkemece resen dikkate alınması gerekir. Hal böyle olunca davacının kiraya veren olup olmadığı veya malik sıfatıyla takip yapma ve dava açma hakkı bulunup bulunmadığı üzerinde durularak sonucuna göre karar verilmesi gerekirken eksik inceleme ile yazılı şekilde karar verilmesi hatalı olmuştur.
 
 ## Yargıtay 6. HD 2013/12760 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/537465100)
 
 TBK.'nun 315.maddesi uyarınca, temerrüt sebebiyle kiralananın tahliyesi için başlatılan icra takibinin kiralayanca yapılması ve tahliye davasının kiralayan tarafından açılması gerektiğinden, mahkemece davalının icra takibindeki husumete ilişkin itirazının kabulü ile kiralayan sıfatı bulunmayan ... tarafından açılan tahliye davasının reddine karar verilmesi gerekirken yazılı gerekçe ile davanın kabulü hatalı olmuştur.
 
 ## Yargıtay 6. HD 2013/11771 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/537871400)
+
 TBK.nun 315.maddesine göre temerrüt sebebiyle açılacak tahliye davasının kiraya veren tarafından açılması ve İİK.nun 269.maddesine göre de icra takibinin kiraya veren tarafından yapılması düzenlendiğinden, davacının takip yapma ve dava açma hakkı bulunmadığından, mahkemece davanın reddine karar verilmesi gerekirken yazılı gerekçe ile tahliye kararı verilmesi hatalı olmuştur. Ayrıca davanın kabul şekline göre 03.09.2012 günlü takip talepnamesinde tahliye isteği bulunmadığından, davalıya icra müdürlüğünce davacının talebi dışında tahliye istekli ödeme emri gönderilmesi, tahliye isteği bulunmayan takibe dayalı tahliye kararı verilmesi de doğru değildir.
 
 ## Kayseri BAM 6. HD 2026/572 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1197931000)
 
 … 4-Sözleşmelere konu ve yukarıda zikredilen ekipmanların TARAFIMIZA TESLİMİNE,
 

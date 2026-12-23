@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 6. HD 2025/3489 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183997300)
+
 Asıl davada davacı vekili, havayolu şirketi olan müvekkiline ait uçak 05.11.2014 tarihinde .... Havalimanına iniş yaptığında davalının .... test yapılacağı bahanesiyle uçağı bakıma aldığını, ancak talebe rağmen bugüne kadar ucağın teslim etmediğini, davalının hapis hakkını kullandığını belirttiğini, ancak davalının hapis hakkı bulunmadığını ileri sürerek, hapis hakkı koşullarının bulunmadığının tespitini istemiştir.
 
 …
@@ -41,6 +43,8 @@ Temyiz olunan İlk Derede Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 11. HD 2025/3436 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1166211100)
+
 İlk Derece Mahkemesince 09.07.2021 tarihli ek karar ile tamamlama talebinin kısmen kabulü ile Mahkemenin 2011/233 E., 2021/8 K. sayılı ve 12.01.2021 tarihli gerekçeli kararına "19-Birleşen Kadıköy 2. Asliye Ticaret Mahkemesi'nin 2012/170 Esas ve 2012/874 karar sayılı dosyasında karşı davada peşin yatırılan karar ve ilam harcı 2.167.958,75 TL'nin davalı ... .
 
 …
@@ -52,6 +56,8 @@ Karşı davada her ne kadar sözleşmeler arasında bağlantı var ise de; tahki
 SONUÇ:Yukarıda açıklanan (1) numaralı bentte açıklanan nedenlerle asıl davada davacı vekilinin temyiz itirazlarının kabulü ile İlk Derece Mahkemesince verilen karara yönelik istinaf başvurusunun esastan reddine ilişkin Bölge Adliye Mahkemesi kararının BOZULARAK KALDIRILMASINA …
 
 ## Yargıtay 11. HD 2025/2729 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1152544200)
 
 Davacı vekili dava dilekçesinde; müvekkili adına kayıtlı olan ...isimli geminin satışı ve sökümünde davalı şirket ile 02.05.2017 tarihli ön sözleşmenin yapıldığını, müvekkilinin bilgisi ve rızası dışında ... limanda geminin söküldüğünü, müvekkili ile davalı şirket yetkilileri ile yapmış olduğu görüşmeler akabinde taraflarca söküm tarihli hurda fiyatları üzerinden 330.000,00 USD bedel ile anlaşıldığını, müvekkiline sadece 45.000,00 USD ödeme yapıldığını ileri sürerek şimdilik 225.000,00 USD alacağının fiili ödeme tarihindeki faiziyle tahsiline karar verilmesini talep etmiştir.
 
@@ -69,6 +75,8 @@ VI. SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazlar
 
 ## Yargıtay 6. HD 2025/2056 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1157171000)
+
 HMK’nın 412. maddesinde tahkim sözleşmesi; tarafların, sözleşme veya sözleşme dışı bir hukuki ilişkiden doğmuş veya doğabilecek uyuşmazlıkların tamamı veya bir kısmının çözümünün hakem veya hakem kuruluna bırakılması hususunda yaptıkları sözleşme olarak tanımlanmıştır. Yine yasanın 408. maddesinde, taşınmaz mallar üzerindeki ayni haklardan veya iki tarafın iradelerine tabi olmayan işlerden kaynaklanan uyuşmazlıklar tahkime elverişli değildir hükmü ile tahkim sözleşmesi yapılabilecek alanların sınırları çizilmiştir.
 
 Ülkemizde tahkimin uygulanmasını arzulayan kanun koyucu, HMK'da yaptığı düzenlemeler ile mahkemelerin tahkim yargılamasına yardımını ve müdahalesini sınırlandırmıştır. HMK’nın 411 maddesinde açıkça, “tahkim yargılamasına mahkemelerin yardımı, bu kısımda açıkça izin verilmiş hallerde mümkündür” hükmünü getirmiştir. Sınırlılık ilkesi denilen bu kurala göre, hangi hallerde mahkemeye başvurulabileceği ve mahkemenin yardımının alınacağı tek tek sayılmıştır. Bunlar; HMK’nın 413. maddesi gereğince tahkim itirazı, 414. maddesi gereğince ihtiyati tedbir ve delil tespitinin alınması ve icrası, 416. maddesi gereğince hakemlerin seçilmesi, 418. maddesi gereğince hakemlerin reddi, 420. maddesi gereğince hakemlerin görevini yerine getirememesi nedeniyle görevinin sona erdirilmesi, 427. maddesi gereğince tahkim süresinin uzatılması, 432. maddesi gereğince hakem veya hakem kurulunun onayı ile delillerin mahkemece toplanması, 438. maddesi gereğince ve bu maddede belirtilen hallerle sınırlı olmak üzere hakem kararının iptâli ve son olarak 443. maddesi gereğince ve sınırlı hallerde yargılamanın iadesinin istenmesidir.
@@ -77,6 +85,8 @@ Görüldüğü gibi hakimin yardımının istenebileceği haller tek tek sayılm
 HMK’nın 414/1 inci maddesinde, tahkim yargılaması sırasında hakem ve hakem kurulu taraflarca aksi kararlaştırılmamışsa, taraflardan birinin talebi üzerine bir ihtiyati tedbirin alınmasına veya delil tespitine karar verebilir. Hakem veya hakem kurulu, ihtiyati tedbir kararı vermeyi, uygun bir teminat verilmesine bağlı kılabilir. Maddenin üçüncü fıkrasında ise ihtiyati tedbir ya da delil tespiti için mahkemeye başvuru sınırlı şekilde gösterilmiş, sadece hakem veya hakem kurulunun ya da taraflarca görevlendirilecek bir başka kişinin zamanında veya etkin olarak hareket edemeyecek olduğu hallerde, taraflardan birinin ihtiyati tedbir veya delil tespiti için mahkemeye başvurabileceği düzenlenmiştir. Bu hâller mevcut değil ise mahkemeye başvuru, sadece hakem veya hakem kurulundan alınacak izne veya tarafların bu konudaki yazılı sözleşmesine dayanılarak yapılır.
 
 ## Yargıtay 3. HD 2025/1584 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1163696000)
 
 Davacı vekili; müvekkili ... ile davalı arasında, müvekkilinin dava dışı profesyonel futbolcu ...'un ...'a transferi ve tescili sırasında menajerlik hizmeti vermesi ve karşılığınında da ...spor'un müvekkiline ücret ödemesi ile ilgili olarak 31.07.2017 tarihinde "Temsilcilik Sözleşmesi" imzaladığını, sözleşme uyarınca müvekkilinin futbolcunun transfer ve tescilinde menajerlik hizmeti verdiğini ve transfer işlemlerinin tamamlandığını, davalı Kulüp'ün taraflar arasında imzalanan sözleşmenin 2. maddesi uyarınca, müvekkiline toplam 150.000 Euro ödemeyi kabul ve taahhüt ettiğini, ancak davalının kendine yapılan ihtara rağmen müvekkiline ödeme yapmadığını belirterek, müvekkilinin alacağı için başlatılan icra takibine vaki itirazın iptalini ve takibin devamını, icra inkar tazminatına hükmedilmesini istemiştir.
 
@@ -93,6 +103,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararıyla; da
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370/1 maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2025/1581 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1163670200)
 
 Davacı vekili; davalının icra takibine dayanak gösterilen 17.07.2019 tarihli danışmanlık sözleşmesine taraf olmadığını, işbu danışmanlık sözleşmesinin dava dışı ... Menajerlik Danışmanlık Tic.Ltd.Şti. ile müvekkili arasında imzalandığını, davalı takibe dayanak sözleşmede taraf sıfatını haiz olmadığından alacaklı olamayacağını, danışmanlık sözleşmesinde, …
 
@@ -116,6 +128,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemele
 
 ## Yargıtay 11. HD 2025/380 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1130060100)
+
 Davacı vekili dava dilekçesinde; davalı ... şirketleri tarafından sigortalanmış teknenin yaptığı yardım çağrısı sonucu müvekkilinin romorkör ile bu tekneyi kurtarmaya gittiğini, yapılan kurtarma faaliyeti sonrası tutanak ve sözleşme imzalandığını, teknenin müvekkili tarafından marinaya demirlendiğini ve hizmet aldığını, ancak ertesi gün halatlarını keserek kaçtığını, müvekkilinin kurtarma ve sair hizmet bedelleri yönünden davalılardan alacaklı olduğunu iddia ederek alacağın tahsilini talep etmiştir.
 
 …
@@ -134,6 +148,8 @@ VI. SONUÇ: Yukarıda açıklanan nedenlerle, davacının ve davalı ....'nin te
 
 ## Yargıtay 11. HD 2024/9312 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1112308900)
+
 Davacı vekili dava dilekçesinde; davacı ve davalının arasında imzalanan lisans sözleşmesinin feshedilmesine rağmen davalının, lisans bedeli ödemeksizin, davacıya ait repertuvarı kullanmaya ve alt lisanslama yapmaya devam ettiğini, bu durumun açıkça 5846 sayılı Fikir ve Sanat Eserleri Kanunu'nun (5846 sayılı Kanun) 66 ve 68 inci maddelerine göre davacının haklarına tecavüz teşkil ettiğini ileri sürerek yapılacak yargılama sonunda davalının mevcut tecavüzünün kaldırılmasına, 5846 sayılı Kanun'un 68/1 maddesi uyarınca davacının telif hakkını ihlali nedeniyle ödenmesi gereken rayiç bedelin üç katı tazminata karşılık şimdilik 50.000,00 TL'nin ihlal tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -150,6 +166,8 @@ Bu durumda tahkim sözleşmesi hükümsüz, tesirsiz veya uygulanması imkansız
 VI. SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazlarının reddi ile Bölge Adliye Mahkemesince verilen kararın 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 9. HD 2024/9061 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1053657700)
 
 Davacı vekili dava dilekçesinde; müvekkilinin ... Adaları bayraklı M/Y kando isimli gemide başmühendis olarak 5.000,00 USD karşılığında 6 aylık belirli süreli iş sözleşmesi ile çalışmaya başladığını, ayrıca taraflar arasında imzalanan iş sözleşmesinin on birinci maddesine göre her ay için ek olarak yedi günlük ücretli izin alacağına hak kazanılacağının kararlaştırıldığını, iş sözleşmesinin davalı tarafından haklı sebep olmaksızın feshedildiğini ileri sürerek 6098 sayılı Türk Borçlar Kanunu'nun (6098 sayılı Kanun) 438 inci maddesinin birinci fıkrası uyarınca 50,00 USD ve 438 inci maddesinin üçüncü fıkrası uyarınca 50,00 USD tazminatın davalıdan tahsiline karar verilmesini talep etmiştir.
 
@@ -170,6 +188,8 @@ Uyuşmazlık, iş sözleşmesinin haklı sebeple feshedilip edilmediği, hüküm
 Temyiz olunan Bölge Adliye Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 11. HD 2024/6919 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1088067800)
 
 Davacı vekili dava dilekçesinde; müvekkili ile davalılar arasında 05.10.2018 tarihinde mısır alım satım sözleşmesinin imzalandığını, avans olarak 700.000,00 euro tutarında ön ödeme karşılığında müvekkiline sözleşme uyarınca ürün teslimatı yapılmadığı gibi avans bedelinin de iade edilmediğini ileri sürerek müvekkili tarafından teslim alınan yaklaşık 133 ton kanola bedelinin mahsup edilerek davalılardan Tarbigem’e ödenmiş olan bedel ile haksız fiil neticesinde müvekkilinin uğramış olduğu zarar ve yoksun kalınan kara karşılık olarak şimdilik 250.000,00 TL’nin, haksız fiilin gerçekleştiği tarihten itibaren işleyecek ticari temerrüt faizi ile birlikte davalılardan müştereken ve müteselsilen tahsiline, bunun mümkün olmaması halinde, …
 
@@ -198,6 +218,8 @@ Görüldüğü üzere tahkim yerinin Türkiye dışında belirlendiği bir uyuş
 VI. SONUÇ: Yukarda (1) numaralı bentte açıklanan nedenlerle davacı vekilinin diğer temyiz itirazlarının REDDİNE, (2) ve (3) numaralı bentlerde açıklanan nedenlerle davacı vekilinin temyiz istemlerinin kabulü ile İlk Derece Mahkemesince verilen karara yönelik istinaf başvurusunun esastan reddine ilişkin Bölge Adliye Mahkemesi kararının BOZULARAK KALDIRILMASINA …
 
 ## Yargıtay 11. HD 2024/4865 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1075950600)
 
 Davacı vekili dava dilekçesinde; müvekkiline ait gemi ile taşınmış olan toplam 7.216,85 m/ton ağırlığındaki yük üzerinde ödenmemiş navlun ve navlun teferruatından olan masrafları ve sürastarya alacakları üzerinde 6762 sayılı Türk Ticaret Kanunu'nun (6762 sayılı Kanun) 1069 ve 1077 nci maddeleri uyarınca söz konusu olan kanuni ve akdi rehin hakkı bulunduğunu ileri sürerek şimdilik 62.011,55 USD tutarında rehin tesis edilmesini talep etmiştir.
 

@@ -22,10 +22,14 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 3. HD 2021/2580 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/687818900)
+
 Ancak usul ekonomisi de dikkate alınarak hakemde açılan davanın tahsil davası olarak görülüp sonuçlandırılması mümkündür.”şeklinde bu konuda içtihadı bulunduğu ,sonuç olarak, Milletlerarası Tahkim Kanunu’nun 6. maddesinin 2. fıkrasında hakemlerin cebri icra organlarını bağlayan ihtiyati tedbir kararı veremeyecekleri kabul edildiği için, aynı organlarının bağlayıcı nihaî karar olan itirazın iptali kararı da veremeyeceği açık olup, bu kapsamda bir an için taraflar arasındaki tahkim anlaşmasının geçerli olduğu kabul edilse bile, öncelikle davalı şirketin bunu arabuluculuk süresi içerisinde ileri sürmemiş olması ve cevap süresinin de süresi içerisinde sunulmamış olması nedeniyle, süresinde sunulmayan tahkim itirazının reddi gerekirken kabulüne karar verilmesinin hatalı olduğu, aynı zamanda itirazın iptali ve takibin devamına karar verilmesi talepli huzurdaki davanın tespit davası niteliğinde olması , tahkime elverişsizliği nedeniyle, yerel mahkemenin tahkim ilk itirazı nedeniyle davanın usulden reddine karar vermesinin usul ve hukuka aykırı olduğu ileri sürülerek, kararın kaldırılması istenmiştir. ...nun 355. maddesi uyarınca, ileri sürülen istinaf sebepleri ile sınırlı olarak yapılan
 inceleme sonucunda; dava , itirazın iptali talebine ilişkindir. Davacı şirketçe, müvekkili şirketin karşılamış olduğu iddia edilen 3.323.249,10 TL giderin tahsili için borçlu aleyhine Büyükçekmece ... İcra Müdürlüğü ... E. Sayılı ilamsız icra takibi başlatıldığı, davalının takibe itiraz ettiği belirtilerek itirazın iptali, icra inkar tazminatına hükmedilmesi istenmiştir. Mahkemece, taraflar arasında 11.08.2015 tarihli iş ortaklığı sözleşmesinin imzalandığı, bu sözleşmenin 18. Maddesi uyarınca " Tüm anlaşmazlıklar 6100 sayılı Hukuk Muhakemeleri Kanunu'nun Tahkim hükümlerine göre çözüme bağlanacağı ve Tahkim yerinin İstanbul." şeklinde tahkim şartının öngörüldüğü, sözleşmenin halen ayakta olduğu, davalının cevap dilekçesi ile HMK 413 uyarınca tahkim ilk itirazında bulunduğu gerekçesiyle davanın usulden reddine karar verilmiştir.
 
 ## İstanbul BAM 40. HD 2021/1346 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/694087300)
 
 GEREĞİ DÜŞÜNÜLDÜ: Davacı vekili, ... Tahkim mahkemesinin 2016/IA-20 sayılı kararının 4686 Sayılı Yasanın 15/1-c,e,f ve g bentleri ile aynı yasanın 2/b maddesindeki sebeplere dayalı olarak iptalini talep etmiştir. Davalı vekili davanın reddini talep etmiştir. İlk derece mahkemesince yapılan yargılama neticesinde, "... yabancılık unsuru taşıyan hakem heyeti kararlarında 4686 Sayılı Milletlerarası Tahkim Kanununun 15. maddesinde iptal nedenlerinin sınırlı olarak sayıldığı ve ancak bu nedenlere dayalı olarak iptal kararı verilebileceği, maddi hukukun uygulanmasının denetiminin yapılmasının mümkün bulunmadığı, kararın kamu düzenine aykırı olup olmadığının tespiti işinin, hakemlerin maddi hukuku doğru olarak uygulayıp uygulamadıklarının irdelenmesi anlamına gelmediği, karar içeriğinde kamu düzenine aykırı bir yön bulunmadığı, kararın tahkim süresi içinde verildiği, tarafların usul açısından tahkim kurallarının uygulanacağını kabul ettikleri ve bu doğrultuda yargılamanın yürütüldüğü, uyuşmazlık konusunun Türk Hukuk bakımından tahkime elverişli olduğu, hakem heyetince tarafların taleplerinin ayrı ayrı değerlendirilerek her bir taleple ilgili karar verildiği, …
 
@@ -48,6 +52,8 @@ Bu sözleşmelerin her birinin 32. bölümünde "İhtilaflar ve Hukuk" başlığ
 
 ## İstanbul BAM 13. HD 2020/248 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/577134900)
+
 Asıl davada davacı vekili dava dilekçesinde özetle; müvekkillerinin 20/09/2012 tarihinde, o dönem ortağı oldukları ...Tekstil San ve Tic. A.Ş. hisselerini davalı ... .... adlı şirkete bir hisse satış sözleşmesi kapsamında sattıklarını, sözleşme uyarınca tarafların karşılıklı olarak teminat mektupları verdiklerini, tarafların sözleşme şartlarına riayet edilmediği gerekçesi ile karşılıklı olarak teminat mektuplarını nakde çevirdiğini, bu nedenle taraflar arasında uyuşmazlık çıktığını, sözleşmede çıkacak uyuşmazlıklarda tahkim şartı bulunduğundan davalının tahkime başvurduğunu ve hakem kararı verildiğini, 4686 MTK md. 15 uyarınca ICC 20037/AGF/ZF dosya no.lu hakem kararının: 1 no.lu hüküm fıkrasında Türk Borçlar Kanunun Emredici Hükümlerine aykırı olarak müvekkillleri .... ve ... aleyhine olması gerekenden 2.790.164,30-TL daha fazla sorumluluk hesaplanmış olduğunu, 1 no.lu hüküm fıkrasında fazladan sorumluluk hesaplanmış olması nedeni ile .... A.Ş.'nin teminat mektuplarından tahsil edilmiş olan tutar düşüldükten sonra .....'nin bir alacağı kalmamasına rağmen ...
 A.Ş. dahil tüm davacı müvekkillerinin bakiye ödeme yapmalarına ilişkin I no.lu hüküm fıkrasının bu kısmının da hatalı olduğundan; yine I. hüküm fıkrasında davacı müvekkili ... lehine hüküm verilmiş olsa dahi talep ve tahkime konu sözleşme içeriğinin dışına çıkılarak sınırlı bir ifa biçimi tanılanmış olduğundan tahkim konusu dışında bir karar verilmiş olduğu gözetilerek, ilgili fıkraların iptaline yahut mahkeme farklı bir kanaatte ise kararın bütün olarak iptaline, yargılama giderlerinin davalı ... Holdings üzerinde bırakılmasına karar verilmesini talep etmiştir.
 
@@ -65,6 +71,8 @@ Görev hususu kamu düzenine ilişkin olup yargılamanın her aşamasında resen
 
 ## İstanbul BAM 5. HD 2019/917 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/499848600)
+
 Bununla birlikte asliye mahkemelerinden sayılan ticaret mahkemelerinin görev alanına 6545 sayılı Yasa ile değişik 5235 sayılı yasanın 5/4 maddesi ile ekleme yapılmıştır. İş bu 5/4.madde "12/1/2011 tarihli ve 6100 sayılı Hukuk Muhakemeleri yasanına ve 21/6/2001 tarihli ve 4686 sayılı Milletlerarası Tahkim yasasına göre yapılan tahkim yargılamasında; tahkim şartına ilişkin itirazlara, iptal davalarına, hakemlerin seçimi ve reddine yönelik davalar ile yabancı hakem kararlarının tanıma ve tenfizine yönelik davalara, ilişkin tüm yargılama safhaları, bir başkan ve iki üye ile toplanacak heyetçe yürütülür ve sonuçlandırılır..." hükmünü içermektedir.Böylelikle 5235 sayılı yasanın 5/4 maddesi ile MÖHUK 51 kapsamına göre görevli ve yetkili mahkemenin İstanbul Anadolu 9. Asliye Ticaret Mahkemesi olduğu anlaşıldığından, ilgili mahkemece yargılamaya devam edilmesi gerekirken, yazılı şekilde karar verildiğinden, davalı ... Sistemleri İnş.San. ve Tic.Ltd.Şti. Adına ...'nun istinaf itirazının kabulüne dair aşağıdaki şekilde karar verilmiştir.
 
 …
@@ -72,6 +80,8 @@ Bununla birlikte asliye mahkemelerinden sayılan ticaret mahkemelerinin görev a
 2-6100 sayılı HMK 353/1-a-3. maddesi uyarınca İstanbul 9. Asliye Ticaret Mahkemesinin 07/09/2017 tarih ve 2017/898-688 sayılı görevsizlik kararının KALDIRILMASINA …
 
 ## İstanbul BAM 19. HD 2018/1670 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/437043500)
 
 Davalı vekili cevap dilekçesinde özetle; görevli mahkemenin asliye hukuk mahkemesi olduğunu ve öncelikle davanın görev yönünden reddi gerektiğini, ayrıca müvekkili tarafından aynı hakem heyeti kararının iptali için farklı gerekçelere dayalı olarak İstanbul 1. Asliye Hukuk Mahkemesinin 2017/223 E. sayılı dosyasında iptal davası açıldığını belirterek davanın esastan reddine ve bu dosyanın İstanbul 1.
 
@@ -85,6 +95,8 @@ Bu açıklamalardan da anlaşılacağı üzere, gerek iç tahkim gerekse 4686 sa
 
 ## İstanbul BAM 12. HD 2018/909 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/416088600)
+
 İLK DERECE MAHKEMESİ KARARI: Mahkemece yabancı hakem kararları kesinleşmeden infaz edilemez ise de, bu hususun ihtiyati haciz kararı vermeye engel teşkil etmediği, ihtiyati haciz kararı vermenin hakem kararının infazı ve icrasından farklı hukuki işlemler olduğu, hakem kararı ile davacının davalıdan alacaklı olduğunun güçlü bir delille yaklaşık olarak ispatlandığı, alacağın talep tarihi itibariyle kabul edilen kısmının muaccel hale geldiği, red edilen kısım yönünden ise muaccel olmadığı bu sebeble kısmi kabul kararı verildiği, davacı tarafça mahkemenin yetki ve görevine de itiraz edilmişse de, MTK, HMK ve 6545 sayılı Yasanın 45.maddeleri uyarınca ihtiyati hacizde mahkemenin görevli olduğu, yine davacı tarafından yetkiye yönelik itirazda bulunulmuş ise de, davacının bizzat kendi dilekçelerinde dahi Sarıyer adresini kullandıkları,mahkemenin yargı çevresi içinde kaldığı, yetki itirazının reddi gerektiği gerekçesiyle itirazın reddine karar verilmiştir.
 
 …
@@ -97,9 +109,13 @@ Muteriz vekilinin istinaf başvurusunun HMK 'nun 353(1)b-1 maddesi uyarınca ESA
 
 ## İstanbul BAM 17. HD 2018/758 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/401628700)
+
 Dosya kapsamından, taraflar arasında, 29 Temmuz 2013 tarihinde, Erbil İçme Suyu Arıtma tesisi için Elektromekanik Ekipman, Montaj ve Devreye alma dahil olmak üzere sözleşme imzalandığı, yüklenici firma olan davalı firmanın sözleşme kapsamında , teminat mektubundan tazmin edilen alacağın tahsili istemli İstanbul Ticaret Odası Tahkim Merkezine dava açtığı, 2015/3 Esas, 2017/1 ve 12.01.2017 tarihli Hakem Mahkeme Kararı İle, davanın kısmen kabulüne karar verildiği, istinaf konusu davada ise, hakem kararında davalı olan tarafın 12.01.2017 tarihli hakem kararının iptalini istediği anlaşılmıştır.Taraflar arasında imzalanan ve hakem kararına konu olan sözleşme eser sözleşmesidir.
 
 ## İstanbul BAM 18. HD 2018/272 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/395333300)
 
 Davalı vekili; yabancı uyruklu olması nedeniyle MÖHÜK m.
 

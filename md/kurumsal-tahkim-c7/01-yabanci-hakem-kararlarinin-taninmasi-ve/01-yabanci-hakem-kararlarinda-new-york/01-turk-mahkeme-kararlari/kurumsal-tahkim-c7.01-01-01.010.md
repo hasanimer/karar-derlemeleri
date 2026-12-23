@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 43. HD 2022/1406 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1047686800)
+
 DAVA: Davacı vekili dava dilekçesinde özetle; müvekkilinin sigortalısı ... A.Ş.ne ait 3.211,740 kg dökme pirinç kepeği emtiasının Temryuk/Rusya'dan TCDD/İzmir Limanına taşınması için yüklerin ... isimli gemiye tam, sağlam ve hasarsız olarak yüklendiğini, taşıma işinin davalılar tarafından yapıldığını, yüklerin İzmir Limanında tahliye işlemleri esnasında yükün 22.390 kg eksik olduğunun tespit edildiğini, müvekkilinin sigorta poliçesi kapsamında sigortalısının zararının tazmin ettiğini, 891,28USD tazminat ödemesi gerçekleştirerek ve sigortalısının haklarına halef olduğunu, yapılan görüşmelerde anlaşma sağlanamaması üzerine İstanbul Anadolu .. İcra Müdürlüğünün ... Esas sayılı dosyası ile icra takibine başlandığını, davalının itirazı üzerine takibin durduğunu beyanla İstanbul Anadolu .. İcra Müdürlüğünün ... Esas sayılı dosyasına yapılan itirazın iptaline ve %20 den aşağı olmamak üzere icra inkar tazminatına hükmedilmesini talep ve dava etmiştir.
 
 CEVAP: Davalılar vekili cevap dilekçesinde özetle; dava konusu uyuşmazlığın tahkim yargılamasına tabii olduğunu, bu nedenle tahkim itirazlarının bulunduğunu, müvekkili ... yönünden Mahkemenin yetkili olmadığını, yetkili Mahkemelerin Bandırma/Balıkesir Mahkemeleri olduğunu, arabuluculuk dava şartının yerine getirilmediğini, varlığı iddia edilen fire oranının, Olağan Fire Oranının altında kaldığını, fire oranının %5 olarak belirlendiğini, Çarter Sözleşmesi ve Recap kapsamında müvekkili şirketlerin herhangi bir sorumluluğunun bulunmadığını beyanla öncelikle her iki müvekkilini yönünden açılan davanın usulden reddine ve nihayetinde davanın esastan da reddine karar verilmesini talep etmiştir.
@@ -40,6 +42,8 @@ KARAR: Yukarıda ayrıntısı ile açıklanan nedenlerle; 1-Davacı vekilinin is
 
 ## İstanbul BAM 12. HD 2022/1208 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/804363000)
+
 Dava, yabancı hakem kararının tenfizi istemine ilişkindir.
 
 …
@@ -55,6 +59,8 @@ Davalı tarafça tahkim yargılamasından usulüne uygun bir şekilde haberdar e
 HÜKÜM: Yukarıda açıklanan nedenlerle: Davacı ve davalı vekilinin istinaf başvurusunun HMK'nun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 12. HD 2022/1090 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/785163500)
 
 İLK DERECE MAHKEMESİ KARARI: Mahkemece; henüz dava dilekçesi davalıya tebliğ edilmeden davalı tarafın vekili aracılığı ile cevap dilekçesi sunduğu,cevap dilekçesinin süresinde olduğu, tasfiye sözleşmesinin geçerli kanun ve tahkim başlıklı 15. maddesinde "İşbu Sözleşme Türkiye kanunlarına uygun olarak yönetilecektir. İşbu Sözleşmeden doğan ya da Sözleşme ile bağlantılı olarak ortaya çıkan tüm ihtilaflar Uluslararası Ticaret Odası Tahkim Kuralları çerçevesinde söz konusu Kurallara bağlı olarak tayin edilen üç (3) hakem tarafından nihai olarak çözümlenecektir.
 
@@ -72,12 +78,16 @@ HÜKÜM: Yukarıda açıklanan nedenlerle: Davacı ve davalı vekilinin istinaf 
 
 ## İstanbul BAM 15. HD 2022/419 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/736635700)
+
 New York Sözleşmesi'nin 3.maddesinde yabancı hakem kararlarının tenfizi davalarında tenfiz ülkesinin usul kararlarının uygulanacağı belirtilmiş, tenfiz Türkiye'de istendiğine göre, Türk usul kuralları uygulanmalıdır.Türkiye'de yabancı hakem kararlarının tenfizi 5718 sayılı Milletlerarası Özel Hukuk ve Usul Hukuku Hakkında Kanun'un 60 ile 62.maddeleri arasında düzenlenmiştir. Bu durumda somut olayda, New York Sözleşmesi, MÖHUK ve Türk Kanun ve sair usul kurallarına göre inceleme ve değerlendirme yapılması gerekir. İhtiyati haciz talebinin koşulları İİK'nın 257. maddesinde gösterilmiş olup, muaccel alacaklarda İİK'nın 257/I. maddesinde ihtiyati haciz isteyebilmek için alacağın muaccel olması ve rehinle temin edilmemiş olması şartı getirilmiştir. Vadesi gelmemiş, müeccel alacaklarda da ihtiyati haczin, ancak borçlunun belli bir yerleşim yerinin bulunmaması, borçlunun taahhütlerinden kurtulmak amacıyla mallarını gizlemeye ve kaçırmaya hazırlanması, kendisinin kaçması veya kaçmaya hazırlanması ya da alacaklının haklarını ihlal eden hileli işlemlerde bulunması halinde istenebileceği İİK'nın 257/II. maddesinde düzenlenmiştir.
 Somut olayda ihtiyati haciz talep eden davacının ileri sürdüğü alacakların rehinle temin edilmediği ve alacağın dayanağının Milletlerarası Ticaret Odası'nın ... dava nolu hakem heyeti kararı olduğu anlaşılmaktadır. Talebin dayanağı olan bu kararın henüz tenfiz edilmediği tarafların iddia ve savunmaları ile dosya kapsamından anlaşılmaktadır. 5718 sayılı Milletlerarası Özel Hukuk ve Usul Hukuku Hakkında Kanun'un 60 maddesinde kesinleşmiş ve icra kabiliyeti kazanmış veya taraflar için bağlayıcı olan yabancı hakem kararları tenfiz edilebileceği düzenlenmiştir. Bu hükme göre yabancı bir ülke hakem heyeti tarafından verilen kararın geçerli olabilmesi için usulüne uygun Türk Mahkemelerince tenfiz edilmiş olması gerekli ve zorunlu bulunmaktadır. Bir başka deyişle Türk Mahkemeleri tarafından usulünce tenfiz edilmeyen kararların ilâm niteliğinde sayılması mümkün bulunmamaktadır. Tenfiz edilmeyen somut olaydaki hakem kararının Türk Hukuku açısından henüz ilâm niteliğinde olmadığı anlaşılmaktadır.
 
 5718 sayılı MÖHUK 62.maddesinde tenfiz şartları belirtilmiş olup, bunlardan birisinin bulunmaması halinde tenfiz talebi reddedileceğinden ve böyle bir hakem kararı henüz Türk Hukuk sisteminde tanınmadığından karara konu alacağın varlığının kabul edilmesi ölçüsüne yeterli bilgi ve belge olup olmadığına ilişkin yaklaşık ispat kurallarının değerlendirilmesi mümkün olmayacaktır. Tüm bu nedenlerle bu aşamada davacının ihtiyati haciz talebinin reddine karar verilmiş olmasında bir usul ve yasaya aykırılık bulunmamaktadır.
 
 ## İstanbul BAM 16. HD 2021/1670 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/684676400)
 
 Bununla birlikte Anayasa'nın 90.maddesine göre usulüne uygun olarak onaylanan milletlerarası anlaşmalar kanun hükmündedir. 5718 Sayılı MÖHUK'un 1/2 maddesine göre Türkiye Cumhuriyeti'nin taraf olduğu milletler arası anlaşma hükümleri saklı olup bu hususta Newyork konvansiyonundaki hükümlere bakılması gerektiği, hakem kararının İngiltere'de verildiği ve İngiltere'nin 1975 yılında konvansiyona taraf olduğu, bu nedenle konvansiyonun III.maddesine göre; akit devletlerden her biri diğer devletlerde verilen hakem kararlarının geçerliliğini tanıyacak ve hakem kararının öne sürüldüğü, devlette konvansiyonda yer alan hükümler çerçevesinde tanınması ve tenfizine karar vereceği, konvansiyonun IV-V maddelerinde aranılan şartların gerçekleştiği (yabancı hakem kararının aslı veya onanmış sureti, tahkim anlaşmasının aslı veya onanmış sureti ve tercümelerinin eklenmesi gerektiği) , buna göre GAFTA Hakem Kararının Newyork Konvansiyonu'nun V. maddesinde aranılan şartların yerine getirildiği, bu itibarla söz konusu hakem kararının Türk Mahkemelerinde tenfizine engel bir durum bulunmadığı anlaşıldığından davalı vekilinin bu yöne ilişkin istinaf talepleri de yerinde değildir.
 Ayrıca Türkiye ve İngiltere arasındaki adli yardım sözleşmesinin 12-13.maddeleri uyarınca teminattan muafiyetin söz konusu olduğu anlaşılmaktadır. Öte yandan davalı taraf hukuki dinlenilme haklarının ihlal edildiğini iddia etmiş ise de, hakem kararının içeriğinden davalı tarafın savunma yaptığı ve bu savunmalarının değerlendirildiği görüldüğünden bu yöne ilişkin istinaf talebi de yerinde değildir.
@@ -89,6 +99,8 @@ HÜKÜM: Gerekçesi ayrıntılı kararda açıklandığı üzere; 1-Davalı veki
 
 ## İstanbul BAM 14. HD 2021/1604 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/717534100)
+
 İNCELEME VE GEREKÇE Asıl ve birleşen davalar, hukuki niteliği itibariyle, 5718 sayılı MÖHUK'un 60.vd.maddeleri ile New York Konvansiyonu uyarınca, yabancı hakem kararının tenfizi talebine ilişkindir. İlk derece mahkemesince yapılan yargılama sonucunda, asıl davanın kabulüne, birleşen davanın açılmamış sayılmasına karar verilmiştir. Bu hükme karşı asıl davanın davalıları - birleşen davanın davacıları olan ... ve ... tarafından istinaf başvurusunda bulunulmuştur. Başvuranların istinaf harçlarını yatırmamış olmaları nedeniyle ilk derece mahkemesince HMK'nın 344.maddesi uyarınca ayrı ayrı muhtıralar tebliğ edilmiş olmasına rağmen harçların ikmal edilmemesi nedeniyle HMK'nın 344.maddesi uyarınca her iki başvuranın istinaf başvurularının yapılmamış sayılmasına dair 24.02.2021 tarihli ek karar ve kesinleşme şerhinin kaldırılması talebinin reddine dair 13.10.2021 tarihli ek karar verilmiş, bu ek kararlara karşı ... vekili tarafından 21.10.2021 tarihli dilekçe istinaf başvurusunda bulunulmuştur. İstinaf incelemesi, HMK'nın 355. maddesi uyarınca, istinaf başvuru nedenleri ve kamu düzenine aykırılık yönüyle sınırlı olarak yapılmıştır.
 Dosyanın yapılan incelemesinde, ilk derece mahkemesinin istinaf başvurusunun reddine (yapılmamış sayılmasına) dair 24.02.2021 tarihli ek kararın davalı ... Ltd.Şti.vekiline 24.03.2021 tarihinde tebliğ edildiği, bu ek karara karşı anılan şirket vekili tarafından istinaf başvurusunda bulunulmadığı anlaşılmaktadır.
 
@@ -97,6 +109,8 @@ Dosyanın yapılan incelemesinde, ilk derece mahkemesinin istinaf başvurusunun 
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-HMK'nın 353/1.b.1. maddesi uyarınca, 13.10.2021 tarihli ek karara yönelik istinaf başvurusunun esastan reddine …
 
 ## Sakarya BAM 7. HD 2021/1592 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/711221300)
 
 Davacı vekili dava dilekçesinde özetle; davacı şirket tarafından yapılan başvuru neticesinde Çin Uluslararası Ekonomik ve Ticaret Hakemlik Komisyonu'nun vermiş olduğu karar ile davacı şirketin davalılardan 12.088.120 Amerikan Doları tutarında alacağı olduğu ve bu alacağın 15/11/2016 tarihinden itibaren işleyecek faizi ile davalılar tarafından davacı şirkete ödenmesine karar verildiğini, anılan kararda ayrıca davalıların davacı şirkete 300.000 RMB avukatlık ücreti ile 742.179,60 RMB tahkim ücreti ödeyeceğinin hükme bağlandığını belirterek alacağın kesin nitelikteki bir yabancı hakem kararıyla hükme bağlanmış bir alacak olduğunu, alacağın belirli ve muaccel bir alacak olduğu İİK'nın 257 maddesinde gösterilen ihtiyati haciz koşullarının oluştuğu anlaşıldığından ilk derece mahkemesince ihtiyati haciz kabulünde bu yönde bir isabetsizlik görülmediğini, hakem kararının henüz tenfiz edilmediği, hakem kararına dayalı olarak ihtiyati haciz kararı verilmesine engel bulunmadığını, belirterek İİK'nın 257/1 maddesi uyarınca ihtiyati haciz taleplerinin kabulüne, Çin Uluslararası Ekonomik ve Ticaret Hakemlik Komisyonu 11/06/2018 tarihinde vermiş olduğu hakem kararının hüküm bölümünün tüm yönleri
 ile tenfizine karar verilmesini talep ve dava etmiştir.

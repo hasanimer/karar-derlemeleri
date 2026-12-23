@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 15. HD 2017/2907 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/351755800)
+
 Dava, hakem kararının iptâli davasıdır.
 
 …
@@ -43,6 +45,8 @@ ile hakem kararlarının iptâli talebi üzerine verilen kararlara …
 
 ## Yargıtay 15. HD 2017/2355 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/359690700)
+
 Dava, hakem kararının iptâli davasıdır.
 
 …
@@ -60,9 +64,13 @@ HMK’nın kabulünden sonra, 5235 sayılı Kanun’da yapılan bu değişiklikl
 
 ## Yargıtay 11. HD 2016/9426 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/273843800)
+
 Hukuk Usulü Muhakemeleri Kanun’nun 440.maddesinin 3.fıkrasının 4 numaralı bendi uyarınca hakemlerin verdiği hükümlerin ve bu Kanun’un tahkim hükümlerine göre mahkemece verilecek kararların onanması veya bozulması kararına karşı karar düzeltme isteminde bulunulamaz.Ayrıca, 4686 sayılı Milletlerarası Tahkim Kanunu'nun 15 nci maddesi " İptal davası hakkında verilen kararlara karşı Hukuk Usulü Muhakemeleri Kanunu hükümlerine göre temyiz yolu açık olmakla birlikte, karar düzeltme yoluna gidilemez."hükmünü haizdir. Davalı vekilinin karar düzeltme istemi ise; mahkemenin, Uluslararası Tahkim Mahkemesi tarafından verilen kararın iptali isteminin 21.04.2014 tarihli red kararını bozan 25.06.2015 tarihli Dairemizin kararına karşı olduğundan, anılan Yasa hükümleri gereğince davalı vekilinin dilekçesinin reddine karar vermek gerekmiştir.
 
 ## Yargıtay 3. HD 2016/5425 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/200705900)
 
 Mahkemece, tensiple birlikte davanın kabulüne karar verilmiş, hükmün davalılar vekili ile hakem heyeti ve sekreteri vekili tarafından temyiz edilmesi üzerine Yargıtay 7. Hukuk Dairesinin 31.10.2013 günlü ve 2013/20187 E.
 
@@ -76,14 +84,20 @@ Dosyadaki yazılara, kararın bozmaya uygun olmasına ve delillerin takdirinde b
 
 ## Yargıtay 15. HD 2016/3324 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/333704500)
+
 Somut olayda; uygulanması gereken 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 532. maddesindeki düzenlemeye göre hakemler, kararlarını yetkili ve görevli mahkeme kalemine verirler. Hakem kararı mahkeme kalemince, evrak mahzeninde saklanır ve isteyen tarafa bir sureti verilir. Hakem kararı kendisine verilen mahkeme, hakem kararının kendisine verildiğini ve kararın neden ibaret olduğunu iki tarafa yazılı olarak tebliğ eder. Karar, iki taraf hakkında ancak bu tebliğ tarihinde mevcut sayılır. Temyiz süresi de tebliğ tarihinden itibaren başlar. Aynı Kanun'un 536. maddesi gereğince, hakem kararları, temyiz süresi geçince mahkeme başkanı veya hakim tarafından tasdik edilir. Temyiz edilmeksizin kesinleşen bu kararların tasdiki, yalnızca kararın kesinleştiğini tespit eden bir şerh niteliğinde olmayıp; aynı zamanda hakem kararının usule, şekle ve kamu düzenine uygunluğunu tespit eden ve bu karara kesin hüküm ve icra edilebilir olma niteliğini veren yargısal bir karardır. Hakem veya hakem kurulu kararının tebliği üzerine taraflarca ya da taraflardan biri tarafından temyiz edilmiş olması durumunda ise; kararın onaylanmasına gerek kalmaz.
 Bu durumda, hakem kurulu kararı ve bağlı dosyasının temyiz incelemesi için Yargıtay'a gönderilmesi gerekir. Yukarıda açıklanan yasal nedenle, mahkemece hakem kurulu kararının taraflara tebliğ edilerek, temyiz süresinin geçmesinden sonra tüm dosyası kapsamı ile birlikte temyiz incelemesi yapılmak üzere Dairemize gönderilmesi gerekmektedir.
 
 ## Yargıtay 11. HD 2015/9730 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/125955900)
+
 6100 sayılı HMK'nın 439/6. maddesinde hakem kararının iptali davası hakkında verilen kararlara karşı temyiz yoluna başvurulabileceği düzenlenmiştir. HMK'nın geçici 3. madde 2. bendinde Bölge Adliye Mahkemeleri göreve başlamadan önce temyiz edilen kararlar hakkında 1086 sayılı HMUK'nın 427 ilâ 454. madde hükümlerinin uygulanmasına devam edileceği belirtilmiş, 1086 sayılı HMUK'nın 440/III-4. maddesinde "Hakemlerin verdiği hükümlerin ve bu Kanun'un tahkim hükümlerine göre mahkemece verilecek kararların onanmasına veya bozulmasına ilişkin kararlar" hakkında karar düzeltme yoluna gidilemeyeceği yer almaktadır.
 
 ## Yargıtay 15. HD 2015/5374 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/128179500)
 
 Sözleşmenin yapıldığı tarihte yürürükte bulunan 1086 sayılı HUMK'nın 516 ve devamı maddelerinde bu kanuna göre verilecek hakem kararına karşı temyiz kanun yoluna başvurabileceği kabul edilerek bozma sebepleri düzenlenmiştir. 01.10.2011 tarihinde yürürlüğe giren 6100 sayılı HMK'nın 439. maddesinde hakem kararına karşı yanlızca iptâl davası açılabileceği hükmü getirilmiş ve iptâl sebepleri tahdidi olarak sayılmıştır. Tahkim şartını düzenleyen sözleşmenin 24.2. maddesinde uyuşmazlıkların iyiniyetle çözülememesi halinde hakeme gidileceği, kabul edilmiştir. Bu düzenleme dışında tahkimle ilgili taraflar arasında yeni bir sözleşme ve ihtilâfın HMK'ya göre çözümlenmesini kabul ettiklerine dair bir anlaşmanın varlığı da ileri sürülmemiştir. Hakem kararında 6100 sayılı HMK'nın 448. maddesinde düzenlenen derhal uygulanır kuralı gereğince aynı Kanun'un 439. maddesinde öngörülen kanun yolu açık olmak üzere karar verildiği belirtilmiş ise de bu hakemin yorumu olup tek başına hakem kararına karşı iptâl davası açılabileceği sonucunu doğurmaz.
 
@@ -95,6 +109,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hakem kararının davacısının temyiz
 
 ## Yargıtay 15. HD 2015/1233 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/181009300)
+
 4686 sayılı Milletlerarası Tahkim Kanunu'nun 15. maddesi uyarınca, işin esasına yönelik temyiz gerekçeleri hakem kararının iptâli davasında dinlenemeyeceği gibi temyiz nedeni olarak da kabul edilemeyeceğinden, davacı karşı davalı iş sahibi idare vekilinin işin esasına yönelen temyiz nedenleri inceleme kapsamı dışında tutularak temyiz incelemesi yapılmıştır.
 
 …
@@ -102,6 +118,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hakem kararının davacısının temyiz
 SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davacı karşı davalı iş sahibi idarenin diğer temyiz itirazlarının reddine, 2. bent uyarınca kabulüyle hükmün davalı karşı davacı iş sahibi idare yararına BOZULMASINA …
 
 ## Yargıtay 17. HD 2014/8452 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/365577500)
 
 Davacı vekili, davalıların desteği ...ın idaresinde bulunan araçla yaptığı kaza sonucu vefat ettiğini, aracın müvekkili şirkete Zorunlu Mali Sorumluluk Sigortası ile sigortalı olduğunu, davalılar tarafından Sigorta Tahkim Komisyonuna yapılan başvuru üzerine taleplerinin kısmen kabulüne karar verildiğini, ancak kararın kamu düzenine aykırı olarak verildiğini, sürücünün tam kusurlu olması nedeniyle davalıların destekten yoksun kalma tazminatı isteyemeyeceğini belirterek HMK.439. maddesi gereğince Sigorta Tahkim Komisyonu kararının iptali ile fazlaya ilişkin hakları saklı kalmak üzere 7.000 TL. maddi tazminatın davalıdan tahsiline karar verilmesini talep etmiştir.
 
@@ -115,6 +133,8 @@ Mahkemece davacı tarafından açılan iptal davası hakkında yargılama yapıl
 Her ne kadar 6100 sayılı HMK'nın 439. maddesinin 1. bendinde Hakem kararına karşı yalnızca iptal davası açılabileceğine ilişkin düzenleme mevcutsa da sigorta sözleşmesinden doğan uyuşmazlıkların çözümlenmesine yönelik olarak sigorta tahkim sistemi ile ilgili usûl ve esasları düzenleyen özel kanun niteliğindeki 5684 sayılı Sigortacılık Kanunu'nun uygulama önceliği olduğu gözetildiğinde sigorta tahkim komisyonu tarafından verilen hakem heyeti kararlarının iptali için dava açılamayacağı halde iptal davasının bu gerekçe ile reddi gerekirken esastan inceleme yapılarak reddine karar verilmiş olması nedeniyle sonucu itibariyle doğru olan kararın ONANMASINA ve 1.100,00 TL vekalet ücretinin davacıdan alınarak duruşmada vekille temsil olunan davalılara verilmesine, aşağıda dökümü yazılı 320,30 TL fazla alınan harcın temyiz eden davacıya geri verilmesine 27.5.2014 gününde oybirliğiyle karar verildi.
 
 ## Yargıtay 11. HD 2014/8036 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/471056700)
 
 Davacı vekili; müvekkilinin davalı şirkete makine kırılma poliçesi yaptırmış olduğunu, makinede meydana gelen kırılma nedeniyle davalının başvuru yaptığını ancak kırılma bedelini ödemediği için zorunlu olarak sigorta tahkim komisyonuna başvuru yaptıklarını ancak komisyonun taleplerini reddettiğini, yasal 1 aylık süresi içerisinde dava açtıklarını, tahkim komisyonunun kararına dayanak yaptığı bilirkişi kök ve ek raporlarının gerçekleri ortaya çıkarmaktan uzak olduğunu, tarafların eşitliği ve hukuki dinlenilme hakkına riayet edilmediğini ileri sürerek Sigorta Tahkim Komisyonu'nun .../11/2012 tarih ve 2012/E-804.48, 2012/1153 K. sayılı kararının iptali ile alacaklı oldukları bedelin kendilerine ödenmesini talep ve dava etmiştir.
 
@@ -130,6 +150,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin bütün temyiz itira
 
 ## Yargıtay 11. HD 2013/11927 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/450837300)
+
 Davacı vekili, davalı ... şirketi ile montaj tüm riskler sigorta poliçesi düzenlendiğini, müvekkilinin ... İlçesi'nde imalatını üstlendiği tesislerde montaj esnasında yangın çıkarak elevatörün yandığını, bu şekilde riskin oluştuğunu, davalı ... şirketinin poliçe kapsamında olmadığından bahisle hasarı ödemediğini, bunun üzerine iptale konu edilen sigorta tahkim komisyonuna müracaat ettiklerini, uyuşmazlık hakem kararı ile taleplerinin kısmen kabul edildiğini, poliçe tanzim edilirken müvekkilinin kandırıldığını ileri sürerek 28/01/2013 gün ve 2013/158 karar sayılı hakem kararının iptalini talep ve dava etmiştir.
 
 Mahkemece, tüm dosya kapsamına göre, 5684 S.K.
@@ -141,6 +163,8 @@ Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesind
 SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 11. HD 2013/10829 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1007791900)
 
 Davacı vekili, Sigorta Tahkim Komisyonu tarafından hükme esas alınan bilirkişi raporunun bir avukat tarafından hazırlandığını, oysa destekten yoksun kalma tazminatının ancak aktüerya uzmanı bilirkişi tarafından hesaplanabileceğini, ayrıca tazminat hesabına dayanak olan maluliyet oranın da usulünce tespit edilmediğini, zira ...
 
@@ -160,6 +184,8 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davalı vekilinin temyi
 
 ## Yargıtay 15. HD 2013/3211 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/256549000)
+
 Her ne kadar, tahkim şartı ya da sözleşmesi yargılamanın kimin tarafından yapılacağına ilişkin olduğundan usul sözleşmesi niteliğinde ise de, bu sözleşmenin kurulması ve geçerliliği maddi hukuk işlemidir. Buna göre maddi hukuk alanında yapılan yeni kanunlar yapıldığı tarihte yürürlükte bulunan kanuna göre geçerli olarak kurulan sözleşmeleri hükümsüz hale getirmez. Maddi hukuk sözleşmelerinin geçerliliklerinin yapıldıkları tarihteki kanun hükümlerine tabi olduğu doktrin ve Yargıtay İçtihatlarının kabulündedir.
 
 Bu durumda tahkim şartını da ihtiva eden yanlar arasındaki sözleşme, maddi hukuk işlemi olup taraflar uyuşmazlığın hakem heyetince ve açıkça Hukuk Usulü Muhakemeleri Kanunu’na göre çözümü kabul ettikleri ve bu sözleşme geçerli olup tarafları bağlayıcı olduğundan olayda sözleşme tarihindeki maddi ve usul hukuku kurallarının uygulanması gerektiği, somut olayda 6100 Sayılı HMK’nn 439. maddesinde hakem kararlarına karşı sadece iptâl davası açılabileceği hükmünün uygulama olanağı bulunmadığı ve tarafların iradesi ile uygulanmasını kabul ettikleri HUMK’nın 516 ve devamı maddelerinde hakem kararına karşı temyiz kanun yoluna başvurulabileceği kabul edildiğinden, mahkemece iptâl davasının bu sebeple reddi gerekirken bu husus üzerinde durulmadan işin esasına girilerek yazılı şekilde hüküm tesisi doğru olmamış, bozulması uygun bulunmuştur.
@@ -167,6 +193,8 @@ Bu durumda tahkim şartını da ihtiva eden yanlar arasındaki sözleşme, maddi
 SONUÇ:Yukarıda açıklanan nedenlerle davacı-birleşen dosya davalısının temyiz itirazlarının kabulü ile mahkeme kararının BOZULMASINA …
 
 ## Yargıtay 11. HD 2013/963 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/252016600)
 
 Davacı vekili, müvekkili ile davalı arasında 08.04.2010 tarihli icap ve 09.04.2010 tarihli kabul beyanlarını içeren e-mailler gereğince müvekkilinin davalıya ait yükün gemi ile taşınmasını üstlendiğini, ancak davalı brokerinin gönderdiği iptal yazısı sonucu söz konusu taşımanın yapılamadığını, bu nedenle TTK’nun 1040. maddesi uyarınca müvekkilinin yarı miktardaki navluna hak kazandığını ileri sürerek, kararlaştırılan navlun tutarı olan 23.500,00 USD’nin TTK’nun 1040. maddesi uyarınca yarısı olan 11.750,00 USD pişmanlık navlunu alacağının faiziyle birlikte davalıdan tahsilini talep etmiştir.
 
@@ -182,16 +210,22 @@ Dava, pişmanlık navlunu istemine ilişkindir.
 
 ## Yargıtay 19. HD 2010/13203 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/814565400)
+
 Harçlar Kanunu’nun 3’üncü maddesinin 1’inci fıkrasına göre, “Hakem kararlarının infazı lazım geldiğine dair mahkeme başkanı veya hakim tarafından verilen şerhlerden, hakem kararının mahiyetine göre, karar ve ilam harcı alınır.” Hukuk Usulü Muhakemeleri Kanununun (HUMK’un) 536’ncı maddesinde ise “ Hakemlerin verdiği karar temyiz müddeti geçince mahkeme reisi veya hakim tarafından tasdik olunur. Tasdik keyfiyeti karar zirine ve zaptı mahsusuna yazılır. Hakem kararları ancak bu suretle kabili icradır.” hükmü yer almaktadır. Mahkeme başkanının hakem kararına şerh düşebilmesi için kararın kesinleşmiş olması gerektiğinden, Harçlar Kanununun 3,I maddesi uyarınca alınması gerekli olan karar harcının ancak hakem kararının kesinleşmesi ile mümkün olabileceği anlaşılmaktadır. Dolayısıyla karar harcının da yatırılmasına ilişkin 16.3.2010 tarihli muhtıra isabetsizdir.
 Bu durumda mahkemece davalı vekiline sadece nisbi temyiz harcının yatırılması için HUMK’un 434’üncü maddesi uyarına muhtıra tebliğ edilerek, eksik harcın tamamlanması hâlinde dosyanın yeniden temyiz incelemesi için Yargıtay’a gönderilmesi, aksi hâlde kararın temyiz edilmemiş sayılmasına hükmedilmesi gerektiğinden, dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, 24.11.2010 gününde oybirliğiyle karar verildi.
 
 ## Yargıtay 15. HD 2010/4663 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17021100)
 
 4686 Sayılı Milletlerarası Tahkim Kanunu uyarınca verilen hakem kararının yerinde olmadığı ileri sürülerek Ticaret Mahkemesi'ne açılan iptâl davası davaya Asliye Hukuk Mahkemesi'nde bakılacağından bahisle görev yönünden reddedilmiş, verilen karar davacı vekilince temyiz edilmiştir. 4686 Sayılı Kanunun 15. maddesinde iptâl davasının yetkili Asliye Hukuk Mahkemesi'ne açılacağı ve öncelikle ve ivedilikle görüleceği belirtilmiştir. Aynı Kanunun 3. maddesinde de yine Asliye Hukuk Mahkemesi'nin görevli olduğu düzenlenmiştir. Ancak Asliye Ticaret Mahkemeleri bulundukları yerlerdeki Asliye Hukuk Mahkemesi'nin daireleri durumunda olup özel değil genel mahkemeler arasında yer alırlar (HGK. 05.05.2004 gün 2004/9-261 E. 2004/254 sayılı kararı). İş bölümü açısından Asliye Ticaret Mahkemesi bulunan yerlerde görevli mahkeme Asliye Ticaret Mahkemesi olduğundan, kaldı ki davalı tarafından TTK'nın 5. maddesi uyarınca iş alanına dair bir itiraz ileri sürülmediğinden mahkemenin görevli olduğu kabul edilerek işin esası hakkında karar verilmesi gerekirken dava dilekçesinin görevsizlik nedeniyle reddedilmiş olması doğru bulunmadığından karar bozulmalıdır.
 
 SONUÇ:Yukarıda açıklanan nedenlerle kararın BOZULMASINA …
 
 ## Yargıtay 11. HD 2010/1571 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1009338000)
 
 Davacı vekili hakem heyetine vermiş olduğu dava dilekçesinde, taraflar arasında imzalanan İşletme Lisansı Anlaşması uyarınca müvekkiline Agora Alışveriş Merkezi Balçova/İzmir adresinde Burger Kıng sistemi kapsamında fast-food hamburger restoranı işletme lisansı verdiğini, anlaşmanın 20 (3) maddesi uyarınca anlaşmadan ortaya çıkacak bütün uyuşmazlıkların İTO Tahkim Kuralları uyarınca, bu kurallar uyarınca atanacak bir veya daha çok hakem tarafından çözümleneceğini, taraflar arasında anlaşmanın davalı tarafından haksız olarak feshi nedeniyle müvekkilinin çok büyük zararlara uğradığını ileri sürerek fazlaya ilişkin hakları saklı kalmak kaydıyla 9.000.000,00 YTL tazminatın davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
 
@@ -205,6 +239,8 @@ Yargıtay'dan bozularak gelen bu davanın Yargıtay tarafından HUMK'nun kuralla
 SONUÇ: Yukarıda açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile 17.12.2008 tarihli hakem kararının BOZULMASINA …
 
 ## Yargıtay 15. HD 2009/1372 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/854974700)
 
 Taraflar arasındaki 22.07.1993 tarihli protokol ve 01.10.1993 tarihli sözleşme 4686 sayılı Milletlerarası Tahkim Kanunu’nun yürürlüğe girdiği 05 Temmuz 2001 gününden önce imzalanmıştır. Hakemlerce tahkikat 4686 sayılı Kanuna göre yürütülmüş ise de 03.01.2004 günlü toplantı tutanağının iş sahibi hakemi tarafından itirazî kayıtla imzalanmış olması ve iş sahibi vekili 21.01.2004 tarihli dilekçesi ile yargılama usulünün 4686 sayılı Kanun hükümlerine göre belirlenmesine dair alınan karardan rücu edilmesini talep ettiğinden hakem kararına karşı iptâl davası açılamayacağı ve kararın temyizen incelenmesi gerektiği oybirliği ile kabul edilmiştir.
 

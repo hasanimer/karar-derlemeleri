@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 43. HD 2021/603 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/657832400)
+
 DAVA: Davacı vekili dava dilekçesiyle; davalılardan ... Tic.Ltd.Şti'nin "..." isimli geminin işleteni, diğer davalı ...'nin sigortacısı olduğu ve gemi ve yükün 15/03/2017 tarihli poliçe ile sigortaladığı, geminin maliki olarak gözüken ... firmasının Off Shore olarak kurulan bir şirket olduğu, müvekkili ile davalılar arasında aktedilen sözleşme ve 02/08/2017 tarihle konişmento kapsamında 4.554.17 ton demirin İtalya'dan İzmir'e taşınarak ...A.Ş'ye teslim edilmek üzere ... gemisine yüklendiği, yükün İzmir limanında tahliye edildikten sonra yapılan ölçümde 401,494 ton eksik olduğunun tespit edildiği ve müvekkilinin bu şekilde zarara uğradığını belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla 107.198,90 USD zararın avans faizi ile birlikte davalılardan müteselsilen tahsiline karar verilmesini talep etmiştir.
 
 CEVAP: Davalı ... Ltd.Şti. vekili cevap dilekçesiyle; taşımaya esas konişmentoda 27/07/2017 tarihli çarter partiye atıfta bulunulduğu, taşıma esaslarında, " arka sayfada tarihi verilen çarter partide yer alan tüm şartlar ve koşullar uygulanacak hukuk ve tahkim klozu da dahil olmak üzere konşimentoya dahil edilmiştir" hükmünün yer aldığı, atıfta bulunulan çarter partide ise" Londra'da İngiliz Hukukuna göre tahkim" şartı yer aldığından davaya bakma görevinin Londra''da tahkim mahkemesine ait olduğu, …
@@ -39,6 +41,8 @@ KARAR: Yukarıda ayrıntısı ile açıklanan nedenlerle; 1-Davacı vekilinin is
 
 ## İstanbul BAM 16. HD 2021/268 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/629839900)
+
 Türk Hukuk Sisteminde mahkemelerin resen nazara alması gereken, tarafların itiraz ve kabulü ile bağlı olmayan emredici hukuk kuralları genel anlamda kamu düzenine ilişkin kurallar olarak kabul edilir. Davalı adına sözleşmeyi yapan ...'nın şirketi temsile yetkili olmadığı hususu açıktır. Yetkisiz temsilcinin iş ve işlemlerinin benimsenmesi halinde akdin geçerlilik kazanacağı hususu da yerleşik bir uygulamadır. Bu durumda sözleşmeyi yapan kişinin vekaletsiz iş gören vekil durumunda olduğu kabul edilmektedir. Ne var ki; TBK 504. Maddeye göre "... Vekâletin kapsamı, sözleşmede açıkça gösterilmemişse, görülecek işin niteliğine göre belirlenir. Vekâlet, özellikle vekilin üstlendiği işin görülmesi için gerekli hukuki işlemlerin yapılması yetkisini de kapsar. Vekil, özel olarak yetkili kılınmadıkça dava açamaz, sulh olamaz, hakeme başvuramaz, iflas, iflasın ertelenmesi ve konkordato talep edemez, kambiyo taahhüdünde bulunamaz, bağışlama yapamaz, kefil olamaz, taşınmazı devredemez ve bir hak ile sınırlandıramaz. Eldeki uyuşmazlıkta satım ilişkisi şekle tabi bir ilişki değilse de; sözleşmedeki tahkim şartı şekle tabidir. Bu şartı imzalayan kişinin yetkili vekil olması gerekmektedir.
 Bu düzenleme " kamu düzenine ilişkin" bir düzenleme olmakla ; MÖHUK 54/c ve 3731 Sayılı Yasa'nın V. Maddelerine göre tenfiz engelini oluşturmaktadır. Tahkim şartı " ayrılabilir" bir şart olup, sözleşmeye başka nedenlerle geçerlilik tanınsa bile tahkim şartın geçersizliği ayrıca dikkate alınacaktır. Bu hususta Yargıtay Hukuk Genel Kurulu'nun 2011/11-742 Esas ve 2012/82 Karar sayılı kararında değinildiği gibi "....Tahkim sözleşmesi esas sözleşmeden bağımsız, ondan ayrı bir anlaşmadır. Tahkim anlaşmasının asıl sözleşmeden ayrılabilirliği, asıl sözleşmede yer alan tahkim klozları içinde geçerlidir. Bu seseple tahkim klozunun geçerliliği, esas sözleşmenin geçerliliğine bağlı değildir. Asıl sözleşmenin geçersiz olması tahkim anlaşmasının geçerliliğini etkilemez. Yada tersine tahkim anlaşmasının herhangi bir sebeple geçersiz olması asıl sözleşmeyi etkilemez ve onu geçersiz kılmaz.
 
@@ -51,6 +55,8 @@ H Ü K Ü M: 1 - Davacı yanın istinaf başvurusunun HMK 353/1-b-1 maddesi gere
 
 ## İstanbul BAM 15. HD 2020/881 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/592402500)
+
 Yetki ve vekaletnamenin kurulması, kapsamı ve sonuçları Türk Hukukunda esas olarak iki temel Kanunda, 6098 Sayılı Türk Borçlar Kanunu ve 6100 Sayılı Hukuk Muhakemeleri Kanunu'nda düzenlenmektedir.HMK'nın 71. ve devamı hükümleri, "Davaya Vekalet" düzenmiş, HMK'nın 72. Maddesinde ise davaya vekalet hakkında mülga 818 Sayılı Borçlar Kanunu'nun temsile ilişkin hükümlerinin uygulanacağı belirtilmiştir. HMK'nun devam eden hükümleri ise, gerek davaya vekaletin kanuni kapsamını gerekse özel yetki verilmesini gerektiren hallerini düzenlemektedir. HMK'nın 74.maddesi uyarınca, vekilin bir takım işlemleri gerçekleştirebilmesi için açıkça özel olarak yetkilendirilmesi gerekir. Tahkim ve hakem sözleşmesi yapmak da bu işlemlerdendir. Bu nedenle genel nitelikli bir vekaletname, vekili tahkim konusunda açıkça yetkilendirmediği sürece, tahkim veya hakem sözleşmesi yapmak konusunda vekile yetki vermez. TBK'nın 502. ve devamı maddelerinde vekalet sözleşmesinin kurulması, hükümleri, kapsamı ve tarafların borçları düzenlenmiştir.
 TBK'nın 504/3.maddesinde özel olarak yetkilendirilmediği sürece vekilin bir takım işlemleri yapamayacağı belirtilmiş olup, hakeme başvurmak da vekile özel yetki verilmesi gereken işlemler arasında sayılmaktadır. Dolayısıyla genel bir yetki verilmesi veya genel vekaletnamenin imzalanması halinde, açıkça yetki verilmediği sürece vekil, asıl adına tahkim anlaşması imzasını da içeren işlemleri yapamaz. Bu kapsamda, Beşiktaş ...Noterliği'nin 15.02.2013tarih, ... yevmiye numaralı vekaletnamesi incelendiğinde, davacı şirket adına yönetim kurulu başkanı ... tarafından ... 'e verilen yetkiler arasında açıkça "tahkim sözleşmesi yapma yetkisi"nin bulunmadığı anlaşılmaktadır. Taraflar arasında düzenlenen anlaşmayı imzalayan ... aynı zamanda davacı anonim şirketin yönetim kurulu üyesidir. 6102 Sayılı Türk Ticaret Kanunun anonim şirketleri, yönetim kurulunun idare ve temsil edeceği kuralını korur. TTK temsil yetkisinin nasıl kullanılacağını, temsile yetkili kişilerin tescil ve ilanını, temsil yetkisinin devrini ve sınırlarını düzenler. Anonim şirketin dış ilişkilerde temsil kural olarak yönetim kuruluna aittir.
 
@@ -62,6 +68,8 @@ Yerel mahkemece dosya içine alınan Ticaret Sicil Gazetesinin 14 Nisan 2015 tar
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1-Davacı vekilinin istinaf başvurusunun KABULÜNE, 2-İstanbul 10. Asliye Ticaret Mahkemesi'nin 15/11/2017 tarih, 2016/1269 Esas, 2017/1385 Karar sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 12. HD 2020/250 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/575795400)
 
 DAVA: Davacı vekili, 2001 yılında müvekkili ile davalı arasında münhasır yetkili distribütörlük sözleşmesi başladığını ve 2016 yılına kadar da süren bir ticari ilişkinin bulunduğunu, ancak davalının ticari ilişkinin gereklerine basiretli bir tacir yükümlülüğüne ve özen yükümlülüğüne aykırı davranması sebebiyle müvekkilinin sorunlar yaşadığını, bu nedenle de müvekkilinin sözleşmeyi haklı sebeplerle feshettiğini, bu kapsamda müvekkilinin yoksun kaldığı ve kalacağı kar bedelinden şimdilik 10.000- TL portföy tazminatının dava tarihinden itibaren işleyecek avans faiziyle birlikte davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
 
@@ -80,12 +88,16 @@ HÜKÜM: Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusun
 
 ## İstanbul BAM 14. HD 2019/1294 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/539073200)
+
 Taraflar arasında ticari ilişkinin bu sözleşme tarihinden sonra da devam ettiği, davacının feshe kadar sözleşmenin geçersizliğine yönelik itiraz ve dava hakkı kullanmadığı, davacının şirket şirketi olup TTK'nın 18/2. maddesi uyarınca basiretli davranma yükümlülüğü altında olmakla, sözleşmenin 4. ve 5. maddelerinin geçersizliği ve baskı ile imzalatıldığı yönündeki istinaf nedeni yerinde değildir. Yine davacı vekilince 09.02.2011 tarihli sözleşmedeki tahkim şartının, daha sonra imzalanan 01.09.2011, 07.01.2013 ve 10.02.2014 tarihli tahkim şartı içermeyen sözleşmeler uyarınca geçersiz hale geldiği ileri sürülerek karar istinaf edilmiştir.
 Yargılama aşamasında delil olarak Türkçe tercümeleri sunulan 01.09.2011, 07.01.2013 ve 10.02.2014 tarihli yazıların davalının tek yanlı yetkilendirme yazıları niteliğinde olup, ayrı birer sözleşme olarak kabulü mümkün olmadığından ve çerçeve nitelikteki sözleşme hükümleri ve tahkim şartının devam ettiğinin kabulü gerektiğinden, davacı vekilinin bu yöndeki istinaf nedenleri de yerinde değildir.Taraflar arasındaki 09.02.2011 tarihli protokolün 5. madesiyle, taraflar arasındaki ticari ilişkiden doğan tüm ihtilaflar yönünden tahkim şartı getirildiği, tahkim şartının geçerli olduğu dikkate alındığında, davacı vekilinin aksi yöndeki istinaf nedeni de yerinde görülmemiştir. İlk derece mahkemesinin karar ve gerekçesinde yasa ve usule aykırılık bulunmadığı gibi kamu düzenine aykırılık da görülmediğinden, davacı vekilinin istinaf başvurusunun HMK'nın 353/1.b.1. maddesi uyarınca esastan reddine dair aşağıdaki karar verilmiştir.
 
 HÜKÜM : Gerekçesi yukarıda açıklandığı üzere;1-HMK'nın 353/1.b.1. maddesi uyarınca, davacının istinaf başvurusunun esastan reddine …
 
 ## İstanbul BAM 14. HD 2019/1246 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/536721600)
 
 O halde HMK'da yer alan genel ve özel yetki kurallarıyla diğer kanunlarda belirtilen özel yetki hükümleri, Türk Mahkemelerinin milletlerarası yetkisini de gösterir (Yargıtay 11.HD , T: 22/03/2013, 2013/2635 E. , 2013/5653 K. ). Somut uyuşmazlıkta davacı...ile geminin önceki maliki arasında yapılmış bulunan iş sözleşmesi gereği davacının işçilik alacağı talep edilmektedir. Davalı...hizmet sözleşmesine taraf olmadığından, bahsi geçen sözleşmede yer alan tahkim şartı ve yetki sözleşmesi, sözleşmelerin nisbiliği ilkesi gereği, davalı...tarafından ileri sürülemeyecektir. Bu nedenle, davalı...vekilinin tahkim şartına ilişkin istinaf nedenleri ve yetki sözleşmesine dayalı istinaf nedenleri yerinde değildir. Gemi alacaklarını da kapsayan deniz alacaklarında, esas hakkında yetkili mahkemeyi düzenleyen TTK m.1359 hükmüne göre, deniz alacağının esasına ilişkin olarak yapılmış bir yetki veya tahkim sözleşmesi yoksa, esas hakkında açılacak davada, ihtiyati haciz kararı veren mahkeme de yetkilidir. Somut olaya konu alacak hakkında Kocaeli 1. Asliye Ticaret Mahkemesinin 11/02/2015 tarihinde, 2015/145 D.
 İş numaralı dosyası üzerinden ihtiyati haciz kararı verilmiş olduğundan, kararı veren ilk derece mahkemesi yetkilidir. Bu nedenlerle, davalı...vekilinin yetkiye dair istinaf nedenleri yerinde değildir.Davaya konu icra takibi gemi malikine izafeten acentası aleyhine başlatılmıştır. Acente, fiilen aracılıkta bulunduğu veya müvekkili adına ve hesabına bizzat gerçekleştirdiği sözleşmeler kapsamında müvekkili namına davaya muhatap olabilecektir.
@@ -96,9 +108,13 @@ HÜKÜM : Yukarıda açıklanan gerekçelerle;1-HMK'nın 353/1.b.1. maddesi uyar
 
 ## İstanbul BAM 15. HD 2019/847 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/515149600)
+
 Davalı vekili, sözleşmenin 36. Maddesinde tahkim şartı bulunduğunu, feshin sözleşmenin 16. ve 28. Maddeleri uyarınca haklı ve usulüne uygun olarak yapıldığını, verilen 7 günlük süre içinde eksiklerin yerine getirilmediğini, Teknik Şartnamenin 02.30 maddesinde taşeronun 1 adet gemi inşa mühendisi çalıştıracağının belirtildiğini, sözleşmenin 16. Maddesinde de taşeronun 3 gün içinde personel sayısını istenen sayıya getireceğinin düzenlendiğini, 28. Maddesinde bu hususların 7 gün içinde yerine getirilmemesi halinde sözleşmenin başka bir sebep göstermeden feshedileceğinin belirtildiğini, davalının işi gereği gibi ifa etmediğini ve işin gerektirdiği ölçüde personel bulundurmadığını, BK'nun 358/2 maddesi uyarınca davacının edimini gereği gibi ifa etmesinin mümkün olmadığını, davcıya gönderilen ihtarnamede verilen süre içerisinde eksik hususların tamamlanmadığını, bu nedenle sözleşmenin feshedildiğini, feshin haklı sebebe dayandığını belirterek, davanın reddine karar verilmesini istemiştir.
 
 ## İstanbul BAM 12. HD 2018/751 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/413399600)
 
 İLK DERECE MAHKEMESİ KARARI: Mahkemece,taraflar arasında imzalanan 19.09.2014 tarihli Hisse Devir Sözleşmesinin 9.8. Maddesinde ''işbu anlaşmaya, anlaşmanın konusuna ya da yapılmasına, ya da anlaşmada belirtilen işlemlere ilişkin herhangi bir anlaşmazlık, alacak ya da yükümlülük Uluslararası Ticaret Odası Tahkim Kuralları'na tabi olup, bu kurallar uyarınca yapılacak tahkimle kesin olarak sonuçlandırılacağının'' kararlaştırıldığı ,davalıların cevap dilekçesiyle tahkim ilk itirazında bulunduğu, tahkim şartının halen geçerli olduğu, sözleşmede yapılan ayrıntılı tahkim usulü düzenlenmesi gereğince tahkimin uygulamaya elverişli olduğu,taraflar arasında geçerli ve uygulanabilir bir tahkim şartı olduğu halde davacıların doğrudan dava açmaları usule aykırı olduğundan tahkim ilk itirazı dikkate alınarak davanın usulden reddine davalılar yararına nispi vekalet ücreti takdir edilmiştir.
 

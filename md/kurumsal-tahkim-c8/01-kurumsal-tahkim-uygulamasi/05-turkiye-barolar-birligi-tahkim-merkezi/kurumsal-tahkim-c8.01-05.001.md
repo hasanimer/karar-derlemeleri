@@ -64,6 +64,8 @@ Temyiz olunan Bölge Adliye Mahkemesi (İlk Derece) kararının davacı yararın
 
 ## Yargıtay 3. HD 2025/6343 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207749800)
+
 Mahkemenin yukarıda tarih ve sayısı belirtilen kararıyla; asıl ve birleşen davaların süresinde açıldığı, tahkime konu uyuşmazlığın, tarafların üzerinde serbestçe tasarruf edebilecekleri avukatlık sözleşmesinden kaynaklanması nedeniyle tahkime elverişli olduğu, asıl dava yönünden;
 6100 sayılı Hukuk Muhakemeleri Kanunu'nun (6100 sayılı Kanun) 436/1-c ve ç bentleri gereğince hakem kararlarında kararın dayandığı hukuki sebepler ile gerekçesi, bir sıra numarası altında açık ve kesin bir biçimde taraflara yüklenen hak ve borçlar ile yargılama giderlerinin gösterilmesi gerektiği, davaya konu 29.04.2024 tarihli ve 2023/41 sayılı hakem kararının gerekli açıklamaları içermeyen ve hükmün de infazda tereddüt uyandıracak nitelikte olduğu için infazda tereddüt oluşturacağı, birleşen davalar yönünden; birleşen davalara konu tavzih, tashih ve tamamlama talebi üzerine verilen 11.06.2024 tarihli kararda, asıl kararın tamamen değiştirilerek 6100 sayılı Kanun'un 437. maddesine aykırılık teşkil ettiği ve çelişkili olduğu, hakemin tarafsızlığın yargılama süresince korunması ve tarafsızlık şüphesini uyandıracak hal ve davranışlardan kaçınılması ilkesine aykırı hareket ettiği, asıl davada davacı tarafından iptal nedeni olarak ileri sürülen diğer husuların iş bu davada da inceleme kapsamı dışında kaldığı gerekçesiyle; asıl ve birleşen davaların kabulüne, davaların konusu Türkiye Barolar Birliği Tahkim Merkezinin 29.04.2024 tarihli ve 2023/41 E. sayılı Tek Hakem kararının ve Türkiye
 Barolar Birliği Tahkim Merkezinin 11.06.2024 tarihli ve 2023/41 E. sayılı "Tavzih, Tashih ve Tamamlama Talebi Hakkında Karar"'ın iptaline karar verilmiş; karara karşı, asıl ve birleşen 2024/9 E. sayılı davalarda davacı-birleşen 2024/10 E. sayılı davada davalı ... vekili ile asıl ve birleşen 2024/9 E. sayılı davalarda davalılar - birleşen 2024/10 E. sayılı davada davacılar ..., ... vekili tarafından temyiz yoluna başvurulmuştur.
@@ -74,9 +76,13 @@ Temyiz olunan asıl ve birleşen 2024/9 E. sayılı davalarda Bölge Adliye Mahk
 
 ## Yargıtay 3. HD 2025/1716 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1170267100)
+
 2797 sayılı Yargıtay Kanunu’nun 40. ve Yargıtay İç Yönetmeliği’nin 18. maddeleri uyarınca yapılan ön incelemede; Türkiye Barolar Birliği Tahkim Merkezinin 2023/22 Esas nolu Tahkim dosyası ASLININ, Niğde 2. Aile Mahkemesinin 2023/107 Esas sayılı evlilik birliğinin temelinden sarsılması nedeniyle nafaka ve maddi- manevi tazminat, ziynet alacağı ve eşya iadesi talepli boşanma davası ve Niğde 2. Aile Mahkemesinin 2023/120 Esas sayılı katılma alacağı dava dosyasının (tarafları kontrol edilmek suretiyle) ASLI ya da ONAYLI SURETLERİNİN dosya içerisinde bulunmadığı anlaşılmıştır.
 
 ## Yargıtay 3. HD 2025/168 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1127167500)
 
 Davacı vekil; davacının Kahramanmaraş 4.
 
@@ -93,6 +99,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararıyla; 61
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 370. maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2024/3407 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1107601500)
 
 Davacılar vekili; davalı ile davacılar arasında 27.04.2018 tarihli vekalet sözleşmesi imzalandığını, konkordatoya yönelik işlemlerinin takibinde davalı vekilin özensiz davranması üzerine, 14.07.2020 tarihinde haklı olarak azlettiklerini, azil üzerine davalının İzmir 3. Asliye Ticaret Mahkemesinde açılan ve devam eden konkordatoya ilişkin davada alacak talebinde bulunduğunu, bu alacağa itiraz ettiklerini, davacılardan ... Kimya Şirketi ile ... yönünden konkordato talebinin tasdik edilmesi üzerine davalının, bu kez aleyhlerine İzmir 20.
 
@@ -111,6 +119,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemele
 
 ## Yargıtay 3. HD 2024/3075 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1104884800)
+
 Davacı vekili; davalı ile tapu iptali ve tescil istemli dava açılması konusunda avukatlık ücret sözleşmesi imzalandığını, davalının talimatı gereği tapu iptal ve tescil davalarının açıldığını ancak davalı tarafından 03.07.2023 tarihinde haksız olarak azledildiğini, haksız azil ile takip edilen işlere yönelik vekalet ücretlerinin ödenmesi istemiyle TBB Tahkim Merkezine başvurduğunu, azil haklı kabul edilerek vekalet ücreti talepli davasının reddine karar verildiğini, taraflar arasındaki görüşme tutanağı kapsamı dikkate alınarak hazırlıkların yapıldığını, ilk davanın açılması ile taşınmazın 3. kişiye devrinin öğrenilmesi üzerine derhal ikinci davanın açıldığını, güncel tapu malikinin davalı tarafından bilinmeyerek vekile bu kişiye yönelik dava açılması için verilen bir talimat bulunmadığını, davanın reddine karar verilmesinin kamu düzenine aykırılık teşkil ettiğini ileri sürerek, 17.02.2024 tarihli Hakem kararının iptaline karar verilmesini talep etmiştir.
 
 …
@@ -126,6 +136,8 @@ Mahkemenin yukarıda tarih ve sayısı belirtilen kararıyla; HMK'nın hakem kar
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 370 inci maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2023/3131 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1005733700)
 
 Davacı vekili, müvekkilinin davalının vekili sıfatıyla trafik kazasından kaynaklanan tazminat davasını takip ettiğini, görevini özenle yerine getirmesine rağmen haksız olarak azledildiğini, vekalet ücreti ve yargılama giderlerinin tahsili için Türkiye Barolar Birliği (...) Tahkim Merkezi'ne başvurduğunu, Hakem kararı ile davalının gerek dava dilekçesinde gerek delil çizelgesinde tahkim anlaşmasına ilişkin bir belge sunmadığı, tahkim anlaşması mevcut olmadığından hakemin yargılama yetkisinin olmadığına karar verildiğini, ...
 
@@ -145,6 +157,8 @@ gerekçesiyle davacının 05.10.2022 tarih ve 2022/6 sayılı Türkiye Barolar B
 
 ## Yargıtay 3. HD 2023/1468 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/964712400)
+
 Davacı vekili; davalının vekili sıfatıyla trafik kazasından kaynaklanan tazminat davasını takip ettiğini, davalının kendisini haksız olarak azlettiğini, vekalet ücreti ve yargılama giderlerinin tahsili için Türkiye Barolar Birliği Tahkim Merkezi'ne başvurduğunu, Tahkim Merkezi Yönergesinin 8 inci maddesi gereğince davalıya tebliğ edilen başvuru dilekçesine cevap verilmediğini, tahkim ilk itirazının diğer ilk itirazlar gibi cevap süresi içinde ve cevap dilekçesinde ileri sürülmesi gerektiğini, aksi halde dinlenemeyeceğini, Hakemce esasa girilerek bir karar verilmesi gerekirken yargılama yetkisinin olmadığına dair karar verildiğini, bu kararın hukuka aykırı olduğunu ileri sürerek TBB Tahkim Merkezi'nin 23.05.2022 tarihli ve 2021/55 sayılı Hakem kararının 6100 sayılı kanunun 439 uncu maddesi gereğince iptaline karar verilmesini talep etmiştir.
 
 …
@@ -161,6 +175,8 @@ karar verilmiş olması dikkate alındığında somut olayda 23.05.2022 tarih ve
 Temyiz olunan Bölge Adliye Mahkemesi kararının ONANMASINA …
 
 ## Yargıtay 3. HD 2023/831 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/981140300)
 
 Davacı, davalı ile arasında imza edilen yazılı bir sözleşme bulunmadığını, HMK’nın 412 nci maddesinde de belirtildiği gibi tahkim sözleşmesinin yazılı şekilde yapılması gerektiğini, hakem kararında anlaşmanın elektronik ortamda yapıldığı kabul edilmiş ise de, taraflar arasında elektronik ortamda teati edilmiş bir sözleşmenin söz konusu olmadığını, davalıya ilettiği bir whatsapp mesaj içeriğinden tahkim şartının var olduğunun yorumlanmasının hukuka aykırı olduğunu, tek bir ''sözleşmemiz doğru'' ifadesi çerçevesinde hüküm kurulduğunu, bununla birlikte taraflar arasında geçerli bir vekaletname dahi bulunmazken tarafların imzasını taşımayan bir ücret sözleşmesinin varlığından bahisle davanın kabulüne karar verilmesinin yerinde olmadığını, Avukatlık Kanununun 171/son maddesi gereğince tevkil eden ve tevkil olunan avukatların harcadıkları mesai oranında tek bir vekalet ücreti talep edebileceklerini, ne var ki tahkim kararında hatalı değerlendirme ile taraflar arasında imza edilmeyen sözleşmeye itibar edilerek hüküm kurulduğunu, kabul anlamına gelmemek kaydıyla taraflar arasında yazılı bir sözleşme bulunmadığından tevkil veren ilk avukat...’e yapılan vekalet ücreti ödemesinin mahsubunun
 gerektiğini, tahkim sürecindeki itirazlarına rağmen davanın kabulüne karar verilmesinin yerinde olmadığını ileri sürerek, Türkiye Barolar Birliği Tahkim Merkezinin 2021/53 E. ve 17.06.2022 tarihli kararının iptalini istemiştir.
@@ -179,6 +195,8 @@ olmadığı gerekçesiyle davanın reddine karar verilmiştir.
 ... Bölge Adliye Mahkemesi 4. Hukuk Dairesince (İlk Derece) verilen 17.11.2022 tarihli ve 2022/8 E., 2022/9 K. sayılı kararın ONANMASINA;
 
 ## İstanbul BAM 19. HD 2023/1419 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/911485000)
 
 GEREKÇE: Dava, Türkiye Barolar birliği tahkim merkezinin 2021/47 numaralı dosyasında verilen hakem heyeti kararının iptali talebine ilişkindir. Mahkemece yargılama sonucunda ''Yargı sistemimizde mahkemeler ilk derece mahkemesi ve yüksek yargı olmak üzere derecelendirmeye tabi tutulmuş olup, 6100 Sayılı HMK'nın 114/1-c bendi uyarınca görevsizlik kararı verilerek HMK 20. maddesi uygulanmak suretiyle görevli mahkemeye gönderme kararı verilebilmesi için, görevsiz mahkemede açılan davanın aynı derecede bulunan bir başka mahkemede görülebilmesi gerekir. HMK 114/1- b bendindeki görevsiz olma durumunda ise mevcut davanın aynı derecedeki mahkeme dışında bir başka yargı merciinde görülecek olması veya yargı yolunun hiç açık olmaması gerekir. 6100 Sayılı HMK'nın 114/1-c bendi uyarınca görevsizlik kararı verildiğinde 6100 Sayılı HMK'nın 331.maddesi uyarınca yargılama giderlerinin görevli mahkemece nazara alınmasına karar verilir iken, 6100 Sayılı HMK'nın 114/1- b bendindeki görevsiz olma durumunda ise mahkeme yargılama giderleri dahil hüküm kurulmak zorundadır.
 Her iki kararda teknik anlamda görevsizlik sebebiyle dava şartı eksikliği olmakla birlikte HMK 114/1- b bendindeki yargı yolu yönünden görevsiz olma durumunda görevli mahkeme aynı derecedeki mahkeme olmadığından, HMK 20. maddesi uygulanmak suretiyle görevli mahkemeye gönderme kararı verilemeyeceğinden, mahkememizce 6100 Sayılı HMK'nın 114/1- b bendindeki yargı yolu yönünden görevsiz olma sebebiyle dava reddedilmiştir...'' gerekçesiyle davanın usulden reddine karar verildiği görülmüştür. Dosya kapsamındaki yazı, belge ve bilgilere, yasaya uygun gerektirici nedenlere, İlk Derece Mahkemesi kararının gerekçesinde hukuki değerlendirmede usul ve yasaya aykırı bir yön bulunmamasına; incelemenin istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak yapılıp, kamu düzenine herhangi bir aykırılığın da bulunmamasına, tüm dosya kapsamıyla anlaşılmış olup, mahkemece verilen kararın yerinde bulunduğu anlaşılmakla davacının tüm istinaf itirazları yerinde görülmediğinden istinaf başvurusunun esastan reddine ilişkin aşağıdaki hüküm kurulmuştur.

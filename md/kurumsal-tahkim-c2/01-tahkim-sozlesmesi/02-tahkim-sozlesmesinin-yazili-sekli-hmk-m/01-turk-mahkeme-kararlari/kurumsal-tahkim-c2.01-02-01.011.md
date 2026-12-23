@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 12. HD 2026/649 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1205052800)
+
 Bu kararın davacılar vekili tarafından temyizi üzerine Yargıtay 11. Hukuk Dairesi'nin 27/04/2023 tarih ve 2021/8626 Esas- 2023/2504 Karar sayılı ilamında; anılan kesin yetki kuralının özel hukuk tüzel kişilerinin, ortaklık veya üyelik ilişkileriyle sınırlı olmak kaydıyla, bir ortağına veya üyesine karşı veya bir ortağın yahut üyenin bu sıfatla diğerlerine karşı açacakları davalar için uygulama yeri bulunmakta olup somut olayda davalı şirket henüz ortaklık sıfatını haiz olmadığından kesin yetki kuralından bahsetmek mümkün olmadığı, bu itibarla davalının tahkim itirazının değerlendirilmesi ve varılacak sonuca göre bir karar verilmesi gerekirken yazılı şekilde hüküm tesisi doğru olmadığı gerekçesiyle hükmün temyiz eden davalı yararına bozulmasına karar verilmiştir.
 
 …
@@ -31,6 +33,8 @@ Davacılar vekilinin istinaf başvurusunun kabulüne, İstanbul 20. Asliye Ticar
 
 ## İstanbul BAM 53. HD 2026/590 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1206580200)
+
 İtiraz üzerine mahkemece murafaalı yapılan inceleme sonucunda istinafa konu 19.02.2026 tarihli ara karar ile; talep konusu teminat mektuplarını düzenleyen banka genel müdürlüklerinin mahkemenin yetki alanında kalması, ...Bankası tarafından düzenlenen teminat mektubunda İstanbul Mahkemelerinin yetkili kabul edilmiş olması, diğer teminat mektubunda Ankara Mahkemelerinin yetkisi kabul edilmiş ise de uyuşmazlığın niteliği itibariyle iş bu mektuplar yönünden asıl davanın birlikte görülecek olması, dosyadaki beyanlara göre yetkili mahkeme ve görev kapsamında tam bir uyuşma bulunmaması, İstanbul Tahkim Merkezi mi yoksa Milletlerarsı Tahkim Merkezi mi ya da Mersin Mahkemelerinin mi yetkili olacağı hususunda kesinleşmiş bir karar olmaması, teminat mektuplarının aynı uyuşmazlıktan kaynaklanması sebebiyle yetki itirazının reddine, esas bakımından ise bu aşamada davacı yüklenicinin yapmış olduğu iş ve hakediş yönünden teminat mektubunun paraya çevrilmesi koşullarının oluşup oluşmadığı henüz tespit edilmediğinden ve paraya çevrilmesi halinde telafisi imkansız zararlar doğması muhtemel olduğundan esasa yönelik itirazlar da reddedilmiştir.
 
 …
@@ -38,6 +42,8 @@ Davacılar vekilinin istinaf başvurusunun kabulüne, İstanbul 20. Asliye Ticar
 İSTANBUL 16. ASLİYE TİCARET MAHKEMESİ'nin 19/02/2026 tarih, 2025/676 Esas, 2025/691 Karar sayılı kararının KALDIRILMASINA …
 
 ## Ankara BAM 31. HD 2026/475 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1206402400)
 
 Davacı vekili; davalının ve diğer üçüncü kişilerin dahil olduğu bir konsorsiyum ile Bahreyn'de bir kombine çevrim gaz türbini enerji santrali yapım işinin üstlenildiğini, müvekkilinin sözleşmeden doğan yükümlüklerin yerine getirdiğinden muaccel hale gelen alacağının ödenmesini talep edildiğini, tarafların alacak konusunda mutabık kalmalarına rağmen ödeme yapılmadığından sözleşmede yer alan tahkim şartı uyarınca tahkim davası ikame edildiğini, tahkim kararında hükmedilen miktarların halen ödenmemesi üzerine kararın tanınması gerektiğini ileri sürerek, Milletler arası Ticaret odası, Milletler arası Tahkim Divanının, 12 Haziran 2023 tarihli ve Dava No: 27123/0S1/KFH (EPP) numaralı Kararının ve 19 Eylül 2023 tarihli Ek Karar ile düzeltilmiş halinin tenfizine karar verilmesini talep ve dava etmiştir.
 
@@ -51,6 +57,8 @@ Yargıtay 6. HD'nin 2025/2000 E- 2980 K sayılı bir kararında "Harçlar Kanunu
 Yine aynı Daire 2023/1646 E-546 K sayılı bir kararında da yabancı mahkeme kararının tenfiz talepli bir davada nispi harç alınmasına ilişkin mahkeme kararının onanmasına karar vermiştir.
 
 ## İstanbul BAM 16. HD 2026/469 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1201661000)
 
 Davalı vekili cevap dilekçesinde özetle; Taraflar arasındaki sözleşmede hangi şartların gerçekleşmesi halinde tahkim yoluna başvurulabileceği ve başvuru usulünün nasıl olacağı belirlendiğini, davanın bu şartlar gerçekleşmeden ikame edildiğini, davacının, tahkim itirazından zımnen feragat edildiği ve tahkim iradesinin kesin olmadığına ilişkin beyanlarını kabul etmediklerini savunarak tahkim itirazlarının kabulü ile davanın usulden reddine aksi halde davanın esastan da reddine karar verilmesini talep etmiştir.
 
@@ -72,6 +80,8 @@ Davacı vekilinin istinaf talebinin HMK'nun 353/1-b-1 maddesi uyarınca ESASTAN 
 
 ## İstanbul BAM 53. HD 2026/391 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204143400)
+
 Davacı vekili dava dilekçesinde; müvekkil ile davalı şirket arasında düzenlenen 20.01.2021 tarihli sözleşme ile Millet Bahçesi yapım işi kapsamında Sert Zemin Doğal Taş İşlerinin ve 01.10.2021 tarihli sözleşme ile ...
 
 …
@@ -92,6 +102,8 @@ BAKIRKÖY 5. ASLİYE TİCARET MAHKEMESİ'nin 27/11/2023 tarih, 2023/624 Esas, 20
 
 ## İstanbul BAM 15. HD 2026/314 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1199660900)
+
 Maddesi uyarınca tahkim yargılamasından önce veya tahkim yargılaması sırasında mahkemeden ihtiyati tedbir veya ihtiyati haciz istemesi ve mahkemenin böyle bir tedbir veya hacze karar vermesinin tahkim anlaşmasına aykırılık teşkil etmeyeceği, teminat mektuplarının hangi amaç için verilmiş ise sadece o amaç için kullanılabileceği, kesin teminat mektubunun işlerdeki gecikme nedeniyle paraya çevrilmesi mümkün ise de işlerdeki gecikme, gecikmenin kimin sorumluluğunda bulunduğu, sözleşmenin feshinin haklı olup olmadığı gibi yargılamayı gerektiren hususlar olup, henüz sözleşme feshedilmeden ve kimin alacaklı olduğu tespit edilmeden teminat mektuplarının nakde çevrilmesinin HMK'nın 389. Maddesi gereği davacı tarafın hakkının elde edilmesini önemli ölçüde imkansız hale getireceği, yine tedbir kararı verilmesi halinde süreli teminat mektuplarının süresinin tedbir kararının yürürlükte olduğu süre kadar uzayacağının yerleşmiş Yargıtay kararları ile de sabit olduğu, bu nedenle tedbir kararı verilmesinin aleyhine tedbir istenen yönünden herhangi bir olumsuzluk doğurmayacağı gerekçesiyle, söz konusu teminat mektuplarının paraya çevrilmesi halinde HMK'nın 389.
 
 Maddesi uyarınca tedbir isteyenler aleyhine ciddi bir zarar doğacağından, tedbir talebinin kabulü ile ancak aleyhine ihtiyati tedbir isteyenin doğabilecek zararlarını karşılamak amacıyla da mahkemeye ibraz edilecek 95.630.405,61 TL'nin - (4.458.688,91 Euro x 21,4481) %15'i oranında olmak üzere üzere 14.344.560,84 TL bedelli nakdi yada süresiz bir teminat mektubunun sunulması halinde; ...Bankası......ve .... mektup numaralı 4.579,50 € ve 318.989,96 € değerinde iki adet avans ...... ve ..... mektup numaralı 655.775,00 € ve 1.250.000,00 € değerinde iki adet kesin, ......Bankası-....... mektup numaralı 318.989,95 € değerinde avans, ..... mektup numaralı 1.250.000,00 € değerinde kesin, ......A.Ş. .... mektup numaralı 4.579,50 € değerinde avans, .... mektup numaralı 655.775,00 € bedelli teminat mektuplarının teminat mektuplarının nakde çevrilmesinin önlenmesine, teminat mektuplarının nakde çevrilmesi hususunun 6100 Sayılı HMK'nun 389 ve devamı maddeleri uyarınca ihtiyaten durdurulmasına, bu kapsamında ihtiyati tedbir konulmasına karar verilmiştir. Yerel mahkeme kararı davalı yanca istinaf edilmiştir.
@@ -102,6 +114,8 @@ Dairemizin 2024/294 Esas, 2024/268 Karar sayılı ilamıyla; tahkim anlaşmasın
 İSTANBUL ... ASLİYE TİCARET MAHKEMESİ'nin ..../06/2024 tarih, 2024/... Esas, 2024/.... Karar sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 15. HD 2026/271 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1197738100)
 
 Davalı vekili cevap dilekçesinde özetle; Davanın eser sözleşmesinden kaynaklı olarak ikame edildiğini, görevli Mahkemenin Asliye Hukuk Mahkemesi olup HMK m.2 gereği görevsizlik kararı verilmesi gerektiğini, taraflar arasında akdedilen arsa payı karşılığı inşaat sözleşmesinin 25. Maddesine göre; "Bu sözleşmeden kaynaklanan veya bu sözleşmeyle ilişkili olan tüm uyuşmazlıklar, İstanbul Tahkim Merkezi Tahkim Kuralları uyarınca nihai olarak tahkim yoluyla çözümlenecektir.
 
@@ -132,6 +146,8 @@ Bölge Adliye Mahkemesince, davalı tarafın davada haksız olduğu dolayısıyl
 
 ## Adana BAM 9. HD 2025/1682 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1169041400)
+
 Davacı vekili dava dilekçesi ile; Davacı ... Gıda San. Ve Tic.
 
 …
@@ -147,6 +163,8 @@ Dava, hukuki niteliği itibarıyla "alacak" davasıdır.
 Bir tahkim sözleşmesinden söz edebilmek için öncelikle tarafların bu konuda birbirine uygun irade beyanında bulunmaları gerekmektedir.Türkiye'nin de taraf olduğu New York Sözleşmenin II/2. maddesinde yazılı tahkim sözleşmesinin bulunması gerektiği bunun dışında karşılıklı olarak alıp verilen mektup veya telgraf içeriğinde bulunan ya da taraflarca imzalanan sözleşmede bulunan tahkim şartı da yazılı anlaşma olarak kabul edildiği anlaşılmaktadır.Davalı taraf tahkim sözleşmesinin varlığını iddia etmiş ancak bu konuda sözleşme aslının kendilerinde olmadığını tarafların karşılıklı birbirlerine gönderdikleri e-postalar ile bu sözleşmenin kurulduğunu savunarak sözleşme fotokopisini dosyaya sunmuştur.
 
 ## İstanbul BAM 16. HD 2025/1190 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1179210500)
 
 Davalı vekili cevap dilekçesinde özetle; davacı tarafın taleplerini dayandırdığı sözleşmede açık ve kesin bir tahkim şartının bulunduğunu, öncelikle tahkim itirazları nedeniyle usulden reddi gerektiğini, müvekkili şirketin sözleşme konusu yazılım ve sistemlerin teslimi ve kullandırılması hususunda sözleşmesel yükümlülüklerini tümüyle ve eksiksiz şekilde yerine getirmiş olmasına karşın davacı şirketin tümüyle haksız ve mesnetsiz iddialarla sözleşmeyi haksız şekilde feshettiğini savunarak davanın usulden reddini, aksi halde esastan reddini istemiştir.
 
@@ -167,6 +185,8 @@ Dava, ... ve Lisans Kullanım sözleşmesine dayalı tazminat talebine ilişkind
 Davacı vekilinin istinaf talebinin HMK'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 12. HD 2025/1045 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1154027300)
 
 …
 

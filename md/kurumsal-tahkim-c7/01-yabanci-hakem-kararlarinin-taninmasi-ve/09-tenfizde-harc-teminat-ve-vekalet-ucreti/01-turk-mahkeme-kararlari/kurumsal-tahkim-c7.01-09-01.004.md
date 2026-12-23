@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 15. HD 2019/3335 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/527191300)
+
 Davacı iş sahibi vekili dava dilekçesinde özetle; taraflar arasında 01.11.2012 tarihinde “... Eğitim ve Sağlık Kampüsü Lösemili Çocuklar Kenti Projesinin Gerçekleştirilmesi Sözleşmesi” düzenlendiğini, sözleşmenin 9. maddesine göre davalının sözleşme konusu işi 18 ayda tamamlaması gerekirken, işin belirtilen sürede bitirilemediğini, bunun üzerine taraflar arasında işin süresinde bitirilememesi nedeniyle ortaya çıkan uyuşmazlığın hakem heyetince çözümlendiğini, hakem heyeti kararının müvekkili vakıf aleyhine olan kısımlarının somut gerçekliğe ve hukuka aykırı olduğunu, hakem heyetinin bu hususlara ilişkin değerlendirme yaparken müvekkili vakfın hukuki dinlenilme hakkını ihlâl ettiği gibi, taraflara eşit davranma ilkesine de aykırı davrandığını, bu kararın iptâline yönelik usule ilişkin iptâl sebeplerinin; a)Hakem heyetinin, yetkisini aşarak ...
 
 …
@@ -38,9 +40,13 @@ Dr. ...’in muhalefeti ile oy çokluğuyla karar verilmiştir...” kararı ver
 
 ## Yargıtay 19. HD 2018/3430 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/430362500)
+
 Somut olayda New York Sözleşmesi hükümlerinin uygulanması gerektiği, buna göre yabancı hakem kararının tenfizi için sözleşmenin V-1-e maddesi gereğince hakem kararının bağlayıcı (vacibürriaye) olması ve iptal edilmiş olmaması gerekmektedir. Dava konusu hakem kararının bağlayıcı (vacibürriaye) olduğu anlaşılıyor ise de hakem kararının iptali için davalı tarafça ICC'ye itiraz edildiği anlaşılmakta ve mahkemece de kabul edilmektedir. Bu durumda mahkemece New York Sözleşmesinin VI. maddesi gereğince davalı tarafından ICC nezdinde yapılan itirazın sonuçlanmasına kadar davacının tenfiz talebinin karara bağlanmasını ileriye bırakılması ve davacının talebi halinde davalının uygun bir teminat göstermesine karar verilmesi gerekirken, bu husus değerlendirme dışı tutularak yazılı şekilde karar verilmesi doğru olmamıştır.
 
 ## Yargıtay 19. HD 2018/1042 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/409341200)
 
 Mahkemece, toplanan delillere göre; taraflar arasındaki tahkim sözleşmesi gereği yapılan işlemlerin usulüne uygun olduğu, yabancı hakem heyeti tarafından verilen kararın üst hakem kurulu tarafından onanarak kesinleştiği gerekçeleriyle davanın kabulüne yabancı hakem heyeti kararının tanınarak aynen tenfizine karar verilmiş, hükmün davalı vekili tarafından temyizi üzerine Dairemizin 2015/1629 esas 2015/14117 karar sayılı 05/11/2015 tarihli bozma ilamı ile “ Tenfize konu edilen İngiliz Hakem Heyeti kararında toplam 334.473 USD'nin davalıdan tahsiline karar verildiği görülmektedir.Bu durumda tenfizi istenen yabancı hakem kararının belirli bir alacağın tahsiline yönelik olması karşısında tenfize konu kararın nisbi harca tabi davalardan olduğu gözetilerek dava değeri üzerinden hesaplanacak nisbi karar ve ilam harcının 1/4'ü oranında peşin harcın davacıdan tahsil olunarak yargılama yapılması gerekirken mahkemece, maktu karar ve ilam harcı alınarak ve sonrasında harç ikmali gerçekleştirilmeksizin yargılamaya devam edilerek yazılı şekilde esasa yönelik hüküm tesisi usul ve yasaya aykırı olmuştur.” gerekçesiyle karar bozulmuştur.
 
@@ -49,6 +55,8 @@ Mahkemece bozmaya uyularak yapılan yargılama neticesinde, tenfize konu uyuşma
 Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 19. HD 2017/3958 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/395768600)
 
 Davacı vekili, müvekkili ile davalı arasında mercimek alım satımına ilişkin sözleşme imzalandığını, bu sözleşmeden doğan uyuşmazlık nedeniyle İngiltere’de yerleşik ... ve ... Ticaret Birliği’nin Tahkim Mahkemesi nezdinde tahkim davası açıldığını, bu tahkim mahkemesinin kararı ile davalının müvekkiline 525.658,48 ... doları asıl alacak, bu asıl alacağa bağlı 28 Ocak 2011 tarihinden itibaren yıllık % 4 faiz ve 10.592,00 sterlin yargılama gideri ödemesine karar verdiğini iddia ederek kesinleşmiş hakem kararının tanınması ve tenfizine karar verilmesini talep ve dava etmiştir.
 
@@ -61,6 +69,8 @@ Tenfizi istenilen yabancı hakem kararı belirli bir alacağın tahsiline yönel
 SONUÇ: Yukarıda açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 13. HD 2016/5292 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/219324000)
 
 Davacılar, davalı şirket ile imzalanan “GSM Mobil Telefon Sistemi Kurulması ve İşletilmesi ile İlgili Lisans Verilmesine İlişkin İmtiyaz Sözleşmesi”nin, 8. maddesi gereğince, aylık brüt satışların %15’inin her ay Hazineye ödenmesi gerektiğini, davalı tarafından “bağlayıcı tarife belirleme işlemleri nedeniyle işletmecilere iade edilen bedeller üzerinden Hazine payı ve kurum masraflarına katkı payı ödenmemesi gerektiğine ve bu nedenle yapılan ödemelerin iadesine” ilişkin olarak, kendileri, Hazine Müsteşarlığı ve Ulaştırma Bakanlığı aleyhine Milletlerarası Ticaret Odası Tahkim Mahkemesinde (ICC) 17314/GZ Referans numarası ile dava açıldığını, Hakem Heyetince talebin kabul edildiğini, söz konusu kararın Kurumlar aleyhine olan kısımlarının 4686 sayılı Milletlerarası Tahkim Kanunu'nun 15. maddesinin, başta “kamu düzeni” olmak üzere ilgili maddeleri gereğince iptal edilmesi gerektiğini ileri sürerek, 24.2.2012 tarih ve 17314/GZ Referans numaralı ICC (Uluslararası Tahkim Mahkemesi) tahkim kararının Kurumlar aleyhine verilmiş olan hükümlerinin iptal edilmesine karar verilmesini istemişler, birleşen davada da davacı ..., aynı davalıya karşı açmış olduğu davada, söz konusu tahkim kararının
 aynı gerekçelerle aleyhe olan kısımlarının iptalini talep etmiştir.
@@ -80,6 +90,8 @@ SONUÇ: Yukarda açıklanan nedenlerle, temyiz edilen hükmün, temyiz eden ası
 
 ## Yargıtay 15. HD 2016/2050 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/194807300)
+
 Davacı şirket vekili, taraflar arasında 31.01.1997 tarihinde ".... Hafif Raylı Sistem 1. Aşama Yapım Projesi Sözleşmesi" imzalandığını, bu sözleşmeden kaynaklanan ihtilâfların halli için Uluslararası Ticaret Odası (ICC) nezdinde tahkim davası ikame ettiklerini, ICC Tahkim kuralları çerçevesinde oluşturulan hakem heyetinin oyçokluğuyla Hollanda/Lahey'de 23.12.2005 tarihinde nihai kararını verdiğini belirterek yabancı hakem kararı niteliğindeki bu kararın tenfizini talep etmiştir.
 
 Davalı vekili cevabında; tenfizi istenen hakem kararında kesinleştirme şerhi olmadığını, davacının taraf ehliyeti ve taraf sıfatı bulunmadığı gibi taraflar arasında geçerli bir tahkim şartı ve davacının usule uygun bir tahkim başvurusu da bulunmadığını, yargılama hukukunun temel ilkesi olan silahların eşitliği ilkesinin ihlal edildiğini, tahkim kararının geçersiz olarak tesis edildiğini, hakem kararının ekinde bulunan Prof. Dr. ... .. muhalefet şerhindeki açıklamalarını da savunma ve itirazları olarak tekrar ettiklerini, tahkim davasında davalıya tazminat yüklenmesinin açıkca kamu düzenine aykırı olduğunu, hakemlerin ICC kuralları 17/3. maddesi uyarınca muslih hakem yetkisi ve hakkaniyet-nesafet esasına dayalı karar verme yetkisi olmadığını, davalının avukatlık masrafının kararda yer almadığını, tahkim davasında vekâlet ücretine hükmedilmediğini, tenfiz şartlarının oluşmadığını belirterek davanın reddini istemiştir.
@@ -98,6 +110,8 @@ SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davacının temyiz isteminin 
 
 ## Yargıtay 15. HD 2016/1312 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/225230000)
+
 Öte yandan, tenfiz kararı yabancı hakem kararı ile hüküm altına alınan alacağın Türkiye'de tahsiline imkan vereceğinden bu tür davalarda karar ve ilam harcı nispi olarak alınmalıdır. Karar ve ilam harcının ise 1/4 peşin olarak yatırılmalıdır. Peşin harç ödenmedikçe yada eksik yatırılan harç tamamlanmadıkça yargılamaya devam edilemez (492 sayılı Harçlar Kanunu madde 28/a,30,32). Mahkemece, maktu peşin harç yatıran davacıya yukarıda belirtilen ilkeler doğrultusunda alınması gereken nispi peşin harcı tamamlaması konusunda uygun bir süre verilerek sonucuna göre işlem yapılması gerekirken bu husus gözetilmeden yargılamaya devam edilmesi de hatalıdır.
 
 …
@@ -105,6 +119,8 @@ SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davacının temyiz isteminin 
 SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulüyle kararın BOZULMASINA …
 
 ## Yargıtay 19. HD 2015/14117 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/139311600)
 
 Davalı vekili, davanın reddini istemiştir.
 
@@ -117,6 +133,8 @@ Bu durumda tenfizi istenen yabancı hakem kararının belirli bir alacağın tah
 SONUÇ:Yukarıda açıklanan nedenlerle hükmün davalı yararına BOZULMASINA …
 
 ## Yargıtay 11. HD 2015/10984 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/129756500)
 
 Davacı vekili; müvekkilinin davalıya dava miktarı olan ücreti ödemesine rağmen, davalı şirketin yapması gereken işi yapmadığını ve aldığı avans tutarını iade etmediğini, Rusya Federasyonunda Eyalet Tahkim Mahkemesinde alacak davası açıldığını, mahkemenin 24.05.2011 tarihinde 33.172.253 Ruble (1.846.367 TL) alacağın ödenmesine ve 188.361 Ruble (10.512 TL) mahkeme masrafı ve harçların davalıdan alınmasına karar verdiğini, kararın 25.06.2011 tarihinde kesinleştiğini, ayrıca mahkemenin müvekkili ve R. şirketinin başvurusu üzerine yine müvekkili şirketin sahibi olduğu R.
 
@@ -138,6 +156,8 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenle temyiz isteminin reddine d
 
 ## Yargıtay 11. HD 2015/6701 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/137680900)
+
 Davacı vekili, müvekkilinin 03.12.2007 ve 15.02.2008 tarihli borç sözleşmelerinden ve bunları takip eden 02.06.2008 tarihli anlaşma ile 04.12.2007 ve 17.06.2008 tarihli iki adet garanti sözleşmesinden doğan alacakları için....'daki .... Ticaret Sanayi Odası Hakem Mahkemesine başvurduğunu, verilen kararın kesinleştiğini ileri sürerek ...daki ... Ticaret Sanayi Odası Hakem Mahkemesinin 23.02.2010 tarih ve 14/2009 sayılı kararının tenfizini talep ve dava etmiştir.
 
 Davalı ...vekili, tenfizi istenen kararı veren merciice müvekkiline tebligat yapılamadığını, bu nedenle müvekkilinin yargılamadan haberdar olmadığını, müvekkiline çıkarılan tebligatlardan birinin "adres araştırılmadı", diğerlerinin ise "alıcı başka adrese değişmiş" şerhi ile iade edildiğini, ayrıca müvekkilinin ...'de bulunduğunun davacı yanca bilindiğini, ..'deki adrese tebligat çıkartılmamış olmasının davacının kötüniyetini gösterdiğini, bu itibarla müvekkilinin savunma hakkını kullanamadığını, kararın dayanağını oluşturan borç sözleşmelerinin noterde onaylatılmaması ve akdin bağıtlanması anında İngilizce metinler için tercümanın hazır bulunmaması sebebiyle Bulgaristan mevzuatı açısından geçerli olmadığını savunarak davanın reddini istemiştir.
@@ -154,9 +174,13 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle temyiz eden davalı... 
 
 ## Yargıtay 15. HD 2015/3488 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/136761100)
+
 Hükmü temyiz eden davalı belediye vekili maktu temyiz harcı yatırmıştır. Belli bir para alacağını hüküm altına olan yabancı hakem kararının tenfizine ilişkin karar temyiz edilirken, ilâmda hükmolunan alacağın miktarına göre Harçlar Kanunu'nun 4. maddesi uyarınca nisbi temyiz harcı yatırılması gerekir. Mahkemece maktu temyiz harcı yatırılması nedeniyle eksik kalan harcın tamamlanması için 6100 sayılı HMK'nın geçici 3. maddesi yollamasıyla 1086 sayılı HUMK'nın 434/III. maddesi uyarınca işlem yapılması için dosyanın mahalline GERİ ÇEVRİLMESİNE, 18.06.2015 gününde oybirliğiyle karar verildi.
 
 ## Yargıtay 15. HD 2015/1740 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/181252000)
 
 Dava, yabancı hakem kararının tenfizi istemine ilişkindir.
 
@@ -173,6 +197,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle davalının temyiz itirazlarının kabul
 
 ## Yargıtay 15. HD 2015/1303 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/181058300)
+
 Dava, Milletlerarası Ticaret Odası Tahkim Mahkemesi kararının tanınması ve tenfizi istemine ilişkindir.
 
 …
@@ -185,6 +211,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davalının temyiz itirazının kabulü
 
 ## Yargıtay 15. HD 2015/691 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/181098800)
+
 Tenfizi istenen yabancı hakem kararı belirli bir alacağın tahsiline yönelik olduğundan dava nispi harca tabidir. Oysa eldeki dava maktu harç alınarak açılmıştır. 492 sayılı Harçlar Kanunu'nun 4. maddesi delaletiyle uygulanması gerekli 1. sayılı tarife gereğince dava açılırken nispi harç alınması gerekir. Yatırılacak peşin nispi harç tutarı ise Harçlar Yasası'nın 28-a maddesi uyarınca dava değeri üzerinden alınması gereken karar ve ilâm harcının dörtte biridir. Mahkemece davacıya dava değeri üzerinden tarifeye göre hesaplanacak nispi ilâm harcının 1/4'ü tutarındaki peşin harcın tamamlattırılarak yargılamaya devamla davanın sonuçlandırılması gerekir.
 
 …
@@ -193,6 +221,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle davalının temyiz itirazlarının kabul
 
 ## Yargıtay 15. HD 2014/1376 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/105875900)
+
 492 sayılı Harçlar Kanunu’nun 3.maddesinde “Hakem kararlarının infazı lazım geldiğine dair mahkeme başkanı veya hakim tarafından verilen şerhlerden, hakem kararının mahiyetine göre, karar ve ilam harcı alınır. Yabancı hakem kararları ile, kanun gereğince tahkim yolu ile halli mecburi olan davalardan da aynı suretle harç alınır.” denilmiş, 4.maddesinde ise “ Yabancı bir mahkeme tarafından verilen ilamların tenfizi için açılacak davalardan, bu ilamlarda hükmolunmuş şeyin değeri, nevi ve mahiyetine göre (1) sayılı tarife gereğince harç alınır.” hükmü düzenlenmiştir. Yine Avukatlık Asgari Ücret Tarifesi'nin 19. maddesinde ise “Tarifede yazılı olmayan hukuki yardımlar için, işin niteliği göz önünde tutularak, tarifedeki benzer işlere göre ücret belirlenir.” denilmek suretiyle tarifede doğrudan doğruya ücret belirtilmeyen durumlarda benzer işlere göre ücretin belirleneceği hükme bağlanmıştır.
 
 …
@@ -200,5 +230,7 @@ SONUÇ:Yukarıda açıklanan nedenlerle davalının temyiz itirazlarının kabul
 SONUÇ: Yukarıda (1.) bentte açıklanan nedenlerle davalı vekilinin sair temyiz itirazlarının reddine, (2.) bent uyarınca kabulü ile Dairemizin 06.06.2013 gün ve 2012/5481 esas, 2013/3678 karar sayılı onama ilâmının kaldırılarak kararın davalı yararına BOZULMASINA …
 
 ## Yargıtay 19. HD 2013/13430 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/522473200)
 
 Hükmü temyiz eden davalı vekili maktu temyiz harcı yatırmış ise de belli bir para alacağını hüküm altına alan yabancı hakem kararının tenfizine ilişkin karar temyiz edilirken, ilamda hükmolunan alacağın miktarına göre Harçlar Kanunu uyarınca nisbi temyiz harcı yatırılması gerekir. Mahkemece, maktu temyiz harcı yatırılması nedeniyle eksik kalan harcın tamamlanması için davalı vekiline muhtıra çıkarılarak HUMK’un 434/3 maddesi uyarınca işlem yapıldıktan sonra gönderilmesi için dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, 10.09.2013 gününde oybirliğiyle karar verildi.

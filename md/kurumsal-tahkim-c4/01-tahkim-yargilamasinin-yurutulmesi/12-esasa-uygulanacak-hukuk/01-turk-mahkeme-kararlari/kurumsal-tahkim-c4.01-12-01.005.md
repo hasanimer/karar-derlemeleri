@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 14. HD 2026/332 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1199331600)
+
 Davacı vekili, dava dilekçesinde özetle; taraflar arasında düzenlenen konsinye satım sözleşmesi ile ticari ilişki kurulduğunu, davalının bu sözleşme kapsamında müvekkiline ait konsiye malların satışını gerçekleştirmesine rağmen fatura düzenlemediğini, satışlardan müvekkilini haberdar etmediğini, istenmesine rağmen davalının bilgi de vermediğini, sözleşmede fiyat farkı faturası, ciro pirimi ve destek faturası kesilmesine ilişkin hükümler bulunduğunu, müvekkiline ait malların satılmasına rağmen bu durumun bildirilmediğini, buna rağmen müvekkiline vade farkı ve ciro primi faturası tebliğ edildiğini, davalının cari hesap bakiyesini ödememesi üzerine 196.432,53 TL alacağın tahsili için icra takibi yapıldığını, icra takibinden sonra tarafların 206.599,12 TL fiyat farkı faturası düzenlemesine rağmen müvekkilinin konsinye ürünlerinin satıldığına ilişkin bilgi verilmediğini, bu nedenle davalı tarafından düzenlenen faturanın kabul edilmediğini, takip tarihinden sonra alacak tutarlarının arttığını ileri sürerek, Bakırköy 10.İcra Müdürlüğünün ...
 
 …
@@ -45,6 +47,8 @@ Mahkemece yapılan 27.04.2021 tarihli duruşmada, davacı tarafça sunulan çer�
 HMK'nın 353/1.a.6 maddesi uyarınca, ilk derece mahkemesinin istinafa konu kararının kaldırılmasına …
 
 ## İstanbul BAM 14. HD 2026/126 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194466700)
 
 Davalı ... gemisi donatanı taşıyan ...Ltd. savunmasında özetle; yük hasarının yerinde tespit edilmemiş olduğunu, yapılan incelemenin de davalı taraflara bildirim yapılmadan tek taraflı olarak yapıldığını, gemi kaptanına veya davalılara hasara ilişkin hiçbir hasar ihbarı yapılmadığını, yüke ilişkin hasar tespitinin, yükün kara yolu taşıması sonunda alıcısının tesislerinde yapıldığını ve tutanak altına alındığını, tutanakların gönderen ile alıcı arasındaki mahsuptaşma evrakları olduğunu, davacı tarafından tek taraflı olarak sunulan hasar tespit tutanaklarının kanıt sayılamayacağını, gemide oluşmuş hasarların tespitinin, gemi ve yük tarafının birlikte yapacakları bir ekspertiz ile tespit edileceğini ve ortak rapor ile tespit edilmiş hasarların kanıt teşkil edebileceğini, gönderilenin yüklerde hasar bulunduğunu taşıyana veya boşaltma limanındaki temsilcisine yazılı olarak ve yüklerin teslim edildiği zamanda ihbar etmediklerini, yazılı ihbarın yapılmadığını, yüklerin yüklenmesi, tahliyesi, istifi ve bağlanması-sökülmesi sırasındaki işlemlerden geminin kusurlu olmadığını, sefer sırasında gemi kaptanının herhangi bir operasyonel hatasından söz etmenin, gemi ambarlarının kapalı ve bir
 işleme tabi olmamasından dolayı söz edilemeyeceğini, tahliye limanında ortaya çıktığı belirlenmiş hasarların gemi kaptanının hatalarından dolayı olduğunun davacı tarafından ortaya konulamadığını savunarak, davanın reddine karar verilmesini talep etmiştir.
@@ -73,6 +77,8 @@ HMK'nın 353/1.b.1 maddesi uyarınca, davacı vekilinin istinaf başvurusunun es
 
 ## Sakarya BAM 7. HD 2025/1295 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1158873400)
+
 Davalı vekili cevap dilekçesinde özetle; işbu uyuşmazlıkta Gebze Mahkemelerinin yetkili olduğunu, öncelikle ilk itirazlardan yetki itirazlarının göz önüne alınmasını talep ettiklerini, taraflarının hakemler önünde usulüne uygun bir şekilde temsil edilemediğini, müvekkilinin cevap dilekçesi sunduğunu, daha sonra hakem heyetine ulaşma çabalarının Rusya ve Ukrayna arasındaki savaş sebebiyle sekteye uğradığını, gerekçeli karar incelendiğinde müvekkili tarafından cevap ve akabinde bir adet beyan dilekçesi sunulduğunu, fakat ardından müvekkilli ile bağlantının bıçak gibi kesildiğini, bunun yanı sıra, sözlü duruşmanın Rusya sınırları içerisinde yapılmasının tek başına dinlenilme haklarının ihlal edildiğinin ispatı olduğunu, müvekkilinin yine Rusya'daki savaş yüzünden karara itiraz etme imkanını bulamadığını, davacının tenfizini istediği hakem heyeti kararı üzerinde apostil bulunmadığını, müvekkili şirketin genel müdürü olan ...'un eşinin Ukraynalı olması ve kendisinin avukat olmasına rağmen Rusya Federasyonu Ticaret Tahkim Mahkemesinde vekil olarak yer almasına izin verilmediğini, davanın İlter Makine Sanayi ve Ticaret Ltd.
 
 …
@@ -89,6 +95,8 @@ Dosyanın incelenmesinde; taraflar arasında imzalanan 21.11.2018 tarihli sözle
 
 ## İstanbul BAM 13. HD 2025/583 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1135281000)
+
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ:İlk Derece Mahkemesi'nin 11/05/2022 tarih 2020/398 Esas- 2022/264 Karar sayılı kararında;"Dava; Gemi kiralama sözleşmesinden kaynaklanan alacak nedeniyle İngillere-Londra'da verilen 27.8.2020 tarihli hakem kararının Türkiye'de tenfizi istemine ilişkindir.Davacı vekili tarafından özetle, davalı ile müvekkili arasında yapılan 16. 09. 2019 tarihli çarterparti ile ... adlı geminin 18000 mt ... cinsi yükün 18-20.9 2020 tarihleri arasında Tekirdağ- Türkiye'den Barsetona-İspanya'ya taşınması için davalıya kiralandığını, geminin 19.09.2019 tarihinde Tekirdağ limanında hazır edilmesine rağmen davalının 20.9.2019 tarihinde seferin iptal edildiğini bildirdiğini, çarterparti koşullarını belirleyen bağlantı özetinin ek maddelerinde ve çarterpartide atıf yapılan... çarterpartinin 11. ve 24. maddelerinde İngiliz hukukunun uygulanacağının ve Londra'da tahkime gidileceğinin belirtildiğini, müvekkili ...
 Ltd.'nin çarterpartideki tahkim klozu uyarınca Londra'da tahkime gittiğini, hakemin kararını 27.08.2020 tarihinde verdiğini ileri sürerek, Yabancı Hakem Kararlarının Tanınması ve Tenfizine İlişkin 1958 New York Konvansiyonu uyarınca Londra'da verilen 27.8.2020 tarihli Hakem Kararının tenfizine karar verilmisini talep etmiştir.Davalı vekili ise; dava şartı olan arabuluculuğun yerine getirilmediğini, dava konusu talep tenfiz istemine ilişkin olduğundan Deniz Ticaretine ilişkin bir ihtilaf söz konusu olmadığını, bu nedenle HMK m.6 gereğince mahkemenin yetkisiz olduğunu, taraflar arasında imzalanan bir taşıma sözleşmesinde tahkim şartı bulunmadığını, müvekkil şirketin yetkili temsilcileri arasında bağlantı özetini kabul ettiği ileri sürülen çalışan ... bulunmadığını, bu kişinin şirketi temsil ve ilzam yetkisinin bulunmadığını, bu nedenle tahkim şartının geçersiz olduğunu, yükün Tekirdağ'daki üretim tesislerinden yüklemenin yapılacağı ...
 Limanına kamyonlarla taşımaya başladığını, kolluk kuvvetlerinin "..." değil biodizel olduğu şüphesi ile takibat başlatıldığını ve kamyonlarda taşınan yüklere ve üretim tesisinde bulunan tüm "..." kimyasal maddelerine Tekirdağ 2.Sulh Ceza Hakimliği 2019/2213 D.iş sayılı kararı ile 20.09.2019 tarihinde el konulması kararı verildiğini, ... gemisinin 19.09.2019 tarihinde Tekirdağ limanına geldiğini ancak müvekkilinin taşınması planlanan müşahhas yüklere mahkeme tarafından el konulduğunu, mücbir sebep nedeniyle geminin yüklenemeyeceği gemi sahibine bildirdiklerini, davacı taşıma sözleşmesinin müvekkil şirket tarafından haksız olarak feshedildiği iddiası ile 110.000,00 USD "ölü navlun" talep ettiğini ancak müvekkili şirketin sözleşmenin yerine getirilmemesinde kusur ve sorumluluğunun bulunmadığını savunarak davanın reddini istemiştir.Yabancı hakem kararlarının ...'i davası mahiyeti gereği mahkemenin kararını zorunlu kıldığından ve tarafların iradesine bağlı olmadığından arabuluculuk dava şartına tabi değildir.
@@ -103,6 +111,8 @@ Tahkim yargılamasının esasına uygulanacak hukuk olarak İngiliz hukuku seçi
 HÜKÜM:Yukarıda açıklanan nedenlerle; 1-Davalının istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b-1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 7. HD 2025/433 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1122643500)
 
 DELİLLERİN DEĞERLENDİRİLMESİ VE GEREKÇE: Milletlerarası Ticaret Odasının ... dava nolu, 07/04/2021 tarihli tahkim kararının tenfizi istemine ilişkindir. Eldeki davada, davacı ... A.Ş. ile davalı ... A. Ş. arasında, üst hakkının tesisine yönelik 26.05.2010 tarihli ve ... yevmiye numaralı Resmî Senet imzalandığı, Üst Hakkı Sözleşmesinin 12. maddesinde tahkim kaydının bulunması nedeni ile üst hakkı bedelinin davacı lehine uyarlanması için tahkim başvurusunda bulunulduğunu, söz konusu tahkim sürecinin Milletlerarası Ticaret Odası(...)'nın ... numaralı dava dosyasında yürütüldüğü, davacı tarafça Prof Dr....’ın, davalı tarafça Prof.Dr....’nin hakem olarak atandığı, Bakırköy 4.Asliye Ticaret Mahkemesi’nin 2019/568 E, 2019/916 K sayılı kararı ile Prof Dr....’ın baş hakem olarak atandığı, tahkim yerinin İstanbul/Türkiye olarak belirlendiği, sözleşmeden kaynaklanan uyuşmazlıklarda uygulanacak hukukun Türkiye Cumhuriyeti hukuku olacağı hususunda mutabık kalındığı, bu nedenle tahkim yargılamasında Türkiye Cumhuriyeti Kanunlarının yani Türk Hukukunun usul ve esaslara ilişkin kurallarının yetkili kanun olarak uygulandığı ve oyçokluğu ile karar verildiği anlaşılmıştır.
 Türk Hukukunda Yabancı Hakem Kararları'nın tenfizine ilişkin farklı düzenlemeler bulunmaktadır. Bu düzenlemelerden birisi 5718 Sayılı Milletlerarası Özel Hukuk ve Usul Hukuku Hakkında Kanun olup bu kanunun 60 ve 63. maddeleri arasında yabancı hakem kararlarının tenfizi düzenlenmiştir. İkinci düzenleme Türkiye tarafından onaylanan Yabancı Hakem Kararları'nın Tanınması ve Tenfizi Hakkında NewYork Kanvansiyonu'dur. Ayrıca Türkiye'nin bazı devletlerle yaptığı iki taraflı adli yardımlaşma anlaşmalarında hakem kararlarının tanınması ve tenfizine ilişkin hükümler yer almaktadır. 4686 Sayılı Kanunun 1. maddesinde amacının, Milletlerarası Tahkime ilişkin Usul ve Esasların düzenlenmesi olduğunun ifade edildiği, devamında da yabancılık unsuru taşıyan ve tahkim yerinin Türkiye olarak belirlendiği veya bu kanun hükümlerinin taraflar ya da hakem veya hakem kurulunca seçildiği uyuşmazlıklar hakkında uygulanacağı ifade edilmiştir. Ayrıca Tahkim Anlaşması tanımı ve şekli ile mahkemede tahkim itirazı ve anlaşması başlıklarını taşıyan 4. ve 5. maddelerinin tahkim yerinin Türkiye dışında belirlendiği durumlarda uygulanacağı açıklanmıştır.
@@ -125,6 +135,8 @@ Davalının istinaf başvuru talebinin ESASTAN REDDİNE …
 
 ## Kayseri BAM 6. HD 2024/1956 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1080816600)
+
 Davalı vekili cevap dilekçesinde özetle;
 Yabancı hakem kararının tanınması ve tenfiz edilebilmesi için gerekli belgelerin usulünce onaylanmış suretinin sunulmadığını, tenfiz aşamasına kadar ki süreç içinde tüm aşamalarda müvekkili tarafından tahkim şartı içeren sözleşmenin müvekkili tarafından imzalanmadığın, davacının iddiasına konu sözleşmenin aslının sunulması gerektiğini ve yetkisine itiraz edildiğini, davacının tahkim şartı içerdiği iddia edilen sözleşme aslını tenfiz davasına kadar olan aşamada ICA tahkime sunulmadığını, davacı tarafından dosyaya sunulan fotokopi belge üzerindeki imzanın müvekkiline ait olmadığını, imza itirazını tahkim aşamasında ileri sürdüklerini ancak ICA tahkim tarafından fotokopi belge ile karar verildiğini, sözleşme aslının dava taraftan talep edilmediğini, dava tarafından aslına uygunluğu tasdik edilmiş hakem şartı içeren sözleşme suretinin sunulmadığını, hakem kararının dayandığı tahkim şartı veya sözleşmesinin aslını veya aslına uygunluğu onaylanmış suretinin, hakem kararının onaylanmış aslını veya aslına uygunluğu onaylanmış bir suretinin, hakem kararı ve tahkim şartı veya sözleşmesinin uygun ve onaylı tercümelerinin sunulması nedeniyle mesnetsiz davanını reddine, yargılama giderleri ve
 vekalet ücretinin davacı tarafa yükletilmesini talep etmiştir.
@@ -145,6 +157,8 @@ New York Sözleşmesi'nin IV/1-e maddesinde de yabancı hakem kararının tenfiz
 KAYSERİ 2. ASLİYE TİCARET MAHKEMESİ'nin istinafa konu edilen 11/06/2024 tarih ve 2024/345 E. - 2024/602 sayılı nihai kararının usul ve esas yönünden hukuka uygun olduğu anlaşılmakla davalı vekilinin istinaf başvurusunun HMK'nın 353/1-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 14. HD 2024/1036 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1049593800)
 
 …
 

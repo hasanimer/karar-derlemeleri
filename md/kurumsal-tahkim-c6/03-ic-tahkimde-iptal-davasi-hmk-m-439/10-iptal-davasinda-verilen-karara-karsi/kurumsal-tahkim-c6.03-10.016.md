@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Sakarya BAM 3. HD 2024/215 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/994708700)
+
 Davalı vekili cevap dilekçesinde; davalılarının aleyhine icra takibi yapılabilmesi için, likit bir alacağın varlığı olması gerektiğini, gerçekleşen trafik kazasından kaynaklı zararın belirli olmadığını, bu konuya ilişkin bir ilam da alınmadığını, Güvence Hesabının kaza sonucu malul kalan kişiye yaptığı ödemenin hukuka uygun şekilde hesaplanmadığını, dolayısıyla icra takibine konu edilemeyeceğini, Güvence Hesabının ödeme yaptıktan sonra, yaptığı ödemenin tamamı hakkında davalıları aleyhine takip yapmasının da hukuka aykırı olduğunu, servisin durak olarak belirlenen yerlerde durmadığını, servislerde çocukların trafikten güvenli bölgeye geçirilmesi için hostes bulunması gerekirken, serviste çalışan ve çocuklara nezaret eden bir hostes de bulunmadığını, bu nedenle kusur oranına itiraz ettiklerini, kusur durumunun nihaî olarak tespitinin Adli Tıp Trafik İhtisas Dairesi'nden alınacak kusur raporu ile mümkün olduğunu, davacı kurumun itibar ettiği trafik kaza raporunda ki kusur değerlendirmesinin de hatalı ve yanlış olduğunu, davacının ödeme yaptığı kazanın mağduru ... ’in maluliyetinin İstanbul Adli Tıp Kurumu 3.
 
 …
@@ -34,11 +36,15 @@ HMK'nun "İstinaf yoluna başvurulabilen kararlar" başlıklı 341. maddesinin (
 
 ## İstanbul BAM 14. HD 2024/212 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1042840100)
+
 HÜKÜM:Yukarıda açıklanan gerekçelerle; HMK'nın 353/1.b.2 maddesi uyarınca davacı vekilinin istinaf başvurusunun kısmen kabulü ile ilk derece mahkemesinin istinafa konu kararının düzeltilmek üzere kaldırılmasına, davanın esası hakkında Dairemizce yeniden hüküm kurulmasına, bu doğrultuda; 1-Tenfiz talebine konu Londra Deniz Hakemleri Birliği \[London Maritime Arbitrators Association (...)] tahkim yargılaması usullerine göre hakem ... tarafından karara bağlanan 27/02/2019 tarihli M/V Annamaria 27 Nisan 2018 tarihli liner ön anlaşma tahkim kararının tenfizine ilişkin davanın, hukuki yarara ilişkin dava şartı mevcut olmadığından, HMK'nın 115/2.maddesi uyarınca usulden reddine, 2- Tenfiz talebine konu Londra Deniz Hakemleri Birliği \[London Maritime Arbitrators Association (LMAA)] tahkim yargılaması usullerine göre verilen, 05/08/2019 tarihli ...
 27 Nisan 2018 tarihli liner ön anlaşma giderlere ilişkin tahkim kararının tanınmasına ve tenfizine dair davanın, dava açıldıktan sonra gerçekleşen sulh ve ibra sözleşmesiyle konusuz kaldığı anlaşıldığından, talebin esası hakkında karar verilmesine yer olmadığına, 3-Karar tarihinde yürürlükte bulunan Harç Tarifesi gereğince tayin olunan 427,60 TL karar harcından 44,40 TL peşin harcın mahsubu ile bakiye 382,80 TL harcın davacıdan tahsili ile Hazineye irad kaydına, 4-Taraflar arasında gerçekleştirilen sulh ve ibra sözleşmesi gereğince taraflar yararına vekalet ücreti ve yargılama gideri tayinine yer olmadığına, 5-Taraflarca yatırılan gider avansı bakiyelerinin, yatıran taraflara iadesine,6-İstinaf aşamasındaki yargılama giderleri yönünden; a-Davacı tarafından sarf edilen 148,60 TL istinaf kanun yoluna başvurma harcının Hazineye gelir kaydına;
 54,40 TL istinaf karar harcının, talep hâlinde, ilk derece mahkemesince davacıya iadesine, b-Davacı tarafından sarf edilen 148,60 TL istinaf kanun yoluna başvurma harcı gideri, 43,50 TL posta gideri olmak üzere toplam 192,10 TL kanun yolu giderinin davalıdan alınarak davacıya verilmesine, 8-Gerekçeli kararın ilk derece mahkemesince taraf vekillerine tebliğine dair; HMK'nın 353/1.b.2 maddesi uyarınca dosya üzerinden yapılan istinaf incelemesi sonucunda, 15.02.2024 tarihinde, oy birliğiyle ve kesin olarak karar verildi.
 
 ## İstanbul BAM 12. HD 2024/59 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/988711300)
 
 D.İŞ KARAR: İstanbul 21. ATM'nin 2022/395 D.İş sayılı 30/11/2022 tarihli kararıyla; ihtiyati tedbir talep eden vekili tarafından sunulan taraflar arasındaki kontrat, mektuplar ve fatura nazara alındığında, teminat mektubunun nakde çevrilmesinin ileride telafisi imkansız veya çok zor zararlara neden olma ihtimali bulunduğu, davacının ek fiyat farkı nedeniyle sorumluluğu bulunup bulunmadığının yargılamayı gerektirdiği, teminat mektuplarının USD cinsinden olması nedeniyle karşı tarafın tedbir nedeniyle bu aşamada alacağını tam olarak teminat mektuplarından ileride karşılayamama ihtimalinin bulunmadığı, karşı tarafın zararına ilişkin henüz bir belge bulunmadığı, davacı ile ... A.Ş. arasında devam eden tahkim yargılamasının temyizde olduğu, yine davacı tarafça davalılar aleyhinde açacağı tazminat davasında zararı olup olmadığı ve davalı ... ...A.Ş.'nin sorumlu olup olmadığının da yargılamayı gerektirdiği, açılacak tazminat davasında tedbirin değiştirilme veya kaldırılma imkanının da olduğu gerekçesiyle ihtiyati tedbir talebinin kabulü ile, ...
 A.Ş'nin lehine düzenlenen, ...Bankası A.Ş.'nin 03.07.2017 tarihli 1.787.708-USD bedelli,... bank A.Ş.'nin 03.10.2018 tarihli 2.408.221-USD bedelli, ...Bankası A.Ş.'nin 03.07.2017 tarihli 5.178.260-USD bedelli, ... bank A.Ş.'nin 10.08.2018 tarihli 1.589.514-USD bedelli, ... bank A.Ş.'nin 22.09.2017 tarihli 778.963-USD bedelli teminat mektuplarının paraya çevrilmesinin tedbiren durdurulmasına, ihtiyati tedbir talep edenden, teminat mektuplarının toplam bedeli olan 11.742.666-USD'nin (x 18,67=219.235.574,22-TL) %20'si oranında hesaplanan 43.847.114,84-TL teminat alınmasına karar verilmiştir.
@@ -49,11 +55,15 @@ HÜKÜM:Yukarıda açıklanan nedenlerle: İhtiyati tedbire itiraz edenler vekil
 
 ## İstanbul BAM 44. HD 2023/1612 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/975185500)
+
 GEREKÇE; İstinaf başvurusuna konu kararın İstanbul 7. Asliye Ticaret Mahkemesi'nin 12/09/2022 tarihli 2022/171 E- 2022/277 K sayılı istinaf başvurusunun reddine ilişkin, mahkeme kararı olduğu anlaşılmaktadır. Davalı ... A.Ş. vekilinin 25/08/2023 tarihli dilekçesinin, İstanbul Bölge Adliye Mahkemesi'ne hitaben hazırlandığı, dilekçe içeriğinde 11/08/2023 tarihli hakem heyeti kararına itirazların ileri sürülerek, Hakem Heyeti kararının kaldırılmasının ve davanın reddinin talep edildiği anlaşılmakla, ilk derece mahkemesince, kesin nitelikte bulunan hakem tayini kararının istinaf edildiği şeklinde değerlendirme ile istinaf başvurusunun reddine karar verilmesi yerinde değilse de; HMK 439/1 maddesi gereğince esasen hakem kararlarına karşı yalnızca tahkim yeri bölge adliye mahkemesinde iptal davası açılacağından, istinaf başvurusu üzerine Dairemize gelen dosyanın esas numarası aldığı anlaşıldığından, esasın kapatılarak ilk derece mahkemesi sıfatıyla hakem kararının iptali davası olarak bakılmak üzere, tevzi sırasına göre tevzi edilmek üzere İstanbul Bölge Adliye Mahkemesi Hukuk Tevzi Bürosuna gönderilmesine karar verilmiştir.
 
 H Ü K Ü M: Yukarıda açıklanan gerekçe ile: Hukuk mahkemeleri esası üzerinden açılması gerekirken istinaf yoluyla Daire esası üzerinden açılan işbu Hakem kararının iptaline ilişkin istinaf daire esasının kapatılmasına …
 
 ## İstanbul BAM 14. HD 2023/1559 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/948489500)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ İlk Derece Mahkemesince yapılan yargılama sonucunda; "... Somut olayımızda hakem İsviçre Hukukuna göre yetki sınırlarını belirlerken ihtilafın aslına ilişkin inceleme yapılması gerektiği gerekçesiyle yetki itirazını esas ile birlikte görmeye ara karar ile karar vererek esas ile birlikte bu hususta karar verilmiş olup, hakem kararı incelendiğinde uyuşmazlığın özelliklerine göre yetki itirazının esas ile birlikte görülmesinin gerektiği buna göre davalı tarafın savunma hakkının kısıtlandığı itirazının yerinde olmadığı anlaşılmıştır.
 
@@ -65,9 +75,13 @@ TL istinaf peşin karar harçlarının, karar kesinleştiğinde ve talep hâlind
 
 ## Adana BAM 9. HD 2023/1163 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/975237900)
+
 Somut olayda davacı tarafından, ... Merkez İl Hal Hakem Heyeti'nin 16/04/2018 tarihli 2018-... sayılı kararının doğru olmadığı iddiasına dayalı iptali istemiyle dava açılmış, yapılan yargılama sonucunda ilk derece mahkemesince davanın reddine karar verilmiş, davacı vekili tarafından karara karşı istinaf kanun yoluna başvurulmuştur.
 
 ## İstanbul BAM 14. HD 2023/1015 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/910054600)
 
 İLK DERECE MAHKEMESİ KARARI ÖZETİ İlk derece mahkemesi, borçlu vekilinin ihtiyati hacze itirazını değerlendirdiği 09.03.2023 tarihli ek kararla; "...Yargıtay kararları uyarınca, henüz tenfiz davasının devam ettiği sırada dahi ihtiyati haciz kararı verilebilmesi mümkündür. Tenfiz kararının amacı, yabancı ülkelerde hukuk davalarına ilişkin olarak verilmiş ve o devlet kanunlarına göre kesinleşmiş bulunan ilamların Türkiye'de icra olunabilmesini sağlamaya yöneliktir.
 
@@ -81,6 +95,8 @@ Alacak belirli ve muaccel bir alacak olup İİK'nın 257 vd. maddelerinde göste
 KARAR: Yukarıda açıklanan gerekçelerle;1-HMK'nın 353/1.b.1 ve İİK'nın 265/5 maddeleri uyarınca, ihtiyati hacze itiraz eden borçlu vekilinin istinaf başvurusunun esastan reddine …
 
 ## Ankara BAM 21. HD 2023/648 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/899060000)
 
 Davacı vekili dava dilekçesinde özetle; müvekkili .... A.Ş ile .... Şti. arasında bir taşıma işi gerçekleştirilmesi için sözleşme akdedildiğini, sözleşme çerçevesinde ......Ltd Şti'nin ...
 
@@ -97,6 +113,8 @@ Söz konusu kararın iptali için Ankara 14. Asliye Ticaret Mahkemesinin 2014/51
 Davacı vekilinin istinaf başvurusunun HMK'nın 353/(1)-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Ankara BAM 31. HD 2023/528 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/884886500)
 
 Davacı vekili tarafından verilen 28/04/2022 tarihli dava dilekçesinde özetle; taraflar arasındaki uyuşmazlıkla ilgili İstanbul Ticaret Odası Tahkim ve Arabuluculuk Merkezi nezdinde verilen 04/03/2022 tarih 2019/8 sayılı Hakem Kararına İcra Edilebilirlik Belgesi Düzenlenmesi gerektiğini belirtmiş ve 4686 Sayılı Milletlerarası Tahkim Kanunu'nun 15 B maddesi uyarınca icra edilebilirlik belgesi verilmesini talep etmiştir.
 
@@ -117,6 +135,8 @@ Yukarıda yapılan açıklama ve sözü edilen kurallarla birlikte somut olay de
 Ankara 2. Asliye Ticaret Mahkemesi'nin 06/09/2022 tarihli ve 2022/334 Esas 2022/519 Karar sayılı kararının 6100 sayılı HMK’nun 353/1-a.3 maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 8. HD 2023/403 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/874944800)
 
 Yukarıda bilgileri yazılı bulunan ilk derece mahkemesinin kararına karşı istinaf yasa yoluna başvurulması üzerine yapılan inceleme neticesinde; Eldeki dava; kasko sigortalı aracın (çalınması nedeniyle) poliçe kapsamında bedelinin tahsili istemine ilişkindir. İlk derece mahkemesince, davacının daha önce iş bu davadaki taleplerini ileri sürerek Sigorta Tahkim Komisyonu'na başvuruda bulunduğu, talebinin itiraz yolu açık olmak üzere reddedildiği, söz konusu kararın eldeki dava yönünden HMK'nın 114/1-i maddesi kapsamında derdest dava niteliğinde olduğu gerekçesiyle davanın reddine karar verilmiş, davacının avukatı tarafından; eksik incelemeye dayalı kararın usul ve yasaya aykırı olduğu iddia ve beyan edilerek istinaf yasa yoluna başvurulmuştur. Dosyada yapılan incelemede; her ne kadar karar örneği dava dilekçesine ekli olarak dosyaya sunulmuş ise de, Sigorta Tahkim Komisyonu Hakem kararının ve ait olduğu dosyanın dosya arasında bulunmadığı anlaşılmıştır. İstinaf incelemesinin usulüne uygun yapılabilmesi ve sağlıklı bir sonuca ulaşılabilmesi için hakem kararı ve ilgili dosyanın tamamının incelenmesi gerekli görülmüş olmakla, …
 
@@ -144,6 +164,8 @@ Karşı taraf vekilinin istinaf başvurusunun HMK'nın 353/1-b-1 maddesi gereği
 
 ## İstanbul BAM 44. HD 2022/504 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/749390300)
+
 Yönetmeliğin 4(a) maddesine göre davacının; ı) Domain adının hakları kendisine ait bir ticari marka veya hizmet markası ile aynı olduğunu, yada onunla karıştırılacak kadar benzer olduğunu,ıi) Davalının domain adının haklarına veya yasal menfaatlerine sahip olmadığını, iıi) Domain adının kötü niyetle kaydettirildiğini veya kötü niyetle kullanıldığını kanıtlamalıdır. Yine yönetmeliğin 4(b) maddesinde belirtilen durumlardan biri saptanırsa kötü niyetle kullandığı veya kaydettirdiği kabul edilecektir. 4 (b) (ıi) ye göre alan adını sadece davacıya satmak, devretmek, kiralamak veya başka şekilde devretmek ve karşılığında domain adı ile ilgili yapılan doğrudan masraflardan fazla bir ücret almak için kaydettirdiği anlaşılırsa kötü niyetle tescil edildiği kabul edilir. WİPO Hakem Kararı'nda sunulan deliller yönetmelik hükümleri çerçevesinde değerlendirilerek tescilin kötü niyetle yapıldığı sonucuna varılarak devrine karar verilmiştir.
 Dosya içeriğinden ve bizzat davacının beyanından davalının alan adını kullandığı, sayfada kurulduğundan beri etkin olarak kullanıldığı, sunulan delil ve reklam ve tanıtımlarla anlaşıldığından internetin yaygın kullanımı ve davalı sitesindeki yoğunluk sebebiyle davacının alan adını tahsis ettiği tarihte davalının marka ve alan adının belli bir tanınmışlığa ulaşmış olduğu açıktır. İnternet üzerindeki alışveriş ve sitelerin tanınması geleneksel alışverişlere göre hizmetin online oluşu ve tıklama ile erişimi mümkün oluşu sebebiyle çok daha hızlıdır. Dolayısıyla davacının alan ismi, tahsis tarihinde davalının markası ve alan adından haberdar olduğu anlaşılmaktadır. Davacının alan adına yönelik bir kullanımının olmadığı bu sebeple alan adını fiilen kullanmak veya gerçek bir ihtiyacı karşılamak üzere değil bu alan adlarına sahip firmaların kendisine veya rakiplerine satmak niyetiyle tahsis ettiği kanaatine varılmıştır. Alan adları çok cüzzi ücret karşılığında ve kolay bir prosüdürle tahsis edilmektedir.
 
@@ -153,10 +175,14 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1- Usûl ve yasaya uygun 
 
 ## İstanbul BAM 15. HD 2021/981 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/662692900)
+
 HMK 439/7 maddesinde yapılan "İptal davasının kabulü hâlinde, kabul kararı temyiz edilmezse veya ikinci fıkranın (b), (c), (ç), (d), (e) ve (f) bentlerindeki hâllerin varlığı sebebiyle kabulü hâlinde, taraflar aksini kararlaştırmamışlarsa hakemleri ve tahkim süresini yeniden belirleyebilirler. Taraflar isterlerse eski hakemleri tayin edebilirler." düzenlemesi karşısında hakem kararının 439/2-e uyarınca iptal edilmesi halinde tahkim şartının geçerli kalarak uyuşmazlığın hakem heyeti tarafından çözülmesi gerektiği belirlenmiştir.HMK 421/3 maddesinde "Tahkim sözleşmesinde hakemin veya hakem kurulunu oluşturan hakemlerin ad ve soyadları belirtilmiş ise hakemin, hakem kurulunun ya da kurulun karar çoğunluğunu ortadan kaldıracak sayıda hakemin görevinin herhangi bir sebeple sona ermesi hâlinde, tahkim de sona erer." düzenlemesinin yapıldığı;
 Hakem ... istifa etmesi ve halen seçilen iki hakemin görevde olması nedeniyle karar çoğunluğunun ortadan kalkmadığı ve davacı tarafça 3. hakemin belirlenmemesi nedeniyle mahkemece HMK 416. madde uyarınca üçüncü hakemin atandığı ve tahkim yargılamasına devam edildiğinden mahkemece HMK 411. maddesi uyarınca tespit talebi konusunda mahkemenin yetkisi bulunmadığı gerekçesi ile davanın reddi yönünde verilen mahkeme kararı usul ve yasaya, açıklanan gerekçe ve gerektirici sebeplere uygun olup davacı vekilinin istinaf taleplerinin reddine karar verilmesi gerekmiştir.Açıklanan nedenlerle, 6100 sayılı HMK'nın 355. madde hükmü uyarınca istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak ve kamu düzeni gözetilerek yapılan istinaf incelemesi sonucunda, dosya kapsamına, kararın dayandığı delillerle yasaya uygun gerektirici nedenler ve ileri sürülen istinaf sebeplerine göre, yerel mahkeme kararında usul ve esas yönünden yasaya aykırılık bulunmadığı anlaşılmakla, davacı vekilinin istinaf başvurusunun HMK'nın 353/1-b-1. bendi gereğince esastan reddine karar verilmesi gerekmiştir.
 
 ## İstanbul BAM 12. HD 2021/926 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/668299300)
 
 İLK DERECE MAHKEMESİ KARARI: Mahkemece, davalının dava dışı sigortalıdan eksik prim tahsil ettiği, bu nedenle kusurunun olduğu ve TTK'nın 109. maddesi uyarınca eksik tahsil ettiği prim borcundan sorumlu olduğu gerekçesiyle, 33,34 TL eksik prim bedeli ve 230-TL yargılama gideri olmak üzere toplam 263,64 TL üzerinden davanın kısmen kabulüne karar verilmiştir.
 

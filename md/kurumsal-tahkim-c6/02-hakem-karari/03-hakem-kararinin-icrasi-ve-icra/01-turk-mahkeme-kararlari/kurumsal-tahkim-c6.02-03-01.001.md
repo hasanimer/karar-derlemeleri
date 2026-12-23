@@ -33,6 +33,8 @@ Kanun'un 18. maddesinin (3) numaralı fıkrasında ise icra edilebilirlik şerhi
 
 ## Yargıtay HGK 2025/584 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1179690000)
+
 Davacı vekili; tahkim şartının açık ve kesin olmaması nedeniyle geçersiz olduğunu, Özel Daire ve Mahkemece sadece tahkim şartının açık ve kesin olup olmadığı üzerinde durulduğunu, oysa denkleştirme hakkını tanımayan bir hukukun uygulanması ihtimali de gözetilerek tahkim şartının geçersizliğinin MÖHUK 6. maddesi kapsamında değerlendirilmesi gerektiğini, aksi durumun kanunun amacına aykırılık taşıyacağını, MÖHUK'un 24/4. maddesi gereğince Türk mahkemelerinde Türk hukukunun uygulanması gerektiğini, müvekkilinin tahkim şartının geçersiz olduğu kanaatiyle tahkim yargılamasına iştirak etmediğini ileri sürerek direnme kararının bozulmasını talep etmiştir.
 
 …
@@ -44,6 +46,8 @@ h) Hakem kararı tâbi olduğu veya verildiği ülke hukuku hükümlerine veya t
 Davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının yukarıda açıklanan değişik gerekçe ve nedenlerden dolayı 6100 sayılı Kanun'un 371. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2023/1066 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/978424300)
 
 Mahkemece, 13.12.2012 tarihli hakem kararının Türk mahkemelerince verilmiş ve kesinleşmiş mahkeme kararı ile çeliştiği, 19.12.2013 (doğrusu 19.06.2013) tarihli kararın ise adil yargılanma hakkının ihlali suretiyle yapılan tahkim yargılaması sonucu verildiği ve kamu düzenine aykırı olduğu gerekçesi ile davanın reddine karar verilmiştir.
 
@@ -57,6 +61,8 @@ Yukarıda (B) bendinde (§17-43) belirtilen gerekçeyle MTO hakem heyetinin 13.1
 
 ## Yargıtay HGK 2012/47 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/61177900)
+
 Mahkemece, 7.10.2008 tarihli bilirkişi raporu hükme esas alınmak suretiyle, tenfiz koşullarının oluştuğu gerekçesiyle davanın kabulüne, 8.2.2007 tarihli tahkim kararının tenfizine karar verilmiş, hüküm, taraflarca temyiz edilmiştir.
 
 …
@@ -68,6 +74,8 @@ Tarafların karşılıklı iddia ve savunmalarına, dosyadaki tutanak ve kanıtl
 SONUÇ: Davalı vekilinin temyiz itirazlarının kabulü ile, direnme kararının Özel Daire bozma kararında ve yukarıda gösterilen nedenlerden dolayı 6217 sayılı Kanunun 30.maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu’na eklenen “Geçici madde 3” atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 429. Maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2009/208 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/76757200)
 
 Davalı O..AG vekili cevabında, ..Ltd.Şti.nin müvekkili şirketi temsil yetkisi bulunmadığını, davacının tespit davası açmakta hukuki yararı olmadığını, tespit davası ile sağlanacak hukuki korumanın başka bir yol veya dava ile sağlanmasının mümkün bulunduğunu, yabancı hakem kararının tenfizinin talep edilmesi halinde tüm iddialarını savunma imkanı bulunduğunu, tahkim sözleşmesinin geçerliliğinin tahkim yeri hukukuna göre belirleneceğini, hakem şartının geçerliliği konusunda Newyork Eyaleti hukukunun uygulanacağını, hakem kararının hükümsüzlüğünün tahkim yeri mahkemesinden istenebileceğini, taraflar arasında geçerli olarak kurulmuş yazılı tahkim şartının mevcut bulunduğunu, 14.05.2001 tarihli mektubun yeni bir icap olmadığını, belgede nihai satış teyidi ifadesi yer aldığını, tahkim yargılaması ve tahkim kararının kamu düzenine aykırı olmadığını belirterek davanın reddini istemiştir.
 
@@ -81,6 +89,8 @@ AŞ’nin) tespit davasına konu ettiği hususları savunma sebebi olarak ileri 
 S O N U Ç: Davacı vekilinin itirazlarının reddi ile, direnme kararının yukarıda açıklanan nedenlerle ONANMASINA ve aşağıda dökümü yazılı ( ) lira bakiye temyiz ilam harcının temyiz edenden alınmasına 27.5.2009 gününde oybirliğiyle karar verildi.
 
 ## Yargıtay HGK 2007/554 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/76592000)
 
 Taraf vekilleri ve Hakem Heyetini oluşturan hakemlerce imzalanan görev belgesinin 10.sayfasının “Dava ve Mukabil Davada Tatbik Edilecek Usul” başlıklı bölümünde Verilecek hakem kararına karşı Kanun yolunun 4686 sayılı Milletlerarası Tahkim Kanunu hükümlerince icra edileceği belirtilmiştir. Taraflar Hakem Kurulu kararına karşı 4686 sayılı Milletlerarası Tahkim Kanunu hükümlerine göre Kanun yoluna gitmekte anlaştıklarından yeni düzenleme nedeni ile de HUMK.516 vd. maddelerin olayda uygulama olanağı bulunmamaktadır. Bunun sonucu olarak olayda Milletlerarası Tahkim Kanununun uygulanması gerekir.
 

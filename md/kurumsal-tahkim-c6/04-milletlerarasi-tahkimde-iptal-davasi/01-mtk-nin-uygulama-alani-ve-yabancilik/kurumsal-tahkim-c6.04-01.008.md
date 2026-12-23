@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Ankara BAM 22. HD 2024/170 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1009706300)
+
 Davacı vekili dava dilekçesinde özetle; İdare Teftiş Kurulu Başkanlığı'nın soruşturma raporunda, 01/08/2019-15/12/2019 tarihleri arasında yapılan sayım sonucunda ambarda bir kısım malzemelerin eksik olduğu ve idareye teslim edilmediği bu sebeple 6.374.457,35 TL kamu zararına sebebiyet verildiği hususlarının tespit edildiği, davalı şirketin tedarikçi şirket, diğer davalıların ise kabul ve muayyene tutanaklarını imzalayan kişiler olduğunu, talebe rağmen zararın ödenmediği gerekçesiyle fazlaya ilişkin haklar saklı kalmak kaydıyla şimdilik 10.000,00 TL alacağın avans faizi ile birlikte davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep ve dava etmiştir.
 
 …
@@ -48,6 +50,8 @@ Somut olayda her nekadar mahkemece tahkim ilk itirazı nedeniyle davanın usulde
 
 ## İzmir BAM 14. HD 2023/1971 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/977439400)
+
 Somut olayda, 4686 Sayılı Yasa'nın 2. maddesi gereğince taraflar arasındaki uyuşmazlığın yabancılık unsuru taşımasına, 4686 Sayılı Yasa'nın 3. fıkrasında bu kanunun 5 ve 6.maddeleri hükümlerinin tahkim yerinin Türkiye dışında belirlendiği durumlarda da uygulanacağının hüküm altına alınmasına, sözkonusu yasanın 6.maddesine göre de taraflardan birinin tahkim yargılamasından önce mahkemeden ihtiyati tedbir veya ihtiyati haciz istemesinin ve bu kapsamda mahkemenin böyle bir tedbir kararı vermesinin tahkim anlaşmasına aykırılık teşkil etmeyeceğinin düzenlenmesine, 4686 Sayılı yasanın 3.maddesine göre bu kanunda mahkeme tarafından yapılacağı belirtilen işlerde davalının yerleşim yeri veya olağan oturma yeri veya iş yerinin bulunduğu yer Asliye Hukuk Mahkemesi, davalının Türkiye'de yerleşim yeri, olağan oturma yeri veya iş yeri yoksa İstanbul Asliye Hukuk Mahkemesi görevli ve yetkili olduğunun düzenlenmesine göre mahkemeden talep edilebilecek ihtiyati tedbirin bu kapsamda aleyhine ihtiyati tedbir talep edilenin yerleşim yeri, olağan oturma yeri yada işyerinin bulunduğu yerin İzmir mahkemeleri yargı alanı içerisinde bulunmamasına göre işin ticari nitelikte bulunması nedeni ile aynı yasaya
 28/02/2018 tarih ve 7101 sayılı yasanın 54.maddesi ile eklenen Ek -1 maddesi gereğince görevli ve yetkili mahkemelerin İstanbul Asliye Ticaret Mahkemeleri olması nedeniyle mahkemece verilen kararda usule ve yasaya aykırı bir yön bulunmadığından aleyhine tedbir kararı verilen ... A.S. vekilinin istinaf istemi yerinde görülmemiştir.
 
@@ -56,6 +60,8 @@ Somut olayda, 4686 Sayılı Yasa'nın 2. maddesi gereğince taraflar arasındaki
 İzmir 1. Asliye Ticaret Mahkemesi'nin 25.10.2023 tarih ve 2023/87 D.İş Esas, 2023/90 Karar sayılı ek kararı usul ve esas yönünden hukuka uygun bulunduğundan, karşı taraf ... A.S. vekilinin bu karara karşı yapmış olduğu istinaf kanun yoluna başvurusunun, 6100 sayılı HMK'nın 353/(1)-b-1. maddesi gereğince ESASTAN REDDİNE …
 
 ## Ankara BAM 21. HD 2023/1322 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/954050500)
 
 Davacı vekili dava dilekçesinde özetle; müvekkili ... şirketinin Umman Sultanlığı ticaret siciline kayıtlı olduğunu, müvekkili ile ... arasında imzalanan 17/05/2013 tarihli sözleşmeyle başta Katar ve Umman olmak üzere körfez ülkeleri için Havelsanın üreteceği simülatör projelerinin pazarlanması ve tanıtımı konusunda ...'ın satış temsilcisi ve bu işteki danışmanı olarak belirlendiğini, son ödemeye ait 259.652,35 USD’nin ödenmediğini ve sözleşmenin 11.maddesi gereğince Uluslararası Ticaret Odası Uluslararası Tahkim Mahkemesine (ICC) başvurulduğunu, yargılama sonunda, 03/06/2019 tarih ve CASE No.23574/AYZ numaralı kararın İngilizce aslının Kadıköy 32.Noterliğinin 09/08/2019 tarih ve 25602 yevmiye numaralı ile onaylandığını iddia ederek bu kararın MÖHUH 60 ve devamı maddeleri ile Yabancı Hakem Kararlarının Tanınması ve İcrası Hakkındaki 10 Haziran 1958 tarihli New York Sözleşmesinin ilgili maddeleri uyarınca tanınmasına ve tenfizine karar verilmesini talep ve dava etmiştir.
 
@@ -76,6 +82,8 @@ Mahkemece; dosyaya ibraz edilen karardan ve belgelerden davalının temsil edilm
 Davalı vekilinin istinaf başvurusunun HMK'nın 353/(1)-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Adana BAM 9. HD 2023/1240 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/976037300)
 
 Davacı vekili dava dilekçesinde özetle; Davacı ... Sigorta A.Ş.'nin ... Nakliyat Sigorta Poliçesi ile ... ... Ürünleri San. Ve Tic. .... Şti. tarafından Hindistan'da yerleşik ... ... .... .... Şirketine satılan portakal emtiasını nakliye rizikolarına karşı sigortaladığını, sigortalı ... ... Ürünleri San. Ve Tic... Şti tarafından ihraç edilen portakal emtiasının Mersin Limanı'ndan ... ... Limanı'na nakliyesinin, davalı ... Lojistik tarafından üstlenildiğini, yükün diğer davalı ... ... Lojistik... A.Ş. tarafından düzenlenen konşimento çerçevesinde "..." isimli gemiye yüklenip taşımasının gerçekleştirildiğini, nakliyeyi üstlenen davalı ... Lojistik 01/03/2017 tarihinde hasarla ilgili olarak tarafların katılımıyla müşterek hasar incelemesi yapıldığını, yapılan ekspertiz çalışmaları sonucunda, söz konusu eksiklik nedeniyle sigortalı firmanın zararının 128.778,43.TL olduğunun tespit edildiğini ve bu doğrultuda davacı şirketçe sigortalısına 12/08/2016 tarihinde tazminat ödemesi yapıldığını, davacının böylelikle.
 
@@ -98,6 +106,8 @@ Bu itibarla, dava konusu uyuşmazlığın yabancılık unsur taşıdığı, mahk
 
 ## İstanbul BAM 53. HD 2023/1206 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/977998300)
+
 …
 
 bu durumda, esas uyuşmazlığa bakmakta olan yabancı mahkeme veya hakem heyetinin Türkiye’de bulunan mal veya alacaklarla ilgili olarak vereceği tedbir kararının Türkiye’de bir etkiye sahip olmayacağı ve dolayısıyla yabancı mahkeme veya hakem heyetindeki davanın nihai hedefi bakımından taraflara bir koruma da sağlamayacağı, Türkiye dışında bir yabancı mahkeme veya tahkim yargılamasında verilen ihtiyati tedbir kararının Türkiye’de uygulanmaması ve bu yargılama nedeniyle Türkiye’de verilen ihtiyati tedbire ilişkin itirazın Türkiye’de değerlendirilememesi nedeniyle ihtiyati tedbirin taraflara sağladığı korumadan da mahrum bırakacağı, özellikle yabancılık unsuru taşıyan birçok uyuşmazlıkta yargılama veya tahkim yeri ile dava konusu malların bulunduğu yerin farklı ülkelerde bulunduğu durumlarda tarafları bu haktan mahrum bırakmanın nihai yargılama sonucunda ulaşılmak istenen amacı da anlamsız kılabileceği (Şanlı Cemal/Esen Emre/ Ataman-Figanmeşe İnci; Milletlerarası Özel Hukuk, 7. Baskı, Beta Yayınları, İstanbul-2019, s.
@@ -108,6 +118,8 @@ bu durumda, esas uyuşmazlığa bakmakta olan yabancı mahkeme veya hakem heyeti
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-İhtiyati tedbir talep eden vekilinin istinaf başvurusunun KABULÜNE, 2-İSTANBUL 19. ASLİYE TİCARET MAHKEMESİ'nin 23/06/2023 tarih, 2023/218 Esas sayılı ara kararının KALDIRILMASINA …
 
 ## Ankara BAM 22. HD 2022/1686 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/847787300)
 
 Davacı vekili dava dilekçesinde özetle; müvekkilinin 1985 yılından beri İsveç'te mukim ... şirketinin Türkiye sınırları içerisindeki tek satıcısı olduğunu, ... şirketinin, Amerika merkezli ... grubu tarafından satın alındığını ve unvanı değişerek ... olduğunu, müvekkilinin tek satıcılık sürecinde davalının Perten marka ürünlerini tanınır kıldığını ve Türkiye'de en çok satılan hububat analiz cihazları olmasını sağladığını, ... Grubunun önce 2015 yılında, davacının ... isimli çalışanı ile anlaşarak davacının müşteri sırlarına (portfoyüne), pazarlama tekniklerine vakıf olduğunu, müvekkilinin 35 yıllık emekle oluşturduğu pazara hakim olmaya çalıştığını, sonrasında da, …
 
@@ -124,6 +136,8 @@ Mahkemece toplanan delillere ve tüm dosya kapsamına göre, davacının haksız
 Somut olayda, her ne kadar davalının tek ortağı yabancı şirket olsa da, kanunda Türk tabiiyetindeki şirketlerden bahsedilmesi nedeniyle şirketin Türkiye tabiiyetinde bir şirket olması yeterli olup şirket ortakları arasında yabancılık unsuru bulunması önem arz etmemektedir. Bu durumda Türk tabiiyetinde bulunan davacı ile davalı şirket arasında tahkim şartını içeren bayilik sözleşmesi yabancı dilde düzenlenmiş olmakla yukarıda sözü edilen yasa gereğince geçersizdir. İlk derece mahkemesince davalının tahkim itirazının reddedilmesi gerekirken yazılı gerekçe ile davanın usulden reddine karar verilmesi doğru görülmemiş, davacının istinaf itirazının kabulü ile mahkeme kararının HMK 353/1-a-6 maddesi uyarınca kaldırılmasına karar verilerek aşağıdaki şekilde hüküm kurulmuştur (Aynı yönde Yargıtay 11.Hukuk Dairesinin 05/02/2019 Tarih, 2017/5003 Esas, 2019/842 Karar sayılı ilamı)
 
 ## İstanbul BAM 43. HD 2022/1332 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1047643700) ⚠ Bedesten künyesindeki karar tarihi (01.12.2022) metindeki hüküm tarihiyle (05.12.2022) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 DAVA: Davacı vekili dava dilekçesinde özetle; müvekkili şirket ile davalı şirket ... A.Ş arasında ... yükleme dosya numaralı navlun sözleşmesi akdedildiğini, müvekkili şirketin sözleşmeye istinaden 25.000 kg ağırlığında, …
 
@@ -145,6 +159,8 @@ KARAR: Yukarıda ayrıntısı ile açıklanan nedenlerle;1-Davacı vekilinin ist
 
 ## İstanbul BAM 12. HD 2022/1310 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/807904900)
+
 EK KARAR: Mahkemece; ihtiyati tedbir talep eden şirketin yabancı sermayeli (Lüksemburg) bir şirket olup, taraflar arasındaki ilişkinin MilletlerarasıTahkim Kanunu madde 2(3) kapsamında yabancılık unsuru içerdiği, bu sebeple uyuşmazlığa Milletlerarası Tahkim Kanunu'nun uygulanmasının gerekeceği, anılı kanunun 10 (A) maddesi uyarınca 30 günlük süre içerisinde tahkim davasının İstanbul Tahkim Merkezi'nde açıldığına ilişkin kaydın talep eden tarafça sunulduğu, verilen ihtiyati tedbir kararının yürürlükte olduğunun anlaşıldığı, somut olayda, dayanılan sözleşme ve sözleşme kapsamındaki teminat mektubu ile ilgili düzenleme itibariyle, davanın esası yönünden talep edenin kendisinin haklılığının yaklaşık ispatı için yeterli görüldüğü gibi, tedbir talep edenin ileride telafisi güç zararların önlenmesi bakımından 29.04.2022 tarihli ihtiyati tedbir kararının usul ve yasaya uygun olduğu gerekçesiyle, itirazın reddine karar verilmiştir.
 
 …
@@ -154,6 +170,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle: İhtiyati tedbire itiraz eden vekilin
 …
 
 ## İstanbul BAM 12. HD 2022/1088 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1046344600)
 
 DAVA: Davacı vekili; müvekkil şirket tarafından Blok Abonman Sigorta Poliçesi ile sigortalanan sigortalı ... Ticaret A.Ş.’ye ait emtiaların nakliyesi için davalı ... Ltd. Şti. ile anlaşıldığını, fiili nakliye işleminin ... tarafından gerçekleştirildiğini, ...A.Ş. firmasına ait "çelik metal personel soyunma dolabı" cinsi ve mermer cinsi emtiaların taşıma işleminin, ... adlı gemi ile yapıldığını, ahşap dekoratif ürünlerin ise ... gemisi ile taşındığını, emtiaların nakliyesi esnasında hasara uğradığını, meydana gelen hasar nedeniyle sigortalıya ödenen tazminat nedeniyle sorumlulara rücu etme gereği doğduğunu, sigortalıya 717,20-USD, 31.164,70-TL ve 16.440,23-TL ödendiğini, TTK ve ilgili konvansiyon hükümleri gereğince müvekkilinin davalıya rücu hakkının bulunduğunu, davalı ... ve ... firmalarının taşıyan sıfatıyla, 3 No'lu davalının ise taşımayı gerçekleştiren ... ve ... gemilerinin ... sigortacısı sıfatıyla sorumluluğunun bulunduğunu belirterek müvekkilinin davalıdan olan 31.164,70 TL ve 16.440,23 TL alacağının ticari faizi ile ve 717,20 USD alacağının Amerikan dolarına uygulanan en yüksek kamu banka faizi ile birlikte davalılardan tahsilini talep ve dava etmiştir.
 
@@ -171,6 +189,8 @@ Söz konusu yabancılık unsuru içeren uyuşmazlığın, MÖHUK'da yer alan mil
 HÜKÜM:Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusunun HMK'nun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 43. HD 2022/663 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/780812200)
 
 DAVA: Davacı vekili, Cezayir'de yapılacak bir otel inşaatı için dava dışı ... Ticaret AŞ arasında 28/11/2012 tarihli bir inşaat (eser) sözleşmesi imzalandığını, sözleşmenin 8. maddesine göre davacı bankanın ... AŞ lehine Euro ve DZD(Cezayir Dinarı) cinsinden iki adet kesin teminat mektubu verdiğini; davacı bankanın, bu teminat mektuplarından kaynaklanan riskini karşılamak üzere ise, …
 
@@ -192,6 +212,8 @@ Dolayısıyla tarafların aralarındaki yabancılık unsuru taşıyan ve borç i
 HÜKÜM: Yukarıda açıklanan nedenlerle: Taraf vekillerinin istinaf başvurusunun KABULÜ İLE; istinaf incelemesine konu İlk Derece Mahkemesi kararının HMK'nın 353(1)b-2 maddesi uyarınca KALDIRILMASINA; 1-Davanın REDDİNE …
 
 ## İstanbul BAM 13. HD 2022/378 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1045816900)
 
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ: İlk Derece Mahkemesi tarafından ( Denizcilik İhtisas Mahkemesi Sıfatıyla ) verilen 08/06/2021 tarih ve 2021/115 Esas - 2021/259 Karar sayılı kararı ile; " ....Eldeki dosyada somut uyuşmazlığın yabancılık unsuru taşıdığı, dava konusunun Türk mahkemelerinin yetkisinin münhasır yetki esasına göre düzenlenmiş bir konuya ilişkin olmadığı, (Yargıtay 11 Hukuk Dairesi'nin, 22/06/2020 tarihli, 2019/3799 Esas ve 2020/3051 Karar sayılı ilamına karşılık taşıma akdine davalının Türkiye acentesinin aracılık ettiğine ilişkin dosyada herhangi bir delil bulunmadığından) deniz taşımasından yani akdi ilişkinden kaynaklandığı, konişmentonun 26. maddesinde düzenlenen yetki klozunun gönderilen sıfatını haiz davacıyı bağladığı, konişmentodaki yetki şartına göre somut uyuşmazlık yönünden Londra'da bulunan İngiliz Yüksek Adalet Mahkemesinin yetkili olduğu kanaatine varıldığından, davalı vekilinin milletlerarası yetki itirazının kabulü ile davanın yetkisizlik nedeniyle reddine karar vermek gerekmiştir.
 

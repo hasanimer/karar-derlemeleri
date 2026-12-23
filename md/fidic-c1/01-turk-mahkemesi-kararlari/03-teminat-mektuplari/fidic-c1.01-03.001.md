@@ -20,6 +20,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Ankara BAM 27. HD 2025/1297 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1185168700)
+
 Davacı vekili, duruşmada tekrar ettiği rapora karşı beyan dilekçesini tekrar ederek, bilirkişi raporundaki tespit ve varılan sonuçlar itibariyle çelişkileri belirterek beyan ve itirazda bulunduklarını, bunların öncelikle değerlendirilerek ek rapor alınması yönündeki takdiri heyete bıraktıklarını, davalı vekili ise duruşmada rapora karşı yazılı itirazlarını tekrarla, talepleri doğrultusunda davanın reddine karar verilmesini talep ettiklerini belirtmiş olup raporda bozma ilamının gereğinin yerine getirildiği, itirazların karşılandığı, bir kısım itirazların kesinleşen hususlara yönelik olması bir kısım itirazların da raporda denetlenebilir şekilde giderildiği anlaşılmakla ek rapor alınmamasına karar verilmiştir.
 
 …
@@ -30,17 +32,25 @@ revizyonu talimatı verdiğini, böylece davalının kendi vermiş olduğu proje
 
 ## İstanbul BAM 15. HD 2025/1439 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1185581700)
+
 Taraf vekillerinin istinaf başvurusunun KABULÜNE, 2-İstanbul Anadolu 6. Asliye Ticaret Mahkemesi'nin 27/09/2023 tarih, 2022/992 Esas, 2023/724 Karar sayılı kararının KALDIRILMASINA,3-Dosyanın Dairemiz kararına uygun şekilde inceleme yapılarak yeniden bir karar verilmek üzere yerel mahkemesine GÖNDERİLMESİNE, 4- Taraflarca yatırılan istinaf karar harcının istek halinde kendisine İADESİNE,5-Taraflarca yapılan istinaf yargılama giderinin ilk derece mahkemesince yeniden verilecek kararda DİKKATE ALINMASINA,6-İstinaf yargılaması sırasında duruşma açılmadığından vekâlet ücreti takdirine YER OLMADIĞINA,Dair, dosya üzerinden yapılan inceleme sonucunda, 6100 sayılı HMK'nın 353/1-a-6 maddesi gereğince KESİN olmak üzere 11/12/2025 tarihinde oy birliğiyle karar verildi.
 
 ## İstanbul BAM 15. HD 2022/1881 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/834625300)
 
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-Taraf vekillerinin istinaf başvurularının KABULÜNE,2-İstanbul Anadolu 6. Asliye Ticaret Mahkemesi'nin 01/12/2021 tarih, 2019/391 Esas, 2021/1284 Karar sayılı kararının KALDIRILMASINA,3-Dosyanın Dairemiz kararına uygun şekilde inceleme yapılarak yeniden bir karar verilmek üzere yerel mahkemesine GÖNDERİLMESİNE, 4-Taraflarca yatırılan istinaf karar harcının istek halinde kendisine İADESİNE, 5-Taraflarca yapılan istinaf yargılama giderinin ilk derece mahkemesince yeniden verilecek kararda DİKKATE ALINMASINA,6-İstinaf yargılaması sırasında duruşma açılmadığından vekâlet ücreti takdirine YER OLMADIĞINA,Dair, dosya üzerinden yapılan inceleme sonucunda, 6100 sayılı HMK'nın 353/1-a-6 maddesi gereğince KESİN olmak üzere 09/11/2022 tarihinde oy birliğiyle karar verildi.
 
 ## İstanbul BAM 15. HD 2019/701 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/507366500)
+
 HÜKÜM: Gerekçesi açıklandığı üzere;1-Taraflar vekilinin istinaf başvurusunun esasa ilişkin sebepler incelenmeksizin usul yönünden KABULÜNE,2- İstanbul Anadolu 6. Asliye Ticaret Mahkemesi'nin 12/07/2017 tarih, 2014/1013 Esas, 2017/698 Karar sayılı kararının KALDIRILMASINA,3-Dosyanın Dairemiz kararına uygun şekilde inceleme yapılarak yeniden bir karar verilmek üzere yerel mahkemesine GÖNDERİLMESİNE,4-Taraflarca yatırılan istinaf karar harcının istek halinde kendisine iadesine,5-Taraflarca yapılan istinaf yargılama giderinin ilk derece mahkemesince yeniden verilecek kararda dikkate alınmasına,6-İstinaf yargılaması sırasında duruşma açılmadığından taraflar yararına vekâlet ücreti takdirine yer olmadığına,Dair, dosya üzerinden yapılan inceleme sonucunda, 6100 sayılı HMK'nın 353/1-a-6 maddesi gereğince KESİN olmak üzere 29/05/2019 tarihinde oy birliğiyle karar verildi.
 
 ## İstanbul BAM 15. HD 2018/1351 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/443377500)
 
 İstanbul Anadolu 9. Asliye Ticaret Mahkemesi'nin 14/05/2018 tarih ve 2018/3175 D.İş, 2018/3648 Karar sayılı kararında usul ve esas yönünden yasaya aykırı bir durum bulunmamasına göre, davacı vekilinin istinaf başvurusunun HMK'nın 353/1-b-1 maddesi gereğince esastan REDDİNE, …
 

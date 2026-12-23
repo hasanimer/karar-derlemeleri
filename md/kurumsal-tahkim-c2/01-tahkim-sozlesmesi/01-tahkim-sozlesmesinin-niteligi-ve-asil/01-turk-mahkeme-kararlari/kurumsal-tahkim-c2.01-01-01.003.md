@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Ankara BAM 31. HD 2025/206 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1126672000)
+
 Davacılar vekili tarafından verilen dava dilekçesinde özetle; Müvekkili İş Ortaklığı ile ... A.Ş. (...) arasında Şubat 2008 tarihinde 4.723.000,00 (Euro) bedelli "... Şebekeleri Rehabilitasyon Projesi 1. Safha 3. Grup Paket 2 Yeşilırmak-V \[Ünye-lll (Ordu)] AG+YG{OG) Elektrik Tesisi İşi" sözleşmesinin imzalanmış olduğunu, sözleşmenin teklif birim fiyat esasına göre hazırlanmış olduğunu ve madde 2.1'de ödemelerin "yalnız birim fiyat çizelgelerinde gösterilen birim fiyatlara göre yapılacağının belirtilmiş olduğunu, sözleşmeye konu işlerin müvekkillerince zamanında tamamlandığını, işlerin kesin kabulünün 13.05.2015 tarihinde onaylandığını ve sözleşmenin ifa yoluyla sona erdiğini, davalı ...'ca yapılan ihalenin dış finansman kullanılarak FIDIC kurallarına göre yapılmış olması nedeniyle 4734 sayılı Kanunun 3/c maddesinde sayılan istisna kapsamında olduğunu, sözleşmenin 4735 sayılı Kamu ihale Sözleşmeleri Karıunu'nun "Amaç" ve "Kapsam" maddeleri hükümleri gereği bu Kanuna da tabi olamayacağının anlaşıldığını, bu hususun 11.11.2009 tarih ve 27403 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren ... A Ş.
 Genel Müdürlüğü ve Bağlı Dağıtım Şirketlerinin 4734 sayılı Kamu İhale Kanunu'nun 3'üncü Maddesinin (g) Bendi Kapsamında Yapacağı Mal ve Hizmet Alımları Hakkında Yönetmelik hükümleriyle de sabit olduğunu, buna göre taraflar arasında imzalanan sözleşmenin Yapım İşleri Genel Şartlarına tabî olmadığını ve kendisine özgü genel ve özel şartlar içerdiğini, taraflar arasındaki uyuşmazlığın, imalatı yapılan bazı işlerin davalı yanca keyfi ve sözleşmeye aykırı olarak, birim fiyat cetvelinde gösterilen fiyatlar dışında hesaplama yapılması ve bir kısım imalatların göreceli olarak daha düşük fiyatlı imalat şeklinde gösterilmesinden kaynaklandığını, nitekim müvekkillerince Ankara 30.
 Noterliğinden davalı yana keşide edilmiş olan 10 Mart 2016 tarih ve 3470 yevmiye nolu ihtarnamede, bu hususlar izah edilerek müvekkillerine eksik ödenen tutarın, ihtarnamenin tebliğinden itibaren 3 gün içinde ödenmesinin talep edilmiş olduğunu, ihtarnamenin muhatabına 11.03.2016 tarihinde tebliğ edilmiş olduğunu ve davalıya verilen sürenin 14.03.2016 tarihinde dolduğunu ancak davalının ödemeden imtina ettiğini, sözleşmenin eki olan "Ödeme Şartı ve Yöntemleri" başlıklı maddesinin 1.4'ncü ve 1.5'nci maddeleri ile sözleşme Genel Şartlarının 12.3 maddesi uyarınca; iş ve hizmet bedelleri, kesin kabul belgesinin onaylanması tarihinden (13.05.2015) itibaren en geç 45 gün içinde ödenmesi gerektiğini, işverenin ödemelerini gerektiği günde yapmaması halinde, tam olarak yaptığı tarihe kadar geçen süre ve böyle gecikmiş ödeme için ayda yüzde sıfır virgül bir (0,l)'lik faiz uygulanarak gecikme faizi ödemesi gerekeceğini, ihtarnamelerinde de belirtildiği gibi, taraflar arasındaki uyuşmazlığın, davalının sözleşme ve eklerine aykırı iki uygulamasına dayandığını, müvekkillerinin, davalı yanca tek yanlı ve saha tespit tutanaklarına aykırı olarak düzenlenen 8 Nolu Kesin Hakediş Raporunu, davalı yana
@@ -47,12 +49,16 @@ Ankara 4. Asliye Ticaret Mahkemesi'nin 28/09/2022 tarihli ve 2016/254 Esas 2022/
 
 ## İstanbul BAM 15. HD 2024/314 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1024182200)
+
 …
 
 ancak davada taraf olmayan ... AŞ den olan bir alacağın protokole kaydedilerek koşullu temliklerde bulunmaya ilişkin maddelere yer verildiği, hakem ... yedieminlik görevi verildiği ve eksik işlerin mevcudiyeti kabul edilmek sureti ile alacakların ödenmesi mukabilinde ... AŞ nın asansör ve mekanik işlerinin yapılmasını taahhüt ettiğinin açıkça görüldüğünden TBK 193.maddesi hükmüne göre, devir alan olarak kayıtlandırılan davacı şirketin davalılardan zararının tazminini talep edebileceğini; gizli ayıpların protokol dışında kaldığının açıkça ikrar olunduğunu; kesinleşmiş ve HMK anlamında yargılama faaliyetini içeren bir hakem kararı yok ise sözleşmenin yoklukla malül olduğunu; TBK 28.maddesi hükmüne göre davalıların aşırı yararlanması niteliğinde hükümler barındıran bir sözleşmenin geçerli kabul edilemiyeceğini belirterek yerel mahkeme kararının kaldırılmasına karar verilmesini istemiştir. Dairemiz 2019/1904 Esas , 2020/53 Karar sayılı ilamıyla , HMK 412/4.maddesinde; Tahkim sözleşmesine karşı, asıl sözleşmenin geçerli olmadığı veya tahkim sözleşmesinin henüz doğmamış olan bir uyuşmazlığa ilişkin olduğu itirazında bulunulamayacağı;
 413.maddesinde ise; tahkim sözleşmesinin konusunu oluşturan bir uyuşmazlığın çözümü için mahkemede dava açılmışsa, karşı tarafın tahkim ilk itirazında bulunabileceği, bu durumda tahkim sözleşmesi hükümsüz, tesirsiz veya uygulanması imkansız değilse mahkemenin tahkim itirazını kabul edeceği ve davayı usulden reddedeceği hususunun düzenlendiğini , dosya kapsamına göre, ... A.Ş. ile ... arasında Tahkim Sözleşmesi akdedildiği, sözleşme ile;
 
 ## İstanbul BAM 45. HD 2023/910 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/913258600)
 
 DAVA Davacı vekili dava dilekçesinde özetle; İspanya Futbol Federasyonu'na kayıtlı menajerlik faaliyetleri yürüten müvekkili ile davalı ... A.Ş. arasında imzalanan sözleşme gereği, davalı ... A.Ş.'nin futbolcusu ...'in 2015/2016 sezonunda İtalyan Kulübü ...'ye geçici transferi karşılığında, müvekkiline hizmet bedeli ödemeyi taahhüt ettiğini, davalı tarafça borcun zamanında ödenmemesi üzerine davalı aleyhine İsviçre Lozan şehrinde bulunan Spor Tahkim Mahkemesi'nde (...) açılan alacak davasının kabulüne karar verildiğini, Türkiye Cumhuriyeti'nin Yabancı Hakem Kararlarının Tanınması ve İcrası Hakkındaki New York Sözleşmesi'ne taraf olduğunu, anılan kararın, Türkiye'de icra edilebilmesi için tenfizine karar verilmesi gerektiğini ileri sürerek dilekçesinde bildirdiği diğer nedenlerle ... (...) 04/01/2018 tarihli ve 2017/O/5261 sayılı hakem kararının tenfizine karar verilmesini talep ve dava etmiştir.
 
@@ -112,6 +118,8 @@ Ankara 11. Asliye ... Mahkemesi'nin ........ sayılı dava dosyasında verdiği 
 
 ## İstanbul BAM 44. HD 2021/433 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/652842300)
+
 …
 
 taraflar arasında tahkime elverişli olmayan bir konuda sözleşme yapıldığı ve tahkim şartı getirildiği, tapuda kayıtlı bir taşınmazın satış vaadi sözleşmesinin geçerli olabilmesi için noterde yapılması gerektiği, dava konusu uyuşmazlıkta ise, haricen yapılmış bir sözleşme söz konusu olduğu ve bu hali ile sözleşme geçersiz olduğundan, sözleşmenin 21.maddesindeki tahkim şartının da geçersiz olduğu anlaşıldığından, davanın kabulü ile 20/12/2016 tarihli hakem heyeti kararının iptaline, davacı taraf kararın icrasının durdurulmasını talep etmiş olmakla, HMK nun 439/4 maddesi gereğince takip bedelinin depo edilmesi şartı ile icranın durdurulmasına karar verilmiştir.Davacı vekili istinaf dilekçesi ile; mahkemenin iptal kararını, gayrımenkul satış vaadinin temelini oluşturan gayrımenkulün aynına ilişkin uyuşmazlıkların tahkime elverişli olmadığı ve gayrımenkul satış vaadi sözleşmesinin geçerli olabilmesi için noterde yapılması gerektiğine dayandırdığını, noterde yapılmadığı için gayrımenkul satış vaadi sözleşmesi geçersiz olsa bile, tahkim şartının sözleşmeden bağımsız olarak geçerliliğini koruyacağını, HMK 412/4. maddesinin "tahkim sözleşmesine karşı asıl sözleşmenin geçerli olmadığı, ...
@@ -123,6 +131,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1-Davalı ve davacı vekil
 
 ## İstanbul BAM 15. HD 2020/881 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/592402500)
+
 Mahkemece; davalı tarafından yasal süresi içerisinde tahkim ilk itirazında bulunulduğu gerekçesiyle davanın usulden reddine karar verilmiştir. Davacı vekili istinaf dilekçesinde; tahkim şartının, içinde yer aldığı asıl sözleşmeden ayrı ve bağımsız olduğunu, sözleşmedeki tahkim şartının geçersiz olduğunu, sözleşmeyi imzalayan ...'e tahkim anlaşması yapma konusunda yetki verilmediğini, kaldı ki ...'e verilen vekaletnamenin müvekkili şirket adına yönetim kurulu başkanı ... tarafından imzalandığını ancak ...'in imza yetkisinin kapsamına bakıldığında kendisinin de tek başına tahkim anlaşması imzalamaya yetkisinin bulunmadığını belirterek usul ve yasaya aykırı yerel mahkeme kararının kaldırılması için istinaf kanun yoluna başvurmuştur.
 Dairemizin 18.02.2020 tarih ve 2018/531 esas, 2020/259 karar sayılı kararı ile, taraflar arasında imzalanan 30.04.2015 tarihli Kırıkkale bağımsız güç projesi ile ilgili olarak yapı ve inşaat işleri için yeniden ölçüm alt yüklenici sözleşmesi'nin onaylı örneği ile sözleşmeye ekli ise sözleşmeyi davacı şirket adına imzalayan ...'e davacı şirket yönetim kurulu başkanı ... tarafından verilen vekaletname örneği ile Ticaret Sicil Müdürlüğü'nden sözleşme tarihi olan 30.04.2015 tarihi itibariyle davacı şirketin yetkililerini ve bu yetkilerin kim tarafından ne şekilde kullanılacağına ilişkin yetkilerin kapsamını gösterir belgelerin temini ile Dairemize gönderilmesi için dosyanın yerel mahkemesine geri çevrilmesine karar verilmiş, yerel mahkemece Dairemiz kararında belirtilen eksiklikler temin edilerek dosya yeniden Dairemize gönderilmiştir.
 
@@ -131,6 +141,8 @@ Dairemizin 18.02.2020 tarih ve 2018/531 esas, 2020/259 karar sayılı kararı il
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1-Davacı vekilinin istinaf başvurusunun KABULÜNE, 2-İstanbul 10. Asliye Ticaret Mahkemesi'nin 15/11/2017 tarih, 2016/1269 Esas, 2017/1385 Karar sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 13. HD 2020/729 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/585595900)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ:İlk derece Mahkemesi 03/10/2019 tarih ve 2018/294 Esas -2019/896 Karar sayılı kararında;"...Davalı vekilince süresi içinde sunulan cevap dilekçesinde Uluslararası Tahkim İlk itirazında bulunulmuş olup bu hususta mahkememizce yapılan incelemede davalı tarafça davacı şirkete gönderilen fiyat anlaşması belgesinde bu belgenin Kağıt ve Mukavvaya İlişkin Genel Ticari Hükümler'e dayandığı ve oradaki kuralların uygulanacağı belirtilmiştir.
 
@@ -144,6 +156,8 @@ bu sözleşme tarihinden sonra da devam ettiği, davacının davaya kadar sözle
 HÜKÜM : Yukarıda açıklanan nedenlerle; 1-Davacının istinaf başvurusunun 6100 Sayılı HMK' nın 353/1-b1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 17. HD 2020/229 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/571968900)
 
 İDDİA: Davacı vekili, 18.09.2017 tarihli dava dilekçesinde, müvekkili şirketin davalı şirketin talebi üzerine, Mardin’de bulunan ... projesinde saha hizmetlerini sunmak için fiyat tekliflerini bildirdiğini, davalı şirketinde bu teklifleri 27.03.2015 ve 24.11.2015 tarihli teyit yazıları ile kabul ettiğini, ayrıca müvekkili şirketin, davalı şirketin kabul mektubu kapsamında ... Projesinde “ Saha Teknik Danışmanlık “ hizmeti verdiğini, müvekkili şirketin sözleşmeler kapsamındaki yükümlülüklerini tam ve zamanında yerine getirdiğini, teklifler kapsamında müvekkili şirket tarafından kesilip davalıya gönderilmiş olan 30.09.2015 tarihli faturaya 36.353,47 USD kısmi ödeme yapıldığını, bu faturadan 122.238,53 USD tutarında bakiye alacak kaldığını.
 

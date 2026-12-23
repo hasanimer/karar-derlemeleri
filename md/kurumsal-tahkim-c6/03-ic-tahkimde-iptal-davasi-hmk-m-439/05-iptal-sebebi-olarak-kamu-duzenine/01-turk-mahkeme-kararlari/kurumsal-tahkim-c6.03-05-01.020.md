@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 12. HD 2024/1689 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1089345300)
+
 DAVA: Davacılar vekili; davacı müvekkilleri ve diğer tahkim davalıları ile davalı şirket arasında imzalanan sözleşmelerdeki tahkim şartına istinaden, İsviçre'de bulunan ...Odası Tahkim Divanı nezdinde tahkim yargılaması yapıldığını, yapılan yargılama neticesinde 23/10/2018 tarihinde ... numaralı kararın verildiğini,... Divanı'nca verilen 23/10/2018 tarihli kararın 686.b ve 687.h numaralı hükümleri uyarınca, davalı ...
 Enerji'nin müvekkilleri ... ve ... ve dava dışı ...'a 133.920,28-İsviçre Frangı, 17.162,19-Euro ve 1.083,73-İngiliz Sterlini ödemesine karar verildiğini, işbu hakem kararının niteliğine nazaran New York Sözleşmesi'nin uygulama alanına girdiğini ve sözleşmede yer alan tüm tenfız şartlarını taşıdığını, Türkiye'nin New York Sözleşmesi'ne üye olduğunu, MÖHUK'un 60/1 maddesi uyarınca yabancı hakem kararlarının tenfızi için taraflar için bağlayıcı olmasının yeterli olduğunu, kaldı ki ICC tahkim kuralları ile hakem kararlarının New York Sözleşmesi gereği taraflar açısından bağlayıcı olduğunu, uyuşmazlığın tahkime elverişli, kararın kamu düzenine de uygun olduğunu,hakem kararı ile taraflar arasındaki uyuşmazlıktan doğan alacaklar ve yargı giderlerinin hükme bağlandığını belirterek, ICC Uluslararası Tahkim Mahkemesinin 23/10/2018 tarihli ... sayılı tahkim kararının 686.b ve 687.h hükümlerinin tenfizine karar verilmesini talep etmiştir.
 
@@ -41,6 +43,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle: Davalı vekilinin istinaf başvurusunu
 
 ## İstanbul BAM 43. HD 2024/1593 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1087889500)
+
 İLK DERECE MAHKEMESİ KARARI:
 İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, "toplanan delillere ve hükme yeterli görülen bilirkişi raporuna göre, taraflar arasında yabancı hakem kararlarının tanınması ve tenfizine ilişkin uluslararası antlaşmanın bulunduğu ve karşılıklılık ilkesinin gerçekleştiği, yabancı hakem ve mahkeme kararının tanıma ve tenfiz şartlarını taşıdığı, dava konusu hakem kararının geçerli ve infaz kabiliyetinin bulunduğu, yargılamada davalılara tebligat yapılarak kendilerini savunma hakkı tanındığı, süresinden sonra da olsa sundukları savunmaların hakem tarafından dikkate alınarak karar verildiği ve dolayısıyla savunma hakkının ihlal edilmediği, 5718 Sayılı MÖHUK kapsamında değerlendirildiğinde davaya bakma yetkisinin bulunduğu, diğer bir ifade ile bu konuda Türk mahkemelerinin münhasır yetkisinin söz konusu olmadığı, 5718 Sayılı MÖHUK'un 50'nci maddesine göre, yabancı mahkemelerden hukuk davalarına ilişkin olarak verilmiş olan ve o devlet kanunlarına göre kesinleşmiş bulunan kararların tenfizi mümkün olduğundan ve yine 5718 Sayılı MÖHUK'un 54'üncü maddesine göre alacak davası konusunda verilen mahkeme kararı, Türk mahkemelerinin
 münhasır yetkisine girmeyen bir konuda verilmiş bir karar olduğundan tenfize engel bir durumun bulunmadığı, tarafların tacir olmasına göre mahkememizin görevli olduğu anlaşıldığından davanın kabulüne , ..." karar verilmiştir.
@@ -58,6 +62,8 @@ KARAR: Yukarıda ayrıntısı ile açıklanan nedenlerle; 1-Davalı ... ve daval
 
 ## İzmir BAM 17. HD 2024/1434 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1059980500)
+
 DAVA: İhtiyati haciz isteyen vekili talep dilekçesinde özetle; Milletlerarası Ticaret Odası Milletlerarası Tahkim Divanı nezdinde Cenevre, İsviçre'de gerçekleşen tahkim yargılaması neticesinde verilen ve aleyhine herhangi bir kanun yoluna başvurulmayan, Cenevre Cumhuriyeti ve Kantonu Hukuk Mahkemesi'nce icra edilebilirlik şerhi (exeguatur) de 19 Eylül 2023 tarihinde verilmiş olan, 22515/GR numaralı ve 15 Şubat 2021 tarihli nihai ve bağlayıcı yabancı hakem kararının (“Nihai Karar”) tenfizine karar verilmesi ile; fazlaya dair tüm haklarımız saklı kalmak kaydıyla, Davacı Müvekkilin alacağının Nihai Karar ile hüküm altına alınmış olduğu da gözetilerek bu aşamada takdiren teminat alınmaksızın Nihai Karar'da belirtilen ana para 315.272,45 Avro;
 
 …
@@ -74,6 +80,8 @@ Muğla Asliye Ticaret Mahkemesinin 2024/302 Esas sayılı dosyasında verilen 29
 
 ## Ankara BAM 22. HD 2024/1062 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1068846600)
+
 Davacı vekili dava dilekçesinde özetle; taraflar arasında Abay Tedarik Sözleşmesi ile 29/08/2016 tarihli Taahhütname akdedildiğini, davalının sözleşme ve taahhütname hükümlerini ihlal etmesi sebebiyle müvekkilinin zarara uğradığını, taahhütnameye göre anlaşmazlık halinde uygulanacak hukukun İngiliz Hukuku, tahkim yerinin Londra, tahkim dilinin İngilizce ve 1996 tarihli Tahkim Yasası hükümlerinin geçerli olduğunu, müvekkili tarafından 18/10/2018 tarihinde tahkim davası açıldığını, hakem kararında davalının sözleşmeyi ihlal ettiği belirtilerek müvekkiline 767.598.000 INR ödemesine karar verildiğini, kararın kesinleştiğini belirterek 11/10/2021 tarihli kesinleşmiş Hakem Kararının tenfizine karar verilmesini talep ve dava etmiştir.
 
 …
@@ -86,6 +94,8 @@ Mahkemece toplanan delillere ve tüm dosya kapsamına göre, dava konusu olayda 
 davalının inkar etmediği sözleşmenin sonradan yetkisiz kişi tarafından imzalandığını, şirketi bağlamayacağını ileri sürmesinin hakkın kötüye kullanılması kapsamında dürüstlük kuralı ile bağdaşmayacağı, davalının tahkim yargılamasının tüm aşamalarına katıldığı, hakem atamasının birlikte gerçekleştirildiği, tarafların yargılamayı vekilleri vasıtası ile yürüttükleri, yine davalı yanın kişisel mazeretlerinin nazara alındığı, dinletmek istediği tanığın simültane tercüme ile dinlendiği, tahkim yargılamasında hakemin tarafların tüm savunmalarını ele aldığı ve kabul edilen ve edilmeyenleri nedenleri ile açıkladığı, savunma hakkının sınırlandırıldığı itirazlarının yerinde olmadığı, hakem kararının Türk kamu düzenine aykırılık teşkil etmediği, zamanaşımı itirazının hakem kararlarının tenfizi davasında revizyon yasağı sebebiyle esasa ilişkin inceleme yapılamayacağından yerinde olmadığı gerekesiyle davanın kabulüne karar verilmiştir.
 
 ## İstanbul BAM 43. HD 2024/472 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1025142900)
 
 İLK DERECE MAHKEMESİ KARARI: İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, "Tarafların karşılıklı iddia ve savunmaları, alınan ve benimsenen bilirkişi kurulu rapor ve ek raporları ile toplanıp değerlendirilen delillere göre; davaya konu tenfizi talep edilen 03/01/2018 tarihli ve ... sayılı ... (...) hakem kararına dayanak taraflar arasında yapılmış 29/06/2016 tarihli geçici transfere ilişkin sözleşmede davalı ...
 
@@ -104,6 +114,8 @@ KARAR: Yukarıda ayrıntısı ile açıklanan nedenlerle;Davacı vekilinin istin
 
 ## İstanbul BAM 43. HD 2024/363 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1019769800)
+
 İLK DERECE MAHKEMESİ KARARI:
 İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, " ...dava konusunun İngiliz Hakem ... tarafından ... gemisi ile ilgili navlun ve demuraj alacağının tahsili konusunda verilen 03/07/2013 tarihli hakem kararının tahsili istemine ilişkin olduğu, kararın verildiği İngiltere ile TC'nin yabancı hakem kararlarının tanınması ve tenfizi hakkındaki New York Konvansiyonuna taraf olmaları ve MÖHUK'te milletlerarası anlaşmaların saklı tutulmuş olması nedeniyle dava konusu hakem kararının tenfizi talebinin New York Konvansiyonu hükümlerine göre değerlendirilmesi gerektiği, tahkim kararının navlun ve demuraj alacağına ilişkin olması nedeniyle Türk Hukukuna göre tahkime elverişli olduğu, hakem kararında Türk Kamu düzeni ile genel ahlaka aykırı bir durum bulunmadığı, karar içeriğinden anlaşıldığı üzere davalının hakem seçiminden usulüne uygun şekilde haberdar edildiği ve davacı vekili tarafından sunulan e-mail yazışmalarından hakem kararının tahkim sekretaryası tarafından e-mail yoluyla taraflara gönderildiği anlaşılmış olduğundan ... gemisine ilişkin hakem kararı yönünden New York Konvansiyonu hükümlerine göre herhangi bir tenfiz
 engelinin bulunmadığı kanaatine varıldığından, bu kanaat ışığında davanın kabulü ile ... gemisi ile ilgili İngiliz Hakem ... tarafından verilen 03/08/2015 tarihli hakem kararının tenfizine" karar verilmiştir.
@@ -121,6 +133,8 @@ Bu durumda hakem kararlarının taraflara tebliğinin İngiliz Tahkim Kanununa t
 HÜKÜM:Yukarıda açıklanan nedenlerle: 1-Davalı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 43. HD 2024/269 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1014738900)
 
 DAVA: Davacı vekili dava dilekçesinde özetle, müvekkili ve ailesinin 2015 yılında ... - ... San. Ve Tic. Aş.'deki hisselerinin satışı için ...
 Sanayi ve Ticaret Aş. ile görüşmelere başlandığını, Kasım 2015 tarihinde ise anlaşmaya varıldığını, görüşmeler sonucu şirketin değerinin 4.500.000 USD olarak belirlendiğini ve bu meblağın yaklaşık %82 bedeline karşılık 3.680.000 USD'sinin peşin olarak ödendiğini, bakiyesinin daha sonra ödenmesinin kararlaştırıldığını, yani şirket değerinin yaklaşık %18 bedeline tekabül eden 820.000 USD'nin ödenmesinin ileri tarihe bırakıldığını, genelde yabancı şirketlerin Türk şirketlerini satın alırken, eski hissedarın tüm hisselerini satıp şirketten çıkmasına izin vermediklerini, en az 1 yıl eski hissedarını içeride tuttuklarını, hem şirket hakkında doğru bilgi akışını sağlamaya devam ettiklerini hem de hissedarını içeride tutarak doğrudan kendisine rakip olabilecek faaliyetlerini engellemiş olduklarını, davalı tarafın şirketin %18 civarında hisse bedelinin ödenmediğini, %18'lik şirket hissesinin rehin edilerek bir yediemine bırakılmasının kararlaştırıldığını, daha sonra şirketin mevcut davalarından dolayı bu oranın yarıya indirilerek %9'lar civarına indirildiğini, şirketin bedeli ödenmeyen %18'lik hisse kısmının %9 'unun alıcı şirkette, %9'unun da satıcılarda kalmasının
@@ -149,6 +163,8 @@ Yabancı Hakem Heyeti Kararlarına ilişkin yasal düzenlemenin 5718 sayılı Mi
 hukuku hükümlerine veya tâbi olduğu usule göre kesinleşmemiş yahut icra kabiliyeti veya bağlayıcılık kazanmamış veya verildiği yerin yetkili mercii tarafından iptal edilmiş ise, yabancı hakem kararının tenfizi istemini reddeder. (2) Birinci fıkranın (ç), (d), (e), (f), (g) ve (h) bentlerinde yazılı hususların ispat yükü, hakkında tenfiz istenen tarafa aittir." şeklinde düzenlemelerin yapıldığı görülmüştür.
 
 ## İstanbul BAM 14. HD 2023/1559 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/948489500)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ İlk Derece Mahkemesince yapılan yargılama sonucunda; "... Somut olayımızda hakem İsviçre Hukukuna göre yetki sınırlarını belirlerken ihtilafın aslına ilişkin inceleme yapılması gerektiği gerekçesiyle yetki itirazını esas ile birlikte görmeye ara karar ile karar vererek esas ile birlikte bu hususta karar verilmiş olup, hakem kararı incelendiğinde uyuşmazlığın özelliklerine göre yetki itirazının esas ile birlikte görülmesinin gerektiği buna göre davalı tarafın savunma hakkının kısıtlandığı itirazının yerinde olmadığı anlaşılmıştır. Taslak sözleşme, taslak sözleşmedeki değişiklik ile nihai sözleşmesinin imzalanması, gerek sözleşme öncesi gerek sonrası tarafların eylemleri, taraflar arasındaki yazışmalar, tanık beyanları Sözleşmenin 5. maddesindeki münhasırlık şartı, ... duyurusu, ...'nin beyanı, enerji varlıkların tek bir yapı içinde gösterilmesi, ...'ın 7..sizi mutsuz etmeyeceğim' beyanı tüm bunlara göre tarafların gerçek niyetine göre sözleşmeye ... dahil olduğu, ...'nin ...'ya satılmasının da dahil olduğuna ilişkin tahkim şartının uyuşmazlık konusu da kapsadığı çıkarımda kamu düzenine aykırı bir husus görülmemiştir. Yukarıda belirtildiği üzere;
 İsviçre Hukukuna göre tahkim lehine yorum ilkesi söz konusu olacağından aksi belirtilmemişse taraflar arasındaki uyuşmazlıkların tahkim kapsamında kaldığı sabittir. Bu nedenle davalı tarafın ve bilirkişi raporunun tahkim yetkisine ilişkin savunma ve görüşlerine itibar edilmemiştir.

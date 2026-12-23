@@ -28,6 +28,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 15. HD 2017/3256 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/367279600)
+
 …
 
 ... İnş. Proje Tek. Müş. San. ve Tic. Ltd. Şti. vekili ... 5. Asliye Ticaret Mahkemesi'nin hakem tayinine ilişkin 05.04.2017 gün 2016/1394 Esas 2017/371 Karar sayılı ilâmının istinaf yoluyla kaldırılmasını talep etmiş olup, ... Bölge Adliye Mahkemesi 11. Hukuk Dairesi'nin 03.07.2017 gün 2017/1164 Esas 2017/662 Karar sayılı kararı ile istinaf dilekçesini reddetmesi üzerine dosyanın gönderildiği yerel mahkemece, dosya temyiz incelemesi yapılmak üzere Yargıtay'a gönderilmiş olmakla, ... İnş. Proje Tek. Müş. San. ve Tic. Ltd. Şti.'nin 22.05.2007 havale tarihli dilekçesi temyiz dilekçesi niteliğinde kabul edilerek incelenmiştir.
@@ -35,6 +37,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 Taraflar arasındaki sözleşme tarihi ve mahkemenin karar tarihine göre uygulanması gerekli 6100 sayılı HMK'nın 416. maddesinin son fıkrasında mahkemenin gerektiğinde tarafları dinledikten sonra bu fıkra hükümlerine göre verdiği hakem veya hakem kurulunun seçimi kararlarına karşı temyiz yoluna başvurulamayacağı hükmü getirilmiş olduğundan kesin olan mahkeme kararına karşı ... İnş. Proje Tek. Müş. San. ve Tic. Ltd. Şti.'nin verdiği temyiz dilekçesinin reddine karar vermek gerekmiştir.
 
 ## Yargıtay 11. HD 2016/1421 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/217109200)
 
 Davacı vekili, müvekkili ile davalı şirket ve dava dışı ... arasında 13.12.2013 tarihli sözleşme imzalandığını, söz konusu sözleşmenin 10. maddesinde bu sözleşmeden kaynaklanan ihtilafların tahkim yoluyla çözümleneceğinin hükme bağlandığını, sözleşme uyarınca tarafların yerine getirmeyi taahhüt ettikleri edimlerin bulunduğunu, bu edimlerden en önemlisinin sözleşmenin imzalanması sonrasında sözleşme ile amaçlanan işlerin yapımı için tarafların sözleşmede belirlenen oranlarda hissedar olacakları bir limited şirketin kurulması olduğunu, bu edimin sözleşme uyarınca davalı şirket tarafından taahhüt edildiğini, davalı şirketin sözleşme uyarınca taahhüt ettiği limited şirket kurulmasına ilişkin edimlerini yerine getirmediğini, müvekkilince bu konuda davalı şirkete yapılan ihtarların sonuçsuz kaldığını, bu nedenle sözleşmenin feshedildiğini, müvekkilince taraflar arasında imzalanan sözleşmeye güvenilerek harcamalar yapıldığını, sözleşmenin feshi ile bu nedenle olaşan zararlarının tazmininin gerektiğini, bu kapsamda sözleşmenin davalının kusurundan kaynaklı feshi nedeniyle uğranılan zararın tazmini için sözleşme uyarınca tahkim yoluna gidileceğini ileri sürerek mahkemece taraflar arasında
 doğan uyuşmazlığın sözleşme hükümleri uyarınca tahkim yoluyla çözümüne yönelik hakem tayinine karar verilmesini talep ve dava etmiştir.
@@ -48,6 +52,8 @@ Mahkemece, iddia, savunma ve tüm dosya kapsamına göre; taraflar arasında imz
 Dava, 4686 Sayılı Yasa'nın 7. maddesi uyarınca hakem tayini istemine ilişkindir. Somut olayda, davacı vekilince yabancı menşeili bir şirket olan müvekkili ile davalı şirket arasında 13.12.2013 tarihli sözleşme imzalandığı, sözleşmenin 10. maddesinde uyuşmazlıkların çözümüne ilişkin tahkim şartının bulunduğu, söz konusu sözleşmenin davalı şirketin üzerine düşen edimleri yerine getirmemesi nedeniyle müvekkilince feshedildiği, sözleşmeye dayalı güvenle müvekkilinin yapmış olduğu harcamalardan dolayı zarara uğradığı, zararın davalı tarafından tazmin edilmemesi nedeniyle sözleşmenin 10 maddesi uyarınca tahkim yoluna gidileceği belirtilerek mahkemece taraflar arasındaki ihtilafın tahkim yoluyla çözümüne ilişkin hakem tayin edilmesi talep edilmiş, talep uyarınca Prof. Dr. ...'nın taraflar arasındaki uyuşmazlığın çözümü için hakem olarak tayinine karar verilmiştir. 4686 Sayılı Yasa'nın 7. maddesinde "Asliye hukuk mahkemesinin gerektiğinde tarafları dinledikten sonra bu fıkra hükümlerine göre verdiği kararlar kesindir." denilmek suretiyle bu yasa uyarınca mahkemece hakem tayinine dair verilen kararlara dair temyiz yolunun kapalı olduğuna işaret edilmiştir.
 
 ## Yargıtay 23. HD 2015/419 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/200179000)
 
 Davacılar vekili, müvekkilleri ile arsa sahibi davalı arasında 19.10.2006 tarihinde arsa payı karşılığı inşaat sözleşmesi ile uyuşmazlıkların tahkim yoluyla çözüleceğinin kararlaştırıldığını, tarafların sözleşmeye uygun olarak seçtikleri hakemlerin, üçüncü hakemin seçimi konusunda uzlaşamadığını ileri sürerek, üçüncü hakemin mahkemece atanmasını talep ve dava etmiştir.
 
@@ -64,6 +70,8 @@ Somut olayda, mahkemece, sözleşme tarihinde yürürlükte bulunan HUMK'nın 52
 SONUÇ: Yukarıda açıklanan nedenlerle, taraf vekillerinin tüm temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 15. HD 2013/4034 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/257657800)
 
 Davacı, taraflar arasındaki sözleşmenin 45. maddesi uyarınca davacı idarenin seçtiği hakem ile davalı şirket tarafından seçilen hakemlerin 3. hakem seçimi konusunda anlaşamadıklarını belirterek 3. hakemin mahkemece seçilmesini talep etmiş, mahkemece 18.01.2013 tarihinde davanın kabulüne ve 3. hakem olarak ....’in atanmasına karar verilmiştir.
 
@@ -86,10 +94,14 @@ Karar sayılı ilamı ile .......Karar sayılı emsal kararları da dikkate alı
 
 ## İstanbul BAM 17. HD 2024/510 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1022430800)
+
 Karar yasal süresinde davalı vekili tarafından istinaf edilmiştir. Davalı vekili istinaf nedenleri olarak; taraflar arasındaki ilişkinin tüketici ilişkisi olduğu, bu nedenle davada görevli mahkemenin Tüketici Mahkemeleri olduğunu belirterek kararın kaldırılmasını ve Tüketici Mahkemesi'nin görevli olduğuna karar verilmesini talep ve istinaf etmiştir. Taraflar arasındaki hakem tayini davasından dolayı yapılan yargılama sonunda, İlk Derece Mahkemesince mahkemenin görevsizliği nedeniyle davanın usulden reddine karar verilmiştir. Karar yasal süresinde davalı vekili tarafından istinaf edilmiştir. 6100 sayılı HMK'nın 416. maddesinde hakemlerin seçimi hükme bağlanmış, taraflardan birinin talebi üzerine hakem veya hakem kurulunun mahkeme tarafından seçiminin yapılacağı haller 416. maddenin 2. fıkrasının a, b, c bentlerinde gösterilmiştir.
 Aynı maddenin son fıkrasında ise "Mahkemenin gerektiğinde tarafları dinledikten sonra bu fıkra hükümlerine göre verdiği kararlara karşı kanun yoluna başvurulamaz" hükmüne yer verilmiştir.Bu durumda, istinaf istemine konu mahkeme kararı HMK'nın 416/2 maddesi kapsamında hakem seçimine ilişkin ve az yukarıda yer alan yasal düzenleme uyarınca kesin olup mahkemece bu konuda verilen kararlara karşı kanun yoluna başvurulamayacağından, davalı vekilinin istinaf dilekçesinin HMK'nın 346 ve 352. maddeleri gereğince usulden reddine karar verilmesine dair aşağıdaki hüküm kurulmuştur.
 
 ## Ankara BAM 27. HD 2024/178 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1003768300)
 
 Davacılar vekili: Müvekkilleri şirket ve ortakları ile davalı şirket arasında ... parselde kayıtlı parsele ilişkin 21.03.2018 tarihinde 08593 yevmiye numaralı taşınmaz satış vaadi ve arsa payı karşılığı inşaat sözleşmesi akdedildiğini, davalının sözleşmede belirtilen süre içerisinde edimini yerine getirmediğini, ifada temerrüde düştüğünü, bunun üzerine müvekkillerinin 25.03.2019 tarihli, 08893 yevmiye numaralı ihtarnameyle sözleşmenin feshedildiğini ihbar ettiklerini, Gölbaşı Sulh Hukuk Mahkemesinin 2020/80 D.iş sayılı dosyasına sunulan 29/09/2022 tarihli bilirkişi raporunda arsa üzerinde herhangi bir yapı olmadığının tespit edildiğini, sözleşmenin 17.maddesindeki tahkim şartı uyarınca sözleşmenin feshedilmesine ilişkin tahkim sürecinin davacı tarafça 29/09/2023 tarihli ve 16301 yevmiye numaralı ihtarname ile başlatıldığını, buna ilişkin olarak ...’ı hakem olarak belirlediklerini, davalı tarafa 10.10.2023 tarihinde tebliğ edildiğini, davalı tarafça 30 günlük süre içerisinde davacı tarafa herhangi bir bildirimde bulunulmamış olduğundan davayla hakem belirlenmesini isteme zorunluluğu doğduğunu belirterek, davalı şirket adına hakem tayin edilmesini talep etmiştir.
 
@@ -102,6 +114,8 @@ Davalı taraf, davanın reddini savunmuştur.
 Bu durumda, istinaf istemine konu mahkeme kararı HMK'nın 416/2 maddesi kapsamında hakem seçimine ilişkin olup az yukarıda yer alan yasal düzenleme uyarınca kesin olup mahkemece bu konuda verilen kararlara karşı kanun yoluna başvurulamayacağından, davalı vekilinin istinaf dilekçesinin HMK'nın 346 ve 352. maddeleri gereğince usulden reddine karar verilmesi gerekmiştir.
 
 ## İstanbul BAM 44. HD 2023/1188 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/946191800)
 
 DAVA:
 Davacı vekili hakem tayini talepli dilekçesinde;müvekkili ...’ün 22/10/2014 tarihinden beri davalı şirketin Kayseri fabrikasında Ar-Ge müdürü olarak çalıştığını, 7 yıla yakın bir sürede, tamamen güven ilişkisine dayalı olarak davalı şirketin Kayseri’deki fabrikasını fedakârca yönettiğini ve daha pek çok başarılı işin altına da imzasını attığını, iş sözleşmesinin SGK kayıtlarına göre 22/06/2021 tarihinde sona erdirildiğini, müvekkilinin iş sözleşmesi sona erdirilmesine rağmen kendisinin ürettiği know-how’ı tamamen kendisine ait olan ve davalı şirket tarafından belli şartlar dahilinde kullanılmasına izin verilen fikri hakların ödemelerinin yapılmadığını, müvekkilinin kendisinin uzmanı olduğu ve yılların getirdiği tüm birikimle oluşturduğu know-how’ın davalı şirkette kullanılması konusunda şirket yetkilisi ... ile mutabakata vardığını, bu mutabakat çerçevesinde, müvekkilinin mucidi olduğu üretim yöntemi ile yapılan satışlardan elde edilen net karın %50’sinin müvekkiline, geri kalan net karın %50’sinin ise şirkete ait olacak şekilde anlaştıklarını, taraflar arasında hizmet buluşları için yapılan sözleşmenin Sınai Mülkiyet Kanunu hükümlerine uygun olduğunu, SMK’nun 115/6. maddesinde
@@ -120,6 +134,8 @@ GEREKÇE;Davacı vekilinin çalışan buluşuna ilişkin uyuşmazlığın, SMK 1
 İstinaf başvurusuna konu kararın, HMK 341/1 maddesinde istinaf yolu açık kararlardan bulunmadığı, hakem seçimi talebine ilişkin olduğu, 6100 Sayılı HMK 416/2-son maddesinde "hakem seçimine ilişkin kararların kesin olduğu" kanun yoluna başvurulamayacağı düzenlenmekle, davacı vekilinin istinaf başvurusunun 6100 Sayılı HMK 416/2-son ve HMK 352. Madde gereğince usulden reddine karar verilmiş aşağıdaki şekilde hüküm kurulmuştur.
 
 ## İstanbul BAM 12. HD 2018/859 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/412556200)
 
 DAVA: Davacı vekili, davalı ile davacı arasında kar payı dağıtımı konusunda uyuşmazlık bulunduğunu, işbu uyuşmazlığın çözümü için karşı taraf ana sözleşmesinin 6.maddesi mucibinde önce hakeme başvurulacağını, davacının .. .'ı hakem olarak tayin ettiğini ve bu durumu noter kanalı ile ihtarname göndererek karşı tarafa bildirdiğini, karşı tarafın ise yine noter kanalı ile gönderdiği ihtarnamesi ile...'ı hakem olarak tayin edilmişse de, taraflar arasında HMK madde 416.gereği 1 ay içerisinde hakem heyeti başkanı olarak görev yapacak üçüncü hakemi seçme hususunda mutabık kalamadıklarını ve üçüncü hakemin seçimi için mahkemeye başvurmak zorunda kaldıklarını beyanla, uyuşmazlığı çözmek üzere hakem heyetinin başkanı olarak görev yapacak üçüncü hakemin tayin edilmesini talep ve dava etmiştir.
 

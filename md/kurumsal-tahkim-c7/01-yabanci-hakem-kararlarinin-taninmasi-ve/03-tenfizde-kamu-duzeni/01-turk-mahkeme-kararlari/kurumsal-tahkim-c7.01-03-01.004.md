@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2018/7501 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/471843800)
+
 Davacı vekili, ICC Milletlerarası Ticaret Odası Tahkim Divanı'nın 17586/FM/MHM/EMT no'lu dosyasından yapılan yargılama neticesi verilen .../.../2012 ve .../06/2013 tarihli kararların New York Sözleşmesi uyarınca tanınmasını ve tenfizini talep ve dava etmiştir.
 
 Davalı vekili, tahkim yargılamasında müvekkilinin savunma hakkının kısıtlandığını, verilen kararın Türkiye’de alınan mahkeme kararları ile çeliştiğini savunarak, davanın reddini talep etmiştir.
@@ -41,6 +43,8 @@ SONUÇ: Yukarida açıklanan nedenlerle davacı vekilinin temyiz itirazlarının
 
 ## Yargıtay 11. HD 2017/7372 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/389585600)
+
 Davacılar vekili, davalı tarafça müvekkilleri ile dava dışı BTK aleyhine Uluslararası Ticaret Odası Uluslararası Tahkim Divanı nezdinde dava açıldığını, bu davada verilen kararın 4686 sayılı Kanun uyarınca iptalinin gerektiğini, zira kararda kamu düzenine aykırılık ve yetki aşımının bulunduğunu, tahkim şartı ile bağlı olmayan müvekkilleri hakkında karar verilmesinin yetki aşımı oluşturduğunu, sözleşmenin 51. maddesine göre Lisans Koordinasyon Kuruluna başvuru yolu tüketilmeden tahkime gidildiğini, Tahkim Mahkemesi kararının kamu düzenine de aykırılık teşkil ettiğini ileri sürerek, Uluslararası Tahkim Mahkemesi tarafından verilen kararın iptalini talep ve dava etmiştir.
 
 Davalı vekili, tahkim kararının iptali için yasada sayılan koşulların oluşmadığını, davacıların tahkim şartı ile bağlı bulunduklarını savunarak, davanın reddini istemiştir.
@@ -56,6 +60,8 @@ Mahkemece, iddia, savunma ve tüm dosya kapsamına göre, Bilgi Teknolojileri ve
 SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davacılar vekilinin temyiz itirazlarının kabulü ile kararın BOZULMASINA …
 
 ## Yargıtay 13. HD 2017/3322 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/353631000)
 
 Davacı, davalı şirket ile davacı kurum arasında 10.03.2006 TARİHLİ imtiyaz sözleşmesi imzalandığını, bu sözleşmenin bazı maddelerinin uygulanması konusunda ortaya çıkan itilaf nedeniyle davalı şirket tarafından ... nezdinde Milletlerarası Tahkim Mahkemesinde 18632/GZ/MHM numaralı dava açıldığını, hakem kararına konu olan uyuşmazlığın Danıştay'da çözümlenmesi gerektiği, bu nedenle hakem kurulunun yetkisiz olduğunu, tahkime konu alacağın ...
 
@@ -76,6 +82,8 @@ SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle hükmün davacı yararı
 
 ## Yargıtay 11. HD 2016/8701 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/277203100)
+
 Davacı vekili, müvekkili ile davalı arasında Milletler Arası Ticaret Odası Arabuluculuk ve Tahkim Kuralları Çerçevesinde tek hakem tarafından görülen tahkim yargılaması sonucunda 18681/MHM/EMT dava numaralı ve ... Nisan 2014 tarihli karar verildiğini, yabancı hakem kararının tenfizine yasal engel bulunmadığını, taraflar arasındaki tedarik sözleşmesinin ....maddesine göre tarafların tedarik sözleşmesinden doğan uyuşmazlıkların .... tahkim kurallarına uygun şekilde yürütülecek bir tahkim yargılaması ile çözüleceği konusunda anlaştıklarını, yabancı hakem kararlarının tenfizine ilişkin şartların .....
 
 …
@@ -91,6 +99,8 @@ Son olarak “kararı vermiş bulunan hakem veya hakemlerin “tarafsızlığı�
 SONUÇ :Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile kararın davacı yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2016/5292 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/219324000)
 
 Davacılar, davalı şirket ile imzalanan “GSM Mobil Telefon Sistemi Kurulması ve İşletilmesi ile İlgili Lisans Verilmesine İlişkin İmtiyaz Sözleşmesi”nin, 8. maddesi gereğince, aylık brüt satışların %15’inin her ay Hazineye ödenmesi gerektiğini, davalı tarafından “bağlayıcı tarife belirleme işlemleri nedeniyle işletmecilere iade edilen bedeller üzerinden Hazine payı ve kurum masraflarına katkı payı ödenmemesi gerektiğine ve bu nedenle yapılan ödemelerin iadesine” ilişkin olarak, kendileri, Hazine Müsteşarlığı ve Ulaştırma Bakanlığı aleyhine Milletlerarası Ticaret Odası Tahkim Mahkemesinde (ICC) 17314/GZ Referans numarası ile dava açıldığını, Hakem Heyetince talebin kabul edildiğini, söz konusu kararın Kurumlar aleyhine olan kısımlarının 4686 sayılı Milletlerarası Tahkim Kanunu'nun 15. maddesinin, başta “kamu düzeni” olmak üzere ilgili maddeleri gereğince iptal edilmesi gerektiğini ileri sürerek, 24.2.2012 tarih ve 17314/GZ Referans numaralı ICC (Uluslararası Tahkim Mahkemesi) tahkim kararının Kurumlar aleyhine verilmiş olan hükümlerinin iptal edilmesine karar verilmesini istemişler, birleşen davada da davacı ..., aynı davalıya karşı açmış olduğu davada, söz konusu tahkim kararının
 aynı gerekçelerle aleyhe olan kısımlarının iptalini talep etmiştir.
@@ -109,6 +119,8 @@ SONUÇ: Yukarda açıklanan nedenlerle, temyiz edilen hükmün, temyiz eden ası
 
 ## Yargıtay 15. HD 2016/2050 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/194807300)
+
 Davacı şirket vekili, taraflar arasında 31.01.1997 tarihinde ".... Hafif Raylı Sistem 1. Aşama Yapım Projesi Sözleşmesi" imzalandığını, bu sözleşmeden kaynaklanan ihtilâfların halli için Uluslararası Ticaret Odası (ICC) nezdinde tahkim davası ikame ettiklerini, ICC Tahkim kuralları çerçevesinde oluşturulan hakem heyetinin oyçokluğuyla Hollanda/Lahey'de 23.12.2005 tarihinde nihai kararını verdiğini belirterek yabancı hakem kararı niteliğindeki bu kararın tenfizini talep etmiştir.
 
 Davalı vekili cevabında; tenfizi istenen hakem kararında kesinleştirme şerhi olmadığını, davacının taraf ehliyeti ve taraf sıfatı bulunmadığı gibi taraflar arasında geçerli bir tahkim şartı ve davacının usule uygun bir tahkim başvurusu da bulunmadığını, yargılama hukukunun temel ilkesi olan silahların eşitliği ilkesinin ihlal edildiğini, tahkim kararının geçersiz olarak tesis edildiğini, hakem kararının ekinde bulunan Prof.
@@ -123,11 +135,15 @@ SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davacının temyiz isteminin 
 
 ## Yargıtay 15. HD 2015/1303 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/181058300)
+
 Bu durumda mahkemece tanıma ve tenfizi talep edilen hakem kararında hükmolunan alacak miktarının TL karşılığı üzerinden tarifeye göre hesaplanacak nispi ilâm harcının dörtte biri oranındaki peşin harcın hesaplanıp maktu başvurma harcı eklenerek yatırılan başvurma ve maktu ilam harcı mahsup edildikten sonra kalan harcı tamamlamak üzere tanıma ve tenfiz davası davacısına Harçlar Yasası'nın 30. maddesine göre süre verilip, harç eksikliğinin tamamlanması halinde yargılamaya devamla davanın sonuçlandırılması, harcın tamamlanmaması halinde Harçlar Kanunu'nun 30. maddesi ve 6100 sayılı HMK'nın 447/2 maddesi yollamasıyla 150. maddesi gereğince işlem yapılması gerekirken, kamu düzeninden olan harç hususu gözden kaçırılarak eksik harçla açılan davaya devamla sonuçlandırılması doğru olmamış, kararın bozulması uygun bulunmuştur.
 
 SONUÇ: Yukarıda açıklanan nedenlerle davalının temyiz itirazının kabulü ile kararın BOZULMASINA …
 
 ## Yargıtay 13. HD 2012/10349 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/751985300)
 
 Davacı, davalı şirket ile 27.4.1998 tarihinde imzalanan “GSM-Pan Avrupa Mobil Telefon Sisteminin Kurulması ve İşletilmesi ile İlgili Lisans Verilmesine İlişkin İmtiyaz Sözleşmesi”nin, 13.2.2002 tarihinde ve son olarak da, 5398 sayılı kanun gereğince bazı değişiklikler yapılarak 3.7.2005 tarihinde yenilendiğini, sözleşmenin 9. maddesi gereğince, işletmecinin elde edeceği brüt satışların %0.35’inin, Kurum masraflarına katkı payı (KMKP) olarak Hazineye ödenmesi gerektiğini, davalı tarafından “toptan satışlarda distribütörlerine yapılan iskontolar üzerinden KMKP ödemekle yükümlü olmadığı” iddiasıyla kurum aleyhine Milletlerarası Ticaret Odası Tahkim Mahkemesinde (ICC) 15322/JHN/GZ Referans numarası ile dava açıldığını, Hakem Heyetince oyçokluğu ile “Davacının, (1) 10 Mart 2006 tarihli İmtiyaz Sözleşmesi'nin 9. maddesi uyarınca, distribütörlere yapılan toptan satışlarda, satış gerçekleşmeden önce ve fatura düzenlenmeden önce yapılan iskontolar üzerinden KMKP ödemek zorunda olmadığına, (2) 195.000 USD olan tahkim masraflarının davacı ve davalı arasında eşit olarak paylaştırılmasına, her bir tarafın kendi hukuki ve diğer masraflarını karşılamasına, (3) diğer tüm taleplerin reddedilmesine”
 karar verildiğini, söz …
@@ -148,6 +164,8 @@ SONUÇ: Yukarda açıklanan nedenlerle, temyiz edilen hükmün, temyiz eden dava
 
 ## Yargıtay 11. HD 2011/1250 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1014295200)
+
 Davalı vekili, tenfizi istenen kararın yapılan yargılaması sırasında müvekkilinin Türkiye'yedöndüğünü (16.07.2007) ve müvekkiline usulüne uygun tebligat yapılmadığını, kararda alacağın dayanağı olarak gösterilen kredi sözleşmesine kefil olarak imza atmadığını, kredi sözleşmesinin tarafı olan T-Line isimli şirkete hiçbir zaman ortak olmadığını savunarak şartları oluşmayan tenfiz davasının reddini talep etmiştir.
 
 Mahkemece, yabancı mahkeme kararının onanmış örneği ve onanmış tercümesi ile kesinleştiğini gösteren kaşenin ibraz edildiği, Türkiye ile Rusya'nın Yabancı Hakem Kararlarının Tanınması ve Tenfizi Hakkında Newyork Sözleşmesine taraf olduğu, Rusya mahkemesi kararında davalı tarafa usulüne uygun tebligat yapıldığının belirtildiği, kararın konusunun münhasırın Türk Mahkemelerinin yetkisine gören ve kamu düzenine ilişkin hususlardan olmadığı, tenfiz şartları gerçekleşmiş olduğu sonucuna varılarak davanın kabulüne karar verilmiştir.
@@ -162,6 +180,8 @@ SONUÇ: Yukarıda (1) no’lu bentte açıklanan nedenlerle hükmün BOZULMASINA
 
 ## Yargıtay 19. HD 2010/2307 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/813439800)
+
 Davalı vekili, hakemin bağımsızlık ve tarafsızlık ilkelerini, tarafların tahkime gitme amaçlarını ortadan kaldıracak mahiyette yaptığı yargılamada dinlenme hakkının da ihlali suretiyle verdiği kararın kamu düzenine aykırılık teşkil ettiğini belirterek davanın reddi gerektiğini savunmuştur.
 
 Mahkemece, iddia, savunma, Türkiye ve Hakem kararının verildiği yer olan ABD’nin New York Sözleşmesine taraf olmasına, hakem kararının Yabancı Hakem Kararlarının Tanınması ve Tenfizi Hakkındaki New York Sözleşmesine uygun olup, tenfiz talebinin reddi sebeplerini düzenleyen anılan sözleşmenin IV ve V.maddelerinin, MÖHUK’nda belirlenen tenfize engel bir durumun olmamasına, kamu düzenine aykırı bir hal bulunmamasına ve hakem kararının taraflar için henüz bağlayıcı hale gelmediğinin ispat edilememiş olmasına göre davanın kabulüne, ABD’nin ... Şehrinde yapılan yargılama sonunda 29.10.2007 tarihinde verilen hakem kararının tanınması ve tenfizine karar verilmiş, hüküm davalı vekilince temyiz edilmiştir.
@@ -173,6 +193,8 @@ Yabancı hakem kararlarının tenfizine ilişkin mahkeme kararından hakem karar
 SONUÇ:Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 19. HD 2007/5944 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/890568400)
 
 Davalı vekili, Kocaeli Asliye Hukuk Mahkemesi’nin yetkisiz olduğunu, yetkili mahkemenin davalının ikametgahı mahkemesi Gebze Asliye hukuk Mahkemesi olduğunu belirterek yetki itirazında bulunmuş, ayrıca yabancı hakem kararının masraf kısmının kamu düzenine aykırı olduğunu, müvekkilinin yaptığı yargılama giderlerinin sanki Eldra tarafından yapılmış gibi değerlendirildiğini, davacılardan ... ile davalı arasında geçerli bir tahkim şartı bulunmadığını, 29.09.1995 tarihli sözleşmede ...’ın imzasının olmadığını belirterek tenfiz talebinin reddini istemiştir.
 

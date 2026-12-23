@@ -30,6 +30,8 @@ Başvurucular; temyiz talebinde bulunmuş ve uyuşmazlığa ilişkin tahkim şar
 
 ## Yargıtay HGK 2025/584 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1179690000)
+
 Davacı vekili; müvekkili ile ... Limited arasında imzalanan 25.06.1985 tarihli tek satıcılık sözleşmesi ile müvekkilinin ... markalı araçların Türkiye bölgesinde satışı hususunda münhasır yetkili kılındığını, 25.02.2013 tarihli sözleşme ile davalı ...’in ...
 Limited’in 25.06.1985 tarihli sözleşme ile üstlendiği borçları devraldığını, ... grubunun 21.08.2012 tarihli fesih bildirimi ile tek satıcılık sözleşmesini 20.08.2014 tarihi itibariyle şeklen sona erdirmişse de müvekkiliyle 2014-2015 yıllarına ilişkin projeksiyonları paylaşıp markanın Türkiye’deki geleceği hakkında görüş alışverişinde bulunmak gibi eylemleriyle müvekkiliyle çalışmaya devam edeceği yönünde güven oluşturduğunu ve müvekkilinin bu nedenle yatırım yapmaya devam ettiğini, ancak tek satıcılık yetkisini dava dışı şirkete verdiğini, sulh görüşmelerinde müvekkilinin haklı talepleri kabul edilmediği gibi International Council For Commercial Arbitration (ICCA) nezdinde bir tahkim davası açılıp Türk Mahkemelerinde de iki ayrı tedbir talep edildiğini, taraflar arasında tahkim sözleşmesi yapma iradelerinin olmadığını, sözleşmenin sadece İngilizce yapıldığını, tahkim şartının tahkim iradesinin açık ve kesin ortaya konulmamış olması nedeniyle geçersiz olduğunu, zira tahkim şartının hemen akabindeki maddede İngiliz mahkemelerinin yetkisi tanındığından tahkim şartının açık ve tereddütsüz olmadığını ve geçerli kabul edilemeyeceğini, tahkim itirazında amacın müvekkilini denkleştirme
 tazminatı hakkından mahrum bırakmak olduğunu, 5718 sayılı Milletlerarası Özel Hukuk ve Usul Hukuku Hakkında Kanun'un (MÖHUK) 6. maddesi gereğince de 6102 sayılı Türk Ticaret Kanunu'nun (TTK)’nın 122. maddesinin uygulanmaması sonucunu doğuracak tahkim şartının geçersiz olacağını, müvekkilinin denkleştirme tazminatına hak kazandığını ileri sürerek şimdilik; TTK’nın 122. maddesi uyarınca 100.000,00 TL’nin tahsiline, müvekkilinin ödemek zorunda kaldığı ve hâlen yükümlülük tehlikesi altında bulunduğu tazminatlar sebebiyle rücuen ödenmesi gereken tazminat miktarının tespiti ile 100.000,00 TL’sinin tahsiline, yedek parça stokunun davalı yanca geri alınması gerektiğinin tespiti ile 23.314,00 İngiliz Sterlininin tahsiline, anılan meblağlara davalıya gönderilen 01.10.2014 ihtarname tarihinden itibaren 3095 sayılı Kanuni Faiz ve Temerrüt Faizine İlişkin Kanun'un (3095 sayılı Kanun) 2/2 ve 4/A maddeleri gereğince temerrüt faizi işletilmesine karar verilmesini talep etmiştir.
@@ -55,6 +57,8 @@ Davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının yukarı
 
 ## Yargıtay HGK 2015/2020 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/114692000)
+
 Davalı, Hakem Heyetince verilmiş olan kararın iptalini gerektirecek şartların mevcut olmadığını, kararda kamu düzenine aykırı bir hususun da bulunmadığını, Tahkim Heyeti üyelerinin dallarında uzman kişiler olduğunu, tarafların uyuşmazlığın çözümünde devlet yargısı yerine milletlerarası tahkimi seçmiş olmaları nedeniyle davacının, karara bağlanmış bir uyuşmazlığı yeniden yargılama konusu yapamayacağını savunarak, Milletlerarası Ticaret Odası Tahkim Kararının iptaline yönelik talebin reddini dilemiştir.
 
 …
@@ -74,6 +78,8 @@ Taraflar tahkim sözleşmesinde, tahkim yargılamasının tabi olacağı hukuku 
 SONUÇ: Davacılar vekillerinin temyiz itirazlarının kabulü ile, direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı BOZULMASINA …
 
 ## Yargıtay 11. HD 2025/4827 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1177477600)
 
 Davacı vekili dava dilekçesinde; müvekkili şirket ile davalının 25.06.1985 tarihli bayilik sözleşmesi akdettiğini ve bu kapsamda davalının ... araçlarını ve bu araçlara ilişkin yedek parçaları satmak ve bunların servis hizmetini gerçekleştirmek için Türkiye distribütörü olarak atandığını, ... Cars Export Limited'in unvanının, daha sonra 30.03.2012 tarihinde ... Land ... ... Limited olarak değiştiğini, ... Land ... grubunun iç yapısındaki değişiklik nedeniyle ... Land ... ... Limited'in ihracat işini ana şirketi olan ... şirketine devrettiğini, bu kapsamda ... Land ... ... Limited, davalı ... Limited Şirketi ve müvekkili ...'in 25.02.2013 tarihinde yazılı bir yenileme sözleşmesi akdettiğini, söz konusu sözleşme ile ... Land ... ...
 Limited'in bayilik sözleşmesinden doğan tüm hak, borç ve yükümlülüklerini olduğu gibi müvekkili ...'e devrettiğini, bayilik sözleşmesi uyarınca davalı şirkete araç ve parçalar temin edildiğini, ancak davalı tarafından faturalanan araçlardan doğan 778.129,23 euro ve faturalanan parçalardan kaynaklanan 259.778,21 euronun müvekkili şirkete ödenmediğini, bayilik sözleşmesinin müvekkili tarafından 21.08.2012 tarihinde bir fesih bildirimi gönderilmek suretiyle feshedildiğini, sözleşmenin 20.08.2014 tarihi itibarıyla sona erdiğini, müvekkili şirketin bu tarihten sonrası için başka bir firma ile yeni bir distribütörlük sözleşmesi akdettiğini, taraflar arasındaki bayilik sözleşmesinin davalı şirketin kabulünde olduğu üzere 20.08.2014 tarihi itibarıyla sona ermiş olmasına rağmen davalı şirketin bayilik sözleşmesinin 10/(A)(iii) maddesi ile kendisine getirilen "Sözleşmenin sona ermesini müteakip derhal ve bunun ardından sürekli olarak ürünlerin ya da ... araçlarının adlarının baş harflerinin ya da cihazlarının veya bunlarla karıştırılabilecek her türlü ad, ilk harfler ya da cihazların kullanımını durduracağı" yönündeki yükümlülüğü ile yine bayilik sözleşmesinin 10/(A)(iv)maddesi ile kendisi
@@ -99,6 +105,8 @@ VI.SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazlar�
 
 ## Yargıtay 11. HD 2024/5542 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1064685100)
+
 Davacı vekili dava dilekçesinde; müvekkili şirket ile davalı şirket arasında düzenlenen tek satıcılık sözleşmesinin davalı tarafça gereği gibi ifa edilmediğini, bu kapsamda müvekkili tarafından haklı nedenle feshedilen sözleşme kapsamında müvekkilinin oluşan olumlu zararının fazlaya ilişkin hakları saklı kalmak koşuluyla şimdilik 501.000,00 TL olarak davalıdan tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -114,6 +122,8 @@ Davalı vekili cevap dilekçesinde; taraflar arasında düzenlenen sözleşmenin
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2023/1762 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/931211300)
 
 Davacı vekili dava dilekçesinde; müvekkili ile Jaguar Cars Exports Limited arasında imzalanan 25.06.1985 tarihli tek satıcılık sözleşmesi ile davacının Jaguar markalı araçların Türkiye Bölgesinde satışı hususunda münhasır yetkili kılındığını, 25.02.2013 tarihli sözleşme ile davalı ...’in Jaguar Cars Exports Limited’in 25.06.1985 tarihli sözleşme ile üstlendiği borçları devraldığını, Jaguar grubunun 21.08.2012 tarihli fesih bildirimi ile tek satıcılık sözleşmesini 20.08.2014 tarihi itibariyle şeklen sona erdirmişse de müvekkille çalışmaya devam edeceği yönünde güven oluşturduğunu, ne var ki neticede tek satıcılık yetkisini dava dışı şirkete verdiğini, sulh görüşmelerinde müvekkilinin haklı taleplerinin kabul edilmediği gibi ICC nezdinde bir tahkim davası açılıp Türk Mahkemelerinde iki ayrı tedbir talep edildiğini, müvekkilinin denkleştirme tazminatına hak kazandığını, sözleşme ilişkisinin devamı esnasında satılan ürünlerdeki teknik aksaklıklar sebebiyle açılan davalarda müvekkilinin 425.338,58 TL ödemek zorunda kaldığını, sözleşmenin sona ermesi ile birlikte müvekkilinin stoklarında kalan ve artık bulundurulmaları müvekkilinin ekonomik çıkarlarına hizmet etmeyen toplam 5.594 kalem
 yedek parça/ stok ürünlerin davalı tarafından geri alınması gerektiğini ileri sürerek şimdilik 6102 sayılı Türk Ticaret Kanunu’nun (6102 sayılı Kanun) 122 nci maddesi uyarınca 100.000,00 TL’nin tahsilini, müvekkilinin ödemek zorunda kaldığı ve halen yükümlülük tehlikesi altında bulunduğu tazminatlar sebebiyle rücuen ödenmesi gereken tazminat miktarının tespiti ile 100.000,00 TL’nin tahsilini, yedek parça stokunun davalı yanca geri alınması gerektiğinin tespiti ile 23.314,00 İngiliz Sterlininin tahsilini, anılan meblağlara 01.10.2014 tarihinden itibaren 3095 sayılı Kanuni Faiz ve Temerrüt Faizine İlişkin Kanunda (3095 sayılı Kanun) öngörülen temerrüt faizi işletilmesini talep etmiştir.
@@ -138,6 +148,8 @@ Ancak sözleşmede açıkça anlaşmanın tüm hususlarda İngiliz Hukukuna tabi
 
 ## Yargıtay 6. HD 2022/4699 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/839164900)
+
 İlk derece mahkemesince tedbir kararı verilmesinin ardından, taraflar arasındaki sözleşme ile belirlendiği şekilde Milletlerarası Ticaret Odası (ICC) Uluslararası Tahkim Mahkemesinde (International Court Of Arbitration) dava açılmıştır. İhtiyati tedbir talebine itiraz edilmesi üzerine, mahkemece itirazın asıl uyuşmazlığa bakan yabancı hakem heyeti tarafından değerlendirilmesi gerektiğine karar verilmiştir.
 
 …
@@ -152,6 +164,8 @@ Milletlerarası tahkim açısından, tahkim yerine bağlanan çok daha önemli h
 
 ## Yargıtay 19. HD 2020/568 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/582862400)
+
 Davalı vekili, davalı şirketin ticari faaliyet yerinin ... adresi olması nedeniyle davada yetkili mahkemenin ... Mahkemeleri olduğunu, sözleşmeye konu kömür bedelinin ödendiğini, kömürün vasat halde olduğunun mahkeme aracılığı ile tespit edildiğini, ...'nın ... Çimento'nun yetkilisi olmayan kişi tarafından imzalanan ve taslak niteliğindeki geçersiz belgeye dayanılarak kömürün fazla kalorili olduğu ve prime hak kazandığı iddiası ile tahkim yoluna başvurduğunu, Londra'da verilen hakem kararının dayanağını oluşturan tahkim şartının sözleşmenin imzalandığı tarih itibari ile şirketin yetkili temsilcisi tarafından imzalanmaması nedeniyle geçersiz olduğunu, olsa dahi şirket temsilcisinin tahkim anlaşması yapabilmesi için özel yetkisinin bulunması gerektiğini, taraflar arasında satım ilişkisinin dayanağını FLM-SCMNT-1/2012 nolu sözleşmenin oluşturmadığını, sözleşmedeki tahkim kaydından Londra Mahkemelerine mi Londra'da tahkime mi gidileceğinin açık olmadığını, tahkim yargılaması sırasında yapılan tebligatların usulsüz olduğunu, hakemin tahkim kaydının geçersizliğine ilişkin olarak ... Çimento tarafından ileri sürülen iddiayı karara bağlamadığını, tahkim yargılaması sırasında ...
 Çimento tarafından ibraz edilen belgelerin dikkate alınmadığını ve böylece savunma haklarının ihlal edildiğini,davacının haksız ve hileli davranışları ile Türk Mahkemelerinin yargılama yetkisini bertaraf etmeye çalıştığını, MÖHUK'un 62. maddesine aykırı olduğunu savunarak hakem kararının tenfizi talebinin reddini talep etmiştir.
 
@@ -165,6 +179,8 @@ olmadığına ilişkin itirazın New York Konvansiyonu hükümlerine göre belir
 Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere ,delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle muhakeme hukukuna ve maddi hukuka uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 19. HD 2020/154 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/581699400)
 
 Davacı vekili, taraflar arasındaki uyuşmazlıkla ilgili olarak ... Ticaret Odasının 2010/6 sayılı dosyası kapsamında verilen hakem heyeti kararının iptali için açılan davanın Yargıtay incelemesinden geçerek kesinleştiğini, kesinleşmiş olan karara ilişkin olarak bakiye tazminat alacağının bulunduğu iddiası ile bu kez davalı tarafından yeniden başvuru yapıldığını ve 2016/6 sayılı ve 18.04.2017 tarihli nihai hakem kararının verildiğini, ilk açılanın kısmi dava değil tam dava olduğunu, bu nedenle tahkim ile ek dava açma haklarının bulunmadığını ek dava istemli 2016/6 sayılı kararda hakem heyetince tahkim şartı yokluğuna ilişkin itirazların incelenmeden karar verildiğini, taraflar arasında ki sözleşmenin eser sözleşmesi olduğunu ve 5 yıllık zamanaşımına tabii olduğunu,temerrüt tarihinin ek dava talebini içeren 29.07.2016 tarihli ihtarname olması gerekirken dönme tarihi olan 14.04.2010 tarihinin kabul edilmesinin yasal olmadığını, tahkim şartının 2010/6 saylı kesin hakem kararı ile tüketildiğinden geriye dönük ek dava ile talep hakları olmadığını belirterek 18.04.2017 tarihli hakem heyeti kararının iptalini talep ve dava etmiştir.
 

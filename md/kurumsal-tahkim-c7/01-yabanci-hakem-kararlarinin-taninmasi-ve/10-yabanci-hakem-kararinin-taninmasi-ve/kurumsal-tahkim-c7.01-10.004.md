@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Ankara BAM 31. HD 2026/80 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1192637900)
+
 Davacı vekili, taraflar arasında 24/03/2021 tarih ve 303 sayılı sözleşme ile iki adet ... paketleme makinesi, iki adet Telinmatik otomatik bisküvi besleme makinesi, iki adet yan dikiş yapıştırma cihazı ve bir adet sekiz metre uzunluğunda bisküvi konveyöründen oluşan bisküvi makinesinin müvekkili şirkete satışı konusunda anlaşıldığını, davalı tarafın sözleşmeye ilişkin yükümlülüklerini tam olarak yerine getirmemesi sebebiyle, müvekkili firma tarafından Ukrayna Ticaret ve Sanayi Odası Uluslararası Ticaret Tahkim Mahkemesi' ne dava açtığının mahkemenin 19/07/2023 tarihli kararı ile müvekkili şirketin davalı aleyhine açmış olduğu dava kabul edildiğini, Ukrayna Ticaret ve Sanayi Odası Uluslararası Ticaret Tahkim Mahkemesi' nin kararında davalının müvekkili şirkete 209.661,46 EURO ödemesine hükmedildiğini, yabancı mahkeme kararının Türkiye'de tanınması ve hükmün cebri icraya konulabilmesi için tenfizine karar verilmesi gerektiğini, bu nedenlerle Ukrayna Ticaret ve Sanayi Odası Uluslararası Ticaret Tahkim Mahkemesi tarafından verilen kararın Türkiye'de de geçerli olabilmesi için tenfiz ve tanınmasının karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili ; sözleşme gereğince müvekkilinin makineyi imal ederek, davacıya teslim ettiğini, ancak davacının makinenin teslimi sonrasında ödemesi gereken 22.500,00 EURO borcunu ödemediğini, 24.02.2022 tarihinde Ukrayna ile Rusya arasında savaş başladığını, davacının savaşı da bahane ederek makineyle ilgili bazı sorunların olduğunu müvekkiline ifade ettiğini, bunun üzerine makinede bir sorun olmadığını göstermek amacıyla müvekkilinin Ukrayna'ya (Lviv şehrine) giderek makineleri çalıştırarak ürenim yaptığını ve bir sorun olmadığını gösterdiğini, savaş ortamı nedeniyle davacının makineyi çalıştıracak uzman bulamadıkları için makineyi çalıştıramadıklarını, bunun üzerine müvekkili şirket aleyhine Ukrayna Sanayi ve Ticaret Odası bünyesinde yer alan Uluslararası Ticaret Tahkim Mahkemesi'ne başvurduğunu, 291/2022 sayılı ve 19/07/2023 tarihli hakem kararının tanınması ve tenfizi talebinin redde gerektiğini, Ukrayna'da savaş ortamında ve olağanüstü yönetim nedeniyle mahkeme bağımsızlığının bulunmadığı bir ortamda hakem yargılaması yapılmasının düşünülemeyeceğini, müvekkili firmanın adil yargılanma hakkının hukuki dinlenilmesi hakkının ihlal edilmesine neden olacağını, hakem kararının en
@@ -42,6 +44,8 @@ Toplanan deliller ve dosya içeriğine göre, taraflar arasında imzalanan sözl
 Davalı vekilinin istinaf başvurusunun HMK'nın 353/1-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Kayseri BAM 6. HD 2025/1298 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1156287800)
 
 Davacı vekili dava dilekçesinde özetle; Müvekkili şirket ile tedarikçi davalı şirket arasında 17/07/2019 tarihli ... numaralı sözleşmenin akdedildiğini, müvekkilinin sözleşme doğrultusunda 1.997.169,21 Euro tutarında ödeme yaptığını, ancak davalının mal tesliminden kaçındığını bunun üzerine Moskova Tahkim Mahkemesi'ne başvurulduğunu ve Moskova Tahkim Mahkemesi'nin A-41-100183/22 dosya numaralı 12.04.2024 tarihli kararı ile davalının 641.997,08 EUR ve 200.000 Rus Rublesini ödemesine karar verildiğini, kararın kesinleştiğini ileri sürerek, Moskova Tahkim Mahkemesi'nin A-41-100183/22 dosya numaralı 12.04.2024 tarihli kararının tanıma ve tenfizine karar verilmesini talep ve dava etmiştir.
 
@@ -69,6 +73,8 @@ KAYSERİ 2. ASLİYE TİCARET MAHKEMESİ'nin istinafa konu edilen 25/03/2025 tari
 
 ## İstanbul BAM 16. HD 2025/1126 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1169577300)
+
 DAVA: Davacı vekili dava dilekçesinde; ABD de mukim davacı şirket ile davalılar arasındaki sözleşmeler kapsamında, lakin davalılardan ... adına Türkiye'de tescilli müvekkili şirketin Türkiye’de hak sahibi olduğu markalarla ilgili olarak çıkan ihtilafın çözümü amacı ile davacının MEKSİKA Milletlerarası Ticaret Odası Milletlerarası Tahkim Divanı’na başvurduğunu, başvurunun ...
 Esas numarası ile kaydedildiğini, tahkim kuralları uyarınca, tarafların katılımları ile yapılan yargılama sonucunda 13 Haziran 2019 günü nihai karar verildiğini, Hakem Kararının taraflara tebliğ edilerek usule uygun şekilde kesinleştiğini ve bağlayıcılık kazandığını, kesinleşen Tahkim Kararının Türkiye’de infazının sağlanması bakımından işbu kararın tanıma ve tenfiz edilmesinin gerekli olduğunu belirterek, MEKSİKA Milletlerarası Ticaret Odası Milletlerarası Tahkim Divanı tarafından atanan Hakem tarafından tesis olunan Esas:... numaralı, 13 Haziran 2019 tarihli kesinleşmiş kararın tanınmasına ve tenfizine, kararın kesinleşmesine müteakip kararın tanınıp tenfiz olduğu hususunun Yabancı Hakem kararının altına yazılarak mühürlenip imzalanmasına, her türlü yargılama gideri ve vekalet ücretinin karşı tarafa yükletilmesine, her türlü talep ve dava hakları saklı kalmak kaydı ile karar verilmesini talep ve dava etmiştir.
 
@@ -91,6 +97,8 @@ H Ü K Ü M: Yukarıda açıklanan gerekçe ile: 1-6100 sayılı HMK.'nın 353/1
 
 ## İzmir BAM 17. HD 2024/2275 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1109219500)
+
 DAVA:
 Davacı vekili dava dilekçesinde özetle; davacının Almanya'da faaliyet gösteren bir banka olduğunu, davalının bankadan kendisine ait işyeri için ticari işletme kredisi kullandığını, bu kredinin ödenmediğini, davalının kredinin kullanımını sağlamak amacı ile nitelikli dolandırıcılık suçunu işlediğini, bu haksız fiile dayalı olarak bankanın alacağının oluştuğunu, davacı tarafından davalıya karşı Würzburg Asliye Hukuk Mahkemesi'nin İN 618/07 sayılı dosyası ile haksız fiilden doğan alacak davasının açıldığını, bilahare müvekkilince davalı hakkında Würzburg Sulh Hukuk Mahkemesi İflas Mahkemesi'nin 1 IN 618/07 sayılı dosyası ile iflas davası açıldığını, yapılan yargılama sonucunda ...'ın iflasına hükmedildiğini, kararın kesinleştiğini, müvekkili tarafından iflas masasına kredi sözleşmesinden ve kasten işlenen haksız fiilden dolayı 2.341.915,47-EURO alacak bildirildiğini, ancak iflas memuru tarafından icra edilebilir alacak miktarı olan 1.345.759,87-EURO olarak tespit edildiğini, geri kalan talebin müvekkili tarafından çekilmek zorunda kalındığını, sonuç olarak müvekkilinin 1.345.759,87-EURO alacağı olduğuna hükmedildiğini bu alacağın kesinleştiğini, ancak icra dairesine başvurulmadan önce
 tenfiz davasının açılmasının gerektiğini, taraflarınca Würzburg Sulh hukuk Mahkemesinin 1 IN 618/07 sayılı dosyası ile hükmedilen iflas kararı ile kesinleşen 1.345.759,87-EURO alacaklarının tahsili için icra müdürlüğüne başvurması gerekeceğinden, Würzburg Sulh Hukuk Mahkemesi İflas Mahkemesi'nin 1 IN 618/07 sayılı dosyasının 01.01.2008 tarihli kararının tenfizine karar verilmesini talep etmiştir.
@@ -112,6 +120,8 @@ B-İzmir 3. Asliye Ticaret Mahkemesinin 27/09/2024 Tarih, 2024/221 Esas ve 2024/
 
 ## İstanbul BAM 43. HD 2024/1536 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1087291400)
+
 DAVA: Davacı vekili dava dilekçesinde özetle; davacı şirket ile karşı taraf arasında imzalanan 21 Şubat 2020 tarihli Toptan Türk Asit Yağının CIF Satışına ilişkin sözleşmeden kaynaklı uyuşmazlık hakkında sözleşmede düzenlendiği üzere tahkim kuruluna tazminat talebinde bulunuluğunu ve karar verildiğini, taraflar 21 Şubat 2020 tarihli Toptan Türk Asit Yağının CIF Satışına ilişkin sözleşmede belirtildiğini ve uyuşmazlık çıkması halinde tahkim yoluna başvuracaklarını belirlemiş olduklarını, bunun üzerine satıcı taraf olan ... Yağ Sanayi Anonim Şirketi işbu satımdan kaynaklı olarak davacı şirket aleyhine tazminat talebi için Fosfa Tahkim kuruluna başvurduğunu, tahkim kurulunun yaptığı inceleme neticesinde;
 
 …
@@ -130,6 +140,8 @@ Bu nedenle eldeki uyuşmazlık yönünden tüm yargılama safhalarının heyetç
 KARAR: Yukarıda açıklanan nedenlerle: 1-Davalı vekilinin istinaf başvurusunun KABULÜ İLE, istinaf incelemesine konu İlk Derece Mahkemesi kararının HMK'nın 353(1)a-6 maddesi uyarınca USULDEN KALDIRILMASINA …
 
 ## İstanbul BAM 43. HD 2024/1367 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1072270400)
 
 DAVA: Davacı vekili dava dilekçesinde özetle; taraflar arasındaki uyuşmazlığın ticari satım ilişkisinden kaynaklandığını, bu durumda tarafların tacir olmasına, uyuşmazlığın ticari işten kaynaklanmasına göre davaya bakmakla görevli mahkeme Asliye Ticaret Mahkemesi olduğunu, davanın yabancı mahkeme ilamının tanınması ve tenfizi istemine ilişkin olduğunu, yabancı mahkemece, davacı bankanın davalının cari hesabı üzerinden tanzim ederek kredi kullandırdığı, …
 
@@ -150,6 +162,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle: Davalı vekilinin istinaf başvurusunu
 
 ## İzmir BAM 17. HD 2024/1323 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1059503000)
+
 DAVA: İhtiyati tedbir talep eden davacı vekili, yargılamanın yenilenmesi talepli dilekçesinde özetle; dile getirdiği iddia ve gerekçeler ile kesinleşen ilamın tamamen değiştirilerek asıl davada, davanın kabulüne, birleşen davada, davanın reddine karar verilmesini talep etmekle birlikte, …
 
 …
@@ -162,6 +176,8 @@ Yargıtay 11.Hukuk Dairesinin 2022/1788 esas, 2023/2088 karar sayılı ilamı il
 İzmir 7. Asliye Ticaret Mahkemesinin 05/06/2024 tarih, 2024/336 Esas ve 2024/310 Karar sayılı dosyasında ilamın icrasının durdurulması talebinin reddine ilişkin olarak verilen karar usul ve esas yönünden hukuka uygun bulunduğundan ihtiyati tedbir talebinin reddine itiraz eden asıl dosyada davacı, birleşen dosya davalı vekilinin istinaf kanun yolu başvurusunun HMK'nın 353/1-b-1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 14. HD 2024/785 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1032055600)
 
 Taraflar arasındaki "İşbirliği Sözleşmesinin" Apostille şerhli aslının ve yeminli lercüman tarafından yapılmış Türkçe tercümesinin dosyada bulunduğu ve bu Sözleşmenin 10 uncu maddesinde yazılı geçerli bir tahkim şartının yer aldığı, Tarafların tahkim anlaşması yapma ehliyetlerinin olduğu ve geçerli bir tahkim anlaşması bulunduğu, davalının ICC tahkim yargılamasında davacı olduğu ve hakemlik prosedüründen usulüne uygun haberdar olduğu, hakem kararının taraflar arasındaki " işbirliği sözleşmesinden" kaynaklandığı, hakemlerin yetkileri dahilinde karar verdiği, tahkim prosedürünün taraflar arasındaki sözleşmeye uygun olarak yürütüldüğü, verilen kararın ICC tahkim kurullarının 34/6 maddesi gereği tarafları için bağlayıcı olduğu, uyuşmazlığın tahkime elverişli olduğu, hakem kararının kamu düzenine aykırı olmadığı, dolayısıyla New York sözleşmesinin 5. Maddesinde aranan tüm tenfiz şartlarında mevcut olduğu, dava konusu ICC Hakem Kararının tanınması ve tenfizinin mümkün olduğu ... " gerekçesiyle, davanın kabulüne ile dava konusu 19.01.2017 tarihli,... kararının tanınmasına ve tenfizine karar verilmiştir. Bu karara karşı, davalı vekilince istinaf başvurusunda bulunulmuştur.
 

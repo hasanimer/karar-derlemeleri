@@ -33,6 +33,8 @@ bendinde 6326 sayılı Petrol Yasası'nın 6. ve 116. maddelerinde değişiklik 
 
 ## Danıştay İDDK 2021/2789 E., 2022/3872 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/938520000)
+
 Dairelerinin 25/02/2020 tarihli ara kararıyla uyuşmazlığın çözümlenebilmesi için gerekli görüldüğünden, davacı şirketten; imtiyaz sözleşmesinin imzalandığı tarih olan 28/10/1998 tarihinden itibaren imtiyaz sözleşmesinin yürütülmesi için davalı idare tarafından yerine getirilmesi gereken hangi yükümlülükler bulunduğunun sorulmasına ve bu yükümlülüklerin yerine getirilmediği ya da eksik yerine getirildiği iddia ediliyorsa bunların liste hâlinde ayrı ayrı belirtilmesinin istenilmesine, davalı idarelerden; imtiyaz sözleşmesinin imzalandığı tarih olan 28/10/1998 tarihinden itibaren imtiyaz sözleşmesinin yürütülmesi için davacı şirket tarafından yerine getirilmesi gereken hangi yükümlülükler bulunduğunun sorulmasına ve bu yükümlülüklerin yerine getirilmediği ya da eksik yerine getirildiği iddia ediliyorsa bunların liste hâlinde ayrı ayrı belirtilmesinin istenilmesine, taraflardan;
 4501 sayılı Kanun'dan yararlanmak için yapılan başvuru sonrasında yapılan müzakereler sırasında tarafların, imtiyaz sözleşmesi ile ilişkisi kurularak, hangi hak ve yükümlülüklerin yerine getirilmesini engellediğinin, uyuşmazlıkların hangi noktalar üzerinde çıktığının ve bu uyuşmazlıkların çözümü konusunda her bir tarafa düşen yükümlülüklerin sorulmasına, bu çerçevede üstlenilen yükümlülüklerden hangilerinin yerine getirilmediğinin ya da eksik yerine getirildiğinin liste hâlinde belirtilmesinin istenilmesine, taraflar arasında imzalanan imtiyaz sözleşmesi ile tarafların Bakanlar Kuruluna sunulması için üzerinde mutabık kaldığı uygulama sözleşme taslağının, yeniden müzakere sonunda Bakanlık tarafından davacı şirkete imzalanmak üzere gönderilen uygulama sözleşmesi taslağının ve davacı şirket tarafından en son Bakanlığa paraflanarak gönderilen uygulama sözleşmesi taslağının hangi maddelerinin farklı olduğunun, hangi maddelerde uzlaşılamadığının, uzlaşılamayan maddelerin ileri sürülme ve kabul edilmeme gerekçeleri ile birlikte tablo hâlinde istenilmesine, …
 
@@ -50,6 +52,8 @@ Davacı şirketin gerek temyiz dilekçesinde gerekse davalı idarelerin temyiz t
 Kısmen davanın reddi, kısmen iptal yolundaki Danıştay Onüçüncü Dairesinin temyize konu 16/06/2021 tarih ve E:2020/276, K:2021/2266 sayılı kararının ONANMASINA …
 
 ## Danıştay İDDK 2021/2781 E., 2022/3874 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/938684000)
 
 Davacı tarafından, Bakanlığın talepleri doğrultusunda hazırlanıp parafe edilen ve Bakanlar Kuruluna da sunularak onaylanmış olan Uygulama Sözleşmesi'ne rağmen Bakanlığın sözleşmeyi tekrar müzakereye açtığı ve mâkul ölçüleri aşan başka taleplerde bulunduğu, bu süreçte 4628 sayılı Kanun'un yürürlüğe girdiği, Bakanlığın 4501 sayılı Kanun'da sözleşmelerin müzakeresi için öngörülen üç aylık sürenin dolmasına dört gün kala daha önce üzerinde mutabık kalınan sözleşme yerine farklı hükümleri içeren yeni bir uygulama sözleşmesini parafe etmek üzere taraflarına gönderdiği, kendilerinin daha önceki hükümlerden farklı hususları içeren kısımları çıkartmak suretiyle sözleşmeyi parafe edip 27/04/2001 tarihinde Bakanlığa gönderdiklerini, ancak Bakanlığın 31/05/2001 tarih ve 8094 sayılı yazısıyla Uygulama Sözleşmesi üzerinde mutabık kalınamadığını bildirdiği, bu nedenle davalı idarelerin kusurlu davrandıklarını ileri sürdüğü;
 
@@ -73,6 +77,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Danıştay Onüçünc
 
 ## Danıştay 13. D. 2023/3623 E., 2025/1917 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182783800)
+
 08/10/2001 tarihli Protokol'de, (düşünce verilen bu dosyada davacının iddiasına dayanak olarak gösterdiği ve dava açtığı Protokol'dür.) idarenin genel şart olarak, 4628 sayılı Kanun'un Geçici 8. maddesinde öngörüldüğü şekilde santrallerin en geç 2002 yılı sonu itibarıyla işletmeye geçeceği, bu tarih itibarıyla işletmeye geçmeyen projelere sağlanan Hazine garantilerinin kendiliğinden hükümsüz olacağı belirtildikten sonra, şirketlerin daha önce Bakanlık ile uzlaşmış oldukları elektrik satış tarifesinde herhangi bir artışa neden olacak değişiklik talebinde bulunmayacakları, sağlanacak kredilerin vadesinin (kullanım+geri ödeme) asgari 4 yıl olacağı, dokümanların belirtilen çerçevede revize edilmesinden sonra garantör sıfatıyla Hazine Müsteşarlığı görüşünün alınacağı vurgulanmış ve ayrıca nihaî karar verilmek üzere Hazine Müsteşarlığı tarafından Bakanlar Kurulu'nun onayına sunulacak garanti prensipleri ile ilgili olarak, Enerji Satış Anlaşmasından (ESA) kaynaklanan ödeme yükümlülükleri için Hazine garantisinin, ticarî işletmeye alınma tarihinden itibaren ilk 10 yıllık süre için Türkiye Elektrik Ticaret ve Taahhüt A.Ş.
 (TETAŞ) Genel Müdürlüğü'nün Enerji Satış Anlaşmasından kaynaklanan ödeme yükümlülüklerinin tamamını, sonraki dönemde ise TETAŞ'ın rüçhan hakkı saklı kalmak kaydıyla, sadece fiilen teslim aldığı enerjinin bedelini kapsayacağı, 2002 yılı sonuna kadar işletmeye geçmeyen ve bu nedenle Hazine garantileri geçersiz olan projelerle ilgili olarak belirtilen şartlarda TETAŞ tarafından enerji alımının devam edeceği, ancak TETAŞ'ın alım taahhüdünün en geç 2012 yılında sona ereceği öngörülmüştür.
 
@@ -86,6 +92,8 @@ Davacı ile davalı Enerji ve Tabii Kaynaklar Bakanlığı arasında 3096 sayıl
 (TETAŞ) Genel Müdürlüğünün Enerji Satış Anlaşmasından kaynaklanan ödeme yükümlülüklerinin tamamını, sonraki dönemde ise TETAŞ'ın rüçhan hakkı saklı kalmak kaydıyla, sadece fiilen teslim aldığı enerjinin bedelini kapsayacağı, 2002 yılı sonuna kadar işletmeye geçmeyen ve bu nedenle Hazine garantileri geçersiz olan projelerle ilgili olarak belirtilen şartlarda TETAŞ tarafından enerji alımının devam edeceği, ancak TETAŞ'ın alım taahhüdünün en geç 2012 yılında sona ereceği öngörülmüştür.
 
 ## Danıştay 13. D. 2022/4062 E., 2023/6524 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1043246200)
 
 5411 sayılı Bankacılık Kanunu'nun 134. maddesinin beşinci fıkrasında, Fon alacaklarının tahsilini teminen, 6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanun hükümleri uyarınca haczedilen aktif değerler ile lisans, ruhsat ve imtiyaz sözleşmelerinden doğan haklar ve bu varlıkların feri veya mütemmim cüzü niteliğindeki sözleşmelerden doğan, ancak başlı başına iktisadî değeri olmayanlar da dahil olmak üzere diğer tüm hak ve varlıkları bir araya getirerek, ticarî ve iktisadî bütünlük oluşturarak alıcısına geçişini sağlayacak şekilde satışına, hacizli malların birden fazla borçluya ait olması ve/veya birden fazla alacaklının haczi olması hâlinde de satışı yaptırmaya, ihale bedelinin ödenme şeklini, para birimini, alıcıların sahip olması gereken şartları, ödeme tarihini ve ihalenin sair usûl ve esasları ile satış şartlarını 6183 sayılı Kanun hükümlerine bağlı olmaksızın belirlemeye, satışa konu ticarî ve iktisadî bütünlüğü alacağına mahsuben satın almaya, satışa konu varlıkların ait olduğu şirketlerin teknik bilgi, yazılım, donanım, ekipman, mal ve hizmet alımından doğan geçmiş dönem borçlarını ihale bedelinden ödemeye veya ihale alıcısına ödetmeye Fon Kurulu'nun yetkili olduğu
 ifade edilmiştir.
@@ -101,6 +109,8 @@ Dosyanın incelenmesinden, İdare Mahkemesince davanın reddine karar verilerek 
 
 ## Danıştay 13. D. 2021/4099 E., 2023/3758 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1031618000)
+
 Elektrik iletim hizmetinin tekel niteliğinde bir kamu hizmeti olduğu, bu hizmetin bir yasal tekel olan TEİAŞ tarafından gerçekleştirildiği, elektrik dağıtım hizmetinin ise bölgesel tekel niteliğinde bir kamu hizmeti olduğu ve lisanslı dağıtım şirketleri tarafından yerine getirildiği, iletim kamu hizmetinin elektrik dağıtım şirketleri açısından bir zorunlu unsur niteliğinde olduğu ve bu hizmetin TEİAŞ ile dağıtım şirketleri arasında akdedilen sistem kullanım ve bağlantı anlaşmaları ile gerçekleştirildiği, bu sözleşmelerin bir kamu hizmetinin ifası amacıyla, kamu tüzel kişisi, doğal tekel TEİAŞ ile iletim sistemi yürüttüğü faaliyet açısından zorunlu unsur olan dağıtım şirketleri arasında akdedildiği, diğer taraftan, RES Katkı Payı Anlaşması'nın ise, Enerji Piyasası Düzenleme Kurumu onayına tâbi olması, anlaşma metninin Yönetmelik ekinde yer alması ve anlaşma metninin taraflarca değiştirilmesinin mümkün olmaması nedeniyle ticarî anlaşma olmadığı anlaşılmaktadır.
 
 Rüzgâr Enerjisine Dayalı Üretim Tesisi Kurmak Üzere Yapılan Lisans Başvurularına İlişkin Yarışma Yönetmeliği’nin, 20/02/2001 tarih ve 4628 sayılı Elektrik Piyasası Kanunu çerçevesinde, rüzgâr enerjisine dayalı üretim tesisi kurmak üzere yapılmış lisans başvurularından aynı bölge ve/veya aynı trafo merkezi için birden fazla başvurunun bulunması durumunda, sisteme bağlanacak olanı/olanları belirlemek için yapılacak yarışmanın ve yarışma sonunda belirlenen Rüzgâr Enerjisine Dayalı Elektrik Üretim Santrali Katkı Payının ödenmesine ilişkin usûl ve esasların belirlenmesi amacına yönelik olduğu ve 4628 sayılı Elektrik Piyasası Kanunu'nun 3. maddesinin beşinci fıkrasına dayanılarak hazırlandığı görülmektedir.
@@ -110,6 +120,8 @@ Rüzgâr Enerjisine Dayalı Üretim Tesisi Kurmak Üzere Yapılan Lisans Başvur
 Dosyanın incelenmesinden, davacı şirketin 22/09/2010 tarih ve 27707 sayılı Resmî Gazete'de yayımlanarak yürürlüğe giren Rüzgâr Enerjisine Dayalı Üretim Tesisi Kurmak Üzere Yapılan Lisans Başvurularına İlişkin Yarışma Yönetmeliği'nin yürürlükte olduğu dönemde yarışmaya başvurarak lisans ve Soma-B Trafo Merkezine bağlantı hakkı kazandığı, bunun üzerine, davacı şirket ile TEİAŞ arasında söz konusu Yönetmelik ekinde yer alan RES Katkı Payı Anlaşması'nın imzalandığı ve davacı şirkete ait rüzgâr enerji santralinin geçici kabulü yapılarak üretime başladığı, TEİAŞ tarafından RES Katkı Payı Anlaşması gereğince şirketin ödemesi gereken RES Katkı Payı hesaplanarak ... tarih ve ... sayılı toplam 12.915.321,66-TL tutarındaki faturanın düzenlendiği, bu faturanın ödenmesi gerektiğinin davacı şirkete bildirimi üzerine söz konusu bildirim işleminin iptali istemiyle bakılan davanın açıldığı anlaşılmaktadır.
 
 ## Danıştay 13. D. 2020/282 E., 2021/2268 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/674836800)
 
 Davacı ile davalı Enerji ve Tabii Kaynaklar Bakanlığı arasında 3096 sayılı Türkiye Elektrik Kurumu Dışındaki Kuruluşların Elektrik Üretimi, İletimi, Dağıtımı Ve Ticareti İle Görevlendirilmesi Hakkında Kanun kapsamında Yap-İşlet-Devret modeli ile iki gaz türbini ve bir buhar türbininden oluşan toplam net 206 MW kurulu gücünde … Kombine Çevrim Doğalgaz Santralinin inşa edilmesi, işletmeye alınması, işletilmesi ve üretilecek elektrik enerjisinin Türkiye Elektrik Üretim İletim A.Ş.'ne (TEAŞ) satışı konusunda doğal gaz santrali kurulması için 28/10/1998 tarihinde Danıştay görüşünden geçerek imtiyaz sözleşmesi imzalanmıştır.
 
@@ -124,6 +136,8 @@ Gerek 08/10/2001 tarihli Protokol'de gerek ise Enerji ve Tabii Kaynaklar Bakanl�
 Protokol'ün sağlanacak kredilerin vadesinin (kullanım+geri ödeme) asgari 4 yıl olacağı, ESA'dan kaynaklanan ödeme yükümlülükleri için Hazine garantisinin, ticarî işletmeye alınma tarihinden itibaren ilk 10 yıllık süre için TETAŞ'ın ESA'dan kaynaklanan ödeme yükümlülüklerinin tamamını, sonraki dönemde ise TETAŞ'ın rüçhan hakkı saklı kalmak kaydıyla, sadece fiilen teslim aldığı enerjinin bedelini kapsayacağı yönündeki hükümleri ise Danıştay İdari Dava Daireleri Kurulu'nun anılan bozma kararı üzerine Dairemizin 16/06/2021 tarih ve E:2020/276, K:2021/2266 sayılı kararıyla iptal edilmiştir.
 
 ## Danıştay 13. D. 2020/276 E., 2021/2266 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/674911100)
 
 Ara kararına verilen yanıtların incelenmesinden; İmtiyaz Sözleşmesinde yer alan hükümlerin aksine, projede üretilecek enerjinin alım süresi İmtiyaz Sözleşmesine göre 20 yıl iken bu sürenin 10 yıla düşürüldüğü; TEAŞ tarafından satın alınacak enerji için Hazine tarafından İmtiyaz Sözleşmesine göre verilmesi gereken ödeme garantisinin ilave şartlara bağlandığı ve sınırlandırıldığı (ESA'dan kaynaklanan ödeme yükümlülükleri için Hazine garantisinin, ticarî işletmeye alınma tarihinden itibaren ilk 10 yıllık süre için TETAŞ'ın ESA'dan kaynaklanan ödeme yükümlülüklerinin tamamını, sonraki dönemde ise TETAŞ'ın rüçhan hakkı saklı kalmak kaydıyla, sadece fiilen teslim aldığı enerjinin bedelini kapsaması yönünden); İmtiyaz Sözleşmesinde 2 yıl 2 ay olarak öngörülen inşaat tamamlama süresinin teknik olarak çok daha kısa bir süreye (2002 yılının sonuna) çekilmesinin talep edildiği; İmtiyaz Sözleşmesindeki düzenlemelere aykırı olarak mücbir sebep ve idarenin sorumlu olduğu durumlardan kaynaklanabilecek maliyet artışlarının davacı şirkete yüklendiği anlaşılmaktadır.
 
@@ -143,6 +157,8 @@ Davacı şirket ile Enerji ve Tabii Kaynaklar Bakanlığı arasında 3096 sayıl
 Dava kısmen ret, kısmen iptal kararı ile sonuçlandığından, Dairemiz kararının kısmen iptale ilişkin bölümü ile davanın reddine ilişkin bölümünün kısmen kesinleştiği …
 
 ## Danıştay 13. D. 2009/333 E., 2011/876 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/18456900)
 
 Davacı bu maddenin nükleer santral tipi ile bu tipte bir santral kuracak şirketin taşıması gereken şartlara ilişkin hükümler içermemesi nedeniyle yetersiz olduğunu; şirketin yeterlilik şartlarına ait düzenlemelerin şartname ve sözleşmelere bırakılmasının işin doğasına aykırı olduğunu iddia etmektedir.
 
@@ -164,6 +180,8 @@ Açıklanan nedenlerle; Yönetmeliğin 5 ve 10. maddeleri ile 7. maddesinin biri
 
 ## Danıştay 1. D. 2000/84 E., 2000/90 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17864200)
+
 Sözü edilen sözleşmelerde öngörülen süreler dolmuş olmasına karşın, Şirketlerce gerekli işlemlerin tamamlanamadığı ve süre uzatımı için sözleşme hükmüne uygun olarak Bakanlığa başvurulduğu, bu arada 21.1.2000 tarihinde 4501 sayılı Kamu Hizmetleriyle İlgili İmtiyaz Şartlaşma ve Sözleşmelerinden Doğan Uyuşmazlıklarda Tahkim Yoluna Başvurulması Halinde Uyulması Gereken İlkelere Dair Kanunun yürürlüğe girdiği ve bu Yasanın 7. maddesi ile değiştirilen 8.6.1994 tarihli ve 3996 sayılı Kanunun Geçici 1. maddesinin ikinci fıkrasında yer alan "Ancak, birinci fıkrada belirtilen proje ve işler ile 4.12.1984 tarihli ve 3096 sayılı Türkiye Elektrik Kurumu Dışındaki Kuruluşların Elektrik Üretimi, İletimi, Dağıtımı ve Ticareti ile Görevlendirilmesi Hakkında Kanun ve 28.5.1988 tarihli ve 3465 sayılı Karayolları Genel Müdürlüğü Dışındaki Kuruluşların Erişme Kontrollü Karayolu (Otoyol) Yapımı, Bakımı ve İşletilmesi ile Görevlendirilmesi Hakkında Kanuna tabi proje ve işlere de bu Kanunun 5 inci maddesi hükmünün uygulanmasına, görevli veya sermaye şirketinin, Kanunun yayım tarihinden itibaren bir ay içinde başvurusu ve ilgili idarenin müracaatı üzerine Bakanlar Kurulu karar verebilir.
 Bu durumda idare ile görevli veya sermaye şirketi arasında yapılmış olan sözleşme, uluslararası finansman temini kriterleri ve idarenin yürürlükteki benzer uygulama sözleşmeleri de dikkate alınarak, özel hukuk hükümlerine göre, Bakanlar Kurulu kararının yayımından itibaren üç ay içinde yeniden düzenlenir. Bu süre, tarafların mutabakatı ile en çok üç ay daha uzatılabilir." hükmü uyarınca, görevli şirketlerin özel hukuk hükümlerine tabi olmak için başvurdukları ancak, maddede öngörülen Bakanlar Kurulu kararının alınabilmesi için gerekli çalışmaların devam ettiği anlaşılmaktadır.
 
@@ -172,6 +190,8 @@ Bu durumda idare ile görevli veya sermaye şirketi arasında yapılmış olan s
 Bu nedenle, Bakanlığın 4501 sayılı Yasanın 7 nci maddesiyle değiştirilen ve yukarıya aynen alınan 3996 sayılı Yasanın geçici 1 inci maddesinin ikinci fıkrası uyarınca işlemlerini tamamlamasını müteakip Bakanlar Kurulu kararları çerçevesinde işlem tesis etmesi gerektiği sonucuna varılarak dosyanın Danıştay Başkanlığına sunulmasına 21.6.2000 tarihinde oybirliğiyle karar verildi.
 
 ## Danıştay 1. D. 2000/68 E., 2000/76 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17864300)
 
 Söz konusu bu hükmün uygulanmasında, kesinleşmiş mahkeme kararı ile iptal edilenler hariç, 22.01.2000 tarihinden önce kamu hizmetleri ile ilgili imtiyaz şartlaşma ve sözleşmelerine göre başlatılmış proje ve işler gözönünde bulundurulacaktır. Uygulamanın kapsamı hakkındaki duraksamanın giderilebilmesi, imtiyaz şartlaşma ve sözleşmelerine göre başlatılmış proje ve işlerden ne anlaşılması gerektiğinin açıklığa kavuşturulmasına bağlıdır.
 
@@ -183,6 +203,8 @@ yap-işlet-devret modeli çerçevesinde sermaye şirketlerinin veya yabancı şi
 Oysa, duraksamaya konu olan ve istem yazısında belirtilen hukuksal sorun, 4501 sayılı Yasanın geçici birinci maddesinin uygulanmasına ilişkin olup, buna göre hükümden yararlanacak olan proje ve işler, esas itibariyle özel hukuk hükümlerine tabi olmayan, kamu hizmetleri ile ilgili imtiyaz şartlaşma ve sözleşmelerine göre başlatılmış olan proje ve işlerdir. Bu kapsamdaki proje ve işlerden 4501 sayılı Kanunun yürürlüğe girmesinden önce başlatılmış proje ve işlerin tahkim yoluna tabi olup olmayacağı konusundaki duraksamanın çözümlenmesinde, 3996 sayılı Kanunun geçici 1 inci maddesinin 4501 sayılı Yasayla değiştirilen ikinci fıkrasındaki özel hukuk hükümlerine geçiş hükmünün dayanak alınması hukuken mümkün olmadığı gibi, bu fıkra hükmünde "yapılmış sözleşme"nin yeniden düzenlenmesinden söz edilmekte, "başlatılmış proje ve iş" tabiri geçmemektedir.
 
 ## Danıştay 1. D. 2000/60 E., 2000/55 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/18219600)
 
 İstem, yukarıya metni alınan İdare yazısında da açıklandığı üzere yapımı planlanan Pamuk Regülatörü ve Hidroelektrik Santralı konusunda Enerji ve Tabii Kaynaklar Bakanlığı ile ilgili firma arasında yap-işlet-devret modeline göre hazırlandığı belirtilen İmtiyaz Sözleşme Taslağının incelenmesine ilişkin bulunmaktadır.
 

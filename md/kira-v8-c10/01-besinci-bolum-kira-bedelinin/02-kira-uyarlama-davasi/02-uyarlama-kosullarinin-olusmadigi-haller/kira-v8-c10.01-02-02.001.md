@@ -29,6 +29,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemele
 
 ## Yargıtay 3. HD 2025/4792 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183118900)
+
 … dava dilekçesi sonrasında iddianın genişletilmesinin mümkün olmadığından dava dilekçesinde ileri sürülmeyen covid salgınının uyarlama sebebi olarak sonradan ileri sürülmesi iddianın genişletilmesi kapsamında olduğunun…
 
 … B. Değerlendirme ve Gerekçe
@@ -47,6 +49,8 @@ d. Borçlu, borcunu henüz ifa etmemiş veya ifanın aşırı ölçüde güçle�
 
 ## Yargıtay 3. HD 2025/2837 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1157477300)
+
 … VI. KARAR
 
 Açıklanan sebeplerle;
@@ -54,6 +58,8 @@ Açıklanan sebeplerle;
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 370/1 maddesi uyarınca ONANMASINA, …
 
 ## Yargıtay 3. HD 2025/813 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1135013800)
 
 … 7. Yukarıda yer verilen ilkeler ışığında somut olay değerlendirildiğinde; temyiz olunan kararda belirtilen gerekçeye, kiralananın kullanım amacı ve ileri sürülen uyarlama nedenlerine ve döviz kurundaki değişikliklerin öngörülebilir mahiyette olup fesih şartlarının oluşmadığının anlaşılmasına göre, davacının temyiz itirazlarının reddi ile usul ve kanuna uygun bulunan kararın onanmasına karar vermek gerekmiştir. …
 

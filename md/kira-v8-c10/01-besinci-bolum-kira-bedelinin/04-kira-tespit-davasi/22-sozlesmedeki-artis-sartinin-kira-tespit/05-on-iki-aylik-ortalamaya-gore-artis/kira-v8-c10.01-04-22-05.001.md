@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2021/1058 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/709858700)
+
 … 21. Yukarıda yapılan açıklamalar ışığında somut olay değerlendirildiğinde; taraflar arasında düzenlenen kira sözleşmesi 01.01.2008 başlangıç tarihli ve 5+5 yıl süreli olup sözleşmenin 10. maddesinde 5 yıl sonunda tarafların karşılıklı anlaşması sonucu kalan diğer 5 yılın devamına karar verileceği hususu kararlaştırılmıştır. Yine sözleşmenin 10. maddesinde “Her 1 yılsonunda kira bedelleri arttırılacak olup, ilk yıl kira artış oranı %10 olacak, sonraki 4 yıl yeni dönem kira bedelleri, bir önceki kira bedelinin TÜİK’in TEFE/TÜFE endeksinin on iki aylık ortalaması oranında artırılması suretiyle belirlenecektir. Tarafların kalan 5 yılda da anlaşması üzerine kira bedeli kanunların tanıdığı sınırlar içinde hak ve nesafet kuralları çerçevesinde belirlenecektir.” hükmü bulunmaktadır. Anılan sözleşme maddesi göz önüne alındığında talep edilen dönem için hak ve nesafet ilkeleri uygulanarak kira bedeli tespit edilecektir.
 Mahkemece hükme esas alınan bilirkişi raporunda; davaya konu olan taşınmazın konumu, kullanım alanı, vasfı, yapısal özellikleri, ekonomik şartlar, kira paralarındaki fevkalade artışlar, mecur çevresindeki meydana gelen sosyal ve ekonomik değişmeler vb. sebepler dikkate alınarak, çevresindeki emsal taşınmazlardaki kira rayiçlerine göre, 01.11.2013 tarihinden itibaren boş olarak kiraya verilmesi hâlinde getirebileceği aylık kira bedelinin net 20.000TL olduğu tespit edilmiştir. Bilirkişilerin taşınmazın serbest şartlarda boş olarak kiraya verilmesi hâlinde getireceğini bildirdikleri kira bedelinden, mahkemece uygun ve makul bir indirim yapılarak kira bedelinin tespiti yoluna gidilmesi gerekir. Mahkeme tarafından bilirkişilerce tespit edilen bedelden hak ve nesafete göre bir miktar indirim yapılarak kira bedelinin net 19.000TL (brüt 23.750TL) olarak belirlendiği anlaşılmaktadır.
 
@@ -35,6 +37,8 @@ Mevcut dönemde ödenen kiranın yeni kira dönemi için belirlenmesinde; gerçe
 
 ## Yargıtay 3. HD 2024/1277 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1060932900)
+
 … Bu hüküm özel bir uyarlama hükmü niteliğinde olup yeni dönemde fiyat artışlarına bağlı enflasyon, fiyat endeksindeki artışlar, paranın satın alma gücünde meydana gelen değişimleri de kapsamına aldığından bu sebeplerin varlığı halinde kiranın belirlenmesinde genel uyarlama hükmü olan TBK m. 138 değil daha özel bir düzenleme olan 344 üncü maddesinin uygulanması gerekir.
 
 6098 sayılı Kanun 01.07.2012 tarihinde yürürlüğe girmiştir. Ancak TBK'nın bir kısım hükümlerinin yürürlüğü 6217 sayılı Kanun ile 8 yıl süre ile ertelenmiştir. 6217 Sayılı Yasa'nın geçici 2 nci maddesinde değişiklik yapan 6353 Sayılı Yasa'nın 53 üncü maddesine göre kiracının Türk Ticaret Kanununda tacir olarak sayılan kişiler ile özel hukuk ve kamu hukuku tüzel kişileri olduğu iş yeri kiralarında 6098 sayılı Kanun’un 323, 325, 331, 340, 343, 344, 346 ve 354 üncü maddelerinin 01.07.2012 tarihinden itibaren 8 yıl süreyle uygulanamayacağı, bu halde kira sözleşmelerinde bu maddelerde belirtilmiş olan konulara ilişkin olarak sözleşme serbestisi gereği kira sözleşmesi hükümlerinin tatbik olunacağı, kira sözleşmelerinde bu konulara ilişkin hüküm olmayan hallerde mülga Borçlar Kanunu hükümlerinin uygulanacağı aynı düzenlemede belirtilmiştir.
@@ -44,6 +48,8 @@ Davaya konu 18.02.2009 düzenleme, 24.06.2010 başlangıç tarihli kira sözleş
 4\. Dava konusu kiralanana ilişkin bu sözleşme 18.02.2009 tarihli ve 25 yıl süreli olmakla TBK öncesi Yargıtay kararlarına göre uzun süreli kira sözleşmesi kabul edilmeli, uyuşmazlıkta dava tarihi itibariyle önceki mevzuat ve ilgili Yargıtay emsal kararlarına göre uyuşmazlık çözülmelidir. …
 
 ## Yargıtay 3. HD 2024/792 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1026811200)
 
 … Bu hüküm özel bir uyarlama hükmü niteliğinde olup yeni dönemde fiyat artışlarına bağlı enflasyon, fiyat endeksindeki artışlar, paranın satın alma gücünde meydana gelen değişimleri de kapsamına aldığından bu sebeplerin varlığı halinde kiranın belirlenmesinde genel uyarlama hükmü olan TBK m. 138 değil daha özel bir düzenleme olan 344 üncü maddesinin uygulanması gerekir.
 
@@ -55,19 +61,27 @@ Davaya konu 12.11.1972 tarihli kira sözleşmesi 49 yıl süreli olup kiralanan 
 
 ## Yargıtay 12. HD 2023/5051 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/988704700)
+
 Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile; bilirkişi tarafından sunulan raporda kira sözleşmesindeki artış maddesi, ödeme kayıtları ve davacının talebi dikkate alınarak yapılan hesaplama sonucunda takibe konu olan 2020 yılı ocak ve şubat ayları kira bedelinin aylık 36.484,10 TL olduğu, söz konusu aylar için toplam 6.968,20 TL eksik ödeme yapıldığı tespit edildiği, 7161 sayılı yasanın 59. maddesi uyarınca TBK'nın 344. maddesinde yapılan değişikliğin tüm çatılı gayri menkul kiralarında uygulanacak olması sebebiyle 2019 - 2020 kira döneminden itibaren ise kira bedelinin tespitinde TÜFE 12 aylık ortalamalara göre değişim oranının esas alınması gerekli olduğundan davacı tarafından 2019 - 2020 yılı kira dönemi için kira bedelinin TÜFE oranı esas alınarak talep edilmesinin kanuni düzenlemeye uygun olduğu, davalı tarafından ödeme emrinin tebliğinden itibaren otuz günlük ödeme süresi içinde borcun ödendiğini gösterir resmi bir makbuz veya imzası alacaklı tarafından ikrar olunmuş bir belge ibraz edilmemiş olmakla itirazın kaldırılması ve Türk Borçlar Kanunu'nun 315. maddesi hükmü uyarınca temerrüt nedeniyle tahliye davasının yasal şartlarının oluştuğu, istinaf
 sebeplerinin yerinde olmadığı belirtilerek başvurunun esastan reddine karar verilmiştir.
 
 ## Yargıtay 3. HD 2019/623 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/492261300)
 
 Somut olayda, taraflar arasında 01/09/2009 başlangıç tarihli , 1 yıl süreli, aylık 1.000 TL bedelli kira sözleşmesi bulunduğu konusunda uyuşmazlık bulunmamaktadır.Sözleşmenin hususi şartlar bölümünün 5. maddesinde yıllık kira artışının Tefe-Tüfe ortalaması oranında artırılacağı düzenlenmiştir. Taraflar arasında imzalanan kira sözleşmesi bir yıl süreli olup, sözleşme süresinin bitiminden sonra kira sözleşmesi Türk Borçlar Kanununun 347. maddesi gereğince aynı koşullarla yıldan yıla yenilerek devam edecektir. Kira sözleşmesinde aylık kira miktarı açıkça belirtilmiş, hususi şartlarda da kira parasının ne şekilde artırılacağı tereddüte yol açmayacak ve kolayca hesaplanacak şekilde gösterilmiştir. Sözleşmeye bağlılık ilkesi gereği, bu artış şartı tarafları bağlar ve davalı kiracının yıllar itibariyle sözleşmedeki artış oranına uygun artışlarla kira parasını ödemesi gerekir. Yazılı kira sözleşmesinde kararlaştırılan artış oranı karşısında kira bedelinin artırılmaması hususunda taraflar arasında zımni anlaşma yapıldığı iddiası davalı tarafça ispat edilememiştir.
 Bu durumda mahkemece sözleşmede yazılı artış oranı esas alınarak TBK yürürlük tarihi olan 01/07/2012 öncesinde kira sözleşmesinde bulunan artış şartı esas alınarak, yürürlük tarihi sonrasında ise TBK'nın 344. maddesinin 17.01.2019 tarihli değişiklik öncesi metninde yer alan sınırlama dikkate alınarak 12 aylık ortalama üfe endex oranını geçmemek kaydıyla taraflar arasında yapılan sözleşme hükümleri doğrultusunda kira miktarı tespit edilerek, ödenen kiraların mahsubu ile kalan miktar belirlenerek sonucuna göre alacak talebi ile ilgili bir karar verilmesi gerekirken, yazılı gerekçe ile davanın reddine karar verilmesi usul ve yasaya aykırı olup bozmayı gerektirmiştir.
 
 ## Yargıtay 6. HD 2015/8354 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/124498900) ⚠ Bedesten künyesindeki karar tarihi (13.10.2015) metindeki hüküm tarihiyle (12.10.2015) uyuşmuyor; metin bu künyeye ait olmayabilir.
+
 Bilirkişi tarafından en son 01.11.2008 – 31.10.2009 kira döneminde kira bedeli 2.080,00 TL olarak ödenmekte olduğu tespit edilerek, bu bedel üzerinden yıllara göre ÜFE oranı (12 aylık ortalaması) baz alınarak 2009-2010-2011-2012-2013 yıllarında ödenmesi gereken kira bedeli tespit edilmiştir. Daha sonra banka hesap özetinden davalı tarafça yapılan ödemelerde tespit edilerek, sonuç olarak davalının 01.11.2009 – 31.10.2010, 01.11.2010 – 31.10.2011, 01.11.2012 – 31.10.2013, 01.11.2013 – 31.10.2014 kira dönemlerinde hesap edilen artış miktarından fazla ödeme yapıldığı, 01.11.2011 – 31.10.2012 kira döneminde ise artış miktarı ile 2.701,57 TL ödeme yapılması gerekirken 2.690,00 TL ödemede bulunulduğu, bu durumda 12 ay için toplam 138,84 TL eksik ödeme yapıldığı tespit edilmiştir. Ancak burada bilirkişi tarafından bir sonraki dönemin kira bedeli tespit edilirken, davalının fazla ödediği tespit edilen kısmın davalının zımni kabulünde olduğu kabul edilerek davalı tarafça ödenen fazla kira bedeli üzerinden hesaplama yapılmıştır.
 
 ## Yargıtay 6. HD 2015/8156 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/126005400)
 
 … Olayımızda taraflar arasında 1.5.2006 başlangıç tarihli 9 yıl süreli Cafe ve Pansiyon olarak kullanılmak üzere yapılan kira sözleşmesinin 6. maddesinde “Kira artış oranı her yıl TÜİK ‘in 12 aylık ortalamasına göre TÜFE oranına göre tespit edilecek. Ancak kiraya veren belirgin çevre koşulları nedeniyle kira tutarı ile ilgili uyarlama talebinde bulunabilir. Bu durumun sözleşme adaletini bozmadığını, kamu yararına çalışan dernek olması nedeniyle kaynaklandığını ve kiracının bunun bilincinde olduğunu kabul eder” şeklinde kararlaştırılan şartın yine taraflar arasında önceden yapılan 1.5.2000 tarihli sözleşmenin kira bedeline yönelik olarak aynı süreyle yenilenmesine ilişkin olup belirgin koşullara göre kira miktarı ile ilgili talepte bulunabilmesine yöneliktir.
 
@@ -75,24 +89,34 @@ Taraflar arasındaki uyuşmazlıkta hukuki nitelendirmenin hakime ait olduğu g�
 
 ## Yargıtay 6. HD 2015/494 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/147075400)
+
 … Sözleşmede kira parası aylık net 27.600 TL olarak belirlenmiştir. Sözleşmenin 5/B.maddesinde; “Kira bedeli ihale ile 1 yıllık süre için belirlenmiş olup bu bedel her yıl kanuni oranlarda arttırılacaktır. Beş yıllık kira bedeli peşin nakden ve defaten sözleşme tarihinde ödenecektir. Bakiye kira bedeli aylık olarak ödenecektir. ………Kira bedeli net olarak ödenecek olup KDV, stopaj vs. tüm vergiler …kiracıya aittir.” hükmü bulunmaktadır. Davacı belediye beş yıllık sürenin dolduğu 17.05.2010 tarihinden itibaren sözleşmedeki “kira bedeli ihale ile 1 yıllık süre için belirlenmiş olup bu bedel her yıl kanuni oranlarda arttırılacaktır” hükmünden hareketle sözleşme bedeline 18.05.2006 tarihinden itibaren her yıl ÜFE oranından artış uygulayarak 18.05.2010 tarihi itibariyle ödenecek aylık kira bedelini 41.776,69 TL olarak belirlemiş ayrıca akaryakıt istasyonu kiralamalarının KDV’ye tabi olduğuna ilişkin İzmir Vergi Dairesi Müdürlüğünün 26.01.2011 tarihli yazısından bahisle davalıdan kira bedeline %18 oranında KDV ödenmesini talep etmiştir.
 Hükme esas alınan 19.02.2013 tarihli ek bilirkişi raporunda; davaya konu taşınmazın belediyenin iktisaditeşebbüsü içerisinde kaldığı bu nedenle kiralama işinin KDV’ye tabi olduğu belirtilerek aylık 41.776,69 TL kira bedeli üzerinden takip tarihi itibariyle davalının 52.638,60 TL KDV, 5.264,54 TL işlemiş faiz alacağı olduğu belirtilmiştir. Ancak davacının sözleşmedeki artış şartı uyarınca KDV alacağının konusunu teşkil eden aylara yönelik kira alacağı için İzmir 8. Sulh Hukuk Mahkemesinin 2011/1201 esas sayılı dosyası üzerinden görülen davada mahkemece davanın kabulüne ilişkin verilen hüküm Yargıtay 6. Hukuk Dairesinin 03.04.2013 gün ve 2012/13873 esas 2013/5934 karar sayılı kararı ile; “…….sözleşmedeki artış şartı muayyen olmamakla birlikte davalı cevap dilekçesinde TÜİK’in yayınladığı ÜFE oranında artış yapılacağını kabul ettiğinden TÜİK’in yayınladığı 12 aylık ortalamaya göre mayıs ÜFE endeksi oranında artış yapılarak, fark kira tespit edilmesi gerekirken yazılı gerekçe ile davanın kabulüne karar verilmesi doğru değildir” gerekçesi ile bozulmuştur.
 Şu durumda KDV alacağının konusunu teşkil eden aylara yönelik kira alacağına ilişkin açılan davada verilecek hüküm doğrudan KDV alacağını etkiler nitelikte olup davalardan biri hakkında verilecek kararın diğerini etkileyecek nitelikte olması nedeniyle mahkemece İzmir 8. Sulh Hukuk Mahkemesine görülmekte olan alacak davası sonucunun beklenerek ona göre karar verilmesi gerektiği bu defaki inceleme sonucunda anlaşılmış olup hüküm bu nedenle bozulmalıdır. …
 
 ## Yargıtay 6. HD 2014/5925 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/97313600)
+
 Taraflar arasındaki sözleşme bir yıllık sürelerle yenilenmiş olup, geçerliliğini sürdürmekte olduğundan, kira sözleşmesindeki kira artış oranı belirlenebilir ve hesap edilebilir şekilde belirtilmiş bulunduğundan, mahkemece uyuşmazlığın sözleşme hükümlerine göre çözümlenmesi gerekir. Sözleşmede TEFE oranındaki artış şartı ve TEFE ekonomi terminolojisinden kaldırılmakla artış oranı TÜİK'in yayınladığı yurtiçi üretici fiyat endeksinin 12 aylık ortalamasına göre belirleneceğinden, takibe konu alacağın belirlenmesi açısından, bu açıklamalar nazara alınarak takip tarihinden geriye doğru beş yıllık kira farkının belirlenmesi için dosya üzerinde uzman bilirkişi aracılığı ile yaptırılacak bilirkişi incelemesi sonucunda alınacak rapor içeriğine göre itirazın kaldırılması gereken kira farkı miktarının tespit edilerek sonucuna göre bir karar verilmesi gerekirken, yazılı şekilde karar verilmesi doğru değildir.
 SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428 ve İİK.nın 366.maddesi uyarınca kararın BOZULMASINA, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 08.05.2014 tarihinde oybirliğiyle karar verildi.
 
 ## Yargıtay 1. HD 2013/18569 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/260953700)
+
 O halde, benzer nitelikteki yerlerin işgal dönemindeki kira paraları resen araştırılarak ve kira sözleşmeleri getirtilerek yeniden oluşturulacak bilirkişi heyeti marifetiyle mahallinde keşif yapılıp, taşınmazın büyüklüğü, işgal alanı, kullanım durumu gibi hususlar karşılaştırılarak, ilk dönem kirası hakkaniyetle belirlenmeli, sonraki yıllar için ise on iki aylık ortalama ÜFE artış oranı tam olarak uygulanmak suretiyle takip eden dönemler için taşınmazın asgari kira getirisine ecrimisil olarak hükmedilmesi, ayrıca, davanın kısmen kabulüne dair ilk hükmü davacının temyiz etmediği de dikkate alınarak, tespit edilecek ecrimisilin ilk kararda hükmedilen ecrimisilden fazla çıkması halinde kazanılmış haklar da gözetilerek hasıl olacak sonuca göre bir karar verilmesi gerekirken noksan soruşturma ile yetinilerek yazılı olduğu üzere hüküm tesisi isabetsizdir.
 
 ## Yargıtay 6. HD 2013/13139 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/537007200)
+
 13.434,67 TL den 12.880,80 TL çıkarıldığında, ilgili dönemdeki kira farkının aylık 553,87 TL olup, 12 aylık farkın 6646,44 TL olduğunu belirtmiştir. Yargıtayın yerleşik uygulamalarına göre kira artışı endeksi olarak DİE’nin 12 aylık ortalamaya göre değişim oranını esas alan TEFE (2005 yılından sonrası için ÜFE) oranlarının esas alınması gerekir. Somut olayda, kira başlangıcı 01 Haziran olduğundan 2009 yılı Mayıs ayının 12 aylık ortalamasına göre ÜFE oranının esas alması gerekirken, hükme esas alınan bilirkişi raporunda daha düşük olan haziran ayı ÜFE oranının esas alması ve takibe konu dönem kira artış miktarı aylık 880,80 TL olarak belirlenmişken 2010-2011 dönemi artış miktarı da tespit edilerek tespit edilen kira bedelinden takibe konu dönemdeki aylık kira bedeli çıkarıldıktan sonra aylık 553,87 TL üzerinden hesaplama yapılması doğru değil ise de temyiz edenin sıfatına göre bilirkişi raporundaki bu hesaplama hatası bozma nedeni yapılmamıştır.
 
 ## Yargıtay 6. HD 2013/5934 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/404250400)
 
 Takibe konu edilen ve hükme esas alınan 18/05/2005 başlangıç tarihli 15 yıl süreli kira sözleşmesi konusunda taraflar arasında bir uyuşmazlık bulunmamaktadır. Uyuşmazlık kira artışına ilişkindir. Davacı alacaklı sözleşmedeki artış şartına dayanarak tek taraflı olarak artırdığı kira bedelinin tahsili için davalı borçlu aleyhine 22/11/2010 tarihinde tahliye istemli olarak başlattığı icra takibi ile 2010 yılı 5,6,7,8,9,10. ay kiralarının eksik ödenmesi nedeniyle toplam 82.465,14 TL kira alacağı, 7.053,40 TL işlemiş faiz olmak üzere toplam 89.518,54 TL.nin tahsilini istemiştir. Ödeme emri davalı borçluya 24.12.2010 tarihinde tebliğ edilmiştir. Davalı süresinde yaptığı itirazda davacı alacaklıya borcu olmadığını belirterek borca itiraz ettiğini beyan etmiştir. Sözleşmenin 5/B maddesinde; Kira bedeli ihale ile 1 yıllık süre için belirlenmiş olup bu bedel her yıl kanuni oranlarda artırılacağı” hükümlerine yer verilmiştir. Davalının 2010 yılı haziran ayında 1 defaya mahsus olmak üzere 30.195 TL ödemesi bu miktarı davalının benimsediğini ve aylık kiranın bu miktar olacağının kabulünü gerektirmez.
 Sözleşmedeki artış şartı muayyen olmamakla birlikte davalı cevap dilekçesinde TÜİK'in yayınladığı ÜFE oranında artış yapılacağını kabul ettiğinden TÜİK'in yayınladığı 12 aylık ortalamaya göre, mayıs ÜFE endeksi oranında artış yapılarak, fark kira tespit edilmesi gerekirken, yazılı gerekçeyle davanın kısmen kabulüne karar verilmesi doğru olmadığından hükmün bozulması gerekmiştir.

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İzmir BAM 14. HD 2024/1412 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1079747400)
+
 Davalı ...
 
 …
@@ -35,6 +37,8 @@ Tarafların kendi iradelerinin uyuşması ile imzaladıkları sözleşme ile ön
 
 ## İstanbul BAM 8. HD 2024/1069 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1040481900)
+
 …
 
 \- MUHALEFET ŞERHİ - Davacı ... vekili Av. ...'ın; Dairemize gönderilmek üzere, 18/12/2023 tarihinde harçlarını karşılamak suretiyle İstanbul Anadolu Asliye Ticaret Mahkemesi'ne 18/12/2023 tarihli dilekçe sunarak, Sigorta Tahkim Komisyonu'nun 2023/.E 21566 sayılı dosyasında verilen 13.09.2023 tarihli karara karşı yargılamanın iadesi istemli, hakem yargılamasının yenilenmesi talebini içeren dava açtığı, davanın; Dairemizde görülmek üzere açılan usulüne uygun bir dava olduğu, davacı vekilinin açmış olduğu bu davaya ilişkin, İstanbul Anadolu 10.Asliye Ticaret Mahkemesi'nin 2023/900 esas sayılı ve 03/01/2024 tarihli kararı ile dosyanın dairemize gönderilmesine karar verildiği, bu kararın; esasen açılan davanın dairemize gönderilmesi yönündeki bir işlem olduğu, dava açan vekilinin talebinin kabulü yada reddine ilişkin bir karar olmadığı, incelenen dosya içeriğinden anlaşılmıştır. Bilindiği ve yargısal içtihatlarla artık yerleşik hale geldiği üzere, 5684 sayılı yasanın 30/12.maddesine göre, Sigorta Tahkim Komisyonu'nca verilen kararlara karşı, koşullarının bulunması halinde temyiz kanun yoluna başvurulabilir.
@@ -43,9 +47,13 @@ Bu durumda; yargılamanın iadesi talebinin ilk derece mahkemesi sıfatıyla Bö
 
 ## İzmir BAM 17. HD 2024/1059 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1039584200)
+
 Aleyhine tedbir kararı verilen ... Ltd.'ni temsilen kayyım ... vekili tarafından yukarıda belirtilen karara karşı istinaf yasa yoluna başvurulması üzerine, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 352. maddesi uyarınca yapılan ön inceleme sonucu eksiklik bulunmadığı anlaşılmakla; inceleme aşamasına geçildi. İncelemenin dosya üzerinde yapılmasına karar verildikten sonra dosya incelendi.
 
 ## İstanbul BAM 14. HD 2024/1036 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1049593800)
 
 Ortamının İyileştirilmesi Amacıyla Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun ile 492 sayılı Harçlar Kanunu'na ek 1 sayılı Tarifenin III-karar ve ve ilam harcı” başlıklı alt bölümüne yapılan değişiklik sonucunda nispi harç alınamayacağının ifade edildiği, Yargıtay Hukuk Genel Kurulu'nun 27.06.2019 tarihli kararında aynı sonuca varılmış olmakla beraber, 6728 sayılı Kanun ile yapılan değişikliğin yabancı hakem kararlarının tenfizi davalarında alınacak harç ile ilgisi olmadığı: 492 sayılı Harçlar Kanunu nun 3. maddesi uyarınca yabancı hakem kararlarının tenfizinde nispi harcın alınması gerektiği, Ukrayna ve Türkiye'nin Yabancı Hakem Kararlarının Tanınması ve Tenfizi Hakkında New York Konvansiyonu'na taraf olması ve MOHÜK'un 1(2) maddesinde milletlerarası antlaşmaların saklı tutulması nedeniyle Kiev'de verilen hakem kararının tenlizine ilişkin talebin, New York Konvansiyonu uyarınca değerlendirileceği; Ukrayna ile Türkiye'nin New York Konvansiyonu'na taraf olmaları sebebiyle iki devlet arasında hakem kararlarının tenfizinde antlaşmaya dayanan mütekabiliyetin bulunduğu;
 New York Konvansiyonunun V. maddesinde yer alan tenfiz engellerinden herhangi birinin tek başına varlığının yabancı hakem kararının tenfizini engelleyeceği; Kiev'de verilen hakem kararının Satım Sözleşmesinden doğan alacaklara ilişkin olması sebebiyle uyuşmazlığın Türk hukukuna göre tahkime elverişli olduğu; dolayısıyla hakem kararı açısından New York Konvansiyonunun V(2). maddesinin (a) bendinde yer alan tenfiz engelinin gerçekleşmediği; davalı ...
@@ -62,9 +70,13 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1-HMK'nın 353/1.b.1 madde
 
 ## İstanbul BAM 8. HD 2024/815 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1028021300)
+
 GEREĞİ DÜŞÜNÜLDÜ: Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Kararı (2022.E.280521, K-2023/96101) ve dosyasının bir bütün olarak bulunduğu yerden getirtilip dosyası ile birleştirildikten sonra istinaf incelemesi yapılmak üzere dosyanın dairemize gönderilmesi için ilk derece mahkemesine GERİ ÇEVRİLMESİNE, Dosya üzerinde yapılan ön inceleme sonucunda, HMK'nın 352.maddesi hükmü uyarınca, kesin olmak üzere, oy birliğiyle karar verildi.16/05/2024 …
 
 ## İstanbul BAM 15. HD 2024/493 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1043496100)
 
 İstanbul 13. Asliye Ticaret Mahkemesince dosyaya gönderilen 03/04/2019 tarihli yazıda 2016/1556 D.İş sayılı dosyada kesinleşmiş bir karar bulunmadığı belirtilmiştir. Tarafların Hakem yargılaması ile; yüklenici ... Grubun iş sahibi ... adına yaptığı inşaat işlerinin maliyet kalemlerinin incelenmesi ve yüklenici ile olan alacak-borç hesabının netleştirilmesi amaçlanmıştır.Tahkim yargılamasında taraflar arasındaki iş ilişkisi kapsamında iş sahibi ... Yapı ile ilgili olmayan inşaat giderlerinin yüklenici şirketler ve çalışanları tarafından iş sahibi şirket adına yazılıp yazılmadığı, taşeronlardan yüksek fatura alınıp farkın iade kesilip kesilmediği incelenmiş olup bu hususların tespiti için taşeron cari hesaplarının ve kesilen faturaların metraj ve fiyat kontrolünün yapılması amaçlanmış, neticede tarafların dahil olduğu grup şirketlerin kayıt ve verileri incelenmek suretiyle taraflar arasındaki ihtilaf konuları hakkında 22/09/2016 tarihli Hakem kararı verilmiştir.Yanlar arasındaki uyuşmazlık; davacının eldeki dava ile ileri sürdüğü olayların tahkim yargılaması ve akabinde imzalanan sulh protokolü kapsamında kalıp kalmadığının tespitine ilişkindir.
 Bu kapsamda yapılan incelemede; dosyada bulunan ve bilirkişi kök ve ek raporlarında; ...
@@ -74,6 +86,8 @@ tarafların, aralarındaki iş ilişkisini 2016 yılında sonlandırdıkları, h
 hakedişlerde kar hakkının %15 olarak hesaplanmasının sözleşmeye uygun olmadığı, borç alacak kayıtlarındaki farklılıkların ve hesaplardaki avansların fatura edilerek davalının alacaklı çıkmasından dolayı uğranılan zararın gizli ayıp olarak nitelendirilemeyeceği, sulh protokolünde belirtilen gizli ayıbın inşaat işlerindeki gizli ayıplar olarak kabul edilmesi gerektiği, davacı yanca inşaat işleri ile ilgili gizli ayıpların varlığına ilişkin herhangi bir delil de sunamadığı gözetilerek yazılı şekilde davanın reddine karar verilmesi dosya kapsamına göre usul ve yasaya uygun olmuştur.Açıklanan nedenlerle, 6100 sayılı HMK'nın 355. madde hükmü uyarınca istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak ve kamu düzeni gözetilerek yapılan istinaf incelemesi sonucunda, dosya kapsamına, kararın dayandığı delillerle yasaya uygun gerektirici nedenler ve ileri sürülen istinaf sebeplerine göre, mahkeme kararında usul ve esas yönünden yasaya aykırılık bulunmadığı anlaşılmakla, davacı vekilinin istinaf başvurusunun HMK'nın 353/1-b-1. bendi gereğince esastan reddine karar verilmesi gerekmiştir.
 
 ## İzmir BAM 11. HD 2024/492 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1006418500)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma ve tüm dosya kapsamına göre, dava dışı ...'nın İzmir 1. Asliye Ticaret Mahkemesinde görülen davada feragat dilekçesi vermeden bir gün önce borcuna karşılık olmak 12.04.2017 tarihli alacağın devri sözleşmesiyle, 18.05.2015 tarihinde meydana gelen trafik kazası nedeniyle doğan tazminat alacağının 30.000,00-TL’lik kısmını davacıya devrettiği, dava dışı ...'nın tazminat alacağından feragat ettikten sonra zararın tazmini için Sigorta Tahkim Komisyonuna başvurduğu, komisyonca verilen karara itiraz edilmesi üzerine İtiraz Hakem Heyetinin kararı ile İzmir 1.
 
@@ -87,6 +101,8 @@ Davacının istinaf başvurusunun KABULÜ ile İzmir 6.Asliye Ticaret Mahkemesin
 
 ## İstanbul BAM 8. HD 2024/330 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1015081900)
+
 Aynı zamanda Avrupa İnsan Hakları Sözleşmesi'nin 6.maddesinde düzenlenen adil yargılama hakkının da en önemli unsurudur.Gerçekten savunma hakkını güvence altına alan T.C.Anayasası’nın 36.maddesi ile 6100 sayılı HMK'nın 27.maddesinde açıkça belirtildiği üzere, mahkemece davalı taraf, dinlenmek ve savunması alınmak üzere kanuni şekillere uygun olarak davet edilmedikçe hüküm verilmesi mümkün bulunmamaktadır.(- bkz..Yargıtay Hukuk Genel Kurulu'nun 2015/18-2560 esas 2016/96 sayılı kararı-Yargıtay Hukuk Genel Kurulu'nun 16.04.2014 gün ve 2013/10-1027 E., 2014/528 K. sayılı kararı-)Bu nedenlerle, öncelikle davanın hangi usulde görüleceğinin belirlenmesi, taraf teşkilinin sağlanması ve müteakip dilekçelerin teatisi aşamasının tamamlanarak duruşma açılması suretiyle yargılama yapılması gerekirken, dava dilekçesi üzerinde inceleme yapılarak Anayasa’nın 36, HMK'nın 27.maddesine aykırı şekilde karar verilmesi hatalı olmuştur" gerekçesi ile; davacı vekilinin istinaf başvurusunun kabulü ile ilk derece mahkemesinin kararının HMK'nın 353/1-a/4.maddesi hükmü gereğince kaldırılmasına karar verilerek dosya mahkemesine iade edilmiş, Yeniden esasa kaydedilen dava dosyasında yapılan yargılama sonucunda;
 "tahkimce verilen red kararına karşı itiraz kanun yoluna 5684 sayılı kanunun 30/12.maddesi gereği başvurmak gerektiğinden, davanın; aynı davanın halen görülmekte olması, kesin hükme bağlanmamış olması (HMK 114/1-ı ve i) şartlarından en az birini taşımadığı" gerekçesiyle; davanın HMK'nın 114/1-ı,i ve 115/2 maddeleri gereği dava şartı yokluğundan reddine karar verilmiş, verilen karara karşı davacı vekili tarafından; tebliğ edilen hakem kararına süresi içinde itiraz edilmediğinden kararın kesinleştiği ve başkaca itiraz yolu kalmadığı, mahkemece esasa girilmeden davanın usulden reddine karar verilmesinin usul ve yasaya aykırı olduğu belirtilerek, istinaf yasa yoluna başvurulmuştur.
 
@@ -95,6 +111,8 @@ Aynı zamanda Avrupa İnsan Hakları Sözleşmesi'nin 6.maddesinde düzenlenen a
 GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca,1/Karar başlığında bilgileri yazılı bulunan ilk derece mahkemesinin kararına karşı davacı vekilinin istinaf başvurusunun HMK'nın 353/1-b/1.maddesi hükmü uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 14. HD 2024/322 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1042793100)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ İlk Derece Mahkemesince yapılan yargılama sonucunda;
 "... dava konusunun İngiliz Hakem ... tarafından ... gemisi ile ilgili navlun ve demuraj alacağının tahsili konusunda verilen 03/07/2013 tarihli hakem kararının tahsili istemine ilişkin olduğu, kararın verildiği İngiltere ile TC'nin yabancı hakem kararlarının tanınması ve tenfizi hakkındaki New York Konvansiyonuna taraf olmaları ve MÖHUK'te milletlerarası anlaşmaların saklı tutulmuş olması nedeniyle dava konusu hakem kararının tenfizi talebinin New York Konvansiyonu hükümlerine göre değerlendirilmesi gerektiği, tahkim kararının navlun ve demuraj alacağına ilişkin olması nedeniyle Türk Hukukuna göre tahkime elverişli olduğu, hakem kararında Türk Kamu düzeni ile genel ahlaka aykırı bir durum bulunmadığı, karar içeriğinden anlaşıldığı üzere davalının hakem seçiminden usulüne uygun şekilde haberdar edildiği ve davacı vekili tarafından sunulan e-mail yazışmalarından hakem kararının tahkim sekretaryası tarafından e-mail yoluyla taraflara gönderildiği anlaşılmış olduğundan ... gemisine ilişkin hakem kararı yönünden New York Konvansiyonu hükümlerine göre herhangi bir tenfiz engelinin bulunmadığı kanaatine varıldığından..." gerekçesiyle davanın kabulü ile ... gemisi ile ilgili İngiliz Hakem
@@ -116,6 +134,8 @@ Raporun devamında İngiliz Tahkim Hukuku 55 ve 56. maddelerinin hakem kararın�
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-HMK'nın 353/1.b.1. maddesi uyarınca, davalı vekilinin istinaf başvurusunun esastan reddine …
 
 ## İstanbul BAM 43. HD 2024/255 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1043069800)
 
 İLK DERECE MAHKEMESİ KARARI: İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, "...CFT raporunu hazırlayan ...'ın gerçek dışı rapor düzenlediğini, tahkim yargılamasında vakıalar hakkında beyanda bulunan ...'ın ise yalan beyanda bulunduğunu itiraf ettiği anlaşılmıştır. Ankara 13.
 

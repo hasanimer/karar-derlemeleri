@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 19. HD 2009/9306 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/887660900)
+
 Hakem heyeti ilk oturumunu 16.04.2008 günü yapmış ve tahkim süresini altı ay olarak belirlemiş iken, kararı anılan sürenin geçirilmesinden sonra 18.11.2008 günü vermiştir. Bu nedenle süreden sonra verilen kararın bozulması gerekir.
 
 …
@@ -28,6 +30,8 @@ Hakem heyeti ilk oturumunu 16.04.2008 günü yapmış ve tahkim süresini altı 
 SONUÇ: Temyiz olunan hakem kararının yukarıda açıklanan nedenle BOZULMASINA …
 
 ## Yargıtay 14. HD 2008/7386 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/846457700)
 
 İhtiyari tahkime ilişkin HUMK.nun 529.maddesi hükmünce, hakemlerin ilk toplantılarından itibaren 6 ay zarfında karar vermeleri zorunludur. Kuşkusuz, kanunda böyle bir süre belirlenmesinin nedeni, tahkimde sürati sağlamaya yöneliktir. Tahkim davalarının, belli bir müddete bağlı olması da kamu düzenine ilişkindir. Çünkü, davanın herhangi bir süreyle sınırlandırılmamış olması halinde, hak sahipleri davaları uzadığı müddetçe tabi ... müracaat edemez. Tarafların tahkim süresini yasadaki yönteme uyarak uzatmaları olanaklıdır. Ancak tahkim usulünde, taraflara tanınan irade serbestisi çerçevesinde 6 aylık kanuni tahkim süresini sözleşmede daha kısa tutmaları mümkündür. Nitekim, taraflar kanunda yazılı 6 aylık süreye rağmen bu süreyi kısaltmışlar ve hakemlerin 3 ay içinde hüküm vermelerini karara bağlamışlardır.
 
@@ -41,6 +45,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle temyiz olunan hakem kararının BOZULMA
 
 ## Yargıtay 15. HD 2007/8085 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/861177300)
+
 HUMK’nın 529.maddesinde hakemlerin ilk toplantılarından itibaren altı ay zarfında karar vermek zorunlu oldukları, aksi halde yapılan muamelelerin batıl olup, uyuşmazlığın yetkili mahkemece çözüleceği, sürenin iki tarafın açık ve yazılı muvafakatları veya mahkeme başkanı hakimin kararıyla uzatılabileceği hükme bağlanmıştır. HUMK’nın 533/1.maddesinde de süresinde karar verilmemesi bozma nedenleri arasında sayılmıştır. Somut olayda hakemler ilk toplantılarını 23.05.2006 tarihinde gerçekleştirmiş olup, tarafların anlaşmaları veya hakim kararı ile süre uzatılmamış karar altı aylık süre geçtikten sonra 14.12.2006 tarihinde verilmiştir. Bu haliyle hakem kararının tahkim süresi içinde verilmediği anlaşıldığından, uyuşmazlık mahkemede çözülmek üzere kararın bozulmasına karar vermek gerekmiştir (Yargıtay 15.Hukuk Dairesi’nin 20.10.1994 gün 1994/4940 Esas, 1994/6061 Karar, 25.11.1994 gün 1994/2508 Esas, 1994/7056 Karar, 21.12.2006 gün 2006/6675 Esas, 2006/7535 Karar sayılı ilâmları).
 
 Davada gecikme tazminatı ile birlikte yapı kullanma izin belgesi harcının davalı kooperatifçe yatırılmasına karar verilmesi de istenilmiştir. HUMK’nın 533/4.maddesinde hakemlerin iki tarafın iddialarından her biri hakkında karar vermemeleri bozma nedenleri arasında sayılmıştır. Hakemlerin davacının bu talebi hakkında olumlu veya olumsuz bir karar vermemeleri kabul şekli itibariyle usul ve yasaya aykırı bulunmuştur.
@@ -50,6 +56,8 @@ Davada gecikme tazminatı ile birlikte yapı kullanma izin belgesi harcının da
 SONUÇ:Yukarıda (1.)bentte açıklanan nedenlerle davalının temyiz isteminin reddine, (2.), (3.) ve (4.) bentler uyarınca davacının temyiz itirazlarının kabulü ile Hakem kararının lehine BOZULMASINA …
 
 ## Yargıtay 15. HD 2007/5035 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16615100)
 
 Yanlar arasında imzalanan 21.9.1995 tarihli sözleşmenin "uygulanabilir hukuk" başlıklı 28. maddesinde uyuşmazlığın Türk maddi ve usul hukukuna tâbi olduğu belirtildiğinden ve Yargıtay İçtihadı Birleştirme Hukuk Genel Kurulunun 28.1.1994 gün ve 1993/4 esas - 1994/1 karar sayılı içtihadı birleştirme kararında taraflar tahkim sözleşmesi veya şartında hakemlerin uyuşmazlığı maddi hukuk kurallarına göre çözümlenmelerini öngördükleri takdirde buna aykırı karar verilmesinin temyiz nedeni oluşturacağı kabul edildiğinden bu nedenle temyiz konusu karar HUMK'nun 533.maddesinde sayılan nedenler dışında yasa ve sözleşme hükümlerine aykırılıklar nedeniyle de bozulabileceğinden dosya ve temyiz nedenleri bu doğrultuda incelenmiştir.
 
@@ -63,6 +71,8 @@ SONUÇ:Yukarıda 1. bentte yazılı nedenlerle tarafların sair temyiz itirazlar
 
 ## Yargıtay 19. HD 2006/10098 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/893859800)
+
 Sözleşmenin 24.maddesindeki tahkim şartı gereğince uyuşmazlık hakem heyetince çözümlenmiş ve verilen ret kararı davacılar vekilince temyiz edilmiştir.Dairemizce, tahkim süresi geçtikten sonra verilen hakem heyeti kararının HUMK.'nun 533/1.maddesi uyarınca bozulmasına dair verilen karara uyularak yapılan yargılama sonunda, mahkemece HUMK.'nun 533/1. maddesi uyarınca HUMK.'nun 72. maddesi gereğince mahkemeye intikal eden bir dava olmadığından talep hakkında karar verilmesine yer olmadığına, esasın bu şekilde kapatılmasına karar verilmiş, hüküm davalı vekilince lehlerine verilmeyen vekalet ücreti yönünden temyiz edilmiştir.
 
 …
@@ -70,6 +80,8 @@ Sözleşmenin 24.maddesindeki tahkim şartı gereğince uyuşmazlık hakem heyet
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün davalı yararına BOZULMASINA …
 
 ## Yargıtay 15. HD 2006/7535 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/865017100)
 
 Davalı cevabında; davacının görevinin donanım ve yazılım teminine yönelik olduğunu, iki adet kişisel bilgisayar dışında hiçbir donanım temin olunmadığını, bilgisayarların da şirket elemanlarınca kullanıldığını, yazılım yapılmadığını, otomasyon için hiçbir ön çalışma bile yapılmadığını v.s. savunarak feshin haklı nedenlere dayandığını, müspet menfi zarar istemeyeceğini belirterek davanın reddini istemiştir.
 
@@ -86,6 +98,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle hakem kararının temyiz eden davalı ..
 
 ## Yargıtay 15. HD 2006/5205 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/859975100)
+
 28.01.1994 gün 4/1 sayılı İçtihadı Birleştirme Kararında tarafların tahkim şartında ihtilafın çözümünde maddi hukuk kurallarının uygulanmasını kararlaştırmaları halinde buna aykırı karar verilmesinin temyiz nedeni oluşturacağı kabul edilmiştir. Sözleşmenin eki Genel İdari Şartnamenin 16. maddesinde tahkim şartı düzenlenmiş olup bu maddede uyuşmazlığın hallinde sözleşme hükümlerinin nazara alınacağı bildirildiğinden tarafların temyiz itirazları HUMK. 533. maddesinde sayılan sebepler dışında da değerlendirilmiştir.
 
 Hakemlerin tahkim süresi içinde karar verdikleri anlaşılmaktadır. Ancak hakemlerce sözleşmenin 03.08.1998 tarihinde imzalandığı dönemden önceki alacaklara ilişkin istemin değerlendirilmesinin mahkemelerce yapılması gerektiği sonucuna varılmıştır. Oysa sözleşme bir bütün olup sözleşme tarihinden öncesine ait talepler de aynı sözleşmeye dayanılarak yapıldığından daha önceki zaman dilimi içinde kalan istemlerle ilgili olarak açılan davada da hakemlerin yetkili olduklarının kabulü zorunludur. Bu nedenle söz konusu taleple ilgili karar verilmemiş olması HUMK.nun 533. maddesinin 1. fıkrasının 4. bendine aykırı bulunmuştur.
@@ -96,6 +110,8 @@ Bu hususlar üzerinde durulmadan eksik inceleme ile yazılı şekilde hüküm te
 SONUÇ:Yukarıda açıklanan nedenlerle kararın temyiz eden taraflar yararına BOZULMASINA …
 
 ## İstanbul BAM 12. HD 2022/1830 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/847352100)
 
 DAVA: Davacı vekili; ... AŞ, ... AŞ ve ... AŞ nin % 50 hissesinin Çin'de yerleşik müvekkili şirketle ... Ltd. şirketi tarafından satın alındığını, müvekkilinin Türk hissedarlarla birlikte adı geçen şirketlere ortak olduğunu, taraflar arasında anlaşmazlıklar doğmaya başladığını, sözleşmelerin 7.4. maddesinin tahkim şartını içerdiğini, müvekkili şirket ile ...Limited tarafından A Grubu Hissedarlar aleyhine Uluslararası Tahkim Mahkemesine başvurulduğunu, Hissedarlar Sözleşmelerinin 7.3 ve 7.4.4 maddeleri uyarınca Türk maddi hukuk kuralları uygulanarak olayın çözüme kavuşturulduğunu, kararın müvekkili şirkete 12/05/2016 tarihinde tebliğ edildiğini, bu karara karşı iptal davası açıldığında dair müvekkiline herhangi bir tebligat ulaşmadığını belirterek, 06.05.2016 tarihli Uluslararası Tahkim Divanı kararının MTK.nın 15/B bendi uyarınca icra edilebilir olduğuna ilişkin belgenin taraflarına verilmesini talep etmiştir.
 
@@ -113,6 +129,8 @@ Bu aşamadan sonra mahkemece icra edilebilirlik belgesinin veririlip verilmeyece
 HÜKÜM:Yukarıda açıklanan nedenlerle: Davalılar vekilinin istinaf başvurusunun HMK'nun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 9. HD 2019/3633 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/545178200)
 
 5684 sayılı Kanun'un 30/16.maddesine göre hakemler, görevlendirildikleri tarihten itibaren en geç dört ay içinde karar vermeye mecburdur. Aksi halde, uyuşmazlık yetkili mahkemece halledilir. Ancak, bu süre tarafların açık ve yazılı muvafakatleriyle uzatılabilir. Somut uyuşmazlıkta hakemin görevlendirildiği tarihten itibaren karar tarihine kadar Yasada öngörülen 4 aylık sürenin geçtiği, taraflarca hakeme ek süre verilmediği ve bu suretle hakemin tahkim süresi dolduktan sonra karar verdiği anlaşılmaktadır. Bu durumda 5684 sayılı Kanun'un 30/12.maddesinde belirtilen istisnai istinaf/temyiz hallerinden "hakemlerin tahkim süresinin sona ermesinden sonra karar verilmiş olması" hali gerçekleştiğinden davalı vekilinin Uyuşmazlık Hakem kararını istinaf edebileceği kanaatine varılmıştır. Bu nedenle; davalı vekilinin istinaf başvurusunun kabulüne, 5684 sayılı Kanun'un 30/12.maddesi ve HMK'nın 353/1-a-6 maddesi gereğince, Uyuşmazlık Hakemi kararının kaldırılmasına, dosyanın 5684 sayılı Kanun'un 30/16.maddesi gereğince değerlendirme yapılarak yeniden karar verilmesi için Sigorta Tahkim Komisyonuna iade edilmek üzere Mahkemesine gönderilmesine karar verilmiştir.
 

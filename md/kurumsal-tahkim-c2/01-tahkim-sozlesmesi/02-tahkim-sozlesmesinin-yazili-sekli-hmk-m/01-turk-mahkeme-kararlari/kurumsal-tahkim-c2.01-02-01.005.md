@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2022/1742 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/760967600)
+
 Her iki taraf da, sona erme tarihinden en az otuz (30) gün önce yenilemeyi kabul etmedikçe, işbu sözleşme sürenin sonunda sona erecektir.” denildiği, sözleşmenin “Uygulanacak Hukuk” başlıklı 16. 1 maddesinde, “İşbu sözleşme, Kore Cumhuriyeti hukukuna tabi olup, buna göre yorumlanacaktır.” şeklinde düzenleme bulunduğu, yine aynı sözleşmenin “Tahkim/dava öncesi müzakere” başlıklı 16. 2 maddesinde, “Herhangi bir taraf, diğer tarafa normal iş akışında çözülmeyen herhangi bir uyuşmazlık hakkında yazılı bildirimde bulunabilir. İtiraz eden tarafın bildiriminin teslim edilmesinden itibaren on (10) iş günü içerisinde, her iki tarafın yöneticiler veya uyuşmazlığı çözmeye yetkili kişiler, dostane bir şekilde iyi niyetle anlaşmazlığı çözmeye teşebbüs etmek için karşılıklı olarak kabul edilebilir bir zamanda ve yerde ve bundan böyle makul olarak gerekli gördükleri sıklıkta bir araya geleceklerdir. Bir tarafın diğer tarafa bilgi için yapmış olduğu makul olan tüm istekler kabul edilecektir. Bu madde uyarınca, yapılan tüm görüşmeler gizlidir. Taraflar, ilk toplantıdan itibaren on (10) gün içerisinde uyuşmazlığı çözüme kavuşturamaz ise, her iki taraf da madde 16.
 3 hükümleri uyarınca, tahkim veya davayı başlatabilir.” denildiği, “Uyuşmazlıkların Çözümü” başlıklı 16. 3 maddesinde ise, “Taraflar arasında işbu sözleşme ile ilişkili veya bağlantılı olarak veya işbu sözleşmenin ihlali nedeniyle ortaya çıkabilecek tüm uyuşmazlıklar, ihtilaflar veya anlaşmazlıklar, nihai olarak tahkim yoluyla çözülecektir. Kore Ticari Tahkim Kurulu’nun Ticari Tahkim Kuralları uyarınca, tahkim, Seul, Kore Cumhuriyeti’nde üç (3) hakem tarafından yürütülecektir.
 
@@ -36,6 +38,8 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle birleşen (tefrik edile
 
 ## Yargıtay 11. HD 2022/1372 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/766223000)
+
 Davalı vekili, taraflar arasında düzenlenen konşimento ve BİMCO sözleşmesinde tahkim klozu bulunduğunu, davalı şirketin merkezinin Menemen ve davaya bakmakla görevli mahkemenin Karşıyaka Asliye Ticaret Mahkemesi olduğunu, icra takibine itirazdan sonra 1 yıllık itirazın iptali için hak düşürücü sürenin dolduğunu, Sany Heavy İndustry Co Ltd Şti.'nin %51 büyük pay sahibi olarak vinç üretimi ve taşıma işinde iş ortağı olduğunu, bu şirkete karşı davanın açılması gerektiğini, geminin limana yanaşmadan hazırlık ihbarı verilmesinin hukuka uygun olmadığını ve TTK m.
 
 …
@@ -46,6 +50,8 @@ Ancak, hem taraflar arasında akdedilen taşıma sözleşmesi hem de davadışı
 SONUÇ: Yukarda açıklanan nedenlerle, davacı vekilinin temyiz istemlerinin kabulü ile Bölge Adliye Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 4. HD 2022/1358 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/744667300)
 
 Davalı vekili, başvurunun reddini savunmuştur.
 
@@ -59,6 +65,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davacılar vekilinin temyiz itirazını
 
 ## Yargıtay 7. HD 2021/1614 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/702341700)
+
 Davacı vekili, 01/10/2008 tarihinde ölen mirasbırakan ...'in terekesinin borca batık olması nedeni ile mirası hükmen reddin tespitini istemiştir.
 
 Davalı vekili, davanın reddini savunmuştur.
@@ -70,6 +78,8 @@ O halde mahkemece, Türk Medeni Kanunun velayet, vesayet ve miras hükümlerinin
 SONUÇ: Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 23. HD 2020/3308 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/616579600)
 
 Davacı vekili, taraflar arasında iş geliştirme projelendirme ve ruhsat hizmetleri konusunda sözleşme imzalandığını, davacı tarafından hizmetlerin yapıldığının tespiti konusunda dava açıldığını, yapılan yargılama sonunda İstanbul 15. ATM tarafından tahkim anlaşması sebebi ile davanın usulden reddedildiğini, daha sonra yapılan tahkim yargılaması sonunda karar verildiğini, taraflar arasında geçerli bir tahkim anlaşması bulunmadığını, müvekkilinin davada taraf sıfatının olmadığını, ...
 
@@ -89,6 +99,8 @@ SONUÇ:Yukarıda (1) numaralı bentte açıklanan nedenlerle, hükmün BOZULMASI
 
 ## Yargıtay 4. HD 2020/3230 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/617205900)
+
 Davacı vekili, ... Hakem Kurulu'nun 05/10/2013 tarih ve 2013/1 sayılı kararının ve bu kararın mahkemede saklanmasına yönelik talebinin kabulüne ilişkin ... .... Asliye Ticaret Mahkemesi'nin 07/11/2013 tarih ve 2013/244 D. İş sayılı kararının hukuka aykırı olduğunu, ... Tüzüğü'nün 25/b maddesi gereğince, Hukuk Muhakemeleri Kanunu uyarınca tahkim usulünün uygulanabileceğini, kamu düzenine ilişkin olmayan ve tarafları ilgilendiren sektör faaliyetleri ile tohumculuk sektörüne özgü diğer uyuşmazlıklarda tarafların önceden yazılı olarak hakem şartını kabul etmiş olmaları veya uyuşmazlığın ortaya çıkmasını takiben aralarındaki meselenin hakem kurulunca çözülmesi hususunda mutabakata varmaları halinde Hakem Kurulunun uyuşmazlığı incelemeye ve karara bağlamaya yetkili olduğunu, buna karşın davacı ... birlik tarafından Hakem Kuruluna inceleme yetkisi konusunda bir izin verilmediği gibi bu konunun Hakem Kurulunda çözülebileceği konusunda yazılı bir mutabakat da bulunmadığını, dolayısıyla Hakem Kurulunun bu konuda karar verme yetkisinin bulunmadığını, ... Hakem Kurulu'nun toplantı ve yeter sayısında, ...
 Tüzüğünün 25/j maddesine aykırı davranıldığını, esas yönünden ise Hakem Kurulunun 5553 sayılı Kanunun 24/b maddesinde düzenlenen binde üç oranında kesintinin yapılması gerektiği yönündeki tespitinin usul ve yasaya aykırı olduğunu, davacı ... birliğin kendi karar organları olan ve üyeleri ile ilgili olarak serbestçe karar alma yetkisi bulunan bir kuruluş olduğunu, gerekli durumlarda binde üç oranında komisyonu almama yönünden karar alma yetkisine sahip olduğunu, bu nedenle ... Hakem Kurulu'nun 05/10/2013 tarih ve 2013/1 sayılı Hakem Kararının ve bu kararın mahkemede saklanmasına yönelik talebin kabulüne yönelik, ... .... Asliye Ticaret Mahkemesinin 07/11/2013 tarih ve 2013/244 D.İş sayılı kararının iptaline karar verilmesini istemiştir.
 
@@ -107,6 +119,8 @@ Dosya içeriğinden; davalı birlik yönetim kurulu başkanı tarafından 02/09/
 SONUÇ: Temyiz edilen kararın yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 19. HD 2020/253 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/582708500)
 
 Davacı vekili, davacı ile davalı arasında mercimek alım satımına ilişkin sözleşme imzalandığını, bu sözleşmeden doğan uyuşmazlık nedeniyle İngiltere’de yerleşik Hububat ve Yem Ticaret Birliği nezdinde tahkim yoluna gidildiğini, tahkim kararı ile davalının davacıya 525.658,48 ABD doları asıl alacak, bu asıl alacağa 28 Ocak 2011 tarihinden itibaren fiili ödeme gününe kadar her üç ayda bir bileşik olarak hesap edilecek yıllık % 4 faiz ve 10.592,00 İngiliz Sterlini yargılama gideri ödemesine karar verildiğini, davalıya söz konusu hakem kararına konu borcu ödemesinin bildirilmesine karşılık davalı tarafından borcun ödenmediğini ileri sürerek, söz konusu kesinleşmiş hakem kararının tanıma ve tenfizine karar verilmesini talep ve dava etmiştir.
 
@@ -131,6 +145,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 13. HD 2019/10372 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/549328900)
+
 Davacı, davalı ile dava dışı ... International ... A isimli şirket arasında futbolcu transferine ilişkin yapılan 12.06.2012 tarihli "..." başlıklı sözleşme kapsamında verilen hizmet nedeniyle hakedilen 400.000 EURO ücretin davalı tarafından ödenmediğini, 15.07.2014 tarihli sözleşme ile dava dışı şirket tarafından anılan alacak miktarının tarafına temlik edildiğini, bunun 200.000 EURO'luk kısmının tahsili için başlattığı takibe davalının itiraz ettiğini ileri sürerek; itirazın iptali ile takibin devamına ve ayrıca takip konusu yapılmayan 200.000 EURO'nun tahsiline karar verilmesini istemiştir.
 
 Davalı vekili, tahkim ilk itirazında bulunarak davanın usülden ve esastan reddini dilemiştir.
@@ -146,6 +162,8 @@ Oysa HMK'nın 412/1 maddesindeki tahkim sözleşmesinin Türk Borçlar Kanunu'nu
 SONUÇ: Yukarıda açıklanan nedenlerle Bölge Adliye Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 11. HD 2019/5343 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/538094800)
 
 Davacılar-karşı davalılar vekili, müvekkillerine ait şirketin merkezinin Almanya'da bulunduğunu ve Almanya'da üretilen emtianın Türkiye'de şube açılarak satışına karar verildiğini, bu şubenin Ankara Ticaret Sicil Memurluğu'na kayıt ve ilan edilerek faaliyete geçirildiğini, Ankara Şubesi müdürü olarak tayin edilen davalı ...'ın BK'nun 449. maddesi uyarınca ticari mümessil olduğunu, yanlar arasında 20.01.1997 tarihli sözleşme imzalandığını, Türkiye'de bulunan müşterilere Ankara Şubesi aracılığı ile teslim edilen malların bedellerinin şube aracılığı ile asıl şirkete aktarıldığını, 1998 yılında gerçekleştirilen satış bedellerinden 393.359,23 DM'nin ... tarafından tahsil edildiği halde şirket merkezine aktarılmadığını, bu davalının diğer davalı şirketin münferit yetkili müdürü sıfatı ile faaliyet yürüttüğünü, davalının bu eyleminin haksız rekabet oluşturduğunu ileri sürerek, 100.000 DM'nin davalılardan müştereken ve müteselsilen tahsilini talep ve dava etmiştir.
 
@@ -165,6 +183,8 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle birleşen davada davac�
 
 ## Yargıtay 15. HD 2019/5261 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/558373300)
+
 İptâl davasına konu olan hakem yargılamasında 28.03.2019 tarihinde yapılan ve hakem kurulunu oluşturan üç hakemin de katıldığı toplantıda bir sonraki toplantı tarihi kararlaştırılmamıştır. 10.04.2019 tarihl...dışındaki iki hakem tarafından düzenlenen toplantı tutanağında, 05.04.2019 tarihinde üç hakemin bir araya gelerek toplantı düzenledikleri yazılmış ise de; dosya kapsamında ve hakem dosyasında tüm hakemlerin katılımıyla düzenlenip imzalanan 05.04.2019 tarihli bir toplantı tutanağı bulunmamaktadır. Gerek 05.04.2019 tarihinde yapıldığı belirtilen, gerekse kararın verildiği 10.04.2019 tarihli toplantıya iptâl davası davacısı hakemi ...’ün usulden davet edildiğine dair, hakem dosyasında tebligat belgesi, e-mail, mektup ve diğer bildirim belgesi ve delil bulunmamaktadır. Hakem kararının iptâli davasının davalıları tarafından da iptâl davası sürecinde bu konuda bir delil ibraz edilmemiş ve ...’ün 10.04.2019 tarihli karar toplantısına davet edildiği kanıtlanamamıştır. Hakem ...’ün istifası da 11.04.2019 tarihinde ve diğer iki hakemin toplanarak karar verdikleri 10.04.2019 tarihinden bir gün sonradır. Hakemin karar toplantısı ve alınan karardan sonra istifası söz konusu değildir.
 İki hakem tarafından üçüncü hakemin istifa etmesinden önce toplanılarak karar verildiği anlaşılmaktadır.
 
@@ -173,6 +193,8 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle birleşen davada davac�
 SONUÇ: Yukarıda açıklanan nedenlerle davalıların temyiz itirazlarının reddi ile hakem kararının iptâline ilişkin .... Bölge Adliye Mahkemesi 15. Hukuk Dairesi’nin ilk derece mahkemesi sıfatıyla verdiği hükmün ONANMASINA …
 
 ## Yargıtay 15. HD 2019/3987 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/541514700)
 
 Dava, 4686 sayılı Milletlerarası Tahkim Kanunu'nun 15. maddesi uyarınca açılmış olup hakem kararının iptâli istemine ilişkindir.Hakem davasının, davalı-karşı davacısı tarafından davacı-karşı davalısı aleyhine açılan hakem kararının iptâli davası sonucunda tahkim şartı geçerli kabul edilip buna yönelik iptâl istemi yerinde görülmeyerek taraflar arasındaki sözleşmenin 32.4. maddesinde tarafların hakem kararının iptâl davasından feragat etmiş olmaları gerekçesi ile iptâl davasının reddine dair verilen karar, iptâl davasını açan hakem kararı davalı-karşı davacısı vekilince temyiz edilmiştir.4686 sayılı Milletlerarası Tahkim Kanunu'nun 15/A maddesinin 5. fıkrasında tarafların iptâl davası açma hakkında kısmen veya tamamen feragat edebilecekleri belirtildikten sonra 2. cümlesinde, yerleşim yerleri veya olağan oturma yerleri Türkiye dışında bulunan taraflar, tahkim anlaşmasına koyacakları açık bir beyanla veya sonradan yazılı şekilde anlaşmak suretiyle iptâl davası açma hakkından tamamen feragat edebilecekleri gibi; yukarıda sayılan bir veya birkaç sebepten dolayı iptâl davası açmak hakkından da feragat edebilirler şeklinde düzenleme yapılmıştır.Taraflar arasında imzalanan 11.08.2011
 tarihli ... ve ...projesi 3. kısım inşaatı, 11.08.2011 tarihli... ve ... Projesi 2. kısım inşaatı, 30.01.2012 tarihli ... ve ... Projesi 1. kısım inşaatı tarihli sözleşmelerinin ihtilaflar ve hukuk başlıklı 32. 2. maddesinde tarafların bu sözleşmeden doğabilecek her türlü ihtilafı 4686 sayılı Milletlerarası Tahkim Kanunu Hükümleri uyarınca tahkim yolu ile çözeceği belirtildikten sonra 32/4. maddesinde tarafların 4686 sayılı Milletlerarası Tahkim Kanunu'nun 15/A hükmü kapsamında iptâl davası açma hakkından tamamen, koşulsuz ve gayrı kabili rücu şeklinde feragat ederler denilmek sureti ile iptâl davası açma hakkından feragat etmişlerdir.Az yukarıda açıklanan 4686 sayılı ...'nun 15/A. 5. bendi gereğince bu kanuna göre …

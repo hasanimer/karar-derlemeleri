@@ -38,8 +38,12 @@ VI. KARAR
 
 ## Yargıtay 6. HD 2014/12941 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/97537800)
+
 … Burada söz konusu olan var olan davanın ıslah edilmesidir. Bu bağlamda davanın açılması ile meydana gelen hüküm ve sonuçlar, tarafların davacı ya da davalı sıfatları vb. geçerliliğini korumaktadır. Islah talebinde bulunan davacı, bu yöntemle davada dayandığı hukuki sebebi veya talep sonucunu değiştirebilir. Dava konusu olayda da, davacı tahliye sebebini iki haklı ihtar olarak değiştirmiştir. Ancak yukarıda açıklandığı üzere iki haklı ihtar sebebiyle açılacak tahliye davasının kira süresinin, bir yıldan uzun süreli kiralarda ihtarların yapıldığı kira yılının bitiminden başlayarak bir ay içinde açılması zorunludur. Dava ise 01.01.2012 başlangıç tarihli kira sözleşmesine nazaran henüz ilk kira yılı bitmeden açıldığından, dava süresinde değildir. Mahkemenin süre yönünden istemin reddine karar vermesi gerekirken, işin esasını inceleyerek yazılı şekilde tahliye kararı vermesi doğru görülmediğinden hükmün bozulması gerekmiştir.
 
 ## Yargıtay 6. HD 2014/9928 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/97200700)
 
 Kira sözleşmesinde birden fazla kiracı olması halinde, tahliye istemi bölünemeyeceğinden ve kiracılar arasında zorunlu dava arkadaşlığı olduğundan, tahliyeye yönelik istemin tüm kiracılara birlikte yöneltilmesi gerekmektedir. Somut olayda taraflar arasında uyuşmazlık konusu olmayan 01.11.1998 tarihli kira sözleşmesini kiracı olarak İ.. Ü.., ..., ... ve ... imzalamış olup davacı tarafından sadece kiracı İ.. Ü.. hakkında dava açılmıştır. Yukarıda belirtildiği üzere birden fazla kiracı olması halinde tahliye istemi bölünemeyeceğinden, davanın da tüm kiracılara karşı açılması zorunludur. Mahkemece diğer kiracılar ..., ... ve ...'ün davaya dahil edilmesi için davacıya süre verilerek taraf teşkili sağlandıktan sonra bir karar verilmesi gerekirken yazılı gerekçe ile tahliye isteğinin kabulüne karar verilmesi doğru olmadığından hükmün bozulması gerekmiştir.

@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 43. HD 2021/603 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/657832400)
+
 İLK DERECE MAHKEMESİ KARARI: Mahkemece, taşımaya ilişkin konşimentoda taşıyan olarak ... görülsede; geminin equasıs kaydında, davalı ... ltd.Şti'nin donatan/işleten, ...'in ise geminin maliki olarak kayıtlı olduğu ve her iki şirketin adresinin de ...Ltd.Şti'nin adresi olarak gösterildiği, bu durumda taşıyanın ... Ltd.Şti olduğunun anlaşıldığı ve konişmentoda atıf yapılan çarter partide Londra'da İngiliz Hukukuna göre tahkim şartının bulunduğu, buna göre davalı ...
 
 …
@@ -44,6 +46,8 @@ KARAR: Yukarıda ayrıntısı ile açıklanan nedenlerle; 1-Davacı vekilinin is
 
 ## İstanbul BAM 45. HD 2021/398 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/654297900)
+
 GEREĞİ DÜŞÜNÜLDÜ: DAVA:
 Davacı vekili dava dilekçesi ile; müvekkile şirketin temlik aldığ, temlik eden ile davalı arasında, 27.03.2019 tarihinde Master “...” Agreement adlı sözleşme (“Sözleşme”) tanzim edildiğini, sözleşmenin konusu/içeriğinin temlik eden tarafından sağlanan “Erişim ve Kullanım Lisansı” ile “Abonelik Hizmetleri”nin davalı tarafından kullanılması olduğunu, sözleşme süresinin 1 yıl olduğunu, bedelinin aylık 12.000,00 TL olduğunu, sözleşmeye göre fesih ihbar süresinin 15 gün olduğunu, sözleşme kapsamında Mart - Ekim 2019 tarihleri arasında hizmet verildiğini, 4 adet toplam 79.200,00 TL tutarında faturalarrın temlik eden şirket tarafından tanzim edilerek davalıya iletildiğini, davalı şirketin 04.10.2019 tanzim tarihli fesih ihbarını temlik eden şirkete ileterek iki adet faturayı iade ettiğini, Sözleşmenin 9. maddesinde, ABD’nin Kaliforniya eyaleti hukukunun ve Amerikan Tahkim Derneği Ticari Tahkim Kuralları’nın uygulanacağı yönünde bir ibare varsa da; aynı maddenin ilk cümlesinde yer alan “Talepte bulunan tarafın bulunduğu ülke hukukunun uygulanması ve mahkemelerinin yetkisi saklı kalmak kaydıyla” ibaresi sebebiyle, geçerli bir tahkim şartından da bahsedilemeyeceğinden, mahkemenin huzurdaki
 davaya bakmaya yetkili ve görevli olduğunu belirterek kısmi eda davasının kabulüyle, fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik 12.000,00 TL’nin fatura tarihlerinden itibaren yürütülecek ticari avans faizleriyle birlikte, davalıdan alınarak davacıya verilmesine, her türlü yargılama giderinin davalıya tahmiline karar verilmesini talep ve dava etmiştir.
@@ -63,6 +67,8 @@ H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere;1-Davacı vekilinin isti
 
 ## İstanbul BAM 16. HD 2021/268 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/629839900)
+
 …
 
 ihtilaf halinde tahkime başvurulacağı kararlaştırıldığından müvekkilince tahkim yoluna gidildiğini ve sözleşmeye uygun olarak İsviçre Odaları Tahkim Kuruluna başvurulduğunu, anılan tahkim mahkemesinde 02.04.2015 tarihinde nihai kararla uyuşmazlığın çözümlendiğini, ancak bu kararın Türkiye'de infaz edilebilmesi için 1958 tarihli Yabancı Hakem kararlarının Tanınması ve New York Sözleşmesi hükümleri uyarınca tüm tenfiz şartlarını taşıyan ve taraflar açısından bağlayıcı olan kararın Türk Mahkemelerince tenfizi gerektiğinden iş bu davanın açıldığını, 5718 Sayılı MÖHUK'nun 48. maddesi ve müvekkilinin tabi olduğu Bulgaristan devleti ile Türkiye arasında imzalanan 24.05.1978 tarihli Hukuki ve Cezai İşlerde Adli Yardımlaşma Sözleşmesinin 2. maddesi uyarınca müvekkilinin teminat göstermekten muaf olduğunu belirterek İsviçre Ticaret Odaları Tahkim Enstitüsünün 02.04.2015 tarihli 600.385-2014 sayılı nihai tahkim kararının tenfizine karar verilmesini talep etmiştir.B-) Cevap ve Karşı Talepler: Davalı vekili cevap dilekçesinde;
@@ -78,6 +84,8 @@ H Ü K Ü M: 1 - Davacı yanın istinaf başvurusunun HMK 353/1-b-1 maddesi gere
 
 ## İstanbul BAM 12. HD 2020/1204 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/614753600)
+
 İLK DERECE MAHKEMESİ KARARI VE SÜREÇ: Mahkemece, distribütörlük sözleşmesinin 17.2. hükmü uyarınca sözleşme gereğince kaynaklanacak her türlü uyuşmazlığın tahkim yoluyla çözümleneceği ve tahkimin Kore Ticari Tahkim Komitesinin Ticari Tahkim Kurulları uyarınca 3 hakemli olarak Seul- Kore'de yapılacağı kararlaştırıldığından davalının tahkim ilk itirazının kabulü ile davanın usulden reddine karar verilmiştir.
 
 …
@@ -88,6 +96,8 @@ H Ü K Ü M: 1 - Davacı yanın istinaf başvurusunun HMK 353/1-b-1 maddesi gere
 HÜKÜM: Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusunun HMK 'nun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 12. HD 2020/1169 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/607649500)
 
 İLK DERECE MAHKEMESİ KARARI:Mahkemece, 12.06.2008 tarihli münhasır distribütörlük sözleşmesi 18. maddesinde, sözleşmeye Çin Halk Cumhuriyeti hukuku uygulanacağı ve sözleşmenin bu ülke hukukuna göre yorumlanacağı, bu anlaşma ile ilgili ve anlaşmadan kaynaklı tüm uyuşmazlıkların mümkünse dostane müzakerelerle çözülmeye çalışılacağı, anlaşmaya varılamazsa, söz konusu uyuşmazlık taraflardan birinin talebinin olması halinde tahkim yoluyla çözüme kavuşturulacağı, tahkim yerinin İsveç' olduğu, tahkimin Stockholm Ticaret Odası Tahkim Merkezi'nde gerçekleştirileceği ve uyuşmazlığın çözümünde buranın tahkim kurallarının uygulanacağı, bu merciin vereceği kararının kesin olduğu ve tarafları bağlayacağı şeklinde düzenlemeye yer verildiği, somut olayda yabancılık unsurunun bulunduğu, 4686 sayılı Milletlerarası Tahkim Kanunu'nun 5. maddesinde tahkim anlaşmasının konusunu oluşturan bir uyuşmazlıkta dava mahkemede açılmışsa; karşı tarafın tahkim itirazında bulunabileceği, tahkim itirazının ileri sürülmesi ve tahkim anlaşmasının geçerliliğine ilişkin uyuşmazlıkların çözülmesinin HMK'nun ilk itirazlara ilişkin hükümlerine tâbi olduğu,davalının tahkim itirazının süresinde ve yerinde olduğu
 gerekçesiyle tahkim itirazının kabulü ile; yanlar arasındaki davanın tahkim dava şartı nedeniyle usulden reddine karar verilmiştir.
@@ -102,6 +112,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusun
 
 ## İstanbul BAM 14. HD 2020/917 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/597805500) ⚠ Bedesten künyesindeki karar tarihi (17.09.2020) metindeki hüküm tarihiyle (07.09.2020) uyuşmuyor; metin bu künyeye ait olmayabilir.
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ İlk Derece Mahkemesi, istinafa konu 10/05/2018 tarihli, 2017/1033 Esas - 2018/481 Karar sayılı kararında;
 "...Taraflar arasında akdedilen 30.05.2007 tarihli sözleşmede tahkim şartının bulunduğu, Tahkim yerinin Londra olarak kararlaştırıldığı, usul anlamında Uluslararası Tahkim Kurallarının uygulanacağının taraflarca kabul edildiği, bu düzenleme çerçevesinde hakem tarafından inceleme ve yargılama yapılarak neticeye ulaşıldığı, kararın Türk Kamu düzenine aykırılık teşkil edecek bir yönünün olmadığı, Türk Hukuku bakımından uyuşmazlığın tahkime elverişli olduğu, davalının New York Sözleşmesinin V/1. maddesindeki red nedenlerinden bir kısmına dayandığı ancak bunu ispata yarar hiçbir belge ve bilgi ibraz etmediği, ayrıca davalı tarafından 30.05.2007 tarihli sözleşmedeki imzanın davalı şirket yetkilisine ait olmadığı ileri sürülmüş ise de, tahkim kararı içeriğinden anlaşıldığı üzere, tahkim yargılamasında davalının savunmasının alındığı, bu savunmaya kararda yer verildiği, ayrıca davalı tarafından gösterilen tanığın dinlendiğinin anlaşıldığı, buna göre davalının ICC Tahkim Merkezinde yapılan yargılamaya katılarak tüm savunma ve defilerini ileri sürdüğü, yargılamanın her aşamasında bulunduğu ve Tahkim şartının bulunduğu 30.05.2007 tarihli sözleşmedeki imzayı kabul etmediği yönünde bir
 beyanının olmadığı anlaşılmakla artık sözleşmeyi benimsediği, tahkimde ileri sürmediği bu itirazın mahkememizce dinlenmesinin mümkün bulunmadığı kanaatine varılarak New York sözleşmesinin V. maddesinde belirtilen ve davalı tarafın ispatı zorunlu olan ayrıca mahkeme tarafından resen gözetilmesi gereken sınırlı olarak sayılan hiçbir tenfiz engelinin bulunmadığı..." gerekçesiyle davanın kabulüne, ICC Uluslararası Tahkim Merkezinin 19666/GFG/FS sayılı 09.03.2017 tarihli kararının tenfizine, karar verilmiştir.Bu karara karşı, davalı vekili tarafından, yasal süresi içinde istinaf başvurusunda bulunulmuştur.
@@ -112,6 +124,8 @@ beyanının olmadığı anlaşılmakla artık sözleşmeyi benimsediği, tahkimd
 Ticaret Odası (ICC) Tahkim kuralları doğrultusunda atanacak bir veya daha fazla hakem tarafından nihai olarak çözüme kavuşturulacağı öngörülmüştür.Taraflar arasındaki uyuşmazlık, tenfizi istenen yabancı hakem kararının tenfiz koşullarının oluşup oluşmadığı noktasında toplanmaktadır.İlk derece mahkeme kararında da işaret edildiği üzere Tenfizi talep edilen hakem kararı 30.17.2007 tarihli alım-satım sözleşmesine ilişkin olup, New York Sözleşmesi'ne taraf olan İngiltere/Londra' da verilmiş olduğundan ve uyuşmazlık ticari nitelikte olduğundan, uyuşmazlığa tenfiz şartları bakımından Türkiye’nin de taraf olduğu New York Sözleşmesi hükümlerinin uygulanması gerekir (Anılan sözleşmenin onaylanmasına dair 08.05.1991 tarihli, 3731 sayılı Kanun m.2).Yabancı hakem kararlarının Türkiye’de icra edilebilmesi, tenfiz prosedürüne tabi olduğundan, New York Sözleşmesine göre tenfiz şartlarının gerçekleşip gerçekleşmediğinin incelenmesine gelince; yabancı hakem kararlarının tenfizini engelleyen haller New York Sözleşmesinin (V). maddesinde düzenlenmiştir.
 
 ## İstanbul BAM 12. HD 2020/615 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/580454900)
 
 İLK DERECE MAHKEMESİ KARARI: Mahkemece, Türkiye ve Ukrayna'nın yabancı hakem kararlarının tanınması ve tenfizi ile ilgili olarak uluslararası düzenlenen New York Sözleşmesine imza atan akit devletlerden olduğu, yabancı hakem kararının onanmış sureti ve Türkçe tercümesinin dosya içerisine ikmal edildiği, hakem kararının incelenmesinde New York Konvansiyonu'nun 5/2.b maddesi kapsamında kamu düzenine aykırı bir duruma rastlanılmadığı ve MÖHUK 62.maddesinde yer alan red sebeplerinin bulunmadığı gerekçesiyle davanın kabulüne karar verilmiştir.
 
@@ -125,6 +139,8 @@ Re'sen incelenecek hususlarda tenfiz engeli bulunmadığı ;hakem kararının ö
 HÜKÜM:Yukarıda açıklanan nedenlerle: Davalı vekilinin istinaf başvurusunun HMK 'nun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 12. HD 2020/184 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/569654100)
 
 İLK DERECE MAHKEMESİ KARARI : Mahkemece, ''2'' nolu davalı ...'nın tahkim itirazının incelendiğini, ''2'' nolu davalı ...'nın tahkim itirazının süresinde ve yerinde olduğu gerekçesiyle kabulü ile; HMK 116/2 maddesi gereğince bu davalıya yönelik davanın usulden reddine, davalı ... yönünden dosyanın tefriki ile mahkemede ayrı bir esasa alınmasına, yargılamaya bu esas üzerinden devam edilmesine karar verilmiştir.
 
@@ -141,6 +157,8 @@ Somut olaya döndüğümüzde, tahkim şartını içeren sözleşmenin bir taraf
 HÜKÜM : Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusunun KABULÜNE, İstanbul 16. Asliye Ticaret Mahkemesi'nin 2018/507 Esas-2019/273 Karar sayılı ve 04/04/2019 tarihli kararının, HMK.'nun 353(1)b-2 maddesi gereği KALDIRILMASINA; "2'' nolu davalı ... & ...'nın tahkim itirazının kabulü ile; HMK 116-(1) b maddesi gereğince bu davalıya yönelik davanın usulden REDDİNE …
 
 ## İstanbul BAM 14. HD 2020/74 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/569485600)
 
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; HMK 353/1.b.2. maddesi uyarınca, harç ve vekalet ücreti yönünden ilk derece mahkemesinin kararın düzeltilmesi gerekmekle, İlk Derece Mahkemesinin istinafa konu 16/05/2019 tarihli, 2018/748 E- 2019/450 K. sayılı kararının kaldırılarak, davanın esası hakkında Dairemizce yeniden hüküm verilmesine, bu doğrultuda;
 1)Davanın kabulü ile Milletlerarası Ticaret Odası (MTD/ICC) nezdinde görülmüş olan ... numaralı tahkim yargılaması çerçevesinde verilen 09.03.2018 tarihli yabancı hakem kararının MÖHUK 60 ve devamı maddeleri uyarınca ve New York Sözleşmesi uyarınca TENFİZİNE, 2)Harçlar Yasası uyarınca alınması gerekli 54,40 TL maktu karar ve ilam harcının başlangıçta peşin alınan 562.125,44 TL harçtan mahsubu ile artan 562.071,04 TL harcın talep halinde davacıya iadesine, 3)Davacı tarafından harcanan 35,90 TL başvuru harcı, 54,40 TL peşin harç, 5,20 TL vekalet harcı, 265,00 TL davetiye gideri olmak üzere toplam 360,50 TL yargılama giderinin davalılardan müştereken ve müteselsilen tahsili ile davacıya verilmesine, 4)Davacı duruşmalarda kendisini vekille temsil ettirdiğinden hüküm tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca 3.400,00 TL maktu vekalet ücretinin davalılardan müştereken ve müteselsilen tahsili ile davacıya verilmesine, 5)Davacının / davalıların gider / delil avanslarından artan bakiyelerinin karar kesinleştiğinde davacıya / davalılara / vekillerine iadesine, 6)İstinaf yargılama giderleri yönünden; a) Davalılar tarafından istinaf kanun yoluna başvuru harcı olarak

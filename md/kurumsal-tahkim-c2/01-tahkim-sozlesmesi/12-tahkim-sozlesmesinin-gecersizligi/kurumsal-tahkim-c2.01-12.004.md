@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 3. HD 2023/1467 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/964687700)
+
 Davacılar vekili; taraflar arasında imzalanan avukatlık ücret sözleşmesi uyarınca davalıların vekilliğini üstlendiklerini, sözleşmeden kaynaklı vekalet ücretine yönelik uyuşmazlığın çözümü için tahkim yoluna başvurduklarını, tahkim yargılaması neticesinde hakem heyeti üyeleri için belirlenen ücret avansının ödenmemesi sebebiyle tahkim yargılamasının sona erdirilmesine karar verildiğini ancak 22.03.2021 tarihli Hakem Heyeti ilk toplantı tutanağında tavsiye edilen hakem heyeti üyeleri için 100.000 TL baş hakem için 110.000 TL olmak üzere toplam 310.000 TL ücret konusunda karşı taraf ile anlaşılamadığını, bu durumda Hakem Kuruluna ödenecek ücretin 6100 Sayılı Hukuk Muhakemeleri Kanunun Hakem Heyeti Ücret Tarifesi uyarınca kademeli olarak hesaplanacağını, ilk gelen 500.000 TL için % 8, sonra gelen 500.000 TL için %7, sonra gelen 1.000.000 TL için % 6, sonra gelen 3.000.000 TL için % 4 ten fazla olamayacakken bu usule aykırı şekilde ücret belirlendiğini ileri sürerek ücret avansı yatırılmadığından bahisle yargılamanın sona erdirilmesi şeklindeki tahkim kararının iptaline karar verilmesini talep etmiştir.
 
 …
@@ -40,6 +42,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının ONANMASINA …
 
 ## Yargıtay 6. HD 2023/1043 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/891224300)
+
 Davacı iş sahibi vekili dava dilekçesinde özetle; davalı ile imzalanan 17.7.2013 tarihli sözleşme ile davalının otel yapım işini üstlendiğini, davalının işi süresinde teslim etmediğini, uyuşmazlığın giderilmesi için yapılan tüm başvuruların sonuçsuz kalması nedeniyle sözleşme uyarınca tahkim yoluna müracaat edildiğini, hakem heyetince yapılan yargılama sonucunda eksik ve ayıplı iş, kazanç kaybı ve cezai şart taleplerinin kabul edildiğini, ancak manevi tazminat taleplerinin reddedildiğini, davalının temerrüde düştüğü tarihin 31/12/2013 tarihi olmasına rağmen 08/11/2016 tarihinden itibaren faiz işletilmesinin hatalı olduğunu belirterek hakem heyetince karara bağlanan eksik ve ayıplı işler nedeniyle 8.356.937,17 TL’ye, gecikme tazminatı olarak 359.063,77 TL’ye, cezai şartın üst limit olan 642.849,14 TL’ye temerrüt tarihi olan 31/12/2013 tarihinden itibaren avans faizi işletilmesine ve 250.000,00 TL manevi tazminatına karar verilmesini talep etmiştir.
 
 …
@@ -55,6 +59,8 @@ Eldeki davada kararlaştırılan tahkim şartında uyuşmazlığın tahkim yoluy
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanunun 370 nci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2023/562 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/897381800)
 
 Davacı vekili birleşen İstanbul Bölge Adliye Mahkemesi 45. Hukuk Dairesinin 2021/1 Esas sayılı dava dosyasında; davalı vekilinin 14.12.2020 tarihinde Hakem Kurulundan tavzih ve tamamlama talebinde bulunduğunu, itiraz ettiklerini, buna rağmen Hakem Kurulu tarafından ek kararla faiz konusunda karar verdiğini, hukukçu olmayan Hakem Kurulunun hem asıl hem de birleşen dosyada böyle bir yargılama yetkilerinin bulunmadığını, dosyadan el çekilmesine rağmen tavzih kararı verdiğini belirterek ek kararın iptalini talep etmiştir.
 
@@ -74,6 +80,8 @@ Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, uy
 
 ## Yargıtay 11. HD 2022/9061 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/868133400)
+
 Davalı vekili, davacının tüm söylemleri ve istemlerinin taraflar arasındaki sözleşme ilişkisine, maddi vakıaya, uygulanması gereken sözleşme hükümlerine ve yasal düzenlemelere aykırı olduğunu, gerek usul gerekse de esas yönünden davanın reddine karar verilmesi gerektiğini, taraflar arasındaki sözleşme gereğince davanın öncelikle tahkim şartına göre çözümlenmesi gerektiğini, davacının HMK’nın 29. maddesinde ifade edilen dürüst davranma ve doğruyu sözleşme yükümlülüğüne aykırı hareket ettiğini, ileri sürdüğü taleplerinin 6098 sayılı TBK’nın 209. maddesine ve TTK’nın 23. vd. hükümlerine aykırı olduğunu savunarak davanın reddini istemiştir.
 
 …
@@ -86,6 +94,8 @@ bir sözleşmeye tahkim koşulu konulmasının haksız şart sayılamayacağı, 
 SONUÇ: Yukarıda açıklanan nedenlerle, davacının temyiz isteminin kabulü ile İlk Derece Mahkemesince verilen karara yönelik istinaf başvurusunun esastan reddine ilişkin Bölge Adliye Mahkemesi kararının BOZULARAK KALDIRILMASINA …
 
 ## Yargıtay 3. HD 2022/9039 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/854421100)
 
 Davacılar, davalı ile yapılan 01/06/2019 tarihli hibrit mısır tohumluğu üretim/yetiştirme sözleşmesi gereğince, davacılardan ... adına kayıtlı arazilere tohumluk mısır ekimi, yetiştirilmesi, satımı ve sair hususlarda anlaştıklarını, sözleşme gereği üzerlerine düşen yükümlülükleri yerine getirdiklerini, sözleşmeye konu tohumluk mısırların 2019 yılı Eylül ayında davalı tarafından eksiksiz olarak götürülmesine rağmen üretilen tohumların bedelinin kendilerine ödenmediğini, bu sebeplerle Gaziantep 11.
 
@@ -105,6 +115,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle Ankara Bölge Adliye Mahkemesi 4. Hukuk
 
 ## Yargıtay 11. HD 2022/8232 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/871496300)
+
 Davacı vekili; müvekkili şirketin Almanya'da mukim bir sigorta şirketi olduğunu, Stahlrohr GmbH adlı firmanın ise müvekkilinin sigortalısı olduğunu, davacı müvekkili ile sigotalısı arasında nakliyat sigortası mevcut olup, sigortalı firma tarafından davalı ... şirketinden çelik borular satın aldığını ve bu malların bedelini-semeni ödediğini, çelik boruların 21.02.2014 tarihinde davalı ... tarafından Mersin Limanı'nda davalı ... ...'ın gemisine yüklendiğini, Mersin Limanı'nda çelik boruların yüklenmesi esnasında davalı ... firmasının gemi kaptanı tarafından mallarda 6 adet boruda deformasyonlar tespit edildiğini, tutanak tutulduğunu, emtianın Hollanda'nın Moerdijk limanına hasarlı teslim edildiğini, malın varışından itibaren ekspertiz incelemeleri yapıldığı ve akabinde hasarlı boruların mümkün olan en iyi şekilde değerlendirilmesine çalışıldığını, müvekkili tarafından sigortalının zararının karşılandığını ve alacağın temlik alındığını, Battermann&Tillery ekspertiz şirketinin eksper raporuna göre hasarın sebebinin yetersiz yük emniyeti ve istif hatası olduğu ve göndericinin sorumlu olduğu gibi ayrıca taşıyıcının da yüke nezaret yükümü bulunduğunu, zarardan davalıların müteselsilen
 sorumlu olduğunu ileri sürerek davalıların icra takibine haksız itirazlarının iptaline ve 94.215,5 Euro asıl alacak ve sigortacı olan müvekkilinin ödeme tarihi olan 22.01.2015 tarihinden işlemiş faiz 831,16 Euro olmak üzere toplam 95.046,66 Euro'nun davalılardan icra takibi tarihinden itibaren işleyecek kamu bankaları tarafından uygulanan en yüksek Euro faizi ile müteselsilen tahsiline, alacağın %20'sinden az olmamak üzere icra inkar tazminatına hükmedilmesine karar verilmesini talep ve dava etmiştir.
 
@@ -119,6 +131,8 @@ Davalı ... Çelik Boru Sanayi Ticaret Taahhüt A.Ş. vekili; müvekkilinin dava
 Daire Bozma ilamının 1 no'lu bendindeki tahkim şartının konişmento hamili tarafından donatana karşı ileri sürülebilmesi için ya tahkim şartının mutlaka konişmento metninde yer alması, ya da atıf yapılan çarterpartinin bir suretinin konişmento hamiline verildiğinin ispatı gerektiği halde ispat edilemediği ve bu nedenle 6102 sayılı TTK'nın 1237/3. maddesindeki açık düzenleme ve Dairemizin yerleşik içtihatları doğrultusunda tahkim koşulunun geçersiz olduğu, mahkemece Monteverde yönünden de işin esasının incelenerek esas hakkında karar verilmesi gerektiğine ilişkin Bozma görüşüne ben de katılıyorum. Ancak sorumluluk gerek zararın miktarı, gerekse taşıtan ... ve taşıyanın Monteverde'nin şekli ve oranı yönünden sorumluluğunun boyut ve oranının birlikte değerlendirilmesi, özellikle tamamen yükleme ve istif hatasından mı, yüklemeye nezaret borcundan mı, yoksa konişmentodaki Clean On Board kaydına ithafen tamamen taşıyıcıda mı olduğunun Monteverde hakkında görülecek davada birlikte tartışılması gerektiğini düşündüğümden, davalı ...'ı sorumlu tutan hükmün peşinen onanmasına ilişkin 2 no’lu bozma gerekçesini isabetli bulmuyorum.
 
 ## Yargıtay 6. HD 2022/4258 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/819314600)
 
 Davacı vekili, taraflar arasında iş geliştirme projelendirme ve ruhsat hizmetleri konusunda sözlü olarak anlaşıldığını, davacı tarafından hizmetlerin yapıldığının tespiti konusunda dava açıldığını, yapılan yargılama sonunda İstanbul 15.
 
@@ -138,6 +152,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle İstanbul Bölge Adliye Mahkemesi 15. H
 
 ## Yargıtay 15. HD 2020/2913 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/613291900)
+
 Bu durumda mahkemece, taraf şirketlerin Türk tabiiyetinde olmaları, asıl sözleşme ve tahkim şartının Türkiye dahilindeki bir işle ilgili ve Türkiye dahilinde imzalanmış olması sebebiyle halen yürürlükte bulunan 805 sayılı Kanun’un 1. maddesine göre Türkçe yapılıp yazılması zorunlu olmasına rağmen bu maddeye aykırı olarak İngilizce düzenlenip yazılmış olması, asıl sözleşmenin ifa ile sonuçlanmış olması sebebiyle geçersizliğini ileri sürmenin TMK’nın 2. maddesi hükmünce hakkın kötüye kullanılması niteliğinde olduğu düşünülse dahi, asıl sözleşme ile tahkim şartı - anlaşması birbirinden bağımsız - ayrı sözleşmeler oldukları ve tahkim şartının ileri sürülmesi bu davanın açılmasından sonra gündeme gelmiş olup, tahkim şartının ifa ile sonuçlanmasından söz edilemeyeceği ve tahkim şartını da ihtiva
 
 …
@@ -147,6 +163,8 @@ Bu durumda mahkemece, taraf şirketlerin Türk tabiiyetinde olmaları, asıl sö
 SONUÇ: Yukarıda açıklanan nedenlerle davacının temyiz itirazlarının kabulü ile ... Bölge Adliye Mahkemesi kararının kaldırılarak, ilk derece mahkemesi kararının davacı yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2019/10372 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/549328900)
 
 Davacı, davalı ile dava dışı ... International ... A isimli şirket arasında futbolcu transferine ilişkin yapılan 12.06.2012 tarihli "..." başlıklı sözleşme kapsamında verilen hizmet nedeniyle hakedilen 400.000 EURO ücretin davalı tarafından ödenmediğini, 15.07.2014 tarihli sözleşme ile dava dışı şirket tarafından anılan alacak miktarının tarafına temlik edildiğini, bunun 200.000 EURO'luk kısmının tahsili için başlattığı takibe davalının itiraz ettiğini ileri sürerek; itirazın iptali ile takibin devamına ve ayrıca takip konusu yapılmayan 200.000 EURO'nun tahsiline karar verilmesini istemiştir.
 
@@ -164,6 +182,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle Bölge Adliye Mahkemesi kararının BOZ
 
 ## Yargıtay 11. HD 2019/6238 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/545954300)
+
 Davacı vekili; müvekkili ile davalı şirketin şimdiki büyük hissedarı ve yöneticisi arasında 29.12.2007 tarihinde paylaşım sözleşmesinin yapıldığını, sözleşme uyarınca müvekkilinin davalı şirketteki hisselerini devredeceğini, şirketin de müvekkiline iskanı alınmış fabrika binasının 3/4'ünü ve şirket adına kayıtlı aracı vereceğini, müvekkilinin kendisine verilecek fabrika binasına iskan alınmasının mümkün olmadığını öğrendiğini, edimini yerine getiren müvekkilinin bir müddet beklediğini, sonuç alamayınca sözleşmenin geçersiz olduğu konusunda davalıya ihtarname gönderdiğini, anılan sözleşmeyi imzalamakta ...’nun hukuki yetkisinin bulunmadığını ileri sürerek 29.12.2007 tarihli sözleşmenin geçersizliğinin tespitini, aynı tarihten itibaren geçerli olmak üzere müvekkilinin hisselerinin adına tescilini, bunun mümkün olmaması halinde müvekkilinin hisselerinin rayiç değerinin müvekkiline ödenmesini talep ve dava etmiş, birleşen davada ise belirtilen hususların yanında hisse devir anlaşması nedeniyle ödeme yapan müvekkilinin zararının bulunduğunu ileri sürerek iskansız olsa da dava konusu taşınmazın 3/4 payının tapu kaydının iptaliyle müvekkili adına tescilini talep ve dava etmiştir.
 
 Davalı vekili; husumet ve tahkim itirazında bulunarak müvekkili şirketin geçersizliğinin tespiti istenilen sözleşmenin tarafı olmadığını, bu nedenle müvekkiline husumet yöneltilemeyeceğini, sözleşme gereği aracın devredildiğini, kira bedelinin yatırıldığını, sözleşmeye konu taşınmaz devri için yapılan davete davacının icabet etmediğini, asıl ve birleşen davadaki taleplerin çeliştiğini savunarak asıl ve birleşen davanın reddini istemiştir.
@@ -178,6 +198,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davacı vekilinin,
 
 ## Yargıtay 15. HD 2019/5261 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/558373300)
+
 Hakemler işi ifaya zorlanamayacaklarından, haklı bir neden olmaksızın görevini yerine getirmekten kaçındıkları takdirde, tarafların bu nedenle uğradığı zararı HMK’nın 419. maddesi hükmünce gidermekle yükümlü olmakla birlikte, hakem veya hakemler tahkim davasının her aşamasında hakemlikten istifa edebilir. Tahkim şartında bunun aksinin kararlaştırılması mümkün olmadığı gibi, kararlaştırılmış olsa dahi geçersizdir. İstifa halinde hakem seçimine ilişkin prosedüre göre yerine başka bir hakem seçilir. Hakemlerden birinin karar verildikten sonra istifa etmiş olması halinde, karar tüm hakemlerin katıldığı toplantıda oy çokluğu ile verilmiş olduğu ve geçerli olduğundan, istifa eden hakemin yerine yeni bir hakemin seçilmesine gerek bulunmamaktadır.
 
 …
@@ -186,6 +208,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davalıların temyiz itirazlarının re
 
 ## Yargıtay 15. HD 2019/5139 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/556269500)
+
 Taraflar arasında düzenlenen 20.08.2007 tarihli arsa payı karşılığı kat yapım sözleşmesine göre davacı şirket yüklenici , davalılar arsa sahibidir. Eldeki dosyanın davalıları olan arsa sahipleri sözleşmedeki tahkim şartına dayanarak hakem heyetinde açtıkları davalarında eksik ve kusurlu işler bedeli ile kira kaybı ve cezai şart bedelinin yükleniciden tahsiline karar verilmesini istemişler, hakem heyetince davanın kısmen kabulüne karar verilmesi üzerine yüklenici davacı tarafından tahkim sözleşmesinin geçersiz olduğu, geçersiz sözleşmeye dayanarak yapılan hakem yargılaması sonucu verilen hakem kararının iptali gerektiği iddia edilerek iptâl kararı verilmesi talebiyle dava açılmıştır.
 
 …
@@ -193,6 +217,8 @@ Taraflar arasında düzenlenen 20.08.2007 tarihli arsa payı karşılığı kat 
 SONUÇ: Yukarıda açıklanan nedenlerle davalının temyiz itirazlarının kabulüyle Bölge Adliye Mahkemesi kararının temyiz eden davalı yararına BOZULMASINA …
 
 ## Yargıtay 11. HD 2019/5000 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/514154100)
 
 Davacı vekili; hakem heyeti tarafından bakılan davalının açtığı kar paylarının dağıtımına ilişkin tahkim yargılamasında, yetkilerin aşıldığını, şirket ana sözleşmesinde bulunan tahkim şartının klasik manada tahkim şartı olmayıp ihtiyari arabuluculuk niteliğinde olduğunu, geçersiz olduğunu, bu durumun göz ardı edilerek hüküm kurulduğunu, hakem heyeti kararında oy birliği sağlanamadığından, taleplerin reddi gerekirken oy çokluğu ile kabulünün hukuka aykırı olduğunu, ana sözleşmeden hakemlerin oy birliği ile karar alacağının kararlaştırıldığını, hakem heyetinin yetkilerini aşarak davacının 2013-2017 yıllarına ilişkin tüm taleplerini kabul ettiğini, tarafların eşitliği ilkesi ve hukuki dinlenilme hakkına riayet etmeden karar verildiğini, hükme esas alınan rapora karşı müvekkilinin itirazlarının değerlendirilmediğini, davalının 2017 yılı genel kurul kararının iptali ile kar payının dağıtılmamasına ilişkin karara karşı muhalefet şerhi olmadığının tespit edildiğini, talep olunan yıllar için davalının genel kurul toplantısına katılmadığını, karşı oy kullanarak muhalefet şerhi koymadığını, hak düşürücü sürenin geçmiş olması sebebi ile huzurdaki davanın reddi gerektiğini, davalının dava
 ehliyetinin bulunmadığını, kar payı ve pay akçelerinin tahsili için açılan davanın şirketin feshi talebini de havi olacağından, davalının payı da şirketin feshini isteme nisabını karşılamadığından iş bu davayı açamayacağını ileri sürerek hakem heyeti kararının iptalini talep ve dava etmiştir.

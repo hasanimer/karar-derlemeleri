@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 43. HD 2020/167 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/600771900)
+
 CEVAP :Davalı vekili, müvekkili 1 nolu davalı ...'ın taşıyan sıfatına haiz olmadığını, doğrudan husumet yöneltilemeyeceğini, birinci davalının taşıyanın acentesi olarak davrandığından kendisine karşı doğrudan dava açılmasının mümkün olmadığını, birinci davalıya karşı açılan davanın pasif husumet yokluğu nedeniyle reddi gerektiğini, ikinci davalı .... LTD'ye ye karşı açılan davanın tahkim itirazları nedeniyle görevsizlik nedeniyle reddi gerektiğini, süresinde yapılmış bir hasar ihbarı veya geçerli bir sigorta hasar ekspertiz raporu bulunmadığını, davacının sigortalısına yaptığı ödemenin ex gratia ödemesi olduğunu, rücu hakkının elde etmediğini, sigorta poliçesinin geçersiz olduğunu, sigortaya süresinde bildirim ve hasara tespiti yapılmamasına rağmen sigortanın ödeme yaptığını, emtianın nakliyat genel şartlarına göre kokunun sigorta kapsamı dışında olduğunu, kaldı ki hasar bedelinin dava dışı sigortalıya ödendiğini belirterek davanın reddine karar verilmesini istemiştir.
 
 İLK DERECE MAHKEMESİ KARARI: İlk derece mahkemesince yapılan yargılamada, dava konusu taşımaya konu esas ve sigortalı şirketin de imza ve kaşesinin bulunduğu konişmentonun arka sayfasındaki 25. maddesindeki kloz ile uyuşmazlığın Hindistan'da tahkim yoluyla çözümleneceğinin kararlaştırıldığı, konşimentoda yer alan tahkim şartının davacının sigortalısı ile halefiyet koşulları gereğince davacı ... şirketini bağlayacağı, taşıma sözleşmesindeki tahkim şartı nedeni ile 2 nolu davalıya karşı açılan davada tahkim itirazının yerinde olduğu, 1 nolu davalı ... A.Ş.'ye karşı açılan davada; her ne kadar davacı tarafça davalının navlun faturası düzenlediğinden TTK md 1178 uyarınca akdi taşıyan sıfatıyla hasardan sorumlu olduğundan bahisle dava açıldığı ifade olunmuş ise de; konişmentoda freight collect kaydı olduğu, …
@@ -41,6 +43,8 @@ HÜKÜM : Gerekçesi yukarıda açıklandığı üzere;1-Davalı vekilinin istin
 
 ## İstanbul BAM 12. HD 2018/859 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/412556200)
+
 İLK DERECE MAHKEMESİ KARARI:Mahkemece, 24.5.2018 tarihli ek karar ile hakem tayini kararının kesin olarak verildiğini ,istinafının mümkün olmadığı gerekçesiyle istinaf başvurusunun reddine karar verilmiştir.
 
 …
@@ -52,6 +56,8 @@ GEREKÇE: Mahkemece; Davacı vekilinin 3. Hakem seçimi talebi üzerine mahkemec
 Davalı vekilinin istinaf başvurusunun istinaf başvurusunun HMK 'nun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 14. HD 2018/129 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/393926900)
 
 Davalı vekili, çarterpartinin ve gerekse tahkim yargılamasının tarafı dava dışı ... olup, davanın tahkim yargılamasının tarafı olmayan şirket tarafından açıldığını, bu nedenle davacının aktif husumet ehliyetinin bulunmadığını, kabul anlamına gelmemek kaydıyla tahkim yargılamasına konu çarter partide tahkim şartına yer verilmiş ise de, sözleşmeyi paraflayan ... olup, bu kişinin müvekkili şirket adına tahkim sözleşmesini imza etmek konusunda özel yetkisinin bulunmadığını, bu bakımdan geçerli bir tahkim sözleşmesinden bahsedilemeyeceğini, kaldı ki garantör konumundaki müvekkili yönünden tahkim şartının bağlayıcılığının bulunmadığını, davanın maktu harç yatırılarak açıldığını, oysaki davanın nisbi harca tabi olduğunu, tenfize konu hakem kararının müvekkili şirkete tebliğ edilmediğini, savunma ve kanun yolu hakkının kısıtlandığını, geçerli olmayan tahkim sözleşmesi çerçevesinde ve yalnızca garantör sıfatı bulunan müvekkili şirket hakkında hakem kararının tenfizinin kamu düzenine aykırı olduğunu belirterek davanın reddine karar verilmesini istemiştir.
 

@@ -33,6 +33,8 @@ Milletlerarası tahkim kanununda bu konuda bir hüküm bulunmaktadır. Milletler
 
 ## Yargıtay 3. HD 2026/301 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1198264900)
+
 Davacı vekili; noterlikte düzenlenen 04.04.2014 tarihli ortaklık sözleşmesi ile ".... Organize Sanayi Bölgesi Evsel ve Endüstriyel Atık Su Arıtma Tesisi Yapım İşi" projesi kapsamındaki işlerin yürütülmesi için müvekkili ile davalı şirket arasında eşit hisse ile ortaklık sözleşmesi kurulduğunu, ortaklık sözleşmesinin (3.) maddesinde projenin yürütülmesi için gerekli finansmanın İdareden alınacak avanslardan, hak edişlerden veya temin edilecek kredilerden sağlanacağını, ancak bu kaynakların yetersiz kalması halinde ortaklardan ortaklık sözleşmesindeki hisseleri oranında ilave finansman sağlanacağının kararlaştırıldığını, projenin yürütülmesi için gerekli finansmanın avanslardan sağlanamaması üzerine sözleşmenin imzalanmasından itibaren müvekkili şirket tarafından ek finansman sağlanarak giderlerin karşılanmaya çalışıldığını, ortaklık tarafından yüklenilen proje devam ettirilirken iş veren ...
 Organize Sanayi Yönetim Kurulu tarafından yapım işi sözleşmesinin feshine karar verildiğini, müvekkili şirket tarafından ortaklığa sağlanan katkı ile ortaklık adına yapılan harcama tutarının yarısından davalı şirketin sorumlu olması nedeniyle tahkime başvurulduğunu, tahkim yargılaması neticesinde taleplerinin bir kısmının reddedildiğini, cezai şart koşulları oluştuğu halde reddine karar verildiğini, tahkime konu edilen harcamaların iş ortaklığı kurulurken belirlenen zorunlu harcamalar olduğunu, kesin vadeye bağlanan borçların ödenmesi için bir daha yönetim kurulu kararının aranması gerekmediğini, müvekkili şirketin tek başına sıra dışı yatırım kararı alarak harcama yapmadığını, cari hesap alacaklarının bilirkişilerce hatalı hesaplandığını, tarafların borç ve alacaklarının kayıtlara uygun şekilde hazırlanmadığını, harcamaların Yönetim Kurulu kararı doğrultusunda veya bilgisi dahilinde yapılan işlemlere dayandığını ileri sürerek; 10.03.2025 tarihli tahkim kararının müvekkil aleyhine reddedilen kısmı yönüyle iptaline karar verilmesini talep etmiştir.
 
@@ -55,6 +57,8 @@ Dava dosyasının incelenmesinden; davacı tarafından ileri sürülen hususlar�
 Temyiz olunun Bölge Adliye Mahkemesi kararının 6100 sayılı Kanunun 370/1 maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2026/129 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1193824100)
 
 Davacı vekili; müvekkilinin davalı ...'i Ankara 4.
 Asliye Ticaret Mahkemesi'nin 2022/223 E. sayılı dosyasında vekil olarak temsil ettiğini, vekalet ücreti alacaklarının tahsili talebi ile açılan icra dosyaları nedeniyle borçlu olunmadığının tespiti ve avukatlık ücret sözleşmesinde belirlenen vekalet ücreti ile avansın iadesi talebiyle davalı tarafından müvekkili aleyhine Türkiye Barolar Birliği Tahkim Merkezi'ne başvurulduğunu, taraflar arasındaki 01.03.2022 tarihli sözleşmeden kaynaklanan ve Ereğli (Konya) İcra Müdürlüğünün 2023/4402 Esas sayılı dosyası ile icra takibine konu edilen uyuşmazlık yönünden tahkim anlaşmasının geçerli ve hakemin yetkili olduğu kabul edilerek, davanın kısmen kabulüne karar verildiğini, menfi tespit talebiyle açılan davada uyuşmazlığın çözümünde Ankara Mahkemelerinin görevli olduğunu, tahkim süresinin üç ay olarak belirlenmesine rağmen belirlenen sürede uyuşmazlığın çözülmediğini, tahkim süresinin aşıldığını, tahkim yargılamasında tarafların eşitliği ve adil yargılanma ilkelerine aykırı hareket edildiğini, hakemin taraflı davrandığını, 1136 sayılı Avukatlık Kanunu'nun 174/2 maddesine ve Yargıtay kararlarına aykırı olarak vekalet ücreti alacağının tamamına hak kazanamadığının kabul edildiğini, eşitlik,
@@ -79,6 +83,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemele
 
 ## Yargıtay 4. HD 2025/13859 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1186696400)
+
 Davacı vekili dava dilekçesinde; Sigorta Tahkim Komisyonu nezdinde müvekkili aleyhine açılan tazminat davasının kabul edildiğini, bu karar kesinlik sınırı altında olduğundan temyiz edilemediğini ve icra dosyasına ihtirazi kayıtla ödeme yapıldığını belirterek hakem kararının iptaline karar verilmesini talep etmiştir.
 
 …
@@ -94,6 +100,8 @@ Bölge Adliye Mahkemesinin (İlk Derece Mahkemesi Sıfatıyla) yukarıda tarih v
 Davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 4. HD 2025/12509 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1191786300)
 
 Davacı vekili dava dilekçesinde; davacıya sigortalı araçta davalının yolcu olduğu sırada 02.09.2020 tarihinde sigortalı aracın karıştığı kaza sonucu davalının yaralanması nedeniyle Sigorta Tahkim Komisyonu'na başvurulduğunu, İtiraz Hakem Heyeti tarafından davalının sunduğu 25.06.2021 tarihli maluliyet raporunun usule uygun oluğu kabul edilerek davalının yaralanmadan kaynaklanan maddi tazminatının kesin olmak üzere kabul edildiğini, bu kararın hatalı olduğunu belirterek Sigorta Tahkim Komisyonu İtiraz Hakem Heyetinin 29.07.2023 tarihli ve 2023/İHK-29022 sayılı kararının iptalini talep etmiştir.
 
@@ -112,6 +120,8 @@ Davacı vekilinin tüm temyiz itirazlarının reddiyle usul ve kanuna uygun olan
 
 ## Yargıtay 11. HD 2025/6398 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184906800)
+
 Davacı vekili dava dilekçesinde; ...
 
 …
@@ -125,6 +135,8 @@ Taraflar arasındaki tahkim yargılamasının konusu, ticari satıma dair yapıl
 VI. SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazlarının reddi ile Bölge Adliye Mahkemesince verilen kararın HMK'nın 370/4 hükmü uyarınca gerekçesi DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 3. HD 2025/6344 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207683900)
 
 Bölge Adliye Mahkemesi kararı davacı vekili tarafından duruşma istemli temyiz edilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, 23.12.2025 tarihinde duruşma yapılmasına ve duruşma gününün taraflara davetiye ile bildirilmesine karar verilmiştir.
 
@@ -147,6 +159,8 @@ Temyiz olunan Bölge Adliye Mahkemesi (İlk Derece) kararının davacı yararın
 
 ## Yargıtay 11. HD 2025/4837 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1177512800)
+
 Davacı vekili dava dilekçesinde; davalı firma ile temsilci .. arasında, .. markasının ülkemizde ... tarafından kullanılacağına dair herhangi bir anlaşma ya da yazılı bir mutabakatın mevcut olmadığını, yine ... tarafından Türk Patent ve Marka Kurumu nezdinde yapılmış bir başvuru bulunmadığını, .. markasının Türkiye'de ciddi bir kullanımına dair de herhangi bir ispat sunulamadığını, itiraz dosyasında sunulan markaların birçoğunun, .... ve ... firmalarına ait olmadığını ve ... ve ...'ın doğrudan bağlantılı olmadığını, delil gösterilen bu ürünlerin davalı firma ile herhangi bir ticari bağının da bulunmadığını ileri sürerek müvekkiline ait alan adının davalıya devrini öngören İstanbul Tahkim Merkezi'nin 20.09.2024 tarih Referans No : .. Dava Dosya No : ... nihai hakem kararının iptalini talep etmiştir.
 
 …
@@ -162,6 +176,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile ip
 V. SONUÇ: Davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 11. HD 2025/4659 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1165707100)
 
 Davacı vekili dava dilekçesinde, taraflar arasında 13.05.2019 tarihinde, ...'de bir biyogaz tesisi kurulması için tasarım ve ana elementlerin sağlanması amacıyla Türkiye'de yapılacak endüstriyel çalışmalar için belirlenen genel şartları da içeren bir sözleşme imzalandığını, müvekkilinin sözleşme ile yükümlendiği tüm edimlerini eksiksiz ve güvenilir bir şekilde yerine getirdiğini, ancak davalı şirketin 21.02.2020 tarihinde başka bir şirkete ..., ... ve ...’da, ....’dekinin aynısı olduğunu ifade ettiği biyogaz tesisi kurma teklifinde bulunduğunu, böylece müvekkilinin tüm gizli bilgilerini ve geliştirdiği yazılımlarını kendi projesi gibi sunduğunu, davalının bu davranışının sözleşmeden doğan borç ilişkisinin ihlalini oluşturduğunu, 5846 sayılı Fikir ve Sanat Eserleri Kanunu’nda (...) bilgisayar programları ve bunların hazırlık tasarımlarının ilim ve edebiyat eserleri arasına dahil edildiği, davalının anılan davranışının ...’i de ihlal ettiğini, müvekkili ile ...
 
@@ -179,6 +195,8 @@ V. SONUÇ: Davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının re
 
 ## Yargıtay 6. HD 2025/4452 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1200458000)
+
 Davacı vekili dava dilekçesinde; müvekkili idare ile davalı yükleniciler arasındaki "... İstasyonu ve ...
 
 …
@@ -195,6 +213,8 @@ Davalılar vekillerinin temyiz itirazlarının kabulü ile temyiz olunan Bölge 
 
 ## Yargıtay 3. HD 2025/3753 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1158341400)
+
 6100 sayılı Hukuk Muhakemeleri Kanunu'nun "Tahkime elverişlilik" başlıklı 408. maddesinde iki tarafın iradelerine tabi olmayan işlerden kaynaklanan uyuşmazlıkların tahkime elverişli olmadığı düzenlenmiş, 439/2-g bendinde ise hakem veya hakem kurulu kararına konu uyuşmazlığın Türk hukukuna göre tahkime elverişli olmadığının tespit edilmesi halinde hakem kararının iptal edilebileceği ifade edilmiştir.
 
 Eldeki iptal davasında hakem kararına konu uyuşmazlık, taraflar arasındaki kira sözleşmesi kapsamında 2018 yılından itibaren kira artış oranının ne şekilde belirleneceğine ilişkin olup hukukumuzda kiracının korunması amacıyla özellikle konut ve çatılı iş yeri kiralarında emredici hükümler getirilmekle özellikle kira artış oranına üst sınır getiren 6098 sayılı Türk Borçlar Kanunu'nun 344. maddesi hükmü de bu kapsamda olmakla konut ve çatılı iş yeri kiralarında yeni dönem kirası için artış oranı belirleme konusunda taraflar tamamen serbest olmayıp tasarruf yetkisi kanunla sınırlanmıştır. Bu özelliği nedeniyle konut ve çatılı iş yeri kira sözleşmelerinden kaynaklanan kira tespiti uyuşmazlıkları tahkime elverişlilik kriteri taşımamaktadır.
@@ -202,6 +222,8 @@ Eldeki iptal davasında hakem kararına konu uyuşmazlık, taraflar arasındaki 
 Yukarıdaki açıklamalar ışığında; Bölge Adliye Mahkemesince öncelikle uyuşmazlığa konu kira sözleşmesinin türü belirlenip bu doğrultuda uyuşmazlığın tahkime elverişli olup olmadığı değerlendirilerek karar verilmesi gerektiği, Dairemiz kararının usul ve kanuna uygun olduğu, Bölge Adliye Mahkemesince verilen direnme kararının yerinde olmadığı anlaşıldığından dosyanın temyiz incelemesi için Yargıtay Hukuk Genel Kuruluna gönderilmesine karar verilmesi gerekmiştir.
 
 ## Yargıtay 6. HD 2025/3750 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1192275700)
 
 Davacılar vekili dava dilekçesinde; taraflar arasındaki “Kahramanmaraş... ve Yağmursuyu Şebekesi İnşaatı İşi"ne ilişkin sözleşme sürecinde hakediş hesaplamalarının temel endeks (lo) olarak TUİK tarafından açıklanan Şubat 2024 endeksi kullanılarak yapılması hususunda uyuşmazlık çıktığını, uyuşmazlığın çözümü için hakeme başvurulduğunu ancak hakem tarafından emsal uygulamalar dikkate alınmadan hatalı değerlendirme yapıldığını, hakemin kararında yetkisini aşan bir tutum sergilediğini belirterek hakem heyeti kararının iptaline karar verilmesini talep etmiştir.
 
@@ -219,6 +241,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemele
 
 ## Yargıtay 6. HD 2025/3740 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1192254900)
+
 Davacı vekili dava dilekçesinde; davacı iş sahibi ile davalı yüklenici arasında 12.10.2015 tarihli Proje ve Bina Yapım Koordinatörlüğü sözleşmesinin imzalandığını, sözleşme kapsamında davalı yüklenici ile dava dışı şirketler arasında alt yüklenicilik sözleşmesinin imzalandığını, davacı tarafından ayıplı ve eksik işler ile ilgili olarak dava açıldığını, yargılama sırasında sözleşmede tahkim şartının bulunması nedeniyle davanın usulden reddine karar verildiğini, kararın kesinleşmesi üzerine davacı tarafından tahkim başvurusunda bulunulduğunu, hakem heyetinin oluşturulduğunu ancak hakem heyeti tarafından aynı konuya ilişkin mahkemede görülmekte olan dava bulunması ve bu nedenle de tahkim yargılamasının etkisiz olacağı gerekçesiyle HMK'nın 435/1-c maddesi uyarınca tahkim yargılamasını sonlandırdığını belirterek ...
 
 …
@@ -234,6 +258,8 @@ Kabule göre de, HMK'nın yapılamayacak işlemlere ilişkin 357. maddesine gör
 Temyiz olunan Bölge Adliye Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 3. HD 2025/3723 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1158325900)
 
 Davacı vekili; davalı futbolcunun, taraflar arasında imzalanan Profesyonel Futbolcu Sözleşmesi uyarınca müvekkili Kulüp'ten olan ücret alacaklarını tahsil etmek amacıyla TFF Uyuşmazlık Çözüm Kurulunda dava açtığını, maç başı ücreti ve bonus ücretinin tahsiline karar verildiğini, müvekkili tarafından TFF Tahkim Kuruluna başvurulduğunu ve kararın onandığını, verilen kararın HMK'nın 439-b-f ve ğ maddelerine aykırı olduğunu, TFF Hakem Kurulunun TFF Statüsünün 61. maddesine aykırı şekilde oluşturulduğunu, 2024 yılı içerisinde TFF Tahkim Kurulundan iki kurul üyesinin istifa ettiğini ancak yerlerine yedek üyeler arasından seçilen kişiler değil, Yönetim Kurulu tarafından yapılan atamalarla iki kişi getirildiğini, Tahkim Kurulu tarafından verilen kararın kamu düzenine aykırı olduğunu, uyuşmazlık konusunun sözleşmesel alacağa ilişkin olduğunu, müvekkili Kulüp'ün temerrüde düşürülmediğini, alcağa faiz işletilmesinin doğru olmadığını, müvekkilinin hukuki dinlenilme hakkının ihlal edildiğini, futbolcunun maaş hesabının incelenmediğini, dosyada delil toplanmadığını belirterek, Tahkim Kurulu tarafından verilen 2024/550 E., 2025/3 K. sayılı kararın iptalini istemiştir.
 

@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 17. HD 2019/9786 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/583386800)
+
 Davacı vekili, 26.12.2006 tarihinde ... İlçesi ... istikametine seyreden aracın havanın sisli olması ve yolda çalışma olması sebebiyle orta refüje çarparak takla atması sonucu aracın dava dışı kasko sigorta şirketince sigortalısına 15.000,00 TL hasar bedeli ödendiğini, sigorta şirketinin ödemeden sonra ...
 
 …
@@ -41,6 +43,8 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle hükmün resen BOZULMAS
 
 ## Yargıtay 11. HD 2019/5000 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/514154100)
+
 Davacı vekili; hakem heyeti tarafından bakılan davalının açtığı kar paylarının dağıtımına ilişkin tahkim yargılamasında, yetkilerin aşıldığını, şirket ana sözleşmesinde bulunan tahkim şartının klasik manada tahkim şartı olmayıp ihtiyari arabuluculuk niteliğinde olduğunu, geçersiz olduğunu, bu durumun göz ardı edilerek hüküm kurulduğunu, hakem heyeti kararında oy birliği sağlanamadığından, taleplerin reddi gerekirken oy çokluğu ile kabulünün hukuka aykırı olduğunu, ana sözleşmeden hakemlerin oy birliği ile karar alacağının kararlaştırıldığını, hakem heyetinin yetkilerini aşarak davacının 2013-2017 yıllarına ilişkin tüm taleplerini kabul ettiğini, tarafların eşitliği ilkesi ve hukuki dinlenilme hakkına riayet etmeden karar verildiğini, hükme esas alınan rapora karşı müvekkilinin itirazlarının değerlendirilmediğini, davalının 2017 yılı genel kurul kararının iptali ile kar payının dağıtılmamasına ilişkin karara karşı muhalefet şerhi olmadığının tespit edildiğini, talep olunan yıllar için davalının genel kurul toplantısına katılmadığını, karşı oy kullanarak muhalefet şerhi koymadığını, hak düşürücü sürenin geçmiş olması sebebi ile huzurdaki davanın reddi gerektiğini, davalının dava
 ehliyetinin bulunmadığını, kar payı ve pay akçelerinin tahsili için açılan davanın şirketin feshi talebini de havi olacağından, davalının payı da şirketin feshini isteme nisabını karşılamadığından iş bu davayı açamayacağını ileri sürerek hakem heyeti kararının iptalini talep ve dava etmiştir.
 
@@ -56,6 +60,8 @@ Bölge Adliye Mahkemesince ilk derece mahkemesi sıfatıyla yapılan yargılama 
 SONUÇ: Yukarda açıklanan nedenlerle, davalı vekilinin temyiz isteminin reddi ile Bölge Adliye Mahkemesince verilen kararın ONANMASINA …
 
 ## Yargıtay 15. HD 2019/3335 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/527191300)
 
 Dava, eser sözleşmesine ilişkin çıkan uyuşmazlıkta verilen hakem kararının iptâli talebine ilişkindir.
 
@@ -75,6 +81,8 @@ Bu hükümler devlet yargılamasının ilkeleri (HMK 428 hariç) olduğu gibi ta
 
 ## Yargıtay 19. HD 2019/3283 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/517594600)
+
 Mahkemece, hakem kararının saklanmak üzere gönderildiği, taraflarca hakem kararının iptali yoluna başvurulmadığı gerekçesiyle 11.05.2016 tarihli hakem kararının ve eklerinin HMK’nın 436/3 maddesi uyarınca saklanmasına, dosyanın temyiz incelemesi için Yargıtay’a gönderilmesine karar verilmiştir.
 
 Taraflar arasındaki ihtilaf dolayısıyla hakem kurulu tarafından verilen 11.05.2016 tarihli karar, davalı-karşı davacı vekilince temyiz edilmiştir. HMK’nın 439 vd. maddelerine ve Yargıtay İçtihatları Birleştirme Hukuk Genel Kurulu’nun 13.04.2018 tarih, 2016/2 E.- 2018/4 K. sayılı içtihatları birleştirme kararına göre hakem heyetinin oluşturulmasına ilişkin tahkim şartı hangi tarihte yapılırsa yapılsın, hakem kararının verildiği tarihe göre işlem yapılacağı ve hakem kararlarına karşı iptal davası açılabileceği açıktır. Açılacak iptal davası sonucunda verilecek kararlara karşı temyiz yolu açıktır. Hakem kararlarına karşı iptal davaları ise ilgili Bölge Adliye Mahkemesinde açılmalıdır. Hakem kararı davalı-karşı davacı vekiline 06.06.2016 tarihinde tebliğ edilmiş, davalı-karşı davacı vekilince 15.06.2016 tarihinde temyiz dilekçesi verilmiştir. Temyiz olarak vasıflandırılan iş bu dilekçede hakem kararına karşı temyiz kanun yolu tercih edilmiş, bunun gerekçeleri de açıklanmıştır. Hukuki nitelendirme mahkemeye ait olup, anılan bu dilekçenin hakem kararına karşı iptal davası başvurusu olarak kabul edilmesi gerekmektedir.
@@ -82,9 +90,13 @@ Bu itibarla davalı-karşı davacı vekilinin başvurusunun Dairemizce incelenme
 
 ## Yargıtay 15. HD 2019/2725 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/519726000)
+
 Yargıtay İçtihatları Birleştirme Hukuk Genel Kurulu’nun 13.04.2018 tarih ve 2016/2 Esas ve 2018/4 Karar sayılı kararında, tahkim müessesesinin niteliği üzerinde durulmuş ve özellikle Yargı yetkisinin devletin temel fonksiyonlarından biri olduğu ve kural olarak taraflar arasındaki uyuşmazlıkların çözüm yerinin mahkemeler olduğu belirtildikten sonra, özel hukuka ilişkin uyuşmazlıkların çözümünde mahkemeler yerine hakemlere başvurulması konusunda tarafların sözleşme yapabilecekleri veya taraflarca bağıtlanan sözleşmelere bu yönde bir hüküm konulabileceği, özel hukukun taraflara tanıdığı irade serbestisi, kendisini sözleşme yapıp yapmamak, sözleşmenin karşı tarafını ve içeriğini belirlemek noktalarında gösterdiği gibi taraflar arasında çıkmış ve çıkması muhtemel uyuşmazlıkları hakemler eliyle çözmek noktasında gösterdiği, hakem kararının, devlet mahkemeleri tarafından verilen karar gibi bağlayıcı olduğu belirtilmiştir.
 
 ## Yargıtay 12. HD 2018/6364 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/428908800)
 
 Somut olayda, 6100 sayılı Hukuk Muhakemeleri Kanununun Yürürlüğe girdiği 01.10.2011 tarihinden önce 01.05.2011 tarihinde yapılan tahkim sözleşmesi uyarınca icra edilen milli tahkim yargılaması kapsamında, 6100 sayılı Hukuk Muhakemeleri Kanununun Yürürlüğe girdiği 01.10.2011 tarihinden sonra 18.08.2015 tarihinde verilen hakem heyeti kararının ilamlı takibe konulduğu, her ne kadar sözleşme tarihi 6100 sayılı Hukuk Muhakemeleri Kanununun yürürlük tarihinden önce olsa da, Hakem Heyeti karar tarihinin 6100 sayılı Hukuk Muhakemeleri Kanununun yürürlük tarihinden sonra olduğu, bu nedenle hakem kararına karşı 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 533. maddesinde düzenlenen temyiz yoluna değil, 6100 sayılı Hukuk Muhakemeleri Kanununun 439. maddesi uyarınca iptal davası yoluna gidilebileceğine, bu nedenle HMK kapsamında verilen milli hakem kararlarının verildikleri anda icra edilebildiğine, başka bir deyişle ilamlı takibe konulabilmeleri için kesinleşmelerine gerek olmadığına, 13.04.2018 tarih ve 2016/2 Esas sayılı İçtihatları Birleştirme Hukuk Genel Kurulunca karar verilmiş olup, anılan karar tüm yargı kuruluşlarını bağlayıcı nitelikte olduğundan şikayetin yerinde olmadığı
 anlaşılmaktadır.
@@ -94,6 +106,8 @@ anlaşılmaktadır.
 SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366. ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 19. HD 2018/3581 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/429530300)
 
 Davacı vekili, taraflar arasındaki 20/06/1988 tarihli sözleşmenin tahkim şartına dayanarak yapmış olduğu başvuru üzerine verilen 28/11/2014 tarihli Hakem Kurulu kararının hukuka uygun bulunmadığını ileri sürerek HMK'nun 439. maddesi uyarınca iptaline karar verilmesini talep ve dava etmiştir.
 
@@ -107,9 +121,13 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 11. HD 2018/3206 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/421104200)
+
 Dosyadaki yazılara, Yargıtay ilamında benimsenen gerektirici sebeplere, Yargıtay İçtihadı Birleştirme Büyük Genel Kurulunun ....04.2018 tarih 2016/... Esas 2018/4 Karar sayılı kararı ile de Hakem kararlarına karşı iptal davası açılabileceği, doğrudan temyiz yoluna gidilemeyeceği benimsenmiş olmakla; anılan İçtihadı Birleştirme Kararı gereğince temyiz yolu kapalı olan karar hakkında karar düzeltme istenemeyeceğinden, davalı vekilinin karar düzeltme dilekçesinin reddi gerekmiştir.
 
 ## Yargıtay 15. HD 2018/2469 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/428836100)
 
 Dairemizin içtihat ve uygulamaları 6100 sayılı HMK'nın yürürlüğe girdiği 01.10.2011 tarihinden önceki tahkim şartı ya da sözleşmesine istinaden açılacak hakem davalarında karşı 1086 sayılı HUMK'nın 516. ve devamı maddelerine göre temyiz kanun yoluna başvurulabileceği yönünde iken, Yargıtay Hukuk İçtihadı Birleştirme Genel Kurulu'nun 13.04.2018 gün 2016/2 Esas, 2018/4 Karar sayılı ilâmı ile tahkim şartı, sözleşmesi ve hakem kararının veriliş tarihine bakılmaksızın iç tahkim sonucu verilen hakem kararlarına karşı sadece HMK'nın 439. maddesi hükümce sadece iptâl davası açılabileceği kabul edildiği ve bu haliyle yerel mahkemenin 12.05.2014 ile 21.05.2014 tarihli temyiz talebinin reddi kararları usul ve yasa ile sözü edilen İçtihadı Birleştirme Kararı'na uygun olduğundan tarafların temyiz itirazlarının reddi ile onanması uygun görülmüştür.
 
@@ -119,9 +137,13 @@ SONUÇ: Yukarıda açıklanan nedenlerle taraflar ile müdahale talebinde buluna
 
 ## Yargıtay 11. HD 2017/7579 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/385114200)
+
 Dairemiz tarafından yerel mahkeme kararının bozulmasına karar verilmiş ise de, taraflar arasındaki hakem sözleşmesinde, tazminatın miktarına ilişkin özel anlaşma hükmü bulunmakta olup, hakem heyetince anlaşma hükmüne aykırı ve yetkisi dışına çıkarak karar verildiği iddiası, bu gün dahi hükmünü sürdürdüğünü düşündüğüm Yargıtay Büyük Genel Kurulu’un 29.01.1994 tarih ve 1993/4 E. – 1994/1 sayılı karşısında hem temyiz incelemesine hem de iptal prosedürü kapsamında denetime açık olup, yerel mahkeme kararının onanması düşüncesinde olduğumdan, anılan hususların temyiz inceleme sebeplerinin dışında olduğuna ilişkin Dairemiz çoğunluk görüşüne katılmıyorum.
 
 ## Yargıtay 13. HD 2016/22116 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/285679000)
 
 Davacı, davalı kulüp ile aralarında 27.01.2014 başlangıç, 31.05.2014 bitiş tarihli "Profosyonel Futbolcu Tip Sözleşmesi" ve bu sözleşmenin eki niteliğinde "Sözleşme" bulunduğunu, davalı kulüpte görev yaptığı dönem boyunca sözleşmeden doğan tüm yükümlülüklerini eksiksiz yerine getirdiğini, ancak davalı kulübün "ücret ödeme" yükümlülüğünü sözleşmede belirtildiği şekilde yerine getirimediğini ileri sürerek; asıl dava dosyasında 728.775,4 EURO paranın tahsiline, birleştirilen dava dosyasında ise 29.05.2014 tarih 2014/77 sayılı Yönetim Kurulu Kararı ile verilen 60.000 TL para cezasının haksız olduğunu beyanla iptaline karar verilmesini istemiştir.
 
@@ -141,6 +163,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, temyiz olunan kararın BOZULMASINA …
 
 ## Yargıtay 15. HD 2016/2050 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/194807300)
+
 Davacı şirket vekili, taraflar arasında 31.01.1997 tarihinde ".... Hafif Raylı Sistem 1. Aşama Yapım Projesi Sözleşmesi" imzalandığını, bu sözleşmeden kaynaklanan ihtilâfların halli için Uluslararası Ticaret Odası (ICC) nezdinde tahkim davası ikame ettiklerini, ICC Tahkim kuralları çerçevesinde oluşturulan hakem heyetinin oyçokluğuyla Hollanda/Lahey'de 23.12.2005 tarihinde nihai kararını verdiğini belirterek yabancı hakem kararı niteliğindeki bu kararın tenfizini talep etmiştir.
 
 Davalı vekili cevabında; tenfizi istenen hakem kararında kesinleştirme şerhi olmadığını, davacının taraf ehliyeti ve taraf sıfatı bulunmadığı gibi taraflar arasında geçerli bir tahkim şartı ve davacının usule uygun bir tahkim başvurusu da bulunmadığını, yargılama hukukunun temel ilkesi olan silahların eşitliği ilkesinin ihlal edildiğini, tahkim kararının geçersiz olarak tesis edildiğini, hakem kararının ekinde bulunan Prof.
@@ -156,6 +180,8 @@ SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davacının temyiz isteminin 
 
 ## Yargıtay 15. HD 2016/354 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/225242900)
+
 Davalı ... vekili hakediş bedellerinin itirazî kayıt ileri sürülmeden tahsil edilmesi, GOS ve TL olarak yapılan ödemelerin kabul görüp taahhütler verilmesi, keşif artışı nedeniyle uzayan sürede davacı girişimin zarar değil aksine kazanç sağlamış olması, sözleşmede hakedişlerin ödenmesi için kesin vade kararlaştırılmamış olması, davacının sözleşmeyi fesih hakkını da kullanmadan işe devam etmesi gibi nedenlerle herhangi bir talep hakkının bulunmadığını ileri sürerek davanın reddi gerektiğini savunmuştur.
 
 …
@@ -168,6 +194,8 @@ SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davacı ortak girişimin düz
 
 ## Yargıtay 15. HD 2015/3898 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/133316900)
+
 Yanlar arasında imzalanan 16.12.1987 tarihli sözleşmenin 67. maddesinde uyuşmazlıkların çözümünün seçilecek hakemler vasıtasıyla giderilceği belirtilmiş, 67.1 maddesinde de “Tahkim davalarının bu sözleşme hükümlerine ve TC. Tahkim Mevzuatına göre çözüleceği” kararlaştırılmıştır. Yargıtay İçtihadı Birleştirme Hukuk Genel Kurulu'nun 28.01.1994 gün ve 1993/4 Esas 1994/1 Karar sayılı kararında “tarafların tahkim sözleşmesi veya şartında hakemlerin uyuşmazlığın maddi hukuk kurallarına göre çözümlemelerini öngördükleri takdirde hakemlerin bu kurallar çerçevesinde karar vermek zorunda oldukları, aykırı karar verilmesinin temyiz sebebi oluşturacağı” kabul edilmiştir. Bu nedenlerle temyiz konusu karar 1086 sayılı HUMK'nın 533. maddesinde sayılan nedenlerle ve Yasa ile sözleşme hükümlerine aykırılıklar halinde de bozulabileceğinden dosya ve temyiz nedenlerinin bu doğrultuda incelenmesi gerekli görülmüştür.
 
 …
@@ -175,6 +203,8 @@ Yanlar arasında imzalanan 16.12.1987 tarihli sözleşmenin 67. maddesinde uyuş
 Dosyadaki bilgilere, toplanan delillerle, sözleşme ve yasa hükümlerine hakemlerce uyulan bozma kararları gereğince inceleme yapılarak hüküm verilmiş olmasına, delillerin değerlendirilmesinde isabetsizlik bulunmamasına, bozmanın dışında kalarak kesinleşen yönlere ilişen temyiz itirazlarının incelenmesinin artık mümkün bulunmamasına, hakemlerce yapılan yargılama sonucu verilen kararda bir isabetsizlik olmamasına göre davalının yerinde görülmeyen temyiz itirazlarının reddi ile usul, yasaya ve sözleşmeye uygun hakem kararının ONANMASINA …
 
 ## Yargıtay 15. HD 2015/3897 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/134704500)
 
 Yargıtay İçtihadı Birleştirme Hukuk Genel Kurulu 28.01.1994 gün ve 1993/4 Esas-1994/1 Karar sayılı İçtihadı Birleştirme Kararında taraflar hakem sözleşmesi veya tahkim şartında hakemlerin uyuşmazlığı maddi hukuk kurallarına göre çözümlemelerini öngördükleri taktirde buna aykırı karar verilmesinin temyiz nedeni oluşturacağı kabul edilmiştir. Yanlar arasındaki sözleşmenin 67 ve 80. maddelerinde uyuşmazlığın Türk Tahkim Kanun, nizam, usul ve kaidelerine uygun olarak çözümleneceği kabul edilmiştir. Bu nedenle temyize konu hakem kararı HUMK'nın 533. maddesinde sayılmış bulunan nedenlerle ve yasa ile sözleşme hükümlerine aykırılıklar halinde de bozulabileceğinden dosya ve temyiz nedenlerinin bu doğrultuda incelenmesi gerekli görülmüştür.
 
@@ -184,6 +214,8 @@ SONUÇ:Yukarıda 1. bentte açıklanan nedenlerle tarafların diğer temyiz itir
 
 ## Yargıtay 15. HD 2015/1011 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/180273100)
+
 Taraflar arasında imzalanan sözleşmenin tahkime ilişkin 67/3. maddesinde hakem kurulunun kararını Türk maddi hukuku ve Türk hukuk usulü kurulları çerçevesinde verecekleri hükme bağlanmış olduğundan Yargıtay İçtihadı Birleştirme Hukuk Genel Kurulu'nun 28.01.1994 gün ve 4/1 sayılı kararı uyarınca ve 01.10.2011 tarihinde yürürlüğe giren 6100 sayılı HMK'nın tahkime ilişkin 439. maddesinde hakem kararına karşı yalnızca iptâl davası açılabileceği hükmü getirilmiş ise de; Dairemizin yerleşik içtihat ve uygulamalarında tahkim sözleşmesi ya da tahkim şartının konulduğu sözleşme, maddi hukuk işlemi olup sözleşmenin yapıldığı tarihteki hükümlere tabi olacağı ve eldeki davanın dayanağı sözleşmenin yapıldığı 14.09.2000 tarihinde yürürlükte bulunan ve somut olayda uygulanması gerekli 1086 sayılı HUMK'nın 516 ve devamı maddelerinde hakem kararına karşı temyiz kanun yoluna başvurulabileceği kabul edildiğinden hakem kurulunca verilen en son hakem kararının Türk hukuk kurallarına ve sözleşmeye uygun olup olmadığının temyiz yoluyla incelenebileceği kabul edilerek temyiz incelemesi yapılmıştır.
 
 …
@@ -191,6 +223,8 @@ Taraflar arasında imzalanan sözleşmenin tahkime ilişkin 67/3. maddesinde hak
 SONUÇ:Yukarıda 1. bentte açıklanan nedenle davacı-karşı davalıların diğer temyiz itirazlarının reddine, 2. bent uyarınca kabulü ile hakem kararının temyiz eden davacı-karşı davalı yükleniciler yararına BOZULMASINA …
 
 ## Yargıtay 9. HD 2014/34468 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/100539200)
 
 Davacı, toplu iş sözleşmesinden kaynaklanan ikramiye alacağının ödenmediğini ve kıdem tazminatının eksik ödendiğini ileri sürerek,toplu iş sözleşmesinden kaynaklanan ikramiye alacağı ile fark kıdem tazminatı talebinde bulunmuştur.
 
@@ -211,6 +245,8 @@ Yargıtay Hukuk Genel Kurulu'nun 10/11/1965 tarih ve 1965/9-643 E – 1965/405 K
 Temyiz olunan kararın, yukarıda yazılı sebepten dolayı BOZULMASINA …
 
 ## Yargıtay 11. HD 2014/14133 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/102104900)
 
 Davacı vekili, müvekkilinin donatanı olduğu ..........gemisinin 29.08.2011 tarihli Charter Party sözleşmesi tahtında davalı Y. Deniz İşletmeciliği Gemi İnşa Ltd Şti.nce dökme kil yükünün Ukrayna’dan Tunus’a taşınması işi için kiralandığını, Charter Party sözleşmesinin Gengon 94 sefer Charteri sözleşmesi yükümlerine atıf yaptığını, bu sözleşmenin 19. maddesi ile Charter Party sözleşmesinin İngiliz Hukukuna tabii olacağı ve her türlü uyuşmazlığın Londra’da yapılacak olan tahkim yargılaması ile çözümleneceğinin kararlaştırıldığını, Charter Party sözleşmesi tahtında yükün gemiyi yüklenmesi esnasında müvekkilinin toplam 67.584 USD tutarında demuraj alacağı doğduğunu, davalı şirket tarafından müvekkile ödeme yapılmadığını, sözleşmedeki tahkim şartı gereğince 10.01.2012 tarihinde Londra’da tahkim yargılamasına başvurulduğunu, Londra Deniz Ticareti Tahkim Kuruluşu’nun yetkili hakemi “B.J.
 

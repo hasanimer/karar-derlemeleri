@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 12. HD 2022/1427 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/815622100)
+
 İLK DERECE MAHKEMESİ KARARI: Mahkemece ilk olarak 13/02/2020 tarihli kararıyla, tenfizi talep olunan yabancı tahkim ilamının ülkemiz kamu düzenine aykırı bir yönünün bulunmadığı, yargılama sırasında tenfizi talep olunan kararın verildiği ülkenin usul hükümlerinin uygulanmasının doğal olduğu, yargılama safhasında adil yargılama hakkının ihlal edilmediği, usulüne uygun kesinleştiği, 5718 Sayılı Kanunu'nun 54. maddesinde belirtilen tüm tenfiz şartlarının bulunduğu gerekçesiyle davanın kabulüne, Kore Tahkim Kurulu'nun 17/05/2018 tarihli ... numaralı kararının tenfizine karar verilmiştir.
 
 …
@@ -37,6 +39,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle:Davalı vekilinin istinaf başvurusunu
 
 ## İstanbul BAM 12. HD 2022/1011 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/785558600)
+
 Taraflarca iddia ve ispat edilecek tenfiz engelleri ise 1- Tahkim anlaşmasının taraflarının ehliyetsiz olması veya tahkim anlaşmasının geçersiz olması, 2- Hakkında hakem kararının tenfizi istenen tarafın hakem seçiminden veya tahkim yargılamasından usulen haberdar edilmemiş olması veya delillerini sunma imkânından mahrum edilmesi, 3- Hakem kararının, tahkim anlaşmasında yer almayan bir hususa ilişkin olması veya tahkim anlaşmasının sınırlarını aşması, 4- Hakemlerin seçimi veya hakemlerin uyguladıkları usulün, tarafların anlaşmasına, böyle bir anlaşma yok ise hakem hükmünün verildiği yer hukukuna aykırı olması, 5-Hakem kararının tabi olduğu veya verildiği yer hukuku hükümlerine göre kesinleşmemiş veya icra kabiliyeti kazanmamış veya verildiği yer mahkemesi tarafından iptal edilmiş olmasıdır (Nuray Ekşi, Yargıtay Kararları Işığında ICC Hakem Kararlarının Türkiye’de Tanınması ve Tenfizi, 25.11.2008 tarihinde İTO'nda yapılan ICC Tahkimine İlişkin sunulan tebliğ) Somut olayda davacının tenfiz talep eden şirket, karşı tarafının ise davalılar olduğu 03/01/2019 tarihli hakem kararının tenfizi talep edilmektedir.
 New York Sözleşmesi’ne ülkemiz ve Amerika Birleşik Devletleri taraf olduklarından dava konusu hakem heyeti kararının diğer yasal koşulları içermesi halinde ülkemizde tenfiz edilebilmesi mümkündür. Taraflar arasında düzenlenen 30/01/2015 tarihinde tadil edilen 28/08/2014 tarihli Münhasır Distribütörlük Sözleşmesi'nin 18. maddesi ile,sözleşmeyle ilgili olarak ortaya çıkan herhangi bir talep veya ihtilafın, Uluslararası İhtilaf Çözüm Merkezi'nin uluslararası tahkim kuralları uyarınca tahkim yoluyla çözüme kavuşturulacağı, hakem sayısının üç olacağı, tahkimin yerinin Atlanta, Georgia ABD olacağı, tahkimin İngilizce dilinde yürütüleceği ve karara bağlanacağı kararlaştırılmıştır. Uluslararası İhtilaf Çözüm Merkezi Tahkim Kuralları'nın 10.
 
@@ -47,6 +51,8 @@ Maddesinde bildirimlerin posta, kurye, faks veya başkaca elektronik yollarla ya
 HÜKÜM: Yukarıda açıklanan nedenlerle: Davalılar vekilinin istinaf başvurusunun HMK'nun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 43. HD 2022/307 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1045975400)
 
 DAVA: Davacı vekili, müvekkili şirketin iştiraklerinden olan ve Marshall Adası'nda mukim ... Limited ile davalı arasında 17.02.2012 tarihinde Mavna Kiralama Sözleşmesi (Çarterparti) yapıldığını ve kısa bağlama notu (...) düzenlendiğini;
 
@@ -63,6 +69,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle: 1-Davalı vekilinin istinaf başvurus
 
 ## İstanbul BAM 16. HD 2021/1670 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/684676400)
+
 Dava, yabancı hakem kararının tenfizi talebine ilişkindir.
 
 …
@@ -76,6 +84,8 @@ HÜKÜM: Gerekçesi ayrıntılı kararda açıklandığı üzere; 1-Davalı veki
 
 ## İstanbul BAM 12. HD 2021/1546 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/695874100)
+
 İLK DERECE MAHKEMESİ KARARI: Mahkemece, tenfizi talep olunan yabancı tahkim ilamının kamu düzenine aykırı bir yönünün bulunmadığı, yargılama sırasında tenfizi talep olunan kararın verildiği ülkenin usul hükümlerinin uygulanmasının doğal olduğu, yargılama safhasında adil yargılama hakkının ihlal edilmediği, usulüne uygun kesinleştiği, 5718 Sayılı Kanunu'nun 54. maddesinde belirtilen tüm tenfiz şartlarının bulunduğu gerekçesiyle davanın kabulüne, Kore Tahkim Kurulu'nun 17/05/2018 tarihli KCAB/IA No.17113-0011 numaralı kararının tenfizine karar verilmiştir.
 
 …
@@ -88,6 +98,8 @@ Mahkemece 10/12/2018 tarihli ara kararla teminattan muafiyete ilişkin Kore Cumh
 HÜKÜM :Yukarıda açıklanan nedenlerle: Davalı vekilinin istinaf başvurusunun KABULÜNE; Bakırköy 7. Asliye Ticaret Mahkemesi'nin 13/02/2020 Tarih 2018/1171 Esas 2020/175 Karar sayılı hükmün HMK.'nın 353(1)a-6 gereği KALDIRILMASINA; "Davanın yeniden görülmek üzere dosyanın kararı veren mahkemeye GÖNDERİLMESİNE"Davalı tarafından yatırılan 412.168 …
 
 ## İstanbul BAM 15. HD 2021/1283 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/670712900)
 
 5718 sayılı MÖHÜK'un 51/L maddesinde yabancı mahkeme kararlarının tenfizinde Asliye Mahkemesinin görevli olduğu belirtilmiş, ancak Asliye Hukuk veya Asliye Ticaret şeklinde bir ayrıma da yer verilmemiştir. Buradaki Asliye Mahkemesi ibaresinin Ticaret Mahkemesini de kapsayıp kapsamadığı yönünden Ticaret Mahkemesinin görevine dair yasa hükümlerine de bakmak gerekir. 6100 sayılı HMK'nın 5/2. maddesine göre; bir yerde Asliye Ticaret Mahkemesi varsa, Aslîye Hukuk Mahkemesinin görevi içinde bulunan ve 4. madde hükmünce ticari sayılan davalarla özel hükümler uyarınca Ticaret Mahkemesinde görülecek diğer işlere bu mahkemede bakılır. Bu hükme göre, Asliye Hukuk Mahkemesinin görevi içinde olmakla birlikte 6102 sayıiı TTK 4. Madde gereğince ticari dava sayılan hallerde ticaret mahkemesi görevli olmaktadır. 6545 sayılı Kanun'un 45. maddesiyle yeniden düzenlenen ve 28.06.2014 tarihli Resmi Gazete'de yayınlanarak bu tarihte yürürlüğe giren 5235 sayılı Kanunrun 5. madde 3. fıkrasındaki düzenlemeden de bu husus açıkça anlaşılmaktadır.
 Bu maddede Asliye Ticaret Mahkemesince heyet halinde görülecek davalar sayılırken 4. bendde 6100 sayılı Hukuk Muhakemeleri Kanunu’na ve 4686 sayılı Milletlerarası Tahkim Kanunu’na göre yapılan tahkim yargılamasında; tahkim şartına dair itirazlara, iptal davalarına, hakemlerin seçimi ve reddine yönelik davalar ile yabancı hakem kararlarının tanıma ve tenfizine yönelik davalar da sayılmış olup bu düzenleme; öncesindeki mevzuata göre dahi bu davalara bakmaya Ticaret Mahkemesinin de görevli olduğunu, bu esasa göre Heyet halinde bakılması konusunda düzenleme yapıldığını, buradan hareketle yasa koyucunun iradesinin de bu yönde olduğunu açıkça ortaya koymaktadır. Yine aynı Yargıtay kararının devamında şöyle denilmektedir: "Yukarıda yapılan açıklama ve sözü edilen kurallarla birlikte somut olay değerlendirildiğinde; taraflar tacir ve tenfizi istenen karar sonucu itibariyle taraftarın ticari işletmesiyle ilgili olduğundan ticari dava bulunduğu için davaya bakmaya Asliye Ticaret Mahkemesi görevlidir”. Yargıtay 15.
@@ -122,6 +134,8 @@ Somut olayda davacı yüklenici, davalı iş sahibi olup, 08.05.2014 tarihli sö
 
 ## İstanbul BAM 43. HD 2021/664 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/666015300)
+
 İLK DERECE MAHKEMESİ KARARI: İstinaf incelemesine konu ilk derece Mahkemesince dava hakkında, "Dava konusu uyuşmazlık taraflar arasında düzenlenen sözleşmeden kaynaklanmakta olup, davacı taraf her ne kadar sözleşmenin tek taraflı hazırlandığı, genel işlem şartına uygun olmadığı yönünde beyanda bulunmuş ise de davacı şirket TTK'nın 18/2. maddesi uyarınca basiretli davranma yükümlülüğü altında olduğu anlaşılmakla sözleşmenin 20.2 maddesinin geçersizliği yönündeki itirazları haklı görülmemiştir.
 
 …
@@ -132,6 +146,8 @@ Maddesi uyarınca kamu düzenine aykırılık ve istinaf dilekçesinde belirtile
 KARAR:Yukarıda açıklanan nedenlerle: 1-Davacı vekilinin istinaf başvurusunun KABULÜ İLE, istinaf incelemesine konu İlk Derece Mahkemesi kararının HMK'nın 353(1)a-6 maddesi uyarınca USULDEN KALDIRILMASINA …
 
 ## İzmir BAM 17. HD 2021/561 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/649237200)
 
 Mahkemece, talebin kısmen kabul-kısmen reddine karar verilmiştir.
 
@@ -149,6 +165,8 @@ Yabancı mahkeme veya hakem heyeti tarafından verilen bir karar ile tespit edil
 
 ## İstanbul BAM 13. HD 2020/328 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/575402200)
+
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ: İlk Derece Mahkemesi 14/10/2019 tarih 2019/1378 D. İş 2019/1391 Karar sayılı kararında; ''...Somut olayda İstanbul 12.
 
 …
@@ -161,6 +179,8 @@ HÜKÜM : Yukarıda açıklanan nedenlerle; İhtiyati haciz talep eden alacaklı
 
 ## İstanbul BAM 16. HD 2019/2686 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/549622000)
+
 Davalı vekili istinaf sebebi olarak; mahkemenin kamu düzenine aykırılık iddiasını yeterince incelemediğini, hakem kararının Türk kamu düzenine uygun olup olmadığının araştırılması gerektiğini, ICC'nin (UTH) verdiği kararda adil yargılanma ilkesini askıya aldığını, zira mücbir sebep olgusunun hakem heyetince yeterince incelenmediğini, savunma haklarının kısıtlandığını, delilleri yeterince incelenmiş olsaydı haklılıklarının ortaya çıkacağını, ICC Hakem kararında uygulanacak faiz oranının bileşik faiz olduğunu, bu durumun Türk kamu düzenine kesin olarak aykırı olduğunu, TBK'nun ve TTK'nun bileşik faiz yasağı getirdiğini, yabancı hakem kararının tenfizi için uyuşmazlık konusu kararın Türk kamu düzenine de aykırı olmaması gerektiğini bildirmiştir.
 Tenfize konu kararın tercümesinin incelenmesinde; taraflarının işbu dava ile aynı olduğu, kararın 12 Temmuz 2013 tarihinde verildiği, tahkim yargılaması sonunda davalının davacıya 34.522,00 USD ve yine anlaşmanın 8.maddesi gereği ödeme gününe kadar geçecek süre için bu tutar üzerinden yıllık %12 olarak hesaplanacak faiz tutarını ödeyeceği, davalının ayrıca 34.522,00 USD üzerinden ödeme gününe kadar tahakkuk ettirilecek faiz için yıllık %12 faiz ödeyeceği, tahkim maliyeti 30.000,00 USD'nin davalı tarafından ödeneceği, davalının, davacının 7,711,82 USD tutan maliyetlerini ödeyeceğinin karara bağlandığı, kararın içeriğinde davanın mücbir sebep savunmalarının tartışıldığı görülmüştür.Davanın başlangıçta maktu harçla açıldığı, daha sonra davacı tarafından 03/08/2016 tarihinde 3.576,00 TL tamamlama harcının yatırıldığı görülmüştür.
 
@@ -172,6 +192,8 @@ Ne var ki tenfiz kararı nispi harca tabi kararlardan olup mahkemece nihai karar
 HÜKÜM: Yukarıda açıklanan nedenlerle;1-Davalı vekilinin istinaf talebinin REDDİNE, 2-Kocaeli 1.Asliye Ticaret Mahkemesi'nin 14/12/2016 gün, 2016/808 Esas, 2016/1253 Karar sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 12. HD 2019/537 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/503001000)
 
 İLK DERECE MAHKEMESİ KARARI:Mahkemece; mahkemenin 28/05/2018 günlü celsesine mazeret bildirmeksizin katılmadığından, dava dosyasının HMK.150.maddesi gereğince işlemden kaldırıdığı, dosya işlemden kaldırıldıktan sonra HMK.nun 150/4,5.maddesi gereğince taraflarca usülüne uygun olarak 3 aylık yasal süre içerisinde yenilenmediğinden, HMK.nun 150/5 maddeleri uyarınca, davanın açılmamış sayılmasına karar verilmiştir.
 

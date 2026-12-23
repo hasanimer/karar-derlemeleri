@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 12. HD 2024/1689 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1089345300)
+
 DAVA: Davacılar vekili; davacı müvekkilleri ve diğer tahkim davalıları ile davalı şirket arasında imzalanan sözleşmelerdeki tahkim şartına istinaden, İsviçre'de bulunan ...Odası Tahkim Divanı nezdinde tahkim yargılaması yapıldığını, yapılan yargılama neticesinde 23/10/2018 tarihinde ... numaralı kararın verildiğini,... Divanı'nca verilen 23/10/2018 tarihli kararın 686.b ve 687.h numaralı hükümleri uyarınca, davalı ...
 Enerji'nin müvekkilleri ... ve ... ve dava dışı ...'a 133.920,28-İsviçre Frangı, 17.162,19-Euro ve 1.083,73-İngiliz Sterlini ödemesine karar verildiğini, işbu hakem kararının niteliğine nazaran New York Sözleşmesi'nin uygulama alanına girdiğini ve sözleşmede yer alan tüm tenfız şartlarını taşıdığını, Türkiye'nin New York Sözleşmesi'ne üye olduğunu, MÖHUK'un 60/1 maddesi uyarınca yabancı hakem kararlarının tenfızi için taraflar için bağlayıcı olmasının yeterli olduğunu, kaldı ki ICC tahkim kuralları ile hakem kararlarının New York Sözleşmesi gereği taraflar açısından bağlayıcı olduğunu, uyuşmazlığın tahkime elverişli, kararın kamu düzenine de uygun olduğunu,hakem kararı ile taraflar arasındaki uyuşmazlıktan doğan alacaklar ve yargı giderlerinin hükme bağlandığını belirterek, ICC Uluslararası Tahkim Mahkemesinin 23/10/2018 tarihli ... sayılı tahkim kararının 686.b ve 687.h hükümlerinin tenfizine karar verilmesini talep etmiştir.
 
@@ -40,6 +42,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle: Davalı vekilinin istinaf başvurusunu
 
 ## İstanbul BAM 44. HD 2021/433 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/652842300)
+
 …
 
 taraflar arasında tahkime elverişli olmayan bir konuda sözleşme yapıldığı ve tahkim şartı getirildiği, tapuda kayıtlı bir taşınmazın satış vaadi sözleşmesinin geçerli olabilmesi için noterde yapılması gerektiği, dava konusu uyuşmazlıkta ise, haricen yapılmış bir sözleşme söz konusu olduğu ve bu hali ile sözleşme geçersiz olduğundan, sözleşmenin 21.maddesindeki tahkim şartının da geçersiz olduğu anlaşıldığından, davanın kabulü ile 20/12/2016 tarihli hakem heyeti kararının iptaline, davacı taraf kararın icrasının durdurulmasını talep etmiş olmakla, HMK nun 439/4 maddesi gereğince takip bedelinin depo edilmesi şartı ile icranın durdurulmasına karar verilmiştir.Davacı vekili istinaf dilekçesi ile; mahkemenin iptal kararını, gayrımenkul satış vaadinin temelini oluşturan gayrımenkulün aynına ilişkin uyuşmazlıkların tahkime elverişli olmadığı ve gayrımenkul satış vaadi sözleşmesinin geçerli olabilmesi için noterde yapılması gerektiğine dayandırdığını, noterde yapılmadığı için gayrımenkul satış vaadi sözleşmesi geçersiz olsa bile, tahkim şartının sözleşmeden bağımsız olarak geçerliliğini koruyacağını, HMK 412/4. maddesinin "tahkim sözleşmesine karşı asıl sözleşmenin geçerli olmadığı, ...
@@ -50,6 +54,8 @@ ileri sürülemez" düzenlemesi ile tahkim şartının asıl sözleşmeden bağ�
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1-Davalı ve davacı vekilinin istinaf isteminin KABULÜ ile, 2-Bakırköy 2. Asliye Ticaret Mahkemsi'nin 03/05/2017 tarih ve 2017/28 E. 2017/437 K. Kararının, 6100 Sayılı HMK'nın 353/1-a/3. maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 12. HD 2018/909 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/416088600)
 
 İTİRAZ:Muteriz borçlu vekili ihtiyati haciz talep edenler ile 24/01/2015 tarihinde hisse alım satım sözleşmesi uyarınca itiraz edenin, adı geçen şahısların .. ..AŞ'deki hisselerinin tamamını 39 milyon TL bedelle satın aldığını,satış bedelinin yarısını 10 Şubat 2015 tarihinde alacaklılara ve dava dışı ...'a ödediğini, tarafların, alacaklıların da belirttiği gibi bakiye tutarın 2016,2017 ve 2018 yıllarında 3 taksitte ödenmesi konusunda anlaştıklarını, şirketin mali durumunun, alacaklıların taahhüt ettiği gibi olmadığını ve hisse devri bedelinin olması gerekenden fazla hesaplandığının tespit edildiğini, sonuç olarak itiraz edenin, alacaklılara ayıp definde bulunarak bakiye hisse devir bedelini ödemediğini, bunun üzerine alacaklıların İst. ...İcra Dairesinin ... esas sayılı dosyası ile icra takibi başlatıldığını ve ..AŞ tarafından itiraz üzerine takibin durduğunu, sözleşme uyarınca itiraz eden ..AŞ tarafından alacaklılar ve dava dışı şahısa karşı MTO da tahkim yargılaması başlattığını, tahkim sonucunda verilen nihai hakem kararı ile alacaklıların bazı taleplerinin kabul edildiğini, nihai hakem kararının kamu düzenine aykırılıklar içerdiğinden İst.
 

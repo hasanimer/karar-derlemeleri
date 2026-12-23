@@ -187,7 +187,7 @@ def tara(a):
             f"SELECT source, document_id, court, esas_no, karar_no, karar_tarihi, {GOVDE_SQL} AS govde "
             f"FROM read_parquet({_parquet(a.veri, s)})" for s in KAYNAKLAR))
         print("belge:", con.execute("SELECT count(*) FROM belge").fetchone()[0], flush=True)
-    con.execute("CREATE OR REPLACE TEMP TABLE bagli(document_id VARCHAR)")
+    con.execute("CREATE OR REPLACE TABLE bagli(document_id VARCHAR)")
     con.executemany("INSERT INTO bagli VALUES (?)", [(d,) for d in sorted(belge_kayit)])
     hukum = {}
     for s in KAYNAKLAR:

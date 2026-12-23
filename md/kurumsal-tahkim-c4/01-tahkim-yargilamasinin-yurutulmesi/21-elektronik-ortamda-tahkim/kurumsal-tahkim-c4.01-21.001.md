@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2023/1348 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/984243600)
+
 Davacı vekili dava dilekçesinde; davalı tarafından İstanbul 15. Asliye Ticaret Mahkemesinin 2014/1571 Esas sayılı dosyasında müvekkilinin hâkim ortağı olduğu ... Grup isimli şirket ile iş geliştirme, …
 
 …
@@ -66,6 +68,8 @@ VI. SONUÇ: Yukarıda açıklanan nedenlerle, davalı ... Uluslararası Tic. ve 
 
 ## Yargıtay 3. HD 2026/129 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1193824100)
+
 Davacı vekili; müvekkilinin davalı ...'i Ankara 4.
 Asliye Ticaret Mahkemesi'nin 2022/223 E. sayılı dosyasında vekil olarak temsil ettiğini, vekalet ücreti alacaklarının tahsili talebi ile açılan icra dosyaları nedeniyle borçlu olunmadığının tespiti ve avukatlık ücret sözleşmesinde belirlenen vekalet ücreti ile avansın iadesi talebiyle davalı tarafından müvekkili aleyhine Türkiye Barolar Birliği Tahkim Merkezi'ne başvurulduğunu, taraflar arasındaki 01.03.2022 tarihli sözleşmeden kaynaklanan ve Ereğli (Konya) İcra Müdürlüğünün 2023/4402 Esas sayılı dosyası ile icra takibine konu edilen uyuşmazlık yönünden tahkim anlaşmasının geçerli ve hakemin yetkili olduğu kabul edilerek, davanın kısmen kabulüne karar verildiğini, menfi tespit talebiyle açılan davada uyuşmazlığın çözümünde Ankara Mahkemelerinin görevli olduğunu, tahkim süresinin üç ay olarak belirlenmesine rağmen belirlenen sürede uyuşmazlığın çözülmediğini, tahkim süresinin aşıldığını, tahkim yargılamasında tarafların eşitliği ve adil yargılanma ilkelerine aykırı hareket edildiğini, hakemin taraflı davrandığını, 1136 sayılı Avukatlık Kanunu'nun 174/2 maddesine ve Yargıtay kararlarına aykırı olarak vekalet ücreti alacağının tamamına hak kazanamadığının kabul edildiğini, eşitlik,
 hakkaniyet, silahların eşitliği ilkelerine aykırı davranıldığını, hakem kararının hukuka aykırı olduğunu ileri sürerek; hakem kararının iptaline karar verilmesini talep etmiştir.
@@ -85,6 +89,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemele
 
 ## Yargıtay 11. HD 2024/8652 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1104127500)
+
 Davacı vekili dava dilekçesinde; müvekkili ile davalı arasındaki uyuşmalığa dayalı olarak İstanbul Tahkim Merkezi tarafından müvekkili şirket aleyhine karar verildiğini, her ne kadar düzeltme için talepde bulunulmuşsa da düzeltme kararında uyuşmazlığın esası ile ilgili lehlerinde bir düzeltme olmadığını, müvekkili Kahramanmaraş merkezli bir şirket olup, şirket merkezinin depremde yıkıldığını ve depoda bulunan tüm ticari ürünlerinin ziyan olduğunu, taraflar arasında Tahkim yetkisine dair bir anlaşma bulunmadığından ve karşı tarafça sunulan elektronik veriler taraflarınca kabul edilmediğinden uyuşmazlığın İstanbul Tahkim Merkezinde görülemeyeceğini, müvekkili aleyhine yöneltilecek uyuşmazlıkların Kahramanmaraş Asliye Ticaret Mahkemesi ve Kahramanmaraş İcra Dairelerinde görülmesi gerektiğini, iddia edilen uyuşmazlığın tarafının müvekkili şirket olmadığını, davalının müvekkiline herhangi bir ödeme yapmadığını, dosyaya sunulan banka kayıtları ve diğer evrakın müvekkili ile ilgili olmadığını, kabul etmemekle beraber dosyaya sunulan banka dekontları ve diğer belgelerde ... ismi geçmekte olup ilgili belgelerin müvekkili ile bir ilişiği bulunmadığını, bu sebeple davanın husumet yönünden
 reddi gerektiğini, kararın tahkim süresi içerisinde verilmediğini, hakem kararı 29.12.2023 tarihine kadar karar verilmesi gerekirken 19.01.2024 tarihinde verildiğini, dosyaya sunulan belgelerin müvekkili ile ilgisinin bulunmadığını, davalı şirketin müvekkili ile 26.000 litre olmak üzere Rafineri Ayçiçek Yağı ürününün satışı hakkında anlaşma sağlandığını iddia ettiğini, bu anlaşma kapsamında müvekkiline 49.542,19 USD (Amerikan Doları) tutarında ödeme yapıldığının iddia edildiğini, işbu iddiaların müvekkili ile bir ilgisi bulunmadığını, dosyaya sunulan belgelerde yer alan imzaların müvekkili yetkililerine ait olmadığını, davalı tarafından sunulan banka dekontu incelendiğinde işlem tarihinde müvekkili şirketin kurulmadığını ileri sürerek hakem kararının iptalini talep etmiştir.
 
@@ -98,6 +104,8 @@ Noterliğinin 24.11.2022 tarihli ihtarnamesi ile açıkça ikrar edildiği, anı
 Davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 11. HD 2024/7846 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1092919600)
 
 Davacı vekili dava dilekçesinde; taraflar arasında imzalanan satım sözleşmesinde asıl borçlu Aston FFI (Suisse) S.A., kefilin ise ... şirketi olduğunu, sözleşmenin ihlali nedeniyle geçerli tahkim şartının icra ettirildiğini, davalı tarafın anılan tahkim yargılamasında savunmada bulunduğunu, uygun hakem teşkilinin sağlandığını, uyuşmazlığa ilişkin tahkim kararının kesinleştiğini, tahkim yolunun caiz olduğunu ve kamu düzenine aykırılık bulunmadığını ileri sürerek Londra'da gerçekleşen tahkim yargılaması neticesinde verilmiş ve kesinleşmiş olan 4634 numaralı ve 4 Ağustos 2020 tarihli ve 4634A numaralı ve 13 Ocak 2021 tarihli hakem kararlarının 1958 tarihli Yabancı Hakem Kararlarının Tanınması ve İcrası Hakkında Sözleşme (New York Sözleşmesi) ve Milletlerarası Özel Hukuk ve Usul Hukuku Hakkında Kanun uyarınca tenfizine karar verilmesini, yargılama giderlerinin davalılara tahmiline karar verilmesini talep etmiştir.
 
@@ -115,6 +123,8 @@ hakem kararlarının incelenmesinde hakem tayini usulünde da davalı tarafa ça
 VI. SONUÇ: Yukarıda açıklanan nedenlerle, davalıların temyiz istemlerinin reddi ile Bölge Adliye Mahkemesince verilen kararın 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2024/2252 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1051322100)
 
 Davacı vekili dava dilekçesinde; davalı ... tarafından yaklaşık 10 yıl süreyle müvekkili şirkette çalıştığı, iş sözleşmesinin 03.01.2020 tarihinde feshedildiği, bu süre boyunca şirkette endüstriyel tasarım sorumlusu olarak çalıştığı ve bu süre boyunca 29 adet buluş gerçekleştirdiği, bu buluş ve faydalı modellerin tescil ettirildiği, …
 
@@ -140,6 +150,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 11. HD 2024/1088 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1018134100)
+
 Davacı vekili dava dilekçesinde; müvekkilinin Norveç Bayraklı Siem Pilot isimli römorkörün maliki ve donatanı olduğunu, römorkörün 31 Ekim 2016 tarihli LOF 2000 formunda düzenlenmiş olan kurtarma sözleşmesi tahtında Bolivya Bayraklı ... adlı gemiye ve içindeki 3075 mt hurda ... eşyasına Akdenizde kurtarma hizmeti verdiğini, gemi ve eşyayı emniyete alarak kurtarma ücretine hak kazandığını, kurtarma sözleşmesinde ihtilaflar için Lloyds’s Standart Kurtarma ve Tahkim Kurallarının uygulanarak Londra'da tahkim yoluyla çözüleceğinin kabul edildiğini, davalı şirketin kurtarma hizmeti verilen gemide yüklü bulunan hurda ... emtiasının gönderileni ve maliki olduğunu, müvekkilinin geminin donatanı ile gemiye isabet eden kurtarma ücretleri ve masrafından dolayı haricen sulh olunduğunu, ancak davalı ile sulh olunamadığını, bu nedenle yüke ilişkin kurtarma ücreti alacağından dolayı Londra'da tahkim davası başlatıldığının davalıya bildirildiğini, ... ... Sanayi A.Ş.'nin ...
 Metalurji A.Ş. tarafından aktif ve pasifleri alacakları ile devralındığını, devralan şirket ile müvekkili arasında yapılan sulh görüşmelerinde uzlaşma sağlanamadığını ileri sürerek tahkim yargılaması sonucunda Hakem tarafından düzenlenen 11.07.2017 tarihli kesinleşmiş hakem kararının tanınması ve tenfizine karar verilmesini talep etmiştir.
 
@@ -157,6 +169,8 @@ Metalurji A.Ş.'ye yöneltilebileceği, davacı tarafça dosyaya sunulan e-mail 
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 ... maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2023/4366 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/956334700)
 
 Davacılar vekili dava dilekçesinde; müvekkili CRN-Argo...Ltd. Şti. ile davalı arasında 01.02.2016 tarihinde tek satıcılık sözleşmesi akdedildiğini, akabinde taraflar arasında akdedilen 01.02.2017 tarihli protokol ile ise müvekkili Kuzey Tohumculuk...Ltd.
 Şti.'nin 01.02.2016 tarihli sözleşmeye aynı koşullarla ve tek satıcı sıfatıyla taraf olduğunu, taraflar arasındaki sözleşmenin davalı tarafından 26.03.2019 tarihinde haksız bir şekilde tek taraflı olarak feshedilmesi üzerine müvekkillerinin 01.02.2016 tarihli sözleşmenin 27 nci maddesindeki tahkim şartına dayalı olarak davalı aleyhine tahkim davası açtıklarını, davalının ise müvekkilleri aleyhine sözleşmedeki alım taahhütlerini yerine getirmediklerinden bahisle karşı dava açtığını, tek hakem tarafından yapılan yargılama sonucunda, asıl davanın reddine, karşı davanın ise kabulüne karar verildiğini, 01.02.2016 tarihli sözleşmenin 26 ncı maddesine göre, sözleşmeye Türk Hukukunun uygulanacağının, 27 nci maddesiyle ise sözleşmeyle ilgili tüm uyuşmazlıkların Milletler arası Ticaret Odası Tahkim Kuralları uyarınca ve aynı kurallara göre seçilecek tek hakem tarafından tahkim yoluyla çözüleceğinin, tahkim yerinin İstanbul olacağının kararlaştırıldığını, Milletlerarası Ticaret Odası Divanı'nın taraflar arasındaki uyuşmazlığın çözümü için atadığı Fransa'da mukim ve Azerbaycan vatandaşı olan hakemin ekte sunulan özgeçmişinden de anlaşılacağı üzere Türk Hukukunu bilmediğini, Türk Hukukuna göre

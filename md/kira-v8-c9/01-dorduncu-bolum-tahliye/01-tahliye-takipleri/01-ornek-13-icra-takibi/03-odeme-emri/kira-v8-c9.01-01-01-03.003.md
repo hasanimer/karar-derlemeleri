@@ -23,13 +23,19 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 6. HD 2010/7783 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/662321600)
+
 Olayımıza gelince; Davacı kiralayan, davalı kiracının 22.09.2007 başlangıç tarihli ve beş yıl süreli kira sözleşmesine dayanarak 2009 yılı Ocak ayı kira parası olan 3.360,00TL'nın tahsili için ... 2. İcra Müdürlüğü’nün 2009 / 7632 sayılı dosyasında 19.03.2009 tarihinde tahliye istemli icra takibine başlamıştır. Borçlu davalıya 13 Örnek ödeme emri 26.03.2009 tarihinde tebliğ edilmiştir. Ne var ki davalı adına çıkarılan Örnek 13 ödeme emrinde ödeme süresi altı gün olarak belirtilmiştir. Bu durumda mahkemece, yasal ödeme süresini içermeyen ödeme emrine dayalı olarak açılan davada temerrüt koşullarının gerçekleşmediği göz önünde bulundurularak tahliye isteminin reddine karar verilmesi gerekirken yazılı şekilde kiralananın tahliyesine karar verilmesi usul ve yasaya aykırıdır.
 
 ## Yargıtay 6. HD 2010/6524 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/644295700)
+
 … Bu halde taraflar arasındaki kira ilişkisinin Borçlar Kanunu’nun adi kira hükümlerine tabi olduğunun kabulü gerekir. Davacı alacaklının da 1.11.2007 kira dönemi ve 1.5.2008-30.11.2008 dönemi kira parası yönünden davalı borçlu hakkında yaptığı icra takibinde Borçlar Kanunu’nun 260. maddesine göre otuz gün ödeme süreli ödeme emri çıkartılmasında bir usulsüzlük bulunmamaktadır. Davalı borçlu ise takip konusu kira borcunu verilen otuz günlük süre içinde ödediğini İcra ve İflas Kanunu’nun 269 / c maddesinde sayılan belgelerle kanıtlayamadığından temerrüde düşmesi nedeniyle kiralananın tahliyesine karar verilmesi gerekirken yazılı şekilde istemin ret edilmesi isabetsiz olup bozmayı gerekmiştir.
 
 ## Yargıtay 6. HD 2010/1668 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/606637700)
 
 … Kabule göre de; Tahliye ihtarlı Örnek 13 ödeme emri davalıya 27.03.2009 tarihinde tebliğ edilmiş davacı icra mahkemesinden 13.04.2009 tarihinde tahliye isteminde bulunmuştur. İcra İflas Kanunu 269/1. maddesinin göndermesi ile uygulanması gereken Borçlar Kanununun 260. maddesinde yer alan yasal otuz günlük ödeme süresinin geçmesi beklenmeden tahliye isteminde bulunulması da usulsüzdür.
 
@@ -37,10 +43,14 @@ SONUÇ: Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile kara
 
 ## Yargıtay 6. HD 2010/123 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/596472600)
+
 Davacının dayandığı ... 2.İcra Müdürlüğünün 2009/5397 esas sayılı icra takip dosyasında, takibin asıl dayanağını oluşturan 06.05.2009 düzenleme tarihli takip talebine uygun olarak düzenlenerek kiracı borçluya gönderilen örnek 13 ödeme emrinde, taşınmazın satın alım tarihinden itibaren geçerli olan sözlü kira akdine dayanılarak 01.02.2008 – 01.05.2009 tarihleri arasındaki toplam 7,450.-TL kira alacağının tahsili istenmiştir. Mahkemece, davanın İİK 269/a maddesi gereği açılan davada tebliğ edilen ödeme emrinde hangi aylara ilişkin kira parasının istendiği açıkca belirtilmediğinden yasanın aradığı yasal unsurları taşımadığı gerekçesiyle tahliye isteminin reddine karar verilmiştir. Takip talepnamesine uygun olarak düzenlenen ödeme emri ile 01.02.2008 – 01.05.2009 tarihleri arası toplam 7,450.-TL kira parası talep edilmiş olup ödeme emrinin geçerli olduğu anlaşılmaktadır. Takip talebinde talep edilen kira parasının hangi yılın hangi aylarına ait olduğu ve aylık kira miktarı takip talebinde açıklanmalıdır. Ancak Yargıtay'ın yerleşen içtihatlarına göre takip talebinde böyle bir açıklama yapılmaması icra takibini ve ödeme emrini geçersiz kılmaz.
 Borçlunun temrerrüde düşüp düşmediğini araştıran icra mahkemesi istemi salt bu nedenle reddedemez. Mahkemece takip talebinde istenen kira parasının hangi ay veya aylara ait olduğunu davacıya açıklattırılabilir. Kaldı ki olayımızda istemin 1.2.2008-1.5.2009 tarihleri arası kira parasına ilişkin olduğu bellidir. Bu durumda İİK.nun 269/1. maddesi yollaması ile uygulanması gereken Borçlar Kanununun 260. maddesinde…
 
 ## Yargıtay 12. HD 2007/4009 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/71903400)
 
 … Alacaklı tarafından kira sözleşmesine dayalı olarak takibe geçildiği ve kira sözleşmesinin kefili olan borçlu S. E.’ye örnek 7 nolu ödeme emri, kiracı olan borçlu B. E. ’ye ise tahliye ihtarlı örnek 13 nolu ödeme emri tebliğ edildiği, örnek 13 nolu ödeme emrinde S. E. ’nin de borçlu olarak gösterildiği, borçlular vekilinin ödeme emrinin tebliğinden itibaren yasal 7 günlük süreden sonra örnek 7 nolu ödeme emrinin takip talebine aykırı düzenlendiği gerekçesi ile iptali talebi ile İcra Mahkemesine başvurduğu anlaşılmıştır.
 

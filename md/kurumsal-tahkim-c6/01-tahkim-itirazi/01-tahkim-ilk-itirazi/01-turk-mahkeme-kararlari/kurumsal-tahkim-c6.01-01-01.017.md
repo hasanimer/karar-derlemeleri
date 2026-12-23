@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 44. HD 2026/394 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1197891100)
+
 CEVAP DİLEKÇESİ:Davalı vekili cevap dilekçesinde özetle; İstanbul 1.Fikri ve Sınai Haklar Hukuk Mahkemesinin 2016/106 esas sayılı dosyasında davanın konusuz kaldığını dile getirerek aktif husumet yönünden, pasif husumet yönünden, zamanaşımı yönünden usul ve esas yönünden beyanda bulunarak davanın reddine karar verilmesini talep etmiştir.
 
 İLK DERECE MAHKEMESİ KARARI:İlk derece mahkemesi 2019/48 esas, 2024/199 karar sayılı, 17/07/2024 tarihli kararı ile; "Davanın, ek dava mahiyeti taşıması sebebiyle mahkememizin 2016/106 esas sayılı dava dosyasının kesinleşmesi beklenmiş, yapılan tetkik ve incelemede ilgili dosyanın 28.02.2024 tarihinde kesinleştiği, …
@@ -37,6 +39,8 @@ HD'nin 2022/5176 esas, 2024/1548 karar sayılı ilamı ile onanmasına karar ver
 Usûl ve yasaya uygun İstanbul 1. Fikri ve Sınai Haklar Hukuk Mahkemesinin 17/07/2024 tarih ve 2019/48 E., 2024/199 K. sayılı kararına karşı, davacılar vekili ve davalı vekili tarafından yapılan istinaf talebinin HMK'nın 353/1-b/1. maddesi gereğince ayrı ayrı ESASTAN REDDİNE …
 
 ## İstanbul BAM 53. HD 2026/391 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204143400)
 
 Davacı vekili dava dilekçesinde; müvekkil ile davalı şirket arasında düzenlenen 20.01.2021 tarihli sözleşme ile Millet Bahçesi yapım işi kapsamında Sert Zemin Doğal Taş İşlerinin ve 01.10.2021 tarihli sözleşme ile ... Meydanı Çevre Düzenleme ve Yeraltı Şadırvanı Yapım işi kapsamında Sert Zemin İmalatları yapımlarını alt yüklenici olarak üstlendiğini, iş sahasının sert zemin doğal taş döşeme işlerine uygun hale getirilmemiş olması nedeniyle sahanın durum ve koşulları müvekkilin sözleşme ile üstlendiği Sert Zemin Doğal Taş Döşemesinin yapılmasına uygun koşulları taşımadığını, sözleşmenin imzalanmasının ardından uzun bir süre müvekkiline yer teslimi yapılmadığını, müvekkilin özverili bir şekilde çalışarak tüm olumsuz koşullar neticesinde işi sözleşmede tarif edilen şekilde teslim ettiğini, davalı taraf işin düzgün yapılmadığını iddia ederek tutanak tuttuğunu, müvekkilinin işi eksiksiz yerine getirdiğini ileri sürerek; sözleşmeden kaynaklı şimdilik 10.000,00-TL bedelin davalıdan alınarak müvekkiline verilmesini talep ve dava etmiştir.
 
@@ -54,6 +58,8 @@ BAKIRKÖY 5. ASLİYE TİCARET MAHKEMESİ'nin 27/11/2023 tarih, 2023/624 Esas, 20
 
 ## İstanbul BAM 15. HD 2026/367 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1201481500)
+
 Davalı vekili; Davanın yetkili mahkemede açılmaması bir yana, esasen davanın Devlet Mahkemelerinde görülmesinin de mümkün olmadığını, davacı ile müvekkili arasındaki 27.10.2021 tarihli Müteahhit Çerçeve Sözleşmesinin (kısaca "Sözleşme") 25.2. maddesi ve özellikle c bendinde tahkim anlaşması mevcut olduğunu, anılan maddede Müteahhit Davacı ile İş Sahibi Müvekkil Şirket arasında ortaya çıkacak uyuşmazlıklarda ... (...) hakemlik yapacağı ve ...'nin vereceği kararların her iki taraf için de nihai ve bağlayıcı olacağı açıkça ifade edilmiş durumda olduğunu, HMK m.
 
 …
@@ -66,6 +72,8 @@ BAKIRKÖY 2. ASLİYE TİCARET MAHKEMESİ'nin 23/09/2025 tarih, 2025/496 Esas, 20
 
 ## Ankara BAM 31. HD 2026/351 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202206200)
+
 Davalı vekili cevap dilekçesinde özetle, müvekkili ile dava dışı .... Ltd arasındaki sözleşmede ve protokollerde temlik yasağı bulunduğunu, alacağın devri işlemi geçersiz olduğundan davacının aktif husumet ehliyetinin bulunmadığını, arabuluculuk dava şartının yerine getirilmediğini, Ürdün Mahkemeleri'nin müvekkilinin Anayasal Adli Yargılanma Hakkını İhlal ettiklerini, tenfizi istenen kararın Türk kamu düzenine aykırı olduğunu belirterek davanın reddini istemiştir.
 
 …
@@ -77,6 +85,8 @@ Toplanan deliller ve dosya içeriğine göre, Türkiye Cumhuriyeti ile Haşimi �
 Davalı vekilinin istinaf başvurusunun HMK'nın 353/1-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 14. HD 2026/332 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1199331600)
 
 Davacı vekili, dava dilekçesinde özetle; taraflar arasında düzenlenen konsinye satım sözleşmesi ile ticari ilişki kurulduğunu, davalının bu sözleşme kapsamında müvekkiline ait konsiye malların satışını gerçekleştirmesine rağmen fatura düzenlemediğini, satışlardan müvekkilini haberdar etmediğini, istenmesine rağmen davalının bilgi de vermediğini, sözleşmede fiyat farkı faturası, ciro pirimi ve destek faturası kesilmesine ilişkin hükümler bulunduğunu, müvekkiline ait malların satılmasına rağmen bu durumun bildirilmediğini, buna rağmen müvekkiline vade farkı ve ciro primi faturası tebliğ edildiğini, davalının cari hesap bakiyesini ödememesi üzerine 196.432,53 TL alacağın tahsili için icra takibi yapıldığını, icra takibinden sonra tarafların 206.599,12 TL fiyat farkı faturası düzenlemesine rağmen müvekkilinin konsinye ürünlerinin satıldığına ilişkin bilgi verilmediğini, bu nedenle davalı tarafından düzenlenen faturanın kabul edilmediğini, takip tarihinden sonra alacak tutarlarının arttığını ileri sürerek, Bakırköy 10.İcra Müdürlüğünün ...
 
@@ -99,6 +109,8 @@ HMK'nın 353/1.a.6 maddesi uyarınca, ilk derece mahkemesinin istinafa konu kara
 
 ## İstanbul BAM 13. HD 2026/325 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194354300)
+
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ:İlk Derece Mahkemesi 08/12/2025 tarih ve 2025/700 Esas - 2025/855 Karar sayılı kararında;"...Somut olayda; taraflar arasında akdedilen sözleşmenin 11.1. Maddesinde uyuşmazlıkla ilgili öncelikle tahkim yoluna gidileceği ancak tahkimle çözüme ulaşılmadığı taktirde İstanbul mahkemelerinin yetkili olacağı belirtilmiştir.
 
 …
@@ -111,6 +123,8 @@ Somut olayda, sözleşmenin 11.1 Maddesinde, davaya konu uyuşmazlığın sözle
 Davacının istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b-1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 45. HD 2026/300 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1197495000)
 
 İLK DERECE MAHKEMESİ KARARI:Mahkemece; "Davacı vekili tarafından icra takibine dayanak belge olarak sunulan tüketici hakem heyeti kararının İİK'nın 177 nci maddesinin birinci fıkrasının 4 ncü bendinde belirtilen ilamlardan olmadığı anlaşıldığından davanın dayanak belgeye ilişkin özel dava şartı noksanlığı nedeniyle İİK'nın 177/4 ncü maddesi yollamasıyla HMK'nın 114/2 ve 115/2.maddeleri uyarınca usulden reddine" karar verilmiştir.
 
@@ -152,6 +166,8 @@ Davacının öncelikle tahkime başvurarak alacağın varlığını ve miktarın
 
 ## İstanbul BAM 14. HD 2026/126 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194466700)
+
 Davacı vekili dava dilekçesinde özetle; ...AŞ'ye ait emtiaları Türkiye'den İspanya'ya nakliyesi işinin davalılar tarafından üstlenildiğini, taşımaya konu emtianın ...gemisine, 29.04.2017 tarihli, 1 nolu konşimento tahtında tam ve sağlam olarak yüklendiğini, emtiaların varış adresine ulaşmasına müteakip yapılan kontrollerde kırılmak suretiyle hasarlar meydana geldiğinin tespit edildiğini ve alıcısı tarafından hasarlı olarak teslim alındığını, taşıma konusu emtiayı hasarsız olarak teslim almış olduğu sabit olan davalıların, taşıma süresinde ve sorumlulukları altında meydana gelen hasardan sorumlu olduğunu, 8.950.00 Euro toplam zararın tespit edildiğini, müvekkili şirket tarafından sigortalısına ödendiğini, sigortalının zararını tazmin etmiş olan müvekkili şirketin TTK ve poliçe hükümleri gereğince halefiyet ve temlik esasına göre sigortalısının haklarını devraldığını, İstanbul Anadolu .... İcra Müdürlüğünün ... Esas sayılı dosyası ile icra takibine geçildiğini, davalıların itirazı üzerine takibin durduğunu beyanla, İstanbul Anadolu ... İcra Müdürlüğünün ...
 Esas sayılı dosyasına yapılan itirazın iptali ile takibin devamına, %20 oranından az olmamak üzere icra inkâr tazminatının davalılardan tahsiline karar verilmesini talep ve dava etmiştir.
 
@@ -174,6 +190,8 @@ Uyuşmazlık, davalılardan bir nolu davalı hakkında tahkim ilk itirazı ve ş
 HMK'nın 353/1.b.1 maddesi uyarınca, davacı vekilinin istinaf başvurusunun esastan reddine …
 
 ## İstanbul BAM 13. HD 2025/2217 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187007700)
 
 Davacı vekili dava dilekçesinde özetle; Davalı (borçlu) şirket ile müvekkili arasında ticari faaliyetler yapıldığını, yapılan bu faaliyetler faturalandırıldığını, ( müvekkil şirket, davalı tarafa endüstriyel mutfak ürünleri - soğuk pasta dolabı, soğuk pasta vitrin, hamur yoğurma makinası v.d. - ürünlerinin satışını yapmıştır.), fatura alacağının tahsili amacıyla İstanbul 8. İcra Dairesi'nin ... Esas sayılı icra dosyasında takip başlatıldığını ancak davalı tarafça takibe haksız ve hukuka aykırı olarak itiraz edildiğini, haksız itirazın iptalini, takibin devamını ve davalı aleyhine %20'den aşağı olmamak üzere icra inkar tazminatına hükmedilmesini talep etmiştir.
 

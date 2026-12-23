@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 16. HD 2025/1190 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1179210500)
+
 Davalı vekili cevap dilekçesinde özetle; davacı tarafın taleplerini dayandırdığı sözleşmede açık ve kesin bir tahkim şartının bulunduğunu, öncelikle tahkim itirazları nedeniyle usulden reddi gerektiğini, müvekkili şirketin sözleşme konusu yazılım ve sistemlerin teslimi ve kullandırılması hususunda sözleşmesel yükümlülüklerini tümüyle ve eksiksiz şekilde yerine getirmiş olmasına karşın davacı şirketin tümüyle haksız ve mesnetsiz iddialarla sözleşmeyi haksız şekilde feshettiğini savunarak davanın usulden reddini, aksi halde esastan reddini istemiştir.
 
 …
@@ -43,6 +45,8 @@ Davacı vekilinin istinaf talebinin HMK'nun 353/1-b-1 maddesi uyarınca ESASTAN 
 
 ## Ankara BAM 31. HD 2025/1007 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1179959400)
+
 Davacı vekili; taraflar arasında aktedilen 09/10/2019 tarihli sözleşmenin 18. maddesinde sözleşme kapsamındaki uyuşmazlıkların çözümünde Viyana'da bulunan Federal Ekonomi/Ticaret Odası'nın, Uluslarası Tahkim Heyeti tarafından çözüleceğinin kararlaştırıldığını, sözleşme kapsamında ortaya çıkabilecek uyuşmazlıkların çözümü için Viyana'da bulunan Avusturya Federal Ticaret Odası Uluslarası Tahkim Merkezi'nin (VIAC) yetkili kılındığını, davalı tarafça başvurulan tahkim neticesinde oluşan hakem heyeti tarafından verilen 22/12/2023 tarihli karar ile davanın yetkisizlikle reddedildiğini, lehlerine tahkim masrafları ile yargılama giderine hükmedildiğini ve kararın 23/04/2024 tarihinde kesinleştiğini. İş bu hakem heyeti kararı ile kesinleşme şerhinin apostil onaylı belgelerinin yeminli tercüman ... tarafından tercüme edilerek, Ankara 6.
 
 …
@@ -53,6 +57,8 @@ Taraflar arasında tahkim sözleşmesi yapıldığı, talebe konu hakem kararın
 
 ## İstanbul BAM 12. HD 2025/999 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1152515500)
+
 GEREKÇE: Dava, tahkim kararının tenfizine dair kesinleşen hükmün iptali istemine ilişkindir. HMK'nın 375. vd. maddesi uyarınca yargılamanın iadesi yoluna kural olarak davanın tarafları ve haleflerinin başvurabileceği düzenlenmiş ise de istisna olarak üçüncü kişilere hükmün iptalini isteme hakkı tanınmıştır. Bu husus HMK'nın "üçüncü kişilerin hükmün iptalini talep etmesi" başlıklı 376. maddesinde "davanın taraflarından birisinin alacaklıları veya aleyhine hüküm verilen tarafın yerine geçenlerin; borçluları veya yerine geçmiş oldukları kimselerin aralarında anlaşarak, kendilerine karşı hile yapmaları nedeniyle hükmün iptalini isteyebilecekleri hükme bağlanmıştır. Yargılamanın iadesinde hak düşürücü sürenin düzenlendiği 377. maddede hükmün iptali talebi ile ilgili 3 aylık düşürücü sürenin 377/1-b maddesinde "alacaklı veya davalı yerine geçenlerin karardan usulen haberdar olduğu" tarihte başlayacağı düzenlenmiştir. Açık yasal düzenlemeye göre hak düşürücü sürenin başlangıcı hilenin öğrenilme tarihi değil, yargılamanın iadesinin konusunu teşkil eden hükmün öğrenilmesi tarihidir. (Kuru, Baki, Hukuk Muhakemeleri Kanunu, 5. Cilt, İstanbul 2001, s.5241).
 Somut olayda GAFTA tahkiminde verilen 28/02/2018 tarihli kararın tenfizine ilişkin kesinleşen hükmün iptali talep edilmektedir. Tenfize ilişkin kararın 01/07/2020 tarihinde kesinleşmesinden sonra davacı ... tarafından tahkim kararı ve eldeki davada verilen tenfiz kararına dayalı olarak davalı ... ve dava dışı ... firmalarına karşı İstanbul Anadolu 15. Asliye Hukuk Mahkemesinin 2020/642 Esas sayılı 18/09/2020 tarihli tasarrufun iptali davası açılmış olup, hükmün iptalini talep eden ...'in tasarrufun iptaline ilişkin yargılamada davalı ... şirketi adına 24/02/2022 ve 23/06/2022 tarihli duruşmalara katıldığı, duruşmalarda beyanlarda bulunuğunun anlaşılması karşısında hükmün iptalini talep eden ...'in iptali istenen hükmün varlığından 3 aylık hak düşürücü süreden daha önceki bir tarihte haberdar olduğu açıktır. Bu durumda hükmün iptali talebinin 3 aylık hak düşürücü süre geçtikten sonra yapılması nedeniyle başvurunun HMK'nın 379/1. madde kapsamında reddine karar verilmesinde bir isabetsizlik görülmemiştir.
 Açıklanan nedenlerle; mahkemece hükmün iptali talebinin reddine karar verilmesinde bir isabetsizlik bulunmadığından, talepte bulunan vekilinin yerinde görülmeyen istinaf başvurusunun esastan reddine karar verilmiştir.
@@ -60,6 +66,8 @@ Açıklanan nedenlerle; mahkemece hükmün iptali talebinin reddine karar verilm
 HÜKÜM:Yukarıda açıklanan nedenlerle: Hükmün iptalini talep eden vekilinin istinaf başvurusunun HMK'nun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Ankara BAM 23. HD 2025/992 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1181941400)
 
 Davacı vekili özetle; taraflar arasında satış ve eser sözleşmesi imzalandığını, davalının sözleşme tarihinden kısa süre sonra teslim tarihini ötelemeye çalıştığını, ekipmanın zamanında teslim edilmemesi halinde YEKDEM teşviklerinden yararlanma imkanlarının ortadan kalkma riski bulunduğundan zarara uğrayacaklarını değerlendirerek davalının süre uzatım taleplerinin kabul edilmediğini, davalının sözleşmeyi eylemli ve haksız olarak 2019 yılında feshettiğini, buna rağmen bir yıl sonra ihtarname göndererek cezai şart talebinde bulunduğunu, müvekkilinin de cevabi ihtarname ile cezai şart talebinde bulunduğunu ve Bakırköy 2. Asliye Ticaret Mahkemesi'nin 2024/993 esas sayılı itirazın kaldırılması ve iflas talepli davayı açtığını, müvekkilinin cezai şart alacağının tahsili için başlattığı Ankara 5.
 
@@ -97,6 +105,8 @@ Davalı . Sigorta A.Ş. vekilinin istinaf başvurusunun HMK 353/1-b-1 maddesi ge
 
 ## İstanbul BAM 43. HD 2025/901 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1156002600)
+
 DAVA: Davacı vekili dava dilekçesinde özetle; Davalı şirketin aleyhine gerçekleştirdikleri eylemlerin haksız rekabet teşkil ettiğinin tespitini, haksız rekabetin önlenmesini, davalı şirketin davacıya uğratmış olduğu tüm menfi zararların tespiti ile TTK M. 56/1 son gereğince davalı şirketin haksız rekabet teşkil eden eylemleri ile engel olduğu ve davacı şirketin elde etmesi beklenen yoksun kalınan karına hükmedilmesini, bu zararların fazlaya ilişkin hakları ve diğer tüm haklarının saklı kalmak kaydıyla belirsiz alacak davası olarak şimdilik 600.000 TL maddi tazminata dava açıldığı tarihten itibaren avans faizi ile birlikte tahsilini, davacı şirketin davalı şirket haksız fiilleri nedeniyle uğramış olduğu itibar kaybı, ticari saygınlığın zedelenmesi durumları sebebiyle manevi tazminat olarak 500.000 TL manevi tazminata hükmedilmesini, yargılama giderleri ve vekalet ücretinin davalı tarafın üzerine bırakılmasına karar verilmesini talep ve dava etmiştir.
 
 CEVAP: Davalı vekili cevap dilekçesinde özetle; davalının usule ilişkin itirazlarda bulunduğunu, huzurdaki davanın haksız rekabet davası olarak nitelendirilmesinin mümkün olmadığını, davacı tarafın davalı şirkete yönelttiği iddiaların hiçbirinin gerçeği yansıtmadığını dolayısıyla iddia ettiği şekilde haksız rekabet teşkil eden herhangi bir eylemin de bulunmadığı, huzurdaki davada haksız rekabetin önlenmesini gerektirecek koşulların oluşmadığı, davacının haksız rekabet olarak nitelendiği işbu davada menfi zararların talep edemeyeceği, …
@@ -114,6 +124,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle: 1-Davacı vekilinin istinaf başvurusu
 
 ## Adana BAM 9. HD 2025/699 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1139202900)
+
 Davacı vekili dava dilekçesinde özetle; taraflar arasında Londra’da görülen tahkim yargılaması sonucunda 15.01.2024 tarihli hakem kararı ile davacı şirketin alacaklı olduğuna hükmedildiğini, hakem kararının tanınması ve tenfizi istendiğini, karara konu alacağın rehin veya başka şekilde güvence altına alınmadığı ileri sürülerek teminat aranmaksızın 55.495,80 USD alacağı karşılayacak şekilde borçlunun taşınır ve taşınmaz malları ile üçüncü kişilerdeki hak ve alacaklarının ihtiyaten haczine karar verilmesi talep edilmiştir.
 
 …
@@ -126,6 +138,8 @@ Somut olayda, davacı tarafından, taraflar arasındaki sözleşme kapsamında d
 dair verilen ara kararda isabetsizlik yoktur. Bu sebeplerle, davacı vekilinin aksi yöndeki istinaf sebepleri yerinde görülmemiştir.
 
 ## İstanbul BAM 43. HD 2025/506 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1142307100)
 
 İLK DERECE MAHKEMESİ KARARI:İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda,"... ... İnşaatı, ... işi için davacı kurum ile ...-...
 
@@ -140,6 +154,8 @@ Kural olarak tahkim yargısı istisnai nitelikte olup, bir uyuşmazlığın tahk
 HÜKÜM:Yukarıda açıklanan nedenlerle: 1-Davalılar vekillerinin istinaf başvurularının HMK'nın 353(1)b-1 maddesi uyarınca ayrı ayrı ESASTAN REDDİNE …
 
 ## Samsun BAM 3. HD 2025/437 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1150315000)
 
 Davalı ..... vekili cevap dilekçesinde özetle; davanın zamanaşımına uğradığını, bu davaya bakmakta yetkili mahkemelerin İstanbul mahkemeleri olup davanın yetkisiz mahkemede açıldığını, müvekkili şirkete usulüne uygun başvuru yapılmadığını, kusur oranlarının tespiti için dosyanın Adli Tıp Kurumu Trafik İhtisas Dairesine tevdine karar verilmesini, kaza ile sakatlık arasındaki illiyet bağının ispat edilmesi gerektiğini, yapılacak yargılamada davacının müterafik kusurunun dikkate alınmasını, müvekkili şirketin poliçe kapsamında davacının tedavi giderleri kapsamında sayılan geçici iş göremezliğe ilişkin tazminat talebi ile bakıcı giderlerinin sorumlu olmadığını, hesaplamanın poliçe limiti ve kusur oranları dikkate alınarak yapılması gerektiğini, müvekkilinin davanın açılmasına sebebiyet vermemesi neden ile yargılama giderleri ve vekalet ücretinin davacı tarafa yükletilmesine karar verilmesini beyanla davanın reddini talep ettiği anlaşılmıştır.
 
@@ -166,6 +182,8 @@ Somut olayda, davacılar murisi üzerine kayıtlı ... plaka sayılı motosiklet
 
 ## Ankara BAM 31. HD 2025/206 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1126672000)
+
 Davalı vekili tarafından verilen cevap dilekçesinde özetle; Müvekkili kurum aleyhine açılmış olan hukuka aykırı davanın reddi gerektiğini, davanın zamanaşımı süresinden sonra açılmış olması nedeniyle zamanaşımı nedeniyle reddi gerektiğini, davacının sözleşme gereği yapımını üstlendiği işin yapımını; sözleşmeye, eklerine, projesine, iş programına ve işin devamında ...
 
 …
@@ -178,6 +196,8 @@ Ankara 4. Asliye Ticaret Mahkemesi'nin 28/09/2022 tarihli ve 2016/254 Esas 2022/
 
 ## İstanbul BAM 14. HD 2025/164 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1120607500)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ İlk Derece Mahkemesince yapılan yargılama sonucunda; "...Yapılan tercüme sonunda; Davalı tarafa mahkememizce çıkarılan tebligatın 25/01/2023tarihinde yapıldığı, hir ne kadar dava dosyasına davalı adına vekaletname sunulmuş ise de davalı vekiline dava dilekçesi ve eklerinin tebligat kanunu hükümlerine göre mahkememizce tebliğ edilmediği, vekaletnamenin sunulmasıyla yasal olarak tebligatın yapılmış sayılamayacağı, vekaletnamenin sunulduğu 22/12/2022 tarihinde yasal olarak yapılan bir tebligat bulunmadığından mahkememizin davalı asile yapılan 25/01/2023 tarihyi tebligat ile bağlı olduğu, tebliğ tarihi itibariyle davalının verdiği cevap dilekçesinin ve ilk itirazın yasal süre içinde yapıldığı anlaşılmıştır.
 
 …
@@ -189,6 +209,8 @@ Söz konusu ihtilaflar ve uyuşmazlıklar, müzakereler yoluyla çözüme kavuş
 HÜKÜM: Yukarıda açıklanan gerekçelerle; 1-HMK'nın 353/1.b.1 maddesi uyarınca, davacı vekilinin istinaf başvurusunun esastan reddine …
 
 ## Ankara BAM 23. HD 2025/88 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1118439400)
 
 Davacı vekili; davalı ... İnşaat A.Ş.'nin 2010 yılında tahvil ihraç etmek suretiyle borçlandığını, müvekkilinin davalının ihraç etmiş olduğu 10.11.2015 vadeli, %9.5 yıllık getirili 200.000 USD itibari değere sahip tahvili satın aldığını, tahvilin hali hazırda müvekkilinin ... Bankası A.Ş. ... saklama kuruluşunda bulunan hesabında saklandığını, tahvil uyarınca müvekkiline 2015 yılından itibaren yıllık %9.5 oranında kupon ödemesi yapılması gerektiği halde ana para ödemesi ile birlikte hiçbir faiz ödemesi de yapılmadığını, müvekkilince 200.000 USD ana para ve 20.01.2017 tarihinden takip tarihine kadar %9.5 sözleşmesel faiz oranı üzerinden 95.000 USD faiz alacağı için Ankara 1.
 

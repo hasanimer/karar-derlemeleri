@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2014/6951 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/101754900)
+
 Davacılar vekili, asıl davada B ve C grubu hissedarları temsilen şirket yönetim kurulunda yer alan 4 adet yönetim kurulu üyesinin kendi aralarında anlaşarak A grubu hissedarları temsilen yönetim kurulunda yer alan üyelerin gıyaplarında şirket ana sözleşmesine ve yasal düzenlemelere aykırı olarak yönetim kurulu toplantıları yaptıklarını, karar almaları ve şirketi zarara uğratan işlemleri nedeni ile ortaklığın sürdürülemez hale geldiğini, B ve C grubu hissedarları temsilen şirket yönetim kurulunda yer alan üyelerin şirket ana sözleşmesinin 9. maddesine aykırı olarak şirket karar defterinde geçmiş tarihli boş sayfalar bırakarak usulsüz işlemlerine dayanak oluşturacak şekilde sonradan geçmiş tarihli yönetim kurulu kararları aldıklarını ve şirket mal varlığını piyasa fiyatlarının fahiş miktarda altındaki bedelle ihraç ettiklerini, bu hususların TTK'nın 531. maddesi kapsamında haklı sebep teşkil ettiğini ileri sürerek, şirketin feshine karar verilmesini talep ve dava etmiş; birleşen dosyada ise, genel kurulu yapılamayan, yasal olarak zaruri organları teşekkül edemeyen şirketin durumunun kanuna uygun hale getirilmesi için uygun bir süre verilmesine, verilecek süre zarfında şirketin
 durumunu yasal gereklere uygun hale getirememesi halinde şirketin feshine karar verilmesini istemiştir.
 
@@ -39,6 +41,8 @@ Bu itibarla, mahkemece yukarıda yapılan açıklamalar nazara alınarak işin e
 SONUÇ: Yukarıda açıklanan nedenlerle, davacılar vekilinin temyiz itirazlarının kabulüyle kararın davacılar yararına BOZULMASINA …
 
 ## Yargıtay 11. HD 2014/5829 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/101843900)
 
 Davacı vekili, müvekkilinin Sierra Leone bayraklı "M/V TAMARA" isimli gemi ile Kherson Limanı'ndan Bandırma Limanı'na taşınan buğday kepeği emtiasının alıcısı olduğunu, yükün gemiye 04.03.2010 tarihinde konşimento düzenlenerek 1099,992 mt olarak temiz ve eksiksiz olarak yüklendiğini, gemi Bandırma Limanı'na geldiğinde yükün 102,97 m/t olarak eksik teslim edildiğini, müvekkilinin zararının doğduğunu ileri sürerek, 15.110,42 USD'nin tahsiline, anılan alacağın gemi alacağı mahiyetinde olduğundan gemi üzerinde kanuni rehin hakkı tesisine karar verilmesine talep ve dava etmiştir.
 
@@ -58,6 +62,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davalı vekilinin 
 
 ## Yargıtay 15. HD 2014/4607 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/289983300)
+
 Davalı süresinde verdiği cevap dilekçesinde, sözleşmelerdeki tahkim şartının geçerli olduğunu savunarak tahkim ilk itirazında bulunmuştur.
 
 …
@@ -70,6 +76,8 @@ Bu hükümlere göre davanın açıldığı mahkeme tahkim ilk itirazını incel
 Hakem kurulu ancak davanın doğrudan hakemde açılması halinde uyuşmazlığın tahkime elverişli olup olmadığı ya da tahkim sözleşmesi veya şartının geçerli olup olmadığı yönlerinden inceleme yaparak davanın hakemde görülüp görülemeyeceğini belirleme yetkisine sahiptir. Yoksa hakem kurulu, doğrudan mahkemede açılan bir davada, mahkemenin tahkime konu uyuşmazlığa bakmakla görevli olup olmadığını belirleyecek üst merci değildir.
 
 ## Yargıtay 11. HD 2014/4050 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/101566500)
 
 Davacı vekili, asıl ve birleşen davasında satın aldığı buğday emtiasının davalı M/V Toulon gemisi ile taşındığını, asıl davasında taşınan buğday emtiasının 198.860 kilosunun, birleşen davasında taşınan buğdayın 187.490 kiloluk kısmının eksik çıktığını, her iki taşımadan dolayı alacaklı olduğunu ileri sürerek asıl davasında 78.549.700 USD'nin, birleşen davasında 73.208.85 USD'nin davalıdan tahsilini talep ve dava etmiştir.
 
@@ -86,6 +94,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarını
 
 ## Yargıtay 23. HD 2014/2706 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/112128000)
+
 Davacılar vekili, taraflar arasında 25.07.2007 tarihinde imzalanan arsa payı karşılığı inşaat sözleşmesi uyarınca davalı yüklenicilerin inşaatı teslim etmesi gereken tarihin üzerinden dokuz ayı aşkın süre geçmesine rağmen, inşaata hiç başlanmadığını, sadece hafriyat yapıldığını, gönderilen ihtarnamelerin de sonuçsuz kaldığını ve inşaatın sözleşmeye göre bitirilemeyeceğinin anlaşıldığını ileri sürerek, sözleşmenin feshini, 675.000 USD gecikme tazminatı ile hafriyat nedeniyle yıkılan binanın yeniden inşa edilmesi için gereken 20.000,00 TL maliyet bedelinin ticari temerrüt faiziyle birlikte davacılara ödenmesini, ayrıca davacı şirketin inşaat yapılacak taşınmazdaki işyerini sözleşmenin imzalanmasını müteakip tahliye ederek kiraladığı taşınmaza taşınmak zorunda kaldığından 90.000,00 TL kira tazminatı, 5.000,00 TL taşınma bedeli, 5.000,00 TL işgücü kaybı olmak üzere toplam 100.000,00 TL menfi zararın ticari temerrüt faiziyle birlikte davalılardan müştereken ve müteselsilen tahsil edilerek taşınmazdaki hisseleri oranında davacılara ödenmesini talep ve dava etmiştir.
 
 Davalı ... Gayrimenkul Yat. İnş. Taah. San. ve Tic. A.Ş. vekili, inşaat sözleşmesinde uyuşmazlıkların çözümünde tahkime gidileceğini, uyuşmazlık çözülemediğinde ise İstanbul mahkemelerinin yetkili kılındığını, taraflar tacir olduğundan Ticaret Mahkemesinin görevli olduğunu savunarak, tahkim, yetki ve iş bölümü itirazlarında bulunmuş, Belediye'nin imar planı uygulamalarını sürekli değiştirmesi nedeniyle ruhsat alımının geciktiğini, ancak inşaata başlandığını, müvekkiline atfedilebilecek bir kusur olmadığını savunarak, davanın reddini istemiştir.
@@ -100,6 +110,8 @@ SONUÇ:Yukarıda (1) numaralı bentte açıklanan nedenlerle, davalı ... Gayrim
 
 ## Yargıtay 11. HD 2013/15961 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1039295500)
+
 Davacı vekili, müvekkili şirketin dava dışı Boreas Limited ünvanlı firmadan satın alıp ithal ettiği 5.649,325 mt dökme kömürün Rusya'nın Rostov Limanından davalının donatanı olduğu M.V.CHELSEA-3 gemisine gemi kaptanı tarafından düzenlenen ve "clean on board" (temiz ve eksiksiz yüklenmiştir) şerhini havi 15/11/2012 tarihli konşimentoya kayıtlı olarak yüklendiğini, geminin yükü boşaltmak için yanaştığı Trabzon Limanında gözetim şirketi tarafından draft survey metodu ile yapılan tartım işlemi sonucunda kömür yükünün 65.011 mt eksik çıktığını, ayrıca gümrük kantar tartımı sonuçlarına göre de tahliye edilen yük miktarının 5.574,800 mt yani konişmentoda yazılı miktardan 74,525 mt eksik olduğunun tespit edildiğini, yükün eksik teslim edildiği hususunun müvekkili tarafından tahliyenin tamamlandığı 21/11/2012 günü, taşıma konusu emtianın davacı gönderilene teslimini gerçekleştiren ve bu itibarla taşıma sözleşmesinin icrasına aracılık eden MV CHELSEA 3 gemisinin acentesı olan Poyraz Denizcilik Turizm Nak. Tic. Ltd.
 Şti.'ye ihbar edildiğini, eksik teslimat miktarından dolayı müvekkilinin bu tür emtianın dökme olarak taşınmasında fire oranı olan 0,03 (binde 3) fire payı düşüldükten sonra 8.675,55 USD zarara uğradığını, davalı donatanın, konşimentoda taşıyan belirtilmediğinden 6102 sayılı TTK md. 1238 gereğince aynı zamanda taşıyan olduğunu, taşıma konusu emtianın davacı gönderilene tesliminin davalı acentesi tarafından yapılmış olup,müvekkilinin zararından davalı taşıyanın sorumlu bulunduğunu, işbu sebeplerle fazlaya dair hakları saklı kalmak kaydıyla 8.675,55 USD deniz alacağı mahiyetindeki alacağın dava tarihi olan 04/12/2012 tarihinden itibaren 3095 sayılı Yasanın 4/a maddesine göre işleyecek faiziyle birlikte davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
 
@@ -112,6 +124,8 @@ Mahkemece iddia, savunma, toplanan deliller ve tüm dosya kapsamına göre, kon�
 SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 19. HD 2013/15505 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/489702400)
 
 Davacı vekili, davalıların menkul kıymet alım satım sözleşmesine istinaden, borsada menkul kıymet alım-satımı yaptıklarını, gönderilen hesap özetlerine itiraz edilmediğini, 12.08.2006 tarihi ile hesaplarda herhangi bir menkul kıymet bulunmamasına rağmen davalıların alacak talebinde bulunduklarını ileri sürerek borçlu olmadıklarının tespitini talep ve dava etmiştir.
 
@@ -129,6 +143,8 @@ SONUÇ:Yukarıda açıklanan nedenle hükmün taraflar yararına BOZULMASINA …
 
 ## Yargıtay 11. HD 2013/12934 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1041065100)
+
 Davacı vekili, müvekkili tarafından satın alınan üre gübresi emtiasının davalı tarafından Romanya'dan İskenderun'a taşındığını, gemiye yükleme limanında tam ve hasarsız olarak yüklenen fatura ve konşimento muhteviyatı yükün tahliye limanında 112,08 M/T eksik olduğunun tespit edildiğini, davalı tarafın mevcut noksandan TTK'nın 1061. maddesi uyarınca sorumlu olduğunu, müvekkilinin eksik yük nedeniyle uğradığı zararın 37.195,74 ABD Doları olduğunu, alacağın temini zımnında gemi üzerine ihtiyati tedbir konularak seferden men edildiğini, tedbir talebine konu alacağın müvekkiline gemi üzerinde gemi alacaklısı hakkı verdiğini ileri sürerek, müvekkilinin 37.195,74 ABD Doları tutarındaki alacağının yasal faizi ve masrafları ile birlikte tahsilini temin zımnında TTK'nın 1236. maddesi uyarınca “M/V ...” gemisi ve teferruatları üzerinde müvekkili lehine kanuni rehin hakkı tanınmasına, konulmuş olan ihtiyati tedbirin hüküm kesinleşinceye kadar devamına karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, davaya konu taşıma için yapılan navlun sözleşmesi uyarınca davaya konu talebin İngiltere'de tahkim yolu ile ileri sürülmesinin gerektiğini, ortada bir yük eksikliği ve tazmini gereken bir zararın da bulunmadığını, yükte bir eksiklik olduğunun kabulü halinde dahi bunun taşıyanın sorumlu olmadığı fire sınırları içinde kaldığını savunarak, davanın görev ve esas yönlerinden reddini istemiştir.
@@ -143,6 +159,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davacı vekilinin 
 
 ## Yargıtay 23. HD 2013/4728 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/503984300)
+
 Davacılar vekili, müvekkillerinin murisiyle davalı kooperatif arasında imzalanan arsa payı karşılığı inşaat sözleşmesine göre inşaatın zamanında tamamlanamadığını ileri sürerek, şimdilik ....800,00 TL'nin dava tarihinden itibaren işleyecek yasal faiziyle tahsiline karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, sözleşmenin .... maddesinde sözleşmeden doğan ihtilafların çözümünde hakem heyetinin yetkili kılındığını savunarak, tahkim ilk itirazında bulunmuştur.
@@ -156,6 +174,8 @@ Dosyadaki yazılara, kararın dayandığı delillerle gerektirici sebeplere, del
 SONUÇ: Yukarıda açıklanan nedenlerle, davacılar vekilinin tüm temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 11. HD 2013/3144 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/487133600)
 
 Davacı vekili, müvekkilinin taraflar arasındaki 28...2007 tarihli ticari satım sözleşmesinin 11.1. maddesi uyarınca davalıya (1.000.000) Euro tutarlı bir teminat mektubu vermeyi üstlendiğini, süreç içerisinde sözleşmenin ifasına başlanamaması nedeniyle tarafların görüşmeleri sonucunda, …
 
@@ -173,6 +193,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin tüm temyiz itirazlar
 
 ## Yargıtay 15. HD 2013/2445 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/255641300)
+
 Davalı süresi içinde verdiği cevap dilekçesinde, sözleşmenin 32. maddesi uyarınca davaya davalı iş sahibinin danışmanı olan dava dışı ..... firmasının tayin edeceği iki inşaat mühendisi ve bir hukukçudan oluşan üç kişilik hakem heyetince bakılması gerektiğini savunarak tahkim ilk itirazında bulunmuştur.
 
 …
@@ -184,6 +206,8 @@ O halde mahkemece yapılacak iş; sözleşmedeki tahkim şartı geçersiz olduğ
 SONUÇ: Yukarıda açıklanan nedenlerle kararın davacı yararına BOZULMASINA …
 
 ## Yargıtay 11. HD 2012/20448 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1066621900)
 
 Davacı vekili, müvekkili şirketlerin oluşturduğu iş ortaklığının davalı ile Aşti-Çayyolu l.Etap Raylı Sistem İnşaatı Müşavirlik ve Kontrolörlük Hizmetleri Sözleşmesini müşavir olarak 17.09.2002 tarihinde imzaladığını, 18.09.2002 tarihinde müşavirlik çalışmalarına başlanıldığını, davalının 20.01.2003 tarihli yazısıyla sözleşmenin 12.e maddesi gereğince %30 oranında iş artırımı yapılarak müşavirlik hizmetinin süresinin uzatıldığını, yine işin devamı süresinde 02.08.2004 tarihli yazı ile %12 iş artışı yapılarak sürenin 13.12.2004 tarihine uzatıldığını, bu süre kapsamında düzenlenen 26 adet hak edişin bedelinin müvekkillerine ödendiğini, bu konuda herhangi bir ihtilaf bulunmadığını, 13.12.2004 tarihli yazı ile işin tamamlanmamış olması sebebiyle müşavirlik hizmetlerinin devam edecek yapım işleri ile geçici kabul ve kesin hesap dönemlerinin tamamlanmasını hedefleyecek şekilde iş artışı ve süre uzatımı talep edilmesine karşın herhangi bir cevap verilmediğini, müvekkilinin müşavirlik hizmeti vermeye devam ettiğini, bu süre içerisinde devam çizelgelerinin EGO'ya her ay müşavir hakediş raporu ile birlikte sunulduğunu, müşavirlik hizmeti ile aylık ilerleme raporlarının düzenli olarak davalı
 EGO'ya gönderildiğini, davalının tarafından gönderilen 03.08.2005 tarihli yazı ile "tamamlama işlerinin yürütülmesi için gerekli olan proje çalışmalarının tamamlanmış olması ve yapım çalışmalarına devam edilmemesi nedeniyle müşavirlik ve kontrolörlülük hizmetlerine ihtiyaç duyulmadığından" bahisle sözleşmenin 22/1 maddesi gereğince 03.08.2005 tarihi itibariyle işin askıya alındığının bildirildiğini, ancak müşavirlik hizmetlerinin 29.06.2006 tarihine kadar devam ettirildiğini, bu suretle 27-34'de kadar olan 8 adet hak ediş sebebiyle 330.569 USD.nin ödenmesinin talep edilmesine rağmen davalının istemin %30 üzerinde olması nedeniyle ödenemeyeceğini bildirdiğini, müvekkili firmanın 13.12.2004 tarihiyle 03.08.2005 tarihi arasında ve sözleşmenin askıya alındığı tarihten 29.06.2006 tarihine kadar sözleşme dışı çalışma yaptığını ileri sürerek, fazlaya ilişkin hakları saklı tutmak koşuluyla 50.000,00 TL'nın 02.08.2007 tarihinden itibaren davalıdan avans faizi ile birlikte tahsilini istemiş, 11.06.2009 tarihli ıslah dilekçesiyle talebini artırarak 441.640,18 TL'nın davalıdan tahsilini talep etmiştir.

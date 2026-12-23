@@ -23,9 +23,13 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2018/3001 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/421040900)
+
 Somut uyuşmazlıkta, ... Kaymakamlığı Tüketici Hakem Heyeti Başkanlığı kararının iptali istemi ile ... Asliye Hukuk Mahkemesinde (Tüketici Mahkemesi Sıfatıyla) dava açılmış olup, mahkemece hakem kararının hukuka uygun olduğu gerekçesiyle davanın reddine karar verilmiştir. Karar, açıklanan yasa hükmüne göre kesin niteliktedir. Kesin olan kararların temyiz istemleri hakkında mahkemece bir karar verilebileceği gibi, 01/06/1990 gün, .../4 sayılı İçtihadı Birleştirme Kararı uyarınca Yargıtay tarafından da temyiz isteminin reddine karar verilebileceğinden, davacı vekilinin temyiz isteminin mahkeme hükmünün kesin olması nedeniyle reddine karar vermek gerekmiştir.
 
 ## Yargıtay 17. HD 2017/8064 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/389138700)
 
 Davacı vekili, müvekkiline ait araca davalıların maliki ve sürücüsü olduğu aracın arkadan çarpması sonucu hasarlanmasına neden olduğu, kazanın oluşumunda davalı sürücünün tamamen kusurlu olduğunu, 7.970,00- TL hasar bedelini ödemek zorunda kaldığı gibi aracın 1 aylık tamir süresi içerisinde günlük 50,00-TL'den 1.500,00- TL harcamak zorunda kaldığını belirterek toplam 9.470,00-TL'nin dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep etmiştir.
 
@@ -45,6 +49,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarını
 
 ## Yargıtay 17. HD 2017/7914 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/380635300)
+
 Hakem heyetinin 3/3/2016 tarihli, 2016/5789 karar sayılı kararı ile, toplanan deliller ve benimsenen aktüer raporuna göre; başvuru sahibinin talebinin kabulü ile 112.390,99 TL tazminatın davalı ...’ndan tahsil edilerek başvuru sahibine 19.9.2015 tarihinden itibaren işleyecek yasal faizi ile birlikte ödenmesine karar verilmiş, karşı taraf (davalı) vekilinin karara itirazı üzerine Hakem heyetince 3/3/2016 tarihli, 2016/5789 karar sayılı kararı ile davalı ...’nın itirazının reddine, hakem kararının aynen infazını temin amacıyla önceki kararın burada aynen tekrarına; başvuru sahibinin talebinin kabulü ile 112.390,99 TL tazminatın davalı ...’ndan tahsil edilerek başvuru sahibine 19.9.2015 tarihinden itibaren işleyecek yasal faizi ile birlikte ödenmesine karar verilmiş, ... ... 7. Asliye Ticaret Mahkemesi'nce 11/07/2016 tarihli, 2016/1884 D.İş E.– 2016/1884 D.İş K. sayılı kararı ile ...
 Tahkim Komisyonu Hakem Heyetinin 17/03/2015 gün K-2015/259 sayılı kararı ile Hakem kurulunca verilen karar taraflara tebliğ edilmiş bulunduğundan, HMK.nun 436/3 madde hükmü gereğince mahkemede saklanmasına, mahkemenin değişik iş kaydının kapatılmasına karar verilmiş, hakem kararı karşı taraf (davalı) vekili tarafından temyiz edilmiştir.
 
@@ -54,9 +60,13 @@ mirasçısı sıfatıyla değil, destekten yoksun kalan üçüncü kişi sıfat�
 
 ## Yargıtay 20. HD 2017/7167 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/369785000)
+
 Somut olayda açıkça, yabancı hakem kararının usulüne uygun olarak verilip kesinleştiği gerekçesiyle tenfizi istenmiştir. Dolayısıyla HMK'nın 407 ve devamı maddelerinden kaynaklanan "tahkim" usulüne ilişkin bir talep söz konusu olmadığı gibi HMK'nın 407. maddesi açıkça "Bu kısımda yer alan hükümler, 21/6/2001 tarihli ve 4686 sayılı Milletlerarası Tahkim Kanununun tanımladığı anlamda yabancılık unsuru içermeyen ve tahkim yerinin Türkiye olarak belirlendiği uyuşmazlıklar hakkında uygulanır." denilmek suretiyle, yabancılık unsuru içermeyen ve tahkim yerinin Türkiye olarak belirlendiği uyuşmazlıklar, 6100 sayılı HMK kapsamındadır.
 
 ## Yargıtay 20. HD 2017/7166 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/369784300)
 
 …
 
@@ -64,11 +74,15 @@ Somut olayda açıkça, yabancı hakem kararının usulüne uygun olarak verilip
 
 ## Yargıtay 17. HD 2017/4031 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/330967300)
+
 Dosya içerisindeki bilgi ve belgelere, hakem kararının gerekçesinde dayanılan delillerin tartışılıp değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına ve davacının ek dava açma hakkına sahip olmasına göre başvuru sahibi vekilinin yerinde görülmeyen tüm …
 
 temyiz itirazlarının reddi ile usul ve yasaya uygun bulunan sigorta hakem heyeti kararının ONANMASINA …
 
 ## Yargıtay 15. HD 2017/2237 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/359698400)
 
 Davalı iş sahibi, dava dışı yüklenici ile 21.10.2004 tarihli protokol yaptığını, bu protokol gereğince işi gerçekleştirebilmek için yüklenici nam ve hesabına ödemeler yaptığını, bu ödemelerin hakedişlerden tenzili gerektiğini, protokol gereği yapılan ödemeler düşüldüğünde yüklenici adına hakediş doğmadığını ve temliklerin konusuz kaldığını ileri sürerek davanın reddi gerektiğini savunmuştur.
 
@@ -91,6 +105,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile hük
 
 ## Yargıtay 11. HD 2017/1767 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/323904400)
+
 Davacı vekili, taraflar arasında tanzim edilen inşaat all risk sigorta poliçesiy1e sigortalanan ...
 
 …
@@ -105,6 +121,8 @@ SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin tüm temyiz
 
 ## Yargıtay 17. HD 2016/10425 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/278986200)
+
 Davacı vekili; davacının 17.07.2011 tarihinde geçirdiği trafik kazası neticesinde yaralanması ve daimi özürlü hale gelmesi nedeniyle sigorta şirketine başvurduğunu, sigortanın ödeme yapmaması nedeniyle başvurduğu ... Komisyonunun 02.08.2013 tarih ve 2013/845.39 esas ve 2013/1538 sayılı kararı ile talebinin rededilerek saklanmak üzere .... 12.Asliye Ticaret Mahkemesinin 2013/315 D.İş sayılı dosyasına gönderildiğini, kararı temyiz etmeleri üzerine anılan Mahkemenin 04.12.2013 tarih ve 2013/315 sayılı karar ile 1 aylık yasal süre içerisinde iptal davası açmak üzere kendilerine süre verildiğini, bu nedenle ....
 
 …
@@ -115,6 +133,8 @@ Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayan�
 
 ## Yargıtay 17. HD 2016/8574 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/278876100)
+
 …
 
 birlikte... kurumundan tahsiline karar verilmiş, karşı taraf (davalı) vekilinin karara itirazı üzerine Hakem heyetince 15/01/2016 tarihli, 2016/İHK-91 karar sayılı kararı ile itirazın kısmen kabulü ile kararın kaldırılmasına, başvurunun oybirliğiyle kısmen kabulü ile 69.972 TL maddi tazminatın 13.11.2014 tarihinden işleyecek yasal faiziyle birlikte .... kurumundan tahsiline karar verilmiş, ...Karar sayılı kararı ile Hakem kurulunca verilen karar hakem kurulunca taraflara tebliğ edilmiş bulunduğundan, HMK'nun 436/3 madde hükmü gereğince mahkemece bir karar verilmesine yer olmadığına, mahkeme D.iş karar kaydının kapatılmasına karar verilmiş, hakem kararı karşı taraf (davalı) vekili tarafından temyiz edilmiştir.
@@ -122,6 +142,8 @@ birlikte... kurumundan tahsiline karar verilmiş, karşı taraf (davalı) vekili
 Dosya içerisindeki bilgi ve belgelere, hakem kararının gerekçesinde, dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre karşı taraf (davalı) vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan hakem heyeti kararının ONANMASINA ve 587 sayılı Kanun Hükmünde Kararnamenin 5.maddesi gereğince davalı ... (...) harçtan muaf olduğundan harç alınmasına yer olmadığından …
 
 ## Yargıtay 11. HD 2016/7620 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/329606900)
 
 Davacı vekili, müvekkili tarafından davalı ... şirketine müvekkiline ait emtiaların ...
 
@@ -139,9 +161,13 @@ SONUÇ:Yukarıda açıklanan nedenlerle davalı vekilinin temyiz itirazlarının
 
 ## Yargıtay 17. HD 2016/3567 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/190286900)
+
 Hakem heyetince 26/03/2015 tarihli, 2015/2491 karar sayılı kararı ile, toplanan deliller ve tüm dosya kapsamına göre başvurunun kısmen kabulü ile 26.600 TL'nin 05.10.2014 tarihinden itibaren işleyecek 3095 sayılı yasanın 2. maddesinde tanımlanan faiziyle birlikte.......... alınarak başvuru sahibi ...'na verilmesine, fazlaya ilişkin talebin reddine karar verilmiş, karşı taraf (davalı) vekilinin karara itirazı üzerine Hakem heyetince 29/06/2015 tarihli, 2015/İHK-521 karar sayılı kararı ile itirazın reddine karar verilmiş........... Asliye Ticaret Mahkemesi'nce 04/08/2015 tarihli,2015/1310 D.İş Esas,2015/1310 D.İş Karar sayılı kararı ile Sigorta Tahkim Komisyonunca verilen Sigorta Hakem Kararının ve eklerinin saklanma koşullarının oluştuğu anlaşılmakla HMK'nın 436/3.maddesi uyarınca mahkemede saklanmasına, mahkeme değişik …
 
 ## Yargıtay 15. HD 2016/2050 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/194807300)
 
 Davacı şirket vekili, taraflar arasında 31.01.1997 tarihinde ".... Hafif Raylı Sistem 1. Aşama Yapım Projesi Sözleşmesi" imzalandığını, bu sözleşmeden kaynaklanan ihtilâfların halli için Uluslararası Ticaret Odası (ICC) nezdinde tahkim davası ikame ettiklerini, ICC Tahkim kuralları çerçevesinde oluşturulan hakem heyetinin oyçokluğuyla Hollanda/Lahey'de 23.12.2005 tarihinde nihai kararını verdiğini belirterek yabancı hakem kararı niteliğindeki bu kararın tenfizini talep etmiştir.
 
@@ -156,6 +182,8 @@ Kararın bu nedenle bozulması gerekir ise de, bu yanlışlığın giderilmesi y
 SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davacının temyiz isteminin süre yönünden reddine, 2. bentte açıklanan nedenlerle davalının temyiz itirazlarının reddine, mahkeme kararının hüküm fıkrasının 2. maddesinin 2. ve 3. satırında yer alan “Davacı tarafından ... Mal Müdürlüğü'ne 10.02.2014 tarihinde yatırılan 390.000,00 TL tamamlama harcının hüküm kesinleştiğinde ve talep halinde davacıya iadesine” kelime, tarih ve rakamlarının karardan çıkarılmasına, yerine “Alınması gereken 1.526.033,86 TL nispi harçtan yargılama sırasında alınan 390.021,15 TL harcın mahsubu ile kalan 1.136.012,71 TL bakiye harcın davalıdan alınarak hazineye gelir kaydına ve davacı tarafından yatırılan 390.000,00 TL tamamlama harcının davalıdan alınarak davacıya verilmesine” kelime ve rakamlarının yazılmasına, kararın değiştirilmiş bu şekliyle DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 13. HD 2015/23707 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/175624200)
 
 Davacı ..., davalı tarafından başlatılan, “...”ne (...) ilişkin olarak davalı ile 18.8.2000 tarihinde “...
 
@@ -173,6 +201,8 @@ SONUÇ : Yukarda açıklanan nedenlerle, temyiz edilen hükmün, davalı yararı
 
 ## Yargıtay 8. HD 2015/19388 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/131039700)
+
 Mahkeme'ce, tahkim davasının tarihi itibari ile yürürlükte olan İstanbul Ticaret Odası Tahkim...Yönetmeliği 34.maddesi, HMK'nun 439/4.maddesi hükmü gereğince hakem kararına karşı iptal davası açılmasının kararın icrasını durdurmayacağı gerekçesiyle şikayetin reddine karar verilmiş, hüküm borçlu vekili tarafından temyiz edilmiştir.
 
 …
@@ -181,11 +211,15 @@ SONUÇ: Borçlu vekilinin temyiz itirazlarının kabulü ile Mahkeme kararının
 
 ## Yargıtay 4. HD 2015/8080 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/164760300)
+
 Davacı ... temsilcisi ... tarafından, davalılar ... ve diğerleri aleyhine 05/11/2013 gününde verilen dilekçe ile tahkim dava dosyasının muhafazası istenmesi üzerine mahkemece yapılan yargılama sonunda; talebin kabulüne dair verilen 07/11/2013 günlü kararın Yargıtay’ca incelenmesi davalı ... vekili Avukat ... tarafından istenilmekle dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
 
 Davacı ...nin istemi HMK 436. Maddesinin 3. bendinde düzenlenen "Hakem Kararları, Hakem veya Hakem Kurulu Başkanı tarafından taraflara bildirilir, ayrıca kararın aslı dosya ile birlikte Mahkemeye gönderilir ve Mahkemece saklanır." hükmüne istinaden Ticaret Mahkemesinden talep edilmiş olduğundan ve Ticaret Mahkemesinde de bu hususta verilen kararlar kesin nitelikte bulunduğuna, Hakem kararların karşı ancak 6100 sayılı Kanun'un 439/1 maddesi uyarınca iptal davası açılabileceğinden davalı ...nin temyiz dilekçesinin reddine karar vermek gerekmiştir.
 
 ## Yargıtay 15. HD 2015/3897 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/134704500)
 
 Dava, faiz alacağının tahsili istemine ilişkin olup hakem heyetince bozmaya uyularak yapılan yargılama sonunda davanın kısmen kabulüne dair verilen karar, taraf vekillerince temyiz edilmiştir.
 
@@ -198,6 +232,8 @@ Yargıtay İçtihadı Birleştirme Hukuk Genel Kurulu 28.01.1994 gün ve 1993/4 
 SONUÇ:Yukarıda 1. bentte açıklanan nedenlerle tarafların diğer temyiz itirazlarının reddine, 2. bent uyarınca kabulü ile hakem kararının taraflar yararına BOZULMASINA …
 
 ## Yargıtay 11. HD 2014/8036 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/471056700)
 
 Davacı vekili; müvekkilinin davalı şirkete makine kırılma poliçesi yaptırmış olduğunu, makinede meydana gelen kırılma nedeniyle davalının başvuru yaptığını ancak kırılma bedelini ödemediği için zorunlu olarak sigorta tahkim komisyonuna başvuru yaptıklarını ancak komisyonun taleplerini reddettiğini, yasal 1 aylık süresi içerisinde dava açtıklarını, tahkim komisyonunun kararına dayanak yaptığı bilirkişi kök ve ek raporlarının gerçekleri ortaya çıkarmaktan uzak olduğunu, tarafların eşitliği ve hukuki dinlenilme hakkına riayet edilmediğini ileri sürerek Sigorta Tahkim Komisyonu'nun .../11/2012 tarih ve 2012/E-804.48, 2012/1153 K. sayılı kararının iptali ile alacaklı oldukları bedelin kendilerine ödenmesini talep ve dava etmiştir.
 
@@ -213,6 +249,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin bütün temyiz itira
 
 ## Yargıtay 17. HD 2014/3817 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/369974000)
+
 Davacı vekili, davalı sigortalıların sigorta tahkim komisyonuna başvurarak, hayat sigortasına dayanarak sigorta bedeli 26.500,00 TL nin faizi ile birlikte davacıdan tahsilini istediğini, komisyonca 19.687,50 TL zararın yasal faizi ile tahsiline karar verildiğini, anılan komisyon kararının iptalini istemişlerdir.
 
 İptal Davasında mahkemece, 5684 sayılı Sigortacılık Kanunu 30/12. maddesi gereğince temyiz yolu açık iken veya kesin karar varken hakem kararının iptali için dava açılmasında hukuki yarar olmadığı ve HMK'nun 114/1-b maddesi gereğince dava şartı gerçekleşmediği, gerekçesi ile davanın reddine karar verilmiş; hüküm, davacı vekili temyiz etmiştir.
@@ -222,6 +260,8 @@ Davacı vekili, davalı sigortalıların sigorta tahkim komisyonuna başvurarak,
 hükmünü içermesine, Sigortacılıkta Tahkime ilişkin Sigortacılık Kanunu'nun 30. maddesinde tahkim usulüne ve yargı yollarına yönelik düzenlemenin, 6100 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 407 ve devamı maddelerinde düzenlenen Tahkim usulü ve yargı yollarını gösteren düzenlemesine karşı özel bir düzenleme içermesine, bu anlamda Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Kurulu kararlarına karşı 6100 sayılı HMK'da düzenlenen iptal davası değil ancak Sigortacılık Kanunu'nunda belirtilen yasa yolu olan temyiz yoluna gidilebileceğine göre davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan hükmün ONANMASINA ve aşağıda dökümü yazılı 0 …
 
 ## Yargıtay 11. HD 2013/22033 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/568474000)
 
 Davacı vekili, Sigorta Tahkim Komisyonu'na müracaat ederek, müvekkilinin 07.05.2010 tarihinde "Kariyer Destek Poliçesi" ile davalı nezdinde sigortalandığını, 07.11.2010 tarihinde işveren tarafından iş aktinin feshedilmesi ile müvekkilinin işten çıkarıldığını, rizikonun gerçekleşmesi nedeniyle teminatın ödenmesi talebinin davalı tarafından reddedildiğini ileri sürerek poliçe gereği ödenmesi gereken 5.400,00 tahsilini talep ettiklerini ancak bu taleplerini reddedildiğini, hakem kararının tek yanlı ve sigortacı mantığı ile davalı şirket lehine değerlendirme yapılmak suretiyle davacı taraf savunmaları değerlendirilmeksizin verildiğini, HMK 439/f fıkrasındaki tarafların eşitliği ve hukuki dinlenilme hakkına riayet edilmediğini ileri sürerek anılan hakem kararının iptalini talep ve dava etmiştir.
 
@@ -234,6 +274,8 @@ Dava, 5684 sayılı Sigortacılık Kanunu'na göre Sigorta Tahkim Komisyonu kara
 SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin bütün temyiz itirazlarının reddi ile sonucu itibariyle doğru olan hükmün gerekçesi değiştirilmek suretiyle açıklanan gerekçeyle ONANMASINA …
 
 ## Yargıtay 17. HD 2013/17301 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/526521700)
 
 Davacı, müvekkilinin işleteni olduğu aracın jantlarının yolun bozukluğundan ötürü hasarlandığını belirterek 22.429,44.-TL maddi tazminatın tahsilini talep etmiştir.
 

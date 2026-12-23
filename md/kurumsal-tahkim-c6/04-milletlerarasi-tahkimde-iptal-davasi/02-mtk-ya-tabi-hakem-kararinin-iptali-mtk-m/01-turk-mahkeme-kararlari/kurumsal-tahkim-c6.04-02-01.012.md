@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 13. HD 2011/2553 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/762142100)
+
 Davacılar, davalıya ait altı otelin yenilenmesi veya yıkılarak yeniden inşası ve dekore edilmesine yönelik projenin yönetim hizmetlerinin verilmesi için 15.01.2002 tarihli “Proje Yönetimi Sözleşmesi” imzalandığını, sözleşmeden kaynaklanan bir uyuşmazlık çıkması halinde tahkim yolu ile çözümlenmesinin hüküm altına alındığını, projenin başarılı bir şekilde yürütülürken davalının iç ilişkisinde otelleri satma kararı aldığını, hukuki ve haklı nedenler olmadığı halde 04.08.2005 tarihli ihtarname ile sözleşmeyi fesih ettiğini bildirdiğini, maddi ve manevi zararları ile ilgili açılan davada sözleşmenin tahkim ile ilgili hükmü gereğince oluşturulan hakem heyetinin 17.01.2008 tarihli kararı verdiğini, ancak, hakem heyetinin gerek sözleşmenin nitelenmesinde gerekse, …
 
 …
@@ -41,6 +43,8 @@ SONUÇ:Yukarıda (1) nolu bentte yazılı nedenlerle davacının tüm, davalı-b
 
 ## Yargıtay 11. HD 2010/13023 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1046854700)
+
 Davacı Maraton Uluslararası Taş.ve Petrol Ürünleri Deniz.
 
 …
@@ -58,6 +62,8 @@ SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı (birleşen davanın d
 
 ## Yargıtay 19. HD 2010/8882 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/818742100)
+
 Davacı vekili, davalıya gönderilen mal avanslarının teminatı olarak iki adet ipotek tesis edildiğini, davalının taahhüt ettiği malları müvekkiline göndermediğini, ... 5.İcra Müdürlüğünün 2003/6029 E, ve 2003/6030 Es sayılı dosyalarından ipoteğin paraya çevrilmesi yoluyla icra takibi yapıldığını, vaki itiraz üzerine takibin durduğunu belirterek takip dosyalarında belirtilen toplam 2.300.000.TL alacağın tahsilini talep etmiştir.
 
 Davalı vekili, ipoteğin paraya çevrilmesi yoluyla takibin iptalinin hakem mahkemesinden talep edilemeyeceğini, son yıllarda davalı şirketin mal bedelini avans olarak müvekkil şirkette bulundurmamaya başladığını belirterek davanın reddini istemiştir.
@@ -72,6 +78,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davalı vekilinin temyiz isteminin kabu
 
 ## Yargıtay 15. HD 2007/7216 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16627000)
+
 2- 4686 sayılı Milletlerarası Tahkim Kanunu, yabancılık unsuru taşıyan ve tahkim yerinin Türkiye olarak belirlendiği veya bu kanun hükümlerinin taraflar ya da hakem veya hakem kurulunca seçildiği uyuşmazlıklar hakkında uygulanır (4686 sayılı Yasa m. 1). Bu kanunun hakem kararlanna karşı kanun yolunu düzenleyen 15. maddesinde taraflarca aksine karar verilmemiş olması halinde HUMK'nın 533/III. maddesinde yapıldığı gibi iptal karan verilmesi halinde hakemlerin ve müddetin yeniden tayin olunacağı ve eski hakemlerin de yeniden seçilebileceği düzenlemesi yapılmıştır. Temyize konu iptal kararından önceki ilk karann temyizi üzerine Dairemizce hakem kararının bazı bölümlerinin yanlış olduğu vurgulanarak iptal sebebi olarak gösterilen alacak kalemleri dışında kalan kısım için hakemlerce verilen karara yönelik temyiz itirazları Dairemizce reddedilmiş ve taraflar yararına usuli müktesep hak oluşturmuştur.
 Mahkemelerce verilen kararların temyizi üzerine bozma kapsamı dışında kalıp da mahkemece uyulan alacak kalemleri, lehine olan taraf yararına kazanılmış hak oluşturduğu gibi hakemlerce verilen kararların kısmen bozulması halinde bozma kapsamı dışında kalan hususların da usuli kazanılmış hak oluşturacağı ve hakemlerce bozma kapsamı ile sınırlı olarak karar verileceği 23.10.1972 gün, 2/12 sayılı İçtihadı Birleştirme Karan ile kabul edilmiştir. Kazanılmış hak kuralları ile İlgili istikrar kazanan bu uygulamanın hakem karaMannın iptali için açılan davalarda da tatbik edileceği kabul edilmektedir.
 
@@ -81,12 +89,16 @@ Sonuç: Yukarıda (1.) bentte yazılı nedenlerle tarafların sair temyiz itiraz
 
 ## Yargıtay 15. HD 2006/6790 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/860322100)
+
 Gerçekten de toplam iş bedeline katılan 5.050.000 USD iki kalem yapım işinin bedelinden oluşmaktadır. Bunlardan birisi 4.maddede gösterildiği üzere stadyumun kuzey bölgesinin kazı ve tesviye işlerinin bedeli olup 2.200.000 USD + KDV, diğeri ise güney bölgesine yerleştirilecek olan ve madde 3, alt madde 1’de tanımlananın aynısı çok renkli ikinci skorboard bedeli olup tutarı 2.850.000 USD + KDV’dir. Böylece hakem heyetince de kabul edildiği üzere toplam bedel 20.000.000 USD olmaktadır. Ne var ki, hakem heyetinin kabulünün aksine bu iki iş kalemi İstanbul Büyükşehir Belediyesi ile yapılan 06.06.2003 günlü sözleşme kapsamında bulunmamaktadır. Bu protokolün ikinci sayfasında belirtilen çok renkli skorboard bedeli de 5.050.000 USD.lik ek iş kapsamında değildir. Taraflarca da 5.050.000 USD tutarındaki ek işlerin yapılmadığı kabul edilmektedir. Kısaca bu işler Belediye ile yapılan protokol kapsamında olmadığı gibi yüklenici tarafından da yapılmamıştır. Başkasına yüklenici namına yaptırıldığı iddia ve ispatlanmış değildir. Böyle olunca ek iş bedelinin toplam iş bedeline eklenerek yüklenici alacağının hesaplanması doğru olmamıştır.
 Hakem heyetinin hesaplama şekli nazara alındığında davacının alacağı; 14.950.000-10.270.000=4.680.000 USD’den ibaret olup bu miktardan yapılan 4.409.957 USD ödeme düşüldüğünde 271.023 USD + KDV.sinden ibarettir. Saptanan bu sonuca göre davada tahsili talep edilmeyen ve yapıldığı da ileri sürülmeyen ikinci skorboard bedeli ile kuzey bölgesinin kazı ve tesviye işleri bedeline hükmedildiği, yani “talep edilmeyen bir konuda karar verildiği” anlaşılmaktadır. 4686 sayılı Milletlerarası Tahkim Kanunu’nun 15/1.e maddesinde, hakem veya hakem kurulunun tahkim anlaşması dışında bir konuda karar verdiği veya istemin tamamı hakkında karar vermediği yada yetkisini aştığı durumlarda iptal sebebinin oluştuğu kabul edilmektedir. Talep bulunmayan bir konuda karar verilmesi halinde hakemlerin yetkisini aştığı kabul edilmelidir. Bu nedenle mahkemece; talep edilmeyen bir konuda karar verilmesi nedeniyle 4686 sayılı Kanunun 15/1.e maddesindeki iptal sebebinin oluştuğu kabul edilerek hakem kararının iptaline karar verilmesi yerine bu husus üzerinde durulmadan davanın reddi doğru olmamış, temyiz itirazının kabulü ile kararın bozulması gerekmiştir.
 
 SONUÇ:Yukarda (1.)bentte açıklanan nedenlerle davacının sair temyiz itirazlarının reddine, (2.)bent gereğince kararın davacı İstanbul Olimpiyat Oyunları Hazırlık ve Düzenleme Kurulu lehine BOZULMASINA …
 
 ## Yargıtay 15. HD 2006/6358 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/860097500)
 
 Dava 4686 sayılı Milletlerarası Tahkim Kanunu 15.maddesi hükmüne dayalı iptal istemine ilişkin olup, 4686 sayılı Kanun’un 15/2 maddesi uyarınca, bu nitelikteki davalarda Yargıtay tarafından verilen kararlara karşı karar düzeltme yoluna başvurulması mümkün olmadığından davacı tarafın karar düzeltme dilekçesinin REDDİNE, 08.11.2006 gününde oybirliğiyle karar verildi.
 
@@ -134,6 +146,8 @@ Davalı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESA
 
 ## İstanbul BAM 15. HD 2026/345 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1200979900)
+
 Şirketi olan bir Türk şirketi olduğunu ve ilgili şantiyede yaşanan çeşitli olumsuzluklar nedeniyle; davalının menkul ve gayrimenkul mallarını alacaklılardan kaçırmak amacıyla üçüncü kişilere devretme ve bu şekilde alacaklılardan mal kaçırma hazırlıklarına başladıklarına ilişkin çeşitli haberler olduğunun kamuoyu nezdinde bilindiğini, İcra İflas Kanunu'nun "İhtiyati Hacizde Teminat" başlıklı 259. maddesinin 2. fıkrası "Ancak alacak bir ilama müstenid ise teminat aranmaz." hükmünü içerdiğinden; teminat istenmeyeceğini, belirterek; fazlaya ilişkin hakları saklı kalmak kaydıyla; İstanbul Tahkim Merkezi'nin 2024/DA-210 sayılı dosyasından verilen 29.07.2025 tarihli tahkim kararına istinaden toplam 1.389.717,06-USD ve toplam 6.080.810,87-TL alacağın tahsilini teminen, davalının menkul ve gayrimenkul malları ile üçüncü kişilerdeki hak ve alacaklarının borca yeter miktarının İcra İflas Kanunu'nun 259/2. Maddesi uyarınca teminatsız olarak ihtiyaten haczedilmesi talep etmiştir.Mahkemece 08.08.2025 tarihli karar ile;
 Hakem kararları ilam hükmünde olduğundan İİK 259/2 maddesine göre teminat alınmasına yer olmadığı, faiz alacağının bu aşamada hesaplanmasının mümkün olmadığı, gerekçesi ile;1.232.078,00 USD ve 6.080.810,00 TL toplam 56.251.027,03 TL üzerinden ihtiyati haciz talebinin teminatsız kabulüne, karar verilmiştir. İhtiyati hacze itiraz eden karşı yan vekili 28/07/2025 tarihli dilekçesi ile; haciz talep eden şirket tarafından 11/08/2025 tarihinde İstanbul 1. İcra Dairesinin ... sayılı dosyası ile takibe geçildiğini, Mahkemenin yetkisiz olduğunu, ihtiyati hacze konu hakem kararına karşı iptal davasının açılması, iptal davasının açılmasının; Milletlerarası Tahkim Kanunu 15/A maddesi uyarınca hakem kararının icrasını kendiliğinden durdurulması, davalı şirketin muayyen yerleşim yerinin olduğu ve mal kaçırma ihtimalinin blunmadığının göz önünde bulundurulması gerektiğini, yetkili mahkemenin Mersin Asliye Ticaret Mahkemelerinin olduğunu, taraflar arasında 03/08/2022 tarihli ... no'lu sözleşmenin akdedildiğini, sözleşmede tahkim şartının bulunduğunu, karşı tarafın, davalıdan sözleşme kapsamında birtakım alacaklarının bulunduğu iddiasıyla;
 
@@ -142,6 +156,8 @@ ISTAC 2024/DA-210 sayılı dosyası ile tahkim davasını ikame ettirdiğini, ta
 Maddesinde "bu kanunda düzenlenen konularda, aksine hüküm bulunmadıkça, Hukuk Usulü Muhakemeleri Kanunu uygulanmaz." hükmü bulunmakta olup, 4686 sayılı Milletlerarası Tahkim Kanunu'nda hakem kararının icrası ile ilgili bir düzenleme bulunmadığından; kararın icrası hususunda İcra İflas Kanunu hükümlerinin uygulanacağını, hakem kararları ilam hükmünde olup; İcra İflas Kanunu 34.
 
 ## İstanbul BAM 3. HD 2025/3201 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1185026900)
 
 Davacı ... İnş. San. Dış Tic. Ltd. Şti. vekili ihtiyati haciz talep dilekçesinde özetle; müvekkili lehine İTOTAM 2022/13 sayılı tahkim yargılamasında verilen ve yakın tarihte icra edilebilirlik şerhi için başvurulacak olan nihai hakem kararına istinaden, alacaklarımızın güvence altına alınması amacıyla, davalının Türkiye genelindeki taşınır ve taşınmaz malları ile üçüncü kişilerdeki hak ve alacakları üzerine teminata gerek duyulmaksızın ihtiyati haciz konulmasını talep etmiştir.İlk derece mahkemesince 29/08/2025 tarihli karar ile " Talebin, ilam niteliğindeki karara dayalı olması" nedeniyle İİK 259/3 maddesi uyarınca teminatsız kabulüne, Yukarıda hüviyeti yazılı alacaklının borçludan alacağı olan 11.916.733,75 USD + 2.000.000,00 TL'nin tahsilinin ifasını temin bakımından, vaki isteği İ.İ.K.'nın 257. maddesi 1. fıkrasına uygun bulunmuş ve alacak rehinle temin edilmemiş olduğundan adı geçen borçlunun yukarıda gösterilen malları ile alacaklarının;
 İcra İflas Kanunu'nda gösterilen muayyen tahditler dairesinde ihtiyaten haczine, karar verilmiştir.Bu karara itiraz üzerine duruşmalı olarak yapılan inceleme sonunda 09/10/2025 tarihli kararla "Dosya içerisinde bulunan İstanbul Ticaret Odası Tahkim ve Arabuluculuk Merkezi'nin 2022/13 tahkim numaralı kararının incelenmesinde; uygulanacak usul kuralları olarak " tahkim merkezinde uluslararası tahkimle ilgili zorunlu hukuk kuralları" olarak belirlenmiştir.
@@ -152,6 +168,8 @@ Mahkemece ihtiyati haciz talebi reddedilmiş ve bu karar istinafa getirilmiş ol
 Hukuk Dairesi'nin 2025/5 Esas sayılı dosyaları hakkında karar verildiği ancak kararların henüz kesinleşmediği ve ilk derece mahkemesince celbedilen kayıtlara nazaran Istanbul Bölge Adliye Mahkemesinin 2025/6 Esas dosyaları üzerinden iptal davası açılmış olduğu ve dosyanın derdest olduğu görülmüştür.4686 sayılı Milletlerarası Tahkim Kanununun 15. Maddesine göre, hakem kararlarına karşı yalnız iptal davası açılabilir, iptal davasının açılması, kendiliğinden hakem kararının icrasını durdurur.
 
 ## İstanbul BAM 13. HD 2025/2217 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187007700)
 
 Davacı vekili dava dilekçesinde özetle; Davalı (borçlu) şirket ile müvekkili arasında ticari faaliyetler yapıldığını, yapılan bu faaliyetler faturalandırıldığını, ( müvekkil şirket, davalı tarafa endüstriyel mutfak ürünleri - soğuk pasta dolabı, soğuk pasta vitrin, hamur yoğurma makinası v.d. - ürünlerinin satışını yapmıştır.), fatura alacağının tahsili amacıyla İstanbul 8. İcra Dairesi'nin ... Esas sayılı icra dosyasında takip başlatıldığını ancak davalı tarafça takibe haksız ve hukuka aykırı olarak itiraz edildiğini, haksız itirazın iptalini, takibin devamını ve davalı aleyhine %20'den aşağı olmamak üzere icra inkar tazminatına hükmedilmesini talep etmiştir.
 
@@ -165,5 +183,7 @@ Tahkim dili Türkçe olacaktır. Tahkim yeri İstanbul/Türkiye'dir. Uyuşmazlı
 Davalının istinaf başvurusunun 6100 sayılı HMK' nın 353/1-b-1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Ankara BAM 24. HD 2025/1563 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1173630600)
 
 4.12/01/2011 tarihli ve 6100 sayılı Hukuk Muhakemeleri Kanununa ve 21/06/2001 tarihli ve 4686 sayılı Milletlerarası Tahkim Kanununa göre yapılan tahkim yargılamasında; tahkim şartına ilişkin itirazlara, iptal davalarına, hakemlerin seçimi ve reddine yönelik davalar ile yabancı hakem kararlarının tanıma ve tenfizine yönelik davalara ilişkin tüm yargılama safhaları, bir başkan ve iki üye ile toplanacak heyetçe yürütülür ve sonuçlandırılır. Heyet hâlinde bakılacak davalarla ilgili olmak üzere,dava açılmadan önce veya açıldıktan sonra talep edilen ihtiyati haciz ve ihtiyati tedbirler de heyet tarafından incelenir ve karara bağlanır. Bu fıkrada belirtilen dava ve işler dışında kalan uyuşmazlıklar mahkeme hâkimlerinden biri tarafından görülür ve karara bağlanır. Başkan ve üye hâkimler arasında dağılıma ilişkin esaslar, işlerde denge sağlanacak biçimde mahkeme başkanı tarafından önceden tespit edilir." hükmü düzenlenmiştir.

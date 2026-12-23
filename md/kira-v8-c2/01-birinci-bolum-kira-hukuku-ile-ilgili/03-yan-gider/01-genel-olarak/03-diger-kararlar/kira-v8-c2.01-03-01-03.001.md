@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2024/320 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1055700500)
+
 … Sözleşmenin tarafları ise, kiraya verilen maldan bedel karşılığı yararlanan kiracı ile yararlanmaya razı olan kiraya verendir. Buradan varılacak sonuca göre kira sözleşmesinin unsurları; kira sözleşmesinin konusunu oluşturan kiralanan, kiralananın kullanımı veya kullanımıyla birlikte ondan yararlanılmasının karşılığında ödenecek kira bedeli ve tarafların anlaşmasıdır.
 
 8\. Kira sözleşmesine ilişkin bu açıklamalardan sonra kira sözleşmesinin varlığının ispatı üzerinde durulması yerinde olacaktır.
@@ -43,6 +45,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2021/1313 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/720126400)
+
 … 16. 818 sayılı Borçlar Kanunu’nun 257. (6098 sayılı TBK m. 313) maddesine göre “Müstecir kirayı akit ile yahut mahalli adet ile muayyen olan zamanda tediyeye mecburdur.” Kira bedeli kiraya veren için bir semere olup, kiracının, kiralananı kullanmasına karşılık olarak, belirli tarihlerde kiraya verene ifa etmeyi taahhüt ettiği bir edimdir. Kiracı, aksine sözleşme ve yerel âdet olmadıkça, kira bedelini ve gerekiyorsa yan giderleri, her ayın sonunda ve en geç kira süresinin bitiminde ödemekle yükümlüdür. Kira bedelinin ödenmesi konusunda sözleşmede bir hüküm bulunması hâlinde sözleşmedeki hükme göre hareket edilir.
 
 17\. Bu aşamada itirazın iptali davası ile ilgili açıklama yapılmasında fayda bulunmaktadır.
@@ -53,11 +57,15 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2021/1109 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/709860200)
+
 … 19. 818 sayılı Borçlar Kanunu’nun 257. (6098 sayılı TBK m. 313) maddesine göre “Müstecir kirayı akit ile yahut mahalli adet ile muayyen olan zamanda tediyeye mecburdur.” Kira bedeli kiraya veren için bir semere olup, kiracının, kiralananı kullanmasına karşılık olarak, belirli tarihlerde kiraya verene ifa etmeyi taahhüt ettiği bir edimdir. Kiracı, aksine sözleşme ve yerel âdet olmadıkça, kira bedelini ve gerekiyorsa yan giderleri, her ayın sonunda ve en geç kira süresinin bitiminde ödemekle yükümlüdür. Kira bedelinin ödenmesi konusunda sözleşmede bir hüküm bulunması hâlinde sözleşmedeki hükme göre hareket edilir.
 
 20\. Somut uyuşmazlıkta, kira sözleşmesinin davacı 53. Blok Yönetimi ile davalı Beşinci Taş Ajans ve Danışmanlık Hiz. Ltd. Şti. arasında düzenlendiği konusunda uyuşmazlık bulunmamaktadır. …
 
 ## Yargıtay HGK 2021/720 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/686437600)
 
 … 16. Kira sözleşmesinin düzenlendiği tarihte yürürlükte bulunan mülga 818 sayılı Borçlar Kanunu’nun 257. (6098 sayılı Türk Borçlar Kanunu’nun 313.) maddesine göre “Müstecir kirayı akit ile yahut mahalli adet ile muayyen olan zamanda tediyeye mecburdur.” Kira bedeli kiraya veren için bir semere olup, kiracının, kiralananı kullanmasına karşılık olarak, belirli tarihlerde kiraya verene ifa etmeyi taahhüt ettiği bir edimdir. Kiracı, aksine sözleşme ve yerel âdet olmadıkça, kira bedelini ve gerekiyorsa yan giderleri, her ayın sonunda ve en geç kira süresinin bitiminde ödemekle yükümlüdür. Kira bedelinin ödenmesi konusunda sözleşmede bir hüküm bulunması hâlinde sözleşmedeki hükme göre hareket edilir.
 
@@ -78,6 +86,8 @@ hükümlerini içermektedir.
 19\. Yukarıda belirtilen maddenin birinci fıkrasında, ispat yükünün belirlenmesine ilişkin temel kural vurgulanmıştır. Buna göre, bir vakıaya bağlanan hukukî sonuçtan kendi lehine hak çıkaran taraf ispat yükünü taşıyacaktır. …
 
 ## Yargıtay HGK 2019/1334 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/579464300)
 
 … hükmünü amirdir.
 
@@ -113,6 +123,8 @@ Bunun yanında, 18.03.1959 tarihli ve 18/21 sayılı Yargıtay İçtihadı Birle
 
 ## Yargıtay HGK 2013/751 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/77471700)
+
 Bu aşamada, dava konusu alacak; kira alacağından kaynaklandığı için, mülga 818 sayılı BK’nun 257. maddenin ikinci fıkrasındaki (6098 sayılı TBK m.314) düzenlemenin açıklanmasında yarar bulunmaktadır. Anılan yasa hükmünde, tarafların kira bedelini ödeme zamanını sözleşmede belirlememeleri halinde kiranın ödenmesi gereken zamana işaret edilmektedir. O halde, sözleşmede düzenleme var ise, kira bedelinin kararlaştırılan tarihte ödenmesinin gerektiği konusunda tereddüt bulunmamaktadır.
 
 ## Yargıtay 12. HD 2026/4984 K.
@@ -143,13 +155,19 @@ Yargıtay Hukuk Genel Kurulunun 21.12.2021 tarih ve 2017/(6)8/1918 E.-2021/1707 
 
 ## Yargıtay 12. HD 2025/5902 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1178900700)
+
 Yargıtay Hukuk Genel Kurulu'nun 21.12.2021 tarih ve 2017/(6)8/1918 E.-2021/1707 K. sayılı ilamında da işaret edildiği üzere; İcra ve İflas Kanunu’nun 269-269/d maddeleri arasında kira bedelinin ödenmemesi nedeniyle ilamsız tahliye takibi düzenlenmiş olup 818 sayılı Borçlar Kanunu’na (BK) göre kiraya verenin kira sözleşmesini feshedebilmesi için öncelikle kiracıya fesih ihtarnamesi göndermesi gerekir. Kiraya veren ödenmemiş kiranın tahsili için yaptığı ilamsız takip talebinde, kiracıya ödeme emri ile BK’nın 2 60... . \[6098 sayılı Türk Borçlar Kanunu (TBK) m. 3 15... ] maddelerinde yazılı ihtarın da yapılmasını isteyebilir. Böylece kiracının kira borcunu ödemede geciktiği halde kiraya veren aynı takipte hem ödenmeyen kira bedellerini, hem de borçlunun temerrüt nedeniyle tahliyesini talep edebilir. TBK’nın 3 14... . maddelerinde kira bedeli veya yan gideri ödeme borcunu ifa etmeyen kiracının temerrüdü düzenlenmiş (Sadece kira borcunu değil yan gideri de ödemeyen kiracının temerrüdü sebebiyle kiralayan alacaklı akdin feshini isteyebilir) olup kiralayan alacaklı, sadece kira borcunu değil yan gideri ödemeyen kiracının temerrüdü sebebiyle akdin feshini isteyebilir.
 
 ## Yargıtay 3. HD 2025/4414 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1177111700)
+
 Dosya kapsamına göre, kiralananın gayrımusakkaf olduğu anlaşılmakla, 6098 sayılı Kanun'un adi kiraya ilişkin hükümlerine tabi bir yer olduğu anlaşılmaktadır. Kira akdinin sona erme sebeplerinden biri de kiracının temerrüdü olup kira parasının ödenmemesi veya geç ödenmesi durumunda akdin feshinin biçim ve koşulları aynı Kanun'un 315. maddesinde düzenlenmiştir. Buna göre, istenen kira parasının veya yan giderin muaccel (istenebilir) olması ve kira bedeli ile yan giderin verilen sürede ödenmemiş bulunması, ihtarnamede verilen süre içerisinde kira parasının ödenmemesi halinde akdin feshedileceğinin açıkça belirtilmesi gerekir. Kiracıya verilecek süre konut ve çatılı iş yeri kiralarında en az otuz gün, ürün kiralarında en az altmış gün, diğer kira ilişkilerinde ise en az on gündür. Akdin feshi için tek başına bu koşulların bulunması yetmez. Ayrıca bu konuda tahliye talebinin ilama bağlanması gerekir. Başka bir deyişle temerrüt nedeniyle tahliye davası açma koşullarının bulunması durumunda bile, mahkeme kararı ile tahliye ilamı alınmadığı sürece akdin sona erdiğinden söz edilemez.
 
 ## Yargıtay 3. HD 2025/2532 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1162944600)
 
 … Bu süre, kiracıya yazılı bildirimin yapıldığı tarihi izleyen günden itibaren işlemeye başlar şeklinde düzenlenmiştir.
 
@@ -158,6 +176,8 @@ Yine aynı Kanun'un 322. maddesi gereğince; kiracı, kiraya verene zarar verece
 Somut olayda; dava konusu .. İli ... İlçesi ... Mahallesi ... ada 1 parsel sayılı taşınmazın ihbar olunan ..., dava dışı ..., dava dışı ... Büyükşehir Belediyesi ve dava dışı Nilüfer Belediyesi adına paylı olarak kayıtlı olduğu; taşınmaz bu halde iken ihbar olunan ... ile dava dışı ... arasında ...'nin taşınmazdaki payının kiralanmasına ilişkin olarak 01.03.2013 başlangıç ve 31.12.2015 bitiş tarihli açık alan kira sözleşmesi imzalandığı, dava dışı ...'ün 01.02.2013 tarihinde dava konusu 256 ada 1 parsel sayılı taşınmazı "Akaryakıt ve Otogaz Satış İstasyonu ve Müştemilatı" olarak 15 yıl süre ile davacıya kiraya verdiği, davacının da kiralamış olduğu taşınmazdaki "Izgara ve Yemek Salonu" bölümünü 01.02.2013 başlangıç tarihli kira sözleşmesi ve son olarak yenilenen 01.02.2018 başlangıç tarihli ve 5 yıl süreli sözleşme ile davalıya kiraladığı hususlarında taraflar arasında uyuşmazlık bulunmamaktadır. Buna göre; davalı, davacıya karşı asıl kiracı, dava dışı ... ile ihbar olunan ...'ye karşı alt kiracı, davacı da dava dışı ...'e karşı asıl kiracı, ihbar olunan ...'ye karşı ise alt kiracı konumundadır. …
 
 ## Yargıtay 12. HD 2024/4902 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1065746300)
 
 … Türk Borçlar Kanunu'nun İfa Zamanı başlıklı 314. madde ''Kiracı, aksine sözleşme ve yerel âdet olmadıkça, kira bedelini ve gerekiyorsa yan giderleri, her ayın sonunda ve en geç kira süresinin bitiminde ödemekle yükümlüdür.'' şeklinde, aynı kanun Kiracının temerrüdü başlıklı 315. madde ''Kiracı, kiralananın tesliminden sonra muaccel olan kira bedelini veya yan gideri ödeme borcunu ifa etmezse, kiraya veren kiracıya yazılı olarak bir süre verip, bu sürede de ifa etmeme durumunda, sözleşmeyi feshedeceğini bildirebilir. Kiracıya verilecek süre en az on gün, konut ve çatılı işyeri kiralarında ise en az otuz gündür. Bu süre, kiracıya yazılı bildirimin yapıldığı tarihi izleyen günden itibaren işlemeye başlar.'' şeklinde düzenlenmiştir.
 
@@ -169,6 +189,8 @@ Buna göre takip konusu, kira bedeli dışında, kiradan kaynaklı yan giderlere
 
 ## Yargıtay 12. HD 2024/4149 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1063468900)
+
 … 6098 sayılı Türk Borçlar Kanunun 314. maddesi; “Kiracı, aksine sözleşme ve yerel âdet olmadıkça, kira bedelini ve gerekiyorsa yan giderleri, her ayın sonunda ve en geç kira süresinin bitiminde ödemekle yükümlüdür.” Aynı kanunun 315. maddesi, “Kiracı, kiralananın tesliminden sonra muaccel olan kira bedelini veya yan gideri ödeme borcunu ifa etmezse, kiraya veren kiracıya yazılı olarak bir süre verip, bu sürede de ifa etmeme durumunda, sözleşmeyi feshedeceğini bildirebilir. Kiracıya verilecek süre en az on gün, konut ve çatılı işyeri kiralarında ise en az otuz gündür. Bu süre, kiracıya yazılı bildirimin yapıldığı tarihi izleyen günden itibaren işlemeye başlar.” hükmünü içermektedir.
 
 Somut olayda, taraflar arasında 01.09.2020 tarihli ve 01.01.2021 tarihinden itibaren 31.12.2022 tarihine kadar 2 yıl süreli kira sözleşmesi konusunda uyuşmazlık bulunmamaktadır. Kira sözleşmesinin 9.4.2 maddesinde “Elektrik ve su kullanımı için Kiracı tarafından ödenecek bedel, kullanım ayına ilişkin elektriğin ve suyun geçerli ticari tarifeden bedeli üzerine %10 altyapı tesis maliyet payı ilavesi esas alınarak hesaplanacaktır.” 9.4.6. maddesinde; “Elektrik ve su bedellerinin ödenmemesi durumu, kira bedellerinin ödenmemesindeki gibi ayrıca fesih ve tahliye nedenidir.” düzenlemesi yer almaktadır.
@@ -179,9 +201,13 @@ O halde, İlk Derece Mahkemesince tahliye isteminin kabulüne karar verilmesi ge
 
 ## Yargıtay 3. HD 2024/4064 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1117386200)
+
 Kira sözleşmesinin sona erme sebeplerinden biri de; kiracının temerrüdü olup, kira parasının ödenmemesi veya geç ödenmesi durumunda sözleşmenin feshinin biçim ve koşulları 6098 sayılı Kanun'un 315 inci maddesinde düzenlenmiştir. Buna göre, istenen kira parasının veya yan giderin muaccel (istenebilir) olması ve kira bedeli ile yan giderin verilen sürede ödenmemiş bulunması, kiraya veren tarafından yazılı olarak verilen süre içerisinde kira parasının ödenmemesi halinde, akdin feshedileceğinin açıkça belirtilmesi gerekir. Kiracıya verilecek süre; konut ve çatılı iş yeri kiralarında en az otuz gün, ürün kiralarında en az altmış gün, diğer kira ilişkilerinde ise en az on gündür. Kiracının cezai şarttan sorumlu tutulabilmesi için akdin idarece feshedilmiş olması tek şart olmayıp, haklı bir feshin de varlığı şarttır. Akdin feshi için tek başına bu koşulların bulunması yetmez. Ayrıca, bu konuda tahliye talebinin ilama bağlanması gerekir. Temerrüt nedeniyle tahliye davası açma koşullarının bulunması durumunda bile, Mahkeme kararı ile tahliye ilamı alınmadığı sürece akdin sona erdiğinden söz edilemez.
 
 ## Yargıtay 3. HD 2024/3821 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1107774300)
 
 … 13. 6098 sayılı Kanun’un kira bedelinin belirlenmesini düzenleyen 344 üncü maddesinin gerekçesinde; 6570 sayılı Kanunun 2 ve 3 üncü maddelerinin, Anayasa Mahkemesince iptali üzerine bu konuda ortaya çıkan kanun boşluğunun, uygulamada kabul edilen esaslar göz önünde tutularak, yasal bir düzenlemeye kavuşturulması amaçlandığı belirtilmiş olup, maddenin ilgili bölümü şöyledir; “Tarafların yenilenen kira dönemlerinde uygulanacak kira bedeline ilişkin anlaşmaları, bir önceki kira yılında tüketici fiyat endeksindeki oniki aylık ortalamalara göre değişim oranını geçmemek koşuluyla geçerlidir. Bu kural, bir yıldan daha uzun süreli kira sözleşmelerinde de uygulanır.
 
@@ -193,9 +219,13 @@ Taraflarca bu konuda bir anlaşma yapılıp yapılmadığına bakılmaksızın, 
 
 ## Yargıtay 12. HD 2024/3075 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1032201500)
+
 Yargıtay Hukuk Genel Kurulunun 21.12.2021 tarih ve 2017/(6)8/1918 E. - 2021/1707 K. sayılı ilamında da işaret edildiği üzere; İcra ve İflas Kanunu’nun 269-269/d maddeleri arasında kira bedelinin ödenmemesi nedeniyle ilamsız tahliye takibi düzenlenmiş olup 818 sayılı Borçlar Kanunu’na (BK) göre kiraya verenin kira sözleşmesini feshedebilmesi için öncelikle kiracıya fesih ihtarnamesi göndermesi gerekir. Kiraya veren ödenmemiş kiranın tahsili için yaptığı ilamsız takip talebinde, kiracıya ödeme emri ile BK’nın 260 veya 288. \[6098 sayılı Türk Borçlar Kanunu (TBK) m. 315 veya 362] maddelerinde yazılı ihtarın da yapılmasını isteyebilir. Böylece kiracının kira borcunu ödemede geciktiği halde kiraya veren aynı takipte hem ödenmeyen kira bedellerini, hem de borçlunun temerrüt nedeniyle tahliyesini talep edebilir. TBK’nın 314 ve 315. maddelerinde kira bedeli veya yan gideri ödeme borcunu ifa etmeyen kiracının temerrüdü düzenlenmiş (Sadece kira borcunu değil yan gideri de ödemeyen kiracının temerrüdü sebebiyle kiralayan alacaklı akdin feshini isteyebilir.) olup kiralayan alacaklı, sadece kira borcunu değil yan gideri ödemeyen kiracının temerrüdü sebebiyle akdin feshini isteyebilir.
 
 ## Yargıtay 3. HD 2024/742 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1010328500)
 
 … 1. 6098 sayılı Kanun'un 315 inci maddesi; "Kiracı, kiralananın tesliminden sonra muaccel olan kira bedelini veya yan gideri ödeme borcunu ifa etmezse, kiraya veren kiracıya yazılı olarak bir süre verip, bu sürede de ifa etmeme durumunda, sözleşmeyi feshedeceğini bildirebilir. Kiracıya verilecek süre en az on gün, konut ve çatılı işyeri kiralarında ise en az otuz gündür. Bu süre, kiracıya yazılı bildirimin yapıldığı tarihi izleyen günden itibaren işlemeye başlar.” hükmünü içermektedir.
 
@@ -209,9 +239,13 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemele
 
 ## Yargıtay 3. HD 2023/2493 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/960675700)
+
 Kira akdinin sona erme sebeplerinden biri de kiracının temerrüdü olup kira parasının ödenmemesi veya geç ödenmesi durumunda akdin feshinin biçim ve koşulları 6098 sayılı Türk Borçlar Kanunu'nun (6098 sayılı Kanun) 315 inci maddesinde düzenlenmiştir. Buna göre, istenen kira parasının veya yan giderin muaccel (istenebilir) olması ve kira bedeli ile yan giderin verilen sürede ödenmemiş bulunması, ihtarnamede verilen süre içerisinde kira parasının ödenmemesi halinde akdin feshedileceğinin açıkça belirtilmesi gerekir. Kiracıya verilecek süre konut ve çatılı ... yeri kiralarında en az otuz gün, ürün kiralarında en az altmış gün, diğer kira ilişkilerinde ise en az on gündür. Akdin feshi için tek başına bu koşulların bulunması yetmez. Ayrıca bu konuda tahliye talebinin ilama bağlanması gerekir.
 
 ## Yargıtay 3. HD 2023/2473 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/960661800)
 
 … 2. 6098 sayılı Kanun’un 315 inci maddesi hükmü; “Kiracı, kiralananın tesliminden sonra muaccel olan kira bedelini veya yan gideri ödeme borcunu ifa etmezse, kiraya veren kiracıya yazılı olarak bir süre verip, bu sürede de ifa etmeme durumunda, sözleşmeyi feshedeceğini bildirebilir. Kiracıya verilecek süre en az on gün, konut ve çatılı işyeri kiralarında ise en az otuz gündür. Bu süre, kiracıya yazılı bildirimin yapıldığı tarihi izleyen günden itibaren işlemeye başlar.” şeklindedir.
 
@@ -220,6 +254,8 @@ Kira akdinin sona erme sebeplerinden biri de kiracının temerrüdü olup kira p
 3\. Değerlendirme …
 
 ## Yargıtay 3. HD 2023/1092 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/935809700)
 
 … 1. 6098 sayılı Türk Borçlar Kanunu'nun (6098 sayılı Kanun) 315 inci maddesi hükmü; “Kiracı, kiralananın tesliminden sonra muaccel olan kira bedelini veya yan gideri ödeme borcunu ifa etmezse, kiraya veren kiracıya yazılı olarak bir süre verip, bu sürede de ifa etmeme durumunda, sözleşmeyi feshedeceğini bildirebilir. Kiracıya verilecek süre en az on gün, konut ve çatılı işyeri kiralarında ise en az otuz gündür. Bu süre, kiracıya yazılı bildirimin yapıldığı tarihi izleyen günden itibaren işlemeye başlar.” şeklindedir.
 
@@ -231,8 +267,12 @@ Kira akdinin sona erme sebeplerinden biri de kiracının temerrüdü olup kira p
 
 ## Yargıtay 3. HD 2023/37 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/885131500)
+
 Kira sözleşmesinin sona erme sebeplerinden biri de kiracının temerrüdü olup kira parasının ödenmemesi veya geç ödenmesi durumunda sözleşmenin feshinin biçim ve koşulları 6098 sayılı Türk Borçlar Kanun'un 315. maddesinde düzenlenmiştir. Buna göre, istenen kira parasının veya yan giderin muaccel (istenebilir) olması ve kira bedeli ile yan giderin verilen sürede ödenmemiş bulunması, ihtarnamede verilen süre içerisinde kira parasının ödenmemesi halinde akdin feshedileceğinin açıkça belirtilmesi gerekir. Kiracıya verilecek süre konut ve çatılı iş yeri kiralarında en az otuz gün, ürün kiralarında en az altmış gün, diğer kira ilişkilerinde ise en az on gündür. Kiracının cezai şarttan sorumlu tutulabilmesi için akdin idarece feshedilmiş olması tek şart olmayıp, haklı bir feshin de varlığı şarttır. Akdin feshi için tek başına bu koşulların bulunması yetmez. Ayrıca, bu konuda tahliye talebinin ilama bağlanması gerekir. Temerrüt nedeniyle tahliye davası açma koşullarının bulunması durumunda bile mahkeme kararı ile tahliye ilamı alınmadığı sürece akdin sona erdiğinden söz edilemez.
 
 ## Yargıtay 3. HD 2022/7430 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/829453300)
 
 Fesih nedeniyle cezai şart istenebilmesi için; feshin, haklı ve hukuka uygun olması zorunludur. Davacı, sözleşmenin 11. ve 14. maddeleri uyarınca talep ettiği fesih ve cezai şartı; kiracının, kira borcunu ödememesine dayandırmıştır. Kira akdinin sona erme sebeplerinden biri de; kiracının temerrüdü olup, kira parasının ödenmemesi veya geç ödenmesi durumunda akdin feshinin biçim ve koşulları 6098 sayılı Türk Borçlar Kanunu'nun 315. maddesinde düzenlenmiştir. Buna göre, istenen kira parasının veya yan giderin muaccel (istenebilir) olması ve kira bedeli ile yan giderin verilen sürede ödenmemiş bulunması, ihtarnamede verilen süre içerisinde kira parasının ödenmemesi halinde akdin feshedileceğinin açıkça belirtilmesi gerekir. Kiracıya verilecek süre konut ve çatılı iş yeri kiralarında en az otuz gün, ürün kiralarında en az altmış gün, diğer kira ilişkilerinde ise en az on gündür. Akdin feshi için tek başına bu koşulların bulunması yetmez. Ayrıca bu konuda tahliye talebinin ilama bağlanması gerekir.

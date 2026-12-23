@@ -122,6 +122,8 @@ Bu nedenle tahkim itirazına yönelik istinaf sebebinin incelenmesi mümkün gö
 
 ## İstanbul BAM 12. HD 2026/649 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1205052800)
+
 Bu kararın davacılar vekili tarafından temyizi üzerine Yargıtay 11. Hukuk Dairesi'nin 27/04/2023 tarih ve 2021/8626 Esas- 2023/2504 Karar sayılı ilamında; anılan kesin yetki kuralının özel hukuk tüzel kişilerinin, ortaklık veya üyelik ilişkileriyle sınırlı olmak kaydıyla, bir ortağına veya üyesine karşı veya bir ortağın yahut üyenin bu sıfatla diğerlerine karşı açacakları davalar için uygulama yeri bulunmakta olup somut olayda davalı şirket henüz ortaklık sıfatını haiz olmadığından kesin yetki kuralından bahsetmek mümkün olmadığı, bu itibarla davalının tahkim itirazının değerlendirilmesi ve varılacak sonuca göre bir karar verilmesi gerekirken yazılı şekilde hüküm tesisi doğru olmadığı gerekçesiyle hükmün temyiz eden davalı yararına bozulmasına karar verilmiştir.
 
 …
@@ -129,6 +131,8 @@ Bu kararın davacılar vekili tarafından temyizi üzerine Yargıtay 11. Hukuk D
 Davacılar vekilinin istinaf başvurusunun kabulüne, İstanbul 20. Asliye Ticaret Mahkemesi'nin 2020/366 Esas- 2021/164 Karar sayılı 19/02/2021 tarihli kararının, HMK.'nun 353(1)b-2 gereği KALDIRILMASINA;
 
 ## İstanbul BAM 16. HD 2026/469 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1201661000)
 
 Davalı vekili cevap dilekçesinde özetle; Taraflar arasındaki sözleşmede hangi şartların gerçekleşmesi halinde tahkim yoluna başvurulabileceği ve başvuru usulünün nasıl olacağı belirlendiğini, davanın bu şartlar gerçekleşmeden ikame edildiğini, davacının, tahkim itirazından zımnen feragat edildiği ve tahkim iradesinin kesin olmadığına ilişkin beyanlarını kabul etmediklerini savunarak tahkim itirazlarının kabulü ile davanın usulden reddine aksi halde davanın esastan da reddine karar verilmesini talep etmiştir.
 

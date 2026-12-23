@@ -75,6 +75,8 @@ Bu nedenlerle İstinaf Mahkemesinin direnme kararının onanması gerekirken boz
 
 ## Yargıtay HGK 2023/1185 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/984226400)
+
 Davacı vekili; müvekkili ile davalı ... Electronics Inc. arasında “... Güvenlik Sistemi Ürünleri”nin Türkiye’de dağıtımına, pazarlanmasına ilişkin ve münhasırlık esasına dayanan distribütörlük ilişkisi kurulduğunu, distribütörlük ilişkisi çerçevesinde müvekkili şirketin ilgili ürünlerin satış, pazarlama ve dağıtımını üstlendiğini, buna karşılık davalının bu ürünlere ilişkin tedarik, satış sonrası hizmetler, yedek parça temini ve ürünlerle ilgili garanti hizmetlerini sunmayı taahhüt ettiğini, müvekkili şirketin bu ticari ilişkiden kaynaklanan tüm hizmetleri büyük bir başarı ile yerine getirdiğini, ancak güvenlik sistemlerine ilişkin satış sonrası hizmetler ve özellikle yedek parça tedarik yükümlülüğünün davalı tarafından yerine getirilmediğini, buna rağmen müvekkilinin üstlenmiş olduğu yükümlülüklerini ihlâl etmemek için stoklarında bütün hâlde bulunan ve kullanıma hazır ürünleri parçalayarak yedek parça teminini sağlamak zorunda kaldığını, distribütörlük ilişkisinin devam ettiği süre zarfında ürünlerin üreticisi olan davalı tarafından uluslararası bir organizasyon olan ... üyeliğinin farklı bir yan kuruluşu olan ... ... Co.
 
 …

@@ -76,6 +76,8 @@ Bölge Adliye Mahkemesi kararının 6100 sayılı Kanunun 370/1 maddesi uyarınc
 
 ## Yargıtay 9. HD 2024/7420 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1049453800)
+
 Davacı vekili asıl davaya ilişkin dava dilekçesinde; müvekkilinin 2010 yılı Mayıs ayından 30.06.2011 tarihinde kadar davalı ... AŞ nezdinde, bu tarihten sonra da aynı işyerinde ancak diğer davalı ... Radyo ve Televizyon Yayıncılık AŞ nezdinde haber yönetmeni unvanı ile 5953 sayılı Basın Mesleğinde Çalışanlarla Çalıştıranlar Arasındaki Münasebetlerin Tanzimi Hakkında Kanun (5953 sayılı Kanun) hükümlerine tâbi olarak çalıştığını, çalıştığı süre boyunca her iki davalıya da hizmet verdiğini, çalışma süresince hak kazandığı ulusal bayram ve genel tatil ücreti, …
 
 …
@@ -93,6 +95,8 @@ AŞ'nin işçilik alacaklarından sorumluluğunun bulunmadığı; diğer davalı
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 9. HD 2024/7086 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1049347700)
 
 Başvurucu vekili Samsun Bölge Adliye Mahkemesi 8. Hukuk Dairesinin 2023/1905 Esas sayılı dosyasına sunduğu dilekçede; müvekkilinin davalılara ait işyerinde çalıştığını, iş sözleşmesinin davalı işverenlerce 31.10.2019 tarihinde haksız ve geçersiz feshedildiğini, 18.11.2019 tarihinde arabuluculuk başvurusunda bulunmaları üzerine arabuluculuk faaliyetinin 17.12.2019 tarihinde anlaşmama ile sonuçlandığını, davalı işverenler aleyhine Samsun 2. İş Mahkemesinin 2019/757 Esasına kayıtlı olarak açılan işe iade davasında feshin geçersizliğinin tespitine karar verilip bu kararın kesinleştiğini, müvekilinin başvuruya rağmen işe başlatılmaması üzerine iş sözleşmesinin 05.08.2021 tarihinde feshedilmiş sayıldığını, böylece daha önce gerçekleştirilen arabuluculuk faaliyetine ilişkin 17.12.2019 tarihli anlaşmama tutanağını dava dilekçesine eklemek suretiyle ödenmeyen kıdem ve ihbar tazminatı ile yıllık izin ücreti alacaklarının tahsili talebiyle dava açtıklarını, ancak Samsun Bölge Adliye Mahkemesi 8.
 Hukuk Dairesinin 07.12.2023 tarihli ve 2023/1905 Esas, 2023/2016 Karar sayılı kararı ile; söz konusu arabuluculuk anlaşmama tutanağının 31.10.2019 tarihli feshe ilişkin olduğu gerekçesiyle yeniden arabuluculuk başvurusunda bulunulması gerektiğinin kabul edildiğini, bir diğer ifade ile alacak davasında arabuluculuk dava şartının yerine getirilmediği sonucuna varıldığını, oysa Bursa Bölge Adliye Mahkemesi 12. Hukuk Dairesinin 30.05.2023 tarihli ve 2023/1104 Esas, 2023/1386 Karar sayılı; İstanbul Bölge Adliye Mahkemesi 25. Hukuk Dairesinin 15.02.2023 tarihli ve 2022/1583 Esas, 2023/204 Karar sayılı; Sakarya Bölge Adliye Mahkemesi 9. Hukuk Dairesinin 26.04.2022 tarihli ve 2022/811 Esas, 2022/968 Karar sayılı; İstanbul Bölge Adliye Mahkemesi 28. Hukuk Dairesinin 25.05.2023 tarihli ve 2023/1839 Esas, 2023/1439 Karar sayılı kararlarının farklı yönde olduğunu, söz konusu istinaf kararlarında işe iade davasından sonra açılan alacak davası için ikinci kez arabuluculuğa başvurulmasına gerek bulunmadığı yönünde görüş belirtildiğini ileri sürerek Samsun Bölge Adliye Mahkemesi 8.
@@ -112,6 +116,8 @@ Hukuk Dairesinin 07.12.2023 tarihli ve 2023/1905 Esas, 2023/2016 Karar sayılı 
 
 ## Yargıtay 9. HD 2023/19752 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1117884900)
+
 İlk Derece Mahkemesince bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın reddine karar verilmiştir.
 
 …
@@ -128,9 +134,13 @@ Temyiz olunan İlk Derece Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 5. HD 2023/8115 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/943148600)
+
 İş güvencesine yönelik hükümler dışında, İş Kanunu'nda işçilik alacakları ile ilgili olarak tahkim yoluna gidilmesine yönelik bir düzenleme olmadığından, antrenör veya teknik direktör ile işveren arasındaki uyuşmazlıkların çözümü için, bu kişilerin bağlı bulundukları federasyonun yönetmelik veya genelgelerinde özel hukuk veya tahkim kurulunun öngörülmesi iş mahkemesinin görevini ortadan kaldırmaz. Gerek özel hakem, gerekse genel mahkemelerde görülen sporcu ile kulübü arasındaki alacaklara ilişkin uyuşmazlıklarda, 4857 sayılı Kanun hükümlerinin uygulanması olanağı bulunmamaktadır. Ancak antrenör, teknik direktör, idareci, masör ve benzeri elemanlar ile kulüpleri arasında çıkan uyuşmazlıklarda, özel yasal düzenlemeler dışında İş Kanunu hükümlerinin uygulanmasına engel bir durum bulunmamaktadır.
 
 ## Yargıtay 11. HD 2022/9097 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/859180600)
 
 Davacı vekili, müvekkili şirketin 09/10/2006 tarihli "Hisse Alım ve Satım Sözleşmesi" ile ... Dayanaklı Tüketim Malları San.A.Ş.'nin hisselerinin tamamını davalılardan satın aldığını, hisse alım ve satım sözleşmesinin 2.3.i maddesinde satıcıların taahhütleri (tazminat yükümlülüğü) düzenlendiğini, buna göre "..imza tarihinden önceki döneme ilişkin ve mizanda yer almayan borç ve yükümlülükleri ile imza tarihinden önceki bir tarihte hukuki nedeni ortaya çıkmış davalardan kaynaklanan yükümlülüklerden dolayı sorumlu olacaktır.
 
@@ -147,6 +157,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz isteminin red
 …
 
 ## Yargıtay 9. HD 2017/14609 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/373076600)
 
 Davacı vekili, davacının 03/04/2015 - 03/10/2015 tarihleri arasında çalıştığını, iş akdinin 03/10/2015 tarihinde geçersiz olarak feshedildiğini, fesih sebebinin açık ve kesin olarak belirtilmediğini iddia ederek; feshin geçersizliğinin tespiti ile davacının işe iadesine, işe başlatmama halinde ödenmesi gereken tazminat ile boşta geçen süre ücretinin belirlenmesini, yargılama giderlerinin ve vekalet ücretinin davalı üzerinde bırakılmasını talep etmiştir.
 
@@ -178,6 +190,8 @@ Temyiz olunan kararın, yukarıda yazılı sebepten dolayı BOZULMASINA …
 
 ## Yargıtay 15. HD 2017/2981 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/366633200)
+
 Davacı, anılan protokol uyarınca yapılan kesin hakediş hesaplamaları neticesinde oluştuğunu iddia ettiği alacakları ve vade farkının ödenmemesi üzerine davacı iş sahibi aleyhine yaptığı ilâmsız icra takibine itiraz üzerine itirazın iptâli takibin devamı ve inkâr tazminatı talepli eldeki davayı açmıştır.
 
 Bu durumda mahkemece, davalının 08.05.2013 tarihli sözleşmeyi feshetmesinden sonra tarafların imzaladıkları 01.03.2014 tarihli sözleşme ile gerçekleştirilen imalat bedelleri ve fiyat farklarının ne şekilde ödeneceği kararlaştırıldığı, davacının talebinin feshedilen sözleşmeye dayalı değil, geçerli olarak düzenlenmış protokole dayalı olduğu ve protokolde açıkça bu taahhüdün daha önceki beyan ve anlaşmaları geçersiz kıldığı kabul edildiği, protokolde sadece işçi ve taşeronların proje sahasında yapacakları eylem, gösteri ve toplantılar için tahkim şartı konulmuş olup protokolde ödenmesi kararlaştırılan imalât bedeli ve vade farkı ile ilgili tahkim şartı ve ayrıca tahkim sözleşmesi bulunmadığı, feshedilen 08.05.2013 tarihli sözleşmedeki tahkim şartının protokolun uygulanmasıyla ilgili ortaya çıkan bu uyuşmazlıkta geçerli sayılması ve uygulanması mümkün olmadığından tahkim ilk itirazı reddedilip işin esası incelendikten sonra sonucuna uygun bir karar verilmesi gerekirken, yanlış değerlendirme ile davanın görevsizlik nedeniyle usulden reddi doğru olmamış, kararın bozulması gerekmiştir.
@@ -185,6 +199,8 @@ Bu durumda mahkemece, davalının 08.05.2013 tarihli sözleşmeyi feshetmesinden
 SONUÇ: Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile kararın davacı yararına BOZULMASINA …
 
 ## Yargıtay 22. HD 2016/21049 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/285437000)
 
 DAVA : Davacı, kıdem tazminatı, bakiye ihbar tazminatı, fazla mesai ile ulusal bayram ve genel tatil ücreti alacaklarının ödetilmesine karar verilmesini istemiştir.
 
@@ -203,6 +219,8 @@ Somut olayda, özel hakem şartını içeren belirsiz süreli iş sözleşmesi 1
 SONUÇ: Hükmün yukarıda açıklanan sebeplerden BOZULMASINA …
 
 ## Yargıtay 22. HD 2016/17467 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/219509400)
 
 DAVA : Davacı, icra takibine yapılan itirazın iptaline ve icra inkar tazminatının ödetilmesine karar verilmesini istemiştir.
 

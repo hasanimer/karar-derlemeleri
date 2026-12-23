@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İzmir BAM 11. HD 2024/1054 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1035246000)
+
 DAVA : Davacı vekili, davacı ile ... Şirketi ve ... Şirketi'nin taraf olduğu 06.12.2022 tarihinde "... Şirketi'ndeki hisselerin %100'ünün Satışıyla İlgili Hisse Satış ve Alım Sözleşmesi'ne dair 2 numaralı yan sözleşmenin baskı, tehdit, şantaj ve korkutma ile imzalatıldığını, bu sözleşmenin davacının gerçek iradesini yansıtmadığını, iradenin sakatlandığını, sözleşmenin imzalanmasından sonra hastaneye giderek tedavi olan davacının sağlığına kavuştuktan sonra suç duyurusunda bulunup 12/12/2022 tarihinde 2 numaralı yan sözleşmenin geçersiz olduğunu ve ana sözleşmenin geçerliliğini sürdürdüğünü ihtar ile bildirdiğini, iptalini istedikleri sözleşmede davacıya önceden makul bir süre tanınmadığını, davalı şirket gibi iş hacmi bu denli büyük olan şirketlerin öngörüşme, …
 
 …
@@ -43,6 +45,8 @@ Davacının istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddes
 
 ## İstanbul BAM 14. HD 2024/322 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1042793100)
+
 Davalı vekili, savunmasında özetle; ... ve ... isimli iki ayrı gemiye ilişkin hakem kararlarının farklı yargılamalar sonucunda verilmesi, aralarında iki yıl gibi bir sürenin olması sebebiyle HMK'nın 167. maddesine göre davaların ayrılması gerektiğini, taraflar arasında MÖHUK'un 62.maddesi uyarınca yapılmış geçerli bir tahkim sözleşmesi bulunmadığını, müvekkilinin hakem seçiminden usulüne uygun olarak haberdar edilmediğini ve bu şekilde savunma hakkının ihlal edildiğini, ayrıca müvekkiline nihai hakem kararlarının tebliğ edilmediğini, müvekkili şirketin hakem önünde usulüne uygun olarak temsil edilemediğini, hakem tarafından yapılan işlemlerin de sonradan kabul edilmediğini savunarak, davanın reddini istemiştir.İlk derece mahkemesinin 05.02.2020 tarihli duruşmasında verilen ara kararı ile hakem kararlarının farklı gemi kira sözleşmelerinden kaynaklanması ve farklı gemilere ilişkin olması nedeniyle HMK'nın 167.maddesi uyarınca 03.08.2015 tarihli hakem kararına ilişkin davanın ayrılmasına, bu davanın 03.07.2013 tarihli hakem kararı yönünden yürütülmesine karar verilmiştir.
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ İlk Derece Mahkemesince yapılan yargılama sonucunda;
@@ -59,6 +63,8 @@ Davalı vekili genel olarak, tenfize konu hakem kararının usulüne uygun şeki
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-HMK'nın 353/1.b.1. maddesi uyarınca, davalı vekilinin istinaf başvurusunun esastan reddine …
 
 ## Ankara BAM 31. HD 2024/217 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/998702700)
 
 Davacı vekili, müvekkilinin 09/08/2018 tarihinde Milletlerarası Ticaret Odası Milletlerarası Tahkim Divanı (ICC) nezdinde 23860/FS dava numarası ile davalılar aleyhine alacak davası açtığını, uluslararası hukuka, …
 
@@ -81,6 +87,8 @@ Yabancı hakem kararlarının Türkiye’de icra edilebilmesi, tenfiz prosedür�
 Davalılar vekillerinin istinaf başvurularının HMK'nın 353/1-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İzmir BAM 14. HD 2022/1532 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/831601600)
 
 İlk derece mahkemesinin 03.06.2022 tarih ve 2022/119 Esas, 2022/545 Karar sayılı kararı ile özetle; ''...Davanın kabulüne, Çin Uluslararası Ekonomi ve Ticari Tahkim Heyeti’nin P20130375 numaralı davada davalı şirket hakkında verdiği (2015) CIETAC-BJ 1435 numaralı ve 23/12/2015 tarihli kararın tenfizine'' dair karar verilmiştir.
 

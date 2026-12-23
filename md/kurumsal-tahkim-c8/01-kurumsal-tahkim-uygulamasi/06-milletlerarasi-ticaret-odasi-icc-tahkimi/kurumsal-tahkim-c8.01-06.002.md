@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2024/2189 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1082750300)
+
 Davacı vekili dava dilekçesinde; taraflar arasındaki işlem anlaşmalarına göre, sözleşme eki şeklinde teminat maksatlı tanzim edilmiş 21.12.2017 keşide tarihli 436.660 (dörtyüzotuzaltıbinaltıyüzaltmış) euro tutarlı ve 21.12.2017 keşide tarihli 236.340,00 euro tutarlı bonoların, kamu düzenine ilişkin ve tarafların üzerinde serbestçe tasarrufta bulunamayacakları kambiyo vasfına yönelik olarak; sözleşme eki yapılmış olmakla illetten mücerret olma ve emre yazılı olma koşullarını ihtiva etmediklerinden kambiyo vasfını taşımadıklarının, bu itibarla bonoların açık sözleşme hükümlerine göre ödeme tarihlerinin işlem sözleşmeleriyle belirlenen 31.12.2024 tarihi olduğunun tespitine karar verilmesi gerektiğini ileri sürerek taraflar arasındaki işlem anlaşmalarına göre, sözleşme eki şeklinde teminat maksatlı tanzim edilmiş 21.12.2017 keşide tarihli 436.660 (dörtyüzotuzaltıbinaltıyüzaltmış) euro tutarlı ve 21.12.2017 keşide tarihli 236.340,00 euro tutarlı bonoların, unsurları yasal düzenleme ile kamu düzenine ilişkin ve emredici şekilde belirlenmiş, tarafların üzerinde serbestçe tasarrufta bulunamayacakları kambiyo vasfına yönelik olarak; bonoların sözleşme eki yapılarak illetten mücerret olma ve
 emre yazılı olma koşullarını kaybetmiş olmalarından ötürü kambiyo vasfını taşımadıklarının, bu itibarla bonoların açık sözleşme hükümlerine göre ödeme tarihlerinin işlem sözleşmeleriyle belirlenen 31.12.2024 tarihi olduğunun tespitine karar verilmesini talep etmiştir.
 
@@ -42,6 +44,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 i
 
 ## Yargıtay 11. HD 2023/4366 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/956334700)
+
 Davalı vekili cevap dilekçesinde; davacıların, tahkim yargılaması sürecinde hakemin şahsına ve niteliklerine yönelik herhangi bir itirazda bulunmadıklarını ve hakem seçimine ilişkin kararın kesinleştiğini, davacı yanın iddia ettiği gibi taraflar arasında çerçeve niteliğinde bir tek satıcılık sözleşmesi ve bu sözleşmeden bağımsız birel satış sözleşmeleri bulunmadığını, sadece tek satıcılık sözleşmesi bulunduğunu, ticari ilişkinin bu sözleşme tahtında kurulup sürdürüldüğünü ve uyuşmazlığın da münhasıran bu sözleşmeden kaynaklandığını, taraflar arasındaki uyuşmazlığın sınırlarının, tahkim şartının ve yargılama sürecinde dair sair hususların tek hakem tarafından tanzim edilen ve taraflarca imzalanan görev belgesiyle belirlendiğini, davacıların tahkim yargılaması sürecinde bu belgeye ilişkin olarak da herhangi bir şekilde itirazda bulunmadıklarını, davacılarca iptal sebebi olarak ileri sürülen diğer hususların ise uyuşmazlığın esasına ilişkin olup işbu iptal davasında değerlendirilemeyeceğini savunarak davanın reddini istemiştir.
 
 …
@@ -54,6 +58,8 @@ dolayısıyla iptal davasında hakemle ilgili bir red sebebinin ileri sürüleme
 Davacılar vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 11. HD 2023/3532 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1111865100)
 
 Davacı vekili dava dilekçesinde özetle, müvekkili ile davalılar arasında görülen tahkim davasında verilen kararın 6100 sayılı Hukuk Muhakemeleri Kanunu'nun (6100 sayılı Kanun) 439 uncu maddesi ve ilgili diğer maddeleri gereğince iptali gerektiğini ileri sürmüştür …
 
@@ -71,6 +77,8 @@ Davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usu
 
 ## Yargıtay 11. HD 2023/3529 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/933341600)
+
 Davacı vekili asıl davada dava dilekçesinde; müvekkili şirketin 105688129 numaralı poliçe ile ... Elektrik Üretim A.Ş. lehine Çine Aydın'da bulunan türbini makine kırılmasına karşı sigortaladığını, hasara konu makinede kanat kopması yaşandığını, bu durumun gizli ayıp olduğunu, hasar dosyası için ödenen bedelin rücusu için başlatılan icra takibine davalıların haksız olarak itiraz ettiğini ileri sürerek itirazın iptalini ve icra inkâr tazminatı talep etmiştir.
 
 …
@@ -87,6 +95,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 i
 
 ## Yargıtay 3. HD 2023/1009 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/964413600)
+
 1\.
 
 …
@@ -100,6 +110,8 @@ prensibine dayanan kurallara, medeni toplulukların müştereken benimsedikleri 
 Temyiz olunan Bölge Adliye Mahkemesi kararının davalı yararına BOZULMASINA …
 
 ## Yargıtay 11. HD 2023/513 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/899834300)
 
 Davacılar vekili dava dilekçesinde; davalı şirketin... 2.
 
@@ -117,6 +129,8 @@ gerekçesi yönünden kabulüne, öteki istinaf sebeplerinin reddine, İlk Derec
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2022/9061 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/868133400)
 
 Davacı vekili, müvekkili şirketin Mayıs 2004’ten bu yana davalı şirket ürünlerini Türkiye Bölgesi ile sınırlı olmak kaydıyla “münhasıran yetkiyle” distribütör olarak satmak şeklinde ticari ilişkisi bulunduğunu, son zamanlarda davalıdan satın alınarak müşterilerine satılan pompalarda arızalara yönelik sayısız şikayet ve ayıp bildirimi aldığını, davalının gizli ayıplı mal satmaya devam ettiğini, ticari ilişkinin haklı nedenlerle feshedildiğini, sürekli arıza yapan ve arızaları davalı tarafından giderilmeyen uzaktan kumanda ve alıcı (reciever) arızaları aşırı ısınma (hararet) sorunlarının müvekkilinin 5 yıl boyunca uğradığı zarar tazmin edilmeksizin sadece teknik açıdan ve kısmi şekilde çözüme kavuşturulan “Pumping Piston” (Pompalama Pistonu) arızalarının fazla gürültülü çalışma ve titreme sorunlarının ortaya çıkmasına neden olduğunu, müvekkiline zararların karşılanmasına yönelik taleplere ilişkin mutabakata rağmen ödeme yapılmadığını, ayıbın bilirkişi raporu ile tespit edildiğini, Bakırköy 2. Sulh Hukuk Mahkemesi’nin 2016/71 D.
 İş sayılı dosyası ile davalının Yeşilköy CNR Expo Fuar Merkezi’nde düzenlenen Ankomak 2016 Uluslararası İş Makine ve İnşaat Teknolojileri Fuarı’nda Stetter marka beton mikserlerinin Beta İş Mak. San. ve Tic. Ltd.
@@ -139,6 +153,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davacının temyiz isteminin kabulü i
 
 ## Yargıtay 11. HD 2022/8276 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/868479700)
+
 Bölge Adliye Mahkemesince, ilk derece mahkemesi sıfatıyla yapılan yargılama, iddia, savunma ve tüm dosya kapsamına göre, davacının imzaladığı Şahsi Garanti Anlaşmasının Süresinin Uzatılması başlıklı belgenin 5. maddesinde “Şahsi garanti anlaşmasının 16. maddesi aşağıdaki şekilde değiştirilmiştir. Bu sözleşmeden doğan ya da bu sözleşme ile ilgili olarak tüm ihtilaflar Milletlerarası Ticaret Odası (ICC) Tahkim Kuralları uyarınca, bu kurallara göre atanan bir veya birden fazla hakem tarafından çözümlenir. Tahkim Yeri İstanbul, Türkiye'dir.
 Yargılamanın dili İngilizcedir” hükmüne yer verildiğini, tahkim düzenlemesinin davalı bankanın davacı ile paylaştığı uzatma taslağına dahil edildiği, şahsi garanti anlaşmasının süresinin uzatılması başlıklı tahkim düzenlemesinin yer aldığı süre uzatım belgesinin 15.03.2020 tarihinde davacı yanca imzalandığı, tahkim düzenlemesini içeren belgenin imzalanmış elektronik halinin 15.03.2020 tarihinde ve ardından da orjinalinin 18.03.2020 tarihinde davalı (temlik eden) bankaya iletildiği, tahkim sözleşmesini içerir belgenin MTK’nın 4/2. maddesi uyarınca değiş-tokuş edildiği, bu hali ile tahkim anlaşmasının geçerli olduğu, tahkim anlaşmasının esası yönünden bağlantılı Alman Hukukunun usulen uygulanmasında MTK’ya aykırılık görülmediği, hakemin, itirazın iptaline ve icra inkar tazminatına hükmetme yetkisi ve vekalet ücretine ilişkin kısmın iptal edilmesi gerektiği yönündeki iptal sebeplerinin kamu düzenine aykırılık teşkil etmediği, hakemin alacak miktarını ispatlaması için davalıya yardım etmesinin hakemin tarafsızlığına aykırı olduğu yönünde tahkim yargılaması sırasında itiraz olmadığı gibi delil de bulunmadığı, uyuşmazlığın niteliği itibariyle Türk hukukuna göre tahkime elverişli olduğu,
 4686 sayılı MTK 15/2-a m. kapsamında iptal nedeninin söz konusu olmadığı, iptal davasında ancak uluslararası hukuk kuralları uyarınca esasa ilişkin olarak yanlış ülke hukukunun uygulanmış olması halinin kamu düzenine ilişkinliği sebebiyle incelenebileceği, yanlış hukukun uygulanması söz konusu olmadığından, davacının bu yöne ilişkin iptal talebinin yerinde görülmediği, re'sen incelenmesi gereken kamu düzenine aykırılık ve tahkime elverişli olmama hali bulunmadığı gibi, davacının ileri sürdüğü iptal sebeplerinin 4686 sayılı MTK’nun 15. maddesinde belirtilen sebepler arasında yer almadığı, davanın esasına yönelik olduğu, iptal davası nedenleri dışında kaldığı gerekçesiyle davanın reddine karar verilmiştir.
@@ -148,6 +164,8 @@ Yargılamanın dili İngilizcedir” hükmüne yer verildiğini, tahkim düzenle
 SONUÇ: Yukarda açıklanan nedenlerle, davacı vekilinin temyiz isteminin reddi ile Bölge Adliye Mahkemesince verilen kararın ONANMASINA …
 
 ## Yargıtay 11. HD 2022/6134 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/838267600)
 
 Davacı vekili; müvekkili ile davalılarla arasında görülen tahkim davasında verilen kararın 6100 sayılı HMK'nın 439. maddesi ve ilgili diğer maddeleri gereğince iptali gerektiğini ileri sürmüş, tahkim süresi sona erdikten sonra verildiğini, tahkim süresinin uzatılmasına ilişkin ...'in talebinin mahkeme tarafından reddedilmesinden ve dolayısıyla tahkim yargılamasının sona ererek hakem heyetinin yetkisinin ortadan kalkmasından sonra verilen çoğunluk kararının HMK 439/2-c maddesi gereğince iptali gerektiğini, ayrıca dava dilekçesinde yazılı diğer hususlar yönünden de kararın iptal edilmesi gerektiğini ileri sürmüştür.
 
@@ -165,6 +183,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davalılar vekilinin temyizi itirazın�
 
 ## Yargıtay 11. HD 2022/4959 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/794823400)
+
 Milletlerarası Ticaret Odası (ICC) Hakem Heyetince verilen 07.04.2021 gün ve 24284/AYZ sayılı kararın iptali istemi ile İlk Derece Mahkemesi sıfatıyla Bölge Adliye Mahkemesine açılan davanın yargılaması sonucunda davanın reddine ilişkin verilen 06.12.2021 gün ve 2021/1-2021/1 sayılı karar, yasal sürede duruşmalı olarak davacılar vekilince temyiz edilmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, duruşma için belirlenen 14.06.2022 günü hazır bulunan davacılar vekili Av. ... ile davalı vekili Av. ... dinlenildikten sonra duruşmalı işlerin yoğunluğu ve süre darlığından ötürü işin incelenerek karara bağlanması ileriye bırakıldı. Tetkik Hakimi ... tarafından düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, duruşma tutanakları ve tüm belgeler okunup incelendikten sonra işin gereği görüşülüp, düşünüldü:
 
 …
@@ -172,6 +192,8 @@ Milletlerarası Ticaret Odası (ICC) Hakem Heyetince verilen 07.04.2021 gün ve 
 SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacılar vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 11. HD 2022/4726 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/794727200)
 
 Milletlerarası Ticaret Odası ICC Hakem Heyeti'nin 04.02.2016 gün ve 20037/AGF/ZF sayılı kararın iptali istemi ile İlk Derece Mahkemesi sıfatıyla Bölge Adliye Mahkemesine açılan davanın yargılaması sonucunda davanın reddine ilişkin verilen 08.09.2021 gün ve 2021/4-2021/3 sayılı karar, yasal sürede davacılar vekilince temyiz edilmiş olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçeler, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
 
@@ -185,6 +207,8 @@ SONUÇ: Yukarda açıklanan nedenlerle, davacılar vekilinin temyiz isteminin re
 
 ## Yargıtay 6. HD 2022/4699 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/839164900)
+
 Taraflar arasında imzalanan sözleşmenin 17. maddesinde yer alan tahkim şartı ile uyuşmazlıkların, Uluslararası Ticaret Odasının tahkim kurallarına uygun olarak atanan bir ya da birden fazla hakem tarafından tahkim ile karara bağlanacağı, tahkim yerinin Cenevre/İsviçre olduğu belirtilmiş ise de, Milletlerarası Tahkim Kanununun 1. ve 6. maddeleri dikkate alındığında, ilk derece mahkemesince ihtiyati tedbir talebinin değerlendirilmesi ve talep hakkında karar verilmesi yasal düzenlemeye uygundur.
 
 …
@@ -194,6 +218,8 @@ Yukarıda belirtilen yasal düzenlemeler ile, Türk mahkemeleri tarafından veri
 Kıyas yolu ile HMK'nun ilgili hükümlerinin somut olay yönünden uygulanmasının imkanı yoktur. Ayrıca Türk mahkemelerince verilen bir kararın, yabancı hakem heyetince kaldırılmasının kabul edilmesi, Türk mahkemelerinin karar verme yetkisine müdahale imkanı tanınması niteliğindedir. İlk derece mahkemesinin, ihtiyati tedbir kararına yapılan itirazın asıl uyuşmazlığın görüldüğü Milletlerarası Ticaret Odası (ICC) Uluslararası Tahkim Mahkemesi'nin (International Court Of Arbitration) 25466/GR No'lu dosyasından değerlendirilmesi gerektiği yönündeki kararı yerinde olmayıp, itirazın ilk derece mahkemesince değerlendirilerek karara bağlanması gerekmektedir. " şeklinde karar verilmiş ve verilen bu kararın, itirazın karardan sonra hakeme başvurmuş olsa bile ihtiyati tedbir kararını veren İstanbul 18. ATM ince değerlendirilmesi gerektiği cihetiyle ilk derece mahkemesi kararı kaldırılmıştır.
 
 ## Yargıtay 11. HD 2022/4305 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/791216000)
 
 Davacı vekili, müvekkili tarafından Rusya'da bulunan Frucy's vami LCC firması ile yapılan anlaşma gereğince 84.000kg taze çileğin nakliyesi için davalı ... şirketince düzenlenen ... numaralı ICC All Risk (A) Geniş Kapsamlı Nakliyat Emtia Sigorta Poliçes'ne bağlı olarak 4 kamyon sevkiyatı için ek dört nakliyat sigorta poliçesi düzenlendiğini, kamyon başına teminat limitinin 100.000USD olduğunu, CMR konşimento üzerine emtianın +2 derecede taşınması şartının dercedildiğini, kamyonların kazaya maruz kalmadan Edirne-Moskova arasında taşıma işlemini tamamladığını, ancak varış noktasında taze çileklerin kullanım ve satış özelliğini kaybettiğini, emtia 4 tır ile aşındığından müvekkilinin davalıya müracaatta bulunduğunu, ancak ödeme yapılmadığını, müvekkilinin hasar tespiti yaptırdığını ve alınan survey raporunda; casus ısı kaydediciden alınan ısı kayıt dökümlerine göre emtianın olması gerektiği gibi +2 derecede taşınmadığının, ısının +5 dereceye kadar çıktığının ve bu yüksek sıcaklıkların 24 saati geçen sürelerle devam ettiğinin belirlendiğini, ayrıca davalı ... şirketinin hasar dosyası kapsamında alınan ekspertiz raporunda da; sözkonusu hasarın muhtemel araç soğutucusundaki bir arıza
 sebebiyle gerçekleştiğinin kabul edildiğini ileri sürerek, fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik her poliçe ve taşımaya ilişkin 25.000TL olmak üzere 100.000TL'nin hasar tarihinden itibaren işleyecek reeskont faizi, yargılama giderleri ve vekalet ücreti ile birlikte ödenmesini talep ve dava etmiştir.

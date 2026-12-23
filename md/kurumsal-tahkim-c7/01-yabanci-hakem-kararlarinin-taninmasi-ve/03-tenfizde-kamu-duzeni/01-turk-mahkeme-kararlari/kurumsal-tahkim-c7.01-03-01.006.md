@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Adana BAM 9. HD 2025/1862 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1174279800)
+
 Davalı vekili cevap dilekçesinde özetle;
 Yabancı hakem kararının tenfizinde nispi harç alınması gerektiğini, dava konusu yabancı hakem kararının belirli bir alacağın tahsiline yönelik olduğundan davanın nispi harca tabi olması gerektiğini Yargıtay'ın bu yönde kararları mevcut olduğunu, taraflar farasındaki tahkim şartının geçersiz olduğunu, New York sözleşmsinin anılı maddesi uygulanacak olursa, taraflar arasında 30.000 MT (+/-%10) Ukrayna menşeili pro buğday emtiasının alımı hususunda bir satım sözleşmesi akdedildiği iddia edildiğini ancak taraflara kabul edilen bir satım sözleşmesininmevcut olmadığını, tarafların sözleşme öncesinde şartlar üzerinde görüştüğünü ve bu kapsamda elektronik posta yolu ile iletişim kurulduğunu, bu yazışmaların bir sözleşme olarak adlandırılmasının mümkün olmadığını, bir an için taraflar arasındaki satım sözleşmesinin varlığı kabul edilmesi halinde Türk bir şirket ile başka bir türk şirketi arasında akdedilen bir sözleşmenin en az bir nüshasının Türkçe olması zorunluğunun mevcut olduğunu, tek metin ve İngilizce olarak düzenlenen bu sözleşme 805 sayılı kanuna aykırılık teşkil ettiğini, tahkim şartı tahkim iradesinin açık olmaması sebebi ile de geçersiz sayıldığını, ihtiyati haciz koşullarının
 oluşmadığından talebin reddini istediklerini belirterek davanın reddine, yargılama masraflarının karşı tarafa bırakılmasını talep etmiştir.
@@ -38,6 +40,8 @@ Somut olayda tenfiz istemi yönünden kamu düzenine bir aykırılık bulunmadı
 
 ## Samsun BAM 3. HD 2025/1825 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184246100)
+
 Davacı vekilinin 30/08/2024 tarihli dava dilekçesinde özetle; davalı ile 09/10/2019 tarihli İnşaat ve Tünel İşleri Hidromekanik Tedarik HES Kuyuma/ Türkiye Ana sözleşmesi kapsamında eserin tamamlanarak teslim edildiği, kesilen faturalara yasal 8 günlük süre içerisinde ve sonrasında itiraz edilmediği, borcun ödenmemesi üzerine Samsun 6.noterliğinin 29/06/2021 tarihli ihtarnamenin keşide edildiğini, bunun üzerine davalı tarafın iade faturası düzenleyerek müvekkiline tebliğ ettiğini, müvekkilinin de iade faturasına noter kanalıyla itiraz ederek kabul etmediğini, davalı hakkında Vezirköprü icra müdürlüğünün .... esas sayılı dosya ile "iflas yolu ile adi takip" başlattığını, davalı takibe karşı itiraz ederek takibi durduğunu, işin DSİ genel müdürlüğü tarafından 23/10/2020 tarihinde geçici kabulünün yapıldığını, ....arafından 30/10/2020 tarihli tutanakla enerjiye uygun olduğunun onaylandığını, eksik ve ayıplı ifa iddiasının gerçeği yansıtmadığı gibi süresi içerisinde bildirilen eksik ve ayıpların tamamlandığını, esasen davalının sözleşmeyi feshetmediğini, müvekkili nam ve hesabına işlerin ikmalini sağlamadığını, patlayan boru sebebiyle müvekkilinin sorumluluğunun olmadığını, bu süreçte
 üretim kaybının olmadığını, takibe konu alacağın daha önce itirazın iptali davasına konu olduğunu, İstanbul Anadolu 3.asliye ticaret mahkemesinin .... sayılı dosyasında usulden red kararı verildiğini sonrasında hakem mahkemesince de yetkisizlik kararı verildiğini, bu davanın dayanağının yargıtay hukuk genel kurulunun .... esas .... karar sayılı ilamı olduğunu, bu karara göre tahkim sözleşmesinin bulunmasına rağmen iflas yoluyla ilamsız takip yapılmasını mümkün olduğunu beyanla Vezirköprü icra müdürlüğünün.... esas sayılı dosyasında davalının itirazının kaldırılarak depo kararı verilmesini ve gereği yerine getirilmez ise iflasına karar verilmesini talep ve dava ettiği anlaşılmıştır.
 
@@ -46,6 +50,8 @@ Davacı vekilinin 30/08/2024 tarihli dava dilekçesinde özetle; davalı ile 09/
 HMK 408 maddesine göre taşınmaz mallar üzerindeki ayni haklardan veya iki tarafın iradelerine tabi olmayan işlerden kaynaklanan uyuşmazlıklar tahkim elverişli değildir. Tahkimin unsurları olarak; hakemlerin uyuşmazlığı çözüme kavuşturmada görevli olması, hakemlerin yapmış oldukları yargısal faaliyetin taraflar arasında akdedilmiş bir sözleşmeye dayanması ve tahkimin özel bir yargılama usulü olması sayılabilir. Tahkime elverişliliğin belirlenmesindeki ölçüt uyuşmazlığın kaynaklandığı hukuki ilişkinin tarafların iradesine tabi olmayan işler arasında yer alıp almadığıdır. Tarafların iradesine tabi olmayan işler ise üzerinde anlaşmak suretiyle serbestçe tasarrufta bulunamayacakları kabul veya sulh yoluyla sona erdirilemeyecek kamu düzenine ilişkin uyuşmazlıklardır.
 
 ## İstanbul BAM 12. HD 2025/1817 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183793600)
 
 Dava; yabancı mahkeme kararının tenfizi istemine ilişkindir.
 
@@ -61,6 +67,8 @@ Davalı vekilinin istinaf başvurusunun HMK'nun 353(1)b-1 maddesi uyarınca ESAS
 
 ## İstanbul BAM 12. HD 2025/1312 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1166208600)
+
 GEREKÇE: Dava, yabancı mahkeme kararının tenfizi istemine ilişkindir. 5718 sayılı MÖHUK'un 54. maddesine göre yabancı mahkeme kararının tenfizine karar verilebilmesi için; Türkiye Cumhuriyeti ile ilamın verildiği devlet arasında karşılıklılık esasına dayanan bir anlaşma yahut o devlette Türk mahkemelerinden verilmiş ilâmların tenfizini mümkün kılan bir kanun hükmünün veya fiilî uygulamanın bulunması, ilamın Türk mahkemelerinin münhasır yetkisine girmeyen bir konuda verilmiş olması veya davalının itiraz etmesi şartıyla ilamın dava konusu veya taraflarla gerçek bir ilişkisi bulunmadığı halde kendisine yetki tanıyan bir devlet mahkemesince verilmiş olmaması, hükmün kamu düzenine açıkça aykırı bulunmaması, o yer kanunları uyarınca, kendisine karşı tenfiz istenen kişinin hükmü veren mahkemeye usulüne uygun bir şekilde çağrılmamış veya o mahkemede temsil edilmemiş yahut bu kanunlara aykırı bir şekilde gıyabında veya yokluğunda hüküm verilmiş ve bu kişinin kişinin yukarıdaki hususlardan birine dayanarak tenfiz istemine karşı Türk mahkemesine itiraz etmemiş olması koşullarının varlığı gerekmektedir.
 Buna karşılık, MÖHUK’da kabul edilen sisteme göre, tenfiz hakimince yabancı mahkeme kararı esastan incelenemez ve hukuka uygunluğu denetlenemez Davalı vekilinin ilamın zamanaşımına uğradığına ilişkin istinaf nedeni dışında ki tüm istinaf nedenleri Dairemizin 23.05.2024 tarihli ilamında incelenmiş ve yerinde görülmemiştir. İlamın zamanaşımına uğradığı yönünde ki istinaf nedeni ise Bürgesliches Gesetzbuch (Alman Medeni Kanunu) 197 maddede sayılan istisnai hallerde zamanaşımının 30 yıl olduğunu; madde 197/3 e göre kesinleşmiş alacakların, sadece kesinleşen ilamların değil hakem kararlarının, icra emirlerinin ve masrafların da bu kapsamda kesinleşmiş alacak olarak 30 yıllık zamanaşımına tabi olduğunun düezenlenmesi karşısında yerinde bulunmamıştır.Almanya ile karşılıklılığın bulunduğu, yargılamada davalının kendisini vekille temsil ettirdiği, savunma hakkını kullandığı, kararların kesinleştiği, kararının münhasıran Türk Mahkemelerinin yetkisine giren bir konuda verilmediği,kararlarda kamu düzenine aykırılık olmadığı, tenfiz koşullarının mevcut olduğu sonuucuna varılmıştır.
 Açıklanan nedenlerle; kesinleşmiş yabancı mahkeme kararının tenfizine hiç bir engel bulunmadığı belirlenmekle; davalı vekilinin istinaf nedenleri yerinde bulunmamış istinaf başvurusunun esastan reddine karar verilmiştir.
@@ -68,6 +76,8 @@ Açıklanan nedenlerle; kesinleşmiş yabancı mahkeme kararının tenfizine hi�
 HÜKÜM:Yukarıda açıklanan nedenlerle: Davalı vekilinin istinaf başvurusunun HMK'nun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Kayseri BAM 6. HD 2025/1298 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1156287800)
 
 Davacı vekili dava dilekçesinde özetle; Müvekkili şirket ile tedarikçi davalı şirket arasında 17/07/2019 tarihli ... numaralı sözleşmenin akdedildiğini, müvekkilinin sözleşme doğrultusunda 1.997.169,21 Euro tutarında ödeme yaptığını, ancak davalının mal tesliminden kaçındığını bunun üzerine Moskova Tahkim Mahkemesi'ne başvurulduğunu ve Moskova Tahkim Mahkemesi'nin A-41-100183/22 dosya numaralı 12.04.2024 tarihli kararı ile davalının 641.997,08 EUR ve 200.000 Rus Rublesini ödemesine karar verildiğini, kararın kesinleştiğini ileri sürerek, Moskova Tahkim Mahkemesi'nin A-41-100183/22 dosya numaralı 12.04.2024 tarihli kararının tanıma ve tenfizine karar verilmesini talep ve dava etmiştir.
 
@@ -93,6 +103,8 @@ KAYSERİ 2. ASLİYE TİCARET MAHKEMESİ'nin istinafa konu edilen 25/03/2025 tari
 
 ## Sakarya BAM 7. HD 2025/1295 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1158873400)
+
 Davalı vekili cevap dilekçesinde özetle; işbu uyuşmazlıkta Gebze Mahkemelerinin yetkili olduğunu, öncelikle ilk itirazlardan yetki itirazlarının göz önüne alınmasını talep ettiklerini, taraflarının hakemler önünde usulüne uygun bir şekilde temsil edilemediğini, müvekkilinin cevap dilekçesi sunduğunu, daha sonra hakem heyetine ulaşma çabalarının Rusya ve Ukrayna arasındaki savaş sebebiyle sekteye uğradığını, gerekçeli karar incelendiğinde müvekkili tarafından cevap ve akabinde bir adet beyan dilekçesi sunulduğunu, fakat ardından müvekkilli ile bağlantının bıçak gibi kesildiğini, bunun yanı sıra, sözlü duruşmanın Rusya sınırları içerisinde yapılmasının tek başına dinlenilme haklarının ihlal edildiğinin ispatı olduğunu, müvekkilinin yine Rusya'daki savaş yüzünden karara itiraz etme imkanını bulamadığını, davacının tenfizini istediği hakem heyeti kararı üzerinde apostil bulunmadığını, müvekkili şirketin genel müdürü olan ...'un eşinin Ukraynalı olması ve kendisinin avukat olmasına rağmen Rusya Federasyonu Ticaret Tahkim Mahkemesinde vekil olarak yer almasına izin verilmediğini, davanın İlter Makine Sanayi ve Ticaret Ltd.
 
 …
@@ -111,6 +123,8 @@ Re'sen incelenecek hususlarda tenfiz engeli bulunmadığı; hakem kararının ö
 
 ## Ankara BAM 31. HD 2025/1007 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1179959400)
+
 Davacı vekili; taraflar arasında aktedilen 09/10/2019 tarihli sözleşmenin 18. maddesinde sözleşme kapsamındaki uyuşmazlıkların çözümünde Viyana'da bulunan Federal Ekonomi/Ticaret Odası'nın, Uluslarası Tahkim Heyeti tarafından çözüleceğinin kararlaştırıldığını, sözleşme kapsamında ortaya çıkabilecek uyuşmazlıkların çözümü için Viyana'da bulunan Avusturya Federal Ticaret Odası Uluslarası Tahkim Merkezi'nin (VIAC) yetkili kılındığını, davalı tarafça başvurulan tahkim neticesinde oluşan hakem heyeti tarafından verilen 22/12/2023 tarihli karar ile davanın yetkisizlikle reddedildiğini, lehlerine tahkim masrafları ile yargılama giderine hükmedildiğini ve kararın 23/04/2024 tarihinde kesinleştiğini. İş bu hakem heyeti kararı ile kesinleşme şerhinin apostil onaylı belgelerinin yeminli tercüman ... tarafından tercüme edilerek, Ankara 6.
 
 …
@@ -121,6 +135,8 @@ Taraflar arasında tahkim sözleşmesi yapıldığı, talebe konu hakem kararın
 
 ## İstanbul BAM 14. HD 2025/212 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1119856900)
+
 İNCELEME VE GEREKÇE Dava, haksız fiil ve şirket yöneticisinin sorumluluğuna dayalı olarak başlatılan ilamsız icra takibine yönelik itirazın İİK'nın 67.maddesi uyarınca iptali talebine ilişkindir.İlk derece mahkemesince yapılan yargılama sonucunda, yukarıda açıklanan gerekçelerle davacının dava açmakta hukuki yararı bulunmadığı gerekçesiyle dava şartı yokluğundan davanın usulden redine karar verilmiş, bu karara karşı davacı vekili tarafından, yasal süresi içerisinde istinaf kanun yoluna başvurulmuştur. İstinaf incelemesi, HMK'nın 355. maddesi uyarınca, istinaf başvuru nedenleri ve kamu düzenine aykırılık yönüyle sınırlı olarak yapılmıştır. 5235 sayılı Adlî Yargı İlk Derece Mahkemeleri ile Bölge Adliye Mahkemelerinin Kuruluş, Görev ve Yetkileri Hakkında Kanun'un 18.06.2014 tarih, 6545 sayılı Kanun'un 45. maddesi ile değişik 5. maddesinde ''Asliye ticaret mahkemesi kurulan yerlerde bu mahkemelerde bir başkan ile yeteri kadar üye bulunur. Konusu parayla ölçülebilen uyuşmazlıklarda dava değeri beş yüz bin Türk Lirasının üzerinde olan dava ve işler ile dava değerine bakılmaksızın;
 İflas, iflasın kaldırılması, iflasın kapatılması, konkordato ve yeniden yapılandırmadan kaynaklanan iş ve davalara, 13/1/2011 tarihli ve 6102 sayılı Türk Ticaret Kanununda hâkimin kesin olarak karara bağlayacağı işler ile davalara, şirketler ve kooperatifler hukukundan kaynaklanan genel kurul kararlarının iptali ve butlanına ilişkin davalara, yönetim organları ve denetim organları aleyhine açılacak sorumluluk davalarına, organların azline ve geçici organ atanmasına ilişkin davalara, fesih, infisah ve tasfiyeye yönelik davalara, 12/1/2011 tarihli ve 6100 sayılı Hukuk Muhakemeleri Kanununa ve 21/6/2001 tarihli ve 4686 sayılı Milletlerarası Tahkim Kanununa göre yapılan tahkim yargılamasında; tahkim şartına ilişkin itirazlara, hakemlerin seçimi ve reddine yönelik davalar ile yabancı hakem kararlarının tanıma ve tenfizine yönelik davalara ilişkin tüm yargılama safhaları, bir başkan ve iki üye ile toplanacak heyetçe yürütülür ve sonuçlandırılır. Heyet hâlinde bakılacak davalarla ilgili olmak üzere, dava açılmadan önce veya açıldıktan sonra talep edilen ihtiyati haciz ve ihtiyati tedbirler de heyet tarafından incelenir ve karara bağlanır.'' hükmü yer almaktadır.
 Eldeki davanın, 18.04.2018 tarihinde yöneticinin sorumluluğuna dayalı iddiaları da içerdiği anlaşılmakla, davanın mahkeme heyetince görülmesi gerekirken, tek hâkim tarafından yürütülen yargılama sonucu verilen karar, usule aykırı olmuştur. Açıklanan bu gerekçelerle, ilk derece mahkemesince mahkemeye ilişkin dava şartlarına aykırı karar verildiği anlaşılmakla, HMK'nın 353/1.a.4. maddesi uyarınca, ilk derece mahkemesinin istinafa konu kararının kaldırılmasına ve davanın heyet hâlinde yeniden görülmesi için dosyanın, kararı veren ilk derece mahkemesine gönderilmesine dair aşağıdaki karar verilmiştir.
@@ -129,6 +145,8 @@ KARAR:Yukarıda açıklanan gerekçelerle; 1-HMK'nın 353/1.a.4 maddesi uyarınc
 
 ## Ankara BAM 27. HD 2025/166 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1119610400)
+
 Davacı vekili özetle; müvekkilinin %60 hissedarı olduğu ... (...) ile davalı .... Şirketi (...) ve bir Umman şirketi olan ...
 
 …
@@ -136,6 +154,8 @@ Davacı vekili özetle; müvekkilinin %60 hissedarı olduğu ... (...) ile daval
 İnceleme, Hukuk Muhakemeleri Kanunu (HMK) 355. madde uyarınca istinaf nedenleriyle sınırlı olarak ve kamu düzenine aykırı hususların olup olmadığı gözetilerek yapılmıştır.
 
 ## Ankara BAM 22. HD 2025/155 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1118611100)
 
 Davacı vekili dava dilekçesinde özetle; Amerikan Tahkim Derneği ICDR nezdinde 01-21-0004-0690 ICDR dava numarası ile görülmüş olan tahkim yargılaması neticesinde verilen yabancı hakem kararının tenfizini talep ettiklerini, Türkiye'nin ve hakem kararının verildiği Amerika Birleşik Devletlerinin taraf olduğu Türkiye'de Yabancı Hakem Kararlarının Tanınması ve İcrası Hakkındaki 10 Haziran 1958 tarihli New York Sözleşmesi hükümlerinin uygulanacağını, taraflar arasında 26/04/2016 tarihli sözleşme imzalandığını, sözleşmenin 12. maddesinde tahkim anlaşması yapıldığını, tahkim anlaşmasına göre taraflar arasındaki uyuşmazlıkların çözümünde Amerikan Tahkim Derneği'nin yetkili olduğunu, tahkim yargılaması neticesinde hüküm kurulduğunu, hakem kararının davalı tarafa bildirildiğini, davalının hakem kararı doğrultusunda borcunu ifa etmediğini, kararın tenfiz koşullarının gerçekleştiğini belirterek hakem kararının tenfizine karar verilmesini talep ve dava etmiştir.
 
@@ -149,6 +169,8 @@ anlaşmanın onaylanmasına dair Kanun 08.05.1991 tarih ve 3731 sayılı Resmi G
 kamu düzenine aykırılığının bulunmadığı, taraflar arasında imzalanan sözleşmelerde tahkim şartının da ayrıca ve açıkça düzenlendiği, tahkim yargılaması sürecinde davalı tarafın gerek sözleşmede gerekse dava dilekçesinde belirttiği adrese tebligatların yapıldığı, yetkilisinin yargılama sürecine katıldığı, ticaret sicili kayıtlarına göre katılan kişinin yetkisinin bulunduğu, …
 
 ## İstanbul BAM 45. HD 2025/103 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1113115000)
 
 Dava, yabancı mahkemece verilen iflas kararının tanınmasına ilişkindir.
 
