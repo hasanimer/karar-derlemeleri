@@ -20,6 +20,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 13. HD 2021/340 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/646338000)
+
 İlk derece Mahkemesinde yapılan inceleme sonucunda verilen karara karşı istinaf kanun yoluna başvurulmuş olmakla dava dosyası incelendi:
 
 …
@@ -54,6 +56,8 @@ Taraflar arasında çözümlenmesi gereken ilk uyuşmazlık 13/05/2014 tarihli e
 
 ## İstanbul BAM 13. HD 2025/370 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1126363600)
+
 İlk derece Mahkemesinde yapılan inceleme sonucunda verilen karara karşı istinaf kanun yoluna başvurulmuş olmakla dava dosyası incelendi:
 
 …
@@ -74,6 +78,8 @@ bedellerinin tespit edilemediği, belgelerin sunulması halinde mahkememizce bun
 
 ## İstanbul BAM 14. HD 2019/765 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/508618800)
+
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;A-Davalının istinaf başvurusu yönünden;1-HMK'nın 353/1.b.1. maddesi uyarınca, davalı vekilinin istinaf başvurusunun esastan reddine, 2-Davalı tarafından yatırılmış olan istinaf harçlarının hazineye gelir kaydına; bakiye 20.437,23 TL nispi istinaf harcının davalıdan tahsiline, Hazineye gelir kaydına,3-Davalı tarafın yaptığı istinaf giderlerinin kendi üzerinde bırakılmasına,B-Davacının istinaf başvurusu yönünden; HMK'nın 353/1.b.2. maddesi uyarınca davacı vekilinin istinaf başvurusunun kısmen kabulüyle istinafa konu ilk derece mahkemesi kararının kaldırılarak davanın esası hakkında Dairemizce yeniden hüküm verilmesine, bu doğrultuda; 1-Davanın kısmen kabulüyle; a-117.000,00 Euronun 24/04/2016 tarihinden itibaren kamu bankalarının Euro cinsi mevduata uyguladığı bir yıllık vadeli mevduat faiz oranı ile birlikte davalıdan tahsili ile davacıya verilmesine, b-Teslim edilmeyen araçlar için kâr mahrumiyetinden kaynaklanan zarar bedeli 49.900,00 Euro alacağın 24/04/2016 tarihinden itibaren kamu bankalarının Euro cinsine uyguladığı bir yıllık vadeli mevduat faiz oranı ile birlikte davalıdan tahsili ile davacıya verilmesine, …
 
 c- Davacının diğer tazminat talebinin reddine, 2-Harçlar Kanunu gereğince alınması gerekli 38.871,50 TL nispi karar harcından peşin alınan 10.372,64TLnin mahsubu ile bakiye 28.498,86 TL harcın davalıdan tahsili ile Hazineye irad kaydına,3-Karar tarihinde yürürlükte bulunan A....T gereğince 36.711,82 TL nispi ücreti vekaletin davalıdan alınarak davacıya verilmesine, 4-Karar tarihinde yürürlükte bulunan A....T gereğince 4.091,40 TL ücreti vekaletin davacıdan alınarak davalıya verilmesine,5-Davacı tarafından yapılan 2.100,00TL bilirkişi ücreti ve 224,80TL posta masrafı olmak üzere toplam 2.324,80 TL yargılama giderinin, davadaki haklılık oranlarına göre hesaplanan 2.193,38 TL'lik bölümünün davalıdan alınarak davacıya verilmesine, bakiye kısmın davacı üzerinde bırakılmasına,6-Davacı tarafından bu dava nedeniyle peşin harç olarak yatırılan 10.372,64 TL harç giderinin davalıdan alınarak davacıya verilmesine, 7-Davalı tarafından yapılan 50,00 TL yargılama giderinin davadaki haklılık oranlarına göre hesaplanan 2,82 TL'lik bölümünün davacıdan alınarak davalıya verilmesine, bakiye kısmın davalı üzerinde bırakılmasına, 8-Taraflarca yatırılan ve kullanılmayan gider avans bakiyelerinin, karar
@@ -84,6 +90,8 @@ kesinleştiğinde yatıran tarafa iadesine,9-İstinaf yargılaması yönünden;a
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;A-Davalının istinaf başvurusu yönünden;1-HMK'nın 353/1.b.1. maddesi uyarınca, davalı vekilinin istinaf başvurusunun esastan reddine …
 
 ## Yargıtay 11. HD 2021/2836 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/666890600)
 
 Davacı vekili, taraflar arasında 179 adet Avrupa garantili araç satışı hususunda sözleşme kurulduğunu, davalının teslim ettiği araçlardan 130 tanesinin garantisiz olduğunun anlaşıldığı gibi 49 adet aracın hiç teslim edilmediğini, davalıya çekilen ihtardan da bir sonuç alınmadığını ileri sürerek garanti yükümlülüğüne uyulmaması nedeniyle araç başına 900 Avro olmak üzere toplam 117.000 Avro ve teslim edilmeyen 49 araç için 49.900 Avro net kar kaybı ile Milletlerarası Mal Satımına İlişkin Sözleşmeler Hakkında Birleşmiş Milletler Antlaşması'nın (CISG) 76. maddesine göre rayiç bedele ilişkin zarar kalemi nedeniyle şimdilik 10.000 Avro'nun temerrüt tarihinden itibaren işleyecek faiziyle birlikte davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
 
@@ -100,6 +108,8 @@ Davalı vekili, davacının teslim edilen 130 aracın garanti belgesinin bulunma
 SONUÇ: Yukarda (1) numaralı bentte açıklanan nedenlerle davacı vekilinin temyiz itirazlarının REDDİNE, (2) numaralı bentte açıklanan nedenlerle davalı vekilinin temyiz isteminin kabulü ile Bölge Adliye Mahkemesi kararının BOZULMASINA …
 
 ## İstanbul BAM 14. HD 2022/379 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/749783000)
 
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; Davalı vekilinin istinaf başvurusunun HMK'nın 353/1.b.2 maddesi uyarınca kısmen kabulü ile ilk derece mahkemesinin istinafa konu kararının kaldırılmasına, davanın esası hakkında Dairemizce yeniden hüküm kurulmasına, bu doğrultuda;
 1-Davanın kabulü ile 64.250-Euro’nun 06.02.2012 tarihinden itibaren işleyecek 3095 sayılı Kanun'un 4/a maddesi uyarınca Devlet bankalarınca bir yıl vadeli Euro cinsi mevduata uygulanan en yüksek faizi ile birlikte, 14.750 Euro’nun ve 36.672,15 TL’nın ise faizsiz olarak davalı ...’den alınarak davacıya verilmesine; birlikte ifa kuralı gereğince sözleşme konusu V 10 model toz ve pelleti aynı kapsüle dozajlayan otomatik kapsül makinesinin davacıdan alınarak davalıya iadesine, edimlerin birlikte ifasına, 2-Harçlar Kanunu gereğince alınması gereken 15.240,79 TL harçtan, peşin alınan 2.272,00 TL başvurma harcı, 1.878,96 TL ıslah harcı olmak üzere toplam 4.150,96 TL harcın mahsubu ile bakiye 11.089,83 TL harcın davalı ...'den tahsili ile Hazineye gelir kaydına, 3-Karar tarihinde yürürlükte bulunan A.A.Ü.T gereğince taktir edilen 19.336,73 TL vekalet ücretinin davalı ...'den alınarak davacıya verilmesine, 4-Davacı tarafından yapılan 21,15 TL başvurma harcı, 2.272,00-TL peşin harç gideri, 1.878,96 TL ıslah harcı, 9.998,55 TL bilirkişi, tebligat ve müzekkere giderleri olmak üzere toplam 14.170,66 TL yargılama giderlerinin davalı ...'den alınarak davacıya verilmesine, 5-Davalı ...'ye izafeten

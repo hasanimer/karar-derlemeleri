@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2025/620 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1148058300)
+
 Davacılar vekili dava dilekçesinde; müvekkilleri ile davalı arasında 17.03.2010 tarihinde ... Petrol Ticaret ve Nakliyat A.Ş.'nin hisselerinin tamamının davalıya devredilmesine ilişkin Hisse Alım Satım Sözleşmesi imzalandığını, ... A.Ş.'nin gaz markasının ... olduğunu, bu sözleşme çerçevesinde müvekkillerinin, ... A.Ş.'deki paylarını (...'ı) davalı ...Ş.'ye devrettiklerini, ...'ın hisse devir sözleşmesinden önce piyasa araştırması yaptığını, bu sözleşmelerdeki temel amacın, ... ve ...'ın sahip oldukları akaryakıt ve gaz markaları ile işbirliği yapmak, hedeflenen bayi sayısına ulaşmak ve gaz satışından elde edilen karı paylaşmak olduğunu, payları devredilen ... A.Ş. ile dava dışı ... Petrol ve Tic. A.Ş.
 (...) arasında da bir sözleşme yapıldığını, bu sözleşmede münhasırlık kaydının da sadece ... açısından öngörüldüğünü, taraflar arasında tek amaca hizmet eden 2 sözleşmeden bahsedilebileceğini, 17.03.2010 tarihli sözleşmede öngörülen sayılara ulaşılamaması üzerine taraflar arasında ihtilaf çıktığını, ... tarafından 24.02.2022 tarihli ihtarname ile uyuşmazlığın çözümü için 4686 sayılı Milletlerarası Tahkim Kanunu'nun (MTK) 10. maddesi uyarınca “tahkim talebi” ihtar edildiğini, tahkim yargılamasında ...'ın Hisse Alım Satım Sözleşmesinin 7(g) hükmüne göre cezai şart ve sair taleplerde bulunduğunu, müvekkillerinin de karşı dava açarak uğradıkları zararın tazminini talep ettiklerini, davalının hakem olarak ...'yı, müvekkillerinin de ...'ı tayin ettiğini, Başhakem olarak ...'ın belirlendiğini, Hakem heyetinin, davacının taleplerini oy çokluğu ile kısmen kabul ettiğini, müvekkillerinin karşı davasını ise oy çokluğu ile reddettiğini, hakemlerden birinin kararların tamamına muhalefeti bulunduğunu, Hakem kararındaki çoğunluk görüş sahibi hakemlerin tarafsızlığını ve bağımsızlığını yitirdiğini, kararın MTK'nın 15/a/1/b hükmü uyarınca iptali gerektiğini, tahkimde davacı hakemi ile başhakem,
 özellikle de başhakem açısından hakemin reddi sebebi olarak tarafsızlığı şüpheye düşürür bir durumun ortaya çıktığını, bu konuda hakemlerin tarafları bilgilendirmediğini, hakem yargılamasında davacı-karşı davalı ...Ş.'nin ...'yı, davalı-karşı davacının da ...'ı hakem olarak tayin ettiğini, bilahare tarafların üçer isim belirlediğini ve bu isimlere puan verildiğini, en yüksek oyu ...'ın aldığını, kendisinin ...'nın hakem ya da taraf vekili olduğu bir başka tahkim davasında hakem olarak çalıştığını bildirerek hakemlik görevinden çekildiğini, daha sonra ikinci yüksek oyu alan ..., başhakem olarak seçildiğini, yargılama sonrasında müvekkillerince, kendilerine bazı bilgi ve belgelerin iletildiğini, başhakem ...'ın oğlunun . ...'nın ofisinde avukat ya da stajyer avukat olarak çalışmasına rağmen bu hususun taraflara bildirilmediğini, . ...'nın ofisinin web sayfası incelendiğini ancak ilk olarak burada bu bilgiyi doğrulayan bir veriye rastlanmadığını, daha sonra yapılan araştırmada . ...'nın web sayfasında “ekibimiz/team kısmı” (www. ... .org) sayfasında ...'ın bu ofiste çalıştığının tespit edildiğini, uluslararası hukukta hakemlerin bağımsızlık ve tarafsızlığı için düzenlemeler
@@ -46,6 +48,8 @@ VI. SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davacılar vek
 
 ## Yargıtay 3. HD 2025/168 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1127167500)
+
 Davacı vekil; davacının Kahramanmaraş 4.
 
 …
@@ -62,6 +66,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemele
 
 ## Yargıtay 4. HD 2024/12036 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1120064400)
+
 Davalı vekili cevap dilekçesinde; davacının kazadan kaynaklı olarak maluliyetinin oluşmadığını, raporu kabul etmediklerini, zararın tespitinde TRH 2010 Yaşam Tablosunun kullanılması gerektiğini, sigortalı araç sürücüsünün kusurlu olmadığını, kaza sırasında araç sürücüsü alkollü olduğundan davacının alkollü kişinin aracına bilerek binmesi nedeniyle müterafik kusurlu olduğunu, ceza dosyasının celbi gerektiğini, davacının fazi talep edemeyeceğini zira müvekkili şirketin temerrüde düşmediğini, eğer faize hükmedilekcekse ancak yasal faiz olabileceğini, davacı lehine hükmedilecek vekalet ücretinin nispinin 1/5'i oranında olabileceğini belirterek davanın reddini savunmuştur.
 
 …
@@ -73,6 +79,8 @@ Davalı vekili cevap dilekçesinde; davacının kazadan kaynaklı olarak maluliy
 Yukarıda (2) numaralı bentte açıklanan nedenlerle davalı vekilinin temyiz itirazının kabulü ile İtiraz Hakem Heyeti'nin 27.10.2021 tarih ve 20217İHK-36521 sayılı kararının 6.3 bendinde yer alan " 8.252,52 TL " ibaresinin hükümden çıkartılarak yerine "4.080,00 TL" ibaresinin yazılmasına, kararın bu şekliyle DÜZELTİLEREK ONANMASINA;
 
 ## Yargıtay 11. HD 2024/9246 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1117190800)
 
 Davalı vekili cevap dilekçesinde; tarafların, sözleşmede kararlaştırıldığı üzere uyuşmazlığı barışçıl yollarla çözme yoluna gittiğini, ancak davacının da dilekçesinde belirttiği üzere bu yolla bir sonuca varılamadığını, davacının kendi isteği ile tahkim yargılaması yoluna gittiğini, davacının dilekçesinde belirttiği "anlaşma olanağı"nın olmadığı hem kendi dilekçesindeki "anlaşma yapılamamıştır" şeklindeki ifadesinden hem de anlaşma yapılamaması üzerine tahkim yargılamasının Davacı tarafından başlatılmasından anlaşılabildiğini, iddiaların hakem kararının esasına ilişkin olduğunu, dolayısıyla bu iddiaların hakem kararının iptali davası kapsamında bir iptal sebebi olmasının hukuken mümkün olmadığını, aleyhe olan tüm iddiaları/hususları reddetmekle birlikte, davacının, "iki adet daha düşük teklif" bulunduğundan bahsettiğini ancak hakem kararında da tespit olunduğu üzere bu tekliflerin varlığının hiçbir zaman davacı tarafından tahkim sürecinde kanıtlanamadığını ve zararın oluşmadığının hakem tarafından tespit edildiğini, davacının, dava dilekçesinde 2.250.000,00 euro'ya yapılabilecek bir işin, şirket müdürüne 150.000,00 euro verilerek, 2.400.000,00 euro'ya yaptırıldığından bahsettiğini,
 söz konusu işin zaten 2.250.000,00 euro'ya yapılabilir durumda iken müvekkilinin doğrudan bu miktar üzerinden yapmak yerine bir kişiye hukuka aykırı olarak 150.000,00 euro verip, sonrasında işi 2.400.000,00 euro'ya yapmanın mantığı olmadığını,ceza soruşturmaları, kovuşturmaya yer olmadığı kararlarıyla sonuçlanıp kesinleştiğini, davacının, müvekkili şirket hakkında, Linkedin uygulaması üzerinden Müvekkili şirketin itibarını zedelemek üzere yaptığı kötüniyetli paylaşımlara karşın davacıya, Giresun 2.
@@ -86,6 +94,8 @@ Bölge Adliye Mahkemesince, taraflar arasında düzenlenen satım sözleşmesind
 V. SONUÇ: Davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 11. HD 2024/8834 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1110023500)
 
 Davacı vekili dava dilekçesinde; taraflar arasında ... Blok Taşıyıcılık Sorumluluk Sigorta Sözleşmesi ile ...
 
@@ -104,6 +114,8 @@ Temyiz olunan Sigorta Tahkim Komisyonu İtiraz Hakem Heyeti kararının ONANMASI
 …
 
 ## Yargıtay 11. HD 2024/8652 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1104127500)
 
 Davacı vekili dava dilekçesinde; müvekkili ile davalı arasındaki uyuşmalığa dayalı olarak İstanbul Tahkim Merkezi tarafından müvekkili şirket aleyhine karar verildiğini, her ne kadar düzeltme için talepde bulunulmuşsa da düzeltme kararında uyuşmazlığın esası ile ilgili lehlerinde bir düzeltme olmadığını, müvekkili Kahramanmaraş merkezli bir şirket olup, şirket merkezinin depremde yıkıldığını ve depoda bulunan tüm ticari ürünlerinin ziyan olduğunu, taraflar arasında Tahkim yetkisine dair bir anlaşma bulunmadığından ve karşı tarafça sunulan elektronik veriler taraflarınca kabul edilmediğinden uyuşmazlığın İstanbul Tahkim Merkezinde görülemeyeceğini, müvekkili aleyhine yöneltilecek uyuşmazlıkların Kahramanmaraş Asliye Ticaret Mahkemesi ve Kahramanmaraş İcra Dairelerinde görülmesi gerektiğini, iddia edilen uyuşmazlığın tarafının müvekkili şirket olmadığını, davalının müvekkiline herhangi bir ödeme yapmadığını, dosyaya sunulan banka kayıtları ve diğer evrakın müvekkili ile ilgili olmadığını, kabul etmemekle beraber dosyaya sunulan banka dekontları ve diğer belgelerde ... ismi geçmekte olup ilgili belgelerin müvekkili ile bir ilişiği bulunmadığını, bu sebeple davanın husumet yönünden
 reddi gerektiğini, kararın tahkim süresi içerisinde verilmediğini, hakem kararı 29.12.2023 tarihine kadar karar verilmesi gerekirken 19.01.2024 tarihinde verildiğini, dosyaya sunulan belgelerin müvekkili ile ilgisinin bulunmadığını, davalı şirketin müvekkili ile 26.000 litre olmak üzere Rafineri Ayçiçek Yağı ürününün satışı hakkında anlaşma sağlandığını iddia ettiğini, bu anlaşma kapsamında müvekkiline 49.542,19 USD (Amerikan Doları) tutarında ödeme yapıldığının iddia edildiğini, işbu iddiaların müvekkili ile bir ilgisi bulunmadığını, dosyaya sunulan belgelerde yer alan imzaların müvekkili yetkililerine ait olmadığını, davalı tarafından sunulan banka dekontu incelendiğinde işlem tarihinde müvekkili şirketin kurulmadığını ileri sürerek hakem kararının iptalini talep etmiştir.
@@ -124,6 +136,8 @@ Davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usu
 
 ## Yargıtay 4. HD 2024/8178 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1115053700)
+
 Davacı vekili dava dilekçesinde; davacıya ait araç ile davalı ... nezdinde Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigorta (ZMSS) poliçesi ile teminat altına alınan araç arasında meydana gelen 02.08.2021 tarihli trafik kazası neticesinde davacıya ait araçta hasar oluştuğunu ileri sürerek fazlaya ilişkin haklar saklı kalmak kaydıyla şimdilik 5.100,00 TL hasar bedeli ile 323,91 TL ekspertiz gideri olmak üzere toplam 5.423,91 TL tazminat bedelinin yasal faiziyle birlikte davalıdan tahsiline karar verilmesini talep etmiş; ıslah dilekçesiyle talebini 43.324,91 TL'ye yükseltmiştir.
 
 …
@@ -139,6 +153,8 @@ Uyuşmazlık Hakem Heyetinin yukarıda belirtilen kararına karşı süresi içi
 Davalı vekilinin tüm temyiz itirazlarının reddi ile temyiz olunan İtiraz Hakem Heyeti kararının ONANMASINA …
 
 ## Yargıtay 11. HD 2024/7837 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1098285100)
 
 Davalı vekili cevap dilekçesinde; şirketin yerleşim yeri adresinin Ankara olması nedeniyle yetkiye itiraz ettiklerini, ayrıca müvekkilinin tahkim yargılamasından ve hakem kararından haberdar olmadığını, savunma hakkının engellendiğini, 5718 sayılı Kanunu'nun 62 nci maddesinin birinci fıkrasına göre yabancı hakem kararlarının tenfizini engelleyen hallerin tek tek gösterildiğini, sunulan sözleşmedeki evrakların altında müvekkil şirket yetkilisine ait imzayı kabul etmediklerin, zira bu imzanın şirketin asıl yetkililerine ait olmadığını, bu nedenle sözleşmenin şirketi bağlamadığını belirterek davanın reddini istemiştir.
 
@@ -157,6 +173,8 @@ VI.SONUÇ: Yukarda açıklanan nedenlerle, tarafların temyiz istemlerinin reddi
 
 ## Yargıtay 11. HD 2024/7826 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1108573900)
+
 Davalı vekili cevap dilekçesinde; tahkim sözleşmesinin bulunduğu hallerde arabuluculuğun dava şartı olmadığını, hakem heyeti tarafından tahkim yargılaması durdurulduğunu, arabuluculuk süreci başlatıldığını, tarafların anlaşamaması üzerine de 10 Aralık 2020 tarihinde son tutanak düzenlendiğini ve akabinde tahkim yargılamasının kaldığı yerden devam ettiğini, yapılan işlemlerde herhangi bir hukuka aykırılık olmadığını, dava dilekçesindeki iddiaların, hakem heyeti tarafından zaten detaylı bir şekilde incelenip karara bağlanan, uyuşmazlığın esasına ilişkin hususlardan ibaret olduğunu, davacının müvekkilinin hakkından feragat ettiği yönündeki iddialarının da her türlü hukuki dayanaktan yoksun olduğunu, eksik inceleme veya kamu düzenine aykırılık teşkil eden bir husus olmadığını savunarak davanın reddine karar verilmesini istemiştir.
 
 …
@@ -168,6 +186,8 @@ Bölge Adliye Mahkemesince, sözleşmede, tahkim makamı olarak "İstanbul Tahki
 V. SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazlarının reddi ile Bölge Adliye Mahkemesince verilen kararın 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2024/7556 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1098082000)
 
 Davalı vekili cevap dilekçesinde; davacının bildirdiği tebligatın usulsüzlüğü ile ilgili konuda müvekkili nezdinde herhangi bir bilgi bulunmadığından, ...
 

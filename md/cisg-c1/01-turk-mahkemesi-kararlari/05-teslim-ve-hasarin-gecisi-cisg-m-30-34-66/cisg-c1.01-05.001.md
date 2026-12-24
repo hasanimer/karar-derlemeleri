@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2025/723 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1206065200)
+
 Davacı vekili; müvekkili ile davalı arasında bazı malların müvekkiline satışı ve gönderilmesi hususunda anlaşıldığını, bu kapsamda proforma faturada yer alan ürünleri temin ederek göndermesi karşılığında 106.100 USD mal bedeli ve 18.625 USD nakliye bedeli olmak üzere toplam 124.725 USD ödendiğini ancak davalının mallardan bir kısmını aradan geçen iki yıla yakın zamana rağmen göndermediğini, ihtarnameyle ürün bedeli ve nakliye ücreti için ödenen toplam 86.500 USD nin iadesinin talep edildiğini ancak davalının mallara gemi taşıması sırasında Yunanistan makamlarınca el konulduğunu belirttiğini, bu durumdan davalının sorumlu olduğunu ileri sürerek 86.500 USD alacağın temerrüt tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -40,6 +42,8 @@ Incoterms'de teslim süreciyle ilgili olarak satıcının sorumlu olduğu aşama
 Davacı vekilinin temyiz itirazlarının reddi ile direnme kararının ONANMASINA …
 
 ## Danıştay 8. D. 2016/5664 E., 2021/1533 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/668595200)
 
 Davacı vekili tarafından, müvekkilinde bulunan gebelik halinin geçici bir durum olduğu, hastalık olarak kabul edilemeyeceği, dava konusu Yönetmelik hükmünün Anayasaya aykırı olduğu ileri sürülmektedir.
 
@@ -125,6 +129,8 @@ feshi olsaydı, Müvekkil'inin de üretimdeki zararları konuşularak sözleşme
 Milletlerarası Mal Satımına İlişkin Sözleşmeler Hakkında Birleşmiş Milletler Antlaşması'nın 31. maddesi uyarınca, satıcı malları belirli başka bir yerde teslim etmek zorunda değilse, teslim borcunun satım sözleşmesi malların taşınmasını gerektiriyorsa, malları alıcıya ulaştırılmaları için ilk taşıyıcıya vermesi, bu kapsama girmeyen hallerde; sözleşmenin, ferden belirlenmiş mallara veya belirli bir stoktan karşılanacak nev'en belirlenmiş mallara veya imal edilecek veya üretilecek mallara ilişkin olması ve tarafların sözleşmenin kurulduğu sırada malların belirli bir yerde bulunduğunu veya orada imal edileceğini yahut üretileceğini bilmeleri durumunda malları bu yerde alıcının tasarrufuna hazır bulundurması, diğer hallerde ise, sözleşmenin kurulduğu sırada satıcının işyerinin bulunduğu yerde malları alıcının tasarrufuna hazır bulundurması gerekmektedir. Bu hükme göre, tarafların ürünlerin teslim yeri konusunda dosyaya yansıyan bir anlaşmaları da bulunmadığı göz önünde bulundurulduğunda ürünler Türkiye'den İtalya'ya gönderilecekleri için taşınmaları gerektiğinden Davalı'nın ürünleri Davacı'ya ulaştırılmak üzere ilk taşıyıcıya vermesi gerekmektedir.
 
 ## İzmir BAM 17. HD 2022/1145 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/784927300)
 
 Davacı vekili birleşen İzmir 4. ATM'nin 2016/876 Esas sayılı dosyasına sunduğu dava dilekçesinde; davacının davalı şirketten Hıg Glass Akrilik Yüzey Kaplama Malzemesi satın alınmak istendiğini ve yapılan anlaşma gereğince davalının numune örnekleri gönderdiğini, gönderilen numune örneklerinin onaylanması ile beraber toplamda üç konteyner mal sipariş edildiğini, taraflar arasındaki sözleşme uyarınca davacı tarafından ... Bankası Torbalı Şubesinin 1117Z00242 referans nolu akreditif açma talebinde bulunulduğunu, daha sonraki sipariş nedeniyle ...
 

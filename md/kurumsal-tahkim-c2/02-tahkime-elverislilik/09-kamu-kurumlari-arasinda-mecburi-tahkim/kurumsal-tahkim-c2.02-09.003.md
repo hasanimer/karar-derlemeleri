@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 20. HD 2011/1722 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/820803000)
+
 Davacı Hazine 22.02.2008 tarihli dava dilekçesiyle ... mahallesi 7516 ada 1, 2, 3, 4, 5, 6, 7517 ada 1, 2. 3 ve 4 parsel sayılı taşınmazların, 1947 yılında yapılıp kesinleşen orman kadastro sınırları içerisinde bırakıldığını, 1952 yılında koruma makisi olarak belirlendiğini, 1744 sayılı Yasa ile değişik 6831 sayılı Yasanın 2/B madde uygulaması sonucu kesinleşen işlemle Hazine adına orman sınırları dışına çıkartıldığını, hukuki dayanaktan yoksun ve yolsuz tescil niteliğindeki, davalı adına olan tapu kayıtlarının iptalini ve Hazine adına tescilini istemiş, Davalı ... davayı Vakıflar Yönetimine ihbar etmiş, Vakıflar Yönetimi davanın reddine istemiştir.
 
 …
@@ -33,6 +35,8 @@ SONUÇ: Yukarıda birinci bendde açıklanan nedenlerle, göre davalı ... Beled
 
 ## Yargıtay 20. HD 2010/16015 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/825627000)
+
 3533 Sayılı Yasaya göre davanın hakem sıfatıyla görülebilmesi için, hukuki uyuşmazlığın taşınmazın aynına ilişkin olmaması ve iki idare arasında olması gerekir. Somut olayda; mahkemece taşınmazın aidiyetine ilişkin dava ile mülkiyete ilişkin davaların ayrılmaması gerekirken ayırma kararı verildiği ve tapu iptali ve tescile ilişkin davanın aynı gün incelemesi yapılan Dairenin 2010/13395 esasıyla yargılamasının devam ettiği anlaşılmıştır. 19/07/2003 tarihinde yürürlüğe giren 4916 Sayılı Yasanın 24. maddesiyle değiştirilen 3533 Sayılı Yasanın 4. maddesi gereğince "taşınmazların aynına yönelik olan uyuşmazlıkların" hakemde görülemeyeceği hükmü getirildiği ve bu davanın hakemde görülebilme olanağı bulunmadığı gibi kararı hükme esas alınan bilirkişi raporunda 1947 tarihli ... fotoğrafından uyarlanan memleket haritası çakıştırılmadan taşınmazın konumunun belirlendiği, raporun bu haliyle denetime elverişli olmadığı görülmüştür.
 
 …
@@ -42,6 +46,8 @@ O halde; mahkemece, taşınmazın aidiyetine ilişkin davanın Dairenin 2010/133
 SONUÇ : Yukarıda açıklanan nedenlerle; davacı ... Yönetiminin temyiz itirazlarının kabulü ile hükmün BOZULMASINA
 
 ## Yargıtay 20. HD 2010/13393 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/825422000)
 
 Davacı ... Yönetimi, İcirlikuyu Köyü 24 parsel sayılı taşınmazın bir bölümünün yörede 1998 tarihinde yapılıp kesinleşen orman kadastro sınırları içinde kaldığını, davalı adına olan tapu kaydının 1334 m² yüzölçümlü bölümünün iptali ve orman niteliği ile Hazine adına tescilini istemiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
 
@@ -53,9 +59,13 @@ SONUÇ: Yukarıda açıklanan nedenlerle; davalı Hazine vekilinin temyiz itiraz
 
 ## Yargıtay 4. HD 2010/2035 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1008440400)
+
 3533 Sayılı Kanun'un 6.maddesine göre bu kanun uyarınca hakem tarafından verilen kararların temyiz edilebilme niteliği olmayıp, aynı kanunun 6/2 maddesi gereğince sadece 30 gün içinde itirazı mümkündür. Bu durumda dilekçenin itiraz niteliğinde olduğunun kabulü ile isteğin hakemce incelenmesi gerekir.
 
 ## Yargıtay 13. HD 2009/7636 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/831918000)
 
 Davacı Hazine, Hazinenin özel mülkiyetinde olan ve devletin hüküm ve tasarufu altında bulunan plaj ve kumsallardaki tesislerin davalı belediyece yapılması, işletilmesi, üçünçü kişilere kiraya verilmesi esaslarını belirlemek üzere davalı ... ile 1.06.2006 tarihli protokol düzenlendiğini, davalı ... tesisleri üçünçü kişilere kiraya verdiği halde protokolün 7.maddesi uyarınca arz bedelini ödemediğini ileri sürerek toplam 65.380,00 YTL arz bedelinin 6183 sayılı sayılı yasaya göre işleyecek faizi ile ödetilmesini talep etmiştir.
 
@@ -72,6 +82,8 @@ SONUÇ : Yukarıda 1. bentte açıklanan nedenlerle temyiz olunan kararın temyi
 
 ## Yargıtay 15. HD 2009/3044 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/854570900)
+
 Mahkemece, davanın kabulü ile dava konusu 107 parsel sayılı taşınmazın Hazine adına olan tapı kaydının; 66 parsel sayılı taşınmazın ise 978,92 m2 alanındaki kısmının Hazine adına olan tapu kaydının iptâli ile Bakırköy Belediyesi adına tapuya tesciline karar verilmiş ve verilen karar taraf vekillerince temyiz edilmiştir.
 
 …
@@ -85,6 +97,8 @@ SONUÇ: Yukarıda açıklanan sebeplerle davalılar vekilinin temyiz itirazları
 
 ## Yargıtay 15. HD 2008/829 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/857188500)
+
 Davacı Şanlıurfa İl Özel İdare Müdürlüğü davasında; yanlar arasında yapılan 08.09.2000 tarihli sözleşme gereğince davalı MTA Genel Müdürlüğünün sıcak su sondajı yapılmasını yüklendiğini; ancak, sondaj tamamlanmadan işin terkedildiğini ileri sürerek ödenmiş olan 57.474.832.000 TL tutarındaki iş bedelinin tahsilini istemiştir. MTA Genel Müdürlüğü ise, yanlar arasındaki 08.09.2000 tarihli sözleşme uyarınca hakedilen 1.395.000.000 TL iş bedelinin tahsilini dava etmiştir.
 
 …
@@ -94,6 +108,8 @@ Davacı Şanlıurfa İl Özel İdare Müdürlüğü davasında; yanlar arasında
 SONUÇ: Yukarıda açıklanan sebeplerle taraf vekillerinin temyiz itirazlarının kabulüne ve kararın BOZULMASINA
 
 ## Yargıtay 13. HD 2008/731 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/413512600)
 
 Davacı, davalıya 503250 m2.lik orman alanını enerji nakil hattı yapımı için 40 yıllığına tahsis ettiğini tahsis işleminden sonra orman arazilerinin tahsisi hakkında yönetmelik çıkarıldığını kullanım bedellerinin bu yönetmeliğine göre alınması gerektiğini, kullanım bedeli farkı ve gecikme zammı olarak belirlenen miktarın ödenmediğini ileri sürerek 35.331.30 YTL.nın faizi ile ödetilmesine karar verilmesini istemiştir.
 
@@ -108,6 +124,8 @@ ait olması ve yönetim organlarının tayin usulünün değişik olması bu kur
 SONUÇ: Yukarıda açıklanan nedenle hükmün BOZULMASINA
 
 ## Yargıtay 13. HD 2007/12524 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/840712400)
 
 Davacı,...-... arasındaki hemzemin geçide bir kısım montajlar yapıp,çalışır hale getirdiğini,davalının fatura bedelini ödemediğini ileri sürerek 10 433 06 YTL nin tahsiline karar verilmesini istemiştir.
 
@@ -125,9 +143,13 @@ SONUÇ:Yukarıda (1) numaralı bentte açıklanan nedenlerle; Dairemizin 19.6.20
 
 ## Yargıtay 14. HD 2007/2826 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/850172800)
+
 Kısaca idareler arasındaki ihtilafların tahkim yoluyla halli hakkındaki 3533 sayılı kanunun 6. maddesi uyarınca hakemler tarafından verilecek kararlar kati olup, aleyhine hiçbir makam veya mahkemeye müracaat edilemez. Ancak yine aynı hüküm gereği hakem tarafından verilmiş olan karara karşı yeniden tetkiki icap ettirecek haklı sebepler varsa, kararın tebliğ tarihinden itibaren otuz gün içinde kararı veren hakeme itiraz olunabilir. Soruna bu çerçevede bakılırsa davacı sadece itirazı mümkün, temyizi kabil olmayan bir karara karşı temyiz isteminde bulunduğundan davacının temyiz isteminin reddi gerekmiştir.
 
 ## Yargıtay 13. HD 2006/14835 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/844957800)
 
 Davacı, dava dışı Özelleştirme İdaresinin kendilerine ait "İskenderun" isimli feribotu bilabedel davalı kuruma devrettiğini, davalı ile aralarında yapılan sözleşme gereğince feribot içerisinde bulunan yakıt yağ ve su bedelinin ödenmesi gerektiğini ileri sürerek 33.386.649.015 TL asıl alacak ve 18.362.350.985 TL işlemiş faizin tahsiline karar verilmesini istemiştir.
 
@@ -143,6 +165,8 @@ SONUÇ: Yukarıda birinci bentte belirtilen nedenle temyiz olunan hükmün BOZUL
 
 ## Yargıtay 20. HD 2006/14015 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/910610200)
+
 Davacı 04.05.2005 tarihli dilekçesinde kira bedelinden kaynaklnan 28.627.00.-YTL alacağını talep etmektedir.
 
 …
@@ -153,6 +177,8 @@ Bir davanın 3533 Sayılı Yasa hükümleri uyarınca zorunlu tahkim yolu ile g�
 
 ## Yargıtay 15. HD 2006/4734 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/859817900)
+
 Davacı ... Bakanlığı ile davalı ... Payamlı Belediye Tüzel Kişiliğini temsilen Belediye Başkanı arasındaki davadan dolayı Seferihisar Asliye Hukuk Hakimliğince verilen 21.10.2003 gün ve 2002/284-2003/297 sayılı hükmü onayan Dairemizin 12.04.2006 gün ve 2005/2936-2006/2203 sayılı ilamı aleyhinde davalı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
 
 …
@@ -160,6 +186,8 @@ Davacı ... Bakanlığı ile davalı ... Payamlı Belediye Tüzel Kişiliğini t
 SONUÇ: Yukarıda açıklanan nedenlerle karar düzeltme isteminin kabulü ile Dairemizin 12.04.2006 gün ve 2005/2936 Esas, 2006/2203 Karar sayılı kararının kaldırılarak mahkeme kararının 3533 Sayılı Kanun uyarınca hakem sıfatıyla bakılmak üzere görev noktasından BOZULMASINA, 24.07.2006 gününde oybirliğiyle karar verildi.
 
 ## Yargıtay 8. HD 2005/1821 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16422600)
 
 Davacı vekili, Tavşanlı Asliye Hukuk Mahkemesinde 3533 sayılı Kanun hükümlerine göre hakem sıfatıyla görülüp sonuçlandırılan ve taşınmazın mülkiyetinin kendilerine ait olduğunun tespitine ilişkin karara istinaden dava konusu 280 ada 37 parselin 690 m2'lik kısmının tapu kaydının iptali ile müvekkili adına tescilini istemiştir.
 

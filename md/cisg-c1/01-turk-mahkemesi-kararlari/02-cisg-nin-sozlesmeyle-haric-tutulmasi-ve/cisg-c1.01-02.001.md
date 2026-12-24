@@ -21,9 +21,13 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 13. HD 2024/1230 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1048333300)
+
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacının istinaf başvurusunun 6100 sayılı HMK' nın 353/1-b1 maddesi gereğince ESASTAN REDDİNE, 2-Harçlar Kanunu gereğince istinaf eden tarafından yatırılan istinaf kanun yoluna başvurma harcının hazineye gelir kaydına, 3-Karar tarihi itibariyle Harçlar Kanunu gereğince alınması gereken 427,60-TL istinaf karar harcı istinaf eden davacı tarafından peşin olarak yatırıldığından yeniden harç alınmasına yer olmadığına, yatırılan harcın hazineye gelir kaydına, 4-İstinaf yargılama giderlerinin istinaf talep eden üzerinde bırakılmasına, 5-Artan gider avansı bulunması ve talep halinde yatıran tarafa iadesine, Dosya üzerinde yapılan inceleme sonucunda HMK'nın 361/1. maddesi gereğince kararın taraflara tebliğ tarihinden itibaren iki haftalık yasal süre içerisinde Yargıtay temyiz yasa yolu açık olmak üzere 12/07/2024 tarihinde oy birliği ile karar verildi.
 
 ## İstanbul BAM 16. HD 2020/1183 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/583810900)
 
 GEREĞİ DÜŞÜNÜLDÜ: Davacı vekili, müvekkilinin davalıya hurda satışı yaptığını, istenen kalitede olmadığı gerekçesiyle davalı tarafından 95.000 USD'nin tahsili için tahkime başvurulduğunu, davalının talebinin reddedildiğini ve müvekkiline 24.450,05 İsviçre Frangı ödemesine karar verildiğini, kararın kesinleştiğini belirterek 13/01/2015 tarihli İsviçre Dairelerinin Tahkim Kurumunun kararının tenfizine, bu tutarın kararın verildiği tarihten itibaren işlemiş faiziyle davalıdan tahsiline karar verilmesini talep ve dava etmiştir. Davalı vekili, hakem kararının kamu düzenine aykırı olduğunu bildirerek davanın reddini istemiştir. Mahkemece, taraflar arasında düzenlenen tahkim şartı hükümlerine göre Zürih'de taraflarca belirlenen kuralları çerçevesinde tahkim yargılaması yapıldığı, kararın Türk kamu düzenine ve genel ahlaka aykırı olmadığı, dava konusunun tahkime tabi olduğu, savunma hakkının kısıtlanmadığı, kararın usulüne uygun olarak kesinleştiği tenfizinin mümkün olduğu gerekçeleriyle hakem kararının tenfizine karar verilmiş, kararı davalı vekili istinaf etmiştir.
 Davalı vekili istinaf sebebi olarak; tarafların uygulanacak hukuk olarak İsviçre maddi hukukunu seçtiklerini, İsviçre maddi hukukunda yabancılık içeren satış sözleşmelerine, Milletlerarası Mal Satımına İlişkin Sözleşmeler Hakkında Birleşmiş Milletler Antlaşmasının (CISG) uygulandığı ve bu kanunun İsviçre Hukukunun bir parçası olduğunun belirtildiği, hakemin ise uygulanacak hukuk kendisi belirleyip uluslararası hukuka ve İsviçre Hukukuna aykırı karar verdiğini, müvekkilinin savunma haklarının kısıtlandığını, hakemin, müvekkilinin sunduğu 12/11/2014 tarihli dilekçeyi hukuki dayanaktan yoksun olarak reddettiğini, hakemin karşı tarafın savunmasına ilişkin olarak müvekkilinin 12/11/2014 tarihinde dilekçe ibraz ettiğini, ancak hakemin dilekçeyi süresinde almadığı ve Intergate'nin bu savunma dilekçesinde ileri sürdüğü iddialardan vazgeçtiği gerekçesiyle tamamen hukuksuz olarak reddettiğini, oysa müvekkilinin bu dilekçede taraflar arasındaki mutabakat ile 160.000 USD tazminat alacağından sadece 65.000 USD'lik kısmın ödendiğine ve ödemeyi Intergate adına kabul eden Metkim şirketinin, karşı tarafın Türkiye acentesi olduğunu ve onun adına hareket ettiğinin ispatına ilişkin belgeleri
@@ -91,6 +95,8 @@ Maddesi, uyarınca ve bilirkişi raporundaki tespitler doğrultusunda, satıcı 
 
 ## Yargıtay 19. HD 2020/154 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/581699400)
+
 Davacı vekili, taraflar arasındaki uyuşmazlıkla ilgili olarak ...
 
 …
@@ -120,6 +126,8 @@ bedellerinin tespit edilemediği, belgelerin sunulması halinde mahkememizce bun
 
 ## Yargıtay 11. HD 2025/2304 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1144521200)
+
 Davacı vekili dava dilekçesinde; müvekkili ile davalı ... Industries (Yeni unvanı ... Industries) arasında imzalanan "Satış Sözleşmesi başlıklı 12.12.2014 tarihli sözleşmenin 12. maddesinde ve davalı ... ... ile imzalanan "Satış Sözleşmesi" başlıklı aynı tarihli sözleşmenin 11. maddesinde yer alan tahkim şartı uyarınca taraflar arasında çıkan ihtilaf nedeniyle ... ... ile ...
 
 …
@@ -133,6 +141,8 @@ Dava dosyası içerisindeki bilgi ve belgelere, Bölge Adliye Mahkemesi kararın
 VI. SONUÇ: Açıklanan sebeplerle davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA, dosyanın Mahkemesine gönderilmesine, takdir olunan 28.000,00 TL duruşma vekâlet ücretinin davacı alınarak davalılara verilmesine, aşağıda yazılı temyiz giderinin temyiz edene yükletilmesine, 10.04.2025 tarihinde oy birliğiyle karar verildi.
 
 ## İzmir BAM 17. HD 2022/1145 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/784927300)
 
 Davacı vekili birleşen İzmir 4. ATM'nin 2016/876 Esas sayılı dosyasına sunduğu dava dilekçesinde; davacının davalı şirketten Hıg Glass Akrilik Yüzey Kaplama Malzemesi satın alınmak istendiğini ve yapılan anlaşma gereğince davalının numune örnekleri gönderdiğini, gönderilen numune örneklerinin onaylanması ile beraber toplamda üç konteyner mal sipariş edildiğini, taraflar arasındaki sözleşme uyarınca davacı tarafından ... Bankası Torbalı Şubesinin 1117Z00242 referans nolu akreditif açma talebinde bulunulduğunu, daha sonraki sipariş nedeniyle ...
 
@@ -169,6 +179,8 @@ V/1- a) Sözleşmeye uygulanacak hukuka göre ehliyetsiz olduğunu ya da anlaşm
 V/II a) Tanıma ve tenfiz talebinin yapıldığı ülke kanunlarına göre hakem kararına konu uyuşmazlığın tahkime elverişli olmadığı; b) Hakem kararının kamu düzeni kurallarına aykırı olduğu hususlarıdır.
 
 ## Yargıtay HGK 2020/201 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/602264100)
 
 Davacı ... adına Tek Gıda-İş Sendikası vekili 08.10.2012 havale tarihli dava dilekçesinde; davalı işverence işyerinde çalışanların ücretlerinin son iki yıldır zamanında ödenmediğini, 2012 yılı Ocak ayından itibaren ücretlerini alamayan bir kısım işçilerin davalı aleyhine icra takibi başlattığını, davalı işverenin 17.08.2012 tarihinde işyerinde çalışıp ücret alacaklarını tahsil edebilmek için hukuki yollara başvurmayan 20 işçiye iki aylık ücretleri tutarında ücret ödemesi yaparken sekiz aydır ücretini alamadığı için yasal yollara başvuran 44 işçiye hiç ödeme yapmayarak eşit davranma ilkesine aykırı davrandığını ileri sürerek ayrımcılık tazminatının davalıdan tahsiline karar verilmesini talep etmiştir.
 

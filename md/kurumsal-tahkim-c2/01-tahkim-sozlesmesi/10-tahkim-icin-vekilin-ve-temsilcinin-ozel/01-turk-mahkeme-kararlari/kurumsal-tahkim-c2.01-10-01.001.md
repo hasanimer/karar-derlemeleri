@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2025/584 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1179690000)
+
 Davacı vekili; müvekkili ile ... Limited arasında imzalanan 25.06.1985 tarihli tek satıcılık sözleşmesi ile müvekkilinin ... markalı araçların Türkiye bölgesinde satışı hususunda münhasır yetkili kılındığını, 25.02.2013 tarihli sözleşme ile davalı ...’in ...
 Limited’in 25.06.1985 tarihli sözleşme ile üstlendiği borçları devraldığını, ... grubunun 21.08.2012 tarihli fesih bildirimi ile tek satıcılık sözleşmesini 20.08.2014 tarihi itibariyle şeklen sona erdirmişse de müvekkiliyle 2014-2015 yıllarına ilişkin projeksiyonları paylaşıp markanın Türkiye’deki geleceği hakkında görüş alışverişinde bulunmak gibi eylemleriyle müvekkiliyle çalışmaya devam edeceği yönünde güven oluşturduğunu ve müvekkilinin bu nedenle yatırım yapmaya devam ettiğini, ancak tek satıcılık yetkisini dava dışı şirkete verdiğini, sulh görüşmelerinde müvekkilinin haklı talepleri kabul edilmediği gibi International Council For Commercial Arbitration (ICCA) nezdinde bir tahkim davası açılıp Türk Mahkemelerinde de iki ayrı tedbir talep edildiğini, taraflar arasında tahkim sözleşmesi yapma iradelerinin olmadığını, sözleşmenin sadece İngilizce yapıldığını, tahkim şartının tahkim iradesinin açık ve kesin ortaya konulmamış olması nedeniyle geçersiz olduğunu, zira tahkim şartının hemen akabindeki maddede İngiliz mahkemelerinin yetkisi tanındığından tahkim şartının açık ve tereddütsüz olmadığını ve geçerli kabul edilemeyeceğini, tahkim itirazında amacın müvekkilini denkleştirme
 tazminatı hakkından mahrum bırakmak olduğunu, 5718 sayılı Milletlerarası Özel Hukuk ve Usul Hukuku Hakkında Kanun'un (MÖHUK) 6. maddesi gereğince de 6102 sayılı Türk Ticaret Kanunu'nun (TTK)’nın 122. maddesinin uygulanmaması sonucunu doğuracak tahkim şartının geçersiz olacağını, müvekkilinin denkleştirme tazminatına hak kazandığını ileri sürerek şimdilik; TTK’nın 122. maddesi uyarınca 100.000,00 TL’nin tahsiline, müvekkilinin ödemek zorunda kaldığı ve hâlen yükümlülük tehlikesi altında bulunduğu tazminatlar sebebiyle rücuen ödenmesi gereken tazminat miktarının tespiti ile 100.000,00 TL’sinin tahsiline, yedek parça stokunun davalı yanca geri alınması gerektiğinin tespiti ile 23.314,00 İngiliz Sterlininin tahsiline, anılan meblağlara davalıya gönderilen 01.10.2014 ihtarname tarihinden itibaren 3095 sayılı Kanuni Faiz ve Temerrüt Faizine İlişkin Kanun'un (3095 sayılı Kanun) 2/2 ve 4/A maddeleri gereğince temerrüt faizi işletilmesine karar verilmesini talep etmiştir.
@@ -45,6 +47,8 @@ Davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının yukarı
 
 ## Yargıtay HGK 2023/1348 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/984243600)
+
 Davalı vekili cevap dilekçesinde; davacının İstanbul 15.
 
 …
@@ -56,6 +60,8 @@ Hakem kararında ... ...’nun temsil yetkisine ve ... International Trade Dış
 Hukuk Dairesi vermiş olduğu kararda özetle ... ... taraf sıfatı bulunmadığı, taraf sıfatının bulunmamasının da kamu düzenine ilişkin olduğu bu nedenle de davanın kabulüne karar verilmesi gerektiği gerekçesiyle davanın reddine karar veren Bölge Adliye Mahkemesi kararını bozmuştur ve bu karara direnilmiştir.
 
 ## Yargıtay HGK 2012/82 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/62466100)
 
 (…Davacı vekili, müvekkili E. Ltd.Şti.'nin deniz ticareti, gemi işletme ve taşımacılığı konularında faaliyet gösterdiğini, faaliyet sahası ile ilgili olarak yabancı uyruklu A. Shipping and Intl. Trading Inc. unvanlı firmanın gemi işletme müteahhidi olarak işletmesi altında bulunan Comoros bayraklı M.V.C... ve Malta bayraklı M.V. D… isimli gemilerin gemi yöneticiliğini, A. Shipping and Intl.
 
@@ -79,6 +85,8 @@ SONUÇ: Davacı A. Shipping and Intl. Trading Inc. vekilinin temyiz itirazların
 
 ## Yargıtay HGK 2011/406 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/77057400)
+
 Davalı Halk Finansal Kiralama A.Ş. vekili, müvekkili ile davacı arasında doğrudan bir ilişki bulunmadığını, davanın öncelikle husumetten reddinin gerektiğini, müvekkili ile dava dışı T..... Denizcilik A.Ş. arasında yapılan sözleşmenin gereğinin bu şirket tarafından yerine getirilmemesi nedeniyle finansal kiralama sözleşmesinin feshedildiğini, geminin iadesi için alınan tedbir kararının geminin yurt dışına kaçırılmış olması nedeniyle uygulanmadığını, bu arada T....
 
 …
@@ -90,6 +98,8 @@ Yerel Mahkemece 17.07.2009 tarihinde verilen ek kararla, usulüne uygun vekaletn
 Hukuk Genel Kurulu’ndaki görüşmeler sırasında; işlemi yapan avukatın, Hukuk Usulü Muhakemeleri Kanunu’nun 67. maddesine göre vekaletnameyi ibraz etmemesi halinde mahkemece avukata vekaletnameyi ibraz etmesi için süre verilmesinin, muhtemel bir zararın mevcudiyeti ön şartına bağlandığı, olayda muhtemel bir zarar gerçekleşmediğinden mahkemece vekaletnamenin ibrazına dair süre verme yükümlülüğünün bulunmadığı; öte yandan, önceki tarihli yetki belgesi ile davalı Şirketçe sonradan verilen icazetnamenin her zaman düzenlenebilecek ve süreden sonra ibraz edilebilecek belgelerden olup, bunların dahi ilamın tebliğine göre yasal temyiz süresinde ibraz edilmediği ve süreden sonra ibraz edilen bu belgelere hukuki sonuç bağlanamayacağı yönünde görüşler ileri sürülmüş ise de; yukarıda açıklanan gerekçeler karşısında çoğunlukça bu görüş kabul görmemiştir.
 
 ## Yargıtay HGK 2009/208 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/76757200)
 
 Davalı O..AG vekili cevabında, ..Ltd.Şti.nin müvekkili şirketi temsil yetkisi bulunmadığını, davacının tespit davası açmakta hukuki yararı olmadığını, tespit davası ile sağlanacak hukuki korumanın başka bir yol veya dava ile sağlanmasının mümkün bulunduğunu, yabancı hakem kararının tenfizinin talep edilmesi halinde tüm iddialarını savunma imkanı bulunduğunu, tahkim sözleşmesinin geçerliliğinin tahkim yeri hukukuna göre belirleneceğini, hakem şartının geçerliliği konusunda Newyork Eyaleti hukukunun uygulanacağını, hakem kararının hükümsüzlüğünün tahkim yeri mahkemesinden istenebileceğini, taraflar arasında geçerli olarak kurulmuş yazılı tahkim şartının mevcut bulunduğunu, 14.05.2001 tarihli mektubun yeni bir icap olmadığını, belgede nihai satış teyidi ifadesi yer aldığını, tahkim yargılaması ve tahkim kararının kamu düzenine aykırı olmadığını belirterek davanın reddini istemiştir.
 
@@ -106,6 +116,8 @@ Tespit davası açılabilmesi için davacının bu davayı açmakta hukuki yarar
 S O N U Ç: Davacı vekilinin itirazlarının reddi ile, direnme kararının yukarıda açıklanan nedenlerle ONANMASINA ve aşağıda dökümü yazılı ( ) lira bakiye temyiz ilam harcının temyiz edenden alınmasına 27.5.2009 gününde oybirliğiyle karar verildi.
 
 ## Yargıtay HGK 2006/656 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/77077300)
 
 Dava konusu olayda; hakemlerce oluşturulan karara karşı HUMK.nun 516 ve devamı maddelerindeki hükümler uyarınca temyiz yoluna mı gidileceği yoksa 4686 sayılı Milletlerarası Tahkim Kanunu gereğince iptal davası mı açılacağı hususunun öncelikle çözümlenmesi gerekir.
 
@@ -190,6 +202,8 @@ Bölge Adliye Mahkemesi (İlk Derece) kararının 6100 sayılı Kanunun 370/1 ma
 
 ## Yargıtay 3. HD 2025/6353 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207692200)
+
 Bölge Adliye Mahkemesi kararı davacı vekili tarafından duruşma istemli temyiz edilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, 23.12.2025 tarihinde duruşma yapılmasına ve duruşma gününün taraflara davetiye ile bildirilmesine karar verilmiştir.
 
 …
@@ -210,6 +224,8 @@ Hal böyle olunca, Bölge Adliye Mahkemesince; tahkime elverişli olmayan bir ko
 Temyiz olunan Bölge Adliye Mahkemesi (İlk Derece) kararının davacı yararına BOZULMASINA …
 
 ## Yargıtay 3. HD 2025/6343 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207749800)
 
 Bölge Adliye Mahkemesi kararı (İlk Derece Mahkemesi sıfatıyla), asıl ve birleşen davalarda taraf vekillerince temyiz edilmekle; temyiz incelemesinin duruşmalı olarak yapılması asıl ve birleşen 2024/9 Esas sayılı davalarda davalılar vekili tarafından istenilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, 23.12.2025 tarihinde duruşma yapılmasına ve duruşma gününün taraflara davetiye ile bildirilmesine karar verilmiştir.
 
@@ -233,6 +249,8 @@ Temyiz olunan asıl ve birleşen 2024/9 E. sayılı davalarda Bölge Adliye Mahk
 
 ## Yargıtay 11. HD 2025/1098 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1136395100)
+
 Davacı vekili dava dilekçesinde; müvekkili ile davalı arasında 26.03.2014 tarihli satım sözleşmesi imzalandığını, sözleşmenin “Uygulanacak Hukuk ve Tahkim” başlıklı X numaralı maddesinde sözleşmenin İsviçre Hukuku’na tabi olduğu ve sözleşmeden kaynaklanan her türlü uyuşmazlığın Paris’te, Milletlerarası Ticaret Odası (“ICC”) kurallarına uygun olarak tahkim yolu ile çözüleceğinin kararlaştırıldığını, davalının sözleşmeden kaynaklanan edimini yerine getirmediğini, bu nedenle tahkim prosedürü başlatıldığını, tarafların mutabakatı ile atanan hakem tarafından 22.01.2016 tarihinde nihai karar verildiğini, bu kararın tebliğ edilip yasal süresinde temyiz yoluna başvurulmaması nedeniyle kesinleştiğini ileri sürerek nihai Hakem Kararının tenfizine karar verilmesini talep etmiştir.
 
 …
@@ -248,6 +266,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile da
 VI. SONUÇ: Yukarda açıklanan nedenlerle, davacı vekilinin temyiz itirazlarının reddi ile Bölge Adliye Mahkemesince verilen kararın HMK'nın 370/1 hükmü uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2024/5542 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1064685100)
 
 Davacı vekili dava dilekçesinde; müvekkili şirket ile davalı şirket arasında düzenlenen tek satıcılık sözleşmesinin davalı tarafça gereği gibi ifa edilmediğini, bu kapsamda müvekkili tarafından haklı nedenle feshedilen sözleşme kapsamında müvekkilinin oluşan olumlu zararının fazlaya ilişkin hakları saklı kalmak koşuluyla şimdilik 501.000,00 TL olarak davalıdan tahsiline karar verilmesini talep etmiştir.
 

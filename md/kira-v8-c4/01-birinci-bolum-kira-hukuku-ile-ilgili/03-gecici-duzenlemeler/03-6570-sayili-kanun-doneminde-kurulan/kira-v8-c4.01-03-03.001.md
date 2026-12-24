@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2023/51 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/919416200)
+
 … 14. İşyeri ihtiyacı nedeniyle tahliye davaları 6570 sayılı Gayrimenkul Kiraları Hakkında Kanun’un (6570 sayılı Kanun) 7 nci maddesinin birinci fıkrasının (c) bendinde düzenlenmekte iken TBK’nın 350 nci maddesinin birinci fıkrasının birinci bendinde düzenlenmiştir. Buna göre: “Kiraya veren, kira sözleşmesini;
 
 1\. Kiralananı kendisi, eşi, altsoyu, üstsoyu veya kanun gereği bakmakla yükümlü olduğu diğer kişiler için konut ya da işyeri gereksinimi sebebiyle kullanma zorunluluğu varsa,
@@ -44,6 +46,8 @@ Kiralananı sonradan edinen kişi, dilerse gereksinim sebebiyle sözleşmeyi son
 
 ## Yargıtay HGK 2021/1593 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/734283100)
+
 … 13. Kira bedelinin tespiti davaları; Anayasa Mahkemesinin, kira sözleşmesinin düzenlendiği tarihte yürürlükte bulunan mülga 6570 sayılı Gayrimenkul Kiraları Hakkında Kanun (6570 sayılı Kanun)’un 2 ve 3. maddelerinin iptaline ilişkin kararının 26.09.1963 tarihinde yürürlüğe girmesi ile birlikte yasada doğan boşluğun doldurulması için Yargıtay içtihatları ile getirilmiştir.
 
 14\. Kira bedelinin tespiti davalarının konusunu 6570 sayılı Kanun kapsamına giren taşınmaz mallar oluşturur ve bu dava 6570 sayılı Kanun’un uygulandığı yerler ve taşınmazlar için söz konusudur.
@@ -59,6 +63,8 @@ Kiralananı sonradan edinen kişi, dilerse gereksinim sebebiyle sözleşmeyi son
 19\. …
 
 ## Yargıtay HGK 2021/1411 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/720121000)
 
 … 13. İşyeri ihtiyacı nedeniyle tahliye davaları 6570 sayılı Gayrimenkul Kiraları Hakkında Kanun’un (6570 sayılı Kanun) 7. maddesinin 1. fıkrasının (c) bendinde düzenlenmekte iken TBK’nın 350. maddesinin 1. fıkrasının 1. bendinde düzenlenmiştir. Buna göre: “Kiraya veren, kira sözleşmesini;
 
@@ -76,6 +82,8 @@ belirli süreli sözleşmelerde sürenin sonunda, belirsiz süreli sözleşmeler
 
 ## Yargıtay HGK 2021/1108 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/709860100)
+
 … 13. Tahliye taahhüdü nedeniyle tahliye davaları 6570 sayılı Gayrimenkul Kiraları Hakkında Kanun’un (6570 sayılı Kanun) 7. maddenin 1. fıkrasının (a) bendinde düzenlenmekte iken 6098 sayılı Türk Borçlar Kanunu’nun (TBK) 352. maddesinin 1. fıkrasında düzenlenmiştir. Buna göre: “Kiracı, kiralananın teslim edilmesinden sonra, kiraya verene karşı, kiralananı belli bir tarihte boşaltmayı yazılı olarak üstlendiği hâlde boşaltmamışsa kiraya veren, kira sözleşmesini bu tarihten başlayarak bir ay içinde icraya başvurmak veya dava açmak suretiyle sona erdirebilir.” Görüldüğü üzere TBK’nın 352/1. maddesinde “boşaltmayı yazılı olarak üstlenme” kavramına yer verilmiştir. Kira sözleşmesinin yazılı tahliye taahhüdü ile sona erdirilmesi TBK öncesinde daha çok Yargıtay kararları ile şekillenmiştir.
 
 14\. Türk Borçlar Kanunu’nun 352. maddesinin 1. fıkrasında belirtilen “kiralananın teslim edilmesinden sonra” ifadesi, 6570 sayılı Kanun’un 7/1-a maddesinde bulunmayan ve Yargıtay içtihatları ile şekillenip hukuken geçerli hâle gelmiş olan yazılı tahliye taahhüdünün “kiralananın tesliminden sonra hüküm ifade edeceğine” dair Yargıtay uygulamasının kanunlaşması hâlidir (Kanık, Hikmet: Yargıtay Uygulamasında Kira Hukuku Davaları, Ankara 2021, s. 1289). Tahliye taahhüdü yalnızca konut ve çatılı işyerleri kira sözleşmesine konu yerler için verilir. Konut ve çatılı işyerleri kira sözleşmesine konu yerler dışındaki taşınmazlar hakkında tahliye taahhüdünde bulunulamaz (Ceran, Mithat: Kira Sözleşmesi ve Tahliye Davaları, Ankara 2019, s. 1002).
@@ -92,13 +100,19 @@ belirli süreli sözleşmelerde sürenin sonunda, belirsiz süreli sözleşmeler
 
 ## Yargıtay HGK 2014/754 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/84115500)
+
 Olayımızda; 2886 Sayılı Devlet İhale Kanunu uyarınca kiraya verilen kiralanan ile ilgili olarak taraflar arasında düzenlenen 24.03.1981 başlangıç tarihli üç yıl süreli kira sözleşmesi 6570 Sayılı Kanunun 11.maddesi uyarınca yıldan yıla yenilenerek uzamış ise de; Belediyelere 2886 Sayılı Yasanın 75.maddesinden yararlanma hakkı tanıyan 5393 Sayılı Kanunun (15/p-3. md.) yürürlüğe girdiği 13/07/2005 tarihini izleyen yenilenen son dönemin bittiği 24/03/2006 tarihi itibariyle sözleşmenin sona erdiğinin kabulü gerekir, artık bu tarihten sonra Yasa gereği sözleşmenin 6570 Sayılı Kanunun 11.maddesi uyarınca yıldan yıla yenilenmesi olanağı kalmadığından davalı kiracı fuzuli şağil durumuna düşmüştür. Bu nedenle mahkemece davanın reddine karar vermek gerekirken yazılı gerekçe ile davanın kabulüne karar verilmesi doğru olmadığından hükmün bozulması gerekmiştir...")…
 
 ## Yargıtay HGK 2014/396 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/84096600)
+
 6570 sayılı Yasanın 7/d maddesi hükmüyle, Gayrimenkulü Medeni Kanun hükümlerine göre iktisabeden kimse, kendisi veya eşi veya çocukları için tamamen veya kısmen mesken olarak ve yine kendisi veya eşi veya çocukları için bir meslek veya sanatın bizzat icrası maksadiyle iş yeri olarak kullanma ihtiyacında ise iktisap tarihinden itibaren bir ay zarfında kiracıyı keyfiyetten ihtarname ile haberdar etmek şartiyle altı ay sonra, kiracı hakkında tahliye davası açılabileceği düzenlenmiştir. Ancak sözü edilen yasa hükmünün uygulanabilmesi için kiralananın 6570 sayılı Yasa kapsamında kalması başka bir anlatımla taşınmazın belediye hudutları dahilinde olması ve musakkaf (üstü örtülü) nitelikte bulunması zorunludur. Borçlar Kanununun kapsamına giren yerler hakkında iktisap ve ihtiyaç nedeni ile tahliye davası açılamaz. Başlangıçta arsa olarak kiraya verilen taşınmaza kiracının sonradan bina yapması kiralananın sözleşmeyle kararlaştırılan niteliğini değiştirmez.
 
 ## Yargıtay HGK 2013/1040 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/77566600)
 
 … Çünkü taraflar anlaşırlarsa mahkeme kararına gerek kalmadan hukuki sonuç doğar. Tarafların ancak anlaşamaması halinde bu hukuki sonucun doğması için dava açmaları gerekir.
 
@@ -118,6 +132,8 @@ Aynı ilkeler Hukuk Genel Kurulunun 18.5.2011 gün ve 2011/3-283 E., 333 sayıl�
 
 ## Yargıtay HGK 2013/859 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/77430100)
+
 …
 Hukuk Genel Kurulundaki görüşmeler sırasında bazı üyelerce, 6570 sayılı Yasa’da tahliye sebeplerinin sınırlı olarak sayıldığı, anılan Yasa’nın 8. ve 6098 sayılı Yasa’nın 354.maddesi gereğince kira sözleşmesinin sona erdirilmesi ilişkin hükümlerin kiracı aleyhine genişletilemeyeceği, dolayısı ile sözleşme ile Kanun’da düzenlenmeyen yeni tahliye sebeplerinin kararlaştırılamayacağı, 818 sayılı Yasa’nın 256. ve 6098 sayılı Yasa’nın 316.maddelerinde düzenlenen “akde aykırılık nedeniyle tahliye”ye karar verilebilmesi için de, akde aykırı davranıldığı ileri sürülen eylemin bizatihi taşınmazın kullanımı ile ilgili olması gerektiği, somut olayda ise fiş ve fatura düzenlememe eyleminin bizatihi taşınmazın kullanımı ile ilgili olmayıp, kira bedelinin miktarı ile ilgili olduğu, öteki deyişle eldeki davada akte aykırılık nedeniyle tahliye istemine değil ancak temerrüt nedeniyle tahliye sebebine dayanılabileceği, eldeki davada taşınmazın bizatihi kullanımı ile ilgili olmayan sözleşmenin bir hükmünün yerine getirilmemesi halinde sadece aktin feshine karar verilmesi gerekip, kiralananın tahliyesini gerektirmediği, nitekim Hukuk Genel Kurulu’nun 23.02.2005 gün ve 2005/6-69-96 sayılı kararında da bu
 ilkenin benimsendiği, görüşü ileri sürülmüş ise de, bu görüş, aktin feshine karar verilmesinden sonra, davalı kiracının halen taşınmazda oturmasına izin verilmesinin taraflar arasında yeni ihtilaflara sebebiyet vereceği, olayda akte aykırı davranıldığı hususunun hem mahkemece, hem de Özel Daire’ce kabul edildiğine göre kiralananın tahliyesine de karar verilmesi gerektiği gerekçeleri ile çoğunluk tarafından kabul edilmemiştir.
@@ -125,6 +141,8 @@ ilkenin benimsendiği, görüşü ileri sürülmüş ise de, bu görüş, aktin 
 Tarafların karşılıklı iddia ve savunmaları, dosyadaki tutanak ve kanıtlar, mahkeme kararında açıklanan gerektirici nedenler gözetildiğinde, yerel mahkemenin yazılı şekilde karar vermesinde bir isabetsizlik görülmediğinden, usul ve yasaya uygun direnme kararının onanması gerekmiştir. …
 
 ## Yargıtay HGK 2011/333 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/77043700)
 
 … Kira parasının tespiti davaları; Anayasa Mahkemesinin 6570 sayılı Gayrimenkul Kiraları Hakkında Kanunun 2 ve 3.maddelerinin iptaline ilişkin kararının 26.09.1963 tarihinde yürürlüğe girmesi ile birlikte yasada doğan boşluğun doldurulması için Yargıtay içtihatları ile getirilmiştir.
 
@@ -146,13 +164,19 @@ Buna göre, kiranın tespiti kararları diğer tespit davalarında olduğu gibi 
 
 ## Yargıtay HGK 2009/320 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16845100)
+
 Dolayısıyla; 2886 sayılı Devlet İhale Kanununa göre kiraya verilen taşınmazların da (6570 sayılı Kanunun 1. maddesinde öngörülen koşulları taşımaları halinde), 6570 sayılı Kanun kapsamında olacaklarının ve bunlara ilişkin kira sözleşmeleriyle ilgili olarak, ancak 7. maddede tahdidi olarak sayılan nedenlerden birine dayanılmak ve ilam alınmak suretiyle tahliyenin sağlanabileceğinin kabulü gerekir.
 
 ## Yargıtay HGK 2009/98 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16788900)
+
 6570 Sayılı Yasa kapsamına giren bir taşınmazı iktisap eden kimse dilerse eski malik ile kiracı arasında yapılmış sözleşmeye dayanarak sözleşmenin sonunda, dilerse Yasanın 7/d maddesinde öngörülen sürelerden yararlanarak ihtiyaç nedeniyle tahliye davası açabilir. Yeni malikin bu seçeneklerden hangisi yararına ise onu tercih etme hakkı vardır. 6570 sayılı Yasanın 7/d maddesine dayanması halinde yeni malikin iktisap günü de dahil olmak üzere iktisap tarihinden itibaren bir (1) ay içinde kiralananı satın aldığını ve ihtiyacı, olduğunu kiracıya bildirmesi ve yine iktisaptan itibaren iktisap günü dahil altı (6) ayın sonunda dava açması gerekir. Davanın altı ayın sonunda hemen açılması şart olmayıp sözleşme sonuna kadar açılması mümkündür.
 
 ## Yargıtay HGK 2009/29 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16784100)
 
 … Bir kimse gayrimenkulde bir kira sözleşmesine dayanmadan oturmakta ise (gayrimenkulü fuzuli olarak işgal etmiş ise), bu halde ona karşı açılacak dava (kira sözleşmesine dayanan bir tahliye davası olmayıp) müdahalenin önlenmesi (Men’i müdahale) davasıdır. Bu müdahalenin önlenmesi davası ise, gayrimenkulün değerine göre sulh veya asliye mahkemesinde görülür. Yalnız, 6570 sayılı Kanuna tabi bir gayrimenkule, kiracının başkasına kiraya verme veya devir yetkisi olmadığı halde, alt (ikinci) kiracı veya devir alan sıfatıyla girenler veya bu gayrimenkulü işgal edenlere karşı açılacak tahliye davaları sulh mahkemesinde görülür. Bu hüküm, gayrimenkulün kiraya verilmiş olması ve kiracının yetkisi olmadığı halde gayrimenkulü başkasına kiraya vermesi, devretmesi veya işgal ettirmesi halinde uygulanır. Gayrimenkulü başkasına kiraya veren, devreden veya işgal ettiren ile gayrimenkul maliki arasında kira ilişkisi olmayan hallerde 6570 sayılı Kanunun 12. maddesi hükmü uygulanmaz; yani bu halde gayrimenkulü işgal edene karşı açılacak müdahalenin önlenmesi (tahliye) davası, gayrimenkulün değerine göre sulh veya asliye hukuk mahkemesinde görülür (B. Kuru, Hukuk Muhakemeleri Usulü, 2001-6.Baskı, 1.
 Cilt, Sy :216 vd).
@@ -167,19 +191,27 @@ Yukarıda belirtilen maddi ve yasal olgular dikkate alındığında yerel mahkem
 
 ## Yargıtay HGK 2008/729 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16747600)
+
 Davaya dayanak yapılan ve hükme esas alınan 01.01.1997 başlangıç tarihli ve bir yıl süreli kira sözleşmesi konusunda taraflar arasında uyuşmazlık bulunmamaktadır. Sözleşmede kiralananın niteliği büfe olarak belirlenmiştir. Davalı tarafça dava konusu büfenin musakkaf, sabit nitelikte ve 6570 sayılı yasaya tabi olduğu savunulmuş olmasına rağmen, yerinde keşif yapılmadığından kiralananın niteliğinin açıkça belirlenemediği görülmüştür. Mahkemece, uzman bilirkişi aracılığıyla yerinde keşif yapılarak, dava konusu büfenin niteliği tespit edilip, Borçlar Kanunu yada 6570 Sayılı Yasaya tabi olup olmadığı belirlendikten sonra işin esası hakkında bir karar verilmesi gerekirken, eksik inceleme sonucu yazılı gerekçe ile davanın reddine karar verilmesi doğru olmadığından hükmün bozulması gerekmiştir...) gerekçesiyle bozularak dosya yerine geri çevrilmekle, yeniden yapılan yargılama sonunda, mahkemece önceki kararda direnilmiştir.
 
 ## Yargıtay HGK 2008/492 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/76819900)
+
 Öncelikle belirtelim ki, HUMK'nun 1711 sayılı Kanunla değiştirilen m.8/II- 1; "kira sözleşmesine dayanan her türlü tahliye, aktin feshi yahut tesbit davalarına, bu davalarla birlikte açılmış kira alacağı ve tazminat davalarına ve bunlara karşılık olarak açılan davalara" bakmaya Sulh Mahkemelerini görevli kılarken, 6570 sayılı Gayrimenkul Kiraları Hakkında Kanunun uygulama alanı içinde kalan kiralananları amaçlamaktadır. Gerçekten de, anılan Kanunun 1.maddesiyle bu Kanunun uygulanması kiralanan yerin musakkaf (çatılı) bir taşınmaz olmasına hasredilmiştir. Öte yandan kiralanan taşınmazın niteliğine bakarak çizilecek hukuki çerçevede bu kabulü zorunlu kılmaktadır. Kiraya verilen musakkaf yerlere ilişkin uyuşmazlıklara 6570 sayılı Kanun hükümleri uygulanır (m.1). Musakkaf olmayan taşınmaz mallar ise Borçlar Kanunu hükümlerine tabidir. Her iki Yasanın ilgili maddelerinin hukuki sonuç ve hükümleri ile koruma amaçları tamamen birbirinden farklıdır (Yargıtay Hukuk Genel Kurulunun 27.05.1998 gün ve 1998/3-361-373 sayılı Kararı).
 
 ## Yargıtay HGK 2007/30 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16022800)
 
 … Kimlerin ihtiyacı için tahliye davası açılabileceği 6570 Sayılı Yasanın 7/b ve c maddelerinde sınırlı olarak sayılmıştır. Sözü edilen madde hükmüne göre kiralayan veya kiralayan durumunda olmayan malik ancak kendisinin, eşinin ve çocuklarının konut (veya işyeri) ihtiyacı için dava açabilir.
 
 Olayımıza gelince;davacının davalı ile yapmış olduğu 1.5.2002 başlangıç tarihli ve bir yıl süreli kira sözleşmesine dayanarak ihtiyaç iddiasına dayalı dava açmasında bir usulsüzlük bulunmamaktadır. …
 
 ## Yargıtay HGK 2006/803 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/77184600)
 
 … Borçlar Kanununa tabi olan yerlerde ise, akit kural olarak sözleşmede öngörülen süre hitamında sona erer ve kiralananın kira parası hakkında taraflar arasında anlaşmazlık bulunması durumunda, kira akdinin asli unsurlarından olan, kira bedeli konusundaki uyuşmazlık nedeni ile artık devam eden bir kira sözleşmesinin varlığından söz etme olanağı yoktur.
 
@@ -197,17 +229,25 @@ Hal böyle olunca; Yerel Mahkemece, davanın reddi gereğine işaret eden ve Huk
 
 ## Yargıtay HGK 2006/324 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/76815700)
+
 Kira parasının tespit davalarının konusunu 6570 sayılı Kanun kapsamına giren taşınmaz mallar oluşturur ve bu dava 6570 sayılı Kanunun uygulandığı yerler ve taşınmazlar için söz konusudur. Kira parasının tespiti davaları kiralayan(kiraya veren) tarafından açılabileceği gibi kiracı tarafından da açılabilir. Kira parasının tespiti davalarında hüküm bir kira yılına ait kira parasının ne olacağının belirlenmesine ilişkindir. Bu belirleme açık , net ve tam olmalıdır. Kira parasının tespiti davalarının en çarpıcı özelliği kamu düzeni ile ilgili olmalarıdır. Bununla ilgili yöntemleri tarafların belirleyemeyeceği yargısal uygulamada kabul edilmiştir. Hakim, bu davalarda kanun, içtihadı birleştirme kararları ve Yargıtay içtihatları ile belli edilen yöntemlere uygun olarak kira parasının tespiti yoluna gitmek zorundadır. Kira parasının tespitinde belirlenen bu ilke dışına çıkılması eşit uygulama ilkesini bozduğu gibi kamu düzeni ile ilgili olan bu davanın yapısına da uygun düşmeyecektir.
 
 ## Yargıtay HGK 2006/300 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/76789900)
 
 Kira süresinin, 6570 sayılı Gayrimenkul Kiraları Hakkında Kanun’un 11.maddesi gereğince uzadığı hallerde, uzayan kira süresi bakımından kefilin sorumluluğunun devam edebilmesi için; öncelikle bu hususun (kefilin sorumluluğunun uzayan dönem için de devam edeceğinin) sözleşmede açıkça kararlaştırılmış olması gerekir. Bunun yanında, kefilin uzayan dönemdeki sorumluluğunun azami hangi süreyle ve hangi miktarla sınırlı olacağının açıkça gösterilmiş olması da şarttır. Eş söyleyişle, ne kadar uzayacağı belirsiz bir kira süresine ilişkin olan ve kefili sınırsız bir sorumluluk altına sokan sözleşme hükümleri geçerli değildir. Hakim, bu yönleri resen dikkate almakla yükümlüdür.
 
 ## Yargıtay HGK 2005/279 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/76710800)
+
 Yukarıda açıklanan yasal durum karşısında, 6570 sayılı Gayrimenkul Kiraları Hakkındaki Kanuna 4531 sayılı Kanunla eklenen Geçici Madde 7’nin ikinci fıkrasında yer alan kira bedelinin yabancı paraya endeksli olarak belirlenmesi halinde ayrıca sözleşmelerde öngörülen yıllık artış şartının uygulanmayacağı yönündeki uygulanması zorunlu, emredici ve yürürlükteki yasal düzenleme nedeniyle, 01.05.2000 ile 01.05.2001 tarihlerinde başlayan kira dönemlerinde bir önceki yıl için saptanan 5512 USD tutarındaki kira bedelinin ödenmesi gerektiğine ilişkin mahkeme kararı yerinde olup onanması gerekir.
 
 ## Yargıtay HGK 2005/208 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/76680100)
 
 … Bilindiği gibi, 6570 sayılı Gayrimenkul Kiraları Hakkında Kanun, sadece belediye sınırları içerisinde ve musakkaf (örtülü) nitelikte olan taşınmazlarla ilgili kira sözleşmelerine ilişkin düzenlemeler içermekte ve kapsamındaki kira sözleşmeleri yönünden, salt kira süresinin bitmiş olmasını tek başına tahliye nedeni olarak kabul etmemekte; Borçlar Kanunu’nun adi kiraya ilişkin olarak öngördüğü tahliye nedenlerinin dışında, kendine özgü, başka nedenlerin varlığını tahliye için koşul olarak öngörmektedir. Bu noktada önemle belirtilmelidir ki; Yargıtay’ın sapma göstermeyen uygulamasına göre, sözleşme anındaki durumu itibariyle 6570 sayılı Kanun kapsamında bulunmayan bir taşınmazla ilgili olarak kira sözleşmesi düzenlendikten sonra, kiracının, o yönde kendisine tanınmış açık bir yetki olmaksızın, musakkaf (örtülü) nitelikte de olsa, taşınmaz üzerine bina yapmış olması, kiralananın sözleşmedeki niteliğini değiştirmez; sonradan yapılan örtülü binaya rağmen, sözleşmeye konu taşınmaz, Borçlar Kanunu’nun adi kiraya ilişkin hükümleri kapsamında kalmaya devam eder.
 
@@ -219,6 +259,8 @@ Hal böyle olunca, Yerel Mahkeme’nin uyuşmazlığın 6570 sayılı Kanun kaps
 
 ## Yargıtay HGK 2001/36 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16137100)
+
 … Ne var ki, 4331 sayılı kanun Anayasa Mahkemesinin 20.5.1998 tarih 1998/10 esas 1998/18 karar sayılı ilamı ile iptal edilmiş; aynı zamanda iptal kararının resmi gazetede yayınlanacağı güne kadar 1998/3-2 karar sayası ile) yürürlüğünün durdurulmasına karar verilmiş; bu karar 20.5.1998 iptal kararı ise 12.12.1998 tarihli resmi gazetede yayımlanarak infaz edilebilir hale gelmiştir.
 
 Hemen belirtmek gerekir ki, iptal edilen kanuna göre oluşan kazanılmış hakların korunması; buna bağlı olarak hukuka ve devlete güvenin sağlanması, hukuk devletinin en önemli amaçlarından olan huzurlu ve istikrarlı bir ortamın yaratılması için Anayasa'nın 153/5.maddesi ile iptal kararının geriye yürüyemiyeceği kuralı kabul edilmiştir. Nitekim, değinilen bu kural (keyfi tasarrufları ve haksız kazançları önlemek; adalet ilkesini gerçekleştirmek gibi bazı istisnalar dışında) tüm Yüksek Mahkemelerce aynen kabul edilerek uygulana gelmektedir.
@@ -228,6 +270,8 @@ Yine uygulamada ve doktrinde, devam eden uyuşmazlıklar ve tamamlanmamış huku
 Açıklanan ilkeler gözetildiğinde iptal kararının geriye yürümesini zorunlu kılan bir nedenden söz etme olanağı yoktur. Aksinin kabulü Anayasanın 153/5.maddesine ve kazanılmış hak kuralına ters düşen bir sonuç ortaya çıkarır. …
 
 ## Yargıtay HGK 2000/1748 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16119600)
 
 … Daha açık bir anlatımla 4331 Sayılı Kanunun yürürlüğe girdiği 27.01.1998 tarihinden itibaren üç ay içerisinde Vakıflar Genel Müdürlüğü veya mütevellilerince rayiç veya emsal bedellere uygun olarak yeni kira bedeli ve koşulları tespit edilip kendilerine tebliğ edilmesine karşın üç ayı takip eden otuz gün içerisinde kira sözleşmesi yapmayan eski kiracıların önceki kira sözleşmelerine dayanarak hak iddia edemeyecekleri açıktır.
 

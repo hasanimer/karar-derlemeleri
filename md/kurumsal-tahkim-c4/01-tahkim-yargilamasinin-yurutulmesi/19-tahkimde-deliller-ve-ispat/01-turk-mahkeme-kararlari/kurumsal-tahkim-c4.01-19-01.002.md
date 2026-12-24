@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 15. HD 2012/859 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/761433200)
+
 Yanlar arasında imzalanan sözleşmenin 28.3. maddesinde ihtilâfın hakemde görüleceği ve 29. maddesinde de bu sözleşmenin Türk Hukukuna tâbi olacağı açıklanmıştır. Bu nedenle temyize konu Hakem kararı ... İçtihadı Birleştirme Hukuk Genel Kurulu'nun 28.01.1994 gün 1993/4 Esas 1994/1 Karar sayılı İçtihadı Birleştirme Kararı uyarınca maddi hukuk kuralları sözleşme ve ekleri dikkate alınarak HUMK'nın 533. maddesinde sayılan sebepler dışında da temyiz incelemesine tâbi tutulmuştur.
 
 Dava konusu uyuşmazlık bu çerçevede incelendiğinde, ihtilâfın sözleşmenin 11, 14 ve 17. maddelerinin değerlendirilerek çözümlenmesi gerekecektir. Öncelikle deneme işletmesi sırasında davalıya bedel ödenmeyeceği ve ödemelerin barajın işletmeye alınmasından sonra yapılacağı barajdaki elektrik üretiminin azalmasına neden olan başka bir barajın üretime ne derecede etkili olacağı, su azalması var ise enerji kaybı nedeniyle davalıya ödemesi yapılıp yapılmayacağı sözleşmede yer almıştır. Bu hususların tespiti ve ödenmesi gereken miktarın tutarının belirlenmesi için çözümü teknik bilgiyi içeren bu konularda uzman kişilerin görüşüne başvurulmasında zorunluluk vardır. Esasen bu davanın açılmasından önce konu Uzlaşma Kurulu'nun gündemine de getirilmiş ve kurulda yer alan bir üye barajın işletmeye henüz alınmadığını bu nedenle de bir bedel ödenmesine gerek bulunmadığını açıklamıştır.
@@ -33,6 +35,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle Hakem kararının temyiz eden davacı y
 
 ## Yargıtay 19. HD 2010/11932 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/815295300)
+
 Asıl karara yönelik temyiz itirazlarına gelince, feragat iki taraftan birinin netice-i talepten vazgeçmesidir. Her ne kadar HUMK 63.maddesinde (BK 388/II ayın yönde) özel yetki verilmedikçe vekilin sulhe, hakeme gitmeye, davayı kabule, davadan feragate, ibraya yemin tevcihine dava konusunu tahsile yetkili olmadığı gösterilmişse de, bu madde avukatlara ilişkin olduğundan, ticari mümessiller bu kapsamın dışında kalır ve BK 449 vd. daki özel hükümlere tabi olur. Dolayısıyla ticari mümessil işletmenin gayesine dahil hususlarda aktif ve pasif yetkisine haiz olduğu gibi, tahkime, sulhe, davayı kabule, davadan feragata, temyiz başvurusunda bulunmaya, ibraya konkordatoyu kabul ve reddetmeye, icra takibinde bulunmaya, hakem tayinine, yemin tevcihine ve reddine ve yemine muhatap olmaya da yetkilidir.
 
 …
@@ -41,9 +45,13 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle 13.7.2009 tarihli ek ka
 
 ## Yargıtay 15. HD 2008/6337 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/859358400)
+
 Hakemde açılan dava ile ilgili dosyada bulunmayan dava dilekçesi ile replik ve düplik dilekçeleri, 2-Hakemlerce yapılan yargılamaya ilişkin toplantı tutanakları, 3-Tahkim süresinin uzatılmasıyla ilgili tarafların onay ve muvafakatlarını içeren yazı ve dilekçeler ile bu konuda hakem kurulunca verilmiş uzatma kararları, 4-Hakem kurulunca yapılan keşifte düzenlenen keşif tutanağı ile bilirkişi kurulundan alınan 27.11.2007 tarihli rapor, 10.01.2008 tarihli ek rapor ve tarafların rapor ve ek rapora itiraz dilekçelerinin, 5-... Asliye Ticaret Mahkemesi’nin 2003/647 D.iş sayılı tespit dosyası ile, 6-Davacı ... A.Ş. ile ... arasında hakemde görülen tahkim davasına ilişkin dosyanın ilgili yerlerden celp edilerek birlikte gönderilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 27.10.2006 gününde oybirliğiyle karar verildi.
 
 ## Yargıtay 15. HD 2008/640 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/856596400)
 
 Yanlar arasında imzalanan sözleşmenin 67.maddesinde, ihtilafların çözümünün hakemlerce karara bağlanacağı kararlaştırıldığından yüklenicinin hakemi ....., iş sahibinin hakemi ...... ve mahkemece baş hakem olarak seçilen.....’dan oluşan hakem heyetince toplanan delillere yapılan keşif sonucu alınan bilirkişi kurulu raporu ve sözleşme hükümlerine dayanılarak sözleşmenin feshinde iş sahibi DSİ’nin kusurlu bulunduğuna, avans ve teminat mektuplarının iadesine, asıl davada alacak taleplerinin kısmen kabulüne, karşı davada ise avans olarak ödenen miktardan kalan kısmın iş sahibine iadesine, diğer alacak taleplerinin reddine oyçokluğuyla karar verilmiş, karar davalı ... karşı davacı ... vekilince temyiz edilmiştir.
 
@@ -57,6 +65,8 @@ SONUÇ:Yukarıda (1.) bentte açıklanan nedenlerle davalı ... karşı davacın
 
 ## Yargıtay 15. HD 2007/5035 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16615100)
+
 Diğer yandan hükme esas rapor dosya üzerinden alınmıştır. Özellikle inşaata ilişkin harcamaların mahallinde keşif yapılmadan, delil olarak sunulan harcama belgeleri mevcut inşaatla mukayese edilip uygunluğu denetlenmeden dosya üzerinden alınan raporla davanın sonuçlandırılması yerinde olmamıştır. Yukarıda 2 nolu bentte açıklandığı gibi sözleşme mücbir sebepten kaynaklanan ifa imkansızlığı nedeniyle 16.9.2004 tarihinde sona erdiğinden davacının alacağının BK.nun 117 ve sözleşmenin 23.2 maddesi hükümlerine göre akdin sona erdiği 16.9.2004 tarihi itibariyle hesaplanması gerekir. Hakem kurulunca davacının ortak kusurunun bulunduğundan bahisle BK.nun 44. maddesi hükmünce alacaktan %10 oranında hakkaniyet indirimi yapılmıştır. Davalının sorumluluğu kusura dayanmadığından ortak kusurun varlığından bahisle alacaktan bir indirim yapılamaz.
 
 O halde hakem kurulunca yapılacak işlem yeniden oluşturulacak bilirkişi kurulundan mahallinde keşif yapılmak suretiyle rapor almak, davacının 16.9.2004 tarihine kadar geçen süredeki genel giderler, danışmanlık ve inşaat harcamalarına ilişkin alacağını akdi ve kanuni dayanakları gösterilmek suretiyle Yargıtay denetimine elverişli şekilde hesaplatmak, bu hesaplama yapılırken ortak kusurun varlığından bahisle alacaktan herhangi bir indirim yapmamak ve tüm delilleri birlikte değerlendirerek ulaşılan sonuca göre davayı sonuçlandırmaktan ibarettir. Hakem kurulunca akdin sona erdiği tarih hatalı saptanarak ve Yargıtay denetimine elverişli bulunmayan rapor esas alınarak yazılı şekilde hüküm tesisi doğru bulunmamıştır. Açıklanan nedenlerle kararın bozulması uygun bulunmuştur.
@@ -64,6 +74,8 @@ O halde hakem kurulunca yapılacak işlem yeniden oluşturulacak bilirkişi kuru
 SONUÇ:Yukarıda 1. bentte yazılı nedenlerle tarafların sair temyiz itirazlarının reddine, temyiz olunan hakem kurulu kararının 2. bentte yazılı nedenlerle davalı bakanlık, 3. bentte yazılı nedenlerle de taraflar yararına BOZULMASINA, 500,00'er YTL duruşma vekillik ücretinin taraflardan karşılıklı alınarak yekdiğerine verilmesine, ödediği temyiz peşin harcının istek halinde temyiz eden davacıya geri verilmesine, 20.07.2007 gününde oybirliğiyle karar verildi.
 
 ## İstanbul BAM 13. HD 2024/1693 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1088050500)
 
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ:İlk Derece Mahkemesi 02/02/2022 tarih ve 2021/178 Esas - 2022/38 Karar sayılı kararında;"Dava;Gemi kiralama sözleşmesinden kaynaklanan alacağa ilişkin olarak İngillere-Londra'da verilen 02.07.2020 ve 28.08.2020 tarihli iki ... hakem kararının Türkiye'de tenfizi istemine ilişkindir.Yabancı hakem kararlarının tenfizi 5718 sayılı MÖHÜK'de düzenlenmiştir. Bu konudaki diğer bir düzenleme ise Türkiye tarafından 1991 yılında onaylanan (RG. 25.9 1991/21002) Yabancı Hakem Kararlarının Tanınması ve Tenfizi Hakkındaki New York Konvansiyonudur.
 
@@ -77,6 +89,8 @@ Maddesinde kabul edilmiş olup taraflar arasında gemi kira şözleşmesinden do
 HÜKÜM:Yukarıda açıklanan nedenlerle; 1-Davalının istinaf başvurusunun 6100 sayılı HMK' nın 353/1-b-1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 12. HD 2024/953 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1051536700)
 
 DAVA: Davacı vekili; müvekkilinin, eski ortağı davalı ...'ya herhangi bir borcu olmamasına rağmen davalı tarafından önceden hazırlanan ve ... tarafından uygulanan plan dahilinde şirket içinde davalı tarafından kasten anlaşmazlık çıkarıldığını, ...'in planlı olarak devreye girmesi ve ...
 A.Ş.'nin o dönemde inşaatına başlayacağı Bağcılar Kentsel dönüşüm projesinin tehlikeye girmemesi bahanesi ile bu anlaşmazlığı dost meclisi ile çözmeye talip olması ve kendisinin bu tür sorunları çözmekte uzman olduğunu beyan etmesi ile sürecin başlatıldığını, müvekkiline tarihsiz belgeler imzalatılarak geçmiş tarihler atıldığını, yapılan işlere yasal kılıf bulmak amacıyla dost meclisine Tahkim Heyeti adını vererek müvekkilinin sahibi olduğu % 50 hissenin "tedbiren" devrinin sağlandığını ve akabinde excel tabloları ve sözde bilirkişi hesapları ile müvekkilinin borçlu gösterilerek teminat senetleri almaya başladıklarını, tarafların ...'ın ...'de bulunan ofisine vekilleri ile birlikte davet edildiğini, burada ...'nun silahlı adamları gölgesinde tehdit ve hile ile senetler aldıklarını, senetlerin müvekkilin çocuklarına kefil olarak imzalatıldığını, yediemin olarak Av. ...'ya teslim edilecek iken 880.000-Euro bedelli olan senedin derhal ...'ya verildiğini ve kısa süre sonra icra takibine konu edildiğini, toplantılarda yasa dışı kararlar alındığını, tahkim kararlarının iptaline ilişkin olarak açılan İstanbul BAM 14.
@@ -96,6 +110,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle: Davalı vekilinin istinaf başvurusunu
 
 ## İstanbul BAM 14. HD 2023/1522 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/947384900)
+
 Yukarıda yapılan hukuki açıklamalar kapsamında da vurgulandığı üzere, yabancı hakem kararlarının tenfizi davalarında mahkemenin inceleme yetkisi, yasada ve uluslararası sözleşmede sınırlı olarak sayılmış olan tenfiz engellerinin mevcut olup olmadığının denetlenmesiyle sınırlıdır. Bunlar dışındaki bir sebeple hakem kararlarının tenfizi talebinin reddi mümkün değildir. Bu bağlamda, hakemlerin delil değerlendirmeleri, ispata dair değerlendirmeleri ve sübuta ilişkin vardıkları sonuçların isabetli olup olmadığı mahkemece denetlenemez. Kamu düzeni kavramı da bu sınırlı inceleme kuralını bertaraf edecek şekilde geniş yorumlanamaz. Kaldı ki taraflar arasındaki sözleşmede "Hukuk ve tahkim" başlıklı maddede ve devamındaki "Genel koşullar" başlıklı maddede, tahkime uygulanacak hukuk olarak İngiliz hukuku seçilmiş, tahkim yerinin Londra olduğu ve FOSTA 11 Kuralları'nın uygulanacağı belirtilmiştir. Dolayısıyla ispat konusunda Türk usul hukuku kurallarının uygulanması söz konusu değildir. Yargılama sırasında hakemler tarafından davalılara savunma hakkının tanındığı, davalılar vekilinin cevap dilekçelerini verdiği, böylece savunma ve adil yargılanma hakkının temin edilmiş olduğu anlaşılmaktadır.
 Tahkim yargılamasında davacının elindeki delilleri hakeme sunduğu anlaşılmakta olup davalının aleyhine olacak şekilde herhangi bir delili gizlediğine dair somut veri bulunmadığından, tahkim yargılaması sırasında davacının dürüstlük ve iyi niyet kurallarına aykırı davrandığına dair iddialar da yerinde görülmemiştir.
 
@@ -104,6 +120,8 @@ Tahkim yargılamasında davacının elindeki delilleri hakeme sunduğu anlaşıl
 KARAR: Yukarıda açıklanan gerekçelerle;1-HMK'nın 353/1.b.1 maddesi uyarınca, davalılar vekilinin istinaf başvurusunun esastan reddine …
 
 ## İstanbul BAM 17. HD 2023/1287 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/974455300)
 
 GEREĞİ DÜŞÜNÜLDÜ: Davacı vekili dava dilekçesinde özetle; İspanya Futbol Federasyonuna kayıtlı menajerlik faaliyetleri yürüten müvekkili ile davalı ... A.Ş. arasında imzalanan sözleşme gereği, davalı ... A.Ş.'nin futbolcusu ...'ye transferi karşılığında, müvekkiline hizmet bedeli ödemeyi taahhüt ettiğini, davalı tarafça borcun zamanında ödenmemesi üzerine davalı aleyhine İsviçre Lozan şehrinde bulunan Spor Tahkim Mahkemesi'nde ( ...) açılan alacak davasının kabulüne karar verildiğini, Türkiye Cumhuriyeti'nin Yabancı Hakem Kararlarının Tanınması ve İcrası Hakkındaki New York Sözleşmesi'ne taraf olduğunu, anılan kararın, Türkiye'de icra edilebilmesi için tenfizine karar verilmesi gerektiğini ileri sürerek dilekçesinde bildirdiği diğer nedenlerle 03/01/2018 tarihli ve 2017/O/5263 sayılı hakem kararının tenfizine karar verilmesini talep ve dava etmiştir.
 
@@ -123,6 +141,8 @@ H Ü K Ü M: Yukarıda açıklanan nedenlerle;1-Davacı vekilinin istinaf talebi
 
 ## İstanbul BAM 16. HD 2021/1670 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/684676400)
+
 Davalı vekili istinaf sebebi olarak; davanın görevsiz ve yetkisiz mahkemede açıldığını, mahkemenin bu hususu değerlendirmediğini, MÖHUK 51/1 maddesi uyarınca tanıma ve tenfiz konusunda asliye hukuk mahkemelerinin görevli olduğunu, yine müvekkili şirketin adresinin Bandırma sınırlarında kalması nedeniyle Bandırma Mahkemelerinin yetkili olduğunu, yargılamada MÖHUK 50-54 ve 55.maddelerindeki şartların varlığının tartışılmayarak eksik inceleme yapıldığını, ayrıca Türkiye ile İngiltere arasında bir karşılıklılık bulunup bulunmadığının tartışılmadığını, ayrıca hakem heyeti kararının Türk kamu düzenine açıkça aykırı olduğunu, müvekkilinin iddia ve savunmalarının dikkate alınmadığını, adil yargılanma ve hukuki dinlenilme haklarının ihlal edildiğini, müvekkilinin gösterdiği delillerin değerlendirilmediğini, hakem heyeti kararının hüküm fıkrasının Anayasa'ya, hukuk sisteminin temel ilkelerine ve Türk kamu düzenine aykırılık teşkil ettiğini bildirmiştir.
 Dosya içinde bulunan Bandırma 1.Asliye Hukuk Mahkemesi (Denizcilik İhtisas Mahkemesi Sıfatıyla) 2013/168 esas - 555 Karar sayılı dosyasının bir kısmının fotokopisinin incelenmesinde; davalı tarafından davacı aleyhine gemi ve yük alacağından kaynaklanan alacak iddiasıyla dava açıldığı, yargılama sonunda sözleşmede yer alan tahkim şartı nedeniyle davanın usulden reddine karar verildiği, kararın Yargıtay 19.Hukuk dairesi'nin 2014/10372 Esas - 15104 Karar sayılı ilamıyla onanarak 12/01/2015 tarihinde kesinleştiği görülmüştür.
 
@@ -132,12 +152,16 @@ HÜKÜM: Gerekçesi ayrıntılı kararda açıklandığı üzere; 1-Davalı veki
 
 ## İstanbul BAM 16. HD 2020/1183 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/583810900)
+
 Taraflar arasındaki sözleşmenin incelenmesinde, 3.maddede tahkim hususunun düzenlendiği, uyuşmazlığın tahkimle çözüleceğinin, tahkimin Zurih'te yapılacağı ve İsviçre maddi hukukunun geçerli olduğunun kabul edildiği görülmüştür. Ayrıca tahkim sürecinde Zurih'te taraflarca belirlenen kurallar çerçevesinde tahkim yargılamasının yapıldığı, tarafların savunma hakkına uyulduğu, hakem kararında Türk kamu düzenine, genel ahlaka aykırı bir yön bulunmadığı, kararın usulüne uygun bir şekilde kesinleştiği, kararın MÖHUK uyarınca tenfizinin kabil olduğu anlaşılmıştır. Ayrıca karar düzeltme talebinin de reddedilerek kararın 02/02/2015 tarihinde kesinleştiği görülmüştür.
 Davalı taraf her ne kadar istinaf dilekçesinde savunma haklarının kısıtlandığını, Hakemin, müvekkilinin sunduğu 12/11/2014 tarihli dilekçeyi reddettiğini, müvekkilinin bu dilekçesinde yapılan mutabakat ile 160.000,00 USD tazminat alacağından sadece 65.000,00 USD'lik kısmının ödendiğini ve ödemeyi ... şirketinin yaptığı ve bu şirketin karşı tarafın Türkiye acentesi olduğu ve onun adına hareket ettiğine dair belgeleri sunduğunu ileri sürmüş ise de, Hakem kararının dairemizce yapılan incelemesinde bu delillerin değerlendirildiği, tartışıldığı ve bir sonuca varıldığı görülmüştür. Yapılan bu açıklamalar gözetildiğinde davalı vekilinin istinaf talepleri yerinde görülmemiştir.Hal böyle olunca usul ve yasaya uygun olan ilk derece mahkemesi kararına yönelen davalı vekilinin istinaf taleplerinin reddi gerekmiş ve aşağıdaki şekilde hüküm kurulmuştur.
 
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davalı vekilinin istinaf talebinin HMK'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 17. HD 2019/2272 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/555117500)
 
 GEREĞİ DÜŞÜNÜLDÜ: DAVA: Davacı vekili dava dilekçesinde; İstanbul Yeminli Mali Müşavirler Odası Hakem Kurulu 10/12/2017 gün ve 2017/4 E sayılı kararı ile müvekkili aleyhine karar verildiğini, kararın usul ve yasaya aykırı olduğunu, dava dilekçesinin tebliğ edilmediğini, hukuki dinlenilme hakkına riayet edilmediğini, müvekkili şirketin ticari defterleri üzerinde bilirkişi incelemesi yapılmadığını, esasında defterler üzerinde inceleme yapılmasına karar verildiğini ve Ağrı 3. Asliye Hukuk Mahkemesinin 2017/39 D. İş sayılı dosyasında talimatla inceleme yaptırıldığını, ancak rapor henüz gelmeden karar verildiğini belirterek İstanbul Yeminli Mali Müşavirler Odası Hakem Kurulunun 10/12/2017 tarihli 2017/4 sayılı kararının iptaline karar verilmesini talep etmiştir.
 

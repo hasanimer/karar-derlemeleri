@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 6. HD 2014/6625 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/97443500)
+
 Dava tarihinde yürürlükte olan 6100 Sayılı HMK'nun 4/1-a maddesinde; "Kiralanan taşınmazların, 9/6/1932 tarihli ve 2004 sayılı İcra ve İflas Kanununa göre ilamsız icra yoluyla tahliyesine ilişkin hükümler ayrık olmak üzere, kira ilişkisinden doğan alacak …
 
 davaları da dâhil olmak üzere tüm uyuşmazlıkları konu alan davalar ile bu davalara karşı açılan davaların Sulh Hukuk Mahkemesinde görüleceği" hüküm altına alınmıştır. Bu durumda, ihtiyati haciz talebine dayanak oluşturan senetlerin kira alacağının teminatı olarak verildiği anlaşılmakla, 6100 Sayılı HMK'nun 4/1-a maddesi gereğince uyuşmazlığın Sulh Hukuk Mahkemesinde görülüp sonuçlandırılması gerekirken mahkemece yazılı şekilde karar verilmesi doğru değildir. …
@@ -30,6 +32,8 @@ davaları da dâhil olmak üzere tüm uyuşmazlıkları konu alan davalar ile bu
 … SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428.maddesi uyarınca hükmün BOZULMASINA …
 
 ## Yargıtay 14. HD 2014/6029 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/105479700)
 
 … HMK’nın 4/1a maddesinde; kiralanan taşınmazların, 9/6/1932 tarihli ve 2004 sayılı İcra ve İflas Kanununa göre ilamsız icra yoluyla tahliyesine ilişkin hükümler ayrık olmak üzere, kira ilişkisinden doğan alacak davaları da dâhil olmak üzere tüm uyuşmazlıkları konu alan davalar ile bu davalara karşı açılan davaların sulh hukuk mahkemelerinde görüleceği düzenlenmiştir.
 
@@ -41,13 +45,19 @@ Somut olaya gelince; dava konusu 10158 parsel sayılı taşınmaz Maliye Hazines
 
 ## Yargıtay 6. HD 2014/5581 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/97425600)
+
 01.10.2011 tarihinde yürürlüğe giren 6100 Sayılı HMK'nun 4/1-a maddesine göre “Kiralanan taşınmazların, 09.06.1932 tarihli ve 2004 sayılı İcra ve İflas Kanununa göre ilamsız icra yoluyla tahliyesine ilişkin hükümler ayrık olmak üzere, kira ilişkisinden doğan alacak davaları da dâhil olmak üzere tüm uyuşmazlıkları konu alan davalar ile bu davalara karşı açılan davalarda” Sulh Hukuk Mahkemesi görevlidir. Mahkemelerin görevi kamu düzenine ilişkin kurallardan olup, yargılamanın her aşamasında istek üzerine ya da re'sen gözetilmesi gerekir. Uyuşmazlığın kira sözleşmesi hükümleri çerçevesinde çözümlenmesi gerektiğinden davaya bakma görevi de yukarıda anılan yasal düzenleme gereği Sulh Hukuk Mahkemesine aittir. Bu nedenle yargılamaya devam edilerek davanın esası hakkında bir karar verilmesi gerekirken yazılı gerekçe ile görevsizlik kararı verilmesi usul ve yasaya aykırıdır.
 
 ## Yargıtay 6. HD 2014/4763 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/97325700)
+
 01/10/2011 tarihinde yürürlüğe giren 6100 sayılı HMK.nun 4/1-a maddesine göre "Kiralanan taşınmazların, 09.06.1932 tarihli ve 2004 sayılı İcra ve İflas Kanunu'na göre ilamsız icra yoluyla tahliyesine ilişkin hükümler ayrık olmak üzere, kira ilişkisinden doğan alacak davaları da dahil olmak üzere tüm uyuşmazlıkları konu alan davalar ile bu davalara karşı açılan davalarda" Sulh Hukuk Mahkemesi görevlidir. Mahkemelerin görevi kamu düzenine ilişkin kurallardan olup, yargılamanın her aşamasında istek üzerine ya da res'en gözetilmesi gerekir.
 
 ## Yargıtay 6. HD 2014/3572 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/97339200)
 
 … 6100 sayılı H.M.K'nın 4/1-a maddesi, Sulh Hukuk Mahkemeleri, dava konusunun değer veya tutarına bakılmaksızın; kiralanan taşınmazların, 9/6/1932 tarihli ve 2004 sayılı İcra ve İflas Kanun'una göre ilamsız icra yoluyla tahliyesine ilişkin hükümler ayrık olmak üzere, kira ilişkisinden doğan alacak davaları da dâhil olmak üzere tüm uyuşmazlıkları konu alan davalar ile bu davalara karşı açılan davaları görürler. Hükmüne yer verilmiştir.
 
@@ -55,18 +65,26 @@ Somut olayımızda; Dava, stadyum kira sözleşmesinden kaynaklanan reklam alan�
 
 ## Yargıtay 6. HD 2014/3553 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/97337800)
+
 HMK'nın 4. maddesinde '' Sulh Hukuk Mahkemeleri, dava konusunun değer veya tutarına bakılmaksızın; Kiralanan taşınmazların, 9/6/1932 tarihli ve 2004 sayılı İcra ve İflas Kanununa göre ilamsız icra yoluyla tahliyesine ilişkin hükümler ayrık olmak üzere, kira ilişkisinden doğan alacak davaları da dâhil olmak üzere tüm uyuşmazlıkları konu alan davalar ile bu davalara karşı açılan davaları görürler '' düzenlemesiyle sulh hukuk mahkemelerinin görevi belirlenmiş, yine aynı Kanun'un 1. maddesinde '' Mahkemelerin görevi, ancak kanunla düzenlenir. Göreve ilişkin kurallar, kamu düzenindendir '' hükmüne yer verilmiştir. Bu durumda görev kurallarının yargılamanın her aşamasında dikkate alınacağı, görevli mahkemenin de Sulh Hukuk Mahkemesi olduğu gözetilerek görevsizlik kararı verilmesi gerekirken yazılı şekilde karar verilmesi doğru değildir.
 
 ## Yargıtay 6. HD 2014/2020 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/314108400)
 
 01/10/2011 tarihinde yürürlüğe giren 6100 Sayılı HMK'nun 4/1-a maddesine göre “Kiralanan taşınmazların, 09.06.1932 tarihli ve 2004 sayılı İcra ve İflas Kanununa göre ilamsız icra yoluyla tahliyesine ilişkin hükümler ayrık olmak üzere, kira ilişkisinden doğan alacak davaları da dâhil olmak üzere tüm uyuşmazlıkları konu alan davalar ile bu davalara karşı açılan davalarda” Sulh Hukuk Mahkemesi görevlidir. Mahkemelerin görevi kamu düzenine ilişkin kurallardan olup, yargılamanın her aşamasında istek üzerine, ya da re'sen gözetilmesi gerekir. Uyuşmazlığın kira sözleşmesi hükümleri çerçevesinde çözümlenmesi gerektiğinden davaya bakma görevi de yukarıda anılan yasal düzenleme gereği Sulh Hukuk Mahkemesine aittir.
 Bu durumda mahkemenin dava dilekçesini görev yönünden reddederek görevsizlik kararı ile dosyayı görevli sulh hukuk mahkemesine göndermesi gerekirken, davanın tarafların ticari işletmesi ile ilgili olduğu belirtilerek dosyanın ticaret mahkemisne gönderilmesine karar verilmesi doğru değilse de; bu yanlışlığın giderilmesi için yeniden yargılama yapılmasına gerek görülmediğinden hüküm fıkrasının 2. bendinde yazılı olan "Karar kesinleştiğinde talep halinde dava dosyasının yetkili ve görevli Bakırköy Nöbetçi Ticaret Mahkemesi'ne gönderilmesine '' ibaresi çıkartılarak yerine "Karar kesinleştiğinde talep halinde dava dosyasının yetkili ve görevli Nöbetçi Sulh Hukuk Mahkemesi'ne gönderilmesine" ibaresi eklenmek suretiyle hükmün 6100 Sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3. madde hükmü gözetilerek, HUMK.nun 438.maddesi uyarınca düzeltilmesine ve hükmün düzeltilmiş şekli ile ONANMASINA ve aşağıda yazılı temyiz giderinin temyiz edenden alınmasına, 24.02.2014 tarihinde oybirliğiyle karar verildi.
 
 ## Yargıtay 17. HD 2014/1801 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/365982100)
+
 6100 Sayılı Yasanın 4/a maddesinde, kiralanan taşınmazların, 09/06/1932 tarihli ve 2004 sayılı İcra ve İflas Kanununa göre ilamsız icra yoluyla tahliyesine ilişkin hükümler ayrık olmak üzere, kira ilişkisinden doğan alacak davaları da dâhil olmak üzere tüm uyuşmazlıkları konu alan davalar ile bu davalara karşı açılan davaların sulh hukuk mahkemesinde görüleceği düzenlenmiştir. Bu nedenle kira sözleşmesinden kaynaklanan uyuşmazlıklarda TTK.'nun 5. maddesinin uygulanma imkanı bulunmamaktadır. Buna göre kira sözleşmesi hükümlerine göre çözümlenecek olan uyuşmazlığın Sulh Hukuk Mahkemesinde görülüp, sonuçlandırılması gerekmektedir.
 
 ## Yargıtay 6. HD 2014/1316 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/97233100)
 
 … 6100 sayılı H.M.K'nın 4/1-a maddesi gereğince Sulh Hukuk Mahkemeleri, dava konusunun değer veya tutarına bakılmaksızın; kiralanan taşınmazların, 9/6/1932 tarihli ve 2004 sayılı İcra ve İflas Kanununa göre ilamsız icra yoluyla tahliyesine ilişkin hükümler ayrık olmak üzere, kira ilişkisinden doğan alacak davaları da dâhil olmak üzere tüm uyuşmazlıkları konu alan davalar ile bu davalara karşı açılan davaları görürler. Hükmüne yer verilmiştir.
 
@@ -76,13 +94,19 @@ Bu nedenle mahkemece görevsizlik kararı verilmesi gerekirken, esasının incel
 
 ## Yargıtay 6. HD 2013/17376 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/521432900)
+
 01.10.2011 tarihinde yürürlüğe giren 6100 Sayılı ...nun 4/1-a maddesine göre "Kiralanan taşınmazların, 09.06.1932 tarihli ve 2004 sayılı İcra ve İflas Kanununa göre ilamsız icra yoluyla tahliyesine lişkin hükümler ayrık olmak üzere, kira ilişkisinden doğan alacak davaları da dahil olmak üzere tüm uyuşmazlıkları konu alan davalar ile bu davalara karşı açılan davalarda" Sulh Hukuk Mahkemesi görevlidir. Mahkemelerin görevi kamu düzenine ilişkin kurallardan olup, yargılamanın her aşamasında istek üzerine, ya da re'sen gözetilmesi gerekir.
 
 ## Yargıtay 6. HD 2013/17296 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/521388600)
+
 İİK.’nın onuncu babında yer alan 269 ve devamı maddelerinde kiralanan taşınmazların ilamsız icra yoluyla tahliye usulü düzenlenmiştir. Bu madde hükümlerine göre takip yapılabilmesi için taraflar arasında geçerli kira ilişkisi bulunmalıdır. Hemen belirtilmesi gerekir ki, kira sözleşmesi niteliğinde olmayan sözleşmelere dayanılarak ilamsız tahliye takibi yapılamaz.
 
 ## Yargıtay 17. HD 2013/16315 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/785989500)
 
 … 6100 Sayılı HMK.nun 4/I-a maddesinde Sulh hukuk mahkemelerinin dava konusunun değer veya tutarına bakılmaksızın, kiralanan taşınmazların, 9/6/1932 tarihli ve 2004 sayılı İcra ve İflas Kanununa göre ilamsız icra yoluyla tahliyesine ilişkin hükümler ayrık olmak üzere, kira ilişkisinden doğan alacak davaları da dâhil olmak üzere tüm uyuşmazlıkları konu alan davalar ile bu davalara karşı açılan davaları göreceği hükmüne yer verilmiştir.
 
@@ -92,23 +116,33 @@ Bu durumda, davacı, davalıların taşınmazını kiracı sıfatıyla kullandı
 
 ## Yargıtay 6. HD 2013/15850 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/522172400)
+
 … 6100 Sayılı Yasanın 4/a maddesinde, kiralanan taşınmazların, 09/06/1932 tarihli ve 2004 sayılı İcra ve İflas Kanunu'na göre ilamsız icra yoluyla tahliyesine ilişkin hükümler ayrık olmak üzere, kira ilişkisinden doğan alacak davaları da dahil olmak üzere tüm uyuşmazlıkları konu alan davalar ile bu davalara karşı açılan davaların Sulh Hukuk Mahkemesinde görüleceği düzenlenmiştir.
 
 Somut olayda, taraflar arasındaki uyuşmazlık, kira ilişkisinden kaynaklandığına göre, görevli mahkeme Sulh Hukuk Mahkemesi'dir. Mahkemece görevsizlik kararı verilmesi gerekirken yazılı şekilde işin esası incelenerek davanın esastan sonuçlandırılması doğru değildir. …
 
 ## Yargıtay 6. HD 2013/15564 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/522154100)
+
 6100 Sayılı Yasanın 4/a maddesinde, kiralanan taşınmazların, 09/06/1932 tarihli ve 2004 sayılı İcra ve İflas Kanununa göre ilamsız icra yoluyla tahliyesine ilişkin hükümler ayrık olmak üzere, kira ilişkisinden doğan alacak davaları da dâhil olmak üzere tüm uyuşmazlıkları konu alan davalar ile bu davalara karşı açılan davaların sulh hukuk mahkemesinde görüleceği düzenlenmiştir. Bu nedenle kira sözleşmesinden kaynaklanan uyuşmazlıklarda TTK.'nun 5. maddesinin uygulanma imkanı bulunmamaktadır. Mahkemece sulh hukuk mahkemesi görevli olduğundan bahisle mahkemenin görevsizliğine karar verilmesi gerekirken, yazılı şekilde asliye ticaret mahkemesi görevli olduğundan bahisle mahkemenin görevsizliğine karar verilmesi usul ve yasaya aykırıdır.
 
 ## Yargıtay 6. HD 2013/15424 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/521839100)
 
 Davanın açıldığı 17.12.2012 tarihinde yürürlükte bulunan 6100 Sayılı ...nın 4. maddesinin a bendinde kiralanan taşınmazların İcra ve İflas Kanununa göre ilamsız icra yoluyla tahliyesine ilişkin hükümler ayrık olmak üzere, kira ilişkisinden doğan alacak davaları da dahil olmak üzere tüm uyuşmazlıkları konu alan davaların Sulh Hukuk Mahkemesinde görüleceği belirtilmiş olup, dava tarihinde davaya bakmakla görevli mahkeme Sulh Hukuk Mahkemesidir. Bu nedenle mahkemece görevsizlik kararı verilmesi gerekirken, yazılı şekilde işin esası hakkında karar verilmesi doğru değildir.
 
 ## Yargıtay 6. HD 2013/15230 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/521883300)
+
 01.10.2011 tarihinde yürürlüğe giren 6100 sayılı HMK'nun 4/1-a maddesine göre “Kiralanan taşınmazların, 09.06.1932 tarihli ve 2004 sayılı İcra ve İflas Kanununa göre ilamsız icra yoluyla tahliyesine ilişkin hükümler ayrık olmak üzere, kira ilişkisinden doğan alacak davaları da dahil olmak üzere tüm uyuşmazlıkları konu alan davalar ile bu davalara karşı açılan davalarda” Sulh Hukuk Mahkemesi görevlidir. Mahkemelerin görevi kamu düzenine ilişkin kurallardan olup, yargılamanın her aşamasında istek üzerine ya da re'sen gözetilmesi gerekir. Taraflar arasındaki davanın kira ilişkisinden kaynaklandığı konusunda uyuşmazlık bulunmamaktadır. Yukarıda belirtilen hükmün taşınır – taşınmaz ayrımı olmaksızın tüm kira ilişkilerinde uygulanması gerekir. Bu nedenle mahkemece işin esasına girilerek sonucuna göre bir karar verilmesi gerekirken, yazılı gerekçeyle görevsizlik kararı verilmesi usul ve yasaya aykırıdır.
 
 ## Yargıtay 17. HD 2013/14896 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/786764300)
 
 … 6100 Sayılı HMK.'nun görev hususunu düzenleyen 4. maddesinin I/a bendinde, kiralanan taşınmazların, 9/6/1932 tarihli ve 2004 sayılı İcra ve İflas Kanununa göre ilamsız icra yoluyla tahliyesine ilişkin hükümler ayrık olmak üzere, kira ilişkisinden doğan alacak davaları da dâhil olmak üzere tüm uyuşmazlıkları konu alan davalar ile bu davalara karşı açılan davaların dava konusunun değer veya tutarına bakılmaksızın Sulh Hukuk Mahkemelerinde görüleceği hükmüne yer verilmiştir.
 
@@ -120,21 +154,31 @@ Somut olayda davacının, davalının kiralanandan tahliyesi amacıyla ilamsız 
 
 ## Yargıtay 6. HD 2013/13403 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/530179300)
+
 Borçlu davalı, takibe dayanak yapılan 01.07.2009 başlangıç tarihli kira sözleşmesindeki imzayı açıkça inkar etmediği gibi taraflar arasında düzenlendiğini de kabul etmektedir. Bu durumda İİK'nun 269/2. maddesi gereğince takip dayanağının 01.07.2009 başlangıç tarihli sözleşme olduğunun, kabulü gerekir. Borçlu kiracının yeni bir sözleşme…
 
 ## Yargıtay 17. HD 2013/11398 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/791471000)
 
 6100 Sayılı HMK.'nun 4/I-a maddesinde kiralanan taşınmazların, 9/6/1932 tarihli ve 2004 sayılı İcra ve İflas Kanununa göre ilamsız icra yoluyla tahliyesine ilişkin hükümler ayrık olmak üzere, kira ilişkisinden doğan alacak davaları da dâhil olmak üzere tüm uyuşmazlıkları konu alan davalar ile bu davalara karşı açılan davalara, konuları ve değerlerine bakılmaksızın sulh hukuk mahkemelerinde bakılacağı hükmüne yer verilmiştir.Somut olayda davacı vekili, müvekkilinin davalılardan kiraladığı bahçe üzerindeki meyve ağaçları ve diğer müştemilatın davalılar tarafından bildirimsiz şekilde kesildiğini, kırıldığını ileri sürerek tazminat talep ettiğine göre, uyuşmazlığın HMK.'nun 4. maddesi kapsamında kaldığı anlaşıldığından, davanın sulh hukuk mahkemesinde görülüp sonuçlandırılması gerekmektedir.
 
 ## Yargıtay 17. HD 2013/11130 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/794578800)
+
 6100 Sayılı HMK.'nun 4/I-a maddesinde kiralanan taşınmazların, 9/6/1932 tarihli ve 2004 sayılı İcra ve İflas Kanununa göre ilamsız icra yoluyla tahliyesine ilişkin hükümler ayrık olmak üzere, kira ilişkisinden doğan alacak davaları da dâhil olmak üzere tüm uyuşmazlıkları konu alan davalar ile bu davalara karşı açılan davalara, konuları ve değerlerine bakılmaksızın sulh hukuk mahkemelerinde bakılacağı hükmüne yer verilmiştir.Somut olayda; davacı vekili, 12.5.2004 başlangıç tarihli kira sözleşmesi ile davalıların murisinden kiraladıkları taşınmaza sürücü kursu direksiyon eğitim alanı yaptıklarını, anılan taşınmazın kamulaştırılması üzerine taşınmazı tahliye etmek zorunda kaldıklarını belirterek taşınmaz üzerine yaptıkları masrafların karşılığı olarak sözleşme gereği 45.000,00 TL'nin davalılardan tahsilini talep etmiştir.Bu durumda 6100 sayılı HMK'nın 4/1-a maddesi kapsamında olan uyuşmazlığın Sulh Hukuk Mahkemesinde görülüp çözümlenmesi gerekmektedir.
 
 ## Yargıtay 6. HD 2013/10223 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/537700000)
+
 6100 Sayılı HMK'nın 4/1-a maddesine göre “Kiralanan taşınmazların, 09.06.1932 tarihli ve 2004 sayılı İcra ve İflas Kanununa göre ilamsız icra yoluyla tahliyesine ilişkin hükümler ayrık olmak üzere, kira ilişkisinden doğan alacak davaları da dâhil olmak üzere tüm uyuşmazlıkları konu alan davalar ile bu davalara karşı açılan davalarda” sulh hukuk Mahkemesi görevlidir. Bu nedenle mahkemece ,görevli mahkeme olarak ... Nöbetçi Sulh Hukuk Mahkemesi gösterilmesi gerekirken, yazılı şekilde karar verilmesi doğru değildir.
 
 ## Yargıtay 17. HD 2013/9587 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/792301500)
 
 … 6100 Sayılı HMK.'nun 4/I-a maddesinde ise, kiralanan taşınmazların, 9/6/1932 tarihli ve 2004 sayılı İcra ve İflas Kanununa göre ilamsız icra yoluyla tahliyesine ilişkin hükümler ayrık olmak üzere, kira ilişkisinden ... alacak davaları da dâhil olmak üzere tüm uyuşmazlıkları konu alan davalar ile bu davalara karşı açılan davalara, konuları ve değerlerine bakılmaksızın sulh hukuk mahkemelerinde bakılacağı hükmüne yer verilmiştir.
 
@@ -142,9 +186,13 @@ Somut olayda talebin, davacıya ait tarlanın davalılara kiralanması nedeniyle
 
 ## Yargıtay 6. HD 2013/8643 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/549566000) ⚠ Bedesten künyesindeki karar tarihi (15.05.2013) metindeki hüküm tarihiyle (19.05.2013) uyuşmuyor; metin bu künyeye ait olmayabilir.
+
 Kira parasının ödenmemesi nedeniyle İİK.nun 269 vd. maddeleri gereğince yapılan takiplerde, 22.6.1966 tarih ve 8/8 Sayılı İçtihadı Birleştirme Kararı ve İİK.nun 19/1. maddesi gereğince B.K.nun 260. maddesinde öngörülen 30 günlük sürenin hesabında ihtarın tebliğ edildiği ilk gün dikkate alınmaz. Ayrıca İİK.nun 19/3. maddesi hükmüne göre de sürenin son günü resmi bir tatil gününe rastlarsa süre, tatili takip eden günde biter. Tahliye isteminin de bu sürenin sonunda talep edilmesi gerekir.
 
 ## Yargıtay 17. HD 2013/8599 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/602530400)
 
 … Aynı yasanın 4/I-a maddesinde ise, kiralanan taşınmazların, 9/6/1932 tarihli ve 2004 sayılı İcra ve İflas Kanununa göre ilamsız icra yoluyla tahliyesine ilişkin hükümler ayrık olmak üzere, kira ilişkisinden doğan alacak davaları da dâhil olmak üzere tüm uyuşmazlıkları konu alan davalar ile bu davalara karşı açılan davalara, konuları ve değerlerine bakılmaksızın sulh hukuk mahkemelerinde bakılacağı hükmüne yer verilmiştir.
 
@@ -152,9 +200,13 @@ Somut olayda talep, kira alacağının tahsili istemiyle yapılan icra takibine 
 
 ## Yargıtay 6. HD 2013/2228 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/654980900)
+
 İİK.nun 269/1.maddesi yollamasıyla uygulanması gereken mülga 818 Sayılı B.K.nun 260.maddesi ve 01/07/2012 tarihinde yürürlüğe giren 6098 sayılı Türk Borçlar Kanunu 315. Maddesi gereğince, temerrüt nedeniyle tahliyeye karar verilebilmesi için, kira bedelinin verilen otuz günlük sürede ödenmemiş olması gerekir. Verilen yasal sürede borç aslı ödenmiş ise, ferilerinin ödenmemiş olması temerrüdün gerçekleştiği anlamına gelmez. Takibe konu kira alacağının takip tarihinden önce ödenmiş olduğu anlaşıldığından, temerrüt olgusu gerçekleşmemiştir. Bu durumda, davanın reddine karar verilmesi gerekirken, yazılı gerekçe ile kabulüne karar verilmesi doğru değildir.
 
 ## Yargıtay 6. HD 2012/16199 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/553864100)
 
 … HMK.'nun 4. maddesinin 1.fıkrası a bendine göre; dava konusu olan şeyin değerine bakılmaksızın kiralanan taşınmazların 09.6.1932 tarihli ve 2004 sayılı İcra ve İflas Kanunun ilamsız icra yoluyla tahliyesine ilişkin hükümler ayrık olmak üzere, kira ilişkisinden doğan alacak davaları da dâhil olmak üzere tüm uyuşmazlıkları konu alan davalar ile bu davalara karşı açılan davalar sulh mahkemesinin görevi içindedir.
 
@@ -162,9 +214,13 @@ Davacı 22.9.2011 tarihinde başlatmış olduğu icra takibinde kira alacağı v
 
 ## Yargıtay 6. HD 2012/11774 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1058820800)
+
 Bu durumda, takibe ve davaya dayanak yazılı kira sözleşmesinin varlığı taraflar arasında uyuşmazlık konusu olmadığından İİK.nun 269/2 maddesi gereğince, sözleşmenin geçerliliğinin kabulü gerekir. Davalının kiralananı kendisince kullanılmadığı savunması, akdin feshini gerektirecek bir husus olup, bu savunma dar yetkili icra mahkemesince dinlenemez. Mahkemece, dava dışı ve davacının ortağı bulunduğu Limited Şirketinin kiralananda faaliyette bulunduğundan bahisle davanın reddi hatalı olduğundan, işin esasının incelenmesi için hükmün bozulması gerekmiştir.
 
 ## Yargıtay 17. HD 2012/11650 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/796880300)
 
 … 6100 Sayılı HMK’nun 4. maddesine göre; “Sulh hukuk mahkemeleri, dava konusunun değer veya tutarına bakılmaksızın; kiralanan taşınmazların, 9/6/1932 tarihli ve 2004 sayılı İcra ve İflas Kanununa göre ilamsız icra yoluyla tahliyesine ilişkin hükümler ayrık olmak üzere, kira ilişkisinden doğan alacak davaları da dahil olmak üzere tüm uyuşmazlıkları konu alan davalar ile bu davalara karşı açılan davaları” görürler.
 
@@ -180,21 +236,31 @@ Yasa Koyucu, yalnızca kiralanan taşınmazların, 9.6.1932 tarihli ve 2004 say�
 
 ## Yargıtay 17. HD 2012/11477 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/796488600)
+
 … Somut olayda taraflar arasında yapılan ön sözleşmeye göre davacı tarafından yapılan harcamaların tahsili istenmekte olup talep edilen miktara göre davanın asliye hukuk mahkemesinde görülüp, sonuçlandırılması gerekmektedir. …
 
 ## Yargıtay 6. HD 2012/4814 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17244700)
 
 ….. G... tarafından kira alacağından payına düşen kısım için yapıldığı, tahliye davasının ise tüm kiralayanlarca birlikte açıldığı kabul edilmiştir. İİK'nun 269/a maddesine dayanan tahliye isteminde ilamsız icra takibinin kiralayanların tümü tarafından birlikte yapılması ve davanın da birlikte açılması zorunludur. Dava tüm kiralayanlarca açılmış ise de, ihtar yerine geçen icra takibi kiralayanlardan sadece C…
 
 ## Yargıtay 6. HD 2012/1303 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/570953700)
+
 İİK.’nun onuncu babında yer alan 269 ve devamı maddelerinde kiralanan taşınmazların ilamsız icra yoluyla tahliyeleri usulü düzenlenmiştir. Bu madde hükümlerine göre takip yapılabilmesi için taraflar arasında geçerli kira ilişkisi bulunmalıdır. Hemen belirtilmesi gerekir ki, kira sözleşmesi niteliğinde olmayan sözleşmeler dayanılarak ilamsız tahliye takibi yapılamaz.
 
 ## Yargıtay 6. HD 2011/14474 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17162700)
+
 İİK'nın onuncu babında yer alan 269 ve devamı maddelerinde kiralanan gayrimenkullerin ilamsız icra yoluyla tahliyeleri usulü düzenlenmiştir. Buna göre kiralayanın kiracısı hakkında kira bedelinin ödenmemesi ya da kira süresinin bitmesi nedenlerine dayanarak ilamsız icra takibi yapabilmesi için taraflar arasında mutlaka ve halen mevcut bir kira ilişkisinin bulunması gerekir. Hemen belirtilmesi gerekir ki, kira sözleşmesi niteliğinde olmayan sözleşmelere dayanılarak ilamsız tahliye takibi yapılamaz.
 
 ## Yargıtay 12. HD 2006/16723 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/73329700)
 
 2005/1848 takip sayılı dosyada takibin kesinleşmesi üzerine alacaklının İİK.nun 269/a m. uyarınca icra mahkemesine başvurup tahliye kararı alması gerekirken bu yolu tercih etmeyip sulh hukuk mahkemesine dava açarak aldığı tahliye kararına dayanarak işbu takibi başlatmıştır. 2005/1848 sayılı dosyada icra takibinin sürdürülebilmesi için İİK.nun 269/a m. uyarınca icra mahkemesinden karar alması zorunludur. Sulh Hukuk Mahkemesinden almış olduğu tahliye kararına dayanarak bu dosyada takibi sürdürmesi yasal olarak mümkün bulunmamaktadır.
 

@@ -22,9 +22,13 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2021/705 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/688851900)
+
 18\. Diğer taraftan kira sözleşmesinde birden fazla kiracının bulunması hâlinde, kiraya verenin, kiracıların tümüne (hepsine) karşı birlikte ilâmsız tahliye takibi yapması zorunludur (mecburî takip arkadaşlığı) (Kuru, s. 819). Tahliye borcu bölünemeyen bir borç olup, kiracılar arasında zorunlu takip arkadaşlığı olduğundan, tahliyeye yönelik takibin ve takip neticesinde tahliye isteminin kiracıların tümüne birlikte yöneltilmesi gerekmektedir. İcra mahkemesi zorunlu takip arkadaşları için tek bir karar verebilir. Bir borçlu hakkında ret kararı verirken, diğer borçlu hakkında itirazın kaldırılması ve tahliye kararı veremez. Tahliye borcu bölünemeyen bir borç olduğu için ancak tüm kiracılar tarafından birlikte ifa edilebilir.
 
 ## Yargıtay HGK 2020/661 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/615819000)
 
 … 11. Direnme yolu ile Hukuk Genel Kurulu önüne gelen uyuşmazlık; davanın tarafları ile dava dışı ...'nın elbirliği hâlinde mülkiyetinde bulunan 442 ve 446 parsel sayılı taşınmazlar için davacıların dava dışı kiracılara Düzce 5.
 Noterliğinin 14.11.2012 tarihli ihtarnamesini göndererek taşınmazlardan miras paylarına isabet eden kira bedellerinin banka hesaplarına ödenmesini istedikleri gözetildiğinde, davalılar ile kiracılar arasındaki kira ilişkisine icazet verdikleri, dolayısıyla kira sözleşmelerinin davacılar için bağlayıcı hâle geldiğinin kabul edilip edilemeyeceği, varılacak sonuca göre davalılardan ecrimisil isteminde bulunup bulunamayacakları, ayrıca dava dilekçesinde son beş yıllık kira bedellerinden davacıların payına düşen tutarın ecrimisil olarak ödenmesinin talep edildiği hususu ile tanık beyanları dikkate alındığında, davalı ...'in ekmek satış yerindeki şahsi kullanımının dava konusu edilip edilmediği, bu kullanımın dava tarihinden sonraki döneme ait olup olmadığı, tüm bu hususlara göre davacıların çekişme konusu taşınmazlarda kullandıkları ya da kullanabilecekleri bir yer bulunup bulunmadığı araştırılarak oluşacak sonuca göre bir karar verilmesinin gerekip gerekmediği noktasında toplanmaktadır.
@@ -41,6 +45,8 @@ III. GEREKÇE
 
 ## Yargıtay HGK 2020/309 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/602659100)
+
 … Dava arkadaşları davada hep birlikte hareket edebilirler. Mahkeme mecburi dava arkadaşları hakkında aynı ve bir tek karar verir. Birden fazla kişinin birlikte dava açması veya onlara karşı dava açılması sadece şekli bir zorunluluk değil aynı zamanda dava konusu ilişkideki ortaklığın çok sıkı olması nedeniyle maddi bir zorunluluktur (İştirak Hâlinde Mülkiyet, Adi Ortaklık, Donatma İştiraki, Miras Şirketi, Kira Sözleşmesinde birden fazla kiracı veya kiralayan olması hâli, Kat Mülkiyeti gibi).
 
 Mecburi dava arkadaşlığının bir diğer hâli ise şekli bakımından mecburi dava arkadaşlığıdır. Bazı hâllerde birden fazla kişiye karşı dava açılmasında maddi bir zorunluluk olmadığı hâlde, kanun gerçeğin daha iyi ortaya çıkmasını ve taraflar arasındaki hukuki ilişkinin daha iyi karara bağlanmasını sağlamak için birden fazla kişiye dava açılmasını zorunlu kılmıştır. Bu hâlde bütün dava arkadaşları için tek bir karar verilmesi zorunlu değildir. Mahkeme biri hakkında davayı reddedebilir diğeri hakkında kabul edebilir. Burada dava arkadaşları arasındaki ilişki çok sıkı değildir. Davalılar kanundan doğan (şekli, biçimsel) zorunluluktan dolayı dava arkadaşı durumundadırlar. Şekli bakımdan dava arkadaşlığı özel kanun hükümlerine dayanır ve özel hükümlere göre yalnız davalılar bakımından söz konusu olur (Nesebin reddi davasının çocuk ile anasına karşı açılması zorunludur. ...m. 242.c.2. Tapusuz gayrimenkuller için olağanüstü zaman aşımına dayanarak açılan tescil davasının Hazineye ve ilgili kamu tüzel kişisine birlikte açılması zorunludur M.K. 639/111. Nüfus kayıt düzeltme davalarının ilgililerin hepsine ve nüfus memuruna karşı açılması Nüfus Kanun 46/1 md.
@@ -50,60 +56,88 @@ Hacizdeki iptal davasının borçlu ve borçlu ile hukuki muamelede bulunana kar
 
 ## Yargıtay HGK 2007/622 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/76633100)
+
 Davaya dayanak yapılan ve hükme esas alınan 15.1.1999 başlangıç tarihli ve 7 yıl süreli kira sözleşmesinde taraflar arasında bir uyuşmazlık bulunmamaktadır. Sözleşmede mal sahibi kiralayan olarak H. T. H., H.H., M.M.Z. ve O. M., kiracı olarak ise S.t K.-Y. B., N.K., M.A., A. K., M.H., Ş. V.arasında yapılmış olup sözleşme bunlar tarafından imza altına alınmıştır. Kira sözleşmesinde birden fazla kiralayan ve birden fazla kiracı olup bunlar arasında mecburi dava arkadaşlığı bulunduğundan davanın tüm kiralayanlar tarafından tüm kiracılar aleyhine açılması gerekir. Dava ise kiralayanlardan H.T.H. tarafından kiracılardan S. K.ve Y.B. aleyhine açılmıştır. Davanın tüm kiralayanlar tarafından tüm kiracılar aleyhine açılmadığından davanın reddi gerekirken, yazılı şekilde karar verilmesi doğru olmadığından hükmün bozulması gerekmiştir...)gerekçesiyle bozularak dosya yerine geri çevrilmekle, yeniden yapılan yargılama sonunda, mahkemece önceki kararda direnilmiştir.
 
 ## Yargıtay 12. HD 2025/7823 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1201163600)
 
 Tahliye borcu bölünemez bir borç olduğu için ilamsız tahliye takibinin tüm kiraya verenler tarafından **tüm kiracıları taraf gösterilerek başlatılması gerekir**. Takip talebinde zorunlu takip arkadaşlarından birinin eksik olması halinde bu eksiklik nedeniyle borçlulara gönderilen tahliye ihtarlı ödeme emrindeki ihtar haklı ihtar sayılamaz. Bu eksikliğin icra mahkemesinde görülen tahliye incelemesinde de giderilmesi mümkün değildir.
 
 ## Yargıtay 8. HD 2018/2895 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/410211000)
+
 Kira sözleşmesinde birden fazla kiracı olması halinde tahliye istemi bölünemeyeceğinden ve kiracılar arasında zorunlu dava arkadaşlığı olduğundan tahliyeye yönelik takibin ve takip neticesinde tahliye isteminin her iki kiracıya birlikte yöneltilmesi gerekir. İcra takibinde düzenlenen 13 örnek no’lu ödeme emri her iki davalı borçluya da 11.01.2016 tarihinde tebliğ edilmiştir. İ.İ.K’nun 269.maddesinde ödeme emrinin tebliğinden sonra borçlunun itiraz sebeplerini icra dairesine bildirip yasal ödeme süreleri geçtikten sonra alacaklının, merciinden itirazın kaldırılması ve tahliye isteyebileceği öngörülmüştür. Davacı alacaklı her iki davalının kiracılığını kabul edip, her ikisi hakkında takip başlatmıştır. Davalı borçlu ... itiraz dilekçesinde, dosya alacaklısına borcu bulunmadığını bildirerek itiraz etmiştir. Davalı borçlu takibe itirazında açıkça ve ayrıca kira ilişkisine ve borç miktarına karşı çıkmamış, alacaklı görünen şahsa herhangi bir borcu olmadığını ileri sürerek takibe ve borca itiraz etmiştir. Borçlunun kira ilişkisine ve kira miktarına açıkça karşı çıkmaması karşısında İİK.nun 269/2. maddesi gereğince kira ilişkisinin ve kira miktarının kesinleştiğinin kabulü gerekir. …
 
 ## Yargıtay 6. HD 2016/3799 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/210285800)
 
 Olayımıza gelince; İcra takibinin dayanağı olan 01.08.2006 başlangıç tarihli kira sözleşmesinin kiraya vereninin davacı ..., kiracılarının ise davalılar ... ve ... olduğu, takibin de her iki kiracı aleyhine başlatıldığı görülmektedir. Davanın dayanağı olan ... 8. İcra Müdürlüğü'nün 2014/16175 E. sayılı takip dosyasında ödeme emri borçlu kiracı ...’a 26.08.2014 tarihinde tebliğ edilmiş ancak diğer borçlu kiracı ...’a tebliğ edilmemiştir. İ.İ.K.nın 269.maddesinde ödeme emrinin tebliğinden sonra borçluların itiraz sebeplerini icra dairesine bildirebilecekleri, yasal ödeme süresi geçtikten sonra alacaklının icra mahkemesinden itirazın kaldırılması ve tahliye isteyebileceği düzenlenmiştir. Anılan yasa hükmü uyarınca ödeme süresi ödeme emrinin tebliğ tarihinden itibaren başlayacağından tebliğ edilemeyen ödeme emri karşısında otuzgünlük ödeme süresi de başlamaz. Borçlunun haricen icra takibini öğrenip itiraz etmesi yasanın emredici hükümleri karşısında sonuca etkili değildir. Borçlulardan ...’un itiraz hakkı doğmadan kendiliğinden takibe itiraz etmesi sonuç doğurmaz.
 Davalı kiracılar arasında zorunlu dava arkadaşlığı bulunduğundan kiracılardan birine tebliğ edilen ödeme emrine dayanarak tahliye kararı verilemez. Bu durumda kiralananın tahliyesi isteminin reddine karar vermek gerekirken, yazılı şekilde tahliye kararı verilmesi doğru değildir.
 
 ## Yargıtay 6. HD 2015/2439 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/148706600)
+
 Bu durumda kira sözleşmesinde birden fazla kiracı olması halinde, tahliye istemi bölünemeyeceğinden ve kiracılar arasında zorunlu dava arkadaşlığı olduğundan, tahliyeye yönelik takibin ve takip neticesinde tahliye isteminin her iki kiracıya birlikte yöneltilmesi gerekmektedir. Davacı kiraya veren tarafından 01.09.1999 başlangıç tarihli bir yıl süreli kira sözleşmesine istinaden davalı Y.. T.. hakkında icra takibi başlatılmıştır. Davaya ve takibe dayanak kira sözleşmesinde davalı borçlu Y.. T..'ın yanısıra Tay Yapı Tasarım A.Ş.'nin de kiracı olarak bulunduğu anlaşılmaktadır. Davacı tarafından her iki kiracı hakkında da icra takibi yapılması gerekirken sadece kiracı Y.. T.. hakkında icra takibi yapılmış olması karşısında, tahliye istemi bölünemeyeceğinden, tahliye isteminin reddine karar verilmesi gerekirken, yazılı şekilde tahliyeye karar verilmesi doğru değildir.
 
 ## Yargıtay 6. HD 2014/12811 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/97523600)
 
 Davaya dayanak yapılan ve hükme esas alınan 01.04.1998 başlangıç tarihli ve bir yıl süreli kira sözleşmesi konusunda taraflar arasında bir uyuşmazlık bulunmamaktadır. Sözleşmeyi kiralayan sıfatıyla davacının murisi H.. A.. imzalamıştır. Kiralayan H.. A..'in 11.02.2011 tarihinde öldüğü, geriye mirasçı olarak ..., ... ve davacı C.. E..'in kaldığı dosyaya ibraz edilen mirasçılık belgesinden anlaşılmaktadır. Mirasçılar arasında zorunlu dava arkadaşlığı bulunduğundan ihtarnameyi birlikte göndermeleri ve yine davayı da birlikte açmaları gerekir. Davaya konu temerrüt ihtarnamesinin mirasçılardan C.. A.. tarafından keşide edildiği davanın da C.. A.. tarafından açıldığı anlaşılmaktadır. Dava ikamesindeki noksanlığın giderilmesi mümkün ise de, temerrüt ihtarındaki noksanlığın sonradan giderilmesi mümkün değildir. Temerrüt ihtarı tüm kiracılar tarafından gönderilmediğinden hukuki sonuç doğurmaz. Hukuki sonuç doğurmayan temerrüt ihtarına dayanılarak tahliye kararı verilemez. Bu nedenle davanın reddi gerekirken yazılı şekilde karar verilmesi doğru olmadığından hükmün bozulması gerekmiştir.
 
 ## Yargıtay 6. HD 2014/10295 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/97219100)
+
 Kira sözleşmesinde birden fazla kiracı olması halinde, tahliye istemi bölünemeyeceğinden ve kiracılar arasında zorunlu dava arkadaşlığı olduğundan, tahliyeye yönelik istemin her iki kiracıya birlikte yöneltilmesi gerekmektedir. Somut olayda taraflar arasında uyuşmazlık konusu olmayan 01.01.2011 tarihli kira sözleşmesini kiracı olarak ... ve N.. K.. imzalamış olup davacı tarafından sadece kiracı N.. K.. hakkında dava açılmıştır. Yukarıda belirtildiği üzere birden fazla kiracı olması halinde tahliye istemi bölünemeyeceğinden, davanın da tüm kiracılara karşı açılması zorunludur. Mahkemece diğer kiracı ...'ın davaya dahil edilmesi için davacıya süre verilerek taraf teşkili sağlandıktan sonra bir karar verilmesi gerekirken yazılı gerekçe ile tahliye isteğinin kabulüne karar verilmesi doğru olmadığından kararın bozulması gerekmiştir.
 
 ## Yargıtay 6. HD 2014/9928 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/97200700)
 
 Kira sözleşmesinde birden fazla kiracı olması halinde, tahliye istemi bölünemeyeceğinden ve kiracılar arasında zorunlu dava arkadaşlığı olduğundan, tahliyeye yönelik istemin tüm kiracılara birlikte yöneltilmesi gerekmektedir. Somut olayda taraflar arasında uyuşmazlık konusu olmayan 01.11.1998 tarihli kira sözleşmesini kiracı olarak İ.. Ü.., ..., ... ve ... imzalamış olup davacı tarafından sadece kiracı İ.. Ü.. hakkında dava açılmıştır. Yukarıda belirtildiği üzere birden fazla kiracı olması halinde tahliye istemi bölünemeyeceğinden, davanın da tüm kiracılara karşı açılması zorunludur. Mahkemece diğer kiracılar ..., ... ve ...'ün davaya dahil edilmesi için davacıya süre verilerek taraf teşkili sağlandıktan sonra bir karar verilmesi gerekirken yazılı gerekçe ile tahliye isteğinin kabulüne karar verilmesi doğru olmadığından hükmün bozulması gerekmiştir.
 
 ## Yargıtay 6. HD 2014/2971 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/97278500)
+
 Öte yandan kira sözleşmesinde birden fazla kiracı olması halinde, tahliye istemi bölünemeyeceğinden ve kiracılar arasında zorunlu dava arkadaşlığı olduğundan, tahliyeye yönelik istemin her iki kiracıya birlikte yöneltilmesi gerekmektedir. Somut olayda taraflar arasında uyuşmazlık konusu olmayan 01.10.1983 tarihli kira sözleşmesini kiracı olarak ... ve D.. T.. imzalamış olup davacı tarafından sadece kiracı D.. T.. hakkında dava açılmıştır. Yukarıda belirtildiği üzere birden fazla kiracı olması halinde tahliye istemi bölünemeyeceğinden, davanın da tüm kiracılara karşı açılması zorunludur. Mahkemece diğer kiracı Ü. G..'ün davaya dahil edilmesi için davacıya süre verilerek taraf teşkili sağlandıktan sonra bir karar verilmesi gerekirken yazılı gerekçe ile tahliye isteğinin kabulüne karar verilmesi doğru olmadığından kararın bozulması gerekmiştir.
 
 ## Yargıtay 6. HD 2014/2968 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/97277900)
+
 Kira sözleşmesinde birden fazla kiracı olması halinde, tahliye istemi bölünemeyeceğinden ve kiracılar arasında zorunlu dava arkadaşlığı olduğundan, tahliyeye yönelik istemin her iki kiracıya birlikte yöneltilmesi gerekmektedir. Somut olayda taraflar arasında uyuşmazlık konusu olmayan 20.01.1997 tarihli kira sözleşmesini kiracı olarak A.. K.. ve ... Anadolu Metal San. A.Ş. imzalamış olup davacı tarafından sadece kiracı A.. K.. hakkında dava açılmıştır. Yukarıda belirtildiği üzere birden fazla kiracı olması halinde tahliye istemi bölünemeyeceğinden, davanın da tüm kiracılara karşı açılması zorunludur. Mahkemece diğer kiracı ... Anadolu Metal San.A.Ş.'nin davaya dahil edilmesi için davacıya süre verilerek taraf teşkili sağlandıktan sonra bir karar verilmesi gerekirken yazılı gerekçe ile tahliye isteğinin kabulüne karar verilmesi doğru olmadığından kararın bozulması gerekmiştir.
 
 ## Yargıtay 6. HD 2013/14069 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/535112000)
 
 Kira sözleşmesinin 22.2. maddesinde “...AVM yönetiminin tüm kiracıların müşterek menfaatleri için mecurun en iyi şekilde korunması amacıyla satışı geliştirici tedbirler almak, kira sözleşmesindeki kurallara riayeti kontrol etmek, mecurun korunmasını, bakımını, tamirini, bina ve park yeri düzenini ve yangın koruma düzenlemesini sağlamak zorunda olduğu” kararlaştırılmıştır. Bu madde gereğince davalı kiralayanın AVM'nin ısıtma sistemi, yürüyen merdiveni vs. gibi arızaları biran önce gidermesi yükümlülüğü vardır. Her ne kadar mahkemece AVM'deki organizasyon bozuklukları nedeniyle müşteri potansiyelinin olumsuz etkilendiği kabul edilerek davacı kiracının feshi haklı fesih olarak kabul edilmiş ise de,dinlenilen davacı tanıklarının beyanları dışında dosya arasında AVM'deki organizasyon kusurunu gösteren ya da var olan aksaklıkların ve arızaların kiralayandan giderilmesini isteyen tutanak,uyarı yazısı vs. gibi bir belgeye rastlanılmamıştır. Dosya arasında mevcut belgelerden Alışveriş merkezinin hangi tarihte açıldığı tam olarak tespit edilememiş, ancak duruşmada dinlenilen davacı tanıkları açılışın geciktiğini ve 2008 Şubat ayında gerçekleştiğini beyan etmişlerdir.
 Tanıkların beyan ettiği tarih olan 2008 Şubat ayı açılış tarihi olarak kabul edildiği takdirde davacı kiracının 2008 Şubat ayı ila tahliye tarihi olan 2010 Şubat ayı arasında 2 yıl süre ile kiracılığını devam ettirdiği anlaşılmaktadır. …
 
 ## Yargıtay 6. HD 2013/8909 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/549590100)
+
 Kira sözleşmesinde birden fazla kiralayan veya birden fazla kiracı olması halinde aralarında zorunlu dava arkadaşlığı bulunduğundan takibin ve davanın bütün kiraya verenlerce kiracıların tamamına yöneltilmesi gerekir. Takibe dayanak yapılan ve karara esas alınan 25/06/2009 başlangıç tarihli ve beş yıl süreli kira sözleşmesi kiracılar ... ve ... tarafından imzalanmıştır. Tahliye istekli takip her iki kiracıya karşı yapılmış olup, davalı kiracı ... süresinde borca itiraz etmiş, diğer kiracı ... itirazda bulunmamıştır. Ne var ki, itirazın kaldırılması ve tahliyeye yönelik dava, kiracılardan sadece ...'a karşı açılmıştır. Birden fazla kiracı olması halinde tahliye isteği bölünemeyeceğinden davanın da tüm kiracılara karşı açılması zorunludur. Mahkemece diğer kiracı ...'ın davaya dahil edilmesi için davacıya süre verilerek taraf teşkili sağlandıktan sonra bir karar verilmesi gerekirken yazılı gerekçe ile tahliye isteğinin kabulüne karar verilmesi doğru olmadığından kararın bozulması gerekmiştir.
 
 ## Yargıtay 6. HD 2011/4041 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1058918500)
 
 Kural olarak kira sözleşmesinde birden fazla kiracı varsa,tüm kiracılar hakkında takip yapılması,ödeme emri tebliğ edilmesi,ihtar gönderilmesi ve tüm kiracılar hakkında tahliye davası açılması gerekmektedir.Ancak, kiracılar arasında sözleşmeden yada yasadan doğan teselsül durumu varsa yalnız birisi hakkında dava açılabilir.Kira sözleşmelerinde kiracıların müteselsil sorumluluğu kabul edilmiş ise Borçlar Kanunu’nun 142.maddesi gereğince kiracılardan birine istekte bulunulması ve bu sebeple kiracılardan yalnız biri aleyhine dava açılması mümkündür.Bu durumda kiracılar arasında akdi teselsül vardır.Yine,ticari işletme kiralarında kiracılar arasında yasadan doğan(kanuni) teselsül vardır. Türk Ticaret Kanunu’nun 7.maddesi buna amirdir. Taraflar arasındaki 24.10.2001 başlangıç tarihli ve bir yıl süreli kira sözleşmesi konusunda uyuşmazlık bulunmamaktadır. Bu sözleşme ile davacıya ait 29 nolu dükkan yazıhane olarak kullanılmak üzere davalılar ile dava dışı ... isimli şahsa kiralanmıştır. Kira sözleşmesinin özel şartlar bölümünün 7.maddesinde;
 “kiracılar belediyeye karşı olan tüm sorumluluklarında ve taahhütlerinde (kira bedeli,ÇTV,para cezası,ilan ve reklam vergisi vs.) müştereken ve müteselsilen sorumlu” olacağı düzenlenmiştir. …
 
 ## Yargıtay 6. HD 2010/11593 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1063747700)
 
 Kira sözleşmesinde birden fazla kiralayan veya birden fazla kiracı olması halinde aralarında zorunlu dava arkadaşlığı bulunduğundan takibin ve davanın bütün kiracılara yöneltilmesi gerekir. Takibe dayanak yapılan ve karara esas alınan 01.09.2001 başlangıç tarihli ve 10 yıl süreli kira sözleşmesi kiracılar ..., ..., ... ve ... tarafından imzalanmıştır. Dosya içeriğinden kiracıların birden fazla olduğu açıkça anlaşılmaktadır. Tahliye istekli takip bütün kiracılara karşı yapılmış olup kiracıların tamamı süresinde borca itiraz etmişlerdir. Ne var ki itirazın kaldırılması ve tahliyeye yönelik dava, kiracılardan sadece ...’na karşı açılmıştır. Birden fazla kiracı olması halinde tahliye isteği bölünemeyeceğinden davanın da tüm kiracılara karşı açılması zorunludur. Mahkemece tahliye isteğinin reddine karar verilmesi gerekirken yazılı gerekçe ile davanın kabulüne karar verilmesi isabetsizdir. Öte yandan, kira borcu bölünebilir nitelikte olup davalı borçtan payına düşen miktar kadar sorumludur.
 Mahkemece, itirazın kaldırılması isteğinin davalı borçlunun payına düşen miktar dikkate alınarak kabulüne karar verilmesi gerekirken tüm alacak yönünden itirazın kaldırılmasına karar verilmesi doğru olmayıp karar bu nedenle de bozulmalıdır.
@@ -114,6 +148,8 @@ Mahkemece, itirazın kaldırılması isteğinin davalı borçlunun payına düş
 Bu sonuca, borçlunun durumu, malvarlığı gelirleri ve taahhütlerini yerine getirmesine engel olan nedenler gözetilerek, objektif verilere göre konkordato başarı olasılığı yargıç tarafından belirlenecektir (Konkordato ve Yeniden Yapılanma Hukuku - Av. Sümer Altay, sayfa 112, 1.Cilt). İsv. …
 
 ## İzmir BAM 4. HD 2024/1259 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1037771900)
 
 … Bu kapsamda oluşturulacak bağımsız bölüm büyüklüğü ve sayısı, müteşebbis heyetin/genel kurulun bölgenin teknik altyapı durumunu da göz önünde bulundurarak alacağı kararlar ile belirlenir.” düzenlemesine yer verildiği,
 
@@ -127,15 +163,21 @@ Diğer yandan, kiraya verilecek bağımsız bölüm sayısının genel kurul kar
 
 ## Samsun BAM 5. HD 2023/84 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/858057100)
+
 4-Sözleşmenin 5/B maddesine göre hak lehtarının ödemekle yükümlü olduğu hasılat payı dışında ayrıca kiracılarda yıllık hasılatın %1'ini hazineye ödemekle yükümlüdür. Ancak madde metninden kiracıların ödemekle yükümlü olduğu hasılat payının tahsilinin ne şekilde yapılacağı düzenlemesinin bulunmadığı görülmektedir. Davacı ile kiracılar arasında sözleşmesel ilişki bulunmadığından davacının doğrudan kiracılardan tahsili cihetine gitmesinin yasal olarak mümkün görülmediği değerlendirilmektedir. Bu halde sözleşmedeki boşluğun yine sözleşme hükümleriyle doldurulması gerekir. Sözleşmenin 17. maddesinde hüküm bulunmayan hallerde ilgili mevzuatın uygulanacağı düzenlenmiş olup, 5793 sayılı yasayla 4706 sayılı Yasaya eklenen ek 2. madde hükmü ile 324 sayılı Milli Emlak Genel Tebliği'nin 4. maddesindeki ''kiracılardan alınmayan hasılat payları hak lehtarlarından alınacaktır'' hükmü uygulama alanı bulur.
 Davacının kiracılardan hasılat payı tahsil ettiğine dair dosyada bilgi, belge mevcut olmayıp keza sözleşmenin 5/B maddesi gereği davalının yaptığı kira sözleşmeleri için Maliye Bakanlığından izin aldığına yönelik bir delilde ibraz edilmediği, sözleşmenin bir örneğinin ilgili Defterdarlığa yada Mal Müdürlüğüne verildiği ispat edilememiştir. Şu halde kiracıların yıllık hasılatının %1'i oranında ödemekle sorumlu olduğu hasılat paylarının ödendiğine yönelik delil de bulunmadığından ve 324 sayılı Milli Emlak Genel Tebliği ile diğer mevzuat hükmü nazara alınarak bu bedellerden hak lehtarı davalı Belediyenin sorumlu olması gerektiği sonucuna ulaşılmıştır.
 
 ## Samsun BAM 5. HD 2022/1380 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/819728400)
+
 Sözleşmenin 5/B maddesine göre hak lehtarının ödemekle yükümlü olduğu hasılat payı dışında ayrıca kiracılarda yıllık hasılatın %1'ini Hazine'ye ödemekle yükümlüdür. Ancak madde metninden kiracıların ödemekle yükümlü olduğu hasılat payının tahsilinin ne şekilde yapılacağı düzenlemesinin bulunmadığı görülmektedir. Davacı xxxx ile kiracılar arasında sözleşmesel ilişki bulunmadığından Hazine'nin doğrudan kiracılardan tahsili cihetine gitmesinin yasal olarak mümkün görülmediği değerlendirilmektedir. Bu halde sözleşmedeki boşluğun yine sözleşme hükümleriyle doldurulması gerekir. Sözleşmenin 17. maddesinde hüküm bulunmayan hallerde ilgili mevzuatın uygulanacağı düzenlenmiş olup, 5793 sayılı Yasayla 4706 sayılı Yasaya eklenen ek 2. madde hükmü ile 324 sayılı Milli Emlak Genel Tebliği'nin 4. maddesindeki ''kiracılardan alınmayan hasılat payları hak lehtarlarından alınacaktır'' hükmü uygulama alanı bulur.
 Davacının kiracılardan hasılat payı tahsil ettiğine dair dosyada bilgi, belge mevcut olmayıp keza sözleşmenin 5/B maddesi gereği davalının yaptığı kira sözleşmeleri için Maliye Bakanlığı'ndan izin aldığına yönelik bir delilde ibraz edilmediği, sözleşmenin bir örneğinin ilgili Defterdarlığa yada Mal Müdürlüğüne verildiği ispat edilememiştir.
 
 ## Sakarya BAM 7. HD 2022/1334 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/782796000)
 
 … 1-Kamu düzeni yönünden yapılan incelemede;
 

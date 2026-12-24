@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2012/20179 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1066163600)
+
 Davacı Akel A.Ş. vekili, müvekkilinin ABD’den satın aldığı mısır emtiasının davalıya ait gemi ile taşındığını, geminin Bandırma Limanı’na yükte herhangi bir hasar olmadan yanaşarak tahliyeye başladığını ancak yağan yağmurda geminin ambar kapaklarını kapatamaması nedeniyle yaklaşık 512 m/ton mısırın ıslanarak hasarlandığını, ortaya çıkan zarardan davalı taşıyanın sorumlu olduğunu ileri sürerek, toplam 167.250,00 USD zararın faiziyle birlikte davalıdan tahsilini talep ve dava etmiş olup, yargılama sırasında davacıya ait emtiayı taşıma rizikolarına karşı sigortalayan sigorta şirketleri davacı sigortalıya yaptıkları ödeme miktarlarına dayanarak halefiyete dayalı olarak davalıdan istemde bulunmuşlar, birleşen davada ise davacı ...Ş. vekili, Akel Tekstil San.A.Ş.’ye ait mısır emtiasının taşıma rizikolarına karşı sigortasının müvekkili tarafından temin edilmiş olduğunu, davalı tarafından taşınan emtianın varma limanında hasara uğradığının tespit edilmesi sonucu müvekkili tarafından sigortalıya 13.947.353.000.-TL ödemede bulunulduğunu ileri sürerek, TTK’nun 1301. maddesi uyarınca ödenen sözkonusu miktarın davalıdan faiziyle birlikte tahsilini talep ve dava etmiştir.
 
 …
@@ -43,6 +45,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle birleşen davada davacı ...Ş vekilini
 
 ## Yargıtay 19. HD 2012/17896 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/821296100)
+
 Davacı vekili, müvekkilinin donatanı olduğu “Zinnet Mete” isimli geminin “...” markalı gemi ana makinesinde çalışma probleminin ortaya çıktığını, ana makinenin bazı parçalarının kısmi değişiminin öngörüldüğünü, ilgili parçaların temini için üretici ve satıcı firma olan davalı ... Diesel ve Turbo S.E Copenhagen şirketine izafeten ... Diesel ve Turbo Satış Ltd.
 
 …
@@ -61,6 +65,8 @@ SONUÇ: Yukarıda açıklanan nedenle kararın BOZULMASINA …
 
 ## Yargıtay 19. HD 2012/16283 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/818403100)
+
 Davacı vekili, davalının taraflar arasındaki satış sözleşmesine aykırı davranması sebebiyle doğan alacağın tahsili için girişilen icra takibine davalının kısmen itiraz ettiğini belirterek, kısmi itirazın iptaline, tazminata karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, itirazın haklı olduğunu, tebligatın usulüne aykırı yapılarak taraf teşkili sağlanmaya çalışıldığı, taraflar arasındaki sözleşmede sözleşmeden kaynaklanan uyuşmazlıklarda hakem çözümüne başvurulacağının düzenlenmiş olmasına rağmen davacının bu koşula da uymadığını bildirerek davanın reddi ile tazminata karar verilmesini istemiştir.
@@ -75,6 +81,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 19. HD 2012/13284 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/808397500)
+
 Davalı, cevap dilekçesinde davanın reddini istemiş, düplik dilekçesi ile taraflar arasındaki sözleşme hükmü gereğince uyuşmazlığın tahkim yolu ile çözümlenmesi gerektiğini bildirerek davanın görev yönünden reddini istemiştir.
 
 Mahkemece davalı yanın tahkim itirazı davacı vekilince reddedilmesinden sonra davalının cevap dilekçesini ıslahla tahkim itirazında bulunduğundan ve tahkim itirazının yerinde olduğu gerekçesiyle davanın reddine karar verilmiş, hükmün taraf vekillerince temyizi üzerine Dairemizce 09.06.2009 günlü kararı ile “...usuli kazanılmış hak, ıslah yoluyla ortadan kaldırılamaz. Mahkemece belirtilen ilkeler durulup, tartışılmadan cevap dilekçesinde unutulmuş olan ve ıslah dilekçesiyle ileri sürülen tahkim itirazının kabulü ile yazılı şekilde hüküm kurulması doğru görülmemiştir.”hükmün davacı yararına bozulmasına, bozma nedenine göre davalı vekilinin temyiz itirazlarının şimdilik incelenmesine yer olmadığına”denilerek mahkeme kararı bozulmuş, mahkemece direnme kararı verilip, işbu direnme kararının davacılar vekilince temyizi üzerine Yargıtay Hukuk Genel Kurulu Esas No:2011/19-735, Karar No:2012/93, 22.02.2011 günü; “..., tahkim itirazı usul hukuku kurumu olup, cevap dilekçesinin ıslahı suretiyle ileri sürülmesiyle birlikte tamamlanmış bir usul işlemidir.
@@ -85,6 +93,8 @@ Tahkim itirazı, işlem tarihinde yürürlükte bulunan 1086 sayılı Hukuk Usul
 Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacılar vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 11. HD 2012/11360 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1061246300)
 
 Davacı vekili, müvekkili Genel Sigorta tarafından nakliyat abonman sigorta poliçesi ile sigortalanmış Corus Yasan Metal A.Ş'ne ait rulo saç yükünü davalılara ait M/V Nazlı N Gemisi ile Antwerp'ten İzmit Evyap Limanına taşındığını, yükün taşıma sırasında hasarlandığını, müvekkili sigorta şirketinin sovtaj bedeli düştükten sonra kendi sigortalısı Corus Yasan A.Ş'ne 97.356,91 TL ödendiğini ileri sürerek müvekkili şirket tarafından sigortalısına ödenen 97.356,91 TL'nın ödeme tarihinden itibaren işleyecek faizi ile tahsiline karar verilmesini talep ve dava etmiştir.
 
@@ -107,6 +117,8 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davacı vekilinin daval
 
 ## Yargıtay 11. HD 2012/6989 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1057989500)
+
 Davacı vekili, müvekkilinin Nakliyat Emtea Sigorta poliçesini düzenlediği emteanın davalının taşıması esnasında hasarlandığını bildirerek Sigortalıya ödenen meblağın tahsili amacıyla yapılan icra takibine vaki itirazın iptalini talep ve dava etmiştir.
 
 Davalı vekili, davanın reddi gerektiğini savunmuş, 29.07.2008 tarihli ek cevap layihasında ise tahkim ve yetki itirazında bulunmuştur.
@@ -121,6 +133,8 @@ SONUÇ: Yukarıda (1) ve (2) nolu bentte açıklanan nedenlerle davacı vekilini
 
 ## Yargıtay 19. HD 2012/6887 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/807983600)
+
 Davacılar vekili, taraflar arasında 1985 yılından beri kesintisiz ve zincirleme şekilde devam eden bir sözleşme olduğunu, ancak davalı ... tarafından gönderilen ihbarname ile sözleşmenin 31.03.2007 tarihinden sonraki dönem için yenilenmeyeceği belirtilerek akdi ilişkinin feshedilmek istendiğini, bu durumun sözleşmeye ve mevzuata aykırı olduğunu, ... ve ... Motor Lojistics N.V aracılığıyla Türkiye’de teşkilatlanarak bayilerle anlaşmalar imzaladığını, distribütörlük anlaşmasının feshinin hukuka aykırı olduğunu, tüm yazılı"uyarılara rağmen müvekkilinin sıfır araç" ve yedek parça siparişlerini karşılamayarak müvekkilinin kazanç kaybına neden olduğunu belirterek, 20.000 USD tazminatın davalılardan tahsiline, distribütörlük sözleşmesinin feshi ihbarının hukuka aykırı ve geçersiz olduğuna, distribütörlük anlaşmasına konu ... Marka Otomobillerin Türkiye’de satışı pazarlaması ve servis hizmetlerinin başka bir kuruluşa verilmesi ile ilgili muarazanın önlenmesine, davalıların haksız rekabet teşkil eden hareketlerinin tespiti ile yasaklanmasına karar verilmesini talep etmiştir.
 
 Davalılar vekili, dava dilekçesinin ekinde sunulan distribütörlük anlaşmasının 34. maddesinde tahkim kaydının bulunduğunu, aynı kaydın önceki sözleşmelerde de bulunduğunu, bu nedenle işin esasına girilmeden davanın reddine karar verilmesi gerektiğini, ... Yatırım ve Pazl. A.Ş.’nin aktif husumet ehliyetinin bulunmadığını, haksız eylemlere ilişkin davanın zamanaşamına uğradığını, esas bölümünden de davanın reddine karar verilmesini talep etmiştir.
@@ -133,6 +147,8 @@ Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere ve ö
 …
 
 ## Yargıtay 11. HD 2012/5148 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1012782600)
 
 Davacı vekili, asıl ve birleşen davasında satın aldığı buğday emtiasının davalı M/V Toulon gemisi ile taşındığını, asıl davasında taşınan buğday emtiasının 198.860 kilosunun, birleşen davasında taşınan buğdayın 187.490 kiloluk kısmının eksik çıktığını, her iki taşımadan dolayı alacaklı olduğunu ileri sürerek asıl davasında 78.549.700 USD'nin, birleşen davasında 73.208.85 USD'nin davalıdan tahsilini talep ve dava etmiştir.
 
@@ -147,6 +163,8 @@ Mahkemenin birleşen 2007/149 Esas numaralı dava dosyasında davalı vekili sü
 SONUÇ:Yukarıda (1) numaralı bentte açıklanan nedenlerle davacı vekilinin 2007/121 Esas numaralı dava dosyasına yönelik temyiz itirazlarının reddi ile bu dosya yönünden verilen kararın ONANMASINA (2) numaralı bentte açıklanan nedenlerle davacı vekilinin 2007/149 Esas numaralı dosyasına yönelik temyiz itirazlarının kabulü ile bu dosya yönünden verilen kararın davacı yararına BOZULMASINA …
 
 ## Yargıtay 11. HD 2012/4073 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1049572400)
 
 Davacı vekili, müvekkili ile davalı arasında imzalanan 28/03/2007 tarihli taşeron sözleşmesi uyarınca müvekkili tarafından sözleşmede belirtilen işlerin yerine getirildiğini, müvekkilinin 149.742,00 USD alacağının ödenmediğini belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik 9.000,00 TL’nın ticari reeskont faizi ile birlikte davalıdan tahsiline karar verilmesini istemiştir.
 
@@ -163,6 +181,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davacı yan vekilinin temyiz itirazın�
 
 ## Yargıtay 15. HD 2012/3442 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/516416300)
+
 Dava, 10.07.1999 tarihli sözleşmenin süresinde ifa olunmamasından kaynaklanan gecikme tazminatının tahsili istemiyle açılmış, mahkemece davalının tahkim itirazının kabulü ile davanın hakemde görülmesine ilişkin görevsizlik kararı davacı vekilince temyiz edilmiştir.
 
 Sözleşmenin 7. maddesinde ihtilâfların hakemde görüleceğine dair tahkim şartı bulunmakta ise de bu davadan önce ... 2. Asliye Hukuk Mahkemesi’nin 2006/430 Esasında açılan ve gecikme alacağının tahsili istemine ilişkin olarak taraflar arasında görülen davada, davalı tarafından tahkim itirazında bulunulmamış ve bu haliyle tahkim şartından vazgeçilmiştir. İlk davada tahkim itirazının ileri sürülmemesi nedeniyle karara bağlanmasına rağmen eldeki davada görev itirazında bulunulması iyiniyet kuralları ile bağdaşmayacağından mahkemece yerinde bulunmayan tahkim itirazının reddi ile işin esasının incelenmesi ve varılacak sonucuna göre davanın karara bağlanması gerekir.
@@ -173,6 +193,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile karar
 
 ## Yargıtay 19. HD 2012/3051 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/811394800)
+
 Davacı vekili, müvekkili tarafından verilen mallara karşılık davalı şirkete toplam 7 adet fatura kesildiğini, davalının fatura bedelini ödememesi üzerine icra takibi başlattıklarını, ancak davalının sözleşmedeki tahkim şartı nedeniyle uyuşmazlığın hakem kurulunca çözülmesi gerektiğinden bahisle itirazda bulunduğunu, takibe konu faturalardan doğan alacağın tahkim şartını içeren sözleşme kapsamında olmayıp daha sonradan satılan mallara ilişkin olduğunu belirterek, itirazın iptaline, takibin devamına ve %40 icra inkar tazminatına karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, ihtilafın taraflar arasındaki 10.05.2010 tarihli İş Devir Sözleşmesinden kaynaklandığını, anılan sözleşmede anlaşmazlıkların tahkim yoluyla çözümleneceğinin karalaştırıldığını belirterek, davanın reddine ve davacı aleyhine %40 kötüniyet tazminatına karar verilmesini istemiştir.
@@ -182,6 +204,8 @@ Mahkemece yapılan yargılama sonucunda; öncelikle mahkemenin görevli olup olm
 Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere göre, davacı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 19. HD 2012/3046 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/811385400)
 
 Davacı vekili, müvekkilinin Kamu İktisadi Devlet Teşekkülü olduğunu, ... Limanının özelleştirme kapsamında işletme hakkı devir yöntemiyle özelleştirildiğini, müvekkili ile davalı arasında imzalanan 1997 tarihli İşletme Hakkı Devir Sözleşmesinde TDİ payı, ödenme şekli ve süresinin belirlendiğini, müvekkili kuruluş tarafından yapılan incelemede 2007 yılına ait TDİ payının hesaplanmasında eksiklik olduğunun raporla tespit edildiğini, eksik kalan miktarın ödenmesi için davalıya bildirimde bulunduklarını, ancak davalının ödeme yapmaması üzerine icra takibi başlattıklarını, davalının takibe itiraz ettiğini, davalının başta hakem yoluna gidilmesini önerdiğini, ancak daha sonra vazgeçerek konunun sulhen çözümlenmesini, sulhle çözümlenmediği takdirde daha önceki ihtilaflarda olduğu gibi hukuk mahkemelerinde çözümlenmesini kabul ettiklerini bildirdiklerini, sulh yoluyla bir çözüm alınamadığından müvekkili adına dava açtıklarını, bu nedenlerle itirazın iptali ile %40 kötüniyet tazminatına karar verilmesini talep ve dava etmiştir.
 
@@ -202,6 +226,8 @@ Mahkemenin, tahkim itirazını reddederek işin esasına girip uyuşmazlığı �
 SONUÇ:Yukarıda açıklanan nedenlerle davacının temyiz itirazlarının kabulüne mahkeme kararının davacı yararına BOZULMASINA bozma nedenine göre diğer temyiz itirazlarının şimdilik incelenmesine yer olmadığına …
 
 ## Yargıtay 11. HD 2012/1687 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1047142900)
 
 Davacı ... A.Ş. vekili, müvekkilinin ABD’den satın aldığı mısır emtiasının davalıya ait gemi ile taşındığını, geminin Bandırma Limanı’na yükte herhangi bir hasar olmadan yanaşarak tahliyeye başladığını ancak yağan yağmurda geminin ambar kapaklarını kapatamaması nedeniyle yaklaşık 512 metrik/ton mısırın ıslanarak hasarlandığını, ortaya çıkan zarardan davalı taşıyanın sorumlu olduğunu ileri sürerek, toplam 167.250,00 USD zararın faiziyle birlikte davalıdan tahsilini talep ve dava etmiş olup, yargılama sırasında davacıya ait emtiayı taşıma rizikolarına karşı sigortalayan sigorta şirketleri davacı sigortalıya yaptıkları ödeme miktarlarına dayanarak halefiyete dayalı olarak davalıdan istemde bulunmuşlar, birleşen davada ise davacı ...Ş. vekili, ... Tekstil San.A.Ş.’ye ait mısır emtiasının taşıma rizikolarına karşı sigortasının müvekkili tarafından temin edilmiş olduğunu, davalı tarafından taşınan emtianın varma limanında hasara uğradığının tespit edilmesi sonucu müvekkili tarafından sigortalıya 13.947.353.000 TL ödemede bulunulduğunu ileri sürerek, TTK’nun 1301. maddesi uyarınca ödenen sözkonusu miktarın davalıdan faiziyle birlikte tahsilini talep ve dava etmiştir.
 

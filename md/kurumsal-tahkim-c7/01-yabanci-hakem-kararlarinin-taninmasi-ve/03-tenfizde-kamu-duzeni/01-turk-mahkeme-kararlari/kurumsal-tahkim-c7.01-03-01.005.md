@@ -122,6 +122,8 @@ Dairemizin 14/01/2026 tarih 2025/1470 E. 2026/44 K. Sayılı ilamı ile; "İlam 
 
 ## Ankara BAM 24. HD 2026/848 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1209859500)
+
 Yabancı hakem kararının Türk kamu düzenine aykırı olup olmadığının denetlenmesi sırasında kararın içeriğinin kamu düzenine aykırı olup olmadığı değil, kararın ülkemizde icra edilmesinin ve kararın icrasının sonuçlarının Türk kamu düzenine aykırı olup olmadığı incelenmelidir. Zira tenfiz hâkimince, yabancı hakem kararı esastan incelenemez ve hukuka uygunluğu denetlenemez. Şu durumda tenfiz hâkiminin, tenfiz şartları dışında, kararın içeriği üzerinde incelemede bulunma hak ve yetkisi bulunmamaktadır. Aksi hâlin kabulü, tenfiz hâkimini üst mahkeme görevini kendinde bulması şeklindeki bir sonuca götürecektir. (Yargıtay Hukuk Genel Kurulunun 2022/11-660 e., 2023/1066 k. sayılı ilamı)
 
 …
@@ -145,6 +147,8 @@ Mahkemece yapılan yargılama neticesinde; dizlik takılıp takılmadığının 
 
 ## Ankara BAM 31. HD 2026/475 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1206402400)
+
 Davacı vekili; davalının ve diğer üçüncü kişilerin dahil olduğu bir konsorsiyum ile Bahreyn'de bir kombine çevrim gaz türbini enerji santrali yapım işinin üstlenildiğini, müvekkilinin sözleşmeden doğan yükümlüklerin yerine getirdiğinden muaccel hale gelen alacağının ödenmesini talep edildiğini, tarafların alacak konusunda mutabık kalmalarına rağmen ödeme yapılmadığından sözleşmede yer alan tahkim şartı uyarınca tahkim davası ikame edildiğini, tahkim kararında hükmedilen miktarların halen ödenmemesi üzerine kararın tanınması gerektiğini ileri sürerek, Milletler arası Ticaret odası, Milletler arası Tahkim Divanının, 12 Haziran 2023 tarihli ve Dava No: 27123/0S1/KFH (EPP) numaralı Kararının ve 19 Eylül 2023 tarihli Ek Karar ile düzeltilmiş halinin tenfizine karar verilmesini talep ve dava etmiştir.
 
 …
@@ -156,6 +160,8 @@ Davalı vekili; hakem kararında alacaktan bahsedildiğinden arabuluculuk dava �
 Taraflar arasında imzalanan sözleşmede tahkim şartının bulunduğu, tahkim şartı gereği Milletlerarası Ticaret Odası Tahkim Kuralları gereği Birleşik Arap Emirlikleri / Dubai'den görevlendirilen hakem tarafından yargılamanın sonuçlandırıldığı, verilen kararın kesinleştiği, T.C. Devleti ve Birleşik Arap Emirliklerinin 08/05/1991 tarihli "Yabancı Hakem Kararlarının Tanınması ve İcrası Hakkındaki New York Sözleşmesi'nin" tarafı oldukları, 12/12/2007 tarihinde yürürlüğe giren 5718 sayılı Kanun'un "Yabancı Hakem Kararlarının Tenfizi" bölümünde tenfiz için karşılıklık (mütekabiliyet) şartının yer almadığı, anılan Kanun'un 62. maddesinde belirtilen ret sebeplerinin gerçekleştiğinin ispatlanamadığı" gerekçesi ile, davanın kabulüne, Milletlerarası Ticaret Odası, Milletlerarası Tahkim Divanı'nın 12 Haziran 2023 tarihli ve Dava No: 27123/OSI/KFH (EPP) numaralı kararının, 19 Eylül 2023 tarihli Ek Karar ile düzeltilmiş halinin tenfizine karar verilmiştir.
 
 ## Ankara BAM 31. HD 2026/351 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202206200)
 
 Davalı vekili cevap dilekçesinde özetle, müvekkili ile dava dışı .... Ltd arasındaki sözleşmede ve protokollerde temlik yasağı bulunduğunu, alacağın devri işlemi geçersiz olduğundan davacının aktif husumet ehliyetinin bulunmadığını, arabuluculuk dava şartının yerine getirilmediğini, Ürdün Mahkemeleri'nin müvekkilinin Anayasal Adli Yargılanma Hakkını İhlal ettiklerini, tenfizi istenen kararın Türk kamu düzenine aykırı olduğunu belirterek davanın reddini istemiştir.
 
@@ -169,6 +175,8 @@ Davalı vekilinin istinaf başvurusunun HMK'nın 353/1-b.1 maddesi gereğince ES
 
 ## Ankara BAM 31. HD 2026/259 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1199431300)
+
 Davacı vekili; Davacı vekili; taraflar arasında aktedilen 09/10/2019 tarihli sözleşmenin 18. maddesinde sözleşme kapsamındaki uyuşmazlıkların çözümünde Viyana'da bulunan Federal Ekonomi/Ticaret Odası'nın, Uluslarası Tahkim Heyeti tarafından çözüleceğinin kararlaştırıldığını, sözleşme kapsamında ortaya çıkabilecek uyuşmazlıkların çözümü için Viyana'da bulunan Avusturya Federal Ticaret Odası Uluslarası Tahkim Merkezi'nin (VIAC) yetkili kılındığını, davalı tarafça başvurulan tahkim neticesinde oluşan hakem heyeti tarafından verilen 22/12/2023 tarihli karar ile davanın yetkisizlikle reddedildiğini, lehlerine tahkim masrafları ile yargılama giderine hükmedildiğini ve kararın 23/04/2024 tarihinde kesinleştiğini. İş bu hakem heyeti kararı ile kesinleşme şerhinin apostil onaylı belgelerinin yeminli tercüman ... tarafından tercüme edilerek, Ankara 6.
 
 …
@@ -176,6 +184,8 @@ Davacı vekili; Davacı vekili; taraflar arasında aktedilen 09/10/2019 tarihli 
 İnceleme, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 355. madde hükmü uyarınca istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak ve kamu düzenine aykırı hususların olup olmadığı gözetilerek yapılmıştır.
 
 ## İstanbul BAM 13. HD 2026/237 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194888100)
 
 HMK'nın 355. maddesine göre istinaf incelemesi; istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak ve kamu düzenine aykırılık görüldüğü takdirde ise resen gözetilmek suretiyle yapılmıştır. Dava, 25.12.2014 tarihli “...........” isimli sözleşme ile ikrar edildiği belirtilen 20.000.000-USD alacağının tahsili istemine ilişkindir.Mahkemece, davanın açılmamış sayılmasına, karar verilmiş ve karara karşı davacılar vekili tarafından istinaf başvurusunda bulunulmuştur. arar verilmiştir.Somut dava, Londra Uluslararası Tahkim kararının tenfizine ilişkin olmadığından maktu harca tabi olmadığı, davacı taraf, Londra Uluslararası Tahkim Mahkemesinin ....... Temmuz 2009 tarihli ve 81040 Kararının yerine getirilmesi için taraflar arasında .........12.2014 tarihli “Debt Repayment Agreement” (Borç Geri Ödeme Sözleşmesi) isimli sözleşme imzalandığını ileri sürüp ......12.2014 tarihli '' Borç Geri Ödeme Sözleşmesi'' başlıklı sözleşme uyarınca 20.000.000-USD alacağın tahsilini talep ettiklerinden nispi harca tabidir.Harçlar Kanununun 32. maddesinde "Yargı işlemlerinden alınacak harçlar ödenmedikçe mütaakıp işlemler yapılmaz.
 Ancak ilgilisi tarafından ödenmiyen harcları diğer taraf öderse işleme devam olunmakla beraber bu para muhakeme neticesinde ayrıca bir isteğe hacet kalmaksızın hükümde nazara alınır." hükümleri düzenlenmiştir. 30 maddede ise noksan harcın tamamlanmaması halinde HMK 150. maddeye göre işlem yapılacağı belirtilmiştir.Mahkemece bu doğrultuda 13/01/2025 tarihli tensip zaptının 10 numaralı ara kararı ile, dava değeri üzerinden harç eksikliğinin tamamlanması için 2 haftalık kesin süre verilmiş, tensip zaptı 19/01/2025 tarihinde davacılar vekiline tebliğ edilmiş, mahkemece verilen 2 haftalık kesin süre içerisinde eksik harç ikmal edilmediğinden mahkemenin 11/02/2025 tarihli ara kararı ile Harçlar Kanunun 30. ve HMK 150.m. uyarınca dosyanın işlemden kaldırılmasına karar verilmiştir. İşlemden kaldırma tarihinden itibaren 3 aylık sürede de eksikliğin giderilmediği anlaşıldığından, mahkemece davanın açılmamış sayılmasına karar verilmesinde bir isabetsizlik bulunmamakta olup, açıklanan nedenlerle davacılar vekilinin istinaf başvurusunun HMK'nın 353/1-b1 maddesi gereğince esastan reddi gerektiği kanaatine varılarak aşağıdaki hüküm kurulmuştur.
@@ -185,6 +195,8 @@ Ancak ilgilisi tarafından ödenmiyen harcları diğer taraf öderse işleme dev
 Davacıların istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 12. HD 2026/214 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1191861400)
 
 GEREKÇE:Dava, yabancı hakem kararının tenfizi istemine ilişkindir.Davacı ile davalı şirketler itibariyle Ukrayna ve Türkiye New York Sözleşmesine taraf olduğundan, hakem kararının tenfizi bakımından New York Sözleşmesi hükümlerinin uygulanması gerekir.Tenfizi engelleyen haller New York Sözleşmesi'nin V. maddesinde düzenlenmiştir. Şartlardan bir kısmını tenfiz mahkemesi re'sen dikkate almak zorundadır. Diğer şartları ise tarafların iddia ve ispat etmesi gerekir. Mahkemece kendiliğinden dikkate alınacak şartlar; hakem kararının konusunu teşkil eden uyuşmazlığın tanıma veya tenfiz istenilen ülkenin hukukuna göre tahkim yoluyla çözümünün mümkün olmaması ve hakem kararının kamu düzenine aykırı olmasıdır.
 Taraflarca iddia ve ispat edilecek tenfiz engelleri ise; tahkim anlaşmasının taraflarının ehliyetsiz olması veya tahkim anlaşmasının geçersiz olması, hakkında hakem kararının tenfizi istenen tarafın hakem seçiminden veya tahkim yargılamasından usulen haberdar edilmemiş olması veya delillerini sunma imkânından mahrum edilmesi, hakem kararının tahkim anlaşmasında yer almayan bir hususa ilişkin olması veya tahkim anlaşmasının sınırlarını aşması, hakemlerin seçimi veya hakemlerin uyguladıkları usulün, tarafların anlaşmasına, böyle bir anlaşma yok ise hakem hükmünün verildiği yer hukukuna aykırı olması, hakem kararının tabi olduğu veya verildiği yer hukuku hükümlerine göre kesinleşmemiş veya icra kabiliyeti kazanmamış veya verildiği yer mahkemesi tarafından iptal edilmiş olması koşullarıdır.Somut olayda; taraflar arasında Davacı ile davalı arasında 11 Mart 2022 tarihli satış sözleşmesi akdedilmiş olup, sözleşmenin 12.1 maddesinde; sözleşmenin yorumlanması yada uygulanması hakkında taraflar arasında her hangi bir uyuşmazlığın mevcut olması halinde tarafların birer hakem atayacağı ve her iki hakem ile birlikte uyuşmazlıkları çözümlemeye çalışacağı, 12.2 maddesinde uyuşmazlığa yol açan bir

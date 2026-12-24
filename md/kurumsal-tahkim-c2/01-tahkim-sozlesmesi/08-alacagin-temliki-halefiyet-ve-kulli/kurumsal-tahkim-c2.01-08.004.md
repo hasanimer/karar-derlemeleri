@@ -68,6 +68,8 @@ Davalının istinaf başvurusunun 6100 sayılı HMK' nın 353/1-b1 maddesi gere�
 
 ## İstanbul BAM 13. HD 2026/821 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207108000)
+
 Dolayısıyla davacı şirket külli halefiyet prensibi uyarınca devreden şirketin tüm hak ve borçlarını üstlenmiş ve bu şirkete ait tüm sözleşmelerin de tarafı haline gelmiştir. Bu nedenledir ki, birleşen Van Heygen ile davalı ... arasında akdedilen tahkim şartını haiz satış sözleşmesine 2 Ocak 2013 tarihi itibariyle davacı şirketin taraf olduğu ve de devralan şirket olarak tenfiz davasına konu tahkim yargılamasında davalı sıfatını haiz olduğu anlaşılmıştır.
 
 ## İstanbul BAM 14. HD 2026/453 K.
@@ -102,6 +104,8 @@ HMK'nın 353/1.b.1. maddesi uyarınca, asıl ve birleşen davalarda her iki tara
 
 ## Ankara BAM 31. HD 2026/351 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202206200)
+
 Davalı vekili cevap dilekçesinde özetle, müvekkili ile dava dışı .... Ltd arasındaki sözleşmede ve protokollerde temlik yasağı bulunduğunu, alacağın devri işlemi geçersiz olduğundan davacının aktif husumet ehliyetinin bulunmadığını, arabuluculuk dava şartının yerine getirilmediğini, Ürdün Mahkemeleri'nin müvekkilinin Anayasal Adli Yargılanma Hakkını İhlal ettiklerini, tenfizi istenen kararın Türk kamu düzenine aykırı olduğunu belirterek davanın reddini istemiştir.
 
 …
@@ -113,6 +117,8 @@ Toplanan deliller ve dosya içeriğine göre, Türkiye Cumhuriyeti ile Haşimi �
 Davalı vekilinin istinaf başvurusunun HMK'nın 353/1-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 14. HD 2026/126 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194466700)
 
 Davalı ... gemisi donatanı taşıyan ...Ltd. savunmasında özetle; yük hasarının yerinde tespit edilmemiş olduğunu, yapılan incelemenin de davalı taraflara bildirim yapılmadan tek taraflı olarak yapıldığını, gemi kaptanına veya davalılara hasara ilişkin hiçbir hasar ihbarı yapılmadığını, yüke ilişkin hasar tespitinin, yükün kara yolu taşıması sonunda alıcısının tesislerinde yapıldığını ve tutanak altına alındığını, tutanakların gönderen ile alıcı arasındaki mahsuptaşma evrakları olduğunu, davacı tarafından tek taraflı olarak sunulan hasar tespit tutanaklarının kanıt sayılamayacağını, gemide oluşmuş hasarların tespitinin, gemi ve yük tarafının birlikte yapacakları bir ekspertiz ile tespit edileceğini ve ortak rapor ile tespit edilmiş hasarların kanıt teşkil edebileceğini, gönderilenin yüklerde hasar bulunduğunu taşıyana veya boşaltma limanındaki temsilcisine yazılı olarak ve yüklerin teslim edildiği zamanda ihbar etmediklerini, yazılı ihbarın yapılmadığını, yüklerin yüklenmesi, tahliyesi, istifi ve bağlanması-sökülmesi sırasındaki işlemlerden geminin kusurlu olmadığını, sefer sırasında gemi kaptanının herhangi bir operasyonel hatasından söz etmenin, gemi ambarlarının kapalı ve bir
 işleme tabi olmamasından dolayı söz edilemeyeceğini, tahliye limanında ortaya çıktığı belirlenmiş hasarların gemi kaptanının hatalarından dolayı olduğunun davacı tarafından ortaya konulamadığını savunarak, davanın reddine karar verilmesini talep etmiştir.
@@ -139,6 +145,8 @@ Davacı sigorta şirketi tarafından dava dilekçesinde halefiyet ve temlik esas
 HMK'nın 353/1.b.1 maddesi uyarınca, davacı vekilinin istinaf başvurusunun esastan reddine …
 
 ## İstanbul BAM 13. HD 2025/2181 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187018000)
 
 Esas davada davacı vekili dava dilekçesinde özetle; Müvekkili ... Sigorta A.Ş., sigortacılık işi ile iştigal eden Türkiye’nin önde gelen sigorta şirketlerinden biri olduğunu, dava dışı müvekkili sigortalısı ... ... S.A ve ... ... Sanayi A.Ş.' ye ait emtia, taşıma sırasında oluşabilecek rizikolara karşı Nakliyat Emtia Sigorta Poliçesi ve Abonman Sözleşmesi ile müvekkili tarafından teminat altına alındığını, müvekkili şirket sigortalısına ait üretim tesisi reaktörü emtiası ... numaralı konşimento tahtında Hindistan'dan Mersin'e taşınmak üzere ... IMO numaralı ... ... gemisine hasarsız bir şekilde yüklendiğini, söz konusu emtia, 11 adet sandık muhteviyetı emtia ve reaktör ünitesi Adani Hazira Limanı'ndan ... IMO numaralı ... ... gemisine yüklenmiş olup, Mersin Limanı'na doğru yola çıktığını, reaktör ünitesi emtiası, söz konusu geminin sevkiyatı sırasında Umman Denizi civarında zincirlerinden kurtularak denize düştüğünü, meydana gelen hasarın fark edilmesi akabinde, sigortalı şirket tarafından davalılara dava konusu hasara ilişkin olarak ihtarname gönderildiğini, davalı ... ... ... ... ... Ye İzafeten ... Den Taş Ve Tic.
 A.Ş ... numaralı konşimentoyu düzenlemek ve taşıma işlemini fiilen gerçekleştirmek suretiyle somut olaya konu taşımada TTK m.1191 gereğince "fiili taşıyan" olarak, davalı ... ... Gemisi Donatanı Henrıcus J Shıppıng ... Co Ya İzafeten ... Den Taş Ve Tic. A.Ş söz konusu geminin donatanı olup yine meydana gelen hasardan sorumlu olduğunu, davalı ... Logıstıcs Spaın S.l.u.

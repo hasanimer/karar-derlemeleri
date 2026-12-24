@@ -20,6 +20,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İzmir BAM 17. HD 2022/1145 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/784927300)
+
 Davacı vekili birleşen İzmir 4. ATM'nin 2016/876 Esas sayılı dosyasına sunduğu dava dilekçesinde; davacının davalı şirketten Hıg Glass Akrilik Yüzey Kaplama Malzemesi satın alınmak istendiğini ve yapılan anlaşma gereğince davalının numune örnekleri gönderdiğini, gönderilen numune örneklerinin onaylanması ile beraber toplamda üç konteyner mal sipariş edildiğini, taraflar arasındaki sözleşme uyarınca davacı tarafından ... Bankası Torbalı Şubesinin 1117Z00242 referans nolu akreditif açma talebinde bulunulduğunu, daha sonraki sipariş nedeniyle ...
 
 …
@@ -37,6 +39,8 @@ açılmış olması gerektiğini, hem asıl dava da hem de birleşen davada ihti
 Diğer yandan; milletlerarası alanda yapılan ticaretin öneminin artmasıyla, farklı ülkelerde bulunan taraflar arasında yapılan satım sözleşmelerinin sayısı da artmış olup, bu sözleşmelerde ortaya çıkan problemlerde,hukuk sistemlerinin farklılığından kaynaklı bir takım sorunların giderilebilmesi için yapılan sözleşmelerden en önemlisi 11 Nisan 1980 tarihli Milletlerarası Mal Satımına İlişkin Birleşmiş Milletler Sözleşmesi (CISG), başka bir ifadeyle Viyana Satım Sözleşmesi’dir.
 
 ## İstanbul BAM 14. HD 2022/379 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/749783000)
 
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; Davalı vekilinin istinaf başvurusunun HMK'nın 353/1.b.2 maddesi uyarınca kısmen kabulü ile ilk derece mahkemesinin istinafa konu kararının kaldırılmasına, davanın esası hakkında Dairemizce yeniden hüküm kurulmasına, bu doğrultuda;
 1-Davanın kabulü ile 64.250-Euro’nun 06.02.2012 tarihinden itibaren işleyecek 3095 sayılı Kanun'un 4/a maddesi uyarınca Devlet bankalarınca bir yıl vadeli Euro cinsi mevduata uygulanan en yüksek faizi ile birlikte, 14.750 Euro’nun ve 36.672,15 TL’nın ise faizsiz olarak davalı ...’den alınarak davacıya verilmesine; birlikte ifa kuralı gereğince sözleşme konusu V 10 model toz ve pelleti aynı kapsüle dozajlayan otomatik kapsül makinesinin davacıdan alınarak davalıya iadesine, edimlerin birlikte ifasına, 2-Harçlar Kanunu gereğince alınması gereken 15.240,79 TL harçtan, peşin alınan 2.272,00 TL başvurma harcı, 1.878,96 TL ıslah harcı olmak üzere toplam 4.150,96 TL harcın mahsubu ile bakiye 11.089,83 TL harcın davalı ...'den tahsili ile Hazineye gelir kaydına, 3-Karar tarihinde yürürlükte bulunan A.A.Ü.T gereğince taktir edilen 19.336,73 TL vekalet ücretinin davalı ...'den alınarak davacıya verilmesine, 4-Davacı tarafından yapılan 21,15 TL başvurma harcı, 2.272,00-TL peşin harç gideri, 1.878,96 TL ıslah harcı, 9.998,55 TL bilirkişi, tebligat ve müzekkere giderleri olmak üzere toplam 14.170,66 TL yargılama giderlerinin davalı ...'den alınarak davacıya verilmesine, 5-Davalı ...'ye izafeten

@@ -41,6 +41,8 @@ Asıl ve birleşen davada davalı vekili cevap dilekçesinde özetle; sözleşme
 
 ## Yargıtay 6. HD 2025/1930 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1156866600)
+
 İlk Derece Mahkemesince bozmaya uyularak verilen karar davacı vekilince duruşmalı olarak temyiz edilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, 08.05.2025 tarihinde duruşma yapılmasına ve duruşma gününün taraflara davetiye ile bildirilmesine karar verilmiştir.
 
 …
@@ -65,6 +67,8 @@ Davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usu
 
 ## Yargıtay 11. HD 2024/7745 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1092846700)
+
 Davacı vekili dava dilekçesinde; taraflar arasındaki ticari ilişkiye istinaden 11.09.2019 tarihli sözleşme imzalandığını, sözleşmeye tahkim şartı konularak taraflar arasındaki ihtilafa İngiliz Hukuku'nun uygulanmasının kararlaştırıldığını, taraflar arasında uyuşmazlık çıkması üzerine de davacı tarafın tahkime başvurduğunu, Tahıl ve Yem Ticaret Birliği (...)'nın Tahkim Yargılaması sonunda 09.09.2020 gün ve 18-007 sayılı kararı ile davacı lehine alacak kararı verildiğini, bu kararın uygulanabilmesi için tenfizine karar verilmesi gerektiğini, Türkiye'nin ve davacının mukim olduğu Birleşik Arap Emirlikleri'nin Yabancı Hakem Kararlarının Tanınması ve Tenfizi Hakkında New York Konvansiyonuna taraf olması nedeniyle bu konvansiyon hükümlerinin uygulanması gerektiğini, hem New York konvansiyonu, hem de MÖHUK hükümlerine göre hükmün tenfizine engel teşkil eden bir durumun mevcut olmadığını beyan ederek, Tahıl ve Yem Ticaret Birliği (...) Tahkim Yargılaması'nın 09.09.2020 gün ve 18-007 sayılı kararının tenfizine karar verilmesini talep etmiştir.
 
 …
@@ -86,6 +90,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 i
 
 ## Yargıtay 11. HD 2024/3733 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1132148100)
+
 Davacı vekili dava dilekçesinde; davalıların sorumluluğunda taşınan emtianın hasarlanması üzerine sigortalıya ödenen sigorta bedelinin tahsili amacıyla başvurulan hakem heyeti tarafından geçerli bir tahkim anlaşması bulunmadığı gerekçesi ile hakem heyetinin uyuşmazlığın çözümünde yetkili olmadığına oy çokluğu ile karar verildiğini, oysa konişmentonun ön yüzünde yer alan "Çarter parti ile birlikte kullanılır" ve arka yüzünde yer alan "uygulanacak hukuk ve tahkim klozu dahil çarter partinin tüm hükmü konişmentoya dahil edilmiştir" klozları gereğince çarter partiye açıkça atıf yapılmış olduğundan, konişmento hamili ....
 Ltd.'nin tahkim şartı ile bağlı olduğunu, bu nedenle aksi yöndeki hakem heyeti kararının iptali gerektiğini, tahkim şartının geçersizliğinin yalnızca konişmento hamili gönderilen ....Ltd. tarafından ileri sürülebileceğini, tahkim yoluna konişmento hamilinin halefi sıfatıyla sigortacı başvurduğundan, çarter partiye atıf yapılıp yapılmadığının önemi olmadığını, taşıyanın kendi hazırladığı çarter partide yer verdiği tahkim şartının geçersizliğini iddia etmesinin dürüstlük kuralına aykırı olduğunu, hakem heyeti kararının bu sebeple iptali gerektiğini, davalı tarafın benzer carter partilerin kullanıldığı başka olaylarda hukuk mahkemeleri nezdinde açılan davalarda tahkim itirazında bulunduğunu, tahkim davası açıldığında ise tahkim şartının geçersizliğini ileri sürdüğünü, çelişkili davranış yasağına aykırı ve kötü niyetli itirazı dikkate alındığında tahkim şartının geçersiz olduğuna karar verilmesinin haksız olup iptali gerektiğini, dava konusu taşıma kapsamında tek bir çarter parti düzenlendiğinden konişmentoda çarter partinin tarihine atıf yapılmasının gerekmediğini, bu nedenle de hakem heyeti kararının iptali gerektiğini ileri sürerek hakem heyetinin 03.12.2020 tarihli kararının
 iptaline ve hakem heyetinin yetkili olduğuna karar verilmesini talep etmiştir.
@@ -104,6 +110,8 @@ ifadelerin “İngilizce” olarak yer almasının sonuca etkisinin olmadığın
 Davalı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 3. HD 2024/1372 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1061078100)
 
 Davacı vekili; müvekkili, davalılar ve dava dışı şirket arasında atık su arıtma tesisi projesi işinin danışmanlık hizmetlerini üstlenmek amacıyla konsorsiyum sözleşmesi imzalandığını, TEMPO ismiyle temsile yetkili şirket olarak belirlenen davalıların işin yapılması sırasında yetkisini kötüye kullanarak hakedişlerden müvekkiline ait ortak giderlerden paylarını ödemekten imtina ettiklerini, giderler ve hakedişlere ilişkin bilgi verilmediğini ileri sürerek;
 
@@ -124,6 +132,8 @@ Somut uyuşmazlıkta; taraflarca imzalanan sözleşmenin 19. maddesinde ortaya �
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2023/6950 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/998917400)
 
 Davacı-karşı davalı vekili dava ve cevap dilekçesinde; davalıların müvekkilinin pay sahibi olduğu ... Sağlık Hizmetleri ve Ticaret A.Ş.'de 01.01.2006 - 31.12.2006 faaliyet yılı ile 01.01.2007 - 28.02.2007 tarihleri arasında yönetim kurulu üyeleri ve denetçi olarak görev yaptıklarını, davalıların görevleri sırasında görevlerini kötüye kullanarak anılan şirketi çok büyük zarara uğrattıklarını ileri sürerek fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik 10.000,00 TL şirket zararının avans faiziyle birlikte davalılardan müştereken ve müteselsilen tahsili ile ... Sağlık Hizmetleri ve Ticaret A.Ş.’ye ödenmesine karar verilmesini talep etmiş, karşı davaya cevap dilekçesinde;
 
@@ -147,6 +157,8 @@ Karşı davalarda davacılar vekilinin yerinde görülmeyen tüm temyiz itirazla
 
 ## Yargıtay 6. HD 2023/4212 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/989775900)
+
 Bölge Adliye Mahkemesi kararı davalı vekili tarafından duruşmalı olarak temyiz edilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, 12.12.2023 tarihinde duruşma yapılmasına ve duruşma gününün taraflara davetiye ile bildirilmesine karar verilmiştir..
 
 …
@@ -168,6 +180,8 @@ yeminli tercümesi sunulan sicil kaydı ve bu kayıtlar içerisinde bulunan Note
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanunun 370 nci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 6. HD 2023/3118 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/984938500)
 
 Bölge Adliye Mahkemesi kararı davacı vekili tarafından duruşma istemli temyiz edilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, 03.10.2023 tarihinde duruşma yapılmasına ve duruşma gününün taraflara davetiye ile bildirilmesine karar verilmiştir.
 

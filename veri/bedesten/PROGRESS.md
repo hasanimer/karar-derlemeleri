@@ -4,45 +4,47 @@ Ayrıntılar [ilerleme.json](ilerleme.json) dosyasındadır. **Bağlantılı** s
 
 | | sayı |
 |---|---:|
-| Toplam künye | 283,130 |
-| İşlenen | 283,130 (%100.0) |
-| Kesin eşleşen (geri alınanlar dahil) | 249,581 |
-| Geri alınan | 33 |
-| **Bağlantılı** | **249,548** |
-| Bedesten'de kontrol edilen | 6,973 (tutar 6973) |
-| Olası (bağlantı yok) | 9,826 |
-| Eşleşmeyen | 18,928 |
-| Birden çok aday | 200 |
-| Hatalı/eksik künye | 66 |
-| Kapsam dışı (AYM, kurullar, yabancı, Uyuşmazlık, ilk derece) | 4,529 |
+| Toplam künye | 326,881 |
+| İşlenen | 326,881 (%100.0) |
+| Kesin eşleşen (geri alınanlar dahil) | 275,846 |
+| Geri alınan | 34 |
+| **Bağlantılı** | **275,812** |
+| Bedesten'de kontrol edilen | 7,073 (tutar 7073) |
+| Olası (bağlantı yok) | 10,356 |
+| Eşleşmeyen | 20,864 |
+| Birden çok aday | 217 |
+| Hatalı/eksik künye | 97 |
+| Kapsam dışı (AYM, kurullar, yabancı, Uyuşmazlık, ilk derece) | 19,501 |
 
 ## Nedenler
 
 | neden | sayı |
 |---|---:|
-| 2_aday | 200 |
-| alinti_kismen_uyuyor | 7 |
-| alinti_yok | 1,171 |
-| esas_veya_tarih_uyusmuyor | 1,662 |
-| hatali_kunye | 66 |
-| kapsam_disi | 4,529 |
-| kisa_alinti | 42 |
-| metin_numarasi_farkli | 442 |
-| metinde_karar_no_yok | 8,164 |
-| veri_setinde_anahtar_yok | 17,266 |
+| 2_aday | 217 |
+| alinti_kismen_uyuyor | 13 |
+| alinti_uyusmuyor | 7 |
+| alinti_yok | 1,174 |
+| esas_veya_tarih_uyusmuyor | 1,746 |
+| hatali_kunye | 97 |
+| kapsam_disi | 19,501 |
+| kisa_alinti | 63 |
+| metin_numarasi_farkli | 473 |
+| metinde_karar_no_yok | 8,633 |
+| veri_setinde_anahtar_yok | 19,111 |
 
 ## Mahkeme türüne göre (bağlantılı / işlenen)
 
 | tür | bağlantılı |
 |---|---:|
-| aym | 0 / 1,852 (%0.0) |
-| bam | 50,180 / 69,331 (%72.4) |
-| danistay | 12,905 / 14,320 (%90.1) |
-| ilk-derece | 0 / 4 (%0.0) |
+| aym | 0 / 1,941 (%0.0) |
+| bam | 55,765 / 76,416 (%73.0) |
+| danistay | 13,029 / 14,462 (%90.1) |
+| ilk-derece | 0 / 69 (%0.0) |
+| konu-notu | 0 / 258 (%0.0) |
 | kurul | 0 / 2,337 (%0.0) |
-| uyusmazlik | 0 / 83 (%0.0) |
-| yabanci | 0 / 253 (%0.0) |
-| yargitay | 186,463 / 194,950 (%95.6) |
+| uyusmazlik | 0 / 109 (%0.0) |
+| yabanci | 0 / 14,787 (%0.0) |
+| yargitay | 207,018 / 216,502 (%95.6) |
 
 ## Derlemeye göre (bağlantılı / işlenen)
 
@@ -81,9 +83,19 @@ Ayrıntılar [ilerleme.json](ilerleme.json) dosyasındadır. **Bağlantılı** s
 | borclar-genel | 3,453 / 3,752 (%92.0) |
 | bosanma | 26,574 / 27,137 (%97.9) |
 | cisg | 20 / 22 (%90.9) |
+| cisg-c1 | 69 / 144 (%47.9) |
+| cisg-c2 | 0 / 1,742 (%0.0) |
+| cisg-c3 | 0 / 264 (%0.0) |
 | denklestirici-adalet | 707 / 759 (%93.1) |
 | ecrimisil | 3,302 / 3,396 (%97.2) |
 | el-atma | 6,038 / 6,290 (%96.0) |
+| enerji-tahkimi-c1 | 0 / 483 (%0.0) |
+| enerji-tahkimi-c2 | 0 / 491 (%0.0) |
+| enerji-tahkimi-c3 | 0 / 509 (%0.0) |
+| enerji-tahkimi-c4 | 0 / 146 (%0.0) |
+| enerji-tahkimi-c5 | 0 / 411 (%0.0) |
+| enerji-tahkimi-c6 | 0 / 505 (%0.0) |
+| enerji-tahkimi-c7 | 36 / 53 (%67.9) |
 | eser | 4,295 / 4,947 (%86.8) |
 | faiz-c1 | 2,697 / 3,072 (%87.8) |
 | faiz-c10 | 377 / 413 (%91.3) |
@@ -100,6 +112,9 @@ Ayrıntılar [ilerleme.json](ilerleme.json) dosyasındadır. **Bağlantılı** s
 | faiz-c8 | 523 / 528 (%99.1) |
 | faiz-c9 | 119 / 126 (%94.4) |
 | fidic | 15 / 103 (%14.6) |
+| fidic-c1 | 39 / 49 (%79.6) |
+| fidic-c2 | 0 / 166 (%0.0) |
+| fidic-c3 | 0 / 366 (%0.0) |
 | ihtar-c1 | 839 / 967 (%86.8) |
 | ihtar-c2 | 1,076 / 1,200 (%89.7) |
 | ihtar-c3 | 623 / 664 (%93.8) |
@@ -141,6 +156,22 @@ Ayrıntılar [ilerleme.json](ilerleme.json) dosyasındadır. **Bağlantılı** s
 | kefalet-c9 | 1,292 / 1,574 (%82.1) |
 | kira | 13,970 / 14,949 (%93.5) |
 | kira-tespit-vekalet | 392 / 456 (%86.0) |
+| kira-v8-c1 | 1,495 / 1,576 (%94.9) |
+| kira-v8-c10 | 1,443 / 1,576 (%91.6) |
+| kira-v8-c11 | 1,858 / 1,942 (%95.7) |
+| kira-v8-c12 | 890 / 929 (%95.8) |
+| kira-v8-c13 | 380 / 402 (%94.5) |
+| kira-v8-c14 | 725 / 736 (%98.5) |
+| kira-v8-c15 | 549 / 654 (%83.9) |
+| kira-v8-c16 | 875 / 954 (%91.7) |
+| kira-v8-c2 | 1,359 / 1,438 (%94.5) |
+| kira-v8-c3 | 1,187 / 1,239 (%95.8) |
+| kira-v8-c4 | 842 / 889 (%94.7) |
+| kira-v8-c5 | 316 / 376 (%84.0) |
+| kira-v8-c6 | 1,491 / 1,587 (%94.0) |
+| kira-v8-c7 | 1,213 / 1,312 (%92.5) |
+| kira-v8-c8 | 2,345 / 2,505 (%93.6) |
+| kira-v8-c9 | 1,515 / 1,634 (%92.7) |
 | kooperatif-c1 | 426 / 485 (%87.8) |
 | kooperatif-c10 | 482 / 543 (%88.8) |
 | kooperatif-c11 | 523 / 579 (%90.3) |
@@ -153,6 +184,14 @@ Ayrıntılar [ilerleme.json](ilerleme.json) dosyasındadır. **Bağlantılı** s
 | kooperatif-c7 | 456 / 515 (%88.5) |
 | kooperatif-c8 | 545 / 582 (%93.6) |
 | kooperatif-c9 | 486 / 544 (%89.3) |
+| kurumsal-tahkim-c1 | 0 / 178 (%0.0) |
+| kurumsal-tahkim-c2 | 1,631 / 2,059 (%79.2) |
+| kurumsal-tahkim-c3 | 295 / 375 (%78.7) |
+| kurumsal-tahkim-c4 | 889 / 1,075 (%82.7) |
+| kurumsal-tahkim-c5 | 254 / 311 (%81.7) |
+| kurumsal-tahkim-c6 | 3,306 / 3,956 (%83.6) |
+| kurumsal-tahkim-c7 | 632 / 759 (%83.3) |
+| kurumsal-tahkim-c8 | 606 / 725 (%83.6) |
 | mal-rejimi | 2,487 / 2,570 (%96.8) |
 | malpraktis | 6,373 / 6,750 (%94.4) |
 | menfi-tespit | 10,429 / 13,526 (%77.1) |
@@ -207,11 +246,22 @@ Ayrıntılar [ilerleme.json](ilerleme.json) dosyasındadır. **Bağlantılı** s
 | trafik-c7 | 482 / 593 (%81.3) |
 | trafik-c8 | 459 / 550 (%83.5) |
 | trafik-c9 | 499 / 642 (%77.7) |
+| yatirim-tahkimi-c1 | 18 / 587 (%3.1) |
+| yatirim-tahkimi-c10 | 3 / 290 (%1.0) |
+| yatirim-tahkimi-c11 | 3 / 27 (%11.1) |
+| yatirim-tahkimi-c2 | 0 / 1,165 (%0.0) |
+| yatirim-tahkimi-c3 | 0 / 820 (%0.0) |
+| yatirim-tahkimi-c4 | 0 / 2,039 (%0.0) |
+| yatirim-tahkimi-c5 | 0 / 277 (%0.0) |
+| yatirim-tahkimi-c6 | 0 / 1,000 (%0.0) |
+| yatirim-tahkimi-c7 | 0 / 2,105 (%0.0) |
+| yatirim-tahkimi-c8 | 0 / 326 (%0.0) |
+| yatirim-tahkimi-c9 | 0 / 599 (%0.0) |
 | yemin-delili | 3,235 / 3,746 (%86.4) |
 | yukleniciden-satin-alan | 137 / 191 (%71.7) |
 
-Son işlem: parti 31 (280777-283130) 2026-12-16T00:23:47
+Son işlem: parti 32-36 (43.751 kayıt) 2026-12-24
 
-Son commit: 94c3e703
+Son commit: -
 
 Son push: -

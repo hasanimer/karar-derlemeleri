@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2017/6687 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/383649200)
+
 Davacı vekili müvekkili şirketin yurtdışından ... isimli dava dışı şirketten nohut satın aldığını, yükün ... Limanına gelmek üzere ...'nın ... limanından ... ... isimli gemiye yüklendiğini, yükün ... limanında boşaltıldığı sırada bir kısmının hasarlı olduğunun ortaya çıktığını, bunun üzerine müvekkili şirket tarafından gemi ilgililerine hasar bildiriminde bulunulduğunu, TTK'nın 1178 maddesinde taşıyanın navlun sözleşmesinin ifasında eşyanın yükletilmesi, istifi, elden geçirilmesi, taşınması, korunması, gözetimi ve boşaltılmasında tedbirli bir taşıyandan beklenen dikkat ve özeni göstermekle yükümlü olduğunu ileri sürerek müvekkilinin uğradığı zararların davalıdan tahsilini talep ve dava etmiştir.
 
 Davalı vekili öncelikle dava konusu taşımaya ilişkin 16/10/2014 tarihli çarter partide uyuşmazlıkların çözüm yolu olarak ...’da tahkim usulünün kararlaştırıldığını ve 28/10/2014 tarihli konşimentoda bu çarter partiye atıf yapılarak tahkim sözleşmesinin taraflarca da kabul edilmiş olduğunu savunarak mahkemenin uyuşmazlığın çözümünde görevli olmadığını, devamla da, yükteki hasar iddiasına ilişkin davalı gemi donatanının herhangi bir kusur ve sorumluluğunun bulunmadığını savunarak öncelikle tahkim itirazı uyarınca davanın görevsizlik nedeniyle reddine, davalıya atfedilebilecek herhangi bir kusur ve sorumluluk bulunmaması nedeniyle de davanın esastan reddine karar verilmesini talep etmiştir.
@@ -37,6 +39,8 @@ TTK'nın 1237/3 maddesindeki açık düzenlemeye rağmen, çarter parti hüküml
 SONUÇ: Yukarıdaki gerekçeyle davacı vekilinin temyiz itirazlarının talebinin kabulü ile yerel mahkeme hükmünün davacı taraf yararına BOZULMASINA …
 
 ## Yargıtay 11. HD 2017/4494 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/372657700)
 
 Davacı vekili, sigortalı A.B Gıda şirketinin Helm A.G ünvanlı firmadan CFR esasıyla satın aldığı ve Güney Afrika'nın Richards Bay Limanı’ndan ... Limanı’na M.T JO Betula isimli gemi ile taşınan toplam 8.542,165 m. ton fosforik asit cinsi eşyanın müvekkili sigorta şirketi tarafından %10 oranında sigortalandığını, eşyanın tahliye limanında yetkili konişmento hamili şirkete 170.485 kg eksik teslim edildiğini, müşterek sigorta poliçesi şartlarına göre %10 üzerinden hesaplanan 5.635,75 ABD dolarının ödendiğini, davalı donatanın eksik eşya tesliminden dolayı oluşan zarardan sorumlu olduğunu ileri sürerek, 5.635,75 ABD dolarının faiziyle davalıdan tahsilini talep ve dava etmiştir.
 
@@ -53,6 +57,8 @@ Dava, uluslararası deniz yolu taşımasından kaynaklanan rücuan tazminat iste
 SONUÇ:Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazlarının kabulü ile kararın davacı yararına BOZULMASINA …
 
 ## Yargıtay 22. HD 2016/21048 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/332845700)
 
 DAVA : Davacı, kıdem tazminatı, bakiye ihbar tazminatı, fazla mesai ile ulusal bayram ve genel tatil ücreti alacaklarının ödetilmesine karar verilmesini istemiştir.
 
@@ -72,6 +78,8 @@ SONUÇ: Hükmün yukarıda açıklanan sebeplerden BOZULMASINA …
 
 ## Yargıtay 11. HD 2016/8701 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/277203100)
+
 Davacı vekili, müvekkili ile davalı arasında Milletler Arası Ticaret Odası Arabuluculuk ve Tahkim Kuralları Çerçevesinde tek hakem tarafından görülen tahkim yargılaması sonucunda 18681/MHM/EMT dava numaralı ve ... Nisan 2014 tarihli karar verildiğini, yabancı hakem kararının tenfizine yasal engel bulunmadığını, taraflar arasındaki tedarik sözleşmesinin ....maddesine göre tarafların tedarik sözleşmesinden doğan uyuşmazlıkların .... tahkim kurallarına uygun şekilde yürütülecek bir tahkim yargılaması ile çözüleceği konusunda anlaştıklarını, yabancı hakem kararlarının tenfizine ilişkin şartların .....
 
 …
@@ -88,6 +96,8 @@ SONUÇ :Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarını
 
 ## Yargıtay 11. HD 2016/7446 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/239457200)
+
 Davacı vekili; müvekkili şirket tarafından nakliyat sigorta poliçesi ile sigortalanan ve ...’dan ...’ya M/V Hartura gemisi ile taşınan kütük demir yükü emtiasında varma limanındaki kontrollerde noksanlık tespit edildiğini, bu kapsamda müvekkili tarafından sigortalısına 35.266,76 USD ödeme yapıldığını, müvekkili şirketin yaptığı ödeme ile TTK’nın 1481. maddesi kapsamında sigortalının haklarına halef olduğunu, zararın ödenmemesi üzerine başlatılan takibe davalı tarafından haksız itiraz edildiğini ileri sürerek davalının icra takibine vaki itirazının iptalini talep ve dava etmiştir.
 
 Davalı vekili; konşimentoda yer alan atıf nedeniyle taraflar arasındaki uyuşmazlıklarda tahkim şartının bulunduğunu savunarak davanın reddini istemiştir.
@@ -99,6 +109,8 @@ Mahkemece, iddia, savunma ve tüm dosya kapsamına göre; davalı donatanın ta�
 SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 11. HD 2015/13421 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/158496500)
 
 Davacı vekili, yurtdışında mukim müvekkilinin "... ..." gemisini Ukrayna-Yarımca seferi için kiraladığını, ancak geminin yanlış yükleme sebebiyle Yarımca Limanı'na giremediğini, böylece İgsaş Limanı'na yönlendirildiğini, dolayısıyla yükün burada boşaltılarak Yarımca'ya kara yoluyla taşıtıldığını, yükün İgsaş'ta boşaltılması ve kara yolu taşıması sebebiyle müvekkilinin 71.225 USD zarar gördüğünü, uyarılara rağmen sözleşmedeki edimi yerine getirmeyen davalının bu ihlalinin TTK'nın 1235/7 maddesi uyarınca gemi alacaklısı hakkı ve 1236. madde uyarınca kanuni rehin hakkı tesisi imkanı verdiğini ileri sürerek şimdilik 71.225 USD bankaların Usd'ye uyguladığı en yüksek ticari faiz oranı dikkate alınarak hesaplanacak işlemiş faizi ile birlikte fiili ödeme günündeki TCMB döviz efektif satış kuru üzerinden TL karşılığının davalıdan tahsilini, "... ...
 
@@ -118,6 +130,8 @@ Somut olayda ise uyuşmazlık yükün anlaşmada belirtilenden başka bir limana
 SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile kararın davacı yararına BOZULMASINA …
 
 ## Yargıtay 11. HD 2015/6696 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/137191600)
 
 Davacı vekili, müvekkili ile davalı arasında taşımadan kaynakla cari hesap ilişkisinin bulunduğunu, müvekkilinin davalıdaki alacağının tahsili için Bakırköy 5. İcra Müdürlüğü'nün 2012/20739 esas sayılı dosyasında takip başlattığını, davalının borca itirazı nedeniyle takibin durduğunu ileri sürerek davalının icra takibine yaptığı itirazın iptaline ve takibin devamına, asıl alacağın % 40'ından aşağı olmamak üzere icra inkar tazminatına hükmedilmesine karar verilmesini talep ve dava etmiştir.
 
@@ -141,6 +155,8 @@ SONUÇ:Yukarıda (1) numaralı bentte açıklanan nedenlerle davalı vekilinin t
 
 ## Yargıtay 9. HD 2014/18315 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/99834100)
+
 Davacı, işyeri yetkilileri tarafından davacıya iş akdinin feshedileceği ancak yasal haklarının ödenebilmesi için bir sözleşme imzalaması gerektiğinin söylendiğini, 07/02/2013 tarihli iş sözleşmesinin mutabakat yoluyla feshi ve feshin sonuçlarına ilişkin sözlemenin baskı ve kandırma ile imzalatıldığını, hukuki bilgiye sahip olmaması ve davalı şirket yetkililerinin kötü niyetli davranacaklarını düşünmediğinden sözleşmeyi imzaladığını, iş akdi feshedilen davacının sözleşmeye şerh düşerek imza attığını, yanıldığını ve kandırıldığını anlayınca da noter aracılığı ile davalı şirkete sözleşmeyi feshettiğine dair ihtarname gönderildiğini, işverenin amacının açacağı davaları etkisiz hale getirmek olduğunu, sözleşmeyi imzaladığından dolayı işsizlik sigortasından da yararlanamadığını, ikale sözleşmesi olarak geçen bu sözleşmenin, davacının işten ayrılma iradesi yokken imzalatıldığını, yasal haklarını alabilmesi için bu sözleşmeye imza atması gerektiğinin söylendiğini, yapılan feshin anlaşmalı fesih olmadığını, iş akdinin davalı tarafından feshedildiğini belirterek, davacının iş akdinin feshinin haksız ve geçersiz olduğunun tespitine ve davacının işe iadesine, işe iade kararına rağmen davacının
 bir ay içinde işe başlatılmaması halinde ödenmesi gerekli tazminat miktarının 8 aylık ücret olarak tespitine, kararın kesinleşmesine kadar olan dönem için 4 dört aylık ücret ve diğer hakların davalıdan tahsiline karar verilmesini talep etmiştir.
 
@@ -160,6 +176,8 @@ Temyiz olunan kararın, yukarıda yazılı sebepten dolayı BOZULMASINA …
 
 ## Yargıtay 11. HD 2014/8288 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/345783700)
+
 Davacı vekili, müvekkili şirket tarafından Nakliyat Sigorta Poliçeleri ile sigortalanan dava dışı ...Sanayi A.Ş. tarafından ... firmasından satın alınan 558 adet Fiesta ve 840 adet Focus emtiasının M/V Neptune Ithaki gemisi ile Valencia Limanı'ndan ... Limanı'na taşınması işinin 18/05/2010 tarihli konişmento tahtında davalı tarafından üstlenildiğini, 25/05/2010 tarihinde ... Limanı'ndan tahliye edilen emtiaların yapılan inceleme ve ekspertiz raporları neticesinde hasarlı olarak teslim edildiğinin tespit edildiğini, meydana gelen hasar nedeniyle müvekkilinin sigortalısı olan dava dışı ... Sanayi A.Ş'ye 06/09/2010 tarihli poliçe limiti dahilinde 2.020,00 TL hasar tazminatı ödendiğini belirterek hasar tazminatının ödeme tarihi olan 06/09/2010 tarihinden işleyecek avans faizi ile birlikte davalıdan rücuen tahsilini talep ve dava etmiştir.
 
 Davalı vekili, hasarlı olarak teslim edilen malların taşıma faaliyetinin ... Enterprises S.A ile Ford Werke Aktiengesellschaft arasında imzalanan 29/03/2004 tarihli sözleşme kapsamında gerçekleştiğini, uyuşmazlığın tahkim yoluyla çözüleceğinin ve sözleşmenin Alman Hukuku'na tabi olacağının taraflarca kararlaştırıldığını, mahkemenin uyuşmazlığın çözümünde yetkisinin bulunmadığını savunarak davanın reddini istemiştir.
@@ -171,6 +189,8 @@ Mahkemece, iddia, savunma, bilirkişi raporu ve tüm dosya kapsamına göre; dav
 SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 11. HD 2014/6568 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/360856400)
 
 Davacı vekili, müvekkilinin sigortalı dava dışı ... Haddecilik ve Elektrik Üretim San. ve Tic. Ltd. Şti’nin Ukrayna’dan ithal ettiği ve Nikolaev Limanından Aliağa/Nemrut Limanı’na taşınmak üzere Alessandra I isimli 8321644 IMO numaralı gemiye 17.02.2012 tarihinde 1 numaralı konşimento tahtında yüklenen 3.082,700 Metrik Ton/2908 parça kütük demir emtiasının 6336872 nolu nakliyat emtia sigorta poliçesi ile sigorta ettirildiğini, taşıma konusu emtianın tahliye limanında 286 parça 53.500 Metrik ton eksik olarak tahliye ve alıcı/sigortalı ... Haddecilik ve Elektrik Üretim San. ve Tic. Ltd. Şti’ne teslim edildiğini, eksik tesliminin IDC Liman Yetkilisi, …
 
@@ -184,6 +204,8 @@ SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin bütün tem
 
 ## Yargıtay 11. HD 2013/23752 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/616650300)
+
 Mahkemece iddia, savunma ve tüm dosya kapsamına göre, hakemin davalıyı dinlemeden , davalıya tebligat yapmadan ve kendisi göz altında iken karar verdiği, bu hususun da karşı tarafın hilesinin en belirgin kanıtı olduğu, her ne kadar hakem kararlarına karşı yargılamanın iadesi nedenleri arasında hukuki dinlenilme hakkı bulunmamakta ise de, HMK'nın 375/1-h bendi uyarınca hakemin karar verdiği sırada göz altında olup, dosyaya ulaşmasının ve bu şekilde bir karar yazıp vermesinin mümkün olamayacağı, bu hususların lehine karar verilenin hilesi olduğu gerekçesiyle, talebin kabulüne ve hakem kararının iptaline karar verilmiştir.
 
 …
@@ -193,6 +215,8 @@ Mahkemece iddia, savunma ve tüm dosya kapsamına göre, hakemin davalıyı dinl
 SONUÇ:Yukarıda (1) numaralı bentte açıklanan nedenlerle, karşı taraf vekilinin sair temyiz itirazlarının REDDİNE, (2) ve (3) numaralı bentlerde açıklanan nedenlerle, karşı taraf vekilinin temyiz itirazlarının kabulü ile, kararın karşı taraf yararına BOZULMASINA …
 
 ## Yargıtay 11. HD 2013/15531 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1029709400)
 
 Davacılar vekili, müvekkillerinin tahkim şartı içeren 17/03/2007 tarihli sözleşme ile davalıların hissedarı olduğu ...Aktifleştirilmiş Betonit A.Ş. işletmesini ve ...A.Ş. hissedarlarının kontrolündeki maden haklarını satın aldıklarını, sonrasında meydana gelen uyuşmazlıkların çözümü için davalılar aleyhine tahkim yoluna başvurulduğunu, hakem heyeti önünde davalıların da karşı dava açtıklarını, hakem heyetinin kararını verirken 4686 sayılı Milletlerarası Tahkim Kanunu'na aykırı olarak tarafların talepleri ile ilgili hiçbir müzakere yapmadıklarını, davacıların taleplerinden sadece ilki ile ilgili sonuç oylamasına gittiklerini, çoğunluk tarafından verilen hakem kararının yer ve tarih içermediği gibi karara karşı iptal davası açılabileceğinin de belirtilmediğini, hakem heyetinin 4686 sayılı Yasa'nın 10/E maddesinde emredici olarak düzenlenen görev belgesini hazırlamadığını, dava konusu tesisin hali hazır durumunun tespiti görevinin kanuna aykırı olarak genel mahkemelere devredildiğini, 21/08/2008 tarihli ara kararı ile karşılıklı anlaşma olmaksızın kendi ücretleri hakkında karar verildiğini, bazı ara kararlarını taraf avukatlarının iştiraki ile aldığını, böyle bir usulünün Türk tahkim
 hukukunda yer almadığını ileri sürerek, hakem kararının iptalini talep ve dava etmiştir.
@@ -209,6 +233,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davacılar vekilin
 
 ## Yargıtay 11. HD 2013/7612 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/508226200)
+
 Davacı vekili, müvekkili ile davalı şirket arasında 07/09/2009 tarihli bir çarter sözleşmesi aktedildiğini, bu anlaşma sonucunda bakır yükünün İspanya Huelva’dan İskenderiye’ye taşınması işinin müvekkili tarafından üstlenildiğini, taşımanın gerçekleştirilmiş olmasına rağmen davalıların 89.976,50 USD navlun bedelini ödemediğini ileri sürerek, bu bedelin ödenmesi talebini içeren icra takibine davalı tarafından yapılan haksız itirazın iptali ile takibin devamına, davalının %40’dan aşağı olmamak üzere icra inkâr tazminatına mahkûm edilmesine karar verilmesini talep ve dava etmiştir.
 
 …
@@ -221,6 +247,8 @@ sözleşmesinin kurulmuş olduğu kabul edilerek dava konusu uyuşmazlığın ya
 SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 15. HD 2013/3211 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/256549000)
 
 Asıl ve birleşen dava, taraflar arasında imzalanan 30.06.2006 günlü İncity Projesi Mekanik Tesisat İşleri Sözleşmesi ve İdari Şartname’nin uygulanması sırasında ortaya çıkan uyuşmazlık sonucu, sözleşmenin 23. maddesindeki tahkim şartına göre oluşturulan hakem kurulu kararının iptâli istemlerine ilişkindir. Mahkemece asıl ve birleşen davanın reddine dair verilen karar, davacı birleşen dosya davalısı vekilince temyiz edilmiştir.
 

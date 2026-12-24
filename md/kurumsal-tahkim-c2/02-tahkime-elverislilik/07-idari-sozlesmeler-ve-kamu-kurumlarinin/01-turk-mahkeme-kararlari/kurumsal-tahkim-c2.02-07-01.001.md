@@ -36,6 +36,8 @@ sürücüsü, davalının kasko sigortacısı olduğu araca arkadan başka bir a
 
 ## Danıştay İDDK 2023/2454 E., 2023/2956 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1089700900)
+
 2577 sayılı İdari Yargılama Usulü Kanunu'nun 2. maddesinde, idarî dava türleri; idarî işlemler hakkında yetki, şekil, sebep, konu ve maksat yönlerinden biri ile hukuka aykırı olduklarından dolayı açılan iptal davaları; idarî eylem ve işlemlerden dolayı kişisel hakları doğrudan muhtel olanlar tarafından açılan tam yargı davaları ve tahkim yolu öngörülen imtiyaz şartlaşma ve sözleşmelerinden doğan uyuşmazlıklar hariç, kamu hizmetlerinden birinin yürütülmesi için yapılan her türlü idarî sözleşmelerden dolayı taraflar arasında çıkan uyuşmazlıklara ilişkin davalar olarak sayılmış; anılan Kanun'un "İdarî makamların sükutu" başlıklı 10. maddesinin dava konusu işlemin tesis edildiği tarihdeki hâlinde ise, ilgililerin, haklarında idarî davaya konu olabilecek bir işlem veya eylemin yapılması için idarî makamlara başvurabileceği, altmış gün içinde bir cevap verilmezse isteğin reddedilmiş sayılacağı, ilgililerin altmış günün bittiği tarihten itibaren dava açma süresi içinde, konusuna göre Danıştay'a, idare ve vergi mahkemelerine dava açabileceği, altmış günlük süre içinde idarece verilen cevap kesin değilse ilgilinin bu cevabı, isteminin reddi sayarak dava açabileceği gibi, kesin cevabı da
 bekleyebileceği, bu takdirde dava açma süresinin işlemeyeceği, ancak bekleme süresinin başvuru tarihinden itibaren altı ayı geçemeyeceği, dava açılmaması veya davanın süreden reddi hâllerinde, altmış günlük sürenin bitmesinden sonra yetkili idarî makamlarca cevap verilirse, cevabın tebliğinden itibaren altmış gün içinde dava açabileceği kurala bağlanmıştır.
 
@@ -44,6 +46,8 @@ bekleyebileceği, bu takdirde dava açma süresinin işlemeyeceği, ancak beklem
 Dosyanın incelenmesinden, davacılar tarafından süresinde sözleşmenin imzalanmaması nedeniyle idarece geçici teminatlarının irat kaydedildiği, ihale süreci devam ederken, dava dışı kişiler tarafından açılan davalar neticesinde, Danıştay İdari Dava Daireleri Kurulunun 06/11/2017 tarih, E:2017/1930, K:2017/3456 sayılı ve 06/11/2017 tarih, E:2017/1920, K:2017/3450 sayılı kararlarıyla, ihalenin ve ihale komisyonu kararlarının iptaline karar verildiği …
 
 ## Danıştay İDDK 2021/2780 E., 2022/3873 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/938510600)
 
 Öte yandan, davacı tarafından düzenlenen dilekçelere bakıldığında; … Bakanlığı ile 28/10/1998 tarihli İmtiyaz Sözleşmesi'nin; … ile 19/11/1999 tarihli Gaz Satış Anlaşması'nın imzalandığının ve … ile 19/11/1999 tarihli ESA'nın parafe edildiğinin; 4501 sayılı Kamu Hizmetleri İle İlgili İmtiyaz Şartlaşma ve Sözleşmelerinden Doğan Uyuşmazlıklarda Tahkim Yoluna Başvurulması Halinde Uyulması Gereken İlkelere Dair Kanun'un 22/01/2000 tarih ve 23941 sayılı Resmî Gazete'de yayımlanarak yürürlüğe girmesi ile anılan Kanun'da öngörülen şartlar dahilinde özel hukuk hükümlerine tâbi olmak için Enerji ve Tabii Kaynaklar Bakanlığına başvuru yaptıklarının, adı geçen Bakanlığın özel hukuk hükümlerine göre düzenlenecek "Uygulama Sözleşmesi"ni uzunca bir süre müzakere konusu yaptığının, bu müzakerelerde davalı Bakanlığın öne sürdüğü taleplerin hepsinin taraflarınca kabul edildiğinin;
 28/10/2000 tarih ve 24214 sayılı Resmî Gazete'de yayımlanan 2000/1397 sayılı Bakanlar Kurulu Kararıyla projenin özel hukuk hükümlerinden yararlandırılmasının onaylandığının ve Uygulama Sözleşmesi ekleri üzerinde çalışmaya başlanıldığının, Bakanlığın talepleri doğrultusunda hazırlanıp parafe edilen ve Bakanlar Kuruluna da sunularak onaylanmış olan Uygulama Sözleşmesine rağmen Bakanlığın sözleşmeyi tekrar müzakereye açtığı ve mâkul ölçüleri aşan başka taleplerde bulunduğunun, bu süreçte 4628 sayılı Kanun'un yürürlüğe girdiğinin, Bakanlığın 4501 sayılı Kanun'da sözleşmelerin müzakeresi için öngörülen üç aylık sürenin dolmasına dört gün kala daha önce üzerinde mutabık kalınan sözleşme yerine farklı hükümleri içeren yeni bir uygulama sözleşmesini parafe etmek üzere taraflarına gönderdiğinin, kendilerinin daha önceki hükümlerden farklı hususları içeren kısımları çıkartmak suretiyle sözleşmeyi parafe edip 27/04/2001 tarihinde Bakanlığa gönderdiklerinin, ancak Bakanlığın 31/05/2001 tarih ve 8094 sayılı yazısıyla Uygulama Sözleşmesi üzerinde mutabık kalınamadığını bildirdiğinin; kendilerinin projenin gerçekleştirilmesi için iyi niyetli her türlü çabayı gösterdiklerinin, davalı idarelerin
@@ -54,6 +58,8 @@ dava konusu Protokol'den de anlaşılacağı üzere projenin gerçekleştirilmes
 Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Danıştay Onüçüncü Dairesinin temyize konu 16/06/2021 tarih ve E:2020/282, K:2021/2268 sayılı kararının ONANMASINA …
 
 ## Danıştay İDDK 2021/2494 E., 2022/448 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/797511300)
 
 Davacının, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 334. maddesinin birinci fıkrasında belirtilen şartları haiz olduğu anlaşıldığından, adli yardım isteminin kabul edildiği, 2577 sayılı Kanun'un 2. maddesinde idari yargı yerlerinin yargılama yetkisinin, idari işlemler, idari eylemler ve tahkim yolu öngörülmeyen idari sözleşmelerden kaynaklanan iptal ve tam yargı davalarına bakmak ile sınırlı olduğundan; davacının, 2022 sayılı 65 Yaşını Doldurmuş Muhtaç, Güçsüz ve Kimsesiz Türk Vatandaşlarına Aylık Bağlanması Hakkında Kanun'un 1. maddesinin iptali isteminin incelenmediği, 2577 sayılı Kanun'un 14. maddesinin 3. fıkrasının (e) bendi kapsamında davanın süresi içinde açılıp açılmadığı yönünden yapılan incelemede:
 
@@ -74,6 +80,8 @@ Davanın yukarıda özetlenen gerekçeyle süre aşımı nedeniyle reddine iliş
 2576 sayılı Bölge İdare Mahkemeleri, İdare Mahkemeleri ve Vergi Mahkemelerinin Kuruluşu ve Görevleri Hakkındaki Kanunun 5/1. maddesinde ise; "İdare Mahkemelerinin görevleri: İdare mahkemeleri, vergi mahkemelerinin görevine giren davalarla ilk derecede Danıştayda çözümlenecek olanlar dışındaki: a) İptal davalarını, b) Tam yargı davalarını, c)Tahkim yolu öngörülen imtiyaz şartlaşma ve sözleşmelerinden doğan uyuşmazlıklardan hariç, kamu hizmetlerinden birinin yürütülmesi için yapılan idarî sözleşmelerden dolayı taraflar arasında çıkan uyuşmazlıklara ilişkin davaları, d) Diğer kanunlarla verilen işleri, çözümler" hükmüne yer verilmiştir.
 
 ## Danıştay 8. D. 2022/10 E., 2025/7510 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187768400)
 
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesince verilen ... tarih ve E:..., K:... sayılı kararda; olayda; her ne kadar davacı kooperatifin,... numaralı bölmenin üretim işine ilişkin 08/10/2020 tarihli başvurusu ... tarih ve ... sayılı işlem ile reddedilmiş ise de; Mahkemelerinin ... tarihli ara kararı ile ...
 
@@ -129,6 +137,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin İdare Mahkemesi kara
 
 ## Danıştay 9. D. 2025/2429 E., 2025/3589 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1206410100)
+
 İlk Derece Mahkemesi kararının özeti: ...
 
 …
@@ -140,6 +150,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin İdare Mahkemesi kara
 ... Bölge İdare Mahkemesi ... Vergi Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının BOZULMASINA …
 
 ## Danıştay 10. D. 2021/3995 E., 2025/3304 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182869600)
 
 İlk Derece Mahkemesi kararının özeti:... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararı ile görev yönünden davanın reddine karar verilmiş, bu karara karşı yapılan istinaf başvurusu üzerine ...
 
@@ -171,6 +183,8 @@ Aynı Kanun'un 15. maddesinin 5. fıkrasına göre dilekçenin reddi üzerine ye
 
 ## Danıştay 8. D. 2024/3320 E., 2025/2939 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1162756500)
+
 İlk Derece Mahkemesi kararının özeti: ...İdare Mahkemesince verilen ... tarih ve E:..., K:... sayılı kararda; 672 sayılı KHK uyarınca; terör örgütlerine veya Milli Güvenlik Kurulunca Devletin milli güvenliğine karşı faaliyette bulunduğuna karar verilen yapı, oluşum veya gruplara üyeliği, mensubiyeti veya iltisakı yahut bunlarla irtibatı olduğundan bahisle kamu görevinden çıkarılan kişilerin, görev yaptıkları teşkilata yeniden kabul edilmeyeceği, bir daha kamu hizmetinde istihdam edilemeyeceği, doğrudan veya dolaylı olarak görevlendirilemeyeceği; 5580 sayılı Özel Öğretim Kurumları Kanunu uyarınca da özel öğretim kurumlarının gerçek kişi kurucularında, tüzel kişi kurucularının yönetim organlarında, kurucu temsilcilerinde ve personelinde terör örgütlerine ya da Millî Güvenlik Kurulunca Devletin millî güvenliğine karşı faaliyette bulunduğuna karar verilen yapı, oluşum veya gruplara üyeliği, mensubiyeti ya da iltisakı yahut bunlarla irtibatı olmaması şartının aranacağı; davacının Olağanüstü Hal İşlemleri İnceleme Komisyonu'na yaptığı başvurunun reddine ilişkin işlemin iptali istemiyle açılan davada ...
 
 …
@@ -184,6 +198,8 @@ olduğu konularda açılan davaların reddedileceği; (b) bendinde ise, idari da
 
 ## Danıştay 6. D. 2021/9452 E., 2025/2515 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1163424400)
+
 2576 sayılı Bölge İdare Mahkemeleri, İdare Mahkemeleri ve Vergi Mahkemelerinin Kuruluşu ve Görevleri Hakkında Kanunun 5. maddesinin 1. fıkrasında, İdare Mahkemelerinin, Vergi Mahkemelerinin görevine giren davalar ile ilk derecede Danıştayda çözümlenecek olanlar dışındaki iptal davaları ile tam yargı davalarını, tahkim yolu öngörülen imtiyaz şartlaşma ve sözleşmelerinden doğan uyuşmazlıklar hariç, kamu hizmetlerinin birinin yürütülmesi için yapılan idari sözleşmelerden dolayı taraflar arasında çıkan uyuşmazlıklara ilişkin davalar ve kanunlarla verilen diğer işleri çözümleyeceği hükme bağlanmıştır.
 
 …
@@ -191,6 +207,8 @@ olduğu konularda açılan davaların reddedileceği; (b) bendinde ise, idari da
 Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının BOZULMASINA …
 
 ## Danıştay 13. D. 2025/644 E., 2025/2481 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182897900)
 
 2577 sayılı İdari Yargılama Usulü Kanunu'nun 2. maddesinde, idarî dava türleri; idarî işlemler hakkında yetki, şekil, sebep, konu ve maksat yönlerinden biri ile hukuka aykırı olduklarından dolayı açılan iptal davaları; idarî eylem ve işlemlerden dolayı kişisel hakları doğrudan muhtel olanlar tarafından açılan tam yargı davaları ve tahkim yolu öngörülen imtiyaz şartlaşma ve sözleşmelerinden doğan uyuşmazlıklar hariç, kamu hizmetlerinden birinin yürütülmesi için yapılan her türlü idarî sözleşmelerden dolayı taraflar arasında çıkan uyuşmazlıklara ilişkin davalar olarak sayılmış; 12. maddesinde, "İlgililer haklarını ihlâl eden bir idari işlem dolayısıyla Danıştay'a ve idare ve vergi mahkemelerine doğrudan doğruya tam yargı davası veya iptal ve tam yargı davalarını birlikte açabilecekleri gibi ilk önce iptal davası açarak bu davanın karara bağlanması üzerine, bu husustaki kararın veya kanun yollarına başvurulması hâlinde verilecek kararın tebliği veya bir işlemin icrası sebebiyle doğan zararlardan dolayı icra tarihinden itibaren dava süresi içinde tam yargı davası açabilirler. Bu hâlde de ilgililerin 11. madde uyarınca idareye başvurma hakları saklıdır." kuralı yer almıştır.
 
@@ -207,6 +225,8 @@ Davacı ... bakımından davanın ehliyet yönünden reddine; davacı şirket ba
 Davanın yukarıda özetlenen gerekçeyle görev yönünden reddine ilişkin İdare Mahkemesi kararına yönelik istinaf başvurusunun reddi yolundaki temyize konu ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının 2577 sayılı İdari Yargılama Usulü Kanunu'nun 49. maddesi uyarınca BOZULMASINA …
 
 ## Danıştay 13. D. 2023/3623 E., 2025/1917 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182783800)
 
 İmtiyaz Sözleşmesi'nin 34. maddesinde Sözleşme'nin imzalandığı tarihten itibaren 12 ay, süre uzatımları ile birlikte toplam 24 ay içinde davacı şirketin finans bulması gerektiği ifade edilirken, 15. maddesinde ise ESA, GSA, EEF, Bağımsız Danışman ve Kredi anlaşmaları, sigorta, inşaat sözleşmeleri yapılması gerektiğinin açıkça hüküm altına alındığı, ancak, davacı tarafından yalnızca BOTAŞ ile Gaz Satış Anlaşması'nın (GSA) imzalandığı, diğer yükümlülüklerin yerine getirilmediği, yine İmtiyaz Sözleşmesi'nin 3. maddesine göre sözleşmenin imzalanmasından sonra 3 ay içinde kurulması gereken yeni şirketin 1 yıl 5 ay sonra kurulduğu, İmtiyaz Sözleşmesi'nde tahkime ilişkin herhangi bir hüküm bulunmadığı halde, davacı şirket tarafından 11/02/1999 tarihli yazısı ile uluslararası tahkim konusunda çalışma yapıldığı bildirilerek, 4501 sayılı Kanun yayımlanmadan yaklaşık 1 yıl önce imtiyaz şartları dışında farklı şartlarda sözleşme arayışları içerisine girildiği ve projenin gerçekleştirilmesi konusunda gerekli özen ve çabanın gösterilmediğinin görüldüğü, söz konusu yazı tarihinde henüz 4628 sayılı Kanun'un Geçici 8. maddesi ve buna istinaden hazırlanan protokol olmadığı için Hazine Garantisi
 konusunda belirsizliğin bu dönem için söz konusu olmadığı, davacı şirketçe sözleşme şartlarında devam edilmesi düşünülseydi 4628 sayılı Elektrik Piyasası Kanunu'nun Geçici 8. maddesinin yayımlanmasından önce ve iptalinden sonra da uyuşmazlık yaşanmayacağı, İmtiyaz Sözleşmesi'nin 34. maddesine göre davacı şirketin tamamlamayı taahhüt ettiği işler için 12 aylık sürenin 28/10/1999 tarihinde, yani 4501 sayılı Kanun'un yayımlanmasından 3 ay önce sona erdiği, Bakanlığa sunulan teminat mektubunun süresi 19/04/2001 tarihinde sona ermesine rağmen, süre uzatımı yapılmadığı, davacı şirketin TEAŞ tarafından ESA ile alım garantisi verilmesini yeterli görmeyip Hazine Garantisi ve tahkim konusunda ısrar ederek sözleşme imza tarihinden itibaren 4628 sayılı Kanun'un yayımlandığı tarihe kadar geçen süre içerisinde sözleşmeden doğan yükümlülüklerini çeşitli bahanelerle yerine getirmediği, inşaat süresi kısa olduğu için önce 29 proje arasına giren, daha sonra 4628 sayılı Kanun'da yer alan 31 adet mevcut sözleşmeler arasında olan projede, davacı şirketin 4628 sayılı Kanun'un yayımlanmasından sonra lisans alarak projeyi gerçekleştirmediği, şirketin, dava dilekçesi ekinde sunulan Danıştay kararlarına

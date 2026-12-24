@@ -40,6 +40,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2025/886 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1131702800)
+
 Davacı vekili dava dilekçesinde; davalının müvekkili şirketin eski çalışanı olduğunu, hakem heyetine başvurarak buluş kaynaklı alacak talebinde bulunduğunu, hakem heyetince bu talebin kabul edildiğini, hakemin talep konusunda yetkisini aşarak davacının talep etmediği bir alacak kalemine hükmettiğini, buluşun 2. Grup buluş değil 3. Grup buluş olduğunu, tarafların eşitliği ilkesi ve hukuki dinlenilme hakkına riayet edilmediğini, müvekkili şirketin ve çalışanlarının buluşa katkılarının dikkate alınmadığını hesaplamanın hatalı olduğunu, arabuluculuk tutanağı çerçevesinde davalı tarafın müvekkili şirketi gayrikabili rücu olarak ibra ettiğini, tahkimin süresinde tamamlanmadığını, yargılama giderlerinin kabul / ret oranına göre taraflara paylaştırılması gerekirken, usul ve yasaya aykırı şekilde tüm yargılama giderlerinin müvekkili firmaya yüklendiğini ileri sürerek İstanbul Tahkim Merkezi'nin 2023/DA-280 (Birleştirilen 2023/DA-330) sayılı dosyasından verilen 26.06.2024 tarihi hakem kararının iptaline karar verilmesini talep etmiştir.
 
 …
@@ -52,6 +54,8 @@ vekilince temyiz edilmiştir …
 Davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 6. HD 2024/504 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/998959700)
 
 Bölge Adliye Mahkemesi kararı davalı vekili tarafından duruşmalı temyiz edilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, 05/02/2024 tarihinde duruşma yapılmasına ve duruşma gününün taraflara davetiye ile bildirilmesine karar verilmiştir.
 
@@ -82,6 +86,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanunun 370 nci 
 
 ## Yargıtay 9. HD 2014/18315 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/99834100)
+
 Davacı, işyeri yetkilileri tarafından davacıya iş akdinin feshedileceği ancak yasal haklarının ödenebilmesi için bir sözleşme imzalaması gerektiğinin söylendiğini, 07/02/2013 tarihli iş sözleşmesinin mutabakat yoluyla feshi ve feshin sonuçlarına ilişkin sözlemenin baskı ve kandırma ile imzalatıldığını, hukuki bilgiye sahip olmaması ve davalı şirket yetkililerinin kötü niyetli davranacaklarını düşünmediğinden sözleşmeyi imzaladığını, iş akdi feshedilen davacının sözleşmeye şerh düşerek imza attığını, yanıldığını ve kandırıldığını anlayınca da noter aracılığı ile davalı şirkete sözleşmeyi feshettiğine dair ihtarname gönderildiğini, işverenin amacının açacağı davaları etkisiz hale getirmek olduğunu, sözleşmeyi imzaladığından dolayı işsizlik sigortasından da yararlanamadığını, ikale sözleşmesi olarak geçen bu sözleşmenin, davacının işten ayrılma iradesi yokken imzalatıldığını, yasal haklarını alabilmesi için bu sözleşmeye imza atması gerektiğinin söylendiğini, yapılan feshin anlaşmalı fesih olmadığını, iş akdinin davalı tarafından feshedildiğini belirterek, davacının iş akdinin feshinin haksız ve geçersiz olduğunun tespitine ve davacının işe iadesine, işe iade kararına rağmen davacının
 bir ay içinde işe başlatılmaması halinde ödenmesi gerekli tazminat miktarının 8 aylık ücret olarak tespitine, kararın kesinleşmesine kadar olan dönem için 4 dört aylık ücret ve diğer hakların davalıdan tahsiline karar verilmesini talep etmiştir.
 
@@ -103,6 +109,8 @@ Yukarıda belirtilen hususlar karşısında söz konusu belge ve içerdiği tahk
 Temyiz olunan kararın, yukarıda yazılı sebepten dolayı BOZULMASINA …
 
 ## İstanbul BAM 45. HD 2025/1587 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188204000)
 
 Davacı vekili dava dilekçesi ile; Müvekkili firma ile davalı firma arasında 19.01.2024 tarihli ... sıra nolu "Denetim ve Tasdik Sözleşmesi" akdedildiğini, müvekkilinin sözleşme gereği yükümlülüğünü yerine getirdiği ve davalıya sunduğu hizmet karşılığında fatura kestiğini ve tebliğ ettiğini, müvekkilinin kestiği faturaların ödenmemesi sebebiyle alacağın tahsili için Bakırköy 10. İcra Dairesi'nin...
 E. sayılı takibi başlatıldığını ancak davalı firma borçlu olunmadığından bahisle takibe ve ferilerine itiraz ettiğini, taraflar arasındaki sözleşmeye istinaden verilen hizmet için kesilen faturalar tarafların ticari defter ve kayıtlarında da işli olduğunu, davalı tarafın faturalara herhangi bir itirazı veya fatura iadesi olmadığını, müvekkili firmanın taraflar arasında akdedilen sözleşme kapsamında denetim ve tasdik hizmetine ilişkin yükümlülüklerini eksiksiz bir şekilde yerine getirdiğini ve buna istinaden ise karşı tarafın edimini yerine getirmesi için hizmet bedelini faturalandırarak haklı bir şekilde talepte bulunduğunu, bu hususun davalı tarafa ait ticari defter ve kayıtları ile bağlı bulunduğu vergi dairesi nezdinde ki tüm kayıtların bilirkişi marifeti ile incelenmesi neticesinde anlaşılacağını belirterek yapılacak olan yargılama neticesinde iş bu haklı davanın kabulüne, Bakırköy 10. İcra Müdürlüğünün...
@@ -126,6 +134,8 @@ Davacı vekilinin istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b.1 maddesi
 
 ## İstanbul BAM 45. HD 2025/1536 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188179400)
+
 Davacı vekili dava dilekçesinde özetle; müvekkili firma ile davalı firma arasında 19/01/2024 tarihli 00587260 sıra nolu "Denetim ve Tasdik Sözleşmesi" akdedildiğini, müvekkili sözleşme gereği yükümlülüğünü yerine getirdiğini ve davalıya sunduğu hizmet karşılığında fatura keserek tebliğ ettiğini, faturaların ödenmemesi sebebiyle alacağın tahsili için Bakırköy İcra 16. Dairesi'nin ... E. Sayılı takibi başlatıldığını ancak davalı firma borçlu olunmadığından bahisle takibe ve ferilerine itiraz ettiğini beyan ederek, itirazın iptaline, icra inkar tazminatına hükmedilmesine karar verilmesini talep ve dava etmiştir.
 
 …
@@ -147,6 +157,8 @@ Davacı vekilinin istinaf başvurusunun 6100 sayılı Hukuk Muhakemeleri Kanunu'
 
 ## İstanbul BAM 44. HD 2023/1459 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/970163300)
+
 13.2 İşbu Sözleşmeden ya da işbu Sözleşmenin müzakere edilmesinden, yorumlanmasından, geçerliliğinden, ihlalinden veya feshinden kaynaklanan ya da bunlarla bağlantılı olan ve Tarafların ilk bildirimin gönderildiği tarihi izleyen 60 (atmış) gün içerisinde dostane yollarla çözüme kavuşturamadıkları bir anlaşmazlık, fikir ayrılığı ya da dava, kesin ve münhasır olarak tahkim yoluyla çözüme kavuşturulacaktır. Taraflar, savunma için başvurabilecekleri diğer yargılama yerlerini veya mahkeme yerlerini kapsam dışı bırakmakta ve bunlardan feragat etmektedirler. Ayrıca Taraflar, tahkim kararına itiraz etme hakkını kapsam dışı bırakmakta ve bu haktan feragat etmektedirler. 13.3 Tahkim işlemleri, bu işlemlerin başlatıldığı tarihte yürürlükte olan UNCITRAL Tahkim Kuralları doğrultusunda üç (3) hakem tarafından yürütülecektir. Hakemleri görevlendiren makam, Paris/Fransa’daki Uluslararası Ticaret Odası olacak ve hakemler, ICC tarafından bu amaçla belirlenen ve o tarihte geçerli olan prosedürlere göre hareket edeceklerdir. Tahkim yeri Londra, İngiltere olacaktır.
 
 …
@@ -154,6 +166,8 @@ Davacı vekilinin istinaf başvurusunun 6100 sayılı Hukuk Muhakemeleri Kanunu'
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1-Usûl ve yasaya uygun İstanbul 1. Fikrî Ve Sınaî Haklar Hukuk Mahkemesi'nin 28/11/2022 tarih ve 2022/225 E., 2022/181 K. sayılı kararına karşı davacı vekili tarafından yapılan istinaf talebinin 6100 Sayılı HMK'nın 353/1-b/1. maddesi gereğince ESASTAN REDDİNE …
 
 ## İzmir BAM 17. HD 2023/926 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/895711100)
 
 DAVA: Davacı vekili dava dilekçesinde özetle; taraflar arasında akdedilen 24.01.2020 tarihli Mühendislik Hizmeti Sözleşmesi gereği müvekkili şirketin yüklenici sıfatıyla, ... İli ... İlçesi sınırlarında bulunan davalı şirkete ait ÖN/7440-19/03796 önlisans numaralı ...'ne ilişkin, Kamulaştırma Planlarının Hazırlanması ve KYKların alınması, İmara Esas Kurum Görüşleri, İmar Planlarının Yapım ve Onaylatılması, Mera Vasıf Değişikliklerinin /Tahsis Amacı Değişikliklerinin Yapılması, …
 
@@ -173,6 +187,8 @@ Davalı tarafça dava dilekçesi ve eklerinin kendisine usulüne uygun olarak te
 
 ## İzmir BAM 17. HD 2023/525 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/882339600)
+
 DAVA: Davacı vekili dava dilekçesinde özetle; müvekkili şirket ile davalı şirket arasında ... Sözleşmesi imzalandığı, müvekkili şirket tarafından sözleşme gereği edimlerini yerine getirdiği, davalı tarafa kesilen faturanın ödemesi yapılmadığı, bu nedenle davalı hakkında icra takibi başlatıldığı, davalının itirazı nedeniyle takibin durduğu, bu nedenle davalının itirazının iptaline, takibin devamına, %20'den az olmamak üzere icra inkar tazminatının davalıdan tahsiline karar verilmesini talep etmiştir.
 
 CEVAP: Davalı vekili cevap dilekçesinde özetle; taraflar arasında usulüne uygun Tahkim Sözleşmesi kararlaştırılmış olmasına rağmen davacı tarafından dava yoluna başvurulması nedeniyle davanın usulden reddine karar verilmesini talep etmiştir.
@@ -188,6 +204,8 @@ Taraflarca imzası inkar edilmeyen davaya konu sözleşmenin mahkememizce de ge�
 İzmir 1. Asliye Ticaret Mahkemesi'nin 15/09/2022 tarih ve 2022/340 Esas 2022/697 Karar sayılı hükmü usul ve esas yönünden hukuka uygun bulunduğundan davacı vekilinin istinaf kanun yolu başvurusunun 6100 sayılı HMK'nın 353/(1)-b-1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 12. HD 2023/209 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/863673700)
 
 DAVA: Davacı vekili, Giresun Liman Mendireği'nin 20/02/1999 tarihinde Doğu Karadeniz'de meydana gelen fırtınada hasarlandığını, hasarlanan mendireğin onarımına ilişkin ... tarafından 27/02/2003 tarihinde onaylanan projeler doğrultusunda müvekkil tarafından yapılan ihale sonucunda kazanan firma tarafından onarım işine başlanıldığını, Giresun Limanı İşletme ... Sözleşmesinin 17. maddesindeki "mendireklerde doğal afetler sonucunda oluşabilecek hasarların ... ile işletici tarafından giderilecek ve bu hususla ilgili maliyetler eşit olarak paylaştırılacaktır." hükmü gereğince Giresun Mendireği hasarının onarım maliyetinin yarısını davalının karşılaması gerektiğini, müvekkili ile davalı arasında yapılan yazışmalarda davalı, onarım projelerinin İşletme ... Sözleşmesinin 17. maddesine aykırı olduğu itirazı üzerine onarım mı, yoksa yeniden inşaa mı veya hangi oranda yeniden inşa olduğu hususunda Giresun 1.
 Asliye Hukuk Mahkemesinin 2003/53 Değişik iş sayılı dosyasında tespit davası açıldığını ve bu dosyaya sunulan bilirkişi raporu ile projenin tamamının onarım olduğunun tespit edildiğini belirterek fazlaya ilişkin haklarının saklı kalmak kaydıyla Giresun Limanı Mendireği hasarı onarım maliyetinin yarısı olan 7.073.991,11-YTL'nin 23/03/2006 tarihinden itibaren ticari faizi ile birlikte tahsiline karar verilmesini talep ve dava etmiştir.
@@ -207,6 +225,8 @@ Onarım ve inşa maliyeti 14.147.982,22- TL bedel olan Giresun limanı yönünde
 HÜKÜM:Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusunun kabulüne; İstanbul 2. Asliye Ticaret Mahkemesi'nin 13/02/2020 Tarih 2014/460 Esas 2020/82 Karar sayılı kararın HMK'nun 353(1)a-6 gereği KALDIRILMASINA; "Davanın yeniden görülmek üzere dosyanın kararı veren mahkemeye GÖNDERİLMESİNE"Davacı tarafından yatırılan 54 …
 
 ## İstanbul BAM 12. HD 2018/751 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/413399600)
 
 İLK DERECE MAHKEMESİ KARARI: Mahkemece,taraflar arasında imzalanan 19.09.2014 tarihli Hisse Devir Sözleşmesinin 9.8. Maddesinde ''işbu anlaşmaya, anlaşmanın konusuna ya da yapılmasına, ya da anlaşmada belirtilen işlemlere ilişkin herhangi bir anlaşmazlık, alacak ya da yükümlülük Uluslararası Ticaret Odası Tahkim Kuralları'na tabi olup, bu kurallar uyarınca yapılacak tahkimle kesin olarak sonuçlandırılacağının'' kararlaştırıldığı ,davalıların cevap dilekçesiyle tahkim ilk itirazında bulunduğu, tahkim şartının halen geçerli olduğu, sözleşmede yapılan ayrıntılı tahkim usulü düzenlenmesi gereğince tahkimin uygulamaya elverişli olduğu,taraflar arasında geçerli ve uygulanabilir bir tahkim şartı olduğu halde davacıların doğrudan dava açmaları usule aykırı olduğundan tahkim ilk itirazı dikkate alınarak davanın usulden reddine davalılar yararına nispi vekalet ücreti takdir edilmiştir.
 

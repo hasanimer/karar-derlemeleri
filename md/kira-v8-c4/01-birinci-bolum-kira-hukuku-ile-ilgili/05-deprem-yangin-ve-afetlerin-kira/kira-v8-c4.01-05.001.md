@@ -20,6 +20,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2023/294 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/919408700)
+
 4\. Davacı vekili; davalıya ait yüksek gerilim hattındaki sigortaların 01.09.2011 tarihinde patlaması neticesinde dava dışı gerçek kişiye ait tarladaki otların tutuştuğunu, bir buçuk hektar sahanın yandığını, yanan yerin devlet ormanına yirmi beş metre uzaklıkta olduğunu, yangının söndürülmesi için işçi, araç, arazöz ve helikopter gideri yapıldığını ileri sürerek fazlaya ilişkin hakları saklı olmak üzere 16.876,31 TL’nin olay tarihinden itibaren yasal faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiştir. …
 
 … 18. He ne kadar Mahkemece, davacı tarafından olası yangında kullanılmak üzere dava dışı şirket ile helikopter kullanımına ilişkin kira sözleşmesi yapıldığı, kira bedeli karşılığında günlük ve aylık uçuş limitlerinin belirlendiği, herhangi bir yangın gerçekleşmese dahi sözleşmede belirlenen kira bedelinin ödeneceği, bu sebeple limitler dâhilinde kullanılan helikopter nedeniyle davacının kiraladığı şirkete ödemesi gereken ayrıca bir bedel olmadığı, somut olayda da helikopterin limitler dâhilinde kullanıldığının sabit olduğu, bu durumda davacının ayrıca maddi bir zararının doğmadığı gerekçesiyle anılan talep reddedilmişse de, davaya konu edilen yangının davalının kusurundan kaynaklandığı çekişmesiz olduğuna göre, davalının bu yangının söndürülmesi için yapılan masrafların tümünden sorumlu olması gerekir. …
@@ -41,6 +43,8 @@ Hal böyle olunca İlk Derece Mahkemesince; davaya konu edilen yangın nedeniyle
 
 ## Yargıtay 3. HD 2024/578 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1011186800)
+
 Davacı vekili; müvekkilinin maliki olduğu soğuk hava deposu ve yanındaki paketleme deposunu ...isimli firmaya 16.04.2019 tarihinde 3 yıllığına kiraya verdiğini, kiracının deponun bakımını yaptırmak için anlaştığı davalı şirket elemanının elinde sigara ile benzinle temizlik yaparken çıkan yangın nedeniyle 09.10.2019 tarihinde depoların tamamen yandığını, savcılıkça alınan bilirkişi raporunda ve davalı tarafça yaptırılan tespitte yangına davalı şirket elemanlarının sebebiyet verdiğinin tespit edildiğini ve davalı şirket elemanları hakkında ceza davası açıldığını, müvekkili tarafından yaptırılan zarar tespitinde 3.747.894,76 TL zararın olduğunun belirtildiğini, zararın eksik hesaplandığını ileri sürerek rapora itiraz ettiklerini, olaydan sonra davalı şirketin bakım için anlaşma yaptığı kiracı firmaya bakım/hizmet sözleşmesi kapsamında aldığı ücreti iade ederek kusurlu olduğunu ve ücrete hak kazanamadığını kabul ve ikrar ettiğini, davalı ile yapılan arabuluculuk toplantısında anlaşmaya varılamadığını ileri sürerek; zayi olan soğuk hava deposunun yeniden inşasına ilişkin şimdilik 300.000,00 TL, kullanılamayacak ve kiraya verilemeyecek hale gelen paketleme deposunun yeniden imal ve
 inşaatı bakımından 30.000,00 TL, soğuk hava deposunun ve paketleme deposunun kira kaybı tazminatı olarak 20.000,00 TL, munzam zarar olarak 20.000,00 TL'nin olay tarihinden itibaren işleyecek ticari temerrüt faizi birlikte davalı şirketten tahsilini talep etmiş, 13.09.2021 tarihli ıslah dilekçesiyle zararının 3.747.894,76 TL, kira kaybının ise 91.667,00 TL olduğunu belirtmiştir. …
 
@@ -49,6 +53,8 @@ inşaatı bakımından 30.000,00 TL, soğuk hava deposunun ve paketleme deposunu
 … İlk Derece Mahkemesi Kararının 6100 sayılı Kanun'un 371 inci maddesi uyarınca davalı yararına BOZULMASINA …
 
 ## Yargıtay 3. HD 2024/372 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1002807400)
 
 Davacı vekili; sözleşmenin imzalanmasını takiben mecurda tadilata başlandığını, muayenehane uygunluk belgesi başvurusu için davalıdan kira sözleşmesi yapılmadan önce var olduğunu beyan ettiği deprem uygunluk raporunun defalarca istemesine rağmen alınamayınca statik değerlendirme raporu hazırlatıldığını, bu raporun Çevre ve Şehircilik Müdürlüğünce kabul edilmediğini, ayrıca binanın yangın uygunluk raporu alınamadığından kirada bulundukları süre içerisinde İlçe Sağlık Müdürlüğünden muayenehane uygunluk belgesi alamayıp kaçak çalışmak durumunda kaldıklarını, kiralanandaki eksiklikleri gidermesi için davalıya 13.06.2013 tarihinde ihtarname keşide edildiğini ve 15 gün süre verildiğini, verilen sürede eksiklikler tamamlanmadığı için kira sözleşmesinin 05.08.2013 tarihli ihtar ile haklı sebeple feshedilerek kiralananın anahtarının 12.07.2013 tarihinde emanet tespit tutanağı ile notere tevdi edildiğini, Mahkemece, fesih ihtarından sonra verilen yangın uygunluk tarihi dikkate alınmayarak sözleşmenin başından beri yangına uygunluğun olduğu düşüncesiyle karar verildiğini, binanın geçerli bir deprem uygunluk raporunun bulunmadığının belgelendiğini, kira sözleşmesinin 8 inci maddesinin
 sözleşmenin normal şartlarda sona ermesi halinde hüküm ifade edeceğini ancak kiraya verenin kusurundan dolayı kira sözleşmesinin feshedildiğini ve bu nedenle de kiraya verenin temerrüdünden kaynaklı zararın tazmininin istenildiğini, karşı dava yönünden ise kusurlu olmadığı için kendisine borç yüklenemeyeceğini ileri sürerek; kararın bozulmasına karar verilmesini talep etmiştir. …
@@ -60,6 +66,8 @@ itibarıyla kira sözleşmesinin kiracı tarafından haksız feshedildiği gerek
 
 ## Yargıtay 4. HD 2023/13555 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1116804600)
+
 Davacı vekili dava dilekçesinde; davalı tarafından, tarlasında temizlenen otların yakılması sonucu yanan ateşin ormana sirayet etmesi nedeniyle orman yangını meydana geldiğini ve bu yangın sonucunda davacı idarenin ağaçlandırma gideri, tazminat ve yangın söndürme giderleri dahil olmak üzere toplam 57.334,28 TL zarara uğradığını belirterek uğranılan bu zararın olay tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsiline karar verilmesini istemiştir. …
 
 … Kararın davacı vekili ve davalı tarafından temyiz edilmesi üzerine Dairenin 06.05.2015 tarihli, 2014/9381 Esas ve 2015/5715 Karar sayılı ilamı ile davacının tüm, davalıların diğer temyiz itirazlarının reddine karar verilerek, ''...Davacının davalıdan istediği tazminat miktarı, orman yangınına müdahale eden ve kiralık olduğu anlaşılan helikoptere ilişkin gideri de kapsamaktadır. Orman yangınına müdahale eden ve kiralık olduğu anlaşılan helikopterlere ilişkin davacı idare ile helikopter sahipleri arasında kira sözleşmesi tanzim edilip edilmediği, böyle bir sözleşme varsa helikopter kullanım ücretinin ne şekilde belirlendiği, hiç kullanılmasa bile kira ücretinin ödenmesinin gerekip gerekmediği, fiilen kullanımın kira ücretine etki edip etmediği hususu araştırılmamış, helikopter kullanımından kaynaklanan yangın söndürme masrafının tamamından davalı sorumlu tutulmuştur. Anılan hususlarda araştırma yapılıp ek bilirkişi raporu alındıktan sonra sonucuna göre karar verilmesi gerekirken, yanılgılı bilirkişi raporuna göre davalının tümünden sorumlu tutulması doğru değildir.'' gerekçesiyle karar bozulmuştur. …
@@ -67,6 +75,8 @@ Davacı vekili dava dilekçesinde; davalı tarafından, tarlasında temizlenen o
 … 2. Değerlendirme bölümünün (2) nolu bendinde açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile mahkeme kararının BOZULMASINA …
 
 ## Yargıtay 3. HD 2021/2240 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/657702800)
 
 Davacı; davalılardan ... ile aralarında 01.08.2013 başlangıç tarihli kira sözleşmesi bulunduğunu, davalı kiracının taşınmazın kullanımını diğer davalı ... Hırdavat Mak. Nak. …
 
@@ -78,6 +88,8 @@ SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle davacının sair temyiz 
 
 ## Yargıtay 3. HD 2019/9978 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/560677500)
+
 Davacı ..., davalıya ait işyerini 28/04/2011 tanzim ve 01/06/2011 başlangıç tarihli sözleşme ile kiraladıklarını, sözleşmeye konu işyerinde 28/05/2011 tarihinde, ana taşınmazın elektrik aksamından kaynaklanan yangın sonucu mağazadaki tüm mobilya ve eşyaların yandığını, yangın nedeniyle oluşan hasarın 899.438 TL olduğunu belirterek şimdilik 100.000 TL tazminatın tahsili ile sözleşmesinin feshine karar verilmesini talep etmiş; Asli müdahil ... ise davaya konu işyerinin müvekkili ve davacı tarafından birlikte kiralandığını belirterek tazminatın yarı oranında müvekkiline verilmesini istemiştir. …
 
 … Kiraya verenin, kira sözleşmesinde kiralananın öngörülen kullanım şekline (kiralananın cinsine) göre kiracının kullanımını sağlamak yükümlülüğünde olduğu dikkate alındığında kiralananın mobilya mağazası olarak kullanılacağını bildiği ve binadaki yangın söndürme ekipmanlarının çalışmadığı da tespit edildiği üzere bu eksiklik nedeniyle dahi malikin sorumlu olacağı kabul edilmelidir. Buna göre, Mahkemece, bilirkişiler tarafından bu eksikliğe tekabül eden sorumluluk oranı dikkate alınarak davacı ve asli müdahilin tazminat talebi değerlendirilerek hüküm kurulması gerekirken, hatalı değerlendirme neticesinde davanın reddine karar verilmiş olması doğru görülmemiş, bozmayı gerektirmiştir.
@@ -86,6 +98,8 @@ SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle davacı ve asli müdahil
 
 ## Yargıtay 17. HD 2015/13134 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/401506800)
+
 Belirtmekte fayda var ki; her ne kadar ... firması ile ... Kalıp ...ve Tic.Ltd.Şti. binada kiracı olup, yangının başlamasında hiçbir kusurları yok ise de; basiretli bir tacir gibi davranma yükümlülükleri bulunan ve yangın açısından riskli grupta yer alan ürünler imal eden şirketlerin, yapı ruhsatına aykırı olarak inşa edilen binayı kiralamak ve yangının kendilerine ait alanda büyümesi ve yarattığı etki yönünden gerekli önlemleri almamak şeklinde tezahür eden eylemlerinde, kendi gördükleri hasarlar yönünden müterafik kusurlu oldukları hususu üzerinde de durmak gerekir.
 
 Özetle ifade etmek gerekirse, her bir davadaki tarafların kusur oranlarının, her bir davada dayanılan hukuki sebebe göre ve hasara sebebiyet veren olayın gelişme şekline göre ayrı ayrı belirlenmesi gerekirken, tek bir kusur belirlemesi yapılarak bunun tüm davalara uygulanması doğru olmamış, eksik incelemeye dayalı hükmün bozulması gerekmiştir. …
@@ -93,6 +107,8 @@ Belirtmekte fayda var ki; her ne kadar ... firması ile ... Kalıp ...ve Tic.Ltd
 … SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle ... vekilinin, (2) numaralı bentte açıklanan nedenlerle tüm taraf vekillerinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 6. HD 2013/8946 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/550659000)
 
 Davacılar vekili,dava dilekçesinde,davacılara ait taşınmazın 01/09/2010 başlangıç tarihli kira sözleşmesi ile davalı ... Oto Servis Yedek Parça San. ve Tic. Ltd.
 
@@ -105,6 +121,8 @@ zarar görenin ya da üçüncü şahsın illiyet bağını ortadan kaldıracak d
 … SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428.maddesi uyarınca hükmün BOZULMASINA …
 
 ## Yargıtay 11. HD 2011/7838 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1028627000)
 
 Bu durumda, mahkemece, dava konu yangın nedeniyle mümeyyiz davalı kiracının kiralananı belli bir süre kullanamaması nedeniyle kiracı davalının kiralananı kullanamadığı makul süre tespit edilerek denetlenebilir bir şekilde kira bedelinden düşülmesi ve sonucuna göre hüküm tesis edilmesi gerekirken, yazılı kira bedeline hükmedilmesi doğru görülmemiş, kararın mümeyyiz davalı yararına bozulmasına karar vermek gerekmiştir.
 
@@ -125,12 +143,16 @@ Bilirkişi heyeti tarafından yangının çıkış noktası ve yangının nedeni
 
 ## İstanbul BAM 16. HD 2023/490 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/879343600)
+
 GEREKÇE: Dava, finansal kiralama konusu malın aynen iadesi, mümkün olmaması halinde değerinin ödenmesi talebine ilişkindir.Davacı taraf davalının sözleşme gereğince üzerine düşen edimleri yerine getirmediğini iddia etmiş, davalı taraf ise davanın reddini savunmuştur. Yargılama sonunda davanın kabulüne dair verilen karar davalı vekiline istinaf edilmiştir. Dosyanın incelenmesinde, taraflar arasında değişik tarihli finansal kiralama sözleşmelerinin imzalandığı, davalının kira borçlarını aksatması üzerine davacı tarafça çekilen ihtarnamenin davalıya usulüne uygun bir şekilde tebliğ edildiği, verilen süre içerisinde borçların ödenmediği, buna göre davacının malın iadesini isteme hakkının doğduğu anlaşılmıştır.
 Davalı taraf konkordato ile ilgili açılan davada geçici ve kesin mühlet kararları verildiğini belirtimiş ise de davalı tarafça İİK'nın 307/3 Maddesi uyarınca finansal kiralama konusu malın iadesinin ertelendiğine dair mahkemeden karar verildiği yönünde bir bilgi ya da belgenin ibraz edilmediği, bu bağlamda konkordato kararının bekletici mesele yapılmasına dair bir zorunluluk bulunmadığı, kaldı ki finansal kiralama konusu malların bir kısmının çıkan yangın sonucu hasar gördüğü ve pert olduğu, ayrıca sigorta şirketinden davalının hasar ödemesi aldığı hususları birlikte değerlendirildiğinde davalı vekilinin istinaf sebepleri yerinde değildir. Hal böyle olunca usul ve yasaya uygun olan ilk derece mahkemesi kararına yönelen davalı vekilinin istinaf taleplerinin reddi gerekmiş ve aşağıdaki şekilde hüküm kurulmuştur.
 
 HÜKÜM: Yukarıda açıklanan nedenlerle;1-Davalı vekilinin istinaf talebinin HMK'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE,2-Alınması gereken 75.141,00 TL harçtan, peşin alınan 18.785,25 TL harcın mahsubu ile bakiye 56.355,75TL harcın davalıdan alınarak hazineye irat kaydına, 3-Davalı tarafından yapılan istinaf yargılama giderlerinin kendi üzerinde bırakılmasına,4-İstinaf incelemesi duruşmalı yapılmadığından vekalet ücreti takdirine yer olmadığına, Dair, dosya üzerinde yapılan inceleme sonucunda, HMK'nun 361.maddesi uyarınca tebliğden itibaren iki haftalık süre içerisinde Yargıtay ilgili hukuk dairesinde temyiz yolu açık olmak üzere oy birliği ile karar verildi.22/03/2023 …
 
 ## İstanbul BAM 12. HD 2022/281 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/736546900)
 
 GEREKÇE: Dava; mülkiyeti davacıya ait finansal kiralama konusu malların kiracıya ait fabrikada çıkan yangın sonrasında zayii olması nedeniyle uğranıldığı ileri sürülen zararın davalı kiracıdan ve sigortacısı davalıdan tahsili istemine ilişkin olup, davalı ... A.Ş. şirketin yargılama sırasında iflas ettiği anlaşıldığından, bu davalı yönünden dava kayıt - kabule dönüşmüştür. Davalı müflis iflas idaresi tarafından, alacağın tamamı kabul edilerek sıra cetveline kayıt edildiği anlaşıldığından ,müflis bakımından davanın konusu kalmadığı anlaşılmakla karar verilmesine yer olmadığına karar verilmesinde hukuka aykırılık bulunmamaktadır.
 Davalı müflis şirketin fabrikasında meydana gelen yangın sırasında finansal kiralama konusu emtianın da zayii olduğu anlaşılmaktadır.Davacı şirket tarafından verilen 08/03/2011 tarihli muvafakat doğrultusunda,hasar bedelinin, davalı sigorta şirketi tarafından davalı kiracıya ödendiği anlaşılmaktadır.Muvafakatın varlığı konusunda ihtilaf yoktur.Ancak davacı vekili yeterli açıklıkda olmadığını ileri sürse de hasar bedelinin sigortalıya ödenmesine muvafakat ettiği açıkça yazılıdır.Muvafakat verilen ödemeden sonra sigortacıdan yeniden hasar bedeli talep edilemeyeceğinden davanın bu nedenle reddine karar verilmesinde isabetsizlik görülmemiştir.Muvafakatın geçerliliğini tesbit için bilirkişi incelemesi yapılması gerekmediğinden davacı vekilinin aksi yöndeki istinaf nedeni yerinde görülmemiştir. Açıklanan nedenlerle hükme yönelik istinaf nedenleri yerinde olmadığından davacı vekilinin istinaf başvurusunun esastan reddine karar verilmiştir.

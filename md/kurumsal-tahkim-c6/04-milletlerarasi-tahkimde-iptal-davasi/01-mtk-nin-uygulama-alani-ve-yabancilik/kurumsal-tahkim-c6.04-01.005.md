@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2014/49 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/342797300)
+
 Davacı vekili, müvekkilinin sahibi ve maliki olduğu demir emtiasının 03/02/2011 tarihli ... tahtında ... adlı gemi ile....'nın ... Limanı'ndan Türkiye . ... Limanı'na taşındığını, geminin 11/02/2011 tarihinde ... ...
 
 …
@@ -38,6 +40,8 @@ SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin bütün tem
 
 ## Yargıtay 11. HD 2013/7612 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/508226200)
+
 Davacı vekili, müvekkili ile davalı şirket arasında 07/09/2009 tarihli bir çarter sözleşmesi aktedildiğini, bu anlaşma sonucunda bakır yükünün İspanya Huelva’dan İskenderiye’ye taşınması işinin müvekkili tarafından üstlenildiğini, taşımanın gerçekleştirilmiş olmasına rağmen davalıların 89.976,50 USD navlun bedelini ödemediğini ileri sürerek, bu bedelin ödenmesi talebini içeren icra takibine davalı tarafından yapılan haksız itirazın iptali ile takibin devamına, davalının %40’dan aşağı olmamak üzere icra inkâr tazminatına mahkûm edilmesine karar verilmesini talep ve dava etmiştir.
 
 Davalılar vekili, tahkim şartı bulunduğunu savunarak davanın reddini istemiştir.
@@ -51,6 +55,8 @@ edilerek dava konusu uyuşmazlığın yabancılık unsuru taşıdığı ve taraf
 SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 11. HD 2013/7002 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/497083400)
 
 Davacı vekili, müvekkilinin borç sözleşmeleri ve bunları takip eden garanti sözleşmelerinden doğan alacaklarına yönelik olarak Sofya' da bulunan Bulgaristan Ticaret Sanayi Odası Hakem Mahkemesi'ne başvurusu üzerine görülen uluslararası hakem davası üzerine verilen ve kesinleşen 23.02.2010 tarihli 14/2009 sayılı Sofya'daki Bulgaristan Ticaret Sanayi Odası Hakem Mahkemesi kararına istinaden alacağının tahsiline karar verildiğini, hakem mahkemesi kararına konu borç sözleşmelerinde ve ek olarak davalıların imzaladıkları garanti sözleşmelerinde hakem şartı öngörüldüğünü, borçluların borçlarını ödemediklerini, ayrıca davalıların sahibi ve ortağı oldukları Bulgaristan kökenli Ace İnternatıonel ODD şirketinin hakem kararında 3. borçlu konumunda olup şirketin iflasına karar verildiği için bu şirketten alacaklarının tahsil imkanı kalmadığını, hakem kararının 23.03.2010 tarihinde kesinleştiğini, ileri sürerek Bulgaristan Ticaret Sanayi Odası Hakem Mahkemesi'nin 23.02.2010 tarih 14/2009 sayılı kesinleşmiş kararının tenfizini ve borca yetecek miktarda davalıların mallarına ihtiyati haciz konulmasını, talep ve dava etmiştir.
 
@@ -71,6 +77,8 @@ SONUÇ: Yukarda açıklanan nedenlerle, davacı vekilinin temyiz itirazlarının
 
 ## Yargıtay 11. HD 2013/963 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/252016600)
+
 Davacı vekili, müvekkili ile davalı arasında 08.04.2010 tarihli icap ve 09.04.2010 tarihli kabul beyanlarını içeren e-mailler gereğince müvekkilinin davalıya ait yükün gemi ile taşınmasını üstlendiğini, ancak davalı brokerinin gönderdiği iptal yazısı sonucu söz konusu taşımanın yapılamadığını, bu nedenle TTK’nun 1040. maddesi uyarınca müvekkilinin yarı miktardaki navluna hak kazandığını ileri sürerek, kararlaştırılan navlun tutarı olan 23.500,00 USD’nin TTK’nun 1040. maddesi uyarınca yarısı olan 11.750,00 USD pişmanlık navlunu alacağının faiziyle birlikte davalıdan tahsilini talep etmiştir.
 
 Davalı vekili, yazılı şekilde yapılmış geçerli bir tahkim sözleşmesinin bulunmadığını, bu nedenle hakem heyetinin anlaşmazlığın çözümünde görevli olmadığını, davacının bir zararının oluşmadığını, taraflar arasında geçerli bir taşıma sözleşmesi kurulmadığını savunmuştur.
@@ -80,6 +88,8 @@ Davalı vekili, yazılı şekilde yapılmış geçerli bir tahkim sözleşmesini
 Dava, pişmanlık navlunu istemine ilişkindir. Taraflar arasındaki uyuşmazlık kararlaştırılan tahkim şartı uyarınca 21.06.2001 tarihli, 4686 sayılı Milletlerarası Tahkim Kanunu hükümleri gereğince hakem heyetinde görülerek hükme bağlanmıştır. Somut olayda, taraflar arasında kurulan taşıma akdinde akdin ifa yerinin tarafların yerleşim yerinden başka bir devlette bulunduğu anlaşılmakla uyuşmazlığın 4686 sayılı Kanun'un 2/2-b maddesi kapsamında yabancılık unsuru taşıdığı ve bunun sonucu tahkimin milletlerarası nitelik kazandığı anlaşılmaktadır.
 
 ## Yargıtay 8. HD 2012/5954 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/631763600)
 
 4686 sayılı Milletlerarası Tahkim Kanununun 1. maddesi 2. cümlesinde; ''Bu Kanunun, yabancılık unsuru taşıyan ve tahkim yerinin Türkiye olarak belirlendiği veya bu Kanun hükümlerinin taraflar ya da hakem veya hakem kurulunca seçildiği uyuşmazlıklar hakkında uygulanacağını'', 15. maddesi A bendinde; "hakem kararına karşı yalnızca iptal davası açılabileceği '', yine aynı bendin 2-b / 3.fıkrasında ise, İptal davasının açılmasının, kendiliğinden hakem kararının icrasını durduracağı düzenlenmiştir.
 
@@ -92,6 +102,8 @@ Bu durumda mahkemece yukarıda anılan yasanın 1.maddesi gereğince, hakem heye
 SONUÇ: Borçlu vekilinin temyiz isteminin kabulü ile mahkeme kararının yukarıda yazılı nedenlerle, İİK.nun 366. ve HUMK.nun 428.maddeleri uyarınca BOZULMASINA …
 
 ## Yargıtay 19. HD 2010/8882 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/818742100)
 
 Davacı vekili, davalıya gönderilen mal avanslarının teminatı olarak iki adet ipotek tesis edildiğini, davalının taahhüt ettiği malları müvekkiline göndermediğini, ... 5.İcra Müdürlüğünün 2003/6029 E, ve 2003/6030 Es sayılı dosyalarından ipoteğin paraya çevrilmesi yoluyla icra takibi yapıldığını, vaki itiraz üzerine takibin durduğunu belirterek takip dosyalarında belirtilen toplam 2.300.000.TL alacağın tahsilini talep etmiştir.
 
@@ -107,6 +119,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davalı vekilinin temyiz isteminin kabu
 
 ## Yargıtay 15. HD 2007/7216 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16627000)
+
 2- 4686 sayılı Milletlerarası Tahkim Kanunu, yabancılık unsuru taşıyan ve tahkim yerinin Türkiye olarak belirlendiği veya bu kanun hükümlerinin taraflar ya da hakem veya hakem kurulunca seçildiği uyuşmazlıklar hakkında uygulanır (4686 sayılı Yasa m. 1). Bu kanunun hakem kararlanna karşı kanun yolunu düzenleyen 15. maddesinde taraflarca aksine karar verilmemiş olması halinde HUMK'nın 533/III. maddesinde yapıldığı gibi iptal karan verilmesi halinde hakemlerin ve müddetin yeniden tayin olunacağı ve eski hakemlerin de yeniden seçilebileceği düzenlemesi yapılmıştır. Temyize konu iptal kararından önceki ilk karann temyizi üzerine Dairemizce hakem kararının bazı bölümlerinin yanlış olduğu vurgulanarak iptal sebebi olarak gösterilen alacak kalemleri dışında kalan kısım için hakemlerce verilen karara yönelik temyiz itirazları Dairemizce reddedilmiş ve taraflar yararına usuli müktesep hak oluşturmuştur.
 Mahkemelerce verilen kararların temyizi üzerine bozma kapsamı dışında kalıp da mahkemece uyulan alacak kalemleri, lehine olan taraf yararına kazanılmış hak oluşturduğu gibi hakemlerce verilen kararların kısmen bozulması halinde bozma kapsamı dışında kalan hususların da usuli kazanılmış hak oluşturacağı ve hakemlerce bozma kapsamı ile sınırlı olarak karar verileceği 23.10.1972 gün, 2/12 sayılı İçtihadı Birleştirme Karan ile kabul edilmiştir. Kazanılmış hak kuralları ile İlgili istikrar kazanan bu uygulamanın hakem karaMannın iptali için açılan davalarda da tatbik edileceği kabul edilmektedir.
 
@@ -115,6 +129,8 @@ Mahkemelerce verilen kararların temyizi üzerine bozma kapsamı dışında kal�
 Sonuç: Yukarıda (1.) bentte yazılı nedenlerle tarafların sair temyiz itirazlarının reddine, (2.) bent gereğince hükmün temyiz eden taraflar yararına (BOZULMASINA)
 
 ## Yargıtay 15. HD 2007/4389 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/863571800)
 
 Davalı taraf cevabında; hakem bildiriminin Milletlerarası Tahkim şartına uygun olarak yapıldığını, geçerli olduğunu buna yönelik itirazın ancak hakem mahkemelerinde yapılabileceğini savunarak davanın reddini istemiştir.
 
@@ -136,6 +152,8 @@ Bu yetkinin kanuna veya sözleşmeye aykırı kullanıldığı hallerde bu husus
 SONUÇ:Yukarıda açıklanan sebeplerle kararın temyiz eden davalı taraf yararına BOZULMASINA …
 
 ## Yargıtay 15. HD 2006/4263 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/859582500)
 
 Milletlerarası Tahkim Kanunu’nun 1/2 maddesinde bu Kanunun yabancılık unsuru taşıyan ve tahkim yerinin Türkiye olarak belirlendiği uyuşmazlıklar hakkında uygulanacağı hüküm altına alınmıştır. Dava konu uyuşmazlığın yabancılık unsuru taşıdığı ve tahkim yerinin Türkiye olarak belirlendiğinde uyuşmazlık bulunmamaktadır. O halde uyuşmazlığın Milletlerarası Tahkim Kanunu’nun uygulama alanında kaldığının kabulü gerekir. Esasen bu konuda Dairenin çoğunluğunu oluşturan sayın üyeleriyle aramızda görüş farkı da bulunmamaktadır. Görüş farkı bu Kanunun zaman bakımından uygulanmasından kaynaklanmaktadır.
 
@@ -163,6 +181,8 @@ Davacı sigorta şirketi davasını konşimentoya dayandırmış olup, sigortal�
 Taşıyan tarafından tek taraflı olarak düzenlenen bir belgedir.Bu bilgilere göre taraflar arasındaki taşıma ilişkisinde düzenlenen konşimentonun atıfta bulunduğu 05.03.2020 ... konulmuş olan tahkim şartının geçerli olduğu, davacının halefiyet yoluyla davayı açması nedeniyle sigortalısı olan gönderilenin sahip olduğu hak ve yükümlülüklere sahip olması nedeniyle üçüncü kişi olarak değerlendirilmeyeceği, matbu şekilde düzenlenmesi teamül olan deniz konşimentosundaki tahkim şartının tarafların sözleşmedeki durumuna göre haksız şart niteliğinde genel işlem koşulu olarak değerlendirilemeyeceği anlaşılmış olup, mahkemece davanın tahkim ilk itirazının kabulü ile davanın usulden reddine karar verilmesi gerekirken yazılı şekilde işin esası hakkında yargılama yapılıp hüküm verilmesi usul ve yasaya aykırı olmuştur. Açıklanan bu gerekçelerle, HMK'nın 353/1.b.2 maddesi uyarınca dosya üzerinden yapılan istinaf incelemesi sonucunda, davalının tahkim itirazı hakkındaki istinaf başvurusunun kabulü ile ilk derece mahkemesinin istinafa konu kararının kaldırılmasına ve davanın esası hakkında yeniden karar verilmesine ve neticede davanın usulden reddine dair aşağıdaki karar verilmiştir.
 
 ## Ankara BAM 24. HD 2026/848 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1209859500)
 
 Yabancı hakem kararlarının tanıma ve tenfiz taleplerine ilişkin olarak hukukumuzda uygulanacak olan temel düzenlemelerden ilki 5718 sayılı Milletlerarası Özel Hukuk ve Usul Hukuku Hakkında Kanun’un (MÖHUK) 60 ilâ 63 üncü madde hükümleridir. Bununla birlikte yine MÖHUK’un 1/2 nci maddesi gereğince ülkemizin bu hususta taraf olduğu milletlerarası sözleşme ünde olup bunlar hakkında Anayasa’ya aykırılık iddiası ile Anayasa Mahkemesine başvurulamaz. Bu düzenlemelere göre yabancı hakem kararlarının tanıma ve tenfizi hususunda ülkemizin taraf olduğu milletlerarası bir sözleşmenin mevcudiyeti hâlinde öncelikle bu sözleşme hükümleri uygulama alanı bulacaktır.
 

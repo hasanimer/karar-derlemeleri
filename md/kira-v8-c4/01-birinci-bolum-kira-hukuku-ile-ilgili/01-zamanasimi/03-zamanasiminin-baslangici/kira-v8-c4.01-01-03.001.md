@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2022/1886 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/870395600)
+
 4\. Davacılar ... ve arkadaşları vekili ... Kadastro Mahkemesine sunduğu 02.08.1991 havale tarihli dava dilekçesinde; ... ilçesi ... köyü kadastro çalışmaları neticesinde davalı adına tespit gören dava konusu 289, 295, 308, 357, 420 ve 427 parsel sayılı taşınmazların müvekkilleri ile murislerine ait 07.02.1962 tarihli ve 1, 2 ve 3 numarada kayıtlı kadim ve sahih tapu kayıtları içerisinde kaldığını, bilirkişilerin yalan beyanı ile davalı adına tespit gördüğünü, dayandıkları tapu kayıtları geldisinin icareteynli ... …
 
 … b) Daha sonra, bir orman mühendisi, bir harita mühendisi, bir fen elemanı bilirkişi, üç ziraat uzmanı bilirkişi, bir arkeolog ve bir jeolog bilirkişi vasıtasıyla her dosyada davaya konu olan taşınmaz başında ayrı ayrı yeniden keşif yapılarak, kazandırıcı zamanaşımı zilyetliği yoluyla taşınmaz edinme iddiasında bulunan taraf ile tapu kaydına tutunan tarafların ve Hazine ile Orman Yönetiminin tanıkları ve yerel bilirkişiler taşınmaz başında dinlenip, zilyetliğin nasıl ve ne zaman başladığı; kaç yıl süre ile ne şekilde devam ettiği, zilyetliğin kiracı yada malik sıfatıyla olup olmadığı, tapu kayıtları kapsamında kalan bölümlerinde, Medeni Yasanın yürürlüğünden en az 10 yıl öncesine dayanan zilyetlik varsa, zilyetliğin başlangıcının ne şekilde hatırlandığı veya kendilerine bu bilgilerin ne şekilde aktarıldığı sorulup, somut olaylara dayalı yeterli ve kesin yanıtlar alınarak, bir birinin tekrarı niteliğindeki soyut sözlerle yetinilmemeli, yöreye ait en eski tarihli hava fotoğrafları ve memleket haritası ile daha sonraki yıllarda düzenlenen tüm hava fotoğrafı ve haritalar özel straskop aletleriyle incelenip dava konusu taşınmazın bu belgelerle ne olarak göründüğü, özellikle kullanılan
@@ -34,6 +36,8 @@ Taşınmazlar 1970 yılında yapılan genel kadastro sırasında tapulama dış�
 
 ## Yargıtay HGK 2022/1779 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/870283500)
+
 4\. Davacı ... İdaresi vekili ... …
 
 …
@@ -44,6 +48,8 @@ Köyü arazilerine o yıllarda aslî zilyet olmadıklarının karinesi sayılıp
 Yukarıda anlatılan şekilde yapılacak uygulama ve değerlendirme sonucunda, dava konusu taşınmazların muteriz davacıların dayandığı tapu kaydı kapsamı dışında kaldığı belirlendiği ya da tapu kaydı kapsamında kalmakla birlikte tapu kaydının, davalılar yararına hukuki kıymetini kaybettiği kabul edildiği takdirde, çekişmeli taşınmazlara ilişkin olarak dayanılan tapu kayıtlarının oluşumuna esas Asliye Hukuk Mahkemesinin 29.12.1980 tarih ve 1980/191-286 sayılı kararı eki tescil krokileri uygulanarak tapu kayıtlarının kapsamı belirlenmeli, fen bilirkişi raporunda tescil krokisi, kadastro paftası ve orman tahdit haritası ayrı renkli kalemlerle gösterilmeli, tescil krokisinin bir kısmının orman tahdidi içinde kalan bölümü de kapsadığı belirlendiği takdirde Hazine ve Orman Yönetimi aleyhine anılan mahkeme ilamının kesin karar oluşturduğu, kesin hükmün dava şartı olup istek olmasa bile re'sen gözönünde bulundurulması gerektiği gözetilerek sonucuna göre karar verilmelidir.
 
 ## Yargıtay HGK 2022/1776 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/870295100)
 
 4\. Davacılar ... ve arkadaşları vekili ... Kadastro Mahkemesine sunduğu 02.08.1991 havale tarihli dava dilekçesinde; ... ilçesi ... köyü kadastro çalışmaları neticesinde davalı adına tespit gören 767, 771, 772 ve 773 parsel sayılı taşınmazların müvekkilleri ile murislerine ait 07.02.1962 tarihli 1, 2 ve 3 numarada kayıtlı kadim ve sahih tapu kayıtları içerisinde kaldığını, bilirkişilerin yalan beyanı ile davalı adına tespit gördüğünü, dayandıkları tapu kayıtları geldisinin ... …
 
@@ -57,6 +63,8 @@ Yukarıda anlatılan şekilde yapılacak uygulama ve değerlendirme sonucunda, d
 
 ## Yargıtay HGK 2022/1719 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/870424800)
+
 6\. Davacılar ... mahdumları tereke temsilcisi ... vekili ... Asliye Hukuk Mahkemesine sunduğu 21.08.1989 havale tarihli dava dilekçesinde; tescil davasına konu edilen taşınmazın müvekkilleri ve murisleri adına kayıtlı 02.07.1969 tarih 63, 64 ve 07.02.1962 tarih 4 sıra ve geldi kayıtları kapsamında kaldığını, tapulu taşınmazın zilyetlikle iktisabının mümkün olmadığını, araziyi ziraat eden kişilerin tapu maliklerinin kiracısı veya otlakçısı durumunda olan kişiler olduğunu, tapu kayıtlarının muntazam intikal ve tedavül gördüğünü ileri sürerek eldeki davanın tescil davası ile birleştirilmesine, tescil davasının reddine ve davalının el atmasının önlenmesine karar verilmesini istemiştir. …
 
 … Şayet, dava konusu taşınmazın davacıların dayandığı tapu kaydı kapsamı içinde kaldığı ve orman tahdidi dışında olduğu belirlendiği takdirde; kazandırıcı zamanaşımı zilyetliği yoluyla taşınmaz edinme iddiasında bulunan davalı gerçek kişi ile tapu kaydına tutunan davacı gerçek kişilerin tanıkları ve yerel bilirkişiler taşınmaz başında dinlenip, zilyetliğin kiracı yada malik sıfatıyla olup olmadığı, Medeni Kanunun yürürlüğünden en az 10 yıl öncesine dayanan zilyetlik olup olmadığı, varsa zilyetliğin başlangıcının ne şekilde hatırlandığı veya kendilerine bu bilgilerin ne şekilde aktarıldığı sorulup, somut olaylara dayalı yeterli ve kesin yanıtlar alınmalı, bir birinin tekrarı niteliğindeki soyut sözlerle yetinilmemeli, tarafların dayandıkları deliller ile özellikle Asliye Hukuk Mahkemesinin 1988/333 E. - 1994/51 K. ve Asliye Hukuk Mahkemesinin 1960/104 E.
@@ -68,6 +76,8 @@ Yukarıda anlatılan şekilde yapılacak uygulama ve değerlendirme sonucunda, d
 … Birleştirilen davada davacılar ... ve arkadaşları vekili ile davalı ... İdaresi ve davalı Hazine vekillerinin temyiz itirazlarının reddi ile direnme kararının yukarıda açıklanan değişik gerekçe ve nedenlerle ONANMASINA …
 
 ## Yargıtay HGK 2022/1718 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/869712200)
 
 4\. Davacı ... vekili Marmaris Asliye Hukuk Mahkemesine sunduğu 30.11.1988 havale tarihli dava dilekçesinde; Marmaris ilçesi Hisarönü köyü Aspıran mevkiinde bulunan ve doğusu: ... Deveci taşınmazı, batısı: Devlet Karayolu, güneyi: 821 numaralı OTS ve kuzeyi: 822 numaralı OTS ile çevrili yaklaşık 3000 m2 yüzölçümündeki taşınmazı müvekkilinin 12.11.1980 tarihinde satın aldığını, eklemeli zilyetliğin yaklaşık 38 yılı bulduğunu, zilyetlikle edinme koşullarının müvekkili lehine oluştuğunu ileri sürerek taşınmazın müvekkili adına tesciline karar verilmesini istemiştir. …
 
@@ -83,6 +93,8 @@ Tapu kaydına dayanan davacıların tapuları hakkında verilen Yargıtay 7. Huk
 
 ## Yargıtay HGK 2022/1717 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/870290700)
+
 4\. Davacılar ... ve arkadaşları vekili ... Asliye Hukuk Mahkemesine sunduğu 15.05.1995 harç tarihli dava dilekçesinde; davalı ...’in senetsizden açtığı tescil davası neticesinde ... …
 
 …
@@ -96,6 +108,8 @@ Yukarıda anlatılan şekilde yapılacak uygulama ve değerlendirme sonucunda, d
 
 ## Yargıtay HGK 2022/1656 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/870302500)
+
 4\. Davacı ... vekili ... Asliye Hukuk Mahkemesine sunduğu 18.09.1995 havale tarihli dava dilekçesinde; müvekkilinin, ... ilçesi ... köyü ... mevkiinde bulunan ve doğusu:..., batısı:..., güneyi:... ... vereseleri, kuzeyi:... çayı ile çevrili yaklaşık 2000 m2 yüzölçümündeki taşınmazı 30 yıldan daha uzun zamandan beri malik sıfatıyla nizasız ve fasılasız zilyetliğinde bulunduran ...’dan 03.10.1994 tarihli senetle; yine aynı mevkide bulunan ve doğusu:..., batısı:... ..., güneyi:..., kuzeyi:... taşınmazları ile çevrili yaklaşık 1000 m2 yüzölçümündeki taşınmazı 30 yıldan daha uzun zamandan beri malik sıfatıyla nizasız ve fasılasız zilyetliğinde bulunduran ...’den 04.09.1995 tarihli senetle devraldığını, tarla niteliğindeki bu iki taşınmazı satın aldığı tarihten bu yana kullandığını ileri sürerek anılan taşınmazların müvekkili adına tesciline karar verilmesini istemiştir. …
 
 … Yukarıda anlatılan şekilde yapılacak uygulama ve değerlendirme sonucunda, dava konusu taşınmazın muteriz davacıların dayandığı tapu kaydı kapsamı içinde kaldığı belirlendiği takdirde; kazandırıcı zamanaşımı zilyetliği yoluyla taşınmaz edinme iddiasında bulunan davacı gerçek kişi taraf ile çiftlik tapu kaydına tutunan davacı tarafların tanıkları ve yerel bilirkişiler taşınmaz başında dinlenip, zilyetliğin kiracı yada malik sıfatıyla olup olmadığı, Türk Medenî Kanununun yürürlüğünden en az 10 yıl öncesine dayanan zilyetlik olup olmadığı, varsa zilyetliğin başlangıcının ne şekilde hatırlandığı veya kendilerine bu bilgilerin ne şekilde aktarıldığı sorulup, somut olaylara dayalı yeterli ve kesin yanıtlar alınmalı, bir birinin tekrarı niteliğindeki soyut sözlerle yetinilmemeli, tarafların dayandıkları deliller ile özellikle Asliye Hukuk Mahkemesinin 1988/333 E., 1994/51 K., ve Asliye Hukuk Mahkemesinin 1960/104 E.
@@ -108,6 +122,8 @@ hükmün onanmasına, üçüncü bentde açıklanan nedenlerle Hazine vekilinin 
 … Muteriz davacılar ... ve arkadaşları vekili ile davalı Hazine vekili ve davalı ... İdaresinin temyiz itirazlarının kabulü ile, direnme kararının yukarıda açıklanan değişik gerekçe ve nedenlerden dolayı 6217 sayılı Kanun’un 30. maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu’na eklenen Geçici 3. maddesine göre uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 429. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2022/1561 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/870063000)
 
 4\. Davacı ... vekili ... Asliye Hukuk Mahkemesine sunduğu 27.12.2001 havale tarihli dava dilekçesinde; ... ilçesi ... köyü ... mevkiinde bulunan ve doğusu:..., batısı:..., güneyi:... taşınmazları ve kuzeyi: yol olan dava konusu yaklaşık 2000 m2 yüzölçümündeki taşınmazı müvekkilinin 20 yıldan daha uzun zamandan beri malik sıfatıyla nizasız ve fasılasız zilyetliğinde bulunduranlardan devraldığını ileri sürerek taşınmazın müvekkili adına tesciline karar verilmesini istemiştir. …
 

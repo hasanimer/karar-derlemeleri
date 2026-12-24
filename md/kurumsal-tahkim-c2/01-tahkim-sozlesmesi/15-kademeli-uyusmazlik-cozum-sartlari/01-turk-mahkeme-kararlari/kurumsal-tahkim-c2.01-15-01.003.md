@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 19. HD 2006/7505 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/890839200)
+
 Davacı vekili, Özelleştirme Yüksek Kurulunun 7.4.1997 tarih 97/13 sayılı kararı ile Giresun Limanının İşletme hakkının davalı şirkete devredildiğini, sözleşmenin 10.maddesinde devredilen yerler için tahakkuk edecek her türlü vergilerin işletici firma tarafından ödeneceğinin hüküm altına alındığını, 2002 yılına kadar emlak vergilerinin davalı tarafından ödendiğini, 2002 yılı 2.taksitin müvekkilince ödenmek zorunda kaldığını, ödenen tutarın tahsili amacıyla girişilen icra takibinin davalının haksız itirazı sonucu durduğunu belirterek itirazın iptaline karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, sözleşmenin 37.maddesine göre sözleşmenin uygulanmasından doğan her türlü ihtilafın tahkim yoluyla halledileceğini, vergi tahakkukunun 1319 sayılı Emlak Vergisi Kanununun 4.maddesi uyarınca kamu hizmeti gören limanların vergiden muaf olduğunu, belediyece yapılan tahakkukun yanlış ve geçersiz bulunduğunu,davacının hatalı tahakkuka rağmen ödeme yapmasının davacıyı haklı kılmayacağını bildirerek davanın reddi gerektiğini savunmuştur.
@@ -94,6 +96,8 @@ oluşturulacağının düzenlendiğini, iş bu davanın davacı taleplerinin son
 
 ## İstanbul BAM 14. HD 2025/164 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1120607500)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ İlk Derece Mahkemesince yapılan yargılama sonucunda; "...Yapılan tercüme sonunda; Davalı tarafa mahkememizce çıkarılan tebligatın 25/01/2023tarihinde yapıldığı, hir ne kadar dava dosyasına davalı adına vekaletname sunulmuş ise de davalı vekiline dava dilekçesi ve eklerinin tebligat kanunu hükümlerine göre mahkememizce tebliğ edilmediği, vekaletnamenin sunulmasıyla yasal olarak tebligatın yapılmış sayılamayacağı, vekaletnamenin sunulduğu 22/12/2022 tarihinde yasal olarak yapılan bir tebligat bulunmadığından mahkememizin davalı asile yapılan 25/01/2023 tarihyi tebligat ile bağlı olduğu, tebliğ tarihi itibariyle davalının verdiği cevap dilekçesinin ve ilk itirazın yasal süre içinde yapıldığı anlaşılmıştır. Taraflar arasında bağıtlanan 9 Eylül 2019 tarihli ...Numaralı sözleşmenin yeminli tercüman vasıtasıyla yapılan tercümesi sonunda;7. Tahkim maddesinde: "Bu sözleşmeyle ilişkili olarak ortaya çıkabilecek bütün ihtilaflar ve uyuşmazlıklar, müzakereler yoluyla çözüme kavuşturulmalıdır.
 Söz konusu ihtilaflar ve uyuşmazlıklar, müzakereler yoluyla çözüme kavuşturulmaması durumunda, diğer mahkemelere rücu edilmeden, İstanbul Tahkim Mahkemesinde tahkim yoluyla çözüme kavuşturulacaktır. Tahkim kararları, nihai ve her iki taraf üzerinde bağlayıcı olacaktır" şeklinde tahkim anlaşması yapıldığı görülmüştür.Davalı tahkim anlaşmasını HMK 116 md gereğince ilk itiraz olarak ileri sürmüş, HMK md. 413 maddesi gereği... " gerekçesiyle, davanın reddine karar verilmiştir. Bu karara karşı, davacı vekilince istinaf başvurusunda bulunulmuştur.
 
@@ -107,6 +111,8 @@ Davalının ise eldeki davada HMK'nın 116. maddesi gereğince tahkim itirazın�
 HÜKÜM: Yukarıda açıklanan gerekçelerle; 1-HMK'nın 353/1.b.1 maddesi uyarınca, davacı vekilinin istinaf başvurusunun esastan reddine …
 
 ## İstanbul BAM 45. HD 2024/1445 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1087337200)
 
 DAVA: Davacı vekili dava dilekçesi ile; Müvekkilinin Umman'da ikamet etmekte olup, ...'da faal bulunan ... şirketinin sahibi olduğunu, İngiltere ülke kodlu telefondan arandığını, arayan kişilerin kendisine "İngiltere'de yatırım faaliyetleri yürüten bir Türk şirketi olduklarını, kendilerine yatırım amacı ile para göndermeleri halinde, bu miktarların iki üç katı gelir elde edeceklerini, bu yatırımların firmaya ait internet sitesinden takip edebileceklerini" beyan ederek, müvekkili kendi internet sitelerine üye yaptıklarını, ödeme yapması için şüpheli ... Hizm.
 
@@ -129,6 +135,8 @@ H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davacı vekilinin ist
 
 ## İstanbul BAM 14. HD 2024/904 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1034918300)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ İlk Derece Mahkemesince yapılan yargılama sonucunda; " ... Dava, taraflar arasındaki sözleşme konusu malın teslim edilmemesi nedeniyle, yapılmış olan ödemenin tahsili istemine ilişkindir. Tüm dosya bir bütün olarak değerlendirildiğinde; Taraflar arasında imzalanan sözleşmenin incelenmesinde, Sözleşmenin ... ile ... arasında Satım ve Alım Sözleşmesi olduğu, taraflar arasında imzalanan sözleşmenin 14. Maddesinde 'taraflar tüm ihtilafları sulhen çözüme kavuşturmayı kabul ettikleri, bir uzlaşmaya varılamazsa, söz konusu ihtilafın Cenevre, İsviçre'deki Uluslararası Tahkim Birliği Odalarında tahkime havale edilecek, ilgili kurallara ve yönetmeliklere uygun olarak tayin edilen bir veya daha fazla sayıda hakim tarafından tahkim yoluyla çözüme kavuşturulacaktır' maddesinin yer aldığı anlaşılımıştır. Taraflar arasında imzalanan sözleşmede, ihtilafların tahkim yoluyla çözüleceğinin hükme bağlanmış olduğu, davalı tarafından tahkim itirazında bulunulmuş olduğu anlaşıldığından HMK 114/2 ve 4686 sayılı yasanın 5.maddesi gereğince tahkim dava şartı ...
 " gerekçesiyle, davacının davasının HMK'nın 114/2 maddesi yollamasıyla 4686 sayılı Yasanın 5.maddesi gereğince usulden reddine karar verilmiştir. Bu karara karşı, davacı vekilince istinaf başvurusunda bulunulmuştur.
 
@@ -142,6 +150,8 @@ Davacı vekili her ne kadar sözleşmenin sözleşme tarihinde yetkilisi olmayan
 HÜKÜM: Yukarıda açıklanan gerekçelerle; 1-HMK'nın 353/1.b.1. maddesi uyarınca, davacı vekilinin istinaf başvurusunun esastan reddine …
 
 ## Ankara BAM 22. HD 2023/320 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/877023500)
 
 Davacı vekili dava dilekçesinde özetle; müvekkili ile Avusturya'da yerleşik davalı şirket arasında 2000 yılından itibaren tek yetkili temsilcilik ilişkisi başladığı ve bu ilişkinin 2019 yılına kadar devam ettiğini, davalının sözleşmeyi haksız yere feshettiğini, bu nedenle müvekkilinin zarara uğradığını belirterek fazlaya ilişkin haklar saklı tutarak şimdilik 1.000 Euro denkleştirme tazminatı ile 71.251 Euro kar kaybının davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
 
@@ -163,6 +173,8 @@ Tahkim yoluna gidilebilmesi için tarafların tahkim sözleşmesi yapmaları ya 
 
 ## İstanbul BAM 12. HD 2021/1757 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/721175800)
+
 DAVA: Davacı vekili; müvekkili ... A.Ş. ile ilgili olarak İstanbul 18.ATM’nin 01.03.2018 tarih 2014/990 E. 2018/188 K. Sayılı kararı ile iflas kararı verilip İst. ... İflas Dairesinin ... Esas sayılı dosyası ile iflasın açıldığını, davanın iflas dosyasında verilen 18.01.2020 tarihli “tüm dava masraflarının (harç, yargılama gideri vb.) şirket hissedarı tarafından karşılanmak üzere ve masaya külfet getirmemek kaydı ile talepte belirtilen şartlar dahilinde TDİ A.Ş.'ne dava açılması yönünde yetki verilmesine,” yönelik verilen yetki kararı üzerine açıldığını, Özelleştirme Yüksek Kurulu’nun 07.04.1997 tarih ve 97/13 sayılı kararına istinaden müflis şirket ile Özelleştirme İdaresi Başkanlığı ve ... A.Ş. arasında 30.06.1997 tarihinde imzalanan “Ordu Limanı İşletme ... Sözleşmesi” ile 30 yıl süreyle işletmek üzere müflise devredildiğini,Beşiktaş ...
 Noterliği'nin 28.11.2013 tarih ve ... yevmiye nolu ihtarname ile sözleşmenin haklı nedene dayalı olarak 16.12.2013 tarih itibarıyla fesh edilerek Limanın 16.12.2013 tarihinde düzenlenen tutanak ile yaklaşık 14 yıl önce erken tahliye edildiğini, Ordu Limanı/İskelesinin ayıplı olması ve hukuken ve fiilen işletilememesi nedeniyle müvekkilinin çok büyük gelir kaybına uğradığını, bu nedenlerle, HMK’nın 107. maddesi uyarınca zarar belirlendiği anda arttırılmak üzere şimdilik şirketin faaliyet karından mahrum kalmasından kaynaklanan 50.000-TL+10.000-USD alacaklarının işleyecek avans faizi ile birlikte davalıdan tahsili ile müvekkiline ödenmesine karar verilmesini talep etmiştir.
 
@@ -178,6 +190,8 @@ Davalının süresinde yapılan tahkim ilk itirazının kabulüne karar verilmes
 HÜKÜM: Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusunun HMK 'nun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 12. HD 2021/1114 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/670613300)
 
 DAVA: Davacı vekili, müvekkilin İran vatandaşı olduğunu, 2017 yılında İran'da bir maden şirketinde hissedar bulunduğunu, davalın kendilerine ait hisseleri satın almak istediğini,hisse devri yapıldığını, davalının ilk ödemeyi gerçekleştirdiğini, ancak son ödeme zamanı olan 14.11.2017 tarihinde çek verilerek yapılması planlanan ödemeyi yapmadığını, o dönem şirket yetkilisinin vefat etmesi nedeni ile ödemenin bir süre yapılmayacağının ifade edildiğini, müvekkilinin ibraz süresini kaçırdığını, 05.03.2018 tarihinde, yeni yetkili ile davacı ödeme planına ilişkin bir protokol düzenlendiğini, ancak ödeme yapılmadığını, bu nedenle icra takibi başlattıklarını, davalının itirazı üzerine takibin durduğunu, beyan ederek borçlunun itirazının iptaline, takibin devamına,borçlu aleyhine alacağın %20’sinden aşağı olmamak üzere icra inkâr tazminatına hükmedilmesine karar verilmesini talep etmiştir.
 
@@ -195,6 +209,8 @@ Sözleşmenin Farsça metninden Türkçe'ye çevrili halinde tahkim şartı bulu
 HÜKÜM:Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusunun KABULÜNE; Bakırköy 7. Asliye Ticaret Mahkemesi'nin 25/02/2021 Tarih 2019/1028 Esas 2021/237 Karar sayılı kararın HMK.'nın 353(1)a-4 gereği KALDIRILMASINA; "Davanın yeniden görülmek üzere dosyanın kararı veren mahkemeye GÖNDERİLMESİNE" İstinaf yoluna başvuran davacı tarafından yatırılan 59 …
 
 ## İstanbul BAM 14. HD 2020/1308 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/617876000)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ İlk Derece Mahkemesinin istinafa konu 22/01/2020 tarihli, 2019/640 Esas - 2020/43 Karar sayılı kararıyla;
 "...İncelenen iş sözleşmeleri ve rekabet yasağına ilişkin sözleşmelerde anlaşmazlıkların halli başlıklı maddede "iş bu sözleşmenin icrası ile çıkabilecek anlaşmazlıklar tarafların karşılıklı iyi niyetleri ile çözülemediği takdirde, çözümde İstanbul Ticaret Odası Tahkim Kurulu, Bilahare İstanbul Mahkemeleri ve İcra Daireleri yetkilidir" şeklinde düzenleme yapıldığı, bu düzenlemeye göre taraflar arasındaki uyuşmazlığın dostane çözümle halledilmemesi halinde öncelikle İstanbul Ticaret Odası nezdinde Tahkim'e başvurulması ve Tahkim sonucu dava açılacak ise İstanbul Mahkemelerinde görülmesi gerektiğine dair anlaşma yapıldığı görülmüştür.Bu durumda HMK'nın 116/1-B maddesinde belirtildiği üzere Tahkim şartı olması halinde bunun ilk itiraz olarak ileri sürülmesi halinde ön inceleme duruşmasında bunun karar bağlanması ve kabul edilmesi halinde davanın usulden reddine karar verilmesi gerektiği, somut uyuşmazlığın tahkime elverişli bir konu olduğu, konulan Tahkim şartının açık ve net olduğu, bu nedenle geçerli bir Tahkim anlaşması olduğu, Tahkim yoluna başvurulmadan dava açılması nedeni ile davalıların ilk itirazının yerinde olduğu..." gerekçesiyle, davanın usulden reddine karar verilmiştir.

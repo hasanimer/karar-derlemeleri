@@ -34,6 +34,8 @@ TBK'nın 351. maddesi gereğince, ancak konut ve çatılı iş yerleri kiraları
 
 ## Yargıtay 3. HD 2025/4653 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1180935200)
+
 … davacı tarafça, kiralanan bilboardların 6098 sayılı Kanun'un 347. maddesine göre tahliyesi talep edilmiş ise de, söz konusu hükmün çatılı işyerleri ve konut kiralarına ilişkin bulunduğu, bu durumda uyuşmazlığın 6098 sayılı Kanun'un 299 vd. maddelerine göre çözümlenmesi… Yargıtay 3. HD 2026/1196 K. (BAM gerekçesi onanarak)
 
 … B. Gerekçe ve Değerlendirme

@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Samsun BAM 3. HD 2022/1352 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/819667700)
+
 Davacı vekilinin dava dilekçesini özetle; müvekkili şirketin 27/05/2020 tarihinde hizmet alan ''....sözleşmesi akdettiğini, bu bağlamda dava dışı hizmet alanın, davalı ile imzaladığı 23/04/2020 tarihli steril olmayan cerrahi önlük, yüz maskeleri, 3d izolasyon ve N95 maskelerinin ABD ve Kanada da satışı için münhasır distribütörlük sözleşmesi gereğince ödediği 675.000USD bedelin davalı yanca sözleşme şartlarının yerine getirilmemesi nedeniyle iadesi hakkında müvekkili şirketin finansal danışmanlık ve alacak yönetim hizmeti gereğince devir aldığı sözleşmesel hakların tahsilinin yapılacağını, müvekkili şirket tarafından davalı şirkete ihtarname gönderildiğini, taraflar arasında yapılan şifahi sulh ve uzlaşma görüşmelerinden sonuç alınamadığını, uyuşmazlık hakkında arabulucuya başvuru yapıldığını ancak buradan da sonuç alınamadığını, dava dışı firma tarafından davalıya ödeme yapıldığını ancak sözleşme kapsamında davalının edimini yerine getirmediğini, sözleşmede kararlaştırılan ürünlerin eksik ve sözleşmede belirtilen nicelik ve niteliklerde gönderilmediğini, davalının bu süreçler sırasında kendilerine 25 yıllık firmasının itibarını zedelememek adına gerekirse başka bir firma kurarak
 uluslararası ticaretinde devam edeceğini bildirdiğini, bu nedenle dava ıslah edilene kadar geçecek olan sürede hak kaybı yaşanmaması ve tahsil kabiliyetinin kaybolması ihtimaline binaen için davalının banka hesaplarına, şirketin adına kayıtlı menkul, gayrimenkul üzerine, şirket limited şirket olması nedeniyle ve şirket ortaklarının şahsen de hisseleri oranında sorumlu olduğundan ortakların banka hesapları ile menkul gayrimenkul malları üzerine teminatsız olarak ihtiyati tedbir konulmasını, iş bu talebin reddedilmesi halinde TBK 76. madde gereğince davalının 675.000USD üzerinden müvekkiline geçici bedel ödenmesine karar verilmesini ve fazlaya ilişkin hakları saklı kalmak kaydıyla 1000USD'nin dava tarihinden itibaren işleyecek dövize uygulanan en yüksek faiz ile davalıdan tahsiline, yargılama gideri ve vekalet ücretinin davalıya yüklenilmesine karar verilmesini talep ettiği anlaşılmıştır.
 
@@ -40,6 +42,8 @@ Dosyadaki belgelere, kararın dayandığı delillerle, usul ve yasaya uygun gere
 
 ## İstanbul BAM 12. HD 2022/1090 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/785163500)
+
 İLK DERECE MAHKEMESİ KARARI: Mahkemece; henüz dava dilekçesi davalıya tebliğ edilmeden davalı tarafın vekili aracılığı ile cevap dilekçesi sunduğu,cevap dilekçesinin süresinde olduğu, tasfiye sözleşmesinin geçerli kanun ve tahkim başlıklı 15. maddesinde "İşbu Sözleşme Türkiye kanunlarına uygun olarak yönetilecektir. İşbu Sözleşmeden doğan ya da Sözleşme ile bağlantılı olarak ortaya çıkan tüm ihtilaflar Uluslararası Ticaret Odası Tahkim Kuralları çerçevesinde söz konusu Kurallara bağlı olarak tayin edilen üç (3) hakem tarafından nihai olarak çözümlenecektir.
 
 …
@@ -52,6 +56,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle: Davacı ve davalı vekilinin istinaf 
 
 ## İstanbul BAM 15. HD 2022/917 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/761940700)
+
 Davalı vekili cevap dilekçesinde özetle; müvekkili ile davacı arasında akdedilen sözleşmede tahkim şartı bulunduğunu, tahkime başvurulmaksızın dava açıldığını, tahkim şartının yerine getirilmemesi nedeniyle HMK m.413/1 ve HMK m. 116/1-b gereğince davanın usulden reddine karar verilmesi gerektiğini, itirazın iptali davasının mahiyeti gereği kısmi olarak açılamayacağını, davacının ödeme talebinin haksız ve hukuka aykırı olduğunu, davacı taraf icra takibinde haksız ve kötüniyetli olduğundan, takip konusu alacağın %20’sinden az olmamak üzere müvekkili lehine icra tazminatına hükmedilmesi gerektiğini belirterek, açılan davanın reddini talep etmiştir.
 
 …
@@ -59,6 +65,8 @@ Davalı vekili cevap dilekçesinde özetle; müvekkili ile davacı arasında akd
 uyuşmazlık olduğu" na dair dosyada tek bir satır olmadığını, mahkemenin adeta davalı yanında yer aldığını, davalının borçtan kurtulmak için İstanbul Anadolu ... İcra Müdürlüğü ... E sayılı dosyasına verdiği itiraz dilekçesinde "Anılan alacaklıya borcumuz bulunmamaktadır." diyerek borcu inkar beyanında bulunmasına rağmen, mahkemeye sunduğu cevap dilekçesinde ise ""Yani itiraza uğramayan fatura; malın teslim edildiğini, işin görüldüğünü vs. borcun ifa edildiğini göstermez" beyanında bulunduğunu, faturaların alındığını, itiraz edilmediğini açıkça ikrar ettiğini, ikrardan dönülemeyeceğini, Türk Borçlar Kanununa, Türk Ticaret Kanununa "fatura kesinleşse bile geçerli değildir" diye yeni bir madde eklenmediğine göre, davalının bu iddiasının da dayanağı olmadığını, borca itirazın dava dosyasında olmadığını, takip dosyasında olduğunu, faturaların kesinleştiğini, borcun sabit olduğunu, hakemlik bir durum söz konusu olmadığını, davanın itirazın iptali davası olduğunu, hakeme gidilip gidilmemesi davası olmadığını belirterek istinaf başvurusunda bulunmuştur. Dava eser sözleşmesinden kaynaklı ödenmeyen alacak bedelinin tahsili için yapılan takibe itirazın iptaline ilişkindir. Davacı yüklenici …
 
 ## Ankara BAM 23. HD 2022/810 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/764815500)
 
 Davacı vekili; taraflar arasında hizmet alım sözleşmesi bulunduğunu, müvekkilince mahkeme ilamlarına dayalı olarak başlatılan icra takiplerinde üçüncü kişilere ödemeler yapıldığını, taraflar arasındaki sözleşme gereğince her bir ödemeden davalı yüklenicinin sorumlu olduğunu, ödenen tutarın davalı müflis şirketin iflas masasına kaydı için yaptıkları başvurunun iflas idaresince reddine karar verildiğini ileri sürerek, toplam 731.845,69 TL.'nin davalı müflis şirketin iflas masasına kaydına karar verilmesini talep ve dava etmiştir.
 
@@ -74,6 +82,8 @@ Davacı vekilinin istinaf başvurusunun kabulüne, HMK'nın 353/(1)-a.4. maddesi
 
 ## Adana BAM 9. HD 2022/724 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/768220900)
+
 Davalı ... Lojistik A.Ş. vekili cevap dilekçesi ile; müvekkili şirketin taşıma işini gerçekleştiren taşıyan/donatan/ileten firmalar tarafından değil yükün satıcısı ve geminin kiracısı olan ... ...
 
 …
@@ -88,6 +98,8 @@ Somut olayda; taraflar arasında tanzim edilen sözleşmenin 7. maddesinde, anla
 
 ## Sakarya BAM 7. HD 2022/610 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/744543000)
+
 Davalı vekilinin sunmuş olduğu cevap dilekçesinde özetle; davacı şirketin İNG bankasından alınan teminat mektubunu nakde çevirdiği gözetilerek alacak miktarının revize projede düzeltildiğini belirterek davanın reddine, karar verilmesini talep etmiştir.
 
 …
@@ -101,14 +113,20 @@ ve hukuki değerlendirmenin yapılması gerektiği, görevli olmayan Sakarya Asl
 
 ## İstanbul BAM 17. HD 2022/114 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/726801800)
+
 İLK DERECE MAHKEME KARARI: Mahkemece; HMK kurallarına göre tahkim anlaşmasının ayrı bir sözleşme veya tahkim şartı olarak yapılabileceği, tahkim anlaşmasının geçerli olması için yazılı olarak yapılmasının gerektiği, yazılı şeklin bir ispat şartı olduğu, HMK'nın 413/1 fıkrası gereğince geçerli bir tahkim anlaşmasının varlığına rağmen mahkemede dava açılması halinde, davalının uyuşmazlığın tahkim yoluyla çözülmesi gerektiğini ilk itiraz olarak ileri sürmesi gerektiği, HMK'nın 116/1-b bendine göre uyuşmazlığın tahkim yoluyla çözümlenmesi gerektiğinin ilk itirazlardan olduğu, davalı ... Anonim Şirketin süresinde tahkim ilk itirazında bulunduğu, taraflar arasındaki sözleşmenin anlaşmazlıklar başlıklı 19. maddesinde, uyuşmazlıkların tahkim yoluyla çözülmesinin belirtildiği, tahkimin yazılı geçerlilik şartına uygun olarak yapıldığı, davalı tarafından süresinde yapılan tahkim itirazının yerinde olduğu, davacının öncelikle tahkim yoluna başvurması gerektiği gerekçesiyle davalı tarafın tahkim itirazının kabulü ile davanın usulden reddine karar verilmiştir.
 
 ## İstanbul BAM 3. HD 2021/2580 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/687818900)
 
 Ancak usul ekonomisi de dikkate alınarak hakemde açılan davanın tahsil davası olarak görülüp sonuçlandırılması mümkündür.”şeklinde bu konuda içtihadı bulunduğu ,sonuç olarak, Milletlerarası Tahkim Kanunu’nun 6. maddesinin 2. fıkrasında hakemlerin cebri icra organlarını bağlayan ihtiyati tedbir kararı veremeyecekleri kabul edildiği için, aynı organlarının bağlayıcı nihaî karar olan itirazın iptali kararı da veremeyeceği açık olup, bu kapsamda bir an için taraflar arasındaki tahkim anlaşmasının geçerli olduğu kabul edilse bile, öncelikle davalı şirketin bunu arabuluculuk süresi içerisinde ileri sürmemiş olması ve cevap süresinin de süresi içerisinde sunulmamış olması nedeniyle, süresinde sunulmayan tahkim itirazının reddi gerekirken kabulüne karar verilmesinin hatalı olduğu, aynı zamanda itirazın iptali ve takibin devamına karar verilmesi talepli huzurdaki davanın tespit davası niteliğinde olması , tahkime elverişsizliği nedeniyle, yerel mahkemenin tahkim ilk itirazı nedeniyle davanın usulden reddine karar vermesinin usul ve hukuka aykırı olduğu ileri sürülerek, kararın kaldırılması istenmiştir. ...nun 355. maddesi uyarınca, ileri sürülen istinaf sebepleri ile sınırlı olarak yapılan
 inceleme sonucunda; dava , itirazın iptali talebine ilişkindir. Davacı şirketçe, müvekkili şirketin karşılamış olduğu iddia edilen 3.323.249,10 TL giderin tahsili için borçlu aleyhine Büyükçekmece ... İcra Müdürlüğü ... E. Sayılı ilamsız icra takibi başlatıldığı, davalının takibe itiraz ettiği belirtilerek itirazın iptali, icra inkar tazminatına hükmedilmesi istenmiştir. Mahkemece, taraflar arasında 11.08.2015 tarihli iş ortaklığı sözleşmesinin imzalandığı, bu sözleşmenin 18. Maddesi uyarınca " Tüm anlaşmazlıklar 6100 sayılı Hukuk Muhakemeleri Kanunu'nun Tahkim hükümlerine göre çözüme bağlanacağı ve Tahkim yerinin İstanbul." şeklinde tahkim şartının öngörüldüğü, sözleşmenin halen ayakta olduğu, davalının cevap dilekçesi ile HMK 413 uyarınca tahkim ilk itirazında bulunduğu gerekçesiyle davanın usulden reddine karar verilmiştir.
 
 ## İstanbul BAM 18. HD 2021/2047 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/697268200)
 
 Sözleşmenin 7. maddesiyle, sözleşmeden veya bağlantılı olarak doğabilecek tüm ihtilafların FİFA'ya taşınacağı kararlaştırılmıştır. Bu hüküm tahkim şartı olup geçerlidir. Bu durumda taraflar arasındaki sözleşme 4846 sayılı Milletlerarası Tahkim Kanunu (MTK) kapsamında değerlendirilmelidir. Zira sözleşme adı geçen Kanunun 2. maddesi kapsamında yabancılık unsuru taşımaktadır. Anılan Kanunun 4/1. maddesi uyarınca ihtilafa konu sözleşmenin 7. maddesi tahkim anlaşması niteliğindedir. Yine MTK'nın 5 ve 6.maddelerinin tahkim yerinin Türkiye dışında belirlendiği durumlarda uygulanacağı Kanunun 1. maddesinin 3. fıkrasında açıkça belirtilmiştir. MTK'nın 5. maddesinde ise, davanın mahkemede açılması durumunda karşı tarafın tahkim itirazında bulunabileceği ve bu itirazın HMK'nın ilk itirazlara ilişkin hükümlere tabi olduğu, tahkim itirazının kabulü halinde ise davanın usulden reddine karar verileceği açıkça ve emredici şekilde düzenlenmiştir. Davalı taraf ise cevap dilekçesi ile ve süresi içinde ilk itiraz olarak HMK m.116'da düzenlenen tahkim ilk itirazında bulunmuştur.
 Bu durumda mahkemece yapılması gereken 4846 sayılı Milletlerarası Tahkim Kanunu'nun (MTK) anılan hükümleri uyarınca davanın usulden reddine karar vermesi olduğu halde, yazılı gerekçe ile hem itirazın iptalinin kabulüne, hem de alacak davasının kısmen kabulüne karar verilmesi, böylece davanın esastan sonuçlandırılması doğru olmamıştır. Bu yöne ilişkin istinaf sebebi haklı bulunmuştur.
@@ -139,6 +157,8 @@ Tahkim itirazının kabulü ile davanın usulden reddine...
 Ankara 11. Asliye ... Mahkemesi'nin ........ sayılı dava dosyasında verdiği 26.05.2021 tarihli kararına yönelik davacı vekilinin İSTİNAF BAŞVURUSUNUN ESASTAN REDDİNE.
 
 ## İstanbul BAM 12. HD 2021/1114 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/670613300)
 
 İLK DERECE MAHKEMESİ KARARI: Mahkemece, dava konusu hisse devir sözleşmesinin 7. Maddesinde İran Yasalarının uygulanacağı, Adli Makamlarının İran Adli Makamları olduğu ve konunun İran Ticaret Odası Hakemlerinde icra edileceğinin düzenlendiği, davacı tarafından delil olarak sunulan sözleşmenin, davalının muvafakati olmadan geri alamayacağından (HMK.196/1 md.) uyuşmazlığın, sözleşmenin 7.
 

@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 17. HD 2021/565 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/650074800)
+
 Davalı vekili cevap dilekçesinde özetle; davacının yükümlülüklerini zamanında yerine getirmediğini, sözleşmenin 7. maddesinde belirlenen 2 aylık sürede raporu hazırlayıp 24 Mart 2017 tarihine kadar sunmadığını, formülasyon raporunun müvekkiline 17.07.2017 tarihinde teslim edildiğini, Kiraladıkları fabrikanın gecikmeli olarak 16.04.2017 tarihinde üretime başladığını, formülasyon teslim edilmediği için başlayan üretim sürecinin verimsiz ve randımansız olarak başladığını ve bittiğini, müvekkilinin 14.06.2017 tarihinde faaliyetlerini tamamladığını, davacının sözleşmenin 11. maddesini ihlal ettiğini, sözleşme gereğince davacının öncelikle hakem heyetine daha sonra ise yargı mekanizmasına müracaat etmesi gerektiğini, davalının edimini süresinde yerine getirmemesi nedeni ile müvekkilinin maddi ve manevi zararlara uğradığını belirterek davanın reddini istemiştir.
 
 …
@@ -47,6 +49,8 @@ Talep süresinde ise HMK 127. maddesi gereğince davalı vekilinin cevap verme s
 
 ## İzmir BAM 14. HD 2021/400 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/640104600)
+
 Davacı avukatı tarafından verilen 22.10.2015 tarihli dava dilekçesinde özetle; davalı .... şirketi ile İş sahibi .... şirketinin Libya'da Sirte ve Bingazi şehirleri arasındaki 554 km demiryolu inşaatının yapımını üstlendiğini, iş sahibi firma işin belli bölümlerini yaptırmak için alt yüklenici müvekkili .... firması ile 29/04/2010 tarihinde 122.669.738,66 Euro değerinde inşaat yapım sözleşmesi ve 26/08/2010 tarihinde 17.167.704,97 Euro değerinde proje tasarım sözleşmesi olmak üzere 2 adet sözleşme imzalandığını, müvekkilinin anılan sözleşmeler kapsamında davalı işveren firmadan 25/11/2010 tarihinde avans teminat mektupları karşılığında 2 proje kapsamında toplam 27.817.524,64 Euro avans aldığını, bu gelişmelerin akabinde 16/02/2011 tarihinde Libya'da iç savaş başladığı ve arkasında BM Güvenlik Konseyinin kararı ile askeri müdahale yapıldığını, davalı iş sahibinin müvekkiline tüm çalışmalarını durdurma talimatı verdiğini ve işin durdurulduğunu, bu süreçte alınan avanstan daha fazla hakediş yapıldığı ve böylece verilen teminat mektuplarından dolayı herhangi bir riskin kalmamış olduğunu, ancak teminat mektuplarının iade edilmediği, müvekkili şirketin 2012 yılından bu yana bankada bloke
 edilen parasını kullanamaz durumda bırakıldığını, bu meyanda müvekkili firma hakkında İzmir 2.
 
@@ -67,6 +71,8 @@ Bu durum ise usul hükümlerine açıkça aykırılık teşkil etmektedir. Çün
 
 ## İstanbul BAM 16. HD 2021/268 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/629839900)
+
 C-)İlk Derece Mahkemesi Kararı: İlk derece mahkemesince; "...4686 Sayılı Yasanın 4. maddesinde, tahkim sözleşmesinin veya şartının yazılı olması gerektiği ve bu yazılı olma koşulunun bir belgeyle ya da dava dilekçesinde yazılı bir tahkim anlaşmasının varlığının iddia edilmesine, davalının verdiği cevap dilekçesinde itiraz edilmemiş olması halinde gerçekleştiğinin kabulü gerektiği, somut olayda, davalı tarafın cevap dilekçesiyle tahkim şartının geçersiz olduğunu ileri sürdüğü gibi daha evvelinde davacı şirkete gönderdiği Beşiktaş ... Noterliğinin 18.07.2014 tarihli ihtarnamesinde de geçerli bir tahkim şartının bulunmadığını ifade ettiği, bu nedenle tahkim yargılamasındaki sürece dahil olmadığı, hakem seçmediği, dosyaya sunulu belgelerle sabit olduğundan anılan maddede davalının tahkim şartının geçersizliğini ileri sürmemiş olması koşuluna bağlı olarak tahkim anlaşmasının varolduğunun da kabul edilmesinin mümkün olmadığı sonucuna varılmıştır.
 
 …
@@ -74,6 +80,8 @@ C-)İlk Derece Mahkemesi Kararı: İlk derece mahkemesince; "...4686 Sayılı Ya
 H Ü K Ü M: 1 - Davacı yanın istinaf başvurusunun HMK 353/1-b-1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2021/263 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/642249600)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ: İlk Derece Mahkemesi 15/10/2020 tarih ve 2020/172 Esas - 2020/555 Karar sayılı kararında; "....Taraflar arasında imzalanan 09/10/2020 tarihli sözleşmenin incelenmesinde, 2.3.vi maddesinde, 2.3.i maddesi kapsamına giren ödemelerin bu maddeye göre çözümleneceği belirtilmiş, aynı madde içerisinde sırasıyla tahkim yerleri belirtilmiştir. 2.3.i maddesi incelendiğinde devir öncesi döneme ilişkin hukuki nedenlerle ortaya çıkan ödemelerin madde kapsamında olduğu belirtilmiştir.
 
@@ -94,12 +102,16 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacının istinaf başvuruların�
 
 ## İstanbul BAM 16. HD 2021/34 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/622234500)
+
 İNCELEME VE GEREKÇE Dava, mimari eser sahipliğine dayalı maddi ve manevi tazminat ile tecavüzün meni, durdurulması ve eski hale iadesi istemlerine ilişkindir. İlk derece mahkemesince davanın usulden reddine karar verilmiştir. Bu karara karşı davacı vekili, yasal süresi içinde istinaf kanun yoluna başvurmuştur. İstinaf incelemesi, HMK'nın 355. maddesi gereğince, ileri sürülen istinaf başvuru nedenleri ve kamu düzeni yönüyle sınırlı olarak yapılmıştır. Tahkim yoluna gidilebilmesi için tarafların tahkim sözleşmesi yapmaları ya da düzenledikleri sözleşmede tahkim şartına yer vermeleri gerekir. Tahkim anlaşması veya tahkim şartındaki uyuşmazlığın hakem veya hakemler kurulunca çözümlenmesine ilişkin irade beyan ve açıklaması tahkim şartı sözleşmesinin temel unsurudur. ( HMK m. 412 ). Tahkim şartı veya anlaşmasının geçerli olabilmesi için tarafların tahkim iradesini açıkladıkları tahkim şartı ya da sözleşmede tartışma ve karışıklığa neden olmayacak biçimde açık ve kesin olarak belirtmiş olmaları zorunludur. Somut uyuşmazlıkta; taraflar arasındaki hukuki ilişkinin esas dayanağı 17.05.2012 Tarihli protokoldür.
 Protokoldeki tahkim şartı açık ve kesin nitelikte olup davalı yanca süresinde tahkim itirazında bulunulmuş olması nedeni ile davanın usulden reddine karar verilmesi yerinde olduğu gibi, manevi tazminat talepleri ve fikri mülkiyet haklarının tahkime konu olabileceği (Akinci, Ziya, Milletlerarasi Tahkim, Ankara, 2007, s. 207) dikkate alındığında ilk derece mahkemesinin kararında usul ve esas yönünden hukuka aykırılık bulunmamaktadır. Açıklanan nedenle davacının istinaf isteminin HMK 353/1-b-1 maddesi gereğince esastan reddine karar vermek gerekmiştir.
 
 HÜKÜM: Gerekçesi ayrıntılı kararda açıklandığı üzere; 1-6100 sayılı HMK'nın 353/1-b-1 maddesi gereğince, davacı vekilinin yerinde görülmeyen istinaf isteminin ESASTAN REDDİNE …
 
 ## İstanbul BAM 12. HD 2020/1204 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/614753600)
 
 İLK DERECE MAHKEMESİ KARARI VE SÜREÇ: Mahkemece, distribütörlük sözleşmesinin 17.2. hükmü uyarınca sözleşme gereğince kaynaklanacak her türlü uyuşmazlığın tahkim yoluyla çözümleneceği ve tahkimin Kore Ticari Tahkim Komitesinin Ticari Tahkim Kurulları uyarınca 3 hakemli olarak Seul- Kore'de yapılacağı kararlaştırıldığından davalının tahkim ilk itirazının kabulü ile davanın usulden reddine karar verilmiştir.
 
@@ -111,6 +123,8 @@ HÜKÜM: Gerekçesi ayrıntılı kararda açıklandığı üzere; 1-6100 sayıl�
 HÜKÜM: Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusunun HMK 'nun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 12. HD 2020/1169 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/607649500)
 
 İLK DERECE MAHKEMESİ KARARI:Mahkemece, 12.06.2008 tarihli münhasır distribütörlük sözleşmesi 18. maddesinde, sözleşmeye Çin Halk Cumhuriyeti hukuku uygulanacağı ve sözleşmenin bu ülke hukukuna göre yorumlanacağı, bu anlaşma ile ilgili ve anlaşmadan kaynaklı tüm uyuşmazlıkların mümkünse dostane müzakerelerle çözülmeye çalışılacağı, anlaşmaya varılamazsa, söz konusu uyuşmazlık taraflardan birinin talebinin olması halinde tahkim yoluyla çözüme kavuşturulacağı, tahkim yerinin İsveç' olduğu, tahkimin Stockholm Ticaret Odası Tahkim Merkezi'nde gerçekleştirileceği ve uyuşmazlığın çözümünde buranın tahkim kurallarının uygulanacağı, bu merciin vereceği kararının kesin olduğu ve tarafları bağlayacağı şeklinde düzenlemeye yer verildiği, somut olayda yabancılık unsurunun bulunduğu, 4686 sayılı Milletlerarası Tahkim Kanunu'nun 5. maddesinde tahkim anlaşmasının konusunu oluşturan bir uyuşmazlıkta dava mahkemede açılmışsa; karşı tarafın tahkim itirazında bulunabileceği, tahkim itirazının ileri sürülmesi ve tahkim anlaşmasının geçerliliğine ilişkin uyuşmazlıkların çözülmesinin HMK'nun ilk itirazlara ilişkin hükümlerine tâbi olduğu,davalının tahkim itirazının süresinde ve yerinde olduğu
 gerekçesiyle tahkim itirazının kabulü ile; yanlar arasındaki davanın tahkim dava şartı nedeniyle usulden reddine karar verilmiştir.
@@ -125,6 +139,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusun
 
 ## İstanbul BAM 12. HD 2020/250 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/575795400)
+
 İLK DERECE MAHKEMESİ KARARI: Mahkemece, davacı tarafça dosyaya sunulan taraflar arasındaki distribütörlük sözleşmesinin 17.2. hükmü uyarınca taraflar arasındaki sözleşme gereğince kaynaklanacak her türlü uyuşmazlığın tahkim yoluyla çözümleneceği ve tahkimin Kore Ticari Tahkim Komitesinin Ticari Tahkim Kurulları uyarınca 3 hakemli olarak Seul Kore'de yapılacağı kararlaştırıldığı, tahkim ilk itirazının ön sorun olarak ele alınmış olup, tahkim yoluna başvurulmadan iş bu davanın açıldığı anlaşılmış olup davalının tahkim ilk itirazının kabulü gerekçesi ile davacının davasının usulden reddine karar verilmiştir.
 
 …
@@ -135,6 +151,8 @@ HMK nun 116(1)-b maddesi uyarınca uyuşmazlığın tahkim yoluyla çözülmesi 
 HÜKÜM: Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusunun KABULÜNE;İstanbul 5.Asliye Ticaret Mahkemesi'nin 11/12/2019 Tarih 2017/147 Esas 2019/1293 Karar sayılı hükmün HMK 353(1)a-4-6 gereği KALDIRILMASINA; "Davanın yeniden görülmek üzere dosyanın kararı veren mahkemeye GÖNDERİLMESİNE …
 
 ## İstanbul BAM 14. HD 2020/248 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/577299600)
 
 Davalı tarafın tahkim itirazı, bu imzalanmayan taslağa değil, imzalandığı davalının kabulünde olan ve süresi dolan ancak süresinin uzadığı iddia edilen sözleşmeye dayanmaktadır. Davacı vekili, süresi dolan sözleşmenin de imzalı olmadığını, yetkili kişilerce imzalanmadığını ilk kez istinaf aşamasında ileri sürmüş olup bu iddia HMK'nın 357. maddesi uyarınca dinlenemez. Kaldı ki tahkim koşulu içeren sözleşmenin mutlaka ıslak imzalı olması zorunlu olmayıp 4686 sayılı MTK'nun 4. maddesinin 2. fıkrası uyarınca, "Yazılı şekil şartının yerine getirilmiş sayılması için, tahkim anlaşmasının taraflarca imzalanmış yazılı bir belgeye veya taraflar arasında teati edilen mektup, telgraf, teleks, faks gibi bir iletişim aracına veya elektronik ortama geçirilmiş olması ya da dava dilekçesinde yazılı bir tahkim anlaşmasının varlığının iddia edilmesine davalının verdiği cevap dilekçesinde itiraz edilmemiş olması gerekir". Somut olayda da davalının tahkim itirazına konu sözleşmenin sıhhatine yönelik bir itiraz davacı tarafından yapılmamış, sadece süresinin dolduğu, yeni bir sözleşme imzalanmadığı iddiası ileri sürülmüştür.
 Bu açıklamalara göre, davacının bu yönlere ilişkin istinaf nedenleri yerinde görülmemiştir. Bu durumda, yazılı sözleşmenin süresi dolmadan önce veya dolduğunda, taraflarca yenilenip yenilenmediği, yani özleşme süresinin uzatılıp uzatılmadığı, buna göre yazılı sözleşmedeki tahkim koşulunun eldeki davada uygulanıp uygulanmayacağının açıklığa kavuşturulması gerekir.

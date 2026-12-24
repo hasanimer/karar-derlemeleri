@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 3. HD 2025/4416 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1177113400)
+
 … VI. KARAR
 
 Açıklanan sebeplerle;
@@ -41,6 +43,8 @@ Uyuşmazlığa konu BAM Daire kararlarında uyuşmazlık, kira davalarında dava
 Bursa Bölge Adliye Mahkemesi 4. …
 
 ## Yargıtay 3. HD 2025/2823 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1158089100)
 
 … 05.04.2023 tarihli Resmi Gazete'de yayımlanan 7445 sayılı İcra ve İflas Kanunu İle Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun'un 37. maddesi ile değiştirilen 6325 sayılı Kanunun 18/B maddesi ile kiralanan taşınmazların 2004 sayılı Kanuna göre ilamsız icra yolu ile tahliyesine ilişkin hükümler hariç olmak üzere, kira ilişkisinden kaynaklanan uyuşmazlıklar bakımından 01.09.2023 tarihinden itibaren dava açılmadan önce arabulucuya başvurulmuş olması dava şartı olarak öngörülmüştür.
 

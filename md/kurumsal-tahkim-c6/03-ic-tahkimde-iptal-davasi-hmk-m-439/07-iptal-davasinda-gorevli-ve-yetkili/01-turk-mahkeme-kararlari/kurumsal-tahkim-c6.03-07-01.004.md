@@ -180,6 +180,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 3. HD 2026/301 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1198264900)
+
 Davalı vekili; hakem kurulu kararının tamamen hukuka aykırı olduğunun ve iptalinin gerektiğini, iptali için Ankara Bölge Adliye Mahkemesi 24. Hukuk Dairesinde 2025/3 E. sayılı davayı açtıklarını, cezai şart koşullarının oluşmadığını, adi ortaklık tarafından dava dışı Organize Sanayi Bölgesi Yönetim Kurulu aleyhine muarazanın giderilmesi ve tazminat davası ile sözleşmenin feshinden kaynaklanan alacakların tazmini davası açıldığını, bu davaların birleşerek Çorlu 3.
 
 …
@@ -193,6 +195,8 @@ Temyiz olunun Bölge Adliye Mahkemesi kararının 6100 sayılı Kanunun 370/1 ma
 
 ## Yargıtay 6. HD 2026/210 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207422400)
+
 Davalılar vekili cevap dilekçesinde; davanın reddini istemiştir.
 
 …
@@ -205,6 +209,8 @@ bozulmuştur.
 Davacılar vekilinin temyiz itirazlarının reddi ile usul ve yasaya uygun olan kararın ONANMASINA …
 
 ## Yargıtay 3. HD 2026/129 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1193824100)
 
 Davacı vekili; müvekkilinin davalı ...'i Ankara 4.
 
@@ -225,6 +231,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemele
 
 ## Yargıtay 4. HD 2025/13859 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1186696400)
+
 Davacı vekili dava dilekçesinde; Sigorta Tahkim Komisyonu nezdinde müvekkili aleyhine açılan tazminat davasının kabul edildiğini, bu karar kesinlik sınırı altında olduğundan temyiz edilemediğini ve icra dosyasına ihtirazi kayıtla ödeme yapıldığını belirterek hakem kararının iptaline karar verilmesini talep etmiştir.
 
 …
@@ -240,6 +248,8 @@ Bölge Adliye Mahkemesinin (İlk Derece Mahkemesi Sıfatıyla) yukarıda tarih v
 Davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 4. HD 2025/12509 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1191786300)
 
 Davacı vekili dava dilekçesinde; davacıya sigortalı araçta davalının yolcu olduğu sırada 02.09.2020 tarihinde sigortalı aracın karıştığı kaza sonucu davalının yaralanması nedeniyle Sigorta Tahkim Komisyonu'na başvurulduğunu, İtiraz Hakem Heyeti tarafından davalının sunduğu 25.06.2021 tarihli maluliyet raporunun usule uygun oluğu kabul edilerek davalının yaralanmadan kaynaklanan maddi tazminatının kesin olmak üzere kabul edildiğini, bu kararın hatalı olduğunu belirterek Sigorta Tahkim Komisyonu İtiraz Hakem Heyetinin 29.07.2023 tarihli ve 2023/İHK-29022 sayılı kararının iptalini talep etmiştir.
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2023/1185 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/984226400)
+
 Davalı vekili; taraflar arasında ilk olarak 01.06.2005 tarihinde distribütörlük sözleşmesinin imzalandığını, daha sonra 01.01.2007 tarihinde ilk sözleşmeyle son derece benzer hüküm ve koşullar içeren ikinci distribütörlük sözleşmesinin imzalandığını, son olarak 01.01.2008 tarihinde üçüncü distribütörlük sözleşmesinin imzalandığını, taraflar arasında bu tarihten sonra herhangi bir sözleşme imzalanmadığını ve ilişkinin 2008 tarihli sözleşmenin hüküm ve koşulları uyarınca devam ettiğini, tüm sözleşmelerde sözleşmenin Kore hukukuna tâbi olduğunun ve sözleşmeden ... uyuşmazlıkların Kore Ticari Tahkim Kurulunun Ticari Tahkim Kuralları uyarınca tahkim yoluyla çözüleceğinin hükme bağlandığını, geçerli tahkim şartı nedeniyle davanın reddi gerektiğini, öte yandan müvekkilinin sözleşmeden kaynaklı yükümlülüklerini yerine getirdiğini, davacının sözleşmeye aykırı tutum ve eylemlerinden dolayı müvekkili tarafından sözleşmenin haklı nedenle feshedildiğini ileri sürerek davanın reddini savunmuştur.
 
 …
@@ -29,6 +31,8 @@ Davalı vekili; taraflar arasında ilk olarak 01.06.2005 tarihinde distribütör
 Tahkim anlaşmasının varlığı, tarafların açık tahkim iradelerinin mevcut bulunmasına bağlıdır. Bu husus tahkim anlaşmasının esaslı unsurudur. Davanın hakemde görülmesi, istisnai bir dava yoludur. Kural, uyuşmazlığın görülmesi görevinin yetkili mahkemelere ait olmasıdır. Tarafların bu konuda açık iradeleri yoksa uyuşmazlığın hakemde görülmesi mümkün değildir. Somut davada davacının süresi sona eren 01.01.2008 tarihli sözleşmeden sonra taraflar arasındaki distribütörlük ilişkisi bağlamında ortaya çıkacak uyuşmazlıkların 01.01.2008 tarihli sözleşmedeki tahkim şartı bağlamında hakemde görülmesini kabul ettiğine dair açık bir iradesi yoktur. Açıklanan sebeplerle İlk Derece Mahkemesi’nce davalı ... Electronics Inc.’nin tahkim itirazının kabulü ile dava dilekçesinin görevsizlik nedeni ile reddine karar verilmesi ve karara yönelen istinaf isteminin de Bölge Adliye Mahkemesi’nce esastan reddi doğru değildir. Bu çerçevede dosya kapsamında tarafların diğer iddia ve savunmaları çerçevesinde değerlendirme yapılıp varılacak uygun sonuç dairesinde bir karar verilmesi için temyize konu Bölge Adliye Mahkemesi kararının bozulması gerekmiştir..."
 
 ## Yargıtay HGK 2023/1066 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/978424300)
 
 İstanbul 8.
 Asliye Ticaret Mahkemesinin 30.06.2016 tarihli ve 2014/762 Esas, 2016/572 Karar sayılı kararı ile; tahkim yargılamasında hakem heyetinin bağımsız bir bilirkişi atayıp onun sunacağı raporu esas almak yerine davacının (2) sayılı usul emri gereğince sunmuş olduğu 18.12.2008, 24.07.2009 ve 18.03.2010 tarihli üç değerlendirme raporunu şans eseri bağımsız bilirkişi raporu olarak değerlendirdiği, 19 Aralık 2013 (doğrusu 19.06.2013) tarihli hakem kararının davacı tarafından hazırlatılan ve başlangıçta ibrazını reddettiği ancak hakem heyetinin emri ve gizlilik kararı ile ibraz ettiği kimin tarafından hazırlandığı bilinmeyen ve ayrıca davalının görmesine izin verilmeyen bir rapora binaen verildiği, hakem kararına esas alınan değerleme raporunun hakemlerce atanmış bilirkişi raporu olmamasının, taraflarca yargılamaya sunulan uzman tanık raporu niteliği taşımamasının, sadece davacı tarafın kendi bünyesinde davadan önce hazırlanmış raporlar olmasının, raporu hazırlayan kişinin kimliğinin gizli tutulmasının, davalı tarafın şahsına açıklanmamasının ve değerlemeye esas alınan finansal modellerin de davalı tarafın şahsından gizlenmiş olmasının kamu düzeniyle alakalı olan aleniyet ilkesi ile adil
@@ -39,6 +43,8 @@ yargılanma hakkının bir cüzü olan hukuki dinlenilme hakkı ile ilgili husus
 Yukarıda (B) bendinde (§17-43) belirtilen gerekçeyle MTO hakem heyetinin 13.12.2012 tarihli kararına yönelik davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı 6217 sayılı Kanun’un 30 uncu maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu’na eklenen geçici 3 üncü maddesi atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 429 uncu maddesi gereğince BOZULMASINA oy çokluğuyla …
 
 ## Yargıtay HGK 2023/567 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/919425200)
 
 Davacı vekili asıl dava dilekçesinde; müvekkilinin arsa paylı bağımsız bölüm maliki olduğu ... ili, Konak ilçesi, Göztepe Mahallesinde bulunan 703 ada 17 parselde kayıtlı kat mülkiyetine tâbi apartman vasfındaki taşınmaza davalı ... belediyesi tarafından yol yapılmak suretiyle el atıldığını ileri sürerek fazlaya ilişkin hakları saklı kalmak koşuluyla 10.000,00 TL tazminatın dava tarihinden itibaren yasal faiziyle birlikte davalıdan tahsiline karar verilmesini talep etmiş, 04.03.2014 tarihli ıslah dilekçesi ile talebini 34.597,28 TL olarak ıslah etmiştir.
 
@@ -53,6 +59,8 @@ ekli krokide A ve B harfleri ile gösterilen toplam 131 m²'lik kısım yönünd
 Asıl ve birleşen dosyada davalı idare vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında gösterilen nedenlerle 6100 sayılı Hukuk Muhakemeleri Kanunu'nun Geçici 3 üncü maddesine göre uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 429 uncu maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2022/1021 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/794742700)
 
 Davacı vekili; davalı şirketin müvekkilinden para tahsil ettiğini ve bu paranın geri ödenmediğini, bunun üzerine müvekkili tarafından davalı şirket aleyhine açılan davada Biefeld Asliye Hukuk Mahkemesince müvekkili için 11.491,26Euro anapara ve 1.090,98Euro mahkeme dışı ihtar masraflarının 13.12.2005 tarihinden itibaren baz faiz oranında %5 puan fazlası ile birlikte müteselsil borçlu davalılar tarafından, 3.825,49Euro’nun 16.08.2007 tarihinden itibaren işlemek üzere baz faiz oranından %5 tutarında puan fazlası ile ödenmesine karar verildiğini, kararın 11.11.2013 tarihinde kesinleşerek apostil şerhi ile onandığını, anılan karar ile bu karara ilişkin verilen Almanya Hamm Yüksek Eyalet Mahkemesinin 1-34 U 134/15 sayılı kararının kesinleştiğini, Türkçe’ye çevirisinin T.C.
 
@@ -76,6 +84,8 @@ Davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının yukarı
 
 ## Yargıtay HGK 2022/943 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/790217800)
+
 Davacı vekili; müvekkili tarafından davalı aleyhine açılan alacak davasında Federal Almanya Cumhuriyeti Almanya Stuttgart Eyalet Mahkemesinin 8 O 30/14 sayılı kararı ile davalının 51.129,19Euro anaparayı 12.06.2014 tarihinden itibaren ve 2.994,04Euro tutarında ek meblağı 12.06.2014 tarihinden itibaren %5 faizle ödemesine hükmedildiğini, söz konusu kararın davalıya tebliğ edildiğini, yabancı mahkeme kararının temyiz edilmeyerek kesinleştiğini ileri sürerek Federal Almanya Cumhuriyeti Almanya Stuttgart Eyalet Mahkemesinin 8 O 30/14 numaralı dosyasında verilen kararın tenfizine karar verilmesini talep etmiştir.
 
 …
@@ -97,6 +107,8 @@ aykırılığından söz edilemeyeceği, davaya konu yabancı mahkeme kararını
 Davalı vekilinin temyiz itirazlarının kabulü ile direnme kararının yukarıda belirtilen nedenlerden dolayı 6100 sayılı Hukuk Muhakemeleri Kanunu’nun 371. maddesi gereğince usulden BOZULMASINA …
 
 ## Yargıtay HGK 2019/1394 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/579490500)
 
 Davalı vekili, davanın reddini istemiştir.
 
@@ -120,6 +132,8 @@ SONUÇ: Davalı vekilinin temyiz itirazlarının kabulü ile direnme kararının
 
 ## Yargıtay HGK 2016/819 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/232751600)
+
 Mahkemece, eldeki davanın özel kanunlarda sayılan asliye ticaret mahkemelerinin bakacağı dava ve işlerden olmadığı, bilakis asliye hukuk mahkemelerinin bakacağı davalardan olduğuna ilişkin MÖHUK’un 51. maddesinin amir hükmü bulunduğu, asliye ticaret mahkemeleri ile asliye hukuk mahkemelerinin arasındaki ilişkinin görev ilişkisi olup iş bu davaya bakmaya asliye hukuk mahkemelerinin görevli olduğu gerçekleriyle talep/dava dilekçesinin görev yönünden reddi ile mahkemenin görevsizliğine, HMK’nun 20. maddesinde öngörülen iki haftalık yasal süre içinde talep edilmesi halinde dosyanın görevli Konya Nöbetçi Asliye Hukuk Mahkemesine gönderilmesine karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
 
 Taraflar arasındaki uyuşmazlık ticari satım ilişkisinden kaynaklanmaktadır. Bu durumda tarafların tacir olmasına, uyuşmazlığın da ticari işten kaynaklanmasına göre davaya bakmakla görevli mahkeme Asliye Ticaret Mahkemesidir. Öte yandan, MÖHUK’un 51. maddesinde de yabancı hakem kararlarının tenfizi ve tanınması davalarında “asliye mahkemelerinin görevli olduğu belirtilmiş olup, Asliye Ticaret Mahkemesinin de bir asliye mahkemesi olduğu gözetilmeksizin yanılgılı değerlendirme ile yazılı şekilde hüküm kurulması doğru görülmemiştir...)
@@ -129,6 +143,8 @@ Taraflar arasındaki uyuşmazlık ticari satım ilişkisinden kaynaklanmaktadır
 kararında gösterilen nedenlerden dolayı BOZULMASINA …
 
 ## Yargıtay HGK 2007/554 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/76592000)
 
 İş sahibinin bu meblağı ödememesi üzerine yüklenici firma Ankara 26. İcra Müdürlüğünde 2001/7239 (yenilenmekle 2002/9898) esas sayılı dosya ile idare aleyhine 114.907.275.000 TL takip talebinde bulunmuştur. İş sahibi, bu takibe karşı Ankara 18. Asliye Hukuk Mahkemesinde menfi tespit ve alacak davası açmış ise de sözleşmedeki tahkim şartı nedeniyle dava usulden reddedilmiş ve karar 15. Hukuk Dairesi tarafından onanmıştır.
 
@@ -159,6 +175,8 @@ Milletlerarası tahkim kanununda bu konuda bir hüküm bulunmaktadır. Milletler
 
 ## Yargıtay 11. HD 2025/6277 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1181602500)
+
 Davacılar vekili dava dilekçesinde; müvekkilleri, davalı ve dava dışı kişiler arasında 12.01.2010 tarihli Hissedarlar Sözleşmesi imzalandığını, sözleşmenin 13. maddesi ile taraflar arasındaki uyuşmazlıklar bakımından tahkim şartı öngörüldüğünü, ... A.Ş. tarafından İsviçre'de bulunan ICC Milletlerarası Ticaret Odası Tahkim Divanı nezdinde müvekkilleri ve dava dışı kişiler aleyhine tahkim davası açıldığını, yargılama neticesinde ICC Tahkim Divanı'nca verilen 23.10.2018 tarihli kararın 686.b ve 687.h numaralı hükümlerinde ...
 
 …
@@ -177,6 +195,8 @@ VI. SONUÇ: Yukarda açıklanan nedenlerle, davalı vekilinin temyiz itirazları
 
 ## Yargıtay 11. HD 2024/4464 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1061054100)
+
 Davalı ... İnternational Film Müzik Bilgisayar Elektronik ve Dış Tic.
 
 …
@@ -188,6 +208,8 @@ Davalı ... İnternational Film Müzik Bilgisayar Elektronik ve Dış Tic.
 Davalı ... International Film Müzik Bilgisayar Elektronik ve Dış Tic. San. ve Tic. Ltd. Şti. vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 11. HD 2024/1088 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1018134100)
 
 Davacı vekili dava dilekçesinde; müvekkilinin Norveç Bayraklı Siem Pilot isimli römorkörün maliki ve donatanı olduğunu, römorkörün 31 Ekim 2016 tarihli LOF 2000 formunda düzenlenmiş olan kurtarma sözleşmesi tahtında Bolivya Bayraklı United Ocean adlı gemiye ve içindeki 3075 mt hurda ... eşyasına Akdenizde kurtarma hizmeti verdiğini, gemi ve eşyayı emniyete alarak kurtarma ücretine hak kazandığını, kurtarma sözleşmesinde ihtilaflar için Lloyds’s Standart Kurtarma ve Tahkim Kurallarının uygulanarak Londra'da tahkim yoluyla çözüleceğinin kabul edildiğini, davalı şirketin kurtarma hizmeti verilen gemide yüklü bulunan hurda ... emtiasının gönderileni ve maliki olduğunu, müvekkilinin geminin donatanı ile gemiye isabet eden kurtarma ücretleri ve masrafından dolayı haricen sulh olunduğunu, ancak davalı ile sulh olunamadığını, bu nedenle yüke ilişkin kurtarma ücreti alacağından dolayı Londra'da tahkim davası başlatıldığının davalıya bildirildiğini, ... ...
 
@@ -205,6 +227,8 @@ Sanayi A.Ş.'nin hak ve borçlarının davalı şirkete külli halefiyet yolu il
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 ... maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2023/6518 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/981191300)
 
 Davacı vekili dava dilekçesinde; taraflar arasında düzenlenen 29.08.2008 tarihli alım satım sözleşmesi uyarınca müvekkilinin davalıya dökme paletli buğday kepeği sattığını, 1.638.008,10 USD tutarlı faturanın 909.826,10 USD’lik kısmının ödenmediğini ayrıca 62.011,55 USD demuraj ve navlun masrafı doğduğunu, müvekkilinin sözleşmedeki atıf uyarınca Gafta Tahkim ve Temyiz Kuralları No: 125 uyarınca İngiltere’de tahkim yargılaması başlattığını, usulüne uygun bildirimlere rağmen davalının yargılamaya katılmadığını, Tahkimin 11.06.2010 tarihli kararıyla davalının 909.826,10 USD fatura alacağını, 62.011,55 USD demuraj ve navlun alacağını ayrıca hakem ücretleri ile tahkim masraflarını ödemesine karar verdiğini, kararın davalıya tebliğ edilmesinden sonra temyiz yoluna başvurulmadığından tahkim kararının kesinleştiğini ileri sürerek 11.06.2010 tarihli Hakem Kararının tenfizini talep etmiştir.
 

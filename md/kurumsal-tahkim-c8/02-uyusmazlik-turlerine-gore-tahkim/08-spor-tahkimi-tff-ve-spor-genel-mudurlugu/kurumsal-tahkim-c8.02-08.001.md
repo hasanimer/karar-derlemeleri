@@ -20,6 +20,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay İDDK 2023/1003 E., 2024/466 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1109049300)
+
 3289 sayılı Kanun'un Ek 9. maddesinde, Tahkim Kurulunun görev, yetki ve sorumluluklarının, çalışma usul ve esasları ile üyelere verilecek huzur ücretinin miktarının Gençlik ve Spor Bakanlığınca hazırlanan yönetmelikle belirleneceğinin kurala bağlandığı ve anılan Kanun hükmüne dayanılarak çıkartılan Spor Genel Müdürlüğü Tahkim Kurulu Yönetmeliği'nin "Kurulun görev ve yetkileri" başlıklı 5. maddesinin 2. fıkrasında, spor federasyonlarının organ ve kurullarının, sporun disiplinine ilişkin olarak ihtar, kınama, para cezası, küme düşürme, hak mahrumiyeti, ligden ihraç, tescil iptali, üyeliğin askıya alınması ve üyelikten ihraç gibi kararları ve sporun yönetilmesine yönelik statü, talimat ve benzeri hukuki düzenlemeleri, müsabakaların icrası, tatili, ertelenmesi gibi verdikleri tüm kararlarına karşı sadece zorunlu tahkim yoluna gidilebileceği düzenlemesine yer verildiğinin görüldüğü,
 
 …
@@ -27,6 +29,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 Dava konusu Yönetmelik'te ise, Tahkim Kurulunun görevleri arasında sporun yönetilmesine yönelik statü, talimat ve benzeri hukuki düzenlemelere yer verilmek suretiyle, Tahkim Kuruluna Yönetmeliğin dayanağı hükümlerde yer almayan yeni görevlerin verildiği anlaşılmaktadır.
 
 ## Danıştay İDDK 2022/2861 E., 2023/1379 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1020650600)
 
 Türkiye Cumhuriyeti Anayasası'nın ''Sporun geliştirilmesi ve tahkim'' başlıklı 59. maddesinin 3. fıkrası ile 5894 sayılı Türkiye Futbol Federasyonu Kuruluş ve Görevleri Hakkında Kanun'un ilgili maddelerinin değerlendirilmesinden; spor federasyonlarının spor faaliyetlerinin yönetimine ve disiplinine ilişkin kararlarına karşı ancak zorunlu tahkim yoluna başvurulabileceği, Tahkim Kurulu kararlarının kesin olduğu ve bu kararlara karşı yargı merciine başvurulamayacağı, bunun yanı sıra sporun yönetilmesine yönelik statü, talimat ve benzeri hukuki düzenlemelere karşı sadece zorunlu tahkim yoluna gidilebileceği anlaşıldığından, Türkiye Futbol Federasyonu Yönetim Kurulu kararı ile yürürlüğe giren dava konusu Talimatın bir kısım maddelerinin iptali isteminden kaynaklanan uyuşmazlığın görüm ve çözümü görevinin Türkiye Futbol Federasyonu Tahkim Kuruluna ait olduğu sonucuna varıldığı; bu doğrultuda, 2577 sayılı Kanun'un 2. maddesinde sayılan idari davalara konu edilemeyeceği anlaşılan dava konusu Talimatın idari yargı mercilerince incelenmesine hukuki olanak bulunmadığı,
 
@@ -36,6 +40,8 @@ Türkiye Cumhuriyeti Anayasası'nın ''Sporun geliştirilmesi ve tahkim'' başl�
 
 ## Danıştay 10. D. 2024/2688 E., 2024/2682 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1082593900)
+
 26/04/2022 tarihli ve 31821 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 7405 sayılı Spor Kulüpleri ve Spor Federasyonları Kanunu'nun 1. maddesinin 1. fıkrasında, Kanunun amacının, spor kulüpleri, spor anonim şirketleri ve spor federasyonlarının kuruluşu, organları, üst kuruluş oluşturmaları, gelir ve giderleri, bütçe ve harcama esasları, görev, yetki ve sorumlulukları, denetimleri, bunlara yapılacak her türlü yardımın şekil ve şartları ile bunlara ilişkin diğer hususlara dair usul ve esasları düzenlemek olduğu belirtilmiş; 2. maddesinin 1. fıkrasının (n) bendinde, "spor federasyonu", spor dalı ile ilgili faaliyetleri yürütmek üzere kanunla veya Cumhurbaşkanlığı kararnamesiyle kurulan, organları seçimle gelen ve idari ve mali özerkliğe sahip federasyonları şeklinde tanımlanmış; 26. maddesinde, spor dalı ile ilgili faaliyetleri yürütmek üzere kanunla veya Cumhurbaşkanlığı kararnamesiyle spor federasyonlarının kurulacağı ve kanun veya Cumhurbaşkanlığı kararnamesinin Resmî Gazete’de yayımlanmasıyla tüzel kişilik kazanacakları; 27. maddesinde, federasyon genel kurulunun iptalinin asliye hukuk mahkemesinden istenebileceği; 38. maddesinde, spor federasyonlarının görev ve
 yetkilerinin; spor dalı ile ilgili faaliyetleri ulusal ve uluslararası kurallara göre yürütmek, spor dalının gelişmesini, her yaş grubunda yapılmasını ve ülke genelinde yaygınlaşmasını sağlamak, ulusal ve uluslararası düzeyde performans sporcusu yetiştirmek amacıyla Bakanlıkla koordineli bir şekilde altyapıya yönelik olarak gerekli çalışmaları yürütmek, sporcu sağlığı ile ilgili konularda gerekli önlemleri almak, spor federasyonunu teşkilatlandırmak, spor federasyonunu uluslararası faaliyetlerde temsil etmek, Tahkim Kurulu kararlarını uygulamak, yıllık ve dört yıllık stratejik plan hazırlamak, Bakanlık bilişim sistemlerini kullanmak, kendisine bağlı spor dallarında spor kulüpleri ve spor anonim şirketlerini sportif yönden denetlemek ve Yönetmelikle belirlenen diğer görevleri yapmak olduğu; geçici 1. maddesinin 7. fıkrasında, bu Kanunun yürürlüğe girdiği tarihte 3289 sayılı Kanun uyarınca kurulan bağlı ve bağımsız spor federasyonlarının, bu Kanuna göre kurulmuş spor federasyonu olarak kabul edileceği, diğer kanunlarda bağlı ve bağımsız spor federasyonlarına yapılan atıfların spor federasyonlarına yapılmış sayılacağı düzenlenmiş;
 3289 sayılı Spor Genel Müdürlüğünün Teşkilat ve Görevleri Hakkında Kanun'un geçici 11. maddesinde ise, bu maddenin yürürlüğe girdiği tarihte 3289 sayılı Kanun'un Ek 9. maddesine göre özerk olan spor federasyonlarının, bu Yasaya göre kurulmuş bağımsız spor federasyonu olarak kabul edileceği öngörülmüştür.
@@ -43,6 +49,8 @@ yetkilerinin; spor dalı ile ilgili faaliyetleri ulusal ve uluslararası kuralla
 Yine 3289 sayılı Kanun'un Ek 9. maddesinde, Spor Genel Müdürlüğü bünyesinde "Tahkim Kurulu" adı altında bir itiraz merci teşekkül ettirilmiş olup; kurulun görev ve yetkileri aynı maddede tahdiden sayılmıştır. Yasa hükmünde, "Tahkim Kurulu, federasyon ile kulüpler, sporcular, hakemler, teknik direktör ve antrenörler; kulüpler ile teknik direktörler, antrenörler ve sporcular; kulüpler ile kulüpler arasında çıkacak ihtilaflarla, federasyonlarca verilecek kararlar ile disiplin veya ceza kurulu kararlarını, ilgililerin itirazı üzerine inceleyerek sonuçlandırır. Tahkim Kurulu; itiraz üzerine Genel Müdürlük ile federasyonlar ve federasyonların birbirleri arasında çıkacak ihtilafları inceleyerek sonuçlandırır." denilmektedir.
 
 ## Danıştay 10. D. 2024/90 E., 2024/29 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1073091300)
 
 Yine 3289 sayılı Kanun'un Ek 9. maddesinde, Spor Genel Müdürlüğü bünyesinde "Tahkim Kurulu" adı altında bir itiraz merci teşekkül ettirilmiş olup; kurulun görev ve yetkileri aynı maddede tahdiden sayılmıştır. Kanun hükmünde, "Tahkim Kurulu, federasyon ile kulüpler, sporcular, hakemler, teknik direktör ve antrenörler; kulüpler ile teknik direktörler, antrenörler ve sporcular; kulüpler ile kulüpler arasında çıkacak ihtilaflarla, federasyonlarca verilecek kararlar ile disiplin veya ceza kurulu kararlarını, ilgililerin itirazı üzerine inceleyerek sonuçlandırır. Tahkim Kurulu; itiraz üzerine Genel Müdürlük ile federasyonlar ve federasyonların birbirleri arasında çıkacak ihtilafları inceleyerek sonuçlandırır." denilmektedir.
 
@@ -52,6 +60,8 @@ Bu durumda, davacı tarafından öncelikle, işbu davada iptal istemine konu dü
 
 ## Danıştay 10. D. 2023/742 E., 2023/7804 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1043855500)
+
 5894 sayılı Türkiye Futbol Federasyonu Kuruluş ve Görevleri Hakkında Kanun'un 1. maddesinde, "Bu Kanunun amacı; her türlü futbol faaliyetlerini millî ve milletlerarası kurallara göre yürütmek, teşkilâtlandırmak, geliştirmek ve Türkiye'yi futbol konusunda yurt içinde ve yurt dışında temsil etmek üzere, özel hukuk hükümlerine tabi, tüzel kişiliğe sahip, özerk Türkiye Futbol Federasyonunun (TFF) kurulması, teşkilât, görev ve yetkilerine ait esas ve usulleri düzenlemektir." hükmüne; 2. maddesinin 1. fıkrasının (j) bendinde, "Talimat: Türkiye Futbol Federasyonu Statüsü ve söz konusu Statünün çizdiği çerçevede Yönetim Kurulu tarafından yapılan düzenlemeyi ifade eder." hükmüne; 6. maddesinde, "Tahkim Kurulu, bu Kanun uyarınca bağımsız ve tarafsız bir zorunlu tahkim mercii olup TFF'nin en üst hukuk kuruludur ve TFF Statüsü ve ilgili talimatlarda belirtilen nitelikteki uyuşmazlıklar ile ilgili nihai karar merciidir." hükmüne; 18. maddesinin 1. fıkrasında, "Bu Kanuna dayanılarak çıkarılacak TFF talimatları, düzenlemeleri ile bunlara ilişkin uygulamalar aleyhine, ancak Tahkim Kurulu nezdinde itirazda bulunulabilir." hükmüne yer verilmiştir.
 
 …
@@ -59,6 +69,8 @@ Bu durumda, davacı tarafından öncelikle, işbu davada iptal istemine konu dü
 Yukarıda yer verilen hükümlerin değerlendirilmesinden; spor federasyonlarının spor faaliyetlerinin yönetimine ve disiplinine ilişkin hem bireysel hem düzenleyici (statü, talimat vb) nitelikteki kararlarına karşı ancak zorunlu tahkim yoluna başvurulabileceği, Tahkim Kurulu kararlarının kesin olduğu ve bu kararlara karşı yargı merciine başvurulamayacağı anlaşıldığından, Türkiye Futbol Federasyonu Yönetim Kurulu kararı ile yürürlüğe giren dava konusu Talimatın bir kısım maddelerinin iptali isteminden kaynaklanan uyuşmazlığın görüm ve çözümü görevinin Türkiye Futbol Federasyonu Tahkim Kuruluna ait olduğu sonucuna varılmıştır.
 
 ## Danıştay 10. D. 2018/3904 E., 2022/4111 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/886156400)
 
 3289 sayılı Gençlik ve Spor Hizmetleri Kanunu'nun dava konusu işlem tarihi itibariyle yürürlükte olan haliyle “Bağımsız spor federasyonları” başlıklı Ek 9. maddesinin 7. fıkrasında, "Tahkim Kurulu, federasyon ile kulüpler, sporcular, hakemler, teknik direktör ve antrenörler; kulüpler ile teknik direktörler, antrenörler ve sporcular; kulüpler ile kulüpler arasında çıkacak ihtilaflarla, federasyonlarca verilecek kararlar ile disiplin veya ceza kurulu kararlarını, ilgililerin itirazı üzerine inceleyerek sonuçlandırır. Tahkim Kurulu; itiraz üzerine Gençlik ve Spor Bakanlığı ile federasyonlar ve federasyonların birbirleri arasında çıkacak ihtilafları inceleyerek sonuçlandırır.", 12. fıkrasında ise, "Tahkim Kurulunun görev, yetki ve sorumlulukları, çalışma usûl ve esasları ile üyelere verilecek huzur ücretinin miktarı Gençlik ve Spor Bakanlığınca hazırlanan yönetmelikle belirlenir." hükmü yer almıştır.
 
@@ -71,6 +83,8 @@ Yukarıda yer verilen hükümlerin değerlendirilmesinden; spor federasyonların
 Bu nedenle, dava konusu düzenlemenin iptaline karar verilmesi gerektiği oyu ile Daire kararına katılmıyorum.
 
 ## Danıştay 10. D. 2018/447 E., 2022/1026 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/809794500)
 
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesinin ... tarih ve E:..., K:.... sayılı kararıyla; davanın görev yönünden reddine karar verilmiştir.
 
@@ -88,6 +102,8 @@ Bu nedenle, dava konusu düzenlemenin iptaline karar verilmesi gerektiği oyu il
 
 ## Danıştay 10. D. 2019/12144 E., 2021/25 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/670341700)
+
 İlk Derece Mahkemesi kararının özeti: … İdare Mahkemesinin … tarih ve E: …, K: …sayılı kararında, … Federasyonu (eski) başkanı olan davacı hakkında tesis edilen dava konusu işlemin iptali istemiyle açılan davanın görüm ve çözümünde Tahkim Kurulu'nun görevli olduğu gerekçesiyle davanın görev yönünden reddine karar verilmiştir.
 
 …
@@ -104,6 +120,8 @@ Dava dosyasının incelenmesinden; dava konusu işlem tarihi itibarıyla Sualtı
 
 ## Danıştay 10. D. 2014/4690 E., 2015/5750 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/135949600)
+
 İstemin_Özeti : Türkiye Karate Federasyonu nezdinde lisanslı olarak spor faaliyetinde bulunan davacı tarafından, 2001-2011 yılları arasında katılmış olduğu spor müsabakalarında elde ettiği başarılar gözetilerek "Spor Hizmet ve Faaliyetlerinde Üstün Başarı Gösterenlerin Ödüllendirilmesi Hakkında Yönetmelik" gereğince ödüllendirilmesi istemiyle Türkiye Karate Federasyonuna yapılan başvurunun reddine ilişkin Yönetim Kurulu Kararına yapılan itirazın reddine dair Tahkim Kurulunun ... tarih ve ... sayılı kararı ile, Spor Genel Müdürlüğüne yapılan başvurunun reddine ilişkin ... tarih ve ... sayılı işlemin iptali istemiyle açılan davada;
 Anayasa'nın 59. maddesi ile 3289 sayılı Kanun'un Ek 9. maddesi uyarınca spor federasyonlarınca verilen kararlara karşı tahkim yoluna başvuru öngörüldüğü, ancak, Tahkim Kurulu tarafından verilen kararların kesin olduğu anlaşıldığından, davanın, Tahkim Kurulu'nun ... tarih ve ... sayılı kararına ilişkin kısmının da esasının incelenmesine hukuken olanak bulunmadığı; davacı tarafından, dava konusu istemle Spor Genel Müdürlüğüne başvuruda bulunulduğu 27/9/2011 tarihli dilekçesine cevap verilmemesi üzerine, 60. gün olan 26/11/2011 tarihinde zımni ret süresinin olduğu, bu tarihten itibaren 60 gün içerisinde (25/1/2012 tarihi mesai saati bitimine kadar) bu işlemin iptali istemiyle dava açılması gerekirken, 2/7/2012 tarihinde (E:... sayılı dosyada) açılan bu davanın, Spor Genel Müdürlüğünün ... tarih ve ... sayılı işlemine ilişkin kısmı yönünden ise süre aşımı nedeniyle esasının incelenmesine olanak bulunmadığı gerekçesiyle davanın, Tahkim Kurulunun ... tarih ve ... sayılı kararına ilişkin kısmı yönünden incelenmeksizin reddi, Spor Genel Müdürlüğünün ... tarih ve ... sayılı işlemine ilişkin kısmı yönünden ise süre aşımı nedeniyle reddi yolunda verilen ... 14.
 İdare Mahkemesinin ... tarih ve ... sayılı kararının; hukuka aykırı olduğu ileri sürülerek 2577 sayılı Kanun'un 49. maddesi uyarınca temyizen incelenerek bozulmasına karar verilmesi istenilmektedir.
@@ -113,6 +131,8 @@ Anayasa'nın 59. maddesi ile 3289 sayılı Kanun'un Ek 9. maddesi uyarınca spor
 Temyizen incelenen karar usul ve hukuka uygun olup, dilekçede ileri sürülen temyiz nedenleri kararın bozulmasını gerektirecek nitelikte görülmediğinden, temyiz isteminin reddi ile ... 14. İdare Mahkemesinin ... tarih ve ... sayılı kararının ONANMASINA 10/12/2015 tarihinde oybirliğiyle karar verildi.
 
 ## Yargıtay HGK 2022/1222 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/847945900)
 
 4\. Davacı vekili dava dilekçesinde; müvekkilinin, davalı federasyon üyelerinden “... ... Spor Kulübü” üyesi olduğunu, davalı federasyonun 14.09.2014 tarihinde gerçekleştirilen 3.
 
@@ -135,6 +155,8 @@ Mahkemece 05.04.2014 tarihli Genel Kurul sürecini başlatan karar tarihi esas a
 
 ## Yargıtay HGK 2009/280 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/76813800)
+
 Davalı, davanın reddini dilemiştir.
 
 Mahkemece, Türkiye futbol federasyonu tahkim kurulunun görevli olduğu gerekçesiyle görev yönünden davanın reddine karar verilmiş; hüküm, davacı tarafından temyiz edilmiştir.
@@ -152,6 +174,8 @@ Mahkeme, uyuşmazlığın çözüm merciinin adli yargı değil, TFF Tahkim Kuru
 SONUÇ: Davacı vekilinin temyiz itirazlarının reddi ile, direnme kararının yukarıda açıklanan nedenlerle ONANMASINA gerekli temyiz ilam harcı peşin alınmış olduğundan başkaca harç alınmasına mahal olmadığına 24.06.2009 gününde oybirliği ile karar verildi.
 
 ## Yargıtay 8. HD 2024/1086 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1053311400)
 
 Davalı vekili cevap dilekçesi, duruşma ve aşamalardaki beyanlarında; dava dilekçesindeki iddia ve talebin hukuka uygun olmadığını, Ana Statünün 9 uncu maddesinin 2. fıkrasının halen yürürlükte olduğunu, bu Ana Statü federasyonlarının genel kurullarında tüm delegelerin onayı ile kabul edildiğini beyan ederek davanın reddini savunmuştur.
 
@@ -172,6 +196,8 @@ Danıştay tarafından yönetmeliğin ilgili maddesinin kısmen iptali Ana Stat�
 
 ## Yargıtay 18. HD 2015/12174 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/189301700)
+
 Davacı vekili dava dilekçesinde; ... tarafından yayımlanan Plates Eğitmenliği Talimatının usul ve yasaya aykırı olması nedeniyle talimatnamenin iptaline, bu talimat uyarınca verilen plates sertifikalarının iptaline ve eğitim seminerlerinin durdurulmasına karar verilmesini istemiştir. Mahkemece, 3289 sayılı Yasanın Ek 9. maddesi uyarınca federasyonlar arasındaki uyuşmazlıkların çözümü için öncelikle Tahkim yoluna başvurulması gerektiğinden bahisle davanın usulden reddine karar verilmiştir.
 
 Olayları açıklamak taraflara, hukuki niteleme ise hakime aittir. 3289 sayılı ...nün Teşkilat ve Görevleri Hakkında Kanun'un "Bağımsız Spor Federasyonları" başlıklı Ek 9. maddesinde; spor dalı ile ilgili faaliyetleri ulusal ve uluslararası kurallara göre yürütmek, gelişmesini sağlamak, sporcu sağlığı ile ilgili konularda gerekli önlemleri almak, teşkilatlandırmak, federasyonu uluslararası faaliyetlerde temsil etmek ve Tahkim Kurulu kararlarını uygulamakla görevli ve yetkili, özel hukuk hükümlerine tabi bağımsız spor federasyonları kurulacağı, genel kurulun federasyonun en üst organı olduğu, genel kurulun toplanması ile ilgili her türlü işlemlerin yönetim kurulunca yürütüleceği, genel kurulun iptalinin asliye hukuk mahkemesinden istenebileceği, Tahkim Kurulu'nun federasyonların birbirleri arasında çıkacak ihtilafları inceleyerek sonuçlandıracağı hükme bağlanmıştır.
@@ -181,6 +207,8 @@ Olayları açıklamak taraflara, hukuki niteleme ise hakime aittir. 3289 sayıl�
 Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA
 
 ## Yargıtay 18. HD 2015/11518 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/403635300)
 
 Davacı vekili dava dilekçesinde; davacının, davalı federasyon tarafından Atletizm Milli Takımına çağrıldığını, gerek ..., gerekse ...'taki antremanlarda sakatlandığını, ... ülkesinde düzenlenen müsabakalarda sakat olmasına rağmen teknik heyetin ısrarıyla 26.03.2012 tarihindeki yarışa sokulduğunu, yarış esnasında yere yığıldığını, ilk müdahale sonrasında ...'ya gönderildiğini, burada ameliyat edildiğini, tendonunun koptuğunun belirlendiğini, bu durumun teknik heyetin ihmali sonucu oluştuğunu, davacının spor hayatının bitme noktasına geldiğini, bundan davacının olumsuz etkilendiğini ileri sürerek fazlaya dair haklarını saklı tutarak 10.000 TL maddi, 100.000 TL manevi tazminatın faiziyle birlikte davalıdan tahsiline karar verilmesini istemiştir. Mahkemece, ileri sürülen talepler yönünden Tahkim Kurulu görevli olduğu gerekçesiyle davanın reddine karar verilmiştir.
 

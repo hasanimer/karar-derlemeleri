@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 16. HD 2023/1132 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/918595900)
+
 DAVA: Davacı vekili dava dilekçesinde özetle; davalı ...
 Hollanda şirketi ile müvekkili ... arasında 18.09.2019 tarihli Franchise Sözleşmesinin imzalandığını, bu sözleşme gereğince müvekkilinin sözleşmede belirtilen ödemeler karşılığında davalının ... markası altında sandviç, pizza ve salataların arzını kapsayan restoranların kurulumunu ve işletilmesi için sisteme dahil edildiğini, sözleşme süresinin 20 yıl olarak öngörüldüğünü, müvekkilinin sözleşmede öngörülen süre içinde davalıya ait marka altında tüm gerekleri yerine getirerek restoranı işletmeye başladığı ve bu süreçte her türlü edimlerini eksiksiz yerine getirmiş olmasına karşılık, davalı tarafça haksız ve hatta sözleşmede öngörülen usule aykırı bir biçimde sözleşmenin feshi yoluna gidildiğini, davacı müvekkilinin, 20 yıllık bir sözleşme imzaladığı ve bu nedenle franchise ödemesinde bulunduğunu, ancak davalının haksız feshi nedeniyle 18.09.2019 tarihinde imzalanan ve hüküm sonuç doğuran sözleşmenin 18.09.2039 yılına kadar geçerli olduğunu, bu nedenle davalı tarafın sözleşmeyi haksız fesih tarihi olan 15.10.2021 tarihinden 18.09.2039 tarihine kadar oluşan her türlü zararın karşılanmasının usul ve yasal bir bir zorunluluk olduğunu, davacının bu çerçevede her yıl elde ettiği karın
 sözleşmenin kalan süresine göre hesap edilerek tazminat olarak ödenmesine hükmedilmesinin gerektiğini, fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik 1.000,00 TL Yoksun Kalınan Kar Tazminatı (HMK 107. maddesi uyarınca Belirsiz Alacak) ile 1.000,00 TL Fiili Zarar Tazminatı (HMK 107. maddesi uyarınca Belirsiz Alacak) alacaklarının akdin feshi tarihinden itibaren en yüksek reeskont faizi ile birlikte davalıdan tahsiline, yargılama giderleri ile vekalet ücretinin de davalı tarafa yükletilmesine karar verilmesini arz ve talep etmiştir.
@@ -50,6 +52,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle;1-Davacı vekilinin istinaf talebinin 
 
 ## Ankara BAM 22. HD 2023/320 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/877023500)
+
 Davalı vekili cevap dilekçesinde özetle; taraflar arasında imzalanan ve yenilenmediği sürece 01/01/2015-31/12/2017 tarihine kadar geçerli olacağı kararlaştırılan dağıtım sözleşmesinin 23.7. maddesindeki tahkim düzenlemesi gereğince mahkemenin yetkisiz olduğunu savunarak davanın reddine karar verilmesini istemiştir.
 
 …
@@ -65,6 +69,8 @@ Davacı vekili istinaf başvuru dilekçesinde özetle; sözleşmedeki yetki şar
 Tahkim sözleşmesi, tarafların iradesine tabi olan uyuşmazlıklar için mümkündür (6100 sayılı HMK m. 408/I). Başka bir deyişle, tarafların dava konusu üzerinde kabul veya sulh yolu ile serbestçe tasarruf edemeyecekleri hallerde, tahkim mümkün değildir. Örneğin, boşanma ve ayrılık davaları, iflas davaları ve çekişmesiz yargı işleri için tahkim sözleşmesi yapılamaz. Aynı şekilde taşınmaz mallar üzerindeki ayni haklardan veya iki tarafın iradelerine tabi olmayan işlerden kaynaklanan uyuşmazlıklar tahkimin konusu olamaz (HMK m. 408/I).
 
 ## İstanbul BAM 12. HD 2022/1830 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/847352100)
 
 İLK DERECE MAHKEMESİ KARARI: Mahkemece, davalılar tarafından hakem kararının iptali için açılan davada İstanbul BAM. 14.
 
@@ -83,6 +89,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle: Davalılar vekilinin istinaf başvurus
 
 ## İstanbul BAM 15. HD 2022/1661 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/823064800)
+
 Davacı iş sahibi tarafından, davalı yüklenici aleyhine işin eksik bırakıldığı ve dava dışı 3.kişiye tamamlatıldığı gerekçesi ile davalı yüklenici şirkete yapılan 50.000,00 TL fazla ödemenin ve 18.560,00 TL zararın tahsili talebine ilişkin açılan davada; davalı tarafça yazılı sözleşme kabul edilmeyerek, sözlü anlaşma yapıldığı, iş bedelinin ödenmemesi nedeniyle sözlü sözleşmenin feshedildiği belirtilerek tahkim itirazında bulunulmuştur. Mahkemece yazılı sözleşme kabul edilerek, tahkim şartının geçersiz olduğu, davalı tarafından işin bitirilmediği, eksik bırakıldığı, davacı tarafın alacak talebinde haklı olduğu, gerekçesi ile davanın kabulüne dair verilen karara karşı davalı tarafça istinaf yoluna başvurulmuştur. 6100 sayılı HMK m. 408/I maddesi gereği, tahkim sözleşmesi, tarafların iradesine tabi olan uyuşmazlıklar için mümkün olup; tahkim yoluna gidilebilmesi için tarafların tahkim sözleşmesi yapmaları ya da düzenledikleri sözleşmede tahkim şartına yer vermeleri gerekir. Tahkim anlaşması veya tahkim şartındaki uyuşmazlığın hakem veya hakemler kurulunca çözümlenmesine ilişkin irade beyan ve açıklaması tahkim şartı sözleşmesinin temel unsurudur. (HMK m. 412).
 Dairemiz kararları ve yerleşik Yargıtay içtihatlarına göre, geçerli bir tahkim şartının varlığı veya tahkim anlaşmasının geçerli sayılabilmesi için uyuşmazlığın kesin olarak hakemde çözüleceğinin kararlaştırmış olması gerektiği, kesin iradeyi ortadan kaldıran ya da zayıflatan kayıtların tahkim sözleşmesi veya şartını geçersiz-hükümsüz kılacağı kabul edilmektedir. Taraflar, sözleşmeden kaynaklanan uyuşmazlıkların tümünün tahkim yoluyla çözülebileceğini kararlaştırabilecekleri gibi sadece bir bölümünün tahkim yoluyla çözülebileceğini de kararlaştırabilirler. Geçerli bir tahkim sözleşmesinin konusunu oluşturan uyuşmazlığın çözümü için mahkemede dava açılmışsa, karşı taraf tahkim ilk itirazında bulunabilir. Bu durumda tahkim sözleşmesi hükümsüz, tesirsiz veya uygulanması imkânsız değil ise mahkeme tahkim itirazını kabul eder ve davayı usulden reddeder. (HMK m.
 
@@ -94,6 +102,8 @@ Noterliği'nin 23.05.2016 tarih ve ... yevmiye sayılı ihtarnamesinde, ihtarnam
 A)1-Davalı vekilinin istinaf talebinin KABULÜNE, 2-İstanbul Anadolu 8. Asliye Ticaret Mahkemesi'nin 09/07/2019 tarih ve 2016/809 Esas, 2019/746 Karar sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 14. HD 2022/1373 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/828224700)
 
 Somut olayda taraflar, bu sözleşmeyle ve şirketle ilgili olarak ortaya çıkacak uyuşmazlıkların arabuluculuk yoluyla çözülmemesi halinde tahkim yoluyla çözüleceğine dair açık ve kesin iradelerini ortaya koymuşlardır. Tahkim sözleşmesi, bu bakımdan da geçerlidir. Üçüncü olarak; tahkim sözleşmesinin konusu, tahkime elverişli her türlü hukuki uyuşmazlıklardır. Uyuşmazlığın sözleşmeden, haksız fiilden, sebepsiz zenginleşmeden ya da kanundan doğmuş olmasının bir önemi yoktur. Hangi konuların tahkime elverişli olduğu HMK'nın 408. maddesinde düzenlenmiştir. Madde hükmüne göre, taşınmaz mallar üzerindeki ayni haklardan veya iki tarafın iradelerine tabi olmayan işlerden kaynaklanan uyuşmazlıklar tahkime elverişli değildir. Bu hüküm, MTK'nın 1. maddesinin 4. fıkrasında, "Bu Kanun, Türkiye’de bulunan taşınmaz mallar üzerindeki aynî haklara ilişkin uyuşmazlıklar ile iki tarafın iradelerine tâbi olmayan uyuşmazlıklarda uygulanmaz" şeklinde tekrarlanmıştır.
 Bu yasal düzenlemelere ve öğretideki kabule göre, tarafların üzerinde serbestçe tasarruf edebilecekleri uyuşmazlıklar, tahkime elverişlidir (KURU, Baki, İstinaf Sistemine Göre Yazılmış Medenî Usul Hukuku, Legal Yayınevi, İstanbul, 2016, s.934). Özellikle tarafların üzerinde sulh olabilecekleri uyuşmazlıklar taraf iradesine tabi uyuşmazlıklardır (Hakan PEKCANITEZ/ Muhammet ÖZEKES/ Mine AKKAN/ Hülya TAŞ KORKMAZ, Pekcanıtez Usul- Medeni Usul Hukuku, C:III, 15.Basım, İstanbul 2017, s.2632). Maddi hukuktaki tasarruf yetkisi, usul hukukunda tasarruf ilkesi olarak karşımıza çıkar. Tasarruf ilkesi, tarafların dava konusuna etki edebilmelerini ifade eder. Daha somut ifadesiyle; davanın ancak taraflarca açılacağı, davanın konusunun davacı tarafından belirleneceği, feragat, kabul ve sulh gibi işlemlerle dava konusu ve yargılama üzerinde tasarrufun mümkün olduğu, davanın geri alınabileceği gibi hususlar tasarruf ilkesinin görünümleridir. Tahkime elverişlilik, sözleşme özgürlüğünün sınırlarına tabidir. Bu konudaki özgürlüğün sınırları kanunla belirlenir.
@@ -109,6 +119,8 @@ Türk tahkim hukuku da bu çaba doğrultusunda, çağdaş tahkimin tüm uluslara
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1-HMK'nın 353/1.b.1 maddesi uyarınca, davacı vekilinin istinaf başvurusunun esastan reddine …
 
 ## İstanbul BAM 44. HD 2021/1473 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/706739200)
 
 Taraflar arasındaki emlak alım satımına aracılık alt imtiyaz franchise sözleşmesinden kaynaklanan ihtilafın hakem usulüyle çözüleceğinin sözleşmenin 8. maddesinde kayıtsız şartsız kararlaştırılarak tahkim şartına yer verildiği, tahkim ilk itirazının yasal cevap süresi içerisinde ileri sürüldüğü, tahkim şartının tarafların iradeleri ile oluşturulduğu gözetildiğinde geçerli olduğu, aksine dair bilgi ve belge bulunmadığı gibi davacının tahkimin geçerli olmadığına yönelik iddiasının soyut kaldığı ve dürüstlük kuralı gereğince dinlenemeyeceğinden, davalının tahkim ilk itirazının kabulüne, davanın 6100 Sayılı HMK'nun 413/1. fıkrası uyarınca usulden reddine karar verilmiştir. Taraflar arasındaki Franchise sözleşmesinin Anlaşmazlıkların Çözümü Ve Delil Anlaşması başlıklı MADDE 8 de; "a-)İşbu Franchising ilişkisinden dolayı doğabilecek herhangi bir ihtilafta, taraflar ihtilafı TAHKİM yolu ile halletmeyi kabul ederler. Taraflar ...'ın tayin ettiği biri avukat 3 kişilik Hakem Heyeti'nin şikayet veya uyuşmazlıklar hakkında karar vermesi yolunda mutabakata varmışlardır.
 Taraflar bu Hakem Heyeti'nin verdiği kararların bağlayıcı olduğunu, kararlara uymayı kabul ve taahhüt ederler. b-) ..., ...'ın ticari defter, kayıt ve yazışmalarını, Cari Hesap Ekstrelerini hakem önünde, Mahkemede ve İcra Dairelerinde tek taraflı delil olarak kullanılmasını, kendisinin bunların dışında delil sunmayacağını peşinen kabul eder. İşbu Franchising Sözleşmesi 06/11/2009 gününde 2 nüsha olarak İstanbul'da hazırlanarak imza altına alınmıştır" hükümlerini ihtiva etmektedir. Davacı vekilinin istinaf sebebi; sözleşmedeki tahkim şartının ahlaka aykırı olup, TBK 27. maddesi uyarınca kesin hükümsüzlükle malul olduğundan, mahkemece geçerli kabul edilmesinin usul ve yasaya aykırı olduğuna ilişkindir. HMK 412. maddesinde; "Tahkim sözleşmesi, tarafların, sözleşme veya sözleşme dışı bir hukuki ilişkiden doğmuş veya doğabilecek uyuşmazlıkların tamamının veya bir kısmının çözümünün hakem veya hakem kuruluna bırakılması konusunda yaptıkları anlaşmadır. Tahkim sözleşmesi, taraflar arasındaki sözleşmenin bir şartı veya ayrı bir sözleşme şeklinde yapılabilir. Tahkim sözleşmesi yazılı şekilde yapılır.

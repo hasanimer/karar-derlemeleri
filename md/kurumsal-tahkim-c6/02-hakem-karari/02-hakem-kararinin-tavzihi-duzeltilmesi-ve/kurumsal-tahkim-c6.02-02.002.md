@@ -77,6 +77,8 @@ Davalı ... vekilinin temyiz itirazlarının reddiyle, temyiz olunan Bölge Adli
 
 ## Yargıtay 4. HD 2026/1666 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1198464300)
+
 Buna göre İtiraz Hakem Heyetince; davalı vekiline, davacı vekilinin feragat beyanı hakkında beyanda bulunması için süre verilmesi, davalı vekilinin taraflar arasındaki mutabakat sonucunda davalı lehine doğacak karşı vekalet ücretinden feragat edip etmediği hususlarının sorulması suretiyle, temyiz incelemesi aşamasında ortaya çıkan feragat hususunda İtiraz Hakem Heyetince ek karar verilmesi, davalı vekili tarafından karşı vekalet ücretinden feragat edilmediğinin anlaşılması halinde ise dosyanın Dairemize temyiz incelemesi yapılması için iade edilmesi gerekir.
 
 ## Yargıtay 6. HD 2026/1456 K.
@@ -100,6 +102,8 @@ Bölge Adliye Mahkemesinin (İlk Derece Mahkemesi sıfatıyla) yukarıda tarih v
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 370/1. maddesi hükmü uyarınca ONANMASINA …
 
 ## Yargıtay 4. HD 2026/1127 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194806100)
 
 Karara davalı vekili tarafından itiraz edilmesi üzerine, İtiraz Hakem Heyetince itirazın kabulü ile davanın reddine karar verilmiş, davacı vekili talebi üzerine 14.06.2025 tarihli İtiraz Hakem Heyeti ek kararı ile tavzih talebinin reddine karar verilmiştir.
 
@@ -133,6 +137,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemele
 
 ## Yargıtay 6. HD 2026/198 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207377300)
+
 Davacı vekili dava dilekçesinde; davacı kurum tarafından 26.05.2021 tarihinde imzalanan Gaziantep Atık Su Arıtma Tesisi İnşaatı .......... Arıtma Tesisi İnşaatı işinin ihalesinin davalı şirketin uhdesinde kaldığını, taraflar arasındaki sözleşmenin 24.4 hükmü uyarınca tahkim yerinin Gaziantep olduğunu, buna rağmen Ankara'dan hakem atamasının yapılmasının hukuka aykırı olduğunu, sözleşmenin 24.2 maddesi hükmü uyarınca 28 gün içerisinde karar verilmesi gerekirken, 7 ayda karar verildiğini, kararın taraflar arasındaki sözleşmeye, 4734 sayılı Yasaya ve kanunlara aykırı olarak verildiğini, fiyat uyarlama talebi ve hesaplamalarının hatalı yapıldığını belirterek, haksız ve hukuki mesnetten yoksun hakem kararının iptalini talep etmiştir.
 
 …
@@ -165,6 +171,8 @@ Davacı ... İdaresi vekili, davalılar ... ve arkadaşları vekili, davalılar 
 
 ## Yargıtay 4. HD 2025/17292 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204339800)
+
 Davacı vekili dava dilekçesinde; davalı ... tarafından düzenlenen İhtiyari Mali Sorumluluk Sigorta Poliçesi ile teminat altına alınan aracın 31.08.2021 tarihinde karıştığı trafik kazası sonucu davacı yana ait aracın hasarlandığını belirterek fazlaya dair hakları saklı kalarak 5.001,00 TL tazminatın ve 440,78 TL ekspertiz ücretinin davalıdan tahsilini talep etmiş, yargılama sırasında hasar bedeli talebini 70.089,92 TL'ye yükseltmiştir.
 
 …
@@ -180,6 +188,8 @@ Uyuşmazlık Hakem Heyetince, başvurunun kabulüne karar verilmiştir. Karara d
 Yukarıda (1) numaralı bentte açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile temyiz olunan İtiraz Hakem Heyeti kararının BOZULMASINA …
 
 ## Yargıtay 4. HD 2025/16393 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1206420600)
 
 Davacı vekili dava dilekçesinde; davacının eşi ...’ın uçak kabin memuru olduğunu, 08.08.2019 tarihinde ...’in sabah saatlerinde uçuş görevini tamamlayarak ...Havalimanına ulaşım hizmeti veren dava dışı ... A.Ş.’nin işlettiği otobüsle evine dönüşü sırasında otobüsün tek taraflı trafik kazasına karıştığını, ...’in otobüste yolcu konumunda olduğunu ve meydana gelen kazada vefat ettiğini, davaya konu otobüsün davalılardan ... nezdinde Zorunlu Mali Sorumluluk Sigortası (ZMSS) poliçesi, davalı ...Ş. nezdinde İhtiyari Mali Sorumluluk Sigortası (İMSS) poliçesi, davalı ...Ş. nezdinde ise Kasko ... Sigorta Poliçesi kapsamında İMSS teminatı bulunduğunu, davalılardan ...
 
@@ -198,6 +208,8 @@ Davacı vekili ve davalı ...Ş. vekilinin tüm temyiz itirazlarının reddi ile
 
 ## Yargıtay 4. HD 2025/15647 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1195906200)
+
 Davacı vekili dava dilekçesinde; davalı tarafından Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası (ZMSS) Poliçesi ile teminat altına alınan aracın 02.11.2014 tarihinde karıştığı tek taraflı trafik kazası sonucunda araçta yolcu olan davacının yaralandığını ve malul kaldığını, davalıya başvuru yapılmasına rağmen zararın giderilmediğini belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla 4.500,00 TL sürekli iş göremezlik tazminatı, 250,00 TL geçici iş göremezlik tazminatı ve 250,00 TL bakıcı gideri olmak üzere toplam 5.000,00 TL tazminatın temerrüt tarihinden itibaren işleyecek temerrüt faiziyle birlikte davalıdan tahsilini talep etmiştir. Davacı vekili ıslah dilekçesiyle talebini 123.795,06 TL sürekli iş göremezlik tazminatı, 1.787,63 TL geçici iş göremezlik tazminatı ve 614.76 TL bakıcı gideri olmak üzere toplam 126.197,44 TL'ye yükseltmiştir.
 
 …
@@ -214,6 +226,8 @@ Yukarıda (2) numaralı bentte açıklanan nedenlerle davalı vekilinin temyiz i
 
 ## Yargıtay 4. HD 2025/15645 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1198081200)
+
 Ek karar yönünden yapılan incelemede, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 366. Maddesi yollamasıyla "Harç ve giderlerin yatırılması" başlıklı 344. maddesinde "... İstinaf dilekçesi verilirken, istinaf kanun yoluna başvuru için gerekli harçlar ve tebliğ giderleri de dâhil olmak üzere tüm giderler ödenir. Bunların hiç ödenmediği veya eksik ödenmiş olduğu sonradan anlaşılırsa, kararı veren mahkeme tarafından verilecek bir haftalık kesin süre içinde tamamlanması, aksi hâlde başvurudan vazgeçmiş sayılacağı hususu başvurana yazılı olarak bildirilir. Verilen kesin süre içinde harç ve giderler tamamlanmadığı takdirde, mahkeme başvurunun yapılmamış sayılmasına karar verir.
 Bu karara karşı istinaf yoluna başvurulması hâlinde, 346. maddenin ikinci fıkrası hükmü kıyas yoluyla uygulanır ..." düzenlemesi mevcut olup Dairenin noksan ikmali için geri çevirmesi sonrası sadece dosyanın ikinci defa Yargıtay'a gönderilmesi için gerekli gider avansının yatırılmadığı gerekçesiyle ve davalı tarafa eksik temyiz giderlerinin tamamlanması için çıkarılan muhtırada temyize konu Sigorta Tahkim Komisyonu'nun dosya numarasının 2022.E.127773 olarak yazılması gerekirken 2022.E.12773 olarak yazılması usul ve yasaya uygun olmadığından, davalı vekilince kararın temyiz edilmemiş sayılması sebebiyle temyiz talebinin reddine ilişkin 22.05.2025 tarihli ek kararın kaldırılarak; işin esasının incelenmesine karar verilmiştir.
 
@@ -222,6 +236,8 @@ Bu karara karşı istinaf yoluna başvurulması hâlinde, 346. maddenin ikinci f
 Yukarıda (2) numaralı bentte açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile temyiz olunan İtiraz Hakem Heyeti kararının BOZULMASINA …
 
 ## Yargıtay 4. HD 2025/14924 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204623700)
 
 Davacı vekili dava dilekçesinde; 31.07.2020 tarihinde davacı yayaya, Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası (ZMSS) bulunmayan otomobilin çarpması sonucu oluşan trafik kazasında davacının yaralanarak malul kaldığını belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla belirsiz alacak olarak şimdilik 15.001,00 TL sürekli iş göremezlik tazminatının temerrüt tarihinden itibaren işleyecek avans faiziyle birlikte davalıdan tahsiline karar verilmesini talep etmiş; talep artırım dilekçesiyle talebini 410.000,00 TL’ye yükseltmiştir.
 
@@ -240,6 +256,8 @@ davasının derdest olduğunun anlaşıldığı, eldeki dosyada davalı vekilini
 Yukarıda (2) ve (3) numaralı bentlerde açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile temyiz olunan İtiraz Hakem Heyeti kararının BOZULMASINA …
 
 ## Yargıtay 4. HD 2025/14024 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1172982800)
 
 İtiraz Hakem Heyetinin 30.03.2024 tarihli ek kararının 5684 sayılı Sigortacılık Kanunu'nun 30/16 ıncı maddesi gereğince Sigorta Tahkim Komisyonunca taraflara tebliğ edildiğine ilişkin tebligat parçalarının dosya arasında olmadığı anlaşılmış olup, söz konusu tebligat parçalarının dosya arasına alınması, ek karar taraflara tebliğ edilmediyse ek kararın taraf vekillerine usulüne uygun şekilde tebliğ edilmesi gerekmektedir.
 
@@ -260,5 +278,7 @@ Davalı vekili cevap dilekçesinde; maluliyet raporunun hatalı olduğunu, kusur
 Yukarıda (2) numaralı bentte açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile temyiz olunan İtiraz Hakem Heyetinin 31.10.2023 tarihli ek kararının BOZULMASINA …
 
 ## Yargıtay 4. HD 2025/13908 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1181129600)
 
 Karara davacı vekili ve davalı vekili tarafından itiraz edilmesi üzerine, İtiraz Hakem Heyetince itirazın reddine karar verilmiş, tavzih talebi üzerine İtiraz Hakem Heyetince; davalı vekilinin itirazının reddine, davacı vekilinin itirazının kabulü ile 177.000,00 TL'nin tahsiline karar verilmiştir.

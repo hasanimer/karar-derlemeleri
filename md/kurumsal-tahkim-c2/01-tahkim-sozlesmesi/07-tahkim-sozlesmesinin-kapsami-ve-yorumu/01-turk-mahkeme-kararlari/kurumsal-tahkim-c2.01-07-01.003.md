@@ -168,6 +168,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 3. HD 2026/301 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1198264900)
+
 Davalı vekili; hakem kurulu kararının tamamen hukuka aykırı olduğunun ve iptalinin gerektiğini, iptali için Ankara Bölge Adliye Mahkemesi 24. Hukuk Dairesinde 2025/3 E. sayılı davayı açtıklarını, cezai şart koşullarının oluşmadığını, adi ortaklık tarafından dava dışı Organize Sanayi Bölgesi Yönetim Kurulu aleyhine muarazanın giderilmesi ve tazminat davası ile sözleşmenin feshinden kaynaklanan alacakların tazmini davası açıldığını, bu davaların birleşerek Çorlu 3.
 
 …
@@ -180,6 +182,8 @@ ilişkin bulunduğu, iptal davasında hukuka uygunluk ve yerindelik denetimi yap
 Temyiz olunun Bölge Adliye Mahkemesi kararının 6100 sayılı Kanunun 370/1 maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2026/129 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1193824100)
 
 Davacı vekili; müvekkilinin davalı ...'i Ankara 4.
 
@@ -198,6 +202,8 @@ Milli tahkim bakımından tahkime elverişlilik Hukuk Muhakemeleri Kanunu'nun 40
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 370/1 ve 373/5 maddeleri uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2025/6353 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207692200)
 
 Davacı vekili; davalının, müvekkilinin avukatlık işlerinin yürüttüğünü, aralarında yazılı sözleşme bulunduğunu, vekalet ücreti alacağına ilişkin hakeme başvurulup karar verildiğini, ancak tahkim yerinin yetkisiz olduğunu, uyuşmazlığın konusunu oluşturan Avukatlık Sözleşmesinin hukuka aykırı olduğunu, sözleşmenin 2. bendinde bedele ve cezai şarta ilişkin hüküm kurulduğunu, ancak tahkime başvuran tarafın sözleşmeye koyduğu bu hükmün talep ettiği vekalet ücreti için geçerli olmadığını, zira sözleşmedeki hüküm gereği başvurucunun ücrete hak kazanabilmesi için kendi müvekkili lehine bir sonuç çıkarması gerektiğini, dava konusu olayda böyle bir durumun gerçekleşmediğini, zira dava sonuçlanmadan vekalet ilişkisinin sona erdiğini, azil söz konusu olduğunda bu talebini isteyebileceğine dair olan sözleşme şartının da geçerli olmadığını, sözleşmenin tahkime elverişli olmasının mümkün olmadığını, ayrıca kendisinin okuma yazma bilmediğini belirterek, tahkim kararının iptaline karar verilmesini talep etmiştir.
 

@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2022/4492 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/793053500)
+
 Davalı vekili, 12.06.2008 tarihli sözleşmenin 18/1 maddesinde tarafların arasındaki uyuşmazlığın tahkim yolu ile çözüleceğinin ve tahkim yerinin İsveç olduğunun, tahkimin Stockholm Ticaret Odası Tahkim Merkezinde gerçekleştireceğinin kararlaştırıldığını, 4686 sayılı Yasanın Milletlerarası Tahkim Kanunu kapsamında yabancılık unsurunun olduğunu, ilk itiraz olarak tahkimin ileri sürülmesi halinde davanın usulden reddedileceğini, zaman aşımının da geçtiğini, olaya Çin Halk Cumhuriyeti hukukunun uygulanacağını belirterek davanın usulden reddini istemiştir.
 
 İlk derece mahkemesince, davalının tahkim itirazının kabulü ile taraflar arasındaki 12.06.2008 tarihli sözleşmenin 18.maddesi ve 4686 sayılı Milletlerarası Tahkim Kanunu'nun 5.maddesi gereğince davanın tahkim dava şartı nedeniyle usulden reddine karar verilmiştir.
@@ -38,6 +40,8 @@ SONUÇ: Yukarda açıklanan nedenlerle, davacı vekilinin temyiz isteminin reddi
 …
 
 ## Yargıtay 11. HD 2022/3672 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/790336600)
 
 Davacı vekili, müvekkili şirket ile ilgili davalı borçlu Cosco Shıppıng Co. Ltd. arasında Deniz Nakliye Anlaşması imzalandığını ve imzalanan sözleşme kapsamında müvekkili şirkete ait yüklerin belirlenen varış yerlerine teslimi konusunda anlaşmaya varıldığını, Limak İskenderun Ulus.
 
@@ -59,6 +63,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz isteminin kab
 
 ## Yargıtay 11. HD 2022/618 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/729418000)
+
 Davacı vekili, ... biriminin ihtiyacı olan geniş Hat Akülü Lokomotiflerin Phs Storojarne A.Ş. isimli şirketten temin edildiğini, Kozlu müessesesinin lokomotif garajında bulunan Akdeniz ve Ege adlı lokomotiflerin arıza ve noksanlıkları giderilemediğinden geçici kabul işlemlerini yapamadığını, davalı şirketten temsilcisi Labristen Firması aracılığı ile sözleşmeye uygun biçimde temin edilemeyen 2 adet lokomotifin ücreti ve masraflarının yasal faizleri ile birlikte talep edildiğini, ancak süresi içerisinde bir cevap alınamadığını, bu nedenle dava açılma zorunluluğu doğduğunu ileri sürerek sözleşmenin feshi nedeniyle müvekkil idarenin uğradığı (06.02.2013 tarihli T.C. M. B.
 
 …
@@ -79,6 +85,8 @@ SONUÇ: Yukarda açıklanan nedenlerle, davacı vekilinin temyiz isteminin reddi
 
 ## Yargıtay 1. HD 2021/2476 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/660727900)
+
 Davacı ...’a vesayeten hareket ettiğini beyan eden kızı ..., henüz vesayet kararı alınmadan eldeki davayı açmak zorunda kaldığını, davacı annesi ...’in, maliki olduğu 788 ada 29 parsel sayılı taşınmazda bulunan 5 no’lu bağımsız bölümün satışı konusunda davalı kızı ...’ya 14.11.2017 tarihinde vekaletname verdiğini, adı geçen davalının da taşınmazı 20.11.2017 tarihinde eşinin kız kardeşi olan diğer davalı ... ...’a satış yoluyla devrettiğini, annesine herhangi bir ödeme yapılmadığını, davalıların el ve işbirliği içinde hareket ederek annesini zarara uğrattıklarını, annesinin yatalak olması ve alzheimer hastalığı nedeniyle akli melekelerinin zayıflamasından faydalanan davalı ...’nın annesini kandırarak satış vekaleti aldığını ve taşınmazı diğer davalıya danışıklı olarak devrettiğini, vekalet görevinin kötüye kullanıldığını, davalı ... ...’ın da iyiniyetli olmadığını ileri sürerek dava konusu 788 ada 29 parsel sayılı taşınmazda bulunan 5 no’lu bağımsız bölümün tapu kaydının iptali ile davacı annesi adına tescilini, olmazsa fazlaya ilişkin haklar saklı kalmak kaydıyla taşınmazın gerçek değerinden şimdilik 75.000 TL’nin davalı vekilden tahsilini istemiş; yargılama sırasında
 ...Anadolu 13.
 
@@ -98,6 +106,8 @@ Davacı vasisi ... ile ... vekilinin değinilen yönlerden yerinde bulunan temyi
 
 ## Yargıtay 11. HD 2020/5050 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/630259400)
+
 Davacı vekili, davacı ile davalı arasında imzalanan sözleşmenin temelinden sarsılması nedeniyle taraflar biraraya gelerek “ayrılma sözleşmesi” imzaladıklarını, sözleşmenin 3. maddesinde “Yukarıda belirtilmiş olan ödemeler için işlem vergisinin oluşması halinde yazılı olan taksitlere usulüne uygun fatura kesimine göre kanuni işlem vergisi tutarı eklenecektir ve birlikte ödenecektir.
 
 …
@@ -113,6 +123,8 @@ Dosyadaki yazılara, kararın dayandığı delillerle gerektirici sebeplere gör
 
 ## Yargıtay 15. HD 2020/1932 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/588938200)
+
 Tahkim yoluna gidilebilmesi için tarafların tahkim sözleşmesi yapmaları ya da düzenledikleri sözleşmede tahkim şartına yer vermeleri gerekir. Tahkim anlaşması veya tahkim şartındaki uyuşmazlığın hakem veya hakemler kurulunca çözümlenmesine ilişkin irade beyan ve açıklaması tahkim şartı sözleşmesinin temel unsurudur. (HMK m. 412). Tahkim şartı veya anlaşmasının geçerli olabilmesi için tarafların tahkim iradesini açıkladıkları tahkim şartı ya da sözleşmede tartışma ve karışıklığa neden olmayacak biçimde açık ve kesin olarak belirtmiş olmaları zorunludur. Dairemiz ve yerleşik Yargıtay içtihatlarında geçerli bir tahkim şartı varlığı veya tahkim anlaşmasının geçerli sayılabilmesi için uyuşmazlığın kesin olarak hakemde çözüleceğinin kararlaştırmış olması gerektiği kesin iradeyi ortadan kaldıran ya da zayıflatan kayıtların tahkim sözleşmesi veya şartını geçersiz-hükümsüz kılacağı kabul edilmektedir. Taraflar sözleşmeden kaynaklanan uyuşmazlıkların tümünün tahkim yoluyla çözülebileceğini kararlaştırabilecekleri gibi sadece bir bölümünün tahkim yoluyla çözülebileceğini de kararlaştırabilirler.
 
 Geçerli bir tahkim sözleşmesinin konusunu oluşturan uyuşmazlığın çözümü için mahkemede dava açılmışsa, karşı taraf tahkim ilk itirazında bulunabilir. Bu durumda tahkim sözleşmesi hükümsüz, tesirsiz veya uygulanması imkânsız değil ise mahkeme tahkim itirazını kabul eder ve davayı usulden reddeder. (HMK m. 413/I) Uyuşmazlığın tahkim yoluyla çözümlenmesinin kararlaştırıldığı hallerde aleyhine dava ikame olunan davalı tarafça ileri sürülecek tahkim itirazı, HMK'nın 116. maddesi gereğince ilk itiraz olarak sayılmış olup, aynı Kanun'un 117. maddesinde, ilk itirazların hepsinin cevap dilekçesinde ileri sürülmek zorunda olduğu, aksi hâlde dinlenemeyeceği ve yine aynı Kanun'un 131. maddesinde ise, cevap dilekçesinin verilmesinden sonra, cevap süresi dolmamış olsa bile ilk itirazların ileri sürülemeyeceği hüküm altına alınmıştır.
@@ -122,6 +134,8 @@ Somut olaya gelince, her ne kadar taraflar arasında eser sözleşmesinden kayna
 SONUÇ: Yukarıda açıklanan nedenlerle davacının temyiz itirazlarının kabulü ile kararın davacı yararına BOZULMASINA …
 
 ## Yargıtay 11. HD 2019/6238 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/545954300)
 
 Davacı vekili; müvekkili ile davalı şirketin şimdiki büyük hissedarı ve yöneticisi arasında 29.12.2007 tarihinde paylaşım sözleşmesinin yapıldığını, sözleşme uyarınca müvekkilinin davalı şirketteki hisselerini devredeceğini, şirketin de müvekkiline iskanı alınmış fabrika binasının 3/4'ünü ve şirket adına kayıtlı aracı vereceğini, müvekkilinin kendisine verilecek fabrika binasına iskan alınmasının mümkün olmadığını öğrendiğini, edimini yerine getiren müvekkilinin bir müddet beklediğini, sonuç alamayınca sözleşmenin geçersiz olduğu konusunda davalıya ihtarname gönderdiğini, anılan sözleşmeyi imzalamakta ...’nun hukuki yetkisinin bulunmadığını ileri sürerek 29.12.2007 tarihli sözleşmenin geçersizliğinin tespitini, aynı tarihten itibaren geçerli olmak üzere müvekkilinin hisselerinin adına tescilini, bunun mümkün olmaması halinde müvekkilinin hisselerinin rayiç değerinin müvekkiline ödenmesini talep ve dava etmiş, birleşen davada ise belirtilen hususların yanında hisse devir anlaşması nedeniyle ödeme yapan müvekkilinin zararının bulunduğunu ileri sürerek iskansız olsa da dava konusu taşınmazın 3/4 payının tapu kaydının iptaliyle müvekkili adına tescilini talep ve dava etmiştir.
 
@@ -139,6 +153,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davacı vekilinin,
 
 ## Yargıtay 19. HD 2019/5443 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/567343700)
+
 İlk derece mahkemesince, yapılan yargılama sonucunda, taraflar arasında yapılmış olan sözleşmenin 10. maddesi gereğince Stockholm Tahkim Mahkemesinin yetkili olarak belirlendiği, tahkim itirazının davalı tarafından süresinde ileri sürüldüğü gerekçesiyle mahkemenin görevsizliğine karar verilmiş, hükme karşı davacı vekili istinaf kanun yoluna başvurmuştur.
 
 Bölge adliye mahkemesince, taraflar arasında imzalanan 07.03.2017 tarihli sözleşmenin 10.2. maddesinde; taraflar arasında çıkan anlaşmazlıklarda ihtilafların çözümü için ticaret odası kural ve hükümleri ve İsveç yasaları çerçevesinde Stockholm Tahkim Mahkemesi'nin yetkili olduğunun belirlendiği, 4686 sayılı Milletlerarası Tahkim Kanunu'nun 5. maddesinde "Tahkim anlaşmasının konusunu oluşturan bir uyuşmazlıkta dava mahkemede açılmışsa karşı taraf tahkim itirazında bulunabilir. Tahkim itirazının ileri sürülmesi ve tahkim anlaşmasının geçerliliğine ilişkin uyuşmazlıkların çözülmesi, Hukuk Usulü Muhakemeleri Kanunu'nun ilk itirazlara ilişkin hükümlerine tâbidir.
@@ -147,6 +163,8 @@ Tahkim itirazının kabulü halinde, mahkeme davayı usulden reddeder." hükmün
 Dosyadaki yazılara, kararın maddi hukuka ve muhakeme hukukuna uygun olmasına göre, davacı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun Bursa Bölge Adliye Mahkemesi 5. Hukuk Dairesi’nin 2017/56 esas ve 2017/56 karar ve 29.12.2017 tarihli hükmün ONANMASINA …
 
 ## Yargıtay 19. HD 2019/5114 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/565122100)
 
 İlk derece mahkemesince yapılan yargılama neticesinde, taraflar arasında 06/03/2006 tarihli tek satıcılık/uluslararası distribitörlük sözleşmesi yapıldığı, sözleşmenin 8. maddesinde taraflar arasında işbu sözleşmeden kaynaklanan herhangi bir uyuşmazlığın, Alman Hukuku uyarınca tahkim yargılaması ile çözüme kavuşturulacağı, tahkim yerinin Bonn/Almanya olarak belirlendiği, sözleşmenin aynı şartlarla devam ettiği, davalı tarafın sözleşmenin devamına ilişkin yazılı bildirimlerinin davacı tarafça benimsendiği ve dava dilekçesinde de tek satıcı sıfatı ile 2006 yılında anlaşıldığı belirtilerek denkleştirme ve zarar hesabı istendiği, taraflar arasındaki sözleşmenin ve tahkim şartının geçerli olduğu gerekçesi ile davalının tahkim itirazının kabulü ile HMK'nın 117 ve 138. maddeleri gereğince davanın usulden reddine karar verilmiş, hüküm davacı vekili tarafından istinaf edilmiştir.
 
@@ -157,6 +175,8 @@ Bölge Adliye Mahkemesince yapılan yargılama neticesinde, davalının HMK ' nu
 SONUÇ :Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 13. HD 2019/1333 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/479706500)
 
 Davacı, davalı kulüp ile aralarında 2014/2015 basketbol sezonu için yaptıkları sözleşmeye göre, muaccel hale gelen 10.08.2014 tarihinden 10.05.2015 tarihine kadar vadelendirilmiş toplam 264.000,00 TL ücret alacağının, keşide edilen ihtarnameye rağmen, davalı kulüp tarafından ödenmediğini ileri sürerek; fazlaya dair haklar saklı tutulmak suretiyle 10.000,00 TL'nin tahsiline karar verilmesini istemiştir.
 
@@ -172,6 +192,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, temyiz olunan hükmün BOZULMASINA …
 
 ## Yargıtay 23. HD 2019/552 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/483656100)
+
 Davacı vekili, taraflar arasında arsa payı karşılığı inşaat sözleşmesi imzalandığını ancak sözleşme konusu arsanın davalılarca üçüncü kişilere satıldığını ve sözleşmenin ifasının imkansız hale geldiğini ileri sürerek yapılan masraflar ve müspet zararın tahsilini talep ve dava etmiştir.
 
 Davalılar vekilleri, davanın reddini istemişler, karşı davalarında sözleşme nedeniyle uğradıkları zararın tahsilini talep ve dava etmişlerdir.
@@ -179,6 +201,8 @@ Davalılar vekilleri, davanın reddini istemişler, karşı davalarında sözle�
 Mahkemece, sözleşmenin 7/2. maddesinde tahkim şartının düzenlendiği, davalı ... tarafından cevap dilekçesinin ıslah edilmek suretiyle tahkim şartının ileri sürüldüğü gerekçesiyle davanın tahkim şartı nedeniyle usulden reddine dair verilen kararın davacı-karşı davalı vekilince temyiz edilmesi üzerine Dairemizin 19.02.2016 tarihli, 2014/9080 Esas ve 2016/902 Karar sayılı ilamı ile onanmasına karar verilmiştir.
 
 ## Yargıtay 23. HD 2019/363 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/477415400)
 
 Davacı vekili, müvekkili şirkete elektrik enerjisi hizmeti sağlayan davalının 31.01.2011-30.06.2012 tarihleri arasında düzenlediği faturalarda "Kayıp bedeli" adı altında toplam 62.767, 64 TL’yi haksız olarak tahsil ettiğinin anlaşılması üzerine bu haksız tahsilatların iadesi için davalı aleyhine başlatılan ... takibinin davalının haksız itirazı ile durduğunu ileri sürerek itirazın iptaline ve %40 ... inkâr tazminatına karar verilmesini talep ve dava etmiştir.
 
@@ -192,6 +216,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin tüm temyiz itirazlar
 
 ## Yargıtay 11. HD 2019/309 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/481196000)
+
 Dava, taşıma sözleşmesinden kaynaklanan tazminat istemine ilişkindir. Davanın açıldığı ... 1. Asliye Ticaret Mahkemesi'nce (... İhtisas Mahkemesi sıfatı ile) verilen yukarda tarih ve numarası yazılı karar ile davalının tahkim itirazının kabulü ile davanın usulden reddine hükmedilmiş, bu karara karşı davacı vekili tarafından süresinde istinaf başvurusunda bulunulması üzerine dosyanın gönderildiği ... Bölge Adliye Mahkemesi 12. Hukuk Dairesi, 19.1.2017 gün ve 22-17 sayılı kararıyla ilk derece mahkemesi hükmünün verildiği tarih itibariyle temyizi kabil olduğundan bahisle dava dosyasının ilk derece mahkemesine iadesine karar vermiş olup, ilk derece mahkemesi kararına karşı davacı vekilince bu kere 14.7.2017 tarihli dilekçe ile temyiz başvurusunda bulunulması üzerine dosya Dairemize gönderilmiş olup bu aşamada ilk derece mahkemesinin 18.12.2018 tarihli yazısı ekinde gönderilen 14.1.2018 tarihli dilekçe ile mümeyyiz davacı vekilinin taraflar arasında vaki sulhten bahisle davadan ve temyizden feragat ettiğini bildirdiği anlaşılmakla dosya re’sen ele alındı, gereği görüşülüp düşünüldü.
 
 …
@@ -199,6 +225,8 @@ Dava, taşıma sözleşmesinden kaynaklanan tazminat istemine ilişkindir. Davan
 SONUÇ: Yukarıda açıklanan nedenlerle, davadan feragat nedeniyle bir hüküm kurulmak üzere yerel mahkeme kararının BOZULMASINA …
 
 ## Yargıtay 11. HD 2018/6023 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/450209600)
 
 Davacı vekili, dava dışı gerçek kişiler ..., ..., ..., ...l ve ...l arasında iyi niyet mektubu imzalandığını, bu mektup uyarınca (diğerleri yanında)-yabancı gerçek kişilerin ...'da ... Pte. Ltd. müstakbel ismi ile yeni şirket kurması, Türk gerçek kişilerin yeni kurulan bu şirkette %50 ortak olması, yeni kurulan bu şirketin yine ... Pte.
 

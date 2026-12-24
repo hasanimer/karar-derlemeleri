@@ -21,10 +21,14 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 53. HD 2023/891 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/947933200)
+
 GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ: Dava, Uluslararası Tahkim Mahkemesi tarafından tesis edilen 09.04.2020 tarihli 22733/DDA sayılı Tahkim Kararının tenfizi istemine ilişkindir.Mahkemece, davaya konu tenfiz talebine uygulanması gereken 1958 tarihli Yabancı Hakem Kararlarının Tanınması ve İcrası İçin Sözleşme (Newyork Sözleşmesi) ve MÖHUK 60. Ve 62. Maddeleri gereğince yapılan değerlendirmeye göre, davacı vekilince davaya konu tahkim sözleşmesinin aslının tercümesinin, yabancı hakem kararının apostil şerhli ve tercümesi yapılmış belge örneklerinin ibraz edildiği, davalı tarafça davaya konu hakem kararı hakkında iptal davası ikame edildiğine dair bir beyanda bulunulmadığı, sunulan uzman görüşüne göre tahkim kararının Belçika Hukukuna göre kesinleşmiş olduğu, Yargıtay 19. Hukuk Dairesi'nin 2015/14312 Esas - 2016/549 Karar ve Yargıtay 15.
 Hukuk Dairesi'nin 2003/181 Esas - 2003/1589 Karar sayılı kararlarına göre Belçika Medeni Usul Kanununa göre iptal davası açılmış olsa bile hakem kararının icrasının ertelenemeyeceği, taraflar arasındaki sözleşmede uyuşmazlık halinde hangi maddi hukukun uygulanacağı hususunda kesinlik bulunmamasının tenfize ve bağlayıcılığa engel olmadığı, bu nedenle uyuşmazlığa hangi hukukun uygulanacağı ve hangi yer mahkemesinin yetkili olduğuna ilişkin bir değerlendirme yapılmadığı, tahkim kararının bağlayıcı olmadığına ve kesinleşmiş olduğuna dair ispat yükü üzerinde bulunan davalının bunları ispat edemediği, taraflar arasında kararlaştırılmış bir tahkim şartının bulunduğu, davalının tahkim yoluna başvurduğu, …
 
 ## İstanbul BAM 45. HD 2023/318 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/871867100)
 
 DAVA Davacı vekili dava dilekçesinde özetle; müvekkili şirket ile davalı şirket arasında imzalanan 09/03/2016 tarihli sözleşme kapsamında davalının müvekkili şirket tarafından kendisine gönderilecek ham metaller içerisinde yer alan değerli madenleri ayrıştırma hizmetini sağlamayı, müvekkili şirketin ise bu hizmete mukabil sözleşme ile belirlenen ücreti ödemeyi taahhüt ettiğini, her ne kadar ayrıştırma hizmeti davalı tarafından taahhüt edilmişse de sözleşmenin 2.2.maddesi tahtında düzenlendiği üzere müvekkili şirketin ham metalleri Hoboken/Belçika adresinde bulunan ... isimli firmaya teslim edeceğinin, dava dışı 3. kişi firma tarafından ayrıştırılan ham metaller içerisinde yer alan değerli madenlerin ise müvekkili şirkete teslim edileceğinin hüküm altına alındığını, ... isimli firmanın hem Avrupa hem de dünya pazarında hurdanın en büyük işleme tesislerinden biri olduğunu ve küçük montanlı işleri doğrudan almadığını, bu sebeple müvekkili şirketin davalı ile anlaştığını ve anılan hizmetin ... tarafından görüleceğinin davalı tarafça taahhüt edildiğini, davalının alt yüklenicisi niteliğinde olan ... şirketinin müvekkili şirkete karşı doğrudan bir yükümlülüğünün bulunmadığını, bu
 itibarla sözleşmesel yükümlülüklerin yerine getirilememesinden kaynaklanan sorumluluğun davalının üzerinde olduğunu, taraflar arasındaki uyuşmazlığın ham metaller içerisinde yer alan değerli madenlerin müvekkili şirkete sözleşmeye uygun olarak teslim edilmemesinden kaynaklandığını, bu nedenle uğramış olduğu zararların tazmini istemiyle Milletlerarası Ticaret Odasınca (ICC) Ukrayna Ticaret Odası nezdinde teşekkül ettirilmiş Tahkim Divanına (Tahkim Divanı) başvurduğunu ve 25/05/2018 tarihinde verilen ... numaralı karar ile uğramış olduğu 542.994,12 USD zararın faizi ile birlikte davalıdan tahsiline karar verildiğini, Ukrayna hukukuna göre kararın icrası karar tarihinden itibaren 3 yıl boyunca mümkün olduğundan tenfizini talep etme zarureti hasıl olduğunu belirterek, kararın Türkiye Cumhuriyeti sınırları içerisinde icra edilebilmesi adına tenfizinin sağlanmasını talep ve dava etmiştir.
@@ -61,6 +65,8 @@ Davalı vekilinin istinaf başvuru talebinin ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2022/1533 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/832558900)
+
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ: İlk Derece Mahkemesi 19/12/2019 tarih 2019/388 Esas - 2019/608 Karar sayılı kararında; "...Tüm dosya kapsamı birlikte değerlendirildiğinde, Yabancı Hakem Kararlarının Tanınması ve İcrası Hakkındaki 10 Haziran 1958 tarihli New York Sözleşmesi ile 5718 sayılı Milletlerarası Özel Hukuk ve Usul Hukuk Hakkında Kanun uyarınca 1958 tarihli Yabancı Hakem Kararlarının Tanınması ve Tenfizine İlişkin Birleşmiş Milletler Konvansiyonu 60. Maddesine aranmış olduğu Yabancı Hakem Kararının Tenfizi için gerekli olan şartlardan tahkim şartını içeren sözleşmenin aslı hakem kararının kesinleşmiş ve onanmış örneğinin sunulduğu, yine bu kararların Türkçe diline tercümesinin yapılmış olduğu ve şekil şartlarının yerine getirildiği,
 
 …
@@ -94,6 +100,8 @@ onanmış örneklerinin dosya arasında bulunduğu, yukarıda ifade edildiği ü
 
 ## İstanbul BAM 14. HD 2022/1376 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/828235200)
+
 Somut olayda hakem kararının tenfizi talep edilmiştir. Tenfiz, yabancı karara devletin cebri icra organları marifeti ile icraîlik gücünün verilmesi ve dolayısı ile bu vasfı kazanan yabancı kararın yerine getirilmesidir. Prensip olarak yabancı hakem kararlarının tenfizi istemlerinde tenfizi istenen kararın şeklî ve maddî anlamda kesinleşmesi gerekir. New York Anlaşması'nın IV/1-e maddesinde de yabancı hakem kararının tenfizi kararın taraflar açısından 'Bağlayıcı' hale gelmiş olması şartına bağlanmıştır. New York Anlaşması'na göre (m.IV) Türk Mahkemelerinde tenfiz davası açan davacının dava dilekçesi ile birlikte mahkemeye 1-Hakem kararının onaylanmış aslını veya aslına uygunluğu onaylanmış bir suretini, 2-Hakem kararının dayandığı tahkim şartı veya sözleşmenin usulüne uygun aslını veya asla uygunluğu onaylanmış bir suretini, 3-Şayet karar ve tahkim şartı ya da sözleşmesi tenfiz ülkesinin resmi dilinde değilse hakem kararı ile tahkim sözleşmesi veya şartının usulüne uygun ve onaylı tercümelerini ibraz etmek zorunda olup, iş bu belgelerin dosyaya ibrazı için davacı vekiline yargılama aşamasında süre verilmiş ancak belgeler tamamlanmamıştır.
 Yüksek Yargıtay'ın yerleşik uygulaması gereği dava dilekçesine eklenmesi gereken belgeler tenfiz şartı olarak kabul edilmiş olup, somut olayda anılan belgelerin noksansız olarak ibraz edilmemesi nedeni ile tenfiz şartı yokluğundan davanın usulden reddine..." gerekçesiyle, davanın usulden reddine karar verilmiştir. Bu karara karşı, davacı vekilince istinaf başvurusunda bulunulmuştur.
 
@@ -107,6 +115,8 @@ New York Sözleşmesi'nin IV. maddesine göre, Türk mahkemelerinde açılacak t
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1-HMK'nın 353/1.b.1 maddesi uyarınca, davacı vekilinin istinaf başvurusunun esastan reddine …
 
 ## Ankara BAM 31. HD 2022/836 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/813254400)
 
 Davacı vekili tarafından verilen 05/12/2019 tarihli dava dilekçesinde özetle; müvekkili şirketin hidroelektrik santrallerinde kullanılmak üzere elektromekanik parçalar üretip sattığı ve hidroelektrik santrallerinin elektromekanik parçalarının bakım ve onarımını yaptığını, davalı şirketin inşa etmekte olduğu ... HES projesine ürün tedarik etmek üzere taraflar arasında 15/07/2013 tarihli ''Elektromekanik Teçhizatın Temini İçin Anahtar Teslim Ticari Sözleşme'''nin imzalandığını, sözleşme hükmü ile kararlaştırılan 100.000,00 Euro tutarlı teminat mektubu geçerlilik süresinin davalı tarafından geçici kabul alınması işlemi ile sınırlandırıldığını, davalı firmaca tesisin geçici kabulünün teminat mektubunun geçerlilik süresi içerisinde yapılmadığı için müvekkilinin teminat mektubu süresine 31/12/2015 tarihine kadar uzattığını, tesisin geçici kabulünün 06/08/2015 tarihinde ...
 Genel Müdürlüğü tarafından yapılarak geçici kabul tutanağının davalı şirkete teslim edildiğini, teminat mektubunun geçerlilik süresinin geçici kabul tutanağının verildiği 06/08/2015 tarihine müteakip sonlandığını, davalı firmanın teminat mektubunu iade etmesi gerekirken tesiste bir takım eksiklikler olduğunu ileri sürerek teminat mektubunu iade etmekten kaçındığını, muhatap banka teminat mektubu lehtarının her uzatım süresi bittiğinde mektubun uzatılmasını ya da ödenmesini talep edebileceğini ve süre uzatılmadığı takdirde ödeme yapacağını beyan ettiğini, müvekkilinin zorunlu olarak davalı tarafın talebi üzerine teminat mektubunun süresini defalarca uzatmış olup en sonunda 31/12/2017 tarihine ertelediğini, müvekkilinin artık fiilen geçerliliği kalmamış sürekli süresi uzatıldığı için mütemadiyen bankaya komisyon ödediği teminat mektubunun süresinin son talepte uzatmadığını, davalının ise süresi uzatılmayan mektubu kötü niyetli paraya çevirme yoluna gittiğini, müvekkili firmanın da davalının bu tutumu karşısında uğradığı zararların tazmini talebiyle İsviçre Konfederasyonu bünyesinde bulunan İsviçre Odaları Tahkim Kurumu'na başvurarak kesinleşmiş kararını verdiğini, tahkim mahkemesi 09
@@ -123,6 +133,8 @@ Az yukarıda incelenen kararda da yer aldığı üzere davalı yanın 4 kişiden
 
 ## İstanbul BAM 14. HD 2021/1383 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1047176800)
+
 İstinaf incelemesi, HMK'nın 355.maddesi uyarınca, taraflarca ileri sürülmüş olan istinaf başvuru nedenleriyle ve kamu düzeni yönüyle sınırlı olarak yapılmıştır.Dava dilekçesi ve dosya kapsamındaki delillerin incelenmesinde, davacının sigortalısı ... AŞ.'ye ait emtiaların Derince Limanı'ndan Türkmenistan'a nakliyesini dava dışı ... Ltd.Şti.'nin akdi taşıyıcı olarak üstlendiği, emtianın bu taşıma sözleşmesi kapsamında fiilen taşınmasının akdi taşıyıcı tarafından davalı ... Ltd. Şirketine yaptırıldığı, yükün limanda gemiye yüklendiği, gemi hareket etmeden yükün sabitlenmesi sırasında çıkan yangında emtianın hasar gördüğü, davacı tarafça sigorta poliçesi kapsamında ödeme yapılarak sigortalının haklarına halef olunduğu anlaşılmaktadır. Dosya kapsamında bulunan konşimentonun ve davalılardan ... Ltd. Şti.'nin tahkim ve yetkili hukuk itirazını dayandırdığı ...'nin tercümesi bulunmamaktadır.
 İlk derece mahkemesince bilirkişi görüşü doğrultusunda çarter partide imza bulunmaması nedeniyle tahkim ve yetkili hukuk seçimine ilişkin itiraz yerinde görülmemiştir.Somut olayda TTK'nın 1138. maddesinde düzenlenen yolculuk çarteri türündeki navlun sözleşmesi ile davalı taşıyan, sigortalıya ait emtiayı taşımayı üstlenmiştir. TTK'nın 1237. maddesinde "Taşıyan ile konşimento hamili arasındaki hukuki ilişkilerde konşimento esas alınır.Taşıyan ile taşıtan arasındaki hukuki ilişkiler navlun sözleşmesinin hükümlerine bağlı kalır. Konşimentoda yolculuk çarter partisine gönderme varsa, konşimento devredilirken, çarter partinin bir suretinin de yeni hamile ibraz edilmesi gerekir.
 
@@ -131,6 +143,8 @@ Az yukarıda incelenen kararda da yer aldığı üzere davalı yanın 4 kişiden
 KARAR: Yukarıda açıklanan gerekçelerle; 1-HMK'nın 353/1.a.6. maddesi uyarınca, işin esası incelenmeksizin, ilk derece mahkemesinin istinaf konu kararının kaldırılmasına …
 
 ## İstanbul BAM 13. HD 2021/1368 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/685488000)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ: İlk Derece Mahkemesi 30/06/2021 tarih ve 2021/315 Esas sayılı Ek Kararı ile; ".... dosyanın tetkikinde; aleyhine ihtiyati haciz verilen davalı tarafından ihtiyati haczin dayandığı sebeplere yönelik yapılan itirazda; yabancı mahkeme kararlarının tanıma ve tenfiz işlemi yapılmadan icra edilemeyeceği ileri sürülmüş ise de, davacı tarafça tanıma ve tenfizi talep edilen yabancı hakem kararının apostilli aslının dosyamıza sunulduğu, söz konusu kararın kesinleşmiş olduğu, her ne kadar yabancı hakem kararlarının tanıma ve tenfizi yapılmadan Türkiye'de icrası mümkün değil ise de, ihtiyati haciz kararının bir icra işlemi olmadığı, yine ihtiyati haczi tamamlayan işlerin yerine getirilip getirilmemesi gibi hususların da ihtiyati haciz kararı verilmesine engel oluşturmadığı, …
 
@@ -145,6 +159,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davalı ...'nun istinaf başvurusun
 
 ## İstanbul BAM 13. HD 2021/276 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/641873800)
+
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ: İlk Derece Mahkemesi 30/12/2020 tarih ve 2020/549 Esas sayılı ara kararı ile; " Davalı tarafın mahkememizce verilen 04.11.2020 tarihli ihtiyati haciz kararına ilişkin itirazı, mevcut delil durumu, hakem kararı içeriği, hesap cetveli, İstanbul 15. Asliye Ticaret Mahkemesinin 2016/1049 Esas sayılı dosyasında davalı itiraz eden tarafından verilmiş ve hakem itirazını içeren cevap dilekçesi, hakem kararının kesinleşmesine ilişkin yabancı mahkeme tasdik şerhi ve hakem kararı nazara alındığında, alacağın yaklaşık ıspatının sağlandığı ve İİK'nın 257/1. Maddesindeki şartın gerçekleşmiş olduğu, hakem kararının içeriği ve usule ilişkin diğer itirazlarının ise esas yargılama sonucu tespit edilecek hususlar olduğu, bu nedenlerle itirazın yerinde görülmediğinden reddine, Davalı tarafın karşı hakem heyeti kararındaki kendi alacaklarına ilişkin ihtiyati haciz talebinin ise, karşı bir alacak davası bulunmadığından ve usule aykırı olmakla reddine dair aşağıdaki şekilde karar verilmiştir.
 
 …
@@ -155,6 +171,8 @@ Mahkemece de belirtildiği üzere, dosyada mevcut delil durumu ve söz konusu ha
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davalının istinaf başvurusunun 6100 sayılı HMK' nın 353/1-b1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2020/908 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/595274700)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ: İlk derece Mahkemesi 09/10/2019 tarih ve 2019/23 Esas - 2019/406 Karar sayılı kararında; "Dava; İngiltere / Londra'da verilen 09/02/2017 tarihli hakem kararının Türkiye'de tenfizi istemine ilişkindir. Yabancı hakem kararlarının tanınması ve tenfizine ilişkin hükümler MÖHUK'te düzenlenmiş olup, MÖHUK 1.madde 2.fıkrada T.C.'nin taraf olduğu milletlerarası sözleşme hükümleri saklı tutulmuştur.
 
@@ -167,6 +185,8 @@ Dosya kapsamı ile bilirkişi raporunun birlikte değerlendirilmesi neticesinde;
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davalının istinaf başvurusunun 6100 Sayılı HMK' nın 353/1-b1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 17. HD 2020/799 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/577364200)
 
 DAVA Davacı vekili dava dilekçesinde özetle; müvekkilinin davalıya muhtelif tarihlerde personel destek hizmeti verdiğini ve bu hizmet sonucunda aralarında cari hesap ilişkisi oluştuğunu, yapılan hizmet bedellerine ilişkin olarak faturalar düzenlenerek davalıya gönderildiğini, borcun bir kısmının ödendiğini, bakiye borcun ödenmemesi üzerine davalıya çıkartılan ihtarnamenin sonuçsuz kaldığını, alacağın tahsili için giriştikleri icra takibine borçlu - davalının haksız yere itiraz ettiğini belirterek itirazın iptali ile takibin devamına, davalının asıl alacağın % 20'sinden aşağı olmamak kaydı ile kötüniyet tazminatına mahkum edilmesine karar verilmesini talep ve dava etmiştir.
 

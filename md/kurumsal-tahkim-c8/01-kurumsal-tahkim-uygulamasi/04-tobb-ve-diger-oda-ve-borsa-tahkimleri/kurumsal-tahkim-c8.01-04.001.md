@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2007/554 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/76592000)
+
 Dava konusu olayda hakemlerce oluşturulan karara karşı HUMK.nun 516 ve devamı maddelerindeki hükümler uyarınca temyiz yoluna mı gidileceği, yoksa 4686 sayılı Milletlerarası Tahkim Kanunu uyarınca iptal davası mı açılacağı hususunun öncelikle çözümlenmesi gerekir. Yanlar arasındaki sözleşme 05.07.2001 günlü resmi gazetede yayımlanarak aynı gün yürürlüğe giren 4686 sayılı Milletlerarası Tahkim Kanunu’ndan önce imzalanmıştır. Sözleşmenin “İhtilafların Halli” başlıklı 67.maddesinde, ihtilaf konusu hususların Uluslararası Ticaret Odası’nın anlaşma ve tahkim kurallarına göre ve seçilmiş üç hakem tarafından çözümleneceği kabul edilmiş, aynı maddenin devamında “hakemler Türk Yasalarına tabi olacaklardır” hükmüne yer verilmiştir. Görülüyor ki taraflar arasındaki sözleşmede Türk Yasalarına göre hakemlerin karar verecekleri kararlaştırılmıştır. Bu kuraldan anlaşılması gerekenin sözleşme tarihinde mevcut olan Türk Yasaları olduğu ortadadır. Taraflarca daha sonra yeniden tahkim anlaşması yapıldığı kabul edilebilir ise de yeni bir anlaşmanın varlığı ileri sürülmüş değildir.
 Asıl olan taraf iradelerinin kabul ettiği ve düzenlemesi HUMK. nun 516-526 maddeleri arasında bulunan hükümlerin uygulanmasıdır. Sonradan yürürlüğe giren Milletlerarası Tahkim Kanunu’nda, Kanunun yürürlüğe girdiği tarih hakkında ayrı ve özel bir hüküm bulunmadığından, Kanunun 05.07.2001 tarihinden sonraki uyuşmazlıklar hakkında uygulanacağının, daha önce var olan ve devam eden uyuşmazlıklarda ise tarafların serbest iradeleri ile bu tarihteki mevzuat uygulamasını seçtiklerinin kabulü zorunludur.
 
@@ -41,6 +43,8 @@ S O N U Ç : Davalı vekilinin temyiz itirazlarının kabulü ile, direnme karar
 
 ## Yargıtay 6. HD 2025/2532 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187618500)
+
 Davacı vekili dava dilekçesinde; tahkim yargılaması sürecinde müvekkiline yapılan tebligatların 6100 sayılı HMK'nın 445. maddesinde öngörülen şekil şartlarına aykırı olduğunu, müvekkiline yalnızca e-posta yoluyla tebligat yapılması nedeniyle müvekkilinin delillerini zamanında sunamadığını ve savunma haklarını tam anlamıyla kullanamadığını, bunun adil yargılanma ilkesine aykırılık teşkil ettiğini, tahsis edilen uydu kapasitesinin fiilen kullanılmamasına rağmen müvekkilinden haksız şekilde ücret talep edildiğini, davalının sektördeki tekel konumunu kötüye kullanarak müvekkiline haksız sözleşme şartları dayatmasının, ticaret hukuku ve serbest piyasa ilkelerini ağır şekilde ihlâl ettiğini, hakem heyetinin tahkim sürecinde delillerin değerlendirilmesinde eşitlik ilkesine aykırı şekilde hareket ettiğini, döviz üzerinden faiz talep edilmesinin de hukuka aykırı olduğunu belirtilen nedenlerle TOBB Tahkim Divanı'nın 08.07.2024 tarihli ve 2022/2 sayılı tahkim kararının HMK'nın m. 439 uyarınca iptaline karar verilmesini talep etmiştir.
 
 …
@@ -57,6 +61,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemele
 
 ## Yargıtay 11. HD 2023/2298 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/932731800)
+
 Davacı vekili dava dilekçesinde, müvekkili ile Elimsan Metalurji ve Makine San. ve Tic. A.Ş. arasında imzalanan acente sözleşmesi gereği müvekkilinin sunmuş olduğu hizmete karşılık 197.614,60 USD bedelli ve 75.052,28 USD bedelli faturaların tanzim edilerek borçlu şirkete teslim edildiğini, davalı borçlu icra takibine ve davaya konu işbu iki faturayı teslim almasının akabinde ticari defterlerine işlediğini, müvekkili şirketin alacağına karşılık davalı borçlu tarafından 80.000,00 USD kısmi ödeme yapıldığını, geri kalan bakiye alacağın uzun bir süre ödenmemesi üzerine hem ihtiyati haciz hem de borçluya karşı genel haciz yoluyla icra takibi başlatıldığını, ödeme emrinin borçlu şirkete 05.03.2019 tarihinde tebliğ olduğunu, borçlunun 11.03.2019 tarihinde haksız ve hukuka aykırı olarak itiraz ettiğini ve takibin durduğunu belirterek genel haciz yolu ile takibe karşı yapılan itirazın iptali ve borçlu aleyhine %20 icra inkar tazminatına hükmedilmesini talep etmiştir.
 
 …
@@ -72,6 +78,8 @@ Davalı vekili cevap dilekçesinde, taraflar arasında mevcut 05.06.2017 tarihli
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2023/1762 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/931211300)
 
 Davacı vekili dava dilekçesinde; müvekkili ile Jaguar Cars Exports Limited arasında imzalanan 25.06.1985 tarihli tek satıcılık sözleşmesi ile davacının Jaguar markalı araçların Türkiye Bölgesinde satışı hususunda münhasır yetkili kılındığını, 25.02.2013 tarihli sözleşme ile davalı ...’in Jaguar Cars Exports Limited’in 25.06.1985 tarihli sözleşme ile üstlendiği borçları devraldığını, Jaguar grubunun 21.08.2012 tarihli fesih bildirimi ile tek satıcılık sözleşmesini 20.08.2014 tarihi itibariyle şeklen sona erdirmişse de müvekkille çalışmaya devam edeceği yönünde güven oluşturduğunu, ne var ki neticede tek satıcılık yetkisini dava dışı şirkete verdiğini, sulh görüşmelerinde müvekkilinin haklı taleplerinin kabul edilmediği gibi ICC nezdinde bir tahkim davası açılıp Türk Mahkemelerinde iki ayrı tedbir talep edildiğini, müvekkilinin denkleştirme tazminatına hak kazandığını, sözleşme ilişkisinin devamı esnasında satılan ürünlerdeki teknik aksaklıklar sebebiyle açılan davalarda müvekkilinin 425.338,58 TL ödemek zorunda kaldığını, sözleşmenin sona ermesi ile birlikte müvekkilinin stoklarında kalan ve artık bulundurulmaları müvekkilinin ekonomik çıkarlarına hizmet etmeyen toplam 5.594 kalem
 yedek parça/ stok ürünlerin davalı tarafından geri alınması gerektiğini ileri sürerek şimdilik 6102 sayılı Türk Ticaret Kanunu’nun (6102 sayılı Kanun) 122 nci maddesi uyarınca 100.000,00 TL’nin tahsilini, müvekkilinin ödemek zorunda kaldığı ve halen yükümlülük tehlikesi altında bulunduğu tazminatlar sebebiyle rücuen ödenmesi gereken tazminat miktarının tespiti ile 100.000,00 TL’nin tahsilini, yedek parça stokunun davalı yanca geri alınması gerektiğinin tespiti ile 23.314,00 İngiliz Sterlininin tahsilini, anılan meblağlara 01.10.2014 tarihinden itibaren 3095 sayılı Kanuni Faiz ve Temerrüt Faizine İlişkin Kanunda (3095 sayılı Kanun) öngörülen temerrüt faizi işletilmesini talep etmiştir.
@@ -100,6 +108,8 @@ Ancak sözleşmede açıkça anlaşmanın tüm hususlarda İngiliz Hukukuna tabi
 
 ## Yargıtay 11. HD 2022/4959 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/794823400)
+
 Milletlerarası Ticaret Odası (ICC) Hakem Heyetince verilen 07.04.2021 gün ve 24284/AYZ sayılı kararın iptali istemi ile İlk Derece Mahkemesi sıfatıyla Bölge Adliye Mahkemesine açılan davanın yargılaması sonucunda davanın reddine ilişkin verilen 06.12.2021 gün ve 2021/1-2021/1 sayılı karar, yasal sürede duruşmalı olarak davacılar vekilince temyiz edilmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, duruşma için belirlenen 14.06.2022 günü hazır bulunan davacılar vekili Av. ... ile davalı vekili Av. ... dinlenildikten sonra duruşmalı işlerin yoğunluğu ve süre darlığından ötürü işin incelenerek karara bağlanması ileriye bırakıldı. Tetkik Hakimi ... tarafından düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, duruşma tutanakları ve tüm belgeler okunup incelendikten sonra işin gereği görüşülüp, düşünüldü:
 
 …
@@ -107,6 +117,8 @@ Milletlerarası Ticaret Odası (ICC) Hakem Heyetince verilen 07.04.2021 gün ve 
 SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacılar vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 11. HD 2022/4726 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/794727200)
 
 Milletlerarası Ticaret Odası ICC Hakem Heyeti'nin 04.02.2016 gün ve 20037/AGF/ZF sayılı kararın iptali istemi ile İlk Derece Mahkemesi sıfatıyla Bölge Adliye Mahkemesine açılan davanın yargılaması sonucunda davanın reddine ilişkin verilen 08.09.2021 gün ve 2021/4-2021/3 sayılı karar, yasal sürede davacılar vekilince temyiz edilmiş olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçeler, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
 
@@ -119,6 +131,8 @@ Milletlerarası Ticaret Odası ICC Hakem Heyeti'nin 04.02.2016 gün ve 20037/AGF
 SONUÇ: Yukarda açıklanan nedenlerle, davacılar vekilinin temyiz isteminin reddi ile Bölge Adliye Mahkemesince verilen kararın ONANMASINA …
 
 ## Yargıtay 11. HD 2022/4302 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/792360900)
 
 Davacı vekili, müvekkil şirket ile davalı şirket arasında bakır sülfat satımı hususunda, 10.12.2014 tarihli sözleşmenin akdedildiğini, anılan satım sözleşmesi uyarınca davalı tarafın Mart-Kasım 2015 arası dönemde, müvekkil şirketten aylık net 161- 184 metrik ton miktarda bakır sülfat alma ve bedelini ödeme yükümlülüğü altında olmasına rağmen, sözleşme yükümlülüklerini ihlal ettiğini, bu endenle müvekkilinin zarara uğradığını, sonrasında müvekkilince, taraflar arasında bağıtlanan tahkim şartı (10.12.2014 tarihli sözleşmenin “Yasalar ve Yargılama Yeri” başlıklı maddesi) uyarınca zararının tazmini için tahkim başvurusunda bulunulduğunu, yapılan tahkim yargılaması neticesinde ise, …
 
@@ -136,6 +150,8 @@ SONUÇ: Yukarda açıklanan nedenlerle, davalı vekilinin temyiz isteminin reddi
 …
 
 ## Yargıtay 11. HD 2019/4259 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/517252400)
 
 Davacı vekili, taraflar arasında bir ön anlaşma imzalandığını, bu anlaşma ile belli koşulların yerine gelmesine bağlı olarak ileride Turkcell Holding A.Ş.’nin hisselerinin satışına ilişkin yazılı şekil şartına tabi bir pay devri sözleşmesi yapma konusunda taahhütte bulunulduğunu, bu bağlamda hisse alım sözleşmesi taslak sözleşmesinin hazırlanarak ön anlaşmaya ek yapıldığını, hem ön anlaşmada hem de taslak hisse alım sözleşmesinde ayrı ayrı tahkim şartının bulunduğunu, her iki tahkim şartı da taraflar arasında ilgili metinle bağlantılı uyuşmazlık çıkması halinde tahkime gidileceğinin öngörüldüğünü, davalının ön anlaşmadaki tahkim şartına dayanarak müvekkili aleyhine hisselerin kendisine devri bunun mümkün olmaması halinde hisse bedeline hükmolunması talebini içeren tahkim davası açtığını, bu davada hem ön anlaşmaya hem de hisse alım sözleşmesine dayalı taleplerde bulunulduğunu, ön anlaşmaya istinaden karar vermesi gereken hakem heyeti kendisini ön anlaşma ve hisse alım sözleşmesi kapsamındaki talepler bakımından yetkili görerek münhasıran hisse alım sözleşmesine dayalı olarak müvekkili aleyhine tazminata hükmettiğini, oysaki ön anlaşmadaki tahkim şartına istinaden yetkilendirilen
 hakemlerin hisse alım sözleşmesinden doğan uyuşmazlıkları karara bağlama yetkisinin bulunmadığını, bunun üzerine müvekkili şirketin hisse alım sözleşmesindeki tahkim şartına dayanarak hakem heyetine başvurduğunu, hisse alım sözleşmesinin yürürlüğe hiç girmemiş olduğunun ve davalının hisse alım sözleşmesindeki tahkim şartını ihlal etmiş olduğunun tespitini ve bunun için müvekkiline tazminat ödemesine hükmedilmesini talep ettiğini, davalının bu davada önceki tahkim kararın kesin hüküm teşkil ettiğinden itirazda bulunduğunu, ancak ICC Hakem Mahkemesinin 12/05/2014 tarihli ve 18628/GZ/GFG sayılı hükmünde, ön anlaşma hakem heyetinin hisse alım sözleşmesine ilişkin uyuşmazlıklar hakkında karar vermek suretiyle yetkisini aştığını tespit ederek ayrıca hisse alım sözleşmesi ile ilgili uyuşmazlıklar bakımından münhasıran kendisinin yetkili olduğunu hükme bağladığını, davalının lehine verilen ve hatalı olan hekem kararını her an Türkiye'de icra ve infazına teşebbüs edilebileceğini ileri sürerek, tanınma şartlarına haiz ICC Hakem Mahkemesinin 12/05/2014 tarihli ve 18628/GZ/GFG sayılı kararının tanınmasını talep ve dava etmiştir.
@@ -163,6 +179,8 @@ SONUÇ: Yukarda açıklanan nedenlerle, davacı vekilinin temyiz itirazlarının
 
 ## Yargıtay 11. HD 2018/3206 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/421104200)
+
 Taraflar arasında görülen davada, ... Asliye 5. Ticaret Mahkemesinin 11.....2014 gün ve 2014/628-856 sayılı kararı ile saklanmasına karar verilen ... Ticaret Odası Tahkim Heyetinin 04.08.2014 gün 2014/1 sayılı kararı aleyhine davalı vekilinin vaki temyiz istemi Dairenin ........2016 gün ve 2016/7580-8372 sayılı kararı ile red edilmiş olup bu kez davalı vekilince karar düzeltme isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
 
 Taraflar arasındaki “otel yönetim sözleşmesi” kapsamında çıkan uyuşmazlığın çözümü için sözleşme gereğince üç kişilik hakem heyeti tayin edilmiş, ... Ticaret Odası Hakem Heyeti tarafından verilen 11.....2014 tarihli karar taraflara tebliğ edildikten sonra kararın aslı ile dosyanın tamamı HMK’nın 436/.... maddesi uyarınca saklanmak üzere mahkemeye teslim edilmiştir. Ancak, davalı vekili, taraflar arasındaki sözleşmede HUMK hükümlerinin saklı olduğunun belirtildiğini ve tahkim şartına HUMK hükümlerinin uygulanacağını savunarak ... Ticaret Odası Hakem Heyeti Kararını temyiz etmiştir.
@@ -170,6 +188,8 @@ Taraflar arasındaki “otel yönetim sözleşmesi” kapsamında çıkan uyuşm
 Dairemizce, taraflar arasındaki sözleşmenin düzenlenme tarihi itibariyle 1086 sayılı HUMK yürürlükte olup, Kanunun 516. vd. maddelerinde hakem kararlarının temyizinin kabil olduğu düzenlemesi yer alsa da; tahkim sürecinin başladığı tarih itibariyle 6100 sayılı HMK yürürlüğe girdiği ve 6100 sayılı HMK’nın 439. madde hükmünde hakem kararlarına karşı yalnızca mahkemede iptal davası açılabileceği ve iptal davası sonucunda verilen kararlara karşı temyiz yoluna başvurulabileceğinin düzenlendiği, bu durumda ... Ticaret Odası Hakem Heyeti kararında da ifade edildiği üzere verilen karara karşı yalnızca iptal davası açılmasının mümkün olduğu gerekçesi ile davalı vekilinin temyiz isteminin reddine karar verilmiştir.
 
 ## Yargıtay 11. HD 2016/8701 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/277203100)
 
 Davacı vekili, müvekkili ile davalı arasında Milletler Arası Ticaret Odası Arabuluculuk ve Tahkim Kuralları Çerçevesinde tek hakem tarafından görülen tahkim yargılaması sonucunda 18681/MHM/EMT dava numaralı ve ... Nisan 2014 tarihli karar verildiğini, yabancı hakem kararının tenfizine yasal engel bulunmadığını, taraflar arasındaki tedarik sözleşmesinin ....maddesine göre tarafların tedarik sözleşmesinden doğan uyuşmazlıkların .... tahkim kurallarına uygun şekilde yürütülecek bir tahkim yargılaması ile çözüleceği konusunda anlaştıklarını, yabancı hakem kararlarının tenfizine ilişkin şartların ..... Konvansiyonu çerçevesinde tahdidi olarak belirlendiğini, buna göre taraflar arasında geçerli bir tahkim anlaşması bulunduğunu, tahkim anlaşmasında ihtilafın .. kuralları uyarınca atanan bir tahkim heyeti tarafından çözümlenmesine karar verildiğini, 28 Ağustos 2012 tarihli davalı itirazı .... divanı tarafından ... Ekim 2012 tarihinde reddedilerek ...... tahkim kurallarına uygun olarak prosedür işletilip hakem belirlendiğini, kararın Türk kamu düzenine açıkça aykırı olmadığını ileri sürerek, anılan yabancı hakem kararının tenfizini talep ve dava etmiştir.
 

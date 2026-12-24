@@ -22,13 +22,19 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2023/1139 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/981497400)
+
 Türk Medeni Kanunu'nun 691/1 inci maddesinde; “İşletme usulünün veya tarım türünün değiştirilmesi, adi kiraya veya ürün kirasına ilişkin sözleşmelerin yapılması veya feshi, toprağın ıslahı gibi önemli yönetim işleri için pay ve paydaş çoğunluğuyla karar verilmesi gerekir....” hükmü ile paylı mülkiyette taşınmazın ne şekilde kiraya verileceği hususu düzenlenmiştir.
 
 ## Yargıtay HGK 2023/419 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/920358700)
+
 Kira sözleşmesi yapılmış olsa da işletme ruhsatı devredilmediği sürece trafik cezalarının ve hasarın kiralayan adına işlenmesi doğaldır. Taraflar arasında hasılat kirasına yönelik bir anlaşma olsa dâhi, gerçek fiili durum hasılat kirasıyken, araç sahibinin işletme ruhsatını devretmemesi uygulamada mümkündür. Sırf işletme ruhsatının devredilmemiş olması o ilişkiyi hasılat kirası olmaktan çıkarmayacağı gibi, bu ve benzeri durumlarda trafik cezalarının kimin adına kesildiği de taraflar arasındaki ilişkinin hukuki niteliğini etkileyebilecek esaslı unsurlardan değildir. Bu tür özellikler, ancak yardımcı ve destekleyici ölçüt olarak kullanılabilir (Gaye Baycık, İş İlişkisinin Kurulması, Hükümleri ve İşin Düzenlenmesi Açısından Yargıtayın 2016 Yılı Kararlarının Değerlendirilmesi, Yayımlanmamış Tebliğ, s.7).
 
 ## Yargıtay HGK 2022/607 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/790218900)
 
 … Rödövans sözleşmesinin tarafları arasında çıkan uyuşmazlıklar açısından, 6098 sayılı Türk Borçlar Kanunu’nun 357. maddesinde düzenlenen ürün kirasına ilişkin hükümler kıyasen uygulanmaktadır. Ürün kirası sözleşmesine göre, kiraya veren, kiracıya, ürün veren bir şeyin veya hakkın kullanılmasını ve ürünlerin devşirilmesini bedel karşılığında bırakmayı üstlenmektedir.
 
@@ -38,6 +44,8 @@ Maden sahasında işletme hakkının kiraya verilmesinde (rödövans sözleşmes
 
 ## Yargıtay HGK 2021/1529 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/734271800)
+
 … 20. Ödeme emri ile borçlu kiracıya, kira borcunu (ödeme emrinin tebliği tarihinden itibaren) belli bir süre içinde (ödeme emrinde yazılı olan icra dairesine ait) banka hesabına ödemesi ihtar edilir. Ödeme süresi, kira sözleşmesi çeşitlerine göre değişiktir. Âdi kirada ödeme süresi en az on gündür (TBK m. 315/2). Konut ve çatılı işyeri kiralarında ödeme süresi en az otuz gündür (TBK m. 315/2). Ürün kirasında ödeme süresi en az altmış gündür (TBK m. 362/2). Ödeme (ihtar) süresi, borçluya ödeme emrinin tebliğinden itibaren işlemeye başlar. Ödeme süresinin hesabında, ihtarın (ödeme emrinin) tebliğ edildiği (ilk) gün sayılmaz (İİK m. 19/1). Ödeme süresinin sonuncu gününün resmî bir tatil gününe rastlaması hâlinde, ödeme süresi tatili takip eden iş gününde biter (İİK m. 19/3) (Kuru, s. 825, 826).
 
 21\. İcra ve İflas Kanunu’nun 269/a maddesine göre, borçlu itiraz etmez ve kira borcunu da ödemezse alacaklı ödeme süresinin bitim tarihini takip eden altı ay içinde icra mahkemesinden tahliye isteyebilir. Alacaklının icra mahkemesinden tahliye isteyebilmesi için ödeme süresinin sona ermesini beklemesi gerekir. Ödeme süresi dolmadan ve böylece borçlunun temerrüdü gerçekleşmeden, alacaklı (kiraya veren) icra mahkemesinden tahliye isteyemez; istese bile, icra mahkemesi borçlu kiracının tahliyesine karar veremez (Kuru, s. 831).
@@ -45,6 +53,8 @@ Maden sahasında işletme hakkının kiraya verilmesinde (rödövans sözleşmes
 22\. …
 
 ## Yargıtay HGK 2019/545 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/520410800)
 
 … Ürüne katılmalı kira, kira bedelinin devşirilecek ürünün belli bir oranı olarak kararlaştırıldığı ürün kirasıdır. Bu oran sözleşmeyle kararlaştırılmamışsa, yerel âdete göre belirlenir.”; 358. maddesi ise, “Bu ayırımda ürün kirasına ilişkin özel hüküm bulunmadıkça, kira sözleşmesine ilişkin genel hükümler uygulanır.” düzenlemelerini içermektedir.
 
@@ -58,6 +68,8 @@ Bir kira sözleşmesinin hasılat (ürün) kirası olup olmadığının belirlen
 
 ## Yargıtay HGK 2019/361 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/510579400)
+
 … O hâlde kiraya veren, kiralanan şeyi, kiracının kiralanandan yararlanmasını ve semerelerini toplamasını sağlayacak ya da işletilmesini mümkün kılacak şekilde teslim etmek ve sözleşme süresi boyunca da bu durumda bulunmakla yükümlüdür. Bu kapsamda kiralananın işletilmesi için gerekli tüm malzemeleri, imtiyazları, ruhsatları teslim etmesi şarttır.
 
 Hemen belirtmek gerekir ki, ticari bir aracın kullanımının plakası ile birlikte başkasına devredildiği ve aracın bu kişi tarafından kullanıldığı uygulamada sıklıkla karşılaşılan bir durumdur.
@@ -69,6 +81,8 @@ Taraflar arasında iş sözleşmesi bulunup bulunmadığının tespitinde görü
 Kira sözleşmesi yapılmış olsa da, işletme ruhsatı devredilmediği sürece, trafik cezalarının ve hasarın davalı adına işlenmesi doğaldır. Taraflar arasında hasılat kirasına yönelik bir anlaşma olsa dahi, gerçek fiili durum hasılat kirasıyken, araç sahibinin işletme ruhsatını devretmemesi uygulamada mümkündür. …
 
 ## Yargıtay HGK 2019/192 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/499030400)
 
 … 6098 sayılı TBK ise aynı hususta 357'nci maddesinde " Ürün kirası kiraya verenin, kiracıya, ürün veren bir şeyin veya hakkın kullanılmasını ve ürünlerin devşirilmesini bedel karşılığında bırakmayı üstlendiği sözleşmedir.
 
@@ -88,6 +102,8 @@ Lokanta, otel, kantin, hastane, okul, dükkan, fabrika gibi iş yerlerinin işle
 
 ## Yargıtay HGK 2018/77 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/395349300)
+
 … Bu çerçevede ayıba ve zapta karşı tekeffül yükümlülükleri, vergi mükellefiyetleri sayılabilir. Kiracı da kiralananı iyi işletme, iyi halde muhafazası için özen gösterme, işletilmesinin gerektirdiği olağan giderleri yapma yükümlülükleri bulunmaktadır(Mad. 365).
 
 İş sözleşmesinin çok önemli özelliklerinden biri ekonomik riskin, bir başka deyişle kâr ve zararın işverene ait olmasıdır. İş sözleşmesini bağımsız çalışanlardan ayıran en önemli farklılıklardan birisi budur(A. Güzel, “Ekonomik ve Teknolojik Değişim Sürecinde İşçi Kavramı ve Yeni Bir Ölçüt Arayışı…” İş ve Sosyal Güvenlik Hukukunda İşçi ve İşveren Kavramları ve Uygulamada Ortaya Çıkan Sorunlar, İstanbul 1997, s. 21-22). İşçi, ekonomik riski taşımaz. Bir hukuki ilişkide işçinin kar veya zarar riskini taşıması, bu hukuki ilişkinin iş sözleşmesi olmadığı yolunda çok önemli bir işarettir(Yenisey K.D., Bireysel İş İlişkisinin Kurulması ve İşin Düzenlenmesi, Yargıtay’ın İş Hukukuna İlişkin Kararlarının Değerlendirilmesi 2006 Tebliğinden).
@@ -100,9 +116,13 @@ Somut uyuşmazlıkta dosya içeriğine göre;
 
 ## Yargıtay HGK 2015/1447 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/115744800)
+
 4721 Sayılı Türk Medeni Kanunu'nun (TMK) 691/1.maddesinde; “İşletme usulünün veya tarım türünün değiştirilmesi, adi kiraya veya ürün kirasına ilişkin sözleşmelerin yapılması veya feshi, toprağın ıslahı gibi önemli yönetim işleri için pay ve paydaş çoğunluğuyla karar verilmesi gerekir....” hükmü ile paylı mülkiyette taşınmazın ne şekilde kiraya verileceği hususu düzenlenmiştir.
 
 ## Yargıtay HGK 2013/1487 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/76501800)
 
 … Hâsılat kirası, hâsılat veren bir mal veya hakkın kullanılmak, semerelerinden yararlanılmak ve işletmek üzere bir bedel karşılığında kiralayan tarafından kiracıya devredilmesinin taahhüt edilmesidir. Başka bir deyişle, hâsılat kirasında kiralayan hâsılat getiren bir malı ya da hakkı, kiracının bu malın semeresinden yararlanmasını da içerecek şekilde kiralamaktadır. Hâsılat kirasının konusunu hâsılat getiren bir taşınır veya taşınmaz yahut bir ticari işletme veya hak oluşturabilir. Görülüyor ki, hasılat kirasında işletmenin verim kabiliyetinin olması önemlidir. Hasılat kirasında, kiracının gayesi semere elde etmek olduğundan, bu istihsali yapabileceğine dair kiralayan tarafından bir teminat verilmese bile, aktin muhtevasında böyle bir teminatın var olduğu kabul edilir ve üretimdeki düşüklük kural olarak ayıp sayılır.
 
@@ -114,9 +134,13 @@ Bu genel açıklamalardan sonra, somut olaya gelince; …
 
 ## Yargıtay HGK 2013/285 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/85682300)
+
 4721 Sayılı Türk Medeni Kanunu'nun 691/1.maddesindeki; “İşletme usulünün veya tarım türünün değiştirilmesi, adi kiraya veya ürün kirasına ilişkin sözleşmelerin yapılması veya feshi, toprağın ıslahı gibi önemli yönetim işleri için pay ve paydaş çoğunluğuyla karar verilmesi gerekir....” hükmü ile paylı mülkiyette taşınmazın kiraya ne şekilde verileceği hususu düzenlenmiştir.Buna göre paylı mülkiyette taşınmaz pay ve paydaş çoğunluğu kararıyla kiraya verilebilir.
 
 ## Yargıtay HGK 2012/555 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/77284900)
 
 … Yine aynı Kanun’un “Adi Kira ve Hasılat Kiraları İçin Ödeme Emri ve İtiraz Müddeti” başlıklı 269/2 maddesinde; “Bu tebliğ üzerine borçlu, yedi gün içinde, itiraz sebeplerini 62 nci madde hükümleri dahilinde icra dairesine bildirmeye mecburdur. Borçlu itirazında, kira akdini ve varsa buna ait mukavelenamedeki imzasını açık ve kesin olarak reddetmezse, akdi kabul etmiş sayılır.”
 
@@ -138,6 +162,8 @@ Hal böyle olunca; yerel mahkemece, Hukuk Genel Kurulu’nca da benimsenen ve ay
 
 ## Yargıtay HGK 2009/497 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/77021600)
+
 … Diğer taraftan; sözleşme hukukunda asıl olan sözleşmeye bağlılık ilkesi olup bu ilke sözleşme hukukunun temelini oluşturur. Borçlar Kanununun 270 ila 298.maddeleri ise hasılat kirasına ilişkindir. Hasılat kirasına ilişkin hükümler zirai ürün kirası esas alınarak düzenlenmiştir. Ne var ki; BK’nun 282. maddesinde belirtilen dava konusu olayda sözkonusu olan aşırı kuraklık gibi olağanüstü durumlar sözleşmede önceden var olan sözleşme adaletini bozmakta, taraflar daha önce bunlara karşı bir önlem de alamadıklarından sözleşme koşulları bir taraf aleyhine ağırlaşmış olmaktadır.
 
 Tarafların iradelerini etkileyip sözleşmeyi yapmalarına neden olan şartlar daha sonra önemli surette değişmişse artık taraflar o akitle bağlı tutulamazlar, değişen koşullar karşısında Borçlar Kanununun 282. maddesi uyarınca kira bedelinden gerekli indirimin yapılması gerekebilir.
@@ -148,6 +174,8 @@ Dava konusu zeytinliklerdeki verim düşüklüğünün gerçek sebebinin aşır�
 
 ## Yargıtay HGK 2009/496 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16950400)
+
 … Diğer taraftan; sözleşme hukukunda asıl olan sözleşmeye bağlılık ilkesi olup, bu ilke sözleşme hukukunun temelini oluşturur. Borçlar Kanunu'nun 270 ila 298. maddeleri ise hasılat kirasına ilişkindir. Hasılat kirasına ilişkin hükümler zirai ürün kirası esas alınarak düzenlenmiştir. Ne var ki; BK'nın 282. maddesinde belirtilen dava konusu olayda söz konusu olan aşırı kuraklık gibi
 
 olağanüstü durumlar sözleşmede önceden var olan sözleşme adaletini bozmakta, taraflar daha önce bunlara karşı bir önlem de alamadıklarından sözleşme koşulları bir taraf aleyhine ağırlaşmış olmaktadır.
@@ -157,6 +185,8 @@ Tarafların iradelerini etkileyip sözleşmeyi yapmalarına neden olan şartlar 
 Davacı, açıklanan nedenlerle kira bedellerinde ve kiralama şartlarında uyarlama talep etmiştir. Dava konusu zeytinliklerdeki verim düşüklüğünün gerçek sebebinin aşırı kuraklık olduğu belirlenmiş olmasına göre mahkemece, yukarıda açıklanan ilkeler de nazara alınarak davacının talepleri doğrultusunda bir karar verilmesi gerekirken, önceki kararda direnilmesi usul ve yasaya aykırıdır. …
 
 ## Yargıtay HGK 2005/96 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/76611000)
 
 … Bilindiği üzere; kiralayanın ürün veren bir malı veya hakkı kullanmak ve işletmek üzere kiracıya bırakması ve buna karşılık kiracının da kiralayana kira parası ödemeyi ya da işletme gelirinden bir pay vermeyi taahhüt etmeleri, hasılat kirası sözleşmesinin niteliği gereğidir. (BKm.270)
 
@@ -207,9 +237,13 @@ Buna göre belirli süreyle yapılan konut ve çatılı iş yeri kira sözleşme
 
 ## Yargıtay 9. HD 2025/7557 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1178545200)
+
 6098 sayılı Kanun'un 358. maddesinde ise "Bu ayırımda ürün kirasına ilişkin özel hüküm bulunmadıkça, kira sözleşmesine ilişkin genel hükümler uygulanır." düzenlemesi yer almaktadur. 6098 sayılı Kanun'un 360. maddesinde kiraya verenin, birlikte kiralanmış taşınır şeyler varsa bunlar da içinde olmak üzere kiralananı sözleşmenin amacına uygun biçimde kullanılmaya ve işletilmeye elverişli bir durumda kiracıya teslim etmek ve sözleşme süresince bu durumda bulundurmakla yükümlü olduğu belirtilmiştir. Kiraya veren, kiralanan şeyi, kiracının kiralanandan yararlanmasını ve semerelerini toplamasını sağlayacak ya da işletilmesini mümkün kılacak şekilde teslim etmek ve sözleşme süresi boyunca da bu durumda bulundurmakla yükümlüdür. Bu kapsamda kiralananın işletilmesi için gerekli tüm malzemeleri, imtiyazları, ruhsatları teslim etmesi şarttır. Hemen belirtmek gerekir ki, ticari bir aracın kullanımının plakası ile birlikte başkasına devredildiği ve aracın bu kişi tarafından kullanıldığı uygulamada sıklıkla karşılaşılan bir durumdur.
 
 ## Yargıtay 12. HD 2025/3284 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1148727600)
 
 … İİK'nın 269. maddesi "Takip adi kiralara veya hasılat kiralarına mütedair olur ve alacaklı da talep ederse ödeme emri, Borçlar Kanununun 260 ve 288 inci maddelerinde yazılı ihtarı ve kanuni müddet geçtikten sonra icra mahkemesinden borçlunun kiralanan şeyden çıkarılması istenebileceği tebliğini ihtiva eder. Bu tebliğ üzerine borçlu, yedi gün içinde, itiraz sebeplerini 62 nci madde hükümleri dahilinde icra dairesine bildirmeye mecburdur. Borçlu itirazında, kira akdini ve varsa buna ait mukavelenamedeki imzasını açık ve kesin olarak reddetmezse, akdi kabul etmiş sayılır. ..." hükmünü ihtiva etmektedir.
 
@@ -221,19 +255,27 @@ Somut olayda, takibe dayanak yapılan14.03.2017 imza, 01.09.2017 başlangıç ta
 
 ## Yargıtay 12. HD 2025/2085 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1149761000)
+
 … Kira sözleşmesinin niteliğinin tespiti borçlu kiracıya gönderilen ödeme emrinde verilecek ödeme süresi açısından önem arz etmektedir.TBK’nun 362/2. maddesi gereğince ihtarlı ödeme emrinde kiracıya verilecek süre, konut ve çatılı işyeri kiralarında en az otuz gün, ürün kiralarında en az altmış gün, diğer kira ilişkilerinde ise en az on gündür.
 
 Somut olayda, takibe dayanak 01.01.2022 tarihli adi yazılı kira sözleşmesinin tetkikinde; dava konusu mecur otel ve restorant olarak kullanılması amacıyla tüm demirbaşları ile davalıya kiralanmışsa da otelin mefruşat ve demirbaş ile birlikte kiralanması sözleşmeyi hasılat kirası olarak nitelendirmek için yeterli olmayıp, kiralananın işletme ruhsatıyla birlikte işletme hakkının devredilmiş olması gerekmektedir. Her ne kadar Bölge Adliye Mahkemesinin hasılat kirasının koşullarına ilişkin açıklamaları yerinde ise de, somut uyuşmazlıkta "işletme ruhsatının" devredilip devredilmediğine dair koşulun araştırılmadığı ve bu hususun aydınlığa kavuşturulmadığı görülmekle, Bölge Adliye Mahkemesince takibe konu kira sözleşmesinin hasılat kirasının tüm şartlarını taşıyıp taşımadığı araştırılarak oluşacak sonuca göre bir karar verilmesi gerekirken eksik inceleme ile yazılı şekilde hüküm tesisi isabetsiz olup, bozmayı gerektirmiştir. …
 
 ## Yargıtay 3. HD 2025/1994 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1156028000)
+
 … Hal böyle olunca, İlk Derece Mahkemesince; yukarıda açıklanan maddi ve hukuki olgular çerçevesinde, konunun uzmanlarından oluşan bilirkişi heyetinden; dava tarihi itibariyle davacının talep edebileceği kira alacağının, özellikle son ödenen aylık kira bedelleri dahil olmak üzere sözleşme süresi boyunca davacıya ödenen kira bedellerini değerlendiren rapor alınması ve belirlenecek ortalama ve makul bir bedelin, davacının alacağı olarak kabulü ile sonucuna göre bir karar verilmesi gerekirken, eksik inceleme ve yanılgılı değerlendirme ile davanın tümden reddine karar verilmiş olması doğru görülmemiş, bozmayı gerektirmiştir. …
 
 ## Yargıtay 12. HD 2025/1910 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1156382100)
+
 Kira sözleşmesinin niteliğinin tespiti, borçlu kiracıya gönderilen ödeme emrinde verilecek ödeme süresi açısından önem arz etmektedir. Kiracıya verilecek süre konut ve çatılı işyeri kiralarında en az otuz gün, ürün kiralarında en az altmış gün, diğer kira ilişkilerinde ise en az on gündür. Bu süre, kamu düzeninden olup re’sen dikkate alınır. Kira sözleşmesinin hasılat kirası olduğunun anlaşılması halinde BK’nun 288. maddesi gereğince borçluya gönderilen ödeme emrinde 60 günlük ödeme süresi verilmesi gerekir. Takibe konu kira sözleşmesinin hasılat (ürün) kira sözleşmesi olduğunun anlaşılması halinde borçluya gönderilen ödeme emrinde 60 gün yerine 30 günlük ödeme süresi verilmesi nedeniyle temerrüde düşmesi söz konusu olmayacağından temerrüt nedeniyle tahliye kararı verilemez.
 
 ## Yargıtay 12. HD 2025/1909 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1156380900)
 
 … Kiralayanın hasılat (ürün) veren bir malı veya hakkı kullanmak ve işletmek üzere kiracıya bırakması ve bunu kiralamak kiracının da kiralayana kira parası ödemeyi ya da işletme gelirinden bir pay vermeyi taahhüt etmeleri, hasılat kirası sözleşmenin niteliği gereğidir(Yavuz, Cevdet Tük Borçlar Hukuku/Özel Hükümler, İstanbul 1994 s. 314).
 

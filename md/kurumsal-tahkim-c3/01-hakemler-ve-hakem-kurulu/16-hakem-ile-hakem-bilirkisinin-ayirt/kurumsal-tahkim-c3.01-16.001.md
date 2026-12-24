@@ -20,6 +20,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 6. HD 2025/3750 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1192275700)
+
 Davacılar vekili dava dilekçesinde; taraflar arasındaki “Kahramanmaraş... ve Yağmursuyu Şebekesi İnşaatı İşi"ne ilişkin sözleşme sürecinde hakediş hesaplamalarının temel endeks (lo) olarak TUİK tarafından açıklanan Şubat 2024 endeksi kullanılarak yapılması hususunda uyuşmazlık çıktığını, uyuşmazlığın çözümü için hakeme başvurulduğunu ancak hakem tarafından emsal uygulamalar dikkate alınmadan hatalı değerlendirme yapıldığını, hakemin kararında yetkisini aşan bir tutum sergilediğini belirterek hakem heyeti kararının iptaline karar verilmesini talep etmiştir.
 
 …
@@ -45,6 +47,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemele
 
 ## Yargıtay 6. HD 2025/3587 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182498600)
+
 Davacı vekili dava dilekçesinde; davalı ile ... .... İçme Suyu ve Kanalizasyon Şebekesi Yapım İşi Lot 1 kapsamında 22.10.2022 tarihli sözleşme imzalandığını, sözleşmenin 24. maddesi uyarınca taraflar arasında çıkacak uyuşmazlıkların hakem kararıyla çözüleceğinin kararlaştırıldığını, yaşanan deprem felaketi sonucunda işin ifasının imkansız hale gelmesi sebebiyle davalı tarafından 09.03.2023 tarihli 127 numaralı Cumhurbaşkanlığı Kararnamesi'nin 3-1-a maddesi gereği sözleşmenin tasfiye edilmesi talebinin davacı tarafından kabul edildiğini, yapılan tasfiye işlemi neticesinde davalının kesin hakedişe itiraz ederek hakeme başvurduğunu, hakem kararının oluşa ve hakkaniyete aykırı olduğunu, 6100 sayılı HMK'nın 439. maddesi kapsamında iptal şartlarının oluştuğunu belirterek, hakem kararının iptaline karar verilmesini talep etmiştir.
 
 …
@@ -62,6 +66,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının HMK m. 370/1. md. uyarınca ON
 
 ## Yargıtay 6. HD 2025/1118 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1144233500)
+
 Davacı vekili dava dilekçesinde; davalı ile Osmaniye Merkez İçme Suyu ve Kanalizasyon Şebekesi Yapım İşi Lot 1 kapsamında 22.10.2022 tarihli sözleşme imzalandığını, sözleşmenin 24. maddesi uyarınca tarafların aralarında çıkacak uyuşmazlıkların hakem kararıyla çözüleceğinin kararlaştırıldığını, yaşanan deprem felaketi sonucunda işin ifasının imkansız hale gelmesi sebebiyle davalı tarafından 09.03.2023 tarihli 127 numaralı Cumhurbaşkanlığı Kararnamesi'nin 3-1-a maddesi gereği sözleşmenin tasfiye edilmesi talebinin davacı tarafından kabul edildiğini, yapılan tasfiye işlemi neticesinde davalının kesin hak edişe itiraz ederek hakeme başvurduğunu, hakem kararının oluşa ve hakkaniyete aykırı olduğunu, 6100 sayılı HMK'nın 439. maddesi kapsamında iptal şartlarının oluştuğunu belirterek hakem kararının iptaline karar verilmesini talep etmiştir.
 
 …
@@ -77,6 +83,8 @@ Bu şekilde hakem bilirkişi raporu alınması tarafların sözleşme ile kararl
 Temyiz olunan Bölge Adliye Mahkemesi (İlk Derece Mahkemesi Sıfatıyla) kararının BOZULMASINA …
 
 ## Yargıtay 11. HD 2022/9097 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/859180600)
 
 Davacı vekili, müvekkili şirketin 09/10/2006 tarihli "Hisse Alım ve Satım Sözleşmesi" ile ... Dayanaklı Tüketim Malları San.A.Ş.'nin hisselerinin tamamını davalılardan satın aldığını, hisse alım ve satım sözleşmesinin 2.3.i maddesinde satıcıların taahhütleri (tazminat yükümlülüğü) düzenlendiğini, buna göre "..imza tarihinden önceki döneme ilişkin ve mizanda yer almayan borç ve yükümlülükleri ile imza tarihinden önceki bir tarihte hukuki nedeni ortaya çıkmış davalardan kaynaklanan yükümlülüklerden dolayı sorumlu olacaktır.
 
@@ -98,6 +106,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz isteminin red
 
 ## Yargıtay 11. HD 2015/6696 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/137191600)
+
 Davacı vekili, müvekkili ile davalı arasında taşımadan kaynakla cari hesap ilişkisinin bulunduğunu, müvekkilinin davalıdaki alacağının tahsili için Bakırköy 5. İcra Müdürlüğü'nün 2012/20739 esas sayılı dosyasında takip başlattığını, davalının borca itirazı nedeniyle takibin durduğunu ileri sürerek davalının icra takibine yaptığı itirazın iptaline ve takibin devamına, asıl alacağın % 40'ından aşağı olmamak üzere icra inkar tazminatına hükmedilmesine karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, davacı tarafından yapılan takibin 31.5.2012 tarihli taşıma sözleşmesi nedeniyle düzenlenen navlun alacağı faturasına dayandığını, söz konusu taşıma sözleşmesinde uyuşmazlıkların İstanbul Ticaret Odası Uzlaştırma ve Hakem Bilirkişilik Yönetmeliği uyarınca çözümleneceğinin düzenlenilmesi nedeniyle tahkim itirazında bulunduklarını, müvekkiliyle davalı arasında İ.'dan T.'ye taşınan dava dışı O.G.Mak. San. ve Tic.
@@ -117,6 +127,8 @@ SONUÇ:Yukarıda (1) numaralı bentte açıklanan nedenlerle davalı vekilinin t
 
 ## Yargıtay 17. HD 2014/8921 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/106274600)
+
 Davacı vekili, müvekkillerinin müşterek sahibi bulundukları Simav ilçesi ... E. Mahallesi Y. Cadde ... ada ... parsel sayılı taşınmaz üzerinde bulunan bina ile .... E. Mahallesi T... Sokakta kain ... ada ... parsel ve ... ada ... parsel üzerinde bulunan binaların davalı şirkete sigortalı iken 19/05/2011 tarihinde meydana gelen depremde ağır hasar gördüğünü ve yıkılmasına karar verildiğini, davalı tarafın müvekkillerine 17 parsel için 338.427,00-TL, 2 ve 9 parseller için ise 64.400,00-TL ödeme yaptığını, eksik ödeme yapılmasının hukuka aykırı olduğunu, sigorta poliçesinde 17 parsel üzerinde 7 daire ve 1 işyeri için toplam 452.530,00-TL sigorta teminatı gösterildiğini,sigortalı bina yıkılacağından %2 muafiyet bedeli düşüldüğünde 443.479,00-TL bedelin müvekkillerine ödenmesi gerektiğini, 338.247,00-TL ödendiğinden bakiye 105.232,00-TL davalının borcu kaldığını, 2 ve 9 parsel sayılı taşınmazlar üzerinde 4 kat 8 daire bulunduğunu, toplam sigorta bedelinin 110.920,00-TL olduğunu, %2 muafiyet bedeli düşüldüğünde 108.701,60-TL ödeme yapılması gerekirken müvekkillerine 64.400,00-TL ödeme yapıldığını, 17 parsel sayılı taşınmaz üzerinde binanın III.
 
 …
@@ -131,6 +143,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle davacılar vekilinin temyiz itirazların
 
 ## Yargıtay 13. HD 2014/2373 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/347393800)
+
 Davacı, 27.1.2011 tarihinde davalıya ait gayrimenkulun satışı konusunda anlaştıklarını, 28.6.2011 tarihine kadar devam eden sözleşmeye istinaden 14.5.2011 tarihinde alıcı bularak bu kişi ile sözleşme imzaladıklarını, ancak davalının tüm aramalara rağmen satış işlemine gelmemesi üzerine ihtar gönderip hakkında takip başlattıklarını, takibe haksız itiraz edildiğini ileri sürerek, takibe vaki itirazın iptalini talep etmiştir.
 
 Davalı, taraflar arasında imzalanan sözleşmenin 4. maddesine göre ihtilafın ... Ticaret Odası Tahkim Uzlaştırma Hakem bilirkişilik yönetmeliği uyarınca kurulacak hakem kurulu tarafından çözülmesi gerektiğini savunarak ilk itirazda bulunmuş, esastan da davanın reddini dilemiştir.
@@ -144,6 +158,8 @@ tahkim usullerine göre sona erdirilmesi amacıyla uzlaştırma, tahkim, hakem b
 SONUÇ: Yukarıda açıklanan nedenlerle kararın temyiz eden davacı yararına BOZULMASINA …
 
 ## Yargıtay 11. HD 2014/2037 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/343827900)
 
 Davacılar vekili, müvekkilleri aleyhine ... Ticaret Odası Tahkim Kurulu Başkanlığı'nın 2011/8 Esas 2012/1 sayılı kararı ile karar verildiğini, davalının hissedarlar sözleşmesinin 13.3 maddesi gereğince “öncelikle dostane çözüm yoluna başvurması” gerekirken doğrudan hakem heyetine başvuruda bulunduğunu, işbu yargılamanın yapılmasında ...
 Ticaret Odası'nın yetkili ve görevli olmadığını, hakem heyetinin yasaya uygun kişilerden oluşmadığını, hakem heyetinin talep ettikleri tanıkları dinlemediğini, gerekli olan bilirkişi incelemesi yapmadığını, davalı tarafın muaccel hale gelen hak ve alacağının bulunmadığını, hakem heyetinde açılan dava tüm hissedarlara yöneltilmesi gerektiğini, HMK'nın 109/2. maddesi hükmünce kısmi dava açılamayacağını, takas/mahsup haklarına ilişkin taleplerinin yasaya aykırı olarak reddedildiğini, davalının müvekkilini yanılttığını, sözleşmenin sadece lehine olan hükümlerinden yararlanamayacağını ileri sürerek, hakem kararında bulunan muhalefet şerhindeki durum ve açıklamalar doğrultusundaki nedenlerle, yasal hükümlere, iyi niyet kurallarına, sözleşme hükümlerine aykırı olan 19.06.2012 tarihli hakem kurulu kararının HMK'nın 439. maddesindeki hükümler gereğince iptaline karar verilmesini talep ve dava etmiştir.
@@ -168,6 +184,8 @@ SONUÇ: Yukarıda açıklanan nedenlerden dolayı, asıl ve birleşen davada dav
 
 ## Yargıtay 11. HD 2013/749 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/246117300)
+
 Davacılar vekili, müvekkilleri aleyhine ... Ticaret Odası Tahkim Kurulu Başkanlığı'nın 2011/8 Esas 2012/1 sayılı kararı ile karar verildiğini, davalının hissedarlar sözleşmesinin 13.3 maddesi gereğince “öncelikle dostane çözüm yoluna başvurması ” gerekirken doğrudan hakem heyetine başvuruda bulunduğunu, işbu yargılamanın yapılmasında ...
 Ticaret Odasının yetkili ve görevli olmadığını, hakem heyetinin yasaya uygun kişilerden oluşmadığını, hakem heyetinin talep ettikleri tanıkları dinlemediğini, gerekli olan bilirkişi incelemesi yapmadığını, davalı tarafın muaccel hale gelen hak ve alacağının bulunmadığını, hakem heyetinde açılan dava tüm hissedarlara yöneltilmesi gerektiğini, HMK.'nun 109/2. maddesi hükmünce kısmi dava açılamayacağını, takas/mahsup haklarına ilişkin taleplerinin yasaya aykırı olarak reddedildiğini, davalının müvekkilini yanılttığını, sözleşmenin sadece lehine olan hükümlerinden yararlanamayacağını ileri sürerek, hakem kararında bulunan muhalefet şerhindeki durum ve açıklamalar doğrultusundaki nedenlerle, yasal hükümlere, iyi niyet kurallarına, sözleşme hükümlerine aykırı olan 19.6.2012 tarihli hakem kurulu kararının HMK.'nun 439. maddesindeki hükümler gereğince iptaline karar verilmesini talep ve dava etmiştir.
 
@@ -188,6 +206,8 @@ SONUÇ: Yukarda (1) numaralı bentte açıklanan nedenlerle asıl ve birleşen d
 
 ## Yargıtay 15. HD 2006/2105 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/859626800)
+
 Yanlar arasında imzalanan 17.10.2003 tarihli sözleşmenin 33. maddesinde; bu sözleşmeden doğacak ihtilafların İzmir Ticaret Odası Tahkim Yönetmeliğine göre çözüleceği kabul edilmiştir. Davalı ... ile İzmir Ticaret Odası arasında organik bağ bulunmaktadır. Ticaret odasının başkanı aynı zamanda Organize Sanayi Bölgesinin başkanlığını yapmaktadır. Organize Sanayi Bölgesi İzmir Ticaret Odasının bünyesinde oluşturulan bir kuruluştur. Öte yandan dosyada mevcut (İzmir Ticaret Tahkim-Uzlaştırma-Hakem Bilirkişilik) Yönetmeliği İzmir Ticaret Odasınca hazırlanmış olup bu yönetmelikte hakemlerin listeden sırasıyla seçileceği, liste dışından seçilen hakemlerin vazife görmelerinin Oda Meclisinin onayına bağlı olduğu 17. maddede hüküm altına alınmıştır. Bu durumda tahkim şartının geçersiz olduğu kabul edilmelidir. Esasen ihtilafların çözümü kural olarak mahkemelerin görevinde olduğundan kesin tahkim iradesini yansıtmayan ya da açıkça yanlı olduğu gözlenen durumlarda tahkim şartının bağlayıcı bulunmadığı kabul edilmelidir. Bu durumda mahkemece tahkim …
 
 …
@@ -195,6 +215,8 @@ Yanlar arasında imzalanan 17.10.2003 tarihli sözleşmenin 33. maddesinde; bu s
 SONUÇ: Yukarıda açıklanan sebeplerle kararın temyiz eden davacı yararına BOZULMASINA …
 
 ## İstanbul BAM 14. HD 2024/1442 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1079872700)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ: İlk Derece Mahkemesince yapılan yargılama sonucunda; "...Taraflarca gösterilen deliller toplanmış, İstanbul Ticaret Sicil Müdürlüğü'nden davalı ....Şti 'nin tüm ortak ve yetkilileri gösterir kayıtları celp edilmiştir.Tüm dosya ve deliller birlikte değerlendirildiğinde açılan asıl dava TTK 638 mad.kapsamında ortaklıktan çıkma istemine, açılan karşı dava ise TTK 640/3 mad.uyarınca ortaklıktan çıkarılmaya ilişkindir.Öncelikle tebligatın usulüne uygun yapılıp yapılmadığı ve bu kapsamda cevap ve karşı dava dilekçesinin süresinde olup olmadığı, tahkim itirazının kabul edilip edilemeyeceği hususunun çözüme kavuşturulması gerekmiştir.Davalı şirkete yapılan dava dilekçesi tebligatı 23/01/2021 tarihinde daimi çalışan ...'e tensip zaptı ise daimi çalışanı ...'ya tebliğ edilmiştir.
 
@@ -209,6 +231,8 @@ HÜKÜM:Yukarıda açıklanan gerekçelerle; 1-HMK'nın 353/1.b.1 maddesi uyarı
 
 ## İstanbul BAM 14. HD 2022/1373 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/828224700)
+
 Tahkim şartındaki düzenlemeye göre taraflar, öncelikle arabulucuya başvuracaktır. Sözleşmede açıkça ifade edilmemiş olsa da tarafların sözleşmeye yansıyan bu irade ve ifadelerinden anlaşıldığı üzere, arabuluculuk faaliyetinden sonuç alınmaması halinde tahkim prosedürü işletilecektir. Tahkim sözleşmesinde, tarafların, hakeme başvurmadan önce arabulucuya başvurmalarını ya da uzlaşma görüşmeleri yapmalarını veya hakem bilirkişiye başvurmalarını zorunlu kılan ve ancak bu yollardan sonuç alınamazsa hakeme dava açılabileceğini öngören tahkim sözleşmeleri geçerlidir. Çünkü, esas olan tarafların uzlaşarak uyuşmazlığı sonlandırmalarıdır. Bu nedenle, hakemde dava açılmadan önce tarafların uzlaşma çabası içerisine gireceklerine ve bu amaçla, öncelikle arabulucuya başvurmaları gerektiğine dair tahkim öncesi ihtiyari veya zorunlu aşamalar öngören sözleşme hükümleri (tahkim öncesi uyuşmazlık çözüm klozları), tarafların uyuşmazlığı hakeme götürme iradelerini sakatlamaz (Bu konuda ayrıntılı açıklamalar için bknz: EKŞİ, Nuray, Tahkim Öncesi Uyuşmazlık Çözüm Usulleri ve Bu Usuller Tüketilmeden Tahkime Başvurulmasının Sonuçları, İstanbul, 2015).
 Somut olayda taraflar, bu sözleşmeyle ve şirketle ilgili olarak ortaya çıkacak uyuşmazlıkların arabuluculuk yoluyla çözülmemesi halinde tahkim yoluyla çözüleceğine dair açık ve kesin iradelerini ortaya koymuşlardır. Tahkim sözleşmesi, bu bakımdan da geçerlidir. Üçüncü olarak; tahkim sözleşmesinin konusu, tahkime elverişli her türlü hukuki uyuşmazlıklardır.
 
@@ -217,6 +241,8 @@ Somut olayda taraflar, bu sözleşmeyle ve şirketle ilgili olarak ortaya çıka
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1-HMK'nın 353/1.b.1 maddesi uyarınca, davacı vekilinin istinaf başvurusunun esastan reddine …
 
 ## İstanbul BAM 14. HD 2018/1434 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/456946400)
 
 Davacı vekili dava dilekçesinde özetle; müvekkil şirketin, ... ve ...markalarının Türkiye işletmecisi olduğunu, davalılar ile 25/09/2014 tarihli Franchise Sözleşmesi akdederek müvekkil şirketin sahip olduğu ... ve ... markaların Karabük ilinde kullanım hakkını 10 yıl süreyle kullanmaları için davalıları yetkili kılındığını, sözleşme uyarınca satış yapılan tüm ürünler üzerinden hesaplanan brüt cironun aylık %5 + KDV aylık Franchising bedelini müvekkil şirkete ödenmesi gerektiğini, ancak ödeme yapılmadığını, ayrıca gizli müşteri yoluyla sisteme bir kısım satışların girilmediğinin tespiti üzerine, sözleşmeye aykırılık nedeniyle davalılara sözleşmenin feshedileceğinin bildirilip sözleşmeye aykırılık nedeniyle 10.000 USD cezai şart bedelinin ödenmesinin talep edildiğini ancak cezai şart ve cari hesap borcunun ödenmemesi nedeniyle İstanbul ....
 

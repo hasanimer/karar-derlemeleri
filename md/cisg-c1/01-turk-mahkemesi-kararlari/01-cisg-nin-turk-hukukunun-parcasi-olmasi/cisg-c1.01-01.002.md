@@ -55,6 +55,8 @@ Milletlerarası Mal Satımına İlişkin Sözleşmeler Hakkında Birleşmiş Mil
 
 ## Yargıtay HGK 2021/1153 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/713221600)
+
 Davacı vekili dava dilekçesinde; müvekkilinin davalı ... Başkanlığına (Belediye) ait işyerinde kayden diğer davalı şirket nezdinde zabıta memuru olarak çalıştığını, davalılar arasındaki asıl işveren-alt işveren ilişkisi muvazaaya dayalı olduğundan müvekkilinin baştan beri davalı Belediyenin işçisi sayılması gerektiğini, muvazaa sebebiyle eşit davranma ilkesine aykırı tutuma maruz kaldığını ileri sürerek davalılar arasındaki hizmet alım sözleşmesinin muvazaalı olduğunun ve baştan beri davalı Belediyenin işçisi olduğunun tespiti ile ücret farkları, ikramiye, ödenekler, tazminatlar, yıllık izin harçlıkları, bayram harçlıkları gibi mahrum kaldığı haklar ile eşit davranma borcuna aykırılık tazminatı, fazla çalışma, ulusal bayram ve genel tatil ücreti alacaklarının davalılardan müştereken ve müteselsilen tahsilini talep etmiştir.
 
 …
@@ -91,6 +93,8 @@ TİHEK, 6701 sayılı Kanun ile kurulmuş, kamu tüzel kişiliğine sahip, idari
 
 ## Yargıtay HGK 2021/1025 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/709856800)
+
 4\.
 
 …
@@ -115,6 +119,8 @@ Davalı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel D
 
 ## Ankara BAM 20. HD 2022/1186 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/814009500)
+
 Davalı Şirket vekili, taraf markalarının benzerliği hususunda inceleme yapılırken, ilgili markaların görsel, işitsel, anlamsal benzerliklerinin markaların bütünü itibariyle oluşturdukları etkiye dayanması gerektiğini, ... ve... markaları karşılaştırıldığında, ... markasının iki hece, ... markasının üç hece olarak telaffuz edildiği, markaların başlangıçlarının farklı olduğunu, tüketicinin bu hususa göre değerlendirme yapacağını, taraf markalarının okunuşlarının, harf dizilimlerinin, harf sayılarının, hece sayılarının ve harf farklılıklarının değerlendirilmesinde markaların benzer olmayacağının belirlenebileceğini, karıştırılma ihtimalinin bulunmadığını, zira tüketici kitlesinin uzman olan doktor ve eczacılar olduğunu, ... ve... markalarının seri marka olarak algılanacakları iddiasının gerçek dışı olduğunu savunarak, davanın reddine karar verilmesini istemiştir.
 
 …
@@ -122,6 +128,8 @@ Davalı Şirket vekili, taraf markalarının benzerliği hususunda inceleme yap�
 TARAFLARIN İDDİA VE SAVUNMALARININ ÖZETİ: Davacı vekili, müvekkili şirketin, davalı şirketin 2018 55391 numaralı ... ibareli başvurusuna karşı, 2012 55302 nolu ... markasını mesnet göstererek itirazda bulunduğunu, itirazın YİDK tarafından reddedildiğini, taraf markalarının harf dizilimlerinin aynı olduğunu, markanın bütününe yayılan bir benzerliğin mevcut bulunduğunu, telaffuz itibariyle ayırt edilemeyecek derecede benzer bulunduklarını, ayniyet derecesinde benzerliğin söz konusu olduğunu, taraf markalarında emtia benzerliğinin de bulunduğunu, uzman tüketici kitlesi tarafından dahi markaların birbirini çağrıştıracağını ileri sürerek YİDK tarafından verilen 2019-M-6701 sayılı kararının iptaline ve 2018/55391 numaralı marka başvurusu hakkında tüm sınıflar yönünden hükümsüzlüğe karar verilmesini talep ve dava etmiştir.
 
 ## İstanbul BAM 14. HD 2019/765 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/508618800)
 
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;A-Davalının istinaf başvurusu yönünden;1-HMK'nın 353/1.b.1. maddesi uyarınca, davalı vekilinin istinaf başvurusunun esastan reddine, 2-Davalı tarafından yatırılmış olan istinaf harçlarının hazineye gelir kaydına; bakiye 20.437,23 TL nispi istinaf harcının davalıdan tahsiline, Hazineye gelir kaydına,3-Davalı tarafın yaptığı istinaf giderlerinin kendi üzerinde bırakılmasına,B-Davacının istinaf başvurusu yönünden; HMK'nın 353/1.b.2. maddesi uyarınca davacı vekilinin istinaf başvurusunun kısmen kabulüyle istinafa konu ilk derece mahkemesi kararının kaldırılarak davanın esası hakkında Dairemizce yeniden hüküm verilmesine, bu doğrultuda; 1-Davanın kısmen kabulüyle; a-117.000,00 Euronun 24/04/2016 tarihinden itibaren kamu bankalarının Euro cinsi mevduata uyguladığı bir yıllık vadeli mevduat faiz oranı ile birlikte davalıdan tahsili ile davacıya verilmesine, b-Teslim edilmeyen araçlar için kâr mahrumiyetinden kaynaklanan zarar bedeli 49.900,00 Euro alacağın 24/04/2016 tarihinden itibaren kamu bankalarının Euro cinsine uyguladığı bir yıllık vadeli mevduat faiz oranı ile birlikte davalıdan tahsili ile davacıya verilmesine, …
 
@@ -133,6 +141,8 @@ kesinleştiğinde yatıran tarafa iadesine,9-İstinaf yargılaması yönünden;a
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;A-Davalının istinaf başvurusu yönünden;1-HMK'nın 353/1.b.1. maddesi uyarınca, davalı vekilinin istinaf başvurusunun esastan reddine …
 
 ## Yargıtay 11. HD 2025/2304 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1144521200)
 
 Davacı vekili dava dilekçesinde; müvekkili ile davalı ... Industries (Yeni unvanı ... Industries) arasında imzalanan "Satış Sözleşmesi başlıklı 12.12.2014 tarihli sözleşmenin 12. maddesinde ve davalı ... ... ile imzalanan "Satış Sözleşmesi" başlıklı aynı tarihli sözleşmenin 11. maddesinde yer alan tahkim şartı uyarınca taraflar arasında çıkan ihtilaf nedeniyle ... ... ile ...
 
@@ -160,6 +170,8 @@ Davalı, uyuşmazlığa Viyana Satım Sözleşmesinin uygulanmasını talep etmi
 
 ## Yargıtay 10. HD 2013/17139 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/533575700)
+
 İş Mahkemeleri, 5521 sayılı Kanun ile kurulan istisnai nitelikte özel mahkemeler olup, davanın yasal dayanağının 5454 sayılı Kanunun 129. maddesi olması nedeni ile uyuşmazlığın çözümünde ne 506 sayılı Kanunun, ne de 5510 sayılı Kanunun uygulama yeri bulunmamakta ve 2577 sayılı İdari Yargılama Usulü Kanunu’nun 2’nci maddesine göre kimler aleyhine idari yargıda dava açılabileceği açıklanmış olup, gerçek kişiler ile özel hukuk tüzel kişileri hakkında idari yargı yerinde dava açılamayacağı ve dava konusu uyuşmazlığın çözümünde genel mahkemelerin görevli olduğu belirgin ise de; Yargıtay incelemesine konu olan ilk hüküm tarihinde yürürlükte bulunan 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 25. maddesinin 3. fıkrasının “Bölge adliye mahkemesince veya Yargıtayca verilen merci tayini kararları ile kanun yolu incelemesi sonucunda kesinleşen göreve veya yetkiye ilişkin kararlar, davaya ondan sonra bakacak mahkemeyi bağlar.” hükmü gereği, Yargıtay 4.
 Hukuk Dairesinin 03.06.2010 tarih 5527/6701 sayılı kararı sonrası eldeki davada iş mahkemesinin görevli olduğu hususunun kesinleşmiş bulunması karşısında; işin esasına girilerek, varılacak sonuca göre karar verilmesi gerekirken, hatalı değerlendirme sonucu yazılı şekilde hüküm kurulması, usul ve yasaya aykırı olup bozma nedenidir.
 
@@ -183,6 +195,8 @@ V/II a) Tanıma ve tenfiz talebinin yapıldığı ülke kanunlarına göre hakem
 
 ## Yargıtay 21. HD 2018/752 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/414071200)
+
 Davacı, Kurum tarafından gönderilen ödeme emirlerinin iptaliyle borçlu olmadığının tespitine karar verilmesini istemiştir.
 
 …
@@ -198,6 +212,8 @@ Somut olayda; davacı 11.12.2006 tarihli ve 6701 sayılı Ticaret Sicil Gazetesi
 SONUÇ: Hükmün yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay HGK 2020/201 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/602264100)
 
 Davacı ... adına Tek Gıda-İş Sendikası vekili 08.10.2012 havale tarihli dava dilekçesinde; davalı işverence işyerinde çalışanların ücretlerinin son iki yıldır zamanında ödenmediğini, 2012 yılı Ocak ayından itibaren ücretlerini alamayan bir kısım işçilerin davalı aleyhine icra takibi başlattığını, davalı işverenin 17.08.2012 tarihinde işyerinde çalışıp ücret alacaklarını tahsil edebilmek için hukuki yollara başvurmayan 20 işçiye iki aylık ücretleri tutarında ücret ödemesi yaparken sekiz aydır ücretini alamadığı için yasal yollara başvuran 44 işçiye hiç ödeme yapmayarak eşit davranma ilkesine aykırı davrandığını ileri sürerek ayrımcılık tazminatının davalıdan tahsiline karar verilmesini talep etmiştir.
 

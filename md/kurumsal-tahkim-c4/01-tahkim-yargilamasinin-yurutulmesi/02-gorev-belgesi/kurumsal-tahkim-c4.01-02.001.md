@@ -35,6 +35,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2007/554 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/76592000)
+
 4686 sayılı Milletlerarası Tahkim Kanunu ve Sözleşmenin uyuşmazlıkların çözümüne ilişkin hükmünden yola çıkılarak uyuşmazlığın çözümünde HUMK.nun 516 vd maddelerinin mi, yoksa geçmişe uygulanabileceği konusunda açık bir hüküm içermemekle birlikte 4686 sayılı Milletlerarası Tahkim Kanunu hükümlerinin mi uygulanacağı, öncelikle çözümlenmelidir.
 
 Yine, Hakem Kurulunca düzenlenen görev belgesinin sözleşmeyi değiştirip değiştirmediğinin ve değiştirmişse bunun bir tahkim anlaşması olarak nitelendirilmesinin mümkün olup olmadığı da yine bu çerçevede değerlendirilecek hususlardandır.
@@ -56,6 +58,8 @@ Sonuç itibariyle; istisnai bir yol olan tahkimde taraf iradeleri asıldır ve t
 S O N U Ç : Davalı vekilinin temyiz itirazlarının kabulü ile, direnme kararının yukarıda ve Özel Daire bozma kararında gösterilen nedenlerden dolayı H.U.M.K.nun 429.maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2006/656 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/77077300)
 
 Dava konusu olayda; hakemlerce oluşturulan karara karşı HUMK.nun 516 ve devamı maddelerindeki hükümler uyarınca temyiz yoluna mı gidileceği yoksa 4686 sayılı Milletlerarası Tahkim Kanunu gereğince iptal davası mı açılacağı hususunun öncelikle çözümlenmesi gerekir.
 
@@ -84,6 +88,8 @@ S O N U Ç : Davacı vekilinin temyiz itirazlarının kabulü ile, direnme karar
 
 ## Yargıtay 6. HD 2025/3491 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182497000)
+
 Davacı vekili dava dilekçesinde; iş sahibi dava dışı ...
 Enerji A.Ş. ile davacı arasındaki sözleşmenin davacı tarafından feshi sonrası hakem heyetince yapılan yargılamada verilen kararın kesinleştiğini, karardan doğan borcun davacı tarafından 09.10.2020 tarihinde konkordato komiseri tarafından bildirilen banka hesabına ödendiğini, asıl davada verilen karar iptal aşamasında iken davalının gönderdiği ihtarname ile asıl davadaki alacakların geç ödenmesinden ve paranın alım gücünün düşmesinden kaynaklanan munzam zararının ve asıl davada talep edilmeyen müspet zararlarının bulunduğundan bahisle dava açtığını bildirip hakemini seçtiğini, cevabi ihtarname ile asıl davada ek olarak talep edilen ancak hakem heyetince MTK’nın 10/D maddesi kapsamında reddedilen alacakların ve sözleşmeye aykırı işlemlerden ve taraflar arasındaki alt-üst işveren ilişkisi kaynaklı rücu alacaklarına dair karşı dava açtığını bildirip kendi hakemini seçtiğini, davalının ilk davada munzam zararı ile birlikte fesih nedeniyle uğradığı müspet zararı talep ettiğini, davalının yargılama sırasında taleplerinin bir kısmından feragat ettiğini, dava değeri ve yargılama giderlerinin hatalı hesaplandığını, tahkim dosyasında asıl ve karşı dava için objektif dava yığılmasının söz
 konusu olduğunu, asıl davada iki dava olduğunu, tahkim heyetinin hakem ücretlerini ve taraflarca yatırılacak yargılama masraf avanslarını tayin ederken asıl davada ve karşı davada dava değerinin aritmetik toplamını baz aldığını ancak hüküm verilmesi aşamasında yargılama giderlerinin haklılık oranına göre paylaştırılması ve vekalet ücretlerinin hesaplanması aşamasında bu tutarların dava türlerine göre ayrılarak yargılama giderlerinin paylaştırılması ve vekalet ücretlerinin ayrı ayrı hesaplanmasının gerektiğini, kararda Türk Hukuku'nda var olmayan tazminatlara hükmedildiğini, davalının vergi ve SGK borçları için faiz afları ve ödeme kolaylıklarından faydalanıp faydalanmadığının araştırılmadığını, bilirkişi raporlarında da borcun ödenip ödenmediğinin belirsiz olduğunun bildirildiğini, hakem heyetince hukuki ihtilafı bitirmeyen, sonsuz tazminat döngüsüne neden olacak şekilde karar verildiğini belirterek hakem heyeti kararının iptaline, iptal kararının sadece usuli kısımlarla ilgili kaldığı takdirde kararın düzeltilmesi şeklinde kabulüne, davalının iptal davası açtığının belirlenmesi halinde davaların birleştirilmesine karar verilmesini talep ve dava etmiştir.
@@ -108,6 +114,8 @@ Davacı vekilinin temyiz isteminin kabulü ile temyiz olunan Bölge Adliye Mahke
 
 ## Yargıtay 11. HD 2025/2959 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1159608800)
+
 Davacı vekili dava dilekçesinde; ...' ın 2021/DA-520 sayılı dosyası kapsamında görülen tahkim yargılamasında müvekkil şirketin asıl davası yönünden tüm taleplerinin reddedilmesi ve davalı/ karşı davacı şirketlerin açmış olduğu karşı tahkim taleplerinin kabul edilmesine karar verildiğini, hakem heyetinin taraflar arasındaki Avrupa Enerji Tacirleri Federasyonu Genel Sözleşme ve Seçim Listesi kapsamında fesih hesaplama yöntemine ilişkin madde yorumlanmasında yetkisini aştığını, hakem heyetinin tarafların eşitliği ilkesine aykırı davrandığını, hakem heyetinin müvekkil uzmanlarını duruşmada dinlemeyerek hukuki dinlenilme ilkesine aykırı hareket ettiğini, müvekkilin piyasa dalgalanmasına yönelik savunmalarına yönelik yeterli değerlendirme yapılmadığını ve hukuki dinlenilme hakkının ihlal edildiğini, hakem heyetinin tazminatta tenkis yoluna gidilmemesi yönündeki görüşünün yerinde olmadığını ileri sürerek hakem heyeti kararının iptalini talep etmiştir.
 
 …
@@ -125,6 +133,8 @@ V. SONUÇ: Taraf vekillerinin yerinde görülmeyen tüm temyiz itirazlarının r
 
 ## Yargıtay 3. HD 2025/1828 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1170764700)
+
 Davacı vekili; hakemin görev süresinin 12.03.2015 tarihinde başladığını, ancak dosyanın 16.10.2016 tarihinde hakeme teslim edildiğini, hakemin görev süresinin devam edip etmediğini değerlendirmeden tahkim yargılamasına başlandığını, hakemden dosyanın kapatılması ve ödenen hakem ücretinin iadesi talep edilmişse de Milletlerarası Tahkim Ücret Tarifesi Hakkında Tebliğin 4/3. maddesi gerekçe yapılarak talebin reddedildiğini, Hakem tarafından düzenlenen görev belgesinde tahkim süresi ve tahkim süresinin başlangıcına yer verilmediğini ileri sürerek; süresi içinde yapılmayan tahkim yargılaması sonucu verilen 26.07.2023 tarihli tahkim yargılamasının sona ermesine ilişkin hakem kararının ve tüm kararların ve hakem ücretine ilişkin 11.01.2017 tarihli ara kararın iptali ile hakeme ödenmiş olan 18.585,00 TL hakem ücretinin ödeme tarihinden itibaren işleyecek olan yasal faizi ile birlikte müvekkiline iadesini talep etmiştir.
 
 …
@@ -136,6 +146,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararıyla; ta
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 370/1 maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2024/7556 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1098082000)
 
 Davacı vekili dava dilekçesinde; öncelikle usulü açıdan hakem kararının kendilerine tebliğ edilmediğini, zira müvekkilinin dava açıldıktan sonra işyeri ve tebligat adresini, mevcut adresinin yanına taşıdığını, bu durumun ... Tahkim Divanına 19.06.2023 tarihinde bildirilmesine rağmen, tebligatın eski adrese çıkarıldığını, gerekçeli kararın da çok daha sonra ve haricen öğrenildiğini, bu nedenle eski adrese çıkarılan tebligatın geçersiz sayılmasının gerektiğini, esasa yönelik ise kimsenin kendi davasının yargıcı olamayacağını, davalının da kendi davasında hakem (veya hakem heyeti) tayin etme yetkisi tanınmış bir kuruluş olarak, her ne kadar kendince tahkim yargılamasına müdahale etmese bile atanmış hakemin, kendisini atayan kuruluş / kişi aleyhine bağımsız veya tarafsız hareket edemeyeceğini, nitekim bu davada da öyle olduğunu, sözleşmedeki "Tahkim" şartı geçerli ise de uyuşmazlık çıktığı takdirde hakemin "... Tahkim Divanı" tarafından atanmasına dair ...
 Tahkim Kurallarının, TBK'nın 27. maddesi uyarınca kamu düzenine açıkça aykırılık teşkil ettiğinden, ...'un taraf olduğu uyuşmazlıklar yönünden geçersiz sayılmasının gerektiğini, somut uyuşmazlıkta da karar veren hakemin tarafsız davranmayarak, 2023 yılında karara bağlanan çok sayıda "Covid" ve "Rusya/Ukrayna" savaşını konu alan uyarlama davalarının kabullerini ve bunun Yargıtay tarafından onanmasına ilişkin yargı içtihatlarını görmezden geldiğini, müvekkilinin sözleşmenin imza anında değil, bir buçuk yıl sonra tahkime başvurmasını zorlama bir yorumla dürüstlük kuralına aykırı bulduğunu, oysa uyarlama koşullarının sözleşmenin başında değil, ancak sözleşme koşullarının ağırlaşması ve ifanın çekilemez hale gelmesi anında doğacağını, dolayısıyla HMK'nın 439/2-ğ hükmü uyarınca hakem kararının iptalinin gerektiğini, kararın ayrıca hakem seçimi konusunda "Tarafların Eşitliği" ve "Adil Yargılanma" ilkelerine açıkça aykırı olduğundan, HMK'nın 439/2-f hükmü uyarınca da iptal edilmesinin gerektiğini, Covid sebebiyle Dünya'da çip krizi oluştuğunu ve araç fiyatlarının döviz bazında da olağanüstü artış gösterdiğini, Covid nedeniyle yaşanan kapanma yüzünden işgücü maliyetlerinin de olağanüstü
@@ -163,6 +175,8 @@ Tahkim Tüzüğü'ndeki düzenlemelerden, bu tarihin taraflarca görev belgesini
 Davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 11. HD 2024/2252 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1051322100)
 
 Davacı vekili dava dilekçesinde; davalı ... tarafından yaklaşık 10 yıl süreyle müvekkili şirkette çalıştığı, iş sözleşmesinin 03.01.2020 tarihinde feshedildiği, bu süre boyunca şirkette endüstriyel tasarım sorumlusu olarak çalıştığı ve bu süre boyunca 29 adet buluş gerçekleştirdiği, bu buluş ve faydalı modellerin tescil ettirildiği, …
 

@@ -24,6 +24,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 6. HD 2013/17424 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/521391400)
+
 … 6098 Sayılı Türk Borçlar Kanununun kiracı aleyhine düzenleme yasağı başlıklı 346.maddesinde; kiracıya kira bedeli ve yan giderler dışında başka bir ödeme yükümlülüğü getirilemeyeceği, özellikle kira bedelinin zamanında ödenmemesi halinde ceza koşulu ödeneceğine veya sonraki kira bedellerinin muaccel olacağına ilişkin anlaşmaların geçersiz olduğu, 6101 Sayılı Türk Borçlar Kanununun Yürürlüğü ve Uygulama Şekli Hakkında Kanunun Geçmişe etkili olma başlıklı 2.maddesinde; Türk Borçlar Kanununun kamu düzenine ve genel ahlaka ilişkin kurallarının gerçekleştikleri tarihe bakılmaksızın bütün fiil ve işlemlere uygulanacağı, aynı kanunun görülmekte olan davalara ilişkin uygulama başlıklı 7.maddesinde de; Türk Borçlar Kanununun kamu düzenine ve genel ahlaka ilişkin kuralları ile geçici ödemelere ilişkin 76'ncı, faize ilişkin 88'nci, temerrüt faizine ilişkin 120'nci ve aşırı ifa güçlüğüne ilişkin 138'nci maddesinin görülmekte olan davalara da uygulanacağı hüküm altına alınmıştır. Kiracıyı koruma amacıyla getirilen TBK.nun 346.maddesindeki bu yasal düzenlemenin kamu düzenine
 
 ilişkin olduğu kuşkusuzdur. Bununla birlikte 6217 Sayılı Yasanın geçici 2.maddesinde değişiklik yapan 6353 Sayılı Yasanın 53.maddesine göre; kiracının Türk Ticaret Kanunun'da tacir olarak sayılan kişiler ile özel hukuk ve kamu hukuku tüzel kişileri olduğu işyeri kiralarında 6098 Sayılı Türk Borçlar Kanununun 323, 325, 331, 340, 343, 344, 346 ve 354'ncü maddelerinin 1.7.2012 tarihinden itibaren 8 yıl süreyle uygulanamayacağı, bu halde kira sözleşmelerinde bu maddelerde belirtilmiş olan konulara ilişkin olarak sözleşme serbestisi gereği kira sözleşmesi hükümlerinin tatbik olunacağı da öngörülmektedir.
@@ -34,6 +36,8 @@ Davalı borçlu hakkında başlatılan icra takibinde ödenmeyen 2011 yılı Eki
 
 ## Yargıtay 6. HD 2013/16621 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/520888300)
+
 … 6098 Sayılı Türk Borçlar Kanununun kiracı aleyhine düzenleme yasağı başlıklı 346.maddesinde; kiracıya kira bedeli ve yan giderler dışında başka bir ödeme yükümlülüğü getirilemeyeceği, özellikle kira bedelinin zamanında ödenmemesi halinde ceza koşulu ödeneceğine veya sonraki kira bedellerinin muaccel olacağına ilişkin anlaşmaların geçersiz olduğu, 6101 Sayılı Türk Borçlar Kanununun Yürürlüğü ve Uygulama Şekli Hakkında Kanunun Geçmişe etkili olma başlıklı 2.maddesinde; Türk Borçlar Kanununun kamu düzenine ve genel ahlaka ilişkin kurallarının gerçekleştikleri tarihe bakılmaksızın bütün fiil ve işlemlere uygulanacağı, aynı kanunun görülmekte olan davalara ilişkin uygulama başlıklı 7.maddesinde de; Türk Borçlar Kanununun kamu düzenine ve genel ahlaka ilişkin kuralları ile geçici ödemelere ilişkin 76'ncı, faize ilişkin 88'nci, temerrüt faizine ilişkin 120'nci ve aşırı ifa güçlüğüne ilişkin 138'nci maddesinin görülmekte olan davalara da uygulanacağı hüküm altına alınmıştır. Kiracıyı koruma amacıyla getirilen TBK.nun 346.maddesindeki bu yasal düzenlemenin kamu düzenine ilişkin olduğu kuşkusuzdur. Bununla birlikte 6217 Sayılı
 
 Yasanın geçici 2.maddesinde değişiklik yapan 6353 Sayılı Yasanın 53.maddesine göre; kiracının Türk Ticaret Kanunun'da tacir olarak sayılan kişiler ile özel hukuk ve kamu hukuku tüzel kişileri olduğu işyeri kiralarında 6098 Sayılı Türk Borçlar Kanununun 323, 325, 331, 340, 343, 344, 346 ve 354'ncü maddelerinin 1.7.2012 tarihinden itibaren 8 yıl süreyle uygulanamayacağı, bu halde kira sözleşmelerinde bu maddelerde belirtilmiş olan konulara ilişkin olarak sözleşme serbestisi gereği kira sözleşmesi hükümlerinin tatbik olunacağı da öngörülmektedir.
@@ -42,6 +46,8 @@ Taraflar arasında düzenlenen kira sözleşmesinin 9. maddesinde “ kiracı bi
 
 ## Yargıtay 6. HD 2013/16620 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/520888200)
+
 … 6098 Sayılı Türk Borçlar Kanununun kiracı aleyhine düzenleme yasağı başlıklı 346.maddesinde; kiracıya kira bedeli ve yan giderler dışında başka bir ödeme yükümlülüğü getirilemeyeceği, özellikle kira bedelinin zamanında ödenmemesi halinde ceza koşulu ödeneceğine veya sonraki kira bedellerinin muaccel olacağına ilişkin anlaşmaların geçersiz olduğu, 6101 Sayılı Türk Borçlar Kanununun Yürürlüğü ve Uygulama Şekli Hakkında Kanunun Geçmişe etkili olma başlıklı 2.maddesinde; Türk Borçlar Kanununun kamu
 
 düzenine ve genel ahlaka ilişkin kurallarının gerçekleştikleri tarihe bakılmaksızın bütün fiil ve işlemlere uygulanacağı, aynı kanunun görülmekte olan davalara ilişkin uygulama başlıklı 7.maddesinde de; Türk Borçlar Kanununun kamu düzenine ve genel ahlaka ilişkin kuralları ile geçici ödemelere ilişkin 76'ncı, faize ilişkin 88'nci, temerrüt faizine ilişkin 120'nci ve aşırı ifa güçlüğüne ilişkin 138'nci maddesinin görülmekte olan davalara da uygulanacağı hüküm altına alınmıştır. Kiracıyı koruma amacıyla getirilen TBK.nun 346.maddesindeki bu yasal düzenlemenin kamu düzenine ilişkin olduğu kuşkusuzdur. Bununla birlikte 6217 Sayılı Yasanın geçici 2.maddesinde değişiklik yapan 6353 Sayılı Yasanın 53.maddesine göre; kiracının Türk Ticaret Kanunun'da tacir olarak sayılan kişiler ile özel hukuk ve kamu hukuku tüzel kişileri olduğu işyeri kiralarında 6098 Sayılı Türk Borçlar Kanununun 323, 325, 331, 340, 343, 344, 346 ve 354'ncü maddelerinin 01.07.2012 tarihinden itibaren 8 yıl süreyle uygulanamayacağı, bu halde kira sözleşmelerinde bu maddelerde belirtilmiş olan konulara ilişkin olarak sözleşme serbestisi gereği kira sözleşmesi hükümlerinin tatbik olunacağı da öngörülmektedir.
@@ -49,6 +55,8 @@ düzenine ve genel ahlaka ilişkin kurallarının gerçekleştikleri tarihe bak�
 Taraflar arasında düzenlenen kira sözleşmesinin 4. maddesinde “ kira bedelleri ve apartman aidatlarından herhangi birinin süresinde ödenmemesi durumunda kiranın ait olduğu dönemine ilişkin tüm kiralar muaccel olur ..” koşuluna yer verilmiştir. Bu durumda mahkemece tacir kiracı-şirket hakkında TBK.nun 346.maddesinin 01.07.2012 tarihinden itibaren 8 yıl süre ile uygulanamayacağı gözetilerek muacceliyet şartı gereğince istenen kiralar yönünden muacceliyet koşulunun geçerli olduğunun kabulü gerekir. Mahkemece bu konuda bir değerlendirme yapılarak muaccel hale gelen aylar kirası yönünden davanın kabulü ile itirazın kaldrılmasına karar verilmesi gerekirken yazılı şekilde karar verilmesi doğru değildir. …
 
 ## Yargıtay 6. HD 2013/16301 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/520785400)
 
 … 2-Davalının alacağa ilişkin temyizine gelince; 6098 Sayılı Türk Borçlar Kanun'unun kiracı aleyhine düzenleme yasağı başlıklı 346.maddesinde; kiracıya kira bedeli ve yan giderler dışında başka bir ödeme yükümlülüğü getirilemeyeceği, özellikle kira bedelinin zamanında ödenmemesi halinde ceza koşulu ödeneceğine veya sonraki kira bedellerinin muaccel olacağına ilişkin anlaşmaların geçersiz olduğu, 6101 Sayılı Türk Borçlar Kanun'unun Yürürlüğü ve Uygulama Şekli Hakkında Kanun'un Geçmişe etkili olma başlıklı 2.maddesinde; Türk Borçlar Kanununun kamu düzenine ve genel ahlaka ilişkin kurallarının gerçekleştikleri tarihe bakılmaksızın bütün fiil ve işlemlere uygulanacağı, aynı kanunun görülmekte olan davalara ilişkin uygulama başlıklı 7.maddesinde de; Türk Borçlar Kanun'unun kamu düzenine ve genel ahlaka ilişkin kuralları ile geçici ödemelere ilişkin 76'ncı, faize ilişkin 88'nci, temerrüt faizine ilişkin 120'nci ve aşırı ifa güçlüğüne ilişkin 138'nci maddesinin görülmekte olan davalara da uygulanacağı hüküm altına alınmıştır. Kiracıyı koruma amacıyla getirilen TBK.nun 346.maddesindeki bu yasal düzenlemenin kamu düzenine ilişkin olduğu kuşkusuzdur.
 Bununla birlikte 6217 Sayılı Yasanın geçici 2.maddesinde değişiklik yapan 6353 Sayılı Yasanın 53.maddesine göre; kiracının Türk Ticaret Kanunun'da tacir olarak sayılan kişiler ile özel hukuk ve kamu hukuku tüzel
@@ -59,10 +67,14 @@ Taraflar arasında düzenlenen kira sözleşmesinde muacceliyet (ceza) koşuluna
 
 ## Yargıtay 6. HD 2013/16200 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/520717300)
+
 6098 Sayılı Türk Borçlar Kanununun kiracı aleyhine düzenleme yasağı başlıklı 346.maddesinde; kiracıya kira bedeli ve yan giderler dışında başka bir ödeme yükümlülüğü getirilemeyeceği, özellikle kira bedelinin zamanında ödenmemesi halinde ceza koşulu ödeneceğine veya sonraki kira bedellerinin muaccel olacağına ilişkin anlaşmaların geçersiz olduğu düzenlenmiştir. Taraflar arasında düzenlenen kira sözleşmesinin özel şartlar 6. maddesinde herhangi bir ayın kirası ödenmediğinde ihtara gerek kalmaksızın kira döneminin sonuna kadar tüm kira parasının tamamı muaccel olur düzenlemesi bulunuyorsa da 01.07.2012 tarihinde yürürlüğe giren TBK'nın 346. maddesi gereği meskenlerde muacceliyet koşulu kaldırılmıştır.
 Davalı borçlu hakkında çekilen ihtarnamede ödenmeyen 2012 yılı Haziran ayı kirası ile muacceliyet koşulu uyarınca dönem sonuna kadar kira paralarının da tahsili istenildiğine göre kira alacağı bakımından değerlendirmenin dava tarihi itibariyle ödenmemiş muaccel kira alacağı üzerinden yapılması, temerrüt ihtarının da yine muaccel hale gelmiş Haziran ayı üzerinden değerlendirilmesi gerekirken, muacceliyet koşulu gereğince istenen aylar kirasının da değerlendirmeye tabi tutulup bu aylar kirasının tahsili ile davalının tahliyesine karar verilmesi, yeni yasal düzenleme karşısında doğru değildir.
 
 ## Yargıtay 6. HD 2013/15620 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/521763900)
 
 … Kiracı aleyhine düzenleme yasağı başlıklı 6098 Sayılı Türk Borçlar Kanununun 346.maddesinde; Kiracı aleyhine düzenleme yasağı başlıklı 6098 Sayılı Türk Borçlar Kanununun 346.maddesinde; kiracıya kira bedeli ve yan giderler dışında başka bir ödeme yükümlülüğü getirilemeyeceği, özellikle kira bedelinin zamanında ödenmemesi halinde ceza koşulu ödeneceğine veya sonraki kira bedellerinin muaccel olacağına ilişkin anlaşmaların geçersiz olduğu, 6101 Sayılı Türk Borçlar Kanununun Yürürlüğü ve Uygulama Şekli Hakkında Kanunun Geçmişe etkili olma başlıklı 2.maddesinde; Türk Borçlar Kanununun kamu düzenine ve genel ahlaka ilişkin kurallarının gerçekleştikleri tarihe bakılmaksızın bütün fiil ve işlemlere uygulanacağı, aynı kanunun görülmekte olan davalara ilişkin uygulama başlıklı 7.maddesinde de; Türk Borçlar Kanununun kamu düzenine ve genel ahlaka ilişkin kuralları ile geçici ödemelere ilişkin 76'ncı, faize ilişkin 88'nci, temerrüt faizine ilişkin 120'nci ve aşırı ifa güçlüğüne ilişkin 138'nci maddesinin görülmekte olan davalara da uygulanacağı hüküm altına alınmıştır. Kiracıyı koruma amacıyla getirilen TBK.nun 346.maddesindeki bu yasal düzenlemenin kamu düzenine ilişkin olduğu kuşkusuzdur.
 Bununla birlikte 6217 Sayılı Yasanın geçici 2.maddesinde değişiklik yapan 6353 Sayılı Yasanın 53.maddesine göre; kiracının Türk Ticaret Kanunun'da tacir olarak sayılan kişiler ile özel hukuk ve kamu hukuku tüzel kişileri olduğu işyeri kiralarında 6098 Sayılı Türk Borçlar Kanununun 323, 325, 331, 340, 343, 344, 346 ve 354'ncü maddelerinin 1.7.2012 tarihinden itibaren 8 yıl süreyle uygulanamayacağı, bu halde kira sözleşmelerinde bu maddelerde belirtilmiş olan konulara ilişkin olarak sözleşme serbestisi gereği kira sözleşmesi hükümlerinin tatbik olunacağı da öngörülmektedir.
@@ -70,6 +82,8 @@ Bununla birlikte 6217 Sayılı Yasanın geçici 2.maddesinde değişiklik yapan 
 Taraflar arasında düzenlenen 10/12/2011 başlangıç tarihli ve iki yıl süreli kira sözleşmesi konusunda taraflar arasında bir uyuşmazlık bulunmamaktadır. …
 
 ## Yargıtay 6. HD 2013/15285 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/521810100)
 
 … Kiracı aleyhine düzenleme yasağı başlıklı 6098 Sayılı Türk Borçlar Kanununun 346.maddesinde; kiracıya kira bedeli ve yan giderler dışında başka bir ödeme yükümlülüğü getirilemeyeceği, özellikle kira bedelinin zamanında ödenmemesi halinde ceza koşulu ödeneceğine veya sonraki kira bedellerinin muaccel olacağına ilişkin anlaşmaların geçersiz olduğu, 6101 Sayılı Türk Borçlar Kanununun Yürürlüğü ve Uygulama Şekli Hakkında Kanunun Geçmişe etkili olma başlıklı 2.maddesinde; Türk Borçlar Kanununun kamu düzenine ve genel ahlaka ilişkin kurallarının gerçekleştikleri tarihe bakılmaksızın bütün fiil ve işlemlere uygulanacağı, aynı kanunun görülmekte olan davalara ilişkin uygulama başlıklı 7.maddesinde de; Türk Borçlar Kanununun kamu düzenine ve genel ahlaka ilişkin kuralları ile geçici ödemelere ilişkin 76'ncı, faize ilişkin 88'nci, temerrüt faizine ilişkin 120'nci ve aşırı ifa güçlüğüne ilişkin 138'nci maddesinin görülmekte olan davalara da uygulanacağı hüküm altına alınmıştır.
 
@@ -79,10 +93,14 @@ anlamında tacir sayılmaması nedeniyle 6353 Sayılı Kanun'un 53. maddesi ile 
 
 ## Yargıtay 6. HD 2013/15155 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/521827100)
+
 Taraflar arasında 01.01.2011 başlangıç tarihli 1 yıl süreli kira sözleşmesinin varlığı konusunda uyuşmazlık yoktur. Uyuşmazlık ihtarnamelere konu kira bedellerinin ihtarların tebliği tarihinden önce ödenip ödenmedikleri konusunda toplanmaktadır. Kiraya verene ait banka hesap ekstrelerinin incelemesinden dava tarihine kadar yapılan ödemelerin içeriğine ilişkin bir açıklama düşülmeden çeşitli tarihlerde kira paralarının kiracı tarafından yatırıldığı tespit edilmiştir. Banka aracılığıyla yapılan ödemelerin ait olduğu aylara ilişkin taraflar arasında ihtilaf vardır. Bu durumda davacının beyanlarına itibar edilerek ödemelerin ihtarnamelerden sonra yapıldığının kabulü gerekir. Ancak, kiracı aleyhine düzenleme yasağı başlıklı 6098 Sayılı Türk Borçlar Kanununun 346.maddesinde; kiracıya kira bedeli ve yan giderler dışında başka bir ödeme yükümlülüğü getirilemeyeceği, özellikle kira bedelinin zamanında ödenmemesi halinde ceza koşulu ödeneceğine veya sonraki kira bedellerinin muaccel olacağına ilişkin anlaşmaların geçersiz olduğu, 6101 Sayılı Türk Borçlar Kanununun Yürürlüğü ve Uygulama Şekli Hakkında Kanunun Geçmişe etkili olma başlıklı 2.maddesinde;
 Türk Borçlar Kanununun kamu düzenine ve genel ahlaka ilişkin kurallarının gerçekleştikleri tarihe bakılmaksızın bütün fiil ve işlemlere uygulanacağı, aynı kanunun görülmekte olan davalara ilişkin uygulama başlıklı 7.maddesinde de; Türk Borçlar Kanununun kamu düzenine ve genel ahlaka ilişkin kuralları ile geçici ödemelere ilişkin 76'ncı, faize ilişkin 88'nci, temerrüt faizine ilişkin 120'nci ve aşırı ifa güçlüğüne ilişkin 138'nci maddesinin görülmekte olan davalara da uygulanacağı hüküm altına alınmıştır. Kiracıyı koruma amacıyla getirilen TBK.nun 346. maddesindeki bu yasal düzenlemenin…
 
 ## Yargıtay 6. HD 2013/14694 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/530972600)
 
 … 6098 Sayılı Türk Borçlar Kanun'unun kiracı aleyhine düzenleme yasağı başlıklı 346.maddesinde; kiracıya kira bedeli ve yan giderler dışında başka bir ödeme yükümlülüğü getirilemeyeceği, özellikle kira bedelinin zamanında ödenmemesi halinde ceza koşulu ödeneceğine veya sonraki kira bedellerinin muaccel olacağına ilişkin anlaşmaların geçersiz olduğu, 6101 Sayılı Türk Borçlar Kanununun Yürürlüğü ve Uygulama Şekli Hakkında Kanunun Geçmişe etkili olma başlıklı 2.maddesinde; Türk Borçlar Kanun'unun kamu düzenine ve genel ahlaka ilişkin kurallarının gerçekleştikleri tarihe bakılmaksızın bütün fiil
 
@@ -92,9 +110,13 @@ Taraflar arasında düzenlenen kira sözleşmesinin özel şartlar bölümü 4.m
 
 ## Yargıtay 6. HD 2013/14641 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/534775200)
+
 Dava tarihinde yürürlükte bulunan 6098 Sayılı Türk Borçlar Kanun'unun kiracı aleyhine düzenleme yasağı başlıklı 346.maddesinde; Kiracıya kira bedeli ve yan giderler dışında başka bir ödeme yükümlülüğü getirilemeyeceği, özellikle kira bedelinin zamanında ödenmemesi halinde ceza koşulu ödeneceğine veya sonraki kira bedellerinin muaccel olacağına ilişkin anlaşmaların geçersiz olduğu düzenlenmiştir. Kiracıyı koruma amacıyla getirilen TBK.nun 346.maddesindeki bu yasal düzenlemenin kamu düzenine ilişkin olduğu kuşkusuzdur. Taraflar arasında düzenlenen kira sözleşmesinin 20. maddesinde cezai şart kararlaştırılmış ise de, yeni yasal düzenleme karşısında bu koşulun davalı kiracının sıfatına göre geçersiz hale geldiğinin kabulü gerekir. Bu nedenle mahkemece davacı kiraya verenin cezai şart talebinin reddine karar verilmesi gerekirken kabulüne karar verilmesi doğru değildir. 3-Davalının tahliyeye yönelik temyiz itirazlarına gelince;…
 
 ## Yargıtay 6. HD 2013/14407 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/535628900)
 
 … 2- Öte yandan kiracı aleyhine düzenleme yasağı başlıklı 6098 Sayılı Türk Borçlar Kanununun 346.maddesinde; kiracıya kira bedeli ve yan giderler dışında başka bir ödeme yükümlülüğü getirilemeyeceği, özellikle kira bedelinin zamanında ödenmemesi halinde ceza koşulu ödeneceğine veya sonraki kira bedellerinin muaccel olacağına ilişkin anlaşmaların geçersiz olduğu, 6101 Sayılı Türk Borçlar Kanununun Yürürlüğü ve Uygulama Şekli Hakkında Kanunun Geçmişe etkili olma başlıklı 2.maddesinde; Türk Borçlar Kanununun kamu düzenine ve genel ahlaka ilişkin kurallarının gerçekleştikleri tarihe bakılmaksızın bütün fiil ve işlemlere uygulanacağı, aynı kanunun görülmekte olan davalara ilişkin uygulama başlıklı 7.maddesinde de; Türk Borçlar Kanununun kamu düzenine ve genel ahlaka ilişkin kuralları ile geçici ödemelere ilişkin 76'ncı, faize ilişkin 88'nci, temerrüt faizine ilişkin 120'nci ve aşırı ifa güçlüğüne ilişkin 138'nci maddesinin görülmekte olan davalara da uygulanacağı hüküm altına alınmıştır. Kiracıyı koruma amacıyla getirilen TBK.nun 346.maddesindeki bu yasal düzenlemenin kamu düzenine ilişkin olduğu kuşkusuzdur.
 Bununla birlikte 6217 Sayılı Yasanın geçici 2.maddesinde değişiklik yapan 6353 Sayılı Yasanın 53.maddesine göre; kiracının Türk Ticaret Kanunun'da tacir olarak sayılan kişiler ile özel hukuk ve kamu hukuku tüzel kişileri olduğu işyeri kiralarında 6098 Sayılı Türk Borçlar
@@ -105,6 +127,8 @@ Taraflar arasında düzenlenen kira sözleşmesinin özel şartlar 3. maddesinde
 
 ## Yargıtay 6. HD 2013/13037 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/537612100)
+
 … 6098 Sayılı Türk Borçlar Kanununun kiracı aleyhine düzenleme yasağı başlıklı 346.maddesinde; kiracıya kira bedeli ve yan giderler dışında başka bir ödeme yükümlülüğü getirilemeyeceği, özellikle kira bedelinin zamanında ödenmemesi halinde ceza koşulu ödeneceğine veya sonraki kira bedellerinin muaccel olacağına ilişkin anlaşmaların geçersiz olduğu, 6101 Sayılı Türk Borçlar Kanununun Yürürlüğü ve Uygulama Şekli Hakkında Kanunun Geçmişe etkili olma başlıklı 2.maddesinde; Türk Borçlar Kanununun kamu düzenine ve genel ahlaka ilişkin kurallarının gerçekleştikleri tarihe bakılmaksızın bütün fiil ve işlemlere uygulanacağı, aynı kanunun görülmekte olan davalara ilişkin uygulama başlıklı 7.maddesinde de; Türk Borçlar Kanununun kamu düzenine ve genel ahlaka ilişkin kuralları ile geçici ödemelere ilişkin 76'ncı, faize ilişkin 88'nci, temerrüt faizine ilişkin 120'nci ve aşırı ifa güçlüğüne ilişkin 138'nci maddesinin görülmekte olan davalara da uygulanacağı hüküm altına alınmıştır. Kiracıyı koruma amacıyla getirilen TBK.nun 346.maddesindeki bu yasal düzenlemenin kamu düzenine ilişkin olduğu kuşkusuzdur.
 Bununla birlikte 6217 Sayılı Yasanın geçici 2. maddesinde değişiklik yapan 6353 Sayılı Yasanın 53. maddesine göre;
 
@@ -114,6 +138,8 @@ Takibe dayanak yapılan ve hükme esas alınan 01.01.2011 başlangıç tarihli 1
 
 ## Yargıtay 6. HD 2013/12741 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/537651400)
+
 … Kiracı aleyhine düzenleme yasağı başlıklı 6098 Sayılı Türk Borçlar Kanununun 346.maddesinde; kiracıya kira bedeli ve yan giderler dışında başka bir ödeme yükümlülüğü getirilemeyeceği, özellikle kira bedelinin zamanında ödenmemesi halinde ceza koşulu ödeneceğine veya sonraki kira bedellerinin muaccel olacağına ilişkin anlaşmaların geçersiz olduğu, 6101 Sayılı Türk Borçlar Kanununun Yürürlüğü ve Uygulama Şekli Hakkında Kanunun Geçmişe Etkili Olma başlıklı 2. maddesinde; Türk Borçlar Kanununun kamu düzenine ve genel ahlaka ilişkin kurallarının gerçekleştikleri tarihe bakılmaksızın bütün fiil ve işlemlere uygulanacağı, aynı kanunun görülmekte olan davalara ilişkin uygulama başlıklı 7.maddesinde de; Türk Borçlar Kanununun kamu düzenine ve genel ahlaka ilişkin kuralları ile geçici ödemelere ilişkin 76'ncı, faize ilişkin 88'nci, temerrüt faizine ilişkin 120'nci ve aşırı
 
 ifa güçlüğüne ilişkin 138'nci maddesinin görülmekte olan davalara da uygulanacağı hüküm altına alınmıştır. Kiracıyı koruma amacıyla getirilen TBK.nun 346.maddesindeki bu yasal düzenlemenin kamu düzenine ilişkin olduğu kuşkusuzdur. Bununla birlikte 6217 Sayılı Yasanın geçici 2.maddesinde değişiklik yapan 6353 Sayılı Yasanın 53.maddesine göre; kiracının Türk Ticaret Kanunun'da tacir olarak sayılan kişiler ile özel hukuk ve kamu hukuku tüzel kişileri olduğu işyeri kiralarında 6098 Sayılı Türk Borçlar Kanununun 323, 325, 331, 340, 343, 344, 346 ve 354'ncü maddelerinin 01.07.2012 tarihinden itibaren 8 yıl süreyle uygulanamayacağı, bu halde kira sözleşmelerinde bu maddelerde belirtilmiş olan konulara ilişkin olarak sözleşme serbestisi gereği kira sözleşmesi hükümlerinin tatbik olunacağı da öngörülmektedir.
@@ -121,6 +147,8 @@ ifa güçlüğüne ilişkin 138'nci maddesinin görülmekte olan davalara da uyg
 Taraflar arasında düzenlenen kira sözleşmesinin 19. maddesinde bir kira ödenmediğinde gelecek kiraların muaccel hale geleceği kararlaştırılmış ise de; dosya kapsamından kiracının TTK.nu kapsamında tacir olup olmadığı anlaşılamamaktadır. Bu durumda mahkemece kiracının tacir olup olmadığı araştırılarak, tacir olması durumunda hakkında TBK.nun 346.maddesinin 01.07.2012 tarihinden itibaren 8 yıl süre ile uygulanamayacağı gözetilmeli, tacir olmadığının anlaşılması halinde ise; yeni yasal düzenleme karşısında bu koşulun davalı kiracı yönünden geçersiz hale geldiği kabul edilerek değerlendirmenin takip tarihi itibariyle ödenmemiş muaccel kira alacağına göre yapılması, muacceliyet koşulu gereğince istenen aylar kirası yönünden alacak isteğinin reddine karar verilmesi gerekir. …
 
 ## Yargıtay 6. HD 2013/12090 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/536978600)
 
 … 6098 Sayılı Türk Borçlar Kanun'unun kiracı aleyhine düzenleme yasağı başlıklı 346.maddesinde; kiracıya kira bedeli ve yan giderler dışında başka bir ödeme yükümlülüğü getirilemeyeceği, özellikle kira bedelinin zamanında ödenmemesi halinde ceza koşulu ödeneceğine veya sonraki kira bedellerinin muaccel olacağına ilişkin anlaşmaların geçersiz olduğu, 6101 Sayılı Türk Borçlar Kanununun Yürürlüğü ve Uygulama Şekli Hakkında Kanunun Geçmişe etkili olma başlıklı 2.maddesinde; Türk Borçlar Kanun'unun kamu
 
@@ -130,9 +158,13 @@ Taraflar arasında düzenlenen kira sözleşmesinin özel şartlar bölümü 3.m
 
 ## Yargıtay 6. HD 2013/10944 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/573874800)
+
 Sözleşmedeki muacceliyet şartına dayalı kira alacağı bakımından; kiracı aleyhine düzenleme yasağı başlıklı 6098 Sayılı Türk Borçlar Kanununun 346.maddesinde; kiracıya kira bedeli ve yan giderler dışında başka bir ödeme yükümlülüğü getirilemeyeceği, özellikle kira bedelinin zamanında ödenmemesi halinde ceza koşulu ödeneceğine veya sonraki kira bedellerinin muaccel olacağına ilişkin anlaşmaların geçersiz olduğu düzenlenmiştir. Taraflar arasındaki kira sözleşmesinin 17. maddesinde muacceliyet koşuluna yer verilmiş ise de, yeni yasal düzenleme karşısında bu koşulun geçersiz hale geldiğinin kabulü gerekir. Bu durumda, takip tarihi itibarıyla muaccel olan 2012 yılı 7. ve 8 aylar kira bedellerinin dava açılmadan önce ödendiği, sözleşmedeki muacceliyet şartının da geçersiz olduğu anlaşıldığından alacağa ilişkin istemin reddi gerekirken, yazılı şekilde itirazın kısmen kaldırılmasına karar verilmesi doğru görülmemiştir.
 
 ## Yargıtay 6. HD 2013/10788 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/573825400)
 
 … 6098 Sayılı Türk Borçlar Kanun'unun kiracı aleyhine düzenleme yasağı başlıklı 346.maddesinde; kiracıya kira bedeli ve yan giderler dışında başka bir ödeme yükümlülüğü getirilemeyeceği, özellikle kira bedelinin zamanında ödenmemesi halinde ceza koşulu ödeneceğine veya sonraki kira bedellerinin muaccel olacağına ilişkin anlaşmaların geçersiz olduğu, 6101 Sayılı Türk Borçlar Kanununun Yürürlüğü ve Uygulama Şekli Hakkında Kanunun Geçmişe etkili olma başlıklı 2.maddesinde; Türk Borçlar Kanununun kamu düzenine ve genel ahlaka ilişkin kurallarının gerçekleştikleri tarihe bakılmaksızın bütün fiil ve işlemlere uygulanacağı, aynı kanunun görülmekte olan davalara ilişkin uygulama başlıklı 7.maddesinde de; Türk Borçlar Kanununun kamu düzenine ve genel ahlaka ilişkin kuralları ile geçici ödemelere ilişkin 76'ncı, faize ilişkin 88'nci, temerrüt faizine ilişkin 120'nci ve aşırı ifa güçlüğüne ilişkin 138'nci maddesinin görülmekte olan davalara da uygulanacağı hüküm altına alınmıştır. Kiracıyı koruma amacıyla getirilen TBK.nun 346.maddesindeki bu yasal düzenlemenin kamu düzenine ilişkin olduğu kuşkusuzdur.
 Bununla birlikte 6217 Sayılı Yasanın geçici 2.maddesinde değişiklik yapan 6353 Sayılı Yasanın 53.maddesine göre; kiracının Türk Ticaret Kanunun'da tacir olarak sayılan kişiler ile özel hukuk ve kamu hukuku
@@ -142,6 +174,8 @@ tüzel kişileri olduğu işyeri kiralarında 6098 Sayılı Türk Borçlar Kanun
 Taraflar arasında düzenlenen kira sözleşmesinin 19. maddesinde "bir kira ödenmediği takdirde gelecek kiralar muacceliyet kesbeder" koşuluna yer verildiği görülmekte ise de; dosya içeriğinden kiracının TTK.nu kapsamında tacir olup olmadığı anlaşılamamaktadır. Bu durumda mahkemece kiracının tacir olup olmadığı araştırılarak, tacir olması durumunda hakkında TBK.nun 346.maddesinin 1.7.2012 tarihinden itibaren 8 yıl süre ile uygulanamayacağı gözetilmeli, tacir olmadığının anlaşılması halinde ise; yeni yasal düzenleme karşısında bu koşulun davalı kiracı yönünden geçersiz hale geldiği kabul edilerek değerlendirmenin takip tarihi itibariyle ödenmemiş muaccel kira alacağına göre yapılması, muacceliyet koşulu gereğince istenen aylar kirası yönünden alacak (itirazın kaldırılması) isteğinin reddine karar verilmesi gerekir. …
 
 ## Yargıtay 6. HD 2013/10224 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/657927600)
 
 … Kiracıyı koruma amacıyla getirilen TBK.nun 346. maddesindeki bu yasal düzenlemenin
 

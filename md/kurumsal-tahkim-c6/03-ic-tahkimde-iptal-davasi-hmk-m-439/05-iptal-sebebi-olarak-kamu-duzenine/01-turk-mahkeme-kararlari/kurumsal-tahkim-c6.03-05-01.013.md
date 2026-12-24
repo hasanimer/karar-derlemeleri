@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2022/4906 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/794734300)
+
 Asıl davada davacılar vekili ile birleşen davada davacı vekili, ayrı ayrı İstanbul Ticaret Odası Tahkim Merkezi’nin 2019/9 sayılı kararının iptalini istemiştir.
 
 …
@@ -39,6 +41,8 @@ bu yapılmaksızın karar verilmesi sebebiyle, hakem heyeti kararının 4686 say
 SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle asıl ve birleşen davada davacılar vekillerinin sair temyiz itirazlarının reddine, (2) nolu bentte açıklanan nedenlerle asıl ve birleşen davada davacılar vekillerinin temyiz itirazlarının kabulü ile Bölge Adliye Mahkemesi'nin ilk derece mahkemesi sıfatıyla verdiği kararın BOZULMASINA …
 
 ## Yargıtay 6. HD 2022/4258 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/819314600)
 
 Dava, hakem kararının iptali istemine ilişkindir.
 
@@ -60,6 +64,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle İstanbul Bölge Adliye Mahkemesi 15. H
 
 ## Yargıtay 11. HD 2022/4035 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/792159500)
+
 Davalı vekili; hakem kurulu kararının sözleşmeye ve kamu düzenine uygun olduğu, 6592 sayılı Kanun ile ek maliyetlerin hesaplanmasının ve kime yükleneceğinin belli olduğu, sözleşmenin 11/a maddesi greği de maliyet artışlarının fiyatların revize edilmesinde dikkate alınacağını savunarak davanın reddini istemiştir.
 
 Mahkemece; tüm dosya kapsamına göre; hakem kararına konu uyuşmazlığın Türk Hukukuna göre tahkime elverişli olduğu, uyuşmazlığın taraflar arasındaki sözleşmede belirtilen tahkim şartı kapsamında bulunduğu, hakem heyetince tahkim anlaşması dışındaki bir konuda karar verilmediği, tahkim yargılaması sürecinde ve nihai kararda yetki aşımının söz konusu bulunmadığı ve kararın kamu düzenine aykırı olmadığı, davacı tarafça ileri sürülen iptal nedenlerinin ise hakem kararının esasına ilişkin olup, hakem kararlarının esası iptal davasında incelenemeyeceğinden, davanın reddine karar verilmiştir.
@@ -69,6 +75,8 @@ Mahkemece; tüm dosya kapsamına göre; hakem kararına konu uyuşmazlığın T�
 SONUÇ: Yukarda açıklanan nedenlerle, davacı vekilinin temyiz isteminin reddi ile Bölge Adliye Mahkemesince verilen kararın ONANMASINA …
 
 ## Yargıtay 11. HD 2022/3708 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/792163100)
 
 Davalı vekili, Covid-19 salgının sözleşmenin ifasının imkansız hale getiren mücbir sebep olduğu, EPDK'nın 02.04.2020 tarihli kararı ile Elektrik Piyasası Yönetmeliğinin 35. Maddesi ve Elektrik Piyasasında Lisansız Elektrik Üretim Yönetmeliğinin 19. maddesi kapsamında salgının mücbir sebep olarak kabul edilmesinin zorunlu olduğu, bu nedenle sözleşmenin mücbir sebebe dayalı olarak haklı nedenle feshedildiğini savunarak davanın reddini istemiştir.
 
@@ -84,6 +92,8 @@ SONUÇ: Yukarda açıklanan nedenlerle, davacının temyiz isteminin reddi ile B
 
 ## Yargıtay 11. HD 2022/3493 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/790697100)
+
 İlk derece mahkemesince, İstanbul 5.Asliye Hukuk Mahkemesi'nin icra edilebilirlik şerhi konusunda inceleme yapılan 16.03.2016 tarih ve 2016/83 esas ve 2016/128 karar sayılı ilamı ile hakem kararının kesinleştiği gerekçesiyle icra edilebilir olduğuna karar verildiği, bu kararın davacıya tebliğe çıkarıldığı ancak bila tebliğ döndüğü, hakem kararının tahkim yargılamasındaki davacıya (vekiline) tebliğ edildiğine dair bir belge de bulunmadığı anlaşılmakla, 4686 sayılı Kanun'un 15. maddesi uyarınca iptal davası açmak için gerekli 30 günlük sürenin, iptal davacısının beyan ettiği öğrenme tarihinden itibaren hesaplanması gerektiği sonucuna varılmış, bu nedenle iptal davasının süresinde olduğu kabul edilerek işin esası incelenmiş, hakemlerin delil değerlendirmesi ve takdir haklarını hakkaniyet kapsamında değerlendirmeleri sonucu verdikleri karar ve gerekçesinde hukuka aykırılık bulunmadığından davanın reddine karar verilmiştir.
 
 …
@@ -97,6 +107,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz isteminin kabu
 …
 
 ## Yargıtay 6. HD 2022/2948 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/780996200)
 
 Davacı vekili, dava dilekçesinde özetle, davalı yüklenici ile aralarında sağlık ve turizm tesisi inşaatına ilişkin eser sözleşmesi nedeniyle alacak uyuşmazlıkları bulunduğunu, tahkim heyetine başvurduklarını, tahkim yargılaması sırasında bilirkişi incelemesi yapıldığını, bilirkişi raporunun tebliğinden sonra itiraz süresinin dolması beklenmeksizin tahkim heyetince esastan karar verildiğini, savunma haklarının kısıtlandığını, tarafların eşitliği ve hukuki dinlenilme haklarının ihlal edildiğini, verilen kararın usul ve yasaya aykırı olduğunu belirterek İZTO Tahkim Heyetinin 2019/6 Tahkim 2021/4 K ve 04.05.2021 tarihli kararının iptaline karar verilmesini talep etmiştir.
 
@@ -112,6 +124,8 @@ Bu maddeye göre; ”a” bendinde, tahkim sözleşmesinin taraflarından birini
 SONUÇ: Yukarda açıklanan nedenlerle davalının temyiz itirazlarının kabulü ile İzmir Bölge Adliye Mahkemesi 14. Hukuk Dairesinin ilk derece mahkemesi sıfatıyla verdiği kararın davalı yararına BOZULMASINA …
 
 ## Yargıtay 11. HD 2022/2867 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/770798600)
 
 Davacı vekili, taraflar arasında imzalanan taşıma sözleşmesinden kaynaklanan uyuşmazlığın çözümü için sözleşme gereğince hakeme başvurulduğunu,taraflar arasında düzenlenen sözleşmenin 13.maddesi hükmü uyarınca İngiliz Hukukunun uygulanması gerektiği halde uygulanmadığını, hakem heyetince İngiliz Hukukunun uygulanmamasının HMK. 439/2.e maddesine aykırı olduğunu, talep edilmeyen ve hukuken ödeme tehdidi bulunmayan bir tutar için menfi tespit davası açılmasında hukuki yararın bulunmadığını, müvekkilinin 100.000 USD'lik teminat mektubunun sadece 76.347.56 USD'lik kısmı bakımından teminatın paraya çevrilmesini istediğini, kalan 23.652.44 USD yönünden zaten talebinin olmadığını, bu kısım için teminat mektubunun süresinin dolduğunu, davalının bu miktar yönünden hukuki yararının kalmadığını, davalı şirketin Ankara 30.
 
@@ -129,6 +143,8 @@ SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin bütün tem
 
 ## Yargıtay 6. HD 2022/1811 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/752895900)
+
 Davacı vekili dava dilekçesinde özetle; taraflar arasında akdedilen Sivas - Malatya Doğalgaz İletim Hattı işinin müvekkili tarafından üstlenildiğini, işin geçici kabulünün 29.08.2005 ve kesin kabulünün 07.05.2007 tarihinde yapıldığını, davalının 2015 yılında yaptığı akıllı pig kontrolü sonucu 122. kilometrede çentik bulunduğunun belirlendiğini, ayıbın müvekkili tarafından gizlendiğini belirterek zararın giderilmesini talep ettiğini, takiben tahkim yargılaması başlattığını, hakem heyetinin hukuka aykırı biçimde zararın 774.844,50 TL olduğunun tespitine karar verdiğini, davacının talep sonucunu değiştiremeyeceğini, davanın zamanaşımına uğradığını, müvekkilinin ağır kusurlu olarak kabul edilerek 20 yıllık zamanaşımı süresinin uygulanamayacağını, davacı tarafça zararın tazmini talep edildiği halde hakem heyetinin talep sonucunu açıklatması neticesinde davanın tespit davasına dönüştürüldüğünü, hakem heyetinin aydınlatma ödevinden bahisle ihsası reyde bulunduğunu, zararın oluşmadığını, müvekkilinin 190.000 TL mobil kompresör bedeli ve varsayıma dayanarak 417.024,50 TL havaya salınan gaz bedelinden sorumlu tutulduğunu, çentiğin gizlenmesinin mümkün olmadığını, imalatta çentik bulunması
 halinde 2005 yılında yapılan pig kontrolünde de cihazın takılması ve hattın ilerisini ölçememesi gerektiğini, sözleşmenin 46.2 maddesi gereğince taraflar kendi hakemlerinin masraflarından ve tahkim talebinde bulunan taraf 3. hakem ile tahkime ilişkin masraflardan sorumlu olduğu halde hakem heyetinin davacı hakemi ile heyet başkanının ücretinden de müvekkilini sorumlu tuttuğunu, hakem heyetinin tarafsızlığını kaybettiğini, yetkisini aştığını öne sürerek hakem heyeti kararının iptaline karar verilmesini talep etmiştir.
 
@@ -139,6 +155,8 @@ Bölge Adliye Mahkemesi ilk derece sıfatıyla yaptığı yargılama sonucunda v
 Şirketi tarafından dayanılan zamanaşımı, zararın tespit ve tazminatın belirlenmesi, hakem ücreti tayinine ilişkin nedenlerin uyuşmazlığın esasına ve hakem heyetinin takdirine ilişkin olması nedeniyle iptal davasında incelenemeyeceği, dava yargılamasından farklı olarak tahkim yargılamasında tarafların iddia ve savunmalarını değiştirebilecekleri, kaldı ki bu hususlarda değerlendirme yetkisinin de hakem heyetinde olduğu, hakem heyetinin yetkisini aşmadığı, davalı - karşı davacı ... tarafından ÖTV ve KDV talepleri hakkında karar verilmemiş olması iptal nedeni yapılmışsa da, hakem heyetince gerekçesi açıklanmak suretiyle davanın kısmen kabulüyle dava konusu diğer taleplerde zarar tespit edilmekle birlikte fazlaya ilişkin taleplerin reddine karar verilmek suretiyle karşı davaya konu taleplerin de reddine karar verildiği’’ gerekçesiyle dava ve karşı davanın reddine karar verilmiştir.
 
 ## Yargıtay 11. HD 2022/1703 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/748881500)
 
 Davalı-karşı davacı vekili, asıl davanın reddini, karşı davada ise işletme sözleşmesinin haksız feshi nedeniyle cezai şart alacağı ve cari hesaba dayalı takibe yapılan itirazın iptalini talep etmiştir.
 
@@ -154,6 +172,8 @@ SONUÇ: Yukarda açıklanan nedenlerle, davalı-karşı davacı vekilinin temyiz
 
 ## Yargıtay 11. HD 2022/1005 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/740415200)
+
 Krea'nın hakem kurulunun kararına karşı kanun yollarına (özellikle iptal davası) başvurması yukarıdaki maddede bahsi geçen ödemeleri durdurmayacaktır." şeklindeki ifadeyle kanun yoluna başvurulabileceğinin açıkça ön görüldüğünü, aksine bir anlayış yahut anlaşmanın usul hukukunun temel ilkelerine, kamu düzenine aykırı olacağını, 4686 sayılı Kanun’un 15/2 fıkrasının A/1-2 hükmünde yer alan iptal davasının kısmen veya feragate ilişkin düzenlemesinin ancak yerleşim yerleri veya olağan oturma yerleri Türkiye dışında olan taraflar bakımından söz konusu olabileceğini, davanın taraflarının Türkiye'de yerleşik olması nedeniyle bu maddenin somut kararda uygulanmayacağını, karşı davayla ilgili hiçbir hüküm içermeyen ve kanun yolu gösterilmemiş olan kararın iptali gerektiğini, esas yönünden ise hakem kararının kamu düzenine aykırılık oluşturması halinde kararın esasıyla ilgili itirazların da yapılabileceğinin tartışmasız olduğunu, kamu düzenine aykırılık durumunda itiraz olmasa dahi bu durumun re'sen dikkate alınacağını, Milletlerarası Tahkim Kanunu kapsamındaki hakem kararlarına karşı başvurulabilecek olan tek kanun yolunun iptal davası olduğunu, 15. maddede iptal nedenlerinin açıklandığını,
 somut davada, TFF aleyhine verilen kararın sporun geliştirilmesi ve yaygınlaştırılması içerikli Devletin Anayasal görevini yerine getirmesini engellediğini, toplumun ekonomik çıkarları ve gelişme özgürlüğünün zedelendiğini, Anayasa’nın sporun geliştirilmesi ve tahkim başlıklı 59. maddesinin Devletin ülkede sporun geliştirilmesi hükmünü açıkça getirdiğini, TFF'ye 1988 yılında 3461 sayılı Kanun ile özerklik verilerek, 17.06.1992 tarihli ...
 
@@ -162,6 +182,8 @@ somut davada, TFF aleyhine verilen kararın sporun geliştirilmesi ve yaygınla�
 SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 11. HD 2022/443 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/740466900)
 
 Mahallesi ... Caddesi ... Palas No:59/7 Taksim/İSTANBUL adresinde yapıldığı, takip eden toplantının da aynı yerde yapıldığı, daha sonra ... Mahallesi ...
 Caddesi No.127 ... /İSTANBUL adresinde toplantılar yapıldığı, son duruşmanın da bu son adreste 29.03.2019 tarihinde her iki taraf vekilinin katılımıyla yapıldığı ve hüküm verildiği, davacının hakem toplantılarının yapılacağı yerlerden haberdar edilmediğine ve toplantılara katılmasına imkan sağlanmadığına dair bir iddiası bulunmadığı, tahkim yerinin İstanbul olarak hakemlerce belirlenip, farklı adreslerde toplantıların tarafların bilgisi dahilinde yapıldığı anlaşıldığından bu iptal sebebinin de yerinde görülmediği, davacı vekilinin, hakem kurulunun yargılama sırasında tebligatları HMK'nın 438. maddesindeki düzenlemeye rağmen Tebligat Kanunu hükümlerine göre yapmayıp elektronik tebligat yolunu seçtiğini, güvenli elektronik tebligat şeklinde tebligat yapmayıp internet üzerinden tebligatlar yaparak yargılamayı sürdürdüğünü belirterek, HMK'nın 439/2.b maddesi uyarınca, hakem kararının iptaline karar verilmesini istediği, HMK'nın 438. maddesi uyarınca, taraflarca aksi kararlaştırılmamışsa tebligatın, 7201 sayılı Tebligat Kanunu hükümlerine göre yapılacağı, yasal düzenlemenin emredici olmadığı, taraflarca aksinin kararlaştırabileceği, tarafların bu konudaki anlaşmasının açık bir sözleşme
@@ -175,6 +197,8 @@ SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin bütün tem
 
 ## Yargıtay 4. HD 2021/11018 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/740064100)
+
 Davacı vekili İzmir İl Ticaret Müdürlüğü Hal Hakem Heyeti'nin 19.06.2015 tarihli 52101085-435.99/1280 sayılı Hal Hakem Heyeti kararının kararın usul ve yasaya aykırı olduğu iddiasına dayalı hal hakem heyeti kararının iptali istemine ilişkindir.
 
 Davalı, davanın reddedilmesi gerektiğini savunmuştur.
@@ -186,6 +210,8 @@ Mahkemece, bilirkişi raporu benimsenerek davanın reddine karar verilmiş; dava
 Anılan yasal düzenlemelere göre; değeri elli bin Türk Lirasının altında bulunan uyuşmazlıklarda hal hakem heyeti kararlarına karşı yapılacak itirazı inceleme görevi, hal hakem heyetinin bulunduğu yerdeki Asliye Ticaret Mahkemesine aittir. Görev kuralları kamu düzenine ilişkin olup taraflarca ileri sürülmese bile mahkemece kendiliğinden (re'sen) göz önüne alınması gerekir. Eldeki davaya konu uyuşmazlık miktarının elli bin Türk Lirasının altında bulunması karşısında, davaya Asliye Ticaret Mahkemesince bakılması gerekir.
 
 ## Yargıtay 11. HD 2021/7096 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/721213900)
 
 Bölge Adliye Mahkemesi’nce, taraflar arasında geçerli bir tahkim sözleşmesinin bulunduğu, yabancılık unsuru taşıyan bu tahkim uyuşmazlığının 4686 sayılı Kanun'un 1. maddesinin 2. fıkrası uyarınca bu Kanun'a tabi olduğu, bu bağlamda iptal davasının esasının incelenmesi gerektiği, 4686 sayılı Kanun'un 15. maddesinin 4. fıkrası uyarınca, iptal davasının otuz gün içinde açılabileceği, bu sürenin, hakem kararının veya düzeltme, yorum ya da tamamlama kararının taraflara bildirildiği tarihten itibaren işlemeye başlayacağı, davacıya gerekçeli hakem kararının tebliğ tarihinin 16.05.2016 olduğu dikkate alındığında, davanın otuz günlük süre içinde açıldığı, 4686 sayılı Kanun'un 15. maddesinin 6. fıkrası uyarınca iptal isteminin, davaya bakan bölge adliye mahkemesi aksine karar vermedikçe dosya üzerinden incelenerek karara bağlanacağı, …
 
@@ -200,6 +226,8 @@ SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacılar vekilinin bütün 
 
 ## Yargıtay 11. HD 2021/5159 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/670458000)
+
 Davalı (hakem davasında-davacı) vekili, davanın reddini istemiştir.
 
 Bölge Adliye Mahkemesi’nce, açılan hakem kararının iptali davasında mahkemenin HMK’nın 439. maddesinin ikinci fıkrasında 9 bend halinde sıralanan iptal sebepleri ile bağlı olduğu, tahkim yargılaması sonucunda verilen karara karşı hakime başvurulabilecek ve hakimin müdahalesini gerektiren hallerin tek tek sayıldığı ve sınırlılık ilkesinin söz konusu olduğu, taraflar arasındaki 17.10.2017 tarihli ek protokolde, sözleşme konusu uyuşmazlığın 3 kişilik hakem heyetince çözüleceğinin düzenlendiği, davacının tahkim yargılamasındaki talebinin konusunun, taraflar arasında düzenlenmiş bulunan sözleşmenin 11. maddesine dayandığı, davacının üretim maliyetinin artmasının, 6592 sayılı Yasa’dan kaynaklandığı, söz konusu Yasa’nın yürürlük tarihinin 18.02.2015 olduğu, taraflar arasında akdedilen sözleşmenin ise 21.11.2014 tarihli olup yukarıda belirtilen 11. madde kapsamında sözleşmenin imza tarihinden sonra yürürlüğe girecek yasal düzenlemeler sonucu meydana gelen maliyet artışlarının davacı tarafça davalıya yansıtılmasının, hakem kurulunca adı geçen madde kapsamında değerlendirilmek suretiyle davacının davalıya sattığı kömür fiyatlarında yeni bir maliyet hesabı yapılması gerektiği kabul edilerek
@@ -210,6 +238,8 @@ verilen kararda kamu düzenine aykırılıktan söz edilemeyeceği, davacının 
 SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 6. HD 2021/1702 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/712419800)
 
 6100 sayılı Hukuk Muhakemeleri Kanunun 439. maddesindeki düzenleme kapsamında İzmir Bölge Adliye Mahkemesi 14. Hukuk Dairesi tarafından ilk derece mahkeme sıfatı ile bakılan davada, "Hakem heyetinin ekonomik anlamda güçlü olan tarafça oluşturulması, kararlara esas alınan bilirkişi raporunu tanzim eden bilirkişinin hakem heyeti üyelerinden birinin stajyeri olması, bu durumun İzmir Barosuna yazılan 27.07.2021 tarihli müzekkere ile teyit edilmesi, bu nedenlerle davaya konu hakem heyeti kararının kamu düzenine, eşitlik ve hukuki dinlenme hakkı ilkelerine aykırı olduğu, kamu düzenine aykırılık hallerinin mahkeme tarafından resen dikkate alınması gerektiği gibi taraflarca da her aşamada öne sürülebileceği, bu hususun yargılama sırasında öne sürülmesinin hakkın kötüye kullanımı teşkil etmeyeceği" gerekçesiyle İzmir Ticaret Odası 2019/2 ve Birleşen 2019/3 Tahkim sayılı dosyalarına ilişkin hakem heyetinin 05.03.2021 tarihli kararının, HMK'nın 439/2-a ve 439/2-f maddeleri uyarınca ayrı ayrı iptaline karar verilmiştir.
 

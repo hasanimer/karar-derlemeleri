@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Sakarya BAM 7. HD 2022/1700 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/811936700)
+
 Davacı vekilinin dava dilekçesinde özetle; dava tarafları arasında iş ilişkisi başlamadan önce davacı Doğal Katkı A.Ş. dava dışı Cargill isimli şirket ile dava konusu aroma sektöründe çalışırken davalı şirket, davacı şirketin münhasıran kendileri ile çalışması karşılığında Türkiye bölgesini davacıya bırakarak çalışma teklifinde bulunduğunu, davacı şirketin, davalı şirkete güvenerek rakip şirketin aroma tek satıcılık işini bıraktığını ve tarafların "Türkiye bölgesinde", "davalılar tarafından isimleri belirli bir grup uluslararası şirket saklı tutulduğundan sadece saklı tutulan bu bir grup uluslararası şirket hariç" kendine has, "adi ortaklık ilişkisine benzeyen" özel bir tek satıcılık iş ilişkisi kapsamında BK madde l'e uygun olarak 01.01.2011 tarihinden itibaren çalışmaya başladıklarını, davacı şirketler ile davalı şirketler arasında Türkiye bölgesinde tek satıcılık sözleşmesi bulunduğunu, kötü niyetli davalı şirketlerin bizzat yazışmaları ile davacılara ait tek satıcılık payesini ikrar ettiklerini ve çekişmesiz hale getirdikleri halde tazminat ödeme sorumluluğundan kurtulmak amacı ile bu payeyi davacılara vermediklerini, davacı şirketlerin, davalı şirketlere bugüne kadar 22 Milyon
 Euro'nun üzerinde bedel ödediğini, tarafların ticari defterleri ile bu durumun sabit olduğunu, davalı şirketlerden üretici konumunda olan IFF Aroma A.Ş, taraflar arasındaki yaklaşık 10 yıl süren, kendisine has bu tek satıcılık sözleşmesi iş ilişkisini, hiçbir neden göstermeksizin, güven ilkesine, verdikleri güven ve teşviklere, hakkaniyete aykırı olarak, sadece bir numaralı davacı için 3 ay eksik süre vermek suretiyle, haksız ve MK madde 2'ye, çelişkili davranma yasağına aykın olarak, kötü niyetli ve keyfi bir şekilde, 16 Aralık 2019 tarihli ve 40495 nolu ihtarnamesi (Kadıköy 32.
 Noterliği'nin 16.12.2019 tarih ve 40495 yevmiye sayılı ihtarnamesi ve 18 Aralık 2019 tarihli tebliğ şerhi) ile tek taraflı bir şekilde feshettiğini, davalı şirketlerin, taraflar arasındaki kendine özgü tek satıcılık iş ilişkisini bir davacı yönünden eksik süre vererek bir davacı yönünden hiç süre vermeyerek, sebep göstermeksizin, tek yanlı olarak haksız fesih ettiklerini ve fesih tarihinde davacılar tarafından aroma profili belirlendiğini ve artık sipariş aşamasına gelmiş olan bir kısım yeni iş ürünlerinin haksız fesihten sonra davalılar tarafından kullanılması ve ayrıca kullanılacak olması sebebiyle davacıların yoksun kaldığı kar bedellerini de tazmin etmesi gerektiğini, davalı şirketlerin, tek satıcılık iş ilişkisi döneminde, davacılara tahsis edilen Türkiye bölgesi içinde, doğrudan satış yapmama yükümlülüğünü, sadakat yükümlülüğünü ve tek satıcılık iş ilişkisini ihlal ettiklerini ve davacıların yoksun kaldığı kar bedellerini tazmin etmesi gerektiğini, davalı şirketlerin tek satıcılık sözleşmesini, haklı bir neden olmaksızın feshettiklerini, davalı şirketlerin davacı şirketlere denkleştirme bedeli ödemesi gerektiğini, davalı şirketlerin taraflar arasındaki açıklanan iş ilişkisini
@@ -49,6 +51,8 @@ Davalı şirketlerin Türk tabiiyetindeki şirketler olmaları, bu şirketler y�
 
 ## İzmir BAM 14. HD 2022/1532 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/831601600)
+
 İlk derece mahkemesinin 03.06.2022 tarih ve 2022/119 Esas, 2022/545 Karar sayılı kararı ile özetle; ''...Davanın kabulüne, Çin Uluslararası Ekonomi ve Ticari Tahkim Heyeti’nin P20130375 numaralı davada davalı şirket hakkında verdiği (2015) CIETAC-BJ 1435 numaralı ve 23/12/2015 tarihli kararın tenfizine'' dair karar verilmiştir.
 
 …
@@ -73,9 +77,13 @@ Ayrıca dostane çözümün ne şekilde olacağı sözleşmede detaylandırılma
 
 ## İstanbul BAM 17. HD 2022/114 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/726801800)
+
 İLK DERECE MAHKEME KARARI: Mahkemece; HMK kurallarına göre tahkim anlaşmasının ayrı bir sözleşme veya tahkim şartı olarak yapılabileceği, tahkim anlaşmasının geçerli olması için yazılı olarak yapılmasının gerektiği, yazılı şeklin bir ispat şartı olduğu, HMK'nın 413/1 fıkrası gereğince geçerli bir tahkim anlaşmasının varlığına rağmen mahkemede dava açılması halinde, davalının uyuşmazlığın tahkim yoluyla çözülmesi gerektiğini ilk itiraz olarak ileri sürmesi gerektiği, HMK'nın 116/1-b bendine göre uyuşmazlığın tahkim yoluyla çözümlenmesi gerektiğinin ilk itirazlardan olduğu, davalı ... Anonim Şirketin süresinde tahkim ilk itirazında bulunduğu, taraflar arasındaki sözleşmenin anlaşmazlıklar başlıklı 19. maddesinde, uyuşmazlıkların tahkim yoluyla çözülmesinin belirtildiği, tahkimin yazılı geçerlilik şartına uygun olarak yapıldığı, davalı tarafından süresinde yapılan tahkim itirazının yerinde olduğu, davacının öncelikle tahkim yoluna başvurması gerektiği gerekçesiyle davalı tarafın tahkim itirazının kabulü ile davanın usulden reddine karar verilmiştir.
 
 ## İstanbul BAM 15. HD 2021/2345 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/716632500)
 
 GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ: Dava, taraflar arasında düzenlenen eser sözleşmesinden kaynaklanan bakiye iş bedeli alacağının tahsili için yapılan icra takibine vaki itirazın iptal talebine ilişkin olup, mahkemece davanın tahkim şartı nedeniyle usulden reddine dair verilen karara karşı, davacı tarafça istinaf başvurusunda bulunulmuştur. Davacı vekili, müvekkil ... Ltd. Şti. İle ...’nı oluşturan davalı borçlular ... A.Ş. ve ...
 A.Ş. arasında ... ında elektrik işleri için 19.08.2016 tarihli "..."'nın imzalandığını, müvekkili şirketin, taraflar arasında imzalanan sözleşmeden doğan edim borcunu tam ve gereği gibi ifa ederek, davalı tarafa işin teslimini gerçekleştirdiğini, müvekkili şirketin, davalı tarafa işin teslimini gerçekleştirmesine karşın, davalı şirketin, sözleşmeden doğan bedel ödeme borcunu yerine getirmediğini, müvekkilinin hak kazandığı 194.237,00TL bedeli ödemediğini, ne var ki, müvekkilinin hak kazandığı 194.237,00 TL alacağın, davalı tarafından müvekkili şirkete gönderilen e-postalardaki mutabakat metni ile de kabul edildiğini, yine davalı şirket tarafından geçici kabul ve nihayetinde kesin kabul sürecinin de gerçekleştirildiğini, buna karşın, davalı şirketin, işin tesliminden sonra bedel ödeme borcunu yerine getirmeyerek, 6098 sayılı Türk Borçlar Kanunu'nun 117.maddesi uyarınca borçlu temerrüdüne düştüğünü, bu hususta taraflarınca, davalı şirkete gönderilen e-postalar ve ihtarnameler ile, bedel ödeme borcunun muaccel hâle geldiğinin bildirildiğini, ancak davalı şirket tarafından müvekkiline herhangi bir ödeme yapılmadığını, bu nedenle, taraflarınca, İstanbul ... İcra Müdürlüğü’nün ...
@@ -87,6 +95,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; A)1-Davacı vekilinin ist
 
 ## İstanbul BAM 12. HD 2021/1757 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/721175800)
+
 İLK DERECE MAHKEMESİ KARARI: Mahkemece, taraflar arasında akdedilen İşletme Hakkı Devir Sözleşmesinin 37. maddesinde: "Bu sözleşmenin uygulanmasından doğan her türlü ihtilafta taraflar öncelikle sulh yoluna gideceklerdir.
 
 …
@@ -97,6 +107,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; A)1-Davacı vekilinin ist
 HÜKÜM: Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusunun HMK 'nun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 12. HD 2021/1545 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/694526800)
 
 İLK DERECE MAHKEMESİ KARARI:
 Mahkemece, davalının faturalarda atıf yapılan internet sitesindeki tahkim şartı metninin varlığına bir itiraz bulunmadığı, bir çok kez gönderilen faturalardaki bu kayda bir itiraz olunmaksızın ticari ilişkinin devam ettirildiği, hakem kararında da bu hususa değinilerek tahkim şartının, tüm sipariş onayları ve faturalarda atıf suretiyle konulmuş olduğu, davalı tarafın tahkim yargılamasının her aşamasında bulunduğu, tahkim şartının geçersizliğine ilişkin bir itirazda bulunmadığı, davalının hakemin tayininden veya hakemlik prosedüründen usulü dairesinde haberdar edilmemiş olduğunun ispatlanamadığı, gerekli bildirimlerin ... ile davalı tarafa yapıldığı, davalıya savunma hakkı tanınmadığı iddialarının hakem kararının bu hususa ilişkin ayrıntılı içeriğinin aksine ispatlanamadığı, tahkim kararının tebliğ edilmiş olduğu, davalının tahkim kararına karşı kanun yoluna başvurmadığı, kararın tebliğ edildiği davalı adresindeki ...'in davalı şirket çalışanı olmadığı beyan edilse de tahkim kararında bahsedilen 2 ayrı tebligatın yine ...'e yapıldığının sabit olduğu, New York Sözleşmesi hükümlerinin nazara alınacağı, MÖHUK hükümleri gereğince de bir eksiklik olmadığı, New York Sözleşmesinin 5.
@@ -113,6 +125,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle: Davalı vekilinin istinaf başvurusunu
 
 ## İstanbul BAM 43. HD 2021/616 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/666022800)
+
 İLK DERECE MAHKEMESİ KARARI: İlk derece mahkemesince, dosyanın davalı ... yönünden tefriki ile ayrı bir esas numarasına kaydedildiği, davalı ...
 
 …
@@ -124,6 +138,8 @@ Yukarıda açıklanan gerekçelerle, davacılar vekilinin istinaf başvurusunun 
 HÜKÜM:Yukarıda açıklanan nedenlerle: Davacılar vekilinin istinaf başvurusunun kısmen kabulüne, istinafa konu ilk derece mahkemesinin kararının HMK.'nın 353(1)b-2 maddesi gereği KALDIRILMASINA …
 
 ## İstanbul BAM 43. HD 2021/603 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/657832400)
 
 İLK DERECE MAHKEMESİ KARARI: Mahkemece, taşımaya ilişkin konşimentoda taşıyan olarak ... görülsede; geminin equasıs kaydında, davalı ... ltd.Şti'nin donatan/işleten, ...'in ise geminin maliki olarak kayıtlı olduğu ve her iki şirketin adresinin de ...Ltd.Şti'nin adresi olarak gösterildiği, bu durumda taşıyanın ... Ltd.Şti olduğunun anlaşıldığı ve konişmentoda atıf yapılan çarter partide Londra'da İngiliz Hukukuna göre tahkim şartının bulunduğu, buna göre davalı ...
 

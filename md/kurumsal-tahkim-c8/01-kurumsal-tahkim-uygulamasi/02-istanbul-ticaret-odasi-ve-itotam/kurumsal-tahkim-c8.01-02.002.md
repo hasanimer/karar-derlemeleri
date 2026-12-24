@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 12. HD 2024/59 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/988711300)
+
 TALEP: İhtiyati tedbir talep eden vekili; müvekkili şirketin 01/01/2016 tarihinde davalılardan ...A.Ş ile doğalgaz alım satımı konusunda bir sözleşme imzaladığını, davalı ... A.Ş.'nin merkezi Rusya Federasyonunda bulunan diğer davalı... ile 11/09/2007 tarih ve ... sayılı doğalgaz ithalat sözleşmesi imzaladığını, bu sözleşme kapsamında müvekkili şirketin davalılardan gaz ithal etmeye başladığını, müvekkili ile imzalanan sözleşmeden yaklaşık 2 yıl sonra adı geçen ...
 A.Ş'ye 23/01/2017 tarihinde TMSF'nin kayyım olarak atandığını, davalının 30/10/2018 tarihinde müvekkili şirkete yaptığı bildirim ile, ... şirketi ile arasındaki ithalat kontratı gereğince gaz ithalat fiyatının 01/01/2017 tarihinden itibaren %10,25 artırılacağını ihtar ettiğini ve müvekkili şirketten 5.833.577,49-USD ek alacak talebinde bulunduğunu, ... ...A.Ş ile müvekkili arasındaki 01/01/2016 tarihli doğalgaz alım satım sözleşmesinin tahkim şartına bağlı olduğundan, anılan indirim kaldırılmasının sözleşmeye aykırı olduğu gerekçesiyle tahkim yoluna başvuru yaptıklarını, dosyanın Yargıtay nezdinde derdest olduğunu, ... ...A.Ş. ile ... şirketi arasındaki gizi ortaklık anlaşması sonucu hileli şekilde fiyatın yükseltilmesi nedeniyle müvekkili şirketin kasıtlı olarak zarara uğratıldığını, meydana gelen haksız fiilden TMSF'nin de kusuru oranında sorumlu olduğunu, ... ...A.Ş'nin elinde ...
 Bankası A.Ş.'nin 03.07.2017 tarihli 1.787.708-USD bedelli, ... bank A.Ş.'nin 03.10.2018 tarihli 2.408.221-USD bedelli, ...Bankası A.Ş.'nin 03.07.2017 tarihli 5.178.260-USD bedelli, ...bank A.Ş.'nin 10.08.2018 tarihli 1.589.514-USD bedelli, ...bank A.Ş.'nin 22.09.2017 tarihli 778.963-USD bedelli teminat mektuplarının bulunduğunu, sözkonusu mektupların paraya çevrilmesi halinde bedelin Rus firmasına ödeneceğini ve iadesinin mümkün olamayacağını belirterek, HMK'nın 389 ve devamı maddeleri uyarınca ... A.Ş'nin elinde bulunan toplam değeri 11.742.666-USD olan teminat mektuplarının teminatsız yada makul bir teminat karşılığında paraya çevrilmesinin önlenmesi konusunda ihtiyati tedbir karar verilmesini talep etmiştir.
@@ -35,6 +37,8 @@ eldeki davanın konusunu oluşturan teminat mektupları ile ilgili İstanbul Ana
 HÜKÜM:Yukarıda açıklanan nedenlerle: İhtiyati tedbire itiraz edenler vekillerinin istinaf başvurusunun kabulüne; İstanbul 11. Asliye Ticaret Mahkemesi'nin 2023/518 Esas sayılı 28/09/2023 tarihli ara kararının HMK 353(1)b-2 gereği KALDIRILMASINA; "İhtiyati tedbire itirazın kabulü ile; İstanbul 21. Asliye Ticaret Mahkemesi'nin 30/11/2022 tarihli 2022/395-393 D.İş sayılı ihtiyati tedbir kararının KALDIRILMASINA …
 
 ## İstanbul BAM 14. HD 2020/1308 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/617876000)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ İlk Derece Mahkemesinin istinafa konu 22/01/2020 tarihli, 2019/640 Esas - 2020/43 Karar sayılı kararıyla;
 "...İncelenen iş sözleşmeleri ve rekabet yasağına ilişkin sözleşmelerde anlaşmazlıkların halli başlıklı maddede "iş bu sözleşmenin icrası ile çıkabilecek anlaşmazlıklar tarafların karşılıklı iyi niyetleri ile çözülemediği takdirde, çözümde İstanbul Ticaret Odası Tahkim Kurulu, Bilahare İstanbul Mahkemeleri ve İcra Daireleri yetkilidir" şeklinde düzenleme yapıldığı, bu düzenlemeye göre taraflar arasındaki uyuşmazlığın dostane çözümle halledilmemesi halinde öncelikle İstanbul Ticaret Odası nezdinde Tahkim'e başvurulması ve Tahkim sonucu dava açılacak ise İstanbul Mahkemelerinde görülmesi gerektiğine dair anlaşma yapıldığı görülmüştür.Bu durumda HMK'nın 116/1-B maddesinde belirtildiği üzere Tahkim şartı olması halinde bunun ilk itiraz olarak ileri sürülmesi halinde ön inceleme duruşmasında bunun karar bağlanması ve kabul edilmesi halinde davanın usulden reddine karar verilmesi gerektiği, somut uyuşmazlığın tahkime elverişli bir konu olduğu, konulan Tahkim şartının açık ve net olduğu, bu nedenle geçerli bir Tahkim anlaşması olduğu, Tahkim yoluna başvurulmadan dava açılması nedeni ile davalıların ilk itirazının yerinde olduğu..." gerekçesiyle, davanın usulden reddine karar verilmiştir.
@@ -51,6 +55,8 @@ Bu karara karşı taraflar vekillerince istinaf başvurusunda bulunulmuştur.
 KARAR:Yukarıda açıklanan gerekçelerle;1-HMK'nın 353/1.a.4. maddesi uyarınca İlk Derece Mahkemesinin istinafa konu kararının KALDIRILMASINA,2-Davanın yeniden görülmesi için dosyanın kararı veren ilk derece mahkemesine gönderilmesine, 3-Taraflarca yatırılan istinaf peşin karar harcının ilk derece mahkemesince talep halinde iadesine,4-Her iki tarafça istinaf kanun yolu aşamasında yapılan yargılama giderlerinin, İlk Derece Mahkemesi tarafından, esas hükümle birlikte, yargılama giderleri içinde değerlendirilmesine,5-Gerekçeli kararın İlk Derece Mahkemesince taraflara tebliğine dair;HMK'nın 353/1.a.4. maddesi uyarınca dosya üzerinden yapılan inceleme sonucunda, oybirliğiyle ve kesin olarak karar verildi. 26.11.2020 …
 
 ## İstanbul BAM 14. HD 2018/1434 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/456946400)
 
 Davacı vekili dava dilekçesinde özetle; müvekkil şirketin, ... ve ...markalarının Türkiye işletmecisi olduğunu, davalılar ile 25/09/2014 tarihli Franchise Sözleşmesi akdederek müvekkil şirketin sahip olduğu ... ve ... markaların Karabük ilinde kullanım hakkını 10 yıl süreyle kullanmaları için davalıları yetkili kılındığını, sözleşme uyarınca satış yapılan tüm ürünler üzerinden hesaplanan brüt cironun aylık %5 + KDV aylık Franchising bedelini müvekkil şirkete ödenmesi gerektiğini, ancak ödeme yapılmadığını, ayrıca gizli müşteri yoluyla sisteme bir kısım satışların girilmediğinin tespiti üzerine, sözleşmeye aykırılık nedeniyle davalılara sözleşmenin feshedileceğinin bildirilip sözleşmeye aykırılık nedeniyle 10.000 USD cezai şart bedelinin ödenmesinin talep edildiğini ancak cezai şart ve cari hesap borcunun ödenmemesi nedeniyle İstanbul .... İcra Müdürlüğünün ...Esas sayılı dosyasıyla icra takibi başlatıldığı, davalıların takibe haksız itirazları ile takibin durduğunu ileri sürerek, İİK'nın 67. maddesi uyarınca davalıların itirazının iptali ile takibin devamına, %20 oranındaki icra inkar tazminatının davalılardan tahsiline karar verilmesini istemiştir.
 
@@ -73,6 +79,8 @@ Bu düzenleme ile taraflar, sözleşmeden doğan ihtilafların hakem yoluyla ç�
 HMK'nın 353/1.a.4. maddesi uyarınca, ilk derece mahkemesinin istinafa konu kararının KALDIRILMASINA …
 
 ## İstanbul BAM 17. HD 2018/758 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/401628700)
 
 Dava, 4686 sayılı Milletlerarası Tahkim Kanunun 15. maddesi gereğince hakem kararının iptali istemine ilişkindir.
 

@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2012/17053 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1064240900)
+
 Davacı vekili, müvekkili şirketin üretimde kullanmak üzere sipariş ettiği maden kömürünün davalılardan satıcı ve taşıyıcı firma Krufil Coal Trading Ltd. Şti.'nin nomine ettiği diğer davalı Donatan Prosperus Shipping Company Ltd.'ne ait gemiye Xinggang limanında yüklendiğini, geminin tahliye limanı olan Erdemir Limanı'na ulaştığında emtianın ithal edildiği amaç için kullanılamayacak şekilde değer kaybettiğinin anlaşıldığını, müvekkili şirketin davalılar donatanın, kaptanın ve satıcı taşıyıcı firmanın ağır kusuru sonucu zarara uğradığını ileri sürerek, şimdilik 984.256.70 USD'nin temerrüt faiziyle birlikte davalılardan tahsilini talep ve dava etmiştir.
 
 …
@@ -33,6 +35,8 @@ Hakkında açılan maddi tazminat davası ile ilgili olarak dava dilekçesinin g
 SONUÇ: Yukarıda (1) nolu bentte belirtilen nedenle davacı vekilinin sair temyiz itirazlarının reddine, (2) nolu bentte gösterilen nedenlerle mahkeme kararının hüküm kısmından "karar kesinleştiğinde ve takip halinde dosyanın tahkim şartı doğrultusunda görevli ve yetkili Ankara'daki hakem heyetine gönderilmesine" cümlesinin çıkartılmasına ve kararın düzeltilmiş bu şekliyle ONANMASINA …
 
 ## Yargıtay 11. HD 2012/3915 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1049428000)
 
 Davacı vekili, taraflar arasında davalının sahip olduğu Afyon Çimento San.
 
@@ -52,6 +56,8 @@ Bu hükümlerin birlikte yorumlanmasından ortaya çıkan sonuç, yabancı anoni
 SONUÇ: Yukarıda (1) ve (2) numaralı bentlerde açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile kararın davalı yararına BOZULMASINA …
 
 ## Yargıtay 11. HD 2010/3203 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1013688600)
 
 Davalı ...A.G.’yi izafeten... A.Ş. vekili, taraflara arasında navlun sözleşmesi niteliğindeki bağlantı metninde ihtilaf halinde İngiliz hukukunun uygulanacağı, uyuşmazlığın Londra’da tahkim yolu ile çözüleceğinin kararlaştırıldığını, mahkemenin bu davayı görmeye yetkili ve görevli olmadığını, TTK.nun 1069. maddesi hükmüne göre gönderilenin sürestarya ücreti ile sorumlu olduğunu, gemilerin gecikmesine davacı neden olduğunu savunarak, davanın reddine karar verilmesini talep etmiştir.
 
@@ -94,6 +100,8 @@ HMK'nın 353/1.b.1. maddesi uyarınca, asıl ve birleşen davalarda her iki tara
 
 ## İstanbul BAM 12. HD 2021/926 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/668299300)
+
 İLK DERECE MAHKEMESİ KARARI: Mahkemece, davalının dava dışı sigortalıdan eksik prim tahsil ettiği, bu nedenle kusurunun olduğu ve TTK'nın 109. maddesi uyarınca eksik tahsil ettiği prim borcundan sorumlu olduğu gerekçesiyle, 33,34 TL eksik prim bedeli ve 230-TL yargılama gideri olmak üzere toplam 263,64 TL üzerinden davanın kısmen kabulüne karar verilmiştir.
 
 …
@@ -106,6 +114,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusun
 
 ## İstanbul BAM 43. HD 2021/616 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/666022800)
+
 İLK DERECE MAHKEMESİ KARARI: İlk derece mahkemesince, dosyanın davalı ... yönünden tefriki ile ayrı bir esas numarasına kaydedildiği, davalı ...
 
 …
@@ -117,6 +127,8 @@ Yukarıda açıklanan gerekçelerle, davacılar vekilinin istinaf başvurusunun 
 HÜKÜM:Yukarıda açıklanan nedenlerle: Davacılar vekilinin istinaf başvurusunun kısmen kabulüne, istinafa konu ilk derece mahkemesinin kararının HMK.'nın 353(1)b-2 maddesi gereği KALDIRILMASINA …
 
 ## İstanbul BAM 17. HD 2018/832 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/404482700)
 
 Davacı başvuran şirket vekili, kapsamlı işyeri paket sigorta Poliçesi kapsamında 17.04.2016 tarihinde müvekkili şirkete ait iş yerinde meydana gelen yangın sonucunda oluşan zararın şimdilik 100.000 TL lik kısmının 01.06.2016 tarihinden itibaren işleyecek avans faizi ile birlikte sigorta şirketinden tahsilini talep etmiş, 20.10.2016 tarihli ıslah dilekçesi ile ise, bilirkişi raporunda ödenmesi gereken toplam tazminat tutarı olarak 441.366.14 TL hesaplandığını, bu rakamdan 299.492,45 TL nin sigorta şirketi tarafından başvurudan önce ödendiğini, ayrıca bilirkişi raporunda değerlendirilmemiş olan TSKB raporu bedeline ilişkin 4.130,00 TL lik talepleri olduğunu, belirterek fazlaya ilişkin hakları saklı tutularak 100.000,00 TL üzerinden açılmış olan taleplerini 46.003,69 TL artırarak toplam 146.003,69 TL nin tahsilini istemiştir.
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 4. HD 2025/6306 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1171089900)
+
 Davacı vekili dava dilekçesinde; 02.11.2019 tarihinde davacının sevk ve idaresindeki motosiklet ile davalı ... şirketinin zorunlu mali sorumluluk sigortasını yaptığı aracın karıştığı trafik kazasında davacının yaralandığını ve malul kaldığını, sigorta şirketince yapılan ödemenin yeterli olmadığını, maluliyet artışından kaynaklanan yeni bir zararın oluştuğunu, sigorta şirketinin bu zararın karşılanması için yapılan başvuruya olumlu yanıt vermediğini ileri sürerek fazlaya ilişkin hakları saklı kalmak kaydı ile 25.000,00 TL bakiye sürekli maluliyet tazminatının temerrüt tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsilini talep etmiş, talebini 25.07.2023 tarihinde 359.778,76 TL'ye ıslah etmiştir.
 
 …
@@ -39,6 +41,8 @@ Açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile temy
 
 ## Yargıtay 4. HD 2025/5966 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1165429000)
+
 Davacı vekili dava dilekçesinde; plakası ve sürücüsü tespit edilemeyen aracın, davacının sürücüsü olduğu bisiklete çarpmasıyla oluşan 16.06.2021 tarihli trafik kazası sonucunda davacının malul kaldığını ileri sürerek fazlaya ilişkin hakları saklı kalmak kaydıyla 5.000,00 TL tazminatın avans faiziyle birlikte davalıdan tahsiline karar verilmesini talep etmiş; ıslah dilekçesiyle taleplerini 306.318,09 TL'ye yükseltmiştir.
 
 …
@@ -55,6 +59,8 @@ Değerlendirme bölümünün (1) numaralı bendinde açıklanan sebeplerle daval
 
 ## Yargıtay 3. HD 2025/5792 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204751900)
+
 Davacı vekili; müvekkili Kulübün Türkiye .... Basketbol Süper Liginde kadın basketbol branşında 2012/2013 sezonundan 2020/2021 sezonuna kadar 9 yıl boyunca mücadele ettiğini, davalı tarafından 2020/2021 sezonu için 75.714,29 TL tutarında yayın geliri makbuzu kesmesinin istenmesi üzerine müvekkili Kulübün 30.10.2020 tarihli ve 587 nolu makbuzu keserek gönderdiğini, davalı tarafından bu bedelin ödendiğini, bunun dışında başka bir yayın gelir makbuzu kesmelerinin talep edilmediğini, ödenen yayın geliri ücretinin sponsor firma tarafından verilen yayın geliri ücreti ile karşılaştırıldığında hakkaniyet ölçüsüne aykırı olduğunu belirterek, şimdilik 1.000,00 TL alacağın davalıdan tahsilini talep etmiştir.
 
 …
@@ -66,6 +72,8 @@ Davalı vekili; 3289 sayılı Gençlik ve Spor Hizmetleri Kanunu'nun (3289 sayı
 Kararın gerekçesinde "tahkim kurulu tarafından verilen kararlara karşı yargı yoluna başvurulamayacağı belirtilerek, tarafların yargı mercileri önünde dava haklarını kullanmaları engellenmektedir. Yasa koyucu, taraflara görevli ve yetkili mahkemeye başvurmadan önce aralarındaki uyuşmazlığı kısa sürede çözmek üzere tahkim kuruluna başvurma yükümlülüğü getirebilir ise de, bu kurulun kesin ve nihai kararlarına karşı yargı yoluna başvurulamaması Anayasa’nın 36. maddesinde güvence altına alınan hak arama özgürlüğü alanına yapılmış açık bir müdahale niteliğinde olup, hak arama özgürlüğü ile bağdaşmaz" . Açıklanan nedenlerle, kuralın “...ve bu kararlar aleyhine yargı yoluna başvurulamaz bölümünün Anayasa’nın 9. ve 36. maddelerine aykırı olduğu iptalinin gerektiği belirtilmiştir.
 
 ## Yargıtay 4. HD 2025/5248 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1163744200)
 
 Davacı vekili dava dilekçesinde; 26.02.2022 tarihinde davacı yayaya plakası ve sürücüsü tespit edilemeyen motosikletin çarpması sonucu oluşan trafik kazasında davacının yaralandığını, sürekli iş göremezliğe uğradığını belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla belirsiz alacak olarak şimdilik 25.000,00 TL sürekli iş göremezlik tazminatının temerrüt tarihinden itibaren işleyecek avans faiziyle birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
 
@@ -83,6 +91,8 @@ Uyuşmazlık Hakem Heyetinin yukarıda belirtilen kararına karşı süresi içi
 Davacı vekilinin tüm temyiz itirazlarının reddi ile temyiz olunan İtiraz Hakem Heyeti kararının ONANMASINA …
 
 ## Yargıtay 11. HD 2025/4827 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1177477600)
 
 Davacı vekili dava dilekçesinde; müvekkili şirket ile davalının 25.06.1985 tarihli bayilik sözleşmesi akdettiğini ve bu kapsamda davalının ... araçlarını ve bu araçlara ilişkin yedek parçaları satmak ve bunların servis hizmetini gerçekleştirmek için Türkiye distribütörü olarak atandığını, ... Cars Export Limited'in unvanının, daha sonra 30.03.2012 tarihinde ... Land ... ... Limited olarak değiştiğini, ... Land ... grubunun iç yapısındaki değişiklik nedeniyle ... Land ... ... Limited'in ihracat işini ana şirketi olan ... şirketine devrettiğini, bu kapsamda ... Land ... ... Limited, davalı ... Limited Şirketi ve müvekkili ...'in 25.02.2013 tarihinde yazılı bir yenileme sözleşmesi akdettiğini, söz konusu sözleşme ile ... Land ... ...
 Limited'in bayilik sözleşmesinden doğan tüm hak, borç ve yükümlülüklerini olduğu gibi müvekkili ...'e devrettiğini, bayilik sözleşmesi uyarınca davalı şirkete araç ve parçalar temin edildiğini, ancak davalı tarafından faturalanan araçlardan doğan 778.129,23 euro ve faturalanan parçalardan kaynaklanan 259.778,21 euronun müvekkili şirkete ödenmediğini, bayilik sözleşmesinin müvekkili tarafından 21.08.2012 tarihinde bir fesih bildirimi gönderilmek suretiyle feshedildiğini, sözleşmenin 20.08.2014 tarihi itibarıyla sona erdiğini, müvekkili şirketin bu tarihten sonrası için başka bir firma ile yeni bir distribütörlük sözleşmesi akdettiğini, taraflar arasındaki bayilik sözleşmesinin davalı şirketin kabulünde olduğu üzere 20.08.2014 tarihi itibarıyla sona ermiş olmasına rağmen davalı şirketin bayilik sözleşmesinin 10/(A)(iii) maddesi ile kendisine getirilen "Sözleşmenin sona ermesini müteakip derhal ve bunun ardından sürekli olarak ürünlerin ya da ... araçlarının adlarının baş harflerinin ya da cihazlarının veya bunlarla karıştırılabilecek her türlü ad, ilk harfler ya da cihazların kullanımını durduracağı" yönündeki yükümlülüğü ile yine bayilik sözleşmesinin 10/(A)(iv)maddesi ile kendisi
@@ -107,6 +117,8 @@ VI.SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazlar�
 
 ## Yargıtay 11. HD 2025/4659 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1165707100)
+
 Davacı vekili dava dilekçesinde, taraflar arasında 13.05.2019 tarihinde, ...'de bir biyogaz tesisi kurulması için tasarım ve ana elementlerin sağlanması amacıyla Türkiye'de yapılacak endüstriyel çalışmalar için belirlenen genel şartları da içeren bir sözleşme imzalandığını, müvekkilinin sözleşme ile yükümlendiği tüm edimlerini eksiksiz ve güvenilir bir şekilde yerine getirdiğini, ancak davalı şirketin 21.02.2020 tarihinde başka bir şirkete ..., ... ve ...’da, ....’dekinin aynısı olduğunu ifade ettiği biyogaz tesisi kurma teklifinde bulunduğunu, böylece müvekkilinin tüm gizli bilgilerini ve geliştirdiği yazılımlarını kendi projesi gibi sunduğunu, davalının bu davranışının sözleşmeden doğan borç ilişkisinin ihlalini oluşturduğunu, 5846 sayılı Fikir ve Sanat Eserleri Kanunu’nda (...) bilgisayar programları ve bunların hazırlık tasarımlarının ilim ve edebiyat eserleri arasına dahil edildiği, davalının anılan davranışının ...’i de ihlal ettiğini, müvekkili ile ...
 
 …
@@ -122,6 +134,8 @@ Bölge Adliye Mahkemesince, somut uyuşmazlıkta davalı vekili tarafından yasa
 V. SONUÇ: Davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 4. HD 2025/993 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1162705300)
 
 Davacı vekili dava dilekçesinde; davalının ZMMS poliçesi ile sigortaladığı ve davacının yolcu olarak bulunduğu aracın sürücüsünün direksiyon hakimiyetini kaybetmesi sonucunda 10.04.2018 tarihinde yaralamalı tek taraflı trafik kazasının meydana geldiğini ve kaza nedeniyle davacının malul kaldığını, davalı tarafa başvuru yapılsa da davalı tarafça ödeme yapılmadığını beyanla belirsiz alacak davası olarak fazlaya ilişkin hakların saklı kalması kaydıyla şimdilik 10,00 TL sürekli iş göremezlik tazminatının kaza tarihinden itibaren işleyecek yasal faizi ile birlikte tahsilini talep etmiştir.
 
@@ -139,6 +153,8 @@ Davacı vekilinin temyiz itirazlarının reddiyle temyiz olunan İtiraz Hakem He
 
 ## Yargıtay 4. HD 2025/504 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1137187300)
+
 Davacı vekili dava dilekçesinde; plakası ve sürücüsü tespit edilemeyen aracın 31.07.2021 tarihinde karıştığı trafik kazası sonucu yaya olarak bulunan müvekkilinin yaralandığını, sürekli iş göremezliğe uğradığını belirterek fazlaya dair hakları saklı kalmak kaydıyla 40.000,00 TL tazminatın davalıdan tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -155,6 +171,8 @@ Davacı vekilinin tüm temyiz itirazlarının reddi ile temyiz olunan İtiraz Ha
 
 ## Yargıtay 4. HD 2025/152 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1173232700)
+
 Davacı vekili dava dilekçesinde; davalıya Kasko Poliçesi ile sigortalı aracın 30.12.2021 tarihinde karıştığı çift taraflı trafik kazası neticesinde hasara uğradığını ileri sürerek fazlaya ilişkin hakları saklı kalmak kaydıyla bakiye 5.000,00 TL hasar tazminatının faiziyle birlikte davalıdan tahsiline karar verilmesini talep etmiş; talep artırım dilekçesiyle talebini 228.090,00 TL’ye yükseltmiştir.
 
 …
@@ -166,6 +184,8 @@ Davalı vekili cevap dilekçesinde; açılan davanın haksız olduğunu belirter
 Dosyanın incelenmesinde; davaya konu trafik kazasına karışan ve davalıya sigortalı aracın kiralandığı iddiasının toplanan delillerin durumu ve uyuşmazlığın mahiyeti gereği hakemce tespitinin yapılabilmesinin olanaklı olmaması gibi hususlar dikkate alındığında, tüm delillerin adil yargılanma hakkına uygun şekilde toplanmasından sonra davalının zarardan sorumlu olup olmadığının belirlenebilmesi için yargılamanın genel yetkili mahkemeler huzurunda gerçekleştirilmesi gerekmekle, İtiraz Hakem Heyeti tarafından dosyadan el çekilmesine dair karar verilmesi gerekirken, yazılı biçimde karar verilmesi doğru görülmemiş ve İtiraz Hakem Heyeti kararının bozulması gerekmiştir.
 
 ## Yargıtay 4. HD 2024/13861 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1171370200)
 
 Davacılar vekili dava dilekçesinde; davalı ... nezdinde Zorunlu Mali Sorumluluk Sigortası (ZMSS) Poliçesi ile sigortalı araçların karıştığı trafik kazasında karşı araçta (motorsiklette) yolcu konumunda olan ve ilk kaza sonrası yaralı vaziyette yola savrulan ve yerde yatan davacıların desteğine çarpması sonucu meydana gelen kazada davacıların oğulları ...'ın vefat ettiğini ve davacı anne ve babanın oğullarının desteğinden yoksun kaldığını belirterek 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 107. maddesi uyarınca davacıların her biri için ayrı ayrı 15.000,00 TL destekten yoksun kalma tazminatının kaza tarihinden itibaren yasal faizi ile birlikte davalıdan tahsiline karar verilmesini istemiş; yargılama sırasında bedel artırım dilekçesi ile talebini ... yönünden 111.666,00 TL'ye ve diğer davacı ... yönünden 86.158,00 TL'ye artırmıştır.
 
@@ -182,6 +202,8 @@ Dosya içerisinde yer alan bilgi ve belgeler ile uyuşmazlığın mahiyeti, topl
 Yukarıda (1) numaralı bentte açıklanan nedenlerle davacılar vekilinin temyiz itirazlarının kabulü ile temyiz olunan İtiraz Hakem Heyeti kararının BOZULMASINA …
 
 ## Yargıtay 4. HD 2024/11290 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1129060400)
 
 Davacı vekili dava dilekçesinde; 16.09.2012 tarihinde davalı ... şirketi tarafından zorunlu trafik poliçesi ile sigortalanan aracın karıştığı trafik kazası neticesinde müvekkilinin yaralandığını ve malul kaldığını, araç sürücüsünün kusurlu olduğunu, davalı ... şirketine yapılan başvurunun reddedildiğini beyanla fazlaya ait ve munzam zarardan kaynaklanan her türlü talep hakları saklı kalmak kaydıyla 6100 sayılı HMK md. 107/1 uyarınca şimdilik 3.000,00 TL bakiye sürekli iş göremezlik tazminatı, 1.000,00 TL geçici iş göremezlik tazminatı ve 1.000,00 TL bakıcı gideri tazminatı olmak üzere toplam 5.000,00 TL tutarında maddi tazminatın temerrüt tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
 
@@ -200,6 +222,8 @@ karar verilemediği gerekçesiyle "5684 sayılı Sigortacılık Kanununun 30/12-
 Davacı vekilinin tüm temyiz itirazlarının reddi ile temyiz olunan İtiraz Hakem Heyeti kararının ONANMASINA …
 
 ## Yargıtay 4. HD 2024/7939 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1112718700)
 
 Davacı vekili dava dilekçesinde; davalıya Karayolları Motorlu Araçlar Zorunlu Mali Mesuliyet Sorumluluk Sigortası (ZMMS) Poliçesi ile sigortalı aracın 11.12.2020 tarihinde karıştığı çift taraflı kazadan dolayı müvekkiline ait aracın hasar gördüğünü belirterek fazlaya ilişkin hakları saklı kalmak üzere 5.450,00 TL maddi tazminatın temerrüt tarihinden işleyecek yasal faizi ile beraber davalıdan tahsiline karar verilmesini talep etmiş; bedel arttırım dilekçesi ile talebini 89.602,59 TL'ye yükseltmiştir.
 

@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 12. HD 2021/4586 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/664774600)
+
 Alacaklı Türkmenistan Cumhuriyeti’ni temsilen Türkmenistan ... Bakanlığı tarafından borçlu şirket hakkında, Devletler ve Diğer Devletlerin Vatandaşları Arasındaki Yatırım Uyuşmazlıklarının Çözümlenmesi Hakkında Sözleşme kapsamında kurulan Uluslararası Yatırım İhtilaflarının Çözüm Merkezi (ICSID) tarafından verilen 08.3.2016 tarih ve ARB/10/24 dava numaralı hakem kararına dayalı olarak başlatılan ilamlı icra takibine karşı, borçlu şirketin icra mahkemesine başvurusunda; sair şikayetlerinin yanı sıra, takip konusu hakem kararının Türkiye’de yetkili mahkeme yada mercilerce incelenmeden (onaylamadan) doğrudan icra takibine konu edilemeyeceğini ileri sürerek takibin iptalini talep ettiği, İlk Derece Mahkemesi’nce şikayetin reddine karar verildiği; kararın borçlu yanca istinaf edilmesi üzerine, Bölge Adliye Mahkemesi’nce borçlunun istinaf isteminin esastan reddine hükmedildiği, kararın borçlu tarafından temyiz edildiği görülmektedir.
 
 …
@@ -37,9 +39,13 @@ SONUÇ : Borçlunun temyiz itirazlarının kısmen kabulü ile, yukarıda yazıl
 
 ## Yargıtay 11. HD 2021/4406 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/670559600)
+
 Dairemizin yerleşik uygulamaları doğrultusunda, yabancı hakem heyetlerinin tanınması ve tenfizi istemi konusu 5718 sayılı MÖHUK’un 60 vd. maddelerinde düzenlenmiş olmakla birlikte, Anayasa’mızın 90.maddesi hükmü doğrultusunda bu konuda öncelikle, ülkemizin de tarafı olduğu 10.06.1958 tarihli Yabancı Hakem Kararlarının Tanınması ve Tenfizi Hakkındaki New York Sözleşmesi hükümlerinin uygulanması gerekmektedir. Yabancı hakem kararlarının tanınması ve tenfizini engelleyen haller Sözleşmede sayılmış olup, bunlardan birisi de Sözleşmenin 5/2.maddesinde düzenlenen “2. Hakem kararının tanınması ve icrası istenen memleketin yetkili makamı tarafından aşağıdaki hallerin bulunduğu görülecek olursa, tanıma ve icra isteği kezalik reddolunabilir: … (b) Hakem kararının tanınması ve icrasının zikri geçen memleketin amme intizamı kaidelerine aykırı olması” hükmüdür. Anılan ret sebebi, mutlak bir ret sebebi olup, mahkemelerce de re’sen dikkate alınmalıdır. 5718 sayılı MÖHUK’un 62/1-b maddesinde de tekrar edilmiştir.
 
 ## Yargıtay 17. HD 2020/8040 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/619028000)
 
 Davalı vekili, başvurunun reddini savunmuştur.
 
@@ -53,6 +59,8 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle hükmün resen BOZULMAS
 
 ## Yargıtay 4. HD 2020/1072 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/581242500)
+
 …
 
 başvurulabilir. Bölge adliye mahkemesi yapacağı inceleme sonucunda; a) Hakem kararının usul ve esas yönünden hukuka uygun olduğu kanaatine varırsa başvurunun reddine, b) Hakem kararının usul veya esas yönünden hukuka aykırı olduğu kanaatine varırsa gerekirse duruşma açarak yapılacak yargılama sonucunda yeniden esas hakkında, kesin olarak karar verir. İstinaf kanun yoluna başvurulması hakem kararının icrasını kendiliğinden durdurur” şeklinde değiştirilmiş olup, yine 7078 sayılı Kanunun 18. maddesi ile aynen kabul edilen 694 sayılı KHK’nın 18. maddesi ile 3533 sayılı Kanuna eklenen geçici 4. maddede “6 ncı maddede yapılan değişiklik hükümleri, bu maddenin yürürlüğe girdiği tarih itibariyle itiraz aşaması tamamlanmamış olanlar dahil olmak üzere hakemde görülmekte olan davalarda da uygulanır” şeklinde düzenleme yer almaktadır.
@@ -62,6 +70,8 @@ başvurulabilir. Bölge adliye mahkemesi yapacağı inceleme sonucunda; a) Hakem
 Şu durumda, Bölge Adliye Mahkemesince verilen kararın kesin nitelikte olması nedeniyle davacı vekilinin temyiz talebinin reddine dair verilen 14/11/2019 tarihli ek kararda usul ve yasaya aykırılık bulunmamaktadır. Bu nedenle yerinde olmayan temyiz itirazlarının reddi ile temyiz isteminin reddine ilişkin ek kararın HMK 370/1. maddesi gereğince ONANMASINA …
 
 ## Yargıtay 11. HD 2019/7059 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/692071500)
 
 Davacı vekili; davalı ... ile müvekkili arasında konusu İntrend Tekstil San. Ve Tic. Ltd. Şti nin işlettiği Suadiye'deki mağazayla ilgili tüm çekişmelerin çözümlenmesine dair tahkim sözleşmesi akdedildiğini, hakem olarak Av. ...un tayin edildiğini ve hakem tarafından tahkim sözleşmesine uygun bir şekilde yürütülen yargılama sonuncunda 19.11.2013 tarihinde nihai karar verildiğini ve borçlu ... ...'ın müvekkiline 293.021,00 TL ödenmesine ve 04.11.2013 tarihinden itibaren yasal faiz işletilmesine karar verildiğini, kararın infazı için İstanbul 3. İcra Müdürlüğünün 2013/30229 E. sayılı dosyalı ile ilamsız takip yapıldığını, borçlu tarafından borcun tamamına itiraz edildiğini, tahkim yargılaması sonucunda verilen hakem kararına karşı kanun yolları sınırlı olduğundan, borçlu tarafından yapılan itirazın reddi gerektiğini, ayrıca karşı tarafça tahkim yargılaması sonucu verilen hakem kararına karşı İstanbul 14.
 Asliye Hukuk Mahkemesi 2013/481 E. sayılı dosyasında hakem kararının iptalinin istendiğini ve talebin reddedildiğini, bu nedenle borçlunun icra takibine yaptığı itirazın iptali ile takip konusu alacağın % 20'sinden az olmamak üzere tazminata mahkum edilmesine, karar verilmesini talep etmiştir.
@@ -78,6 +88,8 @@ SONUÇ: Yukarıda (1) no'lu bentte açıklanan nedenle, davacı vekilinin sair t
 
 ## Yargıtay 11. HD 2019/4264 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/517265600)
+
 Davacı vekili, müvekkili ile davalı Essentium Grupo SL arasında 12/01/2010 tarihli hisse alım anlaşması imzalandığını ve bu anlaşmada tahkim şartına ilişkin düzenleme bulunduğunu, yine müvekkili ile davalı Esentium GrupoSL, ..., ... ..., ... ... ve Essentium Enerji Yatırımları A.Ş. arasında imzalanan 12/01/2010 tarihli hissedarlar sözleşmesinin 13. maddesinde tahkim şartı düzenlendiğini, müvekkili ile davalı Essentium Grupo SL, ..., ... ... ve Redaş Elektrik ..
 
 …
@@ -92,6 +104,8 @@ Taraf vekilleri istinaf kanun yoluna başvurması üzerine Bölge Adliye Mahkeme
 SONUÇ: Yukarda (1) numaralı bentte açıklanan nedenlerle davalılar vekilinin davalı şirkete ilişkin temyiz itirazlarının reddi ile mümeyyiz davalı şirket yönünden hükmün ONANMASINA …
 
 ## Yargıtay 11. HD 2019/4259 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/517252400)
 
 Davacı vekili, taraflar arasında bir ön anlaşma imzalandığını, bu anlaşma ile belli koşulların yerine gelmesine bağlı olarak ileride Turkcell Holding A.Ş.’nin hisselerinin satışına ilişkin yazılı şekil şartına tabi bir pay devri sözleşmesi yapma konusunda taahhütte bulunulduğunu, bu bağlamda hisse alım sözleşmesi taslak sözleşmesinin hazırlanarak ön anlaşmaya ek yapıldığını, hem ön anlaşmada hem de taslak hisse alım sözleşmesinde ayrı ayrı tahkim şartının bulunduğunu, her iki tahkim şartı da taraflar arasında ilgili metinle bağlantılı uyuşmazlık çıkması halinde tahkime gidileceğinin öngörüldüğünü, davalının ön anlaşmadaki tahkim şartına dayanarak müvekkili aleyhine hisselerin kendisine devri bunun mümkün olmaması halinde hisse bedeline hükmolunması talebini içeren tahkim davası açtığını, bu davada hem ön anlaşmaya hem de hisse alım sözleşmesine dayalı taleplerde bulunulduğunu, ön anlaşmaya istinaden karar vermesi gereken hakem heyeti kendisini ön anlaşma ve hisse alım sözleşmesi kapsamındaki talepler bakımından yetkili görerek münhasıran hisse alım sözleşmesine dayalı olarak müvekkili aleyhine tazminata hükmettiğini, oysaki ön anlaşmadaki tahkim şartına istinaden yetkilendirilen
 hakemlerin hisse alım sözleşmesinden doğan uyuşmazlıkları karara bağlama yetkisinin bulunmadığını, bunun üzerine müvekkili şirketin hisse alım sözleşmesindeki tahkim şartına dayanarak hakem heyetine başvurduğunu, hisse alım sözleşmesinin yürürlüğe hiç girmemiş olduğunun ve davalının hisse alım sözleşmesindeki tahkim şartını ihlal etmiş olduğunun tespitini ve bunun için müvekkiline tazminat ödemesine hükmedilmesini talep ettiğini, davalının bu davada önceki tahkim kararın kesin hüküm teşkil ettiğinden itirazda bulunduğunu, ancak ICC Hakem Mahkemesinin 12/05/2014 tarihli ve 18628/GZ/GFG sayılı hükmünde, ön anlaşma hakem heyetinin hisse alım sözleşmesine ilişkin uyuşmazlıklar hakkında karar vermek suretiyle yetkisini aştığını tespit ederek ayrıca hisse alım sözleşmesi ile ilgili uyuşmazlıklar bakımından münhasıran kendisinin yetkili olduğunu hükme bağladığını, davalının lehine verilen ve hatalı olan hekem kararını her an Türkiye'de icra ve infazına teşebbüs edilebileceğini ileri sürerek, tanınma şartlarına haiz ICC Hakem Mahkemesinin 12/05/2014 tarihli ve 18628/GZ/GFG sayılı kararının tanınmasını talep ve dava etmiştir.
@@ -110,6 +124,8 @@ SONUÇ: Yukarda açıklanan nedenlerle, davacı vekilinin temyiz itirazlarının
 
 ## Yargıtay 19. HD 2019/1377 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/518855600)
+
 Davacı vekili, davacının davalıya teslim ettiği ürünlerin bedelinin ödenmediğini, toplam 3.433,08 TL nin tahsili amacıyla İstanbul Ticaret İl Müdürlüğü Hal Hakem Heyetine 2016/7 dosya nolu ile başvuru yaptıklarını, ancak şikayetlerinin 2016/42 sayılı Hal Hakem Heyeti Kararıyla reddedildiğini, kararın 08/03/2016 tarihinde kendilerine tebliğ edildiğini, Hal Hakem Heyeti Kararı hakkaniyete uygun olmadığı gibi hukuka da aykırı olduğunu, ödemelerin 3.kişilere yapıldığını, ancak ödemenin yapıldığı kişilerin davacı şirketin yetkilisi olmadıklarını, davalının basiretli bir tacir gibi davranmadığını, bu nedenle de iyiniyetli olarak kabul edilmesinin mümkün olmadığını ileri sürerek söz konusu kararın iptalini talep ve dava etmiştir.
 
 Davalı vekili, davalı şirketin aldığı ürünlerin bedellerini ödediğini ve davacıya herhangi bir borcu bulunmadığını belirterek davanın reddini savunmuştur.
@@ -127,6 +143,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 12. HD 2018/6364 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/428908800)
+
 Alacaklı tarafından borçlu aleyhine tahkim sözleşmesi uyarınca icra edilen milli tahkim yargılaması kapsamında verilen hakem heyeti kararına dayalı ilamlı takip yapıldığı, borçlunun icra mahkemesine başvurusunda; alacaklıyla aralarındaki franchise sözleşmesi gereğince, taraflar arasındaki uyuşmazlıkların hakem heyetince "Türk Maddi Hukuk Kuralları" çerçevesinde HUMK ile getirilmiş yargılama usulüne uyularak adalet ve nesafet esaslarına göre çözümlenmesinin kararlaştırıldığını, buna göre hakem heyeti kararının kesinleşmesi için HUMK'da düzenlenen yöntemin izlenmesi gerektiğini, anılan yasanın 533. maddesinde, mahkemece, hakem heyeti kararının taraflara tebliğinin gerektiğini ve ancak bundan sonra kararın taraflar arasında sonuç doğuracağını, yine aynı yasanın 536. maddesinde; hakemlerin verdikleri kararın temyiz müddeti geçtikten sonra hakim tarafından tasdik olunacağını ve ancak bu suretle kabili icra olduğunun ifade edildiğini, hakem heyeti kararının mahkeme tarafından kendilerine tebliğ edilmediğini, dolayısıyla kesinleşmediğini, kesinleşmeden takibe konamayacağını ileri sürerek takibin iptaline karar verilmesini talep ettiği, mahkemece istemin kabulü ile takibin iptaline
 hükmolunduğu görülmektedir.
 
@@ -138,6 +156,8 @@ anlaşılmaktadır.
 SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366. ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 8. HD 2017/8827 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/352131100)
 
 Borçlu vekili, müvekkili aleyhine ilamlı icra takibi yapıldığını ancak dayanak gösterilen hakem heyeti kararının kesinleşmediğini, kesinleşmeden takibe konu edilmesinin mümkün olmadığını belirterek takibin iptalini talep etmiştir.
 
@@ -157,6 +177,8 @@ SONUÇ: Borçlu vekilinin temyiz itirazlarının kabulü ile mahkeme kararının
 
 ## Yargıtay 17. HD 2017/7914 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/380635300)
+
 Hakem heyetinin 3/3/2016 tarihli, 2016/5789 karar sayılı kararı ile, toplanan deliller ve benimsenen aktüer raporuna göre; başvuru sahibinin talebinin kabulü ile 112.390,99 TL tazminatın davalı ...’ndan tahsil edilerek başvuru sahibine 19.9.2015 tarihinden itibaren işleyecek yasal faizi ile birlikte ödenmesine karar verilmiş, karşı taraf (davalı) vekilinin karara itirazı üzerine Hakem heyetince 3/3/2016 tarihli, 2016/5789 karar sayılı kararı ile davalı ...’nın itirazının reddine, hakem kararının aynen infazını temin amacıyla önceki kararın burada aynen tekrarına; başvuru sahibinin talebinin kabulü ile 112.390,99 TL tazminatın davalı ...’ndan tahsil edilerek başvuru sahibine 19.9.2015 tarihinden itibaren işleyecek yasal faizi ile birlikte ödenmesine karar verilmiş, ... ... 7. Asliye Ticaret Mahkemesi'nce 11/07/2016 tarihli, 2016/1884 D.İş E.– 2016/1884 D.İş K. sayılı kararı ile ...
 Tahkim Komisyonu Hakem Heyetinin 17/03/2015 gün K-2015/259 sayılı kararı ile Hakem kurulunca verilen karar taraflara tebliğ edilmiş bulunduğundan, HMK.nun 436/3 madde hükmü gereğince mahkemede saklanmasına, mahkemenin değişik iş kaydının kapatılmasına karar verilmiş, hakem kararı karşı taraf (davalı) vekili tarafından temyiz edilmiştir.
 
@@ -165,6 +187,8 @@ Tahkim Komisyonu Hakem Heyetinin 17/03/2015 gün K-2015/259 sayılı kararı ile
 mirasçısı sıfatıyla değil, destekten yoksun kalan üçüncü kişi sıfatıyla dava açmasına, ölüm nedeniyle doğrudan davacı üzerinde doğan destekten yoksunluk zararının oluşumundaki kusurun davacıya yansıtılamayacağına; dolayısıyla araç sürücüsünün veya işletenin tam kusurlu olmaları halinde, desteğinden yoksun kalan davacıyı etkilemeyeceğine; 2918 sayılı Karayolları Trafik Kanunu ve Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası Genel Şartları’na göre, aracın zorunlu mali sorumluluk sigortacısı davalı ... şirketi, işletenin üçüncü kişilere verdiği zararları teminat altına aldığına ve olayda işleten veya sürücü tam kusurlu olsalar bile, destekten yoksun kalan davacı da zarar gören üçüncü kişi konumunda bulunduğundan, davalı ... şirketi (...) sorumlu olacağına (HGK'nun 15.6.2011 gün ve 2011/17-142 esas-411 karar, HGK'nun 22.2.2012 gün 2011/17-787 esas 2012/92 karar sayılı, HGK'nun 16.1.2013 gün ve 2012/17-1491 esas,2013/74 karar sayılı, HGK'nun 18.11.2015 gün ve 2014/17-691 Esas-2015/2626 Karar sayılı ilamları uyarınca) göre, davalı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan hükmün ONANMASINA ve aşağıda dökümü yazılı 5.758 …
 
 ## Yargıtay 11. HD 2017/5518 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/377631300)
 
 Davacılar, taraflar arasındaki uyuşmazlığın çözümü amacıyla hakeme başvurulduğunu, 10.03.2014 tarihli Hakem kararının taraflarca açıkça belirtilmediği halde hak ve nesafet kurallarına göre verildiğini, Hakemce tarafların eşitliği ve hukuki dinlenilme haklarına riayet edilmediğini, kararın HMK nın 439. maddesinde sayılan kurallara aykırı olduğunu ileri sürerek, dava konusu Hakem kararının iptaline karar verilmesini talep ve dava etmiştir.
 
@@ -181,6 +205,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davacıların temyiz itirazlarının r
 
 ## Yargıtay 15. HD 2017/3986 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/392336600)
+
 Mahkemece, hakem kararın iptâli talebiyle açılan davada asliye ticaret mahkemesinin değil bölge adliye (istinaf) mahkemesinin görevli olduğundan bahisle dava dilekçesinin görev yönünden reddine karar verilmiştir. Uyuşmazlık hakem kararının iptâli talebiyle açılan davada asliye ticaret mahkemesinin mi bölge adliye (istinaf) mahkemesinin mi görevli olduğu noktasında toplanmaktadır.
 
 …
@@ -189,6 +215,8 @@ Doktrindeki tüm bu görüşler çerçevesinde somut olayımıza gelince; hakem 
 Zira hakem kararının iptâli davası, 410 maddenin lafzında belirtildiği üzere hakem yargılaması sırasında mahkemenin görevli olduğu bir iş değildir. Hakem kararının iptâli davası, tahkim sonucunda verilen kararın iptâli istemine ilişkindir. Kaldı ki, hakem kararlarına karşı ancak iptâl davası açılabileceğinin kabul edildiği 6100 sayılı Hukuk Muhakemeleri Kanunu’nun 439. maddesinin gerekçe kısmında “…Hakem kararına ilişkin olarak yetkili ilk derece mahkemesi de bir iptâl sebebi görmemiş ise artık temyiz aşamasında karar icra edilmelidir.” ifadesine yer verildiğinden görevli mahkemenin ilk derece mahkemesi olduğu, bölge adliye mahkemesi olmadığının kanun koyucu tarafından da kabul edildiği sonucuna ulaşılmaktadır.
 
 ## Yargıtay 15. HD 2017/3777 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/392296900)
 
 Dava, yabancı hakem kararının tenfizi istemine ilişkindir.
 

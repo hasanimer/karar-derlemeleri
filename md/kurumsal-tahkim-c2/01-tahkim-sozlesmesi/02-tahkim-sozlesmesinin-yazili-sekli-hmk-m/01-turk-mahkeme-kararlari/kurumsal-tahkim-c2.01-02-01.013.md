@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Ankara BAM 22. HD 2024/170 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1009706300)
+
 Davalı ... Turizm San.
 
 …
@@ -35,6 +37,8 @@ Somut olayda her nekadar mahkemece tahkim ilk itirazı nedeniyle davanın usulde
 
 ## İstanbul BAM 12. HD 2024/59 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/988711300)
+
 D.İŞ KARAR: İstanbul 21. ATM'nin 2022/395 D.İş sayılı 30/11/2022 tarihli kararıyla; ihtiyati tedbir talep eden vekili tarafından sunulan taraflar arasındaki kontrat, mektuplar ve fatura nazara alındığında, teminat mektubunun nakde çevrilmesinin ileride telafisi imkansız veya çok zor zararlara neden olma ihtimali bulunduğu, davacının ek fiyat farkı nedeniyle sorumluluğu bulunup bulunmadığının yargılamayı gerektirdiği, teminat mektuplarının USD cinsinden olması nedeniyle karşı tarafın tedbir nedeniyle bu aşamada alacağını tam olarak teminat mektuplarından ileride karşılayamama ihtimalinin bulunmadığı, karşı tarafın zararına ilişkin henüz bir belge bulunmadığı, davacı ile ... A.Ş. arasında devam eden tahkim yargılamasının temyizde olduğu, yine davacı tarafça davalılar aleyhinde açacağı tazminat davasında zararı olup olmadığı ve davalı ... ...A.Ş.'nin sorumlu olup olmadığının da yargılamayı gerektirdiği, açılacak tazminat davasında tedbirin değiştirilme veya kaldırılma imkanının da olduğu gerekçesiyle ihtiyati tedbir talebinin kabulü ile, ...
 A.Ş'nin lehine düzenlenen, ...Bankası A.Ş.'nin 03.07.2017 tarihli 1.787.708-USD bedelli,... bank A.Ş.'nin 03.10.2018 tarihli 2.408.221-USD bedelli, ...Bankası A.Ş.'nin 03.07.2017 tarihli 5.178.260-USD bedelli, ... bank A.Ş.'nin 10.08.2018 tarihli 1.589.514-USD bedelli, ... bank A.Ş.'nin 22.09.2017 tarihli 778.963-USD bedelli teminat mektuplarının paraya çevrilmesinin tedbiren durdurulmasına, ihtiyati tedbir talep edenden, teminat mektuplarının toplam bedeli olan 11.742.666-USD'nin (x 18,67=219.235.574,22-TL) %20'si oranında hesaplanan 43.847.114,84-TL teminat alınmasına karar verilmiştir.
 
@@ -44,6 +48,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle: İhtiyati tedbire itiraz edenler vekil
 
 ## İstanbul BAM 12. HD 2023/1921 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/972893800)
+
 İLK DERECE MAHKEME KARARI:Mahkemece; 13/08/2013 tarihli sözleşmenin 15. maddesinde;sözleşmenin ihlalinden veya bunlarla ilgili ihtilaf veya talep olması durumunda bunların çözümü için tahkim şartı öngörüldüğü, davalı vekili tarafından tahkim ilk itirazının cevap dilekçesinde ve süresinde ileri sürüldüğü, uyuşmazlığın tahkime elverişli olduğu ve tahkim şartının geçerli olduğu,, davalı tarafça sözleşmenin 805 sayılı Kanuna aykırı düzenlenmesi sebebiyle geçersiz olduğunun ileri sürüldüğü, ancak 6100 Sayılı HMK'nun 412/4 maddesi uyarınca tahkim sözleşmesine karşı, asıl sözleşmenin geçerli olmadığı veya tahkim sözleşmesinin henüz doğmamış olan bir uyuşmazlığa ilişkin olduğu itirazında bulunulamayacağı gerekçesiyle davalı vekilinin tahkim ilk itirazının kabulü ile usulden reddine karar verilmiştir.
 
 …
@@ -51,6 +57,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle: İhtiyati tedbire itiraz edenler vekil
 HÜKÜM:Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusunun kabulüne; Bakırköy 4. Asliye Ticaret Mahkemesi'nin 13/06/2023 tarih 2021/135 Esas - 2023/539 Karar sayılı kararın HMK.'nın 353(1)a-6 gereği KALDIRILMASINA; "Davanın yeniden görülmek üzere dosyanın kararı veren mahkemeye GÖNDERİLMESİNE"Yatırılan 269 …
 
 ## İzmir BAM 14. HD 2023/1871 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/977826000)
 
 Davalı vekili tarafından verilen cevap dilekçesi ile özetle; Taraflar arasındaki sözleşmenin 18. Maddesi uyarınca; Sözleşmeden doğan uyuşmazlıkların tahkim yolu ile çözülmesi kararlaştırılmış olup, İzmir Ticaret Odası tahkim merkezi olarak belirlendiği, davacı tarafça da tahkim yoluna gidilmiş ve İzmir Ticaret Odası Uzlaştırma ve Tahkim Merkezince, taraflardan birinin oda üyesi olmaması nedeniyle tahkim başvurusu reddedildiği, söz konusu karara karşı davacı tarafça İzmir 5.
 
@@ -63,6 +71,8 @@ Bu kapsamda tacir olan tarafların imzaladıkları 29.06.2013 tarihli sözleşme
 İzmir 7. Asliye Ticaret Mahkemesi'nin 23.06.2022 tarih ve 2021/810 Esas, 2022/569 Karar sayılı kararının, 6100 sayılı Hukuk Muhakemeleri Kanununun 353/(1)-b-2. maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 12. HD 2023/1627 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/949298500)
 
 Tarafların sözleşme veya sözleşme dışı bir hukuki ilişkiden doğmuş veya doğabilecek uyuşmazlıkların tamamının veya bir kısmının çözümünü hakem veya hakem kuruluna bırakılması hususunda yaptıkları anlaşmalar tahkim sözleşmesi olarak adlandırılmakta olup yalnızca iki tarafın iradeleriyle tasarrufta bulunabilecekleri konularda tahkim sözleşmesi yapılabilir. İster bağımsız bir tahkim sözleşmesi şeklinde isterse bir tahkim şartı şaklinde yapılsın, tahkim sözleşmesinin geçerliliği için aranan temel unsurlar geçerli bir tahkim iradesinin varlığı ve yazılı şekil şartıdır. Tahkim sözleşmesinin tâbi olduğu şekil 1958 tarihli New York Sözleşmesi'nin 2. maddesinde düzenlenmiştir. Buna göre geçerli tahkim şartından bahsedebilmek için taraflarca imzalanmış yazılı bir anlaşma, karşılıklı mektup teatisi veya telgraf aranmaktadır. Sözleşme uyarınca davacı şirketin ... uygulamasına girdiği ve davada uygulamanın sonlandırılması olgusuna dayanıldığına göre uyuşmazlığın sözleşmeden kaynaklandığının kabulü gerektiğinden, uyuşmazlığın tahkimde çözümü gerekmektedir. HMK'nın 116. maddesinde tahkim itirazı ilk itirazlar arasında sayılmış olup davalı vekilince süresinde tahkim ilk itirazında bulunulmuştur.
 Mahkemece, tahkim şartı nedeniyle dava dilekçesinin görevsizlik nedeniyle reddine de isabetsizlik görülmemiş, davacı vekilinin tahkim şartına yönelik istinaf nedeni yerinde bulunmamıştır. Davacı taraf ile davalı ... arasında sözleşme olmadığı, davacı tarafından davalılar ile arasında bulunduğunu iddia ettiği sözleşmenin ispatı noktasında dosyaya sunulan yazışmaların, ödemelerin ... adına olduğu anlaşılmaktadır. Bu sebeple davalı ... bakımından davanın pasif husumet nedeniyle reddine karar verilmesinde isabetsizlik görülmemiştir. Hüküm tarihinde yürürlükte olan AAÜT'nin 7. maddesi "(1) Ön inceleme tutanağı imzalanıncaya kadar; davanın nakli, davanın açılmamış sayılması yahut görevsizlik veya yetkisizlik kararı verildikten sonra başka bir mahkemede yargılamaya devam edilmemesi durumunda bu Tarifede yazılı ücretin yarısına, ön inceleme tutanağı imzalandıktan sonra karar verilmesi durumunda tamamına hükmolunur.
@@ -87,6 +97,8 @@ hukuku hükümlerine veya tâbi olduğu usule göre kesinleşmemiş yahut icra k
 
 ## İstanbul BAM 14. HD 2023/610 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/886006200)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ İlk Derece Mahkemesince yapılan yargılama sonucunda; "... Dosyanın incelenmesinde İstanbul ...
 
 …
@@ -103,6 +115,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-HMK'nın 353/1.b.1. mad
 
 ## İstanbul BAM 17. HD 2023/463 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/886072700)
+
 İLK DERECE MAHKEMESİ KARARI Mahkemece; 19.01.2021 tarihli Stratejik İş Ortaklığı Sözleşmesinin Anlaşmazlıkların Çözümü başlıklı 8. maddesinde taraflar arasında çıkacak uyuşmazlığın Mersin Sanayi ve Ticaret Odası Uzlaşma/Arbitrasyon Kurulu tarafından çözüleceğine yer verildiği gerekçesiyle uyuşmazlığın tahkim yoluyla çözümlenmesi gerektiğine yönelik ilk itirazın kabulü ile 6100 Sayılı HMK'nin 117/3, 164/3 ve 413(1) maddeleri gereğince davanın usulden reddine karar verilmiştir.
 
 …
@@ -115,6 +129,8 @@ Buna göre sözleşmedeki tahkim koşulu açık ve kesin olmadığından, mahkem
 HÜKÜM: Gerekçesi Yukarıda Açıklandığı Üzere:1-Davacı vekilinin istinaf başvurusunun esasa ilişkin hususlar incelenmeksizin KABULÜNE,2-İstanbul Anadolu 13. Asliye Ticaret Mahkemesinin 20122/401 Esas, 2022/771 Karar ve 17/11/2022 tarihli kararının KALDIRILMASINA …
 
 ## İzmir BAM 14. HD 2023/353 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/871928500)
 
 Davacı vekili dava dilekçesinde özetle;"Rus şirketi ile İş sahibi ... şirketinin Libya'da Sirte ve Bingazi şehirleri arasındaki 554 km demiryolu inşaatının yapımını üstlendiğini, iş sahibi firmanın işin belli bölümlerini yaptırmak için alt yüklenici müvekkili ... firması ile 29/04/2010 tarihinde 122.669.738,66 Euro değerinde inşaat yapım sözleşmesi ve 26/08/2010 tarihinde 17.167.704,97 Euro değerinde proje tasarım sözleşmesi olmak üzere 2 adet sözleşme imzalandığını, müvekkilinin anılan sözleşmeler kapsamında davalı işveren firmadan 25/11/2010 tarihinde avans teminat mektupları karşılığında 2 proje kapsamında toplam 27.817.524,64 Euro avans aldığını, bu gelişmelerin akabinde 16/02/2011 tarihinde Libya'da iç savaş başladığını ve arkasından BM Güvenlik Konseyinin kararı ile askeri müdahale yapıldığını, davalı iş sahibinin müvekkiline tüm çalışmalarını durdurma talimatı verdiğini ve işin durdurulduğunu, bu süreçte alınan avanstan daha fazla hakediş yapıldığını ve böylece verilen teminat mektuplarından dolayı herhangi bir riskin kalmamış olduğunu, ancak teminat mektuplarının iade edilmediğini, müvekkili şirketin 2012 yılından bu yana bankada bloke edilen parasını kullanamaz durumda
 bırakıldığını, bu meyanda müvekkili firma hakkında İzmir 2.
@@ -148,6 +164,8 @@ Davacı, taraflar arasında taşımaya ilişkin şartların belirlendiği “rec
 Somut olayda, davacı şirket yabancı menşeili olup Birleşik Arap Emirlikleri uyrukludur. Bu nedenle, ilk derece mahkemesince davacının tabiiyetinde bulunduğu Birleşik Arap Emirlikleri ile Türkiye arasında karşılıklılık esasına göre çok taraflı veya ikili anlaşmalarla yahut fiili mütekabiliyet esasına göre bir muafiyet olup olmadığı hususunun Adalet Bakanlığı Dış İlişkiler ve Avrupa Birliği Genel Müdürlüğünden sorularak alınacak yazı cevabına göre, davacının teminat göstermesi gerektiği sonucuna varılırsa, teminatın yatırılması için davacıya kesin süre verilmesi, anılan sürede belirtilen teminatın yatırılmaması halinde davanın dava şartı yokluğundan usulden reddine, yatırılması halinde ise, dava şartı eksikliği süresinde giderilmiş olacağından davalının tahkim ve diğer itiraz nedenleri üzerinde durularak sonucuna göre karar verilmesi gerekirken anılan hususun göz ardı edilerek eksik inceleme ile yazılı şekilde hüküm tesisi doğru olmamıştır.
 
 ## İzmir BAM 20. HD 2022/2047 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/853201700)
 
 Mahkemece; yukarıda yazılı gerekçelerle ihtiyati tedbir talebinin kabulüne karar verildiği, davalı banka vekili tarafından yapılan itiraz üzerine 03.10.2022 tarihli ara karar ile itirazın reddine karar verildiği, bu ara karara karşı davalı banka vekili tarafından istinaf kanun yoluna başvurulduğu anlaşılmıştır.
 

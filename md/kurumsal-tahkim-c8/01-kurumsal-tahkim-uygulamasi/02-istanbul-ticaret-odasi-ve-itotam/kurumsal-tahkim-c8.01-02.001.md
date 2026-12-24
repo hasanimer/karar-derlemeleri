@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2025/591 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1180513000)
+
 İlk Derece Mahkemesince verilen kararın taraf vekilleri tarafından istinaf edilmesi üzerine, Bölge Adliye Mahkemesince istinaf başvurularının ayrı ayrı esastan reddine karar verilmiştir.
 
 …
@@ -43,6 +45,8 @@ Davalılar vekilinin temyiz itirazlarının kabulü ile direnme kararının Öze
 
 ## Yargıtay 6. HD 2025/2795 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1176481500)
+
 Davacı vekili dava dilekçesinde; davaya konu hakem kurulu kararın HMK' nın 349/ğ maddesine aykırı olduğunu, karar ile ihale sonrası imzalanan 28.09.2017 tarihli Uygulama Sözleşmesinin 37. maddesinin (g) bendi gereği Teklif Verme Şartnamesinin bir parçası olan ve sözleşmeyle birlikte uygulanması zorunlu olan EK:4 Teknik Değerlendirme Tablosunun yok sayıldığını, bu durumun ise ihaleye katılan diğer tüm isteklilerin ve sonuç olarak da kamunun haklarının gaspı sonucunu doğurduğundan kamu düzenine aykırılık teşkil etmekte olduğunu öne sürerek hakem heyeti kararın iptaline karar verilmesini talep etmiştir.
 
 …
@@ -60,6 +64,8 @@ gaspı sonucunu doğurduğundan kamu düzenine aykırılık teşkil etmekte oldu
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 370/1. maddesi hükmü uyarınca ONANMASINA …
 
 ## Yargıtay 6. HD 2024/3457 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1109179200)
 
 Davacılar vekili; müvekkilleri ile yüklenici dava dışı ... İnşaat Nakliye Gıda Turz. San. ve Tic. Ltd. Şti. arasında arsa payı karşılığı inşaat sözleşmesi imzalandığını, yüklenici olarak sözleşmeyi akdeden ... İnş. Nak. Gıda Turz.
 
@@ -83,6 +89,8 @@ SONUÇ: Yukarıda (1) numaralı paragrafta açıklanan nedenlerle, davalılar ve
 
 ## Yargıtay 11. HD 2023/1983 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/932773200)
+
 Asıl davada davacılar vekili ile birleşen davada davacı vekili, ayrı ayrı İstanbul Ticaret Odası Tahkim Merkezi’nin 2019/9 sayılı kararının iptalini talep etmiştir.
 
 …
@@ -100,6 +108,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 i
 
 ## Yargıtay 11. HD 2022/8335 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/871554100)
+
 İstanbul Ticaret Odası Tahkim Merkezi (İTOTAM) Hakem Heyetince verilen 03.02.2021 gün ve 2020/2 Esas sayılı kararın iptali istemi ile İlk Derece Mahkemesi sıfatıyla Bölge Adliye Mahkemesine açılan davanın yargılaması sonucunda davanın kabulüne ilişkin verilen 02.12.2021 gün ve 2021/6-2021/6 sayılı karar, yasal sürede davalılar vekilince temyiz edilmiş olmakla, bazı noksanlıkların ikmali için mahalline geri çevrilen dosyanın eksikliklerin giderilmesinden sonra iade edildiği anlaşılmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçeler, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
 
 …
@@ -115,6 +125,8 @@ SONUÇ: Yukarda açıklanan nedenlerle, davalılar vekilinin temyiz isteminin re
 
 ## Yargıtay 11. HD 2022/6087 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/838262400)
+
 Hakem heyetince,"YDA ile DHMİ arasında imzalanan Dalaman Havalimanı Mevcut Dış hatlar Terminali ile İç hatlar terminali mütemmimlerinin İşletme hakkının devrine ilişkin imtiyaz sözleşmesi uyarınca, YDA 31/12/2040 tarihine kadar Dalaman Havalimanı'ni işletme hakkına haiz olduğu, davalı ile 28/05/2015 tarihinde işletme gereği kira sözleşmesini imzaladığı, işletme ve işlettirilme hakkını 31/12/2040 tarihine kadar Davalıya devrettiği, davalının garanti edilen minimum işletme ücreti ödemeyi taahhüt ettiği, davalının günlük cirosunun belirli bir yüzdesini 35 saat içerisinde işletme ücreti olarak YDA ya ödeyeceği, 2016 ve 2017 yılları için Unifree'nin ödediği işletme ücretlerinin yıllık toplamı, ilgili yıllar için garanti edilen yıllık minimum işletme ücreti miktarının altında kaldığı, anılan işletme yıllarına ilişkin fark tutarının davacıya ihtirazı kayıtla ödendiği, davalının sözleşmenin 17.6. maddesine dayanarak İTOTAM nezdinde tahkim yargılaması başlattığı, davalının fark tutarı olan toplam 6.539.919,47 Euro'nun iadesini talep ettiği, hakem heyetince hakkaniyete uygun bir uyarılama yapılması gerektiği kanısına varıldığı, hakem heyetinin istirdadı talep edilen fark ödemesini uyarlamaya
 yetkili olduğuna kabul edilerek talep konusu fark ödemesi tutarları üzerinde uyarlama yaparak hüküm kurulduğu, sonuç olarak davanın kısmen kabulüne, sözleşmenin 5.3. maddesi hükmü uyarınca yapılan uyarlama ile, davacının 2016 ve 2017 yıllarına ilişkin olarak davalıya yapması gereken fark ödemelerinin her birinde %25 oranında indirim yapılmasına," karar verilmiştir. Kararı hakem davasının davalı vekili HMK'nın 439. maddesi gereğince iptaline karar verilmesini talep ve dava etmiştir.
 
@@ -124,9 +136,13 @@ SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin bütün tem
 
 ## Yargıtay 11. HD 2022/5209 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/793559100)
+
 İstanbul Ticaret Odası Tahkim Merkezi (İTOTAM) Hakem Heyetince verilen 03.02.2021 gün ve 2020/2 Esas sayılı kararın iptali istemi ile İlk Derece Mahkemesi sıfatıyla Bölge Adliye Mahkemesine açılan davanın yargılaması sonucunda davanın kabulüne ilişkin verilen 02.12.2021 gün ve 2021/6-2021/6 sayılı karar, yasal sürede davalılar vekilince temyiz edilmiş olmakla, dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
 
 ## Yargıtay 15. HD 2019/5139 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/556269500)
 
 Hakem heyeti kararlarının iptâlini düzenleyen 6100 sayılı HMK'nın 439. maddesinde hakem kararlarının hangi hallerde iptâl edileceği sınırlı olarak sayılmıştır. 439. maddenin gerekçesinde de; maddenin 2. fıkrasında tahkimin amacı, niteliği, tarihsel gelişimi gereği ve tahkimde süratı temin etmek için, hakem kararlarının iptâli sebeplerinin sınırlı olarak sayıldığı, hakem veya hakem kurulunun hukuku doğru uygulayıp uygulamadığı meselesinin bir iptâl sebebi olmadığı açıkça belirtilmiştir. Uygulamada da hakem heyeti kararının esasının, yerinde olup olmadığının hakemlerin hukuku doğru uygulayıp uygulamadığı gibi hususların hakem heyeti kararının iptâli istemli davada tartışma konusu yapılamayacağı kabul edilmektedir.
 
@@ -142,6 +158,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davalının temyiz itirazlarının kabu
 
 ## Yargıtay 19. HD 2014/2806 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/107069900)
+
 Davacı vekili; İstanbul Ticaret odasının 2010/6 numaralı dosya kapsamında verilen 13.08.2013 tarihli Hakem Heyeti Kararı'nın kamu düzenine, tarafların anlaşmayı tabi kıldıkları hukuka aykırı olması ve tarafların eşitlik ilkesinin gözetilmemesi nedeniyle 4686 sayılı Milletlerarası Tahkim Kanunu'nun 15. maddesi uyarınca iptaline karar verilmesini talep ve dava etmiştir.
 
 Mahkemece taraflar arasında düzenlenen satım akdi kapsamında davalı şirketin uğradığı zararın giderilmesine yönelik 3.504,600 USD tazminatın davacıdan tahsili doğrultusunda İstanbul Ticaret Odası Hakem Heyetince karar verilmiş olduğunun saptanmış ise de her iki tarafın da tacir olduğu, yanlar arasındaki uyuşmazlığın ticari ilişkiden kaynaklanması nedeniyle 6102 Sy. TTK'nun 4/1-1 cümlesine göre uyuşmazlığın ticari nitelikte bulunması karşısında davaya bakmakla görevli mahkemenin Asliye Ticaret Mahkemesi olduğu gerekçesiyle 6102 Sy. TTK 4, 5 ve HMK'nun 114/1-c, 115/1 maddeleri uyarınca davanın usulden reddine karar verilmiş, hüküm davacı vekilince temyiz edilmiştir.
@@ -153,6 +171,8 @@ Mahkemece taraflar arasında düzenlenen satım akdi kapsamında davalı şirket
 SONUÇ:Yukarıda açıklanan nedenlerle hükmün davacı yararına BOZULMASINA …
 
 ## Yargıtay 11. HD 2013/749 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/246117300)
 
 Davacılar vekili, müvekkilleri aleyhine ... Ticaret Odası Tahkim Kurulu Başkanlığı'nın 2011/8 Esas 2012/1 sayılı kararı ile karar verildiğini, davalının hissedarlar sözleşmesinin 13.3 maddesi gereğince “öncelikle dostane çözüm yoluna başvurması ” gerekirken doğrudan hakem heyetine başvuruda bulunduğunu, işbu yargılamanın yapılmasında ...
 Ticaret Odasının yetkili ve görevli olmadığını, hakem heyetinin yasaya uygun kişilerden oluşmadığını, hakem heyetinin talep ettikleri tanıkları dinlemediğini, gerekli olan bilirkişi incelemesi yapmadığını, davalı tarafın muaccel hale gelen hak ve alacağının bulunmadığını, hakem heyetinde açılan dava tüm hissedarlara yöneltilmesi gerektiğini, HMK.'nun 109/2. maddesi hükmünce kısmi dava açılamayacağını, takas/mahsup haklarına ilişkin taleplerinin yasaya aykırı olarak reddedildiğini, davalının müvekkilini yanılttığını, sözleşmenin sadece lehine olan hükümlerinden yararlanamayacağını ileri sürerek, hakem kararında bulunan muhalefet şerhindeki durum ve açıklamalar doğrultusundaki nedenlerle, yasal hükümlere, iyi niyet kurallarına, sözleşme hükümlerine aykırı olan 19.6.2012 tarihli hakem kurulu kararının HMK.'nun 439. maddesindeki hükümler gereğince iptaline karar verilmesini talep ve dava etmiştir.
@@ -174,6 +194,8 @@ SONUÇ: Yukarda (1) numaralı bentte açıklanan nedenlerle asıl ve birleşen d
 
 ## Yargıtay 11. HD 2010/4981 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1020336500)
+
 Davacı vekili, müvekkili ile davalı arasında 28.04.2004 tarihli kira sözleşmesi bulunduğunu, bu sözleşmeye göre davalı tanklarının 10 yıl süre ile davacıya tahsis edileceğinin kararlaştırıldığını, bu sözleşmeye dayanan müvekkilinin İran'dan ithal ettiği White Sprite emtiasının dava dışı T.C.
 Devlet Demir Yolları tarafından taşınmasını sağlayarak Derince Limanı'na getirdiğini, davalının borcunu ifadan imtina etmesi üzerine Körfez Asliye Hukuk Mahkemesi'nin 08.08.2005 tarihli kararı ile tedbiren davalı antreposuna boşaltılmasına dair karar alındığını, bu karar infaz edilmeden davalının anlaşma teklif ettiğini, davacının da ileride davalı ile çalışmak istememesi nedeniyle 12.08.2005 tarihli Protokol-İbraname ve Tank Kullanma Sözleşmesi başlıklı anlaşmaların yapıldığını, bu sözleşme uyarınca tarafların birbiri aleyhine tazminat istemeyecekleri ve aktin feshinin haksızlığına dair istemde bulunamayacakları, ihtiyati tedbir kararının kalkması üzerine davalının emtianın depolanmasına engel olması halinde tedbire konu malın konişmento bedeli kadar cezai şart ödeyeceğinin kararlaştırıldığını, bu sözleme hükmüne rağmen davalının emtiayı kabulden kaçındığını, yeniden yapılan başvuru üzerine Körfez Asliye Hukuk Mahkemesi'nin tedbiren davalı antreposuna emtianın indirilmesine dair 22.09.2005 tarihli kararı verdiğini, bu karar üzerine emtianın boşaltılabildiğini ileri sürerek, cezai şart bedeli olan 116.466,00 USD'nin davalıdan temerrüt faziyle tahsiline karar verilmesini istemiştir.
 
@@ -186,6 +208,8 @@ Devlet Demir Yolları tarafından taşınmasını sağlayarak Derince Limanı'na
 SONUÇ: Yukarıda açıklanan nedenlerden dolayı davacı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hakem kararının ONANMASINA …
 
 ## Yargıtay 11. HD 2010/1897 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1009472900)
 
 Davacı vekili, müvekkilinin davalı ile imzaladığı 09.07.2003 tarihli sözleşme ile NB 057 kod sayılı geminin tasarımını üstlendiğini, söz konusu geminin yapımcısı olan davalının bu çalışma için müvekkiline 750.000 Euro bedel ödemeyi üstlendiğini, sözleşmede toplam tasarım bedeli olan 750.000 Euro'nun 345.000 Euro'luk kısmının aylık taksitler halinde, …
 
@@ -206,6 +230,8 @@ Mahkemece, taraflar arasındaki İstanbul Ticaret Odası Hakem Heyeti'nde açıl
 SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davalı vekilinin sair temyiz itirazlarının reddine, kararın (2) numaralı bentte yazılı nedenlerle davalı yararına, (3) numaralı bentte yazılı nedenlerle davacı yararına BOZULMASINA …
 
 ## Yargıtay 15. HD 2007/1311 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/858307200)
 
 Yargıtay İçtihadı Birleştirme Hukuk Genel Kurulu’nun 28.01.1994 gün ve 1993/4 Esas, 1994/1 Karar sayılı İçtihadı Birleştirme Kararında taraflar tahkim sözleşmesi veya şartında, hakemlerin uyuşmazlığı maddi hukuk kurallarına göre çözümlemelerini öngördükleri takdirde, buna aykırı karar verilmesinin temyiz nedeni oluşturacağı kabul edilmiştir. Yanlar arasındaki tahkim şartında uyuşmazlığın maddi hukuk kurallarına göre çözümleneceğine dair bir hüküm bulunmadığı gibi İTO Tahkim Yönetmeliğinin 22. maddesi hükmü karşısında temyiz konusu karar HUMK.nun 533. maddesinde sayılan nedenlerle bozulabileceğinden dosya ve temyiz nedenlerinin bu doğrultuda incelenmesi gerekli görülmüştür.
 

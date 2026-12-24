@@ -117,6 +117,8 @@ Davalı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESA
 
 ## Ankara BAM 24. HD 2026/848 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1209859500)
+
 TALEP: Davacı vekili; davalı ... İnşaat ile Ankara Büyükşehir Belediyesine ait M2 Kızılay-Çayyolu ve M3 Batıkent-Sincan metro projeleri kapsamında kurulan adi ortaklık ilişkisi çerçevesinde taraflar arasında yapılan tasfiye ve hisse devri sözleşmelerine rağmen davalının ödeme yükümlülüklerini yerine getirmediğini, bu kapsamda taraflar arasındaki sözleşmeler uyarınca uyuşmazlığın ICC tahkimi yoluyla çözümlendiğini ve verilen hakem kararı ile davalının toplam 2.961.200 Euro ödeme yükümlülüğü altına girdiğini, ayrıca teminat amacıyla düzenlenen ve davalı tarafından verilen 436.660 Euro ve 263.340 Euro bedelli iki adet bono (toplam 700.000 Euro) bulunduğunu, davalının bu borçları ödemekten kaçındığını ileri sürerek, 06/03/2023 tarihli hakem kararının 5718 sayılı MÖHUK hükümleri uyarınca Türkiye'de aynen tanınması ve tenfizi ile icra kabiliyeti kazanmasına karar verilmesini talep etmiştir.
 
 CEVAP:Davalı vekili; hakem kararının iptali için İstanbul Bölge Adliye Mahkemesinde dava açıldığını, bu nedenle eldeki davada bekletici mesele yapılması gerektiğini, ayrıca uyuşmazlık konusu 700.000 Euro tutarlı bonoların teminat senedi niteliğinde olduğunu, buna rağmen hakem kararında bu hususun yeterince değerlendirilmediğini, kararın bu haliyle uygulanması halinde davalının aynı borcu iki kez ödeme riskiyle karşı karşıya kalacağını, tahkim yargılamasında taraf eşitliğini ve hukuki dinlenilme hakkının ihlal edildiğini, hakemlerin tüm talepler hakkında karar vermediğini savunarak, davanın reddini istemiştir.
@@ -139,6 +141,8 @@ Davalının istinaf talebinin HMK.'nın 353/1/b-1.maddesi gereğince ESASTAN RED
 
 ## Ankara BAM 31. HD 2026/475 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1206402400)
+
 Davacı vekili; davalının ve diğer üçüncü kişilerin dahil olduğu bir konsorsiyum ile Bahreyn'de bir kombine çevrim gaz türbini enerji santrali yapım işinin üstlenildiğini, müvekkilinin sözleşmeden doğan yükümlüklerin yerine getirdiğinden muaccel hale gelen alacağının ödenmesini talep edildiğini, tarafların alacak konusunda mutabık kalmalarına rağmen ödeme yapılmadığından sözleşmede yer alan tahkim şartı uyarınca tahkim davası ikame edildiğini, tahkim kararında hükmedilen miktarların halen ödenmemesi üzerine kararın tanınması gerektiğini ileri sürerek, Milletler arası Ticaret odası, Milletler arası Tahkim Divanının, 12 Haziran 2023 tarihli ve Dava No: 27123/0S1/KFH (EPP) numaralı Kararının ve 19 Eylül 2023 tarihli Ek Karar ile düzeltilmiş halinin tenfizine karar verilmesini talep ve dava etmiştir.
 
 …
@@ -151,6 +155,8 @@ Taraflar arasında imzalanan sözleşmede tahkim şartının bulunduğu, tahkim 
 
 ## İstanbul BAM 12. HD 2026/214 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1191861400)
+
 GEREKÇE:Dava, yabancı hakem kararının tenfizi istemine ilişkindir.Davacı ile davalı şirketler itibariyle Ukrayna ve Türkiye New York Sözleşmesine taraf olduğundan, hakem kararının tenfizi bakımından New York Sözleşmesi hükümlerinin uygulanması gerekir.Tenfizi engelleyen haller New York Sözleşmesi'nin V. maddesinde düzenlenmiştir. Şartlardan bir kısmını tenfiz mahkemesi re'sen dikkate almak zorundadır. Diğer şartları ise tarafların iddia ve ispat etmesi gerekir. Mahkemece kendiliğinden dikkate alınacak şartlar; hakem kararının konusunu teşkil eden uyuşmazlığın tanıma veya tenfiz istenilen ülkenin hukukuna göre tahkim yoluyla çözümünün mümkün olmaması ve hakem kararının kamu düzenine aykırı olmasıdır.
 Taraflarca iddia ve ispat edilecek tenfiz engelleri ise; tahkim anlaşmasının taraflarının ehliyetsiz olması veya tahkim anlaşmasının geçersiz olması, hakkında hakem kararının tenfizi istenen tarafın hakem seçiminden veya tahkim yargılamasından usulen haberdar edilmemiş olması veya delillerini sunma imkânından mahrum edilmesi, hakem kararının tahkim anlaşmasında yer almayan bir hususa ilişkin olması veya tahkim anlaşmasının sınırlarını aşması, hakemlerin seçimi veya hakemlerin uyguladıkları usulün, tarafların anlaşmasına, böyle bir anlaşma yok ise hakem hükmünün verildiği yer hukukuna aykırı olması, hakem kararının tabi olduğu veya verildiği yer hukuku hükümlerine göre kesinleşmemiş veya icra kabiliyeti kazanmamış veya verildiği yer mahkemesi tarafından iptal edilmiş olması koşullarıdır.Somut olayda; taraflar arasında Davacı ile davalı arasında 11 Mart 2022 tarihli satış sözleşmesi akdedilmiş olup, sözleşmenin 12.1 maddesinde; sözleşmenin yorumlanması yada uygulanması hakkında taraflar arasında her hangi bir uyuşmazlığın mevcut olması halinde tarafların birer hakem atayacağı ve her iki hakem ile birlikte uyuşmazlıkları çözümlemeye çalışacağı, 12.2 maddesinde uyuşmazlığa yol açan bir
 konunun çözümlenmesi konusunda bir ay içinde anlaşmaya varamamaları halinde yazılı mutabakata müteakip tarafların Singapur Ticaret Sanayi Odası Uluslararası tahkime başvuracağı ve tahkim sürecini bu mahkemenin yönetmelikleri çerçevesinde yürütüleceği tahkim yerinin Singapur bu mahkemenin kararının taraflar üzerinde bağlayıcı olacağı, tahkim dilinin İngilizce olacağı tahkim mahkemesinin bir hakemden oluşacağı kararlaştırılmıştır. Tahkim şartının yer aldığı sözleşme, taraflar açısından tamamen sözleşmesel mali yükümlülükler içeren, iki tarafın iradesine tabi sözleşme niteliğinde olup, tenfize elverişli niteliktedir.
@@ -159,6 +165,8 @@ Kararda Türk kamu düzenine aykırılık da bulunmamaktadır.Açıklanan nedenl
 HÜKÜM:Yukarıda açıklanan nedenlerle: Davalı vekilinin istinaf başvurusunun HMK'nun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Adana BAM 9. HD 2025/1682 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1169041400)
 
 Davacı vekili dava dilekçesi ile; Davacı ... Gıda San. Ve Tic. A.ş.
 
@@ -178,6 +186,8 @@ Bu durumda ilk derece mahkemesince davacının tahkim şartını içeren sözle�
 
 ## İstanbul BAM 13. HD 2025/1461 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1178149800)
+
 Davacı vekili dava dilekçesinde özetle; davacı ile davalılar arasında 20/09/2012 tarihinde ... ... Sanayi ve Ticaret A.Ş Sermaye Payları Alım -SAtım Sözleşmesi imzalandığını, imzalanan sözleşmeye göre davacı ... ...
 
 …
@@ -190,6 +200,8 @@ Buna göre, “kesinleşmiş” ve “icra kabiliyeti kazanmış” veya “tara
 Davalıların istinaf başvurusunun KABULÜ İLE,İstanbul 7. Asliye Ticaret Mahkemesi'nin 22/09/2022 Tarih ve 2020/568 Esas - 2022/540 Karar sayılı kararının HMK'nın 353/1-b2 maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 43. HD 2025/1423 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1174917000)
 
 İlk derece mahkemesince davanın kabulüne karar verilmiş, karara karşı davalı vekilince istinaf yasa yoluna başvurulmuştur.İstinafa gelen uyuşmazlık temelde, tenfiz şartlarının bulunup bulunmadığı noktasındadır.Dava dışı ... ... .... tarafından tahkime başvurulması üzerine Londra Uluslararası Tahkim Mahkemesinin 10.07.2009 tarih ve 81040 sayılı kararı ile "20.000.000 USD'nin 28.11.2007 tarihinden itibaren Lıbor + %1,57 faiziyle birlikte davalı ...'nden tahsili ile davacıya verilmesine, yine 14.553,29 Pound tahkim masraflarının davalıdan tahsili ile davacıya verilmesine, 2.333,76 Pound salon kiralama ücretinin davalının sorumluluğunda olduğuna, davacı tarafın masrafları 149.014,63 Pound tutarına LCIA kuralları madde 28.3 kapsamında izin verilmesine, davacının ele alınmayan ve hakkında hüküm verilmeyen tüm taleplerinin reddine, davalının karşı iddiasındaki tüm taleplerinin reddine" karar verilmiştir.Davacı tarafça, temlik alan sıfatıyla tenfiz şartları bulunduğundan bahisle söz konusu yabancı hakem kararının tenfizine karar verilmesi istemiyle eldeki dava açılmıştır.Yabancı hakem kararlarının tanınması ve tenfizi hakkında uygulanacak hükümler 5718 Sayılı Milletlerarası Özel Hukuk ve
 Usul Hukuku Hakkında Kanun'un (MÖHUK) 60-62. maddeleri ile Türkiye'nin de taraf olduğu 1958 tarihli New York Sözleşmesidir.

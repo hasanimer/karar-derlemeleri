@@ -80,6 +80,9 @@ def main():
         ("T.C. İstanbul BAM 8. Ceza Dairesi", False),
         ("T.C. Ankara BAM 4. Hukuk Dairesi İstanbul BAM 8. Hukuk Dairesi", False),
         ("Atıf: İstanbul BAM 8. Hukuk Dairesi", False),
+        ("T.C. İSTANBUL BÖLGE ADLİYE MAHKEMESİ BAM 8. HUKUK DAİRESİ Esas-Karar No: 2023/90 - 2025/206", True),
+        ("T.C. İSTANBUL BÖLGE ADLİYE MAHKEMESİ BAM 9. HUKUK DAİRESİ Esas-Karar No: 2023/90 - 2025/206", False),
+        ("T.C. ANKARA BÖLGE ADLİYE MAHKEMESİ BAM 8. HUKUK DAİRESİ Esas-Karar No: 2023/90 - 2025/206", False),
     )
     for baslik, bek in basliklar:
         if daire_basta(daire, baslik_metni(baslik)) != bek:

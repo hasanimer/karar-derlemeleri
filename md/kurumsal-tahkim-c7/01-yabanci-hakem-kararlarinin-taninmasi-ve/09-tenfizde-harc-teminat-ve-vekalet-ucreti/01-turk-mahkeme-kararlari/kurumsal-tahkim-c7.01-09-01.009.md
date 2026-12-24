@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 12. HD 2022/981 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1046308800)
+
 İLK DERECE MAHKEMESİ KARARI: Mahkemece; 28/09/2020 tarihli çarterparti ile 08/10/2021 hakem kararının Türkçe tercümesinden; davacı ile davalı arasında akdedilen 28.09.2020 tarihli çarterparti sözleşmesi ile davacının donatanı olduğu “...” isimli gemiyi yükün 9-12 Ekim 2020 tarihleri arasında Suudi Arabistan’dan, İskenderun'a taşınması için davalıya kiraladığı, çarterparti koşullarını belirleyen bağlantı özetinin ek maddelerinde ve bağlantı özetinde atıf yapılan ... çarterpartinin 19. maddesinde bu ihtilâfların tahkimde çözümleneceğinin düzenlendiği, hakem kararının davalıya tebliğ edildiği ve kesinleştiği, ihtiyati haciz kararı verilebilmesi için yabancı hakem kararının tenfiz edilmiş olması koşulunun aranmasına gerek bulunmadığı, hakem kararında hüküm altına alınan alacak yönünden İİK'nın 257. maddesi gereğince ihtiyati haciz koşullarının oluştuğu gerekçesiyle, alacağın %10'u oranında teminat karşılığında davacı vekilinin ihtiyati haciz talebinin kabulüne karar verilmiştir.
 
 …
@@ -36,6 +38,8 @@ Davalı vekilinin, tahkim şartının ve buna bağlı olarak hakem kararının g
 HÜKÜM : Yukarıda açıklanan nedenlerle: Davacı vekili ve davalı vekilinin istinaf başvurusunun HMK'nun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 17. HD 2022/790 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/785403900)
 
 Davacı vekili, 03.03.2021 tarihli dava dilekçesinde, müvekkili ile davalı şirketin şubesi “... “ arasında 13.11.2018 tarihli Yemek Hizmet Sözleşmesi akdedildiğini, davalının şubesi “ ...n”un Litvanya Cumhuriyetinde faaliyet gösterdiğini, müvekkilinin hizmet sözleşmesine dayanarak davalı şirketin şubesine yemek hizmeti ( catering) verdiğini, davalının Litvanya’daki işçileri için hazırlanan kahvaltı - öğlen- akşam yemeklerinin Litvanya adresine teslim edildiğini, söz konusu hizmete ilişkin kesinleşmiş faturalar vadesinde ödenmediğinden müvekkili tarafından Litvanya Cumhuriyeti Vilnius İli Mahkemesinin E2 - 2961 -933/2020 Hukuk Dava nolu dosyası ile 2 Nisan 2020 tarihinde davalı şirket ile davalının Litvanya’da ki şubesi aleyhine, borç, gecikmeden kaynaklanan para cezası ve yasal sürece dair giderlerin ödenmesi için hukuk davası açıldığını, açılan davanın Litvanya Cumhuriyeti Vilnius Bölge Mahkemesinin 28 Eylül 2020 tarihli ve E2-2961 -933/2020 sayılı kararı ile kabul edildiğini ,mahkeme tarafından, 81.991,43 Euro tutarındaki borcun, 820,49 Euro tutarındaki cayma parasının Litvanya Cumhuriyeti Ticari Sözleşmelere Dayanarak Yapılacak Ödemelerde Gecikmenin Önleme Kanunun 7.
 Maddesine uygun olarak 40 Euro dava açılış tarihinden (02.04.2020)itibaren mahkeme kararının tamamen yerine getirene kadar hükmedilen tutar ( 82.851,92 Euro) üzerinden yüzde 6 yıllık faizin davalı ve şubesinden müşterek hükmedilmesine karar verildiğini, kararın veriliş tarihinden itibaren 30 gün içinde Vilnius Bölge Mahkemesinin aracılığı İle Litvanya Temyiz Mahkemesine şikayet edilebileceğinin belirtildiğini, ilamın 28 Eylül 2020 tarihinde ilamının usulüne uygun olarak onaylandığını, Vilnius Bölge Mahkemesi ilamının davalı tarafça temyiz edilmeyerek ve kesinleşerek 28 Ekim 2020 tarihleri yürürlüğe girdiğini, 5718 sayılı Milletlerarası Özel Hukuk ve Usul Hukuku Hakkında Kanun ( MÖHUK) m.55/2. de belirtilen yabancı mahkeme ilamının kısmen veya tamamen yerine getirilmesinin somut olayda söz konusu olmadığından anılan yabancı mahkeme ilamının tenfizini talep etme mecburiyeti doğduğunu, MÖHUK m.50’de düzenlenen yabancı bir mahkeme ilamının tenfizine karar verilmesi için aranan ön koşulun gerçekleştiğini, yabancı mahkeme tarafından hukuk davasına ilişkin olarak verilmiş ve kesinleşmiş bir ilamın mevcut olduğunu, aranan şartların 54. maddede sayıldığını, Türkiye Cumhuriyeti ile ilamın
@@ -63,6 +67,8 @@ Davalı vekilinin 05.01.2022 tarihli HMK ‘nun 344’cü madde hükmü gereğin
 
 ## İstanbul BAM 13. HD 2022/482 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/742750800)
+
 Dava, yabancı hakem kararın tanınması ve tenfizi istemine ilişkin olup, mahkemece yukarıda açıklanan gerekçelerle davanın kabulüne karar verilmiştir.
 
 …
@@ -80,11 +86,15 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; Davalı vekilinin istinaf başvurusun
 
 ## İstanbul BAM 53. HD 2022/383 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/836747900)
+
 GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ: Mahkemece yapılan yargılama sonucunda istinafa konu karar ile 28/06/2019 tarihli yabancı hakem kararının tenfizine hükmedilmiş, karara karşı davalı vekilince istinaf kanun yoluna başvurulmuştur.Davacı taraf, 02/12/2022 tarihli dilekçesi ile davayı geri aldığını bildirmiş, davalı vekili ise aynı tarihli dilekçesi ile, davacı tarafın "davanın geri alınması" talebine muvafakat ettiklerini, yargılama gideri ve vekalet ücreti talep etmediklerini beyan etmiştir.6100 sayılı HMK'nın 123.maddesi uyarınca davacı davalının açık rızası ile davasını hüküm kesinleşinceye kadar geri alabilir. Bu takdirde davanın açılmamış sayılmasına karar verilir. Her ne kadar davacı vekilinin vekaletnamesinde "davanın geri alınmasına" dair özel yetkisi yok ise de, HMK'nın 74.maddesinde bu husus özel yetki verilmesini gerektiren hallerden sayılmamıştır.O halde, davanın geri alınması nedeniyle mahkeme kararı kaldırılarak davanın açılmamış sayılmasına, karşılıklı talep olmadığından yargılama giderine ve vekalet ücretine hükmedilmesine yer olmadığına dair yeniden karar verilmesi gerekmiştir.
 
 HÜKÜM: Gerekçesi açıklandığı üzere;1-Davalı tarafın istinaf talebi incelenmesizin, İstanbul Anadolu 5.Asliye Ticaret Mahkemesi'nin 19/01/2022 tarih ve 2021/660 Esas, 2022/39 Karar sayılı kararının KALDIRILMASINA …
 
 ## İzmir BAM 14. HD 2022/27 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/722249100)
 
 Davalı avukatı tarafından verilen davaya yanıt dilekçesinde özetle; taraflar arasında uyuşmazlıklar çıktığını, davacı tarafın işin bitiş tarihi, yapılan işlem, elektrik panelleri hasarı, temizlik, kalite teminatı, masraflar vb. konularda tahkim yoluna başvurduğunu, tenfiz isteminin 5718 sayılı MÖHUK hükümlerine aykırı olduğunu, zira;
 Çin Halk Cumhuriyeti’nde verilmiş bir hakem kararının tenfizi için adli yardımlaşma anlaşması ve MÖHUK’da yer alan hakem kararlarının tenfizine ilişkin hükümlerin dikkate alınacağını, adli yardımlaşma anlaşmasının 24/1.maddesine göre hakem kararlarının tanınması ve tenfizinin istekte bulunulan akit tarafın mahkemelerince kendi milli kanununun usullerine göre kararlaştırılacağını, davacı tarafın tahkime gitmek için ön şart olan iyiniyetle müzakere yolunu tüketmediğini, tenfiz engellerinden olan tahkim şartına başvurunun mevsimsiz olması, savunma/adil yargılanma/hukuki dinlenilme hakkının kullanımı, usule aykırılık ve kamu düzenine aykırılık sebebiyle hakem kararının tenfizinin reddinin gerektiğini, red sebeplerinin MÖHUK’un 62.maddesinde sayıldığını, taraflar arasında iyiniyet ve müzakere konusunda e-posta yazışmalarının olduğunu, tahkim şartına başvuru için ön şartın yerine getirilmediğini, müzakere şartına uyulmadan hakeme gidildiğini, hakem heyeti kararının taraflar arasındaki sözleşmeye, yasaya ve usule aykırı olarak alındığını, müvekkili tarafından hakem heyeti içerisinde öncelikle bir Türk hakemin olması isteğinde bulunulduğunu, ancak ne hakem kurulunun ne de davacının onay
@@ -108,6 +118,8 @@ Tenfizi istenen yabancı hakem kararı belirli bir alacağın tahsiline yönelik
 
 ## İstanbul BAM 12. HD 2021/1832 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/713758500)
+
 DAVA: Davacı vekili; davacı şirketinin eski ünvanının "... Şirketi'' olduğunu, 31.08.2016 tarihinde alınan karar gereğince şirketin ticaret ünvanının ''... Şirketi'' olarak değiştirildiğini, davacı ile davalıların ortağı olduğu "... Şirketi ve ..." şirketi arasında 16 Aralık 2013 tarihli bir sözleşme bulunduğunu ve bu sözleşmeden çıkacak olası anlaşmazlıkların çözüm yerinin Rusya Federasyonu Ticaret ve Sanayi Odası Uluslararası Tahkim Mahkemesi olacağının kararlaştırıldığını, taraflar arasında çıkan uyuşmazlık nedeniyle davacı şirketin Rusyada tahkime başvurduğunu , bu yargılamada davalı şirketin temsil edildiğini, iki ayrı uyuşmazlığa ilişkin iki ayrı yargı kararı verildiğini, 17.06.2016 tarih, 169/2015 sayılı karara göre;
 
 …
@@ -128,6 +140,8 @@ Ancak ,dava da talep yabancı hakem kararının tenfizi istemine ilişkin olduğ
 verildi. 09/12/2021 …
 
 ## İstanbul BAM 14. HD 2021/1604 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/717534100)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ İlk derece mahkemesince yapılan yargılama sonucunda; asıl davanın kabulüne, birleşen davanın açılmamış sayılmasına dair 18.09.2019 tarihli hüküm verilmiştir. Bu hükme karşı, asıl davada davalı- birleşen davada davacı ...Ltd.
 

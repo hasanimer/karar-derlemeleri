@@ -24,9 +24,13 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 6. HD 2014/12941 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/97537800)
+
 … Burada söz konusu olan var olan davanın ıslah edilmesidir. Bu bağlamda davanın açılması ile meydana gelen hüküm ve sonuçlar, tarafların davacı ya da davalı sıfatları vb. geçerliliğini korumaktadır. Islah talebinde bulunan davacı, bu yöntemle davada dayandığı hukuki sebebi veya talep sonucunu değiştirebilir. Dava konusu olayda da, davacı tahliye sebebini iki haklı ihtar olarak değiştirmiştir. Ancak yukarıda açıklandığı üzere iki haklı ihtar sebebiyle açılacak tahliye davasının kira süresinin, bir yıldan uzun süreli kiralarda ihtarların yapıldığı kira yılının bitiminden başlayarak bir ay içinde açılması zorunludur. Dava ise 01.01.2012 başlangıç tarihli kira sözleşmesine nazaran henüz ilk kira yılı bitmeden açıldığından, dava süresinde değildir. Mahkemenin süre yönünden istemin reddine karar vermesi gerekirken, işin esasını inceleyerek yazılı şekilde tahliye kararı vermesi doğru görülmediğinden hükmün bozulması gerekmiştir.
 
 ## Yargıtay 6. HD 2013/4164 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/551024700)
 
 … Borçlar Kanun'unun 260.maddesi ile muaccel olan kira parasının ihtara rağmen 30 günlük ödeme süresi içinde ödenmeyerek temerrüde düşülmesi halinde aktin feshedileceği hüküm altına alınmıştır. 6570 sayılı Yasa'nın 7/e maddesindeki düzenleme ile de kira bedelinin vaktinde ödenmemesi nedeniyle haklı olarak bir yıl içinde kendilerine iki defa yazılı ihtar yapılan kiracılar aleyhine ayrıca ihtara gerek kalmaksızın aktin hitamında kiraya verene, tahliye davası açma hakkı tanınmıştır.
 
@@ -34,9 +38,13 @@ Olayımıza gelince; Davacı Borçlar Kanunu'nun 260. maddesi uyarınca temerrü
 
 ## Yargıtay 6. HD 2012/13623 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1055123300)
+
 Borçlar Kanunu'nun 260.maddesinde muaccel olan kira parasının ihtara rağmen 30 günlük ödeme süresi içinde ödenmeyerek temerrüde düşülmesi halinde akdin feshedileceği hüküm altına alınmıştır. Bu madde hükmü uyarınca temerrüt nedeniyle tahliyeye karar verilebilmesi için istenen kira parasının muaccel (istenebilir) olması ve bu kira bedelinin verilen otuz (30) günlük sürede ödenmemiş bulunması ve ihtarnamede verilen süre içerisinde kira parasının ödenmemesi halinde akdin feshedileceğinin açıkça belirtilmesi gerekir. 6570 sayılı Yasa'nın 7/e maddesindeki düzenleme ile de kira bedelinin vaktinde ödenmemesi nedeniyle haklı olarak bir yıl içinde kendilerine iki defa yazılı ihtar yapılan kiracılar aleyhine ayrıca ihtara gerek kalmaksızın akdin hitamında kiraya verene tahliye davası açma hakkı tanınmıştır.
 
 ## Yargıtay 6. HD 2012/4037 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/570000800)
 
 … Borçlar Kanununun 260.maddesi ile muaccel olan kira parasının ihtara rağmen 30 günlük ödeme süresi içinde ödenmeyerek temerrüde düşülmesi halinde aktin feshedileceği hüküm altına alınmıştır. 6570 sayılı Yasa'nın 7/e maddesindeki düzenleme ile de kira bedelinin vaktinde ödenmemesi nedeniyle haklı olarak bir yıl içinde kendilerine iki defa yazılı ihtar yapılan kiracılar aleyhine ayrıca ihtara gerek kalmaksızın aktin hitamında kiralayana, tahliye davası açma hakkı tanınmıştır.
 

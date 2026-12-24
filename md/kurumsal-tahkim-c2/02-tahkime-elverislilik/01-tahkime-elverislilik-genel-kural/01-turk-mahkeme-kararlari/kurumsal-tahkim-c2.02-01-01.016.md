@@ -44,6 +44,8 @@ Geçerli bir tahkim sözleşmesinin konusunu oluşturan uyuşmazlığın çözü
 
 ## İstanbul BAM 14. HD 2020/1308 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/617876000)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ İlk Derece Mahkemesinin istinafa konu 22/01/2020 tarihli, 2019/640 Esas - 2020/43 Karar sayılı kararıyla;
 "...İncelenen iş sözleşmeleri ve rekabet yasağına ilişkin sözleşmelerde anlaşmazlıkların halli başlıklı maddede "iş bu sözleşmenin icrası ile çıkabilecek anlaşmazlıklar tarafların karşılıklı iyi niyetleri ile çözülemediği takdirde, çözümde İstanbul Ticaret Odası Tahkim Kurulu, Bilahare İstanbul Mahkemeleri ve İcra Daireleri yetkilidir" şeklinde düzenleme yapıldığı, bu düzenlemeye göre taraflar arasındaki uyuşmazlığın dostane çözümle halledilmemesi halinde öncelikle İstanbul Ticaret Odası nezdinde Tahkim'e başvurulması ve Tahkim sonucu dava açılacak ise İstanbul Mahkemelerinde görülmesi gerektiğine dair anlaşma yapıldığı görülmüştür.Bu durumda HMK'nın 116/1-B maddesinde belirtildiği üzere Tahkim şartı olması halinde bunun ilk itiraz olarak ileri sürülmesi halinde ön inceleme duruşmasında bunun karar bağlanması ve kabul edilmesi halinde davanın usulden reddine karar verilmesi gerektiği, somut uyuşmazlığın tahkime elverişli bir konu olduğu, konulan Tahkim şartının açık ve net olduğu, bu nedenle geçerli bir Tahkim anlaşması olduğu, Tahkim yoluna başvurulmadan dava açılması nedeni ile davalıların ilk itirazının yerinde olduğu..." gerekçesiyle, davanın usulden reddine karar verilmiştir.
 
@@ -58,6 +60,8 @@ KARAR:Yukarıda açıklanan gerekçelerle;1-HMK'nın 353/1.a.4. maddesi uyarınc
 
 ## İstanbul BAM 15. HD 2020/127 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/570631600)
+
 Mahkemece; taraflar arasındaki sözleşmenin geçerli olduğu, uyuşmazlığın tahkime elverişli olup taraflar arasındaki ihtilafın anılan sözleşmeye dahil olduğu ve hakemde görülmesi gerektiği, dava konusu uyuşmazlığı da kapsar şekilde tahkim yargılamasının devam ettiği, verilen kararın henüz kesinleşmediği gerekçesiyle, dava şartı yokluğundan davanın usulden reddine karar verilmiştir.
 Davacı vekili istinaf dilekçesinde; mahkemenin hangi gerekçe ile davayı reddettiğinin netlik kazanmadığını, HMK 410. maddesi hükmüne göre tahkim yargılamasında mahkeme tarafından yapılacağı belirtilen işlerde görevli ve yetkili mahkemenin tahkim yerinin Bölge Adliye Mahkemeleri olduğunu, 22.09.2016 tarihli hakem kararının İstanbul Bölge Adliye Mahkemesi’ne sunulması gerekirken bu gerekliliğin yerine getirilmediğini, İstanbul 13.Asliye Ticaret Mahkemesi’nin değişik iş esasına kaydettirildiğini ve mahkemenin de talebi reddettiğini, bu durumda ortada bir hakem kararının bulunmadığını, sözde hakem kararının eki olan sulh protokolüne bakıldığında ise, anılan kararın kesin bir hüküm oluşturup oluşturmadığı zikredilmeksizin alacak-borç tespitini içerdiğini belirterek yerel mahkeme kararının kaldırılmasına karar verilmesini istemiştir.
 
@@ -66,6 +70,8 @@ Davacı vekili istinaf dilekçesinde; mahkemenin hangi gerekçe ile davayı redd
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-Davacı vekilinin diğer istinaf sebepleri incelenmeksizin, istinaf talebinin usul yönünden KABULÜNE, 2-İstanbul Anadolu 3. Asliye Ticaret Mahkemesi'nin 16/07/2019 tarih, 2018/380 Esas, 2019/814 Karar sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 12. HD 2019/1639 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/554027300)
 
 DAVA:Davacı vekili, müvekkilinin 03.03.2010 tarihinde davalı ... acenteliğine kabul edildiğini ve bu tarihten itibaren uçak bileti düzenleme yetkisine sahip olduğunu, müvekkilinin ...’ya üyelik başvurusunda havayolu şirketlerine karşı olası borçlarının teminatı için 23.02.2010 tarihli 261.000-USD bedelli bir teminat mektubunu ...’ya teslim ettiğini, müvekkilinin düzenlenen biletlere ilişkin olarak havayolu şirketleri ile arasındaki hesabını sadece BSP elektronik platformu üzerinden gerçekleştirebilmekte olduğunu, bu kapsamda havayolu şirketinin acentenin hesabı ile kendi hesabı arasında bir fark görmesi halinde bu platform üzerinden acente borç dekontu veya acente alacak dekontu düzenlemekte olduğunu, havayolu şirketlerinin alacaklı görünmesi durumunda ise davalı IATA’nın herhangi bir inceleme yapmadan acentelerin sundukları banka teminat mektuplarını nakde çevirerek havayolu şirketine ödeme yapmakta olduğunu, müvekkilinin yaklaşık 8 yıldır kredi kartı ile satış yapmamakta sadece nakit satış yapmakta olduğunu, ancak müvekkilinin bilgisi ve onayı olmadan kredi kartı ile bilet satış işlem kaydı yapıldığını ve davalı IATA’dan bu kaydın düzeltilmesinin istenildiğini, ancak davalı
 havayolu şirketinin basiretli bir tacir gibi davranmadığını ve bu kredi kartı satış işlemleri nedeniyle müvekkilinin cari hesabına borç kaydettiğini, platform üzerinden de müvekkiline acente borç dekontu(ADM) düzenlediğini, bu nedenle müvekkilinin uçak bileti düzenleme yetkisinin sonlandırıldığını ve .... üyeliğinin askıya alındığını, cari hesap farkının kapatılması için 31.12.2018 tarihine kadar süre tanındığını, aksi halde teminat mektubunun paraya çevrileceğini ileri sürerek müvekkilinin haksız ve hukuka aykırı düzenlenen 91.768,94-TL tutarındaki acente borç dekontları nedeniyle davalılara borçlu olmadığının tespitine karar verilmesini talep ve dava etmiştir.
@@ -110,6 +116,8 @@ Geçici hukuki koruma tedbirleri ile dava sonuçlanıncaya kadar ortaya çıkmas
 
 ## İstanbul BAM 14. HD 2018/1434 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/456946400)
+
 Davacı vekili dava dilekçesinde özetle; müvekkil şirketin, ... ve ...markalarının Türkiye işletmecisi olduğunu, davalılar ile 25/09/2014 tarihli Franchise Sözleşmesi akdederek müvekkil şirketin sahip olduğu ... ve ... markaların Karabük ilinde kullanım hakkını 10 yıl süreyle kullanmaları için davalıları yetkili kılındığını, sözleşme uyarınca satış yapılan tüm ürünler üzerinden hesaplanan brüt cironun aylık %5 + KDV aylık Franchising bedelini müvekkil şirkete ödenmesi gerektiğini, ancak ödeme yapılmadığını, ayrıca gizli müşteri yoluyla sisteme bir kısım satışların girilmediğinin tespiti üzerine, sözleşmeye aykırılık nedeniyle davalılara sözleşmenin feshedileceğinin bildirilip sözleşmeye aykırılık nedeniyle 10.000 USD cezai şart bedelinin ödenmesinin talep edildiğini ancak cezai şart ve cari hesap borcunun ödenmemesi nedeniyle İstanbul .... İcra Müdürlüğünün ...Esas sayılı dosyasıyla icra takibi başlatıldığı, davalıların takibe haksız itirazları ile takibin durduğunu ileri sürerek, İİK'nın 67. maddesi uyarınca davalıların itirazının iptali ile takibin devamına, %20 oranındaki icra inkar tazminatının davalılardan tahsiline karar verilmesini istemiştir.
 
 Davalılar vekili savunmasında özetle; taraflar arasında akdedilen sözleşmenin 9.2. maddesinde "... Sözleşmeden doğan bütün uyuşmazlıklar İTO Tahkim Uzlaştırma Hakem Bilirkişilik Yönetmeliği uyarınca ve meskul yönetmeliğe göre tayin edilen üç hakem tarafından yargı yoluna başvurulmadan nihai şekilde çözümlenir" ibaresinin yer aldığını, davanın hakemde görülmesi gerektiğini, tahkim ilk itirazında bulunduklarını belirterek davanın reddine karar verilmesini istemiştir.
@@ -129,6 +137,8 @@ Dosyada bulunan Sözleşmenin 9. maddesinde “Anlaşmazlıkların çözümü ve
 HMK'nın 353/1.a.4. maddesi uyarınca, ilk derece mahkemesinin istinafa konu kararının KALDIRILMASINA …
 
 ## İstanbul BAM 15. HD 2018/1097 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/428305700)
 
 Tüm bu açıklamalar kapsamında istinafa konu dosyanın incelenmesinde taraflar arasındaki sözleşmenin "ihtilafların çözümü" başlıklı 46. Ve "tahkim" başlıklı 47.maddesi düzenlemeleri değerlendirildiğinde, "anlaşmazlığın nihai olarak Türkiye Odalar ve Borsalar Birliği (TOBB) tahkim tüzüğü hükümlerine göre TOBB'un tahkim heyeti tarafından karara bağlanacağını" kabul edildiği görülmüştür. Taraflar arasındaki sözleşmede tahkim şartının kesin olarak kararlaştırıldığı, sözleşmenin eser sözleşmesi niteliğinde olduğu, talebin de sözleşme kapsamında hakediş alacağının tahsiline yönelik olduğu görülmüş olmakla tahkime elverişli olduğu davalı tarafça da dava dilekçesinin tebliği üzerine yasal süresi içerisinde tahkim itirazında bulunduğu tespit edilmiş olmakla mahkemesince davanın hakem şartı nedeniyle usulden reddine karar verilmiş olması, taraflar arasındaki sözleşmeye, dosya kapsamına, usul ve yasaya uygun olduğu kanaatine varılmış, davacı vekilinin istinaf talebinin reddine karar verilmesi gerekmiştir.
 

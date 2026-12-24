@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 13. HD 2020/908 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/595274700)
+
 Yabancı hakem kararlarının Türkiye’de icra edilebilmesi, tenfiz prosedürüne tabi olduğundan, MTO Hakem kararının New York Sözleşmesine göre, tenfiz şartlarının gerçekleşip gerçekleşmediğinin incelenmesine gelince; yabancı hakem kararlarının tenfizini engelleyen haller New York Sözleşmesinin (V). maddesinde düzenlenmiştir. Sözleşmenin (V). maddesindeki şartlardan bir kısmını tenfiz mahkemesi re’sen dikkate almak zorundadır. Diğer şartları ise tarafların iddia ve ispat etmesi gerekir. Mahkeme tarafından re’sen dikkate alınacak şartlar şunlardır: 1- Hakem kararının konusunu teşkil eden uyuşmazlığın tanıma veya tenfiz istenilen ülkenin hukukuna göre tahkim yoluyla çözümünün mümkün olmaması, 2- Hakem kararının kamu düzenine aykırı olmasıdır.
 Taraflarca iddia ve ispat edilecek tenfiz engelleri ise 1- Tahkim anlaşmasının taraflarının ehliyetsiz olması veya tahkim anlaşmasının geçersiz olması, 2- Hakkında hakem kararının tenfizi istenen tarafın hakem seçiminden veya tahkim yargılamasından usulen haberdar edilmemiş olması veya delillerini sunma imkânından mahrum edilmesi, 3- Hakem kararının, tahkim anlaşmasında yer almayan bir hususa ilişkin olması veya tahkim anlaşmasının sınırlarını aşması, 4- Hakemlerin seçimi veya hakemlerin uyguladıkları usulün, tarafların anlaşmasına, böyle bir anlaşma yok ise hakem hükmünün verildiği yer hukukuna aykırı olması, 5-Hakem kararının tabi olduğu veya verildiği yer hukuku hükümlerine göre kesinleşmemiş veya icra kabiliyeti kazanmamış veya verildiği yer mahkemesi tarafından iptal edilmiş olmasıdır (..., Yargıtay Kararları Işığında ICC Hakem Kararlarının Türkiye’de Tanınması ve Tenfizi, 25.11.2008 tarihinde İstanbul Sanayi Ticaret Odası'nda yapılan ICC Tahkimine İlişkin Milletlerarası Seminer'de sunulan tebliğ, Ankara Barosu Dergisi, Yıl:67, sayı:1,Kış 2009, sh.58,59) Mahkemece, tenfiz şartlarının gerçekleşip gerçekleşmediği konusunda bilirkişi incelemesi yaptırılmış ve bilirkişi raporu
 dosyaya sunulmuştur. HMK 266 maddesindeki "Mahkeme, çözümü hukuk dışında özel veya teknik bilgiyi gerektiren hallerde, taraflardan birinin talebi üzerine yahut kendiliğinden bilirkişinin oy ve görüşünün alınmasına karar verir..." ve yine HMK 282 maddesindeki "Hakim bilirkişinin oy ve görüşünü diğer delillerle birlikte serbestçe değerlendirir," yasal düzenlemeleri de gözetildiğinde; davalı vekili tarafından istinaf dilekçesinde ileri sürülen hususlar yargılama aşamasında cevap dilekçesi ile de ileri sürüldüğü ve ilk Derece Mahkemesince sunulan deliller, bilirkişi rapor içeriğindeki tespitler ışığında kurulan hüküm gerekçesinde davalı vekilinin istinaf sebepleri de karşılanmış olmakla; ilk derece mahkemesince verilen kararda yasa ve usule aykırılık bulunmadığı gibi kamu düzenine aykırılık da görülmediğinden, davalı vekilinin istinaf sebepleri yerinde görülmemiştir. Sonuç olarak, İlk Derece Mahkemesi hüküm ve gerekçesinde dosya kapsamına, yasa ve usule aykırılık bulunmadığı gibi kamu düzenine aykırılık da görülmediğinden davalı vekilinin istinaf başvurusunun HMK 353/1-b1 maddesi uyarınca esastan reddine karar verilmesi gerektiği kanaatine varılarak aşağıdaki hüküm kurulmuştur.
@@ -29,6 +31,8 @@ dosyaya sunulmuştur. HMK 266 maddesindeki "Mahkeme, çözümü hukuk dışında
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davalının istinaf başvurusunun 6100 Sayılı HMK' nın 353/1-b1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 12. HD 2020/615 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/580454900)
 
 İLK DERECE MAHKEMESİ KARARI: Mahkemece, Türkiye ve Ukrayna'nın yabancı hakem kararlarının tanınması ve tenfizi ile ilgili olarak uluslararası düzenlenen New York Sözleşmesine imza atan akit devletlerden olduğu, yabancı hakem kararının onanmış sureti ve Türkçe tercümesinin dosya içerisine ikmal edildiği, hakem kararının incelenmesinde New York Konvansiyonu'nun 5/2.b maddesi kapsamında kamu düzenine aykırı bir duruma rastlanılmadığı ve MÖHUK 62.maddesinde yer alan red sebeplerinin bulunmadığı gerekçesiyle davanın kabulüne karar verilmiştir.
 
@@ -43,6 +47,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle: Davalı vekilinin istinaf başvurusunu
 
 ## İstanbul BAM 13. HD 2020/328 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/575402200)
+
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ: İlk Derece Mahkemesi 14/10/2019 tarih 2019/1378 D. İş 2019/1391 Karar sayılı kararında; ''...Somut olayda İstanbul 12.
 
 …
@@ -55,15 +61,21 @@ HÜKÜM : Yukarıda açıklanan nedenlerle; İhtiyati haciz talep eden alacaklı
 
 ## İstanbul BAM 12. HD 2020/214 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/571739300)
+
 GEREĞİ DÜŞÜNÜLDÜ :Alacaklı vekilinin; yabancı hakem kararının tenfizine ilişkin İstanbul 13.Asliye Ticaret Mahkemesinin 2018/748 Esas sayılı dosyasında verilen kararın, borçluların mal kaçırma ihtimaline binaen ihtiyati haczini talep ettiği, mahkemece, talebe konu tenfiz ilamının konusunun, yabancı hakem kararı olup, kesinleşmiş bir mahkeme kararı da olmadığı, borçlunun mal kaçırdığına dair bir delil bulunmadığı, ihtiyati haciz şartlarının oluşmadığı gerekçesiyle ihtiyati haciz talebinin reddine karar verilmiştir. Somut olayda; ihtiyati haciz isteminin reddine ilişkin karar istinaf edilmişse de; aynı konuda İstanbul 13.Asliye Ticaret Mahkemesi'nin 2019/1188 D.İş 2019/1261 Karar sayılı dosyasında yapılan istinaf istemi üzerine İstanbul Bölge Adliye Mahkemesi'nin 14.Hukuk Dairesi'nin 2019/2410 Esas 2020/158 Karar sayılı 12/02/2020 Tarihli kararıyla; ilk derece mahkemesi kararının kaldırılarak, ihtiyati haciz talebinin kabulüne karar verildiğinden, istinaf incelemesi talep edilen karara ilişkin başvuru konusuz kaldığından, ihtiyati haciz isteyen vekilinin istinaf başvurusu hakkında karar verilmesine yer olmadığına karar verilmiştir.
 
 ## İstanbul BAM 14. HD 2020/74 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/569485600)
 
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; HMK 353/1.b.2. maddesi uyarınca, harç ve vekalet ücreti yönünden ilk derece mahkemesinin kararın düzeltilmesi gerekmekle, İlk Derece Mahkemesinin istinafa konu 16/05/2019 tarihli, 2018/748 E- 2019/450 K. sayılı kararının kaldırılarak, davanın esası hakkında Dairemizce yeniden hüküm verilmesine, bu doğrultuda;
 1)Davanın kabulü ile Milletlerarası Ticaret Odası (MTD/ICC) nezdinde görülmüş olan ... numaralı tahkim yargılaması çerçevesinde verilen 09.03.2018 tarihli yabancı hakem kararının MÖHUK 60 ve devamı maddeleri uyarınca ve New York Sözleşmesi uyarınca TENFİZİNE, 2)Harçlar Yasası uyarınca alınması gerekli 54,40 TL maktu karar ve ilam harcının başlangıçta peşin alınan 562.125,44 TL harçtan mahsubu ile artan 562.071,04 TL harcın talep halinde davacıya iadesine, 3)Davacı tarafından harcanan 35,90 TL başvuru harcı, 54,40 TL peşin harç, 5,20 TL vekalet harcı, 265,00 TL davetiye gideri olmak üzere toplam 360,50 TL yargılama giderinin davalılardan müştereken ve müteselsilen tahsili ile davacıya verilmesine, 4)Davacı duruşmalarda kendisini vekille temsil ettirdiğinden hüküm tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca 3.400,00 TL maktu vekalet ücretinin davalılardan müştereken ve müteselsilen tahsili ile davacıya verilmesine, 5)Davacının / davalıların gider / delil avanslarından artan bakiyelerinin karar kesinleştiğinde davacıya / davalılara / vekillerine iadesine, 6)İstinaf yargılama giderleri yönünden; a) Davalılar tarafından istinaf kanun yoluna başvuru harcı olarak
 yatırılan 98,10 TL'nin Hazineye gelir kaydına, b)İstinaf kanun yoluna başvuran davalılar tarafından yatırılan peşin istinaf harcının talep halinde davalılara iadesine, c)Davalı tarafça harcanan 98,10 TL istinaf başvuru harcı ve 102,40 TL tebligat ve posta gideri olmak üzere toplam 200,50 TL istinaf yargılama giderinin davacıdan alınarak davalılara verilmesine, d)Artan gider avansının karar kesinleştiğinde iadesine, 7)Gerekçeli kararın Yazı İşleri Müdürlüğünce taraf vekillerine tebliğine, 8)Dosyanın, karar kesinleştikten sonra, kararı veren ilk derece mahkemesine gönderilmesine dair; HMK'nın 353/1.b.2. maddesi uyarınca dosya üzerinde yapılan inceleme sonucunda, 30/01/2020 tarihinde oybirliğiyle ve temyiz yolu açık olmak üzere karar verildi.
 
 ## İstanbul BAM 14. HD 2018/1527 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/457090000)
 
 Davacı-birleşen davanın davalısı(...l) vekili dava dilekçesinde özetle; ICC Milletlerarası Ticaret Odası Tahkim Divanının 24 Mart 2014 tarihli ve 17843/JHN/GFG Dava no'lu dosyasından verdiği karar ile yargılama masrafları ile avukatlık ve diğer tazmin edilebilir maliyetlerin davalı tarafından müvekkiline ödenmesine dair kesinleşmiş kararın (2), (4), (8) ve (9) numaralı bentlerinin 5728 sayılı MÖHUK gereğince tenfizine, yargılama giderleri ve avukatlık ücretinin davalılardan tahsiline karar verilmesini talep etmiştir.
 
@@ -79,6 +91,8 @@ HMK'nın353/1.a.4-6. maddesi uyarınca, işin esasına dair istinaf sebepleri in
 
 ## İstanbul BAM 13. HD 2018/1134 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/453768200)
+
 Davacı vekili davalı aleyhine İsviçre'de verilmiş olan 23/05/2018 tarihli hakem kararının tenfizini ve kesinleşmiş yabancı hakem kararı ile alacakları sabit olduğundan davalının taşınır, taşınmaz malları ile üçüncü kişilerdeki hak ve alacakları üzerine ihtiyati haciz konulmasını talep etmiş, mahkemece 10/08/2018 tarihli gerekçeli ara kararla "asıl uyuşmazlığı çözecek nitelikte ihtiyati haciz kararı verilmesine hukuken imkan bulunmadığı gibi taraflar arasındaki uyuşmazlığın yargılamayı gerektirdiğinden istemde İİK 257 vd. madde hükümlerinde öngörülen koşullar gerçekleşmediğinden " bahisle talebin reddine karar verilmiştir.
 
 …
@@ -90,6 +104,8 @@ Yabancı hakem kararının Türkiye' de tanınması ve icra edilebilmesi tanınm
 İhtiyati haciz talep eden davacı vekilinin istinaf başvurusunun 6100 sayılı HMK'nun 353/1-b1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 14. HD 2018/129 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/393926900)
 
 Davalı vekili, çarterpartinin ve gerekse tahkim yargılamasının tarafı dava dışı ... olup, davanın tahkim yargılamasının tarafı olmayan şirket tarafından açıldığını, bu nedenle davacının aktif husumet ehliyetinin bulunmadığını, kabul anlamına gelmemek kaydıyla tahkim yargılamasına konu çarter partide tahkim şartına yer verilmiş ise de, sözleşmeyi paraflayan ... olup, bu kişinin müvekkili şirket adına tahkim sözleşmesini imza etmek konusunda özel yetkisinin bulunmadığını, bu bakımdan geçerli bir tahkim sözleşmesinden bahsedilemeyeceğini, kaldı ki garantör konumundaki müvekkili yönünden tahkim şartının bağlayıcılığının bulunmadığını, davanın maktu harç yatırılarak açıldığını, oysaki davanın nisbi harca tabi olduğunu, tenfize konu hakem kararının müvekkili şirkete tebliğ edilmediğini, savunma ve kanun yolu hakkının kısıtlandığını, geçerli olmayan tahkim sözleşmesi çerçevesinde ve yalnızca garantör sıfatı bulunan müvekkili şirket hakkında hakem kararının tenfizinin kamu düzenine aykırı olduğunu belirterek davanın reddine karar verilmesini istemiştir.
 

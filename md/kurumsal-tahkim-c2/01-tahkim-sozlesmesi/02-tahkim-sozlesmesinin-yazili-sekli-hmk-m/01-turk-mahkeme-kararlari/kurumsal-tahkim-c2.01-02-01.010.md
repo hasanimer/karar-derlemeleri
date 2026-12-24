@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 13. HD 2006/12276 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/841529800)
+
 Davacılar, davalının düzenlediği ...-2 adlı geziye 23-30 ... 2003 tarihinde katılmak üzere sözleşme yapıldığını, ancak gezide ayıplı hizmet verildiğini ileri sürerek, ödenen tur bedeli 1732 dolar ile 50’şer YTL. manevi tazminata karar verilmesini istemiştir.
 
 …
@@ -38,6 +40,8 @@ SONUÇ : Yukarıda açıklanan nedenlerle, temyiz olunan kararın davacılar yar
 
 ## Yargıtay 13. HD 2006/9703 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/846552000)
+
 Davacılar, Club ... Tur. tarafından düzenlenen 23-30 Kasım 2003 tarihleri arasında ... ve ... Şehirlerini kapsayan tura, bedelini ödeyerek katıldıklarını, ancak hizmetin ayıplı ifa edildiğini, olaydan büyük üzüntü duyduklarını ileri sürerek, 50.000.000 Tl.den toplam 550.000.000 Tl. manevi tazminat ile tur bedeli olan 8108 Doların davalıdan tahsilini istemişlerdir.
 
 Davalı, taraflar arasındaki Seyahat sözleşmesinin 19. maddesi uyarınca doğacak uyuşmazlıklarda ... Tahkim Kurulu ve usullerinin yetkili olduğunu, takibin haksız ve fahiş olduğunu savunarak davanın reddini dilemiştir.
@@ -49,6 +53,8 @@ Dava Paket-tur sözleşmesinden kaynaklanan tazminat istemine ilişkin olup, ön
 SONUÇ: Yukarıda açıklanan nedenlerle temyiz edilen hükmün davacılar yararına BOZULMASINA …
 
 ## Yargıtay 11. HD 2006/8410 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16019500)
 
 …
 
@@ -62,12 +68,16 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, davacılar vekili
 
 ## Yargıtay 15. HD 2006/5205 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/859975100)
+
 Öte yandan hakemlerden ikisi teknik adam olup diğeri hukukçudur. Konunun teknik ağırlıklı olduğunda kuşku yoktur. Hakemlerce verilen karar sonucunda tarafların teknik konulara itiraz hakları ortaya çıkmış ancak karar verilmekle bu itirazların değerlendirilmesi imkânı ortadan kalkmıştır. İki teknik eleman olan hakemler de bazı konularda çelişkiye düşmüşler, hangi işlerin sözleşme kapsamında kalıp kalmadığı konusunda (örneğin çinilerle ilgili bedel vs.) anlaşamamışlardır. Bu haliyle yapılan inceleme hüküm tesisine elverişli bulunmamaktadır. Öte yandan hakemlerce kabul edilen alacak kalemlerine ilişkin belgelerin incelendiği kararda belirtilmekte ise de bu konuda da yeterince açıklama yapılmadığından hükmün eksik incelemeyle verildiği sonucuna varılmıştır. O halde yeniden oluşturulacak üç teknik elemandan kurulu heyetten, gerektiğinde mahallinde keşif yapılmak suretiyle rapor alınmalı, tarafların varsa yapacakları itirazlar cevaplandırılarak ve alınacak rapor dosyadaki tüm belgelerle birlikte değerlendirilerek hasıl olacak sonuca göre her iki dava karara bağlanmalıdır.
 Bu hususlar üzerinde durulmadan eksik inceleme ile yazılı şekilde hüküm tesisi doğru olmamış, kararın bozulması uygun görülmüştür.
 
 SONUÇ:Yukarıda açıklanan nedenlerle kararın temyiz eden taraflar yararına BOZULMASINA …
 
 ## Yargıtay 15. HD 2006/4739 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/860636300)
 
 BK.nun 101.maddesindeki düzenlemeye göre, sözleşmeden doğan bir alacağa temerrüt faizi yürütülebilmesi için o alacağın sadece muaccel hale gelmesi yeterli olmayıp, aynı zamanda borçlunun temerrüde düşürülmesi de gerekir. Temerrüt, müttefikan tayin edilmiş açık ve belli bir vade yoksa alacaklının yöntemine uygun ihtarnamesi ile gerçekleşir. İhtarda alacak miktarı açıkça gösterilmeli ve borcun ödenmesi de talep edilmelidir. Aksi takdirde davadan önce temerrüt gerçekleşmez. Somut olayda, kesin hakedişin geç ödenmesinden kaynaklanan finansman gideri alacağı (munzam zarar) için kesin hak ediş bedelinin ödendiği 2.10.1998 tarihi, ödenen komisyon bedelleri yönünden de ödeme tarihleri başlangıç alınarak temerrüt faizi hesaplanmıştır. Oysa bu tarihler borcun muaccel (istenebilir) hale geldiği tarih olup, temerrüt faizine başlangıç alınamaz. Sözleşmede kesin vade kararlaştırılmadığından temerrüt için ihtarın varlığı şarttır. Davacı tarafından davalı idareye gönderilen tüm yazılarda -12.1.1998 tarih 200/27120 sayılı ve 1.9.1998 tarih 200/27151 sayılı olanlar hariç- kesin hak edişin yapılıp ödenmesi ve kesin teminat mektuplarının iade edilmesi istenmiştir.
 Bu yazılarda “dava konusu yapılan alacaklar” talep edilmediğinden bu yazılar dava konusu alacak kalemleri bakımından temerrüt oluşturmaz. Temerrüt oluşturduğu ileri sürülen 12.1.1998 tarih 200/27120 sayılı ve 1.9.1998 tarih 200/27151 sayılı yazılarda ise kesin hak edişin ödenmemesi ve kesin teminat mektuplarının iade edilmemesi nedeniyle uğranılan kayıplarla ilgili olarak bir takım parasal değerlendirmeler yapıldıktan sonra sonuçta hukuki yollara gerek kalmaksızın işlemlerin makul ve hakkaniyete uygun biçimde neticelendirilmesi ümit ve talep edilmiştir. Mahiyeti itibariyle bu yazılar uyuşmazlığın sulhle çözümlenmesi temennisine dayalı bilgilendirme yazılarıdır. Bu yazılarda açıkça “ödeme” talep edilmediği gibi, davalıya tebliğ edildiği de kanıtlanamadığından bu yazılar borçluyu temerrüde düşürücü nitelikte kabul edilemez. Hakem kurulunca, dava konusu alacaklar bakımından dava öncesi temerrüdün gerçekleşmediği gözetilerek talep edilen işlemiş faize ilişkin davanın tamamının reddedilmesi gerekirken, kesin hak ediş bedelinin ve teminat mektubu devre komisyonlarının ödendiği tarihler faize başlangıç alınarak bu kalem istemin kısmen hüküm altına alınması doğru olmamıştır.
@@ -77,6 +87,8 @@ Bu yazılarda “dava konusu yapılan alacaklar” talep edilmediğinden bu yaz�
 SONUÇ : Yukarıda 1. bentte yazılı nedenlerle tarafların sair temyiz itirazlarının reddine, hakem kurulu kararının 2. bentte yazılı nedenlerle davalı idare, 3. bentte yazılı nedenlerle taraflar yararına BOZULMASINA. 450 …
 
 ## Yargıtay 11. HD 2005/599 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16446600)
 
 Davacı vekili, davalı şirketin, müvekkiline karşı İstanbul Ticaret Odası tahkim Bürosu'nda, 2000/5 esas sayılı dosya ile tahkim davası açtıklarını, oysa davalı şirket ile müvekkili arasında bir tahkim sözleşmesi olmadığı ve belgedeki tahkime konu anlaşmazlık ile taraflar arasındaki anlaşmazlık konusunun bir ilgisinin bulunmadığını ileri sürerek, bu davanın hakemde görülemeyeceği nedeni ile tahkim başvurusunun geçersizliğinin tespitine ve bu davadaki tüm usul işlemlerinin geçersizliğine ve iptaline karar verilmesi talep ve dava olunmuştur.
 
@@ -91,6 +103,8 @@ Bu durumda mahkemece, davacı şirketin, taraflar arasındaki uyuşmazlığın, 
 Sonuç: Yukanda açıklanan nedenlerle, davalı vekilinin temyiz İtirazlarının kabulü ile hükmün, davalı yararına (BOZULMASINA)
 
 ## Yargıtay 19. HD 2004/2603 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16382700)
 
 Davacı vekili, müvekkili ile davalı M.... Enerji AŞ. arasında alım-satım sözleşmesi imzalandığını, diğer davalı şirketin projenin finansmanı ve koordinasyonunu yüklendiğini, yapılacak üretimin ve garantisini teşkil etmek üzere müvekkili lehine düzenlenen kesin teminat mektuplarının davalı M.... Enerji AŞ'ye teslim edilip ayrıca her biri 75.000 USD olan (3) adet garanti çekinin de müvekkili tarafından davalı bankaya teslim edildiğini, davalı M.... Enerji AŞ.nin sözleşmeden kaynaklanan edimlerini yerine getirememesine rağmen teminat mektuplarının nakde çevrilmesini talep ettiğini, bu talebin haklı bir nedene dayanmadığını belirterek teminat mektupları ve 3 adet çekten dolayı müvekkilinin davalılara borçlu olmadığının tesbitine karar verilmesini talep ve dava etmiştir.
 
@@ -210,6 +224,8 @@ Taraflar arasında imzalandığı ihtilafsız olan genel kredi sözleşmesinin 6
 HÜKÜM:Yukarıda açıklanan gerekçelerle;Davacı vekilinin istinaf başvurusunun HMK'nın 353/1.b.2 maddesi uyarınca ksımen kabulü ile ilk derece mahkemesinin istinafa konu kararın vekalet ücreti yönünden düzeltilmek üzere kaldırılmasına …
 
 ## Kayseri BAM 6. HD 2026/701 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202540000)
 
 Davacı vekili dava dilekçesinde özetle; müvekkili ile davalı arasında ticari ilişki mevcut olduğunu, 10 Mart 2023 tarih ve ...-... numaralı sözleşme ile ticari ilişkilerinin yazılı olduğunu, söze konu sözleşme itibari ile müvekkilinin ödemeler yaptığını, davalı borçlunun ise müvekkiline mal teslimatı yaptığını, müvekkilinin son olarak yine bir ticari ilişki gereği davalıya 840.357,44 EUR ödeme yaptığını, ancak davalı tarafından Mayıs 2024 tarihinde yapılması gereken mal teslimatının yapılmadığını, davalı yanca mal teslimatı yapmamasının tedarik dar boğazından kaynaklandığını iddia edilerek teslimatı Haziran 2024’e ertelenmiş ise de, Haziran 2024’te de müvekkiline herhangi bir teslimat yapılmadığını, davalının, vekil ... ile yaptığı görüşmeler sonucunda tüm ihtar ve fesih bildirimlerinin taraflarına ulaştığı açıkça ikrar olunduğundan davalının kasıtlı ve kötü niyetli davranarak müvekkilini ağır mağduriyete uğrattığınin sabit hale geldiğini, bu noktada davalının sahibi olduğu ... şirketine huzurdaki davanın ihbar edilerek, davalı sıfatı ile dosyaya eklenmesini talep ederek, müvekkilinin yaşadığı maddi manevi zorluklar sebebiyle davalı aleyhine hem Almanya'da hem Türkiye'de yargıya
 başvurulduğunu, huzurdaki dava öncesinde Türkiye Kayseri Cumhuriyet Başsavcılığı 2025/18837 soruşturma numaralı dosya ile Almanya'da ise ...

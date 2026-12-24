@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Ankara BAM 31. HD 2023/528 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/884886500)
+
 Davacı vekili tarafından verilen 28/04/2022 tarihli dava dilekçesinde özetle; taraflar arasındaki uyuşmazlıkla ilgili İstanbul Ticaret Odası Tahkim ve Arabuluculuk Merkezi nezdinde verilen 04/03/2022 tarih 2019/8 sayılı Hakem Kararına İcra Edilebilirlik Belgesi Düzenlenmesi gerektiğini belirtmiş ve 4686 Sayılı Milletlerarası Tahkim Kanunu'nun 15 B maddesi uyarınca icra edilebilirlik belgesi verilmesini talep etmiştir.
 
 …
@@ -46,6 +48,8 @@ Ankara 2. Asliye Ticaret Mahkemesi'nin 06/09/2022 tarihli ve 2022/334 Esas 2022/
 
 ## İzmir BAM 17. HD 2023/523 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/882339500)
+
 Davacı vekili istinaf dilekçesinde özetle; "İzmir Ticaret ve Sanayi Odası resmi internet sitesi üzerinde yapılan inceleme neticesinde, kurum bünyesinde İzmir Tahkim Merkezinin mevcut olduğu görülmüştür." denildiğini, oysa ki; İzmir Ticaret ve Sanayi Odası resmi sitesindeki tahkim merkezinin isminin İzmir Tahkim Merkezi olarak geçmediğini, dolayısıyla yerel mahkeme tarafından kurulan hükmün İzmir Tahkim Merkezinin mevcut olduğu gerekçesinin hiçbir hukuki dayanağı bulunmadığını, sözleşmede sadece "İzmir Tahkim Merkezi" yazdığını ve bu şekilde yazılan hükmün, İzmir Ticaret Odası bünyesinde bulunan tahkim merkezi tahkim anlaşması şekil şartlarına uygun olmadığını, uyuşmazlıkların çözümünde kuralın, yargılamanın devlet mahkemelerinde yapılması gerektiğini, tahkimin ise ihtiyari olduğunu, bu nedenle tahkim şartının da kesin olması gerektiğini belirterek, yerel mahkeme kararının bozulmasına karar verilmesini istinaf başvuru sebebi olarak ileri sürmüştür.
 
 …
@@ -67,6 +71,8 @@ ve de dava dilekçesi ekinde sunulan 24/01/2020 tarihli Mühendislik Hizmet Söz
 İzmir 7. Asliye Ticaret Mahkemesi'nin 09/06/2022 tarih ve 2022/365 Esas 2022/489 Karar sayılı hükmü usul ve esas yönünden hukuka uygun bulunduğundan davacı vekilinin istinaf kanun yolu başvurusunun 6100 sayılı HMK'nın 353/(1)-b-1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 12. HD 2022/1310 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/807904900)
 
 GEREKÇE: Talep, taraflar arasında akdedilmiş olan elektrik toptan satışına dair sözleşmeler kapsamında davalıya verilmiş olan banka teminat mektubunun tazmin edilmesinin tedbiren önlenmesi istemine ilişkindir. Somut olayda; taraflar arasında toptan elektrik satışına ilişkin olarak sözleşmeler akdedildiği, ihtiyati tedbir talep edenin ödeme borcunun teminatı olmak üzere ihtiyati tedbir isteyen tarafça karşı tarafa uyuşmazlık konusu banka teminat mektubunun verildiği, EPDK kararı ile kendisinden destekleme bedeli ödenmesi talep edilmekle, ... tarafından ihtiyati tedbir isteyene keşide edilen 21.04.2022 tarihli ihtarname ile, bu bedelin ödenmesi, elektrik satış bedelinin güncellenmesi, aksi takdirde sözleşmelerin feshedildiğinin ihtar edildiği, bu ihtar üzerine ihtiyati tedbir isteyen tarafından talep edilen ihtiyati tedbir kararının verildiği ve karşı tarafın ihtiyati tedbir kararına yönelik itirazının mahkemece yukarıda açıklanan gerekçelerle reddine karar verildiği anlaşılmaktadır. İhtiyati tedbir talep eden vekili 05.05.2022 tarihinde ihtiyati tedbir kararının uygulanmasını talep etmiş ve teminat mektubunu ibraz etmiş, ihtiyati tedbir uygulanmıştır.
 Sonrasında ihtiyati tedbir isteyen tarafından, taraflar arasındaki sözleşmedeki tahkim şartı doğrultusunda karşı taraf ... aleyhine İstanbul Tahkim Merkezi'nin 2022/DA-370 esas sayılı dosyasında 27.05.2022 tarihinde, MTK'nın 10/2. maddesindeki 30 günlük yasal süresinde esas dava açılmıştır. Karşı tarafın ihtiyati tedbir kararına itiraz tarihi ise 06.06.2022'dir. Tahkim davasına ilişkin dava dilekçesi sunulmamış olsa da, tarafların dilekçe içeriklerinden, tahkimde açılan davanın feshin haksızlığının tespitine ilişkin olduğu anlaşılmaktadır. Uyuşmazlık konusu teminat mektubu, taraflar arasındaki sözleşmelere istinaden ihtiyati tedbir talep edenin ediminin teminatı olarak verilmiş olmakla, sözleşmenin haksız olarak feshedildiğinin tespiti istemiyle açılmış olan davanın, ihtiyati tedbiri tamamlayan esas dava olarak kabul edilmesi gerekmektedir.

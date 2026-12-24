@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 44. HD 2024/1096 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1042238200)
+
 DAVA DİLEKÇESİ: Davacı vekili dava dilekçesinde özetle; Müvekkili olan şirket ile davalılardan ... arasında, diğer davalının kefil olarak yer aldığı, 3226 sayılı Finansal Kiralama Kanunu çerçevesinde, …
 
 …
@@ -58,6 +60,8 @@ Yabancı hakem kararının icra edilebilmesi için, Türk Mahkemeleri tarafında
 
 ## İstanbul BAM 14. HD 2024/1036 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1049593800)
+
 22.01.2021 tarihli bilirkişi raporunda sonuç olarak; New York Konvansiyonu md. V(1) (e) New York Konvansivonu'nun V(1). maddesinin (e) bendi uyarınca hakem kararının, taraflar için bağlayıcılık kazanmamış veya verildiği yer kanunu veya tabi olduğu kanun bakımından yetkili bir makam tarafından iptal edilmiş veya hükmün icrasının geri bırakılmış olmasının bir tenfiz engeli olduğu, ancak bu engelin devreye girebilmesi için tenfiz davasının davalısı tarafından bu yönde bir itirazın olması gerektiği, davalı ... Lid. hakem kararının kesinleşmediğini ve icra kabiliyeti kazanmadığını öne sürdüğü, davacı tarafın hakem kararının kesinleşmiş olduğuna dair Ukrayna Temyiz Mahkemesince verilen kararı ve usulüne uygun tercümesini dosyaya ibraz ettiği, tıpkı Türk Hukukunda olduğu gibi Ukrayna Hukukunda da hakem kararına karşı yalnızca iptal davası açılabileceği, nitekim somut olayda da 217/2018 sayılı ve 10.9.2019 tarilili hakem kararının iptali için Ukrayna Temyiz Mahkemesi'nde dava açıldığı, hakem kararına karşı davalı ...
 
 Ltd avukatı aracılığıyla Kiev Temyiz Mahkemesi'ne başvurarak söz konusu hakem kararının iptalinin istendiği, İptal davasına cevap veren ...AŞ iptal sebeplerinin bulunmadığını öne sürdüğü ve davanın reddini talep ettiği, Kiev Temyiz Mahkemesi'nin 6.8.2020 tarihli ve 22-sk/824/1/2020 dosyaya ilişkin kararında ...AŞ ile ...Ltd. arasındaki uyuşmazlığa ilişkin olarak verilen hakem kararının, iptali sebeplerinin Ukrayna Hukuk Muhakemeleri Kanunu'nun 459. maddesinde ve Uluslararası Ticari Tahkim Mahkemeleri Hakkında Kanun'un 3. maddesinde tahdidi olarak sayıldığı, iptal sebeplerinin bulunmaması nedeniyle iptal isteminin reddedildiğinin ifade edildiği, dolayısıyla, Ukrayna Temyiz Mahkemesince verilen kararın kesinleşmesi üzerine hakem kararına karşı başvurulacak başka bir yol kalmadığından hakem kararı kesinleşmiş ve bağlayıcılık kazandığı, 217/2018 sayılı ve 10.9.2019 tarihli hakem kararı Ukrayna da iptal edilmediği, icrası geri bırakılmadığı, dolayısıyla New York Konvansiyonu nun V(1)(e) maddesi uyarınca hakem karanın tenfizine engel bir durum olmadığı, Türkiye ile Ukrayna arasında Hukuki Konularda Adli Yardımlaşma Anlaşması nın 14 maddesinde âkit devlet vatandaşlarının teminat
@@ -69,6 +73,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1-HMK'nın 353/1.b.1 madde
 
 ## İstanbul BAM 53. HD 2024/306 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1014613400)
+
 Madde ve bentlerine göre, tenfizi talep edilen hakem kararının usulen kesinleşmiş ve icra kabiliyeti kazanmış veya taraflar için bağlayıcılık kazanmış aslı veya usulüne göre onanmış örneğinin, ayrıca bu belgenin tercüme edilmiş ve usulen onanmış örneklerinin dava dilekçesine eklenmesi gerektiğini, söz konusu kaldırma kararı sonrasında Yerel Mahkemece düzenlenen 22.11.2021 tarihli tensip ara kararı ile, davacı vekiline, tenfizi talep edilen hakem kararının usulen kesinleşmiş ve icra kabiliyeti kazanmış aslı veya usulüne göre onanmış örneklerini dosyaya sunması için 21.12.2021 gününe kadar süre verilmesine, 20.12.2021 tarihli ara kararı ile bu sürenin 15.03.2022 tarihine kadar uzatılmasına, bu kesin sürede sunulmamaları halinde bunları sunmaktan çekinmiş sayılacağına ve dosyanın buna göre karara bağlanacağının ihtarına rağmen, davacı tarafça, verilen bu süre içinde talep edilen kesinleşme şerhinin dosyaya sunulmadığını, yerel mahkemeye sunulmuş belgelerin, BAM 15.
 Hukuk Dairesi'nin 02.11.2021 tarihli bozma kararında da açıkça belirtilen, kanunda tenfiz kararının verilebilmesi için dava dilekçesi ekinde mahkemeye sunulması gereken, usulüne uygun olarak alınmış kesinleşme şerhi mahiyetinde belge niteliğinde olmadığını, kaldı ki davacı yanın önceki karara ilişkin 02.06.2021 istinaf başvuru dilekçesinin ekinde de aynı belgelerin yer almakta olduğunu, davacı yanın tekrar ve ısrarla aynı belgeleri Sayın Mahkemeye sunarak, BAM kararında belirtilen ve Sayın Mahkemece de sunulması talep edilen kesinleşme şerhini dosyaya sunmamış olduğu gerçeğini değiştiremeyeceğini, MÖHUK md. 61 gereği hakem kararının tenfizi için gerekli belgeleri dosyaya sunmayan davacının tenfiz talebinin reddine karar verilmesi gerektiğini, davacı yanın, dava konusu kararlar bakımından tenfiz edilebilme şartlarının oluştuğuna ilişkin beyanların gerçeği yansıtmadığını, davacı ... ile ...
 
@@ -79,6 +85,8 @@ Setif Operasyonları -Cezayir-Genel Götürü Fiyat Sözleşemesi'nin 11. maddes
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1-Davalılar vekilinin istinaf başvurusunun usulen KABULÜNE, 2-istanbul 4. asliye ticaret mahkemesi'nin 28/04/2022 tarih, 2021/747 Esas, 2022/342 Karar sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 45. HD 2024/94 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/990047000)
 
 CEVAP:
 Davalı vekili cevap dilekçesi ile; taraflar arasında akdedilen sözleşmenin 9. maddesinde doğabilecek uyuşmazlıklara, ABD California eyaleti hukukunun ve Amerikan Tahkim Derneği Ticari Tahkim kurallarının uygulanacağı yönünde açık bir düzenleme içerdiğini, huzurdaki uyuşmazlıkta Türk Mahkemeleri'nin yargı yetkisi bulunmadığını, davacı şirketin (...) Amerika'da bulunduğunu, huzurdaki davacı şirketin ise Amerikan şirketinin bir uzantısı niteliğinde olduğunu, bu sebeplerle yetkisizlik ve görevsizlik kararı verilmesi gerektiğini, davacı şirketin taraf sıfatı bulunmadığını, dava konusu temliğin müvekkilinin haberi ve rızası olmaksızın gerçekleştirildiğini, davacı firmanın aktif dava ehliyeti bulunmadığını, davanın husumet yokluğu nedeni ile reddi gerektiğini, müvekkili şirketin davacı firmadan hiç bir suretle hizmet almadığını, davacı ABD firmasına ait bu yazılımın çalışırken arka planda ne yaptığı, kullanıcıların hangi verilerini elde ettiği ve bu verileri nereye gönderdiği gibi hususlar bilinemeyeceği için müvekkil firma İT Departmanınca bu yazılımın kullanılmasını Kişisel Verilerin Korunması Kanunu yönünden sakıncalı bulunduğundan sebeple müvekkil firma mevzubahis yazılımı hiç
@@ -114,6 +122,8 @@ Davacılar ... , ... , ... , ...'nin istinaf nedenleri yerinde görülmediğinde
 
 ## İzmir BAM 17. HD 2023/2261 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/993484900)
+
 Anayasa’nın 35. maddesi ile 1 No’lu Protokol’ün 1. maddesinin koruma alanı içinde yer alan menfaatlerin kapsamına, mevcut bir mülk (“existing possessions”) girebileceği gibi alacak hakları (AYM, E.2000/42, K.2001/361, K.T. 10/12/2001; AYM, E.2006/142, K.2008/148, K.T. 24/9/2008) veya kesin bir şekilde tanımlanmış talep hakları (“claims”) da girebilir. Bu kapsamda bir alacak hakkı ya da talebin, mülkiyet hakkı kapsamında korunması için mahkeme hükmü, hakem kararı veya idari karar gibi yeterli derecede icra edilebilir kılınması halinde bir “mülk” teşkil edebilir (Benzer yöndeki AİHM kararı için bkz. Krstıć/Sırbistan, B. No: 45394/06, 10/12/2013, § 76). Ancak, hakkın tam olarak kazanılmamış olduğu bazı hallerde, özellikle ekonomik hayatın gerekleri ve hukuki güvenlik anlayışı, hakkın ileride mevcut olacağına dair hukuki umudu ifade eden bir kısım meşru beklenti hallerinin de mülkiyet hakkının güvence kapsamına dâhil edilmesi gereğini ortaya koymaktadır. Ancak bu hallerde, hakkın kazanılacağı yönünde salt bir umudun ötesinde kişinin, hakkın mevcudiyeti yönünde meşru bir beklentisi olması gerekir (Benzer yöndeki AİHM kararı için bkz. Maltzan ve Diğerleri/Almanya (k.k.) \[BD], B. No:
 71916/01, 71917/01, 10260/02, 2/3/2005, § 74).
 
@@ -124,6 +134,8 @@ Muğla Asliye Ticaret Mahkemesinin 27/09/2023 tarih ve 2022/1427 sayılı ihtiya
 …
 
 ## İstanbul BAM 17. HD 2023/1287 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/974455300)
 
 İLK DERECE MAHKEMESİ KARARI Mahkemece; davaya konu tenfizi talep edilen 03/01/2018 tarihli ve 2017/O/5263 sayılı ... hakem kararına dayanak taraflar arasında yapılmış 29/06/2016 tarihli transfere ilişkin sözleşmede davalı ...
 
@@ -140,6 +152,8 @@ Aleyhine hakem kararı dermeyan edilen tarafın talebi sebketmez ve mumaileyh, k
 H Ü K Ü M: Yukarıda açıklanan nedenlerle;1-Davacı vekilinin istinaf talebinin 6100 sayılı HMK'nın 353/1.b.2 maddesi uyarınca KABULÜNE,2-İstanbul 11. Asliye Ticaret Mahkemesi'nin 21/11/2019 tarihli 2018/988 E. 2019/928 K. sayılı kararının KALDIRILMASINA ve DAİREMİZCE YENİDEN HÜKÜM TESİS EDİLMESİNE …
 
 ## Ankara BAM 21. HD 2023/648 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/899060000)
 
 Davacı vekili dava dilekçesinde özetle; müvekkili .... A.Ş ile .... Şti. arasında bir taşıma işi gerçekleştirilmesi için sözleşme akdedildiğini, sözleşme çerçevesinde ......Ltd Şti'nin ...
 
@@ -158,6 +172,8 @@ Hukuk Dairesi'nin 06/04/2022 tarih ve 2021/1570 Esas 2022/2867 karar sayılı il
 Davacı vekilinin istinaf başvurusunun HMK'nın 353/(1)-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Ankara BAM 31. HD 2023/528 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/884886500)
 
 Davacı vekili tarafından verilen 28/04/2022 tarihli dava dilekçesinde özetle; taraflar arasındaki uyuşmazlıkla ilgili İstanbul Ticaret Odası Tahkim ve Arabuluculuk Merkezi nezdinde verilen 04/03/2022 tarih 2019/8 sayılı Hakem Kararına İcra Edilebilirlik Belgesi Düzenlenmesi gerektiğini belirtmiş ve 4686 Sayılı Milletlerarası Tahkim Kanunu'nun 15 B maddesi uyarınca icra edilebilirlik belgesi verilmesini talep etmiştir.
 
@@ -178,6 +194,8 @@ Yukarıda yapılan açıklama ve sözü edilen kurallarla birlikte somut olay de
 Ankara 2. Asliye Ticaret Mahkemesi'nin 06/09/2022 tarihli ve 2022/334 Esas 2022/519 Karar sayılı kararının 6100 sayılı HMK’nun 353/1-a.3 maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 12. HD 2022/1830 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/847352100)
 
 İLK DERECE MAHKEMESİ KARARI: Mahkemece, davalılar tarafından hakem kararının iptali için açılan davada İstanbul BAM. 14.
 

@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2024/9246 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1117190800)
+
 Davacı vekili dava dilekçesinde; 10 Ekim 2019 tarihinde müvekkil şirket ile davalı arasında sözleşme imzalandığını, 2.400.000,00 euro karşılığı davalıya 21.01.2020 tarihinde 500.000,00 euro, 27.02.2020 tarihinde 1.800.000,00 euro ödeme yapıldığını, 2.400.000 euro iken aynı iş için aslında iki tane daha düşük teklif verildiği halde davalı ile sözleşme yapıldığı, …
 
 …
@@ -40,6 +42,8 @@ Bölge Adliye Mahkemesince, taraflar arasında düzenlenen satım sözleşmesind
 V. SONUÇ: Davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 11. HD 2024/8652 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1104127500)
 
 Davacı vekili dava dilekçesinde; müvekkili ile davalı arasındaki uyuşmalığa dayalı olarak İstanbul Tahkim Merkezi tarafından müvekkili şirket aleyhine karar verildiğini, her ne kadar düzeltme için talepde bulunulmuşsa da düzeltme kararında uyuşmazlığın esası ile ilgili lehlerinde bir düzeltme olmadığını, müvekkili Kahramanmaraş merkezli bir şirket olup, şirket merkezinin depremde yıkıldığını ve depoda bulunan tüm ticari ürünlerinin ziyan olduğunu, taraflar arasında Tahkim yetkisine dair bir anlaşma bulunmadığından ve karşı tarafça sunulan elektronik veriler taraflarınca kabul edilmediğinden uyuşmazlığın İstanbul Tahkim Merkezinde görülemeyeceğini, müvekkili aleyhine yöneltilecek uyuşmazlıkların Kahramanmaraş Asliye Ticaret Mahkemesi ve Kahramanmaraş İcra Dairelerinde görülmesi gerektiğini, iddia edilen uyuşmazlığın tarafının müvekkili şirket olmadığını, davalının müvekkiline herhangi bir ödeme yapmadığını, dosyaya sunulan banka kayıtları ve diğer evrakın müvekkili ile ilgili olmadığını, kabul etmemekle beraber dosyaya sunulan banka dekontları ve diğer belgelerde ... ismi geçmekte olup ilgili belgelerin müvekkili ile bir ilişiği bulunmadığını, bu sebeple davanın husumet yönünden
 reddi gerektiğini, kararın tahkim süresi içerisinde verilmediğini, hakem kararı 29.12.2023 tarihine kadar karar verilmesi gerekirken 19.01.2024 tarihinde verildiğini, dosyaya sunulan belgelerin müvekkili ile ilgisinin bulunmadığını, davalı şirketin müvekkili ile 26.000 litre olmak üzere Rafineri Ayçiçek Yağı ürününün satışı hakkında anlaşma sağlandığını iddia ettiğini, bu anlaşma kapsamında müvekkiline 49.542,19 USD (Amerikan Doları) tutarında ödeme yapıldığının iddia edildiğini, işbu iddiaların müvekkili ile bir ilgisi bulunmadığını, dosyaya sunulan belgelerde yer alan imzaların müvekkili yetkililerine ait olmadığını, davalı tarafından sunulan banka dekontu incelendiğinde işlem tarihinde müvekkili şirketin kurulmadığını ileri sürerek hakem kararının iptalini talep etmiştir.
@@ -60,6 +64,8 @@ Davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usu
 
 ## Yargıtay 11. HD 2024/8385 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1112751200)
+
 Davalı vekili cevap dilekçesinde; dava 1 aylık hak düşürücü süre içinde ikame edilmediğinden reddi gerektiğini, davacı tarafça hakem kararlarına riayet edilmediğini, hiçbir şekilde kabul anlamına gelmemekle beraber aksinin kabulü halinde dahi davacı vekili lehine ancak dilekçe yazım ücretine hükmedilebileceğini, hiçbir şekilde kabul anlamına gelmemekle beraber aksinin kabulü halinde dahi dava konusu işlemin tahkim hakemi kararından kaynaklı olup kendilerinin davanın açılmasına sebebiyet vermemesi ve kusurlu olmaması sebebiyle aleyhe vekâlet ücreti ve yargılama giderine hükmedilemeyeceğini savunarak davanın reddini istemiştir.
 
 …
@@ -72,6 +78,8 @@ hakem tarafından takdir hakkının kullanılarak ve tarafların yargılama sır
 Davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 4. HD 2024/8356 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1129782600)
 
 Davacı vekili dava dilekçesinde; 16.05.2021 tarihinde davacının kullandığı ve maliki olduğu araç ile davalı tarafından zorunlu mali sorumluluk sigortası yapılan aracın karıştığı trafik kazasında davacının aracında hasar oluştuğunu, hasarın giderilmesi için sigorta şirketine başvurulduğunu ancak zararın karşılanmadığını iddia ederek, fazlaya ilişkin hakları saklı kalmak kaydıyla 5.100,00 TL hasar bedeli ile 324,50 TL ekspertiz ücretinin yasal faizi ile birlikte davalıdan tahsilini talep etmiş, hasar bedeli talebini 43.000,00 TL' ye ıslah etmiştir.
 
@@ -89,6 +97,8 @@ tarihinden itibaren sekiz işgünü sonrasından faiz talep edilebileceğini, da
 Değerlendirme bölümünün (2) numaralı bendinde açıklanan sebeplerle davalı vekilinin temyiz itirazının kabulü ile Uyuşmazlık Hakem Heyeti kararının 4 numaralı bendinde yer alan "6.390,00 TL" ibaresi çıkartılarak yerine "5.100,00 TL" ibaresinin yazılmasına ve kararın bu şekliyle DÜZELTİLEREK ONANMASINA;Peşin alınan temyiz harcının istek halinde davalıya iadesine …
 
 ## Yargıtay 11. HD 2024/6919 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1088067800)
 
 Davacı vekili dava dilekçesinde; müvekkili ile davalılar arasında 05.10.2018 tarihinde mısır alım satım sözleşmesinin imzalandığını, avans olarak 700.000,00 euro tutarında ön ödeme karşılığında müvekkiline sözleşme uyarınca ürün teslimatı yapılmadığı gibi avans bedelinin de iade edilmediğini ileri sürerek müvekkili tarafından teslim alınan yaklaşık 133 ton kanola bedelinin mahsup edilerek davalılardan Tarbigem’e ödenmiş olan bedel ile haksız fiil neticesinde müvekkilinin uğramış olduğu zarar ve yoksun kalınan kara karşılık olarak şimdilik 250.000,00 TL’nin, haksız fiilin gerçekleştiği tarihten itibaren işleyecek ticari temerrüt faizi ile birlikte davalılardan müştereken ve müteselsilen tahsiline, bunun mümkün olmaması halinde, yine müvekkili tarafından teslim alınan yaklaşık 133 ton kanola bedelinin mahsubu ile müvekkili tarafından davalılardan Tarbigem’e yapılmış olan ödemelerin temerrüt faizi ile birlikte sebepsiz zenginleşme hükümleri gereğince davalıdan tahsiline karar verilmesini talep etmiştir.
 
@@ -110,6 +120,8 @@ VI. SONUÇ: Yukarda (1) numaralı bentte açıklanan nedenlerle davacı vekilini
 
 ## Yargıtay 11. HD 2024/5542 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1064685100)
+
 Davacı vekili dava dilekçesinde; müvekkili şirket ile davalı şirket arasında düzenlenen tek satıcılık sözleşmesinin davalı tarafça gereği gibi ifa edilmediğini, bu kapsamda müvekkili tarafından haklı nedenle feshedilen sözleşme kapsamında müvekkilinin oluşan olumlu zararının fazlaya ilişkin hakları saklı kalmak koşuluyla şimdilik 501.000,00 TL olarak davalıdan tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -125,6 +137,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile ta
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2024/4865 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1075950600)
 
 Davacı vekili dava dilekçesinde; müvekkiline ait gemi ile taşınmış olan toplam 7.216,85 m/ton ağırlığındaki yük üzerinde ödenmemiş navlun ve navlun teferruatından olan masrafları ve sürastarya alacakları üzerinde 6762 sayılı Türk Ticaret Kanunu'nun (6762 sayılı Kanun) 1069 ve 1077 nci maddeleri uyarınca söz konusu olan kanuni ve akdi rehin hakkı bulunduğunu ileri sürerek şimdilik 62.011,55 USD tutarında rehin tesis edilmesini talep etmiştir.
 
@@ -149,6 +163,8 @@ Davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usu
 
 ## Yargıtay 3. HD 2024/4209 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1111517400)
+
 Davacı-karşı davalı vekili, tahkime konu uyuşmazlığın avukatlık ücret sözleşmesinden kaynaklandığını, kamu düzenine ilişkin olduğundan tahkime elverişli olmadığını, bu nedenle sözleşmenin tahkim şartını düzenleyen 6 ncı maddesinin geçersiz olduğunu, hakem tarafından sözleşme kapsamına girmeyen uyuşmazlık konusunda yargılama yapıldığını, davalıların sözleşme konusu dışında kalan şirketin bölünmesi konusunda hizmet verildiğini ikrar ettiklerini, hakemin yetkisinin yalnızca sözleşme kapsamına dahil olan işlerle sınırlı olduğunu, davalı avukatlar hakkında yapılan suç duyurusunun sonucu beklenmeden yargılamaya devam edildiğini, bu şekilde kamu düzenine aykırı hareket edildiğini, hakemin reddi yönündeki talebinin usulüne uygun olarak incelenmediğini, hakem tarafından kendilerinin sunduğu iddiaların tamamen değiştirildiğini, sunulan delillerin dikkate alınmadan hakem tarafından karar verilmesinin hukuki dinlenilme hakkı ve tarafların eşitliği ilkesine aykırı olduğunu ileri sürerek; İstanbul Tahkim Merkezinin 2023/DA-580 sayılı 24.05.2024 tarihli kararının iptalini istemiştir.
 
 …
@@ -164,6 +180,8 @@ Tahkim dosyasının incelenmesinde; tarafların serbest iradeleri ile imzaladık
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 370 inci maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2024/4144 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1063801700)
 
 Davacı vekili dava dilekçesinde; davacı şirket tarafından dava dışı sigortalı ... Çelik San. ve Tic. A.Ş.’ye ait sigortalı emtianın taşınmasına ilişkin 16.08.2018-16.08.2019 tarihleri arası dönem için nakliyat abonman sigorta poliçesi düzenlendiğini, Antwerp/Belçika’da yerleşik tedarikçi Thyssenkrupp Steel Heavy Plate Antwerp N.V. tarafından hazırlanan 30 kap ve 137 plaka emtianın, Antwerp Limanından forwarder firma Normed Belgium organizasyonunda başka firmalara ait ürünlerle birlikte M/V BURHAN DIZMAN 3 gemisine yüklenerek İskenderun Limanına sevk edildiğini, varış limanında tahliye sırasında, emtiada deniz suyu izine rastlanıldığını, hasarın deniz taşıması sırasında meydana geldiğini, yapılan ekspertiz incelemesi sonucunda 104.857,40 TL'nin ödenerek sigortalının haklarına halef olunduğunu, alacağın tahsili amacıyla İstanbul Anadolu 20.
 
@@ -181,6 +199,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 i
 
 ## Yargıtay 3. HD 2024/3865 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1107810700)
+
 Davalı vekili; tahkim yargılamasında gerek taraflar arasındaki anlaşma hükmüne gerekse kanuna sıkı sıkıya uyulduğunu, tahkim dosyasında kapsamlı bir inceleme yapıldığı, iptal sebeplerinin olmadığını savunarak, davanın reddini istemiştir.
 
 …
@@ -192,6 +212,8 @@ Bozmaya uyan Bölge Adliye Mahkemesinin, ilam başlığında tarih ve sayısı b
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2024/3733 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1132148100)
 
 Davacı vekili dava dilekçesinde; davalıların sorumluluğunda taşınan emtianın hasarlanması üzerine sigortalıya ödenen sigorta bedelinin tahsili amacıyla başvurulan hakem heyeti tarafından geçerli bir tahkim anlaşması bulunmadığı gerekçesi ile hakem heyetinin uyuşmazlığın çözümünde yetkili olmadığına oy çokluğu ile karar verildiğini, oysa konişmentonun ön yüzünde yer alan "Çarter parti ile birlikte kullanılır" ve arka yüzünde yer alan "uygulanacak hukuk ve tahkim klozu dahil çarter partinin tüm hükmü konişmentoya dahil edilmiştir" klozları gereğince çarter partiye açıkça atıf yapılmış olduğundan, konişmento hamili ....
 

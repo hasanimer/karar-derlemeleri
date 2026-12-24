@@ -24,47 +24,69 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 21. HD 2008/2284 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/876663900)
+
 Kural olarak, davayı kaybeden taraf yargılama giderleri ve avukatlık ücretinden sorumludur (Hukuk Usulü Muhakemeleri Kanunu md. 417). Maddi tazminat alacağı talebinin kısmen veya tamamen reddinin, davacıya ödenen gelirlerin peşin sermaye değerlerinde yargılama sırasında meydana gelen artışlardan veya Borçlar Kanunu’nun 43. maddesi gereğince yapılan takdiri indirimden kaynaklanması halleri hariç olmak üzere, reddedilen maddi tazminat miktarı üzerinden hüküm tarihinde yürürlükte olan Avukatlık Asgari Ücret Tarifesi’nin üçüncü kısmındaki nispi tarifeye göre davalı yararına avukatlık ücreti hesaplanması gerekmektedir.Ancak, 05.12.2005 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren Avukatlık Asgari Ücret Tarifesi'nin 7/3 maddesinde, davanın dinlenebilmesi için kanunlarda öngörülen şartının yerine getirilmemiş olması ve husumet nedeniyle davanın reddine karar verilmesinde, davanın görüldüğü mahkemeye göre Tarifenin ikinci kısmının ikinci bölümünde yazılı miktarları geçmemek üzere üçüncü kısımda yazılı avukatlık ücretine hükmolunacağı belirtilmiştir.
 Ayrıca, aynı tarifenin 10/3. maddesi hükmüne göre, manevi tazminat alacağı talebinin tamamının reddi durumunda avukatlık ücretine tarifesinin ikinci kısmının ikinci bölümüne göre maktu olarak hükmedilecektir. Öte yandan, anılan Avukatlık Asgari Ücret Tarifesi’nin 3/2. maddesi gereğince, ret sebebi ortak olan davalılar vekili yararına tek, ret sebebi ayrı olan davalılar vekili yararına ise her ret sebebi için ayrı ayrı avukatlık ücretine hükmolunur. Bu durumda, mahkemece, söz konusu maddeler gözönünde tutularak davalılar yararına avukatlık ücretine hükmedilmesi gerekirken, bu yönün gözardı edilmesi usul ve yasaya aykırı olup bozma nedenidir.
 
 ## Yargıtay 15. HD 2008/865 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/857227500)
+
 Davada 5.000,00 YTL manevi tazminat istendiği ve manevi tazminat isteminin de reddine karar verildiği halde, karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi’nin 10/3 maddesi hükmü gereğince davalı yararına mahkemece, vekâlet ücretine hükmedilmemesi doğru olmamıştır. Kararın bu sebeple bozulması gerekir ise de; mahkemece düşülen bu yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden, kararın HUMK’nın 438/VII. maddesi gereğince düzeltilerek onanması uygun görülmüştür.
 
 ## Yargıtay 21. HD 2008/398 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/80311300)
 
 Öte yandan davacının maddi tazminat talebi; davacı tarafından önceden bilinmesi mümkün olmayan katsayı artışları sonucu sigorta tahsisleri peşin sermaye değerinin zararı karşılaması nedeniyle reddolunduğu halde davalılardan Tigem yararına avukatlık ücretine karar verilmesi isabetsiz olduğu gibi manevi tazminat talebinin kısmen reddi nedeniyle davalı yararına takdir olunacak avukatlık ücretinin Avukatlık Asgari Ücret Tarifesi'nin 10.maddesi uyarınca davacı yararına takdir edilecek avukatlık ücretini geçemeyeceğinin düşünülmemesi de usul ve yasaya aykırıdır.
 
 ## Yargıtay 21. HD 2007/22037 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/911420200)
+
 Olayın oluş şekline, müterafik kusur oranlarına, davacının duyduğu elem ve ızdırabın derecesine, tarafların sosyal ve ekonomik durumuna, 22.06.1966 gün 1966/7-7 sayılı İçtihadı Birleştirme Kararı’nın içeriğine ve öngördüğü koşulların somut olayda gerçekleşme biçimine ve hak ve nesafet kurallarına göre davacı anne ... yararına 25.000,00-YTL manevi tazminat yerine 35.000,00.-YTL manevi tazminata hükmedilmesi, ayrıca hüküm altına alınan ve reddedilen manevi tazminat miktarları üzerinden davacılar yararına ayrı ayrı avukatlık ücreti hesaplamak gerekirken, toplam tazminat miktarı üzerinden avukatlık ücreti hesaplanmak suretiyle davacılar yararına avukatlık ücretinin noksan takdir edilmesi usul ve yasaya aykırı olup bozma nedenidir.
 
 ## Yargıtay 21. HD 2007/21841 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/80164800)
 
 Hüküm altına alınan maddi ve manevi tazminat miktarları üzerinden davacı yararına ve reddedilen manevi tazminat miktarı üzerinden de davalı yararına hüküm tarihinde yürürlükte bulunan avukatlık asgari ücret tarifesi hükümleri dikkate alınarak avukatlık ücretine karar verilmesi gerekir. Mahkemenin hüküm altına aldığı manevi tazminat olan 10.000-YTL yerine, talep miktarı olan 20.000,00YTL üzerinden davacı yararına ve reddedilen manevi tazminat miktarı 10.000,00-YTL olduğu halde 20.000,00YTL üzerinden davalılar yararına avukatlık ücretine karar vermek suretiyle fazla avukatlık ücretine karar vermesi de hatalıdır.
 
 ## Yargıtay 21. HD 2007/10190 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/902628900)
+
 Gerçekten 1136 sayılı yasanın değişik 168/son maddesi gereğince, avukatlık ücretinin takdirinde hukuki yardımın tamamlandığı veya dava sonunda hüküm verildiği tarihte yürürlükte olan tarifenin esas alınması gerekir. Mahkemenin karar tarihi 08.03.2007 olduğundan 13.12.2006 tarihli resmi gazetede yayımlanarak yürürlüğe giren yeni tarifeye göre davacı yararına avukatlık ücreti takdir edilmesi gerekirken, eski tarifeye göre avukatlık ücreti takdiri isabetsiz olduğu gibi, manevi tazminatın kısmen reddi nedeniyle Avukatlık Asgari Ücret tarifesinin 10/2 maddesindeki düzenlemeye aykırı biçimde, davacı yararına takdir edilen avukatlık ücretini aşar biçimde davalı yararına avukatlık ücreti takdiri usul ve yasaya aykırı olup bozma nedenidir.
 
 ## Yargıtay 21. HD 2007/9865 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/902990500)
 
 Öte yandan maddi tazminatın reddinin, katsayı değişiklikleri sonucu sigorta tahsisleri peşin sermaye değerindeki artışlardan ve mahkemece uygulanan takdiri indirimden kaynaklandığı hallerde davacının dava açarken bu hususu bilebilmesi mümkün bulunmadığından, maddi tazminatın reddi nedeniyle davalı yararına avukatlık ücreti verilemeyeceği Dairemizin yerleşmiş görüşüdür. Bu duruma göre davacılar ..., ... bakımından maddi tazminatın reddi nedeniyle davalı yararına avukatlık ücreti takdiri de isabetsiz olup bozma nedenidir.
 
 ## Yargıtay 19. HD 2007/6941 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/889400300)
+
 Davanın ret sebebi gözetildiğinde reddedilen maddi tazminat talebi yönünden davalı lehine nisbi vekalet ücreti takdiri gerekirken, maktu vekalet ücreti takdir edilmesi isabetsiz olduğu gibi, reddedilen manevi tazminat talebi yönünden Avukatlık Asgari Ücret Tarifesinin 10.maddesi uyarınca, ayrıca vekalet ücreti takdiri gerekirken, bu yönün gözetilmemiş olması da usul ve yasaya aykırıdır. Ne var ki, belirtilen yanlışlıklar yeniden yargılamayı gerektirmediğinden, temyiz eden davalı vekilinin temyiz dilekçesinde belirttiği maddi ve manevi tazminat miktarları gözetilerek HUMK.nun 438/7.maddesi uyarınca hükmün düzeltilerek onanması uygun görülmüştür.
 
 ## Yargıtay 21. HD 2007/5206 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/898039500)
 
 Öte yandan hüküm altına alınan manevi tazminat miktarları üzerinden taraflar yararına ayrı ayrı avukatlık ücreti hesaplamak gerekirken, toplam tazminat miktarı üzerinden avukatlık ücreti hesaplanarak, taraflar yararına avukatlık ücretinin noksan takdiri, isabetsiz olduğu gibi, davalı yararına avukatlık ücreti hesaplanırken, manevi tazminatın reddedilen bölümü için tarifenin 10/2 maddesi hükümlerinin dikkate alınmaması, davacı çocuk ...’nın maddi tazminatın reddinin, katsayı değişiklikleri sonucu sigorta tahsisleri peşin sermaye değerindeki artışlardan kaynaklanmasına ve davacıların dava açılırken bu hususu bilebilmesinin mümkün bulunmamasına göre, davacı çocuk ...’nın maddi tazminat talebinin reddi nedeniyle davalı yararına avukatlık ücreti verilemeyeceğinin göz ardı edilmesi hatalıdır.
 
 ## Yargıtay 21. HD 2007/1864 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/895598000)
+
 Olayın oluş şekline, müterafik kusur oranlarına, davacının duyduğu elem ve ızdırabın derecesine, tarafların sosyal ve ekonomik durumuna, 26.06.1966 gün 1966/7-7 sayılı İçtihadı Birleştirme Kararı’nın içeriğine ve öngördüğü koşulların somut olayda gerçekleşme biçimine ve hak ve nesafet kurallarına göre 20.000,00-YTL manevi tazminat yerine 15.000,00-YTL manevi tazminata hükmedilmesi usul ve yasaya aykırı olduğu gibi, hüküm altına alınan maddi ve manevi tazminat miktarları üzerinden davacı yararına ayrı ayrı vekalet ücreti hesaplamak gerekirken, toplam tazminat üzerinden vekalet ücreti hesaplanarak, davacı yararına vekalet ücretinin noksan hesaplanması,davalı yararına vekalet ücreti hesaplanırken de manevi tazminatın reddedilen bölümü için tarifenin 10/2 maddesi dikkate alınmaksızın kabul edilen miktarı aşar biçimde vekalet ücretinin fazla verilmesi, maddi tazminatın reddinin, katsayı değişiklikleri sonucu sigorta tahsisleri peşin sermaye değerindeki artışlardan kaynaklanmasına ve davacıların dava açılırken bu hususu bilebilmesinin mümkün bulunmamasına göre, maddi tazminatın reddi nedeniyle davalı yararına vekalet ücreti verilemeyeceğinin göz ardı edilmesi isabetsiz olup bozma
 nedenidir.
 
 ## Yargıtay 21. HD 2007/1400 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/895511900)
 
 … 3-Karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesine göre kabul edilen maddi tazminat için 2.484.02 YTL., manevi tazminat için 1.720.00 YTL. avukatlık ücretinin davalıdan alınarak davacıya verilmesine, reddedilen manevi tazminat için 1.720.00 YTL. avukatlık ücretinin davacıdan tahsili ile davalıya verilmesine, fazla maddi tazminat istemi mahkemece BK. 43. ve 44. maddeleri gereğince resen yapılan hakkaniyet indirimi nedeniyle reddedildiğinden reddedilen bölüm üzerinden davalı yararına avukatlık ücretine hükmedilmesine yer olmadığına,
 
@@ -72,31 +94,45 @@ nedenidir.
 
 ## Yargıtay 14. HD 2007/973 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/849947100) ⚠ Bedesten künyesindeki karar tarihi (08.02.2007) metindeki hüküm tarihiyle (07.02.2007) uyuşmuyor; metin bu künyeye ait olmayabilir.
+
 … HUMK.nun 423. maddesi hükmünce Avukatlık Asgari Ücret Tarifeleri uyarınca vekille temsil olunan taraf yararına takdir olunacak avukatlık ücreti mahkeme masrafları arasındadır. Yasanın 417. maddesi hükmüne göre de mahkeme masrafları aleyhine hüküm verilen taraf veya davada iki taraftan her biri kısmen haklı çıkarsa hakimin takdir edeceği taksim şekline göre paylaştırılır.
 
 Somut uyuşmazlıkta, davacı tarafından açılan tapu iptali ve tescil davası kabul edildiğinden, davacıyı aleyhine hüküm verilen taraf gibi düşünmek olanaksızdır. Açıkçası davacı avukatlık ücreti ödemekle sorumlu tutulamayacağından mahkemenin yasaya uygun düşmeyen bazı gerekçelerle davalı yararına, tarife uyarınca avukatlık ücreti takdir etmesi doğru olmamış, kararın bu nedenle bozulması gerekmiş ise de, düşülen yanlışlığın giderilmesi yeniden yargılama yapılmasını ihtiyaç göstermediğinden, hükmün düzeltilerek onanması uygun bulunmuştur. …
 
 ## Yargıtay 21. HD 2006/15183 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/904192000)
+
 Olayın oluş şekline, müterafik kusur oranlarına, davacının duyduğu elem ve ızdırabın derecesine, tarafların sosyal ve ekonomik durumuna, 26.06.1966 gün 1966/7-7 sayılı İçtihadı Birleştirme Kararı’nın içeriğine ve öngördüğü koşulların somut olayda gerçekleşme biçimine ve hak ve nesafet kurallarına göre ....., ve ... için ayrı ayrı 10.000,00’er YTL manevi tazminat yerine 6.000’er YTL manevi tazminata hükmedilmesi isabetsiz olduğu gibi ihtiyari dava arkadaşlarının her biri için ret ve kabule göre avukatlık ücretini ayrı hesaplamak yerine, hükmedilen toplam tazminat miktarı üzerinden tüm davacılar yararına reddedilen toplam miktar üzerinden davalılar yararına avukatlık ücreti takdiri usul ve yasaya aykırı olup bozma nedenidir.
 
 ## Yargıtay 21. HD 2006/8976 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/903223100)
 
 Maddi tazminatın kısmen reddinin Borçlar Kanununun 43.maddesinin uygulanması suretiyle yapılan takdiri indirimden kaynaklanması ve dava açılırken davacı tarafça bu hususun bilinmesinin mümkün bulunmaması nedeniyle, maddi tazminatın kısmen reddinden dolayı davalı yararına avukatlık ücreti takdirine yer olmadığına,” rakam ve sözcüklerinin yazılmasına ve hükmün bu düzeltilmiş şekli ile ONANMASINA, davalı yararına takdir edilen 450.00 YTL duruşma avukatlık parasının karşı tarafa yükletilmesine 26.9.2006 gününde oybirliği ile karar verildi.
 
 ## Yargıtay 13. HD 2006/6060 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/841561800)
+
 Davalı bu davada kendisine vekil ile temsil ettirmiştir. Mahkemece de, davanın kısmen kabulüne karar verildiğine göre , reddedilen tutar üzerinden, davalı lehine vekalet ücretine karar verilmelidir. Reddedilen 1100 YTL üzerinden karar tarihinde yürürlükte olan 4.12.2004 tarihli Avukatlık Asgari Ücret Tarifesi’nin 12.maddesi gereğince, nisbi vekalet ücretine karar verilmelidir. Yine reddedilen manevi tazminat yönünden de, tarifenin 10/3 maddesi gereğince vekalet ücretinin takdiri gerekir. Davalı lehine hiç vekalet ücreti takdir edilmemesi usul ve yasaya aykırı olup bozma nedenidir. Ne var ki, bu yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden hükmün düzeltilerek onanması HUMK.nun 438/7 maddesi gereğidir.
 
 ## Yargıtay 21. HD 2006/4959 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/902695000)
 
 2- 05.12.2005 tarihli Resmi Gazete’de yayınlanarak yürürlüğe giren Avukatlık Asgari Ücret Tarifesinin 10. maddesinde öngörülen manevi tazminat davalarının tamamının reddi durumunda avukatlık ücretinin tarifenin ikinci kısmının ikinci bölümüne göre (maktu) hükmolunacağı kuralı göz ardı edilerek tamamı reddedilen manevi tazminat miktarı üzerinden davalı yararına nispi avukatlık ücreti takdir edilmesi usul ve yasaya aykırı olup bozma nedenidir.
 
 ## Yargıtay 21. HD 2006/4646 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/902528400)
+
 Olayın oluş şekline, müterafik kusur oranlarına, davacının duyduğu elem ve ızdırabın derecesine, tarafların sosyal ve ekonomik durumuna 26.6.1966 gün 1966/7-7 sayılı İçtihadı Birleştirme kararının içeriğine ve öngördüğü koşulların somut olayda gerçekleşme biçimine ve hak ve nesafet kurallarına göre hükmedilen tazminat çoktur. Bu nedenle 3.000 YTL manevi tazminat yerine 5.000 YTL manevi tazminata hükmedilmesi, maddi ve manevi tazminat alacakları ayrı iki dava olup kabul edilen ve reddedilen miktarlar üzerinden taraflar yararına her iki alacak üzerinden karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi gereğince ayrı ayrı avukatlık ücretine hükmolunması gerekirken kabul edilen ve reddedilen maddi ve manevi tazminat toplam miktarı üzerinden avukatlık ücretine hükmolunması usul ve yasaya aykırı olup bozma nedenidir.
 
 ## Yargıtay 21. HD 2006/3639 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/903578200)
 
 … 3-Karar tarihinde yürürlükte bulunan Avukatlık Ücret Tarifesi gereğince kabul edilen maddi tazminat için 2.547.-YTL. manevi tazminat için 1.120.-YTL. avukatlık ücretinin davalılardan müteselsilen tahsili ile davacıya verilmesine, reddedilen miktar üzerinden aynı tarife gereğince manevi tazminat için 600.-YTL. avukatlık ücretinin davacıdan tahsili ile davalılara verilmesine, fazla maddi tazminat talebi takdiri indirim nedeniyle reddedilmekle davalı yararına avukatlık ücreti takdir edilmesine yer olmadığına,
 
@@ -116,10 +152,14 @@ Rakam ve sözcüklerinin yazılmasına ve kararın bu düzeltilmiş şekliyle ON
 
 ## Yargıtay 21. HD 2006/3442 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/903488300)
+
 Maddi ve manevi tazminata yönelik taleplerin ayrı birer dava olmasına göre,hüküm altına alınan maddi ve manevi tazminat miktarları üzerinden vekille temsil edilen davacı yararına ayrı ayrı vekalet ücretine karar verilmek gerekirken,toplam tazminat üzerinden hesaplama yapılarak noksan vekalet ücretine karar verilmesi isabetsiz olduğu gibi,maddi tazminatın bir bölümüne yönelik talebin reddinin, S.S.K.Başkanlığı tarafından sigortalıya bağlanan gelirlerde katsayı değişmesi nedeniyle meydana gelen artışlar ile Borçlar Kanununun 43.maddesi gereğince yapılan takdiri indirimden kaynaklanmasına, davacının dava açarken bu hususları bilmesinin mümkün bulunmamasına göre maddi tazminatın kısmen reddi nedeniyle davalı yararına vekalet ücreti takdiri de hatalı olmuştur.Öte yandan manevi tazminatın reddi nedeniyle hüküm tarihinde yürürlükte bulunan avukatlık Asgari Ücret Tarifesinin 10/2 maddesine göre “davanın kısmen reddi durumunda,karşı taraf vekili yararına tarifenin üçüncü kısmına göre hükmedilecek ücret,davacı vekili lehine belirlenen ücreti geçemeyeceğinden, manevi tazminattan reddedilen miktar esas alınarak ve kabul edilen manevi tazminat için davacı yararına hükmedilen vekalet ücretini
 geçer biçimde yazılı şekilde davalı yararına vekalet ücretine karar verilmesi usul ve yasaya aykırı olup bozma nedenidir.
 
 ## Yargıtay 21. HD 2006/3436 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/76595600)
 
 Maddi ve manevi tazminata yönelik taleplerin ayrı birer dava olmasına göre,hüküm altına alınan maddi ve manevi tazminat miktarları üzerinden vekille temsil edilen davacı yararına ayrı ayrı vekalet ücretine karar verilmek gerekirken,toplam tazminat üzerinden hesaplama yapılarak noksan vekalet ücretine karar verilmesi isabetsiz olduğu gibi, maddi tazminatın bir bölümüne yönelik talebin reddinin, S.S.K.Başkanlığı tarafından sigortalıya bağlanan gelirlerde katsayı değişmesi nedeniyle meydana gelen artışlar sonucu yeniden hesaplanan peşin sermaye değerinin indirilmesinden kaynaklanmasına, davacının dava açarken bu hususları bilmesinin mümkün bulunmamasına göre maddi tazminatın kısmen reddi nedeniyle davalı yararına vekalet ücreti takdiri de hatalı olmuştur.Öte yandan manevi tazminatın reddi nedeniyle hüküm tarihinde yürürlükte bulunan avukatlık asgari ücret tarifesinin10/2 maddesi dikkate alınarak vekille temsil edilen davalı yararına vekalet ücretine karar verilmek gerekirken bu hususun göz ardı edilerek yazılı şekilde taraflar yararına vekalet ücretine karar verilmesi usul ve yasaya aykırı olup bozma nedenidir.
 

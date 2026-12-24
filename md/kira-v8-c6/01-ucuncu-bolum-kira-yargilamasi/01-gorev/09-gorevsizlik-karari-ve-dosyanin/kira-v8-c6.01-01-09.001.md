@@ -22,9 +22,13 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2015/1061 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/112926700)
+
 O halde Mahkemece davanın açıldığı tarih itibariyle istenilen kira alacağının miktarının sulh hukuk mahkemesinin görev alanını aştığı ve Asliye Hukuk Mahkemesinin görevli olduğu gözetilerek işin esasına girilmesi gerekirken 6100 sayılı HMK’nın 4/1 maddesi gereğince görevsizlik kararı verilmesi doğru değildir.
 
 ## Yargıtay HGK 2008/627 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16679100)
 
 … Çözümü gereken husus, davadaki tahliye talebinden feragat edilmiş ve böylece davanın salt itirazın iptali istemine ilişkin hale gelmiş olmasının, görev bakımından sonuca etkili olup olmayacağı noktasındadır. Somut olayda icra takibine konu alacak tutarı, Asliye Hukuk Mahkemesi'nin görev sınırları içerisindedir.
 
@@ -40,49 +44,73 @@ Direnme kararı açıklanan nedenlerle usul ve yasaya uygun olup, onanmalıdır.
 
 ## Yargıtay 3. HD 2021/8663 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/697676600)
+
 Buna göre mahkemece; uyuşmazlığın kira sözleşmesinden kaynaklandığı ve görevli mahkemenin Sulh hukuk mahkemesi olduğu gözetilerek görevsizlik kararı verilmesi gerekirken, işin esasına girilerek yazılı şekilde karar verilmesi doğru görülmemiş, bozmayı gerektirmiştir.
 
 ## Yargıtay 8. HD 2020/6330 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/610389800)
 
 Kabule göre de; davalıya dava dilekçesi tebliğ edilmeden ve ön inceleme duruşması yapılmadan dosya üzerinden karar verildiği anlaşılmış olup 6100 sayılı HMK'nin 114. maddesi uyarınca dava şartlarından olan görev konusunda aynı Kanun'un 138. maddesi uyarınca dosya üzerinden karar verilebilir ise de bunun için dava dilekçesinin davalıya tebliğ edilerek savunma hakkı tanınması gerekir. Dava dilekçesi tebliğ edilmeden dosya üzerinden tensiben görevsizlik kararı verilmesi HMK'nin 27. maddesinde düzenlenen hukuki dinlenilme hakkına da aykırılık oluşturmuştur. Ayrıca davalının kiracı olmasının kabulü halinde dahi usul hukümlerine aykırı olarak görevsizlik kararı verilemez.
 
 ## Yargıtay 3. HD 2020/1224 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/646510200)
+
 6100 Sayılı Hukuk Muhakemeleri Kanunu 01.10.2011 tarihinde yürürlüğe girmiş olup, bu tarihten sonra açılan davalarda mahkemenin görevine ilişkin hükümlere göre mahkemenin görevi belirlenmelidir. Somut olayda uyuşmazlık her ne kadar tahliye sonrası döneme ilişkin olsa da, davaya konu alacağın kira sözleşmesinden kaynaklandığı konusunda taraflar arasında uyuşmazlık bulunmamaktadır. Dava tarihi itibariyle mahkemelerin görevi 6100 Sayılı Yasa hükümlerine tabi olup, 21/02/2014 tarihinde açılan işbu davada Mahkemece Sulh Hukuk Mahkemesi görevli olduğundan bahisle görevsizlik kararı verilmesi gerekirken, yanılgılı değerlendirme ile yazılı şekilde karar verilmesinin hatalı olduğu yeniden yapılan inceleme sonucu anlaşıldığından davacının karar düzeltme isteğinin kabulü ile onama ilamının kaldırılarak hükmün bu nedenle bozulmasına karar vermek gerekmiştir.
 
 ## Yargıtay 17. HD 2019/10027 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/554894500)
 
 Açıklanan tüm bu hukuki ve maddi vakıalar karşısında mahkemece; davalıya husumet yöneltilmesine neden olan davacıya sigortalı işyerinin bulunduğu binada davaya konu hasar tarihi itibariyle kat mülkiyetine geçildiğinden, uyuşmazlığın 634 sayılı Kat Mülkiyeti Kanunu'ndan kaynaklandığının gözetilmesi; uyuşmazlığa yine kat mülkiyeti hükümlerinin uygulanacağının dikkate alınması; ayrıca, davacı sigortalısı ile davalı arasındaki temel hukuki ilişkinin kira sözleşmesi olması nedeniyle de uyuşmazlığın çözüm yerinin Sulh Hukuk Mahkemesi olduğundan mahkemece görevsizlik nedeniyle HMK'nun 115/2. maddesi gereğince dava şartı yokluğundan davanın usulden reddine karar verilmesi gerekirken, yazılı olduğu biçimde hüküm tesisi doğru görülmemiştir.
 
 ## Yargıtay 17. HD 2019/9958 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/557090600)
+
 Açıklanan tüm bu hukuki ve maddi vakıalar karşısında mahkemece; davalıya husumet yöneltilmesine neden olan davacıya sigortalı iş yerinin bulunduğu binada davaya konu hasar tarihi itibariyle kat mülkiyetine geçildiğinden, uyuşmazlığın 634 sayılı Kat Mülkiyeti Kanunu'ndan kaynaklandığının gözetilmesi; uyuşmazlığa yine kat mülkiyeti hükümlerinin uygulanacağının dikkate alınması; ayrıca, davacı sigortalısı ile davalı arasındaki temel hukuki ilişkinin kira sözleşmesi olması nedeniyle de uyuşmazlığın çözüm yerinin Sulh Hukuk Mahkemesi olduğundan mahkemece görevsizlik nedeniyle HMK'nun 115/2. maddesi gereğince dava şartı yokluğundan davanın usulden reddine karar verilmesi gerekirken, yazılı olduğu biçimde hüküm tesisi doğru görülmemiştir.
 
 ## Yargıtay 3. HD 2019/7673 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/544665900)
 
 Kullanılan toplam alanın kira sözleşmesinde tanımı yapılan alan içerisinde kalıyor olması halinde ise mahkemece; uyuşmazlığın çözümünde Sulh Hukuk Mahkemesinin görevli olduğu gözetilerek, görevsizlik nedeniyle HMK'nın 114/1-c ve 115/2. maddeleri uyarınca davanın usulden reddine karar verilmesi gerekirken eksik inceleme ve hatalı değerlendirme neticesinde karar verilmiş olması doğru görülmemiş, bozmayı gerektirmiştir.
 
 ## Yargıtay 3. HD 2019/7263 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/538457500)
+
 Bu itibarla mahkemece,taraflar arasındaki hukuki uyuşmazlığın temelinin davacı kiracı ile davalılardan kiraya veren ... arasındaki kira ilişkisinden kaynaklandığı gözetilmek suretiyle eldeki davada Sulh Hukuk Mahkemesi'nin görevli olduğunun dikkate alınması,diğer davalılar belediye ve taşeron şirket sahibi olduğu iddia edilen ... yönünden ise delillerin birlikte değerlendirilmesinin gerekli olması ve usul ekonomisi açısından bu davalılar yönünden tefrik kararı verilmesinde hukuki yarar bulunmadığı da nazara alınmak suretiyle uyuşmazlığın çözümünde Sulh Hukuk Mahkemesinin görevli olduğu gözetilerek, görevsizlik nedeniyle HMK'nın 114/1-c ve 115/2. maddeleri uyarınca davanın usulden reddine karar verilmesi gerekirken, bu yön gözardı edilerek davanın esası hakkında hüküm kurulması usul ve yasaya aykırı olup bozmayı gerektirmiştir.
 
 ## Yargıtay 3. HD 2019/3002 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/515695200)
 
 Her ne kadar davaya....Asliye Hukuk Mahkemesi tarafından yargılama yapılarak karar verilmiş ise de, uyuşmazlığın kira sözleşmesine dayandırıldığı belirlenmekle, davanın Sulh Hukuk Mahkemesinde görülmesi gerektiğinden temyiz edilmeden kesinleşen Sulh Hukuk Mahkemesinin görevsizlik kararının da yerinde olmadığı değerlendirilerek, karşı görevsizlik kararı verilmesi gerekirken, yazılı şekilde karar verilmesi doğru görülmemiş, mahkeme kararının bu yönden bozulması gerekmiştir.
 
 ## Yargıtay 3. HD 2018/12780 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/467580000)
+
 HMK.'nun 4/a maddesi gereğince kira sözleşmesinden kaynaklanan tüm uyuşmazlıklarda Sulh Hukuk Mahkemesi görevlidir. Yasada davaların niteliğine yönelik bir sınırlama bulunmamaktadır. Dava, taraflar arasındaki kira sözleşmesi kapsamında ödenen kaparo bedelinin iadesine yönelik başlatılan icra takibine vaki itirazın iptali istemine ilişkindir.Uyuşmazlık kira ilişkisinden kaynaklandığına göre davanın görülmesinde Sulh Hukuk Mahkemesi görevlidir. Bu nedenle yargılamaya devam edilerek davanın esası hakkında bir karar verilmesi gerekirken yazılı gerekçe ile görevsizlik kararı verilmesi usul ve yasaya aykırıdır.Hüküm, bu nedenle bozulmalıdır.SONUÇ:…
 
 ## Yargıtay 13. HD 2018/8668 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/445074700)
 
 Öyle ise; bir mal veya hizmeti, kişisel ihtiyaçları dışında, belirli bir meslek icrası, belirli bir üretimde kullanma, yeniden satış, ticari olarak kullanma vs. gibi mesleki veya ticari amaçlarla satın alanların tüketici kabul edilmeyecekleri kuşkusuzdur. Somut uyuşmazlıkta, davacının 2 adet devre mülkü satın aldığı ve aynı gün davalı ile devremülklerin kiraya verilmesine ilişkin sözleşme imzaladığı gözetildiğinde, bu işlemin tüketici işlemi olmadığı gibi ticari işlem niteliğinde de olmadığı, yine davacının tüketici sıfatını taşımadığı gibi tacir sıfatını da taşımadığı anlaşıldığından taraflar arasındaki ilişkinin 6502 sayılı yasa kapsamında kalmadığı, diğer yandan Ticaret Mahkemesinin görev alanına giren uyuşmazlık olmadığı da görülmektedir. Davanın konusuna göre davaya bakmaya genel mahkeme görevli olduğundan, dosyasının Asliye Hukuk Mahkemesinin görevli olduğundan bahisle görevsizlik kararı verilmesi gerekirken, Ticaret Mahkemesinin görevli olduğundan görevsizlik kararı verilmesi usul ve yasaya aykırı olup, bozma nedenidir.
 
 ## Yargıtay 13. HD 2018/5113 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/421376300)
+
 Bir davanın Sulh Hukuk Mahkemesinde görülebilmesi için 6100 sayılı Yasanın 4. maddesinde düzenlenen dava türlerinden birisi olması gerekir. Eldeki davada davacı, müşterek maliki olduğu taşınmazın kira parasından hissesine düşen miktarın kendisine ödenmediğini ileri sürerek alacağının tahsilini istemiştir. Bu dava malvarlığına ilişkin davalardandır ve HMK'nın 4. maddesinde sayılan dava türlerinden değildir. Taraflar arasındaki uyuşmazlık malvarlığına ilişkin davalardan olduğuna göre davaya bakmaya Asliye Hukuk Mahkemeleri görevlidir. Görevle ilgili düzenlemeler kamu düzenine ilişkin olup taraflar ileri sürmese dahi yargılamanın her aşamasında resen gözetilir. Görevle ilgili hususlarda kazanılmış hak söz konusu olmaz. Bu durumda mahkemece, görevli mahkemenin Asliye Hukuk Mahkemesi olduğundan bahisle görevsizlik kararı verilmesi gerekirken davanın esasına girilerek karar verilmiş olması usul ve yasaya aykırı olup bozmayı gerektirir.
 
 ## Yargıtay 20. HD 2018/5064 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/432000700)
 
 … Dava tarihinde yürürlükte bulunan 6100 sayılı HMK'nın 4/1. maddesi gereğince sulh hukuk mahkemeleri, dava konusunun değer veya tutarına bakılmaksızın; kiralanan taşınmazların, 09/06/1932 tarihli ve 2004 sayılı İcra ve İflas Kanununa göre ilâmsız icra yoluyla tahliyesine ilişkin hükümler ayrık olmak üzere, kira ilişkisinden doğan alacak davaları da dâhil olmak üzere tüm uyuşmazlıkları konu alan davalar ile bu davalara karşı açılan davalara bakmakla görevlidir.
 
@@ -92,9 +120,13 @@ Dosya kapsamından ... . Sulh Hukuk Mahkemesince yapılan yargılama sırasında
 
 ## Yargıtay 20. HD 2018/1182 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/413924800)
+
 Ağrı Sulh Hukuk Mahkemesince ise davacı ile davalı arasında sürücülü araç kiralama hizmet alımı sözleşmesinin yapıldığı, yapılan ihale sonucunda bu sözleşmenin yapıldığı, sözleşme kapsamında davacı tarafından davacının temin ettiği sürücüler ile davacıya ait araçların davalı kurumun hizmetine tahsis edildiği, araç sürücülerinin hizmet ilişkisi gereği davacıya bağlı oldukları, ücret ve diğer giderlerinin davacı tarafından karşılandığı, araçların temizlik bakım gibi işlerinden davacı ve sürücülerin sorumlu olduğu anlaşılmaktadır. Tipik bir kira ilişkisinde olması gereken "kiraya verenin bir şeyin kullanılmasını veya kullanmayla birlikte ondan yararlanılmasını kiracıya bırakması, kiracının da buna karşılık kararlaştırılan bedeli ödemeyi üstlenmesi "şeklindeki asli unsurlardan " kiraya verenin bir şeyin kullanılması için kiracıya bırakması" unsuru taraflar arasındaki sözleşmede bulunmamaktadır. Çünkü halen davacı kendi çalıştırdığı sürücüler ile araçları üzerinde hakimiyet sağlamakta sadece davalı tarafa taşıma hizmeti vermektedir. Bu nedenle aradaki ilişkinin kira ilişkisi değil hizmet alımı ilişkisi olduğu gerekçesi ile görevsizlik kararı verilmiştir.
 
 ## Yargıtay 20. HD 2018/397 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/406124600)
 
 … ... Asliye Hukuk Mahkemesi ise dava konusu 9 sayılı parselin önceki malikinin ... olduğu, düzenlenen kira sözleşmesine göre davalı ...'ın önceki malik ...'nin 01.05.2006 - 01.05.2011 dönemine ait kiracısı olduğu, davacının bu yeri 05.06.2008 tarihinde satın alırken davalının kiracılık sıfatını bildiği, bu durumda yeni malik ...'in önceki malikin kiracısı olan davalı ... hakkında 6570 sayılı Kira Kanununun 7/d maddesi hükmüne göre iktisap tarihinden itibaren bir ay zarfında kiracıyı keyfiyetten ihtarname ile haberdar etmek şartı ile 6 ay sonra tahliye ve kira alacağı davası açması gerekirken bu davayı açtığı görülmüş, bu davanın HUMK'nın 8. maddesine göre sulh hukuk mahkemesinde görülmesi gerektiği gerekçesiyle görevsizlik yönünde hüküm kurmuştur.
 
@@ -106,6 +138,8 @@ Davacının talebi fuzuli işgal nedeniyle elatmanın önlenmesi ve ecrimisil is
 
 ## Yargıtay 20. HD 2017/10676 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/388643000)
+
 …
 6100 sayılı HMK'nın 4/I-a maddesinde kiralanan taşınmazların, 09/06/1932 tarihli ve 2004 sayılı İcra ve İflas Kanununa göre ilâmsız icra yoluyla tahliyesine ilişkin hükümler ayrık olmak üzere, kira ilişkisinden doğan alacak davaları da dâhil olmak üzere tüm uyuşmazlıkları konu alan davalar ile bu davalara karşı açılan davalara, konuları ve değerlerine bakılmaksızın sulh hukuk mahkemelerinde bakılacağı hükmüne yer verilmiştir.Somut olayda, davacı vekili, davalının söz konusu taşınmazın adına kayıtlı olduğu dönemde davacı şirkete kiraladığını ve davacı şirket tarafından sonradan taşınmaz içerisine Ziraat Bankasından besicilik yapmak üzere, projeye uygun olarak yapılan hayvan ahırı ve işçilerin kalacağı şekilde iki katlı bina inşaa ettiği taşınmazı 3. kişilere satarak davacının kiracı sıfatı ile taşınmazı kullanmasını engelleyerek ...Sulh Hukuk Mahkemesinin 2011/44 numaralı dosyası içerisinde mevcut bilirkişi raporunda tespit olunan değer üzerinden sebebsiz zenginleştiğini, davalı adına kayıtlı olduğu dönemde içerisine hayvan damı ve bina inşa eden davacı şirketin gerçekleştirdiği imalatların tazminin gerektiğini belirtip, fazlaya ilişkin haklar saklı kalmak kaydıyla, davacı şirket
 tarafından
@@ -116,6 +150,8 @@ Davacıların iddiasına göre taraflar arasındaki temel ilişkinin kira kapsam
 
 ## Yargıtay 20. HD 2017/5944 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/353665400)
+
 … ... 7. Sulh Hukuk Mahkemesince ise, somut olayda davaya konu 15/06/2011-28/02/2013 tarihleri arasında davacı tarafın kiracı olmadığı, tahsis kararıyla kullanıldığı sabit olduğundan kira ilişkisi dışında kalan hukuki ilişkilere bakmakla görevli mahkeme HMK'nın 2. maddesi gereğince genel görevli mahkeme olan Asliye Hukuk Mahkemesi olduğu gerekçesiyle görevsizlik yönünde hüküm kurulmuştur.
 
 Somut olayda, davacı vekili, müvekkilinin ...Aile Sağlığı Merkezinde 34.28.043 nolu Aile Hekimliği Biriminde Aile Hekimi olarak hizmet verdiğini, müvekkili hizmetini TC Sağlık Bakanlığı adına ... Valiliği ile imzalamış olduğu sözleşme doğrultusunda gerçekleştirdiğini, ... Halk Sağlığı Müdürlüğü, Mali İşler Şube Müdürlüğünün 26/03/2013 tarih ve 22705 sayılı yazısı ile müvekkilden 15/06/2013 tarihinden 28/02/2013 tarihine kadar olan sürede tahsil edilemeyen 6.160,00 TL kira bedelini kamu zararı olarak talep ettiğini, müvekkilin talebe tutar ile faize kira bedeli nedeniyle kamu zararının oluşmadığı yönünde itiraz ettiğini, müvekkilin itirazının reddolduğunu, buna istinaden müvekkil 15/05/2013 tarihinde talep edilen kira bedellerine ilişkin asıl borcu haksız icra takibine uğramamak adına ödemek zorunda kaldığını, buna rağmen ...
@@ -125,11 +161,15 @@ Dosya kapsamından uyuşmazlığın kira ilişkisinden kaynaklandığı anlaşı
 
 ## Yargıtay 20. HD 2017/5257 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/351345300)
+
 … ... 4. Sulh Hukuk Mahkemesince, taraflar arasındaki uyuşmazlığın biten kira ilişkisi nedeniyle davacının fazla ödediğini düşündüğü bedelin tahsiline yönelik olduğu, 6098 sayılı BK'nın 77. ve devamı maddelerinde düzenlenen sebepsiz zenginleşme hükümlerine göre davacının fazla ödediği miktarı talep ettiği, bunun da malvarlığına yönelik bir dava olduğu anlaşıldığından bu davada görevli mahkemenin asliye hukuk mahkemesi olduğu gerekçesiyle görevsizlik kararı verilmiştir.
 
 ... 9. Asliye Hukuk Mahkemesi ise davacı tarafça şikayet ve davaya konu edilen husus taşınmazlara konulan haciz ve buna dayalı satış kararı işlemleri olup, bu işlemler asıl icra müdürlüğü olan ... İcra Müdürlüğünce yapılmıştır. Talimat icra müdürlüğü olan ... 7. İcra Müdürlüğünün 2015/5344 talimat dosyasından ise taşınmazların kıymet takdiri ve satışı talep edilmiş olup bunlarla ilgili işlemler talimat icra müdürlüğünce yapılmıştır. Davacı tarafın iptalini istediği işlemler asıl icra müdürlüğünce yapıldığı için burada İİK'nın 79. maddesinin uygulanma yeri bulunmamaktadır. Bu nedenle İİK'nın 4. maddesine göre şikayet ve davaya bakma yetki ve görevi asıl icra müdürlüğünün bulunduğu yerdeki ... …
 
 ## Yargıtay 20. HD 2017/4696 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/361593400)
 
 … 01.10.2011 tarihinde yürürlüğe giren 6100 sayılı HMK'nın sulh hukuk mahkemelerinin görevini düzenleyen 4. maddesinin 1/a bendi gereğince kiralanan taşınmazların İcra ve İflas Kanununa göre ilâmsız icra yolu ile tahliyesine ilişkin hükümler ayrık olmak üzere, kira ilişkisinden doğan alacak davaları da dahil tüm uyuşmazlıkları konu alan davalar ile bu davalara karşı açılan davalar sulh hukuk mahkemesinin görevine girmektedir. Mülga 1086 sayılı HMUK'dan farklı olarak bu düzenlemede miktar ayırımı yapılmaksızın tahliye, alacak, tazminat, kiracılık sıfatının tespiti gibi tüm kira ilişkisinden kaynaklanan uyuşmazlıkların çözüm yeri sulh hukuk mahkemesi olarak gösterilmiştir.
 
@@ -139,9 +179,13 @@ Somut olayda davacı vekili, müvekkil şirket tarafından ...'den ... plakalı 
 
 ## Yargıtay 17. HD 2017/4045 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/361192300)
+
 Bu durumda mahkemece davanın 6100 sayılı Hukuk Muhakemeleri Kanunu'nun yürürlük tarihinden sonra açıldığı ve yukarıda belirtilen yasa hükmüne göre kira ilişkisine dayalı uyuşmazlıklarda sulh hukuk mahkemesinin görevli olduğu gözetilerek dava dilekçesinin görevsizlik nedeniyle usulden reddine karar verilmesi gerekirken, işin esasına girilerek yazılı şekilde hüküm kurulması bozmayı gerektirmiştir.
 
 ## Yargıtay 20. HD 2017/1098 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/302676600)
 
 … ... 1. Sulh Hukuk Mahkemesi ise her ne kadar bozma ilamı sonucu görevsizlik kararı verilerek dosya sulh hukuk mahkemesine gönderilmiş ise de taraflar arasında henüz kira ilişkisinin doğmadığı açık ve sabittir. Dolayısıyla sulh hukuk mahkemesinin görevli olduğu bir dava olmadığı gerekçesiyle görevsizlik kararı verilmiş, karar kesinleşmiştir.
 
@@ -155,6 +199,8 @@ O halde uyuşmazlığın ... 1. Sulh Hukuk Mahkemesinde görülüp sonuçlandır
 
 ## Yargıtay 20. HD 2017/53 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/296874100)
+
 … ... 1. Sulh Hukuk Mahkemesi ise HMK'nın 2/1. maddesine göre dava konusunun değer ve miktarına bakılmaksızın malvarlığı haklarına ilişkin davalarla, şahıs varlığına ilişkin davalarda görevli mahkemenin aksine bir düzenleme bulunmadıkça asliye hukuk mahkemelerinin görev alanında olduğu gerekçesiyle görevsizlik kararı vermiştir.
 
 6100 sayılı HMK'nın 4/I-a maddesinde kiralanan taşınmazların, 09/06/1932 tarihli ve 2004 sayılı İcra ve İflas Kanununa göre ilâmsız icra yoluyla tahliyesine ilişkin hükümler ayrık olmak üzere, kira ilişkisinden doğan alacak davaları da dâhil olmak üzere tüm uyuşmazlıkları konu alan davalar ile bu davalara karşı açılan davalara, konuları ve değerlerine bakılmaksızın sulh hukuk mahkemelerinde bakılacağı hükmüne yer verilmiştir.
@@ -166,9 +212,13 @@ Davacıların iddiasına göre taraflar arasındaki temel ilişkinin kira kapsam
 
 ## Yargıtay 4. HD 2016/10204 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/270534600)
+
 Görevle ilgili düzenlemeler kamu düzenine ilişkin olup taraflar ileri sürmese dahi yargılamanın her aşamasında resen gözetilir. Dosya kapsamındaki delillerden, taraflar arasında kira sözleşmesinden kaynaklanan bir uyuşmazlığın bulunmadığı, uyuşmazlığın haksız eylemden kaynaklandığı anlaşılmakla, işin esası incelenip varılacak sonuca göre bir karar verilmesi gerekirken, yerinde olmayan yazılı gerekçe ile Sulh Hukuk Mahkemesi'nin görevli olduğundan bahisle görevsizlik kararı verilmesi doğru görülmemiş kararın bozulması gerekmiştir.
 
 ## Yargıtay 20. HD 2016/10069 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/279043400)
 
 … ... Sulh Hukuk Mahkemesince ise kira sözleşmesine dayanan eldeki menfi tespit davasında görevli mahkemenin HUMK'nın 8, I. maddesindeki parasal sınıra göre belirleneceği de dikkate alınarak kira ilişkisindeki süre ve değere göre görev hususunun belirlenmesi gerektiği, bu nedenle davaya bakmakla asliye hukuk mahkemesinin görevli olduğu gerekçesiyle görevsizlik yönünde hüküm kurulmuştur.
 
@@ -177,6 +227,8 @@ Somut olayda davacı vekili, müvekkilinin 05.06.1997 tarihinde ... Otelcilik ve
 Dosya kapsamından; kira ilişkisinden kaynaklanmadığı anlaşılan uyuşmazlığın ... 1. Asliye Hukuk Mahkemesinde görülmesi gerekmektedir. …
 
 ## Yargıtay 20. HD 2016/10047 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/279024500)
 
 … ... 5. Sulh Hukuk Mahkemesince; 01/09/2012 başlangıç tarihli kira aktinin tarafı olmayan davacının tapudaki payına düşen miktarın tahsili için icra takibi yaptığını, davacının kira sözleşmesinin tarafı olmadığı için 6100 sayılı HMK'nın 4. maddesi kapsamında olmayan davaya niteliği gereği asliye hukuk mahkemesinde bakılması gerektiği gerekçesiyle görevsizlik yönünde hüküm kurulmuştur.
 
@@ -189,6 +241,8 @@ Somut olayda davacı vekili, müvekkilinin ... ili, ... ilçesi, 894 ada 6 parse
 Her ne kadar sulh hukuk mahkemesince davacının kira sözleşmesine taraf olmadığı gerekçesiyle görevsizlik kararı verilmiş ise de, davacı taraf alacağını kira sözleşmesine dayandırmış olup, davacının sözleşmeye göre talepte bulunup bulunamayacağı hususunun sulh hukuk mahkemesince değerlendirilecek olmasına göre, uyuşmazlığın ... 5. Sulh Hukuk Mahkemesinde görülüp sonuçlandırılması gerekmektedir. …
 
 ## Yargıtay 20. HD 2016/8948 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/281791200)
 
 … ... Sulh Hukuk Mahkemesi, "...taraflar arasında kira sözleşmesi bulunmadığı, davacının 21.03.2016 tarihli oturumdaki beyanından önceki malik ile davalılar arasında da kira sözleşmesinin olmadığı, davalıların ticari ilişki sebebiyle çekişmeli meskende oturdukları, uyuşmazlığın kira ilişkisinden kaynaklanmadığından davaya bakma görevinin Asliye Hukuk Mahkemesine ait bulunduğu..." gerekçesiyle görevsizlik kararı vermiş, temyiz edilmeksizin kesinleşmiştir.
 
@@ -205,6 +259,8 @@ davalıların kira bedeli ödemeden taşınmazda oturduklarını, aralarında ki
 Bu durumda taraflar arasında kira ilişkisinin bulunmadığı özellikle davacının 31.03.2016 tarihli oturumdaki beyanından anlaşılmakla uyuşmazlığın 6100 sayılı HMK'nın 2. maddesi uyarınca genel hükümlere göre asliye hukuk mahkemesinde görülüp sonuçlandırılması gerekmektedir. …
 
 ## Yargıtay 20. HD 2016/7984 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/240142700)
 
 … ... Sulh Hukuk Mahkemesi, davacının tahliye talebinin, sulh hukuk mahkemelerinin özel olarak görevlendirildiği hallerden olmayıp mülkiyet ve intifa hakkına dayalı olduğu ve HMK'nın 2. maddesi uyarınca dava konusunun değer ve miktarına bakılmaksızın asliye hukuk mahkemelerinin görevli olduğu gerekçesiyle görevsizlik yönünde hüküm kurmuştur.
 

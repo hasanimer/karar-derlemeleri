@@ -27,6 +27,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2023/51 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/919416200)
+
 … Buna göre: “Kiraya veren, kira sözleşmesini;
 
 1\. Kiralananı kendisi, eşi, altsoyu, üstsoyu veya kanun gereği bakmakla yükümlü olduğu diğer kişiler için konut ya da işyeri gereksinimi sebebiyle kullanma zorunluluğu varsa,
@@ -49,9 +51,13 @@ Kiralananı sonradan edinen kişi, dilerse gereksinim sebebiyle sözleşmeyi son
 
 ## Yargıtay HGK 2021/1722 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/744316800)
+
 21\. Kiralanan çatılı işyeri olmayıp, arsa niteliğindedir. Takibe dayanak kira sözleşmesinin 15.04.2010 başlangıç tarihli ve bir yıl süreli olduğu gözetildiğinde TBK’nın 327. (BK 263) maddesine göre kural olarak sözleşmenin bu sürenin sonunda sona ereceğinin kabulü gerekir. Her ne kadar kira sözleşmesinin özel şartlar bölümünün 8. maddesinde “kiracı kiralananı boşaltmak istediği takdirde bir ay evvelinden mal sahibine ulaşacak şekilde bildirmek zorundadır” hükmü kararlaştırılmış ise de Bursa 15. Noterliğinin 07.06.2010 tarihli ve 14964 yevmiye nolu feshi ihbarında; feshi ihbar edenin kiracı ...’e vekâleten ..., muhatabın kiralayan ... olduğu, kira sözleşmesinin tek taraflı olarak feshedildiği, arsanın hiç kullanılmadığı ve bundan sonra da kullanılmayacağı, arsanın muhatap tarafından dilediği gibi kullanmakta serbest bulunduğunun belirtildiği, ancak bu feshi ihbarın muhatap tanınmadığından 17.06.2010 tarihinde tebliğ edilemeden iade edildiği anlaşılmaktadır. Bu hâli ile tebliğ edilemeyen feshi ihbar, kira akdini sonlandıran İİK’nın 269/c maddesinin 1. fıkrasında yazılı belgelerden kabul edilemez. Taşınmazın fiilen teslim edildiğine dair aynı nitelikte belgeye de dayanılmamıştır.
 
 ## Yargıtay HGK 2021/1475 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/729451800)
 
 … TBK 339/2. maddede, kamu kurum ve kuruluşlarının, hangi usul ve esaslar içinde olursa olsun yaptıkları bütün kira sözleşmelerine de konut ve çatılı işyeri kiralarına ilişkin hükümlerin uygulanacağı düzenlenmiş olup hükümde, 2886 sayılı Kanundan açıkça söz edilmese de madde gerekçesiyle değerlendirildiğinde bu hüküm 2886 sayılı Kanununa tabi idareler yönünden 6570 sayılı Kanun, 14. maddesindeki düzenlemenin benzeri niteliğindedir.
 
@@ -65,6 +71,8 @@ Kira sözleşmesi Kanun hükmü gereği sona ermiş olmasına rağmen davacını
 
 ## Yargıtay HGK 2021/1411 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/720121000)
+
 … 14. Hizmet veya mal üretiminin yapıldığı, taşınmaz nitelikli çatılı yapılar TBK’nın 339 vd. maddelerinde düzenlenen çatılı işyeri kira sözleşmesine konu olabilir (Kanık, Hikmet: Yargıtay Uygulamasında Kira Hukuk Davaları, Ankara 2021, s. 1240). Çatılı işyeri kiralarında, kiraya veren veya malik kendisinin, eşinin, altsoyu, üstsoyu ve bakmakla yükümlü olduğu kişilerin işyeri ihtiyacı nedeniyle tahliye davası açabilir.
 
 15\. İşyeri ihtiyacının kural olarak dava açılmadan önce doğmuş olması gerekir. Yakında gerçekleşecek işyeri ihtiyacı için de tahliye davası açılabilir. Dava açıldığında ihtiyacın bulunması, bu ihtiyacın gerçek, samimi ve zorunlu olması, dava sonuna kadar ihtiyacın devam etmesi gerekir. Gerçek, samimi ve zorunlu olmayan ihtiyaçlar için tahliye kararı verilemez (Ceran, Mithat: Kira Sözleşmesi ve Tahliye Davaları, Ankara 2019, s. 813).
@@ -72,6 +80,8 @@ Kira sözleşmesi Kanun hükmü gereği sona ermiş olmasına rağmen davacını
 16\. Kiralanana duyulan ihtiyacın sebebini oluşturan faaliyette bulunma ehliyet ve ruhsatının olması ve kiralananda yapılacak iş için özel uzmanlık gerekiyorsa bu niteliklere sahip olunması gerekir. Kiraya veren, yaptığı işin devamı ve genişletilmesi niteliğinde tahliye talebinde bulunuyorsa bu talebi haklı görülebilecektir. …
 
 ## Yargıtay HGK 2021/1167 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/730022600)
 
 … 6570 sayılı Kanunun 11. maddesinde, kiracı kira müddetinin bitmesinden en az on beş gün evvel mecuru tahliye edeceğini yazı ile bildirmediği takdire sözleşme aynı şartlarla bir yıl uzatılmış sayılır hükmü bulunduğundan kiracının bu şekilde bildirimi bulunmadıkça Kanun kapsamına giren taşınmazlar yönünden kira sözleşmesi sürenin dolması ile kendiliğinden sona ermemektedir.
 
@@ -81,6 +91,8 @@ Yukarıda yapılan açıklama ve sözü edilen kurallarla birlikte somut olay de
 
 ## Yargıtay HGK 2021/436 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/686449800)
+
 … Ancak 6217 sayılı Kanun’un geçici 2. maddesi uyarınca kiracısı tacir veya tüzel kişi olan işyeri kira sözleşmelerinde TBK’nın 344. maddesinin de içinde bulunduğu dokuz maddenin yürürlüğü 8 yıl süre ile ertelenmiştir. Belirtilen madde hükmüne göre erteleme süresi bitimi olan 01.07.2020 tarihine kadar kira sözleşmelerindeki hükümler sözleşme serbestisi gereğince uygulanacaktır.
 
 20\. Somut olayda alacaklının 01.07.2007 başlangıç tarihli kira sözleşmesine dayalı ilamsız tahliye takibinde kira sözleşmesindeki artırım şartından kaynaklanan Aralık 2013 ile Temmuz 2014 tarihleri arasındaki kira farklarının tahsilini talep ettiği, ödeme emrinin borçluya tebliği üzerine borçlu vekilinin yasal süresinde verdiği itiraz dilekçesinde kira sözleşmesindeki imzasını açık ve kesin olarak reddetmediği, itiraz dilekçesinde aylık kira bedelinin 1250TL olduğunu ve kira borcunu ödediğini bildirmek suretiyle aylık kira miktarına itiraz ettiği, alacaklının itirazın kaldırılması ve tahliye isteği ile icra mahkemesine başvurduğu, borçlu vekilinin cevap dilekçesinde alacaklı tarafından müvekkiline gönderilen ... 6. Noterliğinin 29.05.2014 tarihli ve 08930 yevmiye nolu kira bedelinin artırımına ilişkin ihtarnamenin "ödenmekte olan aylık kira" bölümünde kira bedelinin 1.250TL+ kira stopajı olarak açık ve net olarak belirtildiğini, bu ihtarname ile kira bedelinin aksine bir sözleşme mevcut olmamakla şifahen oluştuğunu ve aylık kira bedelinin 1.250TL + stopaj şeklinde yürürlükte bulunduğunun ispatlandığını beyan ettiği görülmektedir.
@@ -88,6 +100,8 @@ Yukarıda yapılan açıklama ve sözü edilen kurallarla birlikte somut olay de
 21\. Borçlu itirazında takibe dayanak kira sözleşmesindeki imzasını açık ve kesin olarak reddetmediğinden İİK’nın 269/2. maddesi gereğince akdi kabul etmiş sayılır. Bu durumda 01.07.2007 başlangıç tarihli kira sözleşmesi tarafları bağlar. Kiralanan işyerinin kiracısı tüzel kişi olduğu hâlde 6217 sayılı Kanun’un geçici 2. maddesi uyarınca 01.07.2020 tarihine kadar TBK’nın 344. maddesi uygulanmayacağından ve takip talebinde istenilen kira dönemi erteleme kapsamında kaldığı için sözleşme serbestisi gereğince kira sözleşmesinin 7. maddesinde yazılı “yıllık kira artış oranı %20 olarak arttırılacaktır”şeklindeki artış şartı geçerlidir. O hâlde sözleşmenin icra takibine konu edilen kira döneminde aylık kira parasının sözleşmedeki artırım şartına bağlı olarak belirlenmesi gerekir. …
 
 ## Yargıtay HGK 2013/859 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/77430100)
 
 … Dava yoluyla sona ermede, kiraya verenden kaynaklanan sebepler, TBK'nun 350 ve 351.maddelerinde, konut veya işyeri gereksinimi kiralananın yeniden inşası veya imarı amacıyla esaslı onarımı, yeni malikin konut ya da işyeri gereksinimi olarak sayılmıştır.
 
@@ -103,46 +117,66 @@ Belirtilen nedenlerle Dairemiz Bozma kararı yerindedir. Yerel mahkemenin direnm
 
 ## Yargıtay 3. HD 2019/6421 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/535753500)
+
 Davada dayanılan ve hükme esas alınan 31/03/2009 tarihli ve beş yıl süreli kira sözleşmesi konusunda taraflar arasında uyuşmazlık bulunmamaktadır. Kira sözleşmesinde, taşınmazın, G.S.M. ekipmanları kurulması amacıyla kiralandığı belirtilmiş olup kiralananın musakkaf yapıda olmadığı anlaşılmaktadır. Bu niteliği itibariyle kiralanan Türk Borçlar Kanunu'nun genel hükümlerine tabi olup hakkında Türk Borçlar Kanunu'nun Konut ve Çatılı İşyeri Kiraları hakkındaki hükümleri uygulanamaz. TBK’nun 344. ve devamı maddeleri gereği kira bedelinin tespiti talebinin ancak konut ve çatılı işyeri kiralarından kaynaklanan uyuşmazlıklarda uygulanabileceği, bunun haricinde kalan yerler ile ilgili kira bedelinin tespitinin istenemeyeceği gözetilerek davanın reddine karar verilmesi gerekirken yazılı şekilde kısmen kabulüne karar verilmesi usul ve yasaya aykırı olup bozmayı gerektirmiştir.
 
 ## Yargıtay 3. HD 2019/6309 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/543634300)
 
 Öncelikle belirtmek gerekir ki, kira parası, Türk Borçlar Kanunu'nun 299. maddesinde yer alan, kira akdinin esaslı unsurlarındandır. Yine, kiralanan taşınmazın, niteliği itibarı ile çatılı (musakkaf) bulunması durumunda asıl olan, kira müddetinin sonunda da kira akdinin devam etmesidir. Ancak, kira parasına ilişkin olarak, tarafların ihtilafa düşmeleri halinde sözleşmede doğan bu boşluk, 18/11/1964 tarih 2/4 sayılı Yargıtay İnançları Birleştirme Kararı uyarınca hakim tarafından doldurulur. Türk Borçlar Kanunu Genel Hükümlere ve Ürün Kirasına tabi olan yerlerde ise akit kural olarak sözleşmede öngörülen süre hitamında sona erer ve mecurun kira parası hakkında taraflar arasında anlaşmazlık bulunması durumunda kira akdinin asli unsurlarından olan kira bedeli konusundaki uyuşmazlık nedeniyle artık devam eden bir kira sözleşmesinin varlığından söz etme olanağı yoktur. Somut olayda; Yargıtay 6. Hukuk Dairesinin 22.09.2008 tarihli ve 2008/8024 -2008/10005 esas-karar sayılı ilamı ile dava konusu kira sözleşmesinin 818 Sayılı Borçlar Kanununun 270 (TBK'nun 357.) ve devamı maddelerinde düzenlenen hasılat/ürün kirası hükümlerine tabi olduğu belirlenmiştir.
 Bu durumda ortada devam ettiğinden söz edilebilecek bir kira akdi bulunmadığına göre ürün kirasına tabi olan kiralananlara yönelik kira tespiti ve uyarlama da talep edilemez. Uyuşmazlığa konu olan kiralanan Türk Borçlar Kanunu'nun ürün kirası hükümlerine tabi bir taşınmaz kirası olup konut ve çatılı işyeri kiralarına uygulanan TBK.nun 339. 344. maddesi ve devamı maddeleri hükümlerinden faydalanamaz. Buna göre mahkemece davanın reddine karar verilmesi gerekirken yazılı şekilde davanın kısmen kabulüne karar verildiği bu seferki incelemeden anlaşılmakla bozma ilamının kaldırılarak, hükmün bu nedenlerle bozulmasına karar vermek gerekmiştir.
 
 ## Yargıtay 3. HD 2019/5808 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/524016200)
+
 Somut olayda; taraflar arasında imzalanan 01.05.2011 başlangıç tarihli kira sözleşmesinin 05.05.2014 tarihinde yenilenerek devam ettiği anlaşılmaktadır. Sözleşmede kiralanan şey, çay alım yeri olarak belirtilmiştir. Bu haliyle, dosya kapsamından kiralananın adi kiraya veya çatılı işyeri kirasına tabi olup olmadığı tespit edilememektedir. Uygulanacak yasa hükmünün tespit edilebilmesi için taşınmazın üstün vasfının belirlenmesi gerekir. Mahkemece, mahallinde keşif yapılmak suretiyle taşınmazın hakim unsuru da gözetilerek mevcut vasfı tespit edip, 6098 sayılı Türk Borçlar Kanunu'nun konut ve çatılı işyeri kira sözleşmelerine ya da genel hükümlerine tabi olup olmadığı belirlendikten sonra; uyuşmazlığa konu olan kiralanan Türk Borçlar Kanunu'nun genel hükümlerine tabi bir taşınmaz kirası olduğunun tespiti halinde, konut ve çatılı işyeri kiralarına uygulanan TBK.nun 339. 344. maddesi ve devamı maddeleri hükümlerinden faydalanamayacağı gözetilerek davanın reddine karar verilmesi gerekirken, eksik araştırma ve inceleme ile yazılı şekilde karar verilmesi doğru değildir.
 
 ## Yargıtay 3. HD 2017/16298 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/385868900)
 
 … Türk Borçlar Kanun'unun adi kiraya ilişkin 327.maddesi “Açık veya örtülü biçimde bir süre belirlenmişse, kira sözleşmesi bu sürenin sonunda kendiliğinden sona erer. Taraflar, bu durumda, açık bir anlaşma olmaksızın kira ilişkisini sürdürürlerse, kira sözleşmesi belirsiz süreli sözleşmeye dönüşür.” düzenlemesi, Türk Borçlar Kanun'unun 347.maddesinde ise “Konut ve çatılı işyeri kiralarında kiracı, belirli süreli sözleşmelerin süresinin bitiminden en az onbeş gün önce bildirimde bulunmadıkça, sözleşme aynı koşullarla bir yıl için uzatılmış sayılır. Kiraya veren, sözleşme süresinin bitimine dayanarak sözleşmeyi sona erdiremez.....” düzenlemesi bulunmaktadır. Mahkemece taşınmaz üzerinde keşif yapılıp taşınmazın galip vasfı tespit edilmemiştir. Dosya kapsamından kiralananın adi kiraya veya çatılı işyeri kirasına tabi olup olmadığı tespit edilememektedir. Uygulanacak yasa hükmünün tespit edilebilmesi için taşınmazın üstün vasfının belirlenmesi gerekir.
 Mahkemece, mahallinde keşif yapılmak suretiyle kira sözleşmesine göre kiralananın hakim unsuru da gözetilerek mevcut vasfı tespit edilerek 6098 sayılı Türk Borçlar Kanunu'nun konut ve çatılı işyeri kira sözleşmelerine ya da genel hükümlerine tabi olup olmadığı belirlendikten sonra sonucuna göre karar verilmesi gerekirken, eksik araştırma ve inceleme ile yazılı şekilde davanın kabulüne karar verilmesi doğru değildir.
 
 ## Yargıtay 3. HD 2017/12952 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/371570200)
+
 Davada dayanılan ve hükme esas alınan 15.05.2003 başlangıç tarihli ve beş yıl süreli kira sözleşmesi konusunda taraflar arasında uyuşmazlık bulunmamaktadır. Dava konusu taşınmazın tapuda tarla vasfında olduğu, kullanım şeklinin ise sözleşmede "halı futbol sahası" olarak belirtildiği böylelikle musakkaf yapıda olmadığı anlaşılmaktadır. Bu niteliği itibariyle kiralanan Türk Borçlar Kanunu'nun genel hükümlerine tabi olup hakkında Borçlar Kanunu'nun Konut ve Çatılı İşyeri Kiraları hakkındaki hükümleri uygulanamaz.TBK’nun 344. ve devamı maddeleri gereği kira tespiti talebinin ancak konut ve çatılı işyeri kiralarından kaynaklanan uyuşmazlıklarda uygulanabileceği, bunun haricinde kira tespiti istenemeyeceğinden davanın reddi gerekirken yazılı şekilde davanın kabulüne karar verilmesi doğru değildir.
 
 ## Yargıtay 3. HD 2017/12646 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/369864500) ⚠ Bedesten künyesindeki karar tarihi (25.09.2017) metindeki hüküm tarihiyle (24.09.2017) uyuşmuyor; metin bu künyeye ait olmayabilir.
+
 Davada dayanılan ve hükme esas alınan 01.05.2008 başlangıç tarihli ve bir yıl süreli kira sözleşmesi konusunda taraflar arasında uyuşmazlık bulunmamaktadır. Dava konusu yerin tarla vasfında olduğu ve musakkaf yapıda olmadığı anlaşılmaktadır. Bu niteliği itibariyle kiralanan Türk Borçlar Kanununun genel hükümlerine tabi olup hakkında Borçlar Kanununun Konut ve Çatılı İşyeri Kiraları hakkındaki hükümleri uygulanamaz.TBK’nun 344. ve devamı maddeleri gereği kira tespiti talebinin ancak konut ve çatılı işyeri kiralarından kaynaklanan uyuşmazlıklarda uygulanabileceği, bunun haricinde kira tespiti istenemeyeceğinden davanın bu nedenle reddi gerekirken, yazılı gerekçe ile davanın hukuki yarar yokluğundan reddine karar verilmesi usul ve yasaya aykırı olup bozmayı gerektirir. Ne var ki, yapılan bu yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden kararın düzeltilerek onanması HUMK 438/7.maddesi gereğidir.
 
 ## Yargıtay 6. HD 2016/4650 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/225251400)
 
 kararlaştırılmıştır. Öncelikle belirtmek gerekirse kiralanan ... içerisinde bir bölüm olması nedeniyle çatılı bir iş yeri niteliğindedir. Mahiyeti itibarı ile kiralanan ...,nun Konut ve Çatılı İş Yeri Kiraları hükümlerine tabidir. ...347. maddesine göre konut ve çatılı işyeri kiralarında kiracı belirli süreli sözleşmelerin süresinin bitiminden en az on beş gün önce bildirimde bulunmadıkça sözleşme aynı koşullarla bir yıl için uzatılmış sayılır kiraya veren sözleşme süresinin bitimine dayanarak sözleşmeyi sona erdiremez. Ancak ...,nun 350 ve davamı maddelerinde belirtilen nedenlerle kiralananın tahliyesini isteyebilir. Bu nedenle yasal düzenlemeye aykırı olarak düzenlenmiş olan 6/h maddesi geçersiz olup bu maddeye dayanılarak 09/12/2013 tarihinde kira sözleşmesinin feshedilmesi haksızdır. Sözleşmenin 7/n maddesine göre faydalı ve zorunlu masrafların istenemeyeceği düzenlenmiş ise de kiralanan kiraya verenin haksız feshi nedeniyle erken tahliye edildiğinden kira sözleşmesinin süresine göre tahliye tarihinden sözleşme sonuna kadar olan süre oranında faydalı ve zaruri masrafların imalat tarihi itibarı ile saptanan bedelleri vekaletsiz iş görme hükümlerine göre istenebilir.
 Ancak faydalı ve zaruri masrafların belirlenebilmesi için konusunda uzman bilirkişi marifetiyle keşif yapılarak sonucuna göre karar verilmesi gerekirken bu konuların gözardı edilerek karar verilmiş olması doğru değildir.
 
 ## Yargıtay 6. HD 2016/4175 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/211405900)
+
 Türk Borçlar Kanunu'nun 347. maddesi hükmü uyarınca konut ve çatılı işyeri kiralarında kiracı, belirli süreli sözleşmenin süresinin bitiminden enaz onbeş gün önce bildirimde bulunmadıkça sözleşme aynı koşullarla bir yıl için uzatılmış sayılır. Kiracı Türk Borçlar Kanunu'nun 347. maddesine uygun fesih ihbarını yapmadan kiralanan taşınmazı 21.01.2013 tarihinde tahliye etmiştir. Erken tahliye halinde anılan Kanunu'nun 325. maddesine göre kiracının kira sözleşmesinden doğan borcu kiralananın benzer koşullarda yeniden kiraya verilebileceği makul süre için devam eder. Bununla birlikte kiralayanın bu yerin yeniden kiralanması konusunda gayret göstermesi, böylece zararın artmasını önlemesi için kendisine düşen ödevi yapması gerekir. Aksi halde hakim tarafından alacak miktarı tenkise tabi tutulur. Bu durumda davacının zararı tahliye tarihinden kiralananın aynı koşularla yeniden kiraya verilebileceği tarihe kadar boş kaldığı süreye ilişkin kira parasından ibarettir.
 Ama ne var ki sözleşmenin hususi şartlar bölümünün 7. maddesinde taraflar erken tahliye halinde otuz günlük kira bedelinin tazminat olarak ödeneceğini kabul ettiklerine göre makul kira bedelinin otuz günle sınırlandırıldığının kabulü gerekir. Bu durumda mahkemece yeniden kiraya vermek için gereken makul süre otuz gün kabul edilerek, bu süreye ilişkin kira alacağı hesaplanarak depozito alacağından düşülmek suretiyle karar verilmesi gerekirken eksik inceleme ile yazılı şekilde karar verilmesi doğru değildir.
 
 ## Yargıtay 6. HD 2016/3633 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/210550700)
+
 Taraflar arasında uyuşmazlık konusu olmayan ve hükme esas alınan 31.01.2012 başlangıç tarihli ve beş yıl süreli kira sözleşmesi ile ..... ilçesi, ..... köyü ..... mevkiinde bulunan Devletin hüküm ve tasarrufu altındaki taşınmazın 3.573,58 m²'lik kısmının davalı şirkete kereste atölyesi ve çevre düzenlemesi dekoratif taş imalathanesi olarak kullanılmak amacıyla kiraya verildiği anlaşılmaktadır. Mahallinde yapılan keşif sonucunda alınan ve hükme esas teşkil eden inşaat bilirkişisi raporunda kiralanan arzın 3.573,58 m² yüzölçümünde olup üzerinde bir kısmının çatısı olmayan bir kısmının çatısı olan (27.90 m x13.10 m) ebatında kargir bina bulunduğu,binanın 20 mt uzunluktaki kısmı betonarme kolon , kolon araları tuğla duvar örülü ve lento kirişi ile çevrili olduğunu ,çatının ise çelik konstrüksiyon olarak yapılı bulunduğu, binanın 7,90 mt kısmının ise wc, lavabo, mutfak ve oda olarak hazır olduğu belirtilmiştir.
 Hukukçu bilirkişi tarafından verilen raporda ise dava konusu taşınmazın kereste atölyesi ve çevre düzenlemesi dekoratif taş imalathanesi olarak kullanılmak üzere kiraya verildiği, inşaat bilirkişisinin raporunda belirttiği ve yer teslim tutanağında da adı geçtiği üzere arzın üzerinde kargir bina bulunduğu, bu bina ile ilgili ayrıntılar inşaat bilirkişisinin raporunda belirtilmekle binanın çatılı işyeri olduğu, dolayısıyla davaya konu taşınmazın galip vafının çatılı işyeri olduğu netice ve kanaatine varıldığı bildirilmiştir. …
 
 ## Yargıtay 6. HD 2016/2470 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/215591500)
 
 Davacı dava dilekçesinde, davalı ile aralarında 30.01.2009 düzenleme ve 01.02.2009 başlangıç tarihli 1 yıl süreli kira sözleşmesi imzalandığını, 30.01.2009 tarihinde yapılan ek protokolün 5. maddesi gereği 15 gün önceden yazılı olarak haber vermek kaydıyla kiraya verenin sözleşmeyi fesih hakkı olduğunu, bu maddeye dayanarak düzenlenen 09.01.2013 tarihli ihtar ile sözleşmenin 01.02.2013 tarihinde feshedileceğinin davalıya bildirilmesine rağmen tahliyenin gerçekleşmediğini belirterek kiralananın tahliyesini istemiştir. Davalı, sözleşme hükmünün fesih nedeni olamayacağını belirterek davanın reddini savunmuştur. Mahkemece, kiracının sözleşmede yazılı şartı kabul ettiğini, bu şartın ise sözleşme serbestisi kapsamında değerlendirildiğinde geçerli olacağını belirterek süresinde açılan davanın kabulüne karar verilmiştir.
 
@@ -153,10 +187,14 @@ SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 
 
 ## Yargıtay 6. HD 2016/240 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/159871500)
+
 Öncelikle belirtmek gerekir ki, kira parası, Borçlar Kanunu'nun 248. maddesinde yer alan, (TBK'un 299) kira akdinin esaslı unsurlarındandır. Yine, kiralanan taşınmazın, niteliği itibarı ile çatılı(musakkaf) bulunması durumunda asıl olan, kira müddetinin sonunda da kira akdinin devam etmesidir. Ancak, kira parasına ilişkin olarak, tarafların ihtilafa düşmeleri halinde sözleşmede doğan bu boşluk, 18/11/1964 tarih 2/4 sayılı Yargıtay İnançları Birleştirme Kararı uyarınca hakim tarafından doldurulur. Türk Borçlar Kanunu Genel Hükümlere tabi olan yerlerde ise akit kural olarak sözleşmede öngörülen süre hitamında sona erer ve mecurun kira parası hakkında taraflar arasında anlaşmazlık bulunması durumunda kira akdinin asli unsurlarından olan kira bedeli konusundaki uyuşmazlık nedeniyle artık devam eden bir kira sözleşmesinin varlığından söz etme olanağı yoktur. Ortada devam ettiğinden söz edilebilecek bir kira akdi bulunmadığına göre musakkaf olmayan kiralananlara yönelik kira tespiti de talep edilemez.
 Uyuşmazlığa konu olan kiralanan Borçlar Kanunu'nun genel hükümlerine tabi bir taşınmaz kirası olup konut ve çatılı işyeri kiralarına uygulanan TBK.'un 339., 344. maddesi ve devamı maddeleri hükümlerinden faydalanamaz. Buna göre mahkemece davanın reddine karar verilmesi gerekirken yazılı şekilde davanın kısmen kabulüne karar verilmesi doğru değildir.
 
 ## Yargıtay 6. HD 2015/11384 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/149373200)
 
 … isteyebilirler. Ecrimisil olarak alınması gereken paranın “kira parası” adı altında alınmış veya ödenmiş olması, taraflar arasındaki kira sözleşmesinin yenilendiği anlamına gelmez. Hazine, Vakıflar Genel Müdürlüğü İl Özel İdareleri ve Belediyeler dışındaki diğer kamu kurum ve kuruluşları, taşınmazlarını 2886 Sayılı Yasa uyarınca kiraya vermiş olsalar bile bu kanunun 75. Maddesine dayanarak süre bitimi sebebiyle idareye yada mahkemeye başvurmak suretiyle kiralananın tahliyesini sağlayamazlar. Hazine, Vakıflar Genel Müdürlüğü İl Özel İdareleri ve Belediyeler dışındaki diğer kamu kuruluşlarına ait kiralanan taşınmaz TBK. nun 339/1 maddesinde düzenlenen konut ve çatılı işyeri kirası hükümlerine tabi bir yer ise TBK.nun 339/2 maddesi hükmüne göre, kiraya verme 2886 Sayılı Devlet İhale Kanununa tabi olsa da bu taşınmazlar hakkında TBK. nun konut ve çatılı işyeri kirasına ilişkin hükümleri uygulanır. Sözleşme süre sonunda TBK. nun 347. Maddesi uyarınca kiracı tarafından feshedilmedikçe aynı şartlarla bir yıl uzatılmış sayılacağından TBK. nun konut ve çatılı işyeri kirası hükümlerinde yer alan tahliye nedenlerine dayanılarak tahliyeleri sağlanabilir.
 Kiralanan konut ve çatılı işyeri kirası hükümlerine tabi olup da sözleşme süresiz yapılmış ise, bu durumda TBK. nun 328.329 maddelerindeki feshi ihbar sürelerine uyularak yine konut ve çatılı iş yeri kirası hükümlerinde yer alan tahliye sebeplerine dayanılmak koşuluyla tahliyeleri sağlanabilir.
@@ -165,9 +203,13 @@ Olayımıza gelince; Kiralananın davalı Ç.. R.. tarafından2886 sayılı yasa
 
 ## Yargıtay 6. HD 2015/5644 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/131151000)
+
 … Kira parası, Türk Borçlar Kanunu'nun 299. maddesinde yer alan, kira akdinin esaslı unsurlarındandır. Yine, kiralanan taşınmazın, niteliği itibarı ile TBK.nun 339. ve devamı maddelerinde düzenlenen konut ve çatılı iş yeri kiralarının uygulama alanı içinde bulunması durumunda asıl olan, kira müddetinin sonunda da kira akdinin devam etmesidir. Nitekim bu konuda TBK'nun 347. maddesinde '' Konut ve çatılı işyeri kiralarında kiracı, belirli süreli sözleşmelerin süresinin bitiminden en az onbeş gün önce bildirimde bulunmadıkça, sözleşme aynı koşullarla bir yıl için uzatılmış sayılır. Kiraya veren, sözleşme süresinin bitimine dayanarak sözleşmeyi sona erdiremez '' düzenlemesi bulunmaktadır. Ancak uzayan dönemde tarafların kira parasına ilişkin olarak ihtilafa düşmeleri halinde sözleşmede doğan bu boşluk, TBK.nun 344. ve 345. maddeleri uyarınca hâkim tarafından doldurulur. Taraflar arasında, kira sözleşmesinin devam ettiği anlaşıldığından aralarındaki yazışmalar TBK'nun 1. ve devamı maddelerindeki sözleşmenin kurulmasına ilişkin hükümlere göre yorumlanıp değerlendirilemez.
 Yukarıda belirtildiği üzere konut ve çatılı iş yerlerine ilişkin kira sözleşmeleriyle ilgili özel düzenlemeler mevcut olup taraflar arasındaki yazışmalar kira bedelinde anlaşamadıklarını göstermektedir. Davacının, davalının ödediği kira bedelini alması veya sessiz kalması, bedeli kabul ettiği anlamına gelmez, sözleşmede artış şartı bulunduğundan davacı kiraya veren TBK.nun 345/3 maddesi gereği yeni dönemin sonuna kadar istediği zaman bedel tespiti davası açabilir. Kaldı ki davacının 11.12.2013 tarihli ilk teklifine, ikinci teklif götürülene kadar davalı yanca verilmiş bir cevap da bulunmadığı gibi yazılı veya sözlü anlaşma olduğunu ya da davacının bedeli kabul ettiğini gösteren bir delil de dosya içerisinde bulunmamaktadır. Bundan ayrı devam eden kira sözleşmelerinde dahi şartları bulunduğu takdirde uyarlama davaları yoluyla hakimin sözleşmeye müdahalesinin talep edilmesi her zaman mümkündür. Bu nedenlerle davalının kabul edip ödemeye başladığı miktardan az olmamak üzere hak ve nesafet ilkelerine göre 01.02.2014 tarihinden itibaren uygun bir kira bedelinin tespitine karar vermek gerekirken yazılı şekilde davanın reddine karar verilmesi doğru değildir. …
 
 ## Yargıtay 6. HD 2015/5142 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/149453600)
 
 Davada dayanılan ve taraflar arasında düzenlenen 01.10.2008 başlangıç tarihli on yıl süreli kira sözleşmesi ile arsa nitelikli kiralananın imalathane olarak kullanılacağı anlaşılmaktadır. Uyuşmazlık konusu olaya uygulanacak yasa hükümlerinin tespiti açısından öncelikle kiralananın vasfının (çatılı- çatısız) belirlenmesi gerekir. Dosya kapsamından kiralananın baskın vasfı net olarak anlaşılamamaktadır. Her ne kadar karar gerekçesinde taraflar arasındaki kira sözleşmesi boş arsa vasıflı taşınmaz için düzenlenmiş olsa da, taşınmazın üzerinde aradaki anlaşma uyarınca çatılı işyeri inşa edildiği, mecurun çatılı işyeri

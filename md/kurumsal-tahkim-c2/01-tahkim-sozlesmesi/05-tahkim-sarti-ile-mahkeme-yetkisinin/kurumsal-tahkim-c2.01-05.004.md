@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 4. HD 2023/6101 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1006032200)
+
 Davacı vekili dava dilekçesinde; 02.03.2017 tarihinde davacının sevk ve idaresindeki araç ile davalı nezdinde Zorunlu Mali Sorumluluk Sigortası (...) Poliçesi olan aracın karıştığı çift taraflı trafik kazasında davacının yaralanarak malul kaldığını belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik 5.000,00 TL geçici ve sürekli iş göremezlik tazminatının temerrüt tarihinden itibaren işleyecek avans faiziyle birlikte davalıdan tahsilini talep etmiş; ıslah dilekçesi ile talebini 112.046,40 TL'ye yükseltmiştir.
 
 …
@@ -39,6 +41,8 @@ yetkili ve görevli mahkemece halline, yargılama giderlerinin ait olduğu mahke
 Değerlendirme bölümünün (2) numaralı bendinde açıklanan sebeplerle davacı vekilinin temyiz itirazının kabulü ile 02.01.2023 tarihli KIT/2022-2281 sayılı ... kararının 6.1. bendinin hükümden tamamen çıkarılarak yerine "Başvuranın sigorta tahkim yargılaması ile ilgili talebinin esası hakkında karar verilmesine yer olmadığına" bendinin yazılmasına ve kararın bu şekliyle DÜZELTİLEREK ONANMASINA;
 
 ## Yargıtay 11. HD 2023/4104 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/966149500)
 
 İlk Derece Mahkemesince bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın kabulüne karar verilmiştir.
 
@@ -62,6 +66,8 @@ Mahkeme kararının BOZULMASINA …
 
 ## Yargıtay 3. HD 2023/3131 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1005733700)
+
 Davacı vekili, müvekkilinin davalının vekili sıfatıyla trafik kazasından kaynaklanan tazminat davasını takip ettiğini, görevini özenle yerine getirmesine rağmen haksız olarak azledildiğini, vekalet ücreti ve yargılama giderlerinin tahsili için Türkiye Barolar Birliği (...) Tahkim Merkezi'ne başvurduğunu, Hakem kararı ile davalının gerek dava dilekçesinde gerek delil çizelgesinde tahkim anlaşmasına ilişkin bir belge sunmadığı, …
 
 …
@@ -82,6 +88,8 @@ Bu durumda tarafların tahkim şartının uygulanmasından vazgeçmiş olmaları
 
 ## Yargıtay 11. HD 2023/1586 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/936333000)
+
 Davacı vekili dava dilekçesinde; taraflar arasındaki sözleşmenin davalı tarafından haksız feshedildiğini ileri sürerek zararının tazminini istemiştir.
 
 …
@@ -98,11 +106,15 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 i
 
 ## Yargıtay 5. HD 2022/14009 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/829267500)
+
 İzmir Bölge Adliye Mahkemesi 17.
 Hukuk Dairesince (ilk derece mahkemesi sıfatıyla) ise, HMK'daki son düzenlemeler ile tahkim yargılamasında, mahkeme tarafından yapılacağı belirtilen işlerde görevli ve yetkili mahkemenin, konusuna göre tahkim yeri asliye hukuk veya asliye ticaret mahkemesi olduğu, tahkim yeri belirlenmemiş ise görevli mahkemenin, konusuna göre asliye hukuk veya asliye ticaret mahkemesi, yetkili mahkemenin ise davalının Türkiye’deki yerleşim yeri, oturduğu yer veya işyeri mahkemesi olduğu, hakem kararına karşı yalnızca iptal davası açılabileceği, iptal davasının, tahkim yeri bölge adliye mahkemesinde açılacağı, öncelikle ve ivedilikle görüleceğinin belirtildiği, bu düzenlemelerin mahkemelerin görevine ilişkin olduğu, görev düzenlemesi yapılan 7101 sayılı Kanun’da görev kuralına ilişkin yapılan değişikliklerin eldeki davalara uygulanıp uygulanmayacağı konusunda bir hükme yer verilmediği, usul kuralları ve bu kapsamda yer alan görev kuralları kamu düzenine ilişkin olup, aksine düzenleme yoksa derhal uygulanacağı, derhal uygulama demek usul kurallarının yürürlüğe girdiği tarihten itibaren ki dava ve olaylara uygulanması demek olduğu, usul kurallarının aksine hüküm yoksa geriye yürümeyeceği, buna göre
 davanın açıldığı 21/12/2015 tarihi itibarıyla asliye ticaret mahkemelerinin görevli olduğu gerekçesiyle görevsizlik kararı vererek, görevli yargı yerinin belirlenmesi dosya Dairemize gönderilmiştir.
 
 ## Yargıtay 4. HD 2022/9790 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/825598100)
 
 Davacı vekili Sigorta Tahkim Komisyonuna başvurusunda; 03/09/2012 tarihinde, ... (Trafik) Sigorta poliçesi bulunmayan tescilsiz motosiklet sürücüsünün, pat-pat diye tabir edilen tarım aracına çarpması sonucu, motosiklette yolcu olarak bulunan müvekkili ...'nun yaralanarak malul kaldığını belirterek, fazlaya ilişkin hakları saklı kalmak üzere 16.000,00 TL maluliyet tazminatının, temerrüt tarihinden itibaren hesaplanacak avans faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
 
@@ -116,6 +128,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle Yargıtay 17. Huku
 
 ## Yargıtay 4. HD 2022/9692 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/798858200)
+
 Davalı vekili, başvurunun reddini savunmuştur.
 
 …
@@ -128,6 +142,8 @@ Dosyadaki yazılara, kararın dayandığı delillerle gerektirici sebeplere, del
 
 ## Yargıtay 4. HD 2022/7298 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/799093300)
+
 Davacı vekili, müvekkilinin yolcu olarak bulunduğu kaza tarihinde ... sigortası olmayan, telcilsiz ve plakasız motosiklet ile başka bir aracın karıştığı çift taraflı trafik kazasında müvekkilinin yaralanarak malul kaldığını belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik 50,00 TL sürekli işgöremezlik tazminatının temerrüt tarihinden itibaren işleyecek faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiş, ıslah dilekçesi ile talebini 70.609,40 TL’ye yükseltmiştir.
 
 Davalı vekili, talebin reddini savunmuştur.
@@ -138,6 +154,8 @@ sonuçlandırılmasının mümkün olmadığı, uyuşmazlığın görevli ve yet
 Dosya içerisindeki bilgi ve belgelere, kararın gerekçesinde, dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan kararın ONANMASINA ve aşağıda dökümü yazılı 36 …
 
 ## Yargıtay 11. HD 2022/3672 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/790336600)
 
 Davacı vekili, müvekkili şirket ile ilgili davalı borçlu Cosco Shıppıng Co. Ltd. arasında Deniz Nakliye Anlaşması imzalandığını ve imzalanan sözleşme kapsamında müvekkili şirkete ait yüklerin belirlenen varış yerlerine teslimi konusunda anlaşmaya varıldığını, Limak İskenderun Ulus.
 
@@ -157,6 +175,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz isteminin kab
 
 ## Yargıtay 4. HD 2022/2827 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/748131100)
+
 Davacı vekili, davalı kuruluşa sigortalı sürücü ... idaresindeki ... plakalı aracın 26/05/2012 tarihinde tek taraflı kaza yapması sonucunda araçta yolcu olarak bulunan ...'ın öldüğü, bu nedenle davacıların oğullarının desteğinden yoksun kaldıklarını, şirkete yapılan başvuruya olumlu sonuç alınamadığından PMF tablosu ile asgari ücrete göre yapılacak hesap ile davalı Şirketten şimdilik 2.500'er TL olmak üzere toplam 5.000 TL destekten yoksun kalma tazminatının, temerrüt tarihinden itibaren işleyecek avans faizi ile birlikte tahsiline karar verilmesini talep etmiş, ıslah dilekçesiyle talebini ... için 45.315,33 TL, ... için 37.033,18 TL olmak üzere toplam 82.348,51 TL’ye artırmıştır.
 
 Davalı vekili, davanın reddi gerektiğini savunmuştur.
@@ -168,6 +188,8 @@ Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyetince, somut olayda davacılar .
 SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, davalı vekilinin temyiz dilekçesinin, davacı ... lehine hükmedilen maddi tazminat hükmünün kesin olması nedeni ile reddine, (2) numaralı bentte açıklanan nedenlerle davalı vekilinin sair temyiz itirazlarının reddine, (3) numaralı bentte açıklanan nedenlerle davalı vekilinin davacı ... yönelik temyiz itirazlarının kabulü ile İtiraz Hakem Heyeti kararının BOZULMASINA …
 
 ## Yargıtay 4. HD 2022/1533 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/797573900)
 
 Davacı vekili, davalı ...Ş. tarafından tanzim edilen 33761723 sayılı poliçe ile sorumluluğu temin edilen ... plaka sayılı araçta 11.07.2013 tarihinde meydana gelen kaza neticesinde yolcu konumundaki başvurucuda oluştuğu iddia edilen kalıcı iş gücü kaybı nedeniyle fazlaya ilişkin haklar saklı kalmak üzere 45.000,00TL tazminatın, temerrüt tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tazmin edilmesi talebinde bulunulmuş, başvuran vekili, miktar arttırım dilekçesi ile sürekli iş göremezlik tazminatı yönünden taleplerini 82.173,87TL’ye yükseltmiştir.
 
@@ -183,6 +205,8 @@ SONUÇ: Yukarıda (2) nolu bentlerde açıklanan nedenlerle davalı vekilinin te
 
 ## Yargıtay 4. HD 2021/8164 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/900917500)
+
 Davacı vekili; 20/09/2014 tarihinde plakası tespit edilemeyen bir aracın yaya konumunda olan müvekkiline çarpması sonucu müvekkilinin yaralandığını ve malul kaldığını belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik 41.000,00 TL'nin temerrüt tarihinden itibaren yasal faizi ile davalıdan tahsiline karar verilmesini talep etmiş, dava değerini 146.766,71 TL'ye yükseltmiştir.
 
 …
@@ -195,6 +219,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarını
 
 ## Yargıtay 4. HD 2021/5167 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/706408900)
+
 Davacı vekili, davalı ... nezdinde tüm ev sigorta poliçesi ile sigortalı olan davacının evinde hırsızlık olması nedeniyle davalıya müracat edildiğini, ancak talebin poliçe kapsamında olmadığı gerekçesiyle reddedildiğini ve belirsiz alacak davası açtıklarını belirterek şimdilik 100,00 TL maddi tazminatın 28.08.2018 tarihinden itibaren işleyecek avans faiziyle davalıdan tahsilini talep etmiştir.
 
 Davalı vekili davanın reddini savunmuştur.
@@ -205,6 +231,8 @@ Dosya içerisindeki bilgi ve belgelere, kararın gerekçesinde, dayanılan delil
 
 ## Yargıtay 12. HD 2021/4586 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/664774600)
+
 Alacaklı Türkmenistan Cumhuriyeti’ni temsilen Türkmenistan ... Bakanlığı tarafından borçlu şirket hakkında, Devletler ve Diğer Devletlerin Vatandaşları Arasındaki Yatırım Uyuşmazlıklarının Çözümlenmesi Hakkında Sözleşme kapsamında kurulan Uluslararası Yatırım İhtilaflarının Çözüm Merkezi (ICSID) tarafından verilen 08.3.2016 tarih ve ARB/10/24 dava numaralı hakem kararına dayalı olarak başlatılan ilamlı icra takibine karşı, borçlu şirketin icra mahkemesine başvurusunda; sair şikayetlerinin yanı sıra, takip konusu hakem kararının Türkiye’de yetkili mahkeme yada mercilerce incelenmeden (onaylamadan) doğrudan icra takibine konu edilemeyeceğini ileri sürerek takibin iptalini talep ettiği, İlk Derece Mahkemesi’nce şikayetin reddine karar verildiği; kararın borçlu yanca istinaf edilmesi üzerine, Bölge Adliye Mahkemesi’nce borçlunun istinaf isteminin esastan reddine hükmedildiği, kararın borçlu tarafından temyiz edildiği görülmektedir.
 
 …
@@ -213,11 +241,15 @@ SONUÇ : Borçlunun temyiz itirazlarının kısmen kabulü ile, yukarıda yazıl
 
 ## Yargıtay 5. HD 2021/1066 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/634373100)
+
 …
 
 ... Bölge Adliye Mahkemesi 13. Hukuk Dairesi Başkanlığınca (ilk derece mahkemesi sıfatıyla) 6100 sayılı HMK.nun 410/1. maddesinde " tahkim yargılamasında, mahkeme tarafından yapılacağı belirtilen işlerde görevli ve yetkili mahkeme tahkim yeri bölge adliye mahkemesidir" şeklinde belirleme bulunmaktadır. 18.6.2014 tarihinde kabul edilen 6545 Sayılı Kanunun 45. Maddesi ile 5235 Sayılı adli Yargı İlk Derece Mahkemeleri İle Bölge Adliye Mahkemelerinin Kuruluş, Görev Ve Yetkileri Hakkında Kanun'un 5. Maddesinin 2. Fıkrası yeniden düzenlenmiş ve bölge adliye mahkemelerinin tahkimde ilk derece mahkemesi olarak görev yapmasına son verilmiştir. 6545 sayılı yasanın 45. Maddesi ile 5235 sayılı yasanın 5/2. Maddesinde yapılan değişiklik sonucu tahkimde görevli mahkeme olarak Ticaret Mahkemeleri belirlenmiş olduğu gerekçesiyle görevsizlik kararı verilmiştir.
 
 ## Yargıtay 17. HD 2020/6450 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/613588800)
 
 Sigorta İtiraz Hakem Heyeti tarafından bozma ilamına uyularak yapılan yargılamada; tahkikat işlemleri süresinde tamamlanmamış olması ek süreye taraflarca muvafakat edilmemesi ve yeni heyet atamaları nedeniyle tahkim yargılaması süresinde ikmal edilemediği gerekçesiyle Uyuşmazlık Hakem Heyeti tarafından verilen 16.06.2015 tarih 2015/5181 K. sayılı karara vaki itiraz hakkında esastan bir karar verilmesine yer olmadığına, tahkim yargılamasının sona erdirilmesine, uyuşmazlığın yetkili mahkemece halline karar verilmiş; hüküm, davacılar vekili tarafından temyiz edilmiştir.
 
@@ -225,9 +257,13 @@ Dosya içerisindeki bilgi ve belgelere, kararın gerekçesinde, dayanılan yasa 
 
 ## Yargıtay 17. HD 2019/8670 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/553309900)
+
 Bütün bu düzenlemeler birlikte değerlendirildiğinde HMK'nun 439/1. maddesi gereği, hakem heyeti kararlarına karşı yalnız iptal davası açılabileceği anlaşılmaktadır. HMK'nın 439. maddesinin 6. fıkrasında iptal davasına karşı temyiz yolunun açık olduğu belirtilmiştir. Ancak bu düzenleme HMK'nun 410. maddesi gereği tahkim yargılamasında, mahkeme tarafından yapılacağı belirtilen işlerde görevli ve yetkili mahkeme tahkim yeri bölge adliye mahkemesine uygun olarak yapılmış bir düzenlemedir.
 
 ## Yargıtay 15. HD 2019/950 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/487198500)
 
 Davacılar vekili, müvekkili davacılar ile yüklenici davalı şirket arasında 19.04.2011 tarih ve ... yevmiye numaralı “Düzenleme Şeklinde Gayrimenkul Satış Vaadi ve Kat Karşılığı İnşaat Sözleşmesi” imzalandığını, davacıların büyük hissedarları olduğu arsa üzerine teknik şartnameye uygun şekilde anahtar teslim iş merkezinin yapılmasının üstlenildiğini, tesliminin ruhsattan itibaren 24 ay olarak kararlaştırıldığını, ruhsatın ise, sözleşmeden itibaren 4 ay içinde yüklenici tarafından alınacağının kararlaştırılmasına rağmen 30.09.2011 tarihinde ruhsatın alınmasına karşın, 24 aylık süre sonu olan 30.09.2013 tarihine kadar anahtar teslimini gerçekleşmediğini, kira kaybının söz konusu olduğunu, davalı aleyhine her bir davacı için şimdilik 1.000.000,00 TL olmak üzere 2.000.000,00 TL için iflas yolu ile takibe başlanıldığını, borçlunun takibe itiraz ettiğini ileri sürerek davalının itirazının kaldırılması ile iflas talebinin ilanına, takip borçlusunun borç ve fer’ilerini süresinde ödemediği taktirde, iflasın açılmasına karar verilmesini talep ve dava etmiştir.
 
@@ -243,11 +279,15 @@ SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarını
 
 ## Yargıtay 13. HD 2018/10194 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/454667700)
+
 Sözü edilen bu düzenlemeler mahkemelerin görevine ilişkindir. 7101 sayılı Kanun ile HMK'nun anılan maddelerinde yapılan göreve ilişkin değişikliklerin eldeki davalara uygulanıp uygulanmayacağı konusunda bir hükme yer verilmemiştir. Usul kuralları ve bu kapsamda yer alan görev kuralları kamu düzenine ilişkin olup, aksine düzenleme yoksa derhal uygulanacağından, yapılan görev kuralı değişikliklerinin eldeki davaya da uygulanması gerekir. Sonuç olarak hakem kurulu kararının iptaline ilişkin eldeki davada görevli ve yetkili mahkeme Bölge Adliye Mahkemesi ilgili hukuk dairesi olup, kararının bozulması gerekmiştir.
 
 Sonuç: Açıklanan nedenlerle ... Bölge Adliye Mahkemesi 3.Hukuk Dairesi'nin (İlk Derece) 17.07.2017 tarihli 2017/1 sayılı kararının BOZULMASINA …
 
 ## Yargıtay 20. HD 2018/8054 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/466416800)
 
 …
 

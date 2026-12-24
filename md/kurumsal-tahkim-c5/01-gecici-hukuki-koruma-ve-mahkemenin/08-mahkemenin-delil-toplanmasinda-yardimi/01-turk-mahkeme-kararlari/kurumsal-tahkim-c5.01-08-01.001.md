@@ -26,6 +26,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 4. HD 2025/5044 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1158582500)
+
 Davacı vekili dava dilekçesinde; 13.01.2022 tarihinde gerçekleşen maddi hasarlı kaza neticesinde davacıya ait araçta hasar meydana geldiğini beyan ederek 25.000,00 TL hasar bedelinin yasal faiziyle birlikte davalı ... kuruluşundan tazminini talep etmiş, talebini 861.233,00 TL olarak ıslah etmiştir.
 
 …
@@ -42,6 +44,8 @@ Değerlendirme bölümünün (2) numaralı bendinde açıklanan nedenlerle, dava
 
 ## Yargıtay 6. HD 2025/2056 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1157171000)
+
 Talep eden yüklenici vekili talep dilekçesinde özetle; taraflar arasındaki 01.11.2012 tarihli sözleşme uyarınca iş sahibine 10.000.000,00 TL'lik teminat verildiğini, açılan hakem heyeti davasında, söz konusu teminatın nakde çevrilmesinin önlenmesi için hakem heyetinden ihtiyati tedbir kararı talebinde bulunulduğunu ve hakem heyetinin 24.10.2014 tarihli ara kararı gereğince bu teminat mektubunu nakde çevrilmesinin önlenmesi için 10.000.000,00 TL'lik kesin ve süresiz teminat mektubu sunulduğunu, bu mektubun ilk hakem dosyasına sunulu olduğunu ve ilk hakem heyeti kararının Ankara Bölge Adliye Mahkemesi 27. Hukuk Dairesi'nce kısmen iptal edildiğini, bu kararın uygulanabilmesi ve alacak kalemlerinin belirlenebilmesi için ikinci kez hakem heyetine başvurulduğunu ve ikinci hakem heyeti kararının iptali konusunda da Ankara Bölge Adliye Mahkemesi 31. Hukuk Dairesi'nde dava açıldığını, asıl ve birleşen davaların reddedildiğini ve bu kararın da kanun yollarından geçerek kesinleştiğini belirterek ilk hakem heyeti dosyasına sunulan 10.000.000,00 TL'lik teminat mektubunun taraflarına iadesine karar verilmesini talep etmiştir.
 
 …
@@ -56,6 +60,8 @@ HMK’nın 414/1 inci maddesinde, tahkim yargılaması sırasında hakem ve hake
 Söz konusu açıklamaya göre somut uyuşmazlığı değerlendirdiğimizde; ihtiyati tedbir kararı kapsamında hakem heyetince alınan teminat mektubunun iadesi bölge adliye mahkemesinden istenmiş ise de, bu talep iptal davası mahiyetinde değildir. Yine HMK’nın 411 inci maddesinde az yukarıda belirtildiği üzere hakime başvurulacak ve hakimin müdahalesini gerektiren haller tek tek sayılmış olup, Kanun'un 444. maddesinde de, bu kısımda düzenlenen konularda, aksine hüküm bulunmadıkça bu Kanun'un diğer hükümlerinin uygulanmayacağı da düzenlendiğinden, ihtiyati tedbir kararı Kanun'un 414/3 üncü maddesi uyarınca mahkemeden de istenmeyip, hakemden talep edildiğinden tedbir kararına dayanak olan teminat mektubunun iadesi isteminin de ancak hakemden talep edilmesi gerekir.
 
 ## Yargıtay 11. HD 2025/620 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1148058300)
 
 Davacılar vekili dava dilekçesinde; müvekkilleri ile davalı arasında 17.03.2010 tarihinde ... Petrol Ticaret ve Nakliyat A.Ş.'nin hisselerinin tamamının davalıya devredilmesine ilişkin Hisse Alım Satım Sözleşmesi imzalandığını, ... A.Ş.'nin gaz markasının ... olduğunu, bu sözleşme çerçevesinde müvekkillerinin, ...
 
@@ -83,6 +89,8 @@ Davalı ise, davacı iddiaların somut vakıalara dayanmadığını, hakem karar
 
 ## Yargıtay 4. HD 2024/10021 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1112676100)
+
 Davacı vekili dava dilekçesinde; davalı ...'ye kasko sigortası ile sigortalı müvekkiline ait aracın 26.02.2021 tarihinde maddi hasarlı trafik kazasına karıştığını, müvekkiline ait aracın %100 kusurlu olduğunu, yapılan yazılı başvuruya rağmen sigorta şirketince herhangi bir ödeme yapılmadığını beyanla fazlaya ilişkin hakları saklı kalmak kaydıyla araçta meydana gelen hasar onarım bedeli nedeniyle şimdilik 5.100,00 TL ve 1.226,13 TL ekspertiz ücretinin sigorta şirketinin temerrüde düşürüldüğü tarihten itibaren işleyecek yasal faiziyle birlikte sigorta şirketinden tahsilini talep etmiş, ıslah dilekçesiyle talebini 58.325,97 TL'ye yükseltmiştir.
 
 …
@@ -100,6 +108,8 @@ Değerlendirme bölümünün (2) numaralı bendinde açıklanan sebeplerle daval
 
 ## Yargıtay 4. HD 2024/9818 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1119197900)
+
 Davacı vekili dava dilekçesinde; 11.10.2020 tarihinde davalıya trafik sigorta poliçesi ile sigortalı aracın karıştığı tek taraflı trafik kazası sonucunda sigortalı araçta yolcu olan davacının yaralandığını belirterek belirsiz alacak olarak 3.700,00 TL sürekli iş göremezlik, 1.300,00 TL rapor ve muayene ücreti olmak üzere toplam 5.000,00 TL maddi tazminatın temerrüt tarihinden itibaren işleyecek avans faiziyle birlikte tahsilini talep etmiş; 09.06.2022 tarihli dilekçesi ile sürekli iş göremezlik tazminatı talebini 60.574,64 TL'ye yükseltmiştir.
 
 …
@@ -115,6 +125,8 @@ Davalı vekili cevap dilekçesinde; dava şartının yerine getirilmediğini, te
 Değerlendirme bölümünün (2) numaralı bendinde açıklanan sebeplerle davalı vekilinin temyiz itirazının kabulü ile Uyuşmazlık Hakem Heyeti kararının 1 numaralı bendinde yer alan “1.000,00 TL rapor ücreti ve 300,00 TL muayene ücreti” ibaresinin bu bentten çıkarılmasına, 2. bendinde yer alan "bilirkişi ücreti" ibaresinden sonra gelmek üzere "1.000,00 TL rapor ücreti ve 300,00 TL muayene ücreti" ibaresinin eklenmesine, " 1.553,11 TL" ibaresinin çıkartılarak yerine "2.853,11 TL" ibaresinin yazılmasına ve kararın bu şekliyle DÜZELTİLEREK ONANMASINA;
 
 ## Yargıtay 4. HD 2024/7610 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1111620500)
 
 Davacı vekili dava dilekçesinde; 25.02.2020 tarihinde davalıya kasko sigorta poliçesi ile sigortalı davacıya ait aracın karıştığı tek taraflı trafik kazası sonucunda aracın hasarlandığını, kaza tarihi itibari ile araç rayicinin ekspertiz tarafından 280.000,00 TL olarak tespit edildiğini, davalı ... şirketinin pert total işlemi yapılması gerektiğini bildirerek 200.000,00 TL ödediğini, ancak yapılan ödemenin eksik olduğunu belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla 80.000,00 TL bakiye hasar pert bedeli ve 590,00 TL ekspertiz ücretinin temerrüt tarihinden itibaren işleyecek avans faiziyle birlikte tahsilini talep etmiş; hasar bedeline ilişkin tazminat talebini 125.000,00 TL'ye yükseltmiştir.
 
@@ -132,6 +144,8 @@ Değerlendirme bölümünün (2) numaralı bendinde açıklanan sebeplerle daval
 
 ## Yargıtay 4. HD 2024/6952 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1109675100)
+
 Davacı vekili dava dilekçesinde; davacı şirkete ait araç ile davalı ... nezdinde Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigorta (ZMSS) poliçesi ile teminat altına alınan araç arasında meydana gelen 31.07.2021 tarihli trafik kazası neticesinde davacıya ait araçta hasar meydana geldiğini ileri sürerek fazlaya ilişkin haklar saklı kalmak kaydıyla şimdilik 42.000,00 TL hasar bedeli ile 1.044,60 TL hasar tespit masrafının temerrüt tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -147,6 +161,8 @@ Uyuşmazlık Hakem Heyetinin yukarıda tarih ve sayısı belirtilen kararıyla; 
 Davalı vekilinin tüm temyiz itirazlarının reddi ile temyiz olunan İtiraz Hakem Heyeti kararının ONANMASINA …
 
 ## Yargıtay 4. HD 2024/930 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1106064600)
 
 Davalı vekili cevap dilekçesinde; dosyaya sunulan maluliyet raporunun mevzuata uygun olmadığını, tazminat hesabının TRH 2010 Yaşam Tablosu ve %1,8 teknik faiz kullanılarak yapılması gerektiğini, geçici iş göremezlik ve geçici bakıcı gideri talebinden sigorta şirketinin sorumlu olmadığını, vekalet ücretinin 1/5 olarak verilmesi gerektiğini belirterek davanın reddini savunmuştur.
 
@@ -164,6 +180,8 @@ Hukuk Dairesinin 10.02.2022 gün ve 2021/8252 Esas ve 2022/2175 Karar sayılı b
 Değerlendirme bölümünün (1) numaralı bendinde açıklanan sebeplerle temyiz olunan İtiraz Hakem Heyeti kararının BOZULMASINA …
 
 ## Yargıtay 6. HD 2024/387 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1007238700)
 
 İptal davasında davalı vekili, itiraza konu Hakem Kurulu Kararının hukuka uygun olduğunu, verilen ihtiyati tedbirin konusunun, tahkime başvuru talepleri ile ilgili olduğunu, zira hakem ve tahkime başvurularının bir yönünün 4735 sayılı Yasanın Geçici 6.maddesi düzenlemesinin uygulanmasına ilişkin olduğunu, verilen ihtiyati tedbir kararının sözleşme makamının yasaklama yaptırımının uygulanmasına ilişkin bildirimde bulunmasını yargılama sürecinde durdurmakla sınırlı olduğunu, idarenin, dava safahatında tedbir talebi ve benzeri konulara ilişkin beyanlarını tahkim dosyasına defaatle sunduğunu, yasaklama yaptırımına ilişkin sözleşme makamının ilgili Bakanlığa bildirimde bulunmasından sonra verilecek tedbir kararının işlevsiz kalacağı hususu gözetildiğinde, ayrıca beyan alınmasının geçici hukuki koruma müessesesini işlevsiz hale getireceğini, ayrıca İdarenin tedbir kararına karşı da itiraz hakkını kullandığını ve itirazının reddine karar verildiğini, diğer taraftan sözleşme makamından sadır olacak ... ve işlemler yönüyle 2577 sayılı İdari Yargılama Usulü Kanunu 2.maddesi uyarınca idari yargının tahkim yolu öngörülen imtiyaz şartlaşma ve sözleşmelerinden doğan uyuşmazlıklarda görevli
 olmadığını, bu nedenle somut ihtilaf konusunda da tahkim mahkemesinin görevli olduğunu belirterek; davanın reddini savunmuştur.
@@ -184,6 +202,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanunun 370 nci 
 
 ## Yargıtay 4. HD 2024/279 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1104860000)
+
 Davacı vekili dava dilekçesinde; davalı ... nezdinde 16.08.2019/16.08.2020 vadeli Endüstriyel Paket Sigorta Poliçesi ile sigorta teminatı altına alınmış olan davacı Onlar Dersanecilik Özel Eğitim Öğretim Kurumları Ltd. Şti.’ye ait okulun inşaatında kablo hırsızlığı meydana geldiğini ve hasarın karşılanması amacıyla davalı ... şirketine yapılan başvurunun zararın teminat kapsamı dışında olduğu gerekçesiyle reddedildiğini belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla 76.463,70 TL maddi tazminatın temerrüt tarihinden itibaren işleyecek faiziyle birlikte davalıdan tahsiline karar verilmesini istemiştir.
 
 …
@@ -202,6 +222,8 @@ olduğundan hırsızlık sonucu meydana gelen hasarın poliçe teminatında oldu
 Davacı vekilinin tüm temyiz itirazlarının reddi ile temyiz olunan İtiraz Hakem Heyeti kararının ONANMASINA …
 
 ## Yargıtay 4. HD 2023/13709 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1116960800)
 
 Davacı vekili dava dilekçesinde; 26.01.2021 tarihinde davacıya ait araç ile davalı ... şirketinin ihtiyari mali sorumluluk sigortasını yaptığı aracın karıştığı çift taraflı trafik kazasında aracında hasar oluştuğunu, karşı aracın tam kusurlu bulunduğunu, aracında oluşan hasarın giderilmesi için karşı aracın zorunlu mali sorumluluk sigortası tarafından poliçe teminatının tamamı ödenerek karşılanmak istediğini ancak bu ödemenin zararı karşılamadığından davalı ihtiyari mali sorumluluk sigortasına başvurulduğunu bu sigorta şirketi tarafından yapılan ödemenin de yetersiz kaldığını, bu nedenle bakiye zararın ödenmesi için davalı ... şirketine başvuru yapıldığını ancak sigorta şirketince talebine olumlu yanıt verilmediğini iddia ederek, fazlaya ilişkin haklarını saklı tutarak şimdilik 5.000,00 TL hasar bedelinin ve 323,91 TL ekspertiz ücretinin yargılama giderleri arasında davalıdan tahsilini talep etmiş, 20.12.2021 tarihli ıslah dilekçesi ile 83.000,00 TL'ye ıslah etmiştir.
 

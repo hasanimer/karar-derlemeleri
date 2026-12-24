@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 19. HD 2013/1310 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/254411400)
+
 Davacı vekili, taraflar arasında nikel briket maddesinin satımı için 2 ayrı sözleşme imzalandığını, çıkan uyuşmazlığın çözümü ve müvekkilinin davalıdan olan alacağını tahsil etmek üzere sözleşmelerde yer alan tahkim yoluna başvurduğunu, ... Ticari Tahkim Kurulu’nca yapılan tahkim yargılaması sonunda verilen hakem kararının kesinleştiğini belirterek, Yabancı Hakem Kararının tenfizine karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, ... Asliye Mahkemeleri’nin yetkili olduğunu, hakem kararının icra edilebilir nitelikte olmadığını, müvekkilinin tahkim yargılamasında hukuka uygun bir biçimde temsil edilmediğini, hakem kararının kesinleşmediğini, yabancı hakem kararının onanmış aslı ve Türkçe tercümesinin dosyaya sunulmadığını savunarak, davanın reddini istemiştir.
@@ -37,9 +39,13 @@ Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, deli
 
 ## Yargıtay 19. HD 2011/4105 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/809003000)
+
 Tenfizi istenen yabancı hakem kararı taraflar arasındaki ticari ilişki nedeniyle yıllık % 12 oranında basit faizle birlikte 42.192.12 USD'nin eldeki dosya davalısından alınıp davacıya verilmesine ilişkin olup, davanın kabulü ile birlikte nispi karar ve ilam harcına hükmedilmiştir. Bu durumda, hükmü temyiz eden davacı vekilinden maktu temyiz harcı yerine nisbi temyiz harcı alınması gerektiğinden ve bu harç ödenmedikçe müteakip işlem olan temyiz incelemesine başlanamayacağından eksik harcın ikmali için HUMK'un 434/3. maddesi gereğince işlem yapılmak üzere dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, 30.03.2011 gününde oybirliğiyle karar verildi.
 
 ## Yargıtay 19. HD 2009/9703 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/886942900)
 
 İhtiyati haciz isteyen vekili, hakkında tenfiz kararı verilen hakem mahkemesi kararına istinaden ihtiyati haciz talebinde bulunmuş, istem uygun görülerek mahkemece teminatsız olarak ihtiyati haciz kararı verilmiştir.
 
@@ -50,6 +56,8 @@ Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, deli
 …
 
 ## Yargıtay 19. HD 2009/8256 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16947800)
 
 Davalı vekili, davacının yabancı uyruklu şirket olduğundan teminat yatırması gerektiği gibi sözleşmedeki hakem şartının yok hükmünde olup, tenfizinin mümkün olmadığını, ayrıca hakem kararına konu faturaların sahte olduğundan bu halin kamu düzenine de aykırı olduğunu bildirerek davanın reddi gerektiğini savunmuştur.
 
@@ -62,6 +70,8 @@ verilmesi doğru değildir. Öte yandan yabancı hakem kararlarının tenfizine 
 Sonuç: Yukarıda açıklanan nedenlerle hükmün (BOZULMASINA)
 
 ## Yargıtay 13. HD 2009/4770 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/837401500)
 
 Davacı, 04.09.2000 tarihli "29 nolu ... İli Trakya Yakasını Kapsayan Görev Bölgesinde Elektrik Dağıtım ve Ticareti Hizmetlerinin Yapılması İçin Görev Verilmesine İlişkin Uygulama Sözleşmesi" nin anlaşmazlıkların çözülmesini düzenleyen 36. maddesindeki tahkim şartı gereğince Uluslararası Ticaret Odasına 12180/DB/EC referans numaralı dosya ile intikal ettirilmiş olduğunu, yapılan yargılama sonucunda Tahkim Heyetinin 23.12.2003 tarihli kararı ile davalı İSEDAŞ tarafından 79.000.-USD ödenmesinin hüküm altına alındığını, anılan kararla hüküm altına alınan alacağın tahsil edilemeyen 35.500.- USD'lik kısmının tahsil edilebilmesi bakımından yabancı hakem kararının tenfizine karar verilmesi istemiştir.
 
@@ -120,6 +130,8 @@ Davalı vekili cevap dilekçesinde özetle; davacı tarafından dava dilekçesin
 
 ## İstanbul BAM 43. HD 2026/845 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1206654400)
+
 İLK DERECE MAHKEMESİ KARARI:İstinaf incelemesine konu 25/12/2025 tarihli ek kararı veren ilk derece mahkemesi tarafından ihtiyati tedbirin kaldırılmasını talebi hakkında yapılan inceleme ve değerlendirme sonunda,"İhtiyati tedbirin kaldırılmasını isteyen taraf vekilince de, 03/11/2025 tarihli tahkim kararı sunulmuş ise de, kararın kesinleştiğine ilişkin herhangi bir belge/evrak sunulmamıştır, ayrıca hakem kararının 03/11/2025 tarihinde verilmesi nedeniyle talep tarihi olan 18/11/2025 tarihi itibari ile hakem kararının kesinleşmesinin söz konusu olmayacağı anlaşılmaktadır.
 
 …
@@ -128,6 +140,8 @@ GEREKÇE:Talep,değişen durum ve koşullar karşısında ihtiyati tedbir karar�
 Maddesinde, durum ve koşulların değiştiği sabit olursa, talep üzerine ihtiyati tedbirin değiştirilmesine veya kaldırılmasına teminat aranmaksızın karar verilebileceği düzenlenmiştir. Ancak, HMK'nın 396/1.Maddesinde itiraz üzerine verilen kararlara karşı kanun yoluna başvurulması hakkındaki fıkraya atıf yapılmadığından, durum ve koşulların değişmesi sebebine dayalı olarak verilen ihtiyati tedbirin değiştirilmesine veya kaldırılmasına ya da talebin reddine ilişkin kararlara karşı istinaf yolu açık değildir.Her ne kadar ilk derece mahkemesinin ihtiyati tedbirin kaldırılmasına ilişkin talebin reddine dair kararına karşı istinaf yoluna başvurulmuş ise de; mahkemenin istinafa konu kararı, HMK'nın 396/1. maddesi gereğince durum ve koşulların değişmesi nedenine dayalı talep üzerine verilmiş olup, söz konusu ek karara karşı istinaf kanun yoluna başvurulması mümkün olmadığından ihtiyati tedbirin kaldırılmasını talep eden vekilinin istinaf dilekçesinin reddine karar verilmiştir.
 
 ## İstanbul BAM 13. HD 2026/670 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1200701100)
 
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ: Mahkemece; itiraza konu ihtiyati haciz kararına dayanak belgeler olan.... Noterliğinin ../11/2025 Tarih ve ... yevmiye nolu işlemle tercüme edilmiş 15/01/2025 tarihli nihai hakem kararı, ...
 
@@ -147,6 +161,8 @@ Sonuç itibariyle, davalı vekilinin istinaf başvurusunun kısmen kabulü ile �
 
 ## Ankara BAM 31. HD 2026/475 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1206402400)
+
 Davacı vekili; davalının ve diğer üçüncü kişilerin dahil olduğu bir konsorsiyum ile Bahreyn'de bir kombine çevrim gaz türbini enerji santrali yapım işinin üstlenildiğini, müvekkilinin sözleşmeden doğan yükümlüklerin yerine getirdiğinden muaccel hale gelen alacağının ödenmesini talep edildiğini, tarafların alacak konusunda mutabık kalmalarına rağmen ödeme yapılmadığından sözleşmede yer alan tahkim şartı uyarınca tahkim davası ikame edildiğini, tahkim kararında hükmedilen miktarların halen ödenmemesi üzerine kararın tanınması gerektiğini ileri sürerek, Milletler arası Ticaret odası, Milletler arası Tahkim Divanının, 12 Haziran 2023 tarihli ve Dava No: 27123/0S1/KFH (EPP) numaralı Kararının ve 19 Eylül 2023 tarihli Ek Karar ile düzeltilmiş halinin tenfizine karar verilmesini talep ve dava etmiştir.
 
 …
@@ -165,6 +181,8 @@ Yine aynı Daire 2023/1646 E-546 K sayılı bir kararında da yabancı mahkeme k
 Eser sözleşmelerinden kaynaklanan uyuşmazlıkları incelemekle görevli Yargıtay 6. HD'nin yabancı mahkeme kararlarının tenfizi talepli davalarda, tenfizi istenen yabancı mahkemedeki davanın nispi harca tâbi olması durumunda, tenfiz talepli davada da nispi harç alınması gerektiği görüşünde olduğu anlaşılmaktadır. Davaya konu yabancı mahkemedeki davanın da alacak talepli olup, nispi harca tâbi olduğu görülmektedir. Bu itibarla Dairemizce somut dava için Yargıtay 6. HD içtihatları çerçevesinde nispi harç alınması gerektiği değerlendirilmiştir.
 
 ## Ankara BAM 31. HD 2026/259 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1199431300)
 
 Davacı vekili; Davacı vekili; taraflar arasında aktedilen 09/10/2019 tarihli sözleşmenin 18. maddesinde sözleşme kapsamındaki uyuşmazlıkların çözümünde Viyana'da bulunan Federal Ekonomi/Ticaret Odası'nın, Uluslarası Tahkim Heyeti tarafından çözüleceğinin kararlaştırıldığını, sözleşme kapsamında ortaya çıkabilecek uyuşmazlıkların çözümü için Viyana'da bulunan Avusturya Federal Ticaret Odası Uluslarası Tahkim Merkezi'nin (VIAC) yetkili kılındığını, davalı tarafça başvurulan tahkim neticesinde oluşan hakem heyeti tarafından verilen 22/12/2023 tarihli karar ile davanın yetkisizlikle reddedildiğini, lehlerine tahkim masrafları ile yargılama giderine hükmedildiğini ve kararın 23/04/2024 tarihinde kesinleştiğini.
 
@@ -190,6 +208,8 @@ Sayılı Harçlar Kanunu'na bağlı 1 sayılı tarifenin Mahkeme Harçları Baş
 
 ## İstanbul BAM 13. HD 2026/237 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194888100)
+
 HMK'nın 355. maddesine göre istinaf incelemesi; istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak ve kamu düzenine aykırılık görüldüğü takdirde ise resen gözetilmek suretiyle yapılmıştır. Dava, 25.12.2014 tarihli “...........” isimli sözleşme ile ikrar edildiği belirtilen 20.000.000-USD alacağının tahsili istemine ilişkindir.Mahkemece, davanın açılmamış sayılmasına, karar verilmiş ve karara karşı davacılar vekili tarafından istinaf başvurusunda bulunulmuştur. arar verilmiştir.Somut dava, Londra Uluslararası Tahkim kararının tenfizine ilişkin olmadığından maktu harca tabi olmadığı, davacı taraf, Londra Uluslararası Tahkim Mahkemesinin ....... Temmuz 2009 tarihli ve 81040 Kararının yerine getirilmesi için taraflar arasında .........12.2014 tarihli “Debt Repayment Agreement” (Borç Geri Ödeme Sözleşmesi) isimli sözleşme imzalandığını ileri sürüp ......12.2014 tarihli '' Borç Geri Ödeme Sözleşmesi'' başlıklı sözleşme uyarınca 20.000.000-USD alacağın tahsilini talep ettiklerinden nispi harca tabidir.Harçlar Kanununun 32. maddesinde "Yargı işlemlerinden alınacak harçlar ödenmedikçe mütaakıp işlemler yapılmaz.
 Ancak ilgilisi tarafından ödenmiyen harcları diğer taraf öderse işleme devam olunmakla beraber bu para muhakeme neticesinde ayrıca bir isteğe hacet kalmaksızın hükümde nazara alınır." hükümleri düzenlenmiştir. 30 maddede ise noksan harcın tamamlanmaması halinde HMK 150. maddeye göre işlem yapılacağı belirtilmiştir.Mahkemece bu doğrultuda 13/01/2025 tarihli tensip zaptının 10 numaralı ara kararı ile, dava değeri üzerinden harç eksikliğinin tamamlanması için 2 haftalık kesin süre verilmiş, tensip zaptı 19/01/2025 tarihinde davacılar vekiline tebliğ edilmiş, mahkemece verilen 2 haftalık kesin süre içerisinde eksik harç ikmal edilmediğinden mahkemenin 11/02/2025 tarihli ara kararı ile Harçlar Kanunun 30. ve HMK 150.m. uyarınca dosyanın işlemden kaldırılmasına karar verilmiştir. İşlemden kaldırma tarihinden itibaren 3 aylık sürede de eksikliğin giderilmediği anlaşıldığından, mahkemece davanın açılmamış sayılmasına karar verilmesinde bir isabetsizlik bulunmamakta olup, açıklanan nedenlerle davacılar vekilinin istinaf başvurusunun HMK'nın 353/1-b1 maddesi gereğince esastan reddi gerektiği kanaatine varılarak aşağıdaki hüküm kurulmuştur.
 
@@ -198,6 +218,8 @@ Ancak ilgilisi tarafından ödenmiyen harcları diğer taraf öderse işleme dev
 Davacıların istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 12. HD 2025/1811 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1177113200)
 
 İHTİYATİ HACİZ KARARI: Mahkemece; MÖHUK'un 2. bölümünde "Yabancı Mahkeme ve Hakem Kararlarının Tenfizi ve Tanınması" üst başlığına yer verildiği,Kanun'un 60-63. maddelerinde yabancı hakem kararlarının tenfizi düzenlendiği,buna göre, “kesinleşmiş” ve “icra kabiliyeti kazanmış” veya “taraflar için bağlayıcı olan” yabancı hakem kararlarının tenfiz şartlarını, yabancı mahkeme kararlarının tenfizi şartlarından farklı olarak ayrıntılı olarak düzenlendiği; tenfizine karar verilen yabancı hakem kararında hükme bağlanan alacağın İİK'nın 257/1 maddesi anlamında “vadesi gelmiş alacak” olarak kabul edilmesi gerektiğinden 83.040-USD alacak bakımından %15 teminat karşılığında ihtiyati haciz verilmiştir.
 

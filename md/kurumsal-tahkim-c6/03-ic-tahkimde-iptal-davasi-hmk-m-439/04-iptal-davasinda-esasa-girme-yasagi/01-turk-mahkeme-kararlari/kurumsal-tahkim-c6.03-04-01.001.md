@@ -61,6 +61,8 @@ Davalı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel D
 
 ## Yargıtay HGK 2025/591 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1180513000)
+
 İlk Derece Mahkemesince verilen kararın taraf vekilleri tarafından istinaf edilmesi üzerine, Bölge Adliye Mahkemesince istinaf başvurularının ayrı ayrı esastan reddine karar verilmiştir.
 
 …
@@ -81,6 +83,8 @@ kaldırılıp işin esasının incelenmesi gerektiğinden yeniden yargılama yap
 
 ## Yargıtay HGK 2023/1348 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/984243600)
+
 Davalı vekili cevap dilekçesinde; davacının İstanbul 15.
 
 …
@@ -92,6 +96,8 @@ Davalı vekili cevap dilekçesinde; davacının İstanbul 15.
 Hukuk Dairesi vermiş olduğu kararda özetle ... ... taraf sıfatı bulunmadığı, taraf sıfatının bulunmamasının da kamu düzenine ilişkin olduğu bu nedenle de davanın kabulüne karar verilmesi gerektiği gerekçesiyle davanın reddine karar veren Bölge Adliye Mahkemesi kararını bozmuştur ve bu karara direnilmiştir.
 
 ## Yargıtay HGK 2021/1710 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/736943200)
 
 4\.
 
@@ -113,6 +119,8 @@ Asliye ticaret mahkemesi iflas davasını basit yargılama usulüne göre incele
 …
 
 ## Yargıtay HGK 2006/656 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/77077300)
 
 Yanlar arasındaki sözleşme 5.7.2001 günlü resmi gazetede yayımlanarak aynı gün yürürlüğe giren 4686 sayılı Milletlerarası Tahkim Kanunundan önce imzalanmıştır. Sözleşmenin Genel Hükümler bölümünün Tanımlara ilişkin 1.1 maddesinde, “Cari Kanunlar Türkiye Cumhuriyeti’nin Kanunları anlamına gelir” denilmiş, aynı maddenin 1.2 maddesinde, uygulanacak hukukun Türkiye Cumhuriyeti Kanunları olduğu, sözleşmenin Türkiye Cumhuriyeti Kanunlarına göre yorumlanacağı ve her türlü ihtilafa da uygulanacağı taraflarca belirlenmiştir. Yine sözleşmenin Tahkim Kuralları başlıklı 10.4.4.maddesinin c. bendinde, “hakemler ihtilafı cari kanunların maddi hukuk normlarını ve usul kurallarını dikkate alarak çözümleyecektir” denilmek suretiyle hakemlerin uygulaması gereken usul ve maddi hukuk kurallarını kararlaştırmışlar, sözleşmenin 2.2 maddesiyle, yazılı olmadıkça ve tarafların her biri veya onun yetkili bir temsilcisi tarafından onun adına imzalanmadıkça bu sözleşmede yapılan herhangi bir değişiklik veya ilavenin geçerli olmayacağını kabul etmişlerdir.
 Her nekadar hakem kurulunca düzenlenen görev belgesinde yargılamanın 4686 sayılı Yasa uyarınca yapılacağı belirtilmiş ve taraf vekillerince imzalanmış ise de, taraf vekillerinin sözleşmenin 2.2 maddesince, yeniden tahkim anlaşması yapmak ve sözleşme hükümlerini değiştirmek yetkileri bulunmamaktadır. Vekaletnamedeki tahkim ifadesinden yeniden tahkim anlaşması yapmak yetkisi olduğu sonucunun çıkartılamayacağı da açıktır. Taraflarca sözleşme dışında yeniden tahkim anlaşması yapılabileceği esasen kabul edilebilir. Ancak dosyada bu şekilde yeni bir tahkim anlaşmasının varlığı iddia ve ispat edilmiş değildir. Görev belgesi sözleşmeyi değiştirici nitelikte kabul edilemeyeceğinden davada uygulanması gereken ve asıl olan, taraf iradelerinin kabul ettiği ve düzenlemesi HUMK.nun 516-526 maddeleri arasında yapılan hükümlerdir. Sonradan yürürlüğe giren Milletlerarası Tahkim Kanununda Kanunun yürürlüğe girdiği tarih hakkında ayrı ve özel bir hüküm bulunmadığından Kanunun 5.7.2001 tarihinden sonraki uyuşmazlıklar hakkında uygulanacağının, daha önce var olan ve devam eden uyuşmazlıklarda ise tarafların serbest iradeleriyle o tarihteki mevzuat uygulamasını seçtiklerinin kabulü zorunludur.

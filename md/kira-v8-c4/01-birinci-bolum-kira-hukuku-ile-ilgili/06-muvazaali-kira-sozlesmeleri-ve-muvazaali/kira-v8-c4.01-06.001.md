@@ -20,6 +20,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 3. HD 2025/6381 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207703500)
+
 Davacı vekili; müvekkilinin kardeşleri ile birlikte müşterek maliki oldukları taşınmaza 2013 tarihinde hayvan çiftliği yapılıp işletilmek üzere dava dışı şirkete birlikte kiraladıklarını, dava dışı şirketin elektrik ve kira borcunu ödemediği gibi çiftiliği atıl hale getirerek bıraktığını, dava dışı şirkete 10.06.2021 tarihinde noter kanalıyla diğer malik ile birlikte gönderdiği ihtarname ile sözleşmeyi feshettiğini, bunun üzerine hayvan çiftliğini müvekkili kullanmak üzere hazır hale getirdiğini, elektrik bağlanması talebi üzerine eski kiracının kullandığı borcun ödenmesinin talep edildiğini, eski kiracı ile kira sözleşmesi dışında alakasının bulunmadığını, ihtiyati tedbir yoluyla elektriğin bağlandığını, arabuluculuk anlaşmama tutanağının mevcut olduğunu, önceki abonenin borcu nedeniyle yeni tüketici ile borç yapmaktan kaçınamayacağını ileri sürerek; davalının elektrik aboneliği sözleşmesi yapmamak suretiyle yarattığı muarazanın menine ve müvekkil ile abonelik sözleşmesi yapılmasına karar verilmesini talep etmiştir. …
 
 … Hal böyle olunca, İlk Derece Mahkemesince; yeni abonelik tesis edilmesi talebinde bulunan davacının muvazaalı hareketlerde bulunduğunun davalı şirket tarafından iddia edildiği ve dava dışı kiracı ile davacının aynı iş ile iştigal ettiği nazara alındığında, elektrik aboneliği tesis edilmesi talep edilen hayvan çiftliğine ilişkin olarak kiracı dava dışı şirketin ticari kayıtlarının incelenmesi, çiftlikte kayıtlı bulunan hayvanlar ile davacıya ait hayvanların aynı olup olmadığı hususunda ilgili kurumlardan araştırma yapılması ve davacının işlettiği çiftliğin kiraya verilen işletmenin devamı niteliğinde olup olmadığının araştırılarak sonucu dairesinde bir karar verilmesi gerekirken, eksik araştırma ve inceleme ile yazılı şekilde karar verilmesi doğru görülmemiş, bozmayı gerektirmiştir. …
@@ -27,6 +29,8 @@ Davacı vekili; müvekkilinin kardeşleri ile birlikte müşterek maliki oldukla
 … 2. İlk Derece Mahkemesi kararının aynı Kanunun 371. maddesi uyarınca davalı yararına BOZULMASINA …
 
 ## Yargıtay 3. HD 2021/1593 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/653762000)
 
 Davacı, davalının kiracı olarak oturduğu taşınmazı 15.01.2015 tarihinde satın aldığını, kiralananın AVM düğün salonları restaurant ve otelden oluştuğunu, önceki malik ile davalı arasındaki sözleşmede kararlaştırılan aylık 1.500 TL kira bedelinin günün koşullarına göre düşük kaldığını belirterek, 12.02.2015 tarihinden itibaren kira bedelinin 30.000 TL olarak tespitine, belirlenen kira bedelinin taşınmazın satın alındığının davalıya bildirildiği tarih olan 12.02.2015 tarihinden itibaren tahsiline karar verilmesini istemiştir. …
 
@@ -39,6 +43,8 @@ Muvazaa iddiası kanıtlanamaması halinde ise; sözleşmede kira artış hükm�
 
 ## Yargıtay 3. HD 2019/3129 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/509351600)
+
 Davacı ile davalı kiraya veren Vakıf arasında düzenlenen 08/03/2013 tarihli yap-işlet-devret modeli sözleşme ile bu sözleşmede değişiklikler yapılmasını ihtiva eden 16/09/2013 tarihli sözleşme hususunda uyuşmazlık bulunmamaktadır. 16/09/2013 tarihli sözleşmede, kira süresi 20+20 yıl olarak belirlenmiştir. Dava konusu taşınmazın davalı Vakıf tarafından, 18/05/2015 tarihli, 20 yıl süreli kira sözleşmesi ile diğer davalı şirkete kiralandığı anlaşılmaktadır.
 
 Bu nedenle Mahkemece, davacı ile davalı Vakıf arasında düzenlenen 08/03/2013 ve 16/09/2013 tarihli sözleşmeler ile 28/12/2014 tarihinde zeyilname doğrultusunda davacının aynen ifa ve kiralananın teslimi ile muarazının giderilmesi talebinin değerlendirilmesi ve sonucuna göre bir karar verilmesi gerekirken davanın muvazaa nedenine dayalı olarak davalılar arasında düzenlenen kira sözlemesinin iptali olarak nitelendirilmesi ve yazılı gerekçe ile davanın reddine karar verilmesi doğru görülmemiş, bozmayı gerektirmiştir.
@@ -46,6 +52,8 @@ Bu nedenle Mahkemece, davacı ile davalı Vakıf arasında düzenlenen 08/03/201
 SONUÇ: Yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince davacı yararına BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine …
 
 ## Yargıtay 11. HD 2014/19997 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/102258700)
 
 Davacı vekili, asıl ve birleşen davalarda, müvekkili ile davalılardan ... ve ...'ın diğer davalı şirketin ortakları olduğunu, anılan davalıların şirketin tek mal varlığı olan soğuk hava deposu ve tesislerini muvazaalı bir şekilde ve çok düşük bir bedelle diğer davalı ...'ya kiraya verdiklerini, kira sözleşmesinin tarihinin 10.07.2007 olarak yazılsa da gerçekte 08.08.2007 tarihinde imzalandığını, bunun nedeninin de davalılara 19.07.2007 tarihinde tebliğ edilen ve şirketin feshi istemiyle açılan davada verilen "şirketi borçlandırıcı işlemlerin tüm ortakların imzasıyla yapılmasına" dair tedbir kararı olduğunu, gerçekte kira sözleşmesinin imzasından sonra da tesislerin davalılar ... ve ... tarafından işletildiğini ileri sürerek, asıl davada kira sözleşmesinin geçersizliğinin tespiti ile davalı ...'nun işletmeden tahliyesini, birleşen davada ise davalıların bu fiilleri nedeniyle müvekkilinin doğrudan, dava dışı şirketlerinin ise dolaylı zarara uğradıklarını bildirerek, 24.04.2009 tarihli ıslah dilekçesiyle birlikte (465.000) TL'nın davalılar ... ve ...'dan tahsili ile müvekkiline, (700.000) TL'nın dava dışı şirkete verilmesini, bozma ilamından sonra açılan birleşen davada ise,
 davalıların şirketi uğrattıkları zarar miktarından, diğer birleşen davada ıslahla artırılan kısımdan sonra kalan 696.995,20 TL'nin faiziyle birlikte davalılardan tahsili ile şirkete verilmesine karar verilmesini talep ve dava etmiştir. …
@@ -55,6 +63,8 @@ davalıların şirketi uğrattıkları zarar miktarından, diğer birleşen dava
 SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, mümeyyiz davalılar vekilinin sair temyiz itirazlarının REDDİNE, (2) ve (3) numaralı bentlerde açıklanan nedenlerle, mümeyyiz davalılar vekilinin temyiz itirazlarının kabulü ile kararın mümeyyiz davalılar yararına BOZULMASINA …
 
 ## Yargıtay 6. HD 2014/895 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/97134500)
 
 Davacı vekili dilekçesinde, davacı ile davalılardan İ.., G.. ve M..'in davaya konu taşınmaza müştereken malik olduklarını, davacı dışındaki diğer müşterek maliklerin davalı şirketle kira sözleşmesi yaptıklarını, aylık kira bedelini 6.000 TL gösterdiklerini, davacının bu sözleşmede imzası bulunmadığını, gösterilen kiranın muvazaalı olduğunu, gerçek kira bedelinin ise 12.000 TL olduğunu belirterek aylık kira bedelinin 12.000 TL olarak belirlenmesine bu miktardan 2010 yılı ilk üç ayı için davacının hissesine isabet eden 9.000 TL' nin davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep etmiş, davalılar vekili sözleşmenin muvazaalı olarak yapılmadığını belirterek davanın reddine karar verilmesini savunmuştur.
 
@@ -67,6 +77,8 @@ açıklandığından iki rapor arasında çelişki oluşmuştur, bu durumda mahk
 
 ## Yargıtay 6. HD 2012/6778 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/558548000)
+
 Davacı vekili, dava dilekçesinde müvekkiline davalı tarafından 01.12.2002 tarihli sözleşmeyle 4,5 yıl süreyle otel kiralandığını, otelin doluluk oranınının yüksek olduğu sezonu sırasında önceki kiracının borcu nedeniyle pek çok demirbaşın haczedilerek götürülmesinden dolayı maddi ve manevi zararların doğduğunu ileri sürerek, şimdilik (150.000) YTL maddi ve (50.000) YTL manevi tazminatın faiziyle davalıdan tahsilini talep ve dava etmiştir. Davalı vekili, haczin eski kiracı ... Turz. …
 
 … taahhütnameyle önceki kiracıyla yapılan 01.06.1997 tarihli sözleşmeden doğan kiracılık edimlerini devralmayı kabul ve taahhüt etmesinin davacı ile eski kiracı arasında muvazaa bulunduğu, davacının selefine yönelik takipleri bildiğine dair savunmanın değerlendirilmemesi de doğru bulunmadığı” gerekçesi ile bozulmuştur. Mahkemece bozma ilamına uyulmuş ve bozma doğrultusunda ... İcra Hakimliği'nin 2004/43-371E-K. sayılı dosyası ilgili mahkemeden getirtilerek incelenmiştir. Ayrıca davalı vekili 9.6.2009 tarihli oturumda 18.11.2002 tarihli taahhütnamenin haricinde muvazaaya yönelik başka bir belgeleri olmadığını beyan etmiştir. Tüm dosya birlikte değerlendirildiğinde 18.11.2002 tarihli davacı tarafından kiralayana sunulan teklif mektubuna konu 1.6.1997 başlangıç tarihli ve 7 yıl süreli kira sözleşmesi kiralayan olarak Ziraat Bankası Personel Vakfı ile önceki kiracı ... Turizm İnşaat Ticaret Limited Şirketi tarafından imzalanmıştır.
@@ -77,6 +89,8 @@ SONUÇ: Yukarıda açıklanan nedenle kararın davalı yararına BOZULMASINA …
 
 ## Yargıtay 11. HD 2011/7308 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1028364700)
+
 Davacı vekili, asıl ve birleşen davalarda, müvekkili ile davalılardan ...ve ...'ın diğer davalı şirketin ortakları olduğunu, anılan davalıların şirketin tek mal varlığı olan soğuk hava deposu ve tesislerini muvazaalı bir şekilde ve çok düşük bir bedelle diğer davalı ...'ya kiraya verdiklerini, kira sözleşmesinin tarihinin 10.07.2007 olarak yazılsa da gerçekte 08.08.2007 tarihinde imzalandığını, bunun nedeninin de davalılara 19.07.2007 tarihinde tebliğ edilen ve şirketin feshi istemiyle açılan davada verilen "şirketi borçlandırıcı işlemlerin tüm ortakların imzasıyla yapılmasına" dair tedbir kararı olduğunu, gerçekte kira sözleşmesinin imzasından sonra da tesislerin davalılar ...ve ... tarafından işletildiğini ileri sürerek, asıl davada kira sözleşmesinin geçersizliğinin tespiti ile davalı ...'nun işletmeden tahliyesini, birleşen davada ise davalıların bu fiilleri nedeniyle müvekkilinin doğrudan, dava dışı şirketlerinin ise dolaylı zarara uğradıklarını bildirerek, 24.04.2009 tarihli ıslah dilekçesiyle birlikte (465.000) TL'nın davalılar ...ve ...'dan tahsili ile müvekkiline, (700.000) TL'nın dava dışı şirkete verilmesini talep ve dava etmiştir. …
 
 … Bu durum karşısında mahkemece, asıl davanın konusu olan kira sözleşmesinin, gerçekte kendi kamyonuyla taşımacılık yapan davalı ...’nun da iradesi ve katılımı ile tedbir kararında öngörülen işlemlerin aşılmasını temin etmek amacıyla ve muvazaalı olarak düzenlendiği kabul edilerek, tarafların asıl ve birleşen davalardaki iddia ve savunmalarının bunun sonucuna göre değerlendirilmesi gerekirken, yazılı şekilde hüküm kurulması doğru olmamış, kararın bozulması gerekmiştir. …
@@ -84,6 +98,8 @@ Davacı vekili, asıl ve birleşen davalarda, müvekkili ile davalılardan ...ve
 … SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davacı vekilinin diğer temyiz itirazlarının reddine, (2) numaralı bentte açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile kararın davacı yararına BOZULMASINA …
 
 ## Yargıtay 17. HD 2011/5005 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/791174800)
 
 Davacı 3.kişi vekili, Erbaa İcra Müdürlüğünün 2005/548 Esas sayılı dosyasından 26.04.2005 tarihinde haczedilen mahcuzların müvekkili tarafından davalı borçluya 14.05.2003 tarihli kira sözleşmesiyle kiralanan makinalar olduğunu belirterek istihkak iddiasının kabulü ile haczin kaldırılmasını, davacı lehine tazminata hükmedilmesini dava ve talep etmiştir. …
 
@@ -96,6 +112,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davalı alacaklı vekilinin temyiz itir
 İstinaf talebinde bulunan davacı vekili, ...'un şirketin ana faaliyet konusu için vazgeçilmez şirket mülkünü ve envanterini muvazaalı olarak kiraya vermesinin mutlak butlanla malul hukuka aykırı bir işlem olduğunu, yönetim kurulu başkanının münferit imzayla muvazaalı bir kira sözleşmesini kendi 1.derece akrabalarına ait olan ve bizzat kendisinin yönetim kurulu başkanı olduğu bir şirketle imzaladığını, diğer münfert imza yetkilisi müvekkilinin zarara maruz kalmasını sağlamaya çalıştığını, bu işlemin yazılı olmayan bir yönetim kurulu üyesi işlemi olmasının iptal/butlanın tespitine engel olmayacağını, kanunun lafzı ve ruhuna göre değerlendirme yapılması gerektiğini, yazılı olmayan ancak eylemli ya da bir işlemle vücut bulan yönetim kurulu işleminin de TMK m.1 hükmü uyarınca butlanının talep edilebileceğini ileri sürerek kararın kaldırılmasını talep etmiştir.
 
 ## İzmir BAM 11. HD 2023/513 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/881712500)
 
 İSTİNAF NEDENLERİ :
 İhtiyati tedbir talep eden davacı vekili, davalı tarafın haksız eylemleri nedeniyle ... 'nin her geçen gün zarar uğratıldığını, TTK 636/4 maddesi uyarınca fesih davası açıldığında mahkemece gerekli önlemlerin alınabileceğinden davalı ... 'in şirkete ait muvazaalı olarak oğlunun şirketine devrettiği taşınmaz üzerindeki işyerlerini oğlunun şirketi üzerinden kiraya vererek şirketi zarara uğratmakta ve haksız ve hukuka aykırı olarak gelir elde etmekte olduğundan işbu işyerlerine ait kira bedellerinin tedbiren ... adına yerel mahkemede depo edilmesine, yargılama sonunda ise muvazaalı olarak devredildiği tarihten bu tarihe kadar alınan tüm kira bedellerinin, tasfiye payı belirlenirken esas alınmasına karar verilmesi gerekirken taleplerimizin reddedilmesinin hukuka aykırı olduğunu, Yerel Mahkeme'nin 2022/38 esas sayılı tapu iptal tescil davasında keşif ile de durumun ortaya çıktığını, Urla'da şirketlere kiraya verilmek suretiyle çok büyük haksız kazanç elde edildiğini, Urla Sulh Hukuk Mahkemesi'nin 2021/66 D.İş dosyası ile açtıkları tespit davasındaki bilirkişi raporu ile durumun sabit olduğunu, ... 'in İzmir İli Urla İlçesinde bulunan bir kısım taşınmazın oğlu ... adına kurduğu şirkete

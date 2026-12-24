@@ -44,6 +44,8 @@ Davalıların gerekçeli karara, davalı ...'nun tashih kararına karşı istina
 
 ## İstanbul BAM 43. HD 2026/740 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203320800)
+
 İLK DERECE MAHKEMESİ KARARI:İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda," ,...Davacı sadece henüz tenfizine karar verilmemiş bir yabancı hakem kararına dayanmış olup, bu şekilde yabancı mahkeme kararı tek başına vadesi gelmiş bir para borcunu yaklaşık olarak ispatlamaya elverişli değildir.
 
 …
@@ -56,6 +58,8 @@ Mahkemenin ''alacağın varlığına kanaat edinmiş olmasından'' anlaşılmas�
 İhtiyati haciz ve ihtiyati tedbir talep eden vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 12. HD 2026/214 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1191861400)
 
 DAVA:Davacı vekili; taraflar arasında görülen tahkim yargılamasında ICC Uluslararası Tahkim Mahkemesi'nin 28250/HTG/YMK Dava numaralı nihai tahkim kararı tesis edildiğini, ICC Uluslararası Tahkim Mahkemesi'nin 28250/HTG/MYK Dava numaralı nihai tahkim kararının “XE.
 
@@ -72,6 +76,8 @@ GEREKÇE:Dava, yabancı hakem kararının tenfizi istemine ilişkindir.Davacı i
 HÜKÜM:Yukarıda açıklanan nedenlerle: Davalı vekilinin istinaf başvurusunun HMK'nun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Kayseri BAM 6. HD 2025/1298 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1156287800)
 
 Davacı vekili dava dilekçesinde özetle; Müvekkili şirket ile tedarikçi davalı şirket arasında 17/07/2019 tarihli ... numaralı sözleşmenin akdedildiğini, müvekkilinin sözleşme doğrultusunda 1.997.169,21 Euro tutarında ödeme yaptığını, ancak davalının mal tesliminden kaçındığını bunun üzerine Moskova Tahkim Mahkemesi'ne başvurulduğunu ve Moskova Tahkim Mahkemesi'nin A-41-100183/22 dosya numaralı 12.04.2024 tarihli kararı ile davalının 641.997,08 EUR ve 200.000 Rus Rublesini ödemesine karar verildiğini, kararın kesinleştiğini ileri sürerek, Moskova Tahkim Mahkemesi'nin A-41-100183/22 dosya numaralı 12.04.2024 tarihli kararının tanıma ve tenfizine karar verilmesini talep ve dava etmiştir.
 
@@ -102,6 +108,8 @@ KAYSERİ 2. ASLİYE TİCARET MAHKEMESİ'nin istinafa konu edilen 25/03/2025 tari
 
 ## İstanbul BAM 12. HD 2025/1191 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1159379000)
+
 DAVA: Davacı vekili; müvekkili şirketin Bulgaristan'da faaliyet gösterdiğini, davalılarla 30/04//2019 tarihinde "Ahşap Pelet Üretim Tesisi Alım ve Satım Sözleşmesi" akdedildiğini, bu sözleşmeye ek olarak 10/02/2020 tarihli sözleşmenin imzalandığını, davalıların müvekkili şirkete karşı yerine getirmesi gereken akdi yükümlülükleri yerine getirmemesi üzerine sözleşmedeki tahkim şartı uyarınca Bulgaristan Ticaret ve Sanayi Odası Tahkim Mahkemesinde dava açıldığını, tahkim süreci sonunda 42.306-Euro gecikme cezası, 1.650-Euro masraf, 7.77,90-BGN yargılama masraflarının müvekkiline ödenmesine karar verildiğini belirterek Bulgaristan Ticaret Sanayi Odası Tahkim Mahkemesi'nin 19.07.2022 tarih ve 23/2021 sayılı kararının tenfizine karar verilmesini talep ve dava etmiştir.
 
 CEVAP: Davalı ...Ltd Şti vekili; davacının tenfiz için dilekçesine eklemekte zorunlu olduğu belgeleri eklemediğini, ayrıca tahkim yargılamasında müvekkiline adil yargılanma hakkının tanınmadığını, savunma hakkının kısıtlandığını, tahkim şartı ile belirlenen sınırları aşacak şekilde karar verildiğini, müvekkili firma ile diğer davalının tahkim sürecine usulüne uygun bir şekilde katılımının sağlanmadığını, adil yargılanma hakkının ihlal edildiğini, kararın Türk kamu düzenine aykırılık teşkil ettiğini, hükmedilen tutarların fahiş nitelikte olduğunu belirterek davanın reddine karar verilmesini talep etmiştir.Davalı ...Ltd Şti tarafından cevap dilekçesi sunulmamıştır.
@@ -119,6 +127,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle: Davalı ... Ltd Şti vekili ve davalı
 
 ## İstanbul BAM 16. HD 2025/1126 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1169577300)
+
 G E R E K Ç E:
 Dava, davalı adına TPMK’da tescilli bir kısım markalarla ilgili Meksika’da verilen hakem kararının tenfizi davasıdır.Mahkemece davanın reddine karar verilmiş, karara karşı her iki taraf vekili de istinaf yargı yoluna başvurmuştur.İstinaf incelemesi, HMK'nın 355. maddesi gereğince, ileri sürülen istinaf başvuru nedenleri ve kamu düzeni yönüyle sınırlı olarak yapılmıştır.Davalı vekili yalnızca mahkeme kararının bir kısım gerekçesinin karadan çıkartılması talebiyle istinaf talebinde bulunmuş olup, istinaf nedenlerine göre yapılan incelemede; taraflar arasında imzalanan 08 Ekim 2007 tarihli mutabakat sözleşmesinin 6. maddesinde tahkim şartına yer verildiği, tahkimin..., Meksika’da ve İspanyolca yapılacağının her iki tarafça kabul edildiği, marka kullanım hakkı ve mülkiyetinin tarafların üzerlerinde serbestçe tasarruf edebilecekleri haklar olduğu, ticari şirket olan her iki taraf arasında yapılan tahkim sözleşmesinin hukuken geçerli ve tarafları bağlayıcı olduğu, hakem kararı incelendiğinde genel ahlaka aykırı bir husus bulunmadığı, uygulanması gereken Yabancı Hakem Kararlarının Tanınması ve İcrası Hakkındaki 10 Haziran 1958 tarihli Newyork Sözleşmesi’ne ve MÖHUK’un 62.1.d,e,f.g ve h
 maddelerine aykırı bir durum tespit olunmadığı anlaşılmakla, davalı vekilinin istinaf talebinin reddine karar verilmiştir.Davacı vekilinin istinaf talebiyle ilgili yapılan incelemede; hakem kararı ile davalının TPMK nezdinde tescilli "..." esas unsurlu bir kısım markalarını davacıya devretmesine karar verilmiştir. Dava konusu uyuşmazlığın, yabancı tahkim kararının, sınai mülkiyet haklarına ilişkin ülkesellik ilkesi gözetildiğinde, Türk kamu düzenine açıkça aykırı olup olmadığı noktasında toplandığı anlaşılmaktadır. Yabancı Hakem Kararlarının Tanınması ve İcrası Hakkındaki 10 Haziran 1958 tarihli Newyork Sözleşmesi’nin 5/2-a maddesi uyarınca yabancı tahkim kararının, tenfizinin talep edildiği ülkenin hukukuna göre tahkim yoluyla çözümüne imkan tanınan bir uyuşmazlığa ilişkin olması, yine MÖHUK’un 62/1-c maddesi uyarınca yabancı tahkim kararının, Türk kanunlarına göre tahkim yoluyla çözümü mümkün olan bir uyuşmazlığa ilişkin olması gerekir.Fikri mülkiyet haklarında ülkesellik ilkesi, bu haklar ile bulundukları ülke arasında oluşan bağı ifade etmektedir.
@@ -128,6 +138,8 @@ H Ü K Ü M: Yukarıda açıklanan gerekçe ile: 1-6100 sayılı HMK.'nın 353/1
 
 ## Adana BAM 9. HD 2025/133 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1112942000)
+
 Davalı vekili, davacı tarafın dava dilekçesindeki iddia ve talepleri kabul etmediklerini, 5718 sayılı Milletlerarası Özel Hukuk ve Usul Hukuku Hakkında Kanuna yabancı ülke mahkemesinin kararının tanınması ve tenfizi için; yabancı bir mahkeme tarafından verilmiş bir ilam olması, talep konusu karar (şekli anlamda) kesinleşmiş olması, tanınması istenen kararın özel hukuk alanına ilişkin bir karar olması, tanınması talep edilen yabancı mahkeme kararının kamu düzenine açıkça aykırı olmaması, kararın, Türk mahkemelerinin münhasır yetkisine girmeyen bir konuda verildiğini, dava konusu veya taraflarla gerçek bir ilişkisi bulunmadığı halde kendisine yetki tanıyan bir devlet mahkemesince verilmemiş olması, …
 
 …
@@ -136,10 +148,14 @@ Yerel mahkemece verilen karar ile;" tarafların iddia ve savunmaları ile dosyay
 
 ## İstanbul BAM 37. HD 2024/2640 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1075976900)
+
 Sözleşmede ödünç verilen ana para, faizi ve geri ödeme usulü ile ödünç verilen paranın ne amaçla kullanılacağı detaylı bir şekilde izah edilmiştir. Hakem kararının incelenmesinde de aradaki ilişki bir kredi sözleşmesi olarak nitelenmiş ve hüküm de kredi sözleşmelerine münhasır ana para ve faize mütedair kurulmuştur. Tanıma ve tenfiz yargılamasına bakan mahkemenin, MÖHUK ve sair mevzuat muvacehesinde, yabancı mahkeme/hakem kararlarını tadil etme, tavsifi değiştirme gibi bir yetkisi yoktur. Tanıma ve tenfiz yargılamasına bakan mahkemenin görevi temelde 5718 sayılı yasanın 62. maddesindeki red sebeplerinin olup olmadığını irdelemek ve 4686 sayılı MTK hükümlerine göre tanıma ve tenfiz talebini kabul ya da reddetmektir. O halde, somut olayda taraflar arasındaki sözleşme ve tahkim yargılaması, aradaki alacak borç ilişkisini ödünç para manasına gelen “kredi” olarak nitelendirdiğine göre, tanıma ve tenfiz yargılamasını yapacak mahkeme de bu niteleme ile bağlıdır.
 Yabancı memleketlerde, kredi verme işlemlerinin ülkemizde olduğu gibi banka ve finans kuruluşlarının tekelinde olmaması, başkaca özel yatırımcı kişi ya da şirketler tarafında da, gerek yatırım ortağı alırken ve gerekse de sair surette kredi kullandırılması, yani ödünç para verilmesi de bu durumu değiştirmez. Taraflar tüzel kişi tacir olup, aradaki ilişki iç mevzuatımız yönünden, 6102 sayılı TTK’nın 4/1(f) maddesinde belirtildiği gibi ödünç para verme işlemidir.
 
 ## İstanbul BAM 13. HD 2024/1693 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1088050500)
 
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ:İlk Derece Mahkemesi 02/02/2022 tarih ve 2021/178 Esas - 2022/38 Karar sayılı kararında;"Dava;Gemi kiralama sözleşmesinden kaynaklanan alacağa ilişkin olarak İngillere-Londra'da verilen 02.07.2020 ve 28.08.2020 tarihli iki ... hakem kararının Türkiye'de tenfizi istemine ilişkindir.Yabancı hakem kararlarının tenfizi 5718 sayılı MÖHÜK'de düzenlenmiştir. Bu konudaki diğer bir düzenleme ise Türkiye tarafından 1991 yılında onaylanan (RG. 25.9 1991/21002) Yabancı Hakem Kararlarının Tanınması ve Tenfizi Hakkındaki New York Konvansiyonudur.
 
@@ -156,6 +172,8 @@ Sonuç olarak; ilk derece mahkemesi karar ve gerekçesi usul ve yasaya uygun olu
 HÜKÜM:Yukarıda açıklanan nedenlerle; 1-Davalının istinaf başvurusunun 6100 sayılı HMK' nın 353/1-b-1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 14. HD 2024/1128 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1054748000)
 
 Taraflarca gösterilen deliller toplanmış, yabancı hakem kararı, hakem kararına konu uyuşmazlığa dayanak sözleşmeler dosya arasına alınmış taraf vekillerince sunulan hukuki mütalaalar incelenmiş, dosya üzerinde bilirkişi incelemesi yaptırılarak bilirkişi raporu alınmıştır.16/10/2020 teslim tarihli bilirkişi raporunda özetle; İngiltere ve Türkiye'nin Yabancı Hakem Kararlarının Tanınması ve Tenfizi Hakkında New York Konvansiyonu'na taraf olması ve MÖHUK'un 1(2).maddesinde milletlerarası antlaşmaların saklı tutulması nedeniyle Londra'da verilen hakem kararının tenfizine ilişkin talebin New York Konvansiyonu uyarınca değerlendirileceği;
 İngiltere ile Türkiye'nin New York Konvansiyonu'na taraf olmaları sebebiyle iki devlet arasında hakem kararlarını tenfizinde antlaşmaya dayanan mütekabiliyetin bulunduğu, New York Konvansiyonu'nun V.maddesinde yer alan tenfiz engellerinden herhangi birinin tek başına varlığının yabancı hakem kararının tenfizini engelleyeceği, Londra'da verilen hakem kararının Franchise Sözleşmesinden doğan alacaklara ilişkin olması sebebiyle uyuşmazlığın Türk hukukuna göre tahkime elverişli olduğu, dolayısıyla hakem kararı açısından New York Konvansiyonu'nun V(2).maddesinin (a)bendinde yer alan tenfiz engelinin gerçekleşmediği, New York Konvansiyonu'nun V(1).maddesinin (a) bendi uyarınca tahkim anlaşmasının geçerliliğinin taraflarca kararlaştırılan hukuka taraflarca hukuk seçimi yapılmaması halinde tahkim yeri hukukuna tabi olduğu, …

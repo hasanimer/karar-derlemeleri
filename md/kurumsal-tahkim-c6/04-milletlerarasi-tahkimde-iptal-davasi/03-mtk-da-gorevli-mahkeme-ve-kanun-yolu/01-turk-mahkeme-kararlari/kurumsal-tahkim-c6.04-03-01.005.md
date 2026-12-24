@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 6. HD 2023/2915 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/951162200)
+
 Davacı vekili dava dilekçesinde; davalı derneğin Suriye'nin Cerablus bölgesinde Zoghra Kampında, derneğe ait prefabrik ofisleri kurmak için davalının 1606 numaralı ihaleyi yaptığını ve 38.400 USD bedelle ihalenin yüklenici olarak müvekkiline kaldığını, müvekkilinin fazladan yaptığı işlerle birlikte işi tamamlayarak teslim ettiğini, davalının 38.400 USD'den gecikme cezası düşerek henüz fatura düzenlemeden Türk Lirası olarak müvekkiline ödeme yaptığını, fakat KDV'yi ödemediğini, KDV, fazladan yapılan iş bedeli ve haksız kesilen gecikme cezasının ödenmesi için taraflar arasında akdedilen sözleşmede yer alan tahkim şartı nedeni ile tahkim yoluna başvurulduğunu ve İstanbul Tahkim Merkezinde 2020ID/240 dosya numarası ile tek hakem tarafından yapılan yargılama sonucu taleplerinin tümden reddine karar verildiğini, söz konusu kararın usul ve yasaya aykırı olduğunu, tek hakem tarafından davalının Suriye'de bir temsilciliği olduğu varsayılarak karar verildiğini, davalı derneğin Suriye'de temsilciliğinin bulunmadığını, davalının ilk başvuruya verdiği cevabında KDV istisnasına ilişkin beyanda bulunmadığını, ön inceleme duruşmasından sonra taraflarına esas hakkında beyanda bulunmak üzere süre
 verildiğini ve davalının cevap dilekçesinde işin istisna kapsamında kaldığını iddia ettiğini, davalının esasa cevabında belirttiği hususlara tekrardan cevap verme imkanları olmamasına rağmen bu durumun hakem tarafından araştırılmaksızın varsayım ile karar verildiğini, davalının esasa verdiği cevapta ilk kez ileri sürdüğü iddia hakkında delil gösterme haklarının bulunmaması nedeni ile tarafların eşitliği ilkesi gözetilmediğinden 4686 Sayılı Kanunun 15/g maddesi kapsamında kararın iptalinin gerektiğini, faturanın davalı derneğin Türkiye temsilcisi vergi numarasına ve adına kesildiğini, bu hizmetin yurt dışındaki müşteri adına yapılmadığının açıkça anlaşıldığını, ön duruşmada taraflarınca olaya ilişkin bilirkişi ataması yapılmasının istendiğini, hakem tarafından bilirkişi atamasının yapılmayacağı, bilirkişi atamasının çok afaki işlerde mümkün olduğunun belirtildiğini, oysa Milletler Arası Tahkim Kanunun 12/A maddesinde hakem veya hakem kurulunca bilirkişi atanmasının düzenlendiğini, kanunun açık lafzına aykırı olarak bilirkişi atanmasının olanaklı olmadığının söylenmesinin eşit davranma ilkesine aykırı olduğunu, ön duruşmada uzman mütalaası sunulması hususunda karar alınmış olmasına
 rağmen, sunulan uzman görüşüne hakemce tarafsız olmadığı gerekçesi ile itibar edilmediğini, uzmanın mimar olup hakemce atanmadığı için taraflarınca yakın çevreden temin edildiğini, uzman görüşüne ilişkin Milletlerarası Tahkim Kanununda herhangi bir düzenlemenin yer almadığını, aynı zamanda hakem tarafından uzman görüşüne itibar edilmese de, uzman tarafından verilen cevaplar aleyhe yorumlanarak karara etkili olduğunu, tarafsız olmadığı iddia edilerek raporuna itibar edilmeyen uzmana sorulan sorunun aleyhlerine karara etki etmesinin yargılama usulüne aykırı olduğunu, tüm talepleri hakkında hakem tarafından karar verilmediğini, fazla yapılan 10 adet iş bedeli talep edilmesine rağmen, bu iş bedellerinin tek ad altında toplanarak fazla yapılan iş bedeli olarak tümden reddedilmesinin hukuka aykırı olduğunu, talep edilen iş bedelleri hakkında tek tek irdelenmek suretiyle karar verilmesinin gerektiğini, sadece iki iş kalemi hakkında inceleme ve değerlendirme yapılarak genel red kararı verilmesinin Milletlerarası Tahkim Kanununun 15/1-e maddesi uyarınca iptal nedeni olduğunu belirterek İstanbul Tahkim Merkezinde görülen İSTAC 2021/DA-540 vaka sayılı 11/01/2022 tarihli tek hakem kararının
@@ -44,6 +46,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inc
 
 ## Yargıtay 6. HD 2023/1061 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/897245300)
+
 Davalı vekili cevap dilekçesinde; davacının 2007 Ağustos ayında müvekkilinin muayenehanesine gelmiş olup yapılan muayene sonucu göğsünde bulunan fibroadenomun operasyon ile alınarak göğsüne protez takılmasına karar verildiğini, göğse yerleştirilen protezin büyük ve yanlış kullanılmadığı gibi cilt altına da konmadığını, mentor marka protezlerin dünyanın en iyi protezi olduğunu, ameliyat sonrası çekilen fotoğraflarda memelerinde herhangi bir morluk, şişlik ya da şekil bozukluğunun mevcut olmadığını, davacının en son 26/09/2007 tarihinde kontrole geldiğini, en son kontrolden 1,5 sene sonra 03.03.2009 tarihinde kist şikayetiyle geldiğinde ise sağ ve sol memede kistler tespit edildiğini, kendisinden ultrasonografi istendiğini ancak hastanın bir daha gelmediğini, protezlerin kas altına konduğunu, kistlerin meme dokusunda olup protezler ile ilgili olmadığını, davacının, müvekkilinin ameliyatı gerçekleştirmiş olduğu 08/08/2007 tarihinden sonra 2010 yılında doktor ... ...'na iki kez ve aynı doktora üçüncü kez ameliyat olduğunu bu ameliyatlar protez konması, protez koyma işlemi yönünden her hangi bir sakınca olmadığını gösterdiğini, ayrıca doktor ... ... tarafından yapılan 3 ameliyattan
 sonra müvekkilimin davacıya yaptığı ameliyatların tarafsız bir bilirkişi tarafından değerlendirilmesinin mümkün olmadığını çünkü bu durumdan sonra yapılacak değerlendirmelerin müvekkili tarafından yapılan ameliyat sonuçları değil doktor ... ... tarafından 2010 ve 2011 yılında yapılan toplam 3 ameliyatın sonucunu göstereceğinin, öncesinde alınan bir doktor raporu olmadığından dava dilekçesinde beyan edilen hususların ispat edilmesinin mümkün olmadığını belirterek, usul ve yasaya aykırı olarak haksız yere dava ikame eden davacının davasının reddine, yargılama giderleri ile vekalet ücretinin karşı tarafa yükletilmesine karar verilmesini talep etmiştir.
 
@@ -58,6 +62,8 @@ Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazlarının kabul
 
 ## Yargıtay 6. HD 2023/246 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/885439600)
+
 İlk Derece Mahkemesince bozmaya uyularak yeniden yapılan yargılama sonucunda; asıl davanın reddine, birleşen dava bakımından bozma olmadığından bu konuda yeniden karar verilmesine yer olmadığına, karar verilmiştir.
 
 …
@@ -70,11 +76,15 @@ Mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına göre yeri
 
 ## Yargıtay 5. HD 2022/14009 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/829267500)
+
 İzmir Bölge Adliye Mahkemesi 17.
 Hukuk Dairesince (ilk derece mahkemesi sıfatıyla) ise, HMK'daki son düzenlemeler ile tahkim yargılamasında, mahkeme tarafından yapılacağı belirtilen işlerde görevli ve yetkili mahkemenin, konusuna göre tahkim yeri asliye hukuk veya asliye ticaret mahkemesi olduğu, tahkim yeri belirlenmemiş ise görevli mahkemenin, konusuna göre asliye hukuk veya asliye ticaret mahkemesi, yetkili mahkemenin ise davalının Türkiye’deki yerleşim yeri, oturduğu yer veya işyeri mahkemesi olduğu, hakem kararına karşı yalnızca iptal davası açılabileceği, iptal davasının, tahkim yeri bölge adliye mahkemesinde açılacağı, öncelikle ve ivedilikle görüleceğinin belirtildiği, bu düzenlemelerin mahkemelerin görevine ilişkin olduğu, görev düzenlemesi yapılan 7101 sayılı Kanun’da görev kuralına ilişkin yapılan değişikliklerin eldeki davalara uygulanıp uygulanmayacağı konusunda bir hükme yer verilmediği, usul kuralları ve bu kapsamda yer alan görev kuralları kamu düzenine ilişkin olup, aksine düzenleme yoksa derhal uygulanacağı, derhal uygulama demek usul kurallarının yürürlüğe girdiği tarihten itibaren ki dava ve olaylara uygulanması demek olduğu, usul kurallarının aksine hüküm yoksa geriye yürümeyeceği, buna göre
 davanın açıldığı 21/12/2015 tarihi itibarıyla asliye ticaret mahkemelerinin görevli olduğu gerekçesiyle görevsizlik kararı vererek, görevli yargı yerinin belirlenmesi dosya Dairemize gönderilmiştir.
 
 ## Yargıtay 11. HD 2022/6217 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/838289000)
 
 Davacı vekili, davalıların sorumluluğunda taşınan emtianın hasarlanması üzerine sigortalıya ödenen sigorta bedelinin tahsili amacıyla başvurulan hakem heyeti tarafından geçerli bir tahkim anlaşması bulunmadığı gerekçesi ile hakem heyetinin uyuşmazlığın çözümünde yetkili olmadığına oy çokluğu ile karar verildiğini, oysa konişmentonun ön yüzünde yer alan "Çarter parti ile birlikte kullanılır" ve arka yüzünde yer alan "uygulanacak hukuk ve tahkim klozu dahil çarter partinin tüm hükmü konişmentoya dahil edilmiştir" klozları gereğince çarter partiye açıkça atıf yapılmış olduğundan, konişmento hamili Sheel Processing (Midlands) Ltd.'nin tahkim şartı ile bağlı olduğunu, bu nedenle aksi yöndeki hakem heyeti kararının iptali gerektiğini, tahkim şartının geçersizliğinin yalnızca konişmento hamili gönderilen Sheel Processing (Midlands) Ltd. tarafından ileri sürülebileceğini, tahkim yoluna konişmento hamilinin halefi sıfatıyla sigortacı başvurduğundan, çarter partiye atıf yapılıp yapılmadığının önemi olmadığını, TTK 1237/3 maddesi hükmünün konişmento hamilini korumak amacıyla düzenlendiğini, taşıyanın kendi imzaladığı çarter parti hükümlerinden kurtulması için gerekçe olamayacağını, taşıyanın
 kendi hazırladığı çarter partide yer verdiği tahkim şartının geçersizliğini iddia etmesinin dürüstlük kuralının düzenlendiği MK 2. maddeye aykırı olduğunu, hakem heyeti kararının bu sebeple iptali gerektiğini, davalı tarafın benzer carter partilerin kullanıldığı başka olaylarda hukuk mahkemeleri nezdinde açılan davalarda tahkim itirazında bulunduğunu, tahkim davası açıldığında ise tahkim şartının geçersizliğini ileri sürdüğünü, çelişkili davranış yasağına aykırı ve kötü niyetli itirazı dikkate alındığında tahkim şartının geçersiz olduğuna karar verilmesinin haksız olup iptali gerektiğini, dava konusu taşıma kapsamında tek bir çarter parti düzenlendiğinden konişmentoda çarter partinin tarihine atıf yapılmasının gerekmediğini, bu nedenle de hakem heyeti kararının iptali gerektiğini ileri sürerek hakem heyetinin 03/12/2020 tarihli kararının Milletlerarası Tahkim Kanununu 15/1-d maddesi uyarınca iptaline ve hakem heyetinin yetkili olduğuna karar verilmesini talep etmiştir.
@@ -89,6 +99,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz isteminin kabu
 
 ## Yargıtay 11. HD 2022/4906 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/794734300)
+
 İstanbul Ticaret Odası Tahkim ve Arabuluculuk Merkezi (İTOTAM) Heyetince verilen 05.04.2021 gün ve 2019/9 sayılı kararın iptali istemi ile İlk Derece Mahkemesi sıfatıyla Bölge Adliye Mahkemesine açılan davanın yargılaması sonucunda asıl ve birleşen davanın reddine ilişkin verilen 21.12.2021 gün ve 2021/5-2021/7 sayılı karar, yasal sürede duruşmalı olarak asıl ve birleşen davaların davacıları vekilleri tarafından istenmiş ve temyiz dilekçelerinin süresi içinde verildiği anlaşılmış olmakla, duruşma için belirlenen 14.06.2022 günü hazır bulunan asıl davada davacılar ve birleşen davada davalılar vekili Av. ... ile asıl davada davalı ve birleşen davada davacı vekili Av. ... dinlenildikten sonra duruşmalı işlerin yoğunluğu ve süre darlığından ötürü işin incelenerek karara bağlanması ileriye bırakıldı. Tetkik Hakimi ...tarafından düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, duruşma tutanakları ve tüm belgeler okunup incelendikten sonra işin gereği görüşülüp, düşünüldü:
 
 …
@@ -96,6 +108,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz isteminin kabu
 SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle asıl ve birleşen davada davacılar vekillerinin sair temyiz itirazlarının reddine, (2) nolu bentte açıklanan nedenlerle asıl ve birleşen davada davacılar vekillerinin temyiz itirazlarının kabulü ile Bölge Adliye Mahkemesi'nin ilk derece mahkemesi sıfatıyla verdiği kararın BOZULMASINA …
 
 ## Yargıtay 6. HD 2022/4699 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/839164900)
 
 İlk derece mahkemesince tedbir kararı verilmesinin ardından, taraflar arasındaki sözleşme ile belirlendiği şekilde Milletlerarası Ticaret Odası (ICC) Uluslararası Tahkim Mahkemesinde (International Court Of Arbitration) dava açılmıştır. İhtiyati tedbir talebine itiraz edilmesi üzerine, mahkemece itirazın asıl uyuşmazlığa bakan yabancı hakem heyeti tarafından değerlendirilmesi gerektiğine karar verilmiştir.
 
@@ -111,6 +125,8 @@ Baskı, Beta Yayınları, İstanbul-2019, s. 516 vd.).
 
 ## Yargıtay 4. HD 2022/4686 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/790518300)
+
 Taraflar arasındaki tazminat davası üzerine, Uyuşmazlık Hakem Heyeti tarafından davanın kabulüne ve İtiraz Hakem Heyeti tarafından davalı vekilinin itirazının kabulü ile davanın kısmen kabulüne dair verilen kararın davalı vekili tarafından süresi içinde temyizi istenilmekle, temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
 
 …
@@ -118,6 +134,8 @@ Taraflar arasındaki tazminat davası üzerine, Uyuşmazlık Hakem Heyeti taraf�
 Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik görülmemesine; özellikle, kazadan hemen sonra düzenlenen adli muayene formunda, davacının yaralanmasına ilişkin yapılan tespitler de dikkate alındığında, davacının kaza nedeniyle oluşan maluliyet oranını, kaza tarihinde yürürlükte olan yönetmelik ile ekindeki cetvellere uygun biçimde ve kazadaki yaralanmayla illiyet bağını da kurarak belirleyen 05/12/2017 tarihli uzman doktor heyeti raporunun karara esas alınmasında bir isabetsizlik görülmemesine göre, davalı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddi ile İtiraz Hakem Heyeti kararının ONANMASINA; dosyanın …
 
 ## Yargıtay 11. HD 2022/3493 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/790697100)
 
 Bölge Adliye Mahkemesinin ilk derece mahkemesi sıfatıyla baktığı iptal davasında yapılan yargılama, toplanan deliller ve tüm dosya kapsamına göre, hakem kararının usul ve yasaya uygun olduğu, taraflar açısından adil yargılanma hakkını ve eşitlik ilkesini ihlal edecek bir aykırılığın bulunmadığı gerekçesiyle davanın reddine karar verilmiş, kararı taraf vekilleri temyiz etmiştir.
 
@@ -129,6 +147,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz isteminin kabu
 
 ## Yargıtay 11. HD 2022/2988 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/770794900)
+
 Milletlerarası Ticaret Odası Milletlerarası Tahkim Divanınca verilen 25.06.2019 gün ve 23136/AYZ sayılı kararın iptali istemi ile İlk Derece Mahkemesi sıfatıyla Bölge Adliye Mahkemesine açılan davanın yargılaması sonucunda davanın reddine ilişkin verilen 01.06.2020 gün 2019/4-2020/6 sayılı karar, yasal sürede duruşmalı olarak davacı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, duruşma için belirlenen 12.04.2022 günü hazır bulunan davacı vekili Av. ...ile davalı vekilleri Av. ..., Av. ...ve Av. ... dinlenildikten sonra duruşmalı işlerin yoğunluğu ve süre darlığından ötürü işin incelenerek karara bağlanması ileriye bırakıldı. Tetkik Hakimi Dr. ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçeler, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
 
 …
@@ -137,11 +157,15 @@ SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin bütün tem
 
 ## Yargıtay 11. HD 2022/1742 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/760967600)
+
 Tahkim anlaşmasının varlığı, tarafların açık tahkim iradelerinin mevcut bulunmasına bağlıdır. Bu husus tahkim anlaşmasının esaslı unsurudur. Davanın hakemde görülmesi, istisnai bir dava yoludur. Kural, uyuşmazlığın görülmesi görevinin yetkili mahkemelere ait olmasıdır. Tarafların bu konuda açık iradeleri yoksa uyuşmazlığın hakemde görülmesi mümkün değildir. Somut davada davacının süresi sona eren 01.01.2008 tarihli sözleşmeden sonra taraflar arasındaki distribütörlük ilişkisi bağlamında ortaya çıkacak uyuşmazlıkların 01.01.2008 tarihli sözleşmedeki tahkim şartı bağlamında hakemde görülmesini kabul ettiğine dair açık bir iradesi yoktur. Açıklanan sebeplerle İlk Derece Mahkemesi’nce davalı ... Electronics Inc.’nin tahkim itirazının kabulü ile dava dilekçesinin görevsizlik nedeni ile reddine karar verilmesi ve karara yönelen istinaf isteminin de Bölge Adliye Mahkemesi’nce esastan reddi doğru değildir. Bu çerçevede dosya kapsamında tarafların diğer iddia ve savunmaları çerçevesinde değerlendirme yapılıp varılacak uygun sonuç dairesinde bir karar verilmesi için temyize konu Bölge Adliye Mahkemesi kararının bozulması gerekmiştir.
 
 SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle birleşen (tefrik edilen) dosyadaki davacı Alerta Elektronik ve Mühendislik Taahhüt Tic. A.Ş.’nin temyiz itirazlarının REDDİNE, (2) nolu bentte açıklanan nedenlerle davacı Alerta Elektronik ve Güvenlik Sistemleri San. ve Tic. Ltd. Şti.’nin temyiz isteminin kabulü ile İlk Derece Mahkemesince verilen karara yönelik istinaf başvurusunun esastan reddine ilişkin Bölge Adliye Mahkemesi kararının BOZULARAK KALDIRILMASINA …
 
 ## Yargıtay 4. HD 2021/6671 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/798826600)
 
 Davacı vekili; çift taraflı trafik kazası neticesinde davalının trafik sigortacısı olduğu araç sürücüsünün kusuru nedeniyle davacı sürücünün yaralandığını belirterek ıslah dilekçesiyle 88.779,00 TL sürekli iş göremezlik zararının temerrüt tarihinden itibaren avans faizi ile davalıdan tahsilini talep etmiştir.
 
@@ -154,6 +178,8 @@ Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyetince, iddia,savunma ve toplanan
 SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile itiraz hakem heyeti kararının BOZULMASINA …
 
 ## Yargıtay 10. HD 2021/4686 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/700909900)
 
 İlk Derece Mahkemesince, hükümde belirtilen gerekçelerle davanın kabulüne Dair verilen karara karşı fer'i müdahil SGK ve davalı tarafından istinaf yoluna başvurulması üzerine, ... Bölge Adliye Mahkemesi 10 Hukuk Dairesi kararın kaldırılmasına davanın kısmen kabulüne karar verilmiştir.
 
@@ -170,6 +196,8 @@ Dahili Davalılar vekili ve fer'i müdahil ... vekilinin istinaf başvuruların�
 SONUÇ: ... Bölge Adliye Mahkemesi 10. Hukuk Dairesi kararının yukarıda açıklanan nedenlerle HMK'nın 373/2. maddesi gereği BOZULMASINA …
 
 ## Yargıtay 3. HD 2021/1069 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/652047000)
 
 Davacı, davalı tarafından aleyhine Gölbaşı İcra Müdürlüğünün 2011/375 sayılı dosyası ile takip başlatıldığını, icra dosyasına bir kısım ödemeler yaptıktan sonra davalı ve vekili ile arasında 26.03.2013 tarihinde protokol imzalandığını, protokolün 1. maddesinde protokolün konusunun açık olarak belirtildiğini, bu protokol hükümlerine göre o güne kadar yapılan ödemeler haricinde 30.04.2013 tarihine kadar davalı ... adına ...
 
@@ -190,11 +218,15 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün davacı yararına BOZULMASINA 
 
 ## Yargıtay 5. HD 2021/1066 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/634373100)
+
 …
 
 ... 3. Asliye Ticaret Mahkemesince, 28/06/2014 tarihinde yayınlanarak yürürlüğe giren 6545 sayılı yasanın 45 maddesi ile 5235 sayılı Adli Yargı İlk Derece Mahkemeleri ile Bölge Adliye Mahkemelerinin görev ve yetkileri hakkındaki kanunun 5. maddesinin 2. fıkrası değiştirilerek 4.bentte tahkim yargılamasında iptal davalarına bakma konusunda Asliye Ticaret Mahkemesi heyeti görevlendirilmiştir. Ancak bu değişiklikten sonra 15/03/2018 tarihinde yayınlanarak yürürlüğe giren 7101 sayılı yasanın 55. maddesi ile 5235 sayılı yasanın 3. Fıkrasının 4 nolu bendinde yer alan "iptal davaları" sözcüğü madde metninden çıkartılmış böylece tahkimde iptal davasını görme konusunda ticaret mahkemesinin görevine son verilmiştir. Yine 7101 sayılı yasanın 61 maddesiyle HMK 439 maddesinin 1 fıkrasında yer alan "tahkim yerindeki mahkemede" ibaresi "tahkim yeri Bölge Adliye Mahkemesinde" şeklinde yine aynı maddenin 5 fıkrasında yer alan "mahkeme" ibaresi "Bölge Adliye Mahkemesi" şeklinde değiştirilmiştir.
 Belirtilen yasal düzenlemeler sonrasında tahkimde iptal davalarına bakma konusunda 5235 sayılı yasanın 5 maddesinde daha önce ortaya konulan ticaret mahkemelerinin görevine son verilmiş HMK'nın 439. maddesinin 1. fıkrası ile iptal davasının BAM'da açılacağı şeklinde görevlendirme yapılmıştır. HMK 410 maddesindeki görevlendirmenin ise 7101 sayılı yasa ile yapılan değişiklik sonrasında iptal davası dışındaki tahkimdeki diğer işlere ilişkin olduğu ortaya konulmuştur. Belirtilen yasal düzenlemeler karşısında tahkimde iptal davası konusunda dava tarihi itibariyle Bölge Adliye Mahkemesi'nin görevli olduğu gerekçesiyle görevsizlik kararı verilmiştir.
 
 ## Yargıtay 7. HD 2021/460 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/683239800)
 
 492 sayılı Harçlar Kanununa bağlı (I) sayılı tarifenin yargı harçları başlığını taşıyan kısmında, konusu belli bir değerle ilgili bulunan davalarda esas hakkında karar verilmesi halinde hüküm altına alınan anlaşmazlık konusu değer üzerinden tarifede gösterilen oranda nispi karar ve ilam harcı alınacağı hükme bağlanmış ve aynı Kanunun 16. maddesinde de temyize konu kararla ilgili davanın nispi harca tabi olacağı öngörülmüştür. 6100 sayılı Hukuk Muhakemeleri Kanununun 366. maddesi yollamasıyla 344. maddesinde temyiz dilekçesi verilirken gerekli harcın tamamının ödenmesi gerektiği; 10.05.1965 tarih 1/1 sayılı Yargıtay İçtihadı Birleştirme Kararıyla da peşin ödenmesi gerekli temyiz harcının hüküm altına alınan karar ve ilam harcının dörtte bir olacağı kabul edilmiştir. Ayrıca, Hukuk Muhakemeleri Kanununun 344. maddesinde, dörtte bir oranındaki harcın ödenmemesi halinde yapılacak işlemin usul ve esasları gösterilmiştir.

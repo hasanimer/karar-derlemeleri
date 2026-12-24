@@ -34,12 +34,16 @@ Davalı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESA
 
 ## İstanbul BAM 53. HD 2026/81 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1190539300)
+
 Dava, hakemlerin reddi istemine yönelik olup; mahkemece istinafa konu kararla uyuşmalığın ticari dava niteliğinde olmadığı gerekçesiyle Asliye Hukuk Mahkemesine görevsizlik kararı verilmiştir.Karara karşı istinaf başvurusunda bulunan davacı vekili istinaf dilekçesinde özetle, mahkemenin hakemlerin şahsi sıfatlarına (tacir olup, olmadığına) göre görev incelemesi yaptığını, müvekkili şirketin bir inşaat firması olduğunu, uyuşmazlığın temelinin kat karşılığı inşaat sözleşmesinden kaynaklandığını, uyuşmazlığın davacı şirketin ticari işletmesiyle ilgili hususlardan doğduğunu bu nedenle davanın ticari dava olduğunu belirterek görevsizlik kararının ortadan kaldırılmasını talep etmiştir. Dava, hakemlerinin reddi istemine ilişkin olup; uyuşmazlık mahkemesinin görevli olup, olmadığı ile ilgilidir.6100 sayılı HMK'nın 410. Maddesinde aynen ''Tahkim yargılamasında, mahkeme tarafından yapılacağı belirtilen işlerde görevli ve yetkili mahkeme, konusuna göre tahkim yeri Asliye Hukuk veya Asliye Ticaret Mahkemesi'' olduğu şeklinde düzenlenmiştir.
 
 Somut olayda, tahkim yargılamasına konu uyuşmazlık davacı şirket ile dava dışı arsa malikleri arasında imzalanan kat karşılığı inşaat sözleşmesinden kaynaklanmaktadır. Kat karşılığı inşaat sözleşmesinin taraflardan birinin davacı şirket, diğerlerinin de gerçek kişi arsa sahipleri olduğu anlaşılmaktadır.
 Bir davanın ticari dava olarak Ticaret Mahkemesinde görülebilmesi için her iki tarafın tacir olması ve uyuşmazlığın da her iki tarafın ticari işletmesini ilgilendiren hususlardan doğmuş olması gerekir.Somut uyuşmazlığa konu dava mutlak ticari dava olmadığı gibi, hakem yargılamasına dayanak sözleşmenin taraflarından olan arsa maliklerinin de tacir olmaması nedeniyle mahkemece verilen görevsizlik kararı usul, yasa ve dosya kapsamına uygun olmuştur.Açıklanan nedenlerle, 6100 sayılı HMK'nın 355. madde hükmü uyarınca istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak ve kamu düzeni gözetilerek yapılan istinaf incelemesi sonucunda, dosya kapsamına, kararın dayandığı delillerle yasaya uygun gerektirici nedenler ve ileri sürülen istinaf sebeplerine göre, mahkeme kararında usul ve esas yönünden yasaya aykırılık bulunmadığı anlaşılmakla, davacı vekilinin istinaf başvurusunun HMK'nın 353/1-b-1. bendi gereğince esastan reddine karar verilmesi gerekmiştir.
 
 ## Ankara BAM 27. HD 2025/1301 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184341700)
 
 Davacı vekili; taraflar arasında Kütahya sağlık yerleşkesi yapım işleri ile ürün ve hizmetlerinin temin edilmesi işi 655 ada 17 parsel genel hastane (T1+T2 Kuleleri ) Mekanik Tesisat işleri sözleşmesi imzalandığı, davalı tarafça sözleşmeden kaynaklanan uyuşmazlığın çözümü için davalı tahkim yargılamasına başvurulduğu, davalının Ankara 20. Noterliğinin 11.10.2024 tarihli, 22738 yevmiye numaralı ihtarnamesi ile tahkim yargılaması için hakem olarak Prof. Dr. ...'i seçmiş olduğunu bildirdiği, ancak tebligatın usulsüz olduğu, …
 
@@ -57,12 +61,16 @@ Dosya kapsamına, kararın dayandığı delillerle, yasaya uygun gerektirici ned
 
 ## İstanbul BAM 14. HD 2025/626 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1132934500)
+
 Taraflar arasında görülen hakemin reddi talebinin hakem heyetince reddine dair kararın kaldırılması talebinin ilk derece mahkemesince yapılan yargılaması sonucunda talebin reddine dair verilen karara karşı, davacı vekili tarafından istinaf kanun yoluna başvurulması üzerine Dairemize gönderilmiş olan talep dosyası incelendi.
 
 GEREĞİ DÜŞÜNÜLDÜ: Taraflar arasındaki uyuşmazlık, taraflar arasındaki tahkim yargılamasına katılan bir hakemin reddi talebinin, hakem heyetince reddine dair ara kararının HMK'nın 418/3 maddesi uyarınca kaldırılması ve hakemin reddi talebinin kabulü talebinden kaynaklanmaktadır. Talep eden vekili, iki ayrı tahkim yargılamasında karşı tarafın aynı kişiyi hakem olarak seçmesinin hakemin tarafsızlığını ortadan kaldırdığını, bu hakemin her iki dosyada da benzer kanaatte karar verilebileceğini, bu nedenle hakem ...'i reddettiklerini, hakem heyetinin 13.12.2024 tarihli 1 numaralı ara kararla ret talebinin reddine karar verildiğini, hakem heyetinin bu kararının hukuka aykırı olduğunu belirterek, hakem heyetinin 13.12.2024 tarihli 1 numaralı ara kararının kaldırılmasına ve hakemin reddi talebinin kabulüne karar verilmesini talep etmiştir.İlk derece mahkemesince yapılan yargılama sonucunda, hakemin iki farklı dosyaya seçilmiş olmasının tek başına ret sebebi oluşturmadığı, kanunen gerektiği durumlarda kanaat açıklanmasının ret sebebi oluşturmadığı gerekçesiyle, talebin reddine karar verilmiştir.
 Bu karara karşı, talep eden vekilince istinaf başvurusunda bulunulmuştur.HMK'nın 418/3 maddesi gereğince, "Hakem Kurulundan bir veya birden çok hakemin reddini isteyen taraf, ret talebini ve gerekçesini Hakem Kurulu'na bildirir. Ret talebinin kabul edilmediğini öğrenen taraf bu tarihten itibaren başlayarak karara karşı bir ay içinde mahkemeye başvurarak bu kararın kaldırılmasını ve hakem veya hakemlerin reddine ilişkin talep hakkında karar verilmesini isteyebilir" düzenlemesi mevcuttur.
 
 ## İstanbul BAM 3. HD 2024/3550 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1101514100)
 
 …
 
@@ -87,6 +95,8 @@ Asıl dava davalısı, birleşen dava davacısı tarafından tahkim yargılamas�
 Bu kez, Dairemizin 24/01/2019 tarih ve 2018/1- 2019/1 sayılı kararı temyiz aşamasında iken, ilk derece mahkemesine HMK'nun tahkime ilişkin 407 ve hakemin red usulüne ilişkin 418. madde ile 4686 sayılı MTK'nun 7/D maddesi hükmüne dayanarak aynı taleple ilgili olarak başvuruda bulunmuştur.
 
 ## İstanbul BAM 14. HD 2018/1167 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/449977800)
 
 Davacı vekili, müvekkilinin şirket ortağı olan ... ile ticari anlaşmazlık içine düştüğünü, bunun üzerine 20.01.2018 tarihinde tahkim kurulu oluşturulmasına dair sözleşmenin imzalandığını, buna göre, iki ortak arasında meydana gelen anlaşmazlıkların çözümü için tahkim kuruluna davalıların seçildiğini, ancak kurulun çalışma yöntemi ve aldığı kararlarda tarafsız ve bağımsız olmadığını, muhtelif tarihlerde noter kanalıyla ihtarname keşide edilerek yargılama ve tutumlarının tarafsız olmasının ihtar edilmesine karşın kurulun usul ve yasaya aykırı tutumlarının devam ettiğini, bunun üzerine 29.06.2018 tarihinde noterden keşide edilen ihtarname ile heyetin tümünü reddedildiğini ileri sürerek tahkim heyetinin tüm üyelerinin reddine, red ihtarına göre hakemlerin tüm reddedilmiş sayılacağından ve tahkim de sonaereceğinden hakemlerin bu süre içinde aldığı batıl ve hükümsüz tüm kararların uygulanmaması ve bu kararlara göre tanzim edilen senetler ve mali raporlar yönünden ihtiyati tedbire hükmedilmesine karar verilmesini talep ve dava etmiştir.
 

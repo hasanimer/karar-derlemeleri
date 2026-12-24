@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2013/10896 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/536997800)
+
 Davacı vekili, taraflar arasında düzenlenen acentelik sözleşmesine istinaden davalı şirket tarafından müvekkili aleyhine açılan tahkim yargılamasında verilen kararın hatalı oluşturulduğunu ve hakem heyeti kararının hukuka açıkça aykırı olduğunu ileri sürerek, bu kararın iptalini talep ve dava etmiştir.
 
 Mahkemece, dosya üzerinden yapılan inceleme sonucunda, davanın, deniz ve hava taşımacılığına ilişkin acentelik sözleşmesinden kaynaklanan alacak konusunda verilen hakem heyeti kararının iptali istemine ilişkin olduğu, uyuşmazlık konusu alacak kalemleri içerisinde TTK’nın 5. kitabında yer alan navlun alacağının da bulunduğu, bu durumda davaya bakma görevinin ... 51. ve 52.
@@ -34,6 +36,8 @@ Dava, 6102 sayılı TTK’nın yürürlüğe girdiği tarihten sonra açılan ha
 SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin temyiz itirazlarının kabulü ile kararın hüküm bölümünün birinci fıkrasında yer alan “... ... 51 veya 52 Asliye Ticaret Mahkemesine…” kelimelerinin hükümden çıkartılarak, yerine “...... Nöbetçi Asliye Hukuk Mahkemesine...” kelimeleri yazılmak suretiyle hükmün DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 11. HD 2013/8356 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/510924100)
 
 Davacı vekili, müvekkili nezdinde Nakliyat Emtia Sigorta Poliçesi ile sigortalı bulunan dava dışı sigortalı şirkete ait “Steyrene Monomer” emtiasının Rusya’dan ... Poliport Limanına nakliyesi için davalı şirkete tam ve sağlam olarak teslim edildiğini, ancak emtianın gemiden ....931 Mton eksik olarak tahliye edildiğini, ....576.05 $ hasar bedelinin ....08.2008 tarihinde müvekkilince dava dışı sigortalısına ödendiğini ileri sürerek, ....576.05 $ alacağın ödeme tarihinden itibaren devlet bankalarının ... Doları ile açılmış bir yıl vadeli mevduat hesabına ödediği en yüksek faiz oranı üzerinden işleyecek faizi ile birlikte davalıdan tahsilini talep ve dava etmiştir.
 
@@ -48,6 +52,8 @@ SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin bütün tem
 
 ## Yargıtay 11. HD 2013/963 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/252016600)
+
 Davacı vekili, müvekkili ile davalı arasında 08.04.2010 tarihli icap ve 09.04.2010 tarihli kabul beyanlarını içeren e-mailler gereğince müvekkilinin davalıya ait yükün gemi ile taşınmasını üstlendiğini, ancak davalı brokerinin gönderdiği iptal yazısı sonucu söz konusu taşımanın yapılamadığını, bu nedenle TTK’nun 1040. maddesi uyarınca müvekkilinin yarı miktardaki navluna hak kazandığını ileri sürerek, kararlaştırılan navlun tutarı olan 23.500,00 USD’nin TTK’nun 1040. maddesi uyarınca yarısı olan 11.750,00 USD pişmanlık navlunu alacağının faiziyle birlikte davalıdan tahsilini talep etmiştir.
 
 Davalı vekili, yazılı şekilde yapılmış geçerli bir tahkim sözleşmesinin bulunmadığını, bu nedenle hakem heyetinin anlaşmazlığın çözümünde görevli olmadığını, davacının bir zararının oluşmadığını, taraflar arasında geçerli bir taşıma sözleşmesi kurulmadığını savunmuştur.
@@ -60,6 +66,8 @@ Dava, pişmanlık navlunu istemine ilişkindir. Taraflar arasındaki uyuşmazlı
 
 ## Yargıtay 11. HD 2013/182 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/244912300)
+
 Davacı vekili, müvekkili olan şirketin dava dışı yabancı şirketten hurda çelik satın aldığını, ...'dan ...'a taşımanın ... Gemisi tarafından gerçekleştirildiğini, ancak konşimentoya göre 122m/ ton eksik teslimat yaptığını ileri sürerek 60.634 ABD Dolarının teslimat tarihinden itibaren ticari temerrüt faiziyle tahsiline karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, taşıma sözleşmesi (charter party) ve bu taşıma sözleşmesine atıf yapan konşimento uyarınca tüm uyuşmazlıkların ...'da tahkim yoluyla çözümleneceği hususunun kararlaştırıldığını savunarak davanın reddini istemiştir.
@@ -71,6 +79,8 @@ Mahkemece, iddia, savunma ve dosya kapsamına göre, taşıma sözleşmesinin (c
 SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 11. HD 2012/21691 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1067076900)
 
 Davacı vekili, müvekkili şirketin dava dışı Yonca Gıda'ya satmış olduğu 1.819,070 mt ağırlığında ve 929.544,77 USD değerindeki ayçiçek tohumunun 09/11/2011 tarihli temiz konşimento ile Köstence limanında İzmir Limanı'na taşınmak üzere ... Gemisi'ne yüklendiğini, davalı şirketin bu geminin donatanı olduğunu, 12/11/2011 tarihinde geminin İzmir Limanı'na ulaştığını, 23/11/2011 tarihinde tahliye işlemlerinin başladığını, 24/11/2012 tarihindeki tahliye neticesinde, …
 
@@ -86,6 +96,8 @@ itirazının kabulü ile görevsizlik kararı verilmiştir.
 SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 11. HD 2012/11360 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1061246300)
 
 Davacı vekili, müvekkili Genel Sigorta tarafından nakliyat abonman sigorta poliçesi ile sigortalanmış Corus Yasan Metal A.Ş'ne ait rulo saç yükünü davalılara ait M/V Nazlı N Gemisi ile Antwerp'ten İzmit Evyap Limanına taşındığını, yükün taşıma sırasında hasarlandığını, müvekkili sigorta şirketinin sovtaj bedeli düştükten sonra kendi sigortalısı Corus Yasan A.Ş'ne 97.356,91 TL ödendiğini ileri sürerek müvekkili şirket tarafından sigortalısına ödenen 97.356,91 TL'nın ödeme tarihinden itibaren işleyecek faizi ile tahsiline karar verilmesini talep ve dava etmiştir.
 
@@ -106,6 +118,8 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davacı vekilinin daval
 
 ## Yargıtay 11. HD 2012/7052 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/941286800)
+
 Davacı vekili, müvekkili şirketin Interbulk ...firmasından ithal ettiği değirmenlik buğdayın ...'daki ... Limanı’ndan davalı tarafından ... Limanı’na getirildiğini, ancak limandaki boşaltma sırasında 86 ton buğdayın eksik olduğu tespit ettiklerini, bu hususla ilgili olarak gemi kaptanına müvekkili tarafından protesto mektubu verildiğini, eksik tespit edilen buğdayın değerinin 52.140,00 TL olduğunu, davalı geminin Türk karasularını terk etmesi halinde müvekkili şirketin alacağının tahsilinin mümkün olmaması sebebiyle 2011/94 D.İş sayılı dosyası ile tedbir kararı alındığını, gemi üzerinde TKK'nun 1235/7 ve 1236. maddeleri uyarınca gemi alacağı ve kanuni rehin hakkı doğduğunu, 86 ton değirmenlik buğdayın eksik teslim edilmesi sebebiyle 52.140,00 TL tazminatın eksik teslimin tespit edildiği 17.03.2011 tarihinden itibaren en yüksek ticari avans faizi ile birlikte davalıdan tahsilini talep ve dava etmiştir.
 
 Davalı vekili, cevap dilekçesi ile, yetkili mahkemenin ... Mahkemeleri olduğunu ve yine ayrıca taşımaya konu konşimentonun ön yüzünde 18.02.2011 tarihli çarterpartiye atıfta bulunulduğunu, atıf yapılan çarterpartide ise, …
@@ -119,6 +133,8 @@ Mahkemece, 04.03.2011 tarihli konşimentonun önyüzünde 18.02.2011 tarihli ça
 SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 11. HD 2012/1687 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1047142900)
 
 Davacı ... A.Ş. vekili, müvekkilinin ABD’den satın aldığı mısır emtiasının davalıya ait gemi ile taşındığını, geminin Bandırma Limanı’na yükte herhangi bir hasar olmadan yanaşarak tahliyeye başladığını ancak yağan yağmurda geminin ambar kapaklarını kapatamaması nedeniyle yaklaşık 512 metrik/ton mısırın ıslanarak hasarlandığını, ortaya çıkan zarardan davalı taşıyanın sorumlu olduğunu ileri sürerek, toplam 167.250,00 USD zararın faiziyle birlikte davalıdan tahsilini talep ve dava etmiş olup, yargılama sırasında davacıya ait emtiayı taşıma rizikolarına karşı sigortalayan sigorta şirketleri davacı sigortalıya yaptıkları ödeme miktarlarına dayanarak halefiyete dayalı olarak davalıdan istemde bulunmuşlar, birleşen davada ise davacı ...Ş. vekili, ... Tekstil San.A.Ş.’ye ait mısır emtiasının taşıma rizikolarına karşı sigortasının müvekkili tarafından temin edilmiş olduğunu, davalı tarafından taşınan emtianın varma limanında hasara uğradığının tespit edilmesi sonucu müvekkili tarafından sigortalıya 13.947.353.000 TL ödemede bulunulduğunu ileri sürerek, TTK’nun 1301. maddesi uyarınca ödenen sözkonusu miktarın davalıdan faiziyle birlikte tahsilini talep ve dava etmiştir.
 
@@ -134,6 +150,8 @@ SONUÇ:Yukarıda (1) numaralı bentte açıklanan nedenlerle davalı vekilinin a
 
 ## Yargıtay 11. HD 2012/1012 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1021341300)
+
 Davacı vekili, müvekkili ile Alfred C. Toefler İnt. Gmbh. şirketi arasında yapılan sözleşme ile soya fasulyesi emtiasının satışı konusunda anlaşıldığını, malların M/V Odaman Tomba gemisi ile taşımasının yapıldığını ancak emtianın 70.760 kg’ının eksik olduğunun anlaşıldığını, davalıların taşıyan ve acente olarak sorumluluklarının bulunduğunu ileri sürerek, 18.581,58 USD’nın davalılardan müteselsilen tahsiline karar verilmesini talep ve dava etmiştir.
 
 Davalılar vekilleri, ayrı ayrı davanın reddini savunmuşlardır.
@@ -148,6 +166,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarını
 
 ## Yargıtay 11. HD 2011/5488 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1023439700)
+
 Davacı vekili, müvekkiline teslim edilmek üzere gönderilen soya fasulyesi emtiasının, davalıların donatanı-işleteni ve yetkili acentası bulunduğu M/V İron Vassilis adlı gemi ile taşındığı sırada hasarlandığını, zarar bedelinin 298.013,95 USD olduğunu, yine aynı gemi ile taşınan soya fasülyesi ürününün ziyaından kaynaklanan zarar bedelinin ise 96.513,25 USD olduğunu ileri sürerek, toplam 394.527,20 USD'nin temerrüt faizi ile birlikte tahsiline karar verilmesini talep ve dava etmiş, sigorta sözleşmeleri gereği davacıya ödemeler yapıp temlikname alan, Axa Sigorta A.Ş., Mapfre Genel Sigorta A.Ş. ve Zurıch Sigorta A.Ş. davaya müdahale etmişlerdir.
 
 Davalılar vekili, sözleşme gereği davaya Londra'da bulunan hakem heyetinin bakması gerektiğini belirterek, davanın usul ve esastan reddini istemiştir.
@@ -159,6 +179,8 @@ Mahkemece, dosya kapsamına göre, taraflar arasında düzenlenen konşimentoda,
 SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı ...Ş., Mapfre Genel Sigorta A.Ş. ve Zurıch Sigorta A.Ş. vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 11. HD 2011/4251 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1021153100)
 
 Davacı vekili, müvekkiline nakliyat sigorta sözleşmesi ile sigortalı emtianın Hindistan’dan İzmir’e taşınması hususunda sigortalı ile davalı ... Nakliyat Ltd.Şti. arasında taşıma sözleşmesi yapıldığını, diğer davalının fiili taşımayı gerçekleştirdiğini, emtianın taşıma sırasında ıslanması nedeniyle hasarlı olarak sigortalıya teslim edildiğini, oluşan hasar bedelinin müvekkili tarafından ödendiğini ileri sürerek, 6.440 YTL’nın temerrüt faizi ile birlikte davalılardan tahsilini talep ve dava etmiştir.
 
@@ -174,6 +196,8 @@ SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin bütün tem
 
 ## Yargıtay 11. HD 2011/3519 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1018270900)
+
 Davacı vekili, müvekkili şirket nezdinde nakliyat poliçesi ile sigortalı bulunan cam emtiasının, davalıların donatanı, taşıyanı ve işleteni bulunduğu gemi ile G.Kore/Gunsan'dan İzmit'e taşındığı sırada hasarlandığını, meydana gelen hasar nedeniyle sigorta ettirene hasar miktarının ödendiğini, taşımaya ilişkin konşimento ve charter party de yer alan tahkim şartı gereğince taşımaya ilişkin ihtilafların tahkimde çözülmesinin gerektiğini, müvekkilinin hakem seçtiğini ancak karşı tarafın hakem seçmediğini ileri sürerek, taraflar arasındaki uyuşmazlığın giderilmesinde görev alacak hakemlerin seçilmesine karar verilmesini talep ve dava etmiştir.
 
 Davalılar vekili, davanın görevsiz ve yetkisiz mahkemede açıldığını, davalı Fuden Denizcilik A.Ş.'nin yalnızca gemi yönetim şirketi olduğunu, gemi sahibi ya da taşıyan olmadığı için pasif husumet ehliyetinin bulunmadığını, ayrıca bu davalının tahkim sözleşmesinin tarafı da olmadığını, diğer davalı yönünden ise tahkim sözleşmesinin şirketi temsile yetkili kişilerce imzalanmadığını, tahkim şartının açık ve kesin olmadığını savunarak, davanın reddini istemiştir.
@@ -187,6 +211,8 @@ hakkındaki davanın husumetten, diğer davalı hakkındaki davanın esastan red
 SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 11. HD 2011/3410 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1018141100)
 
 Davacı vekili, Çin' in Jingtang Port Limanından "M.V. SVYATOY IOAN" gemisine 1 ve 3 nolu konişmentolar muhteviyatı olarak yüklenen kömür yükünün tahliye limanında alıcısına noksan olarak teslim edildiğini, (9) nolu konişmentoya göre yük alıcısının davacı şirket, (1) nolu konişmentoya göre ise Enerji Maden ürenleri San. ve Tic. A.Ş. olduğunu, Enerji Maden Ür.
 
@@ -202,6 +228,8 @@ SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin bütün tem
 
 ## Yargıtay 11. HD 2011/2747 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1018093500)
+
 Asıl dava dosyasında davacı vekili, müvekkili şirketin yabancı uyruklu M/V Diamond gemisine yüklenen malın alıcısı olduğunu, malın tahliyesi sırasında eksik olduğunun tespit edildiğini ileri sürerek, 13.000 USD'nin ticari faizi ile birlikte fiili ödeme günündeki kur üzerinden tahsiline karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, TTK'nun 1110. maddesi gereğince taşıyan ile gönderen arasındaki hukuki münasebetlerde konşimentonun esas olduğunu, dava konusu taşımaya ilişkin 17.02.2008 tarihli konşimentoda tahkim şartının olduğunu savunarak davanın görev ve esas yönünden reddini istemiş, birleşen dava dosyasında ise, davacının müracaatı sonucu alınan seferden men kararından kaynaklanan zararının tahsilini istemiştir.
@@ -216,6 +244,8 @@ SONUÇ: Yukarıda açıklanan nedenlerden dolayı, asıl dava dosyasında davac�
 
 ## Yargıtay 11. HD 2010/11751 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1042513300)
+
 Davacı vekili, müvekkili nezdinde taşıma rizikolarına karşı sigortalı emtianın Türkiye’den İspanya’ya deniz yoluyla davalı tarafından hasarlı şekilde taşındığını, sigorta tazminatının ödendiğini, rücu koşullarının oluştuğunu ileri sürerek, 25.699.67 YTL tazminatın tahsiline karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, taraflar arasında düzenlenen 01.02.2006 tarihli çarter sözleşmesinin 25. maddesinde yer alan "Uygulanacak Hukuk ve Tahkim" klozu uyarınca uyuşmazlığın İstanbul’da tahkim yoluyla çözümleneceğini, davacının aktif husumet ehliyetinin olmadığını, esasen davanın yerinde bulunmadığını savunarak, davanın reddini istemişlerdir.
@@ -227,6 +257,8 @@ Mahkemece, iddia, savunma, toplanan kanıtlar ve benimsenen bilirkişi raporuna 
 SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 11. HD 2010/10433 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1029742700)
 
 Davacı vekili, müvekkilinin satın alarak Ukrayna'dan yüklenen buğday kepeğinin Bandırma Limanında boşaltılması sırasında, yükün eksik teslim edilmiş olduğunu ileri sürerek, 12.660,28 YTL’nin davalılardan tahsilini talep ve dava etmiştir.
 

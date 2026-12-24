@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 14. HD 2018/1042 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/437464300)
+
 Davalı ... vekili cevap dilekçesi ile; müvekkilinin İspanya Kanunlarına tabi bir şirket olduğunu, Türkiye'de enerji yatırımları yapmak üzere ... .. Tic.
 
 …
@@ -38,6 +40,8 @@ Davacı vekilinin 10.06.2016 tarihli dilekçesiyle teminatın iadesini talep ett
 HMK 353/1.b.1.maddesi uyarınca, tüm davalılar vekillerinin ve davacı vekilinin istinaf başvurularının esastan reddine …
 
 ## İstanbul BAM 12. HD 2018/909 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/416088600)
 
 İTİRAZ:Muteriz borçlu vekili ihtiyati haciz talep edenler ile 24/01/2015 tarihinde hisse alım satım sözleşmesi uyarınca itiraz edenin, adı geçen şahısların .. ..AŞ'deki hisselerinin tamamını 39 milyon TL bedelle satın aldığını,satış bedelinin yarısını 10 Şubat 2015 tarihinde alacaklılara ve dava dışı ...'a ödediğini, tarafların, alacaklıların da belirttiği gibi bakiye tutarın 2016,2017 ve 2018 yıllarında 3 taksitte ödenmesi konusunda anlaştıklarını, şirketin mali durumunun, alacaklıların taahhüt ettiği gibi olmadığını ve hisse devri bedelinin olması gerekenden fazla hesaplandığının tespit edildiğini, sonuç olarak itiraz edenin, alacaklılara ayıp definde bulunarak bakiye hisse devir bedelini ödemediğini, bunun üzerine alacaklıların İst. ...İcra Dairesinin ... esas sayılı dosyası ile icra takibi başlatıldığını ve ..AŞ tarafından itiraz üzerine takibin durduğunu, sözleşme uyarınca itiraz eden ..AŞ tarafından alacaklılar ve dava dışı şahısa karşı MTO da tahkim yargılaması başlattığını, tahkim sonucunda verilen nihai hakem kararı ile alacaklıların bazı taleplerinin kabul edildiğini, nihai hakem kararının kamu düzenine aykırılıklar içerdiğinden İst.
 
@@ -62,6 +66,8 @@ MTKnuna tabi olarak verilmiş bir hakem kararı sözkonusu olduğu , İhtiyati h
 Muteriz vekilinin istinaf başvurusunun HMK 'nun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 16. HD 2018/650 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/396575800)
 
 İhtiyati haciz isteyen vekili, "müvekkilinin, aleyhine ihtiyati haciz istenen ...
 İle 26.04.2017 tarihli yaklaşık 3.000 ton mısır alım-satım sözleşmesi imzaladığını, buna göre satıcının bu malı İtalya'nın Ravello limanında teslim etmesi gerektiğini, anlaşmaya göre bedelin % 30'unun anlaşma tarihinde peşin, % 30'unun yükleme başlamadan, ancak gemi yükleme limanına yanaşınca, halen % 40'ın ise yükleme limanında numune sonuçlarının sözleşmede kararlaştırılan bio organik özelliklere sahip olduğunun laboratuvar incelemesiyle anlaşmasından sonra ödeneceğini, ilk ödeme tutarı olan 259.200 Euro'nun 28.04.2017'de, ikinci ödeme olan 259.200 Euro'nun 05.06.2017'de banka hesabına yapıldığını, müvekkili malı teslim almaya ve kalan % 40'ı ödemeye hazır olmasına rağmen, davalı ...'un önce test sonuçlarını sunmaktan imtina ettiğini, daha sonra ise malın sözleşmede kararlaştırılan nitelikte bio-organik olmayıp, GDO ürün olduğunun ve insan sağlığı için zararlı karbendazim maddesi içerdiğinin belirlendiğini, AB mevzuatı uyarınca bu malı AB'ne ithalinin yasak olduğunu, bunun hayvan yemi olarak dahi ithal edilemeyeceğini, bu durumu baştan beri bilen ...un yükü boşaltmadan geminin Ravenna limanından ayrılması için talimat verdiğini, böylece temerrüde düştüğünü, malı teslim etmediği

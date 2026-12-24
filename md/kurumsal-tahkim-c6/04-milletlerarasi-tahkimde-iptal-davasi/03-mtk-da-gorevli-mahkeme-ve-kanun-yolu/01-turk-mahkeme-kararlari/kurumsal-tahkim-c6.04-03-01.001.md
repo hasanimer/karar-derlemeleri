@@ -69,6 +69,8 @@ Davalı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel D
 
 ## Yargıtay HGK 2024/736 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1104177600)
+
 Direnme kararı asıl davada davacı vekili tarafından temyiz edilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan inceleme sonucunda, temyiz dilekçesinin kabulüne karar verildikten ve temyiz incelemesi sırasında duruşmanın düzenlendiği 6100 sayılı Hukuk Muhakemeleri Kanunu’nun (6100 sayılı Kanun) 369 uncu maddesinin direnme kararının temyizini kapsamadığı, direnmenin düzenlendiği aynı Kanun’un 373 üncü maddesinde ise duruşmaya yer verilmediği gözetildiğinde direnme …
 
 …
@@ -76,6 +78,8 @@ Direnme kararı asıl davada davacı vekili tarafından temyiz edilmekle; kesinl
 Somut olayda mahkemece kısa kararda ve gerekçeli karada "bozma kararına karşı önceki kararda direnilmesine" ifadesine yer vermekle yetinilmesi üzerine davacı vekilince gerekçeli karar da tebliğ edilmeden süresinde hükmün tamamlanması talep edilmiş, mahkemece HMK 306 ve devamı maddelerine uygun şekilde celse açılmak suretiyle tarafların beyanı alınmış ve direnmeye konu ilk karara uygun olarak "direnilmesine ibaresinden sonra gelmek üzere asıl davada davacının asıl ve terditli talebi yönünden davanın reddine …
 
 ## Yargıtay HGK 2023/1348 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/984243600)
 
 Davalı vekili cevap dilekçesinde; davacının İstanbul 15.
 
@@ -91,6 +95,8 @@ Hukuk Dairesi vermiş olduğu kararda özetle ... ... taraf sıfatı bulunmadı�
 
 ## Yargıtay HGK 2023/1185 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/984226400)
+
 Davalı vekili; taraflar arasında ilk olarak 01.06.2005 tarihinde distribütörlük sözleşmesinin imzalandığını, daha sonra 01.01.2007 tarihinde ilk sözleşmeyle son derece benzer hüküm ve koşullar içeren ikinci distribütörlük sözleşmesinin imzalandığını, son olarak 01.01.2008 tarihinde üçüncü distribütörlük sözleşmesinin imzalandığını, taraflar arasında bu tarihten sonra herhangi bir sözleşme imzalanmadığını ve ilişkinin 2008 tarihli sözleşmenin hüküm ve koşulları uyarınca devam ettiğini, tüm sözleşmelerde sözleşmenin Kore hukukuna tâbi olduğunun ve sözleşmeden ... uyuşmazlıkların Kore Ticari Tahkim Kurulunun Ticari Tahkim Kuralları uyarınca tahkim yoluyla çözüleceğinin hükme bağlandığını, geçerli tahkim şartı nedeniyle davanın reddi gerektiğini, öte yandan müvekkilinin sözleşmeden kaynaklı yükümlülüklerini yerine getirdiğini, davacının sözleşmeye aykırı tutum ve eylemlerinden dolayı müvekkili tarafından sözleşmenin haklı nedenle feshedildiğini ileri sürerek davanın reddini savunmuştur.
 
 …
@@ -102,6 +108,8 @@ Davacı vekili, sözleşmedeki tahkim itirazı nedeni ile davanın reddedilmesin
 Tahkim şartını ortaya koyan imzalı bir sözleşme bulunmadığı itirazları yönünden ise bu konu temyiz konusu olmuş ve bu yönden temyiz itirazları kabul edilmemiş olduğundan direnme kararının temyiz incelemesi sırasında artık bu konunun incelenebilmesi de mümkün olmaktan çıkmıştır. Zira mahkeme ile Özel Daire arasındaki uyuşmazlık sözleşmenin imzalı olmaması nedenine dayalı olmayıp varlığı belirlenmiş bir sözleşmeye rağmen tahkim şartının devam edip etmediği noktasındadır. Bu durumda imzayı içeren yazılılık şartının mevcut olduğu kabul edilerek direnme hükmünün temyiz incelemesinin yapılması gerektiğinden bu yönden de farklı bir sonuca varmayı gerektiren neden bulunmamaktadır.
 
 ## Yargıtay HGK 2022/973 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/794717600)
 
 Davacı vekili dava dilekçesinde; müvekkilinin Malatya’da Devlet Su İşleri Genel Müdürlüğüne (DSİ) ait olan Derme Sulama Sisteminin işletmesini 2005 yılında devraldığını, devir kapsamında tarımsal sulama şebekesinin büyük bir kısmının bakım, onarım ve işletmesini yaparak tarımsal sulama suyunu çiftçilere tevzi ettiğini, sulama kanalının davalı Türkiye Şeker Fabrikaları A.Ş.’nin (Şeker Fabrikası) akıttığı sular nedeniyle çamur ve atıkla dolduğunu, bu durumunun Malatya 1. Sulh Hukuk Mahkemesinin 2007/160 D.
 
@@ -119,6 +127,8 @@ Davalı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel D
 
 ## Yargıtay HGK 2022/285 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/766022600)
+
 4\.
 
 …
@@ -135,6 +145,8 @@ Davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının yukarı
 
 ## Yargıtay HGK 2022/129 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/757615900)
+
 4\.
 
 …
@@ -150,6 +162,8 @@ Davalılar vekili cevap dilekçesinde; daha önce taraflar arasında tahkim yarg
 Davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 371. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2021/1710 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/736943200)
 
 4\.
 
@@ -171,6 +185,8 @@ Asliye ticaret mahkemesi iflas davasını basit yargılama usulüne göre incele
 …
 
 ## Yargıtay HGK 2016/819 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/232751600)
 
 Mahkemece, eldeki davanın özel kanunlarda sayılan asliye ticaret mahkemelerinin bakacağı dava ve işlerden olmadığı, bilakis asliye hukuk mahkemelerinin bakacağı davalardan olduğuna ilişkin MÖHUK’un 51. maddesinin amir hükmü bulunduğu, asliye ticaret mahkemeleri ile asliye hukuk mahkemelerinin arasındaki ilişkinin görev ilişkisi olup iş bu davaya bakmaya asliye hukuk mahkemelerinin görevli olduğu gerçekleriyle talep/dava dilekçesinin görev yönünden reddi ile mahkemenin görevsizliğine, HMK’nun 20. maddesinde öngörülen iki haftalık yasal süre içinde talep edilmesi halinde dosyanın görevli Konya Nöbetçi Asliye Hukuk Mahkemesine gönderilmesine karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
 

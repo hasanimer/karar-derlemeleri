@@ -77,6 +77,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemele
 
 ## Yargıtay 3. HD 2025/5418 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1205550500)
+
 Davacı vekili; avukat olan müvekkili ile davalı arasındaki 09.11.2021 tarihli avukatlık ücret sözleşmesi kapsamında, müvekkilinin davalıyı dava ve icra dosyalarında vekil olarak temsil ettiğini, davalı tarafından 07.04.2023 tarihinde haksız olarak azledildiğini, haksız azle dayalı vekalet ücret alacaklarının tahsili talebiyle davalı aleyhine Türkiye Barolar Birliği Tahkim Merkezine başvurduğunu, Türkiye Barolar Birliği Tahkim Merkezinin 17.09.2024 tarihli kararıyla davasının reddine karar verildiğini, davalıyı temsil ettiği boşanma davasında verilen boşanma hükmü kesinleştikten sonra azledildiğinden vekalet ücretine hak kazandığını, hakem kararının tarafların eşitliği ilkesine ve hukuki dinlenilme hakkına aykırılık teşkil ettiğini, adil yargılanma hakkının ihlal edildiğini ileri sürerek; Türkiye Barolar Birliği Tahkim Merkezinin 17.09.2024 tarihli kararının hakem kararının iptaline, şimdilik 30.000,00 TL vekalet ücreti alacağının haksız azil tarihi olan 07.04.2023 tarihinden itibaren işleyecek faizi ile birlikte tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -94,6 +96,8 @@ nedenler mevcut olmadığı gerekçesiyle; hakem kararının iptaline ilişkin d
 Temyiz olunan Bölge Adliye Mahkemesi (İlk Derece) kararının 6100 sayılı HMK'nın 371. maddesi uyarınca davacı yararına BOZULMASINA …
 
 ## Yargıtay 3. HD 2025/5240 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204986000)
 
 Davacı vekili; taraflar arasında düzenlenen avukatlık ücret sözleşmelerinden kaynaklanan uyuşmazlıkların çözümü için Türkiye Barolar Birliği Tahkim Kuruluna başvurduklarını, ancak Hakem tarafından verilen kararın iptali gerektiğini, talep sadece 150.000,00 TL olmasına rağmen Hakem Kararında aleyhine olacak şekilde 1.150.000,00 TL üzerinden hatalı bir şekilde talebi aşar şekilde karar verildiğini, 6100 Hukuk Muhakemeleri Kanunu (6100 sayılı Kanun ) 439. maddesine göre, hakemin yetkisini aştığını, ayrıca tek hakem tarafından tesis edilen 10.11.2021 tarihli ara karar ile taraflar arasındaki 18.06.2021 tarihli sözleşmeden kaynaklanan ve Ankara 2.
 Genel İcra Müdürlüğünün 2023/210049 sayılı dosyası ile icra takibine konu edilen uyuşmazlık bakımından tahkim anlaşmasının geçersizliğine ve hakemin yetkisiz olduğuna karar verildiğini, bu durumda açıkça talebi kapsamında olmadığını belirttiği kısma dair tahkim anlaşmasının geçersiz ve Hakemin yetkisiz olduğunu, bu kalem bakımından da karar verilmesi ve yargılama masrafına karar verilmesinin hukuka aykırı olduğunu, tek Hakem kararında yapılan değerlendirmede, davalı tarafından, hakkında başlatılan Ereğli (Konya) İcra Dairesinin 2023/4402 E sayılı dosya üzerinden başlatılan 438.000,00 TL tutarındaki yasal vekalet ücreti yönünden borçlu olduğunun tespitine ve menfi tespit isteminin reddine karar verildiğini, tek hakem tarafından bu konuda yapılan hukuki değerlendirmeye katılmasa da huzurdaki iptal davasının konusu olmadığını, ancak davalının bu kapsamda talep ettiği yasal vekalet ücretine ilişkin davanın ön inceleme aşaması gerçekleşmeden dosyadan azledildiğini, bu durumda yasal vekalet ücretinin yarısına hükmedilmesi gerektiğini ileri sürerek; Türkiye Barolar Birliği Tahkim Merkezinin 2023/37 E. ve 14.02.2024 tarihli kararının iptaline karar verilmesini istemiştir.
@@ -113,6 +117,8 @@ Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri Kanunu’nu
 
 ## Yargıtay 6. HD 2025/294 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1129898000)
+
 Davacı vekili; davalının hakeme başvuru dilekçesinde 2024 yılı tam tasdik sözleşme bedeli olan 550.200,00 TL'nin iadesini talep etmemesine rağmen hakem heyetinin yetkisini aşarak, bedelin başvurucuya iadesine karar verdiğini, taleple bağlılık ilkesinin yok sayıldığını, bu hususun eşitlik ilkesine de aykırı olduğunu, davalı tarafça beklenmedik ve öngörülmeyen gelir kaybı yaşandığı ve güç duruma düşüldüğü iddia edilse de buna ilişkin herhangi bir maddi delil sunulmadığını, tam tasdik sözleşmesi gereği 12 eşit taksit halinde ödenmesi gereken sözleşme bedelinin hakem kararında peşin olarak ödeneceğine karar verilmesinin de sözleşmenin içeriğine aykırı olduğunu, davalıya vermediği bir hizmet için tüm yılı kapsayacak şekilde ücret tayin edilmesinin dürüstlük kuralına ve hakkaniyet ilkesine açıkça aykırı olduğunu, davalının sebepsiz zenginleşmesine neden olan, usul ve yasaya aykırı İstanbul Yeminli Mali Müşavirler Odası Hakem Heyeti tarafından verilen 24.07.2024 tarihli 2024/03 dosya no 2024/05 karar sayılı kararının iptaline karar verilmesini talep etmiştir.
 
 Davalı vekili; hakem kararının iptali sebeplerinin HMK'da tahdidi olarak sayıldığını, davacının hakem heyetinin yetkisini aştığı yönündeki iddialarının yerinde olmadığını, davacının haksız şekilde, sözleşmeyi feshetmeden, geçerli olan sözleşmeyi ihlal ederek başka bir yeminli mali müşavirlik şirketiyle sözleşme imzaladığını, müvekkilinin taraflar arasındaki sözleşme hükümlerine göre hak ettiği ücretin tamamını alacağını, denetim ve tam tasdik sözleşmelerinin kanundan kaynaklandığını ve niteliği gereği aynı dönem içinde birden fazla yeminli mali müşavirle yapılabilecek sözleşmelerden olmadığını, davacının müvekkiline yazılı veya sözlü hiçbir fesih bildirimi yapmadan sözleşme konusu işi başkasına yaptırarak müvekkilini zarara uğrattığını, müvekkilinin zararının ne kadar olduğu ve talebinin ne kadar olduğunu açık ve net bir şeklde beyan ettiğini, davacının iddiasının aksine, tahkim yargılamasının usulüne uygun tahkim sözleşmesi kapsamında tüm talepleri kapsayacak şekilde tarafların eşitliği ve hukuki dinlenilme hakkı gözetilerek yapıldığından, tahkim kararın iptalini gerektirecek yasal bir gerekçe bulunmadığını belirterek talebin reddine karar verilmesini talep etmiştir.
@@ -127,12 +133,16 @@ SONUÇ: Yukarıda (4) numaralı paragrafta açıklanan nedenlerle, davalı vekil
 
 ## Yargıtay 6. HD 2024/3180 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1108958000)
+
 Tahkim dosyasının incelenmesinde, hakem tarafından, taraflara tahkim yargılaması süresince eşit olarak iddia ve savunmalarını ve itirazlarını ileri sürme imkanı tanındığı, tahkim yargılamasının yasada öngörülen usul kurallarına uygun olarak yürütüldüğü, eşitlik ilkesine aykırı hareket edildiği ve hukuki dinlenilme hakkına riayet edilmediği yönünde somut delil ileri sürülmediği, hakem kararının süresinde verildiği, davacılar vekilince eser sözleşmelerinin döviz cinsinden veya dövize endeksli olarak yapılmasının mümkün olmadığı, bu husus dikkate alınmaksızın verilen kararın kamu düzenine aykırılık teşkil ettiği ileri sürülmüşse de, hakem kararındaki ispata ilişkin değerlendirmelerin ve maddi hukuk uygulamalarının, Türk kamu düzenini ilgilendirmediği sürece, mahkemece denetlenmesinin mümkün olmadığı, hakem kararında ve gerekçelerinde Türk kamu düzenine aykırılık bulunmadığı, bu konudaki iptal talebinin de yerinde görülmediği, yine uygulanacak hukuk kurallarının tespiti ve yorumunun hakeme ait olup, iptal davasında hakem kararının yerinde olup olmadığı veya hukukun doğru uygulanıp uygulanmadığı hususlarının değerlendirilemeyeceği dikkate alındığında davacılar vekilinin temyiz
 itirazları yerinde görülmemiştir.
 
 Dolayısıyla dava dosyası içindeki bilgi ve belgelere, kararın dayandığı delillerle kanuna uygun gerektirici nedenlere ve özellikle Bölge Adliye Mahkemesince (İlk Derece Mahkemesi sıfatıyla) yapılan yargılama ve 6100 sayılı Hukuk Muhakemeleri Kanunu'nun hakem kararlarının iptaline ilişkin 439. maddesi hükmü gözetildiğinde, verilen kararda bir isabetsizlik olmadığının anlaşılmasına, HMK’nın 439. maddesinde yer alan iptal sebepleriyle sınırlı yapılan incelemede; dava şartları ve hukukun uygulanması bakımından da hükmün bozulmasını gerektirir usul ve yasaya aykırı bir yön bulunmamasına göre, yerinde olmayan bütün temyiz itirazlarının reddiyle kararın HMK’nın 370/1 maddesi gereğince ONANMASINA, davacılardan alınması gereken harç peşin olarak yatırıldığından yeniden harç alınmasına yer olmadığına, 6100 sayılı Kanunun 372. maddesi hüküm uyarınca işlem yapılmak üzere dosyanın İstanbul Bölge Adliye Mahkemesi 53. Hukuk Dairesine gönderilmesine, 03.10.2024 tarihinde oy birliğiyle karar verildi.
 
 ## Yargıtay 6. HD 2024/3178 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1109127200)
 
 Bu durumda hakem kararına konu uyuşmazlığın Türk hukukuna göre tahkime elverişli olduğu ve hakem kararının kamu düzenine aykırı olmadığı anlaşıldığından Bölge Adliye Mahkemesince Milletlerarası Tahkim Kanunu'nun 15. maddesininin 2. bölümü uyarınca re'sen yapılan inceleme sonucu verilen karar yerinde olmuştur.
 
@@ -141,6 +151,8 @@ Tahkim dosyasının incelenmesinde, hakemlerce taraflara tahkim yargılaması s�
 Dava dosyası içerisindeki bilgi ve belgelere, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle Bölge Adliye Mahkemesince (İlk Derece Mahkemesi sıfatıyla) yapılan yargılama ve 4686 sayılı Milletlerarası Tahkim Kanunu'nun 15. maddesindeki düzenlemeler gözetildiğinde verilen kararda bir isabetsizlik olmadığının anlaşılmasına, dava şartları ve hukukun uygulanması bakımından da hükmün bozulmasını gerektirir bir neden ve kararın gerekçesinde dayanılan delillerin tartışılıp değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre yerinde olmayan bütün temyiz itirazlarının reddi ile usul ve yasaya uygun olan kararın HMK’nın 370/1. maddesi uyarınca ONANMASINA, davacıdan alınması gereken harç peşin olarak yatırıldığından yeniden harç alınmasına yer olmadığına, 6100 sayılı Kanunun 372. maddesi hüküm uyarınca işlem yapılmak üzere dosyanın Ankara Bölge Adliye Mahkemesi 31. Hukuk Dairesine gönderilmesine, 03.10.2024 tarihinde oy birliğiyle karar verildi.
 
 ## Yargıtay 6. HD 2024/2099 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1095369200)
 
 İlk Derece Mahkemesince, Spor Tahkim Mahkemesi'nin 04.01.2018 tarihli ve 2017/O/5261 sayılı kararının tenfizi istemine ilişkin davada, davalı Galatasaray A.Ş. adına atılı imzası bulunan ...’ün, sözleşme tarihinde davalı şirketin imza yetkilisi olmadığı, dolayısı ile söz konusu tahkim şartının geçerli olmadığı ve davalıyı bağlamayacağı, bu durumunun davalı şirketin tahkim yargılamasına katılmamakla tahkim şartını örtülü de olsa kabul ettiği şeklinde değerlendirilemeyeceğini ve eldeki davada ileri sürülmesinin hakkın kötüye kullanıldığı sonucunu doğurmayacağı gerekçesiyle, davanın reddine karar verilmiştir.
 
@@ -151,6 +163,8 @@ Kamu düzenine aykırılık hallerinin re'sen gözetildiği, istinaf nedenleriyl
 SONUÇ: Yukarıda açıklanan nedenlerle İstanbul Bölge Adliye Mahkemesi 45. Hukuk Dairesi kararına ilişkin davalı vekilinin tüm temyiz sebeplerinin reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 6. HD 2024/888 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1058562600)
 
 İlk Derece Mahkemesince; tanıma ve tenfiz davasında, davaya konu tenfizi talep edilen hakem kararının dayanağı olan sözleşmede, davalı şirket adına imzası bulunan ...'ün, sözleşme tarihinde davalı şirketin imza yetkilisi olmadığı, bu durumda söz konusu tahkim şartının geçerli olmadığı ve davalıyı bağlamayacağı, tahkim yargılamasında bu hususun ileri sürülmemesinin hakkın kötüye kullanıldığı sonucunu da doğurmayacağı, bu nedenle hakem kararının tenfiz şartlarının oluşmadığı gerekçesiyle davanın reddine karar verilmiştir.
 

@@ -26,6 +26,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 3. HD 2025/4051 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1180404900)
+
 … V. KARAR
 
 Açıklanan sebeplerle;
@@ -33,6 +35,8 @@ Açıklanan sebeplerle;
 Adalet Bakanlığının hükmünün kanun yararına bozulması talebinin REDDİNE, …
 
 ## Yargıtay 6. HD 2015/9922 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/149454800)
 
 Davacı tüzel kişilik, şirket ortağı A. K.'ın konut ihtiyacı sebebiyle kiralananın
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 6. HD 2023/1043 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/891224300)
+
 Bölge Adliye Mahkemesi kararı asıl davada davacı-birleşen davada davalı ... vekili tarafından duruşma istemli temyiz edilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, 14.03.2023 tarihinde duruşma yapılmasına ve duruşma gününün taraflara davetiye ile bildirilmesine karar verilmiştir.
 
 …
@@ -46,6 +48,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanunun 370 nci 
 
 ## Yargıtay 11. HD 2023/104 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/894607300)
+
 Davacı vekili dava dilekçesinde; taraflar arasında dökme ay çiçek küspesi satışına ilişkin 19.12.2012 tarihli sözleşme akdedildiğini, ancak davalının mal bedelini 85.552,82 USD eksik ödediğini, sözleşmede yer alan tahkim kuralları uyarınca davacının GAFTA Tahkimine başvurmak durumunda kaldığını, tahkim sonunda davacının taleplerinde haklı olduğu gerekçesiyle davalının davacıya 85.552,82 USD mal bedeli, 11.617,50 USD sürastarya ücreti ve davacının davalı tarafından Türk Mahkemesinde başlatılan davada savunma yapmak amacıyla harcadığı 8.305,66 USD'nin faiziyle ödenmesine karar verildiğini, hakem kararının davalıya tebliğ edildiğini ve temyiz edilmeksizin kesinleştiğini, ancak davalının davacıya hiçbir ödeme yapmadığını, bu nedenle kararın Türkiye'de icra olunabilmesi için tenfizini istemek durumunda kaldıklarını ileri sürerek 30.10.2015 tarihli, 14-783 sayılı GAFTA hakem kararının tenfizine karar verilmesini talep etmiştir.
 
 …
@@ -62,6 +66,8 @@ Bölge Adliye Mahkemesinin 24.01.2020 tarih, 2017/3729 E. ve 2020/151 K. sayıl�
 Davalı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 11. HD 2022/9061 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/868133400)
 
 Davacı vekili, müvekkili şirketin Mayıs 2004’ten bu yana davalı şirket ürünlerini Türkiye Bölgesi ile sınırlı olmak kaydıyla “münhasıran yetkiyle” distribütör olarak satmak şeklinde ticari ilişkisi bulunduğunu, son zamanlarda davalıdan satın alınarak müşterilerine satılan pompalarda arızalara yönelik sayısız şikayet ve ayıp bildirimi aldığını, davalının gizli ayıplı mal satmaya devam ettiğini, ticari ilişkinin haklı nedenlerle feshedildiğini, sürekli arıza yapan ve arızaları davalı tarafından giderilmeyen uzaktan kumanda ve alıcı (reciever) arızaları aşırı ısınma (hararet) sorunlarının müvekkilinin 5 yıl boyunca uğradığı zarar tazmin edilmeksizin sadece teknik açıdan ve kısmi şekilde çözüme kavuşturulan “Pumping Piston” (Pompalama Pistonu) arızalarının fazla gürültülü çalışma ve titreme sorunlarının ortaya çıkmasına neden olduğunu, müvekkiline zararların karşılanmasına yönelik taleplere ilişkin mutabakata rağmen ödeme yapılmadığını, ayıbın bilirkişi raporu ile tespit edildiğini, Bakırköy 2. Sulh Hukuk Mahkemesi’nin 2016/71 D.
 İş sayılı dosyası ile davalının Yeşilköy CNR Expo Fuar Merkezi’nde düzenlenen Ankomak 2016 Uluslararası İş Makine ve İnşaat Teknolojileri Fuarı’nda Stetter marka beton mikserlerinin Beta İş Mak. San. ve Tic. Ltd.
@@ -87,6 +93,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davacının temyiz isteminin kabulü i
 
 ## Yargıtay 11. HD 2022/1742 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/760967600)
+
 Davacı vekili, müvekkili şirket ile davalı ... Electronics Inc.
 
 …
@@ -105,6 +113,8 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle birleşen (tefrik edile
 
 ## Yargıtay 11. HD 2022/443 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/740466900)
+
 Bölge Adliye Mahkemesi’nce, iptal davasının süresi içinde açıldığı, davacı vekilinin, sözleşmedeki tahkim şartının geçersiz olduğunu, çünkü açık ve kesin bir tahkim iradesi taşımadığını, tarafların öncelikle sulh, olmadığı takdirde avukatları aracılığıyla uzlaşma yoluna başvurması koşulunu getirdiklerini, bu koşulların tahkim iradesini açık ve kesin olmaktan uzaklaştırdığını, bu nedenle tahkim koşulunun geçersiz olduğunu ileri sürdüğü, taraflar arasında imzalanan sözleşmenin, tahkim koşulu içeren 15. maddesinin, "Bu sözleşmeden veya bu sözleşmeyle ilgili mali ve hukuki bütün ihtilaflar öncelikle taraflarca sulh yoluyla çözümlenecek, olmadığı takdirde, Avukatlık Kanunu'nun 35/a. maddesinde düzenlenen uzlaşma usulü denenecektir. Burada da çözüm olmadığı takdirde tahkim usulü esastır. Taraflar kendi hakemlerini seçer, her iki hakem üçüncü baş hakemi seçer. Anlaşamadıkları takdirde üçüncü baş hakem ve mali müşavir ... veya O'nun belirlediği kişidir.
 
 …
@@ -112,6 +122,8 @@ Bölge Adliye Mahkemesi’nce, iptal davasının süresi içinde açıldığı, 
 SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 13. HD 2019/10372 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/549328900)
 
 Davacı, davalı ile dava dışı ... International ... A isimli şirket arasında futbolcu transferine ilişkin yapılan 12.06.2012 tarihli "..." başlıklı sözleşme kapsamında verilen hizmet nedeniyle hakedilen 400.000 EURO ücretin davalı tarafından ödenmediğini, 15.07.2014 tarihli sözleşme ile dava dışı şirket tarafından anılan alacak miktarının tarafına temlik edildiğini, bunun 200.000 EURO'luk kısmının tahsili için başlattığı takibe davalının itiraz ettiğini ileri sürerek; itirazın iptali ile takibin devamına ve ayrıca takip konusu yapılmayan 200.000 EURO'nun tahsiline karar verilmesini istemiştir.
 
@@ -129,6 +141,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle Bölge Adliye Mahkemesi kararının BOZ
 
 ## Yargıtay 15. HD 2019/5139 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/556269500)
+
 Taraflar arasında düzenlenen 20.08.2007 tarihli 12756 yevmiye nolu düzenleme şeklinde arsa payı karşılığı kat yapım sözleşmesinin uyuşmazlıklar başlıklı 12.maddesinde; "tarafların birbirlerine tam bir güvenle ve en geniş iyi niyetle bu sözleşmeyi yaptıklarından aralarında anlaşmazlık çıkmaması asıldır. Müteahhit ile arsa sahibi arasında çıkabilecek anlaşmazlıkların önce görüşme yoluyla çözmesi esastır. Bu şekilde çözümlenmeyen uyuşmazlıkların hallinde iş bu sözleşmeden doğan veya sözleşmeyle ilişkili olan tüm uyuşmazlıklar ... Ticaret Odasının tahkim kuralları uyarınca tahkim yoluyla çözüme bağlamayı taraflar kabul ederler" düzenlemesinin kabul edildiği anlaşılmaktadır. Bu sözleşmeye ek olarak yapılan 14.10.2010 tarihli düzenleme şeklinde ek sözleşmede ise, önceki sözleşmelerin aynen geçerliliğini koruyacağı, bu ek sözleşmeyle getirilen yeni düzenlemelerin önceki sözleşmelerin tamamlayıcı ve ayrılmaz unsurları olarak kabul edilmek ve önceki sözleşmelerin bu ek sözleşmeyle çelişen hükümlerini yeni hukuksal duruma göre uyarlamak ve yorumlamak üzere tarafların anlaştığı yine bu ek sözleşmenin XIV.
 Maddesinde de " önceki sözleşmelerde yer alan yetkili yargı yeri ve yolu anlaşmaları ortadan kaldırılmış olup, yerine her iki önceki sözleşmeyi de kapsamak üzere şu hüküm getirilmiştir: tarafların birbirlerine tam bir güvenle ve en geniş iyi niyetle bu sözleşmeyi yaptıklarından aralarında anlaşmazlık çıkmaması asıldır. Müteahhit ile tevhidli arsa sahipleri arasında çıkabilecek uyuşmazlıkların öncelikle görüşme yoluyla çözülmesi arzu edilmektedir. Bu şekilde çözümlenemeyen uyuşmazlıkların hallinde ... Ticaret Odası Tahkim kuralları çerçevesinde ... Ticaret Odasının Tahkim Kurullarının görevli ve yetkili olduklarını, ... tahkim kurullarının bu görevi yapmasının mümkün olamadığı halde, ... Mahkeme ve İcra Müdürlüklerinin yetkili olduğunu, taraflar gayri kabili rücu kabul, beyan ve taahhüt ederler" hükmünün bulunduğu anlaşılmaktadır.
 
@@ -140,6 +154,8 @@ Mahkeme ve İcra Müdürlüklerinin yetkili olduğunu, taraflar gayri kabili rü
 SONUÇ: Yukarıda açıklanan nedenlerle davalının temyiz itirazlarının kabulüyle Bölge Adliye Mahkemesi kararının temyiz eden davalı yararına BOZULMASINA …
 
 ## Yargıtay 11. HD 2019/5000 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/514154100)
 
 Davacı vekili; hakem heyeti tarafından bakılan davalının açtığı kar paylarının dağıtımına ilişkin tahkim yargılamasında, yetkilerin aşıldığını, şirket ana sözleşmesinde bulunan tahkim şartının klasik manada tahkim şartı olmayıp ihtiyari arabuluculuk niteliğinde olduğunu, geçersiz olduğunu, bu durumun göz ardı edilerek hüküm kurulduğunu, hakem heyeti kararında oy birliği sağlanamadığından, taleplerin reddi gerekirken oy çokluğu ile kabulünün hukuka aykırı olduğunu, ana sözleşmeden hakemlerin oy birliği ile karar alacağının kararlaştırıldığını, hakem heyetinin yetkilerini aşarak davacının 2013-2017 yıllarına ilişkin tüm taleplerini kabul ettiğini, tarafların eşitliği ilkesi ve hukuki dinlenilme hakkına riayet etmeden karar verildiğini, hükme esas alınan rapora karşı müvekkilinin itirazlarının değerlendirilmediğini, davalının 2017 yılı genel kurul kararının iptali ile kar payının dağıtılmamasına ilişkin karara karşı muhalefet şerhi olmadığının tespit edildiğini, talep olunan yıllar için davalının genel kurul toplantısına katılmadığını, karşı oy kullanarak muhalefet şerhi koymadığını, hak düşürücü sürenin geçmiş olması sebebi ile huzurdaki davanın reddi gerektiğini, davalının dava
 ehliyetinin bulunmadığını, kar payı ve pay akçelerinin tahsili için açılan davanın şirketin feshi talebini de havi olacağından, davalının payı da şirketin feshini isteme nisabını karşılamadığından iş bu davayı açamayacağını ileri sürerek hakem heyeti kararının iptalini talep ve dava etmiştir.
@@ -153,6 +169,8 @@ Bölge Adliye Mahkemesince ilk derece mahkemesi sıfatıyla yapılan yargılama 
 SONUÇ: Yukarda açıklanan nedenlerle, davalı vekilinin temyiz isteminin reddi ile Bölge Adliye Mahkemesince verilen kararın ONANMASINA …
 
 ## Yargıtay 11. HD 2017/5688 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/387072400)
 
 Davacı vekili; müvekkilleri ile davalılar arasında “şirket harici devir ön sözleşmesi” imzalandığını, müvekkillerinin sözleşme ile yüklenmiş oldukları edimleri yerine getirmelerine rağmen davalıların edimlerini ifa etmediklerini, taraflar arasındaki sözleşmede tahkim şartı olmakla birlikte sözleşme ile belirlenen hakemlerin tarafsız olmadıklarını ileri sürerek sözleşmeden doğan alacakların ödenmesine karar verilmesini talep ve dava etmiştir.
 
@@ -171,6 +189,8 @@ Dosyada bulunan Sözleşme metninde “Hukuki Sorun” başlıklı bölümde “
 SONUÇ: Yukarıda (1) ve (2) nolu bentlerde açıklanan nedenlerle kararın davacılar yararına BOZULMASINA …
 
 ## Yargıtay 15. HD 2017/3922 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/392324000)
 
 Dava, taraflar arasındaki eser sözleşmesinden kaynaklı verilen teminat senedinin icra takibine konulması nedeniyle menfi tespit istemine ilişkindir.
 

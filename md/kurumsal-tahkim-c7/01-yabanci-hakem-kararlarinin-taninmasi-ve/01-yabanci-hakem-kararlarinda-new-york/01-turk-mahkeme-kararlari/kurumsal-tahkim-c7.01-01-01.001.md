@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2025/584 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1179690000)
+
 Davacı vekili; müvekkili ile ... Limited arasında imzalanan 25.06.1985 tarihli tek satıcılık sözleşmesi ile müvekkilinin ... markalı araçların Türkiye bölgesinde satışı hususunda münhasır yetkili kılındığını, 25.02.2013 tarihli sözleşme ile davalı ...’in ...
 Limited’in 25.06.1985 tarihli sözleşme ile üstlendiği borçları devraldığını, ... grubunun 21.08.2012 tarihli fesih bildirimi ile tek satıcılık sözleşmesini 20.08.2014 tarihi itibariyle şeklen sona erdirmişse de müvekkiliyle 2014-2015 yıllarına ilişkin projeksiyonları paylaşıp markanın Türkiye’deki geleceği hakkında görüş alışverişinde bulunmak gibi eylemleriyle müvekkiliyle çalışmaya devam edeceği yönünde güven oluşturduğunu ve müvekkilinin bu nedenle yatırım yapmaya devam ettiğini, ancak tek satıcılık yetkisini dava dışı şirkete verdiğini, sulh görüşmelerinde müvekkilinin haklı talepleri kabul edilmediği gibi International Council For Commercial Arbitration (ICCA) nezdinde bir tahkim davası açılıp Türk Mahkemelerinde de iki ayrı tedbir talep edildiğini, taraflar arasında tahkim sözleşmesi yapma iradelerinin olmadığını, sözleşmenin sadece İngilizce yapıldığını, tahkim şartının tahkim iradesinin açık ve kesin ortaya konulmamış olması nedeniyle geçersiz olduğunu, zira tahkim şartının hemen akabindeki maddede İngiliz mahkemelerinin yetkisi tanındığından tahkim şartının açık ve tereddütsüz olmadığını ve geçerli kabul edilemeyeceğini, tahkim itirazında amacın müvekkilini denkleştirme
 tazminatı hakkından mahrum bırakmak olduğunu, 5718 sayılı Milletlerarası Özel Hukuk ve Usul Hukuku Hakkında Kanun'un (MÖHUK) 6. maddesi gereğince de 6102 sayılı Türk Ticaret Kanunu'nun (TTK)’nın 122. maddesinin uygulanmaması sonucunu doğuracak tahkim şartının geçersiz olacağını, müvekkilinin denkleştirme tazminatına hak kazandığını ileri sürerek şimdilik; TTK’nın 122. maddesi uyarınca 100.000,00 TL’nin tahsiline, müvekkilinin ödemek zorunda kaldığı ve hâlen yükümlülük tehlikesi altında bulunduğu tazminatlar sebebiyle rücuen ödenmesi gereken tazminat miktarının tespiti ile 100.000,00 TL’sinin tahsiline, yedek parça stokunun davalı yanca geri alınması gerektiğinin tespiti ile 23.314,00 İngiliz Sterlininin tahsiline, anılan meblağlara davalıya gönderilen 01.10.2014 ihtarname tarihinden itibaren 3095 sayılı Kanuni Faiz ve Temerrüt Faizine İlişkin Kanun'un (3095 sayılı Kanun) 2/2 ve 4/A maddeleri gereğince temerrüt faizi işletilmesine karar verilmesini talep etmiştir.
@@ -55,6 +57,8 @@ Davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının yukarı
 
 ## Yargıtay HGK 2023/1066 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/978424300)
+
 Mahkemece, 13.12.2012 tarihli hakem kararının Türk mahkemelerince verilmiş ve kesinleşmiş mahkeme kararı ile çeliştiği, 19.12.2013 (doğrusu 19.06.2013) tarihli kararın ise adil yargılanma hakkının ihlali suretiyle yapılan tahkim yargılaması sonucu verildiği ve kamu düzenine aykırı olduğu gerekçesi ile davanın reddine karar verilmiştir.
 
 …
@@ -68,6 +72,8 @@ Bu itibarla dava konusu yabancı hakem kararının tanıma ve tenfiz şartların
 Yukarıda (B) bendinde (§17-43) belirtilen gerekçeyle MTO hakem heyetinin 13.12.2012 tarihli kararına yönelik davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı 6217 sayılı Kanun’un 30 uncu maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu’na eklenen geçici 3 üncü maddesi atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 429 uncu maddesi gereğince BOZULMASINA oy çokluğuyla …
 
 ## Yargıtay HGK 2012/47 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/61177900)
 
 (“Davacı D. C.-A. Ortak Girişimi, davalı tarafından başlatılan, “Marmara Depremi Acil Yeniden Yapılandırma Projesi”ne (MEER Projesi) ilişkin olarak davalı ile 18.8.2000 tarihinde “İzmit, Körfez ve Gebze İnşaat Sözleşme Paketleri Kapsamında İskan Birimlerinin Yeniden Yapılandırılmasının Denetimi İçin Danışmanlık Hizmetleri Sözleşmesi” imzaladıklarını, sözleşmenin tahkim şartını düzenleyen 8.2. maddesinde, …
 
@@ -160,6 +166,8 @@ Temyizen incelenen Bölge Adliye Mahkemesi kararının bozmaya uygun olduğu, ka
 Davalı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 11. HD 2025/5484 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1186944400)
 
 Davacı vekili dava dilekçesinde; taraflar arasında Abay tedarik sözleşmesi ile 29.08.2016 tarihli taahhütname akdedildiğini, davalının sözleşme ve taahhütname hükümlerini ihlal etmesi sebebiyle müvekkilinin zarara uğradığını, taahhütnameye göre anlaşmazlık halinde uygulanacak hukukun İngiliz hukuku, tahkim yerinin Londra, tahkim dilinin İngilizce ve 1996 tarihli Tahkim Yasası hükümlerinin geçerli olduğunu, müvekkili tarafından 18.10.2018 tarihinde tahkim davası açıldığını, hakem kararında davalının sözleşmeyi ihlal ettiği belirtilerek müvekkiline 767.598.000 INR ödenmesine karar verildiğini, kararın kesinleştiğini belirterek 11.10.2021 tarihli kesinleşmiş hakem kararının tenfizine karar verilmesini talep etmiştir.
 

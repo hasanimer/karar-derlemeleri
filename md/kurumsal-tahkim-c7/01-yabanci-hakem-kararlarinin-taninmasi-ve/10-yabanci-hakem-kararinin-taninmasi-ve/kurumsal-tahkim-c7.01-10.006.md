@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 17. HD 2022/790 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/785403900)
+
 Davacı vekili, 03.03.2021 tarihli dava dilekçesinde, müvekkili ile davalı şirketin şubesi “... “ arasında 13.11.2018 tarihli Yemek Hizmet Sözleşmesi akdedildiğini, davalının şubesi “ ...n”un Litvanya Cumhuriyetinde faaliyet gösterdiğini, müvekkilinin hizmet sözleşmesine dayanarak davalı şirketin şubesine yemek hizmeti ( catering) verdiğini, davalının Litvanya’daki işçileri için hazırlanan kahvaltı - öğlen- akşam yemeklerinin Litvanya adresine teslim edildiğini, söz konusu hizmete ilişkin kesinleşmiş faturalar vadesinde ödenmediğinden müvekkili tarafından Litvanya Cumhuriyeti Vilnius İli Mahkemesinin E2 - 2961 -933/2020 Hukuk Dava nolu dosyası ile 2 Nisan 2020 tarihinde davalı şirket ile davalının Litvanya’da ki şubesi aleyhine, borç, gecikmeden kaynaklanan para cezası ve yasal sürece dair giderlerin ödenmesi için hukuk davası açıldığını, açılan davanın Litvanya Cumhuriyeti Vilnius Bölge Mahkemesinin 28 Eylül 2020 tarihli ve E2-2961 -933/2020 sayılı kararı ile kabul edildiğini ,mahkeme tarafından, 81.991,43 Euro tutarındaki borcun, 820,49 Euro tutarındaki cayma parasının Litvanya Cumhuriyeti Ticari Sözleşmelere Dayanarak Yapılacak Ödemelerde Gecikmenin Önleme Kanunun 7.
 Maddesine uygun olarak 40 Euro dava açılış tarihinden (02.04.2020)itibaren mahkeme kararının tamamen yerine getirene kadar hükmedilen tutar ( 82.851,92 Euro) üzerinden yüzde 6 yıllık faizin davalı ve şubesinden müşterek hükmedilmesine karar verildiğini, kararın veriliş tarihinden itibaren 30 gün içinde Vilnius Bölge Mahkemesinin aracılığı İle Litvanya Temyiz Mahkemesine şikayet edilebileceğinin belirtildiğini, ilamın 28 Eylül 2020 tarihinde ilamının usulüne uygun olarak onaylandığını, Vilnius Bölge Mahkemesi ilamının davalı tarafça temyiz edilmeyerek ve kesinleşerek 28 Ekim 2020 tarihleri yürürlüğe girdiğini, 5718 sayılı Milletlerarası Özel Hukuk ve Usul Hukuku Hakkında Kanun ( MÖHUK) m.55/2. de belirtilen yabancı mahkeme ilamının kısmen veya tamamen yerine getirilmesinin somut olayda söz konusu olmadığından anılan yabancı mahkeme ilamının tenfizini talep etme mecburiyeti doğduğunu, MÖHUK m.50’de düzenlenen yabancı bir mahkeme ilamının tenfizine karar verilmesi için aranan ön koşulun gerçekleştiğini, yabancı mahkeme tarafından hukuk davasına ilişkin olarak verilmiş ve kesinleşmiş bir ilamın mevcut olduğunu, aranan şartların 54. maddede sayıldığını, Türkiye Cumhuriyeti ile ilamın
 verildiği Litvanya Cumhuriyeti arasında karşılıklılık esasına dayanan bir anlaşma olduğunu, Litvanya Cumhuriyeti ile Türkiye Cumhuriyeti arasında 10 Şubat 2004 tarih ve 5087 sayılı kanun ile onaylanan ve 20.04.2004 günlü Resmî Gazetede yayımlanarak 15 Ağustos 2004 tarihinde yürürlüğe giren 1995 tarihli “ Türkiye Cumhuriyeti ile Litvanya Cumhuriyeti Arasında Hukuki ve Ticari Konularda Hukuki ve Adli İşbirliği Anlaşması” nın mevcut olduğunu, İşbirliği Anlaşması Bölüm 2,m 19’da, akit taraflardan herbirinin, diğer akit tarafın ülkesinde verilmiş kararları, sözleşmede öngörülen şartlar altında tanınacağı ve tenfiz edileceği, hukuki ve ticari konularda verilmiş adli kararların tenfiz edilecek kararlar arasında yer aldığını, ilamın Türk Mahkemelerinin münhasır yetkisine girmeyen bir konuda verildiğini, MÖHUK 40. madde uyarınca, Türk Mahkemelerinin milletlerarası yetkisini, iç hukukun yer itibarıyla yetki kurallarının tayin edeceğini, ilam konusu uyuşmazlık hakkında Türk Mahkemelerinin münhasır yetkili olmadığının görüldüğünü, uyuşmazlık yemek hizmet sözleşmesinden doğan borçtan kaynaklandığını, davacı ile davalı Şubesi arasındaki sözleşmenin 13’cü maddesinde, anlaşmazlık durumunda
@@ -46,6 +48,8 @@ Yasanın 24. maddesinde, sözleşmeden doğan borç ilişkilerinde tarafların a
 Davalı vekilinin 05.01.2022 tarihli HMK ‘nun 344’cü madde hükmü gereğince istinaftan vazgeçmiş sayılmasına dair ek karara yönelik istinaf başvurusunun kabulüne, mahkemenin 05.01.2022 tarihli ek kararının KALDIRILMASINA …
 
 ## İstanbul BAM 15. HD 2022/80 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/723941900)
 
 …
 
@@ -84,9 +88,13 @@ Somut olayda davacı yüklenici, davalı iş sahibi olup, 08.05.2014 tarihli sö
 
 ## İstanbul BAM 46. HD 2021/507 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/642929700)
+
 GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ: Dava, Yabancı hakem kararını tanıma ve tenfiz istemidir. Dairemizin görev alanı HSK'nın 02/09/2020 tarihli kararında belirtilen işlerle sınırlıdır. Hakimler ve Savcılar Kurulu'nun 02/09/2020 tarihli İstanbul Bölge Adliye Mahkemesi iş bölümü kararı gereğince 6545 sayılı yasasının 45.maddesi ile değişik 5235 sayılı yasanın 5.maddesi gereğince yabancı hakem kararlarının tenfiz ve tanınmasına ilişkin ilamların istinaf incelemeleri 12,13,14 ve 43. Hukuk Dairelerine ait olup istinaf incelemesi yönünden bu daireler görevlidir. Hal böyle olunca HMK 352.madde gereğince; dava dosyasının görevli İstanbul Bölge Adliye Mahkemesi 12,13,14 ve 43 Hukuk Dairelerine gönderilmesine karar vermek gerektiği kanaatine varılmış ve aşağıdaki şekilde hüküm tesis edilmiştir.
 
 ## İstanbul BAM 13. HD 2020/908 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/595274700)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ: İlk derece Mahkemesi 09/10/2019 tarih ve 2019/23 Esas - 2019/406 Karar sayılı kararında; "Dava; İngiltere / Londra'da verilen 09/02/2017 tarihli hakem kararının Türkiye'de tenfizi istemine ilişkindir. Yabancı hakem kararlarının tanınması ve tenfizine ilişkin hükümler MÖHUK'te düzenlenmiş olup, MÖHUK 1.madde 2.fıkrada T.C.'nin taraf olduğu milletlerarası sözleşme hükümleri saklı tutulmuştur. Anayasamızın 90/5.maddesine göre usulüne uygun olarak onaylanan milletlerarası anlaşmalar kanun hükmünde sayıldığından MÖHUK kapsamına giren konularla ilgili Türkiye'nin taraf olduğu milletlerarası anlaşma bulunması halinde öncelikle bu anlaşma şartının uygulanması gerekmektedir. New York Konvansiyonun VII.maddesinde bu konvansiyonun yanında Türkiye'nin taraf olduğu ikili veya çok taraflı anlaşmalar ile iç hukuk düzenlemelerinin tenfiz talep edenin daha lehine hükümler içermesi halinde konvansiyon yerine daha lehe hükümler getiren düzenlemenin uygulanacağı hükmü kabuledilmiştir.
 Ancak 5718 sayılı MÖHUK 'ün hakem kararlarının tenfizine ilişkin maddeleri New York Konvansiyonundan iktibas edilmiş olup, söz konusu hükümler içerik olarak konvansiyon hükümleri ile hemen hemen aynıdır. Bu nedenle, dava konusu Londra'da verilen hakem kararının Türk Mahkemeleri tarafından tenfizinin mümkün olup olmadığının New York Konvansiyonu hükümlerine göre belirlenmesi gerekmektedir. İngiltere Devleti de konvansiyona taraf olduğundan verilen hakem kararının Türkiye'de tenfiz edilip edilemeyeceğinin New York Konvansiyonuna göre değerlendirilmesi gerekmiştir.
@@ -108,6 +116,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davalının istinaf başvurusunun 6
 
 ## İstanbul BAM 12. HD 2020/615 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/580454900)
+
 DAVA: Davacı vekili Kocaeli Asliye Hukuk mahkemesine verdiği dava dilekçesinde, müvekkiline ait firma ile davalı adına olan şahıs firması arasında daha evvel olan sözleşmeye bağlı olarak yapılan ticaretteki bazı sıkıntılardan ötürü, Ukrayna Ticaret ve Sanayi Odasına bağlı Uluslararası Ticaret Arbitraj Mahkemesinde dava açıldığını, 495 T/2016 sayılı ve 20/04/2017 tarihli karar ile davalı müvekkili firmaya 14.758,18 USD ödeme yapması yönünde hüküm kurulduğunu, davanın kesinleştiğini bu nedenle davalarının kabulü ile, Ukrayna Ticaret ve Sanayi Odasına Bağlı Uluslararası Ticaret Arbitraj Mahkemesinin 495T/2016 sayılı ve 20/04/2017 tarihli kararının tanınma ve tenfizi ile müvekkilinin davalıdan 14.758,18 USD karşılığı (3,883 Dolar Kuru) 57.261-TL alacaklı olduğuna hükmedilmesi ve dava tarihinden itibaren ticari faiz mahkeme aksi kanaatte ise yasal faize hükmedilmesine karar verilmesini talep ve dava etmiştir.
 
 …
@@ -119,6 +129,8 @@ DAVA: Davacı vekili Kocaeli Asliye Hukuk mahkemesine verdiği dava dilekçesind
 HÜKÜM:Yukarıda açıklanan nedenlerle: Davalı vekilinin istinaf başvurusunun HMK 'nun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2018/1134 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/453768200)
 
 İhtiyati haciz talep eden davacı vekili dava dilekçesi ile, müvekkilinin taleplerinde haklılığını tevsik eden ve tenfiz talebine konu Hakem kararı ile hüküm altına alınan alacağının muacceliyetinin tereddütsüz olup, rehin veya herhangi bir yol ile güvence altına alınmadığını, bu itibarla İsviçre'de tahkim sürecini takip edin tamamlayan müvekkilinin elinde hakem kararından başka güvence bulunmadığı için alacağını tahsil edememe riski taşıdığını, bu nedenle İİK 257.maddesi gereği hakem kararına konu alacak için ihtiyati haciz talep ettiklerini, ihtilaf ile aynı mahiyetteki bir dosyada İstanbul 17. Asliye Ticaret Mahkemesinin teminatsız olarak ihtiyati haciz talebinin kabulüne ilişkin emsal mahkeme kararını sunduklarını, Yargıtay 11.
 Hukuk Dairesinin 21/04/2005 tarihli kararında da açıkça vurgulandığı üzere alacağın hakem kararına bağlı olduğu ve teminatsız bulunduğu gözetilerek davalı aleyhine ihtiyati haciz kararı verilmesi gerektiğini ileri sürerek, öncelikle ihtiyati haciz talebinin kabulü ile tenfiz talebine konu Hakem Kararında hüküm altına alınan 03/02/2017 tarihinden itibaren işleyecek %3 faiz ile birlikte 64.005 Euro asıl alacak ve 10.000 USD hakem ve tahkim masrafları ve 7.281,65 Euro ile 9.395,40.TL avukatlık masrafları için davalının taşınır, taşınmaz malları ile üçüncü kişilerdeki hak ve alacaklarının ihtiyaten haczine, alacağın kesinleşmiş hakem kararına dayandığı gözetilerek ihtiyati haciz kararının teminatsız olarak verilmesine karar verilmesini talep etmiştir.

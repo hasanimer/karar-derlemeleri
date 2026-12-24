@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 15. HD 2007/5035 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16615100)
+
 Hakem kurulunca hüküm altına alınan bedelin 21.089.049,30 YTL'si de işin başlangıcından 6.1.2005 temerrüt tarihine kadar yapılan genel giderler ile danışmanlık ve inşaat harcamalarına ilişkindir. Anılan harcamaların önemli bir kısmını enflasyon düzeltme farkları oluşturmaktadır. Talep edilen enflasyon düzeltme farklarının akdi veya kanuni bir dayanağı olup olmadığı dava dilekçesinde açıklanmamış, hesaplanıp hüküm altına alınmasına rağmen bu konuya hükme esas bilirkişi kurulu raporu ile hakem kurulu kararında da değinilmemiştir. Diğer yandan dava dilekçesinde ve eki tablolarda yapılan harcamalar nevilerine göre sınıflandırıldığı halde, hükme esas raporda harcamaların nevine göre bir sınıflandırma yapılmamış, yalnızca her bir yılda yapılan toplam harcama tutarları belirtilmiştir. Nevine göre bir sınıflandırma yapılmadığından ve her bir yıl için hesaplanan toplam harcama tutarının hangi kalemlerden oluştuğu açıklanmadığından talep aşımı veya karar verilmeyen bir alacak kalemi olup olmadığı, reklam, bağış gibi inşaat işleriyle ilgisi bulunmayan giderlerin de alacağa katılıp katılmadığı denetlenememiştir.
 
 Diğer yandan hükme esas rapor dosya üzerinden alınmıştır. Özellikle inşaata ilişkin harcamaların mahallinde keşif yapılmadan, delil olarak sunulan harcama belgeleri mevcut inşaatla mukayese edilip uygunluğu denetlenmeden dosya üzerinden alınan raporla davanın sonuçlandırılması yerinde olmamıştır. Yukarıda 2 nolu bentte açıklandığı gibi sözleşme mücbir sebepten kaynaklanan ifa imkansızlığı nedeniyle 16.9.2004 tarihinde sona erdiğinden davacının alacağının BK.nun 117 ve sözleşmenin 23.2 maddesi hükümlerine göre akdin sona erdiği 16.9.2004 tarihi itibariyle hesaplanması gerekir. Hakem kurulunca davacının ortak kusurunun bulunduğundan bahisle BK.nun 44. maddesi hükmünce alacaktan %10 oranında hakkaniyet indirimi yapılmıştır. Davalının sorumluluğu kusura dayanmadığından ortak kusurun varlığından bahisle alacaktan bir indirim yapılamaz.
@@ -32,6 +34,8 @@ O halde hakem kurulunca yapılacak işlem yeniden oluşturulacak bilirkişi kuru
 SONUÇ:Yukarıda 1. bentte yazılı nedenlerle tarafların sair temyiz itirazlarının reddine, temyiz olunan hakem kurulu kararının 2. bentte yazılı nedenlerle davalı bakanlık, 3. bentte yazılı nedenlerle de taraflar yararına BOZULMASINA, 500,00'er YTL duruşma vekillik ücretinin taraflardan karşılıklı alınarak yekdiğerine verilmesine, ödediği temyiz peşin harcının istek halinde temyiz eden davacıya geri verilmesine, 20.07.2007 gününde oybirliğiyle karar verildi.
 
 ## Yargıtay 15. HD 2006/2505 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/859524900)
 
 Davacının kalıp iskele bedeli nedeniyle ... fiyat oluşturularak kendisine ödenen bedelin iadesine dair istemi hakem heyetince çoğunlukla kabul edilmiş ise de dosya kapsamından bu işin yapımı için birim fiyat tarifesinde İ-27 ve İ-29 poz numaralarında bedel saptandığı, bu poz numaralarının işin yapımı için gerekli “iskele dahil” her türlü yapım bedelini kapsadığı halde, YF 73 ile YF 78 pozlarından davacıya ödeme yapıldığı, bilahare teftiş raporu sonucunda bu bedelin davacıdan kesildiği anlaşılmaktadır.
 
@@ -49,6 +53,8 @@ Davacı iş ortaklığının hendek kazısının geniş tutulması sebebiyle ila
 SONUÇ: Yukarıda (1). bentte açıklanan sebeplerle sair temyiz itirazlarının reddine, (2), (3), (4), (5) ve (6). bentler gereğince hakem kararının temyiz eden davalı yararına BOZULMASINA …
 
 ## Ankara BAM 23. HD 2026/1081 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1209724500)
 
 Davacı vekili özetle: Müvekkili şirketin Polatlı Organize Sanayi Bölgesi içinde çelik konstrüksiyon imalatı ve taahhüt işleri ile uğraşmakta olduğunu, dava dışı ... Anonim Şirketi taahhüdünde bulunan Tunus Cumhuriyetinin Enfidya bölgesindeki havaalanı inşaatı işinin betonarme ve çelik konstrüksiyon işlerini ise taşeron olarak davalı ... Şirketine verildiğini, davalı şirket ile müvekkili arasında Enfidya havaalanının çelik konstrüksiyon işinin yapılması için adi ortaklılık kurulduğunu ve taraflar arasında sözleşme imzalandığını, işin tamamlanmasına rağmen davalının, müvekkiline ödeme yapmadığını, 150.000,00 Euroluk vadesiz teminat senedini iade etmediğini öne sürerek taraflar arasındaki Adi Ortaklığın feshine ve hesapların tasfiyesine, bu fesih ve tasfiyeden dolayı, fazlaya ilişkin haklarının saklı kalması koşulu ile kâr payı alacağına dayalı olarak şimdilik 10.000,00 Euronun davanın açılış tarihinden itibaren dövize uygulanan en yüksek ticari Euro faizi ile birlikte tahsiline, sözleşmede sözü edilen ve davalının işveren ... A.Ş.
 Taşeron olarak üstlendiği çelik yapı işleri dışındaki işlerinden ortaklık dışı müvekkili şirkete ayrıca yaptırdığı 2008/Nisan ayından başlayıp 2009/Ağustos ayına kadar süren ekstra işlerden dolayı fazlaya dair haklarının saklı kalması koşulu ile 1.000,00 Euronun faizi ile birlikte tahsiline, sözleşmenin 7. maddesinde yazılı davalıya teslim edilmiş, vadesiz 150.000,00 Euroluk teminat senedinin iadesine karar verilmesini talep etmiştir.
@@ -73,6 +79,8 @@ Asıl davada davalı / birleşen davada davacı vekilinin istinaf başvurusunun 
 
 ## İstanbul BAM 43. HD 2026/14 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1191894600)
+
 DAVA : Davacı vekili dava dilekçesinde özetle; davacının davalı nezdinde hesap açtığını, davalı ile 05/01/2016 tarihinde Kaldıraçlı Alım Satım İşlemleri Çerçeve Sözleşmesi imzalandığını, 11/01/2016 tarihinde yapmış olduğu işlemler neticesinde davacının 163.750,36-USD kazanç elde ettiğini, bu kazancın 62.933,91-USD'lik kısmınının kapandığını ve davacının işlem platformundaki hesabına geçmesine, kalan 100.816,45 USD'lik tutarın ise, …
 
 …
@@ -95,6 +103,8 @@ Davacı ve davalı vekillerinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi
 
 ## İstanbul BAM 13. HD 2024/1568 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1073679200)
+
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ:İlk Derece Mahkemesi 17/02/2022 tarih ve 2020/504 Esas - 2022/117 Karar sayılı kararında; "....Mahkememizce yapılan yargılama neticesinde; davacı tarafça taşıma sözleşmesinden kaynaklı taşınan araçların gümrük tarafından el konulmasına ilişkin ziyaından dolayı uğranılan zarara yönelik taşıma işini gerçekleştiren davalı şirkete yönelik tazminat davası açılmış ise de, düzenlenen dosya kapsamına uygun ve denetime elverişli bulunan bilirkişi heyet raporu ile de tespit edildiği üzere; Ülkemizden doğrudan Ermenistan'a ticaret yapılamamasına karşın, üçüncü ülkelerden Türkiye'ye gelen ve varış yeri Ermenistan olan eşyanın ülkemiz üzerinden transiti ve taşınmasında yasal bir kısıtlama bulunmadığı, dava konusu taşınan araçların ülkemizden transit rejimi kapsamında Gürcistan'a sevk edildiği, …
 
 …
@@ -113,6 +123,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle;1-Davacının istinaf başvurusunun KAB
 
 ## İstanbul BAM 14. HD 2024/212 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1042840100)
+
 Eldeki dosyada, tahkim kararına konu uyuşmazlık çarter partiden kaynaklandığından Türk Hukukuna göre tahkime gidilmesi mümkün olup, sözkonusu kararlarda kamu düzenine aykırı bir durum görülmemiştir. Davalı vekili, İngiliz Hakem tarafından "kendisi ile ilgili görevlendirmenin geçersiz olduğu davacı ile davalı arasındaki ihtilafı karara bağlama yetkisi bulunmadığından sonuçta yetkisiz olduğuna" karar verildiğini, dolayısıyla davacı şirket lehine kurulmuş bir hüküm bulunmadığını, öte yandan, tahkim yargılaması ile ilgili masraflar da sonradan ödenmiş olduğundan tahkim yargılamasındaki masraflarla ilgili hakem kararının tenfizinde hukuki yarar bulunmadığı ileri sürülmüş olduğundan dava konusu hakem kararları yönünden tenfiz engeli bulunup bulunmadığı konusunda düzenlenen 11/09/2020 tarihli bilirkişi raporunda özetle; ... bünyesinde gerçekleştirilen tahkim yargılamasında ... 27 Nisan 2018 tarihli liner ön anlaşmasına ilişkin iki ayrı hakem kararından birincisinin yetkisizlik sebebiyle reddedilmiş olmasından dolayı davacının bu kararın tenfizinde hukuki yararının bulunmadığı, ...
 27 Nisan 2018 tarihli liner ön anlaşması yargılama giderlerine ilişkin hakem kararına konu olan borcun davalı tarafından ödenmiş olması nedeniyle bu kararın tenfizinin kamu düzenine aykırı olacağı, ayrıca hukuki yarar şartının da ödeme ile birlikte ortadan kalkmış olduğundan sonuç itibariyle her iki hakem kararının da Türkiye'de tenfiz edilemeyeceği yönünde görüş ve kanaat bildirilmiştir.
 
@@ -126,6 +138,8 @@ Somut olayda, bilirkişi raporunda ayrıntılı şekilde yer verildiği üzere, 
 HÜKÜM:Yukarıda açıklanan gerekçelerle; HMK'nın 353/1.b.2 maddesi uyarınca davacı vekilinin istinaf başvurusunun kısmen kabulü ile ilk derece mahkemesinin istinafa konu kararının düzeltilmek üzere kaldırılmasına …
 
 ## İzmir BAM 14. HD 2024/69 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/981800700)
 
 Davalılar ... ve ... vekili tarafından verilen cevap dilekçesi ile özetle; Müvekkilleri ... ile ...Şti. kendi aralarında iş ortaklığı kurduklarını, kurulmuş olan ...-... Şti Ortak Girişim Ortaklığı ile ... Cemiyeti arasında 06.09.2004 tarihli .../... Huzurevi,Geriatri, Fizik Tedavi ve Rehabilitasyon Hastanesi İnşaatının yapılması için sözleşme imzaladıklarını, söz konusu sözleşme uyarınca müvekkillerince inşaatın yapımına başlandığını, müvekkillerince inşasına başlanan A,B ve C bloklara ait Mekanik Tesisat İşlerinin yapılması için davacı ... A.Ş, ile 08.09.2004 tarihinde sözleşme imzalandığını, davacı tarafça keşide edilen faturalar sonucunda taraflar arasında yapılan görüşmeler sonucunda 10.11.2006 tarihinde KDV dahil kesin alacak belirlendiğini ve bu konuda temlik sözleşmesi yapıldığını, bu temlik sözleşmesine göre; müvekkillerinin işveren ... Cemiyetinden olan alacaklarının KDV dahil 576.599,00.-YTLlik kısmını davacı firmaya temlik ettiğini, müvekkili firmalar ile davacı firma arasında imzalanan 08.09.2004 tarihli sözleşme konusunda taraflar arasında her hangi bir ihtilaf bulunmadığını, söz konusu sözleşme içeriğinde yer alan sözleşme ekleri bölümüne göre ; “...
 Cemiyeti ile ...-... Şti arasında yapılan sözleşme olduğunu, bu sözleşmedeki bütün şartların taşeron firmayı da bağladığını, taşeron firmanın sözleşmede kendisini ilgilendiren ve yukarıdaki bahsi gecen maddeler ve istisnalar ile kapsam dışı kalan iş ve malzemelerin dışında kalan maddeleri aynen uygulamak zorundadır.

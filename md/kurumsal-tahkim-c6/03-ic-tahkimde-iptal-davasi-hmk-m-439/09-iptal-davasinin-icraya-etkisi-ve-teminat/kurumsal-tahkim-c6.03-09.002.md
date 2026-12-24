@@ -22,12 +22,16 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 17. HD 2021/2111 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/644921500)
+
 5684 sayılı Sigortacılık Kanunu’nun 30/12. maddesine göre; “Tahkim sistemine üye olmak isteyenlerden katılma payı, uyuşmazlık çözümü için Komisyona başvuranlardan ise başvuru ücreti alınır. Beş bin Türk Lirasının altındaki uyuşmazlıklar hakkında verilen hakem kararları kesindir. Beş bin Türk Lirası ve daha üzerindeki uyuşmazlıklar hakkında verilen hakem kararlarına karşı kararın Komisyonca ilgiliye bildiriminden itibaren on gün içinde bir defaya mahsus olmak üzere Komisyon nezdinde itiraz edilebilir. İtiraz talebinde bulunmak için bu madde uyarınca belirlenen başvuru ücretinin Komisyona yatırılması şarttır. İtiraz üzerine hakem kararının icrası durur. İtiraz talebi münhasıran bu talepleri incelemek üzere Komisyon tarafından teşkil edilen hakem heyetlerince incelenir. İtiraz talebi hakkında işin heyete intikalinden itibaren iki ay içinde karar verilir. Beşbin Türk Lirası ve daha üzerindeki uyuşmazlıklar hakkında verilen hakem kararları bu madde uyarınca süresinde itiraz başvurusunda bulunulmaması hâlinde kesinleşir. Bu uyuşmazlıklar hakkında bu madde uyarınca yapılan itiraz üzerine verilen karar kesindir.
 Kırk bin Türk Lirasının üzerindeki uyuşmazlıklar hakkında itiraz üzerine verilen kararlar için temyize gidilebilir. Ancak, tahkim süresinin sona ermesinden sonra karar verilmiş olması, talep edilmemiş bir şey hakkında karar verilmiş olması, hakemlerin yetkileri dahilinde olmayan konularda karar vermesi ve hakemlerin, tarafların iddiaları hakkında karar vermemesi durumlarında her hâlükarda temyiz yolu açıktır. Temyize ilişkin usûl ve esaslar hakkında Hukuk Usûlü Muhakemeleri Kanunu uygulanır.”
 
 Somut olayda; 3.500,00 TL'lik tazminat talebinin reddine karar verilmiş olup davacı vekili itiraz yoluna başvurmadan doğrudan hakem heyeti kararını temyiz etmiş ise de, yukarıda anılan madde uyarınca temyizi kabil olmayan hakem kararına yönelik temyiz dilekçesinin REDDİNE, peşin alınan harcın istek halinde temyiz eden davacıya geri verilmesine 02/03/2021 gününde oybirliğiyle karar verildi.
 
 ## Yargıtay 8. HD 2017/8827 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/352131100)
 
 Borçlu vekili, müvekkili aleyhine ilamlı icra takibi yapıldığını ancak dayanak gösterilen hakem heyeti kararının kesinleşmediğini, kesinleşmeden takibe konu edilmesinin mümkün olmadığını belirterek takibin iptalini talep etmiştir.
 
@@ -44,6 +48,8 @@ Somut olayda, alacaklı tarafından borçlu aleyhine ... 36. İcra Müdürlüğ�
 SONUÇ: Borçlu vekilinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK'nun 428. maddeleri uyarınca BOZULMASINA …
 
 ## Yargıtay 11. HD 2017/5518 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/377631300)
 
 Davacılar, taraflar arasındaki uyuşmazlığın çözümü amacıyla hakeme başvurulduğunu, 10.03.2014 tarihli Hakem kararının taraflarca açıkça belirtilmediği halde hak ve nesafet kurallarına göre verildiğini, Hakemce tarafların eşitliği ve hukuki dinlenilme haklarına riayet edilmediğini, kararın HMK nın 439. maddesinde sayılan kurallara aykırı olduğunu ileri sürerek, dava konusu Hakem kararının iptaline karar verilmesini talep ve dava etmiştir.
 
@@ -64,6 +70,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davacıların temyiz itirazlarının r
 
 ## Yargıtay 8. HD 2015/22057 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/140641500)
+
 Borçlu vekili İcra Mahkemesi'ne başvurusunda, takip dayanağı hakem kararının kesinleşmeden ilamlı takibe konu edilemeyeceğini, kararda hüküm altına alınan alacak henüz muaccel olmadığından, takip konusu yapılamayacağını, takibin iptalini istemiş, Mahkemece şikayetin kabulü ile takibin iptaline karar verilmesi üzerine; hüküm, alacaklı vekilince temyiz edilmiştir.
 
 6100 sayılı HMK'nun 439. maddesinde "İptal davası, bir ay içinde açılabilir. Bu süre, hakem kararının veya tavzih, düzeltme ya da tamamlama kararının taraflara bildirildiği tarihten itibaren işlemeye başlar. Hakem kararına karşı iptal davası açılması kararın icrasını durdurmaz. Ancak taraflardan birinin talebi üzerine hükmolunan para veya eşyanın değerini karşılayacak bir teminat gösterilmek şartı ile kararın icrası durdurulabilir." hükmü düzenlenmiştir.
@@ -73,6 +81,8 @@ Somut olayda, icra takibine konu hakem kararına karşı iptal davası açıldı
 SONUÇ: Alacaklı vekilinin temyiz itirazlarının kısmen kabulü ile Mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca BOZULMASINA …
 
 ## Yargıtay 8. HD 2015/17688 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/129232800)
 
 Alacaklı .. Römorkör ve Klavuzluk A.Ş. tarafından borçlu .. Klavuzluk A.Ş. aleyhine 13.01.2014 tarihli hakem heyeti kararına dayanılarak 13.02.2014 tarihinde başlatılan ilamlı takip üzerine borçlu vekili İcra Mahkemesi'ne başvurusunda, …
 
@@ -88,6 +98,8 @@ Hukuk Dairesi'nin 16.10.2014 tarih 2014/5017 Esas-15740 Karar sayılı kararıyl
 SONUÇ: Alacaklı vekilinin karar düzeltme talebinin kabulü ile Dairemizin 19.06.2014 tarih, 2014/6433 Esas, 2014/12787 Karar sayılı onama ilamının kaldırılmasına …
 
 ## İstanbul BAM 15. HD 2026/345 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1200979900)
 
 İhtiyati hacze itiraz eden karşı yan vekili 28/07/2025 tarihli dilekçesi ile; haciz talep eden şirket tarafından 11/08/2025 tarihinde İstanbul 1. İcra Dairesinin ... sayılı dosyası ile takibe geçildiğini, Mahkemenin yetkisiz olduğunu, ihtiyati hacze konu hakem kararına karşı iptal davasının açılması, iptal davasının açılmasının; Milletlerarası Tahkim Kanunu 15/A maddesi uyarınca hakem kararının icrasını kendiliğinden durdurulması, davalı şirketin muayyen yerleşim yerinin olduğu ve mal kaçırma ihtimalinin blunmadığının göz önünde bulundurulması gerektiğini, yetkili mahkemenin Mersin Asliye Ticaret Mahkemelerinin olduğunu, taraflar arasında 03/08/2022 tarihli ... no'lu sözleşmenin akdedildiğini, sözleşmede tahkim şartının bulunduğunu, karşı tarafın, davalıdan sözleşme kapsamında birtakım alacaklarının bulunduğu iddiasıyla; ISTAC 2024/DA-210 sayılı dosyası ile tahkim davasını ikame ettirdiğini, tahkim davası kapsamında 05/11/2024 tarihli 4 nolu ara kararının 1. bendi uyarınca davalı şirketin yabancı sermayeli olması nedeniyle;
 Tahkim davasında Milletlerarası Tahkim Kanununun uygulanacağına karar verildiğini, MTK uyarınca yetkili mahkemenin Türkiye'de davalının yerleşim yeri veya olağan oturma yeri ya da işyerinin bulunduğu yer asliye hukuk mahkemesi olacağını, ihtiyati hacze konu hakem kararına karşı iptal davasının açılması MTK 15/A maddesi uyarınca kararının icrasını durdurduğunu, Hakem Kararına karşı davalı şirketin İstanbul BAM 53. Hukuk Dairesinin 2025/7 Hakem sayılı dosyası ile tehir-i icra talepli olarak iptal davasının açtıklarını, icra takiplerinin MTK md. 15/A uyarınca durdurulduğunu, iptal davasının derdest olduğunu, ihtiyati haciz için başlatılan İstanbul 1. İcra Dairesinin ... sayılı dosyasının MTK 15/A maddesi uyarınca takibin durdurulması için talepte bulunulmuş ise de dosyanın ihtiyati haciz aşamasında olduğu gerekçesiyle talebin reddine karar verildiğini, belirterek; uyuşmazlığa bakmakla yetkili mahkemelerin Mersin Mahkemeleri olması nedeniyle mahkemenin yetkisizliğine, itirazlar uyarınca ihtiyati haciz kararının kaldırılmasına, karar verilmesini talep etmiştir.Mahkemece 04.09.2025 tarihli karar ile;Taraflar arasında düzenlenen sözleşmenin; 9-2.
@@ -111,6 +123,8 @@ edilen markasının tescil edildiği sınıfların farklı olduğunu, karşı ta
 Öte yandan, 6100 sayılı HMK'nin 439/1 maddesi "Hakem kararına karşı yalnızca iptal davası açılabilir. İptal davası, tahkim yeri bölge adliye mahkemesinde açılır; öncelikle ve ivedilikle görülür." hükmünü içermektedir. Aynı Kanun'un "İhtiyati tedbir talebi" kenar başlıklı 390/1. maddesi ise, "İhtiyati tedbir, dava açılmadan önce, esas hakkında görevli ve yetkili olan mahkemeden dava açıldıktan sonra ise ancak asıl davanın görüldüğü mahkemeden talep edilir." hükmünü içermektedir. Bu hükümler çerçevesinde somut olay irdelenecek olursa hakem kararının iptali talebinin ancak Ankara Bölge Adliye Mahkemesinden istenebileceği açık olup HMK'nin 390/1. hükmü uyarınca ilk derece Mahkemesinin tedbir talebi hususunda herhangi bir görevi bulunmamaktadır.
 
 ## İstanbul BAM 14. HD 2026/159 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194873600)
 
 Karşı taraf ... AŞ vekili, savunmasında özetle; icra edilebilirlik başvurusuna dayanak yapılan ... ...numaralı kararının iptali için dava açıldığını, davanın reddine ilişkin kararın kesinleşmesi üzerine bu kez yargılamanın iadesinin talep edildiğini, İstanbul Bölge Adliye Mahkemesi 14. HD'nin 2025/6 Esas 2025/4 Karar sayılı kararı ile reddedilen talebe karşı temyiz kanun yoluna başvurulacağını, icra edilebilirlik şerhi talebinin değerlendirilebilmesi için temyiz incelemesinin sonucunun beklenilmesi gerektiğini, MÖHUK'un 48/1. maddesindeki teminat düzenlemesi karşısında, …
 
@@ -152,6 +166,8 @@ HMK'nun 439. maddesi gereğince hakem heyeti kararları verildikleri andan itiba
 İİK'nın 177/1.4 maddesi gereğince doğrudan doğruya iflas davası açmak için kural olarak ilamın kesinleşmesine gerek yoktur. Ancak borçlu icranın geri bırakılması kararı alıp, ibraz etmesi halinde mahkeme hükmün kesinleşmesini HMK'nın 165. maddesi uyarınca bekletici mesele yapar. Hükmün onanması halinde iflasa karar verilir, borçlunun borcu olmadığına ilişkin bozma kararı verilmesi halinde ise davanın reddine karar verilir. Somut dava dosyasında, davalı borçlu kooperatif tarafından icra dosyasına dayanak Hakem kararına ilişkin açılan iptal davasında alınmış bir "icranın geri bırakılması" kararı da bulunmadığından davacı tarafça ilgili Hakem kararının henüz kesinleşmeden ilamlı icraya konu edilmesinde bir usulsüzlük bulunmamaktadır. Davalının bu yöndeki istinaf başvurusu yerinde değildir.
 
 ## İstanbul BAM 3. HD 2025/3201 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1185026900)
 
 Davacı ... İnş. San. Dış Tic. Ltd. Şti. vekili ihtiyati haciz talep dilekçesinde özetle; müvekkili lehine İTOTAM 2022/13 sayılı tahkim yargılamasında verilen ve yakın tarihte icra edilebilirlik şerhi için başvurulacak olan nihai hakem kararına istinaden, alacaklarımızın güvence altına alınması amacıyla, davalının Türkiye genelindeki taşınır ve taşınmaz malları ile üçüncü kişilerdeki hak ve alacakları üzerine teminata gerek duyulmaksızın ihtiyati haciz konulmasını talep etmiştir.İlk derece mahkemesince 29/08/2025 tarihli karar ile " Talebin, ilam niteliğindeki karara dayalı olması" nedeniyle İİK 259/3 maddesi uyarınca teminatsız kabulüne, Yukarıda hüviyeti yazılı alacaklının borçludan alacağı olan 11.916.733,75 USD + 2.000.000,00 TL'nin tahsilinin ifasını temin bakımından, vaki isteği İ.İ.K.'nın 257. maddesi 1. fıkrasına uygun bulunmuş ve alacak rehinle temin edilmemiş olduğundan adı geçen borçlunun yukarıda gösterilen malları ile alacaklarının;
 İcra İflas Kanunu'nda gösterilen muayyen tahditler dairesinde ihtiyaten haczine, karar verilmiştir.Bu karara itiraz üzerine duruşmalı olarak yapılan inceleme sonunda 09/10/2025 tarihli kararla "Dosya içerisinde bulunan İstanbul Ticaret Odası Tahkim ve Arabuluculuk Merkezi'nin 2022/13 tahkim numaralı kararının incelenmesinde; uygulanacak usul kuralları olarak " tahkim merkezinde uluslararası tahkimle ilgili zorunlu hukuk kuralları" olarak belirlenmiştir.

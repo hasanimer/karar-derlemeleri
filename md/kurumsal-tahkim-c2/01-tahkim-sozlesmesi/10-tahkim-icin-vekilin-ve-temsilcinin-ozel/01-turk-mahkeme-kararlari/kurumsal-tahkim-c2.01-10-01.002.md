@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2024/4865 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1075950600)
+
 Davacı vekili dava dilekçesinde; müvekkiline ait gemi ile taşınmış olan toplam 7.216,85 m/ton ağırlığındaki yük üzerinde ödenmemiş navlun ve navlun teferruatından olan masrafları ve sürastarya alacakları üzerinde 6762 sayılı Türk Ticaret Kanunu'nun (6762 sayılı Kanun) 1069 ve 1077 nci maddeleri uyarınca söz konusu olan kanuni ve akdi rehin hakkı bulunduğunu ileri sürerek şimdilik 62.011,55 USD tutarında rehin tesis edilmesini talep etmiştir.
 
 …
@@ -46,11 +48,15 @@ Davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usu
 
 ## Yargıtay 6. HD 2024/3743 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1111929500)
+
 Davacı şirket adına davacı ve davalı arasındaki domates tohumlarının davalının Kırşehir'deki seralarında yetiştirilmek üzere çimlendirilmesi, aşılanması, dikim haline getirilmesi ve iş sahine dikilmeye hazır ve sorunsuz şekilde ulaştırılması sözleşmesini imzalayanın davacı şirketin mümessili ve genel müdür olup TBK'nın 547. maddesi gereğince ticari temsilci olarak sözleşmeyi imzalamış olması ve TBK'nın 547 ve devamı maddeleri gereğince yapmış olduğu işlemlerin temsil olunanı bağlayacağının ve yine sözleşmenin imzalanmasından sonra ifası ve uyuşmazlığa ilişkin tahkim yoluna başvurulmuş olması sonrasında itiraz edilmediği gibi davalı tarafından da Ankara Bölge Adliye Mahkemesi 31. HD. 2023/6 Esas -2024/3 Karar (İlk Derece ) sayılı ilamı ile görülüp karara bağlanan tahkim davası açılmış olması hususları dikkate alındığında, tahkim şartının geçersizliği ve özel yetki olmaksızın sözleşmenin imzalandığı hususunun bu aşamada davalı tarafından dile getirilmesinin hakkın kötüye kullanılması niteliğinde olacağı nazara alınarak davalı vekilinin tüm temyiz nedenleri yerinde görülmemiştir.
 
 Dava dosyası içindeki bilgi ve belgelere, kararın dayandığı delillerle Kanuna uygun gerektirici nedenlere ve özellikle Bölge Adliye Mahkemesince İlk Derece Mahkemesi sıfatıyla yapılan yargılama ve 6100 sayılı Hukuk Muhakemeleri Kanunu'nun hakem kararlarının iptaline ilişkin 439.maddesi hükmü gözetildiğinde, verilen kararda bir isabetsizlik olmadığının anlaşılmasına, HMK’nın 439.maddesinde yer alan iptal sebepleriyle sınırlı yapılan incelemede; dava şartları ve hukukun uygulanması bakımından da hükmün bozulmasını gerektirir usul ve yasaya aykırı bir yön bulunmamasına göre davalı vekilinin yerinde olmayan bütün temyiz istemlerinin reddiyle kararın HMK’nın 370/1 maddesi gereğince ONANMASINA, temyiz harcı davalı tarafından peşin yatırıldığından yeniden harç alınmasına yer olmadığına, 6100 sayılı Kanunun 372.maddesi hüküm uyarınca işlem yapılmak üzere dosyanın Ankara Bölge Adliye Mahkemesi 27. Hukuk Dairesine gönderilmesine, 04.11.2024 tarihinde kesin olarak oy birliği ile karar verildi.
 
 ## Yargıtay 6. HD 2024/1477 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1094574200)
 
 İlk derece mahkemesince, haksız fesih dolayısıyla açılan alacak isteminde taraflar arasındaki sözleşmede tahkim şartı bulunduğu, davalı tarafından ilk itiraz olarak ileri sürüldüğü, yine taraflar arasındaki sözleşmede yabancı mahkemenin yargı yetkisinin de kararlaştırıldığı gerekçesiyle davanın usulden reddine karar verilmiştir.
 
@@ -61,6 +67,8 @@ Kamu düzenine aykırılık hallerinin re'sen gözetildiği, istinaf nedenleriyl
 SONUÇ: Yukarıda açıklanan nedenlerle Ankara Bölge Adliye Mahkemesi 31. Hukuk Dairesi kararına ilişkin davacı vekilinin tüm temyiz sebeplerinin reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 6. HD 2023/3991 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/989642100)
 
 Davacı vekili dava dilekçesinde özetle; müvekkilleri ile davalı şirket ve dava dışı iki kişi arasında akdedilen kat karşılığı inşaat sözleşmesinden kaynaklanan anlaşmazlıkların çözümü için sözleşmenin 18.maddesindeki tahkim şartına dayanılarak davalı şirket tarafından davacının aleyhine tahkimde açılan 2014/1, 2015/1 ve 2020/1 sayılı dosyalar ile davacılar tarafından açılan 2019/1 sayılı dosyaların birleştirilerek görüldüklerini, dört davanın da cezai şart talebine ilişkin olduğunu, tahkim yargılaması sonunda yüklenici tarafından açılan 2014/1 Esas, 2015/1 Esas ve 2020/1 Esas sayılı dosyalar için kısmi kabul kısmi ret, müvekkileri tarafından açılan 2019/1 Esas sayılı dosya için ise ret kararı verildiğini, tahkim sözleşmesinin yapılabilmesi için vekaletnamede açıkça ve özel olarak tahkim yetkisinin verilmiş olması gerektiğini, sözleşmeyi imzalayan kişilere verilen vekaletnamelerde vekillere tahkim sözleşmesi yapmak için herhangi bir özel yetki verilmediğini, bu nedenle sözleşmenin 18.maddesinde yer alan tahkim şartının geçersiz olduğunu, ayrıca HMK'nın 427.
 Maddesinde öngörülen 1 yıllık tahkim süresine uyulmadığını, faiz başlangıç tarihi konusunda nihai kararda çelişkiler olduğunu, cezai şartların hatalı hesaplandığını, karara dayanak yapılan bilirkişi raporu ve kararda yapılan hesaplamanın denetime elverişli olmadığını belirterek, davaya konu 03/03/2023 tarih ve 2023/1 karar sayılı hakem kararının iptaline karar verilmesini talep etmiştir.
@@ -80,6 +88,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanunun 370 nci 
 
 ## Yargıtay 6. HD 2023/3789 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/985289400)
+
 Davacı vekili; müvekkili şirket ile davalı şirket arasında 10.02.2017 tarihinde turizm hizmet sözleşmesi imzalandığını, müvekkili tarafından yapılan başvurulara rağmen davalı şirketin ödeme yapmadığını, bunun üzerine davalı şirkete karşı tahkim mahkemesine başvurmak zorunda kalındığını, Ukrayna Uluslararası Ticaret Tahkim Mahkemesinin 82/2019 sayılı 17 Nisan 2020 tarihli kararı ile; müvekkilinin davalı şirketten 958.135,35 ABD dolar alacağının tahsiline kesin olarak karar verildiğini ileri sürerek alacağın tahsil edilebilmesi için Ukrayna Uluslararası Ticaret Tahkim Mahkemesi 82/2019 sayılı kararının Türkiye'de tenfizine karar verilmesini talep ve dava etmiştir.
 
 …
@@ -96,6 +106,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanunun 370 nci 
 
 ## Yargıtay 6. HD 2023/3097 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/984939300)
+
 Davalı tarafça cevap dilekçesinde özetle; taraflar arasındaki sözleşmenin adi ortaklığı oluşturan şirket yetkilileri tarafından imzalandığını, tahkim anlaşmasının kurucu unsuru olan tahkim iradesinin taraflarca ortaya konulduğunu, yazılı geçerlilik şartının gerçekleşmiş olduğunu, davacının tahkim yargılaması aşamasında adi ortaklığı oluşturan şirket yetkililerinin tahkim anlaşması/sözleşmesi imzalanması hususunda özel yetkilerinin bulunmadığına yönelik itirazda bulunmadığını, tahkim yargılaması aleyhine sonuçlandığı için dürüstlük kuralına aykırı bir şekilde tahkim anlaşmasının geçersizliğini iddia ederek hakem kararının iptalinin talep edilmesinin kabul edilebilir olmadığını, tahkim şartının geçerli olabilmesi için tarafların tahkim yoluna başvurma yönündeki iradelerinin tereddütsüz, şüpheye yer vermeyecek kadar sahih bir şekilde anlaşılması gerektiğini, taraflar arasındaki sözleşmenin 19.3 maddesinin açık olduğunu, 805 sayılı kanuna aykırılık oluşturmadığını, taraflar arasında imzalanan sözleşmede tahkim öncesi zorunlu bir uzlaştırma safhası öngörülmediğini, davacının tahkim yargılamasında kendi lehine bir ödeme yapılması yönünde herhangi bir talebi olmadığını, taleplerinin
 davacı lehine bir tazminata hükmedilmesi durumunda söz konusu tutardan davalıların sözleşme kapsamında doğmuş ve doğması muhtemel alacaklarının mahsup edilmesinin talep edildiğini, davacının talepleri hakkında karar verildiğini, hakem kararının kamu düzenine uygun olduğunu belirterek, davanın reddine karar verilmesini talep etmiştir.
 
@@ -109,6 +121,8 @@ Anlaşmazlık uluslararası ticaret odasının tahkim kuralları uyarınca nihai
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanunun 370 nci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 6. HD 2023/1043 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/891224300)
 
 Bölge Adliye Mahkemesi kararı asıl davada davacı-birleşen davada davalı ... vekili tarafından duruşma istemli temyiz edilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, 14.03.2023 tarihinde duruşma yapılmasına ve duruşma gününün taraflara davetiye ile bildirilmesine karar verilmiştir.
 
@@ -132,6 +146,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanunun 370 nci 
 
 ## Yargıtay 11. HD 2022/9061 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/868133400)
+
 Davacı vekili, müvekkili şirketin Mayıs 2004’ten bu yana davalı şirket ürünlerini Türkiye Bölgesi ile sınırlı olmak kaydıyla “münhasıran yetkiyle” distribütör olarak satmak şeklinde ticari ilişkisi bulunduğunu, son zamanlarda davalıdan satın alınarak müşterilerine satılan pompalarda arızalara yönelik sayısız şikayet ve ayıp bildirimi aldığını, davalının gizli ayıplı mal satmaya devam ettiğini, ticari ilişkinin haklı nedenlerle feshedildiğini, sürekli arıza yapan ve arızaları davalı tarafından giderilmeyen uzaktan kumanda ve alıcı (reciever) arızaları aşırı ısınma (hararet) sorunlarının müvekkilinin 5 yıl boyunca uğradığı zarar tazmin edilmeksizin sadece teknik açıdan ve kısmi şekilde çözüme kavuşturulan “Pumping Piston” (Pompalama Pistonu) arızalarının fazla gürültülü çalışma ve titreme sorunlarının ortaya çıkmasına neden olduğunu, müvekkiline zararların karşılanmasına yönelik taleplere ilişkin mutabakata rağmen ödeme yapılmadığını, ayıbın bilirkişi raporu ile tespit edildiğini, Bakırköy 2. Sulh Hukuk Mahkemesi’nin 2016/71 D.
 İş sayılı dosyası ile davalının Yeşilköy CNR Expo Fuar Merkezi’nde düzenlenen Ankomak 2016 Uluslararası İş Makine ve İnşaat Teknolojileri Fuarı’nda Stetter marka beton mikserlerinin Beta İş Mak. San. ve Tic. Ltd.
 Şti.’ standında satışa sunulmak üzere sergilendiğinin tespit edildiğini, davalının üçüncü bir kişiyi yetkilendirdiğini ve tanınan tek satıcılık yetkisinin ihlal edildiğini, müvekkilinin davalı Schwing ürünlerini marka haline getirdiğini, TTK 122. maddesi uyarınca portföy tazminatını hak ettiğini, ayıplı ve gizli ayıplı mallardan kaynaklı davalı tarafça kabul edilmesine rağmen ödenmeyen garanti ve ihtilaflı masraflar için şimdilik 60.311,51 Euro karşılığı 371.651,58 TL, ticari ilişkinin davalı tarafın kusuru nedeniyle sona erdirildiğinden iade alınması gereken davacı stoklarında bulunan yedek parça bedellerinin karşılığı olarak 650.000,00 Euro karşılığı 4.005.430,00 TL, davacının hak kazandığı portföy tazminatı için şimdilik 1.000,00 Euro karşılığı 6.162,20 TL, rekabet yasağına aykırılık nedeniyle tazminat tutarı için şimdilik 1.000,00 Euro karşılığı 6.162,20 TL olmak üzere toplam 712.311,51 Euro karşılığı 4.389.405,98 TL'nin temerrüt tarihinden itibaren işleyecek faizi ile birlikte tahsiline karar verilmesini talep ve dava etmiştir.
@@ -153,6 +169,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davacının temyiz isteminin kabulü i
 
 ## Yargıtay 11. HD 2022/4492 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/793053500)
+
 Davacı vekili, davacının çeşitli araba ve lastik markalaının Türkiye distribütörü olduğunu, davalı şirket ile 12.06.2008 tarihli münhasır distribütörlük anlaşması yaptığını ve Great Wall markalı araçların distribütörlüğünü aldığını, ayrıca 26.09.2012 ve 16.11.2012 tarihli ek sözleşmelerin de imzalandığını, ancak davalının davacıyla sözleşmenin yenileceğine dair bir güven oluşturmasına rağmen bu güvene aykırı davrandığını ve yeni bir sözleşme imzalamaktan sebepsiz yere kaçındığını, kanundan kaynaklanan dürüstlük ilkesi gereği sorumluluğun ihlali nedeniyle sözleşme ilişkisinden bağımsız olarak davacının zararının oluştuğunu ve bu zararın giderilmesinin gerektiğini belirterek fazlaya ilişkin her türlü hakkın saklı tutularak 743.000.-TL'nin avans faizi ile tahsiline karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, 12.06.2008 tarihli sözleşmenin 18/1 maddesinde tarafların arasındaki uyuşmazlığın tahkim yolu ile çözüleceğinin ve tahkim yerinin İsveç olduğunun, tahkimin Stockholm Ticaret Odası Tahkim Merkezinde gerçekleştireceğinin kararlaştırıldığını, 4686 sayılı Yasanın Milletlerarası Tahkim Kanunu kapsamında yabancılık unsurunun olduğunu, ilk itiraz olarak tahkimin ileri sürülmesi halinde davanın usulden reddedileceğini, zaman aşımının da geçtiğini, olaya Çin Halk Cumhuriyeti hukukunun uygulanacağını belirterek davanın usulden reddini istemiştir.
@@ -171,6 +189,8 @@ SONUÇ: Yukarda açıklanan nedenlerle, davacı vekilinin temyiz isteminin reddi
 
 ## Yargıtay 11. HD 2021/2325 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/647918500)
+
 Davacı vekili, taraflar arasında satış sözleşmesi yapıldığını, davacının buna göre avans ödemesi yaptığını, sözleşme konusu malın teslim edilmediğini, davacının teslim talebinden vazgeçerek avansın iadesini talep ettiğini, ödenen bedelin iade edilmemesi üzerine davalı aleyhine başlatılan genel haciz yoluyla takibe davalının haksız olarak itiraz ettiğini ileri sürerek, itirazın iptalini ve icra inkar tazminatının davalıdan tahsilini talep ve dava etmiştir.
 
 Davalı vekili, taraflar arasındaki sözleşmede tahkim şartının bulunduğunu, uyuşmazlığın çözüm yolunun tahkim yolu olduğunu, davanın esas yönünden de reddi gerektiğini savunarak, davanın reddini istemiştir.
@@ -187,6 +207,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz isteminin red
 
 ## Yargıtay 7. HD 2021/1614 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/702341700)
+
 Davacı vekili, 01/10/2008 tarihinde ölen mirasbırakan ...'in terekesinin borca batık olması nedeni ile mirası hükmen reddin tespitini istemiştir.
 
 Davalı vekili, davanın reddini savunmuştur.
@@ -201,6 +223,8 @@ Ancak, dosyanın incelenmemiş olması geçerli bir özre dayanıyorsa, hâkim b
 SONUÇ: Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 15. HD 2020/2913 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/613291900)
 
 Dosyadaki belgeler, vekâletnameler, dayanak imza sirküleri ve ticaret sicil kayıtlarından davacı taşeron ve davalı yüklenici şirketlerin Türkiyedeki ticaret sicillerine kayıtlı Türk tabiiyetindeki şirketler olduğu sabit olduğu gibi, tarafların ve taraflardan birinin Türk tabiiyetinde bulunmadığına dair davalının bir savunması da bulunmamaktadır. Yine sözleşme ve tahkim şartının Türkiye dahilinde düzenlenip imzalandığı hususu da ihtilâfsızdır.
 

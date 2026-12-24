@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 3. HD 2024/715 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1018976500)
+
 Davacı vekili; taraf şirketlerin kurduğu adi ortaklıkların üstlendikleri işleri tamamlayıp idareye teslim ettiklerini, projelerin ihale makamı tarafından kesin kabul, kesin hesap ve kesin ödeme gibi işlemlerinin yapılmamış olması nedeniyle ortaklar arasında çıkan uyuşmazlık neticesinde ortakların aralarındaki adi ortaklık ilişkisini tasfiye etmeye karar verdiklerini ve bu çerçevede hisselerin davacıya devrini, devrin şartlarını, ödeme takvimini, uyuşmazlık çözüm yöntemini de ihtiva eden sözleşmeler yaptıklarını, sözleşmelerde taraflar arasındaki uyuşmazlıkların esasına Türk hukukunun tatbik edileceğine ilişkin hukuk seçimi kaydı ve uyuşmazlık çözüm usulü olarak tahkime gidileceğine ilişkin tahkim kaydı bulunduğunu, tarafların hakem sayısını 3 olarak belirlediklerini, taraflar arasındaki akdi ilişkide sorunlar yaşanmaya başlandığı aşamada davalının teminat bonolarının kendisine teslim edilmesini talep ettiğini, davacı tarafından 21.12.2017 keşide tarihli 436.660 Euro tutarlı ve 21.12.2017 keşide tarihli 263.340 Euro tutarlı bonoların kambiyo vasfını taşımadıklarının, bu itibarla açık sözleşme hükümlerine göre ödeme tarihlerinin 31.12.2024 tarihi olduğunun tespitine karar verilmesi
 talepli dava açıldığını ancak davalının tahkim ilk itirazı ileri sürmesi üzerine, davanın usulden reddine karar verildiğini, kararın temyiz incelemesinde olup kesinleşmediğini, taraflar arasındaki tahkim şartında uyuşmazlığın 3 hakemle çözülmesi kararlaştırıldığı halde, davalının sözleşmelerde yer alan tahkim şartına istinaden 23.03.2022 tarihinde tahkim talebinde bulunduğunu, neticesinde tek hakem tarafından verilen kararın 06.03.2023 tarihinde taraflara tebliğ edildiğini, yargılama kapsamında taraflar arasında akdedilen sözleşmeler ile tarafların üstlendikleri edimler, temerrüte ilişkin konular ve tarafların birlikte hissedarı oldukları sermaye şirketinin hisse devirlerine ilişkin hususların incelendiğini, davacı şirketin sözleşmede yer alan taksitlerin ödenmesini temin etmek amacıyla yediemine, sonrasında ise yediemin tarafından davalıya teslim edilen emre yazılı bonoların teminat vasfı olup olmadığının hakem tarafından tetkik edilerek bu konuda bir karar verilmesini talep ettiğini, ancak hakemin bu konudaki argümanlarına ilişkin ayrıntılı hiçbir değerlendirmede bulunmadığı gibi, Yargıtay ve Bölge Adliye Mahkemelerinin içtihatlarına başvurmadan sadece taraflar arasındaki
 sözleşme hükümlerine atıfta bulunarak senetlerin teminat senedi olmadığını herhangi bir gerekçe göstermeden kısaca belirttiğini, hakem ve hakem kurulunun istemin tamamı hakkında karar vermesine ilişkin emredici kuralı ihlal ettiğini, bu nedenle kararın iptali gerektiğini, halen davalı elinde bulunan bonoların kambiyo senetlerine mahsus haciz yolu ile icra emrine konu edilebilme riski olduğundan hakem kararının kesinleşmesi ve tenfizi kabil hale gelmesinin ardından davacının senetlerde yazan meblağı mükerrer şekilde ödemek zorunda kalabileceğini, tahkim yargılaması esnasında ileri sürdüğü iddiaların müzakere edilmeden ve etraflıca değerlendirilmeden gerekçesiz bir şekilde göz ardı edilmesinin hukuki dinlenilme hakkının ihlali sonucunu doğurduğunu, ayrıca bu durumun Anayasa'nın özel teşebbüslerin korunmasına ilişkin hükmünü ve Avrupa İnsan Hakları Sözleşmesi'nde güvence altına alınan adil yargılanma hakkının ve dolayısıyla kamu düzeninin ihlali durumunu ortaya çıkaracağını ileri sürerek; milletlerarası tahkim yargılaması neticesinde verilen 06.03.2023 tarihli usule, kanuna ve kamu düzenine aykırı hakem kararının icrasının durdurulmasına ve iptaline karar verilmesini talep etmiştir.
@@ -44,6 +46,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemele
 
 ## Yargıtay 6. HD 2024/502 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1008171700)
+
 Davacı vekili dava dilekçesinde; müvekkilinin kendisine ait olan arazide otel, kongre merkezi ve rezidanstan oluşan bir kompleks inşaası planladığını, inşaatın alüminyum dış cephe kaplama işinin davalı tarafından yapılması için 01.01.2014 tarihli sözleşmenin imzalandığını, sözleşmede ... bedelinin belirlendiğini, sözleşme hükümlerine göre sözleşme bedelinin sabit olduğunu, herhangi bir fiyat farkı ve fiyat artışının istenemeyeceğinin sözleşmeyle kesin olar... hükme bağlandığını, bu nedenle davalının h...em heyetinden talebinin en baştan sözleşme amir hükümlerine aykırı olup, bu gerçeğin h...em heyetince gözardı edildiğini, h...em heyetinin tahkim yetkisi olmadığı halde karar verdiğini, davalının genel mahkemeden sonra tahkimde açtığı davanın bütünüyle farklı ve yeni bir dava olduğunu, bu nedenle sözleşmenin 42.maddesi gereğince seçimlik h...larını kullanar... yeni davanın genel mahkemelerde görülmesini istediklerini, h...em heyetinin tahkime elverişli olmayan bir konuda karar verdiğini, KDV ve damga vergisinden kurtulm... için gizli sözleşme yapıldığının ileri sürüldüğünü, vergi kaçırma amacını taşıyan sözleşmenin emredici hükümlere ve kamu düzenine aykırı olması sebebiyle tahkime
 elverişli olmadığını, sözleşme öncesi pazarlık aşamasınd...i mail ve tasl...ların ve müvekkili şirketi temsil yetkisi olmayan husumetli oldukları tanık beyanının ve bu tanığın imzasını taşıyan sahta nitelikli 4 nolu h...edişin dayan... gösterildiğini, muvazaa iddiasının ispat edildiği kabul edildiğini, müvekkilinin kesin delillerinin dikkate alınmadığını, alacağa ve faize itirazları olduğunu ileri sürerek, h...em kararının iptalini talep etmiştir.
 
@@ -63,6 +67,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanunun 370 nci 
 
 ## Yargıtay 11. HD 2024/429 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1016929900)
+
 Mahkemece 14.05.2016 tarih, 2015/95 E., 2015/459 K. sayılı kararı ile taraflar arasında davacı-karşı davalıya ait gemiye yedek parça alımına ilişkin alım satım sözleşmesi kurulduğu, genel şartların uygulanacağı ibaresinin sipariş teklif formunun içerisinde yer aldığı, genel şartların taraflar arasında kurulan sözleşmenin bir parçası olduğu, davalı-karşı davacı tarafından kendisine gönderilen sipariş formunda yer ... genel şartlara itirazının veya çekincesinin olmadığı ve kendi edimini kısmen de olsa yerine getirmesinin sözleşmenin benimsenmesi anlamını taşıdığı, böylelikle alım satım sözleşmesinin genel şartlar çerçevesinde kurulduğu, genel şartlar hükümleri arasında yer ... tahkim şartının gerek şekil gerek içerik olarak geçerli olup tarafları bağladığı, bu kapsamda davalı-karşı davacı tarafından ileri sürülen tahkim itirazının kabulü gerektiği, aynı uyuşmazlığa ilişkin karşı dava açan davalı-karşı davacının karşı davasının, asıl davayla aynı koşullarla birlikte görülmesi zorunlu olduğu gerekçesiyle asıl ve karşı davanın usulden reddine karar verilmiş, taraf vekillerince temyiz edilmiştir.
 
 …
@@ -74,6 +80,8 @@ Yargıtay (kapatılan) 19. Hukuk Dairesinin 30.01.2018 tarih, 2016/10552 E., 201
 Taraf vekillerinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 9. HD 2023/8758 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/922127200)
 
 Davacı vekili dava dilekçesinde; 15.09.2015-31.05.2018 bitiş tarihli ... Voleybol Federasyonu Başkanlığı Deplasmanlı Lig Sporcuları Sözleşmesi gereğince davalı Kulübün müvekkili sporcuya 2016 yılının Ağustos ayı ile 2017 yılının Mayıs ayı arasında her ay 35.000,00 TL olmak üzere toplam 350.000,00 TL ücret ödemesinin kararlaştırıldığını, davalı Kulübün zaman zaman kısmi ödemeler yapmış olduğunu, kısmi ödemelerin 6098 sayılı ...
 
@@ -90,6 +98,8 @@ Uyuşmazlık, mahkemenin görevi, tahkim itirazı, profesyonel voleybolcu olarak
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 ... maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2023/6950 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/998917400)
 
 Davacı-karşı davalı vekili dava ve cevap dilekçesinde; davalıların müvekkilinin pay sahibi olduğu ... Sağlık Hizmetleri ve Ticaret A.Ş.'de 01.01.2006 - 31.12.2006 faaliyet yılı ile 01.01.2007 - 28.02.2007 tarihleri arasında yönetim kurulu üyeleri ve denetçi olarak görev yaptıklarını, davalıların görevleri sırasında görevlerini kötüye kullanarak anılan şirketi çok büyük zarara uğrattıklarını ileri sürerek fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik 10.000,00 TL şirket zararının avans faiziyle birlikte davalılardan müştereken ve müteselsilen tahsili ile ...
 
@@ -112,6 +122,8 @@ Karşı davalarda davacılar vekilinin yerinde görülmeyen tüm temyiz itirazla
 
 ## Yargıtay 11. HD 2023/6742 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/993538700)
+
 Davacı vekili dava dilekçesinde; davalı şirket ile dava dışı temlik eden şirket arasında imzalanan satış sözleşmesi gereğince davalıya teslim edilen ürünlerin bedellerinin ödenmediğini, bu arada alacağın davacı tarafından temlik alındığını, borcun ödenmemesi üzerine başlatılan icra takibine davalı tarafça haksız olarak itiraz edildiğini belirterek, itirazın iptaline, takibin devamına ve icra inkar tazminatına hükmedilmesine karar verilmesini talep etmiştir.
 
 …
@@ -128,6 +140,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 i
 
 ## Yargıtay 11. HD 2023/6518 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/981191300)
+
 Davacı vekili dava dilekçesinde; taraflar arasında düzenlenen 29.08.2008 tarihli alım satım sözleşmesi uyarınca müvekkilinin davalıya dökme paletli buğday kepeği sattığını, 1.638.008,10 USD tutarlı faturanın 909.826,10 USD’lik kısmının ödenmediğini ayrıca 62.011,55 USD demuraj ve navlun masrafı doğduğunu, müvekkilinin sözleşmedeki atıf uyarınca Gafta Tahkim ve Temyiz Kuralları No: 125 uyarınca İngiltere’de tahkim yargılaması başlattığını, usulüne uygun bildirimlere rağmen davalının yargılamaya katılmadığını, Tahkimin 11.06.2010 tarihli kararıyla davalının 909.826,10 USD fatura alacağını, 62.011,55 USD demuraj ve navlun alacağını ayrıca hakem ücretleri ile tahkim masraflarını ödemesine karar verdiğini, kararın davalıya tebliğ edilmesinden sonra temyiz yoluna başvurulmadığından tahkim kararının kesinleştiğini ileri sürerek 11.06.2010 tarihli Hakem Kararının tenfizini talep etmiştir.
 
 …
@@ -140,6 +154,8 @@ Mahkemenin yukarıda tarih ve sayısı belirtilen kararı ile yabancılık temin
 Asliye Hukuk Mahkemesinde 2008/455 E. sayılı dosyası ile tespit davası açtığı, bu davada tahkim ilk itirazının ileri sürülmediği, taraflar arasında geçerli bir tahkim sözleşmesi bulunmasına rağmen, bizzat davacının uyuşmazlığın çözümü konusunda tercihini Türk yargısı yönünde kullandığı, Türk yargısının yetkisinin kesinleştiği, davacının bu iradesinin, tahkim şartından feragat ettiği yönünde değerlendirilmesi gerektiği, davacının aynı sözleşmeden kaynaklanan bir uyuşmazlık için (tespit davası) Türk Devlet yargısına başvurduktan sonra, aynı sözleşmeden kaynaklanan başka bir uyuşmazlık için (eda davası) tahkim yoluna başvuramayacağı, sözleşmedeki tahkim kaydının bu sözleşmeden kaynaklanan bütün uyuşmazlıklara uygulanmak üzere genel bir ifade şeklinde yer aldığı, aksi bir düşüncenin kabulünün tahkim şartının kayıtsız şartsız olma unsuru ile de çelişeceği gerekçesiyle davanın reddine karar verilmiştir.
 
 ## Yargıtay 11. HD 2023/6370 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/987309700)
 
 Davacı vekili dava dilekçesinde; müvekkili ile davalı şirket arasında 02.12.1999 tarihli "Turkcell Abonelik Merkezi Sözleşmesi" imzalandığını, davacı şirketin dağıtım sisteminde yapılan değişiklikler nedeniyle bir süre sonra revize edildiğini, bunun yanı sıra davalı şirketin bu sözleşme ile davacı şirketin sunduğu mal ve hizmetlere rakip durumunda olan diğer operatör firmaların ürünlerini satmama ve hizmetlerini sunmama yükümlülüğü altına girdiğini, ancak davalı şirketin 2008 yılından itibaren sözleşmeyi ihlal etmeye başladığını, ihtarnameler ile ihlallerin ortadan kaldırılmasının aksi halde sözleşmenin feshine dair hakkın kullanılacağının bildirildiğini, davalının ihlallerine devam ettiğini ve davacı şirketin rakibi olan başka bir operatörün ürünlerini satmak suretiyle sözleşmedeki açık münhasırlık şartını ihlal ettiğini, bunun üzerine sözleşmenin feshedildiğini, uyuşmazlıkla ilgili davalı şirket tarafından tahkim yoluna başvurulduğunu, tahkim kararına konu davada davalının dava dilekçesinde dava konusunun, “rekabetin ihlali iddiasıyla tazminat talebi” ve "sözleşmenin haksız feshi iddiasıyla tazminat talebi" olmak üzere iki husustan oluştuğunu, bu iki konudaki talebi dışında ...
 
@@ -157,6 +173,8 @@ A.Ş. tarafından haksız ve hukuka aykırı feshedilmesi nedeniyle maddi tazmin
 Davalı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 11. HD 2023/5610 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/954656000)
 
 Davacı vekili dava dilekçesinde; müvekkili Ordu Liman İşletmesi A.Ş. ile ilgili olarak İstanbul 18. Asliye Ticaret Mahkemesinin 01.03.2018 tarih 2014/990 E. 2018/188 K. sayılı kararı ile iflas kararı verilip İstanbul 1. İflas Dairesinin 2018/3 E. sayılı dosyası ile iflasın açıldığını, davanın iflas dosyasında verilen 18.01.2020 tarihli “tüm dava masraflarının (harç, yargılama gideri vb.) şirket hissedarı tarafından karşılanmak üzere ve masaya külfet getirmemek kaydı ile talepte belirtilen şartlar dahilinde TDİ A.Ş.'ne dava açılması yönünde yetki verilmesine,” yönelik verilen yetki kararı üzerine açıldığını, Özelleştirme Yüksek Kurulu’nun 07.04.1997 tarih ve 97/13 sayılı kararına istinaden müflis şirket ile Özelleştirme İdaresi Başkanlığı ve TDİ A.Ş. arasında 30.06.1997 tarihinde imzalanan Ordu Limanı İşletme ...
 Sözleşmesi ile 30 yıl süreyle işletmek üzere müflise devredildiğini, ihtarname ile sözleşmenin haklı nedene dayalı olarak 16.12.2013 tarih itibarıyla fesh edilerek Limanın 16.12.2013 tarihinde düzenlenen tutanak ile yaklaşık 14 yıl önce erken tahliye edildiğini, Ordu Limanı/İskelesinin ayıplı olması ve hukuken ve fiilen işletilememesi nedeniyle müvekkilinin çok büyük gelir kaybına uğradığını ileri sürerek zarar belirlendiği anda arttırılmak üzere şimdilik şirketin faaliyet karından mahrum kalmasından kaynaklanan 50.000,00 TL ve 10.000,00 dolar alacaklarının işleyecek avans faizi ile birlikte davalıdan tahsili ile müvekkiline ödenmesine karar verilmesini talep etmiştir.
@@ -178,6 +196,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile da
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2023/4104 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/966149500)
 
 İlk Derece Mahkemesince bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın kabulüne karar verilmiştir.
 

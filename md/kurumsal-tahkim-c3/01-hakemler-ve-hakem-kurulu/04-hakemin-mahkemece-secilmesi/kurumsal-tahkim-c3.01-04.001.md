@@ -29,6 +29,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2022/1844 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/863720900)
+
 Davalı vekili cevap dilekçesinde; iptali istenen hakem heyeti kararının usul ve yasaya uygun olduğunu, tarafların özgür iradeleri ile imzaladıkları yazılı sözleşmede ...
 
 …
@@ -69,6 +71,8 @@ Temyiz olunan Bölge Adliye Mahkemesi (İlk Derece Mahkemesi sıfatıyla) karar�
 
 ## Yargıtay 6. HD 2023/1423 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/890272300)
+
 Bölge Adliye Mahkemesinin 06.12.2022 tarihli ek kararı ile 6100 sayılı HMK'nın 416/son maddesi gereğince Bölge Adliye Mahkemesi kararının kesin olduğu gerekçesiyle davalı vekilinin temyiz dilekçesinin reddine karar verilmiştir.
 
 …
@@ -80,6 +84,8 @@ Bölge Adliye Mahkemesinin 06.12.2022 tarihli ek kararı ile 6100 sayılı HMK'n
 Bölge Adliye Mahkemesince verilen 06.12.2022 tarihli ek kararın ONANMASINA …
 
 ## Yargıtay 3. HD 2021/10653 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/716071700)
 
 Davacı; davalı ile imzaladığı taşınmaz satış vaadi ve inşaat sözleşmesinde teslim tarihinin 31/10/1999 olarak kararlaştırıldığını, evin bedelinin peşin olarak ödendiğini, 30/11/1999 tarihli noter ihtarı ile yapımı devam eden inşaatta tespit edilen eksik ve kusurlu işleri davalıya bildirdiğini, yine sözleşmedeki aylık 500 USD cezayı talep ettiğini, evin 19 ay 22 gün gecikme ile teslim edildiğini, evi tüm haklarını saklı tutarak teslim aldığını, 11/07/2001 tarihinde eksik ve kusurlu işlerin tespiti için mahkemeye başvurduğunu, tarafların sözleşmedeki şart nedeni ile hakeme başvurduklarını, hakem heyeti kararının Yargıtay tarafından bozulduğunu, taraflar arasındaki sözleşmeye göre hükme bağlanmış olan cezai şart alacağının 9.867 USD olduğunu, bu bedele dava tarihine kadar faiz işletilmesi, cezai şartı aşan kira alacağı ile ayıplı ve eksik iş bedellerinin talep edilmesi gerektiğini, dava tarihine göre bu bedellerin talep edilmesinin mümkün olduğunu belirterek; fazlaya ilişkin hakları saklı kalmak kaydıyla 2.000 USD cezai şart bedelinin, cezai şartı aşan kira kaybı nedeni ile şimdilik 2.000 USD'nin, ayıp ve eksik işler nedeni ile 1.000 TL'nin teslim tarihinden itibaren işleyecek yasal
 faizi ile davalıdan tahsilini karar verilmesini talep etmiş; 30/10/2014 tarihli ıslah dilekçesi ile cezai şart alacağı talebini 8.617 USD, cezai şartı aşan kira kaybı alacağını 7.743,3 USD, eksik işler karşılığı alacağını 8.282 TL olarak ıslah etmiştir.
@@ -103,6 +109,8 @@ SONUÇ:Yukarıda 1. bentte açıklanan nedenlerle, davalı birleşen dava davac�
 
 ## Yargıtay 15. HD 2018/3354 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/444468300) ⚠ Bedesten künyesindeki karar tarihi (21.09.2018) metindeki hüküm tarihiyle (20.09.2018) uyuşmuyor; metin bu künyeye ait olmayabilir.
+
 Taraflar arasındaki uyuşmazlık, 13.05.2008 tarihli,... Oteli ve ... AVM inşaatının mekanik tesisat işlerinin yapımına ilişkin eser sözleşmesinden kaynaklanan, bakiye iş bedelinin tahsili için açılan alacak davasının; ...1. Asliye Hukuk Mahkemesince, hakem şartı nedeniyle görev yönünden reddine dair kesinleşen 2015/280 Esas 2015/9 Karar sayılı, 10.07.2015 tarihli kararı üzerine, sözleşmesinin 24. maddesinde düzenlenen tahkim şartı uyarınca verilmiş bulunan, 14.06.2017 tarihli Hakem Kurulu Kararı'nın, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 439. maddesi uyarınca iptâli davasına ilişkindir.Mahkemece davanın kabulüne, sözleşmede ve HMK 416/d maddesinde belirlenen hakem seçimi usulüne uyulmadığından hakem kararının iptaline dair verilen karar, davalı vekilince süresi içinde temyiz edilmiştir.6100 sayılı HMK'da tahkim yargılamasında görevli mahkeme konusunda 410 ve 439. maddelerde düzenlemeler yer almakta iken 15.03.2018 tarihli Resmi Gazete'de yayınlanarak yürürlüğe giren 7101 sayılı Kanun'un 57. maddesiyle HMK 410. madde, 60. maddesiyle de HMK 439. madde değiştirilmiştir.
 Ayrıca 53. madde ile 4686 sayılı Milletlerarası Tahkim Kanunu'nun 15. maddesinde yapılan değişiklik ve 54. madde ile bu Kanun'a eklenen ek 1. madde ile de görevli mahkeme konusunda ihtiyari tahkim ve milletlerarası tahkim arasında paralellik sağlanmıştır. Kanun'un 55. maddesiyle de 5235 sayılı Kanun'un 5. maddesinde değişiklik yapılmış ve iptal davaları Ticaret Mahkemesinin heyet halince göreceği davalar arasından çıkarılmıştır. Yapılan değişiklikler sonucu HMK'daki son düzenlemelerde; tahkim yargılamasında, mahkeme tarafından yapılacağı belirtilen işlerde görevli ve yetkili mahkemenin, konusuna göre tahkim yeri Asliye Hukuk veya Asliye Ticaret Mahkemesi olduğu, tahkim yeri belirlenmemiş ise görevli mahkemenin, konusuna göre Asliye Hukuk veya Asliye Ticaret Mahkemesi, yetkili mahkemenin ise davalının Türkiye’deki yerleşim yeri, oturduğu yer veya işyeri mahkemesi olduğu (HMK 410/1), hakem kararına karşı yalnızca iptâl davası açılabileceği, iptâl davasının, tahkim yeri Bölge Adliye Mahkemesinde açılacağı, öncelikle ve ivedilikle görüleceği (HMK 439/1) belirtilmiştir.
 4686 sayılı MTK'daki son düzenleme ise hakem kararına karşı yalnızca iptâl davası açılabileceği, iptâl davasının, 3.'üncü madde uyarınca yetkili asliye hukuk mahkemesinin bulunduğu yer yönünden yetkili Bölge Adliye mahkemesinde açılacağı, öncelikle ve ivedilikle görüleceği (15/1), bu Kanun'da Asliye Hukuk Mahkemesine verilen görev ve yetkilerin, uyuşmazlığın konusuna göre Asliye Hukuk veya Asliye Ticaret mahkemesi tarafından kullanılacağı (ek 1) şeklindedir.
@@ -112,6 +120,8 @@ Ayrıca 53. madde ile 4686 sayılı Milletlerarası Tahkim Kanunu'nun 15. maddes
 1/1. maddede bu Kanun'un yargı yolu ve göreve ilişkin hükümlerinin Kanun'un yürürlüğe girmesinden önceki tarihte açılmış davalarda uygulanmayacağı düzenlemesi, geçici 3/3. maddede ise, bu Kanun'da Bölge Adliye Mahkemelerine görev verilen hallerde bu mahkemelerin göreve başlama tarihine kadar 1086 sayılı Kanun'un bu Kanun'a aykırı olmayan hükümlerinin uygulanacağı düzenlemeleri bulunmakta ise de bu maddeler 6100 sayılı Kanun ile yapılan düzenlemelere ilişkin olup 6100 sayılı Kanun'da değişiklik yapan 7101 sayılı Kanun hükümlerini kapsadığından söz edilemez.Yukarıda yapılan açıklama ve sözü edilen kurallarla birlikte somut olay değerlendirildiğinde: hüküm verildikten sonra çıkarılan Yargıtay İçtihadı Birleştirme Kararı ve 7101 sayılı Kanun ile yapılan kanun değişikliği sonucunda, 6100 sayılı Kanun'un 439. maddesine göre açılmış olan Hakem Kurulu Kararının iptâl davasının, Bölge Adliye Mahkemesinde görülmesi zorunlu hale gelmiş olmakla; mahkemece görevsizlik kararı verilmesi gerektiğinden, hükmün sair yönleri incelenmeksizin bozulması gerekmiştir.SONUÇ:Yukarıda yazılı nedenlerle davacı vekilinin temyiz itirazlarının bu yönden kabulü ile hükmün temyiz eden davalı yararına BOZULMASINA …
 
 ## Yargıtay 11. HD 2018/1500 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/407110400)
 
 Davacı vekili, davalı ile aralarında imzalanan sözleşme uyarınca teslimi yapılan makinanın ayıplı çıktığını, yine sözleşmede öngörülen tahkim şartı nedeniyle .... Ticaret Odası Tahkim Merkezine başvuruda bulunduklarını, ancak başvurunun davalının ... üyesi olmadığı gerekçesiyle reddedildiğini, verilen bu karara karşı süresi içerisinde ... Yönetim Kurulu’na itiraz ettiklerini, iş bu itirazın da haksız olarak reddedildiğini ileri sürerek .... Ticaret Odası Yönetim Kurulunun 28.07.2015 tarihli 118. sayılı kararının iptaline ve kaldırılmasına karar verilmesini talep ve dava etmiştir.
 
@@ -126,6 +136,8 @@ Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesind
 SONUÇ: Yukarıda açıklanan nedenlerden dolayı davacı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 9. HD 2016/21742 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/272075700)
 
 Davacı vekili; davacı ile davalı arasında 23/08/2012 tarihli bir iş sözleşmesi imzalandığını, sözleşmede taraflar arasında uyuşmazlık olması halinde özel hakem yoluna gidilmesinin öngörüldüğünü, ancak sözleşmede hakemin seçilmesi hususunda bir hüküm bulunmadığını belirterek uyuşmazlığı çözmek üzere hakem tayin edilmesi talep edilmiştir.
 
@@ -147,9 +159,13 @@ Davacı geçersiz olan sözleşme hükmüne istinaden hakem tayini talebinde bul
 
 ## Yargıtay 11. HD 2016/8824 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/278205800)
+
 Dava, hakem tayini istemine ilişkin olup, HMK'nın 416/(...)-c maddesi uyarınca mahkemenin, gerektiğinde tarafları dinledikten sonra bu fıkra hükümlerine göre verdiği kararlara karşı temyiz yolu kapalı olup, temyizi kabil olmayan bu karar yönünden taraf vekilinin temyiz isteminin reddine karar vermek gerekmiştir.
 
 ## Yargıtay 11. HD 2016/8701 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/277203100)
 
 Davacı vekili, müvekkili ile davalı arasında Milletler Arası Ticaret Odası Arabuluculuk ve Tahkim Kuralları Çerçevesinde tek hakem tarafından görülen tahkim yargılaması sonucunda 18681/MHM/EMT dava numaralı ve ... Nisan 2014 tarihli karar verildiğini, yabancı hakem kararının tenfizine yasal engel bulunmadığını, taraflar arasındaki tedarik sözleşmesinin ....maddesine göre tarafların tedarik sözleşmesinden doğan uyuşmazlıkların .... tahkim kurallarına uygun şekilde yürütülecek bir tahkim yargılaması ile çözüleceği konusunda anlaştıklarını, yabancı hakem kararlarının tenfizine ilişkin şartların ..... Konvansiyonu çerçevesinde tahdidi olarak belirlendiğini, buna göre taraflar arasında geçerli bir tahkim anlaşması bulunduğunu, tahkim anlaşmasında ihtilafın .. kuralları uyarınca atanan bir tahkim heyeti tarafından çözümlenmesine karar verildiğini, 28 Ağustos 2012 tarihli davalı itirazı .... divanı tarafından ... Ekim 2012 tarihinde reddedilerek ...... tahkim kurallarına uygun olarak prosedür işletilip hakem belirlendiğini, kararın Türk kamu düzenine açıkça aykırı olmadığını ileri sürerek, anılan yabancı hakem kararının tenfizini talep ve dava etmiştir.
 
@@ -176,6 +192,8 @@ SONUÇ :Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarını
 
 ## Yargıtay 11. HD 2016/1421 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/217109200)
+
 Davacı vekili, müvekkili ile davalı şirket ve dava dışı ... arasında 13.12.2013 tarihli sözleşme imzalandığını, söz konusu sözleşmenin 10. maddesinde bu sözleşmeden kaynaklanan ihtilafların tahkim yoluyla çözümleneceğinin hükme bağlandığını, sözleşme uyarınca tarafların yerine getirmeyi taahhüt ettikleri edimlerin bulunduğunu, bu edimlerden en önemlisinin sözleşmenin imzalanması sonrasında sözleşme ile amaçlanan işlerin yapımı için tarafların sözleşmede belirlenen oranlarda hissedar olacakları bir limited şirketin kurulması olduğunu, bu edimin sözleşme uyarınca davalı şirket tarafından taahhüt edildiğini, davalı şirketin sözleşme uyarınca taahhüt ettiği limited şirket kurulmasına ilişkin edimlerini yerine getirmediğini, müvekkilince bu konuda davalı şirkete yapılan ihtarların sonuçsuz kaldığını, bu nedenle sözleşmenin feshedildiğini, müvekkilince taraflar arasında imzalanan sözleşmeye güvenilerek harcamalar yapıldığını, sözleşmenin feshi ile bu nedenle olaşan zararlarının tazmininin gerektiğini, bu kapsamda sözleşmenin davalının kusurundan kaynaklı feshi nedeniyle uğranılan zararın tazmini için sözleşme uyarınca tahkim yoluna gidileceğini ileri sürerek mahkemece taraflar arasında
 doğan uyuşmazlığın sözleşme hükümleri uyarınca tahkim yoluyla çözümüne yönelik hakem tayinine karar verilmesini talep ve dava etmiştir.
 
@@ -188,6 +206,8 @@ Mahkemece, iddia, savunma ve tüm dosya kapsamına göre; taraflar arasında imz
 Her ne kadar, hakem seçimine ilişkin HMK’nın 416/son fıkrasında, taraflar dinlenilerek verilen hakem seçimlerine ilişkin mahkeme kararlarına karşı temyiz yolunun kapalı olduğu dile getirilmiş ise de, söz konusu kural, kararın ancak görevli mahkemece verilmesi halinde mümkündür. Görevsiz mahkemenin (Sulh Hukuk, Asliye Hukuk, Tüketici Mahkemesi, vs.) vermiş olduğu hakem seçimine ilişkin kararların kesinliğinden söz edilemez.
 
 ## Yargıtay 11. HD 2015/9335 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/130635700)
 
 Davacı vekili; müvekkili ile davalı arasında O. Limanı İşletme Hakkı Devir Sözleşmesi kapsamında 2012 yılı alacağına ilişkin olarak ihtilaf doğduğu, tüm yazışmalara rağman davalının borcunu ödemeye yanaşmadığını, sözleşmede yer alan tahkim şartına uygun olarak her iki tarafın da hakemini seçip bildrimesi gerektiği, ancak karşı tarafın hakeminin belirlenmemiş olduğunu ileri sürerek uyuşmazlığın çözümü için hakem tayin edilmesini talep etmiştir.
 

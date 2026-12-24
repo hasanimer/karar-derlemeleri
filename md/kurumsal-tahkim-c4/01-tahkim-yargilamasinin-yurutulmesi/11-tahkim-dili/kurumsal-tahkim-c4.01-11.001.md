@@ -85,6 +85,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemele
 
 ## Yargıtay 11. HD 2026/1076 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204327400)
+
 Davacı vekili dava dilekçesinde; müvekkilinin ...Test Hiz. A.Ş.'nin kurucu ortağı ve idarecisi olduğunu, 09.11.2021 tarihinde davalı ile hisse devir sözleşmesi yaptıklarını, devirden sonra şirketin unvanının ......Gıda Analiz Lab A.Ş. olarak değiştirildiğini, müvekkilinin hisselerini satmasına rağmen şirkette pay sahibi olmayan genel müdür olarak çalışmaya devam ettiğini, akabinde hisse satış sözleşmesindeki yükümlülüklerini ihlal ettiği gerekçesiyle 06.12.2022 tarihinde "...Test Hiz.
 
 …
@@ -105,6 +107,8 @@ V. SONUÇ: Davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının re
 
 ## Yargıtay 3. HD 2025/4036 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1173082800)
+
 Davacı vekili; müvekkilinin avukat olduğunu, taraflar arasında 27.04.2023 tarihinde avukatlık hizmet ve ücret sözleşmesi imzalandığını, müvekkilinin davalının vekalet ücreti alacağını ödememesi üzerine ... Tahkim Merkezine başvuruda bulunduğunu, ... Tahkim Merkezinin 20.08.2024 tarihli ve 2023/53 E. sayılı kararı ile hakemin yetkisizliği nedeniyle talebin usulden reddine karar verildiğini, davalının herhangi bir baskı altında olmadan sözleşmeyi imzaladığını, taraflar arasında yapılan sözleşmenin ve sözleşmede kararlaştırılan tahkim şartının geçerli olduğunu ileri sürerek; hakemin yetkisizliği nedeniyle usulden redde ilişkin ... Tahkim Merkezinin 20.08.2024 tarihli ve 2023/53 E. sayılı hakem kararının iptalini talep etmiştir.
 
 …
@@ -123,6 +127,8 @@ Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri Kanunu’nu
 
 ## Yargıtay 11. HD 2025/3041 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1154397100)
+
 Davacı vekili dava dilekçesinde, müvekkilinin davalı şirketin 09.04.2021 tarihli alım satım sözleşmesi ile 250.000 kutu nitril eldiven satışı için 1.675.000,00 USD bedel ödeneceği konusunda anlaştıklarını, müvekkili şirketin eldiven tedariki için anlaştığı dava dışı ... şirketinin sözleşmeyi iptal ettiğini, daha sonra eldiven tedariki için dava dışı G&G International şirketi ile anlaştığını, ancak davalıların ödeme yapmaması nedeniyle teslimat alamadığını, taraflar arasındaki sözleşmenin 8.6 maddesinde ödemenin belirtilen ülkeye ürün getirildikten sonra en geç 5 iş günü içinde yapılmaması halinde satıcının sözleşmeyi tek taraflı feshedebileceğini, avansın iade edilmeyeceği ve alıcıya %5 oranında cezai şart uygulanacağı hükmünün yer aldığını, bu nedenle tarafların imzaladığı fatura bedelinin %5’inin davalıdan tahsil edilmesi gerektiğini, avans ödemesi dışında başka bir ödeme yapılmadığını ileri sürerek faturanın %5’inin davalıdan tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -138,6 +144,8 @@ Davalı vekili cevap dilekçesinde, taraflar arasında yetkili hukuk seçiminin 
 VI. SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazlarının reddi ile Bölge Adliye Mahkemesince verilen kararın HMK'nın 370/1 hükmü uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2025/1519 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1163482600)
 
 Bölge Adliye Mahkemesi kararı davacı vekilince duruşmalı olarak temyiz edilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, 04.03.2025 tarihinde duruşma yapılmasına ve duruşma gününün taraflara davetiye ile bildirilmesine karar verilmiştir.
 
@@ -164,6 +172,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 371. ma
 
 ## Yargıtay 11. HD 2024/6919 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1088067800)
+
 Davacı vekili dava dilekçesinde; müvekkili ile davalılar arasında 05.10.2018 tarihinde mısır alım satım sözleşmesinin imzalandığını, avans olarak 700.000,00 euro tutarında ön ödeme karşılığında müvekkiline sözleşme uyarınca ürün teslimatı yapılmadığı gibi avans bedelinin de iade edilmediğini ileri sürerek müvekkili tarafından teslim alınan yaklaşık 133 ton kanola bedelinin mahsup edilerek davalılardan Tarbigem’e ödenmiş olan bedel ile haksız fiil neticesinde müvekkilinin uğramış olduğu zarar ve yoksun kalınan kara karşılık olarak şimdilik 250.000,00 TL’nin, haksız fiilin gerçekleştiği tarihten itibaren işleyecek ticari temerrüt faizi ile birlikte davalılardan müştereken ve müteselsilen tahsiline, bunun mümkün olmaması halinde, …
 
 …
@@ -184,6 +194,8 @@ Tahkim şartına ilişkin 11.3 maddesinin orjinal metni '' All dispute arising o
 VI. SONUÇ: Yukarda (1) numaralı bentte açıklanan nedenlerle davacı vekilinin diğer temyiz itirazlarının REDDİNE, (2) ve (3) numaralı bentlerde açıklanan nedenlerle davacı vekilinin temyiz istemlerinin kabulü ile İlk Derece Mahkemesince verilen karara yönelik istinaf başvurusunun esastan reddine ilişkin Bölge Adliye Mahkemesi kararının BOZULARAK KALDIRILMASINA …
 
 ## Yargıtay 6. HD 2024/3430 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1109185500)
 
 Asıl davada davacı vekili, müvekkili şirket ile davalı ...Yapı Emlak...A.Ş. ve dava dışı ... ve ...isimli yabancı şirket arasında 30.11.2010 tarihinde bir sözleşme düzenlendiğini, müvekkili şirketin yetkilisi olan ...'nun aynı zamanda davalı şirketin de hissedarı olduğunu, sözleşmenin konusunun; ...'nun davalı şirket ortaklığından ayrılması karşılığında, şirketteki hisselerini davalı şirkete devretmesi ve Pendik'teki yapı işlerinin sonuçlandırılması olduğunu, bu kapsamda, …
 

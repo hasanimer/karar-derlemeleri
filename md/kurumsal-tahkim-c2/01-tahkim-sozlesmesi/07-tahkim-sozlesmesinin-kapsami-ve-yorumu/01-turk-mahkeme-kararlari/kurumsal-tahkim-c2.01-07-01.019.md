@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 12. HD 2022/1090 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/785163500)
+
 İLK DERECE MAHKEMESİ KARARI: Mahkemece; henüz dava dilekçesi davalıya tebliğ edilmeden davalı tarafın vekili aracılığı ile cevap dilekçesi sunduğu,cevap dilekçesinin süresinde olduğu, tasfiye sözleşmesinin geçerli kanun ve tahkim başlıklı 15. maddesinde "İşbu Sözleşme Türkiye kanunlarına uygun olarak yönetilecektir. İşbu Sözleşmeden doğan ya da Sözleşme ile bağlantılı olarak ortaya çıkan tüm ihtilaflar Uluslararası Ticaret Odası Tahkim Kuralları çerçevesinde söz konusu Kurallara bağlı olarak tayin edilen üç (3) hakem tarafından nihai olarak çözümlenecektir.
 
 …
@@ -42,6 +44,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle: Davacı ve davalı vekilinin istinaf 
 
 ## Gaziantep BAM 17. HD 2022/1025 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/779486900)
+
 Davalı vekili cevap dilekçesinde özetle; ..... Plakalı aracın müvekkili şirket nezdinde kaza tarihinde ZMMS poliçesi ile sigortalandığını, müvekkili şirketin sigortalısının kusur oranında sorumluluğunun bulunduğunu, ilgili yerlerden gerekli raporlar alınması gerektiğini belirterek açılan davanın reddini talep etmiştir.
 
 Mahkemece yapılan yargılama sonunda davanın kabulü ile; 10.238,55 TL bakıcı tazminatının dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan alınarak davacıya verilmesine karar verilmiştir.
@@ -55,6 +59,8 @@ Somut olayda; davalı sigorta şirketinin cevabi yazısı ve eklerine göre dava
 Gaziantep 1.Asliye Ticaret Mahkemesi'nin 04/02/2020 tarih ve 2019/551 esas ve 2020/122 sayılı kararının HMK'nın 353/1-a,6 maddeleri uyarınca KALDIRILMASINA …
 
 ## Gaziantep BAM 17. HD 2022/1017 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/782545900)
 
 Davacı vekili dava dilekçesinde özetle; müvekkilinin geçirmiş olduğu kaza neticesinde uğramış olduğu maluliyetten kaynaklı zararın tazmini için kusurlu aracın ZMSS sigortacısı davalının yapılan başvuruya rağmen ödeme yapmaması nedeniyle hesaplanacak miktarın davalıdan alınarak faizi ile birlikte taraflarına ödenmesini karar verilmesini talep etmiş, yargılama aşamasında talebini HMK'nın 107/2. maddesi gereğince 48.432,52TL olarak arttırmıştır.
 
@@ -72,6 +78,8 @@ Davacı vekilinin istinaf başvurusunun kabulü ile Gaziantep 2. Asliye Ticaret 
 
 ## İstanbul BAM 16. HD 2022/777 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/752762100)
+
 İLK DERECE MAHKEMESİ KARARI: İstanbul 4.Asliye Ticaret Mahkemesi'nin 14.10.2020 tarih ve 2019/89 E. - 2020/464 K. Sayılı kararıyla; "... davaya konu olay taraflar arasında imzalanmış Ana Franchise Sözleşmesi'nden doğan yükümlülüklerin yerine getirilmesi sırasında davacının alt yüklenicileri ile davalının arasında meydana gelen eylemler ve davacının bu eylemler var ise bu eylemler sonucunda haksız rekabet şartlarının oluşup oluşmadığı hususlarında toplanmıştır.
 
 …
@@ -83,6 +91,8 @@ Buna göre, taraflar arasındaki Franchise Sözleşmesi'nde tahkim şartının b
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacı vekilinin istinaf talebinin HMK'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Adana BAM 9. HD 2022/724 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/768220900)
 
 Davalı ... Lojistik A.Ş. vekili cevap dilekçesi ile; müvekkili şirketin taşıma işini gerçekleştiren taşıyan/donatan/ileten firmalar tarafından değil yükün satıcısı ve geminin kiracısı olan ... ...
 
@@ -102,6 +112,8 @@ Dosya kapsamının incelenmesinde ilk derece mahkemesi gerekçesinde; "davacı t
 
 ## Sakarya BAM 7. HD 2022/610 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/744543000)
+
 Davalı vekilinin sunmuş olduğu cevap dilekçesinde özetle; davacı şirketin İNG bankasından alınan teminat mektubunu nakde çevirdiği gözetilerek alacak miktarının revize projede düzeltildiğini belirterek davanın reddine, karar verilmesini talep etmiştir.
 
 …
@@ -114,6 +126,8 @@ Somut olayda; davacı tarafından İİK'nın 308-(b) maddesi gereğince çekişm
 ve hukuki değerlendirmenin yapılması gerektiği, görevli olmayan Sakarya Asliye Ticaret Mahkemesi'nin davanın kesin yetki kurallarına tabi olduğu şeklindeki kabulünün de doğru olmadığı değerlendirilmiştir.
 
 ## Ankara BAM 27. HD 2022/361 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/750047700)
 
 Davalı ......Ltd. Şti. vekili özetle; sözleşmede her türlü uyuşmazlığın tahkim yoluyla çözüleceğinin kararlaştırıldığını, davaya konu uyuşmazlık da tahkim şartı gereğince yürütülmüş olan hakem yargılamasından doğduğundan tahkimde görülmesi ve bu nedenle davanın usulden reddine karar verilmesi gerektiğini, müvekkiline husumet yöneltilemeyeceğini, talebin hakeme yöneltilmesi gerektiğini, hakem kararının iptali üzerine taraflarca yeniden tahkim yargılaması başlatıldığını, hakem heyetinin Ankara 10.
 
@@ -128,6 +142,8 @@ Somut olayda hakem kararı iptal edilmiş olmakla hakem ücretinin haklılık du
 
 ## İstanbul BAM 17. HD 2022/114 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/726801800)
+
 Dava; Yangın Sigorta Poliçesi kapsamında ödenen hasar bedelinin rücuen tahsili amacıyla başlatılan icra takibine karşı itirazın iptali davasıdır. Taraflar arasında; sigorta poliçesinin varlığı, dava dışı sigortalı ile davalı arasında gerçekleştirilen yapım sözleşmesi, dava dışı sigortalı iş yeri yangını ile ilgili herhangi bir uyuşmazlık yoktur. Uyuşmazlık; dava dışı sigortalı ile davalı şirket arasında gerçekleştirilen fabrika binası yapım sözleşmesindeki tahkim şartının geçerli olup olmadığı, mahkeme kararının usul ve yasaya uygun bulunup bulunmadığına ilişkindir. Dosya kapsamından; dava dışı sigortalı ... Anonim Şirketi ile davacı sigorta şirketi arasında Yangın Sigorta Poliçesi düzenlendiği, poliçenin başlangıç tarihinin 01/01/2020, bitiş tarihinin 31/12/2020 olduğu, riziko adresinin Pamukkale / Denizli olarak belirtildiği, dava dışı sigortalı şirket ile davalı şirket arasında 16/09/2015 tarihinde davalı şirketin müteahhit, dava dışı sigortalı şirketin iş veren olduğu, "...
 A.Ş Fabrika Binası Yapım Sözleşmesi"'nin imzalandığı, sözleşme konusunun dava dışı sigortalının sahibi olduğu Denizli ili, Pamukkale ilçesinde 4 parselde kayıtlı arsa üzerindeki iş bu sözleşme ve eklerine uygun olarak fabrika binasının çalışır vaziyette yapılması, geçici kabul teslim belgesinin iş verene teslimi ile iş verene anahtar teslimi olarak projeye uygun şekilde yapılıp teslimi işi olduğunun belirtildiği, sözleşmenin 19.maddesinde anlaşmazlıklar üst başlığı altında, " Taraflar arasında doğabilecek anlaşmazlıklarda öncelikle Denizli Ticaret Odasına kayıtlı bilirkişilerden bir kişi ve tarafların avukatlarından oluşan bir hakem heyeti oluşturulur. Bu hakem heyeti yedi gün içerisinde soruna ilişkin yazılı rapor hazırlar ve taraflara sunar. Hakem heyetinin vereceği karar her iki tarafı da bağlar. Hakem heyetinin vereceği karara her iki tarafta uymayı kabul ve taahhüt eder. İş bu sözleşme Denizli'de tanzim ve imza edilmiştir.
 
@@ -136,6 +152,8 @@ Bir hak üzerinde uyuşmazlığa düşmüş olan iki tarafın anlaşarak, bu uyu
 
 ## İstanbul BAM 12. HD 2021/1757 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/721175800)
+
 Tahkim ilk itirazının kabulü ile davanın usulden reddine yönelik kararın davacı vekili tarafından istinaf edilmesi üzerine dosya kapsamı incelenip gereği görüşülüp düşünüldü;
 
 …
@@ -143,6 +161,8 @@ Tahkim ilk itirazının kabulü ile davanın usulden reddine yönelik kararın d
 HÜKÜM: Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusunun HMK 'nun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Sakarya BAM 7. HD 2021/1592 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/711221300)
 
 Davalı vekili cevap dilekçesinde özetle; davacının tahkim sözleşmesinin aslını dava dilekçesi ile birlikte sunmamış olduğundan davanın reddinin gerektiğini, davacının alacak miktarını dava dilekçesinde belirtmiş olduğu belirtmiş olduğu alacak miktarı üzerinden harç yatırmadığını, davacının 6100 sayılı HMK'nın 121. maddesi ve 194. maddesi hükmünü yerine getirmediğini, davalı Özmak Dış Ticaret Şirketi'nin XCMG firmasından olan alacağının tahsili talebi ile Kocaeli 2.
 
@@ -179,6 +199,8 @@ Mahkemenin belirtilen gerekçelerle davanın kabulü ile hakem heyeti kararını
 
 ## İstanbul BAM 12. HD 2020/1204 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/614753600)
+
 DAVA:Davacı vekili, müvekkili ile davalı arasında Münhasır Yetkili Distribütörlük sözleşmesi imzalandığını,2016 yılına kadar süren bir ticari ilişkinin bulunduğunu, ancak davalının ticari ilişkinin gereklerine basiretli bir tacir yükümlülüğüne ve özen yükümlülüğüne aykırı davranması sebebiyle müvekkilinin sorunlar yaşadığını, bu nedenle de müvekkilinin sözleşmeyi haklı sebeplerle feshettiğini, bu kapsamda müvekkilinin yoksun kaldığı ve kalacağı kar bedelinden şimdilik 10.000,-TL portföy tazminatının dava tarihinden itibaren işleyecek avans faiziyle birlikte davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
 
 CEVAP:Davalı vekili; müvekkili ile davalı arasında 2001 yılında Distribütörlük sözleşmesi imzalandığını, sözleşmeden kaynaklanan tüm uyuşmazlıkların Kore Ticari Tahkim Komitesinin Ticari Tahkim Kurallarına göre Kore Cumhuriyeti'nde yapılmasının kararlaştırıldığını, davacının müvekkili şirkete yaklaşık olarak 4.000.000- USD borcunun bulunduğunu, bu kapsamda davacının müvekkiline karşı üzerine düşen edimleri yerine getirmediğini savunarak MTK.'nın 5. ve H.MK.'nın 116. maddesi uyarınca tahkim ilk itirazı kapsamında davanın usulden ve esastan reddine karar verilmesini talep etmiştir.
@@ -194,6 +216,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusun
 
 ## İstanbul BAM 15. HD 2018/1330 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/441353500)
+
 Taraflar arasında düzenleme şeklinde 12.08.2008 tarihli Kat Karşılığı İnşaat Sözleşmesi ve 18.10.2012 tarihli Satış Vaadi ve Taahhüt Sözleşmesi imzalanmış olduğu ihtilafsızdır. Davacı arsa sahibince açılan davada her iki sözleşmeye dayalı alacak ve tazminat talebinde bulunulmuştur.12.08.2008 tarihli Kat Karşılığı İnşaat Sözleşmesinin 7.04 maddesinde bu sözleşmeden doğan ihtilaflar için tahkim şartı kabul edilmiş ise de 18.10.2012 tarihli 2.sözleşmenin "Uyuşmazlık" başlıklı 15.maddesinde bu sözleşmenin yorum ve uygulaması dolayısıyla usule gelen ihtilaflarda İstanbul Mahkeme ve İcra Dairelerinin yetkili olacağının kabul edildiği görülmüştür.
 Her iki sözleşmede aynı taşınmaza ilişkin olup, dava konusu uyuşmazlığın çözümünde her iki sözleşme birlikte yorumlanacağı Yargıtay Yerleşik İçtihatlarında da belirtildiği üzere tahkim şartının geçerli olması için tahkim iradesinin açık ve kesin olması gerekeceğinden 18.10.2012 tarihli sözleşmede de tahkim şartı bulunmadığı görülmüş olmakla mahkemesince davanın esası incelenerek karar verilmesi gerekirken Kat Karşılığı İnşaat Sözleşmesindeki tahkim şartına atıfla davanın görev yönünden usulden reddine karar verilmesi doğru olmamış, davanın esası incelenerek hüküm kurulmak üzere mahal mahkemesi kararı kaldrılarak dosyanın mahkemesine gönderilmesi gerektiği kanaatine varılmış aşağıdaki hüküm kurulmuştur.
 
@@ -202,6 +226,8 @@ Her iki sözleşmede aynı taşınmaza ilişkin olup, dava konusu uyuşmazlığ�
 İstanbul 8. Asliye Ticaret Mahkemesi'nin 24/05/2018 tarih, 2017/1149 Esas, 2018/496 Karar sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 15. HD 2018/1198 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/433953500)
 
 Davalı cevap dilekçesinde; taraflar arasında 10.04.2017 tarihli yazılı sözleşmenin bulunduğu ve sözleşmenin D bendine göre de taraflar arasında çıkacak uyuşmazlığın tahkime tabi olduğunu belirterek tahkim itirazıyla birlikte davacının sözleşmeye aykırı davrandığı eksik ve ayıplı ve süresinde edimini ifa etmediğini, bu nedenle davacıya borçlu olmadığını belirterek davanın reddi ile kötü niyet tazminat talebinde bulunulmuştur.
 
@@ -219,6 +245,8 @@ Davalı tarafça dayanılan 10.04.2017 tarihli sözleşmede, sözleşmede yazıl
 Bakırköy 4. Asliye Ticaret Mahkemesi'nin 20/03/2018 gün, 2017/629 Esas, 2018/330 Karar sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 15. HD 2018/1097 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/428305700)
 
 Uyuşmazlıkların tahkim yoluyla çözümlenebilmesi için 2 temel şart vardır. Birincisi uyuşmazlığın tahkime elverişli olması, ikincisi ise sözleşmenin taraflarının uyuşmazlığın tahkim yoluyla çözülmesi konusunda anlaşmış olmalarıdır. Tahkimde anlaşmada taraflarca asıl sözleşmeye koyacakları tahkim şartı ile yada ayrı bir tahkim sözleşmesiyle olabilecektir. Tahkim şartı bulunan veya tahkim sözleşmesi yapılan hallerde asıl sözleşme feshedilmiş olsa dahi feshedilen sözleşmeden kaynaklanan uyuşmazlıklar tahkim şartı veya sözleşmesi gereği hakemde görülebilecektir. Geçerli bir tahkim şartı yada tahkim sözleşmesinin söz edilebilmesi de tarafların tahkim iradelerinin karışıklığa yer vermeyecek biçimde açık ve kesin olarak belirtilmesine bağlıdır.
 

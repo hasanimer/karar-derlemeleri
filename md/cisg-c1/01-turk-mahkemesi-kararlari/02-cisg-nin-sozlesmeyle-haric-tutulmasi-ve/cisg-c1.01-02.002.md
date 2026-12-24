@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2020/202 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/602263500)
+
 Davacı ... vekili 08.10.2012 havale tarihli dava dilekçesinde; davalı işverence işyerinde çalışanların ücretlerinin son iki yıldır zamanında ödenmediğini, 2012 yılı Ocak ayından itibaren ücretlerini alamayan bir kısım işçilerin davalı aleyhine icra takibi başlattığını, davalı işverenin 17.08.2012 tarihinde işyerinde çalışıp ücret alacaklarını tahsil edebilmek için hukuki yollara başvurmayan 20 işçiye iki aylık ücretleri tutarında ücret ödemesi yaparken sekiz aydır ücretini alamadığı için yasal yollara başvuran 44 işçiye hiç ödeme yapmayarak eşit davranma ilkesine aykırı davrandığını ileri sürerek ayrımcılık tazminatının davalıdan tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -49,6 +51,8 @@ Davalı vekili cevap dilekçesinde özetle; taraflar arasında ...'nın ... şeh
 Davacı tarafından davalı aleyhine ... 11. İcra dairesinin ... sayılı dosyasında ... San. AŞ ye ait sigortalı makinanın "Makina Kırılma Sigortası" karşılığı olarak sigortalıya ödenen bedelinin rücuen tazmini talepli 186.538,00 Euro asıl alacak olmak üzere 190.102,66 Euro alacağın tahsili talepli takip yapıldığı takibe süresinde itiraz edildiği, itirazda icra dairesinin yetkisine de itiraz edildiği, uygulanacak hukuk yönünden de Alman Hukukunun uygulanmasının gerektiğine ilişkin itiraz yapıldığı ve itiraz üzerine takibin durduğu, davanın 1 yıllık hakdüşürücü süre içinde açıldığı anlaşılmıştır.
 
 ## İstanbul BAM 14. HD 2022/379 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/749783000)
 
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; Davalı vekilinin istinaf başvurusunun HMK'nın 353/1.b.2 maddesi uyarınca kısmen kabulü ile ilk derece mahkemesinin istinafa konu kararının kaldırılmasına, davanın esası hakkında Dairemizce yeniden hüküm kurulmasına, bu doğrultuda;
 1-Davanın kabulü ile 64.250-Euro’nun 06.02.2012 tarihinden itibaren işleyecek 3095 sayılı Kanun'un 4/a maddesi uyarınca Devlet bankalarınca bir yıl vadeli Euro cinsi mevduata uygulanan en yüksek faizi ile birlikte, 14.750 Euro’nun ve 36.672,15 TL’nın ise faizsiz olarak davalı ...’den alınarak davacıya verilmesine; birlikte ifa kuralı gereğince sözleşme konusu V 10 model toz ve pelleti aynı kapsüle dozajlayan otomatik kapsül makinesinin davacıdan alınarak davalıya iadesine, edimlerin birlikte ifasına, 2-Harçlar Kanunu gereğince alınması gereken 15.240,79 TL harçtan, peşin alınan 2.272,00 TL başvurma harcı, 1.878,96 TL ıslah harcı olmak üzere toplam 4.150,96 TL harcın mahsubu ile bakiye 11.089,83 TL harcın davalı ...'den tahsili ile Hazineye gelir kaydına, 3-Karar tarihinde yürürlükte bulunan A.A.Ü.T gereğince taktir edilen 19.336,73 TL vekalet ücretinin davalı ...'den alınarak davacıya verilmesine, 4-Davacı tarafından yapılan 21,15 TL başvurma harcı, 2.272,00-TL peşin harç gideri, 1.878,96 TL ıslah harcı, 9.998,55 TL bilirkişi, tebligat ve müzekkere giderleri olmak üzere toplam 14.170,66 TL yargılama giderlerinin davalı ...'den alınarak davacıya verilmesine, 5-Davalı ...'ye izafeten
@@ -98,6 +102,8 @@ Mahkememizce yapılan yargılama, toplanan taraf delilleri, hükme elverişli bu
 müşterilerinin nakliye masraflarını ödediği iddiasının kanıtlanamadığı, yine davacının kazanç mahrumiyeti iddiası yönünden bu zararın ve nedensellik bağının dosyada sübut bulmadığı, davacının satıcının temerrüdü nedeniyle dönme hakkına sahip olarak bedel iadesini talep edebileceği, davacının ödeme tarihinden itibaren faiz talep ettiği, davacının sözleşmeden dönme iradesinin bildirimi ile ödenen avansın iadesi için keşide ettiği Beyoğlu 5. Noterliğinin 06.06.2020 tarihli ihtarnamesini davalıya 10.06.2020 tarihinde tebliğ olduğu, ihtarnamede üç iş günü süre verilmiş olmakla 15.06.2020 tarihinde temerrüdün gerçekleştiği anlaşıldığından davanın kısmen kabulüne, 299.882-EURO avans alacağının temerrüt tarihi olan 15/06/2020 tarihinden itibaren 3095 sayılı kanunun 4/a maddesi uyarınca faiz işletilmek suretiyle davalıdan tahsili ile davacıya verilmesine, fazlaya ilişkin istemin reddine karar verilmesi gerektiği sonuç ve kanaatine varılmıştır.
 
 ## İstanbul BAM 14. HD 2025/1502 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1170429100)
 
 HMK'nın 353/1.b.1. maddesi uyarınca, davalı- karşı davacı vekilinin asıl ve karşı davalara yönelik istinaf başvurusunun esastan reddine, 2-Davalı- karşı davacı tarafından yatırılan istinaf başvuru ve peşin karar harçlarının Hazineye gelir kaydına, asıl dava bakımından bakiye 14.507,60 TL, karşı dava bakımından bakiye 534,70 TL olmak üzere toplam 15.042,30 TL istinaf karar harcının davalı- karşı davacıdan tahsiline, Hazineye gelir kaydına, 3-Davalı-karşı davacı tarafından yapılan kanun yolu giderlerinin kendi üzerinde bırakılmasına,4-Gerekçeli kararın, Dairemiz Yazı İşleri Müdürlüğünce taraf vekillerine tebliğine dair;HMK'nın 353/1.b.1 maddesi uyarınca dosya üzerinden yapılan istinaf incelemesi sonucunda, 26.09.2025 tarihinde, oy birliğiyle ve temyizi kabil olmak üzere karar verildi.
 

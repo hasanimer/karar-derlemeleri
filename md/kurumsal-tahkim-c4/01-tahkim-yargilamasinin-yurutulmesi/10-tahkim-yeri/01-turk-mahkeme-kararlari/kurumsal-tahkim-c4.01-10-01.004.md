@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 15. HD 2007/4389 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/863571800)
+
 Davalı taraf cevabında; hakem bildiriminin Milletlerarası Tahkim şartına uygun olarak yapıldığını, geçerli olduğunu buna yönelik itirazın ancak hakem mahkemelerinde yapılabileceğini savunarak davanın reddini istemiştir.
 
 Mahkemece; yanlar arasında imzalanan sözleşmede tahkim şartı mevcut ise de tahkim şartının kesinlik arzetmediği, mahkemelerin yetkisinin de kabul edildiği gerekçesiyle tahkim şartının geçersiz olduğunun tespitine karar verilmiştir.
@@ -75,10 +77,14 @@ Davalı ve davacı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uy
 
 ## İstanbul BAM 3. HD 2025/1201 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1136980800)
+
 Mahkemece; "Tanığın bildirilen ve bilinen adresinin mahkememiz yargı çevresinde bulunmadığı, yine tarafların adresleri itibari ile de yargı çevremiz dışında kaldıkları anlaşılmakla talebin REDDİNE" şeklinde karar verilmiştir.Mahkemece verilen kararı,davacı vekili istinaf etmiştir.Davacı vekilince verilen istinaf dilekçesinde özetle; İlk derece mahkemesince her ne kadar mahkemenin yetkisiz olduğuna karar verilmişse de anılan karar HMK'nın yetkiye ilişkin açık hükmüne aykırılık teşkil etmekte olup hukuka aykırı olduğu, HMK m. 410 uyarınca, "Tahkim yargılamasında, mahkeme tarafından yapılacağı belirtilen işlerde görevli ve yetkili mahkeme, konusuna göre tahkim yeri asliye hukuk veya asliye ticaret mahkemesidir. Tahkim yeri belirlenmemiş ise görevli mahkeme, konusuna göre asliye hukuk veya asliye ticaret mahkemesi, yetkili mahkeme ise davalının Türkiye’deki yerleşim yeri, oturduğu yer veya işyeri mahkemesidir.", HMK m. 425/1 uyarınca, "Tahkim yeri, taraflarca veya onların seçtiği bir tahkim kurumunca serbestçe kararlaştırılır.", Sözleşme'nin “İhtilafların Çözümü - Hakeme Başvurma” başlıklı 15.
 Maddesinde yer alan tahkim anlaşması uyarınca, “Tüm anlaşmazlıklar 6100 sayılı Hukuk Muhakemeleri Kanunu’nun tahkim hükümlerine göre çözüme bağlanacaktır. İşbu sözleşmeye ilişkin olarak çıkabilecek Anlaşmazlıkta Türk Maddi Hukuk Hükümleri uygulanacak ve bu hükümlere göre anlaşmazlıklar çözülecektir.
 
 ## İstanbul BAM 7. HD 2025/433 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1122643500)
 
 İLK DERECE MAHKEMESİ ARA KARARININ ÖZETİ : Bakırköy 7.Asliye Ticaret Mahkemesi’nin 2021/702 E, 2021/1027 K sayılı kararı ile, tenfiz kararı istemine konu olan hakem kararı yabancı hakem kararı olmadığı, bir Türk hakem kararı olduğu ve milli hakem kararlarına ilişkin hükümlere göre infaz edilebileceği bu nedenle tenfizi mümkün olmadığı belirtilerek davanın hukuki yarar yokluğu nedeniyle reddine karar verilmiştir.
 
@@ -94,6 +100,8 @@ Türk Hukukunda Yabancı Hakem Kararları'nın tenfizine ilişkin farklı düzen
 HÜKÜM: Gerekçesi yukarıda izah edildiği üzere; 1-Bakırköy 7.Asliye Ticaret Mahkemesi'nin 18/11/2021 tarih ve 2021/702 Esas, 2021/1027 Karar usul ve esas yönünden hukuka uygun olduğu anlaşıldığından davacı vekilinin istinaf başvurusunun 6100 Sayılı Hukuk Muhakemeleri Kanunu'nun 353/1-b/1. maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 37. HD 2023/1291 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/892797400)
 
 Eldeki davanın özü haksız fiile dayalıdır. Dolayısıyla tarafların sıfatına göre görevli mahkemenin tayini gerekir. Bu açıklamalara göre esas uyuşmazlığın yani maddi hukuk sözleşmesinin tarafları kıstas alınarak görevli mahkemenin tayin edilmesi hatalı bir değerlendirmedir. Davacı taraf esasen haksız fiil hükümlerine dayandığı gibi, kendisi tacir olsa dahi davalılar tacir vasfını haiz olmadıklarından mahkememizin görevli olduğundan söz edilemez. Tahkim yargılamasından doğan hususlar TTK'nın 4. maddesinde sayılan uyuşmazlıklara girmediğinden mutlak ticari dava niteliğinde olduğu da söylenemez. Hal böyleyken Asliye Hukuk Mahkemesince verilen görevsizlik kararı yargıçlığımızca usul ve yasaya aykırı bulunmuş olup ..." gerekçesiyle görevsizlik yönünde hüküm kurmuştur. Dava; hakemlerin hukuki sorumluluğundan kaynaklı tazminat istemine ilişkindir. 6100 sayılı HMK'nın 410. Maddesi '' (Değişik: 28/2/2018-7101/57 md.) Tahkim yargılamasında, mahkeme tarafından yapılacağı belirtilen işlerde görevli ve yetkili mahkeme, konusuna göre tahkim yeri asliye hukuk veya asliye ticaret mahkemesidir.
 Tahkim yeri belirlenmemiş ise görevli mahkeme, konusuna göre asliye hukuk veya asliye ticaret mahkemesi, yetkili mahkeme ise davalının Türkiye’deki yerleşim yeri, oturduğu yer veya işyeri mahkemesidir. '' hükmünü, 419. Maddesi ise '' (1) Taraflarca aksi kararlaştırılmamışsa, tahkim yargılamasında görevi kabul eden hakem, haklı bir neden olmaksızın görevini yerine getirmekten kaçındığı takdirde, tarafların bu nedenle uğradığı zararı gidermekle yükümlüdür. '' hükmünü içermektedir.
@@ -121,6 +129,8 @@ HMK m. 353/1,b,1 gereğince; Ankara 12. Asliye Ticaret Mahkemesi'nin 2021/204E.,
 
 ## İstanbul BAM 43. HD 2021/664 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/666015300)
+
 DAVA: Davacı vekili dava dilekçesinde özetle; taraflar arasında 2017 yılında bayilik sözleşmesi imzalandığını, sözleşme içeriği ürünlerin tüm bölgeler dahilinde münhasır olmayan satış hakkının müvekkili firmaya verildiğini, müvekkili firmanın taraflar arasındaki sözleşmenin davacı tarafından sebep gösterilmeksizin ve sözleşmedeki süreye aykırı olarak fesih edildiği 01/08/2018 tarihine kadar sözleşme gereğince yükümlü olduğu tüm edimleri yerine getirdiğini, davalının sözleşme gereği edimini yerine getirmediğini bildirdiğinden bahisle 45.929,94 Euro' nun sözleşme fesih tarihi olan 01/08/2018 tarihinden itibaren yabancı paraya uygulanan en yüksek mevduat faizi ile birlikte fiili ödeme tarihindeki Türk lirası karşılığının davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
 
 CEVAP: Davalı vekili cevap dilekçesinde özetle; tarafların tacir olduğunu, beş yıla yakın ticari ilişkilerinin olduğunu, taraflar arasında 25/05/2015 tarihli bayilik sözleşmesi uyarınca taraflar arasındaki uyuşmazlıkları çözmekle görevli merci olarak Uluslararası Ticaret Odası Kurumunun belirlendiğini, işbu kurumun ticari hayatta büyük deneyim ve itibarı bulunan bir Uluslararası Kurumsal Tahkim Kuruluşu olduğunu, bu nedenle tahkim itirazında bulunduklarını, davacı tarafından kaybolduğu belirtilen malların teslim alındığına ilişkin tutanakların olduğunu, bahsettiği arızalı ürünlerin iadesini gerçekleştirmediğini beyanla davanın reddini talep etmiştir.
@@ -141,6 +151,8 @@ KARAR:Yukarıda açıklanan nedenlerle: 1-Davacı vekilinin istinaf başvurusunu
 
 ## İstanbul BAM 17. HD 2019/2272 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/555117500)
+
 GEREĞİ DÜŞÜNÜLDÜ: DAVA: Davacı vekili dava dilekçesinde; İstanbul Yeminli Mali Müşavirler Odası Hakem Kurulu 10/12/2017 gün ve 2017/4 E sayılı kararı ile müvekkili aleyhine karar verildiğini, kararın usul ve yasaya aykırı olduğunu, dava dilekçesinin tebliğ edilmediğini, hukuki dinlenilme hakkına riayet edilmediğini, müvekkili şirketin ticari defterleri üzerinde bilirkişi incelemesi yapılmadığını, esasında defterler üzerinde inceleme yapılmasına karar verildiğini ve Ağrı 3. Asliye Hukuk Mahkemesinin 2017/39 D. İş sayılı dosyasında talimatla inceleme yaptırıldığını, ancak rapor henüz gelmeden karar verildiğini belirterek İstanbul Yeminli Mali Müşavirler Odası Hakem Kurulunun 10/12/2017 tarihli 2017/4 sayılı kararının iptaline karar verilmesini talep etmiştir.
 
 CEVAP: Davalı vekili cevap dilekçesinde; HMK 439/4 maddesi uyarınca iptal davasının bir ay içinde açılması gerektiğini, taraflar arasında denetim ve tam tasdik sözleşmesi yapıldığını, davacının müvekkiline cari hesaptan borçlu olduğunu, alacağın tahsili için İstanbul Anadolu .... İcra Müdürlüğünü ... E sayılı dosyasıyla takip yapıldığını ve davacının bu takibe itiraz ettiğini, sözleşmede tahkim şartı bulunduğundan hakem heyetine başvurulduğunu ve davacıya tüm aşamalarda tebligat yapıldığını, hiç bir zaman yargılamalara katılmadığını, icra takibi sırasında davacı tarafından 12.420,00 TL borçlu bulunduğunun kabul edildiğini, bu davada da borcunun 39.060,00 TL olduğunu beyan ettiği göz önüne alınarak haksız davanın reddine karar verilmesini savunmuştur.
@@ -155,6 +167,8 @@ Maddesindeki "Tahkim yerindeki mahkemede" ibaresi "Tahkim yeri Bölge Adliye Mah
 H Ü K Ü M :Gerekçesi yukarıda izah edildiği üzere,1-Tarafların istinaf başvurusunun esasa ilişkin sebepler incelenmeksizin KABULÜNE,2-İstanbul 1. Asliye Ticaret Mahkemesi 2018/45 esas, 018/628 karar ve 07/06/2018 tarihli kararının ...nın 353/1-a/3. bendi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 12. HD 2019/1611 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/571743700)
 
 DAVA: Davacı vekili dava dilekçesinde; 13.11.2017 tarihinde, ... Ltd / Marshall Islands Türkiye yetkili acentesi olan müvekkil firma ile davalı arasında 13 adet patlayıcı madde yüklü konteynerin Mersin'den Djibouti limanına taşınması konusunda anlaşma imzalandığını, 13.11.2017 tarihinde ... Ltd / Marshall Islands, .... Ltd firmasının Lübnan yetkili acentesi olan ... ile müvekkil firma arasında ... isimli gemiyle 29 adet muhtelif tipte patlayıcı madde yüklü konteynerin Mersin'den Djibouti limanına parsiyel yük bazında taşınması konusunda anlaşma imzaladığını, 23/11/2017 tarihinde ... isimli geminin, yüklemeyi tamamladıktan sonra, yük evraklarının kaptan tarafından imzalandığını, Mersin - Djibouti arası Süveyş kanalı geçişi haricinde başka yere uğramadan gidilmesinin planlandığını, 24/11/2017 tarihinde navlunun ... ...
 Bankası hesabına aktarıldığını, 26.11.2017 tarihinde gemi işletmecisi olan ... isimli firma tarafından gönderilen e-mail ile bahse konu yükle alakalı navlunun alınmadığını ve ödemede gecikme olması halinde gemi üzerindeki yüklerin haczedileceğinin bildirildiğini, 01.12.2017 tarihinde ... firmasının, tüm bu gelişmelerden rahatsızlığını ifade ettiğini ve geminin ... sigortasındaki seyrüsefer sahasının genişletildiği yenilenmiş poliçeyi sunmadan, navlun ödemesini yapmak istemediğini ve kendi haklarını savunmak üzere ... avukatlık firmasını yetkilendirdiğini bildiren bir e-mail gönderdiğini, bunun üzerine ... firması avukatları tarafından konu ile alakalı olayın hızlı bir şekilde çözülmesi için üç alternatif sunulduğunu, armatörün kesmiş olduğu navlun faturasındaki miktarı, aynı gün havale ederek ödeme swiftini yollandığını, 08.12.2017 tarihinde Armatör, navlun ödemesinin hesabına ulaştığını ancak 23.257 -usd eksik ödeme yapıldığını bildirildiğini ve imzalanmış olan B/L lerin geçersiz olduğunu, 10.12.2017 tarihinde Süveyş kanal acentesi ... shipping tarafından, bir e-maille gemi kaptanından aldığı habere göre geminin GYRO pusulasının ve AIS cihazının arızalı olduğunu, bu arizalar

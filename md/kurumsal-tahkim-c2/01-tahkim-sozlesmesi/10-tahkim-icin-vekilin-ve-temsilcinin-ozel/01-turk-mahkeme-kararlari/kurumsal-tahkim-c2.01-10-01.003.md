@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 19. HD 2020/568 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/582862400)
+
 Davalı vekili, davalı şirketin ticari faaliyet yerinin ... adresi olması nedeniyle davada yetkili mahkemenin ... Mahkemeleri olduğunu, sözleşmeye konu kömür bedelinin ödendiğini, kömürün vasat halde olduğunun mahkeme aracılığı ile tespit edildiğini, ...'nın ... Çimento'nun yetkilisi olmayan kişi tarafından imzalanan ve taslak niteliğindeki geçersiz belgeye dayanılarak kömürün fazla kalorili olduğu ve prime hak kazandığı iddiası ile tahkim yoluna başvurduğunu, Londra'da verilen hakem kararının dayanağını oluşturan tahkim şartının sözleşmenin imzalandığı tarih itibari ile şirketin yetkili temsilcisi tarafından imzalanmaması nedeniyle geçersiz olduğunu, olsa dahi şirket temsilcisinin tahkim anlaşması yapabilmesi için özel yetkisinin bulunması gerektiğini, taraflar arasında satım ilişkisinin dayanağını FLM-SCMNT-1/2012 nolu sözleşmenin oluşturmadığını, sözleşmedeki tahkim kaydından Londra Mahkemelerine mi Londra'da tahkime mi gidileceğinin açık olmadığını, tahkim yargılaması sırasında yapılan tebligatların usulsüz olduğunu, hakemin tahkim kaydının geçersizliğine ilişkin olarak ... Çimento tarafından ileri sürülen iddiayı karara bağlamadığını, tahkim yargılaması sırasında ...
 Çimento tarafından ibraz edilen belgelerin dikkate alınmadığını ve böylece savunma haklarının ihlal edildiğini,davacının haksız ve hileli davranışları ile Türk Mahkemelerinin yargılama yetkisini bertaraf etmeye çalıştığını, MÖHUK'un 62. maddesine aykırı olduğunu savunarak hakem kararının tenfizi talebinin reddini talep etmiştir.
 
@@ -37,6 +39,8 @@ Bölge Adliye Mahkemesince,İngiltere ve Türkiye'nin yabancı hakem kararların
 Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere ,delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle muhakeme hukukuna ve maddi hukuka uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 11. HD 2015/9883 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/126082400)
 
 Davacı vekili, taraflar arasında 06.12.2012 tarihinde hizmet akdinin kurularak davalının C grubu imza yetkisi ve genel müdür sıfatıyla görevlendirildiğini, sözleşmede sürenin 2 yıl olduğu ve 120 gün önceden yazılı olarak adrese tebliğ edilmek şartıyla sözleşmenin feshedilebileceğinin düzenlendiğini, bu usul ve şartlara uyulmadan fesih halinde 50.000 TL'nin cezai şartın ödeneceğinin kararlaştırıldığını, davalının sürelere riayet etmeksizin 23.01.2014 tarihinde istifa dilekçesi verip aynı gün işyerinden ayrıldığını ileri sürerek davalının sözleşme hükümlerini ihlali nedeniyle şimdilik 15.000 TL'nin cezai şartın, verilen 13.403TL'nin avansın ve hizmet sözleşmesinin süreli olmasından dolayı sözleşmedeki bakiye süre veya şirketin zararına istinaden şimdilik 1.000 TL'nin tahsilini talep ve dava etmiştir.
 
@@ -53,6 +57,8 @@ Dava tarihinde yürürlükte bulunan 6102 sayılı TTK'nın 370/2. maddesi "Yön
 SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile kararın davacı yararına BOZULMASINA …
 
 ## Yargıtay 9. HD 2014/18315 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/99834100)
 
 Davacı, işyeri yetkilileri tarafından davacıya iş akdinin feshedileceği ancak yasal haklarının ödenebilmesi için bir sözleşme imzalaması gerektiğinin söylendiğini, 07/02/2013 tarihli iş sözleşmesinin mutabakat yoluyla feshi ve feshin sonuçlarına ilişkin sözlemenin baskı ve kandırma ile imzalatıldığını, hukuki bilgiye sahip olmaması ve davalı şirket yetkililerinin kötü niyetli davranacaklarını düşünmediğinden sözleşmeyi imzaladığını, iş akdi feshedilen davacının sözleşmeye şerh düşerek imza attığını, yanıldığını ve kandırıldığını anlayınca da noter aracılığı ile davalı şirkete sözleşmeyi feshettiğine dair ihtarname gönderildiğini, işverenin amacının açacağı davaları etkisiz hale getirmek olduğunu, sözleşmeyi imzaladığından dolayı işsizlik sigortasından da yararlanamadığını, ikale sözleşmesi olarak geçen bu sözleşmenin, davacının işten ayrılma iradesi yokken imzalatıldığını, yasal haklarını alabilmesi için bu sözleşmeye imza atması gerektiğinin söylendiğini, yapılan feshin anlaşmalı fesih olmadığını, iş akdinin davalı tarafından feshedildiğini belirterek, davacının iş akdinin feshinin haksız ve geçersiz olduğunun tespitine ve davacının işe iadesine, işe iade kararına rağmen davacının
 bir ay içinde işe başlatılmaması halinde ödenmesi gerekli tazminat miktarının 8 aylık ücret olarak tespitine, kararın kesinleşmesine kadar olan dönem için 4 dört aylık ücret ve diğer hakların davalıdan tahsiline karar verilmesini talep etmiştir.
@@ -71,6 +77,8 @@ Temyiz olunan kararın, yukarıda yazılı sebepten dolayı BOZULMASINA …
 
 ## Yargıtay 11. HD 2013/8849 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/448922100)
+
 Taraflar arasında görülen davada ... 46. Asliye Ticaret Mahkemesi’nce verilen 12.12.2011 tarih ve 2011/31-2011/320 sayılı kararın Yargıtayca incelenmesi taraf vekilleri tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:Davacı vekili, müvekkiline ait ...
 Limanı'nın özelleştirildiğini, davalı işletici şirkete teslim edildiğini, davalı şirketin 2008 yılında yapmış olduğu faaliyetleri sonucu elde edilen hasılattan İşletme Hakkı Devir Sözleşmesi’nin 4. maddesi gereği tahakkuk eden ve ödenmeyen 59.961,41 USD alacakları için davalı aleyhine başlatılan icra takibine, davalının haksız itirazının iptali ile davalının %40 icra inkâr tazminatına mahkum edilmesine karar verilmesini talep ve dava etmiştir.Davalı vekili, uyuşmazlığın tahkim yoluyla çözümünün gerektiğini, davacının alacağının bulunmadığını savunarak, davanın reddine karar verilmesini istemiştir.Mahkemece, tüm dosya kapsamına, toplanan delillere ve düzenlenen bilirkişi raporuna göre, taraflar arasındaki işletme hakkı devir sözleşmesinin 4.maddesine istinaden, davacının davalıdan 51.147,00 USD alacağı bulunduğu ve alacak likit olmadığı gerekçesiyle, davanın kısmen kabulü ile davalının icra takibine yaptığı itirazın 51.147,00 USD üzerinden iptali ile takibin bu miktar üzerinden devamına; fazlaya ve icra inkâr tazminatına ilişkin istemlerin reddine karar verilmiştir.
 
@@ -79,6 +87,8 @@ Limanı'nın özelleştirildiğini, davalı işletici şirkete teslim edildiğin
 Bozma sebep ve şekline göre, davacı vekilinin vekalet ücreti ve yargılama giderlerine ilişkin temyiz itirazlarının şimdilik incelenmesine yer olmadığına karar verilmiştir.SONUÇ : Yukarıda (1) numaralı bentte açıklanan sebeplerle davalı vekilinin temyiz itirazlarının REDDİNE, (2) numaralı bentte açıklanan sebeplerle davacı vekilinin temyiz itirazlarının kabulüyle kararın davacı yararına BOZULMASINA …
 
 ## Yargıtay 15. HD 2013/3211 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/256549000)
 
 Asıl dava 09.07.2012, birleşen dava 17.08.2012 tarihinde açılmıştır. Sözleşmenin yapıldığı tarihte yürürlükte bulunan 1086 Sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 516 ve devamı maddelerinde hakem kararlarına karşı temyiz yoluna başvurulabileceği kabul edilerek, bozma sebepleri düzenlemiştir. 01.10.2011 günü yürürlüğe giren 6100 Sayılı Hukuk Mahkemeleri Kanunu’nun 439. maddesinde hakem kararına karşı yalnızca iptâl davası açılabileceği hükmü getirilmiş ve iptâl sebepleri sayılmıştır.
 
@@ -91,6 +101,8 @@ Her ne kadar, tahkim şartı ya da sözleşmesi yargılamanın kimin tarafından
 SONUÇ:Yukarıda açıklanan nedenlerle davacı-birleşen dosya davalısının temyiz itirazlarının kabulü ile mahkeme kararının BOZULMASINA …
 
 ## Yargıtay 11. HD 2010/8312 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1026314600)
 
 Davacı vekili, davalıların dava dışı ...’ın müvekkili bankadan kullandığı tarımsal kredinin kefili olduklarını, hesabın kat edildiğini ve talep edilmesine rağmen kredi borcunun ödenmediği ileri sürerek, 20.121,83 YTL’nın temerrüt faizi ile birlikte davalılardan tahsilini talep ve dava etmiştir.
 
@@ -108,6 +120,8 @@ SONUÇ : Yukarıda açıklanan nedenle davacı vekilinin temyiz itirazlarının 
 
 ## Yargıtay 19. HD 2007/2844 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/890467400)
+
 Davalı vekili, taraflar arasında imzalanan sözleşmenin 7. maddesinde tahkim şartı bulunduğunu, bu nedenle görev yönünden davanın reddini savunmuştur.
 
 Mahkeme YMM’lık görevinin kamu hizmeti niteliğinde bulunduğu ve YMM’lık ücretinin kanunla belirlendiği gerekçesi ile tahkim itirazının reddine, işin esasına girilerek itirazın iptaline, takibin 33.920.10.-YTL. üzerinden devamına, takip tarihinden itibaren avans faizi yürütülmesine karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
@@ -117,6 +131,8 @@ Taraflar arasında imzalanan sözleşmenin 7. maddesinde “... bu sözleşmeden
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 13. HD 2006/9703 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/846552000)
 
 Davacılar, Club ... Tur. tarafından düzenlenen 23-30 Kasım 2003 tarihleri arasında ... ve ... Şehirlerini kapsayan tura, bedelini ödeyerek katıldıklarını, ancak hizmetin ayıplı ifa edildiğini, olaydan büyük üzüntü duyduklarını ileri sürerek, 50.000.000 Tl.den toplam 550.000.000 Tl. manevi tazminat ile tur bedeli olan 8108 Doların davalıdan tahsilini istemişlerdir.
 

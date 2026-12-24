@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 6. HD 2025/3741 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1192259300)
+
 Davacı vekili dava dilekçesinde; davacı yüklenici ile davalı işveren arasında 12.10.2015 tarihli Proje ve Bina Yapım Koordinatörlüğü sözleşmesinin imzalandığını, sözleşme kapsamında davacı yüklenici ile dava dışı şirketler arasında alt yüklenicilik sözleşmesinin imzalandığını, davalı tarafından ayıplı ve eksik işler ile ilgili olarak dava açıldığını, yargılama sırasında sözleşmede tahkim şartının bulunması nedeniyle davanın usulden reddine karar verildiğini, kararın kesinleşmesi üzerine davalı tarafından tahkim başvurusunda bulunulduğunu, hakem heyetinin oluşturulduğunu ancak hakem heyeti tarafından aynı konuya ilişkin mahkemede görülmekte olan dava bulunması ve bu nedenle de tahkim yargılamasının etkisiz olacağı gerekçesiyle HMK'nın 435/1-c maddesi uyarınca tahkim yargılamasını sonlandırdığını, hukukçulardan oluşan hakem heyetinin tahkim yargılaması sonucunda vereceği kararın çelişkili olabileceği ve etkili olmayacağına ilişkin gerekçesinin hatalı olduğunu belirterek ...
 
 …
@@ -37,6 +39,8 @@ Diğer yönden davaya konu olayda HMK'nın 435/1-c maddesi koşulları da gerçe
 Temyiz olunan Bölge Adliye Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 6. HD 2025/3740 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1192254900)
 
 Davacı vekili dava dilekçesinde; davacı iş sahibi ile davalı yüklenici arasında 12.10.2015 tarihli Proje ve Bina Yapım Koordinatörlüğü sözleşmesinin imzalandığını, sözleşme kapsamında davalı yüklenici ile dava dışı şirketler arasında alt yüklenicilik sözleşmesinin imzalandığını, davacı tarafından ayıplı ve eksik işler ile ilgili olarak dava açıldığını, yargılama sırasında sözleşmede tahkim şartının bulunması nedeniyle davanın usulden reddine karar verildiğini, kararın kesinleşmesi üzerine davacı tarafından tahkim başvurusunda bulunulduğunu, hakem heyetinin oluşturulduğunu ancak hakem heyeti tarafından aynı konuya ilişkin mahkemede görülmekte olan dava bulunması ve bu nedenle de tahkim yargılamasının etkisiz olacağı gerekçesiyle HMK'nın 435/1-c maddesi uyarınca tahkim yargılamasını sonlandırdığını belirterek ...
 
@@ -58,6 +62,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 6. HD 2025/1118 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1144233500)
+
 Davacı vekili dava dilekçesinde; davalı ile Osmaniye Merkez İçme Suyu ve Kanalizasyon Şebekesi Yapım İşi Lot 1 kapsamında 22.10.2022 tarihli sözleşme imzalandığını, sözleşmenin 24. maddesi uyarınca tarafların aralarında çıkacak uyuşmazlıkların hakem kararıyla çözüleceğinin kararlaştırıldığını, yaşanan deprem felaketi sonucunda işin ifasının imkansız hale gelmesi sebebiyle davalı tarafından 09.03.2023 tarihli 127 numaralı Cumhurbaşkanlığı Kararnamesi'nin 3-1-a maddesi gereği sözleşmenin tasfiye edilmesi talebinin davacı tarafından kabul edildiğini, yapılan tasfiye işlemi neticesinde davalının kesin hak edişe itiraz ederek hakeme başvurduğunu, hakem kararının oluşa ve hakkaniyete aykırı olduğunu, 6100 sayılı HMK'nın 439. maddesi kapsamında iptal şartlarının oluştuğunu belirterek hakem kararının iptaline karar verilmesini talep etmiştir.
 
 …
@@ -73,6 +79,8 @@ Bu şekilde hakem bilirkişi raporu alınması tarafların sözleşme ile kararl
 Temyiz olunan Bölge Adliye Mahkemesi (İlk Derece Mahkemesi Sıfatıyla) kararının BOZULMASINA …
 
 ## Yargıtay 11. HD 2025/380 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1130060100)
 
 Davacı vekili dava dilekçesinde; davalı ... şirketleri tarafından sigortalanmış teknenin yaptığı yardım çağrısı sonucu müvekkilinin romorkör ile bu tekneyi kurtarmaya gittiğini, yapılan kurtarma faaliyeti sonrası tutanak ve sözleşme imzalandığını, teknenin müvekkili tarafından marinaya demirlendiğini ve hizmet aldığını, ancak ertesi gün halatlarını keserek kaçtığını, müvekkilinin kurtarma ve sair hizmet bedelleri yönünden davalılardan alacaklı olduğunu iddia ederek alacağın tahsilini talep etmiştir.
 
@@ -91,6 +99,8 @@ Sigorta'nın poliçesinde ise aynı tarihleri kapsar şekilde aynı riziko temin
 VI. SONUÇ: Yukarıda açıklanan nedenlerle, davacının ve davalı ....'nin temyiz itirazlarının reddi ile Bölge Adliye Mahkemesince verilen kararın HMK'nın 370/1 hükmü uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2024/6919 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1088067800)
 
 Davacı vekili dava dilekçesinde; müvekkili ile davalılar arasında 05.10.2018 tarihinde mısır alım satım sözleşmesinin imzalandığını, avans olarak 700.000,00 euro tutarında ön ödeme karşılığında müvekkiline sözleşme uyarınca ürün teslimatı yapılmadığı gibi avans bedelinin de iade edilmediğini ileri sürerek müvekkili tarafından teslim alınan yaklaşık 133 ton kanola bedelinin mahsup edilerek davalılardan Tarbigem’e ödenmiş olan bedel ile haksız fiil neticesinde müvekkilinin uğramış olduğu zarar ve yoksun kalınan kara karşılık olarak şimdilik 250.000,00 TL’nin, haksız fiilin gerçekleştiği tarihten itibaren işleyecek ticari temerrüt faizi ile birlikte davalılardan müştereken ve müteselsilen tahsiline, bunun mümkün olmaması halinde, yine müvekkili tarafından teslim alınan yaklaşık 133 ton kanola bedelinin mahsubu ile müvekkili tarafından davalılardan Tarbigem’e yapılmış olan ödemelerin temerrüt faizi ile birlikte sebepsiz zenginleşme hükümleri gereğince davalıdan tahsiline karar verilmesini talep etmiştir.
 
@@ -112,6 +122,8 @@ VI. SONUÇ: Yukarda (1) numaralı bentte açıklanan nedenlerle davacı vekilini
 
 ## Yargıtay 11. HD 2024/5542 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1064685100)
+
 Davacı vekili dava dilekçesinde; müvekkili şirket ile davalı şirket arasında düzenlenen tek satıcılık sözleşmesinin davalı tarafça gereği gibi ifa edilmediğini, bu kapsamda müvekkili tarafından haklı nedenle feshedilen sözleşme kapsamında müvekkilinin oluşan olumlu zararının fazlaya ilişkin hakları saklı kalmak koşuluyla şimdilik 501.000,00 TL olarak davalıdan tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -128,6 +140,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 i
 
 ## Yargıtay 6. HD 2024/3204 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1109177700)
+
 Davacı vekili dava dilekçesinde özetle, müvekkilinin davaya konu taşınmazın maliki olduğunu, taraflar arasında 10.03.2017 tarihli düzenleme şeklinde taşınmaz satış vaadi ve arsa payı karşılığı inşaat sözleşmesi imzalandığını, yüklenici firmanın, sözleşmede yer alan mimari proje ve teknik şartnameye ve belirlenen şartlara aykırı şekilde dava konusu taşınmazın inşasını yaptığını ileri sürerek, fazlaya ilişkin haklarını saklı tutarak 1.000,00 TL tazminatın yasal faizi ile tahsiline karar verilmesini talep etmiştir. Davacı vekili 12.10.2023 tarihli dilekçesiyle tazminat talebini 2.396.100,00 TL’ye artırmıştır.
 
 Davalı vekili cevap dilekçesinde özetle, taraflar arasındaki sözleşmenin 25. maddesinde kararlaştırılan tahkim şartına uyulmadan doğrudan dava açıldığını, tahkim ilk itirazlarını sunduklarını, taraflar arasında geçerli olarak kurulmuş sözleşme çerçevesinde müvekkilinin borcunun ifasına başladığını ve devam ettiğini savunarak, davanın reddini istemiştir.
@@ -142,6 +156,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, İstanbul Bölge Adliye Mahkemesi 53. 
 
 ## Yargıtay 6. HD 2024/2987 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1086634700)
+
 İlk derece mahkemesince, eser sözleşmesine dayalı tazminat davasında davacı ile davalı tarafından devralınan şirket arasındaki sözleşmede tahkim şartı olduğu, davalının süresinde tahkim ilk itirazında bulunduğu, tahkim sözleşmesinin hükümsüz, tesirsiz veya uygulanmasının imkansız olmadığı gerekçesiyle davanın usulden reddine karar verilmiştir.
 
 …
@@ -151,6 +167,8 @@ Kamu düzenine aykırılık hallerinin resen gözetildiği, istinaf nedenleriyle
 SONUÇ: Yukarıda açıklanan nedenlerle İzmir Bölge Adliye Mahkemesi 14. Hukuk Dairesi kararına ilişkin davacı vekilinin tüm temyiz sebeplerinin reddiyle usul ve kanuna uygun bulunan kararın ONANMASINA …
 
 ## Yargıtay 11. HD 2024/2189 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1082750300)
 
 Davacı vekili dava dilekçesinde; taraflar arasındaki işlem anlaşmalarına göre, sözleşme eki şeklinde teminat maksatlı tanzim edilmiş 21.12.2017 keşide tarihli 436.660 (dörtyüzotuzaltıbinaltıyüzaltmış) euro tutarlı ve 21.12.2017 keşide tarihli 236.340,00 euro tutarlı bonoların, kamu düzenine ilişkin ve tarafların üzerinde serbestçe tasarrufta bulunamayacakları kambiyo vasfına yönelik olarak; sözleşme eki yapılmış olmakla illetten mücerret olma ve emre yazılı olma koşullarını ihtiva etmediklerinden kambiyo vasfını taşımadıklarının, bu itibarla bonoların açık sözleşme hükümlerine göre ödeme tarihlerinin işlem sözleşmeleriyle belirlenen 31.12.2024 tarihi olduğunun tespitine karar verilmesi gerektiğini ileri sürerek taraflar arasındaki işlem anlaşmalarına göre, sözleşme eki şeklinde teminat maksatlı tanzim edilmiş 21.12.2017 keşide tarihli 436.660 (dörtyüzotuzaltıbinaltıyüzaltmış) euro tutarlı ve 21.12.2017 keşide tarihli 236.340,00 euro tutarlı bonoların, unsurları yasal düzenleme ile kamu düzenine ilişkin ve emredici şekilde belirlenmiş, tarafların üzerinde serbestçe tasarrufta bulunamayacakları kambiyo vasfına yönelik olarak; bonoların sözleşme eki yapılarak illetten mücerret olma ve
 emre yazılı olma koşullarını kaybetmiş olmalarından ötürü kambiyo vasfını taşımadıklarının, bu itibarla bonoların açık sözleşme hükümlerine göre ödeme tarihlerinin işlem sözleşmeleriyle belirlenen 31.12.2024 tarihi olduğunun tespitine karar verilmesini talep etmiştir.
@@ -172,6 +190,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 i
 
 ## Yargıtay 6. HD 2024/1477 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1094574200)
+
 İlk derece mahkemesince, haksız fesih dolayısıyla açılan alacak isteminde taraflar arasındaki sözleşmede tahkim şartı bulunduğu, davalı tarafından ilk itiraz olarak ileri sürüldüğü, yine taraflar arasındaki sözleşmede yabancı mahkemenin yargı yetkisinin de kararlaştırıldığı gerekçesiyle davanın usulden reddine karar verilmiştir.
 
 …
@@ -181,6 +201,8 @@ Kamu düzenine aykırılık hallerinin re'sen gözetildiği, istinaf nedenleriyl
 SONUÇ: Yukarıda açıklanan nedenlerle Ankara Bölge Adliye Mahkemesi 31. Hukuk Dairesi kararına ilişkin davacı vekilinin tüm temyiz sebeplerinin reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 6. HD 2024/1040 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1084620500)
 
 Dosya kapsamı değerlendirildiğinde, hakem kurulu kararında eşitlik ilkesinin ihlal edildiğine yönelik bir hususa rastlanmadığı, taleple bağlılık ilkesine bağlı kalarak karar verildiği, HMK’nın 439.maddesinde yer alan iptal sebepleriyle sınırlı inceleme yapıldığından esasa yönelik temyiz itirazlarının incelenemeyeceği ve tahkim sözleşmesinin geçersiz olduğu iddiasına yönelik yapılan değerlendirmede ise Kooperatifler Kanunu’nun 59. maddesi, Yönetim kurulu üyeleri ve kooperatif personelinin ortaklık işlemleri dışında kendisi veya başkası namına, bizzat veya dolaylı olarak kooperatifle kooperatif konusuna giren bir ticari muamele yapamayacağı hükmüne haiz ise de, taraflar arasındaki sözleşmenin imzalandığı 06.04.2001 tarihinde davalı şirketin yetkilisi ...’in kooperatif yetkilisi olmadığı gibi çalışanı da olmadığı anlaşıldığından davacı vekilinin temyiz taleplerinin reddi gerekmiştir.
 

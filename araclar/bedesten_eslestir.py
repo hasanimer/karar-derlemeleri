@@ -557,7 +557,9 @@ def daire_basta(r, bas):
         # Kısaltmada şehir ve daireyi aynı başlıkta, başka bir karar atfından önce ara.
         kisa = re.match(r"^(?:t\.c\.\s*)?([a-z]+(?: [a-z]+)*) bam (\d+)\s*\.\s*(hukuk|ceza) dairesi\b", bas)
         if kisa:
-            return kisa[1] == sehir.replace("-", " ") and int(kisa[2]) == n and kisa[3] == ad
+            # "Ankara Bölge Adliye Mahkemesi BAM 31. Hukuk Dairesi": açık ad ve kısaltma birlikte de yazılabiliyor
+            basta = kisa[1].removesuffix(" bolge adliye mahkemesi")
+            return basta == sehir.replace("-", " ") and int(kisa[2]) == n and kisa[3] == ad
         ok = ok and sehir.replace("-", " ") in bas and "bolge adliye" in bas
     return ok
 

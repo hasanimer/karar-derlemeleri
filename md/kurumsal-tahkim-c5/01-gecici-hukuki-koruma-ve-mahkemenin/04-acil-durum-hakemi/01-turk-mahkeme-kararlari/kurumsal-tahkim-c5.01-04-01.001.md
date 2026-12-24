@@ -42,6 +42,8 @@ V.SONUÇ: Açıklanan sebeplerle davacı vekilinin temyiz itirazlarının kabul�
 
 ## Yargıtay 6. HD 2024/387 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1007238700)
+
 İptal davasında davalı vekili, itiraza konu Hakem Kurulu Kararının hukuka uygun olduğunu, verilen ihtiyati tedbirin konusunun, tahkime başvuru talepleri ile ilgili olduğunu, zira hakem ve tahkime başvurularının bir yönünün 4735 sayılı Yasanın Geçici 6.maddesi düzenlemesinin uygulanmasına ilişkin olduğunu, verilen ihtiyati tedbir kararının sözleşme makamının yasaklama yaptırımının uygulanmasına ilişkin bildirimde bulunmasını yargılama sürecinde durdurmakla sınırlı olduğunu, idarenin, dava safahatında tedbir talebi ve benzeri konulara ilişkin beyanlarını tahkim dosyasına defaatle sunduğunu, yasaklama yaptırımına ilişkin sözleşme makamının ilgili Bakanlığa bildirimde bulunmasından sonra verilecek tedbir kararının işlevsiz kalacağı hususu gözetildiğinde, ayrıca beyan alınmasının geçici hukuki koruma müessesesini işlevsiz hale getireceğini, ayrıca İdarenin tedbir kararına karşı da itiraz hakkını kullandığını ve itirazının reddine karar verildiğini, diğer taraftan sözleşme makamından sadır olacak ... ve işlemler yönüyle 2577 sayılı İdari Yargılama Usulü Kanunu 2.maddesi uyarınca idari yargının tahkim yolu öngörülen imtiyaz şartlaşma ve sözleşmelerinden doğan uyuşmazlıklarda görevli
 olmadığını, bu nedenle somut ihtilaf konusunda da tahkim mahkemesinin görevli olduğunu belirterek; davanın reddini savunmuştur.
 
@@ -60,6 +62,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanunun 370 nci 
 
 ## Yargıtay 6. HD 2022/4699 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/839164900)
+
 İlk derece mahkemesince tedbir kararı verilmesinin ardından, taraflar arasındaki sözleşme ile belirlendiği şekilde Milletlerarası Ticaret Odası (ICC) Uluslararası Tahkim Mahkemesinde (International Court Of Arbitration) dava açılmıştır. İhtiyati tedbir talebine itiraz edilmesi üzerine, mahkemece itirazın asıl uyuşmazlığa bakan yabancı hakem heyeti tarafından değerlendirilmesi gerektiğine karar verilmiştir.
 
 …
@@ -75,6 +79,8 @@ Geçici hukuki koruma önlemleri de mahkemenin yardımına ihtiyaç duyulan hall
 Milletlerarası tahkime tabi uyuşmazlıklar açısından geçici hukuki koruma tedbirlerine ilişkin düzenleme MTK’nın 6. Maddesinde; milli tahkime ilişkin uyuşmazlıklar yönünden ise, Hukuk Muhakemeleri Kanunu'nun 414. Maddesinde ayrıntılı olarak düzenlenmiştir. Bu düzenlemelere bakıldığında da aralarında ciddi farklılıkların bulunduğu görülmektedir. Örneğin, HMK’nın 414. maddesinde, hakem kuruluna mahkemeler tarafından verilen geçici hukuki koruma önlemlerini değiştirme ve kaldırma yetkisi verilmişken MKT’da hakemlere bu yetki verilmemiştir. MTK’daki düzenleme bu konuda mahkemelere daha geniş yetkiler tanınırken, HMK’da mahkemelere başvurunun ciddi şekilde sınırlandığı, geçici hukuki koruma önlemleri açısından daha da sınırlanarak taleplerin tahkimde değerlendirilmesinin ancak izin verilen hallerle sınırlandığı anlaşılmaktadır. 2011 yılında yürürlüğe giren Hukuk Muhakemeleri Kanunu'nun 11. Kısmında düzenlenen tahkime ilişkin hükümlerde genel olarak Milletlerarası Tahkim Kanunu esas alınmakla birlikte, bazı hususlarda bilinçli olarak bu temayülden ayrılma yaşandığı görülmektedir. Bu ayrık durumlardan birisi de geçici hukuki koruma önlemlerine ilişkindir.
 
 ## Ankara BAM 22. HD 2026/662 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1208055100)
 
 Mahkemece, Hukuk Muhakemeleri Kanunu'nun 407. maddesi gereği yabancılık unsuru taşımayan uyuşmazlıklarda anılan Kanun'un 407. ve devamı maddeleri uygulanacak olup, eldeki talepte görevli mahkemenin ise anılan Kanun'un 410. maddesi uyarınca asliye ticaret mahkemesi olduğu, taraflar arasında akdedilen 01.02.2025 tarihli Tarımsal Amaçlı Örgüt Aracılığı ile yapılan çiğ süt üretim sözleşmesi 19.1. maddesi ile tahkim şartının getirildiği ve tahkim yerinin Türkiye Odalar ve Borsalar Birliği olarak belirlendiği, tarafların bu sözleşmeyle ilgili olarak ortaya çıkacak uyuşmazlıkların tahkim yoluyla çözüleceğine dair açık ve kesin iradelerini ortaya koydukları, uyuşmazlık konusunun tahkime elverişli olduğu, talep sahibinin uyuşmazlık nedeniyle Türkiye Odalar ve Borsalar Birliği Tarım Tahkim Merkezi'ne başvurduğu, tahkim merkezi tarafından görevlendirilen acil durum hakemi tarafından 2025/4 Esas sayılı dosyada 14/08/2025 tarihli ihtiyati tedbir kararı verildiği, bu ihtiyati tedbir kararı ile Sınırlı Sorumlu ...'nin talebinin kabulü ile karşı taraf ...
 Süt Gıda Tarım Ürünleri İnşaat Sanayi Ve Ticaret Limited Şirketi'nin soğuk hava depolarında bulunan ve tahkim dosyasındaki teslimat belgeleri ile miktarı belirlenen peynirler üzerine ve karşı tarafın menkul, gayrimenkulleri ile varsa 3. kişilerdeki hak ve alacaklarına 13.275.000,38 TL asıl alacak ve yasal faizi ile sınırlı olmak üzere ihtiyati tedbir uygulanmasına ve 1.500.000,00 TL teminat alınmasına karar verildiği, Hukuk Muhakemeleri Kanunu'nun 414/2 maddesi düzenlemesine göre mahkeme hakem veya hakem kurulunca verilen tedbir kararının, geçerli bir tahkim sözleşmesinin var olması kaydıyla taraflardan birinin talebi üzerine icra edilebilirliğine karar vereceği, bu anlamda ihtiyati tedbirin yerindeliğinin tartışılması yükümlülüğünün mahkemeye yüklenmediği, nitekim yukarıda izah edildiği gibi taraflar arasında geçerli bir tahkim sözleşmesinin var olduğu, uyuşmazlığın tahkime elverişli olduğu, belirlenen tahkim yerine başvurulduğu belirtilerek Türkiye Odalar ve Borsalar Birliği Tarım Tahkim Merkezi Acil Durum Hakemi'nin 2025/4 Esas sayılı dosyada 14/08/2025 tarihinde vermiş olduğu ihtiyati tedbir kararının icra edilebilir olduğuna karar verilmiştir.
@@ -95,11 +101,15 @@ ileri sürülen itirazların mahiyeti, esasında itirazların söz konusu tedbir
 
 ## İstanbul BAM 53. HD 2025/537 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1151800900)
+
 GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
 Dava, gemi bakım ve onarım işini konu alan eser sözleşmesi ilişkisine dayalı alacak ve tazminat talebine ilişkin olup; mahkemece, taraflar arasında imzalanan sözleşmenin 23.maddesine göre tarafların ihtilaf halinde tahkim yoluna başvuracaklarının açık ve kesin bir şekilde kararlaştırılmış olduğu gerekçesiyle davanın HMK 116/1-b ve 413/1 maddeleri gereğince usulden reddine karar verilmiş, hüküm davacı vekili tarafından usulünce istinaf edilmiştir.Karara karşı istinaf başvurusunda bulunan davacı vekili istinaf dilekçesinde özetle; usul ekonomisi gereğince uyuşmazlığın öncelikle mahkemeler tarafından çözülmesi gerektiği, taraflar arasındaki tahkim şartının açık ve kesin nitelikte olmadığı belirtilerek kararın kaldırılmasını talep etmiştir.Dava eser sözleşmesinden kaynaklanmakta olup, uyuşmazlık tahkim şartının geçerli olup olmadığı noktasında toplanmaktadır.İhtilafa konu dayanak sözleşmenin 23.maddesi aynen '' bu sözleşme ve onunla bağlantılı olarak ortaya çıkan herhangi bir sözleşme dışı yükümlülük, İngiliz hukukuna yorumlanacak ve yönetilecek ve işbu sözleşmeden kaynaklanan veya bu sözleşmeyle bağlantılı olarak ortaya çıkan tüm anlaşmazlıklar nihai olarak İstanbul Tahkim Merkezi
 nezdinde Tahkim Kurallarına uygun olarak tahkim yoluyla çözülecektir. Acil Durum Hakem Kuralları geçerli olmayacaktır. Tahkim yeri İstanbul/Türkiye olacaktır. Tahkim dili ingilizce olacaktır.
 
 ## İstanbul BAM 45. HD 2024/986 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1049764100)
 
 Tahkimde hakemin yetkisi tahkim sözleşmesinden doğduğu için hakem tahkim sözleşmesinin taraf olmayan üçüncü kişilere karşı tedbire hükmedemez. Hakem, şartlar değişmiş ve tedbirin ayakta kalmasını gerektiren bir durum yoksa kararı talep üzerine değiştirebilir veya kaldırabilir... Mahkeme, hakem tarafından verilen tedbir kararının, geçerli bir tahkim sözleşmesinin var olması kaydıyla taraflardan birinin talebi üzerine icra edilebilirliğine karar verir (m. 414/2). Geçerli tahkim sözleşmesine ilişkin mahkemenin yapacağı inceleme ilk görünüş incelemesi olup yaklaşık ispat yeterlidir... (Pekcanıtez Usul, Prof. Dr.Hakan Pekcanıtez, Prof.Dr. Muhammet Özekes, Doç.Dr.Hülya Taş Korkmaz, Doç.Dr.Mine Akkan, Cilt.III, s.2715, 2716, 2717).
 Geçerli bir tahkim sözleşmesinin varlığı durumunda mahkemenin geçici hukuki korumalar konusunda yetkisi üç halde mevcuttur (m.414/3):a) Hakem veya acil durum hakeminin zamanında veya etkin bir şekilde geçici koruma tedbiri vermesi mümkün değilse;b) Geçici hukuki koruma başvurusu ihtiyati haciz talebi gibi niteliği gereği hakem tarafından verilemeyecek bir tedbir kararına ilişkin ise; veyac) Taraflar açık bir şekilde mahkemeyi bu konuda yetkilendirmiş iseler veya hakem başvuru konusunda taraflara izin vermiş ise.Tüm bu hallerde yetkili mahkeme tahkim yeri mahkemesidir... Mahkeme yetkisi olduğu yukarıdaki hallerin varlığı halinde ihtiyati tedbir, ihtiyati haciz veya delil tespiti kararı verebilir (Pekcanıtez Usul, Cilt.III, s.2718).
@@ -109,6 +119,8 @@ Geçerli bir tahkim sözleşmesinin varlığı durumunda mahkemenin geçici huku
 H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Talep eden vekilinin istinaf başvurusunun KABULÜ ile İstanbul 10. Asliye Ticaret Mahkemesi'nin 2024/88 D.İş 2024/95 K. sayılı 06/03/2024 tarihli kararının 6100 sayılı HMK'nın 353/1.a.6 maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 12. HD 2023/1627 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/949298500)
 
 DAVA: Davacı vekili, davalı ...'nin online araç çevirme uygulamasına sahip olup bu uygulamayı ... unvanı ile dünya genelinde işlettiğini, uygulamanın yolcu taşımacılığı yapan araç sahipleri ile müşterileri çevirimiçi bir araya getirdiğini, taşımacılık ücretinin, yolcu tarafından ücretin ...'ye ödendiğini ve davalı şirketin de ücreti, …
 

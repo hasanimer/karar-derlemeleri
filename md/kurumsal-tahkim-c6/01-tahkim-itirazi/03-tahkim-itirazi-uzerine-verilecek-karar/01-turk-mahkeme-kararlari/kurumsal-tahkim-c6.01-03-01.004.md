@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2013/19551 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/730146400)
+
 Davacı vekili, müvekkilin acentesi bulunduğu M/V ZORBEY isimli geminin 11/12/2008 tarihli anlaşma ile Rusya Azov Limanı'ndan Türkiye Bandırma Limanın'a 2580MT (%5 eksik-fazla armatör opsiyonunda) dökme yemlik ayçiçeği tohumu taşımak üzere davalı tarafından kiralandığını, gemiye yüklenen yükün niteliğinin değiştirilerek...' de belirtilen zararsız yük değil IMO 4,2 tehlikeli yük olduğunu, geminin limanda bekletilmesi sonucu sürenin aşıldığını ve 14 saat kayıp zaman oluştuğunu, sözleşmede belirtilen zararsız yük yerine IMO 4,2 zararlı yük taşıtıldığından navlun fiyatının da değiştiğini ileri sürerek 25.120,00 USD navlun farkı ve sürastarya ücretinin Merkez Bankası'nın dava tarihinden fiili ödeme gününe kadar USD ye uyguladığı en yüksek faiz oranının efektif satış kuru TL karşılığının tahsiline karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, müvekkili şirket ile davacı şirket arasında imzalanan...'ye göre yetkili mahkemelerin Londra Mahkemeleri, uygulanacak kanunların da İngiliz Kanunları olduğunu savunarak davanın reddini istemiştir.
@@ -35,6 +37,8 @@ SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin bütün tem
 
 ## Yargıtay 11. HD 2013/17986 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/632870900)
+
 Davacı vekili, müvekkilinin işleteni olduğu M/V Coster One Gemisinin yük taşınması için davalı tarafından kiralandığını, yükün tahliye limanına bırakıldığını, 14.09.2011'de tahliyenin bittiğini ve 5 gün 14 saat 23 dakika sürastarya oluştuğunu, sürastarya bedelinin uyarılara rağmen ödenmediğini belirterek 19.600 USD alacağın, devlet bankalarınca uygulanan en yüksek faizle birlikte davalıdan alınarak davacıya verilmesini talep ve dava etmiştir.
 
 Davalı vekili, taraflar arasında akdedilen 18.08.2011 tarihli gemi kira sözleşmesi uyarınca taraflar arasındaki ihtilaflara tahkimin uygulanacağını, ihtilafın çözümü için İngiliz Hukuku'na göre hareket edileceğini, her türlü ihtilafın Londra tahkiminden sonuçlandırılmasının öngörüldüğünü savunarak davanın tahkim şartı nedeniyle görevsizlikten reddini istemiştir.
@@ -46,6 +50,8 @@ Mahkemece taraflar arasındaki 18.08.2011 tarihli taşıma sözleşmesinin 19. m
 SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 11. HD 2012/20179 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1066163600)
 
 Davacı Akel A.Ş. vekili, müvekkilinin ABD’den satın aldığı mısır emtiasının davalıya ait gemi ile taşındığını, geminin Bandırma Limanı’na yükte herhangi bir hasar olmadan yanaşarak tahliyeye başladığını ancak yağan yağmurda geminin ambar kapaklarını kapatamaması nedeniyle yaklaşık 512 m/ton mısırın ıslanarak hasarlandığını, ortaya çıkan zarardan davalı taşıyanın sorumlu olduğunu ileri sürerek, toplam 167.250,00 USD zararın faiziyle birlikte davalıdan tahsilini talep ve dava etmiş olup, yargılama sırasında davacıya ait emtiayı taşıma rizikolarına karşı sigortalayan sigorta şirketleri davacı sigortalıya yaptıkları ödeme miktarlarına dayanarak halefiyete dayalı olarak davalıdan istemde bulunmuşlar, birleşen davada ise davacı ...Ş. vekili, Akel Tekstil San.A.Ş.’ye ait mısır emtiasının taşıma rizikolarına karşı sigortasının müvekkili tarafından temin edilmiş olduğunu, davalı tarafından taşınan emtianın varma limanında hasara uğradığının tespit edilmesi sonucu müvekkili tarafından sigortalıya 13.947.353.000.-TL ödemede bulunulduğunu ileri sürerek, TTK’nun 1301. maddesi uyarınca ödenen sözkonusu miktarın davalıdan faiziyle birlikte tahsilini talep ve dava etmiştir.
 
@@ -65,9 +71,13 @@ SONUÇ: Yukarıda açıklanan nedenlerle birleşen davada davacı ...Ş vekilini
 
 ## Yargıtay 11. HD 2012/13877 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1062639100)
+
 Hukuk Usulü Muhakemeleri Kanun' un 440.maddesinin III.fıkrasının 3 numaralı bendi uyarınca görevsizlik kararlarının onanması veya bozulması kararına karşı karar düzeltme isteminde bulunulamaz. Davacı vekilinin karar düzeltme istemi ise; Ankara 14. Asliye Ticaret Mahkemesinin taraflar arasındaki protokolde düzenlenen Tahkim şartının geçerli olduğu gerekçesiyle Tahkim itirazının kabulü ile davanın usulden reddine dair kararın bozulmasına ilişkin 16.03.2012 tarihli Dairemizin kararına karşı olduğundan, anılan Yasa hükmü gereğince davalı vekilinin dilekçesinin reddine karar vermek gerekmiştir.
 
 ## Yargıtay 19. HD 2012/3046 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/811385400)
 
 Davacı vekili, müvekkilinin Kamu İktisadi Devlet Teşekkülü olduğunu, ... Limanının özelleştirme kapsamında işletme hakkı devir yöntemiyle özelleştirildiğini, müvekkili ile davalı arasında imzalanan 1997 tarihli İşletme Hakkı Devir Sözleşmesinde TDİ payı, ödenme şekli ve süresinin belirlendiğini, müvekkili kuruluş tarafından yapılan incelemede 2007 yılına ait TDİ payının hesaplanmasında eksiklik olduğunun raporla tespit edildiğini, eksik kalan miktarın ödenmesi için davalıya bildirimde bulunduklarını, ancak davalının ödeme yapmaması üzerine icra takibi başlattıklarını, davalının takibe itiraz ettiğini, davalının başta hakem yoluna gidilmesini önerdiğini, ancak daha sonra vazgeçerek konunun sulhen çözümlenmesini, sulhle çözümlenmediği takdirde daha önceki ihtilaflarda olduğu gibi hukuk mahkemelerinde çözümlenmesini kabul ettiklerini bildirdiklerini, sulh yoluyla bir çözüm alınamadığından müvekkili adına dava açtıklarını, bu nedenlerle itirazın iptali ile %40 kötüniyet tazminatına karar verilmesini talep ve dava etmiştir.
 
@@ -81,6 +91,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle davacının temyiz itirazlarının kabul
 
 ## Yargıtay 11. HD 2010/6328 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1022689600)
+
 Davacı vekili, müvekkili ile davalı arasında imzalanmış bulunan gemi işletme anlaşması uyarınca müvekkilinin davalıdan alacaklı olduğunu, davalının ödemede bulunmadığı gibi sözkonusu anlaşmayı da feshettiğini, bu durumda müvekkilinin sözleşmede kararlaştırılan cezai şart hükmü uyarınca üç aylık ücrete de hak kazandığını ileri sürerek, müvekkilinin toplam 104.650,11 Avro miktarındaki alacağının fiili ödeme günündeki YTL karşılığının davalıdan tahsilini talep ve dava etmiştir.
 
 Davalı vekili, taraflar arasında imzalanmış bulunan sözleşmenin 18 ve 19 ncu maddelerinde sözleşmeden doğacak uyuşmazlıkların İtalya’nın Cenova kentinde tahkim yolu ile çözülmesinin ve İtalyan Hukukunun uygulanmasının kararlaştırıldığını savunarak, davanın öncelikle bu nedenle reddini istemiştir.
@@ -92,6 +104,8 @@ Mahkemece, iddia, savunma ve tüm dosya kapsamına göre, taraflar arasında yap
 SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 15. HD 2010/4724 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/775135300)
 
 Sözleşmedeki tahkim şartına rağmen asıl dava mahkemede açılmış, davalı ise tahkim itirazına rağmen şartlı olarak karşı davasını harcını da yatırmak suretiyle aynı mahkemede ikame etmiştir. Böylece ihtilâfın genel mahkemelerde görüleceği hususunda tarafların iradelerinin birleştiği ve tahkim itirazından vazgeçildiği kabul edilmelidir. Esasen benzer ihtilâflarda da Dairemizce aynı yönde uygulama yapılmakta olup tahkim itirazının dahi şartlı yapılmaması zorunludur. İtirazla birlikte karşı davanın açılmış olması itirazdan vazgeçildiği anlamını taşır (Dairemizin 23.03.2010 gün 2010/1581 Esas ve 2010/1652 sayılı kararı).
 

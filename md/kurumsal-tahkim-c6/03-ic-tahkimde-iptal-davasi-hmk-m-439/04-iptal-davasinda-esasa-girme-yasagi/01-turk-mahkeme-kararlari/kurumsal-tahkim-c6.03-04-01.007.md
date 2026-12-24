@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2013/15531 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1029709400)
+
 Davacılar vekili, müvekkillerinin tahkim şartı içeren 17/03/2007 tarihli sözleşme ile davalıların hissedarı olduğu ...Aktifleştirilmiş Betonit A.Ş. işletmesini ve ...A.Ş. hissedarlarının kontrolündeki maden haklarını satın aldıklarını, sonrasında meydana gelen uyuşmazlıkların çözümü için davalılar aleyhine tahkim yoluna başvurulduğunu, hakem heyeti önünde davalıların da karşı dava açtıklarını, hakem heyetinin kararını verirken 4686 sayılı Milletlerarası Tahkim Kanunu'na aykırı olarak tarafların talepleri ile ilgili hiçbir müzakere yapmadıklarını, davacıların taleplerinden sadece ilki ile ilgili sonuç oylamasına gittiklerini, çoğunluk tarafından verilen hakem kararının yer ve tarih içermediği gibi karara karşı iptal davası açılabileceğinin de belirtilmediğini, hakem heyetinin 4686 sayılı Yasa'nın 10/E maddesinde emredici olarak düzenlenen görev belgesini hazırlamadığını, dava konusu tesisin hali hazır durumunun tespiti görevinin kanuna aykırı olarak genel mahkemelere devredildiğini, 21/08/2008 tarihli ara kararı ile karşılıklı anlaşma olmaksızın kendi ücretleri hakkında karar verildiğini, bazı ara kararlarını taraf avukatlarının iştiraki ile aldığını, böyle bir usulünün Türk tahkim
 hukukunda yer almadığını ileri sürerek, hakem kararının iptalini talep ve dava etmiştir.
 
@@ -38,6 +40,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davacılar vekilin
 
 ## Yargıtay 15. HD 2013/3346 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/259131900)
+
 Asıl dava; eser sözleşmesinden kaynaklanmış olup, ödenmeyen iş bedelinin, karşı dava ise aynı sözleşmenin feshi sonrası edimin yerine getirilmesi için yapılan giderlerin tahsili istemlerine ilişkindir. Sözleşmenin 8. maddesindeki tahkim şartı gereğince taraf hakemleri Avukat ..., Prof.Dr.... ve başhakem Yargıtay Onursal Üyesi ...’den oluşturulan hakem heyetince asıl davanın kısmen kabulüne, karşı davanın reddine dair verilen hakem kararı taraf vekillerince temyiz edilmiştir. 01.10.2011 tarihinde yürürlüğe giren 6100 Sayılı HMK’nın 439. maddesinde hakem kararlarına karşı, maddede sayılan sebeplerle iptâl davası açılabileceği hükmü getirilmiş ise de, tahkim şartı maddi hukuk işlemi olup bu şartın kararlaştırıldığı tarihteki usul hükümlerine tâbi olacağı, sözleşme 05.07.2009 tarihli olduğu ve tahkim şartı bu sözleşmenin 8. maddesinde kararlaştırıldığı ve sözkonusu sözleşmenin yapıldığı tarihte yürürlükte bulunan 1086 Sayılı HUMK’nın 533. maddesi gereğince hakem kararlarının temyizi mümkün olduğu kabul edilerek, temyiz incelemesi yapılmıştır.
 
 …
@@ -45,6 +49,8 @@ Asıl dava; eser sözleşmesinden kaynaklanmış olup, ödenmeyen iş bedelinin,
 SONUÇ:Yukarıda açıklanan nedenlerle tarafların temyiz itirazlarının kabulü ile hakem kararının BOZULMASINA …
 
 ## Yargıtay 15. HD 2013/3185 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/258381900)
 
 Davalı, uyuşmazlığın 1086 Sayılı HUMK hükümlerince incelenmesi gerektiğinden, sonradan yürürlüğe giren HMK hükümleri uyarınca iptâl kararı verilemeyeceğinden, kaldı ki ... 40.
 
@@ -58,6 +64,8 @@ Uyuşmazlığın sözleşme tarihinden sonra yürürlüğe giren HMK hükümleri
 SONUÇ: Yukarıda açıklanan nedenlerle mahkeme kararının gerekçesi değiştirilerek ONANMASINA …
 
 ## Yargıtay 11. HD 2013/2928 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/485147900)
 
 Davacı vekili, müvekkiline nakliyat emtia sigorta poliçesiyle sigortalı bulunan dava dışı şirketin satın aldığı otomat çeliği emtiasının sigortalıya teslim edildiğinde paslanmış olduğunun görüldüğünü, paslarından arındırılması için kimyasal işleme tabi tutulduğunu, arındırılarak kurtarılmasının sigortalıya maliyetinin ....341.29 TL olduğunu ve müvekkili tarafından ödendiğini, davalı tarafından hasarın kabul edildiğini ancak talep edilen tutarın kabul edilmediğini ileri sürerek, ....341.29 TL'nın davalıdan tahsilini talep ve dava etmiştir.
 
@@ -75,6 +83,8 @@ SONUÇ:Yukarıda (1) numaralı bentte açıklanan nedenlerle kararın davacı ya
 
 ## Yargıtay 15. HD 2011/5502 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/765453000)
+
 Yargıtay İçtihadı Birleştirme Hukuk Genel Kurulu'nun 28.01.1994 günlü ve Esas 1993/4, Karar 1994/1 sayılı İçtihadı Birleştirme Kararında taraflar tahkim sözleşmesi veya şartında hakemlerin uyuşmazlığı maddi hukuk kurallarına göre çözümlemelerini öngördükleri takdirde buna aykırı karar verilmesinin temyiz nedeni olacağı kabul edilmiştir. Somut olayda taraflar arasındaki hakem şartında uyuşmazlığın maddi hukuk kurallarına göre çözümleneceğine dair herhangi bir hüküm bulunmadığından temyiz konusu karar HUMK'nın 533. maddesinde sayılan nedenlerle bozulabilir. Davalı kooperatif vekilince dayanılan temyiz nedenleri HUMK'nın 533. maddesinde öngörülen temyiz nedenlerine uymamakta ise de, HUMK'nın 530. maddesinde hakemlerin davanın esası ve mesarifi hakkındaki karar ile masrafın miktarını tasrih ile mükellef oldukları belirtilmiştir.
 Davanın esası ve yargılama giderleri hakkındaki karar ile yargılama giderlerinin miktarı ve bu arada vekâlet ücreti yargılama masraflarına dahil olup, 29.05.1957 tarih 4/16 sayılı Yargıtay İçtihadı Birleştirme kararında karşı tarafa yüklenmesi gereken yargılama giderinden olan vekâlet ücretine diğer yargılama giderlerinde olduğu gibi mahkemece kendiliğinden hükmedileceği belirtildiğinden davalı kooperatif vekilinin vekâlet ücretine yönelik temyiz itirazlarının incelenmesi sonucu; karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi'nin 7. maddesi uyarınca görevsizlik, yetkisizlik, dava ön şartlarının yokluğu veya somut olayda olduğu gibi davalı belediye yönünden husumet nedeniyle davanın reddinde delillerin toplanmasına ilişkin ara kararı gereğinin yerine getirilmesinden önce karar verilmesi durumunda tarifede yazılı ücretinin yarısına, karar gereğinin yerine getirilmesinden sonraki aşamada ise tamamına hükmolunacağından, ancak davanın görüldüğü mahkemeye göre hükmolunacak avukatlık ücreti ikinci kısmın ikinci bölümünde yazılı miktarı geçemeyeceğinden hakkındaki dava husumetten reddedilen davalı ... için 575,00 TL maktu vekâlet ücretine hükmedilmesi gerekirken tarife
 uyarınca hesaplandığı belirtilen 20.844,00 TL vekâlet ücretinin, davacı taraftan alınıp davalılara verilmesine dair hüküm kurulması usul ve yasaya aykırı görülmüş, karar bu yönden bozmayı gerektirmiş ise de değinilen bu yanlışlığın giderilmesi yeniden yargılamayı gerektirmediğinden HUMK'nın 438/VII. maddesi uyarınca hakem kararının düzeltilerek onanması uygun görülmüştür.
@@ -82,6 +92,8 @@ uyarınca hesaplandığı belirtilen 20.844,00 TL vekâlet ücretinin, davacı t
 SONUÇ: Yukarıda açıklanan nedenlerle 02.04.2009 günlü hakem heyeti kararının hüküm fıkrası dördüncü bendinde yer alan “tarifesi gereğince hesap edilen 20.844,00 TL vekâlet ücretinin davacı taraftan alınıp, davalılara verilmesine” cümlesinin hüküm fıkrasından çıkartılmasına, yerine “tarifesi gereğince hesap edilen 20.844,00 TL vekâlet ücretinin davacılardan alınarak 575,00 TL'sinin davalı ...'ne, kalan 20.269,00 TL'sinin ise davalı kooperatife verilmesine” cümlesinin yazılmasına, hakem kararının değiştirilmiş bu şekli ile DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 11. HD 2010/13023 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1046854700)
 
 Davacı Maraton Uluslararası Taş.ve Petrol Ürünleri Deniz.
 
@@ -100,9 +112,13 @@ SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı (birleşen davanın d
 
 ## Yargıtay 15. HD 2010/7047 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/777286500)
+
 Yargıtay İçtihadı Birleştirme Hukuk Genel Kurulu'nun 28.1.1994 günlü ve Esas: 1993/4, Karar:1994/1 Sayılı İçtihadı Birleştirme Kararında taraflar tahkim sözleşmesi veya şartında hakemlerin, uyuşmazlığı maddi hukuk kurallarına göre çözümlenmelerini öngördükleri takdirde, buna aykırı karar verilmesinin temyiz nedeni oluşturacağı kabul edilmiştir. Taraflar arasındaki hakem şartında, uyuşmazlığın maddi hukuk kurallarına göre çözümleneceğine dair herhangi bir hüküm bulunmamaktadır. Bu nedenle temyiz konusu karar HUMK.nun 533. maddesinde sayılan nedenlerle bozulabilir. Davacı-k.davalılar vekilince dayanılan temyiz itirazları yasada öngörülen temyiz nedenlerinden hiç birisine uymamasına, hakemlerce uyulan bozma kararı gereğince hüküm verilmiş olmasına ve bozmanın şümülü dışında kalarak kesinleşmiş olan cihetlere ait temyiz itirazlarının incelenmesinin artık mümkün bulunmamasına göre davacı-karşı davalılar vekilinin temyiz itirazlarının reddiyle, hakem kararının ONANMASINA, Yargıtay duruşmasında vekille temsil olunmayan davalı-karşı davacılar yararına vekâlet ücreti takdirine yer olmadığına, 20.12.2010 gününde oybirliğiyle karar verildi.
 
 ## Yargıtay 15. HD 2009/2429 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/854167300)
 
 Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle hakemlerce her ne kadar HUMK’nın 519. maddesi uyarınca dava açmak konusunda davalıya mehil verilmemiş ise de, sözleşmedeki tahkim iradesinin kesin nitelikte bulunmaması ve davaya hakemlerce bakılamayacağı ortada olup bu usulî eksikliğin sonuca etkisi bulunmadığına göre davacı vekilinin aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazlarının reddi gerekir.
 
@@ -111,6 +127,8 @@ Hakem heyeti işin esasını incelemeksizin, taraflar arasındaki sözleşmenin 
 SONUÇ: Yukarıda 1. bendde yazılı nedenlerle davacı vekilinin sair temyiz itirazlarının reddine, 2. bent uyarınca kabulü ile kararın hüküm kısmının 2. bendinin, 2. satırında yazılı “5.180,00 YTL” rakamının çıkarılmasına, yerine “500,00 TL” rakamının yazılmasına, hükmün değişik bu şekliyle DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 15. HD 2008/6450 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/859481300)
 
 Yargıtay İçtihadı Birleştirme Hukuk Genel Kurulu’nun 28.01.1994 gün ve 1993/4 E., 1994/1 K. sayılı İçtihadı Birleştirme Kararında taraflar hakem sözleşmesi veya tahkim şartında hakemlerin uyuşmazlığı maddi hukuk kurallarına göre çözümlenmelerini öngördükleri takdirde buna aykırı karar verilmesinin temyiz nedeni oluşturacağı kabul edilmiştir. Taraflar arasındaki sözleşmenin 67 ve 80. maddelerinde uyuşmazlığın, Türk tahkim kanun, nizam, usul ve kaidelerine ve T.C. Hükümetinin geçerli kanunlarına uygun olarak çözümleyecekleri kabul edilmiştir. Bu nedenle temyize konu hakem kararı HUMK’nın 533. maddesinde sayılmış bulunan nedenler dışındaki sebeplerle de incelenmeye tâbi tutulmuştur.
 
@@ -121,6 +139,8 @@ Borçlar Kanunu’nun 126/son maddesi uyarınca eser sözleşmelerinden doğan a
 SONUÇ: Yukarıda açıklanan sebeplerle temyiz itirazlarının kabulüyle usul ve yasaya aykırı bulunan hakem kararının davacı ... yararına BOZULMASINA …
 
 ## Yargıtay 19. HD 2007/1561 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/892040100)
 
 Davacı vekili, davalı ile aralarında mevcut 1.1.2004 tarihli "Özel Statülü Yetkili Satıcı ve Satış Sözleşmesi " uyarınca ödenmesi gereken ciro priminin ödenmediğini iddia ederek 14.081YTL'nın cezai şart ile birlikte tahsilini talep ve dava etmiştir.
 
@@ -136,6 +156,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının
 
 ## Yargıtay 19. HD 2007/983 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/890391500)
+
 Davacılar vekili, taraflar arasında 17.02.2003 tarihli kâr ve zarar ortaklığını ihtiva eden bir işbirliği anlaşması imzalandığını, kredi ihtiyacında kullanılmak üzere 03.05.2003 ve 06.06.2003 tarihli iki adet bono verildiğini, bankadan alınan 11.000.000.000.-TL. kredinin ödenmemesi üzerine takibe geçildiğini, takip sonucu müvekkillerinin mallarının haczedildiğini, senetlere dayanarak yapılan takibin haksız olduğunu ileri sürerek takibin iptaline karar verilmesini talep ve dava etmiştir.
 
 Davalı .....,Mimarlık Ltd.Şti.vekili cevabında, taraflar arasında işbirliği anlaşması bulunmadığını, senetlerin dava ile ilgisi bulunmadığını, nakit karşılığı senetlerin düzenlendiğini belirterek davanın reddini istemiştir.
@@ -149,6 +171,8 @@ Somut olayda hakem kararının bozulabilmesi için kanunda ve İçtihadı Birle�
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün ONANMASINA …
 
 ## Yargıtay 15. HD 2006/3810 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/859884400)
 
 Oysa dosyada örneği mevcut İstanbul Asliye 9.Ticaret Mahkemesi’nin 28.11.2002 gün ve 2002/1600 esas, 2002/1314 karar sayılı dava dosyasında, davaya konu sözleşmeden ... ihtilâfların hakemde görülüp görülemeyeceğinin tesbiti için HUMK.nun 519. maddesi uyarınca açılan davada, ihtilâfın hakemde görüleceğine karar verilmiş ve bu husus kesinleşmiştir. Öte yandan aynı konuda açılan ve hakemde görülen dava Dairemizin 2005/1688 esas, 2005/5226 karar sayılı dosyasında temyizen incelenmiş ve hakemlerin davaya bakabileceği belirtildikten sonra esas yönünden karar bozulmuştur. Böylece davanın hakemler eliyle çözümleneceği hususundaki ihtilâf giderilmiş bulunmaktadır. Bu nedenle hakemler eldeki davayı esastan inceleyip sonuçlandırmalıdırlar. Sözleşmenin bir kısım maddelerinin geçersiz olması halinde sözleşmenin diğer maddelerinin aynen geçerli olacağı, mevcut veya ileride çıkacak yasalara aykırı bulunan düzenlemelerin sözleşmeye hiç yazılmamış sayılacağı sözleşmenin D/4 maddesinde açıkça belirtilmiştir. Bu durumda ister sözleşme hükümlerine, isterse sebepsiz iktisap hükümlerine dayanılmış olarak açılmış kabul edilsin bu dava esastan incelenerek karara bağlanmalıdır.
 Bu hususlar üzerinde durulmadan Hakemlerce davanın esasına girilmeden reddedilmesi doğru olmamış, kararın bozulması uygun görülmüştür.
@@ -184,6 +208,8 @@ Sonuç olarak hakem kararının kamu düzenine aykırı olup olmadığının den
 Davalı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 43. HD 2026/544 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204596900)
 
 İLK DERECE MAHKEMESİ KARARI:İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, "Dava; hukuki niteliği itibariyle davacının mesleki faaliyeti nedeniyle uğradığı zararı davalı ... A.Ş.' den ... nolu 29.06.2013 bitiş tarihli ... nedeniyle davalıdan tazmini talepli tazminat davasıdır.
 

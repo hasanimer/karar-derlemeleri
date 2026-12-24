@@ -39,6 +39,8 @@ Yukarıdan beri yapılan açıklamalardan ulaşılan sonuç; tahkimin baskın bi
 
 ## Yargıtay HGK 2024/538 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1103308000)
+
 Davacı vekili dava dilekçesinde; Frankfurt am Main Noteri Dr. ...’ın huzurunda düzenlenen 30.12.2003 tarihli vasiyetnamenin açılıp okunmasını ve terekede gerekli önlemlerin alınmasına karar verilmesini talep etmiştir. Davacı vekili, 26.06.2019 tarihli celsede ise davanın tanıma tenfiz davası olarak ıslahını talep etmiştir.
 
 …
@@ -58,6 +60,8 @@ Türk hukukunda yabancı mahkeme kararlarının tanınması ve tenfizine ilişki
 Davalı mirasçı ... vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı 6100 sayılı Kanun'un 371 inci maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2022/176 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/761733100)
 
 5\.
 
@@ -216,6 +220,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 4. HD 2025/15796 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1195658500)
+
 Davalı vekili cevap dilekçesi; kesin hüküm itirazları olduğunu, davacıya icra kanalı ile 22.860,98 TL ödeme yaptıklarını başkaca sorumlulukları kalmadığını, taleplerin zamanaşımına uğradığını, davacının maluliyet raporu tarihi olan 18.10.2018 tarihinde zararı öğrendiğini ve bu tarihten itibaren 2 yıllık zamanaşımı süresini doldurduğunu, bakıcı giderinden, geçici iş göremezlik tazminatından ve tedavi giderinden sorumlu olmadıklarını, maluliyet raporunu kabul etmediklerini, hatır taşıması ve emniyet kemeri kullanılmadığından müterafik kusur indirimi uygulanması gerektiğini, kusur oranlarının belirlenmesini, temerrüde düşmediklerini, TRH 2010 Yaşam Tablosu ve %1,65 teknik faiz ile hesaplama yapılmasını, vekalet ücretinin 1/5 oranında olması gerektiğini savunarak davanın reddini talep etmiştir.
 
 …
@@ -227,6 +233,8 @@ Uyuşmazlık Hakem Heyetinin yukarıda belirtilen kararına karşı süresi içi
 Değerlendirme bölümünün (2) ve (3) numaralı bentlerinde açıklanan sebeplerle davalı vekilinin temyiz itirazlarının kabulü ile temyiz olunan İtiraz Hakem Heyeti kararının BOZULMASINA …
 
 ## Yargıtay 4. HD 2025/15340 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194911200)
 
 Davacı vekili dava dilekçesinde; 06.01.2017 tarihinde davacının yolcu olarak bulunduğu davalıya Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası (ZMSS) Poliçesi ile sigortalı otomobil, bir kamyon ve davadışı ...
 
@@ -243,6 +251,8 @@ Uyuşmazlık Hakem Heyetinin yukarıda tarih ve sayısı belirtilen kararı ile 
 Yukarıda (2), (3) ve (4) numaralı bentlerde açıklanan nedenlerle davalı vekilinin, (3) numaralı bentte açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile temyiz olunan İtiraz Hakem Heyeti kararının BOZULMASINA …
 
 ## Yargıtay 4. HD 2025/14164 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1189893400)
 
 Davacı vekili dava dilekçesinde; sürücü olan davacı ile davalıya sigortalı araç sürücüsü arasındaki 14.05.2015 tarihli kazada müvekkilinin yaralandığını, belirsiz alacak davası olarak ikame ettiği davada şimdilik 8.000,00 TL sürekli iş göremezlik tazminatının kaza tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsilini talep etmiş, 13.03.2023 tarihli dilekçe ile sürekli iş göremezlik tazminatını 290.000,00 TL olarak artırmıştır.
 

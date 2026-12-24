@@ -154,6 +154,8 @@ Dairemizin 11.11.2025 tarihli ve 2025/3505 E., 2025/3830 K. sayılı ilamının 
 
 ## Yargıtay 11. HD 2025/4974 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1178342700) ⚠ Bedesten künyesindeki karar tarihi (08.07.2025) metindeki hüküm tarihiyle (01.07.2025) uyuşmuyor; metin bu künyeye ait olmayabilir.
+
 Davacı vekili dava dilekçesinde; müvekkilinin sigorta poliçesi kapsamında sigortacısı olduğu 98420361 IMO numaralı ... ... gemisinin kuru havuz bakım/onarım işlemlerinin yapılması için 13.11.2021 tarihinde ...
 Tersanesi iskelesine yanaştığını, 17.11.2021 tarihinde geminin yüzer havuza alındığını, havuzda gerçekleştirilen tamir işlemlerinden sonra 27.11.2021 tarihinde gemi yüzer havuzdan çıkarılarak, 28.11.2021 tarihinde yeniden tersane rıhtımına yanaştırıldığını, 29.11.2021 tarihinde bakım ve onarım işleri nedeniyle ana makinesi çalışır vaziyette olmayan ve bu nedenle de hiçbir surette denizde kendi kendine hareket kabiliyeti bulunmayan ... ... gemisinin hava muhalefeti nedeniyle yanaşık vaziyette bulunduğu beton iskelede rüzgâr ve dalgaların etkisiyle dövülmeye başladığını, gemiyi güvene almak için yeterli önlemler alınmadığını, geminin şiddetli bir şekilde su alması ve suyun tahliye edilememesi nedeniyle geminin batma tehlikesi ile karşı karşıya kalmasının engellenemediğini, geminin su almaya devam etmesi ve yardım çağrıları neticesinde gelen yardımların yetersiz kalması nedeniyle ... gemisinin 01.12.2021 saat 03:00 sularında iskele tarafına 30° yan yatarak su hattı çizgisine kadar denize battığını ve deniz dibine oturduğunu, bundan dolayı müvekkili sigorta şirketinin sigortalısının zararını tazmin ettiğini belirterek müvekkilinin yapmak zorunda kaldığı 2.008.397,00 USD ve 656.497,33
 TL tutarındaki ödemelerin, geminin batarak tam zayi olduğu 01.12.2021 tarihinden itibaren faizi işletilerek davalıdan tahsiliyle müvekkiline ödenmesine karar verilmesini talep etmiştir.
@@ -173,6 +175,8 @@ VI. SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazlar
 
 ## Yargıtay 11. HD 2025/4081 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1164142100)
+
 Davacı vekili dava dilekçesinde; hakem veya hakem kurulunun tahkim anlaşması dışında kalan bir konuda karar vermesi veya istemin tamamı hakkında karar vermemesi ya da yetkisini aşmasının hakem kararının iptali sebeplerinden olduğunu, taraflar arasındaki protokolün 18.2. maddesi ile taraflar arasındaki anlaşma tahtında çıkacak tüm uyuşmazlıklar için tahkim şartının kabul edildiğini, sözleşmeden kaynaklanmayan diğer hususlara ilişkin hakem heyetinin yetkisinin bulunmadığını, davalı tarafından tahkim yargılamasında talep edilen ödemenin sözleşmeden kaynaklanmadığını, sebepsiz zenginleşmeye dayalı uyuşmazlıkların tahkim anlaşmasının kapsamında olmadığını, yargılama süreci boyunca hakem heyeti tarafından hukuki dinlenilme hakkına riayet edilmediğini, hakem heyetinin davayı aydınlatma görevini yerine getirmek yerine varsayımlara dayanarak karar verdiğini, davacının tahkim dilekçesinde dayanmadığı hukuki sebep ve vakıaların hakem heyetince re'sen nazara alındığını, gerekli belgelerin temin edilmediğini, kusur oranlarının tespiti bakımından bilirkişi atanmamış olmasının müvekkili şirketin hukuki dinlenilme hakkının ihlali niteliği taşıdığını, hakem heyetinin sürpriz karar verme yasağını
 ihlâl ettiğini, herhangi bir gerekçe olmaksızın verilen kararın hem adil yargılanma hakkına, hem de kamu düzenine aykırı olduğunu ileri sürerek İstanbul Tahkim Merkezinde (ISTAC) 2023/DA-1180 dava numarasıyla görülen davaya ilişkin olarak 22 Ekim 2024 tarihinde verilen nihai hakem kararının iptaline karar verilmesini talep etmiştir.
 
@@ -190,6 +194,8 @@ verilmiş, hüküm, davacı vekili tarafından temyiz edilmiştir.
 V. SONUÇ: Davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 3. HD 2025/3522 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1159365300)
 
 Bölge Adliye Mahkemesi kararı davacı vekili tarafından duruşma istemli temyiz edilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, 24.06.2025 tarihinde duruşma yapılmasına ve duruşma gününün taraflara davetiye ile bildirilmesine karar verilmiştir.
 

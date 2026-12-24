@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2005/135 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/76641900)
+
 … Yine Anayasanın 13.10.2001 gün 4709 sayılı Kanun ile değişik 13.maddesinde “Temel hak ve hürriyetler özlerine dokunulmaksızın yalnızca Anayasanın ilgili maddelerinde belirtilen sebeplere bağlı olarak ve ancak kanunla sınırlanabilir. Bu sınırlamalar Anayasanın sözüne ve ruhuna, demokratik toplum düzeninin ve laik cumhuriyetin gereklerine ve ölçülülük ilkesine aykırı olamaz” hükümleri bulunmaktadır.
 
 Konu bir temel hakkın kullanılması ile ilgilidir. 2886 sayılı Kanunun 75 ve diğer maddelerinde ecrimisil ihbarnamesinin tebliğinden önce veya 2886 sayılı Kanunun hiç uygulanmadığı hallerde Genel Mahkemelerde ecrimisil davasının açılamayacağı konusunda Kanun ile konulmuş sınırlayıcı bir hüküm bulunmadığından, T.C.Anayasasının 36 ve 13.madde hükümleri de gözetildiğinde somut olayın özelliği itibariyle davacı Hazinenin dava hakkının bulunduğunun kabulü zorunludur.
@@ -38,6 +40,8 @@ Somut olayda olduğu gibi Hazine seçimlik hakkını dava yolu ile kullanmış i
 Hazinenin ecrimisil alacağı bir kamu alacağı ise de, bu alacak kamu ilişkisinden (hukukundan) değil haksız eylemden kaynaklanan haksız işgal tazminatıdır. …
 
 ## Yargıtay HGK 2001/371 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16638300)
 
 Hemen belirtmek gerekir ki, Medeni Yasanın 641. maddesi kapsamına giren yerlerin haksız işgaline ve ona bağlı olarak istenen tazminata ilişkin davalara adli yargıda bakılacağı kuşkusuzdur. Öte yandan bir örneği dosyada mevcut ve Ankara Valiliğinden verilmiş; kum ocağının küşadına mahsus ruhsatnameden, davalı şirketin 27.11.1987 tarihinde burası için kum ocağı ruhsatı aldığı ve bu yerin 13.1.1993 tarihinden itibaren beş yıl süre ile davalı şirketçe kiralandığı tartışmasızdır. Ayrıca şirket ortaklarından olan davalı kişinin T.C.Enerji ve Tabi Kaynaklar Bakanlığından çekişmeli yer için 17.1.1997 tarihinde "maden arama ruhsatnamesi " aldığı ve bu yeri 27.7.1998 tarihinde, 17.7.1999 tarihine kadar Ankara Defterdarlığından kiraladığı da yanların kabülündedir. Uyuşmazlık, ilk sözleşmenin sona erdiği 13.1.1998 tarihinden sonra davalıların tasarruflarının haksız sayılıp sayılmayacağı, daha açık anlatımla çekişme 17.1.1997 tarihinde alınan maden arama ruhsatına ve maden arama ruhsatı alınan yer için 27.7.1998 tarihli kira sözleşmesine göre davalıların eylemlerinin haklı olup olmadığı noktasında toplanmaktadır.
 
@@ -134,21 +138,29 @@ Asliye Hukuk Mahkemesince açılan dava tarihi olan 16.03.2010 tarihinden ecrimi
 
 ## Yargıtay 5. HD 2025/18015 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1206182000)
+
 … D. Mahkemece Bozmaya Uyularak Verilen Son Karar
 
 Mahkemenin yukarıda tarih ve sayısı belirtilen kararı ile davanın kısmen kabulüne karar verilmiştir. …
 
 ## Yargıtay 5. HD 2025/10192 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1167039500)
+
 Dairemizce yapılan inceleme sonucunda; dava konusu taşınmaz arsa olup, ecrimisil bedeli de bu niteliğine göre belirlenmelidir. Bu itibarla taşınmazın ne şekilde kullanıldığı ve kiraya verilip verilmeyeceği kiraya verilecekse ne olarak kiralanacağı ve kira gelirine ilişkin var ise çevresindeki taşınmazlara ait emsal kira sözleşmeleri de getirtilerek elde edilecek kiranın somut bulgularla tespit edilmesi gerektiğinden, davacı tarafa, var ise çevredeki boş arsalara ilişkin emsal kira sözleşmelerini ibraz etmesi için süre verilerek, sonucuna göre karar verilmesi gerekirken gerekli inceleme ve araştırmalar yapılıp deliller toplanmadan denetime elverişli olmayan ve soyut şekilde düzenlenen bilirkişi kurulu raporu esas alınarak hüküm kurulması hatalı olduğundan kararın bozulmasına karar verilmiştir.
 
 ## Yargıtay 5. HD 2025/7175 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1181259200)
 
 Dairemizce yapılan temyiz incelemesi sonucunda; arsa niteliğindeki dava konusu taşınmazlara emsal karşılaştırması yapılarak değer biçilmesinde bir isabetsizlik görülmediği, ancak arsalarda ecrimisile hükmedilmesi için taşınmazın bulunduğu mevkide diğer arsaların ne şekilde kiraya verildiklerinin taraflardan sorulmak suretiyle tespit edilmesi, örnek kira sözleşmesinin ibraz ettirilerek yapılacak inceleme sonucunda ecrimisil miktarının belirlenmesi gerekirken, yazılı şekilde usulüne uygun olmayan bilirkişi raporuna göre karar verilmesinin doğru görülmediği gerekçesiyle kararın bozulmasına karar verilmiştir.
 
 … Mahkemenin yukarıda tarih ve sayısı belirtilen kararı ile davanın kabulüne ve el atma tazminatı ile ecrimisilin davalı idareden tahsil edilerek davacılara ödenmesine karar verilmiştir. …
 
 ## Yargıtay 2. HD 2025/5992 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1156344100)
 
 … Bilindiği üzere, gerek öğretide ve gerekse yargısal uygulamalarda ifade edildiği üzere ecrimisil, diğer bir deyişle haksız işgal tazminatı, zilyet olmayan malikin, malik olmayan kötüniyetli zilyetten isteyebileceği bir tazminat olup 08.03.1950 tarih 22/4 sayılı İçtihadı Birleştirme Kararında; fuzuli işgalin tarafların karşılıklı birbirine uygun iradeleri ile kurduğu kira sözleşmesine benzetilemeyeceği, niteliği itibarı ile haksız bir eylem sayılması gerektiği, haksız işgal nedeniyle oluşan zararın tazmin edilmesi gerekeceği vurgulanmıştır. Ecrimisil, haksız işgal nedeniyle tazminat olarak nitelendirilen özel bir zarar giderim biçimi olması nedeniyle, en azı kira geliri karşılığı zarardır. Bu nedenle, haksız işgalden doğan normal kullanma sonucu eskime şeklinde oluşan ve kullanmadan kaynaklanan olumlu zarar ile malik ya da zilyedin yoksun kaldığı fayda (olumsuz zarar) ecrimisilin kapsamını belirler. Haksız işgal, haksız eylem niteliğindedir (YHGK'nın 25.02.2004 gün ve 2004/1-120-96 sayılı Kararı).
 
@@ -158,13 +170,19 @@ Her dava açıldığı tarihteki koşullara göre değerlendirilir. Toplanan del
 
 ## Yargıtay 3. HD 2025/1575 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1163502000)
+
 Bu itibarla İlk derece Mahkemesince; davacı kiracının işleyen kira bedellerini ödemekle yükümlü olduğu gözetilerek, kira sözleşmesi ile aynı döneme rastlayan ecrimisil ödemelerinin belirlenmesi ve ödenen ecrimisil bedeli, ödenen kiradan düşükse ödenen ecrimisil tutarında, yüksekse ödenen kira bedeli tutarında tahsiline karar verilmesi gerekirken yanılgılı değerlendirme ve hatalı gerekçe ile yazılı şekilde karar verilmiş olması usul ve kanuna aykırı olup bozmayı gerektirmiştir.
 
 ## Yargıtay 5. HD 2025/383 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1132616400)
+
 Dairemizce yapılan inceleme sonucunda; hükme esas alınan raporla dava konusu taşınmaza değer biçilirken, emsal olarak alınan birden fazla taşınmazın değerlerinin ortalamasına göre değer biçilmesi doğru olmadığı gibi, emsal alınan taşınmazlar ticari vasıflı olup aynı nitelikte olmayan dava konusu taşınmaza uygun emsal olmadığı ve arsa niteliğindeki taşınmazın ne şekilde kullanılacağı davacı tarafa açıklattırılıp, civar parsellerin kullanım durumları, kiraya veriliyorsa buna ilişkin emsal kira sözleşmeleri de ibraz ettirildikten sonra, taşınmaz başında keşif yapılıp, alınacak rapor sonucuna göre karar verilmesi gerekirken taşınmazın konumuna göre soyut ifadelerle ecrimisil bedeli belirleyen rapor esas alınmak suretiyle yazılı şekilde hüküm kurulması doğru olmadığı, ayrıca davacı tarafça ecrimisile ilişkin bir ıslah yapılmadığı gözetilerek taleple bağlı karar verilmesi gerektiğinden hükmün bozulmasına karar verilmiştir.
 
 ## Yargıtay 5. HD 2024/10514 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1122053100)
 
 Yargıtay (Kapatılan) 18. Hukuk Dairesince yapılan inceleme sonucunda; kamulaştırmasız el atmadan kaynaklanan tazminat davası yönünden konusuz kalan dava hakkında karar verilmesine yer olmadığına karar verilmesinde bir isabetsizlik görülmemiştir; ancak ecrimisil yönünden;
 Mahkemece, mahallinde tanık da dinlenmek suretiyle yeniden keşif yapılıp, dava konusu taşınmazın ve taşınmazda bulunan yapının, davalı idare tarafından kullanımının engellenip engellenmediği, engellenmişse ne şekilde engellendiği, kullanımının veya kısıtlamanın hangi tarihler arasında gerçekleştiği, ne zaman sona erdiği hiç bir şüpheye yer vermeyecek şekilde net olarak tespit edildikten sonra; dava konusu taşınmazın ve taşınmazda bulunan yapının kullanımının davalı idare tarafından engellendiği anlaşıldığı takdirde ise yalnızca kullanımının engellendiği tarihler arasında ecrimisil bedeline hükmedilebileceği gözetilmeden eksik inceleme ile yazılı şekilde karar verilmesi, hatalı olduğu gibi, arsa niteliğindeki taşınmazın bulunduğu mevkideki diğer arsaların dava tarihinden geriye doğru ecrimisil istenen süre içinde kiraya verilip verilmedikleri, veriliyor ise nasıl ve ne şekilde kiralandıklarının, emsal kira sözleşmeleri de ibraz edildikten sonra, davalı tarafından işgal edilen yıllar için ecrimisil hesabı yapılması gerekirken, sonuçta taşınmazın konumuna göre soyut ifadelerle hesaplama yapan rapora göre eksik incelemeye dayalı olarak ecrimisile hükmedilmesi doğru olmadığından kararın
@@ -172,10 +190,14 @@ bozulmasına karar verilmiştir.
 
 ## Yargıtay 5. HD 2024/9668 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1121632700)
+
 Dairemizce yapılan inceleme sonucunda; dava konusu taşınmazın değerlendirme tarihi olan 2011 yılında, Arsa Metrekare Rayiç Bedeli Takdir Komisyonu tarafından resen belirlenen emlak vergisine esas olan m² değeri ilgili Belediye Başkanlığı Emlak Müdürlüğünden getirtilerek değerlendirilmediği gibi; dava konusu taşınmazın değerinin tespitinde emsal olarak incelenen taşınmaz, tamamı Belediye lehine kamulaştırma yoluyla satılan özel amaçlı satış olduğundan bu rapora göre hüküm kurulması mümkün değildir, arsa niteliğindeki taşınmazın ne şekilde kullanılacağı davacı tarafa açıklattırılıp, civar parsellerin kullanım durumları, kiraya veriliyorsa buna ilişkin emsal kira sözleşmeleri de ibraz ettirildikten sonra, taşınmaz başında keşif yapılıp, alınacak rapor sonucuna göre karar verilmesi gerekirken;
 Devlete Ait Mal Satış, Trampa, Kiraya verme, Mülkiyetin Gayri Ayni Hak Tesis, Ecrimisil ve Tahliye Yönetmeliği uyarınca yıllık ecrimisil bedelini satış bedelinin %5’i olarak belirleyen rapor esas alınmak suretiyle yazılı şekilde hüküm kurulması ve dava konusu taşınmaza fiilen hangi tarihte (ay, gün ve yıl olarak) el atıldığı davalı idareden sorularak, el atma tarihine ilişkin tüm belgelerin getirtilmesi gerektiği düşünülmeden eksik inceleme ile karar verilmesi doğru görülmeyerek mahkeme kararının bozulmasına karar verilmiştir.
 
 ## Yargıtay 5. HD 2024/5484 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1058417100)
 
 … 2. Dairemizce yapılan inceleme sonucu;
 Mahkemece bozma ilamına uyulmuşsa da, bozma gereklerinin tam olarak yerine getirilmediği, şöyle ki, dava konusu taşınmazın kadastro parseli, emsal taşınmazın imar parseli olduğu anlaşıldığından, dava konusu taşınmazın tespit edilen metrekare birim fiyatından düzenleme ortaklık payı kesintisi yapılması gerekirken; bu yönteme uyulmaksızın değer tespit edildiği gibi, tek bilirkişi tarafından hazırlanan raporun da inandırıcı bulunmadığı, bu durumda yeni bilirkişi kurulu ile mahallinde keşif yapılarak alınacak rapor sonucuna göre hüküm kurulması gerektiğinin düşünülmemesi, ecrimisile hükmedilmesi için taşınmazın bulunduğu mevkideki diğer arsaların dava tarihinden geriye doğru ecrimisil istenen süre içinde kiraya verilip verilmedikleri, veriliyor ise nasıl ve ne şekilde kiraladıklarının taraflardan delilleri sorulmak suretiyle tespit edilmesi, varsa emsal kira sözleşmesi temin ettirilerek mahallinde keşif yapılıp alınacak rapor doğrultusunda hüküm kurulması gerektiği düşünülmeden soyut bir şekilde ecrimisil hesabı yapan rapor esas alınarak eksik inceleme ile hüküm kurulması, dava konusu taşınmaza fiilen hangi tarihte el atıldığı taraflardan sorularak, el atma tarihine ilişkin tüm
@@ -186,6 +208,8 @@ D. Mahkemece Bozmaya Uyularak Verilen Üçüncü Karar
 Mahkemenin yukarıda tarih ve sayısı belirtilen kararı ile davanın kısmen kabulüne karar verilmiştir. …
 
 ## Yargıtay 1. HD 2024/4778 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1108867700)
 
 … 29.08.2007 tarih ve 26628 sayılı Resmi Gazetede yayımlanan 313 sayılı Milli Emlak Genel Tebliği ile yürürlükten kaldırılan 268 sayılı Milli Emlak Genel Tebliği'nin 4.2/c bendi; “Tarımsal amaçla kullananlara satış: Hazineye ait tarım arazilerinin kullanıcılarına doğrudan satılabilmesi için bu taşınmazların 31.12.2002 tarihinden önce beş yıl süre ile fiilen tarımsal amaçla kullanıldığının Hazinece belirlenmiş olması gerekmektedir.
 
@@ -199,14 +223,20 @@ Hazineye ait bir parselin tamamının birden fazla şahıs tarafından kullanıl
 
 ## Yargıtay 3. HD 2024/3371 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1102940900)
+
 Taraflar arasında düzenlenen 01.10.2002 başlangıç tarihli ve 1 yıl süreli kira sözleşmesinin eki şartnamenin (12) maddesinde; kira süresi sona erdiği halde kiralanan kiracı tarafından tahliye edilmediği takdirde her geçen gün için, o yıl kira bedelinin %50 fazlasının ceza olarak ödeneceği düzenlemesi yer almaktadır. 2886 sayılı Kanun’un 75 inci maddesi uyarınca, kira süresinin sona ermesiyle taraflar arasındaki kira sözleşmesi sona ermiş olup, davalı süre sonundan itibaren fuzuli şagil konumundadır. Davalı hakkında tahakkuk ettirilen ecrimisil bedelleri ise haksız işgal karşılığıdır. Buna bağlı olarak haksız işgal karşılığı davalıdan tahsil edilen ecrimisil bedelinin, sözleşmeden kaynaklanan cezai şart bedelinden mahsup edilmesi doğru değildir.
 
 ## Yargıtay 5. HD 2024/2020 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1024774600)
 
 Dairemizce yapılan inceleme sonucunda; ecrimisil belirlenirken taşınmazın bulunduğu bölgedeki diğer arsaların dava tarihinden geriye doğru ecrimisil istenen süre içinde kiraya verilip verilmedikleri, veriliyorsa nasıl ve ne şekilde kiralandıklarının taraflardan delilleri sorulmak suretiyle tespit edilmesi, değerlendirme gününden önceki kira sözleşmesi emsal alınıp ilk dönem ecrimisil bedeli belirlenip sonraki dönemler için ÜFE artış oranının yansıtılması gerekirken, değerlendirme gününden çok sonraki tarihli bir kira sözleşmesi esas alınıp geriye doğru endeks uygulamak suretiyle ecrimisil bedeli belirlenmesi, bir kısım davacı tarafından 20.04.2005, 20.10.2006 ve 20.07.2007 tarihlerinde davalı idareye kamulaştırmasız el atılan taşınmaz bedelinin tahsili davası açıldığı, davaların bozma üzerine yargılamasının devam ettiği anlaşılmakla, kamulaştırmasız el atma nedeniyle açılan tazminat davasının dava tarihinden itibaren davalı idare bakımından taşınmazı kullanma hakkı doğduğu gözetilerek daha sonraki dönem için ecrimisil isteminde bulunamayacağının düşünülmemesi ve bozmadan önceki hükmün ortadan kalktığı düşünülmeden dava konusu taşınmazın kamulaştırmasız el atılan kısmının tazminat
 bedeli ile ilgili yeniden hüküm kurulmaması gerekçeleri ile kararın bozulmasına karar verilmiştir.
 
 ## Yargıtay 6. HD 2024/1195 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1083182200)
 
 … 2.Davalı vekili temyiz dilekçesinde özetle; 32 numaralı bağımsız bölümü kendilerinin kiraya vermediğinin dosya kapsamından sabit olduğunu, bu talebin reddine karar verilmesi gerektiğini, yargılama giderleri ve vekalet ücretinin yanlış hesaplanmış olduğunu belirterek, kararın bozulmasını talep etmiştir.
 

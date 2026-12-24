@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2023/4366 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/956334700)
+
 Davacılar vekili dava dilekçesinde; müvekkili CRN-Argo...Ltd. Şti. ile davalı arasında 01.02.2016 tarihinde tek satıcılık sözleşmesi akdedildiğini, akabinde taraflar arasında akdedilen 01.02.2017 tarihli protokol ile ise müvekkili Kuzey Tohumculuk...Ltd.
 Şti.'nin 01.02.2016 tarihli sözleşmeye aynı koşullarla ve tek satıcı sıfatıyla taraf olduğunu, taraflar arasındaki sözleşmenin davalı tarafından 26.03.2019 tarihinde haksız bir şekilde tek taraflı olarak feshedilmesi üzerine müvekkillerinin 01.02.2016 tarihli sözleşmenin 27 nci maddesindeki tahkim şartına dayalı olarak davalı aleyhine tahkim davası açtıklarını, davalının ise müvekkilleri aleyhine sözleşmedeki alım taahhütlerini yerine getirmediklerinden bahisle karşı dava açtığını, tek hakem tarafından yapılan yargılama sonucunda, asıl davanın reddine, karşı davanın ise kabulüne karar verildiğini, 01.02.2016 tarihli sözleşmenin 26 ncı maddesine göre, sözleşmeye Türk Hukukunun uygulanacağının, 27 nci maddesiyle ise sözleşmeyle ilgili tüm uyuşmazlıkların Milletler arası Ticaret Odası Tahkim Kuralları uyarınca ve aynı kurallara göre seçilecek tek hakem tarafından tahkim yoluyla çözüleceğinin, tahkim yerinin İstanbul olacağının kararlaştırıldığını, Milletlerarası Ticaret Odası Divanı'nın taraflar arasındaki uyuşmazlığın çözümü için atadığı Fransa'da mukim ve Azerbaycan vatandaşı olan hakemin ekte sunulan özgeçmişinden de anlaşılacağı üzere Türk Hukukunu bilmediğini, Türk Hukukuna göre
 çözüme kavuşturulacağı kararlaştırılan uyuşmazlığın bu hukuku bilmeyen bir hakem tarafından karara bağlanmasının doğru olmadığını, öte yandan taraflar arasında çerveve niteliğinde yapılan bir tek satıcılık sözleşmesi ve bu sözleşmeden bağımsız yapılan birel satım sözleşmeleri bulunduğunu, çerçeve niteliğindeki tek satıcılık sözleşmesinde tahkim şartı bulunmakta iken birel sözleşmelerde tahkim şartı bulunmadığını, başka bir deyişle taraflar arasında, birel satım sözleşmelerinden kaynaklı uyuşmazlıklar bakımından yapılmış bir tahkim sözleşmesi bulunmadığını, davalı yanca açılan karşı davanın birel satış sözleşmelerinden kaynaklanmakta olup, Hakem'in bu sözleşmeler hakkında yetkisi bulunmadığını, somut olayda, Hakem'in tahkim anlaşması dışında kalan bir hususta karar verdiğini, bu durumun 4686 sayılı Milletlerarası Tahkim Kanunu'nun (4686 sayılı Kanun) 15 inci maddesine göre bir iptal sebebi olduğunu ileri sürerek davaya konu hakem kararının iptaline karar verilmesini talep etmiştir.
@@ -40,6 +42,8 @@ dolayısıyla iptal davasında hakemle ilgili bir red sebebinin ileri sürüleme
 Davacılar vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 11. HD 2023/3532 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1111865100)
 
 Bölge Adliye Mahkemesince bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın reddine karar verilmiştir.
 
@@ -60,6 +64,8 @@ Dairemizin 21.09.2022 tarih, 2021/4695 E. ve 2022/6134 K. sayılı kararıyla ta
 Davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 11. HD 2022/6134 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/838267600)
 
 Davacı vekili; müvekkili ile davalılarla arasında görülen tahkim davasında verilen kararın 6100 sayılı HMK'nın 439. maddesi ve ilgili diğer maddeleri gereğince iptali gerektiğini ileri sürmüş, tahkim süresi sona erdikten sonra verildiğini, tahkim süresinin uzatılmasına ilişkin ...'in talebinin mahkeme tarafından reddedilmesinden ve dolayısıyla tahkim yargılamasının sona ererek hakem heyetinin yetkisinin ortadan kalkmasından sonra verilen çoğunluk kararının HMK 439/2-c maddesi gereğince iptali gerektiğini, ayrıca dava dilekçesinde yazılı diğer hususlar yönünden de kararın iptal edilmesi gerektiğini ileri sürmüştür.
 
@@ -87,6 +93,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davalılar vekilinin temyizi itirazın�
 
 ## Yargıtay 11. HD 2022/1005 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/740415200)
+
 Bölge Adliye Mahkemesi’nce, taraflar arasındaki 22.06.2017 tarihli tahkim sözleşmesinde, tarafların uyuşmazlığın nihai olarak İstanbul Tahkim Merkezi Tahkim Kuralları uyarınca Tahkim yoluyla çözümleneceğini kabul ettikleri, Hakem Kurulu’nun uyuşmazlığın yargılama usulüne ISTAC kurallarıyla birlikte Türk Hukuku’nu uygulayacağı, uyuşmazlığın esasına ilişkin olarak da Türk Kanunları’na göre karar verileceği, Tahkim yerinin İstanbul olarak belirlendiği, dosya içerisinde mevcut görev belgesi örneği incelendiğinde, tahkime uygulanacak usul kuralları başlıklı 41. maddesinin;
 "Tahkim Sözleşmesinde 2.5 maddesinde yer alan hüküm uyarınca tahkim davasının usulü 26 Ekim 2015 tarihinde yürürlüğe giren ISTAC Tahkim Kuralları, işbu görev belgesinde yer alan hükümlere ve buna ilaveten 4686 sayılı Milletlerarası Tahkim Kanununa tabidir" şeklinde düzenlendiği, hakem heyeti kararının davacı vekiline 16.01.2019 tarihinde tebliğ edildiği, davacı tarafça süresi içinde dava açıldığı, hakem heyeti kararlarının iptalini düzenleyen 6100 sayılı HMK'nın 439. maddesinde ve 4686 sayılı MTK'nun 15/A maddesinde hakem kararlarının hangi hallerde iptal edileceğinin sınırlı olarak sayıldığı, MTK'da iptal davasında re'sen dikkate alınacak sebeplerin iki başlıkta toplandığı, tahkim sözleşmesinin Giriş bölümünde B bendinde; "TFF, KREA'nın sözleşmeler uyarınca 2015-2016 ve 2016-2017 futbol sezonlarına ilişkin Paket B ve paket C yayın hakları bedelinden sorumlu olduğunu, söz konusu bedel nedeni ile Krea'yı temerrüde düşürdüğünü, bu bedel üzerinden faiz alacağı olduğunu, ayrıca cezai şart alacağı olduğunu iddia etmektedir.
 
@@ -95,6 +103,8 @@ Bölge Adliye Mahkemesi’nce, taraflar arasındaki 22.06.2017 tarihli tahkim s�
 SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 15. HD 2019/3640 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/564002500)
 
 Taraflar arasında bulunan eser sözleşmesinden kaynaklanan ihtilâf nedeniyle, yine sözleşmede kararlaştırılan tahkim şartına dayanarak, yüklenici ...Taah. Grubu İnş. San. ve Tur. Tic. A.Ş. tarafından hakeme başvurulmuş, iş sahibi ...San. ve Tic. A.Ş. tarafından açılan karşı dava üzerine yapılan tahkim yargılaması sonunda verilen karara karşı, yüklenici ...Taah. Grubu İnş. San. ve Tur. Tic. A.Ş. tarafından iptâl davası açılmıştır.
 
@@ -114,6 +124,8 @@ SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davacının tüm temyiz itira
 
 ## Yargıtay 13. HD 2014/409 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/102613700)
+
 Davacı Sosyal Güvenlik Kurumu tarafından açılan asıl davada davacı, Emekli Sandığına ait 6 otelin yenilenmesi ya da yıkılarak yeniden inşa ve dekore edilmesi işlerinin yapımında danışmanlık ve proje hizmetlerinin sağlanması için taraflar arasında 15.1.2002 tarihli bir sözleşmenin imzalandığını, sözleşme kapsamında olan stad otelinin yenileme ve onarım işleri ile ilgili olarak davalılar tarafından gerekli özenin gösterilmemesi nedeniyle 12.460.591,12 YTL tutarındaki standart üstü harcamanın faizi ile birlikte tahsili için Hakem Heyetine başvurduklarını, taleplerinin kısmen kabulüne karar verildiğini, Hakem Heyetince, stad oteline ilişkin maliyet hesabında 3 ve 4 yıldız üzerinden yapılan yatak başı ortalama maliyet 2013/19689 2014/409 hesabının esas alındığını, oysa ki maliyet hesabının 3 yıldızlı otel verilerine göre yapılması gerektiğini ileri sürerek, 29.5.2010 tarihli Hakeme Heyeti Kararının bu yönden kısmen iptaline karar verilmesini istemiştir.
 
 Davalılar, davanın reddini dilemişler, açmış oldukları ve iş bu dava ile birleşen Ankara 22. Asliye Hukuk Mahkemesine ait 2011/261 esas sayılı ve Ankara 24. Asliye Hukuk Mahkemesine ait 2011/238 esas sayılı dava dosyalarında ise; Hakem Heyetince tarafların eşitliği ilkesinin gözetilmediğini, Hakem Heyeti Başkanının yetkilerini aştığını, aynı taraflar arasında daha önce görülen ayrı bir tahkim davasında, …
@@ -129,6 +141,8 @@ Asıl dava, 29.5.2010 tarihli Hakem Kararının kısmen iptaline, birleşen dava
 SONUÇ : 1. Bentte açıklanan nedenlerle temyiz edilen hükmün BOZULMASINA …
 
 ## Yargıtay 11. HD 2013/15531 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1029709400)
 
 Davacılar vekili, müvekkillerinin tahkim şartı içeren 17/03/2007 tarihli sözleşme ile davalıların hissedarı olduğu ...Aktifleştirilmiş Betonit A.Ş. işletmesini ve ...A.Ş. hissedarlarının kontrolündeki maden haklarını satın aldıklarını, sonrasında meydana gelen uyuşmazlıkların çözümü için davalılar aleyhine tahkim yoluna başvurulduğunu, hakem heyeti önünde davalıların da karşı dava açtıklarını, hakem heyetinin kararını verirken 4686 sayılı Milletlerarası Tahkim Kanunu'na aykırı olarak tarafların talepleri ile ilgili hiçbir müzakere yapmadıklarını, davacıların taleplerinden sadece ilki ile ilgili sonuç oylamasına gittiklerini, çoğunluk tarafından verilen hakem kararının yer ve tarih içermediği gibi karara karşı iptal davası açılabileceğinin de belirtilmediğini, hakem heyetinin 4686 sayılı Yasa'nın 10/E maddesinde emredici olarak düzenlenen görev belgesini hazırlamadığını, dava konusu tesisin hali hazır durumunun tespiti görevinin kanuna aykırı olarak genel mahkemelere devredildiğini, 21/08/2008 tarihli ara kararı ile karşılıklı anlaşma olmaksızın kendi ücretleri hakkında karar verildiğini, bazı ara kararlarını taraf avukatlarının iştiraki ile aldığını, böyle bir usulünün Türk tahkim
 hukukunda yer almadığını ileri sürerek, hakem kararının iptalini talep ve dava etmiştir.
@@ -152,9 +166,13 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davacılar vekilin
 
 ## Yargıtay 15. HD 2010/7267 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/778267400)
+
 Taraflar arasında imzalanan 21.08.2003 tarihli sözleşmenin tam metninin, 2-Hakemlerce düzenlenen Görev Belgesi'nin, 3-Milletlerarası Tahkim Divanı'nca yagılama süresinin uzatılmasına ilişkin ve benzeri belgelerin taraflarca veya noterce onaylı Türkçe örneklerinin birlikte gönderilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 28.12.2010 gününde oybirliğiyle karar verildi.
 
 ## Yargıtay 15. HD 2008/1522 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/856694600)
 
 Yargıtay İçtihadı Birleştirme Hukuk Genel Kurulu’nun 28.1.1994 günlü ve Esas: 1993/4, Karar:1994/1 Sayılı İçtihadı Birleştirme Kararında taraflar tahkim sözleşmesi veya şartında hakemlerin, uyuşmazlığı maddi hukuk kurallarına göre çözümlenmelerini öngördükleri takdirde, buna aykırı karar verilmesinin temyiz nedeni oluşturacağı kabul edilmiştir. Taraflar arasındaki hakem şartında, (sözleşmede) uyuşmazlığın Türk Maddi Hukuk kurallarına, kanunlara ve sözleşmelerine göre çözümlenmesi kabul edilmiştir. Bu nedenle temyiz konusu karar HUMK’nın 533. maddesinde sayılan nedenlerle ve yasa ve sözleşme hükümlerine aykırılıklar halinde de bozulabileceğinden dosya ve temyiz nedenlerinin bu doğrultuda incelenmesi gerekli görülmüştür.
 

@@ -49,6 +49,8 @@ Davalıların gerekçeli karara, davalı ...'nun tashih kararına karşı istina
 
 ## İstanbul BAM 12. HD 2026/472 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204453300)
+
 Davacı tarafça; taraflarca akdedilen protokol kapsamında davacının işletmekte olduğu eczanenin ve içerisindeki kozmetik ürünlerinin davalıya devredildiği, 2.500.000-TL olan devir bedelinden bakiye 1.875.000-TL'nin ve ayrıca kozmetik ürünlerinin bedelinin ödenmediği, davacının ağabeyi tarafından imzalanan ibranamenin geçersiz olduğu ileri sürülmüş olup, protokol örneğine delil olarak dayanılmıştır. İstinaf aşamasında ise davacı vekilince, protokol aslının müvekkilince elde edildiği bildirilmiştir.
 
 Davalı tarafça ise; davacı ile aralarında herhangi bir protokol akdedilmediği belirtilerek protokol inkar edilmekle birlikte, eczanenin devrine ilişkin hukuki prosedürün uygulanmadığı, imzasını inkar etmediği ibranamede imzası bulunan davacının ağabeyi ...'nın vekaletnamesinde ibra yetkisinin bulunduğu savunulmuştur.
@@ -64,6 +66,8 @@ Bu nedenle mahkemece davacının devir bedeli alacağı talebinin reddi yerinded
 Davacı vekilinin istinaf başvurusunun kabulüne; İstanbul Anadolu 6. Asliye Ticaret Mahkemesi'nin 03/11/2022 Tarih 2018/1143 Esas 2022/782 Karar sayılı kararın HMK'nun 353(1)b-2 gereği KALDIRILMASINA;
 
 ## İstanbul BAM 53. HD 2026/391 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204143400)
 
 Davacı vekili dava dilekçesinde; müvekkil ile davalı şirket arasında düzenlenen 20.01.2021 tarihli sözleşme ile Millet Bahçesi yapım işi kapsamında Sert Zemin Doğal Taş İşlerinin ve 01.10.2021 tarihli sözleşme ile ... Meydanı Çevre Düzenleme ve Yeraltı Şadırvanı Yapım işi kapsamında Sert Zemin İmalatları yapımlarını alt yüklenici olarak üstlendiğini, iş sahasının sert zemin doğal taş döşeme işlerine uygun hale getirilmemiş olması nedeniyle sahanın durum ve koşulları müvekkilin sözleşme ile üstlendiği Sert Zemin Doğal Taş Döşemesinin yapılmasına uygun koşulları taşımadığını, sözleşmenin imzalanmasının ardından uzun bir süre müvekkiline yer teslimi yapılmadığını, müvekkilin özverili bir şekilde çalışarak tüm olumsuz koşullar neticesinde işi sözleşmede tarif edilen şekilde teslim ettiğini, davalı taraf işin düzgün yapılmadığını iddia ederek tutanak tuttuğunu, müvekkilinin işi eksiksiz yerine getirdiğini ileri sürerek; sözleşmeden kaynaklı şimdilik 10.000,00-TL bedelin davalıdan alınarak müvekkiline verilmesini talep ve dava etmiştir.
 
@@ -87,6 +91,8 @@ BAKIRKÖY 5. ASLİYE TİCARET MAHKEMESİ'nin 27/11/2023 tarih, 2023/624 Esas, 20
 
 ## İzmir BAM 17. HD 2025/845 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1151298100)
+
 İLK DERECE MAHKEMESİ KARARI: Mahkemece "...Talebe ekli İzmir Ticaret Borsası'nın 24/12/2024 tarihli 52482322 ÜYİK.2024/747-2708 sayılı kararının tetkikinde; karşı taraf ... Limited Şirketi vekilinin, müvekkili şirketin ... ile aralarındaki kuru üzüm alım satımından kaynaklı uyuşmazlığın tahkim yolu ile çözümü hususunda talepte bulunduğu, talebin itiraz yolu açık olmak üzere kabulüne karar verildiği görülmüştür.
 
 …
@@ -98,6 +104,8 @@ Talep dilekçesi ekinde bir sureti sunulan, İzmir Ticaret Borsası'nın 24/12/2
 İzmir 2. Asliye Ticaret Mahkemesi'nin 10/01/2025 tarih, 2025/3 D.İş sayılı kararına karşı talep edenin istinaf başvuru sebeplerinin HMK'nın 353/1-b-1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## Sakarya BAM 7. HD 2025/450 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1129275300)
 
 Davacı vekili dava dilekçesinde özetle;Müvekkili sigorta şirketi'nin sigortalısı Kastamonu Entegre Ağaç Sanayi ve Tic.
 A.Ş'nin AMERODA AG ünvanlı firmadan CFR bazda satın alıp ithal ettiği gübre cinsi eşyanın Abugır (Mısır) Limanından İzmit Bay Limanına, 19 Ağustos 2018 tarihli konşimentoya 5.500,00 mton hasarsız, eksiksiz ve temiz (clean on board) olduğu kayıtlanarak RİMONA isimli gemi ile taşındığını, taşıma konusu eşyanın 28/08/2018 - 30/08/2018 tarihleri arasında gemiden tahliye edildiğini, 28/08/2018 günü tahliye esnasında geminin ambar duvarlarından dökülen metal parçacıklarından dolayı eşyanın kirlendiğini ve neticeten 125 mt kirli üre tahliye ile ayrı bir yerde toplandığını, tahliye başladığında ambar duvarlarından metal parçacıklarının döküldüğünün görülmesi üzerine sigortalı tarafından yapılan ihbar üzerine görevlendirilen bağımsız sigortalı ekspertiz kuruluşu sörveyörü tahliye devam ederken 29/08/2018 günü gemiye intikal ettiğini ve raporun tanzim edildiğini, 29/08/2018 günü 100 mton ürenin hasarlı olarak tahliye edildiğini, ayrıca gemide gözetim hizmeti veren uluslararası bağımsız gözetim şirketi ARTIMET İnternational Commodity Inspectors firması da eşyanın kirli/hasarlı olarak tahliye edildiğini tespit ederek tutanağa geçirildiğini, hasarlı/kirli olarak tahliye edilen eşya sigortalı
@@ -147,6 +155,8 @@ Davalının istinaf başvuru talebinin ESASTAN REDDİNE …
 
 ## Ankara BAM 23. HD 2024/1038 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1050638700)
+
 Davalı vekili, davaya konu sözleşmenin tipik bir avukatlık sözleşmesi olduğunu, davalı adına dava dışı Ankara Barosu Avukatı ... aracılığıyla vergi davaları açılması, bunun karşılığında ücret alınması, davalar kazanılarak tahsilat yapılması halinde ise başarı primi alınmasına yönelik düzenleme yapıldığını, sözleşmenin fotokopi olduğunu, davalı tarafından kabul edilmediğini, sözleşme imzalayan şirketin ticaret sicilden terkin edildiğini, iddiaya konu sözleşmenin avukat açısından ceza yaptırımını gerektirdiğini ve geçersiz olduğunu, uyuşmazlığın Avukatlık Kanunu çerçevesinde çözümlenmesinin gerekeceğini, ayrıca bir bedele hükmedilecekse dahi ilgili avukatın kur farkına neden olması sonucu uğranılan zararın bedelden mahsubu gerektiğini, vekalet ücreli alacaklarında zamanaşımının 5 yıl olduğunu, zamanaşımı süresinin dolduğunu, sözleşmeyi kabul anlamına gelmemek üzere sözleşmede TAHKİM şartı bulunduğunu savunarak, davanın reddini istemiştir.
 
 …
@@ -159,5 +169,7 @@ başlangıç tarihi olarak ıslah veya dava tarihini belirlemesinin hatalı oldu
 “Avukatlığın amacı” başlıklı, 1136 sayılı Avukatlık Kanunu'nun 2. maddesinde “Avukatlığın amacı; hukuki münasabetlerin düzenlenmesini, her türlü hukuki mesele ve anlaşmazlıkların adalet ve hakkaniyete uygun olarak çözümlenmesini ve hukuk kurallarının tam olarak uygulanmasını her derecede yargı organları, hakemler, resmi ve özel kişi, kurul ve kurumlar nezdinde sağlamaktır. Avukat bu amaçla hukuki bilgi ve tecrübelerini adalet hizmetine ve kişilerin yararlanmasına tahsis eder. Yargı organları, emniyet makamları, diğer kamu kurum ve kuruluşları ile kamu iktisadi teşebbüsleri, özel ve kamuya ait bankalar, noterler, sigorta şirketleri ve vakıflar avukatlara görevlerinin yerine getirilmesinde yardımcı olmak zorundadır. Kanunlarındaki özel hükümler saklı kalmak kaydıyla, bu kurumlar avukatın gerek duyduğu bilgi ve belgeleri incelemesine sunmakla yükümlüdür. Bu belgelerden örnek alınması vekaletname ibrazına bağlıdır. Derdest davalarda müzekkereler duruşma günü beklenmeksizin mahkemeden alınabilir.” şeklinde düzenlenme bulunmaktadır.
 
 ## İstanbul BAM 53. HD 2024/782 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1051088900)
 
 GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ: Dava, dava eser sözleşmesi kapsamında bakiye iş bedeli tahsili istemine ilişkindir. Davacı yüklenici, davalı iş sahibidir, Mahkemece taraflar arasında imzalanan sözleşmede tahkim şartı bulunduğu, davalının süresinde tahkim ilk itirazında bulunduğu gerekçesi ile davanın dava şartı yokluğu nedeniyle usulden reddine karar verilmiştir.Taraflar arasında mevcut 2 adet sözleşmeyi davalı şirket adına vekaleten ...'ın imzaladığı anlaşılmıştır. Heyetçe incelenmesine gerek görülen, ...'ın sözleşmeyi imzaladığı tarihlere ait vekaletnamesinin aslı ya da onaylı örneğinin dosya kapsamında bulunmadığı görülmekle, bu eksikliğin giderilerek dosyanın istinaf incelemesine gönderilmesi gerektiğinden dosyanın geri çevrilmesine karar verilmiştir.

@@ -36,6 +36,8 @@ A. Mahkemeye erişim hakkının ihlal edildiğine ilişkin iddianın açıkça d
 
 ## Danıştay 9. D. 2022/4362 E., 2023/171 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/889822000)
+
 İlk Derece Mahkemesi kararının özeti: ... Vergi Mahkemesi'nin … tarih ve E:…, K:… sayılı kararıyla; davacının, davalı taraflardan biri olduğu "tanıma ve tenfiz" davasında ... Asliye Ticaret Mahkemesi'nin E:…, K:… sayılı kararı ile davalılar aleyhine karar ilam harcına hükmedildiği, kararın 25/02/2020 tarihinde tebliğ edildiği, karara karşı istinaf yoluna başvurulduğu, 26/06/2020 tarihinde mahkeme tarafından düzenlenip vergi dairesine gönderilen harç tahsil müzekkeresine dayanılarak dava konusu ödeme emrinin düzenlenerek davacıya tebliğ edildiği, …
 
 …
@@ -48,6 +50,8 @@ Dava konusu ödeme emri içeriği karar ilam harcının dayanağı olan ... Asli
 
 ## Yargıtay HGK 2023/567 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/919425200)
+
 Davacı vekili asıl dava dilekçesinde; müvekkilinin arsa paylı bağımsız bölüm maliki olduğu ... ili, Konak ilçesi, Göztepe Mahallesinde bulunan 703 ada 17 parselde kayıtlı kat mülkiyetine tâbi apartman vasfındaki taşınmaza davalı ... belediyesi tarafından yol yapılmak suretiyle el atıldığını ileri sürerek fazlaya ilişkin hakları saklı kalmak koşuluyla 10.000,00 TL tazminatın dava tarihinden itibaren yasal faiziyle birlikte davalıdan tahsiline karar verilmesini talep etmiş, 04.03.2014 tarihli ıslah dilekçesi ile talebini 34.597,28 TL olarak ıslah etmiştir.
 
 …
@@ -59,6 +63,8 @@ Davacı vekili asıl dava dilekçesinde; müvekkilinin arsa paylı bağımsız b
 Asıl ve birleşen dosyada davalı idare vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında gösterilen nedenlerle 6100 sayılı Hukuk Muhakemeleri Kanunu'nun Geçici 3 üncü maddesine göre uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 429 uncu maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2019/812 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/520338900)
 
 Mahkemece, toplanan delillere göre; tenfizi talep olunan yabancı ülke tahkim kararının apostille şerhli kesinleşmiş aslı ve noter tercümesinin dosyaya sunulduğu, tenfizi talep olunan yabancı tahkim ilamının ülkemiz kamu düzenine aykırı bir yönünün bulunmadığı, münhasıran Türk Mahkemelerinin yetkisine giren bir konuya ilişkin olmadığı, yargılama sırasında tenfizi talep olunan ülkenin usul hükümlerinin uygulanmasının doğal olup, yargılama sırasında adil yargılama hakkının ihlal edilmediği, usulüne uygun kesinleştiği, davalının, tenfizi talep edilen ilamın Türk kamu düzenini ilgilendiren vergi ve gümrük mevzuatına aykırı olduğuna ilişkin savunmasının tenfizi talep edilen ilamın temyiz safhası ve temyizden önceki safhada ileri sürüldüğü ve bu savunmanın yargılamada tartışılıp değerlendirildiği, Türk kamu düzenine aykırılık bulunmadığı gibi, İngiltere Devleti ile ülkemiz arasında aynı konuda çifte vergilendirmenin önlenmesine ilişkin uluslararası sözleşmenin varlığı karşısında davalının bunu ülkemizde dile getirip varsa mağduriyetini önleyebileceği, tenfiz davasında yerindelik denetimi yapılamayacağı, İngiltere Devleti ile ülkemiz arasında bu tür davalarla ilgili olarak gerek
 uluslararası sözleşme gerekse fiili uygulama bulunduğundan mütekabiliyet koşulunun gerçekleştiği gerekçeleriyle davanın kabulüne karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
@@ -129,6 +135,8 @@ Davalı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usu
 
 ## Yargıtay 11. HD 2025/5964 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1177154600)
+
 Davacı vekili dava dilekçesinde; müvekkili tarafından, davalı şirket ile aralarındaki tedarik sözleşmesinden kaynaklanan uyuşmazlığın çözümü amacıyla Romanya Ticaret ve Sanayi Oda Başkanlığı Uluslararası Ticari Tahkim Mahkemesi'ne başvurulduğunu, davalı şirketin, söz konusu uyuşmazlığın çözümü ve kendisini savunması için usulüne uygun şekilde dört kez tahkim yerine çağrıldığını, hakem kararına göre müvekkili lehine, ürün tutarı için 18.000,00 euro, uygun olmayan kalitedeki ürünlerin teslimatı için 18.000,00 euro, tahkim masrafları için ise 6.294,58 euro ve 15.665,00 Ley'e hükmedildiğini, müvekkili nezdinde bulunan hamur bölme makinesinin de davalı şirket tarafından geri alınmasına karar verildiğini, hakem kararının 27.01.2021 tarihi itibariyle kesinleştiğini ve taraflara usulüne uygun tebliğ edildiğini, 5718 sayılı Milletlerarası Özel Hukuk ve Usul Hukuku Hakkında Kanun’un (5718 sayılı Kanun) 54. maddesi şartları sağlandığını ileri sürerek Romanya Ticaret ve Sanayi Oda Başkanlığı Uluslararası Ticari Tahkim Mahkemesinin 18.01.2021 tarihli ve 2020/42 dosya numaralı ve 6 numaralı hakem kararının tenfizine karar verilmesini talep etmiştir.
 
 …
@@ -146,6 +154,8 @@ V. SONUÇ: Yukarıda açıklanan nedenlerle, davalının temyiz itirazlarının 
 
 ## Yargıtay 11. HD 2025/5484 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1186944400)
+
 Davacı vekili dava dilekçesinde; taraflar arasında Abay tedarik sözleşmesi ile 29.08.2016 tarihli taahhütname akdedildiğini, davalının sözleşme ve taahhütname hükümlerini ihlal etmesi sebebiyle müvekkilinin zarara uğradığını, taahhütnameye göre anlaşmazlık halinde uygulanacak hukukun İngiliz hukuku, tahkim yerinin Londra, tahkim dilinin İngilizce ve 1996 tarihli Tahkim Yasası hükümlerinin geçerli olduğunu, müvekkili tarafından 18.10.2018 tarihinde tahkim davası açıldığını, hakem kararında davalının sözleşmeyi ihlal ettiği belirtilerek müvekkiline 767.598.000 INR ödenmesine karar verildiğini, kararın kesinleştiğini belirterek 11.10.2021 tarihli kesinleşmiş hakem kararının tenfizine karar verilmesini talep etmiştir.
 
 …
@@ -161,6 +171,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile do
 VI. SONUÇ: Yukarıda açıklanan nedenlerle, davalı vekilinin temyiz itirazlarının reddi ile Bölge Adliye Mahkemesince verilen kararın HMK'nın 370/1 hükmü uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2025/4681 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1165732100)
 
 Davacı vekili dava dilekçesinde; davalının ... Tahkim Kurumu (DIS) nezdinde açtığı davanın reddedildiğini, işbu davaki tenfiz taleplerinin, tahkim kararında hükmedilen vekâlet ücreti ile yargılama giderlerine yönelik olduğunu, taraflar arasındaki uyuşmazlığın kaynaklandığı acentelik sözleşmesinde tahkim şartı bulunduğunu, yabancı hakem kararının ... Hukuku uyarınca kesinleştiğini, verildiği ülkede kararın iptali için dava açılmadığını, Türkiye'nin Yabancı Hakem Kararlarının Tenfizi Hakkındaki .. ... Sözleşmesi'ne (.. ... Sözleşmesi) taraf olduğunu, tahkim kararına konu davanın bizzat davalı tarafından açıldığını, bu sebeple davalının tahkim şartının geçerli olmadığını ileri süremeyeceğini, davalının hakem tayininden haberdar edildiğini, tahkim sözleşmesinde uyuşmazlığın DIS kurallarına göre çözümleneceğinin kararlaştırıldığını, tenfizi istenen hakem kararının Türk Hukuku'na göre aranan tenfiz şartlarını taşıdığını ileri sürerek DIS'ın 20.02.2018 tarihli ve SV-JR-623/16 sayılı dosyasından verdiği kararın tenfizine karar verilmesini talep etmiştir.
 
@@ -180,6 +192,8 @@ VI.SONUÇ: Yukarıda açıklanan nedenlerle, davalı vekilinin temyiz itirazlar�
 
 ## Yargıtay 6. HD 2025/2980 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1177936200)
+
 Davacı vekili dava dilekçesinde; müvekkili ile davalı arasındaki ticari ilişki dahilinde oluşan alacak ile ilgili olarak; Polonya - Varşova Bölge Mahkemesi 20. Ticari Bölümü tarafından 18.06.2021 tarihli kararın verildiğini ve 26.06.2021 tarihinde kesinleştiğini, ilgili mahkemece "davalının, müvekkiline 559.459,65 PLN (Polonya Zilotisi) ana para ve işleyecek yasal faizi ve ayrıca 38.773 PLN de yargılama masrafı ödemesine" karar verildiğini, Polonya ile aralarında 18.01.1990 tarihli ve 3606 sayılı Kanunla onaylanıp 23.07.1990 tarihli ve 20583 sayılı Resmi Gazete'de yayımlanarak 12.04.1991 tarihinde yürürlüğe giren 1988 tarihli Türkiye Cumhuriyeti ile Polonya Halk Cumhuriyeti Arasında Hukuki ve Ticari Konularda Adli Yardımlaşma Sözleşmesinin bulunduğunu, kararın 2021 yılında verilmesinden bugüne kadar alacağın ödenmediğini ileri sürerek, Varşova Bölge Mahkemesi'nin 20. Ticari Bölümü tarafından verilen 18.06.2021 tarihli kararın Türkiye'de tanınması ve tenfizine karar verilmesini talep ve dava etmiştir.
 
 …
@@ -195,6 +209,8 @@ Harçlar Kanunu'nun 4. maddesi gereğince yabancı bir mahkeme tarafından veril
 İlk Derece Mahkemesi kararının RE'SEN BOZULMASINA …
 
 ## Yargıtay 11. HD 2025/1117 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1136376200)
 
 Davacı vekili dava dilekçesinde; Çin Uluslararası Ekonomik ve Ticaret Hakemlik Komisyonu'nun 11.06.2018 tarihinde vermiş olduğu hakem kararının tenfizine karar verilmesini talep etmiştir.
 

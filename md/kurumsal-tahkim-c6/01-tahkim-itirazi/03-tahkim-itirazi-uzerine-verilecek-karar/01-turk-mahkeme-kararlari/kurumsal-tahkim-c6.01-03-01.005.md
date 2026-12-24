@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 15. HD 2026/367 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1201481500)
+
 Davacı vekili;
 Müvekkili şirketin alt işveren firma olup, tersane sektöründe faaliyet göstermekte olduğunu, davalı ile müvekkili firma arasında alt işveren-üst işveren ilişkisi tesis edilmiş olup, işbu alt işveren-üst işveren ilişkisine istinaden müvekkili firmanın davalı firma işyeri olan tersanede gemi bakım, onarım, montaj ve benzeri hizmetlerde çalışma gerçekleştirmekte olduğunu, ticari dava şartı kapsamında arabuluculuğa başvuru yapıldığını, ancak taraflar arasında anlaşma sağlanamamış olduğunu, müvekkili şirket ile davalı şirket arasında mevcut alt işveren-üst işveren ilişkisi kapsamında müvekkili firmanın davalı iş yerinde 2021-2022-2023 yıllarında gerçekleştirmiş olduğu çalışma karşılığında hak etmiş olduğu alacaklarının ödemesinini davalı şirket tarafından müvekkiline eksik yapılmış olduğunu, davalı şirketin hakediş bildirimlerinde, yapılan hizmet bedelinden, herhangi bir sözleşmeye veya hukuki düzenlemeye dayanmayan teminat ve kesinti temizlik adı altında iki ayrı kesinti kalemi bulunduğunu, bu kesintilerin, müvekkili şirketin fiilen yaptığı ve karşılığını hak ettiği hizmet bedelinden keyfi olarak düşülen ve ödenmeyen tutarları oluşturmakta olduğunu, hak edişlerin tespiti ve
 faturalandırılması sürecinin, davalı şirketin muhasebe birimi tarafından gönderilen e-postalar ile belirlenmiş ve müvekkili şirketin bu bildirimler doğrultusunda hak edişlerini eksik bir şekilde faturalandırmak zorunda kalmış olduğunu, taraflar arasındaki iş akışının faturalandırılmasının esasının, davalı şirket tarafından müvekkiline düzenli olarak gönderilen hakediş bildirimlerinin oluşturmakta olduğunu, bu bildirimler doğrultusunda müvekkilinin, yapmış olduğu hizmetlerin karşılığı olan hakedişlerin; teminat kesinti bedeli, temizlik kesinti bedeli ve idari para cezası kesinti bedellerini düşerek kalan bakiyeyi fatura etmekte ve davalı şirketin de bu faturaları ödeme yükümlülüğünü üstlenmekte olduğunu, ancak müvekkili firmanın davalı ile defalarca görüşmesine rağmen 2021-2022-2023 yıllarında kendisinden kesilen teminat bedellerini ve temizlik kesintisi fark bedellerini iade alamamış olduğunu, müvekkilinin hak edişlerinden kesilen fahiş temizlik kesintisi bedellerinin gerçek değerleri tespit edilerek, müvekkilinden fazla kesilen temizlik kesintisi fark bedellerinin davalı tarafından müvekkiline iade edilmesi gerektiğini, davalı şirketin temizlik kesintisi adı altında yapmış olduğu
@@ -59,6 +61,8 @@ BAKIRKÖY 2. ASLİYE TİCARET MAHKEMESİ'nin 23/09/2025 tarih, 2025/496 Esas, 20
 
 ## Adana BAM 9. HD 2025/1315 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1156346700)
+
 Davacı tarafından, taraflar arasında 250.000 Kg Kanada Menşeli yeşil mercimeğin 232.500 USD bedelli satışı konusunda sözleşme imzalandığı, davalı ile yapılan bu sözleşmeye dayanarak emtianın toplam 387.500 USD bedelle dava dışı ... satışı hususunda anlaşma sağlandığı, davalının, sözleşmeye göre 05 Ekim 2023 - 05 Kasım 2023 tarihleri arasında emtiayı teslim etmesi gerekirken teslim etmediği gbi, bu hususta verilen ek süreye rağmen edimin ifa edilmediği, bu nedenle dava dışı şirketle imzalanan sözleşmeye konu malın teslimini yapamadığı ve zarara uğradığı iddia edilerek, toplam 4.867.500.TL alacağın davalıdan tahsili talep edilmiş, davalı ise, taraflar arasındaki sözleşmede tahkim şartı bulunduğunu, taraflar arasındaki sözleşmenin Türkçe olmaması nedeniyle geçersiz olduğunu, dava dışı şirketle olduğu iddia edilen ticari ilişkinin gerçekte var olmadığını, davanın usulden ve esastan reddini savunmuş, mahkemece yazılı gerekçe ile tahkim itirazının kabulü ile davanın dava şartı yokluğundan usulden reddine karar verilmiştir.
 
 …
@@ -66,6 +70,8 @@ Davacı tarafından, taraflar arasında 250.000 Kg Kanada Menşeli yeşil mercim
 2)-Mersin 1. Asliye Ticaret Mahkemesi'nin 20/12/2024 tarih ve 2024/631 esas 2024/1071 kararının HMK.'nun 353/1-a-6 maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 16. HD 2025/1190 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1179210500)
 
 Davacı vekili dava dilekçesinde özetle; taraflar arasında 29/06/2022 tarihli ...- ... Kayseri Bayiliği için sözleşme imzalandığını, müvekkiline davalı tarafından fazlaya ilişkin haklarının saklı kalmak kaydıyla toplam 152.220,00-TL tutarındaki tazminat alacaklarını ödemediğini, ihtarname çekildiği, sözleşmedeki edimlerin ifa edilmediğini, yapılan ... sisteminin tam olarak yeterli vaziyette çalışmadığını, bu nedenle sözleşmenin haklı olarak feshedildiğini belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla toplam 152.220,00-TL’nin sözleşme tarihi olan 29/06/2022 tarihinden itibaren işleyecek yasal faziyle birlikte, denkleştirici adalet ilkesine göre güncellenip paranın alım gücüne göre uyarlanması suretiyle tahsil edilmesine karar verilmesini talep ve dava etmiştir.
 
@@ -108,6 +114,8 @@ Davacı vekilinin istinaf başvurusunun ESASTAN REDDİNE …
 
 ## İstanbul BAM 45. HD 2025/819 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1158679700)
+
 ASIL DAVA Davacı vekili dava dilekçesinde özetle; taraflar arasında tam tasdik ve KDV iadesine yönelik sözleşmeler yapıldığını, tam tasdik hizmetine ilişkin ödemelerin hizmet verilen yıl sonunda ödeneceği ve KDV iadesi yönünden ise iade gerçekleştikten sonra asgari ücret tarifesi oranında yüzdelik ödeme yapılacağının belirlendiğini, sözleşmeler kapsamındaki hizmetlerin davalı adına yerine getirilmesine rağmen davalı tarafın müvekkilinin hak etmiş olduğu 2017-2018-2019 yıllarına ilişkin tam tasdik, 2017-2018 yıllarına ilişkin KDV iadesine yönelik ücretlerini ödemediğini iddia ederek; müvekkilinin 2017-2018-2019 yıllarına ilişkin tam tasdik hizmet alacağı, …
 
 …
@@ -126,6 +134,8 @@ Somut olayda, mahkemece her ne kadar davanın HMK'nın 114.maddesi uyarınca usu
 H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Taraf vekillerinin istinaf başvurusunun KABULÜ ile İstanbul Anadolu 2. Asliye Ticaret Mahkemesi'nin 2022/248 E. 2024/1026 K. sayılı 10/12/2024 tarihli kararının 6100 sayılı HMK'nın 353/1.a.6 maddesi uyarınca KALDIRILMASINA …
 
 ## Sakarya BAM 7. HD 2025/282 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1129273200)
 
 Davacı vekili dava dilekçesinde özetle; HP-Chemie Pelzer GmbH İle Pimsa Poliüretan İmalat San. ve Tic. A.Ş. 31.01.2000 tarihinde bir araya gelerek, Türkiye'de kuracakları anonim şirketin temelini oluşturan ortak Girişim Sözleşmesi'ni akdettiklerini, işbu anlaşma üzerine, 18.05.2000 tarihinde, HP Pelker Pimsa Otomotiv A.Ş. (HP Pelzer Pimsa) ortaklık yapısı ile kurulduğunu, Ortak Girişim Sözleşmesinin imzalandığı tarihten bu yana HP-Chemie Pelzer GmbH'in ticari unvanının ... (Adler Pelzer / APG), Pimsa Poliüretan İmalat San. ve Tic. A.Ş.'nin ticari unvanının Pimsa Otomotiv A.Ş. (Pimsa) şeklinde değiştiğini, Ortak Girişim Sözleşmesinin Giriş bölümüne göre;
 

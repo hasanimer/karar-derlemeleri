@@ -39,6 +39,8 @@ HMK’da yer alan düzenlemeye göre; taraflar, hakemin reddi usulünü serbest�
 
 ## Yargıtay HGK 2023/1348 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/984243600)
+
 Davalı vekili cevap dilekçesinde; davacının İstanbul 15.
 
 …
@@ -52,6 +54,8 @@ Grup şirketinin yetkili temsilcisi olduğunun belli olmasına ve bu şirketin K
 Hukuk Dairesi vermiş olduğu kararda özetle ... ... taraf sıfatı bulunmadığı, taraf sıfatının bulunmamasının da kamu düzenine ilişkin olduğu bu nedenle de davanın kabulüne karar verilmesi gerektiği gerekçesiyle davanın reddine karar veren Bölge Adliye Mahkemesi kararını bozmuştur ve bu karara direnilmiştir.
 
 ## Yargıtay HGK 2015/2020 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/114692000)
 
 Davalı, Hakem Heyetince verilmiş olan kararın iptalini gerektirecek şartların mevcut olmadığını, kararda kamu düzenine aykırı bir hususun da bulunmadığını, Tahkim Heyeti üyelerinin dallarında uzman kişiler olduğunu, tarafların uyuşmazlığın çözümünde devlet yargısı yerine milletlerarası tahkimi seçmiş olmaları nedeniyle davacının, karara bağlanmış bir uyuşmazlığı yeniden yargılama konusu yapamayacağını savunarak, Milletlerarası Ticaret Odası Tahkim Kararının iptaline yönelik talebin reddini dilemiştir.
 
@@ -112,6 +116,8 @@ Bölge Adliye Mahkemesi kararının 6100 sayılı Kanunun 370/1 maddesi uyarınc
 
 ## Yargıtay 11. HD 2025/3024 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1147082900)
+
 Davacı vekili dava dilekçesinde; dava konusu hakem heyeti karanının açıkça hukuka aykırı olduğunu, ipotek veren 3. kişi ...İnş. Tur. San. ve Tic.
 A.Ş., tahkim sözleşmesine taraf olmadığından ve borçlunun itirazı ile icra takibi ipotek veren 3. şahıs yönünden de durmuş olacağından sadece borçlu aleyhine açılan işbu itirazın iptali davasında tahkim şartının uygulanmayacağını, hakem heyetinin görevli ve yetkili olmadığı bir ihtilafta kendisini görevli ve yetkili kabul ettiğini, üçüncü kişi aleyhine olacak şekilde hüküm kurduğunu, takibin kesinleştiği olgusuna dayalı olarak kurulan hakem heyeti kararının temelinden hatalı olduğunu, borçlu veya ipotek veren üçüncü şahıstan birinin takibe itiraz etmesi hâlinde mecburi takip arkadaşı olan diğeri yönünden de takibin duracağını, mecburi takip ve dava arkadaşlığı olduğunu, borçlunun itirazı nedeniyle icra takibinin üçüncü şahıs yönünden de durmuş olacağı ve tahkim anlaşmasında üçüncü şahsın imzasının bulunmadığı hususları dikkate alındığında, huzurdaki uyuşmazlık için tahkim yoluna başvurulamayacağını, taraflar arasında ipoteğe konu borcun ödenmesine ilişkin 23.10.2022 tarihli ek protokol imzalanmış olup bu protokol uyarınca ipoteğe konu borcun, icra ödeme emrinin tebliğinden önce ödenmiş olmasına rağmen ipotek veren 3. şahıs yönünden borçluya ait borcun tamamından sorumlu olacak
 şekilde hüküm kurulmasının doğru olmadığını ileri sürerek İstanbul Tahkim Merkezi (...) 2023/DA-... numaralı davada verilen hakem heyeti kararının iptaline karar verilmesini talep etmiştir.
@@ -131,6 +137,8 @@ bulunmadığı, tahkime elverişli olma, kamu düzenine aykırılık ve iptal is
 V. SONUÇ: Davacının yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 6. HD 2025/1431 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1152109500)
 
 Bölge Adliye Mahkemesi (İlk Derece) kararı davalılar vekilince duruşmalı olarak temyiz edilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, 20.02.2025 tarihinde duruşma yapılmasına ve duruşma gününün taraflara davetiye ile bildirilmesine karar verilmiştir.
 
@@ -152,6 +160,8 @@ Davalılar vekilinin temyiz isteminin kabulü ile temyiz olunan Bölge Adliye Ma
 
 ## Yargıtay 6. HD 2022/4699 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/839164900)
+
 İlk derece mahkemesince tedbir kararı verilmesinin ardından, taraflar arasındaki sözleşme ile belirlendiği şekilde Milletlerarası Ticaret Odası (ICC) Uluslararası Tahkim Mahkemesinde (International Court Of Arbitration) dava açılmıştır. İhtiyati tedbir talebine itiraz edilmesi üzerine, mahkemece itirazın asıl uyuşmazlığa bakan yabancı hakem heyeti tarafından değerlendirilmesi gerektiğine karar verilmiştir.
 
 …
@@ -166,9 +176,13 @@ Bu madde, gerekçesi ile birlikte değerlendirildiğinde, hakem veya hakem kurul
 
 ## Yargıtay 20. HD 2017/6602 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/367735700)
+
 Kanunun 7/4 maddesinde, Hakemlerin seçimi usulünü kararlaştırmış olmalarına rağmen; taraflardan biri anlaşmaya uymazsa; kararlaştırılmış olan usule göre tarafların veya taraflarca seçilen hakemlerin hakem seçimi konusunda birlikte karar vermeleri gerektiği halde, taraflar ya da hakemler bu konuda anlaşamazlarsa; hakem seçimi ile yetkilendirilen üçüncü kişi, kurum veya kuruluş, hakemi ya da hakem kurulunu seçmezse; hakem veya hakem kurulunun seçimi, taraflardan birinin istemi üzerine Asliye Hukuk Mahkemesi tarafından yapılır." hükmü getirilmiştir.
 
 ## Yargıtay 15. HD 2017/259 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/296569600)
 
 …
 
@@ -179,6 +193,8 @@ anlaşmazlıkların çözümü başlıklı 37. maddesinde aynen "şirketle yükl
 SONUÇ: Yukarıda açıklanan nedenlerle davacının temyiz itirazlarının kabulü ile kararın yararına BOZULMASINA …
 
 ## Yargıtay 11. HD 2015/9883 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/126082400)
 
 Davacı vekili, taraflar arasında 06.12.2012 tarihinde hizmet akdinin kurularak davalının C grubu imza yetkisi ve genel müdür sıfatıyla görevlendirildiğini, sözleşmede sürenin 2 yıl olduğu ve 120 gün önceden yazılı olarak adrese tebliğ edilmek şartıyla sözleşmenin feshedilebileceğinin düzenlendiğini, bu usul ve şartlara uyulmadan fesih halinde 50.000 TL'nin cezai şartın ödeneceğinin kararlaştırıldığını, davalının sürelere riayet etmeksizin 23.01.2014 tarihinde istifa dilekçesi verip aynı gün işyerinden ayrıldığını ileri sürerek davalının sözleşme hükümlerini ihlali nedeniyle şimdilik 15.000 TL'nin cezai şartın, verilen 13.403TL'nin avansın ve hizmet sözleşmesinin süreli olmasından dolayı sözleşmedeki bakiye süre veya şirketin zararına istinaden şimdilik 1.000 TL'nin tahsilini talep ve dava etmiştir.
 

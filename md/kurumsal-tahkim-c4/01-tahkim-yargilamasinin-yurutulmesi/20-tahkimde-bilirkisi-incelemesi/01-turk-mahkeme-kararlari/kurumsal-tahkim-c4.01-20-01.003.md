@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 6. HD 2023/2952 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/943026900)
+
 Davacı vekili dava dilekçesinde özetle; hakem Kararının kabule ilişkin oy çokluğu kararının hukuka ve kamu düzenine aykırı olduğunu, ilk olarak yüklenicinin fiyat ve kur hareketleri nedeniyle zarara uğradığını belirterek 02/08/2011 tarihinde tahkime müracaat ettiğini, gider avansı yatırılmayınca hakem heyeti tahkim yargılamasının sona erdiğini, 2013 yılında ikinci tahkim sürecinin başlatıldığını, toplam değeri 12.243.838,61 USD olan tahkim yargılamasında 897.228,55 USD üzerinden talebin kısmen kabul edildiğini, Yargıtay denetiminden geçerek 30/06/2014 tarihinde kararın kesinleştiğini, dava konusu talebin ise aynı sözleşme kapsamında nakde çevrilen teminat mektubundan kaynaklı olduğunu, Hakem Kurulunun sınırı ve yetkisini aşarak iddia ve taleplerin ötesinde karar verdiğini, talebin aşıldığını, taleple bağlılığın kamu düzenine ilişkin olduğunu, Anayasa ve Yüksek Mahkeme Kararlarının bu yönde olduğunu, teminat mektubu kapsamında inceleme yapılması gerektiğini, hakem heyeti teminat mektubunun paraya çevrilmesinin usul ve yasaya uygun bulmuş iken talebin kısmen kabulüne karar verilmesinin hatalı olduğunu, eşitlik ve kamu yararı ilkelerinin de ihlal edildiğini, elektrik tüketim bedeli
 borcunun 349.239,73 USD olmasına rağmen 557.175,53 TL olarak hesaba katılmasının hatalı olduğunu, eşit davranma, taraflarca getirilme, adil yargılanma hakkının ihlal edildiğini, Başbakanlık Teftiş Kurulu raporunda müvekkil bankanın yüklenici iş ortaklığından alacağı olduğunun tespit edildiğini, raporun gizli belge niteliğine haiz olduğunu, müvekkil bankanın özel hukuk kişileriyle bir takım hukuki ilişkiler içerisine girmesinin Hakem Kurulunca yanlış yorumlandığını, Hakem Kurulu'nun 12.116,38 USD'nin teminat mektubu kapsamında olmadığına karar verdiğini, müvekkil bankanın alacağının bu kalem yönünden hangi gerekçeyle kabul edilmediğinin açıklanamadığını, kamu menfaatinin gözetilmediğini, Hakem Heyetinin belgeler dışında inceleme ve araştırma yapmadan, örnek dosyayı temin etmeden, o dosyadaki gerekçeli kararı incelemeden, dosya hesabını değerlendirmeden karar verdiğini, nihai Hakem Kararının TBK'nın emredici kurallarına aykırı olduğunu, yüklenici ortaklığın bir kısım borçlar yönünden ikrarının değerlendirilmediğini, kararın kamu hukukuna, doktrindeki bilimsel görüşlere ve Yargıtay uygulamalarına aykırı olduğunu, hukuki dinlenilme hakkının ihlal edildiğini, ortaklık lehine hükmedilen
 faiz, sözleşme, şartname, kanun ve Yargıtay uygulamalarına aykırı olduğunu, şekli anlamda müvekkil bankanın teminat mektubunu paraya çevirmesinde Hakem Heyetince hukuka aykırılık tespit edilmediğini, çoğunluk tarafından alınan Hakem Heyeti kararının iptalini talep etmiştir.
@@ -45,6 +47,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanunun 370 nci 
 
 ## Yargıtay 6. HD 2023/2852 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/947060100)
+
 Davacı vekili dava dilekçesinde; dava dışı arsa sahipleri ile yüklenici ... Asya Şirketi arasında arsa payı karşılığı inşaat sözleşmesi düzenlendiğini, ... Asya Şirketinin daha sonra müvekkili şirket ile birleştiğini, akabinde ... Asya Şirketi ile davalı Nurol Şirketi arasında “Hasılat Karşılığı Arsa Satış Sözleşmesi” düzenlendiğini, inşaatın yapımı, pazarlanması ve satışı işin bu sözleşme ile davalı şirketin üstlendiğini, elde edilecek hasılatın %54’ünün davalı şirkete, …
 
 …
@@ -61,9 +65,13 @@ fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 4. HD 2022/6741 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/755892900)
+
 İncelenmesi gerekli görülen; Hakem Heyetince hükme esas alınan hesap bilirkişi raporunun dosyaya eklenilmesi ondan sonra temyiz incelemesi yapılmak üzere dairemize gönderilmek üzere dosyanın mahkemesine GERİ ÇEVRİLMESİNE 04/04/2022 tarihinde oybirliğiyle karar verildi.
 
 ## Yargıtay 11. HD 2022/5282 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/794820900)
 
 Hakem Heyetince verilen 11.09.2019 günlü kararın iptali istemi ile İlk Derece Mahkemesi sıfatıyla Bölge Adliye Mahkemesine açılan davanın yargılaması sonucunda davanın reddine ilişkin verilen 23.12.2020 gün ve 2020/2-2020/2 sayılı karar, yasal sürede davacılar vekilince temyiz edilmiş olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçeler, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
 
@@ -80,9 +88,13 @@ SONUÇ: Yukarda açıklanan nedenlerle, davacılar vekilinin temyiz isteminin re
 
 ## Yargıtay 4. HD 2022/5060 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/771436300)
+
 2-)Hakem Heyeti tarafından hükme esas alınan 05/06/2020 tarihli hesap bilirkişi raporu ile bu raporun taraflara tebliğ edildiğine dair mail çıktısının, tarafların varsa rapora itiraz dilekçelerinin denetime olanak sağlanması bakımından dosya arasına konulması ve ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın hakem kararının saklanması kararını veren İstanbul Anadolu 5. Asliye Ticaret Mahkemesi'ne GERİ ÇEVRİLMESİNE, 16/03/2022 gününde oybirliğiyle karar verildi.
 
 ## Yargıtay 11. HD 2022/3708 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/792163100)
 
 Davalı vekili, Covid-19 salgının sözleşmenin ifasının imkansız hale getiren mücbir sebep olduğu, EPDK'nın 02.04.2020 tarihli kararı ile Elektrik Piyasası Yönetmeliğinin 35. Maddesi ve Elektrik Piyasasında Lisansız Elektrik Üretim Yönetmeliğinin 19. maddesi kapsamında salgının mücbir sebep olarak kabul edilmesinin zorunlu olduğu, bu nedenle sözleşmenin mücbir sebebe dayalı olarak haklı nedenle feshedildiğini savunarak davanın reddini istemiştir.
 
@@ -98,6 +110,8 @@ SONUÇ: Yukarda açıklanan nedenlerle, davacının temyiz isteminin reddi ile B
 
 ## Yargıtay 6. HD 2022/2948 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/780996200)
+
 Davacı vekili, dava dilekçesinde özetle, davalı yüklenici ile aralarında sağlık ve turizm tesisi inşaatına ilişkin eser sözleşmesi nedeniyle alacak uyuşmazlıkları bulunduğunu, tahkim heyetine başvurduklarını, tahkim yargılaması sırasında bilirkişi incelemesi yapıldığını, bilirkişi raporunun tebliğinden sonra itiraz süresinin dolması beklenmeksizin tahkim heyetince esastan karar verildiğini, savunma haklarının kısıtlandığını, tarafların eşitliği ve hukuki dinlenilme haklarının ihlal edildiğini, verilen kararın usul ve yasaya aykırı olduğunu belirterek İZTO Tahkim Heyetinin 2019/6 Tahkim 2021/4 K ve 04.05.2021 tarihli kararının iptaline karar verilmesini talep etmiştir.
 
 Davalı vekili, cevap dilekçesinde özetle, tahkim heyeti kararının usul ve yasaya uygun olduğunu, hakem heyeti dosyasına sunulan bilirkişi raporuna davacı tarafça itiraz edildiğini, davacının savunma hakkının kısıtlanmasının söz konusu olmadığını belirterek davanın reddini savunmuştur.
@@ -110,6 +124,8 @@ SONUÇ: Yukarda açıklanan nedenlerle davalının temyiz itirazlarının kabul�
 
 ## Yargıtay 4. HD 2022/2948 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/739234500)
+
 …
 
 a-)Hakem Heyetince hükme esas alındığı belirtilen ... tarafından düzenlenen 20/07/2018 tarihli hesap bilirkişi raporunun, b-)Bakıcı gideri tazminatının hesaplanması için bilirkişi ... tarafından düzenlendiği belirtilen bilirkişi raporunun ve varsa tarafların raporlara itiraz dilekçelerinin dosya içerisine alınması, 2-Dosyanın ve davalı vekilinin temyiz dilekçesinin incelenmesinden; polis memuru olan davacının görevi başındayken eldeki davaya konu kazada yaralandığı, kaza nedeniyle oluşan işgücü kaybı tazminatının dava konusu olduğu, 2330 sayılı Nakdi Tazminat ve Aylık Bağlanması Hakkında Kanun hükümleri gereği davacıya yapılmış bir ödeme olup olmadığı konusunda araştırma yapılmadığı ve bu hususa ilişkin herhangi bir belgenin de dosya kapsamında olmadığı görülmüştür.
@@ -117,6 +133,8 @@ a-)Hakem Heyetince hükme esas alındığı belirtilen ... tarafından düzenlen
 Dairemizce, temyiz talebinin değerlendirilebilmesi bakımından; davacının kaza tarihi itibariyle bağlı olduğu kuruma yazı yazılarak, dava konusu 25/05/2017 tarihinde meydana gelen trafik kazası nedeniyle, 2330 sayılı Nakdi Tazminat ve Aylık Bağlanması Hakkında Kanun dahilinde davacıya bir ödeme yapılıp yapılmadığı, ödeme yapılmışsa ödenen bedelin hangi kalemlere ilişkin olduğu (maddi- manevi tazminat miktarlarının ayrı ayrı belirtilmesi) ve rücuya tabi olup olmadığı hususlarının sorulması hususlarının sorulması ve dayanak ödeme belgelerinin temin edilmesi,tüm belgelerin toplanmasından sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın, hakem kararının saklanması kararını veren İstanbul Anadolu 1. Asliye Ticaret Mahkemesi'ne GERİ ÇEVRİLMESİNE, 21/02/2022 gününde oybirliğiyle karar verildi.
 
 ## Yargıtay 6. HD 2021/1702 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/712419800)
 
 Asıl ve birleşen davada davacı vekili, ...’nin İzmir Ticaret Odası tarafından kurulduğunu,vakfın mütevelli heyet başkanının aynı zamanda Ticaret Odası başkanı olduğunu, üniversite ile odanın fiili - hukuki ve ekonomik olarak iç içe geçtiğini, hakem heyetinin 16.11.2020 tarihli oturumda yeni bir bilirkişi incelemesini karara bağladıkları halde, hakem Sn. ...’un bu kararı gizleyerek aynı gün ikinci bir tutanak düzenlendiğini ve yeni bilirkişi seçimi yapmalarını gizleme gereği duyduklarını, oysaki dosyada hüküm kurmaya elverişli bilirkişi raporunun mevcut olduğunu, ancak beklentilere uyumlu yeni bir rapor alınma gereği duyulduğunu, hakem Sn. ...'ın, yanında staj yapmış Sn. ...'ı bilirkişi tayin etmek suretiyle ilk raporla çelişkili yeni bir rapor elde edildiğini, ortada çelişkili iki adet rapor var iken hakem olarak görev yapan kişinin stajyerinden alınan bilirkişi raporu üzerinden hüküm tesis edildiğini, bu açıdan hakem heyetinin objektifliğini koruyamadığını, 8 ay süreli taahhüt işinin, imar plan değişikliği ve inşaat ruhsatının iptali nedeniyle durduğunu, müteahhidin ifa imkansızlığı nedeniyle işten el çektiğini, bu arada proje değişikliği ile imalat miktarının %59 oranında
 arttırıldığını, hakedişlerin mütevelli heyetin revize fiyat kararları esas alınarak hazırlandığını, 9 nolu hakedişten 22 nolu hakedişe kadar sorunsuz olarak mütevelli heyet kararları doğrultusunda hakedişlerin ödendiğini, ancak seçimler sonrası yeni mütevelli heyetin görevi devir alması sonrasında 23,24 ve 25 nolu hakedişlerin kabul edilmeyerek mütevelli heyet kararlarının yok sayıldığını, %59 iş artışının tanınmadığını, üç yıllık sürece bağlı demir ve çimento fiyatlarındaki artışın ret edildiğini, bunun hak ve adalet duygusunu rencide eden bir anlayış ve hüküm ortaya çıkardığını ileri sürerek, İzmir Ticaret Odası Tahkim Heyetinin 2019/2, birleşen dosya 2019/3 sayı ve 05.03.2021 tarihli kararının iptaline karar verilmesi talebinde bulunmuştur.
@@ -135,6 +153,8 @@ Hakem heyeti, süreci yürütürken bilirkişiden rapor alıp almamakta takdir h
 SONUÇ: Yukarda açıklanan nedenlerle davalının temyiz itirazlarının kabulü ile İzmir Bölge Adliye Mahkemesi 17. Hukuk Dairesinin ilk derece mahkemesi sıfatıyla verdiği kararın davalı yararına BOZULMASINA …
 
 ## Yargıtay 11. HD 2021/1051 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/659936000)
 
 Davacı vekili, ICC Milletlerarası Ticaret Odası Tahkim Divanı'nın 17586/FM/MHM/EMT no'lu dosyasından yapılan yargılama neticesi verilen 13/12/2012 ve 19/06/2013 tarihli kararların New York Sözleşmesi uyarınca tanınmasını ve tenfizini talep ve dava etmiştir.
 
@@ -155,6 +175,8 @@ SONUÇ: Yukarıda (1) no’lu bentte yer alan sebeplerle davalı taraf vekilinin
 
 ## Yargıtay 15. HD 2019/3640 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/564002500)
+
 Taraflar arasında bulunan eser sözleşmesinden kaynaklanan ihtilâf nedeniyle, yine sözleşmede kararlaştırılan tahkim şartına dayanarak, yüklenici ...Taah. Grubu İnş. San. ve Tur. Tic. A.Ş. tarafından hakeme başvurulmuş, iş sahibi ...San. ve Tic. A.Ş. tarafından açılan karşı dava üzerine yapılan tahkim yargılaması sonunda verilen karara karşı, yüklenici ...Taah. Grubu İnş. San. ve Tur. Tic. A.Ş. tarafından iptâl davası açılmıştır.
 
 ... Bölge Adliye Mahkemesi 15. Hukuk Dairesince, iptâl istemine ilişkin sebeplerden bir kısmı kamu düzeni dikkate alınarak kabul edilerek hakem kararının iptâline karar verilmiştir. Tahkim yargılamasında; keşif yapılarak bilirkişi raporu alınmaması, taraflar arasındaki 22.07.2015 tarihli sözleşmenin yeminli tercüman aracılığıyla tercümesinin yaptırılmamış olması ve hakemlerin görev belgesinin düzenlenmemiş olması, kamu düzenine, usul ve yasaya aykırı bulunarak iptâl kararı verilmiştir.
@@ -173,6 +195,8 @@ SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davacının tüm temyiz itira
 
 ## Yargıtay 17. HD 2018/6063 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/429873300)
+
 Davacı vekili dava dilekçesinde; müvekkiline ait araç ile davalının sürücüsü ve maliki olduğu aracın karıştıkları kazada hasarlandığını, karşı tarafın %100 kusurlu olduğunu belirterek müvekkiline ait araçta meydana gelen değer kaybı nedeniyle fazlaya ilişkin haklarımız saklı kalmak kaydıyla 5.000,00 TL’nin kaza tarihinden itibaren işleyecek yasal faizle davalılardan müştereken ve müteselsilen tahsilini talep ve dava etmiştir.
 
 Davalı ... şirketi cevap dilekçesinde; kazaya karışan aracın müvekkili şirket tarafından trafik sigorta poliçesi ile sigortalandığını, davacının 04.12.2014 tarihinde Tahkim Komisyonuna başvuru yaptığını ve taleplerin Tahkim Komisyonu tarafından red edildiğini belirterek davanın reddine karar verilmesini istemiştir.
@@ -182,6 +206,8 @@ Mahkemece yapılan yargılama neticesinde, davacıya ait araçta meydana gelen d
 Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan hükmün ONANMASINA ve aşağıda dökümü yazılı 4 …
 
 ## Yargıtay 17. HD 2017/8064 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/389138700)
 
 Davacı vekili, müvekkiline ait araca davalıların maliki ve sürücüsü olduğu aracın arkadan çarpması sonucu hasarlanmasına neden olduğu, kazanın oluşumunda davalı sürücünün tamamen kusurlu olduğunu, 7.970,00- TL hasar bedelini ödemek zorunda kaldığı gibi aracın 1 aylık tamir süresi içerisinde günlük 50,00-TL'den 1.500,00- TL harcamak zorunda kaldığını belirterek toplam 9.470,00-TL'nin dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep etmiştir.
 
@@ -198,5 +224,7 @@ Mahkemece yapılacak iş; çözümü özel ve teknik bilgi gerektiren konuda, ko
 SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 15. HD 2016/2597 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/199690100)
 
 Hakem kararının 12. sayfasında, hakem heyetince oluşturulan bilirkişi kurulunun davacı-karşı davalı .... ait 27 adet alacak talebi ile .... ait 20 adet karşı alacak talebini ayrıntılı olarak değerlendirdikleri belirtilmiş olup, tahkim dava dosyası ekindeki yeralan üzerinde "1" yazan mavi renkli klasörde, bilirkişi kurulunun davacı-karşı davalı .... 27 adet alacak talebine ilişkin değerlendirmelerinin bulunduğu, davalı-karşı davacı ... 20 adet karşı alacak iddiası ile ilgili bilirkişi kurulu değerlendirmelerini içeren klasörün veya dosyanın ekler arasında yer almadığı anlaşılğından, 1-Bilirkişi kululunca düzenlenen bilirkişi raporunun davalı-karşı davacı .... alacak talepleri ile ilgili değerlendirmelerini içeren 2. klasör veya dosyanın eklenerek gönderilmesi, 2-Tahkim dava dosyası ve tüm eklerinin dizi pusulasına bağlanarak eksiksiz olarak gönderilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 05.05.2016 gününde oybirliğiyle karar verildi.

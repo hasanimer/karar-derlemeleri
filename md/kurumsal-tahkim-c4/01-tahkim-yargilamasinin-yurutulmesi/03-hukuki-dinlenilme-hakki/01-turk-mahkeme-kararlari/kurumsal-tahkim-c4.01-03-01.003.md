@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2025/1795 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1136981800)
+
 Davalı vekili cevap dilekçesinde; davacının sözleşmeden doğan hisse bedelini ödeme yükümlülüğünü yerine getirmemesi nedeniyle icra takibi başlattıklarını, itiraz üzerine de haklı olarak hakemde dava açtıklarını, müvekkilinin bakiye 2.400.000,00 TL alacağının kaldığını, bu paranın ödenmesini karşı tarafa ihtar etmelerine rağmen sonuç alınamaması üzere davaya konu icra takibinin başlatıldığını, karşı tarafın bu takibe haksız olarak itiraz ettiğini, iş bu iptal davasına konu tahkim yargılaması sonucunda verilen hakem kararıyla itirazın iptaline hükmedildiğini, müvekkilinin karşı tarafa herhangi bir taşınmaz değil, şirket hissesi sattığını, şirket hisselerinin şirkete ait aktif ve pasiflerle devredilmiş olduğunu, bu nedenle bodrumdaki villalar ile ilgili gizli ayıp iddialarının müvekkiline karşı ileri sürülemeyeceğini, üç yılı aşkın süredir müvekkilinin alacağının ödenmediğini, aynı sözleşme uyarınca hisse devreden diğer hissedarlar tarafından ... aleyhine ilamsız icra takipleri yapıldığını, bu takiplere itiraz üzerine İSTAC nezdinde itirazın iptali davasının açıldığını, o davada da hakem heyetince tıpkı eldeki davada olduğu gibi itirazın iptali ile takibin devamına hükmedildiğini,
 kararın derecattan geçerek onandığını, hakem heyetinin itirazın iptali davası bakımından yetkisinin bulunduğunun yerleşik Yargıtay içtihatlarıyla ve öğretide benimsendiğini, bu yöne ilişkin iptal talebinin de haksız olduğunu savunarak davanın reddini istemiştir.
 
@@ -37,6 +39,8 @@ dayalı iptal sebebinin de yerinde görülmediği gerekçesiyle iptal davasını
 V. SONUÇ: Davacının yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 4. HD 2025/1110 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1162698100)
 
 Davacı vekili dava dilekçesinde; davalıya Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası (ZMSS) Poliçesi ile sigortalı aracın 05.10.2020 tarihinde yaptığı trafik kazası sonucu müvekkilinin yaralandığını ve malul kaldığını belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik 40.000,00 TL sürekli iş göremezlik tazminatının kaza tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiş, 25.07.2022 tarihli talep artırım dilekçesiyle talebini 285.940,25 TL'ye yükseltmiştir.
 
@@ -56,6 +60,8 @@ Yukarıda (1) numaralı bentte açıklanan nedenlerle davalı vekilinin temyiz i
 
 ## Yargıtay 3. HD 2025/821 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1135020900)
+
 Davacı vekili; müvekkil Kulüp aleyhine Türkiye Futbol Federasyonu Uyuşmazlık Çözüm Kuruluna başvurulduğunu, futbolcu ... ile müvekkili Kulüp arasında imzalanmış olan 25.08.2021 başlangıç, 31.05.2022 bitiş tarihli Profesyonel Futbolcu Sözleşmesi ve 05.05.2022 tarihli Ek Prim Protokolü gerekçe gösterilerek bir üst lige yükselme primi olarak 75.000,00 TL'nin müvekkili Kulüpten tahsili ile PFSTT'nin Mükerrer 22. maddesi uyarınca müvekkili Kulüp hakkında yaptırım uygulanmasının talep edildiğini, TFF Uyuşmazlık Çözüm Kurulunca; davanın kabulüne karar verildiğini ve TFF Tahkim Kurulu tarafından söz konusu kararın düzeltilerek onandığını, iptalini talep ettikleri kararın doğru olmadığını, taraflar arasında imzalanan sözleşmenin "Özel Hükümler ve Ödemeler" başlığı altında 25.000,00 TL primin "şampiyonluk primi" olarak ödeneceğinin kararlaştırıldığını, müvekkili Kulüp ilgili sezonda şampiyon olmadığından davacının şampiyonluk primine hak kazanmadığını, futbolcu sözleşmesinin 3. numaralı "Özel Hükümler" başlığı altında düzenlenen 10. maddesi uyarınca prim ödemelerinin, tamamen kulüp yönetim kurulunun insiyatifinde olduğunu, müvekkili Kulübün davacı tarafa herhangi bir borcu bulunup
 bulunmadığı hususu sabit olmadığından aleyhlerine ihtar cezası verilmeyeceğini, kurulun takdir yetkisini kullanarak ihtar cezası verdiğini belirterek, TFF Tahkim Kurulu Kararının iptalini istemiştir.
 
@@ -74,6 +80,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemele
 
 ## Yargıtay 3. HD 2025/671 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1127107200)
+
 Davacı vekili; müvekkili ile davalı arasında 25.12.2018 tarihinde "Sertifikalı Yonca Tohumluk Üretim Sözleşmesi" imzalandığını, müvekkili tarafından 2022 hasat sezonuna kadar sözleşmede belirtilen şartlara uygun olarak yonca tohumunun yetiştirildiğini ve davalı tarafından satın alındığını, 2022 yılında ise davalı şirket yetkililerinin sözleşme hükümlerine uymadığını, taraflar arasındaki sözleşmede tahkim şartı bulunduğundan, yetiştirilen yonca tohumlarının davalı tarafından usulüne uygun şekilde sözleşmede belirtilen miktar üzerinden satın alınması için Türkiye Tohumcular Birliği Hakem Kuruluna başvurulduğunu, sözleşmede yazılı olarak ürün fiyatı kararlaştırılmasına rağmen Hakem Kurulunca re'sen fiyat araştırması yoluna gidildiğini, hakemlerin yetkisinin dışına çıkarak karar verdiğini, Hakem Kurulu tarafından verilen kararın tahkim taleplerinin tamamını kapsamadığını, yonca tohumlarının sözleşmeye uygun üretildiği yolundaki kararın rapora dayalı olduğunu ve yerinde olduğunu, taraflar arasında fiyat anlaşmazlığı bulunsa dahi esas alınması gerekenin sözleşme hükümleri olduğunu belirterek, Türkiye Tohumcular Birliği Hakem Kurulu tarafından 2022/10 E. sayılı dosyadan 10.05.2023
 tarihinde verilen kararın HMK'nın 439/3. maddesi uyarınca, yonca tohumu fiyatı, tahkim ücreti, yargılama gideri ve vekalet ücreti yönünden iptalini istemiştir.
 
@@ -91,6 +99,8 @@ vekili temyiz isteminde bulunmuştur.
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 370. maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2025/634 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1130803200)
 
 Asıl davada davacı vekili dava dilekçesinde; Hakem Kurulunun 01.11.2023 tarih ve 2020/1 E. sayılı kararı ile 160.867,14 USD tutarındaki talebin Prof. Dr. ... muhalefeti ve oy çokluğuyla kabulüne karar verildiğini, bu kararın kanuna, işletme hakkı devir sözleşmesine ve bunlara bağlı olarak kamu düzenine aykırılık teşkil ettiğini, hakem dosyasına sundukları dilekçelerinde belirttikleri üzere ... Limancılık Ltd Şti'nin aldığı yüksek riskler, yaptığı ciddi yatırımlar ve buna bağlı olarak Rize Limanı'nda iş sahipleri ile forwarder firmalarına verdiği hizmetler nedeniyle Rize Limanı'na daha önce hiç gelmeyen yükler geldiğini, gelen bu gemiler, forwarder ve yük sayısında yüksek artışların olduğunu, liman gelirlerinin başta kılavuzluk ve barınma olarak arttığını, tüm gelişmeler ile ... Rize limanı liman özelleştirme öncesinde olmayan yatırımlarını, yeni ürün hizmet kalemlerini artırıp geliştirdiğini ve buna bağlı olarak TDİ payı adı altında davacıya yapılan ödemelerde artışların olduğunu, bilançolarda yer aldığını ve esas dava konusunun bu şekilde oluştuğunu, hakem kurulu üyesi Prof.
 Dr. ... muhalefet şerhinde belirtildiği üzere 2019 yılı dahil ... hasılat payı denetleme raporunun düzenlendiği 01.20.2020 tarihinden sonra yapılan bildirim üzerine ancak davalının haklı güveninin ortadan kalkacağını, hakem kurulu kararının gerekçe kısmı ile hüküm kısmı arasında çelişki olduğundan ve haklı güven ilkesi yanlış uygulanmış olduğundan hukuka uygun karar verilmesi yerine, hakkaniyete uygun karar verilmenin amaçlanmış olması nedeniyle kamu düzenine aykırı olduğunu ve iptaline karar verilmesi gerektiğini, dosyada bulunan bilirkişi raporlarında ...'un sözleşmeye göre bizzat yapması gereken işlerden hangilerini ...'e yaptırdığı ve bu suretle ...'in fiilen elde ettiği gelir miktarının ne olduğunun hesaplanamadığını, hakem kurulu kararının gerekçesinde belirtildiği üzere ...'in 2019 yılında elde ettiği faaliyet gelirlerinin tamamının Rize Limanı'nda yürütülen elleçleme faaliyetleri çerçevesinde elde edildiğini, hakem kurulu kararında kabulüne karar verilen alacağın yargı süresi içinde tam olarak belirlenmemesi nedeniyle hakem kurulu kararının kamu düzenine aykırı olduğunu, davacı ...
@@ -114,6 +124,8 @@ V. SONUÇ: Asıl davada davalı, birleşen davada davacı vekilinin yerinde gör
 
 ## Yargıtay 11. HD 2024/7745 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1092846700)
+
 Davacı vekili dava dilekçesinde; taraflar arasındaki ticari ilişkiye istinaden 11.09.2019 tarihli sözleşme imzalandığını, sözleşmeye tahkim şartı konularak taraflar arasındaki ihtilafa İngiliz Hukuku'nun uygulanmasının kararlaştırıldığını, taraflar arasında uyuşmazlık çıkması üzerine de davacı tarafın tahkime başvurduğunu, Tahıl ve Yem Ticaret Birliği (...)'nın Tahkim Yargılaması sonunda 09.09.2020 gün ve 18-007 sayılı kararı ile davacı lehine alacak kararı verildiğini, bu kararın uygulanabilmesi için tenfizine karar verilmesi gerektiğini, Türkiye'nin ve davacının mukim olduğu Birleşik Arap Emirlikleri'nin Yabancı Hakem Kararlarının Tanınması ve Tenfizi Hakkında New York Konvansiyonuna taraf olması nedeniyle bu konvansiyon hükümlerinin uygulanması gerektiğini, hem New York konvansiyonu, hem de MÖHUK hükümlerine göre hükmün tenfizine engel teşkil eden bir durumun mevcut olmadığını beyan ederek, Tahıl ve Yem Ticaret Birliği (...) Tahkim Yargılaması'nın 09.09.2020 gün ve 18-007 sayılı kararının tenfizine karar verilmesini talep etmiştir.
 
 …
@@ -129,6 +141,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile; d
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2024/7148 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1078660400)
 
 Davacı vekili dava dilekçesinde; davalının, müvekkili şirkete sözleşmeye konu olan panelleri gerek ana sözleşmede kararlaştırılan tarih aralığında gerekse ek sözleşmede kararlaştırılan tarihler itibariyle teslim etmemesi nedeniyle müvekkilinin güneş enerji santralinin devreye giremediğini, müvekkilinin bu sözleşmenin yerine getirilmesine güvenerek güneş enerji santralinin ödemeleri ile kredilerini planladığını ancak teslimatların gecikmesi ve santralin açılışının sürüncemede kalması sebebiyle müvekkili şirketin kredi ödemelerinde gecikmeler meydana geldiğini, santralin devreye girmemesi sebebiyle meydana gelen zarar ve yoksun kalınan kârdan davalının sorumlu olduğunu, Tahkim Heyetinin, taraflar arasındaki uyuşmazlığın çözümü adına, hukuk dışında özel veya teknik bilgi gerektiren konularda herhangi bir inceleme ve değerlendirmede bulunmadığını, bu konuda bilirkişi incelemesine başvurmadığını, keşif deliline başvurmalarına rağmen bu konuda herhangi bir olumlu/olumsuz bir değerlendirme yapılmadığını, Tahkim Heyeti tarafından 20.07.2022 tarihi itibariyle karar verileceği kararlaştırılmasına rağmen dosyanın 21.07.2022 tarihinde karara çıktığını ileri sürerek İstanbul Tahkim Merkezi'nin
 20.07.2022 tarihli ve 2021/DA-530 sayılı kararının iptaline karar verilmesini talep etmiştir.
@@ -148,6 +162,8 @@ Davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usu
 
 ## Yargıtay 11. HD 2024/5580 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1063519000)
+
 Davacı vekili dava dilekçesinde; taraflar arasında 25.12.2018 tarihli sertifikalı yonca tohumu üretim sözleşmesi imzalandığını, sözleşme gereği 2022 yılı yonca tohumu hasat sezonuna kadar müvekkilince yetiştirilen yonca tohumlarının davalı tarafından satın alındığı, 2022 yılına gelindiğinde de müvekkilinin yonca tohumları yetiştirmesine rağmen davalının sözleşme hükümlerine uymadığını, bunun üzerine müvekkilinin 14.09.2022 tarihinde ihtar çekip “hasadı yapılan ürünleri teslime hazır olduğu, …
 
 …
@@ -165,6 +181,8 @@ Davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usu
 
 ## Yargıtay 3. HD 2024/4209 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1111517400)
+
 Davacı-karşı davalı vekili, tahkime konu uyuşmazlığın avukatlık ücret sözleşmesinden kaynaklandığını, kamu düzenine ilişkin olduğundan tahkime elverişli olmadığını, bu nedenle sözleşmenin tahkim şartını düzenleyen 6 ncı maddesinin geçersiz olduğunu, hakem tarafından sözleşme kapsamına girmeyen uyuşmazlık konusunda yargılama yapıldığını, davalıların sözleşme konusu dışında kalan şirketin bölünmesi konusunda hizmet verildiğini ikrar ettiklerini, hakemin yetkisinin yalnızca sözleşme kapsamına dahil olan işlerle sınırlı olduğunu, davalı avukatlar hakkında yapılan suç duyurusunun sonucu beklenmeden yargılamaya devam edildiğini, bu şekilde kamu düzenine aykırı hareket edildiğini, hakemin reddi yönündeki talebinin usulüne uygun olarak incelenmediğini, hakem tarafından kendilerinin sunduğu iddiaların tamamen değiştirildiğini, sunulan delillerin dikkate alınmadan hakem tarafından karar verilmesinin hukuki dinlenilme hakkı ve tarafların eşitliği ilkesine aykırı olduğunu ileri sürerek; İstanbul Tahkim Merkezinin 2023/DA-580 sayılı 24.05.2024 tarihli kararının iptalini istemiştir.
 
 …
@@ -180,6 +198,8 @@ Tahkim dosyasının incelenmesinde; tarafların serbest iradeleri ile imzaladık
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 370 inci maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 6. HD 2024/3553 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1109199700)
 
 Tahkim dosyasının incelenmesinde, hakem tarafından, taraflara tahkim yargılaması süresince eşit olarak iddia ve savunmalarını ve itirazlarını ileri sürme imkanı tanındığı, tahkim yargılamasının yasada öngörülen usul kurallarına uygun olarak yürütüldüğü, eşitlik ilkesine aykırı hareket edildiği ve hukuki dinlenilme hakkına riayet edilmediği yönünde somut delil ileri sürülmediği, hakem kararının süresinde verildiği, hakem kararındaki ispata ilişkin değerlendirmelerin ve maddi hukuk uygulamalarının, Türk kamu düzenini ilgilendirmediği sürece, mahkemece denetlenmesinin mümkün olmadığı, hakem kararında ve gerekçelerinde Türk kamu düzenine aykırılık bulunmadığı, bu konudaki iptal talebinin de yerinde görülmediği, yine uygulanacak hukuk kurallarının tespiti ve yorumunun hakeme ait olup, iptal davasında hakem kararının yerinde olup olmadığı veya hukukun doğru uygulanıp uygulanmadığı hususlarının değerlendirilemeyeceği dikkate alındığında davacı vekilinin temyiz itirazları yerinde görülmemiştir.
 

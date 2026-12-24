@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 5. HD 2024/3223 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1028074900)
+
 Somut olayda taraflar arasındaki sözleşmenin 42.1.1 maddesi ile 42.2.1 maddesinde sözleşme ve eklerinin uygulanmasından doğabilecek her türlü uyuşmazlık hakkında İstanbul Tahkim Merkezi Tahkim Kurulları uyarınca çözümleneceği ve tahkim yerinin Gaziantep olduğunun düzenlendiği, taraflar arasındaki niza belirtilen sözleşme hükümleri uyarınca İstanbul Tahkim Merkezi (ISTAC) tarafından çözümlendiği, taraflar arasındaki sözleşmede tahkim yeri Gaziantep olarak belirtilmiş ise de; buradaki yetki kaydının 6100 sayılı Hukuk Muhakemeleri Kanunu’nun (6100 sayılı Kanun) 410 uncu maddesinde belirtilen hususlara ilişkin bir yetki kaydı olup, hakem kararının iptalinde yetkiyi düzenleyen 6100 sayılı Kanun'un 439 uncu maddesinin 1 inci fıkrası kamu düzenine ilişkin amir hüküm olup, tahkimin yapıldığı yerin ISTAC olduğu gözetildiğinde belirtilen hüküm uyarınca hakem kararının iptali talebinin değerlendirilmesi bakımından yetkili yer İstanbul Bölge Adliye Mahkemesi olduğu gerekçesiyle yetkisizlik kararı verilmiştir.
 
 …
@@ -35,6 +37,8 @@ Hukuk Dairesi olduğu gerekçesiyle yetkisizlik kararı verilmiştir.
 Dosya kapsamından davanın, Prof. Dr. ..., Doç. Dr. ... ve Doç Dr. ... oluşan hakem heyeti tarafından düzenlenen 24.03.2023 tarihli hakem heyeti kararının iptali talebi olduğu, taraflar arasında akdedilen mal alımına ait 23.09.2021 tarihli sözleşmeden doğabilecek her türlü uyuşmazlığın üç kişiden oluşacak bir hakem heyeti tarafından İstanbul Tahkim Merkezi Tahkim Kuralları Uyarınca tahkim yoluyla çözümleneceğinin, tahkim yerinin Gaziantep olduğunun ve uyuşmazlığın esası hakkında Türk Hukukunun uygulanacağının sözleşmenin 42 nci maddesinin 2 inci fıkrasının 1 inci bendinde kararlaştırıldığı anlaşılmakla, uyuşmazlığın Gaziantep Bölge Adliye Mahkemesi 17. Hukuk Dairesince (İlk Derece Mahkemesi sıfatıyla) görülüp sonuçlandırılması gerekmektedir.
 
 ## Yargıtay 3. HD 2024/3075 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1104884800)
 
 Davacı vekili; davalı ile tapu iptali ve tescil istemli dava açılması konusunda avukatlık ücret sözleşmesi imzalandığını, davalının talimatı gereği tapu iptal ve tescil davalarının açıldığını ancak davalı tarafından 03.07.2023 tarihinde haksız olarak azledildiğini, haksız azil ile takip edilen işlere yönelik vekalet ücretlerinin ödenmesi istemiyle TBB Tahkim Merkezine başvurduğunu, azil haklı kabul edilerek vekalet ücreti talepli davasının reddine karar verildiğini, taraflar arasındaki görüşme tutanağı kapsamı dikkate alınarak hazırlıkların yapıldığını, ilk davanın açılması ile taşınmazın 3. kişiye devrinin öğrenilmesi üzerine derhal ikinci davanın açıldığını, güncel tapu malikinin davalı tarafından bilinmeyerek vekile bu kişiye yönelik dava açılması için verilen bir talimat bulunmadığını, davanın reddine karar verilmesinin kamu düzenine aykırılık teşkil ettiğini ileri sürerek, 17.02.2024 tarihli Hakem kararının iptaline karar verilmesini talep etmiştir.
 
@@ -54,6 +58,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemele
 
 ## Yargıtay 11. HD 2024/2691 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1038173300) ⚠ Bedesten künyesindeki karar tarihi (02.04.2024) metindeki hüküm tarihiyle (26.03.2024) uyuşmuyor; metin bu künyeye ait olmayabilir.
+
 Davacı vekili dava dilekçesinde; müvekkilinin davalı şirketin Adana Bölgesi Acentesi olduğunu, taraflar arasındaki sözleşmenin davalı şirket temsilcisi tarafından 08.07.2020 tarihinde haksız olarak feshedildiğini, 6102 sayılı Türk Ticaret Kanunu'nun 122 nci maddesi gereğince 1 yıl rekabet yasağının öngörüldüğünü, 6102 sayılı Kanun'un 123 üncü maddesi nedeni ile müvekkilinin iştigal alanından başka çalışma alanına sahip olmadığını, 1 yıl boyunca bu yasak nedeni ile çalışmasının ve gelir elde edilmesinin engellendiğini, davalının müvekkiline 6102 sayılı Kanun'un 122 nci maddesi uyarınca 50.000,00 USD'den az olmamak üzere denkleştirme tazminatı, …
 
 …
@@ -70,6 +76,8 @@ Bu anlaşmadan doğacak veya bu anlaşmayla ilgili her türlü anlaşmazlık, uy
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2023/3066 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1111046700)
 
 Davacılar vekili dava dilekçesinde; müvekkillerinin Uluslararası Hava Taşımacıları Birliğine akredite turizm acenteleri olup online seyahat sistemleri vasıtasıyla acenteler ile hava yolu şirketleri gibi seyahat ürün tedarikçilerini buluşturarak uçak bileti, …
 
@@ -92,6 +100,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 i
 
 ## Yargıtay 5. HD 2022/14009 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/829267500)
+
 İzmir 1.
 Asliye Ticaret Mahkemesince, davacı tarafça hakem kararının iptaline karar verilmesine yönelik olarak davalı hakkında dava açılmış ise de HMK 410. maddesinde tahkim yargılamasında mahkeme tarafından yapılacağı belirtilen işlerde görevli ve yetkili mahkemenin tahkim yeri Bölge Adliye Mahkemesi olduğunun belirtildiği, 18/06/2014 tarih 6545 sayılı Kanun’un 45. maddesi ile 5235 sayılı Adli Yargı İlk Derece Mahkemeleri ile Bölge Adliye Mahkemelerinin Kuruluş Görev ve Yetkileri Hakkında Kanun’un 5. maddesinde değişiklik yapıldığı, yapılan değişiklikle görülüp sonuçlandırılacağının düzenlendiği, 7101 sayılı Kanun’un 55. maddesi ile 5235 sayılı Adli Yargı İlk Derece Mahkemeleri ile Bölge Adliye Mahkemelerinin Kuruluş Görev ve Yetkileri Hakkında Kanun’un 5. maddesinde bir kez daha değişiklik yapıldığı ve yapılan değişiklik ile 5235 sayılı Kanun’un 5. maddesinin 3. fıkrasının 4 nolu bendinde yer alan "iptal davaları" ibaresinin madde metninden çıkarıldığı, söz konusu hükmün usul hükmü olup derhal uygulanmasının gerektiği, kanunda derhal uygulamayı engelleyen geçici bir hüküm de bulunmadığı, bu husus göz önüne alındığında, hakem kararlarının iptali davalarının HMK’nın 410. maddesi uyarınca
 bölge adliye mahkemelerinde ilk derece mahkemeleri sıfatı ile bakılması gerektiği gerekçesiyle görevsizlik kararı verilmiştir.
@@ -105,6 +115,8 @@ davanın açıldığı 21/12/2015 tarihi itibarıyla asliye ticaret mahkemelerin
 Yapılan değişiklikler sonucu HMK'daki son düzenlemelerde; tahkim yargılamasında, mahkeme tarafından yapılacağı belirtilen işlerde görevli ve yetkili mahkemenin, konusuna göre tahkim yeri asliye hukuk veya asliye ticaret mahkemesi olduğu, tahkim yeri belirlenmemiş ise görevli mahkemenin, konusuna göre asliye hukuk veya asliye ticaret mahkemesi, yetkili mahkemenin ise davalının Türkiye’deki yerleşim yeri, oturduğu yer veya işyeri mahkemesi olduğu (HMK 410/1), hakem kararına karşı yalnızca iptal davası açılabileceği, iptal davasının, tahkim yeri bölge adliye mahkemesinde açılacağı, öncelikle ve ivedilikle görüleceği (HMK 439/1) belirtilmiştir.
 
 ## Yargıtay 6. HD 2022/4699 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/839164900)
 
 İlk derece mahkemesince tedbir kararı verilmesinin ardından, taraflar arasındaki sözleşme ile belirlendiği şekilde Milletlerarası Ticaret Odası (ICC) Uluslararası Tahkim Mahkemesinde (International Court Of Arbitration) dava açılmıştır. İhtiyati tedbir talebine itiraz edilmesi üzerine, mahkemece itirazın asıl uyuşmazlığa bakan yabancı hakem heyeti tarafından değerlendirilmesi gerektiğine karar verilmiştir.
 
@@ -128,6 +140,8 @@ Bu Kanun, Türkiye’de bulunan taşınmaz mallar üzerindeki aynî haklara ili�
 
 ## Yargıtay 17. HD 2019/8670 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/553309900)
+
 5684 sayılı Sigortacılık Kanunu'nun “Sigortacılıkta Tahkim” başlıklı 12. maddesinin son cümlesinde “Temyize ilişkin usul ve esaslar hakkında Hukuk Usulü Muhakemeleri Kanunu uygulanır” düzenlemesi, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 447/2 maddesi “Mevzuatta yürürlükten kaldırılan 18/06/1927 tarihli ve 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'na yapılan yollamalar, Hukuk Muhakemeleri Kanunu'nun bu hükümlerinin karşılığını oluşturan maddelerine yapılmış sayılır.” düzenlemesi ile sigortacılıkta tahkim ile ilgili kanun yolunda Hukuk Muhakemeleri Kanunu'nun uygulanacağı benimsenmiştir. Ayrıca, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 341/5. maddesinde diğer kanunlarda temyiz edilebileceği veya haklarında Yargıtay’a başvurulabileceği belirtilmiş olup da bölge adliye mahkemelerinin görev alanına giren dava ve işlere ilişkin nihai kararlarına karşı, bölge adliye mahkemelerine başvurulabileceği düzenlenmiştir.
 
 HMK'nun 439/1 maddesinde hakem kararına karşı yalnızca iptal davası açılabileceği, iptal davasının ise tahkim yerindeki mahkemede açılabileceği, HMK'nın 410. maddesinde ise tahkim yargılamasında, mahkeme tarafından yapılacağı belirtilen işlerde görevli ve yetkili mahkemenin tahkim yeri bölge adliye mahkemesi olduğu düzenlenmiştir. HMK'nun 361. maddesinde bölge adliye mahkemesi hukuk dairelerinden verilen temyizi kabil nihai kararlar ile hakem kararlarının iptali talebi üzerine verilen kararlara karşı tebliğ tarihinden itibaren bir ay içinde temyiz yoluna başvurulabileceği düzenlenmiştir.
@@ -137,6 +151,8 @@ Ayrıca 28 Haziran 2014 tarihinde yürürlüğe giren 6545 sayılı Kanun'un 45.
 Bütün bu düzenlemeler birlikte değerlendirildiğinde HMK'nun 439/1. maddesi gereği, hakem heyeti kararlarına karşı yalnız iptal davası açılabileceği anlaşılmaktadır. HMK'nın 439. maddesinin 6. fıkrasında iptal davasına karşı temyiz yolunun açık olduğu belirtilmiştir. Ancak bu düzenleme HMK'nun 410. maddesi gereği tahkim yargılamasında, mahkeme tarafından yapılacağı belirtilen işlerde görevli ve yetkili mahkeme tahkim yeri bölge adliye mahkemesine uygun olarak yapılmış bir düzenlemedir.
 
 ## Yargıtay 23. HD 2019/5146 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/560023900)
 
 Davacı vekili, davalı tarafla aralarındaki Uydu üzerinden TV Radyo Kapasite ve Uplink Servisi Sözleşmesi kapsamında çıkan uyuşmazlığın ... Tahkim Divanında 2015/6 no'lu tahkim yargılaması kararının iptalini talep ve dava etmiştir.
 
@@ -149,6 +165,8 @@ Mahkemece iddia, savunma,deliller ve tüm dosya kapsamından; HMK md. 410 hükm�
 SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının reddi ile Direnme kararının ONANMASINA …
 
 ## Yargıtay 23. HD 2019/796 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/495725400)
 
 Davacı vekili, taraflar arasında 07.09.2007 tarihinde yürürlüğe giren dağıtım sözleşmesinin davalının talebi ile 31.03.2011 tarihine kadar uzadığını, uzayan dönemde davalının müvekkili şirketi satın alma talebinde bulunduğunu, davalı tarafın sözleşme konusu ürünleri tedarik edememesi nedeni ile davacı şirketin maddi zarara uğradığını, davalı tarafın talebi ile davalı adına harcamalar yapıldığını, piyasaya indirimli ücretsiz ürünler verildiğini ve bunların nakliye masraflarını karşıladığını, buna ilişkin 6 adet faturanın tebliğ edildiğini, bunun üzerine takip başlatıldığını, davalı taraf ile sözleşme yapıldığı 2007 yılında diğer tüm içki markaları ile yapılan sözleşmelerin feshedildiğini, davalı tarafın gümrük müfettişleri tarafından düzenlenen raporlar ile vergi kaybına neden olduklarının tespit edildiğini bu nedenle ......’ye içki ithal edemez duruma geldiklerini ileri sürerek davalının haksız itirazının kaldırılarak iflasına karar verilmesini talep ve dava etmiştir.
 
@@ -163,6 +181,8 @@ Taraflar arasında akdedilen dağıtım sözleşmesinde bu anlaşma ile ilgili y
 SONUÇ:Yukarıda (1) numaralı bentte açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile hükmün, davalı yararına BOZULMASINA …
 
 ## Yargıtay 15. HD 2017/3986 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/392336600)
 
 Prof. Dr. Baki Kuru İstinaf Sistemine Göre Yazılmış Medeni Usul Hukuk adlı eserinde (Legal Yayınları Ağustos-2016) hakem kararlarının iptâli davası sonucu verilen kararların istinaf edilemeyeceğini (sayfa 669), doğrudan doğruya temyiz edilebileceğini (sayfa 702) belirttikten sonra Hakem Kararlarına Karşı Kanun Yolları başlığı altında yaptığı incelemede iptâl davasının tahkim yerindeki toplu asliye ticaret mahkemesinde açılacağını ve bu mahkemelerce öncelikle ve ivedilikle görüleceğini belirtmiştir (sayfa 949).
 
@@ -183,6 +203,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle kararın davacı yararına BOZULMASINA 
 
 ## Yargıtay 23. HD 2016/126 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/236448400)
+
 Davacı vekili, müvekkili ile davalı arasında 26.04.2002 tarihli kök ve 28.05.2005 tarihli ek, 03.07.2006 tarihli protokol, 15.11.2007 tarihli ek, 22.01.2010 tarihli ek arsa payı karşılığı inşaat sözleşmelerinin bulunduğunu ileri sürerek, bu sözleşmeler kapsamında; fazla imalat, geç ödeme nedeniyle doğan fiyat farkı, konut iyileştirme bedeli, sözleşme dışı peyzaj ve bahçe düzenleme, iyileştirme bedeli ve ödemelerin gecikmesi nedenine dayalı alacak, yeni ilave işler iyileştirme bedeli, yapı ruhsat masrafları, erken teslime dayalı kullanma ve becayiş bedeli, zamanında inşaat ruhsatı alınmaması nedenine dayalı ifaya ekli cezai şart bedelinin tazminine karar verilmesini istemiştir.
 
 Davalı vekili, davanın reddini istemiş, karşı dava ile, sözleşmenin geriye etkili feshine, yapılan ödemelerin istirdadına, nama ifaya izne, eksik ve ayıplı iş bedeline, geç tasfiye zararı ile tapu iptali ve tescil istemiş, yargılama sırasında tapu iptali ve tescili isteminden feragat etmiştir.
@@ -197,11 +219,15 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davacı-karşı davalı vekilinin tüm
 
 ## Yargıtay 20. HD 2015/11731 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/126292400)
+
 6100 sayılı HMK'nın 439. maddesinde "Hakem kararına karşı yalnızca iptal davası açılabilir. İptal davası, tahkim yerindeki mahkemede açılır; öncelikle ve ivedilikle görülür." şeklinde düzenleme getirilmiştir. Ancak, maddede getirilen düzenleme kesin yetki niteliğinde olmayıp, 6100 sayılı HMK'nın 19 ve 117. maddelerine göre, yetkinin kesin olmadığı hallerde yetki itirazı cevap dilekçesinde ileri sürülmelidir. Davalı, süresi içinde ve usûlüne uygun olarak yetki itirazında bulunmazsa, davanın açıldığı mahkeme yetkili hâle gelir.
 
 Dosya kapsamından, davacının, tüketici hakem heyeti tarafından verilen kararın iptalini talep ettiği, tarafların yetki itirazı bulunmadığı, Kayseri 3. Tüketici Mahkemesinin yetkisinin bu suretle kesinleştiği anlaşıldığından, uyuşmazlığın Kayseri 3. Tüketici Mahkemesinde görülüp sonuçlandırılması gerekmektedir.
 
 ## Yargıtay 11. HD 2014/13392 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/348581100)
 
 Davacı vekili, taraflar arasında gemi inşa sözleşmesinin ve bu sözleşmeye ek protokollerin imzalandığını, ancak geminin süresinde müvekkile teslim edilmediğini, taraflar arasında ihtilaf doğunca hakem heyetine başvurulduğunu, hakem incelemesi esnasında talep sonuçlarını artırmalarına rağmen hakemlerin "görev belgesi uyarınca yetkilerinin dava dilekçesinde gösterilen taleplerle sınırlı olduğu" gerekçesiyle artırılmış talep hakkında değerlendirme yapmadığını, oysa tahkim yargılaması esnasında iddia ve savunmanın genişletilebildiğini, bu itibarla hakem kararının iptalinin gerektiğini ileri sürerek 27.02.2014 tarihli hakem kararının iptali ile 20.06.2013 tarihli taleplerinin de değerlendirilmesi gerektiği yönünde karar verilmesini talep ve dava etmiştir.
 
@@ -212,6 +238,8 @@ Mahkemece, tüm dosya kapsamına göre; taraflarca kararlaştırılan bir tahkim
 SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 11. HD 2013/21572 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/693022300)
 
 Davacı vekili, müvekkilinin 23.4.2002 tarihli hisse devir ve satış sözleşmesi ile Finansman Sağlanması Sözleşmesinin yapıldığını, Karadeniz Ege Elektrik Üretim A.Ş’nin hisselerini davalı şirkete devir temlik edildiği, sözleşmenin amacının davalının sağlayacağı finansman ve davacının sağlayacağı danışmanlık ve projeler sayesinde Ege Bölgesinde enerji üretimi faaliyetlerinin yapılacağı, devredilen şirket hisselerinin %10’nun 24 ay sonra davacıya devir edileceğinin kararlaştırıldığını, devir karşılığında davacı tarafından ödenecek ödemelerin kural olarak Arges Enerjinin şirketten alacağı temettü ödemelerinden yapılacağı, …
 
@@ -224,6 +252,8 @@ Davalı vekili, taraflar arasındaki sözleşmenin haklı nedenlerle feshedildi�
 Mümeyyiz davalı vekili tarafından temyiz edilen karar Hakem Heyeti tarafından verilen 23.11.2001 tarihli ve milli tahkime tabi karar olup, 6100 sayılı HMK'nın 451. maddesindeki yürürlük hükmü ile 448. maddesindeki bu Kanun hükümleri tamamlanmış işlemleri etkilememek kaydıyla derhal uygulanacağı hükmü uyarınca yapılan değerlendirmede karar tarihi itibariyle bu Kanun'un tahkime ilişkin hükümleri yürürlüğe girmiş olup, Kanun'un 439. maddesi uyarınca hakem kararına karşı yalnızca tahkim yerindeki mahkemede iptal davası açılması mümkün olduğundan HMK'nın anılan 451 ve 448. maddeleri de nazara alınarak mümeyyiz davalı vekilinin temyiz isteminin reddine karar vermek gerekmiştir.
 
 ## Yargıtay 11. HD 2013/7440 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/508139300)
 
 Davacı vekili, müvekkili tarafından yapımı üstlenilen ve davalı nezdinde All Risk Sigorta Poliçesi ile sigorta örtüsü altına alınan ... Üniversitesi Merkezi Araştırma Laboratuarı inşaatının tamamlanıp geçici kabulleri de yapılarak teslim edildikten sonra yapıştırma cephe seramiklerinin düştüğünü, düşerken de klima ünitesine zarar verdiğini, hasar bedeli olarak 232.271,52 TL talep edilmesine rağmen davalı ... şirketince hasarın teminat dışı olduğundan bahisle ödeme yapılmadığını ileri sürerek, anılan meblağın yasal faizi ile birlikte tahsilini talep etmiş, ıslahla alacağın ....03.2011 tarihinden itibaren avans faizi ile birlikte tahsilini talep ve dava etmiştir.
 

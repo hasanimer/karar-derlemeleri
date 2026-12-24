@@ -48,6 +48,8 @@ b. (ç) bendiyle 652 sayılı Kanun Hükmünde Kararname’nin 31. maddesinin ba
 
 ## İstanbul BAM 14. HD 2025/1502 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1170429100)
+
 HMK'nın 353/1.b.1. maddesi uyarınca, davalı- karşı davacı vekilinin asıl ve karşı davalara yönelik istinaf başvurusunun esastan reddine, 2-Davalı- karşı davacı tarafından yatırılan istinaf başvuru ve peşin karar harçlarının Hazineye gelir kaydına, asıl dava bakımından bakiye 14.507,60 TL, karşı dava bakımından bakiye 534,70 TL olmak üzere toplam 15.042,30 TL istinaf karar harcının davalı- karşı davacıdan tahsiline, Hazineye gelir kaydına, 3-Davalı-karşı davacı tarafından yapılan kanun yolu giderlerinin kendi üzerinde bırakılmasına,4-Gerekçeli kararın, Dairemiz Yazı İşleri Müdürlüğünce taraf vekillerine tebliğine dair;HMK'nın 353/1.b.1 maddesi uyarınca dosya üzerinden yapılan istinaf incelemesi sonucunda, 26.09.2025 tarihinde, oy birliğiyle ve temyizi kabil olmak üzere karar verildi.
 
 KANUN YOLU: HMK'nın 361. maddesi uyarınca, iş bu gerekçeli kararın taraf vekillerine tebliğ tarihlerinden itibaren iki haftalık süreler içinde temyiz yolu açıktır.

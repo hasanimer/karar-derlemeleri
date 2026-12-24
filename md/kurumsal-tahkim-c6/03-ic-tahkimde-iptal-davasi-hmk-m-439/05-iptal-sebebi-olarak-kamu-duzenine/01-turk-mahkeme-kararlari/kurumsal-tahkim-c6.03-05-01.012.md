@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 3. HD 2023/1009 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/964413600)
+
 1\.
 
 …
@@ -36,6 +38,8 @@ prensibine dayanan kurallara, medeni toplulukların müştereken benimsedikleri 
 Temyiz olunan Bölge Adliye Mahkemesi kararının davalı yararına BOZULMASINA …
 
 ## Yargıtay 6. HD 2023/953 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/886021600)
 
 Davacı vekili dava dilekçesinde; taraflar arasında tanzim edilen 17.05.2012 tarihli protokole dayalı olarak davalı tarafça başlatılan tahkim yargılaması neticesinde verilen 22.08.2022 tarihli hakem kararında kamu düzenine aykırı hükümler bulunduğunu ileri sürerek, 22.08.2022 tarihli hakem kararının iptalini talep etmiştir.
 
@@ -52,6 +56,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile, a
 Temyiz olunan Bölge Adliye Mahkemesi (İlk Derece Mahkemesi sıfatıyla) kararının 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2023/825 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/981142300)
 
 Davacı; davalı ile arasında 28.05.2015 tarihli kira sözleşmesini düzenlediğini, sözleşme uyarınca Dalaman Havalimanı Dış Hatlar Terminali gümrük hattı dışı eşya satış mağazalarının işletme ve işlettirilme hakkını 31.12.2040 tarihine kadar davalıya devrettiğini, davalının kendisine devredilen işletme hakkı karşılığında her yıl için ayrı ayrı belirlenen asgari bir işletme ücreti ödemeyi taahhüt ettiğini, davalının koronavirüs pandemisi ile mücbir sebep gerçekleştiğini ileri sürerek;
 
@@ -70,6 +76,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inc
 
 ## Yargıtay 3. HD 2023/562 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/897381800)
+
 Davacı vekili birleşen İstanbul Bölge Adliye Mahkemesi 45. Hukuk Dairesinin 2021/1 Esas sayılı dava dosyasında; davalı vekilinin 14.12.2020 tarihinde Hakem Kurulundan tavzih ve tamamlama talebinde bulunduğunu, itiraz ettiklerini, buna rağmen Hakem Kurulu tarafından ek kararla faiz konusunda karar verdiğini, hukukçu olmayan Hakem Kurulunun hem asıl hem de birleşen dosyada böyle bir yargılama yetkilerinin bulunmadığını, dosyadan el çekilmesine rağmen tavzih kararı verdiğini belirterek ek kararın iptalini talep etmiştir.
 
 …
@@ -87,6 +95,8 @@ elverişli olduğu, davacı vekilinin tahrifat ve sahtecilik iddialarının ara�
 Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, uyuşmazlığa uygulanması gereken hukuk kuralları ile hukuki ilişkinin nitelendirilmesine, dava şartlarına, yargılama ve ispat kuralları ile temyiz olunan kararda belirtilen gerekçelere göre davacı vekilinin yerinde bulunmayan temyiz itirazlarının reddiyle usul ve kanuna uygun Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 6. HD 2023/298 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/885428300)
 
 Davacı yüklenici vekili dava dilekçesinde özetle; müvekkili ile davalı arasında düzenlenen 08.05.2014 tarihli sözleşme ile yapımı üstlenilen namlu düzleştirici makinesinin tesliminin yapıldığını, ancak davalının makineyi iade etmek istemesi üzerine yapılan tahkim yargılaması sonucunda davalının tahkim başvurusunun reddine, tahkim masraflarının ve avukatlık ücretinin müvekkiline ödenmesine karar verildiğini, kararın icra edilebilirlik şerhi alındığı halde bedelin ödenmediğini ileri sürerek, 17/03/2019 tarihli Ad Hoc Tahkim kararı ve Zürih Kantonu Yüksek Mahkemesinin PG190006-O/u işletme numaralı icra edilebilirlik kararının tanıma ve tenfizine karar verilmesini talep etmiştir.
 
@@ -112,6 +122,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanunun 370 nci 
 
 ## Yargıtay 9. HD 2022/15390 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/858277400)
+
 Davacı vekili dava dilekçesinde; 4857 sayılı ... Kanunu'nun (4857 sayılı Kanun) sporculara uygulanamayacağının 4857 sayılı Kanun'un 4 üncü maddesinin birinci fıkrasının (g) bendi ile hüküm altına alındığını, tahkim yargılamasında müvekkili Kulüp tarafından davalı sporcuya uygulanan disiplin cezasının hukuka uygunluğu incelenirken ... Hakem tarafından 4857 sayılı Kanun'un 38 inci maddesi esas alınarak değerlendirme yapıldığını, bu hâlde kamu düzenine aykırı hareket edildiğini, ayrıca davalı sporcuya uygulanan para cezasına ilişkin maddi vakanın açıklanabilmesi için tanık deliline dayanılarak tanık beyanının yazılı olarak dosyaya sunulduğunu ve tanığın bizzat hazır edileceğinin bildirildiğini; ancak ...
 
 …
@@ -128,11 +140,15 @@ Temyiz olunan Bölge Adliye Mahkemesi (İlk Derece Mahkemesi sıfatıyla) karar�
 
 ## Yargıtay 5. HD 2022/14009 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/829267500)
+
 İzmir Bölge Adliye Mahkemesi 17.
 Hukuk Dairesince (ilk derece mahkemesi sıfatıyla) ise, HMK'daki son düzenlemeler ile tahkim yargılamasında, mahkeme tarafından yapılacağı belirtilen işlerde görevli ve yetkili mahkemenin, konusuna göre tahkim yeri asliye hukuk veya asliye ticaret mahkemesi olduğu, tahkim yeri belirlenmemiş ise görevli mahkemenin, konusuna göre asliye hukuk veya asliye ticaret mahkemesi, yetkili mahkemenin ise davalının Türkiye’deki yerleşim yeri, oturduğu yer veya işyeri mahkemesi olduğu, hakem kararına karşı yalnızca iptal davası açılabileceği, iptal davasının, tahkim yeri bölge adliye mahkemesinde açılacağı, öncelikle ve ivedilikle görüleceğinin belirtildiği, bu düzenlemelerin mahkemelerin görevine ilişkin olduğu, görev düzenlemesi yapılan 7101 sayılı Kanun’da görev kuralına ilişkin yapılan değişikliklerin eldeki davalara uygulanıp uygulanmayacağı konusunda bir hükme yer verilmediği, usul kuralları ve bu kapsamda yer alan görev kuralları kamu düzenine ilişkin olup, aksine düzenleme yoksa derhal uygulanacağı, derhal uygulama demek usul kurallarının yürürlüğe girdiği tarihten itibaren ki dava ve olaylara uygulanması demek olduğu, usul kurallarının aksine hüküm yoksa geriye yürümeyeceği, buna göre
 davanın açıldığı 21/12/2015 tarihi itibarıyla asliye ticaret mahkemelerinin görevli olduğu gerekçesiyle görevsizlik kararı vererek, görevli yargı yerinin belirlenmesi dosya Dairemize gönderilmiştir.
 
 ## Yargıtay 11. HD 2022/8276 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/868479700)
 
 Bölge Adliye Mahkemesince, ilk derece mahkemesi sıfatıyla yapılan yargılama, iddia, savunma ve tüm dosya kapsamına göre, davacının imzaladığı Şahsi Garanti Anlaşmasının Süresinin Uzatılması başlıklı belgenin 5. maddesinde “Şahsi garanti anlaşmasının 16. maddesi aşağıdaki şekilde değiştirilmiştir. Bu sözleşmeden doğan ya da bu sözleşme ile ilgili olarak tüm ihtilaflar Milletlerarası Ticaret Odası (ICC) Tahkim Kuralları uyarınca, bu kurallara göre atanan bir veya birden fazla hakem tarafından çözümlenir. Tahkim Yeri İstanbul, Türkiye'dir.
 Yargılamanın dili İngilizcedir” hükmüne yer verildiğini, tahkim düzenlemesinin davalı bankanın davacı ile paylaştığı uzatma taslağına dahil edildiği, şahsi garanti anlaşmasının süresinin uzatılması başlıklı tahkim düzenlemesinin yer aldığı süre uzatım belgesinin 15.03.2020 tarihinde davacı yanca imzalandığı, tahkim düzenlemesini içeren belgenin imzalanmış elektronik halinin 15.03.2020 tarihinde ve ardından da orjinalinin 18.03.2020 tarihinde davalı (temlik eden) bankaya iletildiği, tahkim sözleşmesini içerir belgenin MTK’nın 4/2. maddesi uyarınca değiş-tokuş edildiği, bu hali ile tahkim anlaşmasının geçerli olduğu, tahkim anlaşmasının esası yönünden bağlantılı Alman Hukukunun usulen uygulanmasında MTK’ya aykırılık görülmediği, hakemin, itirazın iptaline ve icra inkar tazminatına hükmetme yetkisi ve vekalet ücretine ilişkin kısmın iptal edilmesi gerektiği yönündeki iptal sebeplerinin kamu düzenine aykırılık teşkil etmediği, hakemin alacak miktarını ispatlaması için davalıya yardım etmesinin hakemin tarafsızlığına aykırı olduğu yönünde tahkim yargılaması sırasında itiraz olmadığı gibi delil de bulunmadığı, uyuşmazlığın niteliği itibariyle Türk hukukuna göre tahkime elverişli olduğu,
@@ -143,6 +159,8 @@ Yargılamanın dili İngilizcedir” hükmüne yer verildiğini, tahkim düzenle
 SONUÇ: Yukarda açıklanan nedenlerle, davacı vekilinin temyiz isteminin reddi ile Bölge Adliye Mahkemesince verilen kararın ONANMASINA …
 
 ## Yargıtay 11. HD 2022/6806 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/850813600)
 
 Davacı vekili; taraflar arasında İstanbul Tahkim Merkezinde doğalgaz alım sözleşmesinden kaynaklanan uyuşmazlık nedeniyle yapılan yargılamada, Baş Hakem ... ile davalı tarafın seçmiş olduğu Hakem...'un İstanbul...'nda bir hukuk bürosunu uzun süre birlikte işlettiklerini ve iş ortaklığı yaptıklarını, bu hususu hakem kararından sonra öğrendiklerini, bu hususun hakemlerce bildirilmemiş olmasının sadece tarafsızlığın ihlaline neden olmaduğunu ve adil yargılama hakkını etkilediğinden kamu düzeninin ihlali olduğunu, tarafların uyuşmazlıkta usule uygulanacak hukuk olarak HMK'yı seçtiğini ve bu hususun tensip ara kararında belirtildiğini, sonrasında ise Hakem Heyetince uyuşmazlığa nihai karar ile MTK'nın uygulanmasına karar verildiğini, taraflar arasında uyuşmazlığa uygulanacak usul hukuku bakımından bir anlaşma varken, tek taraflı olarak anlaşmazlığa uygulanacak hukukun Hakem Heyeti'nce nihai karar ile değiştirilmesinin mümkün olmadığını, taraflar arasındaki anlaşmanın yabancılık unsuru içermediğini, bu nedenle usul olarak HMK'nın uygulanması gerektiğini, ayrıca tanınma ve tenfizi yapılmayan yabancı hakem kararının hükme esas alınmasının mümkün olmadığını, bu hususun muhalefet şerhinde de
 belirtildiğini, bahsi geçen yabancı hakem kararının tamamının dosyaya sunulmadığını, bahse konu yabancı hakem kararına karşı iptal davası açılıp açılmadığının belli olmadığını, bu hususların hakem kararının iptali için yeterli olduğunu, hakem kararına dayanak yapılan 20/06/2016 tarihli Zeyilnamenin dava konusu indirim ile bir ilgisinin bulunmadığını, hukuki dinlenilme hakkının ihlal edildiğini, sözleşmenin açık hükmüne aykırılık içeren kararın kamu düzenine aykırı olduğunu ileri sürerek hakem kararının iptalini talep etmiştir.
@@ -158,6 +176,8 @@ SONUÇ: Yukarda açıklanan nedenlerle, davacı vekilinin temyiz isteminin reddi
 
 ## Yargıtay 11. HD 2022/5156 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/794729800)
+
 Davacı vekili, taraflar arasında 18/07/2018 tarihli Portföy Alım Sözleşmesi imzalandığını, sözleşmenin 9. maddesinde uyuşmazlık halinde İstanbul Ticaret Odası nezdinde uyuşmazlığın tahkim yoluyla çözüleceğinin kararlaştırıldığını, müvekkilinin sözleşme edimlerini yerine getirmesine rağmen davalı tarafın ödeme borcunu eksik yaptığını, sözleşmeden kaynaklı alacaklarının tahsili için yaptıkları takibe davalının haksız itiraz ettiğini, itirazın iptali için sözleşme hükmü gereğince hakeme müracaat edildiğini, İstanbul Ticaret Odası Tahkim merkezinin 2019/7 E. sayılı 26/02/2021 tarihli Hakem Kararı ile davanın reddine karar verildiğini, Hakem Heyetince verilen kararın sözleşmeye ve hukuka aykırı olduğunu, sözleşmenin eksik incelendiğini ve hatalı yorumlandığını, hakem kararında sunulan delillerin değerlendirilmediğini, davalının kötüniyetli ve asılsız iddialarına itibar edildiğini, eşitlik ilkesine ve hukuki dinlenilme haklarına riayet edilmediğini ileri sürerek İstanbul Ticaret Odası Tahkim Merkezi'nin 2019/7 sayılı, 26/02/2021 tarihli Hakem Kararının iptaline, davacının Portföy Devri Sözleşmesi dolayısıyla hak etmiş olduğu 360.000,00.TL'nin davalı tarafça temerrüt tarihinden itibaren
 işleyecek ticari temerrüt faizi ile birlikte ödenmesine karar verilmesini talep etmiştir.
 
@@ -170,6 +190,8 @@ Bölge Adliye Mahkemesi'nce; davacının iptal sebepleri olarak ileri sürdüğ�
 SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 11. HD 2022/5025 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/794724500)
 
 Davacılar vekili; taraflar arasındaki iş ilişkisinin fesdinden sonra davalının 31.01.2018 tarihinde bir sulh protokolü imzalandığını, bu protokolüne göre ayartıldığı iddia edilen her bir iş ortağı için davalıya 166.666,66 TL cezai şart ödemesi gerektiğinin iddia edildiğini ileri sürerek İstanbul Tahkim Merkezi'nin 2019/DA-320 sayılı dosyası ile davacılar hakkında, …
 
@@ -190,6 +212,8 @@ Yargıtay 11. Hukuk Dairesi'nin 2016/4931 esas, 2016/6886 karar sayılı, 22.6.2
 SONUÇ: Yukarda açıklanan nedenlerle, davacılar vekilinin temyiz isteminin reddi ile Bölge Adliye Mahkemesince verilen kararın ONANMASINA …
 
 ## Yargıtay 11. HD 2022/4931 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/794729100)
 
 Davacı vekili, taraflar arasında yatırım hesabı sözleşmesi, repo ve ters repo çerçeve anlaşması ve kredili menkul kıymet işlemleri çerçeve sözleşmesi imzalandığını, anılan sözleşmeler çerçevesinde davalı adına açılan hesaptan işlemler yapıldığını, davalının, kendisine ait hesaptan emri ve bilgisi dışında işlem yapıldığı ve bu nedenle zarara uğradığı iddiasıyla ve taraflar arasındaki sözleşmede yer alan tahkim şartı uyarınca hakem heyetine başvuruda bulunduğunu, hakem heyetince yapılan yargılama neticesinde, …
 

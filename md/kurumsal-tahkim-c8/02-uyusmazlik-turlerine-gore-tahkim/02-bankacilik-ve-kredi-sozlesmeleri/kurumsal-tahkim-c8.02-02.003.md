@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 12. HD 2021/926 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/668299300)
+
 İLK DERECE MAHKEMESİ KARARI: Mahkemece, davalının dava dışı sigortalıdan eksik prim tahsil ettiği, bu nedenle kusurunun olduğu ve TTK'nın 109. maddesi uyarınca eksik tahsil ettiği prim borcundan sorumlu olduğu gerekçesiyle, 33,34 TL eksik prim bedeli ve 230-TL yargılama gideri olmak üzere toplam 263,64 TL üzerinden davanın kısmen kabulüne karar verilmiştir.
 
 …
@@ -32,6 +34,8 @@ Davacı aleyhine ilave tazminata hükmedilmesinin sebebi davalının hatalı pol
 HÜKÜM: Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusunun HMK 'nun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İzmir BAM 14. HD 2021/400 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/640104600)
 
 Davacı avukatı tarafından verilen 22.10.2015 tarihli dava dilekçesinde özetle; davalı .... şirketi ile İş sahibi .... şirketinin Libya'da Sirte ve Bingazi şehirleri arasındaki 554 km demiryolu inşaatının yapımını üstlendiğini, iş sahibi firma işin belli bölümlerini yaptırmak için alt yüklenici müvekkili .... firması ile 29/04/2010 tarihinde 122.669.738,66 Euro değerinde inşaat yapım sözleşmesi ve 26/08/2010 tarihinde 17.167.704,97 Euro değerinde proje tasarım sözleşmesi olmak üzere 2 adet sözleşme imzalandığını, müvekkilinin anılan sözleşmeler kapsamında davalı işveren firmadan 25/11/2010 tarihinde avans teminat mektupları karşılığında 2 proje kapsamında toplam 27.817.524,64 Euro avans aldığını, bu gelişmelerin akabinde 16/02/2011 tarihinde Libya'da iç savaş başladığı ve arkasında BM Güvenlik Konseyinin kararı ile askeri müdahale yapıldığını, davalı iş sahibinin müvekkiline tüm çalışmalarını durdurma talimatı verdiğini ve işin durdurulduğunu, bu süreçte alınan avanstan daha fazla hakediş yapıldığı ve böylece verilen teminat mektuplarından dolayı herhangi bir riskin kalmamış olduğunu, ancak teminat mektuplarının iade edilmediği, müvekkili şirketin 2012 yılından bu yana bankada bloke
 edilen parasını kullanamaz durumda bırakıldığını, bu meyanda müvekkili firma hakkında İzmir 2.
@@ -52,6 +56,8 @@ h-Huzurdaki davanın banka nezdindeki teminat mektuplarının hükümsüzlüğü
 
 ## İstanbul BAM 17. HD 2019/233 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/473581900)
+
 Başvuru sahiplerinin murisi müteveffa ...'in ...Bankası Kurtköy Şubesinden kullanmış olduğu kredi kapsamında, ... Emeklilik A.Ş den 76070646 numaralı 09.02.2017 başlangıç 09.02.2018 bitiş tarihli, 92.266,00.-TL teminatlı "Kredili Hayat Grup Sigortası Katılım Sertifikası" yapıldığı,.... Bankası A.Ş.nin dain-i mürtehin sıfatı ile birinci derece hak sahibi olarak tayin edildiği, 05.03.2018 tarihli ara kararla, dain-i mürtehin ve Lehdar olarak gösterilen ... Bankası A.Ş (Kredi kullandıran Kurtköy Şubesi)'ne...numaralı "Kredili Hayat Grup Sigortası Katılım Sertifikası"nda belirtilen vefat tazminatı bedeline istinaden veya vefat tarihi itibari ile ödenmemiş kredi borç tutarına ilişkin Sigorta Tahkim Komisyonundan çıkabilecek tazminat bedelinin başvuru sahiplerine kayıtsız, şartsız, ödenmesine muvafakat edilip edilmediğinin sorulduğu, cevabi yazıda talep haklarının devam ettiği, kayıtsız şartsız muvafakatlerinin olmadığı, bankalarına riskin ödenmesi, bakiye bir tutar kalırsa başvuru sahiplerine ödenmesi şartıyla muvafakatlerinin bulunduğunun bildirildiği, Yargıtay 11. HD.nin 27/02/2003 Tarih ve 2001/560 E. 2003/163 K., 17.HD.nin 04/06/2012 tarih ve 2012-6218 E.
 2012-7220 K.sayılı vb.kararları da örnek gösterilerek muvafakat şarta bağlı olamayacağı gibi, sigorta tazminatının davacıya ödenmesine açıkça muvafakati sağlanmadığından, davanın aktif husumet ehliyeti yokluğundan reddine karar verilmiştir.
 
@@ -60,6 +66,8 @@ Başvuru sahiplerinin murisi müteveffa ...'in ...Bankası Kurtköy Şubesinden 
 Davacılar vekili istinaf taleplerinde;Başvuru sahibi, itiraz hakem heyetindeki itirazlarını genel olarak tekrarlayarak,... Bankasına 13/12/2017 tarihinde ihtarname gönderdiklerini, davaya açık ve koşulsuz olarak muvafakat ettiklerini bildirdiklerini, yargılama aşamasında ise muvafakat etmediklerini, TMK.nun 2.maddesindeki dürüstlük kuralına aykırı hareket edildiğini, bildirim yükümlülüğüne de aykırı davranılmadığını belirterek İtiraz Hakem Heyeti kararının İstinaf incelemesi neticesinde kaldırılmasına karar verilmesini talep ve istinaf etmiş;İstinaf Dilekçesi Davalı .... Vekiline 07/09/2018 Tarihinde Tebliğ Edilmiş …
 
 ## İstanbul BAM 17. HD 2018/1887 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/450312800)
 
 Yukarıda ayrıntılı şekilde yer verildiği üzere, poliçede dava dışı banka şubesi dain- i mürtehin sıfatındadır. Bu konuda adı geçen bankanın davaya muvafakat veya icazetleri olduğuna dair belgenin dosyaya ibrazının sağlanıp, başvurucuların aktif taraf sıfatının olup olmadığının tespiti sonucu karar verilmesi gerekirken, farklı yorumla hiçbir değerlendirme yapılmaması yerinde görülmeyerek Dairemiz tarafından kararın kaldırılmasına karar verilmiştir. İtiraz hakem heyeti tarafından eksik hususun giderilmesi amacı ile başvuran vekiline mehil verilmiş, iki kez verilen süre sonunda muvafakatın ibraz edilmediği gerekçesiyle sigorta şirketinin itirazının kabulü , uyuşmazlık hakem kararının kaldırılması ve başvurunun reddine karar verilmiştir. Ancak, başvuranların vekiline verilen süreye rağmen, dava dışı bankaya yapılan başvuruya cevap verilmediği gibi hakem heyeti tarafından müzekkere yazılması talebine ilişkin herhangi bir işlem yapılmamıştır. Dairemizin ilk kararında belirtildiği şekilde, gerekli belgeyi sunmaları için taraflara süre verilmesi ifadesinden bu belge için yalnızca başvuran tarafın bankaya talepte bulunması anlamı çıkarılmamalıdır.
 Bu konu re’sen araştırmayı gerektirdiğinden ve zaten bu belgenin sunulmaması halinde hakemin re’sen araştırma yapması gerekeceğinden, itiraz hakem heyetinin bu konuda bankaya müzekkere yazarak sonucuna göre bir karar vermesi gerekirken, bu konuda talebe rağmen müzekkere yazılmaması ve ayrıca da başvuranların kendi insiyatifinde olmayan bir konuda kesin süre verilerek sonucuna göre karar verilmesi yerinde görülmemiştir.

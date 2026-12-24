@@ -24,4 +24,6 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 3. HD 2022/3680 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/773919900)
+
 Türk Borçlar Kanunu'nun 347. maddesi hükmü uyarınca açılacak tahliye davasının kural olarak kiraya veren tarafından açılması gerekir. Kiralanan paylı mülkiyete konu ise pay ve paydaş çoğunluğunun sağlanması, elbirliği halinde mülkiyete konu teşkil ediyorsa tüm ortakların davaya katılmaları gerekir. Dava hakkına ilişkin bu husus mahkemece kendiliğinden göz önünde bulundurulmalıdır.

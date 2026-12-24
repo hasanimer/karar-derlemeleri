@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2023/5889 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/963212100)
+
 Davacı vekili dava dilekçesinde; müvekkilinin yurt dışında çalışmakta iken kazanmış olduğu birikimleri ile davalılarla ortak ticari işletme açtığını, daha sonra davalılar tarafından kendisine verilen sözlerin yerine getirilmemesi nedeniyle davalılarla anlaşmazlığa düşerek bu işletmeden olan alacaklarının, hisselerinin ve paylarının davalılara devredilmesine ilişkin borçlular ile aralarında bir sözleşme düzenlediklerini, sözleşme hükümlerinin yerine getirilmediğini, davalıların taahhütlerini ihlal ettiklerini ve yaptıkları hukuksuz işlemleri ile müvekkilinin, şirket kanalıyla 3. kişilere ve bankalara borçlanmasına sebebiyet verdiklerini, müvekkilinin davalılar aleyhine Hollanda'da yargı yoluna başvurduğunu, taraflar ve vekillerinin borcun tasfiyesi konusunda anlaşmaya gittiklerini ve anlaşmanın Amsterdam Mahkemesi Medeni Hukuk Bölümü, Tedbirler Hakimliği tarafından onaylanarak kesinleştiğini, Amsterdam Mahkemesinin 496431/KG RK-2400 Pee/AB no.lu kararı gereği davalıların müvekkiline ödeme yapmakla yükümlü olduklarını, müvekkilinin, Akaland B.V.'nin davalılardan olan tüm alacaklarına da temlik alacaklısı sıfatı ile talep hakkına sahip olduğunu ileri sürerek Amsterdam Mahkemesinin
 496431/KG RK 11-24000 Pee/AB no.lu kararının tenfizini talep etmiştir.
 
@@ -39,6 +41,8 @@ Davalı ... vekili cevap dilekçesinde, dava dilekçesine eklenmesi gereken belg
 Davalılar ... ve ... vekillerinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 6. HD 2023/1414 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/908309200) ⚠ Bedesten künyesindeki karar tarihi (13.04.2023) metindeki hüküm tarihiyle (12.04.2023) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı vekili dava dilekçesinde; taraflar arasında imzalanan Genel Taahhüt Sözleşmesine göre davalının, ... şehri Dzerzhinskiy ilçesinde yeni polikliniğin "anahtar teslimi" donatılması ve bununla ilgili işlerin ifasını taahhüt ettiğini, davalının ifa etmesi gereken bazı yükümlülüklerini ifa etmemesi üzerine ... A.Ş’nin sözleşmeyi 18.09.2017 tarihinde feshettiğini ve akabinde bedeli ödenmiş ve davalı tarafından yerine getirilmemiş iş ve işlemlere ilişkin olarak bedel iadesi talebinde ve feshe bağlı sair taleplerde bulunmuş olduğunu, davalı tarafın bu ödemeyi yapmaması üzerine müvekkili ... A.Ş.’nin davalı ...
 
@@ -57,6 +61,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanunun 370 nci 
 
 ## Yargıtay 6. HD 2023/246 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/885439600)
+
 İlk Derece Mahkemesince bozmaya uyularak yeniden yapılan yargılama sonucunda; asıl davanın reddine, birleşen dava bakımından bozma olmadığından bu konuda yeniden karar verilmesine yer olmadığına, karar verilmiştir.
 
 …
@@ -69,6 +75,8 @@ Mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına göre yeri
 
 ## Yargıtay 6. HD 2022/4699 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/839164900)
+
 İlk derece mahkemesince tedbir kararı verilmesinin ardından, taraflar arasındaki sözleşme ile belirlendiği şekilde Milletlerarası Ticaret Odası (ICC) Uluslararası Tahkim Mahkemesinde (International Court Of Arbitration) dava açılmıştır. İhtiyati tedbir talebine itiraz edilmesi üzerine, mahkemece itirazın asıl uyuşmazlığa bakan yabancı hakem heyeti tarafından değerlendirilmesi gerektiğine karar verilmiştir.
 
 …
@@ -76,6 +84,8 @@ Mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına göre yeri
 Hukukumuzda ihtiyati tedbirde görevli mahkeme, dava açılmadan önce esas hakkında görevli ve yetkili mahkeme; dava açıldıktan sonra ise, ancak asıl davanın görüldüğü mahkemedir. Bu ilke genel bir ilke kabul edilerek tahkimde de ilk akla gelen ilke olarak dile getirilmektedir. Ancak bu hükmün burada uygulanma kabiliyeti bulunmamaktadır. Zira MTK’nın 17. maddesine göre, bu kanunla düzenlenen konularda, aksine hüküm bulunmadıkça, Hukuk Usulü Muhakemeleri Kanunu hükümleri uygulanamaz. Bu konuda aksine bir düzenlemede bulunmadığından HMK’nın bu hükmünün tahkimde uygulanma kabiliyeti bulunmamaktadır.
 
 ## Yargıtay 3. HD 2022/2175 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/742734400)
 
 Davacı avukat olduğunu, 1998 yılından itibaren önce TOKİ daha sonra ... (...)’ın ve en sonunda söz konusu görevlerin TOKİ’ye devredilmesi ile TOKİ’nin vekilliğini yaptığını, vekalet ilişkisinin halen devam ettiğini, TOKİ'nin hukuki uyuşmazlıklarına bakmak ve hukuki konularda danışmanlık yapmak üzere yetkilendirildiğini, Avukatlık Kanunu’nun 164/4 maddesi gereğince dava konusu edilen ICC Hakem kararı ve bu kararın infazı için kesinleşen tenfiz kararı çerçevesinde ücret alacağının 9.654.985,00 TL olduğunu, Avukatlık Kanunu’nun 164/4 maddesi gereğince dava konusunun %20'si üzerinden vekalet ücreti alacağı olduğunu belirterek şimdilik 25.000,00-TL'nin davalıdan tahsiline karar verilmesini istemiştir.
 
@@ -91,6 +101,8 @@ BK. 126. maddesi) gereğince vekalet sözleşmesinden kaynaklanan alacaklar 5 y�
 SONUÇ: Yukarıda açıklanan nedenlerle temyiz olunan hükmün davacı yararına BOZULMASINA …
 
 ## Yargıtay 6. HD 2022/1422 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/752738300)
 
 Asıl davada davacı vekili, davalı şirketin dava dışı Ukrayna Savunma Bakanlığı Girişimi Ukrayna Kargo Hava Yolları Şirketi ile aralarındaki ticari ilişki nedeniyle işbu yabancı şirkete 352.043,56 USD borçlu olduğuna dair Ukrayna Ticaret ve Sanayi Odası Uluslararası Ticari Arbitraj Mahkemesinin Hakem Kararının Isparta 2. Asliye Hukuk Mahkemesinin 2005/566 Esas - 2006/301 Karar sayılı ilamı ile tenfizine karar verildiğini, kararın kesinleştiğini, bu karar üzerine borçlu-davalı şirket aleyhine ilamlı icra takibine geçtiğini, kesinleşen takibe rağmen borcun ödenmediğini, müvekkilinin gerek Isparta 2. Asliye Hukuk Mahkemesinin dava dosyasındaki gerekse Adana 3. İcra Müdürlüğünün takip dosyasındaki tüm alacakları takip ve dava hakları ile gayri kabili rücu olmak üzere noter huzurunda temlik aldığını, temlik sözleşmesinin icra dosyasına bildirilip, muhatabı-davalı-borçluya da tebliğ edildiğini, davalının herhangi bir itirazın söz konusu olmadığını, temlik alacağının yaklaşık 13 yıldan beri ödenmediğini, Isparta 2 Asliye Hukuk Mahkemesi 2005/566 Esas, 2006/301 Karar sayılı ilamının yerine getirilmediğini, mahkemece belirlenen kesin alacağın 352.043,56 USD olduğunu ileri sürerek, davalı ...
 Tic. Ltd. Şti. İİK'nın 177. maddesi gereğince iflasına karar verilmesini talep ve dava etmiştir.
@@ -111,6 +123,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle Isparta 3.Asliye Hukuk Mahkemesinin 201
 
 ## Yargıtay 12. HD 2021/4586 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/664774600)
+
 Alacaklı Türkmenistan Cumhuriyeti’ni temsilen Türkmenistan ... Bakanlığı tarafından borçlu şirket hakkında, Devletler ve Diğer Devletlerin Vatandaşları Arasındaki Yatırım Uyuşmazlıklarının Çözümlenmesi Hakkında Sözleşme kapsamında kurulan Uluslararası Yatırım İhtilaflarının Çözüm Merkezi (ICSID) tarafından verilen 08.3.2016 tarih ve ARB/10/24 dava numaralı hakem kararına dayalı olarak başlatılan ilamlı icra takibine karşı, borçlu şirketin icra mahkemesine başvurusunda; sair şikayetlerinin yanı sıra, takip konusu hakem kararının Türkiye’de yetkili mahkeme yada mercilerce incelenmeden (onaylamadan) doğrudan icra takibine konu edilemeyeceğini ileri sürerek takibin iptalini talep ettiği, İlk Derece Mahkemesi’nce şikayetin reddine karar verildiği; kararın borçlu yanca istinaf edilmesi üzerine, Bölge Adliye Mahkemesi’nce borçlunun istinaf isteminin esastan reddine hükmedildiği, kararın borçlu tarafından temyiz edildiği görülmektedir.
 
 …
@@ -118,6 +132,8 @@ Alacaklı Türkmenistan Cumhuriyeti’ni temsilen Türkmenistan ... Bakanlığı
 SONUÇ : Borçlunun temyiz itirazlarının kısmen kabulü ile, yukarıda yazılı nedenlerle 5311 sayılı Kanun ile değişik İİK'nun 364/2. maddesinin göndermesiyle uygulanması gereken 6100 sayılı HMK'nun 373/1. maddesi uyarınca, istinaf talebinin esastan reddine ilişkin İstanbul Bölge Adliye Mahkemesi 22. Hukuk Dairesi’nin 10.11.2020 tarih 2020/1210 E. - 2020/2487 K. sayılı kararının KALDIRILMASINA …
 
 ## Yargıtay 11. HD 2021/3091 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/657791600)
 
 Davacı vekili, taraflar arasında dökme Rus Ayçiçek küspesi satışına ilişkin 19/12/2012 tarihli sözleşme akdedildiğini, ancak davalının mal bedelini 85.552,82 USD eksik ödediğini, sözleşmede yer alan tahkim kuralları uyarınca davacının GAFTA Tahkimine başvurmak durumunda kaldığını, tahkim sonunda davacının taleplerinde haklı olduğu gerekçesiyle davalının davacıya 85.552,82 USD mal bedeli, 11.617,50 USD sürastarya ücreti ve davacının davalı tarafından Türk Mahkemesinde başlatılan davada savunma yapmak amacıyla harcadığı 8.305,66 USD'nin faiziyle ödenmesine karar verildiğini, hakem kararının davalıya tebliğ edildiğini ve temyiz edilmeksizin kesinleştiğini, ancak davalının davacıya hiçbir ödeme yapmadığını, bu nedenle kararın Türkiye'de icra olunabilmesi için tenfizini istemek durumunda kaldıklarını ileri sürerek, 30/10/2015 tarihli, 14-783 Sayılı GAFTA Hakem kararının tenfizine karar verilmesini talep ve dava etmiştir.
 
@@ -135,6 +151,8 @@ SONUÇ: Yukarda (1) numaralı bentte açıklanan nedenlerle davalı vekilinin b�
 
 ## Yargıtay 6. HD 2021/1405 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/709971000)
+
 Dava,hakem kararının iptali istemine ilişkin olup mahkemece davanın reddine dair verilen karara karşı davacı vekilince temyiz isteminde bulunulmuştur.
 
 1-05.07.2001 yürürlük tarihli 4686 sayılı Milletlerarası Tahkim Kanunu’nun 15/A maddesinin ikinci cümlesinde, hakem kararına karşı açılacak iptal davasında görevli mahkemenin asliye hukuk mahkemesi olduğu belirtilmiştir. Ancak, 5235 sayılı Adli Yargı İlk Derece Mahkemeleri ile Bölge Adliye Mahkemelerinin Kuruluş, Görev ve Yetkileri hakkında Kanun'un 5. maddesinde, 18.06.2014 tarih ve 6545 sayılı Kanun'un 45. maddesi ile yapılan değişikle, 4686 sayılı Milletlerarası Tahkim Kuruluna göre yapılan tahkim yargılamasında, tahkim şartına ilişkin itirazlara, iptal davalarına, hakem seçimi ve reddine yönelik davalar ile yabancı hakem kararlarının tanıma ve tenfizine yönelik davalara ilişkin tüm yargılama safhalarının, Asliye Ticaret Mahkemesince bir başkan ve iki üye ile toplanacak heyetçe yürütüleceği ve sonuçlandırılacağı hüküm altına alınmıştır.
@@ -147,9 +165,13 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, hükmün re’sen
 
 ## Yargıtay 15. HD 2021/795 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/652228900)
+
 01.07.2016 tarihinde kabul edilip 23.07.2016 günlü Resmi Gazete'de yayımlanarak yürürlüğe giren 6723 sayılı Yasa'nın 21. maddesi ile 2797 sayılı Yargıtay Kanunu'nun 60. maddesinin 3. fıkrası değiştirilmiştir. Bu düzenlemeye göre dosya kendisine gönderilen ilgili hukuk dairesi 1 ay içinde yapacağı ön inceleme sonucunda işbölümü bakımından kendisini görevli görmez ise gerekçeleri ile birlikte dosyayı bir ay içinde görevli Daireye gönderecektir. Bu durumda dosya içeriğine, temyiz isteminin kapsamına göre, uyuşmazlık, ticari satım sözleşmesine ilişkin yabancı hakem heyetince verilen kararın tenfizi istemine ilişkin olup, somut olaydaki önceki tarihli temyiz incelemesinin Yargıtay 19. Hukuk Dairesi (kapanan)'nce yapılmış olmasına göre; temyiz itirazlarını inceleme görevi Yargıtay Kanunu'nun 14. maddesi ve Başkanlar Kurulu kararı uyarınca Yargıtay 11. Hukuk Dairesi'ne aittir.
 
 ## Yargıtay 11. HD 2020/5051 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/630260200)
 
 Davacı vekili, davalının yurt dışında araçlarına yakıt temini ve sair ihtiyaçlarının giderilmesi için davacı ile ticari ilişki kurduğunu, davalının davacıya olan borcunu ödememesi üzerine dava açıldığını, Steyr Bölge Mahkemesinde görülen dava sonucunda davalının davacıya 270.987,87 Euro borçlu olduğuna karar verildiğini ileri sürerek, Steyr Bölge Mahkemesinin 29.04.2016 tarihli ve 3 Cg 15/13 a-84 sayılı kararının tanınmasına ve tenfizine karar verilmesini talep ve dava etmiştir.
 
@@ -164,6 +186,8 @@ Bölge Adliye Mahkemesince, taraflar arasındaki uyuşmazlığın ticari satım 
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 19. HD 2020/154 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/581699400)
 
 Davacı vekili, taraflar arasındaki uyuşmazlıkla ilgili olarak ...
 
@@ -183,18 +207,26 @@ SONUÇ: Yukarıda açıklanan gerekçe doğrultusunda ve dosyadaki yazılara, ka
 
 ## Yargıtay 17. HD 2019/8670 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/553309900)
+
 Hakem heyeti kararlarına karşı açılacak iptal davalarında Hukuk Muhakemeleri Kanunu'nun 410. maddesi ile daha sonra yürürlüğe giren 6545 sayılı Kanun'un 45. maddesi ile değişik 5235 sayılı Adli Yargı İlk Derece Mahkemesi ile Bölge Adliye Mahkemeleri'nin Kuruluş Görev ve Yetkileri Hakkındaki Kanun'un 5. maddesinin 2. fıkrasında görevli mahkeme konusunda düzenlemeler bulunmaktadır. HMK'nun 410. maddesinde hakem heyeti kararlarına karşı açılacak davada Bölge Adliye Mahkemeleri görevli sayılırken 5235 sayılı Adli Yargı İlk Derece Mahkemesi ile Bölge Adliye Mahkemeleri'nin Kuruluş Görev ve Yetkileri Hakkındaki Kanun'un 5. maddesinin 2. fıkrası asliye ticaret mahkemelerini görevli saymıştır.
 İptal davalarına ister HMK'nın 410. maddesi gereği bölge adliye mahkemesince bakılsın, ister 5235 Sayılı Adli Yargı İlk Derece Mahkemesi ile Bölge Adliye Mahkemeleri'nin Kuruluş Görev ve Yetkileri Hakkındaki Kanun'un 5. maddesinin 2. fıkrası gereği asliye ticaret mahkemelerince heyet halinde bakılsın, HMK'nun 361. maddesi gereği temyiz yoluna başvurulabilmesi için bölge adliye mahkemesi hukuk dairelerinden verilen temyizi kabil nihai kararlar ile hakem kararlarının iptali talebi üzerine verilen kararlara karşı tebliğ tarihinden itibaren bir ay içinde temyiz yoluna başvurulabilir. Bu durum, istinaf yargı yolunun getirilmesindeki amaç olan kararların iki dereceli denetim sistemine tabi olması ilkesine de uygun düşecektir. Bu nedenle bölge adliye mahkemelerinin açıldığı 20.07.2016 tarihinden sonra verilen hakem heyeti ya da itiraz hakem heyeti kararları istinaf kanun yoluna tabi olup, inceleme bölge adliye mahkemesince yapılacağından dosyanın ilgili bölge adliye mahkemesine gönderilmek üzere yerel mahkemesine GERİ ÇEVRİLMESİNE, 30/09/2019 gününde oybirliğiyle karar verildi.
 
 ## Yargıtay 17. HD 2019/5711 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/518894200)
+
 Bütün bu düzenlemeler birlikte değerlendirildiğinde HMK.’nın 439/1. maddesi gereği hakem heyeti kararlarına karşı yalnız iptal davası açılabileceği anlaşılmaktadır. HMK’nın 439. maddesinin 6. fıkrasında iptal davasına karşı temyiz yolunun açık olduğu belirtilmiştir. Ancak bu düzenleme HMK’nın 410. maddesi gereği tahkim yargılamasında, mahkeme tarafından yapılacağı belirtilen işlerde görevli ve yetkili mahkeme tahkim yeri bölge adliye mahkemesine uygun olarak yapılmış bir düzenlemedir.
 
 ## Yargıtay 19. HD 2019/4806 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/567358800)
+
 "İçtihat Metni"Davacı ...A. vek. Av. ... ile davalı ... Tarım Ürünleri İthalat İhracat San. ve Tic. Ltd. Şti. vek. Av.... aralarındaki yabancı hakem kararının tenfizi davası hakkında Ankara 7. Asliye Ticaret Mahkemesi'nden verilen 2017/768 esas ve 2018/115 karar sayılı ve 14/02/2018 tarihli hükmün davacı vekilince duruşmalı olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde davacı vekili Av. ... ile davalı vek. Av....'nın gelmiş olmalarıyla duruşmaya başlanarak hazır bulunan avukatların sözlü açıklamaları dinlenildikten ve temyiz dilekçesinin süresinde olduğu anlaşıldıktan sonra dosya incelendi, gereği konuşulup düşünüldü.
 
 ## Yargıtay 15. HD 2019/3656 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/538955100)
 
 2-... 9. Asliye Ticaret Mahkemesi'nin 2016/644 Esasına kayıtlı olarak açılıp birleştirilen davada, asıl davada tenfizi talep edilen hakem davasındaki ve asıl davadaki hakem kararından ayrı tahkim masraflarının tespit ve sorumluluğuna yönelik 29.02.2012 ve 22.10.2014 tarihli yabancı hakem kurulu kararlarının tenfizi talep edilmiştir. Mahkemenin de kabulünde olduğu gibi söz konusu hakem kararı ile ilgili 5718 sayılı Milletlerarası Özel Hukuk ve Usul Hukuku Hakkındaki Kanun'un yabancı hakem kararlarının tenfizi ile ilgili 60 ve devamı maddelerindeki koşulların gerçekleştiği, 62/1.a, b, c bentlerindeki ret sebeplerinin oluşmadığı ve diğer bentlerdeki ret sebeplerinin karşı çıkan tenfiz ve hakem davası davalısı tarafından kanıtlanmadığı, hakem kurulu kararında iş sahibi tarafından yüklenici aleyhine açılan davada bedel ve antenin davacıya teslimi yönünden aynen kabul edilmiş, İngiliz Tahkim Hukuku'na göre yargılama giderleri ile ilgili taraflar anlaşamadığından birleşen davanın konusu olan yargılama giderlerinin tespit ve ödenmesine ilişkin hakem kararları oluşturulmuştur.
 Asıl davada hükmedilen alacağın dava dışı 3. kişiye temlik edilmiş olması nedeniyle söz konusu hakem kararının 2.995.000 Euro alacak ve faizinin davalıdan tahsiline ilişkin kısmının tenfizi talebinin reddi temyiz incelemesi sonucunda Dairemizin 26.11.2015 gün 2014/7258 Esas, 2015/6032 Karar sayılı ilamında da benimsenmiştir. Buna göre temlik edilen ve tenfizi istenemeyecek olan kısım asıl davada tenfizi talep edilen 16.05.2011 tarihli hakem kararının 2.995.000 Euro ve faizinin davalıdan tahsiline yönelik kısmıdır. Birleşen davanın konusunu teşkil eden ve hükmedilen masraf ve yargılama giderlerine ilişkin hakem ve tenfiz davacısının dava dışı 3. kişilere temliki söz konusu değildir.
@@ -204,6 +236,8 @@ Asıl davada hükmedilen alacağın dava dışı 3. kişiye temlik edilmiş olma
 SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle asıl ve birleşen dosya davalısının tüm, asıl ve birleşen dosya davacısının diğer temyiz itirazlarının reddine, 2. bent uyarınca kabulü ile hükmün asıl ve birleşen dosya davacısı yararına BOZULMASINA …
 
 ## Yargıtay 11. HD 2018/5726 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/450535800)
 
 Davacı vekili, müvekkili şirketin, ... 17. Asliye Ticaret Mahkemesinin 2016/306 Esas sayılı dosyasında, ... ...
 

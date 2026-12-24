@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2021/1710 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/736943200)
+
 4\.
 
 …
@@ -44,6 +46,8 @@ Asliye ticaret mahkemesi iflas davasını basit yargılama usulüne göre incele
 
 ## Yargıtay HGK 2016/686 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/233311400)
+
 Mahkemece, kısa kararda “mahkememizin (İstanbul 51 Asliye Ticaret Mahkemesinin 2010/548 E. - 2013/194 K. sayılı ve 09/07/2013 günlü kararında ısrar edilmesine, davalının tahkim itirazının kabulü ile dava dilekçesinin görev nedeniyle REDDİNE karar verilmesine karşın, gerekçeli kararda, “mahkememizin (İstanbul 51 Asliye Ticaret Mahkemesinin 2010/548 E. - 2013/194 K. sayılı ve 09/07/2013 günlü kararında ısrar edilmesine” denilmek suretiyle direnilmiştir.
 
 …
@@ -51,6 +55,8 @@ Mahkemece, kısa kararda “mahkememizin (İstanbul 51 Asliye Ticaret Mahkemesin
 S O N U Ç : Direnme kararının yukarıda gösterilen nedenden dolayı BOZULMASINA …
 
 ## Yargıtay HGK 2012/93 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/77097100)
 
 Davalı temsilcisi cevap dilekçesinde davanın reddi gerektiğini savunmuş, davalı vekili düplik dilekçesi ile taraflar arasındaki sözleşme hükmü gereğince uyuşmazlığın tahkim yolu ile çözümlenmesi gerektiğini belirterek davanın görev yönünden reddini istemiştir.
 
@@ -73,6 +79,8 @@ Mahkemenin tahkim sözleşmesini gözetebilmesi ve davayı bu nedenle reddedebil
 Bu hali ile, tahkim itirazı ilk itirazlara benzemekte ise de, teknik anlamda bir ilk itiraz değildir; esasa ilişkin bir savunma vasıtasıdır.
 
 ## Yargıtay HGK 2012/82 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/62466100)
 
 (…Davacı vekili, müvekkili E. Ltd.Şti.'nin deniz ticareti, gemi işletme ve taşımacılığı konularında faaliyet gösterdiğini, faaliyet sahası ile ilgili olarak yabancı uyruklu A. Shipping and Intl. Trading Inc. unvanlı firmanın gemi işletme müteahhidi olarak işletmesi altında bulunan Comoros bayraklı M.V.C... ve Malta bayraklı M.V. D… isimli gemilerin gemi yöneticiliğini, A. Shipping and Intl.
 
@@ -165,6 +173,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370/1 m
 
 ## Yargıtay 3. HD 2026/129 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1193824100)
+
 Davacı vekili; müvekkilinin davalı ...'i Ankara 4.
 
 …
@@ -184,6 +194,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemele
 
 ## Yargıtay 11. HD 2025/7649 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1199933400)
+
 Davalı vekili cevap dilekçesinde; davanın yetkisiz mahkemede açıldığını, taraflar arasında imzalanan sözleşme uyarınca uyuşmazlığın Uluslararası Ticaret Odası'nın tahkim kuralları uyarınca İsviçre'nin ... şehrinde görülmesi gerektiğini, sigortalının tazminat alacağının hukuki temelinin haksız eylemden, kanundan veya sözleşmeden kaynaklanmış olması arasında hiçbir fark olmadığını, 6102 sayılı Türk Ticaret Kanunu'nun 1472. maddesinden kaynaklanan halefiyet hakkının sigortacıya, zarar sorumlusundan, sigortalısına ödediği sigorta bedeli kadar talep hakkı …
 
 …
@@ -195,6 +207,8 @@ gerçekleştirileceğinin, tahkim müzakerelerinin dilinin İngilizce olacağın
 VI. SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının reddi ile Bölge Adliye Mahkemesince verilen kararın HMK'nın 370/1 hükmü uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2025/6256 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1181561500)
 
 Davacı vekili asıl dava dilekçesinde; davalı tarafından kripto varlık alım satımı yapılan ... Borsa platformunun kurulduğunu, ... Borsa platformuna ... adresi üzerinden kayıt yapılarak kişisel ... Borsa hesapları üzerinden kripto varlık alım satımları yapılabildiğini, davacının ... Borsasında kullanıcı hesabına sahip olduğunu ve aktif şekilde hesabını kullandığını, bu siteden davacının ... ürünü satın alındığını, davalı şirketin taraftar tokeni olan ... ürününün piyasaya sürüldüğünü, bu ürün piyasaya sürülmeden evvel şirket tarafından proje, ... sitesi,
 
@@ -214,6 +228,8 @@ VI. SONUÇ: Yukarıda açıklanan nedenlerle, asıl davada davacı karşı davad
 
 ## Yargıtay 11. HD 2025/5885 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182961300)
+
 Davacı vekili dava dilekçesinde; davalı ... . Muhasebeci Mali Müşavirlik A.Ş.'nin Türkiye'de bağımsız denetim, bilgi sistemleri denetimi, iç denetim ve muhasebe hizmetlerini sunduğunu, ... Hizmetleri A.Ş.'nin ise...
 
 …
@@ -230,6 +246,8 @@ edilmiştir.
 VI.SONUÇ: Yukarda açıklanan nedenlerle, davacı vekilinin temyiz itirazlarının reddi ile Bölge Adliye Mahkemesince verilen kararın HMK'nın 370/1 hükmü uyarınca ONANMASINA …
 
 ## Yargıtay 6. HD 2025/3740 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1192254900)
 
 Davacı vekili dava dilekçesinde; davacı iş sahibi ile davalı yüklenici arasında 12.10.2015 tarihli Proje ve Bina Yapım Koordinatörlüğü sözleşmesinin imzalandığını, sözleşme kapsamında davalı yüklenici ile dava dışı şirketler arasında alt yüklenicilik sözleşmesinin imzalandığını, davacı tarafından ayıplı ve eksik işler ile ilgili olarak dava açıldığını, yargılama sırasında sözleşmede tahkim şartının bulunması nedeniyle davanın usulden reddine karar verildiğini, kararın kesinleşmesi üzerine davacı tarafından tahkim başvurusunda bulunulduğunu, hakem heyetinin oluşturulduğunu ancak hakem heyeti tarafından aynı konuya ilişkin mahkemede görülmekte olan dava bulunması ve bu nedenle de tahkim yargılamasının etkisiz olacağı gerekçesiyle HMK'nın 435/1-c maddesi uyarınca tahkim yargılamasını sonlandırdığını belirterek ... Ticaret Odası Tahkim Merkezi'nin 2024/1 dosya, 2025/1 Karar sayılı kararının iptalini, tahkim yargılamasına son verilmesi kararı ile birlikte yargılamanın İzmir 4. Asliye Ticaret Mahkemesi'nin 2022/1021 Esas sayılı dosyasında yapılmasına karar verilmesini talep etmiştir.
 

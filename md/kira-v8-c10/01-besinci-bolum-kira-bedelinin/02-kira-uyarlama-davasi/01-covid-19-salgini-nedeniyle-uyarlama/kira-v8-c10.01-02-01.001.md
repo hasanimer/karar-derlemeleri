@@ -21,9 +21,13 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 3. HD 2025/964 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1142281200) ⚠ Bedesten künyesindeki karar tarihi (19.02.2025) metindeki hüküm tarihiyle (09.02.2025) uyuşmuyor; metin bu künyeye ait olmayabilir.
+
 Covid-19 salgın hastalığı sebebiyle alınan **idari yasak ve tedbirlerin etkin olduğu dönemle sınırlı olmak üzere**, davacı kiracının 6098 sayılı Kanun'un 138. maddesi uyarınca 2020 yılının Mart ayının 2. yarısından itibaren, uyarlamaya dayalı olarak kira bedelinin tenzili talepli dava açmakta haklı bulunduğu gözetilmek suretiyle, makul ve hakkaniyete uygun olarak bilirkişi raporuyla belirlenen kira bedelinden, fazla yapılan ödemenin iadesi talebinin kabulüne karar verilmesi gerekirken…
 
 ## Yargıtay 3. HD 2024/1584 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1086477200)
 
 Davacı vekili; davalı belediyeye ait olan garajda mevcut 180 adet dükkânın müvekkili tarafından 04.04.2017 tarihli ve 10 yıl süreli sözleşmeyle kiralandığını, Covid 19 pandemisi nedeniyle ekonomideki olumsuzluklar, sokağa çıkma yasakları ve köylünün otobüslerle garaja gelişlerinin mümkün olmaması nedeniyle esnafın dükkan kapattığını, 31.03.2020 tarihinde davalı belediyeye başvuruda bulunulduğunu, kira bedeli ödeme süresinin dolması, dükkanların açılamaması ve işyerlerinin çalışmıyor olması sebebiyle ekonomik kriz içerisinde bulunan esnafın kira bedeli ödemesinin mümkün olmaması nedeniyle yargılama sırasında kira bedellerinin ödenmemesi yönünde tedbir kararı verilmesini, kira sözleşmesinde yıllık kira bedelinin yüksek olması ve her yıl kira bedelinin TEFE-TÜFE oranında artışı ile birlikte daha da yükseleceği gözetildiğinde kira bedelinin esnafın ödeyebileceği bir konuma çekilmesi gerektiğini ileri sürerek kira bedelinin makul oranlara çekilmesi için kira bedellerinin bilirkişi kurulu raporları ile uyarlanmasına/ ödenebilir düzeye çekilmesine karar verilmesini talep etmiş; yargılama sırasında alınan bilirkişi raporu doğrultusunda yıllık 795.150,88 TL üzerinden eksik harç
 tamamlanmıştır. …

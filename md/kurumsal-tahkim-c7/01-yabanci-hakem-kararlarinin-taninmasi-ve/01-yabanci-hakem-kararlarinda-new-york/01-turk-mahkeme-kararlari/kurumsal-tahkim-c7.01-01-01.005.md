@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 13. HD 2015/23707 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/175624200)
+
 Davacı ..., davalı tarafından başlatılan, “...”ne (...) ilişkin olarak davalı ile 18.8.2000 tarihinde “... İnşaat Sözleşme Paketleri Kapsamında İskan Birimlerinin Yeniden Yapılandırılmasının Denetimi İçin Danışmanlık Hizmetleri Sözleşmesi” imzaladıklarını, sözleşmenin tahkim şartını düzenleyen 8.2. maddesinde, taraflar arasında doğacak uyuşmazlıkların çözümünde Milletlerarası Ticaret Odası kurallarının uygulanacağının kararlaştırıldığını, davalı ile “sözleşme bedelinin ödenmesi” konusunda ortaya çıkan uyuşmazlık nedeniyle 8.11.2004 tarihinde Milletlerarası Ticaret Odası (MTO) Uluslararası Tahkim Divanına başvurduklarını, oluşturulan Tahkim Kurulu tarafından yapılan yargılama sonucunda, …
 
 …
@@ -42,6 +44,8 @@ SONUÇ : Yukarda açıklanan nedenlerle, temyiz edilen hükmün, davalı yararı
 
 ## Yargıtay 11. HD 2015/9348 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/130631900)
+
 Davacı vekili, müvekilinin dava dışı sigortalı P. Kimya Sanayi A.Ş. isimli şirketin üre adı verilen mallarını 15/01/2013 tarihli ve 62064509 sayılı "Nakliyat E.Flotan Sigorta Poliçesi" ile sigortaladığını , söz konusu malların davalı E. S.& T. Inc. tarafından R.
 
 …
@@ -56,6 +60,8 @@ Hakkında 10 Haziran 1958 Tarihli New York Konvansiyonu hükümlerine göre çö
 SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 11. HD 2015/6696 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/137191600)
 
 Davacı vekili, müvekkili ile davalı arasında taşımadan kaynakla cari hesap ilişkisinin bulunduğunu, müvekkilinin davalıdaki alacağının tahsili için Bakırköy 5. İcra Müdürlüğü'nün 2012/20739 esas sayılı dosyasında takip başlattığını, davalının borca itirazı nedeniyle takibin durduğunu ileri sürerek davalının icra takibine yaptığı itirazın iptaline ve takibin devamına, asıl alacağın % 40'ından aşağı olmamak üzere icra inkar tazminatına hükmedilmesine karar verilmesini talep ve dava etmiştir.
 
@@ -76,6 +82,8 @@ SONUÇ:Yukarıda (1) numaralı bentte açıklanan nedenlerle davalı vekilinin t
 
 ## Yargıtay 19. HD 2014/4182 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/370181200)
+
 Davacı vekili,taraflar arasında pamuk alım satımına ilişkin 10/03/2011 tarihli bir sözleşme akdedildiğini, sözleşmede uyuşmazlıkların uluslararası Pamuk Birliği Hakem Mahkemesi tarafından karara bağlanacağının kararlaştırıldığını, davalı tarafça mal bedelinin ödenmemesi ve bu suretle sözleşmenin ihlal edilmesi üzerine zararın tazmininin sağlanabilmesi için müvekkilinin tahkim başvurusunda bulunduğunu, tahkim yargılaması neticesinde müvekkilinin talebinin kabulüne ve 657.409,08 USD'nin faiz ve masraflarla birlikte müvekkiline ödenmesine karar verildiğini ve kararın kesinleştiğini, İngiltere ve Türkiye'nin Yabancı Hakem Kararlarının Tenfizi Hakkındaki New York Anlaşması'na taraf olduklarını, tahkim kararının bu anlaşma hükümlerine uygun olduğunu belirterek 06/02/2012 tarihli kesinleşmiş hakem kararının Hakem Kararlarının Tenfizi Hakkındaki New York Anlaşması'na göre aynen tenfizine karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, öncelikle davacının tahkim yoluna başvuramayacağını, zira sözleşmenin uyuşmazlıkların tahkim yoluyla çözüleceğine ilişkin şartlarının geçersiz olduğunu, bunun yanında tahkime başvurulduğuna ilişkin müvekkiline usulüne uygun olarak herhangi bir tebligat yapılmadığını ve müvekkilinin savunma hakkının kısıtlandığını, hakem kararının dahi müvekkiline usulüne uygun tebliğ edilmediğini ve temyiz yoluna başvuru hakkının engellendiğini, bu yön itibariyle tenfizi istenilen yabancı hakem kararının tenfizin istenildiği devletin kamu düzenine aykırı olduğunu, ayrıca kesinleşme şerhinin de hakem mahkemesi tarafından verilmesi gerekirken sekreterlikçe verilmesinin usule aykırı olduğunu, kaldı ki müvekkilinin 145.500,00 USD ön ödemede bulunmasına rağmen herhangi bir mal almadığını, kararın ticari iş ve hukuki yaptırımlarının da MK'nın 2.maddesi açısından denetlenmesi gerektiğini, müvekkili şirketin 2008 yılından itibaren kayyım denetiminde olduğunu ve 29/05/2012 tarihinde 1 yıl iflasın ertelenmesi kararı verildiğini, yapılan sözleşmelerin de kayyım denetimine tabi olduğunu savunarak davanın reddini istemiştir.
@@ -86,6 +94,8 @@ herhangi bir özel hüküm bulunmaması nedeniyle taraflarca yetkili kılınan t
 Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 19. HD 2013/12455 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/528654400)
 
 Davacı vekili; davalıyla müvekkili arasında Ukrayna buğday yükü satımına ilişkin ticari ilişki bulunduğunu, davalının anlaşmaya aykırı davranarak gemiye sevkiyata ilişkin belgelerin sunumuna rağmen ödeme yapmayarak müvekkilini zarara uğrattığını, hakem huzurunda açılan davanın kabulüne karar verildiğini belirterek kesinleşmiş hakem kararının tenfizine karar verilmesini talep ve dava etmiştir.
 
@@ -103,6 +113,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün temyiz eden taraflar yararına
 
 ## Yargıtay 19. HD 2013/3096 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/804472700)
+
 Davacı vekili; taraflar arasında imzalanan sözleşme ile müvekkil şirketin davalı şirketten mal almayı kabul ettiğini, sözleşmeye göre uyuşmazlıkların hakem mahkemesince çözüleceğini, müvekkil şirketin sözleşmeye göre teslim edilmemiş olan malın bedelinin davalıdan tahsili için hakem mahkemesine başvurduğunu ve yapılan yargılama sonunda toplam 184.052,25 Alman Markının tahsiline karar verildiğini, kararın kesin olduğunu ve davalıya tebliğ edildiğini, ayrıca ilgili sözleşmelerde tenfiz için gerekli tüm şartların mevcut olduğunu, davalı ile hakem kararının yerine getirilmesi amacıyla yapılan görüşmelerin sonuçsuz kaldığını belirterek söz konusu hakem mahkemesi kararının tenfizine karar verilmesini talep etmiştir.
 
 …
@@ -114,6 +126,8 @@ Mahkemece toplanan delillere göre; yabancı hakem kararının tenfiz şartları
 Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 19. HD 2012/8736 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/811537200)
 
 Davalı vekili, tahkim yargılamasına da katılmayan müvekkilinin taraflar arasında tahkim sözleşmesi bulunmaması nedeniyle tahkim heyetinin yargılama yetkisini tanımadığını, müvekkilinin 14.05.2001 tarihli tadil edilmiş nihai teyidini ve kendisini bağlayan şatış koşullarını karşı tarafa bildiridiğini, davacının bu koşullara itiraz etmediğini, 28.05.2011 tarihde malların teslim edildiğini hayali bir tahkim koşulunun kabul edildiği varsayılsa dahi sözleşmedeki imzanın müvekkili şirketi ilzama yetkili kişiler tarafından imzalanmadığını, ehliyetsizlik nedeniyle sözleşmenin geçerli kabul edilemeyeceğini, hakem heyetinin kendisine tanınmayan yetkileri kullandığını, hakem kararının tenfizinin mümkün olmadığını belirterek, tenfiz isteminin reddine karar verilmesini talep etmiştir.
 
@@ -129,6 +143,8 @@ Davacı tahkim iradesini bildirmiş olup, davalı taraf ise aynı iradeyi göste
 SONUÇ: Yukarıda açıklanan nedenle davalı vekilinin temyiz isteminin kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 20. HD 2008/16857 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/904070900)
 
 Dosya kapsamından; davacının donatanı bulunduğu "GEORNİK" isimli geminin kiracı davalı tarafından davacıya iadesi gerektiğine ilişkin hakem kararlarının Türkiye'nın de taraf olduğu "Yabancı Hakem Kararlarının Tanınması ve İcrası Hakkında 10.06.1958 tarihinde New-York'ta yapılan konvansiyon" uyarınca TENFİZ'ini istediği anlaşılmaktadır.
 

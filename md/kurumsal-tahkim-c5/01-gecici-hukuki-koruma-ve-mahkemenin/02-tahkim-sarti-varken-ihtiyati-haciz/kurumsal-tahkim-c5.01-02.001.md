@@ -27,6 +27,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2023/513 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/899834300)
+
 Davacılar vekili dava dilekçesinde; davalı şirketin... 2.
 
 …
@@ -43,6 +45,8 @@ gerekçesi yönünden kabulüne, öteki istinaf sebeplerinin reddine, İlk Derec
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 6. HD 2022/4699 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/839164900)
 
 İlk derece mahkemesince tedbir kararı verilmesinin ardından, taraflar arasındaki sözleşme ile belirlendiği şekilde Milletlerarası Ticaret Odası (ICC) Uluslararası Tahkim Mahkemesinde (International Court Of Arbitration) dava açılmıştır. İhtiyati tedbir talebine itiraz edilmesi üzerine, mahkemece itirazın asıl uyuşmazlığa bakan yabancı hakem heyeti tarafından değerlendirilmesi gerektiğine karar verilmiştir.
 
@@ -67,6 +71,8 @@ Bu madde, gerekçesi ile birlikte değerlendirildiğinde, hakem veya hakem kurul
 
 ## Yargıtay 11. HD 2021/3904 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/659803800)
+
 Davacı vekili, taraflar arasındaki satış sözleşmesi uyarınca kendisine satılıp teslim edilen mal bedelini ödeyeceğine dair yazılı taahhüt veren davalının bu taahhüdünü ihlal ettiğini ileri sürerek 195.000 ABD Doları'nın faizi ile birlikte fiilen ödeme günündeki TL karşılığının davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, taraflar arasındaki sözleşmelerde ihtilafın Gafta 88 ticari kuralları çerçevesinde çözüleceğinin yazılı olduğunu, bu hükmün bir tahkim şartı olduğunu, dava konusu alacak yönünden Gafta'da da bir başvuru yapıldığını, davacı talebinin haksız olduğunu savunarak davanın reddini istemiştir.
@@ -86,6 +92,8 @@ SONUÇ: Yukarda açıklanan nedenlerle, davacı vekilinin temyiz isteminin reddi
 
 ## Yargıtay 12. HD 2015/10027 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/397739600)
+
 Alacaklı tarafından ... 1. Asliye Hukuk Mahkemesi'nin 2014/106 D.İş sayılı ve 15.10.2014 tarihli ihtiyati haciz kararının uygulanması için aynı gün icra müdürlüğüne başvurulduğu, borçlunun talebi üzerine icra müdürlüğünce 27.10.2014 tarihinde 7 günlük süre içerisinde esas takibe geçilmediğinden ihtiyati hacizlerin kaldırılmasına karar verildiği, bu sefer alacaklının ihtiyati hacizlerin kaldırılması işleminin durdurulması ve yeniden hacizlerin konulması talebi üzerine icra müdürlüğünce 31.10.2014 tarihinde tenfizin bir dava olmadığı ve esas takibe geçilmediği nedeniyle talebin reddetmesi üzerine, alacaklının memurluk kararının iptali talebi ile icra mahkemesine başvurduğu anlaşılmıştır.
 
 İİK.nun 264. maddesi ihtiyati haczi tamamlayan merasimin koşullarını ve ihtiyati haczin düşmemesi için gerekli işlemlerin nelerden ibaret olduğunu düzenlemektedir. Bu maddenin 1.fıkrası uyarınca ihtiyati haciz dava açılmadan veya icra takibine başlanmadan evvel yaptırılmış ise alacaklının, haczin uygulanmasından, haciz gıyabında yapılmışsa haciz tutanağının kendisine tebliğinden itibaren yedi gün içinde takip talebinde bulunması ya da dava açması zorunludur.Somut olayda; ... 1. Asliye Hukuk Mahkemesi'nin 2014/106 D.İş sayılı ve 15.10.2014 tarihli ihtiyati haciz kararının 15.10.2014 tarihinde icra müdürlüğüne sunularak uygulanmasının istendiği ve alacaklı tarafından ... 1. Asliye Hukuk Mahkemesi 2014/394 Esas sayılı dosya ile Milletlerarası Ticaret Odası Arabuluculuk ve Tahkim Kuralları çerçevesinde tek hakem tarafından verilen ... numaralı ve 24.04.2014 tarihli hakem kararının tenfizi için 15.10.2014 tarihinde dava açıldığı görülmüştür.Buna göre Milletlerarası Ticaret Odası Arabuluculuk ve Tahkim Kuralları çerçevesinde verilen hakem kararının tenfizi için açılan dava, İİK. nun 264/1.maddesinde belirtilen dava kavramı içine ihtiyati haciz geçerliliğini sürdürmektedir.
@@ -93,6 +101,8 @@ Alacaklı tarafından ... 1. Asliye Hukuk Mahkemesi'nin 2014/106 D.İş sayılı
 O halde mahkemece şikayetin kabulü gerekirken yazılı gerekçe ile reddine karar verilmesi isabetsizdir.SONUÇ: Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 11. HD 2015/6452 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/135830800)
 
 Mahkemece, ihtiyati haciz talep eden tarafından L.'da tahkim davası açıldığı, işbu davanın açıldığına dair apostil şerhli fotokopinin dosyaya ibraz edildiği, ihtiyati hacze vaki itirazın esas davanın açıldığı tahkim yargılamasında değerlendirilmesi gerektiği gerekçesi ile ihtiyati hacze yapılan itirazın reddine karar verilmiştir.
 
@@ -106,6 +116,8 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenle hükmün BOZULMASINA …
 
 ## Yargıtay 11. HD 2015/3429 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/171008600)
+
 Mahkemece, itiraz nedenlerinin yerinde görülmediği gerekçesiyle, itirazın reddine karar verilmiştir.
 
 …
@@ -115,6 +127,8 @@ Mahkemece, itiraz nedenlerinin yerinde görülmediği gerekçesiyle, itirazın r
 SONUÇ: Yukarıda açıklanan nedenlerle, ihtiyati hacze itiraz eden vekilinin temyiz itirazlarının kabulü ile kararın ihtiyati hacze itiraz eden yararına BOZULMASINA …
 
 ## Yargıtay 19. HD 2011/7268 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/807349300)
 
 Mahkemece, MÖHUK’un 41/2.maddesi uyarınca tenfiz kararlarının kesinleşmeden icra edilemeyeceği, bu nedenle ihtiyati haczin kesin hacze dönüştürülmesinin mümkün olmadığı belirtilerek itirazın kabulüne, ihtiyati haczin kaldırılmasına karar verilmiş, hüküm ihtiyati haciz isteyen vekili tarafından temyiz edilmiştir.
 
@@ -206,6 +220,8 @@ DELİLLERİN TARTIŞILMASI VE GEREKÇE:Dava, dava dışı kooperatif adına kay�
 Kooperatifi aleyhine Zonguldak 2.Asliye Hukuk Mahkemesinin 2014/47 D.İş dosyasında kayıtlı 27.05.2014 tarihli hakem kurulu kararına dayalı olarak 12.581.840,35 TL alacak için 27.04.2014 tarihinde takip başlatıldığı; tapu kayıtlarına göre arsa vasfındaki 132 ada 2 nolu parselin tapu kaydına, adı geçen icra dairesinin 24.07.2014 tarih ... sayılı ihtiyati haciz kararı alınarak haciz yazısı ile 25.07.2014 tarihinde ve sonrasında yenilenerek 16.11.2015 tarihinde haciz şerhi konulduğu anlaşılmaktadır.
 
 ## İstanbul BAM 13. HD 2026/670 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1200701100)
 
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ: Mahkemece; itiraza konu ihtiyati haciz kararına dayanak belgeler olan.... Noterliğinin ../11/2025 Tarih ve ... yevmiye nolu işlemle tercüme edilmiş 15/01/2025 tarihli nihai hakem kararı, ...
 

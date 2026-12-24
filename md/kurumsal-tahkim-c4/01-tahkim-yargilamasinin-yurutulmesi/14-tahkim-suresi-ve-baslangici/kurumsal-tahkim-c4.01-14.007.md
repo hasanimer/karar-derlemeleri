@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 14. HD 2008/7386 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/846457700)
+
 …
 
 ´Gerçekten, 13.04.2002 günlü sözleşmenin “uyuşmazlıkların çözümü” başlıklı 19.maddesinde tahkim şartı bulunmaktadır. Anılan maddenin 2.fıkrasına göre de, hakemlerin 3 ay içinde hüküm vermeleri kararlaştırılmıştır.
@@ -38,6 +40,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle temyiz olunan hakem kararının BOZULMA
 
 ## Yargıtay 15. HD 2008/1871 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/857316800)
+
 Dava, eser sözleşmesinden kaynaklanmış olup, davada iş sahibi tarafından yapılması talep edilen asfalt imalâtının yapılmak zorunda olunmadığının tespiti istenmiştir. Hakem kurulunca davanın kabulüne dair verilen karar davalı vekilince temyiz edilmiştir.
 
 HUMK’nın 529. maddesinde hakemlerin ilk toplanmalarından itibaren 6 ay içinde karar verme durumunda oldukları, aksi halde yapılan işlemlerin batıl olup uyuşmazlığın yetkili mahkemece halledileceği hükmü getirilmiş, aynı maddede sürenin iki tarafın açık ve yazılı muvafakatleriyle veya mahkeme başkanının ya da hakiminin kararıyla uzatılabileceği kabul edilmiştir. Somut olayda hakem kurulu ilk toplantısını 14.02.2005 tarihinde yapmış olup karar 01.03.2006 günü ve 6 aylık süre geçtikten sonra verilmiştir. Usulün 529. maddesi uyarınca sürenin uzatıldığına dair dosyada tarafların yazılı muvafakati veya mahkeme kararı bulunmamaktadır.
@@ -48,6 +52,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle davalının temyiz itirazlarının kabul
 
 ## Yargıtay 15. HD 2007/4389 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/863571800)
+
 Davada, davalı iş ortaklığının sözleşmeden doğan ihtilâfın halli için tahkim süreci başlattığı, bu konudaki ihtarın 29.12.2006 da davacıya tebliğ edildiği oysa sözleşmedeki tahkim şartının açık olmayıp sonuçta ihtilafın mahkemelerde çözümlenmesi gerektiğini vurguladığından tahkim şartının geçersiz olduğu ileri sürülerek bu davanın hakemde görülemeyeceğinden, tahkim davasının açılmamış sayılmasına karar verilmesi bu taleplerin reddi halinde ise taraf hakemini belirlemek üzere süre verilmesi talep ve dava edilmiştir.
 
 …
@@ -55,6 +61,8 @@ Davada, davalı iş ortaklığının sözleşmeden doğan ihtilâfın halli içi
 SONUÇ:Yukarıda açıklanan sebeplerle kararın temyiz eden davalı taraf yararına BOZULMASINA …
 
 ## Yargıtay 15. HD 2006/7535 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/865017100)
 
 Davalı cevabında; davacının görevinin donanım ve yazılım teminine yönelik olduğunu, iki adet kişisel bilgisayar dışında hiçbir donanım temin olunmadığını, bilgisayarların da şirket elemanlarınca kullanıldığını, yazılım yapılmadığını, otomasyon için hiçbir ön çalışma bile yapılmadığını v.s. savunarak feshin haklı nedenlere dayandığını, müspet menfi zarar istemeyeceğini belirterek davanın reddini istemiştir.
 
@@ -70,6 +78,8 @@ HUMK.nun 529 ncu maddesinde, hakemlerin tayin olunan süre içerisinde karar ver
 SONUÇ:Yukarıda açıklanan nedenlerle hakem kararının temyiz eden davalı ... Hizmetleri Güçlendirme Vakfı yararına BOZULMASINA …
 
 ## Yargıtay 15. HD 2006/5205 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/859975100)
 
 28.01.1994 gün 4/1 sayılı İçtihadı Birleştirme Kararında tarafların tahkim şartında ihtilafın çözümünde maddi hukuk kurallarının uygulanmasını kararlaştırmaları halinde buna aykırı karar verilmesinin temyiz nedeni oluşturacağı kabul edilmiştir. Sözleşmenin eki Genel İdari Şartnamenin 16. maddesinde tahkim şartı düzenlenmiş olup bu maddede uyuşmazlığın hallinde sözleşme hükümlerinin nazara alınacağı bildirildiğinden tarafların temyiz itirazları HUMK. 533. maddesinde sayılan sebepler dışında da değerlendirilmiştir.
 
@@ -123,6 +133,8 @@ Davacı vekilinin ve davalı vekilinin istinaf başvurusunun 6100 sayılı HMK'n
 
 ## İstanbul BAM 12. HD 2026/214 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1191861400)
+
 GEREKÇE:Dava, yabancı hakem kararının tenfizi istemine ilişkindir.Davacı ile davalı şirketler itibariyle Ukrayna ve Türkiye New York Sözleşmesine taraf olduğundan, hakem kararının tenfizi bakımından New York Sözleşmesi hükümlerinin uygulanması gerekir.Tenfizi engelleyen haller New York Sözleşmesi'nin V. maddesinde düzenlenmiştir. Şartlardan bir kısmını tenfiz mahkemesi re'sen dikkate almak zorundadır. Diğer şartları ise tarafların iddia ve ispat etmesi gerekir. Mahkemece kendiliğinden dikkate alınacak şartlar; hakem kararının konusunu teşkil eden uyuşmazlığın tanıma veya tenfiz istenilen ülkenin hukukuna göre tahkim yoluyla çözümünün mümkün olmaması ve hakem kararının kamu düzenine aykırı olmasıdır.
 Taraflarca iddia ve ispat edilecek tenfiz engelleri ise; tahkim anlaşmasının taraflarının ehliyetsiz olması veya tahkim anlaşmasının geçersiz olması, hakkında hakem kararının tenfizi istenen tarafın hakem seçiminden veya tahkim yargılamasından usulen haberdar edilmemiş olması veya delillerini sunma imkânından mahrum edilmesi, hakem kararının tahkim anlaşmasında yer almayan bir hususa ilişkin olması veya tahkim anlaşmasının sınırlarını aşması, hakemlerin seçimi veya hakemlerin uyguladıkları usulün, tarafların anlaşmasına, böyle bir anlaşma yok ise hakem hükmünün verildiği yer hukukuna aykırı olması, hakem kararının tabi olduğu veya verildiği yer hukuku hükümlerine göre kesinleşmemiş veya icra kabiliyeti kazanmamış veya verildiği yer mahkemesi tarafından iptal edilmiş olması koşullarıdır.Somut olayda; taraflar arasında Davacı ile davalı arasında 11 Mart 2022 tarihli satış sözleşmesi akdedilmiş olup, sözleşmenin 12.1 maddesinde; sözleşmenin yorumlanması yada uygulanması hakkında taraflar arasında her hangi bir uyuşmazlığın mevcut olması halinde tarafların birer hakem atayacağı ve her iki hakem ile birlikte uyuşmazlıkları çözümlemeye çalışacağı, 12.2 maddesinde uyuşmazlığa yol açan bir
 konunun çözümlenmesi konusunda bir ay içinde anlaşmaya varamamaları halinde yazılı mutabakata müteakip tarafların Singapur Ticaret Sanayi Odası Uluslararası tahkime başvuracağı ve tahkim sürecini bu mahkemenin yönetmelikleri çerçevesinde yürütüleceği tahkim yerinin Singapur bu mahkemenin kararının taraflar üzerinde bağlayıcı olacağı, tahkim dilinin İngilizce olacağı tahkim mahkemesinin bir hakemden oluşacağı kararlaştırılmıştır. Tahkim şartının yer aldığı sözleşme, taraflar açısından tamamen sözleşmesel mali yükümlülükler içeren, iki tarafın iradesine tabi sözleşme niteliğinde olup, tenfize elverişli niteliktedir.
@@ -131,6 +143,8 @@ Kararda Türk kamu düzenine aykırılık da bulunmamaktadır.Açıklanan nedenl
 HÜKÜM:Yukarıda açıklanan nedenlerle: Davalı vekilinin istinaf başvurusunun HMK'nun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 43. HD 2025/1853 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187942700)
 
 Davalı cevap dilekçesinde özetle, Davalının süresinde sonra sunduğu cevap dilekçesinde özetle; 6100 Sayılı Kanununun 6. maddesi uyarınca genel yetkili mahkemenin davalının gerçek veya tüzel kişinin davanın açıldığı tarihteki yerleşim yeri mahkemesi olduğunu, dava yetkisiz mahkemede açıldığından ve yerleşim yeri Büyükçekmece ilçesi olduğu için davanın yetkili mahkemeye gönderilmesini öncelikle talep ettiğini, Kuveyt uyruklu bir iş adamı olduğunu ve ... ...
 
@@ -144,6 +158,8 @@ Görevlendirme yazısı kapsamında kamu tüzel kişiliğine haiz, idarî ve mal
 Davacı vekilinin istinaf başvurusunun KABULÜ İLE, istinaf incelemesine konu İlk Derece Mahkemesi kararının HMK'nın 353(1)a-6 maddesi uyarınca USULDEN KALDIRILMASINA …
 
 ## Ankara BAM 35. HD 2025/1307 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1175908500)
 
 Davacı vekili bedel artırım dilekçesinde; HMK'nın 107. maddesi uyarınca belirsiz alacak davası olarak, 100,00 TL olarak talep ettikleri sürekli iş göremezlik tazminatını 2.964.610,08 TL daha artırarak 2.964.710,08 TL'ye, 50,00 TL olarak talep ettikleri tedavi giderleri alacağını 21.582,62 TL daha artırarak 21.632,62 TL'ye yükselttiklerini beyan etmiştir.
 
@@ -160,6 +176,8 @@ Davalı ... Sigorta A.Ş. vekilinin istinaf başvurusunun ve davacının davalı
 
 ## İstanbul BAM 7. HD 2025/433 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1122643500)
+
 DELİLLERİN DEĞERLENDİRİLMESİ VE GEREKÇE: Milletlerarası Ticaret Odasının ... dava nolu, 07/04/2021 tarihli tahkim kararının tenfizi istemine ilişkindir. Eldeki davada, davacı ... A.Ş. ile davalı ... A. Ş. arasında, üst hakkının tesisine yönelik 26.05.2010 tarihli ve ... yevmiye numaralı Resmî Senet imzalandığı, Üst Hakkı Sözleşmesinin 12. maddesinde tahkim kaydının bulunması nedeni ile üst hakkı bedelinin davacı lehine uyarlanması için tahkim başvurusunda bulunulduğunu, söz konusu tahkim sürecinin Milletlerarası Ticaret Odası(...)'nın ... numaralı dava dosyasında yürütüldüğü, davacı tarafça Prof Dr....’ın, davalı tarafça Prof.Dr....’nin hakem olarak atandığı, Bakırköy 4.Asliye Ticaret Mahkemesi’nin 2019/568 E, 2019/916 K sayılı kararı ile Prof Dr....’ın baş hakem olarak atandığı, tahkim yerinin İstanbul/Türkiye olarak belirlendiği, sözleşmeden kaynaklanan uyuşmazlıklarda uygulanacak hukukun Türkiye Cumhuriyeti hukuku olacağı hususunda mutabık kalındığı, bu nedenle tahkim yargılamasında Türkiye Cumhuriyeti Kanunlarının yani Türk Hukukunun usul ve esaslara ilişkin kurallarının yetkili kanun olarak uygulandığı ve oyçokluğu ile karar verildiği anlaşılmıştır.
 Türk Hukukunda Yabancı Hakem Kararları'nın tenfizine ilişkin farklı düzenlemeler bulunmaktadır. Bu düzenlemelerden birisi 5718 Sayılı Milletlerarası Özel Hukuk ve Usul Hukuku Hakkında Kanun olup bu kanunun 60 ve 63. maddeleri arasında yabancı hakem kararlarının tenfizi düzenlenmiştir. İkinci düzenleme Türkiye tarafından onaylanan Yabancı Hakem Kararları'nın Tanınması ve Tenfizi Hakkında NewYork Kanvansiyonu'dur. Ayrıca Türkiye'nin bazı devletlerle yaptığı iki taraflı adli yardımlaşma anlaşmalarında hakem kararlarının tanınması ve tenfizine ilişkin hükümler yer almaktadır. 4686 Sayılı Kanunun 1. maddesinde amacının, Milletlerarası Tahkime ilişkin Usul ve Esasların düzenlenmesi olduğunun ifade edildiği, devamında da yabancılık unsuru taşıyan ve tahkim yerinin Türkiye olarak belirlendiği veya bu kanun hükümlerinin taraflar ya da hakem veya hakem kurulunca seçildiği uyuşmazlıklar hakkında uygulanacağı ifade edilmiştir. Ayrıca Tahkim Anlaşması tanımı ve şekli ile mahkemede tahkim itirazı ve anlaşması başlıklarını taşıyan 4. ve 5. maddelerinin tahkim yerinin Türkiye dışında belirlendiği durumlarda uygulanacağı açıklanmıştır.
 Bu yasal düzenlemeler ışığında somut olaya konu taraflar arasındaki uyuşmazlıkta, tahkim yeri İstanbul/Türkiye olarak belirlenmiş, sözleşmeden kaynaklanan uyuşmazlıklarda uygulanacak hukukun Türkiye Cumhuriyeti hukuku olacağı hususunda mutabık kalınarak bu nedenle tahkim yargılamasında Türkiye Cumhuriyeti Kanunları yani Türk Hukukunun usul ve esaslara ilişkin kuralları yetkili kanun olarak uygulanmıştır. Buna göre, ... hakem kararı yabancı hakem kararı olarak kabul edilemeyecektir. Bahse konu karar Türk Hakem kararı olup milli hakem kararlarına göre infaz edilebileceğinden tenfizi mümkün değildir. Dolayısıyla ilk derece mahkemesince davanın hukuki yarar yokluğu nedeni ile reddine karar verilmesinde isabetsizlik görülmemiştir. Açıklanan nedenlerle ilk derece mahkemesi kararı usul ve yasaya uygun olduğundan davacı vekilinin istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b.1 maddesi ve 362/1-a maddesi gereğince temyiz yasa yolu açık olmak üzere esastan reddine karar verilmesi gerektiği kanaatine varılmış ve açıklanan nedenlerle aşağıdaki hüküm kurulmuştur.
@@ -167,6 +185,8 @@ Bu yasal düzenlemeler ışığında somut olaya konu taraflar arasındaki uyuş
 HÜKÜM: Gerekçesi yukarıda izah edildiği üzere; 1-Bakırköy 7.Asliye Ticaret Mahkemesi'nin 18/11/2021 tarih ve 2021/702 Esas, 2021/1027 Karar usul ve esas yönünden hukuka uygun olduğu anlaşıldığından davacı vekilinin istinaf başvurusunun 6100 Sayılı Hukuk Muhakemeleri Kanunu'nun 353/1-b/1. maddesi gereğince ESASTAN REDDİNE …
 
 ## İzmir BAM 14. HD 2024/1412 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1079747400)
 
 Davalı ...
 
@@ -181,6 +201,8 @@ Tarafların kendi iradelerinin uyuşması ile imzaladıkları sözleşme ile ön
 
 ## Ankara BAM 31. HD 2024/1071 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1096702700)
+
 Bu itibarla, taraflar arasındaki sözleşme hükümleri, hak ediş belgeleri ve faturalar ile bilirkişi heyeti asıl ve raporları birlikte gözetildiğinde; taraflar arasında tanzim edilen taşeronluk sözleşmesine istinaden davacının, davalının dava dışı idare ile yaptığı eser sözleşmesi uyarınca yüklendiği yol yapım işinin stabilize malzeme serim ve sıkıştırma işini yüklendiği, davalının iddiasının ve Şemdinli Sulh Hukuk Mahkemesi'nin 2010/3 D.İş sayılı dosyasında alınan bilirkişi raporundaki tespitlerin aksine ayrıca asfalt yapım işinin davacı taşeronun yükleniminde olmadığı, yukarıda ayrıntılı olarak değinildiği üzere; değinilen delil tespit dosyasındaki bilirkişi raporundaki tespitlerin Mahkemece hükme esas alınamayacağı, davacı tarafından işin yapılarak teslim edilmesine rağmen bedelin bir kısmının ödenmediği iddiasıyla ödenmeyen bedelin faiziyle birlikte tahsili talebiyle derdest davanın açıldığı, istinaf dairesi 2.kaldırma kararı sonrasında bilirkişi heyetinden alınan 13/01/2024 tarihli ek rapor taraf ve Mahkememiz denetimine elverişli ve dosya kapsamındaki teknik veriler ve özellikle de sözleşme hükümleri ile dava dışı idare ile davalı asıl yüklenici arasındaki 3 no'lu hakedişe
 uygun olarak tanzim edilerek;
 Mahkemece de benimsenerek hükme esas alınmak gerektiğinin anlaşıldığı; davacının sözleşme kapsamında belirlenen işin % 76,318 oranındaki kısmını yapmış olduğu, kalan imalatı ise; ifa etmediğinin sabit olduğu, buna göre sözleşme bedeli olan 1.500.000,00 TL bedelden işin ifa edilen kısmına tekabül eden miktarı davacı taşeronun davalı yükleniciden talep etme hakkının bulunduğu, bu miktara KDV ilave edilerek ve KDV Tevkifatı ile taraflarca kabul edilen yine belgeye dayanan davalı ödemeleri tenzil edildiğinde davacının 345.496,50 TL alacağı bulunduğu kanaatine varılmakla; bu bedelin icra takip tarihi itibariyle davalı tarafın temerrüde düşmüş olması nedeniyle icra takip tarihi olan 26/07/2010 tarihinden itibaren işleyecek ticari faiziyle birlikte davalıdan tahsili ile davacıya verilmesine , yine hakem yargılamasında 29/03/2016 tarihli ikinci hakem kararında yapıldığı tespit edilen toplam 146.954,05 TL giderin tahkim sürecinin sonuçsuz kalması üzerine açılan işbu davada davacının haklılığının kanıtlandığı ve sözkonusu yargılama giderlerinden 6100 sayılı HMK'nın 326/2.m. gereğince davalının kendi yatırdığı giderler mahsup edildikten sonra davacının yatırdığı yargılama giderlerinden
@@ -191,6 +213,8 @@ davalının hukuken sorumlu tutulmak gerektiği kanaatine varılmakla; hakem dos
 Davalı vekilinin istinaf başvurusunun HMK'nın 353/1-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 44. HD 2023/1404 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/964555300)
 
 MAHKEME KARARI; İstanbul 4.
 Fikri ve Sınai Haklar Hukuk Mahkemesi'nin 15/12/2022 tarihli 2022/85 E-2022/165 K sayılı kararıyla; somut olay nezdinde HMK ve MTK bakımından klasik tahkim yargılamasının mevcut olmadığı, taraflar arasında da iradi bir tahkim sözleşmesine dayalı herhangi bir uyuşmazlığın bulunmadığının anlaşıldığı, ICANN kuralları uyarınca alan adının tescili ile birlikte alan adı sahibinin zımni olarak ICANN tahkim usulünü zorunlu olarak kabul ettiği, bu usulden ayrıca haberi olma şartı aranmadan ICANN tahkim usulü kurallarına göre ilerideki ihtilafların çözümleneceği sonucu doğduğu, (Savaş Bozbel, İnternet Alan Adlarının Korunmasında ICANN Tahkim Usulü, sf. 59) ancak yukarıda da ifade olunduğu üzere, tahkim sözleşmesine dayanan ve ancak verilen kararın iptale götürülebildiği klasik tahkim usulünden farklı olarak yine ICANN kuralları uyarınca, bu zorunlu tahkim yoluna başvurulması ve/veya tebliğden itibaren 10 günlük süre içerisinde olması şartıyla verilen karardan sonra taraflardan herhangi birinin milli mahkemelerde işin esası hakkında dava açmasını engellemediği, bu nedenlerle ICANN kuralları altında yürütülen tahkim sürecine istinaden verilen İdari Hakem Heyeti kararı hakkında iptal davası

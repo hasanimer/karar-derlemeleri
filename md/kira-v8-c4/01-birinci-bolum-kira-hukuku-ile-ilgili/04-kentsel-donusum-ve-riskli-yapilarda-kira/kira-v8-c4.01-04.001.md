@@ -20,6 +20,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 3. HD 2025/5991 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1190135100)
+
 Davacılar vekili; beş yıl süreli kira sözleşmesi ile kiraladıkları dava konusu taşınmaza büyük miktarlı tadilat, tamirat ve dekorasyon masrafı yaptırdıklarını, ancak kira süreleri ve hukuki kullanma hakları son bulmadan kentsel dönüşüm kapsamında taşınmazdan tahliye edildiklerini, İstanbul Anadolu 18. Sulh Hukuk Mahkemesinin 2015/15 D.İş sayılı dosyası ile yaptırılan tespitte uğranılan zararın 361.000,00 TL olduğunun belirlendiği ileri sürerek; kiralanana yapılan masrafların, kazanç kaybı, usulsüz tahliye nedeniyle kiralamak zorunda kaldıkları yeni iş yerine yapılan tadilat masrafları, kira ödemesi, nakliye, taşınma, temizlik vs giderlerin, dava konusu olay nedeniyle yaptıkları tüm masrafların tespit edilerek tahsilini talep etmiş, ıslah dilekçesi ile taleplerini 461.000,00 TL’ye artırmıştır. …
 
 … 1.

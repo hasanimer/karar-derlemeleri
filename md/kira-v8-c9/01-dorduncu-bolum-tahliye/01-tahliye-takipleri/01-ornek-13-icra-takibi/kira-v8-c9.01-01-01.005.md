@@ -50,6 +50,8 @@ ile HMK'nın 353/1.a.3 maddesi gereğince ilk derece mahkemesinin kararının ka
 
 ## İstanbul BAM 35. HD 2026/989 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203492500)
+
 … HMK'nin 4/1-a maddesi uyarınca dava konusunun değer ve tutarına bakılmaksızın kiralanan taşınmazların, İcra ve İflas Kanununa göre ilamsız icra yoluyla tahliyesine ilişkin hükümler ayrık olmak üzere, kira ilişkisinden doğan alacak davaları da dâhil olmak üzere tüm uyuşmazlıkları konu alan davalar ile bu davalara karşı açılan davalara bakmakla görevli mahkeme Sulh Hukuk Mahkemeleridir.
 
 Taraflar arasındaki uyuşmazlığın taşınır kira sözleşmesinden kaynaklanması sebebiyle davaya bakmakla görevli mahkeme Sulh Hukuk Mahkemeleridir. Kararı veren ilk derece Mahkemesince görevsizlik kararı verilmesi gerekirken davanın esası hakkında karar verilmesi usul ve yasaya aykırı olmuştur. …
@@ -62,6 +64,8 @@ uyuşmazlık, HMK m. 4/1-a kapsamında sulh hukuk mahkemesinin görev alanında 
 
 ## Kayseri BAM 3. HD 2026/734 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204937400)
+
 01.10.2011 tarihinde yürürlüğe giren 6100 Sayılı HMK'nun 4/1-a maddesine göre “Kiralanan taşınmazların, 09.06.1932 tarihli ve 2004 sayılı İcra ve İflas Kanununa göre ilamsız icra yoluyla tahliyesine ilişkin hükümler ayrık olmak üzere, kira ilişkisinden doğan alacak davaları da dâhil olmak üzere tüm uyuşmazlıkları konu alan davalar ile bu davalara karşı açılan davalarda” Sulh Hukuk Mahkemesi görevlidir.
 
 Somut olayda, davacılar, kira borcundan dolayı murisleri tarafından keşide edilen senet nedeniyle borçlu olmadığının tespiti isteminde bulunmuş olup, uyuşmazlık kira ilişkisinden kaynaklanmaktadır. Dava, 13.01.2023 tarihinde 6100 sayılı HMK'nın yürürlüğe girmesinden sonra açıldığına göre görevli mahkeme Sulh Hukuk Mahkemesidir. …
@@ -70,11 +74,15 @@ Somut olayda, davacılar, kira borcundan dolayı murisleri tarafından keşide e
 
 ## İstanbul BAM 35. HD 2026/639 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1198836400)
+
 … HMK'nın 4/a maddesi gereğince "kiralanan taşınmazların İcra İflas Kanununa göre ilamsız icra yoluyla tahliyesine ilişkin hükümler ayrık olmak üzere kira ilişkisinden doğan alacak davaları da dahil olmak üzere tüm uyuşmazlıkları konu olan davalar ile bu davalara karşı açılan davalar Sulh Hukuk Mahkemesinde" görüleceği düzenlenmiştir.
 
 Görevle ilgili düzenlemeler kamu düzenine ilişkin olup, taraflar ileri sürmese dahi yargılamanın her aşamasında re'sen gözetilir. Taraflar da yargılama bitinceye kadar görev itirazında bulunabilirler. Görev itirazı yapılmamış olsa bile re'sen mahkeme, ilk önce görevli olup olmadığını inceleyip karara bağlamalıdır.Somut olayda, taraflar arasında kira ilişkisi bulunduğu, kira sözleşmesinin düzenlenmesinden sonra davacı kiracının keşide ederek davalı kiraya verene verdiği senedin davalı tarafından icra takibine konu edildiği, davacının haciz baskısı altında senedi ödediği iddia edilmektedir. Kira ilişkisinden kaynaklı olarak keşide edilen senede dayanılarak başlatılan icra takibi sırasında ödenen senet bedelinin istirdadı talebiyle açılan davanın HMK'nın 4. maddesi kapsamında kaldığı anlaşıldığından, davanın sulh hukuk mahkemesinde görülüp sonuçlandırılması gerekmektedir. İlk derece Mahkemesinin aynı gerekçe ile görevsizlik kararı vermiş olduğu, davalının istinaf sebeplerinin yerinde olmadığı anlaşılmıştır. …
 
 ## Ankara BAM 32. HD 2026/515 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1199759100)
 
 … HMK madde 4/1-a uyarınca " Kiralanan taşınmazların, 9/6/1932 tarihli ve 2004 sayılı İcra ve İflas Kanununa göre ilamsız icra yoluyla tahliyesine ilişkin hükümler ayrık olmak üzere, kira ilişkisinden doğan alacak davaları da dâhil olmak üzere tüm uyuşmazlıkları konu alan davalar ile bu davalara karşı açılan davaları" görmekle görevli sulh hukuk mahkemeleri olup HMK madde 114 gereğince uyuşmazlığın görevli mahkemede görülmesi dava şartlarından biridir. Bu itibarla görev kuralları tarafların ileri sürmesine gerek olmaksızın hâkim tarafından ve yargılamanın her aşamasında resen gözetilir. Bu durumda HMK madde 353/1-a-3 uyarınca İstinaf Merci, duruşma açmaksızın ilk derece mahkemesinin kararının kaldırılmasına karar verebilecektir.
 
@@ -96,18 +104,26 @@ Eldeki davada, davacı vekili, icra takibe konu senedin, kira sözleşmesinden k
 
 ## İstanbul BAM 35. HD 2026/89 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1189075600)
+
 HMK'nın 4/a maddesi gereğince kiralanan taşınmazların İcra İflas Kanununa göre ilamsız icra yoluyla tahliyesine ilişkin hükümler ayrık olmak üzere kira ilişkisinden doğan alacak davaları da dahil olmak üzere tüm uyuşmazlıkları konu olan davalar ile bu davalara karşı açılan davaların Sulh Hukuk Mahkemesinde görüleceği düzenlenmiştir. Taraflar arasındaki uyuşmazlığın kira sözleşmesinden kaynaklandığı, görevli mahkemenin Sulh Hukuk Mahkemesi olduğu anlaşılmış, davalı vekilinin istinaf başvurusunun reddi gerekmiştir. İlk derece mahkemesinin kararında esası etkileyen bir usul hatası bulunmadığı, vakıa tespitlerinin tam ve doğru olarak yapıldığı, maddi hukuk normlarının doğru olarak uygulandığı, delillerin değerlendirilmesinde de hatalı bir sonuca varılmadığı anlaşıldığından davalının istinaf başvurusunun HMK'nin 353/1-b-1 maddesi gereğince esastan reddine karar vermek gerekmiştir.
 
 ## İstanbul BAM 55. HD 2025/4420 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183768500)
 
 Sulh hukuk mahkemeleri, dava konusunun değer veya tutarına bakılmaksızın; a) Kiralanan taşınmazların, 9/6/1932 tarihli ve 2004 sayılı İcra ve İflas Kanununa göre ilamsız icra yoluyla tahliyesine ilişkin hükümler ayrık olmak üzere, kira ilişkisinden doğan alacak davaları da dâhil olmak üzere tüm uyuşmazlıkları konu alan davalar ile bu davalara karşı açılan davaları görmekle görevlidir. Hâl böyleyken; eldeki davanın Sulh Hukuk Mahkemesinde görülmesi gerektiği sonuç ve kanaatine varılmıştır.
 
 ## İstanbul BAM 55. HD 2025/4278 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182969400)
+
 HMK 4/a maddesi gereğince "kiralanan taşınmazların İcra İflas Kanununa göre ilamsız icra yoluyla tahliyesine ilişkin hükümler ayrık olmak üzere kira ilişkisinden doğan alacak davaları da dahil olmak üzere tüm uyuşmazlıkları konu olan davalar ile bu davalara karşı açılan davaların Sulh Hukuk Mahkemesinde" görüleceğinin düzenlenmiştir.
 Dairemizin 13.05.2025 tarihli, 2025/1138-817E.K. sayılı kararında da belirtildiği üzere mahkemece; uyuşmazlığın çözümünde Sulh Hukuk Mahkemesinin görevli olduğu gözetilerek, görevsizlik nedeniyle HMK’nın 114/1-e ve 115/2. maddeleri uyarınca davanın usulden reddi ile dosyanın görevli sulh hukuk mahkemesine gönderilmesi karar verilmesinde bir isabetsizlik bulunmadığı, istinaf sebeplerinin ayrı ayrı yerinde olmadığı anlaşılmıştır.Dairemiz ilk derece mahkemesi kararını hem maddi olay, hem de hukuka uygunluk bakımından incelemeye tabi tutarak tespit edilen yargılama hatalarını bizzat düzeltmek amacıyla yapılan inceleme sonunda; dairemizce duruşma yapılmasına gerek olmadığı, dosyadaki yazılara, kararın dayandığı kanıtlara, yasal gerektirici nedenlere göre karar verilmiş olması sebebiyle, incelenen mahkeme kararının HMK 353/1-b/1 maddesi gereğince usul ve esas yönünden hukuka uygun olduğu, istinaf sebepleri yerinde olmadığından başvuruların ayrı esastan reddine karar vermek gerekmiştir.
 
 ## İstanbul BAM 54. HD 2025/2791 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1178604600)
 
 HMK nun 4/a maddesinde "kiralanan taşınmazların İcra İflas Kanununa göre ilamsız icra yoluyla tahliyesine ilişkin hükümler ayrık olmak üzere kira ilişkisinden doğan alacak davaları da dahil olmak üzere tüm uyuşmazlıkları konu olan davalar ile bu davalara karşı açılan davaların Sulh Hukuk Mahkemesinde" görüleceği düzenlenmiştirSomut olayda;
 Mahkemece tensiben dilekçeler teatisi tamamlamadan görevsizlik kararı verildiği, davacı tarafça davacılar ile davalılardan herhangi biri arasında yapılan kira sözleşmesi sunulmadığı, davacılar ile davalılardan herhangi biri arasında kira ilişkisi olup olmadığının tespiti ile uyuşmazlığın kira sözleşmesinden kaynaklanmaması halinde ise, tapu kaydı celp edilerek taşınmazın kaydında kat mülkiyeti yada kat irtifakı kurulu olup olmadığına göre değerlendirme yapılarak görev hususunun değerlendirilmesi gerektiği, eksik inceleme ile karar verildiği, davalının istinaf talebinin yerinde olduğu anlaşılmıştır.Dairemiz ilk derece mahkemesi kararını hem maddi olay, hem de hukuka uygunluk bakımından incelemeye tabi tutarak tespit edilen yargılama hatalarını bizzat düzeltmek amacıyla yapılan inceleme sonunda; duruşma yapılmasına gerek olmadığı, açıklanan nedenler ile mahkeme kararının yerinde olmadığı, istinaf sebebi yerinde olduğundan HMK 353/1-a/3 maddesi gereğince istinaf başvurusunun kabulüne karar vermek gerekmiştir.
@@ -120,16 +136,22 @@ Taraflar arasında.. plakalı araç kira sözleşmesinin varlığı hususunda uy
 
 ## İstanbul BAM 54. HD 2025/2149 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1169872200)
+
 01/10/2011 tarihinde yürürlüğe giren 6100 Sayılı HMK'nın 4/1-a maddesine göre; kiralanan taşınmazların, 09/06/1932 tarihli ve 2004 sayılı İcra ve İflas Kanununa göre ilamsız icra yoluyla tahliyesine ilişkin hükümler ayrık olmak üzere, kira ilişkisinden doğan alacak davaları da dâhil olmak üzere tüm uyuşmazlıkları konu alan davalar ile bu davalara karşı açılan davalarda, "Sulh hukuk mahkemeleri" görevlidir.Taraflar arasında davacıya ait Manisa ili ... ilçesi, ... mahallesinde bulunan tarım arazisinde hasat geliri paylaşım esasına göre ceviz arazisi işletmesinin kurulması ve işletilmesine ilişkin olarak yapılan 15 yıl süreli sözleşmenin, sözleşme hükümleri bir bütün olarak değerlendirildiğinde ürün kira sözleşmesi olması sebebiyle uyuşmazlığın çözümünde Sulh Hukuk Mahkemesi görevli olduğu halde mahkemece görevli mahkemenin Asliye Hukuk Mahkemesi olduğuna ilişkin yanılgılı gerekçe ile verilen görevsizlik kararının hatalı olup, istinaf başvurusunun bu nedenle yerinde olduğu anlaşılmıştır.Dairemiz ilk derece mahkemesi kararını hem maddi olay, hem de hukuka uygunluk bakımından incelemeye tabi tutarak tespit edilen yargılama hatalarını bizzat düzeltmek amacıyla yapılan inceleme sonunda;
 duruşma yapılmasına gerek olmadığı, açıklanan nedenler ile mahkeme kararının yerinde olmadığı, istinaf sebebi yerinde olduğundan HMK 353/1-a/3 maddesi gereğince istinaf başvurusunun kabulüne karar vermek gerekmiştir.
 
 ## Diyarbakır BAM 2. HD 2025/1871 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187842400)
 
 … Sulh hukuk mahkemeleri, dava konusunun değer veya tutarına bakılmaksızın; a) Kiralanan taşınmazların, 9/6/1932 tarihli ve 2004 sayılı İcra ve İflas Kanununa göre ilamsız icra yoluyla tahliyesine ilişkin hükümler ayrık olmak üzere, kira ilişkisinden doğan alacak davaları da dâhil olmak üzere tüm uyuşmazlıkları konu alan davalar ile bu davalara karşı açılan davaları, b) Taşınır ve taşınmaz mal veya hakkın paylaştırılmasına ve ortaklığın giderilmesine ilişkin davaları, c) Taşınır ve taşınmaz mallarda, sadece zilyetliğin korunmasına yönelik olan davaları, ç) Bu Kanun ile diğer kanunların, sulh hukuk mahkemesi veya sulh hukuk hâkimini görevlendirdiği davaları, görürler (HMK md.4).
 
 Somut olayda uyuşmazlık taraflar arasındaki araç kiralama sözleşmesinden kaynaklanmaktadır. Bu sebeple Diyarbakır 4. Sulh Hukuk Mahkemesinin yargı yeri olarak belirlenmesine karar vermek gerekmiştir. …
 
 ## İzmir BAM 6. HD 2025/1852 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1154458100)
 
 … HMK'nun 4. maddesi "Sulh hukuk mahkemeleri, dava konusunun değer veya tutarına bakılmaksızın; a) Kiralanan taşınmazların, 9/6/1932 tarihli ve 2004 sayılı İcra ve İflas Kanununa göre ilamsız icra yoluyla tahliyesine ilişkin hükümler ayrık olmak üzere, kira ilişkisinden doğan alacak davaları da dâhil olmak üzere tüm uyuşmazlıkları konu alan davalar ile bu davalara karşı açılan davaları, b) Taşınır ve taşınmaz mal veya hakkın paylaştırılmasına ve ortaklığın giderilmesine ilişkin davaları, c) Taşınır ve taşınmaz mallarda, sadece zilyetliğin korunmasına yönelik olan davaları, ç) Bu Kanun ile diğer kanunların, sulh hukuk mahkemesi veya sulh hukuk hâkimini görevlendirdiği davaları, görürler."şeklinde düzenlenmiştir.
 
@@ -138,6 +160,8 @@ Somut olayda; Dava, menfi tespit istemine ilişkindir. Taraflar arasında 01.10.
 Açıklanan nedenlerle, davacıların istinaf kanun yolu başvurularının esastan reddine karar vermek gerekmiştir, …
 
 ## Kayseri BAM 3. HD 2025/1838 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1177675800)
 
 … 01/10/2011 tarihinde yürürlüğe giren 6100 Sayılı HMK'nın 4/1-a maddesine göre; kiralanan taşınmazların, 09/06/1932 tarihli ve 2004 sayılı İcra ve İflas Kanunu'na göre ilamsız icra yoluyla tahliyesine ilişkin hükümler ayrık olmak üzere, kira ilişkisinden doğan alacak davaları da dâhil olmak üzere tüm uyuşmazlıkları konu alan davalar ile bu davalara karşı açılan davalarda "Sulh Hukuk Mahkemesi" görevlidir.
 
@@ -150,6 +174,8 @@ Hal böyle olunca, ilk derece mahkemesince; uyuşmazlığın çözümünde Sulh 
 …
 
 ## Ankara BAM 13. HD 2025/1779 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1173699500)
 
 … HMK'nın 4/1-a maddesinde ise, kiralanan taşınmazların, 09.06.1932 tarihli ve 2004 sayılı İcra ve İflas Kanununa göre ilamsız icra yoluyla tahliyesine ilişkin hükümler ayrık olmak üzere, kira ilişkisinden doğan alacak davaları da dahil olmak üzere tüm uyuşmazlıkları konu olan davalar ile bu davalara karşı açılan davalara, konuları ve değerlerine bakılmaksızın Sulh Hukuk Mahkemelerinde bakılacağı hükmüne yer verilmiştir.
 
@@ -164,6 +190,8 @@ Dosya kapsamından; taraflar arasında sürücüsüz araç kiralama sözleşmesi
 Her ne kadar davacı, binanın yapımdaki bozukluktan dolayı zararın meydana geldiği iddiasıyla bina malikinin sorumluluğuna dayanılmış ise de bina maliki aynı zamanda kiralayan olup bina malikinin sorumluluğu temelde kira ilişkisinden kaynaklanmaktadır. Nitekim emsal Yargıtay kararlarında, davacı sigorta şirketinin, sigortalısının halefi olarak açtığı davada, sigortalı ile davalı arasındaki temel hukuki ilişkinin kira ilişkisi olması halinde, görevli mahkemenin Sulh Hukuk Mahkemesi olduğuna işaret edilmiştir (Yargıtay 4. Hukuk Dairesi'nin 2021/23562 Esas, 2024/5206 Karar sayılı, 17. Hukuk Dairesi'nin 2014/17930 E. 2017/720 K. Sayılı, 17. Hukuk Dairesi'nin 2014/11487 Esas, 2017/350 Karar sayılı ilamları).
 
 ## İzmir BAM 6. HD 2025/1686 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1151243100)
 
 … HMK'nun 4/a maddesinde " Sulh hukuk mahkemeleri, dava konusunun değer veya tutarına bakılmaksızın; Kiralanan taşınmazların, 9/6/1932 tarihli ve 2004 sayılı İcra ve İflas Kanununa göre ilamsız icra yoluyla tahliyesine ilişkin hükümler ayrık olmak üzere, kira ilişkisinden doğan alacak davaları da dâhil olmak üzere tüm uyuşmazlıkları konu alan davalar ile bu davalara karşı açılan davaları," şeklinde düzenlenmiştir.
 
@@ -183,11 +211,15 @@ Bu bağlamda taraflar arasında araç kiralama sözleşmesi bulunduğu, uyuşmaz
 
 ## İstanbul BAM 55. HD 2025/1470 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1145450600)
+
 … Yap-işlet-devret sözleşmeleri, kira ve eser sözleşmesinin unsurlarını içeren karma sözleşmelerden olup, bir taraf kendisine ait olmayan taşınmaz üzerinde eser sözleşmesi hükümlerine göre bina, tesis veya başkaca bir eser meydana getirmekte, diğer taraf da taşınmazına yapılan bu eserin ayrıca bedelini ödemediği için diğer tarafın belli süreyle kullanmasına müsade etmektedir. Bu durumda eserin meydana getirilmesi ve bundan doğan talep hakları eser sözleşmesi hükümlerine tabidir. Oluşturulan eserin ve bulunduğu taşınmazın kullanılması aşaması ve bundan doğan talep hakları kira sözleşmesi hükümlerine tabidir. Eser sözleşmesinden doğan davalar için, tarafların sıfatından veya işlemin mahiyetinden doğan bir nedenle tüketici mahkemesi veye ticaret mahkemesinde görülmesini gerektirir bir neden yok ise, özel bir görev kuralı bulunmadığından genel mahkeme olarak Asliye Hukuk Mahkemesi görevlidir. Kira sözleşmeleri yönünden ise görevli mahkeme kanunda özel olarak düzenlenmiştir.
 6100 sayılı HMK'nın 4/1-a maddesine göre; kiralanan taşınmazların, 2004 sayılı İcra ve İflas Kanunu'na göre ilâmsız icra yoluyla tahliyesine ilişkin hükümler ayrık olmak üzere, kira ilişkisinden doğan alacak davaları da dâhil olmak üzere tüm uyuşmazlıkları konu alan davalar ile bu davalara karşı açılan davalarda sulh hukuk mahkemesi görevlidir. Yap-işlet-devret niteliğindeki sözleşmelerle ilgili özel bir görev kuralı bulunmadığından, uyuşmazlığın, sözleşmedeki eser bölümü yönünden çıkmış olması halinde genel mahkeme, kira bölümü bölümü yönünden çıkmış olması halinde ise sulh hukuk mahkemesi davaya bakmaya görevli olacaktır.
 Somut olayda, taraflar arasında, 10.09.2021 tarihli hangar arazisi kirası sözleşmesi bulunduğu, davalının sözleşme ve ek protokoller uyarınca yapmakla yükümlüğü olduğu inşaatı gelinen aşamada henüz tamamlayamadığının cevap dilekçesi ve dosya içerisindeki belge ve bilgilerden anlaşıldığı, taraflar arasında ki uyuşmazlığın sözleşmede kararlaştırılan inşaatın yapım aşamasında doğduğu, henüz kira hükümlerinin uygulanması aşamasına gelmediği gözetildiğinde mahkemece işin esasına girilerek bir karar verilmesi gerekirken yazılı şekilde görevsizlik kararı verilmesinin hatalı olduğu anlaşılmakla istinaf başvurusunun kabulüne karar vermek gerekmiştir. …
 
 ## Diyarbakır BAM 6. HD 2025/1261 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1179351500)
 
 … 6100 sayılı HMK'nın 4/1-a maddesine göre “Kiralanan taşınmazların, 09.06.1932 tarihli ve 2004 sayılı İcra ve İflas Kanununa göre ilamsız icra yoluyla tahliyesine ilişkin hükümler ayrık olmak üzere, kira ilişkisinden doğan alacak davaları da dâhil olmak üzere tüm uyuşmazlıkları konu alan davalar ile bu davalara karşı açılan davalarda” sulh hukuk mahkemesi görevlidir.
 

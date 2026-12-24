@@ -52,6 +52,8 @@ Anılan raporlar çerçevesinde yapılan değerlendirme ve hesaplamalar da dikka
 
 ## Yargıtay HGK 2006/656 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/77077300)
+
 Yerel Mahkeme ara kararları ile; Antalya Asliye 1. Ticaret Mahkemesi’nin, Hakem Kurulu Kararı’nın taraflara tebliğine dair kararını kaldırmış ve taraflar arasındaki Sözleşmeden sonra, Hakem Kuruluna verilen Görev Belgesi içeriğine göre işbu davaya Milletlerarası Tahkim Kanununa göre hakem heyeti kararına itiraz davası olarak bakılmasına, davanın Hukuk Usulü Muhakemeleri Kanunu‘na göre hakem kararının temyizi şeklinde nitelendirilmediğine ve yargılamanın belirtildiği gibi iptal davası olarak çözümlenmesine, karar vermiştir.
 
 …
@@ -78,6 +80,8 @@ Yukarıda (1) numaralı bentte açıklanan sebeplerle davalı vekilinin temyiz i
 
 ## Yargıtay 4. HD 2025/15307 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1195526000)
+
 Davacı vekili dava dilekçesinde; davalının ZMSS poliçesi ile sigortaladığı aracın, davacının sevk ve idaresindeki araca çarpması ile 12.01.2023 tarihinde yaralamalı trafik kazasının meydana geldiğini ve kaza nedeniyle davacının malul kaldığını, davalıya başvuru yapıldığını beyanla fazlaya ilişkin hakların saklı kalması kaydıyla şimdilik 14.500,00 TL sürekli iş göremezlik tazminatı ve 500,00 TL geçici iş göremezlik tazminatı olmak üzere toplam 15.000,00 TL tazminatın temerrüt tarihinden itibaren işleyecek avans faizi ile birlikte tahsilini talep etmiş, ıslah dilekçesiyle geçici iş göremezlik tazminatı yönünden talebini fazlaya ilişkin haklarını saklı tutarak 2.127,00 TL'ye yükseltmiştir.
 
 …
@@ -94,6 +98,8 @@ Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabul�
 
 ## Yargıtay 4. HD 2025/9381 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1173509300)
+
 Davacı vekili dava dilekçesinde; 09.02.2018 tarihinde davalıya ZMSS poliçesi ile sigortalı aracın, davacının sürücüsü olduğu araçla karıştığı trafik kazası sonucu davacının yüzük parmağında kırık, sinir kopması ve şekil bozukluğu meydana geldiğini ve %3 oranında malul kaldığını, ancak yargılama sırasında maluliyete ilişkin yeni rapor alınması, oranda artış olması durumunda artan maluliyete ilişkin haklarını da saklı tuttuklarını, davalıya 01.02.2021 tarihinde gerekli evraklarla başvuru yapıldığını belirterek belirsiz alacak olarak şimdilik 5.100,00 TL sürekli iş göremezlik tazminatının 01.02.2021 temerrüt tarihinden itibaren işleyecek faiziyle birlikte davalıdan tahsiline karar verilmesini talep etmiş; 16.09.2022 tarihli bedel artırım dilekçesiyle talebini 77.613,64 TL'ye yükseltmiştir.
 
 …
@@ -109,6 +115,8 @@ Uyuşmazlık Hakem Heyetinin yukarıda belirtilen kararına karşı süresi içi
 Davacı vekilinin tüm temyiz itirazlarının reddi ile temyiz olunan İtiraz Hakem Heyeti kararının ONANMASINA …
 
 ## Yargıtay 3. HD 2025/6041 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1190111500)
 
 Davacı vekili; müvekkilinin davalı şirketle imzaladığı 25.09.2007 tarihli avukatlık sözleşmesinin 2. maddesine göre, davalının taraf olduğu ..., ............ Hes İnşaatı ve Ankara Hipodrom işlerine ilişkin dava dosyalarında davalıya etkin hukuki yardımda bulunmayı ve ayrıca sürekli hukuki danışmanlık hizmeti vermeyi üstlendiğini, genel hukuki danışmanlık hizmetlerine karşılık olarak aylık net 2.000,00 TL bundan başka sözleşmenin 2. maddesinde belirtilen dava dosyalarından dolayı da, …
 
@@ -127,6 +135,8 @@ Dairenin 24.04.2025 tarihli ilamıyla; temyizen incelenen Mahkeme kararının, b
 
 ## Yargıtay 11. HD 2025/4746 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1177129400)
+
 Davacı vekili dava dilekçesinde; İstanbul Tahkim Merkezi'nin 2023/DA-970 sayılı kararında hakemin buluşun ait olduğu grubu hatalı olarak belirlediğini, hakemin müvekkili şirket ve diğer çalışanların buluşa yapmış oldukları katkıları dikkate almadığını ve hesaplamaya dahil etmediğini, sunulan deliller ve tanık beyanları dikkate alınmadan tarafların eşitliği ve hukuki dinlenilme haklarına aykırı karar verildiğini, bilirkişi raporunun hatalar içerdiğini, hatalı hesaplamaya dayalı olarak verilen kararın da hatalı olduğunu, rapora itirazların sunulmuş olmasına rağmen ek rapor yahut yeni rapor alınmadan ve itirazlar tartışılmadan karar verilmekle hukuki dinlenilme hakkının ihlal edildiğini ve eşitlik ilkesine aykırı hatalı bir karar verildiğini, teşvik ödülünün davacının talebini aşar şekilde ve hatalı tespit edildiğini, yargılama giderlerinin müvekkiline yüklenmesinin hatalı olduğunu ileri sürerek İstanbul Tahkim Merkezi'nin 2023/DA-970 sayılı dosyada verilen 30.09.2024 tarihli hakem kararının iptaline karar verilmesini talep etmiştir.
 
 …
@@ -143,10 +153,14 @@ V. SONUÇ: Davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının re
 
 ## Yargıtay 6. HD 2025/2056 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1157171000)
+
 Ülkemizde tahkimin uygulanmasını arzulayan kanun koyucu, HMK'da yaptığı düzenlemeler ile mahkemelerin tahkim yargılamasına yardımını ve müdahalesini sınırlandırmıştır. HMK’nın 411 maddesinde açıkça, “tahkim yargılamasına mahkemelerin yardımı, bu kısımda açıkça izin verilmiş hallerde mümkündür” hükmünü getirmiştir. Sınırlılık ilkesi denilen bu kurala göre, hangi hallerde mahkemeye başvurulabileceği ve mahkemenin yardımının alınacağı tek tek sayılmıştır. Bunlar; HMK’nın 413. maddesi gereğince tahkim itirazı, 414. maddesi gereğince ihtiyati tedbir ve delil tespitinin alınması ve icrası, 416. maddesi gereğince hakemlerin seçilmesi, 418. maddesi gereğince hakemlerin reddi, 420. maddesi gereğince hakemlerin görevini yerine getirememesi nedeniyle görevinin sona erdirilmesi, 427. maddesi gereğince tahkim süresinin uzatılması, 432. maddesi gereğince hakem veya hakem kurulunun onayı ile delillerin mahkemece toplanması, 438. maddesi gereğince ve bu maddede belirtilen hallerle sınırlı olmak üzere hakem kararının iptâli ve son olarak 443. maddesi gereğince ve sınırlı hallerde yargılamanın iadesinin istenmesidir.
 Görüldüğü gibi hakimin yardımının istenebileceği haller tek tek sayılmak suretiyle her konuda mahkemeye başvurulmasının ve mahkemece de her konuda tahkim yargılamasına müdahil olunmasının önüne geçilmesi amaçlanmıştır.
 
 ## Yargıtay 11. HD 2025/886 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1131702800)
 
 Davacı vekili dava dilekçesinde; davalının müvekkili şirketin eski çalışanı olduğunu, hakem heyetine başvurarak buluş kaynaklı alacak talebinde bulunduğunu, hakem heyetince bu talebin kabul edildiğini, hakemin talep konusunda yetkisini aşarak davacının talep etmediği bir alacak kalemine hükmettiğini, buluşun 2. Grup buluş değil 3.
 
@@ -165,6 +179,8 @@ Davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usu
 
 ## Yargıtay 4. HD 2024/11948 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1143954100)
+
 Davacı vekili dava dilekçesinde; 18.06.2020 tarihinde davacının yolcu olarak bulunduğu davalıya Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası (ZMSS) Poliçesi ile sigortalı araç ile başka bir aracın karıştığı çift taraflı trafik kazasında davacının yaralanarak malul kaldığını belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik 5.000,00 TL iş göremezlik tazminatının temerrüt tarihinden itibaren işleyecek yasal faiziyle birlikte davalıdan tahsiline karar verilmesini talep etmiş; ıslah dilekçesiyle talebini 149.237,39 TL'ye yükseltmiştir.
 
 …
@@ -181,6 +197,8 @@ heyetine tanınan 4 aylık sürenin uzatılmasına dair talebe davalı vekili ta
 Yukarıda (2) numaralı bentte açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile temyiz olunan İtiraz Hakem Heyeti kararının BOZULMASINA …
 
 ## Yargıtay 11. HD 2024/8652 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1104127500)
 
 Davacı vekili dava dilekçesinde; müvekkili ile davalı arasındaki uyuşmalığa dayalı olarak İstanbul Tahkim Merkezi tarafından müvekkili şirket aleyhine karar verildiğini, her ne kadar düzeltme için talepde bulunulmuşsa da düzeltme kararında uyuşmazlığın esası ile ilgili lehlerinde bir düzeltme olmadığını, müvekkili Kahramanmaraş merkezli bir şirket olup, şirket merkezinin depremde yıkıldığını ve depoda bulunan tüm ticari ürünlerinin ziyan olduğunu, taraflar arasında Tahkim yetkisine dair bir anlaşma bulunmadığından ve karşı tarafça sunulan elektronik veriler taraflarınca kabul edilmediğinden uyuşmazlığın İstanbul Tahkim Merkezinde görülemeyeceğini, müvekkili aleyhine yöneltilecek uyuşmazlıkların Kahramanmaraş Asliye Ticaret Mahkemesi ve Kahramanmaraş İcra Dairelerinde görülmesi gerektiğini, iddia edilen uyuşmazlığın tarafının müvekkili şirket olmadığını, davalının müvekkiline herhangi bir ödeme yapmadığını, dosyaya sunulan banka kayıtları ve diğer evrakın müvekkili ile ilgili olmadığını, kabul etmemekle beraber dosyaya sunulan banka dekontları ve diğer belgelerde ... ismi geçmekte olup ilgili belgelerin müvekkili ile bir ilişiği bulunmadığını, bu sebeple davanın husumet yönünden
 reddi gerektiğini, kararın tahkim süresi içerisinde verilmediğini, hakem kararı 29.12.2023 tarihine kadar karar verilmesi gerekirken 19.01.2024 tarihinde verildiğini, dosyaya sunulan belgelerin müvekkili ile ilgisinin bulunmadığını, davalı şirketin müvekkili ile 26.000 litre olmak üzere Rafineri Ayçiçek Yağı ürününün satışı hakkında anlaşma sağlandığını iddia ettiğini, bu anlaşma kapsamında müvekkiline 49.542,19 USD (Amerikan Doları) tutarında ödeme yapıldığının iddia edildiğini, işbu iddiaların müvekkili ile bir ilgisi bulunmadığını, dosyaya sunulan belgelerde yer alan imzaların müvekkili yetkililerine ait olmadığını, davalı tarafından sunulan banka dekontu incelendiğinde işlem tarihinde müvekkili şirketin kurulmadığını ileri sürerek hakem kararının iptalini talep etmiştir.
@@ -200,6 +218,8 @@ tarafın hakem kararının süresinde verilmediğine dair itirazın yerinde gör
 Davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 11. HD 2024/2252 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1051322100)
 
 Davacı vekili dava dilekçesinde; davalı ... tarafından yaklaşık 10 yıl süreyle müvekkili şirkette çalıştığı, iş sözleşmesinin 03.01.2020 tarihinde feshedildiği, bu süre boyunca şirkette endüstriyel tasarım sorumlusu olarak çalıştığı ve bu süre boyunca 29 adet buluş gerçekleştirdiği, bu buluş ve faydalı modellerin tescil ettirildiği, …
 
@@ -229,6 +249,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 4. HD 2024/1421 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1106585000)
+
 Davacı vekili dava dilekçesinde; trafik sigortası bulunmayan aracın karıştığı kaza sonucunda araçta yolcu olarak bulunan davacının yaralanıp en az % 48 oranında malul kaldığını belirterek, fazlaya ilişkin hakları saklı kalmak kaydıyla 5.000,00 TL sürekli işgücü kaybı tazminatının avans faiziyle birlikte davalıdan tahsilini talep etmiş; ıslahla talebini 177.437,53 TL'ye yükseltmiştir.
 
 …
@@ -244,6 +266,8 @@ Davalı vekili cevap dilekçesinde; davanın reddine karar verilmesini istemişt
 Değerlendirme bölümünün (2) numaralı bendinde açıklanan sebeplerle davalı vekilinin temyiz itirazının kabulü ile İtiraz Hakem Heyeti kararının 4. bendinde yer alan "20.806,57 TL." ibaresi çıkartılarak yerine "4.080,00 TL" ibaresinin yazılmasına ve kararın bu şekliyle DÜZELTİLEREK ONANMASINA;
 
 ## Yargıtay 6. HD 2024/824 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1058172600)
 
 İptal davasında davacı ... vekili, yapılan tahkim yargılama neticesinde hakem heyeti kararı ile davalı-hakem heyeti davacısı yüklenici şirketin taleplerinin kısmen kabul edildiğini, 14/10/2022 tarihli kararın maddi hatalar içermesi sebebiyle kendileri tarafından itiraz edilmesi üzerine; hakem kurulunun verdiği 18/11/2022 tarihli ek kararı ile, "1. 14.10.2022 tarihli Hakem Kararı'nın (2) no.lu Hüküm Fıkrasının “Hakem Heyeti tarafından yeniden belirlenen 240 günlük Birinci Makul Süre'nin sona ereceği 15.10.2021 tarihine kadar davalı SGK tarafından haksız olarak kesilen 103.110.107,92 TL'nin davacı ...'e ödenmesine oy çokluğu ile” şeklinde değiştirilmesine;
 

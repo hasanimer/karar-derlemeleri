@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2010/5341 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1018707500)
+
 Davacı vekili, müvekkili şirket tarafından satın alınan çelik hurda emtiasının davalıya ait gemi ile Hollanda’dan Hereke/Diler Limanına taşınmasının kararlaştırılmış olduğunu, düzenlenen konşimentoda sözkonusu emtianın temiz ve hasarsız olarak gemiye yüklendiğinin belirtildiğini, varış limanında yapılan kontrolde ise tahliye edilen hurda çelik miktarının konşimentoda yazılı miktardan eksik olduğunun tespit edildiğini, davalının TTK’nun 1061 ve 1110 ncu maddeleri uyarınca meydana gelen eksiklikten sorumlu olduğunu ileri sürerek, müvekkili şirketin uğradığı zarardan şimdilik 200.000 USD’nin faiziyle birlikte davalıdan tahsilini talep ve dava etmiştir.
 
 Davalı vekili, davaya konu taşımaya ilişkin olarak düzenlenen konşimentonun navlun sözleşmesine atıfta bulunduğunu, bu sözleşmede tahkim şartının mevcut olduğunu savunarak, davanın öncelikle bu nedenle reddini istemiştir.
@@ -35,6 +37,8 @@ SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin bütün tem
 
 ## Yargıtay 11. HD 2010/5326 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1020336800)
+
 Davacı vekili, müvekkilinin sigortalısına ait demir kütüğü emtiasının müvekkili tarafından nakliyat rizikolarına karşı teminat altına alındığını, sigortalı emtianın hasarsız olarak tesliminin davalı şirketçe üstlenildiğini, ancak emtianın teslimi sırasında 11 adet demir kütüğün eksik teslim edilip 18.589,00 YTL'lik zarar meydana geldiğini, zarardan davalı taşıyıcının sorumlu olduğunu ileri sürerek, 18.589,00 YTL'nin davalıdan tahsilini talep ve dava etmiştir.
 
 Davalı vekili, yetki ve tahkim itirazında bulunmuş, ayrıca taşımada müvekkilinin bir kusuru olmadığını, zararla ilgili kendilerine yazılı bildirimde bulunulmadığını, talep tutarının fahiş olduğunu, % 3 oranındaki fireden taşıyanın sorumlu olmayacağını, TTK'nun 1114.maddesine göre sınırlı sorumlu olduklarını savunarak davanın reddini istemiştir.
@@ -42,6 +46,8 @@ Davalı vekili, yetki ve tahkim itirazında bulunmuş, ayrıca taşımada müvek
 Mahkemece, davacının tahkim itirazının 28.09.2005 tarihli çarter partinin 09.10.2005 düzenleme tarihli konşimento ile birlikte ciro edildiğinin ispatlanamaması sebebiyle yerinde olmadığı, çarter partide yer alan tahkim kaydının konşimento hamilini bağlayıcı olabilmesi için, çarter parti ile birlikte kullanılacak 09.10.2005 tarihli konşimento ciro edilirken önyüzünde tarihi belirtilen çarter partinin de bu konşimentonun ekinde yer alması gerektiği, yükün teslim yerinde konşimentoda yazılı miktardan 37.720 m/t eksik teslim edildiği, TTK'nun 1061 ve 1062 maddeleri gereğince davalı taşıyanın yükün eksik teslim edilmesinden sorumlu olduğu, davalının aksini kanıtlayamadığı, TTK'nun 1114.maddesindeki tazmin borcunu sınırlandıran değerin yüksek enflasyon karşısında uygulanamayacağı gerekçesiyle davanın kısmen kabulü ile 16.899,50 YTL'nin 17.01.2006 tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsiline karar verilmiş, davalı vekilince temyizi üzerine karar Dairemizin 2008/6428 E, 2009/10945 K sayılı ilamyıla ilamda yer alan gerekçelerle bozulmuştur.
 
 ## Yargıtay 11. HD 2010/500 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1007540200)
 
 Davacı vekili, müvekkilinin donatanı oldukları gemiler ile davalıya ait 120.000 M.T. kömürün taşınması işinin üstlenildiğini, ancak davalının kararlaştırılan kömürün tamamını taşıtmadan sözleşmeyi haksız olarak feshettiğini, bu nedenle müvekkillerinin zararının bulunduğunu ileri sürerek, ıslah ile artırılmış olarak 484.481,50 USD’nın temerrüt faizi ile birlikte tahsilini talep ve dava etmiştir.
 
@@ -56,6 +62,8 @@ Dosyadaki yazılara kararın dayandığı delillere gerektirici sebeplere ve dav
 SONUÇ: Yukarıda açıklanan nedenlerden dolayı davacı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 11. HD 2004/9234 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16350600)
 
 Davacı vekili, müvekkili şirkete sigortalı film emtiasının, İzmir'den Amerika'ya denizyolu ile taşınması işini davalının üstlendiğini, varma yerinde malların nemli olduğunun belirlendiğini, müvekkilince sigortalısına 39.128.100.000-TL ödeme yapıldığını ileri sürerek, bu meblağın temerrüt faiziyle birlikte rücuan tahsilini talep ve dava etmiştir.
 

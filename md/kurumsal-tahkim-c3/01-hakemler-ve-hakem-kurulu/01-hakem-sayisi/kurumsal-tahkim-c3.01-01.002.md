@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 3. HD 2015/6885 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/144990000)
+
 Davacı vekili; Tübitak tarafından ihale edilen ek bina inşaatı için davalı ile %50 ortaklık hisse oranı ile ortak girişim anlaşması yapıldığını, davalının sermaye koyma borcu da dahil olmak üzere hiçbir borcunu yerine getirmediğini,yönetim kurulu toplantılarına katılmadığını, karar alınmasının engellediğini, iş veren idareden hakedişlerin kendi hesabına ödenmesini talep ettiğini, ortaklık zararına hareket eden davalının BK 529. Maddesi uyarınca temsil yetkisinin kaldırılmasını, BK.
 
 …
@@ -37,6 +39,8 @@ SONUÇ: Yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şek
 
 ## Yargıtay 15. HD 2009/4721 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/854877400)
+
 Uyuşmazlığın tahkim yoluyla çözüleceğine ilişkin kararın kesinleşmesi üzerine, taraflar hakemlerini belirlemiş, bu aşamada da, davacı taraf, davalıların tek hakem belirlemeleri ve tahkimde tek oy kullanmaları gerektiği hususunu dava konusu etmiş, mahkemece, davacının bildirimi üzerine davalılar süresinde usulen hakemlerini belirlemiş olduklarından dava reddedilerek kesinleşmiştir.
 
 Taraflar arasında, yukarıda değinilen tahkim sözleşmelerinde hakem heyetinin üç üyeden teşekkül edeceği kararlaştırılmış, taraf hakemlerinin sayı olarak üç olması halinde dördüncü hakemin veya başhakemin nasıl tayin edileceğine dair bir düzenlemeye yer verilmemiştir. Gelinen bu aşamada da taraflar dördüncü veya başka sayıda başhakem atanması konusunda yeni bir tahkim irade beyanında ittifak edememişlerdir (4686 Sayılı Kanun madde-7/concordat madde 11/4). Ayrıca tarafların belirlediği üç hakem biraraya gelerek, üçüncü hakemin-başhakemin seçilmesinin mümkün olmayacağını müzakere etmiş ve bu konuda 20.03.2008 tarihli tutanak düzenlemişlerdir.
@@ -48,6 +52,8 @@ Varılan bu aşamada belirtilen nedenlerle gerek tahkim sözleşmesinde dördün
 SONUÇ: Yukarıda açıklanan nedenlerle sonucu itibariyle doğru bulunan kararın değişik bu gerekçe ile ONANMASINA …
 
 ## Yargıtay 15. HD 2006/4411 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/860460900)
 
 Davalı (LG) cevabında, konsorsiyum sözleşmesindeki geçerli tahkim şartı uyarınca davanın hakemde görülmesi gerektiğini davanın konsorsiyum sözleşmesinin ihlaline dayandırıldığını savunmuştur.
 
@@ -106,6 +112,8 @@ Yargıtay kararlarına göre tenfiz davasında ancak davaya konu edilen kararın
 
 ## İstanbul BAM 13. HD 2025/2217 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187007700)
+
 Davacı vekili dava dilekçesinde özetle; Davalı (borçlu) şirket ile müvekkili arasında ticari faaliyetler yapıldığını, yapılan bu faaliyetler faturalandırıldığını, ( müvekkil şirket, davalı tarafa endüstriyel mutfak ürünleri - soğuk pasta dolabı, soğuk pasta vitrin, hamur yoğurma makinası v.d. - ürünlerinin satışını yapmıştır.), fatura alacağının tahsili amacıyla İstanbul 8. İcra Dairesi'nin ... Esas sayılı icra dosyasında takip başlatıldığını ancak davalı tarafça takibe haksız ve hukuka aykırı olarak itiraz edildiğini, haksız itirazın iptalini, takibin devamını ve davalı aleyhine %20'den aşağı olmamak üzere icra inkar tazminatına hükmedilmesini talep etmiştir.
 
 …
@@ -118,6 +126,8 @@ Tahkim dili Türkçe olacaktır. Tahkim yeri İstanbul/Türkiye'dir. Uyuşmazlı
 Davalının istinaf başvurusunun 6100 sayılı HMK' nın 353/1-b-1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2025/583 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1135281000)
 
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ:İlk Derece Mahkemesi'nin 11/05/2022 tarih 2020/398 Esas- 2022/264 Karar sayılı kararında;"Dava; Gemi kiralama sözleşmesinden kaynaklanan alacak nedeniyle İngillere-Londra'da verilen 27.8.2020 tarihli hakem kararının Türkiye'de tenfizi istemine ilişkindir.Davacı vekili tarafından özetle, davalı ile müvekkili arasında yapılan 16. 09. 2019 tarihli çarterparti ile ... adlı geminin 18000 mt ... cinsi yükün 18-20.9 2020 tarihleri arasında Tekirdağ- Türkiye'den Barsetona-İspanya'ya taşınması için davalıya kiralandığını, geminin 19.09.2019 tarihinde Tekirdağ limanında hazır edilmesine rağmen davalının 20.9.2019 tarihinde seferin iptal edildiğini bildirdiğini, çarterparti koşullarını belirleyen bağlantı özetinin ek maddelerinde ve çarterpartide atıf yapılan... çarterpartinin 11. ve 24. maddelerinde İngiliz hukukunun uygulanacağının ve Londra'da tahkime gidileceğinin belirtildiğini, müvekkili ...
 Ltd.'nin çarterpartideki tahkim klozu uyarınca Londra'da tahkime gittiğini, hakemin kararını 27.08.2020 tarihinde verdiğini ileri sürerek, Yabancı Hakem Kararlarının Tanınması ve Tenfizine İlişkin 1958 New York Konvansiyonu uyarınca Londra'da verilen 27.8.2020 tarihli Hakem Kararının tenfizine karar verilmisini talep etmiştir.Davalı vekili ise; dava şartı olan arabuluculuğun yerine getirilmediğini, dava konusu talep tenfiz istemine ilişkin olduğundan Deniz Ticaretine ilişkin bir ihtilaf söz konusu olmadığını, bu nedenle HMK m.6 gereğince mahkemenin yetkisiz olduğunu, taraflar arasında imzalanan bir taşıma sözleşmesinde tahkim şartı bulunmadığını, müvekkil şirketin yetkili temsilcileri arasında bağlantı özetini kabul ettiği ileri sürülen çalışan ... bulunmadığını, bu kişinin şirketi temsil ve ilzam yetkisinin bulunmadığını, bu nedenle tahkim şartının geçersiz olduğunu, yükün Tekirdağ'daki üretim tesislerinden yüklemenin yapılacağı ...
@@ -155,6 +165,8 @@ Yabancı hakem kararlarının Türkiye’de icra edilebilmesi, tenfiz prosedür�
 
 ## İzmir BAM 14. HD 2022/1190 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/810032800)
+
 Davacı vekili dava dilekçesinde; taraflar arasında 27.05.2015 tarihli ‘Taşeron Sözleşmesi’ akdedildiğini, sözleşmenin 4. Maddesi ile belirlenen sözleşme kapsamındaki konularda taraflar arasında ihtilaf bulunmadığını, davalı tarafça sözleşmenin haksız olarak feshedilerek, deneme sürecinde kiralanan makineler ve çalıştırılan personel sebebiyle masraf yapıldığını, sözleşmenin akdedilmesi nedeni ile kaçırılan diğer iş imkanları gibi sebeplerle davacının zararına sebebiyet verildiğini, anlaşmazlıklar konusunda ve zararların giderilmesi amacıyla tahkim yoluna başvuru zarureti doğduğunu, sözleşmenin 22. Maddesinde ‘Bu sözleşme ile ilgili olarak Müteahhit ve Taşeron arasında ortaya çıkabilecek herhangi bir anlaşmazlık sulhen halledilmediği takdirde bu anlaşmazlıklar Türkiye’deki tahkim mevzuatına göre yapılacak tahkim yolu ile halledilecektir. Hakem heyetinin toplantı yeri İzmir’dir. Hakem kararı, tahkim masraflarını kimin tarafından ödeneceğini de içerecektir.’ düzenlemesinin HMK Madde 415 maddesinde " -Hakem sayısı;(1) Taraflar, hakemin sayısını belirlemekte serbesttir.
 Ancak, bu sayı tek olmalıdır.(2) Hakemlerin sayısı taraflarca kararlaştırılmamışsa üç hakem seçilir." düzenlemesinin, " HMK Madde 416 maddesinde "-Hakemlerin seçimi; (1) Taraflar, hakem veya hakemlerin seçim usulünü kararlaştırmakta serbesttir. Taraflarca aksi kararlaştırılmamışsa hakem seçiminde aşağıdaki usul uygulanır: c) Üç hakem seçilecek ise taraflardan her biri bir hakem seçer; bu şekilde seçilen iki hakem üçüncü hakemi belirler.
 
@@ -171,6 +183,8 @@ Toplanan tüm delillerin değerlendirilmesi sonucunda; davacı tarafça, tarafla
 İzmir 1. Asliye Ticaret Mahkemesi'nin 13.12.2021 tarih ve 2020/542 Esas, 2021/245 Karar sayılı ek kararı, usul ve esas yönünden hukuka uygun bulunduğundan, davacı ve davalı avukatlarının bu karara karşı yapmış oldukları istinaf kanun yoluna başvurularının, 6100 sayılı HMK'nın 353/(1)-b-1. maddesi gereğince ayrı ayrı ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2020/908 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/595274700)
 
 Dava konusu hakem kararının tenfizi koşullarının oluşup oluşmadığına ilişkin olarak konusunda uzman bilirkişi Prof Dr ...'den alınan 05/07/2019 tarihli bilirkişi raporunda, ayrıntılı şekilde yapılan değerlendirmeler neticesinde Londra'da verilen hakem kararının kesinleşmiş olup olmadığı hususunun 1996 İngiliz Tahkim Kanununa göre belirlenmesi gerektiği, hakem kararının bu kapsamda kesinleşmiş olduğuna dair belgelerin dosyada yer aldığı, bu nedenle hakem kararının taraflar açısından bağlayıcı ve kesinleşmiş olduğu, hakem kararının çarter parti ve nihai bağlama özetine ilişkin olması sebebiyle uyuşmazlığın Türk Hukukuna göre tahkime elverişli olduğu, bu niteliği gereğince tenfiz engelinin bulunmadığı, ancak hakem kararının bileşik faize ilişkin kısmının kamu düzenine aykırı olduğu sonucuna varılabileceği, bunun dışında kararın diğer yönlerden kamu düzenine aykırı olmadığı yönünde görüş ve kanaat bildirilmiştir.
 Dosya kapsamı ile bilirkişi raporunun birlikte değerlendirilmesi neticesinde; dava konusu yabancı hakem kararında tenfiz engelinin bulunup bulunmadığının Türkiye Cumhuriyeti ile İngiltere'nin taraf olduğu yabancı hakem kararlarının tanınması ve tenfizi hakkındaki New York Konvansiyonu hükümlerine göre belirleneceğinden konvansiyonun IV/1.maddesine göre tenfiz talep eden tarafın yabancı hakem kararı ve tahkim anlaşmasının aslını veya usulüne göre onanmış sureti ile tercümelerini dosyaya sunması gerektiği, bu kapsamda davacı tarafça hakem kararı ile tercümelerinin ibraz edildiği, tahkim klozunun yer aldığı nihai bağlama özeti (fixture recap) ve çarter parti ile bunların Türkçe tercümeleri de dosyada mevcut olduğundan konvansiyonun IV.maddesinde aranan şartın yerine getirildiği tespit edilmiştir.

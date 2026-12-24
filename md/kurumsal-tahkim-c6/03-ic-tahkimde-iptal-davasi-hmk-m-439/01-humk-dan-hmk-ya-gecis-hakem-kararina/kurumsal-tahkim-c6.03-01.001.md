@@ -81,6 +81,8 @@ Bu itibarla, davanın reddine karar verilmesi gerektiği oyu ile anılan düzenl
 
 ## Danıştay 10. D. 2020/2709 E., 2024/4072 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1123978700)
+
 Davalı Sigortacılık ve Özel Emeklilik Düzenleme ve Denetleme Kurumu Başkanlığı (Hazine ve Maliye Bakanlığı) tarafından, dava konusu dikkate alındığında 2575 sayılı Danıştay Kanunu'un 24. maddesi kapsamında sayılan davalardan olmadığından davanın İdare Mahkemesinde görülmesi gerektiği, davanın süresinde açılmadığı, dava konusu işlemlerin mevzuat çerçevesinde yapıldığı savunulmaktadır.
 
 …
@@ -88,6 +90,8 @@ Davalı Sigortacılık ve Özel Emeklilik Düzenleme ve Denetleme Kurumu Başkan
 Öte yandan; 5684 sayılı Sigortacılık Kanunu'nun 30. maddesinin 23. fıkrasında, bu Kanun'da hüküm bulunmayan hâllerde Hukuk Usûlü Muhakemeleri Kanunu hükümlerinin, sigortacılıktaki tahkim hakkında da kıyasen uygulanacağı hükme bağlanmıştır. Anılan kural uyarınca, davacının iddiasının aksine, 1086 sayılı Hukuk Usûlü Muhakemeleri Kanunu'nu yürürlükten kaldıran 6100 sayılı Hukuk Muhakemeleri Kanunu'nun tahkime ilişkin hükümlerinin, Sigortacılık Kanunu'nda öngörülen tahkim müessesesi ve sistemi ile uzlaşır nitelikte olanlarının kıyasen uygulanması gerektiği hususunda şüphe bulunmamaktadır.
 
 ## Danıştay 10. D. 2018/3904 E., 2022/4111 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/886156400)
 
 3289 sayılı Kanun’un ek 9. maddesinde ise Tahkim Kurulu düzenlenmiş ve maddede "Kurul kararını; kanun, ulusal ve uluslararası federasyonların kuralları, kanunların usule ilişkin hükümleri ile dosya münderecatı, tanık beyanları, bilirkişi incelemesi ve her türlü delile göre adalet ve nasafet esasları dairesinde tesis eder. Zorunlu haller dışında sportif faaliyetlere ilişkin iş ve işlemlerde en geç on iş günü, diğer hususlarda ise en geç üç ay içerisinde kararını verir. Kurul; itirazın reddine, kabulüne veya itiraz konusu kararın değiştirilerek karara bağlanmasına hükmedebilir. Kararlar gerekçeli olur. Varsa muhalefet şerhleri eklenir.Kısa karar, ilgiliye ve federasyon başkanlığına faks ve internet üzerinden derhal bildirilir ve federasyon ile ilgililer tarafından uygulanmaya başlanır. Gerekçeli karar daha sonra tebliğ olunur. Kararlar, 9/6/1932 tarihli ve 2004 sayılı İcra ve İflas Kanununun 38 inci maddesi hükmü uyarınca ilam mahiyetinde sayılır.Taraflar, kararın tebliğ tarihinden itibaren on gün içinde verilen karara karşı karar düzeltme yoluna başvurabilirler.
 18/6/1927 tarihli ve 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun kararların açıklanması, maddî hataların düzeltilmesi veya yargılamanın yenilenmesi halleri dışında Kurul aynı konuda tekrar karar veremez."denilmek suretiyle Kurul kararlarına ilişkin hususlar düzenlenmiştir.
@@ -97,6 +101,8 @@ Davalı Sigortacılık ve Özel Emeklilik Düzenleme ve Denetleme Kurumu Başkan
 Bu nedenle, dava konusu düzenlemenin iptaline karar verilmesi gerektiği oyu ile Daire kararına katılmıyorum.
 
 ## Danıştay 8. D. 2018/453 E., 2022/2416 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/804814700)
 
 İhtiyari dava arkadaşlığı, Mülga 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 43. maddesinin (b) bendinin 2 numaralı alt bendinde “Davanın, her biri hakkında aynı sebepten neşet etmesi” halinde birden çok kimsenin birlikte dava açabileceği veya aleyhlerine dava açılabileceği şeklinde düzenlenmiş iken; 6100 sayılı Hukuk Muhakemeleri Kanununun 57. maddesinin (c) bendinde, davaların temelini oluşturan vakıaların ve hukuki sebeplerin aynı veya birbirine benzer olması durumunda birden çok kişinin birlikte dava açabileceği veya aleyhlerine birlikte dava açılabileceği şeklinde belirtilerek kapsamı genişletilmiştir. İhtiyari dava arkadaşlığı kurumu, bir taraftan yargılamanın usul ekonomisine uygun şekilde yürütülmesine, diğer taraftan da çelişkili kararlar verilmesinin önlenmesine hizmet etmektedir.
 
@@ -154,6 +160,8 @@ Davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının HMK'nı
 
 ## Yargıtay HGK 2023/1348 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/984243600)
+
 Davalı vekili cevap dilekçesinde; davacının İstanbul 15.
 
 …
@@ -165,6 +173,8 @@ Davalı vekili cevap dilekçesinde; davacının İstanbul 15.
 Hukuk Dairesi vermiş olduğu kararda özetle ... ... taraf sıfatı bulunmadığı, taraf sıfatının bulunmamasının da kamu düzenine ilişkin olduğu bu nedenle de davanın kabulüne karar verilmesi gerektiği gerekçesiyle davanın reddine karar veren Bölge Adliye Mahkemesi kararını bozmuştur ve bu karara direnilmiştir.
 
 ## Yargıtay HGK 2021/1710 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/736943200)
 
 4\.
 
@@ -182,6 +192,8 @@ Somut olayda taraflar arasında düzenlenen sözleşmede tahkim şartının bulu
 
 ## Yargıtay HGK 2020/745 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/638235600)
+
 Davalı ...
 
 …
@@ -196,6 +208,8 @@ GHB Şirketinin Tüfekçi Şirketinden alacaklı olduğunun belirlendiği, hakem
 
 ## Yargıtay HGK 2019/812 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/520338900)
+
 Davalı vekili, davanın reddini istemiştir.
 
 Mahkemece, toplanan delillere göre; tenfizi talep olunan yabancı ülke tahkim kararının apostille şerhli kesinleşmiş aslı ve noter tercümesinin dosyaya sunulduğu, tenfizi talep olunan yabancı tahkim ilamının ülkemiz kamu düzenine aykırı bir yönünün bulunmadığı, münhasıran Türk Mahkemelerinin yetkisine giren bir konuya ilişkin olmadığı, yargılama sırasında tenfizi talep olunan ülkenin usul hükümlerinin uygulanmasının doğal olup, yargılama sırasında adil yargılama hakkının ihlal edilmediği, usulüne uygun kesinleştiği, davalının, tenfizi talep edilen ilamın Türk kamu düzenini ilgilendiren vergi ve gümrük mevzuatına aykırı olduğuna ilişkin savunmasının tenfizi talep edilen ilamın temyiz safhası ve temyizden önceki safhada ileri sürüldüğü ve bu savunmanın yargılamada tartışılıp değerlendirildiği, Türk kamu düzenine aykırılık bulunmadığı gibi, İngiltere Devleti ile ülkemiz arasında aynı konuda çifte vergilendirmenin önlenmesine ilişkin uluslararası sözleşmenin varlığı karşısında davalının bunu ülkemizde dile getirip varsa mağduriyetini önleyebileceği, tenfiz davasında yerindelik denetimi yapılamayacağı, İngiltere Devleti ile ülkemiz arasında bu tür davalarla ilgili olarak gerek
@@ -206,6 +220,8 @@ uluslararası sözleşme gerekse fiili uygulama bulunduğundan mütekabiliyet ko
 SONUÇ: Yukarıda açıklanan nedenlerle DİRENME UYGUN OLUP; davalı vekilinin işin esasına yönelik temyiz itirazlarının incelenmesi için dosyanın 19. HUKUK DAİRESİNE GÖNDERİLMESİNE, 6100 sayılı Hukuk Muhakemeleri Kanununun Geçici 3. maddesine göre uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 440. maddesi uyarınca kararın tebliğ tarihinden itibaren on beş gün içerisinde karar düzeltme yolu açık olmak üzere 27.06.2019 tarihinde oy birliği ile karar verildi.
 
 ## Yargıtay HGK 2017/1426 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/386878800)
 
 Davacı, şirketin bünyesinde bulunan işyerleri için 2822 sayılı kanunun 16. Maddesine istinaden Belediye-İş sendikasının işletme toplu iş sözleşmesi yapmaya yetkili olduğuna dair 23.09.2011 tarihli yetki belgesini verildiğini, şirketin üye olduğu Yerel Yönetimler Kamu İşverenleri Sendikası (YERELSEN) ile yetki verilen işçi sendikası arasında toplu iş sözleşmesi görüşmelerine 02.11.2011 tarihinde başlandığını, arabulucu aşamasında da anlaşma sağlanamadığını, İlgili sendikanın, arabulucu raporunun alınmasından sonra doğrudan Yüksek Hakem Kuruluna Başvurduğunu, TİS görüşmeleri yürütülen ...
 
@@ -226,6 +242,8 @@ Mülga 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun yürürlükte olduğu 
 S O N U Ç : Davacı şirket vekilinin temyiz itirazlarının reddi ile direnme kararının yukarıda açıklanan değişik gerekçe ile ONANMASINA …
 
 ## Yargıtay HGK 2010/663 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/77166400)
 
 Davacı vekili, “Yerel Yönetimler Görevde Yükselme Eğitimi Ders Notu” adlı kitabın mali ve manevi haklarının müvekkiline ait olduğunu, davalı Mersin Üniversitesi ile Üniversite bünyesinde Sürekli Eğitim Merkezi Müdürü olarak görev yapan G... S... tarafından “Yerel Yönetimler Temel Eğitimi II” isimli kitabın hazırlandığını, 2000 adet basıldığını, bu kitabın müvekkiline ait eserin hemen hemen aynısı olduğunu, değişikliklerin iktibas sınırlarını aştığını belirterek, ıslah dilekçesi ile 3.601.YTL maddi ve 1.YTL manevi tazminatın davalılardan müştereken ve müteselsilen tahsiline, vaki tecavüzün ref’i ve men’ine karar verilmesini istemiştir.
 

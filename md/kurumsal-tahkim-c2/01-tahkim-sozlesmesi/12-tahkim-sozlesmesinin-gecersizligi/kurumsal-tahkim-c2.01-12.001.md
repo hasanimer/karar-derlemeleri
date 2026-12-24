@@ -56,6 +56,8 @@ Davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının yukarı
 
 ## Yargıtay HGK 2023/1348 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/984243600)
+
 Davalı vekili cevap dilekçesinde; davacının İstanbul 15.
 
 …
@@ -70,6 +72,8 @@ Hukuk Dairesi vermiş olduğu kararda özetle ... ... taraf sıfatı bulunmadı�
 
 ## Yargıtay HGK 2023/1185 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/984226400)
+
 Davalı vekili; taraflar arasında ilk olarak 01.06.2005 tarihinde distribütörlük sözleşmesinin imzalandığını, daha sonra 01.01.2007 tarihinde ilk sözleşmeyle son derece benzer hüküm ve koşullar içeren ikinci distribütörlük sözleşmesinin imzalandığını, son olarak 01.01.2008 tarihinde üçüncü distribütörlük sözleşmesinin imzalandığını, taraflar arasında bu tarihten sonra herhangi bir sözleşme imzalanmadığını ve ilişkinin 2008 tarihli sözleşmenin hüküm ve koşulları uyarınca devam ettiğini, tüm sözleşmelerde sözleşmenin Kore hukukuna tâbi olduğunun ve sözleşmeden ... uyuşmazlıkların Kore Ticari Tahkim Kurulunun Ticari Tahkim Kuralları uyarınca tahkim yoluyla çözüleceğinin hükme bağlandığını, geçerli tahkim şartı nedeniyle davanın reddi gerektiğini, öte yandan müvekkilinin sözleşmeden kaynaklı yükümlülüklerini yerine getirdiğini, davacının sözleşmeye aykırı tutum ve eylemlerinden dolayı müvekkili tarafından sözleşmenin haklı nedenle feshedildiğini ileri sürerek davanın reddini savunmuştur.
 
 …
@@ -82,6 +86,8 @@ Tahkim sözleşmesi ister müstakil yapılmış olsun ister tahkim şartı şeki
 
 ## Yargıtay HGK 2022/1844 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/863720900)
+
 Davalı vekili cevap dilekçesinde; iptali istenen hakem heyeti kararının usul ve yasaya uygun olduğunu, tarafların özgür iradeleri ile imzaladıkları yazılı sözleşmede ...
 
 …
@@ -89,6 +95,8 @@ Davalı vekili cevap dilekçesinde; iptali istenen hakem heyeti kararının usul
 Somut olayda; Bölge Adliye Mahkemesince ilk derece mahkemesi sıfatıyla yapılan yargılama sonucu davanın kabulüne, HMK’nın 439/2-a maddesinde düzenlenen “Tahkim sözleşmesinin taraflarından birinin ehliyetsiz ya da tahkim sözleşmesinin geçersiz olduğu” ve 439/2-f maddesinde düzenlenen “Tarafların eşitliği ilkesi ve hukuki dinlenilme hakkına riayet edilmediği” gerekçesiyle ... Ticaret Odası Hakem Heyetinin 2019/2 ve birleşen 2019/3 Tahkim sayılı dosyalarına ilişkin 05.03.2021 tarihli kararının iptaline dair verilen karar davalı vekilinin temyizi üzerine, Özel Dairece; davacının hakem kararının iptali istemiyle açtığı davada HMK’nın 439. maddesinde sınırlı olarak sayılan şartların oluşmadığı, davanın reddine karar verilmesi gerektiği gerekçesiyle bozulmuştur.
 
 ## Yargıtay HGK 2012/550 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/77284200)
 
 Özel Dairece; dava konusu olayda, davacı E.. Ltd. Şti. ile davalı H.. AG.yi temsilen acente H.. A.Ş. arasında yapılan tahkim sözleşmesi E.. Ltd. Şti.'nin tahkim yapma yetkisinin bulunmaması nedeniyle geçersizdir. Bu durumda mahkemece, geçersiz tahkim şartına dayalı olarak verilen H.. A.G.’ye izafeten H.. A.Ş. yönünden tahkim şartı sebebiyle dava dilekçesinin görev yönünden reddi kararı doğru olmadığı, gerekçesiyle karar bozulmuştur.
 
@@ -162,6 +170,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanunun 370/1 ma
 
 ## Yargıtay 6. HD 2026/210 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207422400)
+
 Davalılar vekili cevap dilekçesinde; davanın reddini istemiştir.
 
 …
@@ -174,6 +184,8 @@ bozulmuştur.
 Davacılar vekilinin temyiz itirazlarının reddi ile usul ve yasaya uygun olan kararın ONANMASINA …
 
 ## Yargıtay 3. HD 2026/129 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1193824100)
 
 Davacı vekili; müvekkilinin davalı ...'i Ankara 4.
 
@@ -194,6 +206,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemele
 
 ## Yargıtay 5. HD 2025/15806 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1197947900)
+
 Davalı şirket vekili cevap dilekçesinde özetle; açılan davanın iyi niyetten yoksun, haksız ve kötü niyetli bir dava olmasının yanı sıra dava şartlarından ve somut dayanaktan yoksun olduğunu, tahkim şartının yerine getirilmediğini, davacı temsilcisinin genel kurula katıldığını, itiraz ileri sürmeden kararları imzaladığını, hukuka aykırı kat malikleri toplantısı veya yönetim planı değişikliği bulunmadığını beyanla davanın reddine karar verilmesini talep etmiştir.
 
 …
@@ -206,6 +220,8 @@ mahkemeye bildirilebileceği ve bu bilgilerin usulsüz olarak dosyaya girdiğind
 Davalılar vekillerinin temyiz itirazlarının reddi ile usul ve kanuna uygun olan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 9. HD 2025/10226 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1193832200)
 
 Davacı vekili dava dilekçesinde; davalının müvekkili aleyhine ... Federasyonu (...) bünyesindeki Uyuşmazlık Çözüm Kuruluna maç başı ücreti alacağı talepli bir başvuruda bulunduğunu, ... Uyuşmazlık Çözüm Kurulu'nun davanın kabulüne karar verdiğini, bu karara karşı ...
 
@@ -223,6 +239,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370/1 h
 
 ## Yargıtay 11. HD 2025/5336 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1173839200)
+
 Kararın davacı vekili tarafından istinaf edilmesi üzerine, Bölge Adliye Mahkemesince davacı vekilinin istinaf başvurusu kabul edilerek İlk Derece Mahkemesince taraflar arasında imzalanan sözleşmedeki tahkim şartının geçersiz olduğu gözetilerek işin esasının incelenerek esas yönünden karar verilmesi gerektiği gerekçesiyle Hukuk Muhakemeleri Kanunu’nun (6100 sayılı Kanun) 353. maddesinin birinci fıkrasının (a) bendinin (6). alt bendi uyarınca dosyanın İlk Derece Mahkemesine gönderilmesine kesin olarak karar verilmiştir.
 
 …
@@ -230,6 +248,8 @@ Kararın davacı vekili tarafından istinaf edilmesi üzerine, Bölge Adliye Mah
 Bölge Adliye Mahkemesince verilen 30.04.2025 tarihli ek kararın ONANMASINA …
 
 ## Yargıtay 6. HD 2025/3988 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194170100)
 
 Davalı vekili cevap dilekçesinde özetle; davacının tahkim aşamasında sözleşmenin geçersizliğini ileri sürmediğini ve sözleşme uyarına uyuşmazlığın çözümü için tahkim yoluna başvurduğunu, tahkim yargılamasında davalıyı temsil eden Avukatların ... Üniversitesi avukatı ve hukuk müşaviri olduklarını, 659 sayılı Genel Bütçe Kapsamındaki Kamu İdareleri ve Özel Bütçeli İdarelerde Hukuk Hizmetlerinin Yürütülmesine İlişkin Kanun Hükmünde Kararname hükümleri kapsamında ...
 

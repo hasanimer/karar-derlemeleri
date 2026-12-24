@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Ankara BAM 21. HD 2022/1333 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/829650000)
+
 İhtiyati haciz isteyen vekili talep dilekçesinde özetle; müvekkilleri ile dava dışı ... arasında 11/11/2014 tarihinde imzalanan Hisse Alım Anlaşmasının 3.7 maddesindeki, "Satıcı, hisse devrinin gerçekleşmesi ile birlikte kendisine ödenen 1.100.000 USD karşılığında EPDK ve DSİ Genel Müdürlüğü'nün iki projenin birleşmesine uygunluk vermemesi riskine bağlı olarak teminat olarak 1.100.000 USD karşılığı 2.475.000,00 TL bedelli ... nolu ... ... şubesi'ne ait keşidecisi ...A.Ş çekini verecektir." hükmü gereğince ... tarafından ilgili çekin müvekkillerine Ankara'da 11.11.2014 tarihinde sözleşmenin ek b sıra numarası ile teslim ettiğini, Hisse Alım Sözleşmesine aykırı olarak ... tarafından sonradan sahte senet tanzim edilmesi nedeniyle müvekkilleri tarafından ... hakkında evrakta sahtekarlık ve dolandırıcılıktan dolayı açılan davaya Osmaniye 1.
 Ağır Ceza Mahkemesinin 2019/183 E.sayılı dosyasına ilgili çekin delil olarak sunulduğunu, sözleşmedeki edimleri yerine getirmeyen ... hakkında işbu sözleşmede tahkim şartı olması nedeni ile Ankara'da ... ile ... ve ... arasında tahkim davasının açıldığını, hakem heyetince verilen karar ile 2.475.000,00 TL lik teminat çekinden kaynaklı ...'ın çek istirdatı ile borçlu olmadığına ilişkin tespit talebi reddedilmiş olup, müvekkillerinin 11.11.2014 tarihli sözleşmeye göre ...'a ödedikleri 1.100.000 USD 'nin 21.05.2019 tarihinden itibaren faizi ile birlikte tahsiline karar verildiğini, iş bu kararla müvekkillerin 11.11.2014 tarihli sözleşmenin 3.7 maddesine istinaden alınan teminat çekinden kaynaklı olarak iki projenin birleşmediği ve teminat çekine bağlı olan 1.100.000 USD'nin müvekkillere ödenmesi kararı karşısında ilgili çeke yönelik olmak üzere işlem yapılmasının önünde hiç bir engel kalmadığını, Konya 3 ATM'nin 2022/319 D.İş numarası ile dava dışı ... hakkında alınan ihtiyati haciz kararının icra takibine konu edildiğini, icra dosyasından gelen sonuca göre alacağı karşılar nispette malvarlığına rastlanmadığını, borçlu ...'ın bir takım malvarlıklarını elinden çıkardığının icra
 dosyasından tespit edildiğini, icra emrine yönelik olarak tahsilde tekerrür olmamak kaydı ile müvekkiller tarafından teslim alınan teminat çekinden işlem yapılması noktasında müvekkillerin her türlü hak ve yetkisinin olduğunu, çekin keşidecisi ... .... A. Ş'nin tahkim sözleşmesine taraf olmaması ve bu nedenle çek bedelinin ödenmesi/tahsili noktasında tahkim mahkemesinin karar vermeye yetkili olmaması nedeni ile mahkemenin çekle ilgili karar vermeye yetkili ve görevli olduğunu, müvekkillerin alacağının yargılama gerektirmediğini, ilgili çekten kaynaklı olarak müvekkilleri yönünden İİK 259/2 gereğince öncelikle teminatsız olarak, bu talepleri uygun görülmez ise mahkeme tarafından uygun görülecek teminat mukabilinde borçlu şirketin borca yetecek miktarda taşınır,taşınmaz malları ile üçüncü şahıslardaki hak ve alacaklarının üzerine ihtiyati haciz konulmasına karar verilmesini talep ve dava etmiştir.
@@ -40,6 +42,8 @@ Konya 3. Asliye Ticaret Mahkemesi'nin 2022/319 D.iş dosyasında 21.06.2022 tari
 
 ## İzmir BAM 20. HD 2022/1316 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/804236700)
+
 Mahkemece 08/04/2022 tarihli ek karar ile; ''... ihtiyati haciz kararının verilebilmesi için yaklaşık ispat ölçüsünde, alacağın varlığı hakkında kanaat edinilmesinin yeterli olduğu, buna göre, mahkememizce verilen itiraza konu ihtiyati haciz kararında yasaya aykırılık bulunmadığı anlaşılmakla, borçlu vekilinin itirazlarının reddine ..'' şeklinde karar verilmiştir.
 
 …
@@ -54,6 +58,8 @@ a)İhtiyati hacze İTİRAZIN KABULÜ İLE İHTİYATİ HACZİN KALDIRILMASINA …
 
 ## İzmir BAM 11. HD 2022/1279 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/802481700)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ: Manisa Asliye Ticaret Mahkemesinin 2022/128 D.iş - 2022/131 K.sayılı kararı ile talep eden ...'ün karşı tarafın ...
 
 …
@@ -65,6 +71,8 @@ Dosya kapsamından ihtiyati haciz talep eden taraf, Sigorta Tahkim Komisyonunun 
 İhtiyati hacze itiraz eden borçlu vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanununun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 43. HD 2022/1238 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/829849600)
 
 TALEP: İhtiyati haciz talep eden eden vekili talep dilekçesinde özetle; müvekkilleri ile borçlu ... arasında 06.08.2021 tarihli Anonim Şirket Hisse Devir ve Borç Tasfiye Sözleşmesi imzalandığını, sözleşme uyarınca; “Mevcut tüm borçların belirlenmesi, tüm borçların ... tarafından ödenip kapatılması, 3. Kişilere karşı olan daire devri, ödeme vb. yükümlülüklerin yerine getirilmesi, …
 
@@ -83,6 +91,8 @@ KARAR: Yukarıda ayrıntısı ile açıklanan nedenlerle;1-İhtiyati haciz talep
 
 ## İzmir BAM 20. HD 2022/1186 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/784339900)
+
 Mahkemece 10/03/2022 tarihli ihtiyati haciz kararı ile, ihtiyati haciz talebinin kabulü ile ilama dayalı alacak nedeniyle teminatsız olarak, İİK.nun 257/1 maddesi gereğince borçlunun 24.266,00 TL borcuna karşılık tüm menkul ve gayrimenkulleri ile üçüncü şahıslardaki hak ve alacaklarına ihtiyati haciz konulmasına karar verilmiş, karara karşı, aleyhine ihtiyati haciz istenilen sigorta şirketi vekili tarafından itiraz edilmiştir.
 
 …
@@ -94,6 +104,8 @@ Yukarıdaki açıklamalar ışığında somut olay irdelendiğinde; Sigorta Tahk
 a)İhtiyati hacze İTİRAZIN KABULÜ İLE İHTİYATİ HACZİN KALDIRILMASINA …
 
 ## İzmir BAM 14. HD 2022/981 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/782493500)
 
 İlk derece mahkemesinin 2022/114 Esas sayılı dosyasından verilen 22.03.2022 tarihli ara kararı ile özetle; ''...Her ne kadar davacı tarafça davalının taraflar arasında imza altına alınan eser sözleşmesini feshetmesinden dolayı tam ve ağır kusurlu olduğunun tespitine, davalının eser sözleşmesinin feshedilmesinde tam ve ağır kusurlu olduğunun tespitinden dolayı sorumluluk anlaşmasının hükümsüz olduğunun tespitine, sözleşme gereği yaptığı işin değerinin resmi kurumdan rapor alınarak tespitine, tespit ve rapor gözetilerek geçici ödeme yapılmasına, davalı taraf aleyhine ihtiyati haciz kararı verilmesine ve hakem heyetinin teşekkül ettirilmesine yönelik davalı hakkında dava açılmış ve açılan davada dava konusu harç ve giderleri karşılayacak durumda olunmadığından bahisle Adli Yardımdan faydalanılması yönünde karar verilmesi, …
 
@@ -111,6 +123,8 @@ Davanın konusu, taraflar arasında akdedilen eser sözleşmesinden ötürü dav
 
 ## İstanbul BAM 12. HD 2022/981 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1046308800)
+
 İLK DERECE MAHKEMESİ KARARI: Mahkemece; 28/09/2020 tarihli çarterparti ile 08/10/2021 hakem kararının Türkçe tercümesinden; davacı ile davalı arasında akdedilen 28.09.2020 tarihli çarterparti sözleşmesi ile davacının donatanı olduğu “...” isimli gemiyi yükün 9-12 Ekim 2020 tarihleri arasında Suudi Arabistan’dan, İskenderun'a taşınması için davalıya kiraladığı, çarterparti koşullarını belirleyen bağlantı özetinin ek maddelerinde ve bağlantı özetinde atıf yapılan ... çarterpartinin 19. maddesinde bu ihtilâfların tahkimde çözümleneceğinin düzenlendiği, hakem kararının davalıya tebliğ edildiği ve kesinleştiği, ihtiyati haciz kararı verilebilmesi için yabancı hakem kararının tenfiz edilmiş olması koşulunun aranmasına gerek bulunmadığı, hakem kararında hüküm altına alınan alacak yönünden İİK'nın 257. maddesi gereğince ihtiyati haciz koşullarının oluştuğu gerekçesiyle, alacağın %10'u oranında teminat karşılığında davacı vekilinin ihtiyati haciz talebinin kabulüne karar verilmiştir.
 
 …
@@ -125,6 +139,8 @@ HÜKÜM : Yukarıda açıklanan nedenlerle: Davacı vekili ve davalı vekilinin 
 
 ## Bursa BAM 5. HD 2022/929 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/809895200)
+
 Mahkemece,14/01/2022 tarihli karar ile ;İhtiyati hacze konu alacağın 9.373,56-TL miktardan ibaret bulunduğu, borçlunun bu miktar borç nedeniyle mal kaçırma hazırlığında olduğuna dair soyut iddialardan başka delil bildirilmediği hususu da gözetildiğinde, somut olayda İİK'nın 257. ve devamı maddelerinde belirtilen ihtiyati haciz isteme koşullarının oluşmadığı gerekçesi ile ihtiyati haciz isteminin reddine karar verilmiştir.
 
 …
@@ -136,6 +152,8 @@ Davacı vekili istinaf dilekçesi ile; dosya kapsamından ve sunulu delillerden 
 Bu haliyle davacının talep dilekçesinde dayandığı sebepler ve talebe esas belge dikkate alındığında ihtiyati haciz talebi yönünden mahkemenin açıkladığı gerekçe ile talebin reddine karar verilmesi yerinde değil ise de mevcut durum itibariyle Sigorta Tahkim Komisyonu kararına istinaden başlatılan icra takibinde borcun ödenmiş olması nedeniyle bu aşamada davacının istinaf başvurusunun konusuz kaldığı anlaşılmakla, davacı vekilinin istinaf istemi hakkında karar verilmesine yer olmadığına dair aşağıdaki şekilde karar verilmiştir.
 
 ## İstanbul BAM 14. HD 2022/805 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/778639300)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ İlk Derece Mahkemesince yapılan yargılama sonucunda; "...Talep İİK 265 ve devamı maddelerinde düzenlenen ihtiyati hacze ilişkindir. İİK 258 maddesinde ihtiyati haciz talep edenin haklılığına kanaat oluşturacak yeterlilikte deli göstermeye mecbur olduğu kabul edilmiş olup sunulan taraflar arasındaki uyuşmazlık nedeniyle tahkim yargılamasının devam ettiği ve dayanak hisse devir sözleşmesi hükümleri incelendiğinde ihtiyati haciz talep eden yönünden haklılığın yaklaşık ispat ölçüsünde ortaya konulamadığı..." gerekçesiyle, ihtiyati haciz talebinin reddine karar verilmiştir. Bu karara karşı, ihtiyati haciz isteyen vekilince istinaf başvurusunda bulunulmuştur.
 
@@ -150,6 +168,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere; 1-HMK'nın 353/1.b.1 ve İ�
 
 ## İzmir BAM 11. HD 2022/584 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/745003100)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ :İlk derece mahkemesince İİK'nın 257.maddesi uyarınca dosya açılma sigorta tahkim komisyonu kararı değerlendirilerek ihtiyati haciz talebinin kabulüne karar verilmiş bu karara borçlu tarafın itirazı üzerine bu defa duruşma açılmak suretiyle itirazın ihtiyati haczin dayandığı sebep olup rehinne temin edilmemiş ve vadesi gelmiş bir para borcu alacaklısının ihtiyati haciz isteyebileceğinden itirazın reddine karar verilmiştir.
 
 …
@@ -161,6 +181,8 @@ GEREKÇE :Talep, sigorta tahkim komisyonu ilamına dayalı olarak ihtiyati haciz
 İhtiyati hacze itiraz eden borçlu vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanununun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İzmir BAM 11. HD 2022/491 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/739053700)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ :İlk derece mahkemesince verilen ihtiyati haciz kararında yasaya aykırılık bulunmadığı sonuç ve kanaatine varılarak itirazın reddine karar verilmiştir.
 
@@ -174,6 +196,8 @@ Dosya kapsamından ihtiyati haciz talep eden taraf karşı tarafın ZMMS sigorta
 
 ## İzmir BAM 11. HD 2022/489 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/739069800)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ :İlk derece mahkemesince sigorta tahkim komisyonu uyuşmazlık hakemi tarafından verilen 23.07.2021 tarihli kararın yasaya uygun olduğu gibi alacağın varlığı konusunda mahkemeye kanaat uyandırıp yaklaşık ispat şartlarının gerçekleştiği ve ilam mahiyetinde olduğundan itirazın reddine karar verilmiştir.
 
 …
@@ -186,12 +210,16 @@ Aleyhine ihtiyati haciz kararı verilen sigorta şirketi vekilinin istinaf başv
 
 ## İstanbul BAM 15. HD 2022/419 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/736635700)
+
 New York Sözleşmesi'nin 3.maddesinde yabancı hakem kararlarının tenfizi davalarında tenfiz ülkesinin usul kararlarının uygulanacağı belirtilmiş, tenfiz Türkiye'de istendiğine göre, Türk usul kuralları uygulanmalıdır.Türkiye'de yabancı hakem kararlarının tenfizi 5718 sayılı Milletlerarası Özel Hukuk ve Usul Hukuku Hakkında Kanun'un 60 ile 62.maddeleri arasında düzenlenmiştir. Bu durumda somut olayda, New York Sözleşmesi, MÖHUK ve Türk Kanun ve sair usul kurallarına göre inceleme ve değerlendirme yapılması gerekir. İhtiyati haciz talebinin koşulları İİK'nın 257. maddesinde gösterilmiş olup, muaccel alacaklarda İİK'nın 257/I. maddesinde ihtiyati haciz isteyebilmek için alacağın muaccel olması ve rehinle temin edilmemiş olması şartı getirilmiştir. Vadesi gelmemiş, müeccel alacaklarda da ihtiyati haczin, ancak borçlunun belli bir yerleşim yerinin bulunmaması, borçlunun taahhütlerinden kurtulmak amacıyla mallarını gizlemeye ve kaçırmaya hazırlanması, kendisinin kaçması veya kaçmaya hazırlanması ya da alacaklının haklarını ihlal eden hileli işlemlerde bulunması halinde istenebileceği İİK'nın 257/II. maddesinde düzenlenmiştir.
 Somut olayda ihtiyati haciz talep eden davacının ileri sürdüğü alacakların rehinle temin edilmediği ve alacağın dayanağının Milletlerarası Ticaret Odası'nın ... dava nolu hakem heyeti kararı olduğu anlaşılmaktadır. Talebin dayanağı olan bu kararın henüz tenfiz edilmediği tarafların iddia ve savunmaları ile dosya kapsamından anlaşılmaktadır. 5718 sayılı Milletlerarası Özel Hukuk ve Usul Hukuku Hakkında Kanun'un 60 maddesinde kesinleşmiş ve icra kabiliyeti kazanmış veya taraflar için bağlayıcı olan yabancı hakem kararları tenfiz edilebileceği düzenlenmiştir. Bu hükme göre yabancı bir ülke hakem heyeti tarafından verilen kararın geçerli olabilmesi için usulüne uygun Türk Mahkemelerince tenfiz edilmiş olması gerekli ve zorunlu bulunmaktadır. Bir başka deyişle Türk Mahkemeleri tarafından usulünce tenfiz edilmeyen kararların ilâm niteliğinde sayılması mümkün bulunmamaktadır. Tenfiz edilmeyen somut olaydaki hakem kararının Türk Hukuku açısından henüz ilâm niteliğinde olmadığı anlaşılmaktadır.
 
 5718 sayılı MÖHUK 62.maddesinde tenfiz şartları belirtilmiş olup, bunlardan birisinin bulunmaması halinde tenfiz talebi reddedileceğinden ve böyle bir hakem kararı henüz Türk Hukuk sisteminde tanınmadığından karara konu alacağın varlığının kabul edilmesi ölçüsüne yeterli bilgi ve belge olup olmadığına ilişkin yaklaşık ispat kurallarının değerlendirilmesi mümkün olmayacaktır. Tüm bu nedenlerle bu aşamada davacının ihtiyati haciz talebinin reddine karar verilmiş olmasında bir usul ve yasaya aykırılık bulunmamaktadır.
 
 ## İzmir BAM 11. HD 2022/277 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/728687100)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ :İlk derece mahkemesince dosya üzerinde yapılan inceleme sonunda; 03.11.2021 tarihli gerekçeli karar ile İİK 257 maddesi uyarınca gerekli şartların oluştuğu sonuç ve kanaatine varılarak talebin kabulüne karar verilmiş, borçlunun itirazı üzerine duruşma açılarak alınan 07.12.2021 tarihli ek gerekçeli karar ile talep konusunda İİK nın 257 maddesi uyarınca ihtiyati haciz şartlarının oluştuğu, alacağı rehinle teminat altına alınmadığı, alacağın temelinin sigorta tahkim komisyonu kararının oluşturduğu kanaatine varılarak itirazın reddine karar verilmiştir.
 
@@ -205,6 +233,8 @@ Dosya kapsamından ihtiyati haciz talep eden tarafça, davalı sigorta şirketi 
 
 ## İzmir BAM 11. HD 2022/143 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/719746000)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ :İlk derece mahkemesince dosya üzerinde yapılan inceleme sonunda; ihtiyati haczin kabulüne karar verilmiş bu karara borçlunun itirazı üzerine bu defa alacaklının alacağının rehinle temin edilmemiş ve vadesi gelmiş bir para borcu olduğu, ileri sürülen itirazların İİK 265/1 maddesi gereğince incelendiğinde ihtiyati haciz kararında yasaya aykırılık bulunmadığı sonuç ve kanaatine varılarak itirazın reddine karar verilmiştir.
 
 …
@@ -216,6 +246,8 @@ Dosya kapsamından ihtiyati haciz talep eden alacaklının, Sigorta Tahkim komis
 İhtiyati hacze itiraz eden vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 15. HD 2021/2479 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/716118600)
 
 Talep, altyüklenici sözleşmesinin sulh ve feshine ilişkin sözleşme uyarınca verilen teminat mektuplarının nakde çevrilmesinin ve ödenmesinin önlenmesi yönünde ihtiyati tedbir kararı verilmesi istemine ilişkin olup, yerel mahkemece talep uygun görülerek ihtiyati tedbir kararı verilmiş, bu karara itiraz edilmiş ve yukarıda açıklanan gerekçelerle itirazın reddine karar verilmiştir.HMK 390. maddesi uyarınca ihtiyati tedbir dava açıldıktan sonra ancak asıl davanın görüldüğü mahkemeden talep edileceğine göre, ihtiyati tedbire ilişkin diğer taleplerin de dava açıldıktan sonra ancak asıl davanın görüldüğü mahkemeden talep edileceği kabul edilmelidir. 4686 sayılı Milletlerarası Tahkim Kanunu'nun 6.maddesinde taraflardan birinin, tahkim yargılamasından önce veya tahkim yargılaması sırasında mahkemeden ihtiyati tedbir veya ihtiyati haciz istemesi ve mahkemenin böyle bir tedbire veya hacze karar vermesi, tahkim anlaşmasına aykırılık teşkil etmeyeceği düzenlemesine yer verilmiştir. Tahkim davasından önce Türk Mahkemeleri nezdinde tedbir talep edilebileceği ve mahkemece bu hususun değerlendirilebileceği yasal mevzuat gereğidir.
 Ancak ihtiyati tedbir kararına itiraz edilmesinden önce süresi içinde 16/06/2021 tarihinde Uluslararası Tahkim Mahkemesinde(...) tahkim davasının açıldığı anlaşılmakla, ihtiyati tedbire itiraz halinde de tahkim mahkemesi görevli ve yetkili olduğundan kararın kaldırılmasına karar vermek gerekmiştir.

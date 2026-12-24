@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 15. HD 2008/5731 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/858186000)
+
 Davacı şirket vekili, 06.05.2008 günlü temyize cevap dilekçesi ile kararın düzeltilerek onanmasını talep etmiş olup, içeriği itibariyle kararın temyizine yönelik olduğundan ve dilekçesi temyiz defterine kaydedilmediği gibi temyiz harcı da yatırılmadığından davacı vekilinin temyiz dilekçesinin reddi gerekmiştir.
 
 …
@@ -31,6 +33,8 @@ Hakem heyetince bozmaya uyulmuş son olarak verilen ve temyize konu olan 31.03.2
 SONUÇ:Yukarıda 1. bentte yazılı nedenlerle davacının temyiz dilekçesinin reddine, 2. bentte açıklanan nedenlerle hakemler ...l ve ... tarafından verilen 31.03.2008 günlü hakem kararının 7. sahifesi karar başlığı altında yer alan 3. ve 4. bentlerin tamamen hüküm fıkrasından çıkarılmasına, kararın değiştirilmiş bu şekliyle DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 15. HD 2008/1522 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/856694600)
 
 Taraflar arasındaki uyuşmazlık 25.11.1996 tarihli Su ve Atıksu Hizmetlerinin verilmesine ilişkin olarak imzalanan sözleşmeden kaynaklanmıştır. Davacı ve karşı davalı ANTSU yüklenici, davalı ve karşı davacı ASAT ise iş sahibidir. Asıl davada 30.730.293 $’ın davalıdan tahsili, birleşen karşı davada ise 42.336.407 $’ın tahsili talep edilmiş, hakemlerce iki davanın kısmen kabülüne dair verilen karar davalı ve karşı davacı ASAT vekilince temyiz edilmiştir.
 
@@ -110,6 +114,8 @@ Hal Hakem Heyeti tarafından verilen kararın iptali istemiyle açılan davada, 
 
 ## Ankara BAM 24. HD 2026/848 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1209859500)
+
 İstinaf olunan mahkeme kararında; hukuki ilişkinin ve bu ilişki nedeniyle ortaya çıkan uyuşmazlığa yönelik değerlendirmenin doğru olduğu, taraflar arasındaki sözleşme kapsamında tahkim şartı bulunduğu, tahkim kararının iptaline yönelik itirazların işbu davada değerlendirilemeyeceği, yabancı hakem kararının Türk kamu düzenine ve genel ahlaka aykırılığının ispatlanamadığı, münhasıran Türk mahkemelerinin yetkisine giren bir konu olmadığı, kararın tenfiz şartlarının oluştuğu, buna göre verilen mahkeme kararında isabetsizlik bulunmadığı anlaşılmakla, davalının istinaf itirazları yerinde görülmemiştir.
 
 …
@@ -120,6 +126,8 @@ Davalının istinaf talebinin HMK.'nın 353/1/b-1.maddesi gereğince ESASTAN RED
 
 ## İstanbul BAM 43. HD 2026/845 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1206654400)
+
 İLK DERECE MAHKEMESİ KARARI:İstinaf incelemesine konu 25/12/2025 tarihli ek kararı veren ilk derece mahkemesi tarafından ihtiyati tedbirin kaldırılmasını talebi hakkında yapılan inceleme ve değerlendirme sonunda,"İhtiyati tedbirin kaldırılmasını isteyen taraf vekilince de, 03/11/2025 tarihli tahkim kararı sunulmuş ise de, kararın kesinleştiğine ilişkin herhangi bir belge/evrak sunulmamıştır, ayrıca hakem kararının 03/11/2025 tarihinde verilmesi nedeniyle talep tarihi olan 18/11/2025 tarihi itibari ile hakem kararının kesinleşmesinin söz konusu olmayacağı anlaşılmaktadır.
 
 …
@@ -128,6 +136,8 @@ GEREKÇE:Talep,değişen durum ve koşullar karşısında ihtiyati tedbir karar�
 Maddesinde, durum ve koşulların değiştiği sabit olursa, talep üzerine ihtiyati tedbirin değiştirilmesine veya kaldırılmasına teminat aranmaksızın karar verilebileceği düzenlenmiştir. Ancak, HMK'nın 396/1.Maddesinde itiraz üzerine verilen kararlara karşı kanun yoluna başvurulması hakkındaki fıkraya atıf yapılmadığından, durum ve koşulların değişmesi sebebine dayalı olarak verilen ihtiyati tedbirin değiştirilmesine veya kaldırılmasına ya da talebin reddine ilişkin kararlara karşı istinaf yolu açık değildir.Her ne kadar ilk derece mahkemesinin ihtiyati tedbirin kaldırılmasına ilişkin talebin reddine dair kararına karşı istinaf yoluna başvurulmuş ise de; mahkemenin istinafa konu kararı, HMK'nın 396/1. maddesi gereğince durum ve koşulların değişmesi nedenine dayalı talep üzerine verilmiş olup, söz konusu ek karara karşı istinaf kanun yoluna başvurulması mümkün olmadığından ihtiyati tedbirin kaldırılmasını talep eden vekilinin istinaf dilekçesinin reddine karar verilmiştir.
 
 ## İstanbul BAM 13. HD 2026/672 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1200707800)
 
 İlk derece mahkemesinin 2026/. D.iş sayılı dosyasına kaydedilen dilekçenin, Yargıtay İlgili Hukuk Dairesi'ne gönderilmek üzere ilk derece mahkemesine sunulmuş olan ve Sigorta Tahkim Komisyonu İtiraz Hakem Heyeti'nin 25.12.2025- KIT/2025-2144 Tarihli kararının temyiz başvuru dilekçesi olduğu, Mahkemece söz konusu dilekçenin temyiz başvuru dilekçesi olarak Yargıtay'a gönderilmesi talebi ile ilgili olarak, HMK'nın 410. maddesinde tahkim yargılamasında, mahkeme tarafından yapılacağı belirtilen işlerde görevli ve yetkili mahkemenin, konusuna göre tahkim yeri asliye hukuk veya asliye ticaret mahkemesi olduğu, tahkim yeri belirlenmemiş ise görevli mahkemenin, konusuna göre asliye hukuk veya asliye ticaret mahkemesi, yetkili mahkemenin ise davalının Türkiye'deki yerleşim yeri, oturduğu yer veya işyeri mahkemesi olduğu, hakem kararına karşı kanun yolu başvurusunda bulunan tarafından Sigorta Tahkim Komisyonu kararı aleyhine temyiz kanun yoluna başvurulduğu, kararı veren Sigorta Tahkim Komisyonu adresinin "..... Mahallesi, . Caddesi, .. .
 No:. ... / İstanbul" olduğu, bu itibarla mahkemenin yetkisiz olduğu gerekçesi ile ve istinaf yasa yolu açık olmak üzere "Sigorta Tahkim Komisyonu İtiraz Hakem Heyeti kararının bozulması isteminin yetkisizlik nedeniyle REDDİNE" karar verildiği, karara karşı talep eden vekilinin istinaf başvurusunda bulunduğu; Talep eden vekilinin istinaf başvuru dilekçesinde; Yerel Mahkemenin 2026/....d.iş numarasında kayıtlı dosyasında Sigorta Tahkim Komisyonu Hakem Heyeti kararına karşı Yargıtay'a temyiz başvuru dilekçesinin iletilmesi amacıyla 15.01.2026 tarihinde ve süresi içerisinde temyiz başvuru dilekçesinin sunulduğu, Yerel Mahkemece, Sigorta Tahkim Komisyonu İtiraz Hakem Heyeti kararlarına karşı temyiz mercii Yargıtay olmasına rağmen, temyiz incelemesi talebinin reddine dair usul ve yasaya aykırı şekilde karar verildiği ve kararın bu sebeple kaldırılması ile dilekçenin temyiz incelemesi için Yargıtay'a gönderilmesi gerektiğini beyan ettiği;
@@ -143,6 +153,8 @@ Sonuç olarak, hal hakem heyeti tarafından verilen karara karşı yapılan itir
 
 ## Ankara BAM 31. HD 2026/259 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1199431300)
+
 Davacı vekili; Davacı vekili; taraflar arasında aktedilen 09/10/2019 tarihli sözleşmenin 18. maddesinde sözleşme kapsamındaki uyuşmazlıkların çözümünde Viyana'da bulunan Federal Ekonomi/Ticaret Odası'nın, Uluslarası Tahkim Heyeti tarafından çözüleceğinin kararlaştırıldığını, sözleşme kapsamında ortaya çıkabilecek uyuşmazlıkların çözümü için Viyana'da bulunan Avusturya Federal Ticaret Odası Uluslarası Tahkim Merkezi'nin (VIAC) yetkili kılındığını, davalı tarafça başvurulan tahkim neticesinde oluşan hakem heyeti tarafından verilen 22/12/2023 tarihli karar ile davanın yetkisizlikle reddedildiğini, lehlerine tahkim masrafları ile yargılama giderine hükmedildiğini ve kararın 23/04/2024 tarihinde kesinleştiğini. İş bu hakem heyeti kararı ile kesinleşme şerhinin apostil onaylı belgelerinin yeminli tercüman ... tarafından tercüme edilerek, Ankara 6.
 
 …
@@ -151,6 +163,8 @@ Taraf vekillerinin iş bu kararı istinafı üzerine Ankara BAM 31. HD nin 20/11
 
 ## İstanbul BAM 14. HD 2026/159 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194873600)
+
 İlk Derece Mahkemesince yapılan yargılama sonucunda; "...Somut olayda; İcra edilebilirliğine ilişkin Mahkememizden belge verilmesi istenilen talep konusu Milletlerarası Ticaret Odası Tahkim Divanı tarafından ... ...numaralı dosyasının tahkim yargılaması sonucunda 26 Ekim 2023 tarihli hakem kararına karşı iptal talebi ile karşı tarafın başvuru yaptığı ve yargılama sonucu İstanbul Bölge Adliye Mahkemesi 14. Hukuk Dairesi 2023/5 Esas, 2024/5 Karar sayılı dosyası ile davanın reddine karar verildiği, karşı tarafın bu sefer temyiz yoluna başvurduğunu ve bu temyiz incelemesi sonucu Yargıtay 11.
 
 …
@@ -158,6 +172,8 @@ Taraf vekillerinin iş bu kararı istinafı üzerine Ankara BAM 31. HD nin 20/11
 Eldeki uyuşmazlık, yukarıda açıklandığı üzere, 4686 sayılı MTK'nın 15/B.2 hükmü uyarınca, hakem kararının icra edilebilir olduğuna dair belge yani icra edilebilirlik şerhi verilmesi talebine ilişkindir. Bu talep, niteliği itibariyle, HMK'nın 382. maddesinde tanımlanan çekişmesiz yargı işidir. Zira, bu talep bakımından tarafların ileri sürebileceği sübjektif bir hakkın varığı tartışma konusu değildir. Mahkeme kararının kesinleştiğine dair bir kesinleşme şerhi verilmesine benzer bir durum söz konusudur. Bu nedenle, Dairemizin iş bu kararının HMK'nın 362/1.ç hükmü uyarınca kesin olduğunun kabulü gerekir.Aksinin kabulü, tarafların tahkimi seçmekteki en temel amaçlarından biri olan, mümkün olduğunca hızlı sonuca gitme hedefine zarar verecektir. Bu nedenle, sayın çoğunluğun, karara karşı temyiz yolunun açık olduğuna dair görüşününe katılmıyorum.
 
 ## İstanbul BAM 8. HD 2026/131 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1190500000)
 
 İlk derece mahkemesince yapılan yargılama sonucunda;
 "...Muğla Sıtkı Koçman Üniversitesi Tıp Fakültesi Adli Tıp Anabilim Dalı'nın 10.12.2015 tarihli bilimsel mütala raporu taraflar arasında daha önce ikame olunan ve sulhle sonuçlanan Muğla 2 Asliye Hukuk 2014/407 esas sayılı dosyasından düzenlenen rapor olduğundan ve bu rapor tarihinden sonra davacının dava konusu kaza yaralanmasına ilişkin komplikasyon ve kötüleşme oluşmadığı Adli Tıp Uzman raporu ile tespit edilmiş olduğundan huzurdaki dava yeni bir dava niteliğinde olmayıp daha önce Muğla 2 Asliye Hukuk Mahkemesinin 2014/407 esas sayılı dosyasından yargılaması yapılıp sulhle sonuçlanan ve kesinleşen dava ile konusu ve tarafları itibariyle aynı dava niteliğinde olduğundan, aynı talebe ilişkin olarak aynı kişi tarafından açılan davanın HMK'nın 114/1-i ve HMK 115/2 maddeleri uyarınca reddine karar verilmesi gerektiği..." gerekçesi ile; dava şartı yokluğundan HMK'nın 114/1-i ve 115/2 maddeleri gereği davanın usulden reddine karar verilmiş, verilen karara karşı davacı vekili tarafından istinaf yasa yoluna başvurulması üzerine, Dairece yapılan istinaf incelemesi neticesinde verilen 25/04/2024 gün 2024/328 Esas-2024/622 Karar sayılı kararla; ''..dosyanın incelenmesinde; davacının aynı
@@ -177,6 +193,8 @@ Bu itibarla hakem kararı kendisine verilen mahkeme, hakem kararının kendisine
 1/Davacı vekilinin istinaf başvurusunun yukarıda açıklanan nedenlerle kabulü ile, İstanbul 18. Asliye Ticaret Mahkemesi'nin 14/04/2025 tarih, 2024/353 Esas, 2025/247 Karar sayılı kararının HMK'nın 353/1-a/6 madde hükmü uyarınca kaldırılmasına …
 
 ## Ankara BAM 26. HD 2026/61 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1193741600)
 
 Somut olayda, 14.11.2015 tarihinde meydana gelen kazada, 09.12.2014-09.12.2015 tarihleri arasında ... Sigorta AŞ tarafından sigortalı (her ne kadar kaza tarihinde geçerli olup olmadığı uyuşmazlık konusu olmakla birlikte, tanzimi uyuşmazlık konusu olmayan poliçe) aracın sürücüsü ..., kendi kusuru ile vefat etmiş, vefat edenin yakınları "her ne kadar 01.06.2015 tarihinden sonra araç sürücünün kendi kusuru ile meydana gelen kazada gerek sigorta şirketinin, gerekse de ...'nın sorumluluğu yok ise de" 01.06.2015 tarihinden önce tanzim edilen poliçelerde, kaza 01.06.2015 tarihinden sonra meydana gelmiş olsa dahi poliçeye esas genel şartlar çerçevesinde, sigortaya başvurulabileceği Yargıtay tarafından kabul edildiğinden ... Sigorta Şirketine karşı Sigorta Tahkim Komisyonuna başvuruda bulunmuş, zarar görenlerin sigorta şirketine başvurusunda; aracın devri nedeniyle sigorta sözleşmenin sona erdiğinden bahisle Uyuşmazlık Hakem Heyeti 06.06.2016 K- 2016/15857 Karar sayılı, kararı ile sigorta şirketi hakkındaki davanın pasif husumet nedeniyle reddine karar verilmiştir.
 Bunun üzerine, zarar görenler tarafından bu defa ...'ndan zararlarını tazmini için Uyuşmazlık Hakem Heyetine müracaat etmiş, Uyuşmazlık Hakemi tarafından, bu defa da, kaza yapan aracın ... Sigorta AŞ tarafından mevcut sigortası olduğu, 09.12.2014 tarihinde tanzim edilen sigortanın kaza tarihinde geçerli olduğu kabul edilerek, ... hakkındaki davanın da reddine karar verilmiştir. Bu karara yönelik zarar görenlerin itiraz başvurusu üzerine İtiraz Hakem Heyeti tarafından yapılan inceleme neticesinde, 22.03.2017- 2017/İHK-954 K. Sayılı kararı ile kazaya karışan aracın kaza tarihini kapsar poliçesi olmadığı, 14.11.2015 tarihi itibariyle destek şahsın kusuruna dayalı olsa dahi ...'nın bu zararları ödemekle yükümlü olduğu kabul edilerek, tazminata hükmedilmiştir. Söz konusu karara karşı istinaf yoluna gidilmesi sonrasından, İstanbul Bölge Adliye Mahkemesi 9. Hukuk Dairesinin 2017/1196 E. 2019/673 K. Sayılı 30.04.2019 tarihli kararı ile miktar itibariyle kesin olmayan talepler yönünden kısmen kaldırma kararı verilerek, bu talepler yönünden (davacı ... ve ... talepleri yönünden) kaza tarihinde aracın ZMMS poliçesi olduğundan bahisle davanın reddine karar verilmiştir.

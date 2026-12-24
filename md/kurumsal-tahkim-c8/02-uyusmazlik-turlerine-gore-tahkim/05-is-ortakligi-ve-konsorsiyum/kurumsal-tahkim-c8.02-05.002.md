@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 15. HD 2010/5637 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/778053700)
+
 Hakem Heyetinin taraflara tebliğ edilen 09.01.2010 günlü kararında davacı iş ortaklığının tesislere atık su verilmesini bekleme dönemine ait taleplerinden ... Alarko San.Tes.Tic.A.Ş. için 502.164,13 TL KDV'si ile birlikte kabulüne bu miktarın 02.07.2007 dava tarihinden itibaren TC Merkez Bankası'nın kısa vadeli krediler için uyguladığı reeskont faizinin değişen oranlarda kademeli olarak uygulanmasına karar verilmiş, hüküm fıkrasının devamında 23.09.2009 tarihli 2. bilirkişi raporuna atıf yapılarak Alarko personeli için bekleme dönemi personel ücreti Temmuz/2003 itibariyle 107.222,60 TL olarak hesaplandığından bu meblağın Temmuz/2003’ten itibaren güvenlik gideri olarak tespit edilen 44.064,00 TL için 2004 yılı, 83.719,00 TL için 2005 yılı, 8.519,80 TL için 2006 yılı başından başlamak ve dava tarihi olan 02.07.2007 tarihine kadar işletilmek üzere reeskont faizi uygulanmasına karar verilmiştir. Temerrüt faizine hükmedilebilmesi için alacağın muaccel …
 
 …
@@ -28,6 +30,8 @@ Hakem Heyetinin taraflara tebliğ edilen 09.01.2010 günlü kararında davacı i
 itibariyle 107.224,40 TL olarak bilirkişilerce hesaplanıp tespit edildiğinden bu meblağın Temmuz/2003’den itibaren dava tarihine kadar faiz işletilmesi zorunluluğu vardır, dava dilekçesinde bekleme dönemine ait temerrüt tarihinden dava tarihine kadar ayrıca faiz talep edildiğinden davacıların tacir olması nedeniyle işin ticari iş olduğu dikkate alınarak faiz için 3095 Sayılı Kanun'un 2. maddesinde ticari işlerde temerrüt faizi olarak TC Merkez Bankası'nın kısa vadeli krediler için uyguladığı reeskont faizinin değişen oranlarda kademeli olarak uygulanmasına” kelime dizeleri ile 3. bendinde yer alan “23.09.2009 tarihli 2. bilirkişi raporunun 32. sayfasında bilirkişiler tarafından güvenlik gideri olarak tespit edilen 44.064,00 TL için 2004 yılı, 83.719,00 TL için 2005 yılı, 8.519,80 TL için 2006 yılı başından başlamak ve dava tarihi olan 02.07.2007 tarihine kadar işlemek üzere 3095 Sayılı Kanun'un 2. maddesinde yapılan işin ticari iş olması nedeniyle TC Merkez Bankası'nın kısa vadeli krediler için uyguladığı reeskont faizinin değişen oranlarda kademeli olarak uygulanmasına” kelime dizelerinin hüküm fıkrasından çıkarılmasına, hükmün değiştirilmiş bu şekliyle DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 15. HD 2010/2504 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/775502800)
 
 Gerçekten asıl borcun ifa veya herhangi bir nedenle sona erdiği durumlarda, Borçlar Yasasının 113/ilk maddesi hükmünce borcun fer'ileri de sona erer. Ancak Yasa bu kuralın aksine bazı istisnalarda getirmiştir. BK'nın 113/II. maddesinde, evvelce işleyen faizleri isteme hakkının saklı tutulduğu beyan edilmiş veya hal icabından neş'et eylemiş olmadıkça bu faizlerin istenemeyeceği öngörülmüştür. Buna göre, işleyen faizleri isteme hakkının saklı tutulduğu veya durum gereği saklı tutma isteğinin bulunduğu anlaşıldığında bu faizler istenebilecektir. Saklı tutma isteği asıl borç ödenmeden önce veya en geç ödeme sırasında gerçekleşmiş olmalıdır. Eğer asıl borç ödenmeden önce faiz istemi saklı tutulmuş ise, ödeme sırasında ayrıca bu hakkın saklı tutulmasına gerek yoktur (18. Hukuk Dairesi 18.03.2008 tarih 2007/12200 E-2008/3185 K. sayılı ilâmı). Somut olayda, davacı vekilinin dava dilekçesine ek olarak Hakem Heyeti sekreterliğine sunduğu 57 nolu dosyada, yüklenici ortak girişim tarafından davalı idareye ödemesi geciken hakedişler nedeniyle yazılan dilekçe ve yazıların bulunduğu görülmektedir. Hakem heyetince bu yazılar incelenip değerlendirilmemiştir.
 Yazıların incelenmesinden davacı ortak girişimin geciken hakediş ödemeleri nedeniyle, hakediş bedelleri ödenmeden önce faiz isteme hakkı ve sözleşmeden doğan tüm yasal haklarını saklı tuttuğunu davalı idareye bildirdiği anlaşılmaktadır. Bu durumda hakem heyetinin dava dilekçesinin (K) bendinde yer alan faiz alacağı istemini red gerekçesinde isabet yoktur.
@@ -38,6 +42,8 @@ SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle tarafların sair temyiz itira
 
 ## Yargıtay 15. HD 2009/1372 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/854974700)
+
 "İçtihat Metni"Davacı-k.davalılar 1- ... 2- ... Tesisler Ltd.Şti'den oluşan konsorsiyum ile davalı-k.davacı Elektrik Üretim A.Ş. Genel Müdürlüğü (EÜAŞ) arasında çıkan anlaşmazlığın çözülmesi için seçilen Prof.Dr...., Prof.Dr...., Prof.Dr. ....'dan oluşan Hakem kurulu tarafından verilen 29.09.2006 tarihli kararın duruşmalı olarak temyizen tetkiki davalı vekili tarafından istenmiş ve dosya Ankara 2.Asliye Ticaret Mahkemesince 28.10.2007 tarih ve 2006/1020 D-İş. sayılı yazı ile gönderilmiş duruşma için tayin edilen günde davacı-k.davalılar vekili avukat ... ve Av.... ile davalı-k.davacı vekili ... geldiler. Temyiz dilekçesinin süresi içinde verildiği anlaşıldıktan ve hazır bulunan taraflar avukatları dinlendikten sonra eksiklik nedeniyle mahalline iade edilen dosya ikmal edilerek gelmiş olmakla dosyadaki kağıtlar okundu işin gereği konuşulup düşünüldü:
 
 …
@@ -46,6 +52,8 @@ SONUÇ: Yukarıda 1. bendde yazılı nedenlerle davalı ve karşı davacı iş s
 
 ## Yargıtay 15. HD 2007/4389 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/863571800)
+
 Davada, davalı iş ortaklığının sözleşmeden doğan ihtilâfın halli için tahkim süreci başlattığı, bu konudaki ihtarın 29.12.2006 da davacıya tebliğ edildiği oysa sözleşmedeki tahkim şartının açık olmayıp sonuçta ihtilafın mahkemelerde çözümlenmesi gerektiğini vurguladığından tahkim şartının geçersiz olduğu ileri sürülerek bu davanın hakemde görülemeyeceğinden, tahkim davasının açılmamış sayılmasına karar verilmesi bu taleplerin reddi halinde ise taraf hakemini belirlemek üzere süre verilmesi talep ve dava edilmiştir.
 
 …
@@ -53,6 +61,8 @@ Davada, davalı iş ortaklığının sözleşmeden doğan ihtilâfın halli içi
 SONUÇ:Yukarıda açıklanan sebeplerle kararın temyiz eden davalı taraf yararına BOZULMASINA …
 
 ## Yargıtay 15. HD 2006/4411 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/860460900)
 
 Davacı ...A.Ş.
 
@@ -75,6 +85,8 @@ SONUÇ:Yukarıda açıklanan sebeplerle davacının temyiz itirazlarının kabul
 
 ## İstanbul BAM 43. HD 2025/506 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1142307100)
+
 İLK DERECE MAHKEMESİ KARARI:İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda,"... ... İnşaatı, ... işi için davacı kurum ile ...-...
 
 …
@@ -89,6 +101,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle: 1-Davalılar vekillerinin istinaf baş
 
 ## Sakarya BAM 7. HD 2025/282 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1129273200)
+
 İlk derece mahkemesince; "... Tahkim ilk itirazının kabulü ile; 6100 Sayılı HMK'nın 413/1.
 
 …
@@ -97,6 +111,8 @@ Buna göre, taraflar arasındaki Ortak Girişim Anlaşması'nda tahkim şartın�
 
 ## İzmir BAM 11. HD 2023/1459 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/966186200)
+
 Öncelikle yanlar arasında akdedilen 04.08.2016 tarihli iş ortaklığı sözleşmesinin 17.maddesi ile 14.10.2017 tarihli iş ortaklığı sözleşmesinin 16.maddesinde yer alan tahkim şartı açısından asıl davanın tapu iptal ve tescile yönelik olmasına nazaran, HMK 408. maddesi dikkate alındığında tahkime tabi olmadığından asıl dava yönünden tahkim itirazının yerinde bulunmadığı, birleşen dava yönünden asıl dava ve birleşen davanın aynı sözleşmeden kaynaklandığı, adi ortaklık hükümlerinin uygulanması gerektiği, tapu iptal tescil davasının mahkemede görülür iken alacak davasının tahkime tabi tutulmasının delillerin değerlendirilmesi ve tarafların menfaatlerine uygun olmadığı dikkate alınarak her iki davanın birlikte görülmesi gerektiği yönündeki İDM kararının usul ve yasaya uygun bulunduğu değerlendirilmekle, davalı tarafın tahkim itirazının reddine karar verilmesi yerindedir, davacı vekilinin aksi yöndeki istinaf nedenleri isabetli görülmemiştir.
 
 …
@@ -104,6 +120,8 @@ Buna göre, taraflar arasındaki Ortak Girişim Anlaşması'nda tahkim şartın�
 Asıl ve birleşen dosya davacı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 17. HD 2023/463 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/886072700)
 
 İLK DERECE MAHKEMESİ KARARI Mahkemece; 19.01.2021 tarihli Stratejik İş Ortaklığı Sözleşmesinin Anlaşmazlıkların Çözümü başlıklı 8. maddesinde taraflar arasında çıkacak uyuşmazlığın Mersin Sanayi ve Ticaret Odası Uzlaşma/Arbitrasyon Kurulu tarafından çözüleceğine yer verildiği gerekçesiyle uyuşmazlığın tahkim yoluyla çözümlenmesi gerektiğine yönelik ilk itirazın kabulü ile 6100 Sayılı HMK'nin 117/3, 164/3 ve 413(1) maddeleri gereğince davanın usulden reddine karar verilmiştir.
 
@@ -117,6 +135,8 @@ Buna göre sözleşmedeki tahkim koşulu açık ve kesin olmadığından, mahkem
 HÜKÜM: Gerekçesi Yukarıda Açıklandığı Üzere:1-Davacı vekilinin istinaf başvurusunun esasa ilişkin hususlar incelenmeksizin KABULÜNE,2-İstanbul Anadolu 13. Asliye Ticaret Mahkemesinin 20122/401 Esas, 2022/771 Karar ve 17/11/2022 tarihli kararının KALDIRILMASINA …
 
 ## Ankara BAM 31. HD 2022/1242 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/849894900)
 
 Davacı iş ortaklığı ile ... arasında 21.01.2009 tarihinde 5.674.000,00 ABD bedelli "Türkiye Elektrik Dağıtım Şebekeleri Rehabilitasyon Projesi 2. Safha 1.
 
@@ -135,6 +155,8 @@ Sözleşme kapsamında davacı yüklenici iş ortaklığı tarafından yapılan 
 1 -Ankara 13. Asliye Ticaret Mahkemesi'nin 08/10/2020 tarihli 2016/271 Esas-2020/443 Karar sayılı kararı usul ve yasaya uygun bulunduğundan taraf vekillerinin bu karara karşı yapmış olduğu istinaf kanun yoluna başvurularının 6100 sayılı HMK'nın 353(1)-b-1 maddesi gereğince AYRI AYRI ESASTAN REDDİNE …
 
 ## Ankara BAM 27. HD 2022/361 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/750047700)
 
 Davalı ......Ltd. Şti. vekili özetle; sözleşmede her türlü uyuşmazlığın tahkim yoluyla çözüleceğinin kararlaştırıldığını, davaya konu uyuşmazlık da tahkim şartı gereğince yürütülmüş olan hakem yargılamasından doğduğundan tahkimde görülmesi ve bu nedenle davanın usulden reddine karar verilmesi gerektiğini, müvekkiline husumet yöneltilemeyeceğini, talebin hakeme yöneltilmesi gerektiğini, hakem kararının iptali üzerine taraflarca yeniden tahkim yargılaması başlatıldığını, hakem heyetinin Ankara 10.
 

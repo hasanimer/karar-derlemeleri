@@ -27,6 +27,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2025/584 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1179690000)
+
 Davacı vekili; müvekkili ile ... Limited arasında imzalanan 25.06.1985 tarihli tek satıcılık sözleşmesi ile müvekkilinin ... markalı araçların Türkiye bölgesinde satışı hususunda münhasır yetkili kılındığını, 25.02.2013 tarihli sözleşme ile davalı ...’in ...
 Limited’in 25.06.1985 tarihli sözleşme ile üstlendiği borçları devraldığını, ... grubunun 21.08.2012 tarihli fesih bildirimi ile tek satıcılık sözleşmesini 20.08.2014 tarihi itibariyle şeklen sona erdirmişse de müvekkiliyle 2014-2015 yıllarına ilişkin projeksiyonları paylaşıp markanın Türkiye’deki geleceği hakkında görüş alışverişinde bulunmak gibi eylemleriyle müvekkiliyle çalışmaya devam edeceği yönünde güven oluşturduğunu ve müvekkilinin bu nedenle yatırım yapmaya devam ettiğini, ancak tek satıcılık yetkisini dava dışı şirkete verdiğini, sulh görüşmelerinde müvekkilinin haklı talepleri kabul edilmediği gibi International Council For Commercial Arbitration (ICCA) nezdinde bir tahkim davası açılıp Türk Mahkemelerinde de iki ayrı tedbir talep edildiğini, taraflar arasında tahkim sözleşmesi yapma iradelerinin olmadığını, sözleşmenin sadece İngilizce yapıldığını, tahkim şartının tahkim iradesinin açık ve kesin ortaya konulmamış olması nedeniyle geçersiz olduğunu, zira tahkim şartının hemen akabindeki maddede İngiliz mahkemelerinin yetkisi tanındığından tahkim şartının açık ve tereddütsüz olmadığını ve geçerli kabul edilemeyeceğini, tahkim itirazında amacın müvekkilini denkleştirme
 tazminatı hakkından mahrum bırakmak olduğunu, 5718 sayılı Milletlerarası Özel Hukuk ve Usul Hukuku Hakkında Kanun'un (MÖHUK) 6. maddesi gereğince de 6102 sayılı Türk Ticaret Kanunu'nun (TTK)’nın 122. maddesinin uygulanmaması sonucunu doğuracak tahkim şartının geçersiz olacağını, müvekkilinin denkleştirme tazminatına hak kazandığını ileri sürerek şimdilik; TTK’nın 122. maddesi uyarınca 100.000,00 TL’nin tahsiline, müvekkilinin ödemek zorunda kaldığı ve hâlen yükümlülük tehlikesi altında bulunduğu tazminatlar sebebiyle rücuen ödenmesi gereken tazminat miktarının tespiti ile 100.000,00 TL’sinin tahsiline, yedek parça stokunun davalı yanca geri alınması gerektiğinin tespiti ile 23.314,00 İngiliz Sterlininin tahsiline, anılan meblağlara davalıya gönderilen 01.10.2014 ihtarname tarihinden itibaren 3095 sayılı Kanuni Faiz ve Temerrüt Faizine İlişkin Kanun'un (3095 sayılı Kanun) 2/2 ve 4/A maddeleri gereğince temerrüt faizi işletilmesine karar verilmesini talep etmiştir.
@@ -54,6 +56,8 @@ Davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının yukarı
 
 ## Yargıtay HGK 2016/819 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/232751600)
+
 Taraflar arasındaki uyuşmazlık ticari satım ilişkisinden kaynaklanmaktadır. Bu durumda tarafların tacir olmasına, uyuşmazlığın da ticari işten kaynaklanmasına göre davaya bakmakla görevli mahkeme Asliye Ticaret Mahkemesidir. Öte yandan, MÖHUK’un 51. maddesinde de yabancı hakem kararlarının tenfizi ve tanınması davalarında “asliye mahkemelerinin görevli olduğu belirtilmiş olup, Asliye Ticaret Mahkemesinin de bir asliye mahkemesi olduğu gözetilmeksizin yanılgılı değerlendirme ile yazılı şekilde hüküm kurulması doğru görülmemiştir...)
 
 …
@@ -67,6 +71,8 @@ Yabancı hakem kararlarının tanınması yönünden mevzuat bu şekilde belirti
 kararında gösterilen nedenlerden dolayı BOZULMASINA …
 
 ## Yargıtay HGK 2012/47 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/61177900)
 
 (“Davacı D. C.-A. Ortak Girişimi, davalı tarafından başlatılan, “Marmara Depremi Acil Yeniden Yapılandırma Projesi”ne (MEER Projesi) ilişkin olarak davalı ile 18.8.2000 tarihinde “İzmit, Körfez ve Gebze İnşaat Sözleşme Paketleri Kapsamında İskan Birimlerinin Yeniden Yapılandırılmasının Denetimi İçin Danışmanlık Hizmetleri Sözleşmesi” imzaladıklarını, sözleşmenin tahkim şartını düzenleyen 8.2. maddesinde, …
 
@@ -93,6 +99,8 @@ Buna göre, yabancı hakem kararının Türkiye’de tanınması ve tenfizi içi
 SONUÇ: Davalı vekilinin temyiz itirazlarının kabulü ile, direnme kararının Özel Daire bozma kararında ve yukarıda gösterilen nedenlerden dolayı 6217 sayılı Kanunun 30.maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu’na eklenen “Geçici madde 3” atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 429. Maddesi gereğince BOZULMASINA …
 
 ## Yargıtay 11. HD 2026/923 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203806400)
 
 Davacı vekili dava dilekçesinde; davalı ile müvekkili arasında yapılan 16.09.2019 tarihli çarterparti ile ... adlı geminin 18000 mt fame cinsi yükün ...-Türkiye'den Barsetona-İspanya'ya taşınması için davalıya kiralandığını, geminin 19.09.2019 tarihinde ... limanında hazır edilmesine rağmen davalının 20.09.2019 tarihinde seferin iptal edildiğini bildirdiğini, çarterparti koşullarını belirleyen bağlantı özetinin ek maddelerinde ve çarterpartide atıf yapılan Asbatankvoy çarterpartinin 11. ve 24. maddelerinde İngiliz hukukunun uygulanacağının ve Londra'da tahkime gidileceğinin belirtildiğini, müvekkilinin çarterpartideki tahkim klozu uyarınca Londra'da tahkime gittiğini, hakemin kararını 27.08.2020 tarihinde verdiğini ileri sürerek Yabancı Hakem Kararlarının Tanınması ve Tenfizine İlişkin 1958 New York Konvansiyonu uyarınca Londra'da verilen 27.08.2020 tarihli Hakem Kararının tenfizine karar verilmesini talep etmiştir.
 
@@ -132,6 +140,8 @@ Davalı vekili cevap dilekçesinde; ... nezdinde hakem kararının iptali istemi
 Tahkim yargılamasında verilen kararların İcra edilebilirliğine ilişkin şerhi verilmesine dair genel usul kanunumuz olan Hukuk Muhakemeleri Kanununda herhangi bir hükme yer verilmemiştir. Mülga Hukuk Usulü Muhakemeleri Kanununun 536. maddesinde, “Hakemlerin verdiği karar temyiz müddeti geçince mahkeme reisi veya hâkim tarafından tasdik olunur. Tasdik keyfiyeti karar zirine ve zaptı mahsusuna yazılır. Hakem kararları ancak bu suretle kabili icradır” şeklinde hüküm bulunmaktaydı ve Yargıtay uygulamasında da, bu şerhin, hakem kararının usule, şekle, kamu düzenine uygunluğunu tespit eden bir yargı kararı olarak görülmekte idi. Ancak, yeni usul kanununda bu şekilde genel bir hükme yer verilmemiştir.
 
 ## Yargıtay 11. HD 2025/4827 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1177477600)
 
 Davacı vekili dava dilekçesinde; müvekkili şirket ile davalının 25.06.1985 tarihli bayilik sözleşmesi akdettiğini ve bu kapsamda davalının ... araçlarını ve bu araçlara ilişkin yedek parçaları satmak ve bunların servis hizmetini gerçekleştirmek için Türkiye distribütörü olarak atandığını, ... Cars Export Limited'in unvanının, daha sonra 30.03.2012 tarihinde ... Land ... ... Limited olarak değiştiğini, ... Land ... grubunun iç yapısındaki değişiklik nedeniyle ... Land ... ... Limited'in ihracat işini ana şirketi olan ... şirketine devrettiğini, bu kapsamda ... Land ... ... Limited, davalı ... Limited Şirketi ve müvekkili ...'in 25.02.2013 tarihinde yazılı bir yenileme sözleşmesi akdettiğini, söz konusu sözleşme ile ... Land ... ...
 Limited'in bayilik sözleşmesinden doğan tüm hak, borç ve yükümlülüklerini olduğu gibi müvekkili ...'e devrettiğini, bayilik sözleşmesi uyarınca davalı şirkete araç ve parçalar temin edildiğini, ancak davalı tarafından faturalanan araçlardan doğan 778.129,23 euro ve faturalanan parçalardan kaynaklanan 259.778,21 euronun müvekkili şirkete ödenmediğini, bayilik sözleşmesinin müvekkili tarafından 21.08.2012 tarihinde bir fesih bildirimi gönderilmek suretiyle feshedildiğini, sözleşmenin 20.08.2014 tarihi itibarıyla sona erdiğini, müvekkili şirketin bu tarihten sonrası için başka bir firma ile yeni bir distribütörlük sözleşmesi akdettiğini, taraflar arasındaki bayilik sözleşmesinin davalı şirketin kabulünde olduğu üzere 20.08.2014 tarihi itibarıyla sona ermiş olmasına rağmen davalı şirketin bayilik sözleşmesinin 10/(A)(iii) maddesi ile kendisine getirilen "Sözleşmenin sona ermesini müteakip derhal ve bunun ardından sürekli olarak ürünlerin ya da ... araçlarının adlarının baş harflerinin ya da cihazlarının veya bunlarla karıştırılabilecek her türlü ad, ilk harfler ya da cihazların kullanımını durduracağı" yönündeki yükümlülüğü ile yine bayilik sözleşmesinin 10/(A)(iv)maddesi ile kendisi

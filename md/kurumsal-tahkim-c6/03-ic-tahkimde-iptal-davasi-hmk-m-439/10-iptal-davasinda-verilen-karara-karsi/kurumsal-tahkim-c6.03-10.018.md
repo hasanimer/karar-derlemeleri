@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 8. HD 2019/1268 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/509995900)
+
 İtiraz Hakem Heyetince; itiraz aşamasında temin edilen kusur raporuna göre, davalı sigorta şirketi nezdinde trafik sigortalı aracın araç sürücüsünün, %40 oranında kusurlu olduğunun belirlendiği, bu durumda %60 kusur oranı üzerinden belirlenen tazminat miktarının fazla olduğu, %40 a göre ödeme yapılması gerektiği, diğer itirazların ise yersiz olduğu görüşünden hareketle, davalı sigorta şirketi vekili itirazlarının kısmen kabulü ile uyuşmazlık hakem heyeti kararının kaldırılmasına, başvurunun kısmen kabulü ile 80.957,54-TL maluliyet tazminatının 24/10/2016 tarihinden işletilecek yasal faizi ile birlikte ..A.Ş'den tahsiline karar verilmiştir.Karara karşı, davalı sigorta şirketi vekili tarafından istinaf yasa yoluna başvurulmuştur.İstinaf nedenleri; hükme esas alınan maluliyet raporunun usulüne uygun olmadığı, kusur oranının hatalı belirlendiği, hatır taşıması indirimi ve müterafik kusur indirimi yapılmamasının hatalı olduğu, kabule göre de, vekalet ücretinin yanlış belirlendiği hususlarına yöneliktir.Dava, trafik kazasından kaynaklanan kalıcı maluliyet zararının giderilmesi isteğine ilişkindir.İstinaf edenin sıfatına, istinafın kapsam ve nedenleriyle sınırlı olmak kaydıyla yapılan
 inceleme ve değerlendirme sonucunda;Dosya içerisindeki bilgi ve belgelere, hakem kararının gerekçesinde dayanılan delillerin tartışılıp değerlendirilmesinde; usul ve yasaya aykırı bir yön bulunmamasına, davacının başvurusuna eklediği, Dokuz Eylül Üniversitesi Adli Tıp Ana Bilim Dalında görevli öğretim üyeleri ile Ortopedi ve Travmatoloji Ana Bilim Dalı ve Fizik Tedavi ve Rehabilitasyon Ana Bilim Dalı öğretim üyelerinden oluşan heyet tarafından, davacının geçirmiş olduğu tüm tıbbi evrakların değerlendirilmesi sonucunda ve kaza tarihi itibariyle gözetilmesi gereken, Maluliyet Tespiti İşlemleri Yönetmeliği hükümleri ile Çalışma Gücü Ve Meslekte Kazanma Gücü Kaybı Oranı Tespit İşlemleri Yönetmeliği ekindeki Meslekte Kazanma Gücünün Azalma Oranları Tespit Cetveli hükümleri uyarınca, usulüne uygun şekilde düzenlendiği anlaşılan raporun ve davalı tarafın itirazı üzerine, itiraz hakem heyetince yapılan yargılama sırasında temin edilen 12/06/2017 günlü kusur bilirkişisi raporundaki belirleme ve değerlendirmelerin, dosyaya, oluşa uygun, denetlenebilir gerekçeler içermesi ve esasen, kaza tespit tutanağındaki belirlemelerle de örtüşmesi karşısında, bu raporun da hükme esas alınmasında herhangi
 bir isabetsizlik bulunmadığına; davalı sigorta şirketinin sorumluluğu belirlenirken, bu sorumluluğun sigortalı araç sürücüsünün kusuru ile sınırlı tutulması nedeniyle, dava dışı karşı araçta yolcu konumunda bulunan davacının, hatır için taşınıp taşınmadığı meselesinin görülmekte olan davanın, davalısını ilgilendiren bir husus olmamasına; davacının, talep konusu maluliyete ilişkin yaralanma dikkate alındığında, kask takıp takmamasının sonuca bir etkisinin bulunmamasına, diğer koruyucu ekipmanların kullanımının da yasal zorunluluk kapsamında olmaması nedeniyle, belirlenen tazminattan müterafik kusur ve hatır taşıması indirimi yapılmadan karar verilmiş olmasında, herhangi bir yanılgı tespit edilememesine; ve ayrıca, 5684 sayılı Sigortacılık Kanunu'nun 30/17. maddesi “Talebi kısmen ya da tamamen reddedilenler aleyhine hükmolunacak vekalet ücreti, Avukatlık Asgarî Ücret Tarifesinde belirlenen vekalet ücretinin beşte biridir” hükmünü içerdiğine, bu durumda kabulüne karar verilen miktar üzerinden, davacı taraf yararına tam ve nispi vekalet ücretine hükmedilmesinde de bir yanılgı bulunmadığına göre; davalı sigorta şirketi vekilinin yerinde görülmeyen tüm istinaf itirazlarının
@@ -29,6 +31,8 @@ HMK.m.353/1-b/1 hükmü uyarınca reddi gerektiği sonucuna varılarak aşağıd
 HÜKÜM: Gerekçe uyarınca;1-Sigorta Tahkim Komisyonu İtiraz Hakem Heyetinin 30/06/2017gün ve 2017/İ.1355-2017/İHK.2236 sayılı kararına yönelik olarak davalı .. A.Ş vekili tarafından yapılan istinaf başvurusunun HMK.353/1-b/1 madde hükmü gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 8. HD 2019/819 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/495792500)
 
 03/08/2016 günlü trafik kazasına neden olan .... plaka sayılı aracın vekil edeni şirket nezdinde trafik sigortalı bulunduğunu her ne kadar davacılar tarafından görülmekte olan dava açılmadan önce sigorta şirketine başvuruda bulunmuş ise de bu başvurunun eksik belge ile yapılması nedeni ile geçerli bir başvuru olarak kabul edilemeyeceğini, ayrıca belirsiz alacak davası açmada davacıların hukuki yararlarının bulunmadığını, müteveffanın motosiklete kask takmaması nedeni ile en az %50 oranında müterafik kusurlu sayılması gerektiğini, ölenin araçta hatır için taşındığının gözetilmesini istediklerini ve ticari faiz isteğinin yersiz olduğunu ileri sürerek davanın reddine karar verilmesini savunmuştur.Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyetince davacıların kızı olan destek .... ölümü ile sonuçlanan tek taraflı trafik kazasının meydana gelmesinde sigortalı araç sürücüsünün tam kusurlu olduğu, bu durumda oluşan zararın sigorta şirketince karşılanması gerektiği, müteveffanın kaza tarihinde üniversite öğrencisi olduğu gözetildiğinde gelirinin asgari ücret üzerinde olacağının açık bulunduğu, davalı tarafın müterafik kusur iddiasını ve hatır taşıması bulunduğu yönündeki savunmasını
 kanıtlayamadığı, davacıların sigorta şirketine yaptıkları başvurunun 05/12/2016 tarihinde sigorta şirketine ulaşması nedeni ile temerrüt tarihinin 21/12/2016 olduğu, başvurunun yeterli bir başvuru niteliğinde bulunduğu benimsenmek suretiyle hükme esas alınan 19/04/2017 günlü aktüel bilirkişi raporu doğrultusunda kabulü ile .....için 71.427,00-TL, ..... için 92.488,00-TL davalı sigorta şirketinden 21/12/2016 tarihinden işletilecek yasal faizi ile tahsiline karar verilmiş; sigorta şirketinin sigorta tahkim komisyonu itiraz hakem heyetinin itirazı üzerine, itiraz reddedilmiş; itiraz hakem heyeti kararına karşı davalı sigorta şirketi vekili tarafından istinaf yasa yoluna başvurulmuştur.İstinaf nedenleri; dava açılmadan önce yapılmış usulüne uygun geçerli bir başvuru bulunmadığından davanın dava şartı yokluğundan reddi gerektiği, bu durumda vekil edeni şirketin yargılama gideri ve vekalet ücretiyle sorumlu tutulamayacağı, kabule göre de hesaplamanın asgari ücret üzerinden yapılması gerekirken hiçbir kayıt ve belge olmadan gelirin asgari ücret üzerinde olacağının kabul edilmesi ile düzenlenen raporun hükme esas alınmasında yanılgı bulunduğu, müteveffanın araçta hatır için taşındığı ve
@@ -41,11 +45,15 @@ HÜKÜM: Gerekçe uyarınca;1-Sigorta Tahkim Komisyonu İtiraz Hakem Heyetinin 1
 
 ## İstanbul BAM 8. HD 2018/1586 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/457284100)
+
 5684 sayılı Sigortacılık Yasasının 30/12 maddesi gereği sigorta itiraz hakem heyetinin 40.000-TL yi geçmeyen kararı her iki taraf içinde kesindir. Ancak tahkim süresinin sona ermesinden sonra karar verilmiş olması, talep edilmemiş bir şey hakkında karar verilmiş olması, hakemlerin yetkileri dahilinde olamayan konularda karar verilmesi ve hakemlerin, tarafların iddiaları hakkında karar vermemesi durumlarında, her halükarda yasa yolu açıktır.
 
 Kesin olan kararların istinaf istemleri hakkında mahkemece (somut olayda tahkim komisyonunca) bir karar verilebileceği gibi, 01/06/1990 gün ve 89/03-90/04 sayılı içtihadı birleştirme kararı uyarınca; istinaf mahkemesince de, istinaf isteğinin miktar nedeniyle reddine karar verilebilir. Bu nedenle uyuşmazlık hakem heyetince verilen karar taraflar bakımından miktar itibariyle kesin olup, hakem kararının istinaf yolu ile incelenmesini gerektirir 5684 sayılı Sigortacılık Kanununun 30/12 fıkrasında tahdidi şekilde belirtilen nedenlerin de gerçekleşmediği anlaşıldığından davacı vekilinin istinaf isteminin reddine karar vermek gerekmiştir.
 
 ## İstanbul BAM 9. HD 2018/1311 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/443747200)
 
 Mahkemece yapılan yargılama sonucunda; davacının, dava açmakta hukuki yararının bulunmaması nedeniyle davanın usulden reddine karar verilmiştir.
 
@@ -67,6 +75,8 @@ Sigorta sözleşmesinden doğan uyuşmazlıkların çözümlenmesine yönelik ol
 
 ## İstanbul BAM 14. HD 2018/1042 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/437464300)
+
 Davalı ... vekili cevap dilekçesi ile; müvekkilinin İspanya Kanunlarına tabi bir şirket olduğunu, Türkiye'de enerji yatırımları yapmak üzere ... .. Tic.
 
 …
@@ -82,6 +92,8 @@ Yukarıdaki açıklama ışığında, Konvanvansiyon'un VI. maddesi uyarınca, h
 HMK 353/1.b.1.maddesi uyarınca, tüm davalılar vekillerinin ve davacı vekilinin istinaf başvurularının esastan reddine …
 
 ## İstanbul BAM 19. HD 2018/677 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/400243500)
 
 Davalı vekili sunduğu cevap dilekçesi ile; Mahkememizin işbu davada görevsiz olduğunu, hakem heyeti kararlarının iptali davalarıdna Asliye Ticaret Mahkemeleri'nin görevli olduğunu, söz konusu hakem kararının iptali için taraflarınca İstanbul 1. Asliye Ticaret Mahkemesi'nin 2017/478 Esas sayılı dosyası ile işbu davadan önce iptal davası açıldığından derdestlik itirazları bulunduğunu beyanla, davanın görevsizlik, derdestlik ve esastan reddine karar verilmesini talep etmiştir.
 

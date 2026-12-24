@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2023/1040 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/976263500)
+
 5\.
 
 …
@@ -41,6 +43,8 @@ Yukarıda ayrıntıları ile açıklandığı üzere, hukuki dinlenilme hakkı; 
 Davalı-birleşen davacılar vekilinin temyiz itirazının kabulü ile direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı 6100 sayılı Hukuk Muhakemeleri Kanunu’na eklenen “Geçici Madde 3” atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 429 uncu maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2011/806 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/77317900)
 
 Davacı, Yargıtay 4. Hukuk Dairesi’ne ibraz ettiği 31.05.2011 harç tarihli dava dilekçesiyle; kamuoyunda Ergenekon adıyla bilinen ve halen yargılaması İstanbul 13.
 
@@ -68,6 +72,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanunun 370. mad
 
 ## Yargıtay 11. HD 2025/5297 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1186850800)
+
 Davacı vekili dava dilekçesinde; müvekkilinin, eski ortağı davalıya herhangi bir borcu olmamasına rağmen davalı tarafından önceden hazırlanan ve ... tarafından uygulanan plan dahilinde şirket içinde davalı tarafından kasten anlaşmazlık çıkarıldığını, ...'in planlı olarak devreye girmesi ve ... Gayrimenkul A.Ş.'nin o dönemde inşaatına başlayacağı ...
 Kentsel dönüşüm projesinin tehlikeye girmemesi bahanesi ile bu anlaşmazlığı dost meclisi ile çözmeye talip olması ve kendisinin bu tür sorunları çözmekte uzman olduğunu beyan etmesi ile sürecin başlatıldığını, müvekkiline tarihsiz belgeler imzalatılarak geçmiş tarihler atıldığını, yapılan işlere yasal kılıf bulmak amacıyla dost meclisine Tahkim Heyeti adını verilerek müvekkilinin sahibi olduğu % 50 hissenin "tedbiren" devrinin sağlandığını, akabinde excel tabloları ve sözde bilirkişi hesapları ile müvekkilinin borçlu gösterilerek teminat senetleri almaya başladıklarını, tarafların ...'ın ...'de bulunan ofisine vekilleri ile birlikte davet edildiğini, burada davalının silahlı adamları gölgesinde tehdit ve hile ile senetler aldıklarını, senetlerin müvekkilinin çocuklarına kefil olarak imzalatıldığını, yediemin olarak Avukat ...'ya teslim edilecek iken 880.000,00 euro bedelli olan senedin derhal davalıya verildiğini ve kısa süre sonra icra takibine konu edildiğini, toplantılarda yasa dışı kararlar alındığını, tahkim kararlarının iptaline ilişkin olarak açılan davanın kabulüne karar verildiğini ve kararın onandığını, iptal edilen sözde tahkim kararının iptali ile birlikte karar
 kapsamında yapılan borçlandırmaların da ortadan kalkacağını, takip konusu yapılan İstanbul 5. İcra Dairesi'nin 2018/24901 E. sayılı dosyası ile 880.000,00 euro bedelli teminat olarak alınan senet ve İstanbul 5. İcra Dairesi'nin 2018/29144 E. dosyası ile 15.000.000 TL bedelli teminat olarak alınan senedin boş kısımları doldurularak işleme konulduğunu ileri sürerek müvekkilinin davalıya borçlu olmadığının tespitine, müvekkilinden bedelsiz olarak tedbiren alınan %50 oranındaki şirket hisselerinin müvekkiline iadesine, takiplerin iptaline, müvekkili lehine %20 tazminatın tahsiline karar verilmesini talep etmiştir.
@@ -90,6 +96,8 @@ VI. SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davacı vekili
 
 ## Yargıtay 6. HD 2025/3489 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183997300)
+
 Mahkemenin 11.09.2019 tarihli kararı ile taraflar arasındaki sözleşmede uyuşmazlık halinde Türk Hukukunun uygulanacağının kararlaştırıldığı, uyuşmazlığın sözleşmeden değil hapis hakkından kaynaklandığı ve uçağa el konulduğu yere göre yetkili mahkemede dava açıldığı, mahkemece verilmiş ihtiyati tedbir kararına aykırılık nedeniyle meydana gelen zararın istendiği birleşen dosyada iddianın haksız fiil niteliğinde bulunduğu, sözleşmeye dayalı olmadığından tahkim itirazının yerinde görülmediği, asıl dava yönünden; dava konusu uçağa TMK’nın 950. maddesi kapsamında tanınan hapis hakkına istinaden el koyduğu gerekçesiyle, asıl davanın reddine, birleşen 2015/751 Esas sayılı dava yönünden; davanın niteliği ve belirsiz alacak davası olarak açılmış olması dikkate alındığında dava, ıslah ve bilirkişi rapor tebliğ tarihi itibariyle zamanaşımının gerçekleşmediği, zira davacı vekilince verilen dilekçede ıslah tabiri kullanılmış ise de bedelin artırılması belirsiz alacak hakkında açılan belirsiz alacak davasında harcın tamamlanması niteliğinde olup, teknik anlamda ıslah olarak kabul edilemeyeceği, bilirkişi raporunda 14.057.237,00 USD olarak belirlenen toplam miktardan davacının isteyebileceği dava
 konusu uçağın yeniden uçurulabilir hale getirilmesi için gereken işçilik ve parça bedelleri dahil 3.487.037,00 USD; park gideri 122.704,00 USD; personel gideri 104.000,00, USD ve kiralanan uçağa yönelik giderler için 6.350653,54 USD olmak üzere toplam 10.064.394,54 USD talep edebileceğinin resen hesaplandığı, bakiye 3.992.842,46 USD'nin ise dava konusu uçağın ihtiyati tedbir yolu ile davacıya teslimine ilişkin kararın infazından öncesine ait olması veya zaten davacı tarafından yapılacak giderlere ilişkin bulunması nedeniyle yerinde olmadığı, ihtiyati tedbir kararının davalı şirket çalışanları huzurunda infaz edilmiş olup, uçağın önemli parçaları sökülmüş ve önemli belgeleri eksik olarak teslim edildiği, artık bu tarihten sonra hapis hakkına dayalı hukuki el koyma bu tarihten sonra hukuka aykırı el koyma niteliğine dönüştüğü, uçağa ait önemli parça ve belgelerin bunları teslim almaya yetkili olmayan davacı şirket ortağına teslim edilmiş olması, bu ortağın aynı zamanda davalı şirketin de yetkilisi bulunması nedeniyle davalı şirketi sorumluluktan kurtarmayacağı; aynı şekilde davalı ortağın da yetkisi olmadığı halde bu parça ve belgeleri kabul edip alması ve davacı şirkete teslim
 etmemesi nedeniyle doğan zarardan sorumlu olduğu gerekçesiyle birleşen davanın kısmen kabulüne, birleştirilen İstanbul 1. Asliye Ticaret Mahkemesi’nin 2018/615 Esas sayılı dava dosyasında ise davalı vekilinin davayı kabul ettiği gerekçesiyle kabulüne karar verilmiştir.
@@ -99,6 +107,8 @@ etmemesi nedeniyle doğan zarardan sorumlu olduğu gerekçesiyle birleşen davan
 Temyiz olunan İlk Derede Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 6. HD 2025/2056 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1157171000)
 
 Talep eden yüklenici vekili talep dilekçesinde özetle; taraflar arasındaki 01.11.2012 tarihli sözleşme uyarınca iş sahibine 10.000.000,00 TL'lik teminat verildiğini, açılan hakem heyeti davasında, söz konusu teminatın nakde çevrilmesinin önlenmesi için hakem heyetinden ihtiyati tedbir kararı talebinde bulunulduğunu ve hakem heyetinin 24.10.2014 tarihli ara kararı gereğince bu teminat mektubunu nakde çevrilmesinin önlenmesi için 10.000.000,00 TL'lik kesin ve süresiz teminat mektubu sunulduğunu, bu mektubun ilk hakem dosyasına sunulu olduğunu ve ilk hakem heyeti kararının Ankara Bölge Adliye Mahkemesi 27. Hukuk Dairesi'nce kısmen iptal edildiğini, bu kararın uygulanabilmesi ve alacak kalemlerinin belirlenebilmesi için ikinci kez hakem heyetine başvurulduğunu ve ikinci hakem heyeti kararının iptali konusunda da Ankara Bölge Adliye Mahkemesi 31. Hukuk Dairesi'nde dava açıldığını, asıl ve birleşen davaların reddedildiğini ve bu kararın da kanun yollarından geçerek kesinleştiğini belirterek ilk hakem heyeti dosyasına sunulan 10.000.000,00 TL'lik teminat mektubunun taraflarına iadesine karar verilmesini talep etmiştir.
 
@@ -117,6 +127,8 @@ Taraflar arasında düzenlenen tahkim sözleşmesinde, bu sözleşmeden doğacak
 
 ## Yargıtay 6. HD 2024/1510 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1094609600)
+
 Davacı vekili dava dilekçesinde; davalı şirketin 14.04.2016 tarihli düzenleme şeklinde taşınmaz satış vaadi ve arsa payı karşılığı inşaat sözleşmesi ile üç bloktan oluşan site yapmak için dava dışı arsa sahipleri ile sözleşme imzaladığını, buna göre A bloğun tamamının arsa sahiplerine, B ve C Bloğun ise müteahhite kalacağını kararlaştırdıklarını, müvekkilinin inşa edilecek B bloğun su tesisatı işini anahtar teslim bitirmeyi üstlendiğini ve bunun karşılığında B blok zemin kat 9 numaralı bağımsız bölüm meskenin devri ve tapusunun tescili konusunda anlaşmaya varıldığını, edimlerin ifa edildiği halde dava konusu taşınmazın müvekkili adına tescilinin yapılmadığını, taşınmazın muvazaalı olarak davalı iştiraki olan ...
 
 …
@@ -132,6 +144,8 @@ Bu konuda önemle üzerinde durulması gereken diğer bir husus ise Anayasanın 
 “Değerlendirme” bölümünün “ 2” nci bendinde açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile temyiz olunan İlk Derece Mahkemesi kararına karşı davacı vekilinin istinaf başvurusunun esastan reddine ilişkin Bölge Adliye Mahkemesi kararının ORTADAN KALDIRILMASINA …
 
 ## Yargıtay 6. HD 2024/425 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1008084800)
 
 İptal davasında davacı vekili dava dilekçesinde; taraflar arasında ...
 Ovası Sulaması Yenileme yapım işine ilişkin sözleşmesinin 07/10/2020 tarihinde imzalandığını, yer tesliminin 14/10/2020 tarihinde yapıldığını, yüklenicinin işin başından itibaren ... programına uygun çalışmadığını, ... programına göre Temmuz sonu itibariyle işteki parasal gerçekleşmenin %43 seviyesine getirilmesi gerekirken, 01/08/2023 tarihinde düzenlenen 8 sayılı son hakedişe göre sözleşme fiyatlarıyla 1.114.716,45 USD+19.660.000,00 TL tutarında imalat gerçekleştirilerek toplam sözleşme bedeli üzerinden sadece %5,44 oranında parasal gerçekleşme sağlandığını, sonuç itibari ile finansmanı Dünya Bankası tarafından sağlanan Türkiye Sulama Modernizasyonu Projesi kapsamındaki işte yükleniciye yapılan uyarılara rağmen ... programında belirlenen günlük ilerleme hızının yakalanarak işe devam edilmemesi, yüklenicinin taahhüdünü sözleşme hükümlerine uygun olarak yerine getirmemesi sebepleriyle sözleşmenin, 08/08/2023 tarihli Genel Müdürlük Olur’u ile feshedildiğini, yüklenicinin ise fesihten önce ... bünyesinde 2022/DA-110 numaralı dosyası üzerinden, 4735 sayılı Kamu İhale Sözleşmeleri Kanunu Geçici 6. maddesi kapsamında sözleşmenin iptal edilerek tasfiye edilmesi ve teminatların iadesi
@@ -154,6 +168,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanunun 370 nci 
 
 ## Yargıtay 4. HD 2024/279 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1104860000)
+
 Davacı vekili dava dilekçesinde; davalı ... nezdinde 16.08.2019/16.08.2020 vadeli Endüstriyel Paket Sigorta Poliçesi ile sigorta teminatı altına alınmış olan davacı Onlar Dersanecilik Özel Eğitim Öğretim Kurumları Ltd. Şti.’ye ait okulun inşaatında kablo hırsızlığı meydana geldiğini ve hasarın karşılanması amacıyla davalı ... şirketine yapılan başvurunun zararın teminat kapsamı dışında olduğu gerekçesiyle reddedildiğini belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla 76.463,70 TL maddi tazminatın temerrüt tarihinden itibaren işleyecek faiziyle birlikte davalıdan tahsiline karar verilmesini istemiştir.
 
 …
@@ -172,6 +188,8 @@ olduğundan hırsızlık sonucu meydana gelen hasarın poliçe teminatında oldu
 Davacı vekilinin tüm temyiz itirazlarının reddi ile temyiz olunan İtiraz Hakem Heyeti kararının ONANMASINA …
 
 ## Yargıtay 4. HD 2023/1192 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/982271200)
 
 Davacı vekili dava dilekçesinde; davalı tarafından zorunlu mali sorumluluk sigortası ile sigortalı olan motosikletin karıştığı trafik kazasında, motosiklette yolcu olan müvekkilinin yaralandığını ve malul kaldığını belirterek fazlaya ilişkin talep hakkı saklı kalmak üzere 5.100,00 TL sürekli ve geçici iş göremezlik tazminatının başvuru tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsilini talep etmiştir. Davacı vekili ıslah dilekçesi ile dava değerini 132.112,12 TL'ye yükseltmiştir.
 

@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 19. HD 2015/13105 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/198969400)
+
 Mahkemece, dilekçelerin teatisi başlamadan 5718 sayılı MÖHUK'nın 60/2 maddesinde tenfiz kararlarını vermeye görevli mahkemenin Asliye Hukuk Mahkemesi olduğunun düzenlendiği, bu düzenleme karşısında uyuşmazlığın Asliye Hukuk Mahkemesinde çözümlenmesi gerektiği gerekçesiyle mahkemenin görevsizliği nedeniyle davanın reddine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
 
 5718 sayılı Milletlerarası Özel Hukuk ve Usul Hukuku Hakkında Kanun'un 60/2. maddesinde yabancı hakem kararlarının tenfizinin Asliye Mahkemesinden isteneceği hükme bağlanmıştır. Görüldüğü gibi anılan yasa maddesinde sadece ''Asliye'' ifadesi kullanılmış, ''Asliye Hukuk'' mahkemesinden sözedilmemiştir. Asliye mahkemeleri ifadesinden Asliye Hukuk ve Asliye Ticaret Mahkemelerini anlamak gerekir. O halde, yabancı hakem kararına konu olan uyuşmazlığın 6102 sayılı TTK'nun 4. maddesi kapsamında bir ticari dava olduğunun belirlenmesi halinde Asliye Ticaret Mahkemesinin, ticari dava olmadığı hallerde ise Asliye Hukuk Mahkemesinin görevli olduğunun kabulü gerekir.
@@ -33,9 +35,13 @@ SONUÇ : Yukarıda açıklanan nedenlerle hükmün davacı yararına BOZULMASINA
 
 ## Yargıtay 19. HD 2015/3047 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/190929700)
+
 "İçtihat Metni"Davacı...Corporation vek. Av. ... ile davalılar 1-... vek. Av. ... 2-...Motorlu Araçlar San.ve Tic. Ltd. Şti.vek. Av. ... aralarındaki hakem kararının tenfizi davası hakkında İstanbul Anadolu 1.Asliye Ticaret Mahkemesinden verilen 20.01.2013 gün ve 2011/161 E.-2013/480 K.sayılı hükmün davalı ... ile davalı .... Motorlu Araçlar San.ve Tic. Ltd. Şti. vekilince duruşmalı olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde davacı vekili Av. ... ile davalılardan ... vekili Av. ... ile davalı ... Motorlu Araçlar..Ltd. Şti. vekili Av. ... gelmiş olmalarıyla duruşmaya başlanarak hazır bulunan taraf vekillerinin sözlü açıklamaları dinlenildikten ve temyiz dilekçesinin süresinde olduğu anlaşıldıktan sonra dosya incelendi, gereği konuşulup düşünüldü.
 
 ## Yargıtay 19. HD 2014/4501 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/106940200)
 
 Dava, taraflar arasındaki pamuk alım satım sözleşmesinden kaynaklanan uyuşmazlığın çözümü için verilen hakem kararının tenfizine karar verilmesi istemine ilişkindir.
 
@@ -47,11 +53,15 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün davalı yararına BOZULMASINA 
 
 ## Yargıtay 15. HD 2013/289 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/241940700)
+
 5718 Sayılı Milletlerarası Özel Hukuk ve Usul Hakkında Kanun’un 51/I. maddesinde, tenfiz kararları hakkında görevli mahkemenin Asliye Mahkemesi olduğu belirtilmiştir. Ancak Asliye Ticaret Mahkemeleri bulundukları yerlerdeki Asliye Hukuk Mahkemesinin daireleri durumunda olup, özel değil, genel mahkemeler arasında yer alırlar (HGK’nın 05.05.2004 gün, 2004/...-261 E., 2004/254 K. sayılı ilâmı). İşbölümü açısından Asliye Ticaret Mahkemesi bulunan yerlerde görevli mahkeme Asliye Ticaret Mahkemesi olduğundan ve davalı tarafından da iş alanına dair bir itiraz ileri sürülmediğinden mahkemece tarafların tacir ve yabancı hakem kararına konu olan işin ticari nitelikte olduğu gözetilerek, işin esasına girilerek sonucuna göre bir karar verilmesi gerekirken yazılı şekilde re’sen gönderme kararı verilmesi doğru olmamış, kararın bozulması gerekmiştir.
 
 SONUÇ:Yukarıda açıklanan nedenlerle kararın BOZULMASINA …
 
 ## Yargıtay 12. HD 2012/11582 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/59500900)
 
 5718 Sayılı Milletlerarası Özel Hukuk ve Usul Hukuku Hakkındaki Kanunun "Yerine getirme ve temyiz yolu" başlığını taşıyan 57. maddesine göre; “Tenfizine karar verilen yabancı ilâmlar Türk mahkemelerinden verilmiş ilâmlar gibi icra olunur. Tenfiz isteminin kabul veya reddi hususunda verilen kararların temyizi genel hükümlere tâbidir. Temyiz, yerine getirmeyi durdurur."
 
@@ -63,6 +73,8 @@ SONUÇ :Borçlunun temyiz itirazlarının kısmen kabulü ile mahkeme kararını
 
 ## Yargıtay 12. HD 2012/10395 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/58461600)
+
 Somut olayda, icra takibinin dayanağı olan İzmir 4. Asliye Ticaret Mahkemesi'nin 14.04.2011 tarih ve 2009/821-2011/145 sayılı yabancı hakem (Uluslararası Tahkim Mahkemesi) kararının tenfızine ilişkin hükmünün henüz kesinleşmediği (dayanak ilamın borçlu tarafından temyiz edildiği ilgili mahkeme yazı işleri müdürlüğünün 25.05.2011 tarihli derkenar yazısında) anlaşılmaktadır.
 
 …
@@ -70,6 +82,8 @@ Somut olayda, icra takibinin dayanağı olan İzmir 4. Asliye Ticaret Mahkemesi'
 SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 11. HD 2011/1250 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1014295200)
 
 Davalı vekili, tenfizi istenen kararın yapılan yargılaması sırasında müvekkilinin Türkiye'yedöndüğünü (16.07.2007) ve müvekkiline usulüne uygun tebligat yapılmadığını, kararda alacağın dayanağı olarak gösterilen kredi sözleşmesine kefil olarak imza atmadığını, kredi sözleşmesinin tarafı olan T-Line isimli şirkete hiçbir zaman ortak olmadığını savunarak şartları oluşmayan tenfiz davasının reddini talep etmiştir.
 
@@ -85,9 +99,13 @@ SONUÇ: Yukarıda (1) no’lu bentte açıklanan nedenlerle hükmün BOZULMASINA
 
 ## Yargıtay 19. HD 2006/11747 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/912054700)
+
 Davacı 1- Eldra Elektradraht Erzeugung Aktiengellschft puntigamer strasse 2-magmaschinen und Apparatebaus Aktiengesellschaft vek. Av. ... ile davalı Talerko Kablo ve Plastik San. A.Ş. vek. Av. ... aralarındaki yabancı hakem kararının tenfizi davası hakkında Gebze 2. Asliye Hukuk Mahkemesinden verilen 20.09.2005 gün ve 735-426 sayılı hükmün davacılar vekilince duruşmalı olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde davalı vekili Av. ... gelmiş davacılar tarafından kimse gelmemiş olduğundan onun yokluğunda duruşmaya başlanarak hazır bulunan avukatın sözlü açıklaması dinlenildikten ve temyiz dilekçesinin süresinde olduğu anlaşıldıktan sonra dosya incelendi, gereği konuşulup düşünüldü:
 
 ## Yargıtay 19. HD 2006/5865 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/889653800)
 
 Davacı ... tahkim merkezi tarafından verilen kararın tenfizini talep etmektedir.
 
@@ -96,6 +114,8 @@ Yabancı hakem kararlarının tanınması ve tenfizi davalarında yetkili mahkem
 SONUÇ:Yukarıda açıklanan nedenlerle hükmün ONANMASINA …
 
 ## Yargıtay 19. HD 2006/3599 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16158700)
 
 Davacı vekili, taraflar arasında 2001 yılında 10.000 metrik tonluk gazolin alımı konusunda sözleşme imzalandığını, davalının gönderdiği malların sözleşmeye uygun olmaması nedeniyle düşük fiyattan satıldığını, müvekkilinin bu nedenle zarara uğradığını, taraflar arasında 1958 tarihli New York Sözleşmeşinin 11/1. maddesi anlamında tahkim sözleşmesi bulunduğunu, müvekkilinin American Arbitral Association Commercial Arbitration TribunaPa müracaat ederek karar aldığını, davalının tenfiz istemine konu tahkim kararının iptali istemi ile İzmir Beşinci Asliye Ticaret Mahkemesinde dava açtığını, her iki dosyanın birleştirilerek görülmesi gerektiğini ileri sürerek hakem kararının tenfizine, davaların birleştirilmesine karar verilmesini talep ve dava etmiştir.
 
@@ -120,6 +140,8 @@ Toplanan deliller ve dosya içeriğine göre, Türkiye Cumhuriyeti ile İsviçre
 
 ## Ankara BAM 31. HD 2026/475 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1206402400)
+
 Davacı vekili; davalının ve diğer üçüncü kişilerin dahil olduğu bir konsorsiyum ile Bahreyn'de bir kombine çevrim gaz türbini enerji santrali yapım işinin üstlenildiğini, müvekkilinin sözleşmeden doğan yükümlüklerin yerine getirdiğinden muaccel hale gelen alacağının ödenmesini talep edildiğini, tarafların alacak konusunda mutabık kalmalarına rağmen ödeme yapılmadığından sözleşmede yer alan tahkim şartı uyarınca tahkim davası ikame edildiğini, tahkim kararında hükmedilen miktarların halen ödenmemesi üzerine kararın tanınması gerektiğini ileri sürerek, Milletler arası Ticaret odası, Milletler arası Tahkim Divanının, 12 Haziran 2023 tarihli ve Dava No: 27123/0S1/KFH (EPP) numaralı Kararının ve 19 Eylül 2023 tarihli Ek Karar ile düzeltilmiş halinin tenfizine karar verilmesini talep ve dava etmiştir.
 
 …
@@ -139,6 +161,8 @@ Eser sözleşmelerinden kaynaklanan uyuşmazlıkları incelemekle görevli Yarg�
 
 ## Samsun BAM 3. HD 2025/1825 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184246100)
+
 Davacı vekilinin 30/08/2024 tarihli dava dilekçesinde özetle; davalı ile 09/10/2019 tarihli İnşaat ve Tünel İşleri Hidromekanik Tedarik HES Kuyuma/ Türkiye Ana sözleşmesi kapsamında eserin tamamlanarak teslim edildiği, kesilen faturalara yasal 8 günlük süre içerisinde ve sonrasında itiraz edilmediği, borcun ödenmemesi üzerine Samsun 6.noterliğinin 29/06/2021 tarihli ihtarnamenin keşide edildiğini, bunun üzerine davalı tarafın iade faturası düzenleyerek müvekkiline tebliğ ettiğini, müvekkilinin de iade faturasına noter kanalıyla itiraz ederek kabul etmediğini, davalı hakkında Vezirköprü icra müdürlüğünün .... esas sayılı dosya ile "iflas yolu ile adi takip" başlattığını, davalı takibe karşı itiraz ederek takibi durduğunu, işin DSİ genel müdürlüğü tarafından 23/10/2020 tarihinde geçici kabulünün yapıldığını, ....arafından 30/10/2020 tarihli tutanakla enerjiye uygun olduğunun onaylandığını, eksik ve ayıplı ifa iddiasının gerçeği yansıtmadığı gibi süresi içerisinde bildirilen eksik ve ayıpların tamamlandığını, esasen davalının sözleşmeyi feshetmediğini, müvekkili nam ve hesabına işlerin ikmalini sağlamadığını, patlayan boru sebebiyle müvekkilinin sorumluluğunun olmadığını, bu süreçte
 üretim kaybının olmadığını, takibe konu alacağın daha önce itirazın iptali davasına konu olduğunu, İstanbul Anadolu 3.asliye ticaret mahkemesinin .... sayılı dosyasında usulden red kararı verildiğini sonrasında hakem mahkemesince de yetkisizlik kararı verildiğini, bu davanın dayanağının yargıtay hukuk genel kurulunun .... esas .... karar sayılı ilamı olduğunu, bu karara göre tahkim sözleşmesinin bulunmasına rağmen iflas yoluyla ilamsız takip yapılmasını mümkün olduğunu beyanla Vezirköprü icra müdürlüğünün.... esas sayılı dosyasında davalının itirazının kaldırılarak depo kararı verilmesini ve gereği yerine getirilmez ise iflasına karar verilmesini talep ve dava ettiği anlaşılmıştır.
 
@@ -148,6 +172,8 @@ Böylece taraflar arasındaki tahkim şartına rağmen bu şartın uygulanabilir
 
 ## İstanbul BAM 7. HD 2025/433 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1122643500)
+
 DELİLLERİN DEĞERLENDİRİLMESİ VE GEREKÇE: Milletlerarası Ticaret Odasının ... dava nolu, 07/04/2021 tarihli tahkim kararının tenfizi istemine ilişkindir. Eldeki davada, davacı ... A.Ş. ile davalı ... A. Ş. arasında, üst hakkının tesisine yönelik 26.05.2010 tarihli ve ... yevmiye numaralı Resmî Senet imzalandığı, Üst Hakkı Sözleşmesinin 12. maddesinde tahkim kaydının bulunması nedeni ile üst hakkı bedelinin davacı lehine uyarlanması için tahkim başvurusunda bulunulduğunu, söz konusu tahkim sürecinin Milletlerarası Ticaret Odası(...)'nın ... numaralı dava dosyasında yürütüldüğü, davacı tarafça Prof Dr....’ın, davalı tarafça Prof.Dr....’nin hakem olarak atandığı, Bakırköy 4.Asliye Ticaret Mahkemesi’nin 2019/568 E, 2019/916 K sayılı kararı ile Prof Dr....’ın baş hakem olarak atandığı, tahkim yerinin İstanbul/Türkiye olarak belirlendiği, sözleşmeden kaynaklanan uyuşmazlıklarda uygulanacak hukukun Türkiye Cumhuriyeti hukuku olacağı hususunda mutabık kalındığı, bu nedenle tahkim yargılamasında Türkiye Cumhuriyeti Kanunlarının yani Türk Hukukunun usul ve esaslara ilişkin kurallarının yetkili kanun olarak uygulandığı ve oyçokluğu ile karar verildiği anlaşılmıştır.
 Türk Hukukunda Yabancı Hakem Kararları'nın tenfizine ilişkin farklı düzenlemeler bulunmaktadır. Bu düzenlemelerden birisi 5718 Sayılı Milletlerarası Özel Hukuk ve Usul Hukuku Hakkında Kanun olup bu kanunun 60 ve 63. maddeleri arasında yabancı hakem kararlarının tenfizi düzenlenmiştir. İkinci düzenleme Türkiye tarafından onaylanan Yabancı Hakem Kararları'nın Tanınması ve Tenfizi Hakkında NewYork Kanvansiyonu'dur. Ayrıca Türkiye'nin bazı devletlerle yaptığı iki taraflı adli yardımlaşma anlaşmalarında hakem kararlarının tanınması ve tenfizine ilişkin hükümler yer almaktadır. 4686 Sayılı Kanunun 1. maddesinde amacının, Milletlerarası Tahkime ilişkin Usul ve Esasların düzenlenmesi olduğunun ifade edildiği, devamında da yabancılık unsuru taşıyan ve tahkim yerinin Türkiye olarak belirlendiği veya bu kanun hükümlerinin taraflar ya da hakem veya hakem kurulunca seçildiği uyuşmazlıklar hakkında uygulanacağı ifade edilmiştir. Ayrıca Tahkim Anlaşması tanımı ve şekli ile mahkemede tahkim itirazı ve anlaşması başlıklarını taşıyan 4. ve 5. maddelerinin tahkim yerinin Türkiye dışında belirlendiği durumlarda uygulanacağı açıklanmıştır.
 Bu yasal düzenlemeler ışığında somut olaya konu taraflar arasındaki uyuşmazlıkta, tahkim yeri İstanbul/Türkiye olarak belirlenmiş, sözleşmeden kaynaklanan uyuşmazlıklarda uygulanacak hukukun Türkiye Cumhuriyeti hukuku olacağı hususunda mutabık kalınarak bu nedenle tahkim yargılamasında Türkiye Cumhuriyeti Kanunları yani Türk Hukukunun usul ve esaslara ilişkin kuralları yetkili kanun olarak uygulanmıştır. Buna göre, ... hakem kararı yabancı hakem kararı olarak kabul edilemeyecektir. Bahse konu karar Türk Hakem kararı olup milli hakem kararlarına göre infaz edilebileceğinden tenfizi mümkün değildir. Dolayısıyla ilk derece mahkemesince davanın hukuki yarar yokluğu nedeni ile reddine karar verilmesinde isabetsizlik görülmemiştir. Açıklanan nedenlerle ilk derece mahkemesi kararı usul ve yasaya uygun olduğundan davacı vekilinin istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b.1 maddesi ve 362/1-a maddesi gereğince temyiz yasa yolu açık olmak üzere esastan reddine karar verilmesi gerektiği kanaatine varılmış ve açıklanan nedenlerle aşağıdaki hüküm kurulmuştur.
@@ -155,6 +181,8 @@ Bu yasal düzenlemeler ışığında somut olaya konu taraflar arasındaki uyuş
 HÜKÜM: Gerekçesi yukarıda izah edildiği üzere; 1-Bakırköy 7.Asliye Ticaret Mahkemesi'nin 18/11/2021 tarih ve 2021/702 Esas, 2021/1027 Karar usul ve esas yönünden hukuka uygun olduğu anlaşıldığından davacı vekilinin istinaf başvurusunun 6100 Sayılı Hukuk Muhakemeleri Kanunu'nun 353/1-b/1. maddesi gereğince ESASTAN REDDİNE …
 
 ## Ankara BAM 31. HD 2025/264 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1129274500)
 
 Mahkemece 12/12/2024 tarihli ara karar ile; davacı vekilinin ihtiyati haciz talebinin kabulü ile 1.838.631,62 USD tutarındaki alacak için Merkez Bankası Efektif Satış Kuru karşılığı olarak hesaplanan 64.205.016,17 TL'lik alacak yönünden talep ilama dayalı olduğundan İİK'nın 259/2. Maddesi uyarınca teminatsız olarak davalının menkul ve gayrimenkul malları ile 3.
 
@@ -168,6 +196,8 @@ Ankara 14. Asliye Ticaret Mahkemesi'nin 07/01/2025 tarihli 2024/838 Esas sayıl�
 
 ## İstanbul BAM 14. HD 2025/212 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1119856900)
+
 İNCELEME VE GEREKÇE Dava, haksız fiil ve şirket yöneticisinin sorumluluğuna dayalı olarak başlatılan ilamsız icra takibine yönelik itirazın İİK'nın 67.maddesi uyarınca iptali talebine ilişkindir.İlk derece mahkemesince yapılan yargılama sonucunda, yukarıda açıklanan gerekçelerle davacının dava açmakta hukuki yararı bulunmadığı gerekçesiyle dava şartı yokluğundan davanın usulden redine karar verilmiş, bu karara karşı davacı vekili tarafından, yasal süresi içerisinde istinaf kanun yoluna başvurulmuştur. İstinaf incelemesi, HMK'nın 355. maddesi uyarınca, istinaf başvuru nedenleri ve kamu düzenine aykırılık yönüyle sınırlı olarak yapılmıştır. 5235 sayılı Adlî Yargı İlk Derece Mahkemeleri ile Bölge Adliye Mahkemelerinin Kuruluş, Görev ve Yetkileri Hakkında Kanun'un 18.06.2014 tarih, 6545 sayılı Kanun'un 45. maddesi ile değişik 5. maddesinde ''Asliye ticaret mahkemesi kurulan yerlerde bu mahkemelerde bir başkan ile yeteri kadar üye bulunur. Konusu parayla ölçülebilen uyuşmazlıklarda dava değeri beş yüz bin Türk Lirasının üzerinde olan dava ve işler ile dava değerine bakılmaksızın;
 İflas, iflasın kaldırılması, iflasın kapatılması, konkordato ve yeniden yapılandırmadan kaynaklanan iş ve davalara, 13/1/2011 tarihli ve 6102 sayılı Türk Ticaret Kanununda hâkimin kesin olarak karara bağlayacağı işler ile davalara, şirketler ve kooperatifler hukukundan kaynaklanan genel kurul kararlarının iptali ve butlanına ilişkin davalara, yönetim organları ve denetim organları aleyhine açılacak sorumluluk davalarına, organların azline ve geçici organ atanmasına ilişkin davalara, fesih, infisah ve tasfiyeye yönelik davalara, 12/1/2011 tarihli ve 6100 sayılı Hukuk Muhakemeleri Kanununa ve 21/6/2001 tarihli ve 4686 sayılı Milletlerarası Tahkim Kanununa göre yapılan tahkim yargılamasında; tahkim şartına ilişkin itirazlara, hakemlerin seçimi ve reddine yönelik davalar ile yabancı hakem kararlarının tanıma ve tenfizine yönelik davalara ilişkin tüm yargılama safhaları, bir başkan ve iki üye ile toplanacak heyetçe yürütülür ve sonuçlandırılır. Heyet hâlinde bakılacak davalarla ilgili olmak üzere, dava açılmadan önce veya açıldıktan sonra talep edilen ihtiyati haciz ve ihtiyati tedbirler de heyet tarafından incelenir ve karara bağlanır.'' hükmü yer almaktadır.
 Eldeki davanın, 18.04.2018 tarihinde yöneticinin sorumluluğuna dayalı iddiaları da içerdiği anlaşılmakla, davanın mahkeme heyetince görülmesi gerekirken, tek hâkim tarafından yürütülen yargılama sonucu verilen karar, usule aykırı olmuştur. Açıklanan bu gerekçelerle, ilk derece mahkemesince mahkemeye ilişkin dava şartlarına aykırı karar verildiği anlaşılmakla, HMK'nın 353/1.a.4. maddesi uyarınca, ilk derece mahkemesinin istinafa konu kararının kaldırılmasına ve davanın heyet hâlinde yeniden görülmesi için dosyanın, kararı veren ilk derece mahkemesine gönderilmesine dair aşağıdaki karar verilmiştir.
@@ -175,6 +205,8 @@ Eldeki davanın, 18.04.2018 tarihinde yöneticinin sorumluluğuna dayalı iddial
 KARAR:Yukarıda açıklanan gerekçelerle; 1-HMK'nın 353/1.a.4 maddesi uyarınca, ilk derece mahkemesinin istinafa konu kararının kaldırılmasına …
 
 ## İstanbul BAM 37. HD 2024/2640 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1075976900)
 
 Esasen anılan TTK 4/1-(f) maddesinde, “bankalara, diğer kredi kuruluşlarına, finansal kurumlara,” dair işler tek tek sayılmakla yetinilmemiş, ayrıca …
 
@@ -184,6 +216,8 @@ ve ödünç para işlerine dair düzenlemeler...” diye de belirtilmekle, banka
 Şirketinin sahibi olduğu bir bağlı kuruluşu olup diğer bağlı kuruluşlarla birlikte Türkiye'deki ''...Gruplarının” bir parçası olduğu anlaşılmıştır. Dosya kapsamına taraflar arasında mevcut 13/08/2013 tarihli sözleşmenin, 01/07/2014 tarihli ve 06/07/2015 tarihli tadilat sözleşmeleri ve yeminli tercümesi ibraz edilmiştir. Her ne kadar tercümesi ibraz edilen Davaya konu 13/08/2013 tarihli sözleşme;
 
 ## İzmir BAM 17. HD 2024/2275 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1109219500)
 
 DAVA:
 Davacı vekili dava dilekçesinde özetle; davacının Almanya'da faaliyet gösteren bir banka olduğunu, davalının bankadan kendisine ait işyeri için ticari işletme kredisi kullandığını, bu kredinin ödenmediğini, davalının kredinin kullanımını sağlamak amacı ile nitelikli dolandırıcılık suçunu işlediğini, bu haksız fiile dayalı olarak bankanın alacağının oluştuğunu, davacı tarafından davalıya karşı Würzburg Asliye Hukuk Mahkemesi'nin İN 618/07 sayılı dosyası ile haksız fiilden doğan alacak davasının açıldığını, bilahare müvekkilince davalı hakkında Würzburg Sulh Hukuk Mahkemesi İflas Mahkemesi'nin 1 IN 618/07 sayılı dosyası ile iflas davası açıldığını, yapılan yargılama sonucunda ...'ın iflasına hükmedildiğini, kararın kesinleştiğini, müvekkili tarafından iflas masasına kredi sözleşmesinden ve kasten işlenen haksız fiilden dolayı 2.341.915,47-EURO alacak bildirildiğini, ancak iflas memuru tarafından icra edilebilir alacak miktarı olan 1.345.759,87-EURO olarak tespit edildiğini, geri kalan talebin müvekkili tarafından çekilmek zorunda kalındığını, sonuç olarak müvekkilinin 1.345.759,87-EURO alacağı olduğuna hükmedildiğini bu alacağın kesinleştiğini, ancak icra dairesine başvurulmadan önce

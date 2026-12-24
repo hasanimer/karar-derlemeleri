@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 6. HD 2024/3178 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1109127200)
+
 4686 sayılı Milletlerarası Tahkim Kanunu'na (MTK) göre yapılan tahkim yargılamasında verilen kararlara karşı iptâl davası açılabilecektir. MTK’nın 15. maddesinde iptâl nedenleri tek tek sayılmıştır. Birinci bölümde yer alan iptâl sebepleri; tarafların ileri sürüp ispat edecekleri sebepler, ikinci bölümde ise; iptâl davasına bakacak mahkemenin de resen dikkate alacağı sebepler yer almaktadır. Uyuşmazlığın tahkime elverişli olmaması ve kamu düzenine aykırılık halleri re'sen dikkate alınabilecek sınırlı iki sebeptir.
 
 Bölge Adliye Mahkemesince iptal davası görülürken, re'sen dikkate alınacak iptal sebepleri olan uyuşmazlığın tahkime elverişli olmaması ve kararın kamu düzenine aykırı olması hususlarının incelenerek taraflar arasındaki uyuşmazlığın 03.02.2012 tarihli Artvin barajı ve Hidroelektrik Santralinin elektromekanik ve hidromekanik işlerinin yapımına ilişkin sözleşmeden kaynaklandığı ve tahkime elverişli olduğu tespit edilmiştir. Milletlerarası Tahkim Kanunu'na göre Türkiye'de bulunan taşınmaz mallar üzerindeki ayni haklar tahkime elverişli değildir. Taraflar arasındaki uyuşmazlık taşınmaz üzerindeki ayni haktan doğmamıştır. Bu yönü ile uyuşmazlık tahkime elverişlidir. Taşınmazlar dışındaki uyuşmazlıkların tahkime elverişli olmalarındaki temel ölçüt, uyuşmazlığın tarafların iradelerine tabi olmasıdır. Temel kıstasın tarafların üzerinde tasarrufta bulunacakları uyuşmazlıklar olduğu dikkate alındığından hakem kararına konu uyuşmazlığın, eser sözleşmesinden kaynaklandığı, tarafların iradelerine tabi olup, tahkime elverişli olduğu anlaşılmaktadır.
@@ -35,6 +37,8 @@ Dava dosyası içerisindeki bilgi ve belgelere, kararın dayandığı delillerle
 
 ## Yargıtay 6. HD 2024/2585 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1085844400)
+
 İlk Derece Mahkemesi kararı birleşen davada davacı ... vekilince duruşmalı, asıl davada davacı Büyük Artı Gayrimenkul Yatırım A.Ş. vekilince duruşmasız olarak temyiz edilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, 10.09.2024 tarihinde duruşma yapılmasına ve duruşma gününün taraflara davetiye ile bildirilmesine karar verilmiştir.
 
 …
@@ -44,6 +48,8 @@ Hakem yargılamasında dava konusu edilen talep, taşınmazın aynına ilişkin 
 Dolayısıyla dava dosyası içindeki bilgi ve belgelere, kararın dayandığı delillerle Kanuna uygun gerektirici nedenlere ve özellikle İstanbul Bölge Adliye Mahkemesince (İlk Derece Mahkemesi sıfatıyla) yapılan yargılama ve 6100 sayılı Hukuk Muhakemeleri Kanununun hakem kararlarının iptaline ilişkin 439. maddesi hükmü gözetildiğinde, verilen kararda bir isabetsizlik olmadığının anlaşılmasına, HMK’nın 439. maddesinde yer alan iptal sebepleriyle sınırlı yapılan incelemede; dava şartları ve hukukun uygulanması bakımından da hükmün bozulmasını gerektirir usul ve yasaya aykırı bir yön bulunmamasına göre yerinde olmayan bütün temyiz itirazlarının reddiyle hükmün HMK’nın 370/1. maddesi gereğince ONANMASINA, davalı taraf Yargıtay duruşmasında vekille temsil olunmadığından lehine vekalet ücreti takdirine yer olmadığına, aşağıda yazılı onama harçlarının temyiz edenlerden alınmasına, 6100 sayılı Kanunun 372. maddesi hüküm uyarınca işlem yapılmak üzere dosyanın İstanbul Bölge Adliye Mahkemesi 15. Hukuk Dairesine gönderilmesine, 10.09.2024 tarihinde oy birliği ile karar verildi.
 
 ## Yargıtay 3. HD 2024/1951 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1092355400)
 
 Davacı vekili; müvekkili ile davalının ortak arsa alımı, parsellere ayrılmasının ardında proje ve inşaatlar yapılarak üçüncü kişilere satış yapılması konusunda adi ortaklık kurduklarını, bir kısım satış gerçekleştikten sonra anlaşmazlıklar nedeniyle ortaklığın bitirilmesi kararı aldıklarını, taraflar bir araya gelerek bir avukatı hakem olarak seçtiklerini, hakem tarafından düzenlenen 23.08.2015 tarihli protokolde davalının 1.450.000,00 TL karşılığında taşınmazlar üzerindeki hissesini müvekkiline devretmeyi kabul ettiğini, 02.09.2015 tarihinde alınan hakem kararıyla da davalının ortaklıktan dolayı müvekkiline 1.008.666,00 TL borçlu olduğu tespit edilerek daha önce belirlenen arsa bedelinden düşülmek suretiyle 460.000,00 TL müvekkilinin ödeme yapması suretiyle taşınmazda hissenin devredileceğinin ifade edildiğini, söz konusu bedel için çek verilerek vadesinde ödeme yapıldığını, davacının verdiği vekaletnamede ise dava konusu taşınmazın yer almadığını, müvekkilinin yükümlülüklerini yerine getirmesine karşın davalının edimini ifa etmediğini ileri sürerek; davalı adına kayıtlı 1211 ada 12 parseldeki 1/2 payın tapu kaydının iptali ile davacı adına tesciline karar verilmesini talep
 etmiştir.
@@ -65,6 +71,8 @@ paylaştırılacağı gerekçesiyle, davacının istinaf başvurusunun kabulü i
 Temyiz olunan Bölge Adliye Mahkemesi kararının, 6100 sayılı Hukuk Muhakemeleri Kanunu’nun 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2023/2917 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/979283800)
 
 Davacılar vekili; tarafların aralarındaki ticari sorunların çözümlenmesi amacıyla Uyuşmazlık Çözümüne İlişkin İyiniyet, İnançlı İşlem ve Hakem Protokolünü imzaladıklarını, daha sonra hakem heyeti ve tarafların katılımı ile birlikte toplantılar yapılarak hakem yargılamasına devam edildiğini, hakem heyeti tarafından 22.11.2022 tarihinde tebliğ edilen 19.11.2022 tarihli karara karşı olarak 23.11.2022 ve 24.11.2022 tarihlerinde tavzih ve itiraz dilekçesi verdiğini, hakem heyeti tarafından 01.12.2022 tarihi itibariyle talepleri incelenmeksizin tavzih ve itiraz dilekçelerinin reddolunduğunu, ilgili hakem heyeti protokolünde sözleşmenin 2 inci maddesinin (a) bendinin (i-ii-iii) paragraflarında üç adet konu hakkında hakem heyetinin karar vermesi gerekirken, hakem heyeti tarafından sadece davalılardan ...'a ödenmesi gerektiği düşünülen rakamın belirtildiğini, diğer konularda karar verilmediğini, bununla birlikte davalılar tarafından sunulan iddialara ilişkin metnin tarafına iletilmediğini, bu kapsamda ilgili iddialara ilişkin cevap verilemediğini, ilgili dilekçenin taraflarına tebliğ edilmediğini, hakem heyetince verilen ara kararların takibinin yapılmadığını, hakem görüşmelerine ilişkin
 sadece tek bir konuda karar verildiğini ileri sürerek; 19.11.2022 tarihinde verilen ve 22.11.2022 tarihinde tebliğ edilen (23.11.2022 ve 24.11.2022 tarihli tavzih ve itiraz taleplerinin reddine dair 01.12.2022 tarihli karar da dikkate alınarak) hakem heyeti kararının iptaline karar verilmesini talep etmiştir.
@@ -92,6 +100,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemele
 
 ## Yargıtay 15. HD 2020/2380 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/596353400)
+
 Dosyadaki yazılara, bölge adliye mahkemesince uyulan bozma kararı gereğince inceleme yapılarak karar verilmiş olup, HMK 439. maddedeki düzenlemeler gözetilmek suretiyle hakem kararının iptali talebi, Bölge Adliye mahkemesince ilk derece mahkemesi sıfatıyla uygun biçimde inceleme yapılıp bir isabetsizlik bulunmaksızın karar verilmiş olmasına, HMK 439. maddesinde yer alan iptâl sebepleri ile sınırlı yapılan incelemede; dava şartları ve hukukun uygulanması bakımından da hükmün bozulmasını gerektirir bir neden bulunmamasına göre taraf vekillerinin aşağıdaki bendin kapsamı dışında kalan diğer temyiz itirazları yerinde görülmemiş, reddi gerekmiştir.
 
 …
@@ -100,6 +110,8 @@ Kooperatifin açmış olduğu birleşen dava yönünden iptâl kararının kesin
 Yukarda 1. bentte açıklanan nedenlerle tarafların diğer temyiz itirazlarının reddine, 2. bent uyarınca kabulü ile ...Bölge Adliye Mahkemesi 15. Hukuk Dairesi’nin ilk derece mahkemesi sıfatıyla verdiği kararın taraflar yararına BOZULMASINA,2.540,00 TL vekâlet ücretinin iptâl davasında asıl davada davalı, birleşen davada davacı arsa sahibi kooperatiften alınarak Yargıtay'daki duruşmada vekille temsil olunan asıl davada davacı, birleşen dosyada davalı yüklenici şirkete verilmesine, Yargıtay duruşmasında vekille temsil edilmediğinden asıl davada davalı-birleşen dosya davacı arsa sahibi yararına vekâlet ücreti takdirine yer olmadığına, ödenenden 5766 sayılı Kanun'un 11. maddesi ile yapılan değişiklik gereğince Harçlar Kanunu 42/2-d maddesi uyarınca alınması gereken 267,80 TL Yargıtay başvurma harcının mahsup edilerek, varsa fazla alınan temyiz harcının temyiz eden davacı-birleşen dosya davalısına, 267,80 TL Yargıtay başvurma harcının mahsup edilerek, varsa fazla alınan temyiz harcının temyiz eden davalı-birleşen dosya davacısına iadesine, 10.09.2020 gününde oybirliğiyle karar verildi.
 
 ## Yargıtay 19. HD 2019/5313 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/567927800)
 
 Davacı vekili, davacının, davalıya ait iş merkezi projesinden bağımsız bölüm satın aldığını, davalının satın alınan taşınmaz bölümlerini 24 ay içerisinde teslim edeceğini taahhüt ettiğini, dava konusu taşınmazların fiili tesliminin davalı tarafından gerçekleştirilemediğini, taraflar arasında imzalanan satış vaadi sözleşmesine aykırılık nedeniyle davacının uğradığı kira kaybı ve yine sözleşmede yer alan cezai şart miktarının tahsili için davalı aleyhine başlatılan icra takibine davalının haksız olarak itiraz ettiğini ileri sürerek, itirazın iptalini ve davalı aleyhine icra inkar tazminatına karar verilmesini talep ve dava etmiştir.
 
@@ -113,6 +125,8 @@ Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, deli
 
 ## Yargıtay 15. HD 2019/347 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/478745700)
+
 Asıl ve birleşen dava, hakem kararının iptâli istemine ilişkindir. Taraflar arasındaki uyuşmazlık, gayrimenkul satış vaadi ve alıcı kredisi temini sözleşmesinden kaynaklanmakta olup, mahkemece koşulları oluşmayan asıl ve birleşen davanın reddine dair verilen karara karşı, davacı-birleşen davada davalı ... Yatırımlar A.Ş. tarafından istinaf yoluna başvurulmuştur. Dosyanın gönderildiği ... Bölge Adliye Mahkemesi 14. Hukuk Dairesince Bölge Adliye Mahkemelerinin göreve başlama tarihi olan 20.07.2016 tarihinden önce temyizi kabil bir karar verildiği ve bu karar Yargıtayca incelendiğinden bahisle dosyanın Yargıtay incelenmesine tabi olduğu belirtilerek, ilk derece mahkemesine geri çevrilmiştir. Uyuşmazlığın niteliğine göre kararın temyizen incelenmesi görevi Yargıtay 14. Hukuk Dairesi'ne ait ise de; dosyanın ilk olarak gönderildiği Yargıtay 23.
 Hukuk Dairesi'nin 21.12.2018 tarih, 2018/2625 Esas-2018/5998 Karar sayılı görevsizlik kararıyla dosya Dairemize gönderilmiş, Dairemize dosyanın gelerek esasa kaydedildiği, 04.01.2019 tarihinden itibaren görevli Daire'nin belirlenmesi için dosyanın HİİK'e gönderilmesi için 6723 sayılı Yasa ile değişik 2797 sayılı Yargıtay Kanunu'nun 60. maddesinde öngörülen 2 haftalık süre geçtiğinden, temyiz incelemesinin Dairemizce yapılması gerekmiştir.
 
@@ -124,6 +138,8 @@ SONUÇ: Yukarıda yazılı nedenlerle davalı-birleşen dosya davacısının tem
 
 ## Yargıtay 13. HD 2014/24341 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/103045200)
+
 Davacı, davalı ile 16.2.2006 tarihinde gayrimenkul satış sözleşmesi imzaladıklarını, sözleşme ile satın aldığı konutun geç teslim edildiğini,bu nedenle zarara uğradığını ileri sürerek, geç teslim nedeniyle uğradığı kira kaybının tespiti ile fazlası saklı kalmak üzere şimdilik 950TL'nin faiziyle birlikte davalıdan tahsilini istemiştir.
 
 …
@@ -133,6 +149,8 @@ Hakem Heyeti kararının iptali olarak nitelendirerek taşınmazın Kayseri'de b
 SONUÇ:Yukarıda birinci bentte açıklanan nedenlerle davacının temyiz talebinin reddine ilişkin mahkemenin 25.2.2014 tarihli ek kararının kaldırılmasına …
 
 ## Yargıtay 23. HD 2013/4728 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/503984300)
 
 Davacılar vekili, müvekkillerinin murisiyle davalı kooperatif arasında imzalanan arsa payı karşılığı inşaat sözleşmesine göre inşaatın zamanında tamamlanamadığını ileri sürerek, şimdilik ....800,00 TL'nin dava tarihinden itibaren işleyecek yasal faiziyle tahsiline karar verilmesini talep ve dava etmiştir.
 
@@ -146,6 +164,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davacılar vekilinin tüm temyiz itira
 
 ## Yargıtay 15. HD 2007/4137 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16144700)
+
 Dava, eser sözleşmesinden kaynaklanan tapu iptal ve tescili ile cezai şartın tahsiline ilişkin olup, hakemlerce tapu iptal ve tescil isteminin kabulüne, cezai şart talebinin ise reddine dair verilen karar, davacı tarafından temyiz edilmiştir.
 
 Mahkemelerin görevi kamu düzeni ile ilişkin bulunduğundan, taraflarca ileri sürülmese bile kendiliğinden gözetilmesi gerekir. Tapu iptal ve tescil davaları, kamu düzenini ilgilendiren davalardan olup, hakemlerce bu davalara bakılması mümkün değildir. Nitekim gayrimenkulun aynına ilişkin olduğundan bu tür davaların taşınmazın bulunduğu yer mahkemelerinde görüleceği HUMK'nın 13. maddesinde düzenlenmiştir. Dosyada mevcut eski bir Yargıt kararında gayrimenkulun aynına ilişkin davalara hakemlerin bakabileceği belirtilmiş ise de, genel uygulama, tapu iptal ve tescil davalarının mahkemelerce çözüme bağlanacağı yolundadır. Esasen bir davanın hakemde görüleceğine dair hakem sözleşmesinin veya bir sözleşmeye eklenen tahkim şartının geçerli olabilmesi için ortaya konan tahkim iradesinin hiçbir tereddüde yer vermeyecek biçimde kesinlikte olması zorunludur. Oysa, sözleşmenin tahkim şartının düzenlendiği bölümünde, başlangıçta uyuşmazlığın tahkimde görüleceği belirtilmesine rağmen, sözleşmedeki teknik şartlar 10. maddesinde "sonuçta ihtilafın mahkemelerde çözümleneceği" açıklanmıştır.
@@ -156,6 +176,8 @@ Bir an için davaya hakemde bakılacağı varsayılsa bile, sözleşmede hakem y
 Sonuç: Yukarıda açıklanan sebeplerle temyiz itirazlarının kabulü ile hakem kararının (BOZULMASINA)
 
 ## İstanbul BAM 12. HD 2026/472 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204453300)
 
 DAVA: Davacı vekili; müvekkili ile davalının, 27.10.2016 tarihinde müvekkiline ait ... AVM'de bulunan ...
 Eczanesi'nin demirbaş, dekorasyon ve kozmetik ürünleri ile beraber satılması ve devri konusunda bir protokol imzaladıklarını, davalının devir karşılığında müvekkiline demirbaşlar ve dekorasyon için 2.500.000-TL ile protokolün 4. maddesi gereği beraberce fiyatlandırılacak kozmetik ürünlerin ücretini ödemeyi taahhüt ettiğini, protokol tarihinde davalı tarafından müvekkiline 150.000-TL ödeme yapıldığını, protokolün imzalanmasından sonraki bir tarihte ise davacının hiç bir ilgisi bulunmamasına rağmen FETÖ terör örgütü soruşturmaları çerçevesinde haksız şekilde tutuklandığını, davacının içinde bulunduğu bu zor durumu fırsat bilen davalının, devir işlemleri eksiksiz yerine getirilmesine rağmen protokol gereği üzerine düşen yükümlülükleri ifa etmediğini, hatta davacının bu zor durumundan faydalanarak davacının ağabeyi ...'ya müzayaka halindeyken, bilgisizliğinden ve tecrübesizliğinden faydalanmak suretiyle sözleşmede yazılı tutarın çok altında olan 475.000-TL’lik bir ödeme yaparak ibraname imzalattığını, bakiye alacağın tahsili için davalıya keşide edilen 16.07.2018 tarihli ihtara davalı tarafça olumsuz yanıt verildiğini, müvekkilinin ağabeyi ...'nın davalıyı ibra yetkisi bulunmadığını,

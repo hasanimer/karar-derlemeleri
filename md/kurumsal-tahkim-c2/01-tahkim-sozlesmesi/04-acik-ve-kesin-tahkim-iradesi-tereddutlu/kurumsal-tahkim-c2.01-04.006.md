@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 23. HD 2014/3021 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/113323700)
+
 Davacı vekili, müvekkili ile davalı taraf tarafından arasında imzalanan 27.02.1989 tarihli arsa payı karşılığı inşaat sözleşmesinin, davalı tarafından gönderilen 05.06.2012 tarihli ihtarname ile feshedildiğini, sözleşmenin ifa edilmemesi nedeniyle doğmuş ve doğacak her türlü hakların tazmini için hukuki yollara başvurulacağı bildirilerek, sözleşmenin 24. maddesinde yer alan "anlaşmazlıkların hallinde tarafların isimlerinde karşılıklı olarak mutabık kalacakları, konusunda uzman üç kişiden müteşekkil bir hakem heyetine başvuracaklardır" düzenlemesine göre Av. R.
 
 …
@@ -39,6 +41,8 @@ SONUÇ: Yukarıda açıklanan nedenle, davalı vekilinin temyiz itirazlarının 
 
 ## Yargıtay 9. HD 2013/23578 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/490699700)
+
 Davacı vekili, davacı işçinin iş sözleşmesinin geçerli neden olmadan ve sendikal nedenle feshedildiğini belirterek 4857 sayılı İş Kanunu’nun 18 ve devamı maddeleri uyarınca feshin geçersizliğine ve işe iadesine, işe başlatmama tazminatının 2821 sayılı Sendikalar Kanunu’nun 31/6 maddesi uyarınca belirlenmesine karar verilmesini talep etmiştir.
 
 Mahkemece, tahkim şart nedeni ile davanın özel hakemde görülmesi gerektiği gerekçesi ile dava dilekçesinin görev yönünden reddine, mahkemenin görevsizliğine dair verilen kararın davacı vekili tarafından temyiz edilmesi üzerine Dairemizin 25.02.2013 gün ve 2013/1773 Esas, 2013/6664 Karar sayılı kararı ile “Somut uyuşmazlıkta, öncelikle tahkim şartını içeren belgenin, fesih bildirimi belgesi ile aynı tarihte düzenlendiği, İşçinin, halen bu tarihte işverenin denetimi altında olduğu, bu nedenle tahkim şartını içeren bu belgenin fesihten sonra düzenlendiğinden söz edilemeyeceği, diğer taraftan ibraname ve feragatname başlıklı belgenin fesih yanında, işçinin işçilik haklarının da ödenmesini içerdiği, bir bakıma bu hakların ödenmesinin tahkim şartını içeren bu sözleşmenin imzalanmasına bağlanıldığı, davacının imzalamak zorunda bırakıldığı, davalı şirketin davacı işçi üzerinde, ekonomik ve sosyal üstünlüğünü kullanarak tahkim sözleşmesinde eşitliği kendi lehine bozacak hususlar kabul ettirdiğinin anlaşıldığı, tahkim sözleşmesi veya şartının, uyuşmazlığın tahkim yolu ile çözümlenmesi yolundaki davacı işçi iradesini açık ve kesin olarak taşıdığının söylenemeyeceği, ibraname ve feragatname
@@ -50,6 +54,8 @@ Dairemizin “Somut uyuşmazlıkta, öncelikle tahkim şartını içeren belgeni
 Yargıtay’ın verdiği karar 4857 sayılı İş Kanunu’nun 20/3 maddesi uyarınca kesin olduğu(YHGK 20.10.2004 gün ve 2004/9-510E.2004/557 K) ve bu konuda değerlendirme yapmanın Hukuk Genel Kurulu’na ait olduğu anlaşıldığından, temyiz incelemesinin yapılmak üzere dosyanın 5521 sayılı İş Mahkemeleri Kanunu’nun geçici ek ikinci maddesi uyarınca yetkili ve görevli Yargıtay Hukuk Genel Kurulu’na GÖNDERİLMESİNE, 23.09.2013 tarihinde oy birliği ile karar verildi.
 
 ## Yargıtay 11. HD 2013/21510 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/692807800)
 
 Davacı vekili, müvekkili ile diğer davalılar arasında yapılan 31/12/2010 tarihli sözleşmenin tahkim şartını içerdiğini, buna göre hakem heyetinden bir kişinin davalı gerçek kişiler tarafından seçilmesi gerektiği halde davalıların kendi hakemlerini seçmeye yanaşmadıklarını ileri sürerek bu davalıların seçmeleri gereken hakemin mahkemece belirlenmesine karar verilmesini talep ve dava etmiştir.
 
@@ -65,6 +71,8 @@ SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin bütün tem
 
 ## Yargıtay 11. HD 2013/16901 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1042316300)
+
 Davacı vekili, taraflar arasında 04/04/2008 tarihli sözleşmenin 19. maddesi gereği aradaki sözleşmeden kaynaklanan ihtilafın hallini iki tarafın uygun göreceği hakem heyeti ile halledilmesinin kararlaştırıldığını, müvekkilinin aradaki borç alacak ilişkisinin halli için kendi hakemini tayin ettiğini, davalılara da hakemlerini tayin etmeleri için 1 aylık süre verildiğini, ancak davalıların kendi hakemlerini seçmediğini, ihtarnamelerine cevap vermediklerini ileri sürerek, iki hakem tayini taleplerinin kabulü hususunda karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, 04/04/2008 tarihli sözleşmenin 19. maddesinde belirtilen hakem heyetine başvurulacağı yönündeki hükmün tarafların iradelerinin hiçbir tereddüte yer vermeyecek şekilde açık ve kesin düzenlenmemiş olduğunu, 20. madde de İstanbul Mahkemelerinin yetkisinin açıkça ifade edilmesi sebebiyle ihtilafın hakem heyeti yerine İstanbul Mahkemelerince karara bağlanması gerektiğini savunarak davanın reddine karar verilmesini talep etmiştir.
@@ -79,6 +87,8 @@ O halde sözkonusu tahkim şartı geçersiz olup, mahkemece re’sen gözetilip 
 SONUÇ:Yukarıda açıklanan nedenlerle davalılar vekilinin temyiz itirazının kabulü ile kararın davalılar yararına BOZULMASINA …
 
 ## Yargıtay 9. HD 2013/6664 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/524112700)
 
 DAVA : Davacı vekili, davacı işçinin iş sözleşmesinin geçerli neden olmadan ve sendikal nedenle feshedildiğini belirterek 4857 sayılı İş Kanunu'nun 18 ve devamı maddeleri uyarınca feshin geçersizliğine ve işe iadesine, işe başlatmama tazminatının 2821 sayılı Sendikalar Kanunu'nun 31/6 maddesi uyarınca belirlenmesine karar verilmesini talep etmiştir.
 
@@ -102,6 +112,8 @@ Temyiz olunan kararın, yukarıda yazılı sebepten dolayı BOZULMASINA …
 
 ## Yargıtay 11. HD 2012/20179 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1066163600)
+
 Davacı Akel A.Ş. vekili, müvekkilinin ABD’den satın aldığı mısır emtiasının davalıya ait gemi ile taşındığını, geminin Bandırma Limanı’na yükte herhangi bir hasar olmadan yanaşarak tahliyeye başladığını ancak yağan yağmurda geminin ambar kapaklarını kapatamaması nedeniyle yaklaşık 512 m/ton mısırın ıslanarak hasarlandığını, ortaya çıkan zarardan davalı taşıyanın sorumlu olduğunu ileri sürerek, toplam 167.250,00 USD zararın faiziyle birlikte davalıdan tahsilini talep ve dava etmiş olup, yargılama sırasında davacıya ait emtiayı taşıma rizikolarına karşı sigortalayan sigorta şirketleri davacı sigortalıya yaptıkları ödeme miktarlarına dayanarak halefiyete dayalı olarak davalıdan istemde bulunmuşlar, birleşen davada ise davacı ...Ş. vekili, Akel Tekstil San.A.Ş.’ye ait mısır emtiasının taşıma rizikolarına karşı sigortasının müvekkili tarafından temin edilmiş olduğunu, davalı tarafından taşınan emtianın varma limanında hasara uğradığının tespit edilmesi sonucu müvekkili tarafından sigortalıya 13.947.353.000.-TL ödemede bulunulduğunu ileri sürerek, TTK’nun 1301. maddesi uyarınca ödenen sözkonusu miktarın davalıdan faiziyle birlikte tahsilini talep ve dava etmiştir.
 
 Davalı vekili asıl ve birleşen davaların reddini istemiştir.
@@ -116,6 +128,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle birleşen davada davacı ...Ş vekilini
 
 ## Yargıtay 19. HD 2012/16048 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/821664100)
+
 Davacı vekili, davacının davalıdan ithal edeceği kuru incirin bedelini 27/06/2005 tarihli fatura karşılığı sevkiyattan önce peşin olarak ödediğini, davalının malları ihraç etmeden önce aflotoksin maddesi yönünden uygun olduğuna dair sertifikayı aldığını, Almanya gümrüğünde kolilerin üzerindeki etiketlerde düzeltme olduğunun memurlarca fark edildiğini, bunun üzerine tekrar analize tabi tutulan mallarda kabul edilebilecek azami miktarların çok üzerinde aflotoksin olduğunun ve kolillerin üzerindeki parti numarasının altında başka parti numarası bulunduğunun tespit edildiğini, malların Almanya ve Avrupa Ülkelerine ithalinin mümkün olmadığını, davalının malları fatura ile geri almayı kabul etmesine rağmen ödeme yapmadığını, malların Almanya gümrüğünden iade alınması için gerekli işlemleri de yapmadığını, yapılan icra takibine itiraz ettiğini belirterek davalının itirazının iptaline ve en az % 40 inkar tazminatı karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, taraflar arasındaki yazılı sözleşmeye göre Hamburg Ticaret Borsasını hakem tayin ettiklerinden ihtilafın hakem Warenverrien Hamburg Ticaret Borsasınca çözümlenmesi gerektiğini, süresinde hakeme başvurarak gerekli analizlerin yaptırılmadığını, Almanya Hükümeti tarafından kabul edilmiş ... Laboratuarının yetkili kılınmasına rağmen davacı tarafından sunulan analiz sonuçlarını kabul etmediklerini, davacının ayıp ihbarını zamanında yapmadığını, maların iadesinin davacı tarafından kabul edildiğini, malların gönderilmediğini belirterek davanın reddini ve en az % 40 icra inkar tazminatına karar verilmesini istemiştir.
@@ -125,6 +139,8 @@ Mahkemece, toplanan delilere göre, tarafların tahkim iradesini açık ve hiçb
 Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere ve özellikle tahkim şartının açık olması gerektiği, sözleşmede yer alan hükmün tahkim şartının var olduğunu göstermemesine göre davalı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 06.11.2012 gününde oybirliğiyle karar verildi.
 
 ## Yargıtay 19. HD 2012/9080 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/809072700)
 
 Asıl ve birleşen davada davacı vekili, davalı ile imzalanan Sistem Kullanım Anlaşmasının 10.maddesindeki cezai şartın davalıdan tahsili için düzenlenen faturaların davalıca iade edildiğini ileri sürerek, fazlaya ait hakları saklı tutularak cezai şart alacaklarının yasal faizi ile davalıdan tahsilini talep ve dava etmiştir.
 
@@ -140,11 +156,15 @@ SONUÇ:Yukarıda açıklanan nedenlerle hükmün asıl dava ve birleşen davanı
 
 ## Yargıtay 15. HD 2012/8004 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/517360000)
+
 Uyuşmazlığa ilişkin 21.06.2001 tarihli sözleşme, 818 Sayılı Borçlar Yasası'nın 355 ve devamı maddelerinde düzenlenen eser sözleşmelerindendir. Sözleşmeden kaynaklanan muaccel (istenebilir) alacağa faiz yürütülebilmesi için, sözleşmede kararlaştırılmış kesin vade bulunması veya borçlunun alacak miktarı gösterilerek istenilmek suretiyle BK'nın 101. maddesi uyarınca usulen temerrüde düşürülmesi gerekir. Sözleşmede dava konusu alacakla ilgili vade kararlaştırılmadığı gibi davadan önce az yukarıda değinilen biçimde temerrüdün varlığı da kanıtlanmış değildir. Bu durumda davalı temerrüdü HUMK'nın 523. maddesi hükmünce tahkime başvurulduğu 21.06.2007 tarihinde gerçekleşmiş kabul edilmelidir. Hakemlerce bu tarihten faize hükmedilmesi gerekirken davacı tarafından alt yüklenicilere ödeme yapıldığı tarihten itibaren denilmek suretiyle ve infazda tereddüt yaratacak biçimde (HUMK 388-389. mad.) hüküm kurulması doğru olmadığından karar bozulmalıdır. Ne var ki düşülen bu hatanın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden hükmün HMK'nın geçici 3. maddesi yollamasıyla HUMK'nın 438/VII. maddesi uyarınca düzeltilerek onanması uygun bulunmuştur.
 
 SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davacının tüm, davalıların diğer temyiz itirazlarının reddine, 2. bent uyarınca hüküm fıkrasının 5. bendinin ikinci satırında yer alan “alt yüklenicilere ödeme yapıldığı tarihten” kelime dizininin hükümden çıkartılmasına, yerine “davanın açıldığı 21.06.2007 tarihinden” tarih ve kelimelerinin yazılmasına ve hükmün değiştirilmiş bu şekliyle DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 11. HD 2011/1675 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1014625400)
 
 Davacılar vekili, müvekkillerinin donatanı ve işleteni bulunduğu SC Sara isimli tankerin 25.11.2007 tarihinde Çanakkale Boğaz geçişi müsait olmadığından Bozcaada açıklarında demirlendiğini, 26.11.2007 tarihinde fırtınalı deniz koşulları nedeniyle kaptanın römorkör talebinde bulunduğunu, davalıya ait iki adet römorkörün “kurtarma yardım sözleşmesi” imzalanmadan yardımda bulunamayacaklarını bildirdiğini, geminin tabanının karaya temas etmesinden sonra kaptanın 27.11.2007 tarihinde sözleşmeyi imzalamak zorunda kaldığını, römorkörlerin bu sefer hava koşullarının uygun olmadığını bildirip kurtarma hizmeti vermediğini ve geminin karaya oturduğunu, hava koşulları düzelince bu kez de dalgıç incelemesi ve planlama yapılmadan kurtarma hizmetine başladığını, bu nedenle tankerin zarar gördüğünü, ayrıca davalının talebi üzerine alınan ihtiyati tedbir kararı ile davalının (13.000.000) ABD Doları alacağının temini için seferden men kararı verildiğini, bunun üzerine de müvekkillerince davalıya aynı meblağda teminat mektubu verildiğini ileri sürerek, şimdilik (50.000) ABD Doları’nın temerrüt faiziyle birlikte davalıdan tahsilini, davalının hizmetinin çeki hizmeti olarak saptanması halinde hizmet
 bedelinin (150.000) ABD Doları, kurtarma ve yardım hizmeti olarak saptanması halinde (400.000) ABD Doları olarak tespitini, davalıya verilen teminat tutarının (1.000.000) ABD Doları’na indirilmesini talep ve dava etmiştir.
@@ -167,6 +187,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davacılar vekilin
 
 ## Yargıtay 15. HD 2010/4827 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/775140700)
+
 Davada; yemek alımına ilişkin düzenlenen sözleşmeden kaynaklanan alacağın tahsili istenmiş, mahkemece davaya hakemde bakılacağından bahisle dava dilekçesinin görev yönünden reddine dair verilen karar davacı vekilince temyiz edilmiştir.
 
 Mahkemeye açılan bir davada eğer sözleşmede tahkim şartı varsa veya ayrı bir tahkim sözleşmesinin varlığı ileri sürülüyor ise davalı tarafından ilk itiraz olarak davaya hakemde bakılması gerektiği ileri sürülmelidir. Tahkim itirazında bulunulmaması halinde mahkemenin kendiliğinden tahkim itirazını gözetip görevsizlik kararı vermesi mümkün değildir. Dava konusu olayda davalı davaya cevap vermemiş, duruşmalara katılmamış olup, tahkim itirazında bulunmamıştır. Tahkim itirazının varlığı kabul edilse dahi yanlar arasında imzalanan sözleşmenin 38. maddesinde düzenlenen tahkim şartı kesin nitelikte diğildir. Tahkim iradesinin hiçbir tereddüte yol açmayacak şekilde kesin olması gerekir. Bazı haller dışında ihtilâfın mahkemelerde görüleceğine dair açıklama kesin bir tahkim iradesini ortaya koymamaktadır. Bu durumda mahkemece verilen görevsizlik kararı usul ve yasaya uygun görülmemiştir. Yapılacak iş davanın esasının incelenerek sonucuna uygun karar vermekten ibarettir. Mahkemece tahkim itirazı olmadığı halde re'sen verilen görevsizlik kararının bozulması gerekir.
@@ -174,6 +196,8 @@ Mahkemeye açılan bir davada eğer sözleşmede tahkim şartı varsa veya ayrı
 SONUÇ:Yukarıda açıklanan nedenlerle kararın BOZULMASINA …
 
 ## Yargıtay 15. HD 2009/4916 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/854806100)
 
 Dava, 12.09.2005 tarihli sözleşmeden kaynaklanan alacağın tahsiline ilişkindir. Mahkemece davalının tahkim ilk itirazının kabulü ile davaya bakmanın hakemin görevinde olduğu görüşü ile dava dilekçesinin reddine karar verilmiş, karar davacı vekilince temyiz edilmiştir.
 
@@ -183,6 +207,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının
 
 ## Yargıtay 15. HD 2009/3651 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/854980300)
+
 Dava, HUMK’nın 520. maddesi gereğince hakem tayini istemine ilişkindir. Mahkemece davanın reddine dair verilen karar davacı vekilince temyiz edilmiştir.
 
 Yerel mahkemece ret kararına gerekçe olarak gösterilen ... Asliye Hukuk Mahkemesi’nin 2006/130 Esas sayılı dava dosyası ile eldeki davanın dayanağı olan ... İcra Müdürlüğü’nün 2005/91 sayılı dosyasındaki sözleşmeler ile dava konusu ve hukuki sebebin farklı bulunması sebebiyle irtibat bulunmadığından mahkemenin ret gerekçesinde isabet bulunmamakta ise de; tahkim şartını içeren 06.11.1999 tarihli ek sözleşme 5 başlıklı belgenin 3. maddesinde hakem heyetinden sonra Karşıyaka, İzmir ve Muğla Mahkemelerinin yetkili olacağına dair konulan kayıt hakem heyetince çözümlenemeyen uyuşmazlıkların mahkemece çözümleneceği biçiminde anlaşılması gerekmekte olup, tahkim iradesinin kesin olmaması sebebiyle tahkim şartı hükümsüz olduğundan HUMK’nın 438/son maddesi uyarınca sonucu itibariyle doğru olan kararın gerekçesi değiştirilmek suretiyle onanması gerekmiştir.
@@ -190,6 +216,8 @@ Yerel mahkemece ret kararına gerekçe olarak gösterilen ... Asliye Hukuk Mahke
 SONUÇ:Yukarıda açıklanan nedenlerle davacının temyiz itirazlarının reddine ile HUMK’nın 438/son maddesi gereğince karar sonucu itibariyle doğru olduğundan, gerekçesi değiştirilmek suretiyle DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 15. HD 2009/2571 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/854280600)
 
 Dava, eser sözleşmesinden kaynaklanmış olup, fazla ödenen iş bedelinin istirdadı istemine ilişkindir.
 
@@ -202,6 +230,8 @@ Bu durumda geçerli bir tahkim sözleşmesi veya tahkim şartının bulunmaması
 SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile kararın davacı yararına BOZULMASINA …
 
 ## Yargıtay 15. HD 2009/2429 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/854167300)
 
 Dava, eser sözleşmesine dayalı uğranılan kâr kaybı ile ayıplı imalât nedeniyle bedelden indirim istemine ilişkindir. Davalı reddini savunmuş, Hakem heyetinin tahkim şartının geçersiz olduğundan dolayı heyetinin görevsizliğine dair verdiği karar davacı vekilince temyiz edilmiştir.
 

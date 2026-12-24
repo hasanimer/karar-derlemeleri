@@ -104,6 +104,8 @@ Kurallar, arabuluculuk faaliyeti sonucunda yargıya başvurmayı engelleyici bir
 
 ## Danıştay 10. D. 2017/3748 E., 2020/5479 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/648465100)
+
 Davacı tarafından, 29/09/2017 tarih ve 30195 sayılı Resmi Gazete'de yayımlanan Çalışan Buluşlarına, Yükseköğretim Kurumlarında Gerçekleştirilen Buluşlara ve Kamu Destekli Projelerde Ortaya Çıkan Buluşlara Dair Yönetmelik'in 1., 2., 3., 12., 13., 14., 15., 16., 17., 18., 21., 22., 24. maddelerinin tamamının, 10. maddesinin 2. ve 3. fıkralarının, 11. maddesinin 2. fıkrasının ikinci cümlesi ile 3. fıkrasının ikinci, üçüncü ve dördüncü cümlelerinin ve 23. maddesinin 2. fıkrasının iptali istenilmektedir.
 
 …
@@ -121,6 +123,8 @@ Tahkimin, zorunlu tahkim, ihtiyari tahkim, muvakkat (ad hoc) tahkim, milli ve mi
 2\. 6100 SAYILI HUKUK MUHAKEMELERİ KANUNU’NUN 407 İLA 444. MADDELERİ ARASINDA DÜZENLENEN İÇ TAHKİM VE İŞLEYİŞİ 01.10.2011 tarihinde yürürlüğe giren 6100 sayılı Hukuk Muhakemeleri Kanunu (HMK) ile 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu (HUMK) ilga edilerek usul hukukunun birçok dalında olduğu gibi tahkim yargılamasında da birtakım değişiklik ve yenilikler yapılmıştır.
 
 ## Yargıtay HGK 2025/591 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1180513000)
 
 İlk Derece Mahkemesince verilen kararın taraf vekilleri tarafından istinaf edilmesi üzerine, Bölge Adliye Mahkemesince istinaf başvurularının ayrı ayrı esastan reddine karar verilmiştir.
 
@@ -142,6 +146,8 @@ kaldırılıp işin esasının incelenmesi gerektiğinden yeniden yargılama yap
 
 ## Yargıtay HGK 2023/1066 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/978424300)
+
 İstanbul 8.
 Asliye Ticaret Mahkemesinin 30.06.2016 tarihli ve 2014/762 Esas, 2016/572 Karar sayılı kararı ile; tahkim yargılamasında hakem heyetinin bağımsız bir bilirkişi atayıp onun sunacağı raporu esas almak yerine davacının (2) sayılı usul emri gereğince sunmuş olduğu 18.12.2008, 24.07.2009 ve 18.03.2010 tarihli üç değerlendirme raporunu şans eseri bağımsız bilirkişi raporu olarak değerlendirdiği, 19 Aralık 2013 (doğrusu 19.06.2013) tarihli hakem kararının davacı tarafından hazırlatılan ve başlangıçta ibrazını reddettiği ancak hakem heyetinin emri ve gizlilik kararı ile ibraz ettiği kimin tarafından hazırlandığı bilinmeyen ve ayrıca davalının görmesine izin verilmeyen bir rapora binaen verildiği, hakem kararına esas alınan değerleme raporunun hakemlerce atanmış bilirkişi raporu olmamasının, taraflarca yargılamaya sunulan uzman tanık raporu niteliği taşımamasının, sadece davacı tarafın kendi bünyesinde davadan önce hazırlanmış raporlar olmasının, raporu hazırlayan kişinin kimliğinin gizli tutulmasının, davalı tarafın şahsına açıklanmamasının ve değerlemeye esas alınan finansal modellerin de davalı tarafın şahsından gizlenmiş olmasının kamu düzeniyle alakalı olan aleniyet ilkesi ile adil
 yargılanma hakkının bir cüzü olan hukuki dinlenilme hakkı ile ilgili hususlar olduğu, hükme esas alınan bir belgenin yargılamanın tarafı olan kişiden gizlenmesinin aleniyet ilkesini ortadan kaldırdığı, bu hususun hukuki dinlenilme hakkı ile ispat hakkının ihlâline neden olduğu, tahkim yargılaması sırasında bu suretle davalının bilgi alma, açıklama yapma ve dolayısıyla savunma haklarının ihlâl edildiği, İstanbul 7. Ağır Ceza Mahkemesinde davalının sanık, davacı şirketin de müşteki sıfatıyla yer aldıkları ve ... Liman İşletmeleri ve Depoculuk A.Ş. hisselerinin ele geçirilmesinde resmi evrakta sahtecilik ve dolandırıcılık suçundan açılan kamu davasında 20.01.2014 tarihli ve 2012/425 Esas, 2014/4 Karar sayılı kararla sanıkların beraatlerine karar verildiği, açıklanan bu nedenlerle ve Türk mahkemelerince verilmiş ve kesinleşmiş mahkeme kararı ile çelişen 13.12.2012 tarihli hakem kararı ile adil yargılanma hakkının ihlâli suretiyle yapılan tahkim yargılaması sonucu verilen 19.12.2013 (doğrusu 19.06.2013) tarihli yabancı hakem kararlarının kamu düzenine aykırılık sebebiyle tenfizine karar verilemeyeceği gerekçesiyle davanın reddine karar verilmiştir.
@@ -151,6 +157,8 @@ yargılanma hakkının bir cüzü olan hukuki dinlenilme hakkı ile ilgili husus
 Yukarıda (B) bendinde (§17-43) belirtilen gerekçeyle MTO hakem heyetinin 13.12.2012 tarihli kararına yönelik davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı 6217 sayılı Kanun’un 30 uncu maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu’na eklenen geçici 3 üncü maddesi atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 429 uncu maddesi gereğince BOZULMASINA oy çokluğuyla …
 
 ## Yargıtay HGK 2022/1222 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/847945900)
 
 Davacı vekili dava dilekçesinde; müvekkilinin, davalı federasyon üyelerinden “... ... Spor Kulübü” üyesi olduğunu, davalı federasyonun 14.09.2014 tarihinde gerçekleştirilen 3.
 
@@ -170,6 +178,8 @@ Mahkemece 05.04.2014 tarihli Genel Kurul sürecini başlatan karar tarihi esas a
 
 ## Yargıtay HGK 2022/973 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/794717600)
+
 Davacı vekili dava dilekçesinde; müvekkilinin Malatya’da Devlet Su İşleri Genel Müdürlüğüne (DSİ) ait olan Derme Sulama Sisteminin işletmesini 2005 yılında devraldığını, devir kapsamında tarımsal sulama şebekesinin büyük bir kısmının bakım, onarım ve işletmesini yaparak tarımsal sulama suyunu çiftçilere tevzi ettiğini, sulama kanalının davalı Türkiye Şeker Fabrikaları A.Ş.’nin (Şeker Fabrikası) akıttığı sular nedeniyle çamur ve atıkla dolduğunu, bu durumunun Malatya 1. Sulh Hukuk Mahkemesinin 2007/160 D.
 
 …
@@ -185,6 +195,8 @@ Bu açıklamalar kapsamında; tarafların özgür iradeleri dışında uyuşmazl
 Davalı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında gösterilen ve yukarıda açıklanan ilâve nedenlerden dolayı 6217 sayılı Kanun’un 30. maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu’na eklenen “geçici madde 3” atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 429. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2021/1710 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/736943200)
 
 4\.
 
@@ -205,6 +217,8 @@ Asliye ticaret mahkemesi iflas davasını basit yargılama usulüne göre incele
 …
 
 ## Yargıtay HGK 2020/8 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/602042600)
 
 Mahkemeye erişim hakkının yansıması olarak 6100 sayılı Hukuk Muhakemeleri Kanunu’nun 27. Maddesinde hukuki dinlenilme hakkı ilke olarak kabul edilmiştir. Maddeye göre “Davanın tarafları, müdahiller ve yargılamanın diğer ilgilileri, kendi hakları ile bağlantılı olarak hukuki dinlenilme hakkına sahiptirler. Bu hak;
 

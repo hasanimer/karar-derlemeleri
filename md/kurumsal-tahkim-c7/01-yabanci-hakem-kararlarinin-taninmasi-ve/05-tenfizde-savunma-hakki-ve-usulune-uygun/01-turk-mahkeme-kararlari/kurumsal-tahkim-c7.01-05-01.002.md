@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 6. HD 2023/2915 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/951162200)
+
 Davacı vekili dava dilekçesinde; davalı derneğin Suriye'nin Cerablus bölgesinde Zoghra Kampında, derneğe ait prefabrik ofisleri kurmak için davalının 1606 numaralı ihaleyi yaptığını ve 38.400 USD bedelle ihalenin yüklenici olarak müvekkiline kaldığını, müvekkilinin fazladan yaptığı işlerle birlikte işi tamamlayarak teslim ettiğini, davalının 38.400 USD'den gecikme cezası düşerek henüz fatura düzenlemeden Türk Lirası olarak müvekkiline ödeme yaptığını, fakat KDV'yi ödemediğini, KDV, fazladan yapılan iş bedeli ve haksız kesilen gecikme cezasının ödenmesi için taraflar arasında akdedilen sözleşmede yer alan tahkim şartı nedeni ile tahkim yoluna başvurulduğunu ve İstanbul Tahkim Merkezinde 2020ID/240 dosya numarası ile tek hakem tarafından yapılan yargılama sonucu taleplerinin tümden reddine karar verildiğini, söz konusu kararın usul ve yasaya aykırı olduğunu, tek hakem tarafından davalının Suriye'de bir temsilciliği olduğu varsayılarak karar verildiğini, davalı derneğin Suriye'de temsilciliğinin bulunmadığını, davalının ilk başvuruya verdiği cevabında KDV istisnasına ilişkin beyanda bulunmadığını, ön inceleme duruşmasından sonra taraflarına esas hakkında beyanda bulunmak üzere süre
 verildiğini ve davalının cevap dilekçesinde işin istisna kapsamında kaldığını iddia ettiğini, davalının esasa cevabında belirttiği hususlara tekrardan cevap verme imkanları olmamasına rağmen bu durumun hakem tarafından araştırılmaksızın varsayım ile karar verildiğini, davalının esasa verdiği cevapta ilk kez ileri sürdüğü iddia hakkında delil gösterme haklarının bulunmaması nedeni ile tarafların eşitliği ilkesi gözetilmediğinden 4686 Sayılı Kanunun 15/g maddesi kapsamında kararın iptalinin gerektiğini, faturanın davalı derneğin Türkiye temsilcisi vergi numarasına ve adına kesildiğini, bu hizmetin yurt dışındaki müşteri adına yapılmadığının açıkça anlaşıldığını, ön duruşmada taraflarınca olaya ilişkin bilirkişi ataması yapılmasının istendiğini, hakem tarafından bilirkişi atamasının yapılmayacağı, bilirkişi atamasının çok afaki işlerde mümkün olduğunun belirtildiğini, oysa Milletler Arası Tahkim Kanunun 12/A maddesinde hakem veya hakem kurulunca bilirkişi atanmasının düzenlendiğini, kanunun açık lafzına aykırı olarak bilirkişi atanmasının olanaklı olmadığının söylenmesinin eşit davranma ilkesine aykırı olduğunu, ön duruşmada uzman mütalaası sunulması hususunda karar alınmış olmasına
 rağmen, sunulan uzman görüşüne hakemce tarafsız olmadığı gerekçesi ile itibar edilmediğini, uzmanın mimar olup hakemce atanmadığı için taraflarınca yakın çevreden temin edildiğini, uzman görüşüne ilişkin Milletlerarası Tahkim Kanununda herhangi bir düzenlemenin yer almadığını, aynı zamanda hakem tarafından uzman görüşüne itibar edilmese de, uzman tarafından verilen cevaplar aleyhe yorumlanarak karara etkili olduğunu, tarafsız olmadığı iddia edilerek raporuna itibar edilmeyen uzmana sorulan sorunun aleyhlerine karara etki etmesinin yargılama usulüne aykırı olduğunu, tüm talepleri hakkında hakem tarafından karar verilmediğini, fazla yapılan 10 adet iş bedeli talep edilmesine rağmen, bu iş bedellerinin tek ad altında toplanarak fazla yapılan iş bedeli olarak tümden reddedilmesinin hukuka aykırı olduğunu, talep edilen iş bedelleri hakkında tek tek irdelenmek suretiyle karar verilmesinin gerektiğini, sadece iki iş kalemi hakkında inceleme ve değerlendirme yapılarak genel red kararı verilmesinin Milletlerarası Tahkim Kanununun 15/1-e maddesi uyarınca iptal nedeni olduğunu belirterek İstanbul Tahkim Merkezinde görülen İSTAC 2021/DA-540 vaka sayılı 11/01/2022 tarihli tek hakem kararının
@@ -48,6 +50,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inc
 
 ## Yargıtay 6. HD 2023/298 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/885428300)
+
 Davacı yüklenici vekili dava dilekçesinde özetle; müvekkili ile davalı arasında düzenlenen 08.05.2014 tarihli sözleşme ile yapımı üstlenilen namlu düzleştirici makinesinin tesliminin yapıldığını, ancak davalının makineyi iade etmek istemesi üzerine yapılan tahkim yargılaması sonucunda davalının tahkim başvurusunun reddine, tahkim masraflarının ve avukatlık ücretinin müvekkiline ödenmesine karar verildiğini, kararın icra edilebilirlik şerhi alındığı halde bedelin ödenmediğini ileri sürerek, 17/03/2019 tarihli Ad Hoc Tahkim kararı ve Zürih Kantonu Yüksek Mahkemesinin PG190006-O/u işletme numaralı icra edilebilirlik kararının tanıma ve tenfizine karar verilmesini talep etmiştir.
 
 …
@@ -71,6 +75,8 @@ Taraflar arasında düzenlenen 08.05.2014 tarihli sözleşme ile namlu düzleşt
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanunun 370 nci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 15. HD 2019/3335 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/527191300)
 
 Davacı iş sahibi vekili dava dilekçesinde özetle; taraflar arasında 01.11.2012 tarihinde “... Eğitim ve Sağlık Kampüsü Lösemili Çocuklar Kenti Projesinin Gerçekleştirilmesi Sözleşmesi” düzenlendiğini, sözleşmenin 9. maddesine göre davalının sözleşme konusu işi 18 ayda tamamlaması gerekirken, işin belirtilen sürede bitirilemediğini, bunun üzerine taraflar arasında işin süresinde bitirilememesi nedeniyle ortaya çıkan uyuşmazlığın hakem heyetince çözümlendiğini, hakem heyeti kararının müvekkili vakıf aleyhine olan kısımlarının somut gerçekliğe ve hukuka aykırı olduğunu, hakem heyetinin bu hususlara ilişkin değerlendirme yaparken müvekkili vakfın hukuki dinlenilme hakkını ihlâl ettiği gibi, taraflara eşit davranma ilkesine de aykırı davrandığını, bu kararın iptâline yönelik usule ilişkin iptâl sebeplerinin; a)Hakem heyetinin, yetkisini aşarak ... A.Ş.’nin talebinden fazlasına hükmetmesi: Tahkim yargılamasında davacı ... ...
 A.Ş.’nin asıl davanın devamı sırasında hakem heyetine sunduğu 11.02.2015 tarihli dilekçe ile muaccel olmayan alacaklarını da ifade eder şekilde, uyuşmazlığa ilişkin tüm alacaklarının tahsilini talep ettiğini, aynı şekilde karşı dava niteliğindeki 10.07.2015 tarihli dilekçesinde de 24-25-26-27-28-29 ve 30 nolu hakkedişler için toplam 7.000.000,00 TL talep ederken, 31 nolu hakedişinin ise daha sonra muaccel hale geleceğini belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla 1.000.000,00 TL tutarındaki sabit genel gider ve sabit kârın faiziyle birlikte tahsilini talep ettiğini, hakem heyetinin ise kararında; tahkim yargılamasında tarafların iddia ve savunmalarını değiştirip genişletebileceklerinin HMK’nın 428/3 maddesi ile hüküm altına alındığı, ... ve ... A.Ş.'nin fesih hakkına sahip oldukları halde kendilerini sözleşme ile bağlı tutarak 16.09.2015 tarihinde geçici kabulü imza altına aldıkları, dahası yargılamanın devamında zaman zaman muaccel olan alacakları karşılıklı ifa ettikleri gerekçelerine dayanarak ... A.Ş.'nin 11.02.2015 ve 10.07.2015 tarihli dilekçelerindeki taleplerinin HMK’nın 428/3 maddesi uyarınca kabul ettiğini, hakem heyetince talebe bağlı kalınmayarak, ...
@@ -108,6 +114,8 @@ SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle iptâl davası davacısının
 
 ## Yargıtay 11. HD 2018/7501 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/471843800)
+
 Davacı vekili, ICC Milletlerarası Ticaret Odası Tahkim Divanı'nın 17586/FM/MHM/EMT no'lu dosyasından yapılan yargılama neticesi verilen .../.../2012 ve .../06/2013 tarihli kararların New York Sözleşmesi uyarınca tanınmasını ve tenfizini talep ve dava etmiştir.
 
 Davalı vekili, tahkim yargılamasında müvekkilinin savunma hakkının kısıtlandığını, verilen kararın Türkiye’de alınan mahkeme kararları ile çeliştiğini savunarak, davanın reddini talep etmiştir.
@@ -126,6 +134,8 @@ SONUÇ: Yukarida açıklanan nedenlerle davacı vekilinin temyiz itirazlarının
 
 ## Yargıtay 19. HD 2016/9676 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/243126200)
+
 Davacı vekili,müvekkili şirket ile davalı şirket arasında 1500 ton demir madeninin satışı ile ilgili sözleşme çerçevesinde ticari ilişki kurulduğunu, sözleşme gereği taraflar arasındaki ihtilafların tahkim marifetiyle çözülmesinin kesin olarak kararlaştırıldığını, sözleşmede, müvekkili şirketin sözleşmenin imzalanmasından itibaren en geç iki gün içinde satış bedelinin %15'i oranında depozito ödenmesi, …
 
 …
@@ -138,6 +148,8 @@ Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere göre
 
 ## Yargıtay 15. HD 2013/246 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/243537300)
+
 Somut olayda hakemlerin seçilmesi için mahkemeye başvuran ........A.Ş vekili olduğuna göre, bu şirket davacı konumundadır. HUMK’nın 187. maddesine göre yetki itirazı ilk itirazlardandır. Kesin yetki sözkonusu olmadığından, mahkemenin yetki itirazı olmadan, yetkili olup olmadığı değerlendirilip re’sen yetkisizlik kararı verilmesi mümkün değildir.
 
 Taraflar arasındaki hakem seçimine ilişkin uyuşmazlığın taraflara yargılama günü bildirilip, davacı tarafın dilekçesinin davalı tarafa tebliğinden sonra yargılama yapılmak suretiyle çözümlenmesi gerekir.
@@ -147,6 +159,8 @@ Taraflar arasındaki hakem seçimine ilişkin uyuşmazlığın taraflara yargıl
 SONUÇ:Yukarıda açıklanan nedenlerle kararın temyiz eden .....San.A.Ş yararına BOZULMASINA …
 
 ## Yargıtay 11. HD 2011/12200 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1032727100)
 
 Davacı vekili, davalı taraf aleyhine Rusya Federasyonu Kuzmiskiy Mahkemesi'nin 23.11.2007 gün 2-3231-07 Esas No'lu kararıyla 13.645.049,64 Ruble asıl ve 20.000 Ruble yargılama gideri olmak üzere toplam 13.665.049,64 Ruble olarak hüküm altına alınmış ve kesinleşmiş olan alacağın Türkiye'de icra edilebilmesi için tenfizine karar verilmesini talep ve dava etmiştir.
 

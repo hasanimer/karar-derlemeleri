@@ -32,6 +32,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay İDDK 2023/32 E., 2023/37 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1098379800)
+
 Madde 125 – İdarenin her türlü eylem ve işlemlerine karşı yargı yolu açıktır. (Ek hüküm: 13/8/1999-4446/2 md.) Kamu hizmetleri ile ilgili imtiyaz şartlaşma ve sözleşmelerinde bunlardan doğan uyuşmazlıkların milli veya milletlerarası tahkim yoluyla çözülmesi öngörülebilir. Milletlerarası tahkime ancak yabancılık unsuru taşıyan uyuşmazlıklar için gidilebilir.
 
 …
@@ -39,6 +41,8 @@ Madde 125 – İdarenin her türlü eylem ve işlemlerine karşı yargı yolu a�
 7075 sayılı Kanun'un 10. maddesinde yer alan "Bu kapsamda göreve başlayanlara, kamu görevinden çıkarılma tarihlerini takip eden aybaşından göreve başladıkları tarihe kadar geçen süreye tekabül eden mali ve sosyal hakları ödenir." ibaresi de mülkiyet hakkına yönelik bu sınırlamanın sonuçlarının ortadan kaldırılmasına yönelik bir düzenlemedir. Anılan düzenlemede …
 
 ## Danıştay İDDK 2021/2789 E., 2022/3872 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/938520000)
 
 Öte yandan, davacı tarafından düzenlenen dilekçelere bakıldığında; … Bakanlığı ile 28/10/1998 tarihli İmtiyaz Sözleşmesi'nin; … ile 19/11/1999 tarihli Gaz Satış Anlaşması'nın imzalandığının ve ... ile 19/11/1999 tarihli ESA'nın parafe edildiğinin; 4501 sayılı Kamu Hizmetleri İle İlgili İmtiyaz Şartlaşma ve Sözleşmelerinden Doğan Uyuşmazlıklarda Tahkim Yoluna Başvurulması Halinde Uyulması Gereken İlkelere Dair Kanun'un 22/01/2000 tarih ve 23941 sayılı Resmî Gazete'de yayımlanarak yürürlüğe girmesi ile anılan Kanun'da öngörülen şartlar dahilinde özel hukuk hükümlerine tâbi olmak için Enerji ve Tabii Kaynaklar Bakanlığına başvuru yaptıklarının, adı geçen Bakanlığın özel hukuk hükümlerine göre düzenlenecek "Uygulama Sözleşmesi"ni uzunca bir süre müzakere konusu yaptığının, bu müzakerelerde davalı Bakanlığın öne sürdüğü taleplerin hepsinin taraflarınca kabul edildiğinin;
 28/10/2000 tarih ve 24214 sayılı Resmî Gazete'de yayımlanan 2000/1397 sayılı Bakanlar Kurulu Kararıyla projenin özel hukuk hükümlerinden yararlandırılmasının onaylandığının ve Uygulama Sözleşmesi ekleri üzerinde çalışmaya başlanıldığının, Bakanlığın talepleri doğrultusunda hazırlanıp parafe edilen ve Bakanlar Kuruluna da sunularak onaylanmış olan Uygulama Sözleşmesine rağmen Bakanlığın sözleşmeyi tekrar müzakereye açtığı ve mâkul ölçüleri aşan başka taleplerde bulunduğunun, bu süreçte 4628 sayılı Kanun'un yürürlüğe girdiğinin, Bakanlığın 4501 sayılı Kanun'da sözleşmelerin müzakeresi için öngörülen üç aylık sürenin dolmasına dört gün kala daha önce üzerinde mutabık kalınan sözleşme yerine farklı hükümleri içeren yeni bir uygulama sözleşmesini parafe etmek üzere taraflarına gönderdiğinin, kendilerinin daha önceki hükümlerden farklı hususları içeren kısımları çıkartmak suretiyle sözleşmeyi parafe edip 27/04/2001 tarihinde Bakanlığa gönderdiklerinin, ancak Bakanlığın ... tarih ve ... sayılı yazısıyla Uygulama Sözleşmesi üzerinde mutabık kalınamadığını bildirdiğinin; kendilerinin projenin gerçekleştirilmesi için iyi niyetli her türlü çabayı gösterdiklerinin, davalı idarelerin dava
@@ -58,6 +62,8 @@ ABD ile Türkiye arasındaki İkili Yatırım Anlaşması çerçevesinde, YİD p
 Kısmen davanın reddi, kısmen iptal yolundaki Danıştay Onüçüncü Dairesinin temyize konu 16/06/2021 tarih ve E:2020/276, K:2021/2266 sayılı kararının ONANMASINA …
 
 ## Danıştay İDDK 2021/2781 E., 2022/3874 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/938684000)
 
 Davacı tarafından, Bakanlığın talepleri doğrultusunda hazırlanıp parafe edilen ve Bakanlar Kuruluna da sunularak onaylanmış olan Uygulama Sözleşmesi'ne rağmen Bakanlığın sözleşmeyi tekrar müzakereye açtığı ve mâkul ölçüleri aşan başka taleplerde bulunduğu, bu süreçte 4628 sayılı Kanun'un yürürlüğe girdiği, Bakanlığın 4501 sayılı Kanun'da sözleşmelerin müzakeresi için öngörülen üç aylık sürenin dolmasına dört gün kala daha önce üzerinde mutabık kalınan sözleşme yerine farklı hükümleri içeren yeni bir uygulama sözleşmesini parafe etmek üzere taraflarına gönderdiği, kendilerinin daha önceki hükümlerden farklı hususları içeren kısımları çıkartmak suretiyle sözleşmeyi parafe edip 27/04/2001 tarihinde Bakanlığa gönderdiklerini, ancak Bakanlığın 31/05/2001 tarih ve 8094 sayılı yazısıyla Uygulama Sözleşmesi üzerinde mutabık kalınamadığını bildirdiği, bu nedenle davalı idarelerin kusurlu davrandıklarını ileri sürdüğü;
 
@@ -81,6 +87,8 @@ ABD ile Türkiye arasındaki İkili Yatırım Anlaşması çerçevesinde, YİD p
 Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Danıştay Onüçüncü Dairesinin temyize konu 16/06/2021 tarih ve E:2019/4367, K:2021/2267 sayılı kararının ONANMASINA …
 
 ## Yargıtay HGK 2007/78 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16507400)
 
 3533 sayılı Kanun uyarınca idari yargının görev alanına giren konularda kural olarak tahkim yolu öngörülmemiştir. 4501 sayılı "Kamu Hizmetleri İle İlgili İmtiyaz Şartlaşma ve Sözleşmelerinden Doğan Uyuşmazlıklarda Tahkim Yoluna Başvurulması Halinde Uyulması Gereken İlkelere Dair Yasa" uyarınca, imtiyaz sözleşmelerinden doğan uyuşmazlıkların tahkim yoluyla çözülmesinin öngörülmesi durumu istisna teşkil etmekte ise de, anılan uyuşmazlıklarda, 4501 sayılı Kanun ve usulüne göre yürürlüğe konulmuş uluslararası anlaşmalar, bunlarda hüküm bulunmayan hallerde ise, 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu ile 2675 sayılı Milletlerarası Özel Hukuk ve Usul Hukuku Hakkında Kanunun tahkim ile ilgili hükümleri uygulanmaktadır.
 
@@ -115,6 +123,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanunun 371. mad
 
 ## Yargıtay 3. HD 2025/5792 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204751900)
+
 Davacı vekili; müvekkili Kulübün Türkiye .... Basketbol Süper Liginde kadın basketbol branşında 2012/2013 sezonundan 2020/2021 sezonuna kadar 9 yıl boyunca mücadele ettiğini, davalı tarafından 2020/2021 sezonu için 75.714,29 TL tutarında yayın geliri makbuzu kesmesinin istenmesi üzerine müvekkili Kulübün 30.10.2020 tarihli ve 587 nolu makbuzu keserek gönderdiğini, davalı tarafından bu bedelin ödendiğini, bunun dışında başka bir yayın gelir makbuzu kesmelerinin talep edilmediğini, ödenen yayın geliri ücretinin sponsor firma tarafından verilen yayın geliri ücreti ile karşılaştırıldığında hakkaniyet ölçüsüne aykırı olduğunu belirterek, şimdilik 1.000,00 TL alacağın davalıdan tahsilini talep etmiştir.
 
 …
@@ -147,6 +157,8 @@ Bu durumda; uyuşmazlığın Tekirdağ Büyükşehir Belediye Başkanlığı ile
 Temyize konu ... Bölge İdare Mahkemesi ... İdare Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının Üye ...'ın karşı oyu ve oyçokluğuyla ONANMASINA …
 
 ## Danıştay 13. D. 2023/3623 E., 2025/1917 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182783800)
 
 Öte yandan, davacı tarafından düzenlenen dilekçelere bakıldığında; Enerji ve Tabii Kaynaklar Bakanlığı ile 28/10/1998 tarihli İmtiyaz Sözleşmesinin; BOTAŞ ile 19/11/1999 tarihli Gaz Satış Anlaşmasının imzalandığının ve TEAŞ ile 19/11/1999 tarihli ESA'nın parafe edildiği; 4501 sayılı Kamu Hizmetleri İle İlgili İmtiyaz Şartlaşma ve Sözleşmelerinden Doğan Uyuşmazlıklarda Tahkim Yoluna Başvurulması Halinde Uyulması Gereken İlkelere Dair Kanun'un 22/01/2000 tarih ve 23941 sayılı Resmî Gazete'de yayımlanarak yürürlüğe girmesi ile anılan Kanunda öngörülen şartlar dâhilinde özel hukuk hükümlerine tâbi olmak için Enerji ve Tabii Kaynaklar Bakanlığına başvuru yaptıkları, adı geçen Bakanlığın özel hukuk hükümlerine göre düzenlenecek "Uygulama Sözleşmesi"ni uzunca bir süre müzakere konusu yaptığı, bu müzakerelerde davalı Bakanlığın öne sürdüğü taleplerin hepsinin taraflarınca kabul edildiği;
 28/10/2000 tarih ve 24214 sayılı Resmî Gazete'de yayımlanan 2000/1397 sayılı Bakanlar Kurulu Kararıyla projenin özel hukuk hükümlerinden yararlandırılmasının onaylandığı ve Uygulama Sözleşmesi ekleri üzerinde çalışmaya başlanıldığı, Bakanlığın talepleri doğrultusunda hazırlanıp parafe edilen Bakanlar Kurulu'na da sunularak onaylanmış olan Uygulama Sözleşmesine rağmen Bakanlığın sözleşmeyi tekrar müzakereye açtığı ve mâkul ölçüleri aşan başka taleplerde bulunduğu, bu süreçte 4628 sayılı Kanun'un yürürlüğe girdiği, Bakanlığın 4501 sayılı Kanun'da sözleşmelerin müzakeresi için öngörülen üç aylık sürenin dolmasına dört gün kala daha önce üzerinde mutabık kalınan sözleşme yerine farklı hükümleri içeren yeni bir uygulama sözleşmesini parafe etmek üzere taraflarına gönderdiği, kendilerinin daha önceki hükümlerden farklı hususları içeren kısımları çıkartmak suretiyle sözleşmeyi parafe edip 27/04/2001 tarihinde Bakanlığa gönderdiklerini, ancak Bakanlığın 31/05/2001 tarih ve 8094 sayılı yazısıyla Uygulama Sözleşmesi üzerinde mutabık kalınamadığını bildirdiği; kendilerinin projenin gerçekleştirilmesi için iyi niyetli her türlü çabayı gösterdikleri, davalı idarenin dava konusu Protokolden de

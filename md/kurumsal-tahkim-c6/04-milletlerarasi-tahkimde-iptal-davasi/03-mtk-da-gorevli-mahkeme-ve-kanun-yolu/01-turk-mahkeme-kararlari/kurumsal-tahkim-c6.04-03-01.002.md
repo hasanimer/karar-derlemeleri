@@ -191,6 +191,8 @@ Hukuk Muhakemeleri Kanunu çekişmesiz yargı işlerinin önemli bir bölümü �
 
 ## Yargıtay 11. HD 2026/765 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203571600)
+
 Davacı vekili dava dilekçesinde; davalı... Den. Tic. ve San.
 
 …
@@ -220,6 +222,8 @@ Davalı vekili cevap dilekçesinde; tenfiz şartlarının oluşmadığını beli
 Bölge Adliye Mahkemesinin 24.06.2020 tarihli kararının süresi içinde davacı vekil tarafından temyiz edilmesi üzerine Dairece, davacının tenfizini istediği kararın Rusya Federasyonu Sverdllovsk Bölgesi Tahkim Mahkemesi tarafından verildiği, tenfiz şartlarının oluşup oluşmadığı değerlendirilirken, hakem kararlarının tanınması ve tenfizine ilişkin 1958 tarihli New York Konvansiyonu'na göre değerlendirme yapılıp karar verilmesi gerektiği,1958 tarihli New York Konvansiyonu incelendiğinde ise ülkemizin 1992 yılında taraf olduğu, Rusya Federasyonu'nun ise 1960 yılında taraf olduğu anlaşılmakla, iki ülke arasında karşılıklılık esasının bulunduğunun kabulü ile işin esasına girilerek tenfiz şartlarının oluşup oluşmadığı değerlendirilip sonucuna göre karar verilmesi gerektiği gerekçesiyle bozulmasına karar verilmiştir.
 
 ## Yargıtay 3. HD 2026/129 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1193824100)
 
 Davacı vekili; müvekkilinin davalı ...'i Ankara 4.
 

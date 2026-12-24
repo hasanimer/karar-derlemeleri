@@ -22,12 +22,16 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 15. HD 2020/685 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/576473200)
+
 Dava, hakem kararının iptâli kararının kesinleşmesinden sonra karşı tarafın yeniden tahkime başvurmasının HMK 439/2. maddesine aykırılık teşkil ettiğinin tespiti istemine ilişkindir.İlk derece mahkemesince davanın reddine dair verilen karara karşı davacı tarafından istinaf kanun yoluna başvurulması üzerine ... Bölge Adliye Mahkemesince istinaf başvurusunun esastan reddine dair verilen karar davacı vekilince temyiz edilmiştir.
 
 Taraflar arasındaki sözleşmenin 67/2. maddesinde sözleşmeden doğabilecek her türlü ihtilafın 4686 sayılı Milletlerarası Tahkim Kanunu uyarınca tahkim yolu ile görüleceğinin taraflarca kabul edildiği, adı geçen Kanun’un 15-A.1.d bendinde hukuka aykırı olarak yetkili veya yetkisiz olduğuna karar verilmiş olmasının iptâl nedenleri arasında sayılmış, olması karşısında hakem veya hakem kurulunun yetkili veya yetkisiz olduğuna karar verme yetkisi hakem heyetine ait olduğundan ilk derece mahkemesince davanın hukuki yarar yokluğundan reddi yerine yazılı gerekçe ile reddinde isabet bulunmamakla birlikte verilen ret kararı sonucu itibari ile doğru olduğundan 6100 sayılı HMK’nın 370/4. maddesi uyarınca ret gerekçesinin bu şekilde değiştirilerek kararın değiştirilmiş şekliyle DÜZELTİLEREK ONANMASINA, ödenenden 5766 sayılı Kanun'un 11. maddesi ile yapılan değişiklik gereğince Harçlar Kanunu 42/2-d maddesi uyarınca alınması gereken 218,50 TL Yargıtay başvurma harcının mahsup edilerek, varsa fazla alınan temyiz harcının temyiz eden davacıya iadesine, 6100 sayılı HMK 373. madde hükümleri gözetilerek dosyanın ilk derece mahkemesine, karardan bir örneğin ise Bölge Adliye Mahkemesi Hukuk Dairesi’ne
 gönderilmesine, 20.02.2020 gününde kesin olmak üzere oybirliğiyle karar verildi.
 
 ## Yargıtay 15. HD 2019/2725 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/519726000)
 
 Dava, 6100 sayılı HMK'nın 439. ve devamı maddeleri uyarınca hakem kararının iptâli istemine ilişkindir. Bölge Adliye Mahkemesince davanın kabulü ile hakemler Prof. Dr. ..., Prof. Dr. ... ile Prof. Dr...ndan oluşan hakem heyetinin 10.07.2018 tarihli kararının HMK'nın 439/2-f maddesi gereğince iptâline dair verilen karar, hakem davasının davacısı, iptâl davasının davalısı yüklenici vekilince temyiz edilmiştir.
 
@@ -42,6 +46,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile Anka
 
 ## Yargıtay 11. HD 2016/7376 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/239111800)
+
 Davacı vekili, müvekkili ile davalı şirket arasındaki franchise sözleşmesi kapsamında çıkan ihtilaf nedeniyle tahkim yoluna başvurduklarını, Hakem Heyetinin yetkili olduğu konular dışında ve çelişkili şekilde karar verdiğini, tahkim yargılamasının hakemlere tanınan makul yargılama süresini aştığını, Baş Hakemin yetkisiz olduğu halde karara imza attığını, hukuki dinlenilme hakkının ihlal edildiğini, kararda kabul edilen ve taraflar arasındaki çekişmenin kaynağı olan "Projedeki hata"nın özellikle Franchise ilişkisinin dışında gösterilmeye çalışıldığını, restoranın kurulacağı taşınmazın bulunmasında ve projelendirilmesinde tek söz sahibi davalı olmasına rağmen Hakem Heyetinin akıl dışı bir yorumla müvekkili aleyhine karar verdiğini, davalının kusurlu bir proje hazırladığı kabul edildiği halde müvekkilinin feshinin haklı bulunmadığını, müvekkilinin hileli davranışlarla kandırıldığını, yargılamada birbiri ile çelişkili karar verildiğini, talep ve iddiaların dikkate alınmadığını, verilen kararın HMK 439. maddesine aykırı olduğunu ileri sürerek, 10.04.2014 tarihli Hakem Heyeti kararının iptalini talep ve dava etmiştir.
 
 …
@@ -53,6 +59,8 @@ Mahkemece, iddia, savunma ve tüm dosya kapsamına göre, iptal nedeni olarak g�
 SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 13. HD 2016/5292 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/219324000)
 
 Davacılar, davalı şirket ile imzalanan “GSM Mobil Telefon Sistemi Kurulması ve İşletilmesi ile İlgili Lisans Verilmesine İlişkin İmtiyaz Sözleşmesi”nin, 8. maddesi gereğince, aylık brüt satışların %15’inin her ay Hazineye ödenmesi gerektiğini, davalı tarafından “bağlayıcı tarife belirleme işlemleri nedeniyle işletmecilere iade edilen bedeller üzerinden Hazine payı ve kurum masraflarına katkı payı ödenmemesi gerektiğine ve bu nedenle yapılan ödemelerin iadesine” ilişkin olarak, kendileri, Hazine Müsteşarlığı ve Ulaştırma Bakanlığı aleyhine Milletlerarası Ticaret Odası Tahkim Mahkemesinde (ICC) 17314/GZ Referans numarası ile dava açıldığını, Hakem Heyetince talebin kabul edildiğini, söz konusu kararın Kurumlar aleyhine olan kısımlarının 4686 sayılı Milletlerarası Tahkim Kanunu'nun 15. maddesinin, başta “kamu düzeni” olmak üzere ilgili maddeleri gereğince iptal edilmesi gerektiğini ileri sürerek, 24.2.2012 tarih ve 17314/GZ Referans numaralı ICC (Uluslararası Tahkim Mahkemesi) tahkim kararının Kurumlar aleyhine verilmiş olan hükümlerinin iptal edilmesine karar verilmesini istemişler, birleşen davada da davacı ..., aynı davalıya karşı açmış olduğu davada, söz konusu tahkim kararının
 aynı gerekçelerle aleyhe olan kısımlarının iptalini talep etmiştir.
@@ -73,6 +81,8 @@ SONUÇ: Yukarda açıklanan nedenlerle, temyiz edilen hükmün, temyiz eden ası
 
 ## Yargıtay 11. HD 2015/11347 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/124594800)
+
 Davacı vekili; müvekkili ile davalı arasında sekiz adet ortaklar kurulu kararından ve 0614 sayılı protokolden kaynaklı uyuşmazlıkların çözümüne ilişkin 4.7.2012 tarihli anlaşmanın imzalandığını, söz konusu anlaşmada taraflar arasındaki ihtilafın çözümünde uygulanacak yolların, ne miktarda cezai şart ödeneceğinin belirlendiğini, bu anlaşmanın 2. maddesinin (b) bendinde taraflar arasında yaşanacak ihtilafların karşılıklı müzakere ile çözülememesi halinde tahkim yoluyla çözüleceğinin kararlaştırıldığını, aynı maddenin (h) bendinde ise “buradaki hiçbir husus taraflardan birinin söz konusu işlemin telafisi mümkün olmayan zararlardan kaçınmak, satış imkanının yok etmemek için geçici bir kısıtlayıcı mahkeme emri, ihtiyati tedbir veya diğer geçici benzer tedbir alınmasını ya da yukarıdaki maddeler ile ilgili dava açılmasını yasaklamayacaktır” denilmek suretiyle tahkim yetkisine alternatif bir yol olarak mahkemelerin yetkisinin saklı tutulduğunu, taraflar arasında düzenlenen anlaşmada uygulanacak hüküm bakımından HUMK hükümlerine atıf yapıldığını, tahkim sözleşmesinde hem mahkemenin hem de tahkimin yetkili kılınması durumunda tahkim şartının geçersiz olduğunu, sözleşmede uygulanacak kanun
 yönünde atıf yapılan HUMK'nın 519. maddesi uyarınca uyuşmazlığın çözümünde tahkim şartının uygulanıp uygulanmayacağına ilişkin ihtilafların mahkemece seri seri yargılama usulü hükümlerince çözümleneceğinin düzenlendiğini ileri sürerek HUMK'nın 519. maddesi uyarınca taraflar arasında imzalanın 4.7.2012 tarihli anlaşmanın 2. maddesinde yer alan tahkim şartının hükümsüzlüğünün tespitine karar verilmesini talep ve dava etmiştir.
 
@@ -85,6 +95,8 @@ Mahkemece, iddia, savunma ve dosya kapsamına göre; taraflar arasında yapılan
 SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 11. HD 2015/8707 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/135490400)
 
 Davacılar vekili, davalı tarafça müvekkilleri ile dava dışı BTK aleyhine Uluslararası Ticaret Odası Uluslararası Tahkim Divanı nezdinde dava açıldığını, bu davada verilen kararın 4686 sayılı Kanun uyarınca iptalinin gerektiğini, zira kararda kamu düzenine aykırılık ve yetki aşımının bulunduğunu, tahkim şartı ile bağlı olmayan müvekkilleri hakkında karar verilmesinin yetki aşımı oluşturduğunu, öte yandan kesinleşmiş karar ve Yargıtay ilamları ile çelişkili olması karşısında kararın kamu düzenine de aykırılık teşkil ettiğini ileri sürerek, Uluslararası Tahkim Mahkemesi tarafından verilen 12.04.2013 tarihli kararın iptaline karar verilmesini talep ve dava etmiştir.
 
@@ -104,6 +116,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davacılar vekilinin temyiz itirazlar�
 
 ## Yargıtay 11. HD 2012/20179 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1066163600)
+
 Davacı Akel A.Ş. vekili, müvekkilinin ABD’den satın aldığı mısır emtiasının davalıya ait gemi ile taşındığını, geminin Bandırma Limanı’na yükte herhangi bir hasar olmadan yanaşarak tahliyeye başladığını ancak yağan yağmurda geminin ambar kapaklarını kapatamaması nedeniyle yaklaşık 512 m/ton mısırın ıslanarak hasarlandığını, ortaya çıkan zarardan davalı taşıyanın sorumlu olduğunu ileri sürerek, toplam 167.250,00 USD zararın faiziyle birlikte davalıdan tahsilini talep ve dava etmiş olup, yargılama sırasında davacıya ait emtiayı taşıma rizikolarına karşı sigortalayan sigorta şirketleri davacı sigortalıya yaptıkları ödeme miktarlarına dayanarak halefiyete dayalı olarak davalıdan istemde bulunmuşlar, birleşen davada ise davacı ...Ş. vekili, Akel Tekstil San.A.Ş.’ye ait mısır emtiasının taşıma rizikolarına karşı sigortasının müvekkili tarafından temin edilmiş olduğunu, davalı tarafından taşınan emtianın varma limanında hasara uğradığının tespit edilmesi sonucu müvekkili tarafından sigortalıya 13.947.353.000.-TL ödemede bulunulduğunu ileri sürerek, TTK’nun 1301. maddesi uyarınca ödenen sözkonusu miktarın davalıdan faiziyle birlikte tahsilini talep ve dava etmiştir.
 
 Davalı vekili asıl ve birleşen davaların reddini istemiştir.
@@ -117,6 +131,8 @@ Bunlardan ilki mahkemenin tahkim anlaşmasının varlığını belirlemesi üzer
 SONUÇ: Yukarıda açıklanan nedenlerle birleşen davada davacı ...Ş vekilinin karar düzeltme isteminin kabulü ile yerel mahkeme kararını bozan Dairemiz 2009/13780 E, 2012/1687 K sayılı bozma ilamının (3) numaralı bendinin kaldırılarak birleşen davaya yönelik verilen mahkeme kararının ONANMASINA …
 
 ## Yargıtay 19. HD 2012/8736 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/811537200)
 
 Davalı vekili, tahkim yargılamasına da katılmayan müvekkilinin taraflar arasında tahkim sözleşmesi bulunmaması nedeniyle tahkim heyetinin yargılama yetkisini tanımadığını, müvekkilinin 14.05.2001 tarihli tadil edilmiş nihai teyidini ve kendisini bağlayan şatış koşullarını karşı tarafa bildiridiğini, davacının bu koşullara itiraz etmediğini, 28.05.2011 tarihde malların teslim edildiğini hayali bir tahkim koşulunun kabul edildiği varsayılsa dahi sözleşmedeki imzanın müvekkili şirketi ilzama yetkili kişiler tarafından imzalanmadığını, ehliyetsizlik nedeniyle sözleşmenin geçerli kabul edilemeyeceğini, hakem heyetinin kendisine tanınmayan yetkileri kullandığını, hakem kararının tenfizinin mümkün olmadığını belirterek, tenfiz isteminin reddine karar verilmesini talep etmiştir.
 
@@ -132,6 +148,8 @@ SONUÇ: Yukarıda açıklanan nedenle davalı vekilinin temyiz isteminin kabulü
 
 ## Yargıtay 15. HD 2007/5035 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16615100)
+
 Maddi vakıalar bu şekilde açıklandıktan sonra ifanın imkansız hale gelmesinde tarafların kusurlu olup olmadıklarının yasa ve sözleşme hükümlerine göre belirlenmesi gerekir. Yanlar arasındaki 21.9.1995 tarihli sözleşmenin "tanımlar" başlıklı 1. maddesinde Bakanlık kusuru "şirket kusuru ve mücbir sebepler dışında bu sözleşme hükümleri çerçevesinde Bakanlığın yükümlülüğü altında bulunan hususların Bakanlık tarafından yerine getirilmemesi", Şirket kusuru da "Bakanlık kusuru ve mücbir sebepler dışında bu sözleşme ve eklerinde yer alan esaslar çerçevesinde şirketin yükümlülüklerini yerine getirmemesi" olarak tanımlanmış, taraflarca mücbir sebep sayılan haller de 9. maddede sayılmıştır.
 Yine sözleşmenin 34.(ii) maddesinde alınması gereken bütün yetki ve izinlerin davacı şirket tarafından alınacağı, 2. maddesinde bütün resmi izinleri almak için davacı yüklenicinin zamanında müracaat edeceği, bakanlığın kendi yetkisi dahilinde olan izinleri vereceği, diğer devlet kuruluşlarından alınması gereken yetki ve izinlerin temin edilmesinde ise davacı şirkete yardımcı olma konusunda azami çabayı sarf edeceği, 33/f maddesinde de sözleşme kapsamında bakanlık tarafından şirkete verilen taahhütlerin veya sağlanacak yardımların bakanlığın yasal yetkileri çerçevesinde yerine getirileceği ve sağlanacağı kararlaştırılmıştır. Görüldüğü gibi sözleşme hükümleri ile işin yürütülmesi için gerekli tüm yetki ve izinleri alma yükümlülüğü davacı yükleniciye bırakılmış, diğer kuruluşlardan alınacak izinler konusunda davalının sağlayacağı yardım yasal yetkileri ile sınırlandırılmıştır. Davalı bakanlığın projenin hiçbir aşamasında hukukî ve fiili bir engelle karşılaşmamayı sağlama şeklinde davacıya karşı bir taahhüdü veya garantisi bulunmamaktadır.
 İfanın imkansız hale gelmesi projenin yürütülmesi için zorunlu olan çed olumlu belgesinin ve orman tahsis kararının idarî yargı yerince iptâl edilmesinden kaynaklanmaktadır. İptâlin gerekçesi de uyuşmazlık konusu enerji santralının I, II. ve III. derece doğal sit alanında kalması nedeniyle yapımına hukuken olanak bulunmamasıdır. Davalı bakanlığın mahkemelerin ve üst derece mahkemelerin kararlarını etkilemesi veya bağımsız yargı mercilerine müdahalesi Anayasa ve diğer kanunlar mucibince mümkün değildir. Kesinleşmiş yargı kararları idarî merciiler de dahil olmak üzere herkesi bağlar (Anayasa m.138, İYUK.m.28). Yargı kararları ile oluşan imkansızlıktan dolayı davalı bakanlığa kusur atfetmek mümkün değildir. Hakem kurulu çoğunluğunun davalıya kusur atfeden görüşleri sözleşme hükümlerine ve sözleşmede öngörülen bakanlık kusuru tanımına uygun düşmemektedir. Sözleşmenin 9.1.i maddesinde, sözleşmenin imza tarihinden sonra mevzuat hükümlerinde meydana gelecek değişiklikler mücbir sebep olarak kabul edilmiştir.
@@ -142,6 +160,8 @@ Sözleşmenin 1.maddesine göre de bütün kanunlar, tüzükler, kararnameler, y
 SONUÇ:Yukarıda 1. bentte yazılı nedenlerle tarafların sair temyiz itirazlarının reddine, temyiz olunan hakem kurulu kararının 2. bentte yazılı nedenlerle davalı bakanlık, 3. bentte yazılı nedenlerle de taraflar yararına BOZULMASINA …
 
 ## Yargıtay 15. HD 2007/4389 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/863571800)
 
 Davalı taraf cevabında; hakem bildiriminin Milletlerarası Tahkim şartına uygun olarak yapıldığını, geçerli olduğunu buna yönelik itirazın ancak hakem mahkemelerinde yapılabileceğini savunarak davanın reddini istemiştir.
 

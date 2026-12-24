@@ -31,6 +31,8 @@ Bu nedenlerle İstinaf Mahkemesinin direnme kararının onanması gerekirken boz
 
 ## Yargıtay HGK 2023/1066 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/978424300)
+
 İstanbul 8.
 Asliye Ticaret Mahkemesinin 30.06.2016 tarihli ve 2014/762 Esas, 2016/572 Karar sayılı kararı ile; tahkim yargılamasında hakem heyetinin bağımsız bir bilirkişi atayıp onun sunacağı raporu esas almak yerine davacının (2) sayılı usul emri gereğince sunmuş olduğu 18.12.2008, 24.07.2009 ve 18.03.2010 tarihli üç değerlendirme raporunu şans eseri bağımsız bilirkişi raporu olarak değerlendirdiği, 19 Aralık 2013 (doğrusu 19.06.2013) tarihli hakem kararının davacı tarafından hazırlatılan ve başlangıçta ibrazını reddettiği ancak hakem heyetinin emri ve gizlilik kararı ile ibraz ettiği kimin tarafından hazırlandığı bilinmeyen ve ayrıca davalının görmesine izin verilmeyen bir rapora binaen verildiği, hakem kararına esas alınan değerleme raporunun hakemlerce atanmış bilirkişi raporu olmamasının, taraflarca yargılamaya sunulan uzman tanık raporu niteliği taşımamasının, sadece davacı tarafın kendi bünyesinde davadan önce hazırlanmış raporlar olmasının, raporu hazırlayan kişinin kimliğinin gizli tutulmasının, davalı tarafın şahsına açıklanmamasının ve değerlemeye esas alınan finansal modellerin de davalı tarafın şahsından gizlenmiş olmasının kamu düzeniyle alakalı olan aleniyet ilkesi ile adil
 yargılanma hakkının bir cüzü olan hukuki dinlenilme hakkı ile ilgili hususlar olduğu, hükme esas alınan bir belgenin yargılamanın tarafı olan kişiden gizlenmesinin aleniyet ilkesini ortadan kaldırdığı, bu hususun hukuki dinlenilme hakkı ile ispat hakkının ihlâline neden olduğu, tahkim yargılaması sırasında bu suretle davalının bilgi alma, açıklama yapma ve dolayısıyla savunma haklarının ihlâl edildiği, İstanbul 7. Ağır Ceza Mahkemesinde davalının sanık, davacı şirketin de müşteki sıfatıyla yer aldıkları ve ... Liman İşletmeleri ve Depoculuk A.Ş. hisselerinin ele geçirilmesinde resmi evrakta sahtecilik ve dolandırıcılık suçundan açılan kamu davasında 20.01.2014 tarihli ve 2012/425 Esas, 2014/4 Karar sayılı kararla sanıkların beraatlerine karar verildiği, açıklanan bu nedenlerle ve Türk mahkemelerince verilmiş ve kesinleşmiş mahkeme kararı ile çelişen 13.12.2012 tarihli hakem kararı ile adil yargılanma hakkının ihlâli suretiyle yapılan tahkim yargılaması sonucu verilen 19.12.2013 (doğrusu 19.06.2013) tarihli yabancı hakem kararlarının kamu düzenine aykırılık sebebiyle tenfizine karar verilemeyeceği gerekçesiyle davanın reddine karar verilmiştir.
@@ -40,6 +42,8 @@ yargılanma hakkının bir cüzü olan hukuki dinlenilme hakkı ile ilgili husus
 Yukarıda (B) bendinde (§17-43) belirtilen gerekçeyle MTO hakem heyetinin 13.12.2012 tarihli kararına yönelik davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı 6217 sayılı Kanun’un 30 uncu maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu’na eklenen geçici 3 üncü maddesi atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 429 uncu maddesi gereğince BOZULMASINA oy çokluğuyla …
 
 ## Yargıtay HGK 2023/1040 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/976263500)
 
 5\.
 

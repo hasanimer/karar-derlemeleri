@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 13. HD 2007/8498 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/840537400)
+
 Davalı, Ulaştırma Bakanlığı ile yapılan Lisans Sözleşmesine, 4501 sayılı Kanunun geçici 1. maddesi ve Danıştay İdari İşler Kurulunun 5.4.2001 tarihli 2001/51 sayılı kararı gereğince bir ek maddenin eklenmesi hususunda taraflarca anlaşmaya varıldığını, 22.5.2001 tarihinde imzalanan ek sözleşme ile tarafların bu sözleşmenin kapsamı, uygulanması ve feshi ile ilgili konularda çıkan uyuşmazlıkları Tahkim yolu ile çözümlemeyi kabul ettiklerini, yenilenen sözleşmenin 51. maddesi gereğince lisans sözleşmesinden doğan uyuşmazlıkların ICC (Uluslararası Ticaret Odası) Tahkim kuralları çerçevesinde aynı kurallara göre seçilecek üç hakem tarafından tahkim yoluyla çözümlenmesi gerektiğini, bu nedenle davanın sözleşmede yazılı tahkim şartına göre Hakemde açılması gerektiğini, mahkemenin görevsiz olduğunu ileri sürerek, davanın öncelikle görev, kabul edilmediği takdirde ise esastan reddini savunmuş, %40 inkar tazminatının ödetilmesini talep etmiştir.
 
 Mahkemece, takip konusu alacağın dayanağı olan taraflar arasında düzenlenen imtiyaz sözleşmesinin 51. maddesinde, sözleşmenin kapsamı, uygulanması ve feshi ile ilgili konularda çıkan uyuşmazlıkların tahkim yoluyla çözümleneceğinin kararlaştırılmış olması ve davalı tarafından da süresinde tahkim itirazının ileri sürülmüş olması gerekçesiyle, davalının tahkim itirazının kabulüne, sözleşmedeki tahkim şartı gereğince uyuşmazlığın çözümü hakeme ait olduğundan mahkemenin görevsizliğine karar verilmiş, hüküm, davacı tarafından temyiz edilmiştir.
@@ -37,6 +39,8 @@ konusu imtiyaz sözleşmesinin, 12.5.2001 tarih ve 4673 sayılı Kanunun geçici
 SONUÇ: Yukarıda açıklanan nedenlerle temyiz edilen hükmün temyiz eden davacı yararına BOZULMASINA …
 
 ## Yargıtay 15. HD 2006/4411 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/860460900)
 
 Davacı ...A.Ş.
 
@@ -60,6 +64,8 @@ SONUÇ:Yukarıda açıklanan sebeplerle davacının temyiz itirazlarının kabul
 
 ## Yargıtay 15. HD 2006/4263 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/859582500)
+
 Taraflar arasında imzalanan 02.12.1993 tarihli sözleşmenin uygulanmasından doğan uyuşmazlık nedeniyle ICC kurallarına göre seçilerek oluşturulan hakem heyetince verilen karara karşı Tarım ve Köy İşleri Bakanlığı’nca iptâl davası açılmış, mahkemece iptâl davasının kabulüne dair verilen karar davalı vekilince temyiz edilmiştir. Dava konusu olayda hakemlerce oluşturulan karara karşı HUMK.nun 516 ve devamı maddelerindeki hükümler uyarınca temyiz yoluna mı gidileceği, yoksa 4686 sayılı Milletlerarası Tahkim Kanunu uyarınca iptâl davası mı açılacağı hususunun öncelikle çözümlenmesi gerekir. Yanlar arasındaki sözleşme 05.07.2001 günlü resmi gazetede yayımlanarak aynı gün yürürlüğe giren 4686 sayılı Milletlerarası Tahkim Kanunu’ndan önce imzalanmıştır. Sözleşmenin “İhtilafların Halli” başlıklı 67. maddesinde, ihtilaf konusu hususların Uluslararası Ticaret Odası’nın anlaşma ve tahkim kurallarına göre ve seçilmiş üç hakem tarafından çözümleneceği kabul edilmiş, aynı maddenin devamında “hakemler Türk Yasalarına tâbi olacaklardır” hükmüne yer verilmiştir. Görülüyor ki taraflar arasındaki sözleşmede Türk Yasalarına göre hakemlerin karar verecekleri kararlaştırılmıştır.
 Bu kuraldan anlaşılması gerekenin sözleşme tarihinde mevcut olan Türk Yasaları olduğu ortadadır. Taraflarca daha sonra yeniden tahkim anlaşması yapıldığı kabul edilebilir ise de yeni bir anlaşmanın varlığı ileri sürülmüş değildir. Asıl olan taraf iradelerinin kabul ettiği ve düzenlemesi HUMK.nun 516-526 maddeleri arasında bulunan hükümlerin uygulanmasıdır.
 
@@ -68,6 +74,8 @@ Bu kuraldan anlaşılması gerekenin sözleşme tarihinde mevcut olan Türk Yasa
 SONUÇ:Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 19. HD 2004/2603 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16382700)
 
 Davacı vekili, müvekkili ile davalı M.... Enerji AŞ. arasında alım-satım sözleşmesi imzalandığını, diğer davalı şirketin projenin finansmanı ve koordinasyonunu yüklendiğini, yapılacak üretimin ve garantisini teşkil etmek üzere müvekkili lehine düzenlenen kesin teminat mektuplarının davalı M.... Enerji AŞ'ye teslim edilip ayrıca her biri 75.000 USD olan (3) adet garanti çekinin de müvekkili tarafından davalı bankaya teslim edildiğini, davalı M.... Enerji AŞ.nin sözleşmeden kaynaklanan edimlerini yerine getirememesine rağmen teminat mektuplarının nakde çevrilmesini talep ettiğini, bu talebin haklı bir nedene dayanmadığını belirterek teminat mektupları ve 3 adet çekten dolayı müvekkilinin davalılara borçlu olmadığının tesbitine karar verilmesini talep ve dava etmiştir.
 
@@ -116,6 +124,8 @@ Davalının istinaf başvurusunun 6100 sayılı HMK' nın 353/1-b1 maddesi gere�
 
 ## Ankara BAM 24. HD 2026/848 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1209859500)
+
 MAHKEME KARARI:Mahkemece; davanın kabulü ile; Uluslararası Ticaret Odası Tahkim Mahkemesi (ICC)'nin 26968/ELU (c.26978/ELU) sayılı 06.03.2023 tarihli kararının MÖHUK'un 60 ve devamı maddeleri ile New York Sözleşmesi uyarınca tanıma ve tenfizine karar verilmiş, verilen hükme karşı süresi içinde davalı vekili tarafından istinaf kanun yoluna gidilmiştir.
 
 …
@@ -126,6 +136,8 @@ Davalının istinaf talebinin HMK.'nın 353/1/b-1.maddesi gereğince ESASTAN RED
 
 ## İstanbul BAM 43. HD 2026/845 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1206654400)
+
 İLK DERECE MAHKEMESİ KARARI:İstinaf incelemesine konu 25/12/2025 tarihli ek kararı veren ilk derece mahkemesi tarafından ihtiyati tedbirin kaldırılmasını talebi hakkında yapılan inceleme ve değerlendirme sonunda,"İhtiyati tedbirin kaldırılmasını isteyen taraf vekilince de, 03/11/2025 tarihli tahkim kararı sunulmuş ise de, kararın kesinleştiğine ilişkin herhangi bir belge/evrak sunulmamıştır, ayrıca hakem kararının 03/11/2025 tarihinde verilmesi nedeniyle talep tarihi olan 18/11/2025 tarihi itibari ile hakem kararının kesinleşmesinin söz konusu olmayacağı anlaşılmaktadır.
 
 …
@@ -134,6 +146,8 @@ GEREKÇE:Talep,değişen durum ve koşullar karşısında ihtiyati tedbir karar�
 Maddesinde, durum ve koşulların değiştiği sabit olursa, talep üzerine ihtiyati tedbirin değiştirilmesine veya kaldırılmasına teminat aranmaksızın karar verilebileceği düzenlenmiştir. Ancak, HMK'nın 396/1.Maddesinde itiraz üzerine verilen kararlara karşı kanun yoluna başvurulması hakkındaki fıkraya atıf yapılmadığından, durum ve koşulların değişmesi sebebine dayalı olarak verilen ihtiyati tedbirin değiştirilmesine veya kaldırılmasına ya da talebin reddine ilişkin kararlara karşı istinaf yolu açık değildir.Her ne kadar ilk derece mahkemesinin ihtiyati tedbirin kaldırılmasına ilişkin talebin reddine dair kararına karşı istinaf yoluna başvurulmuş ise de; mahkemenin istinafa konu kararı, HMK'nın 396/1. maddesi gereğince durum ve koşulların değişmesi nedenine dayalı talep üzerine verilmiş olup, söz konusu ek karara karşı istinaf kanun yoluna başvurulması mümkün olmadığından ihtiyati tedbirin kaldırılmasını talep eden vekilinin istinaf dilekçesinin reddine karar verilmiştir.
 
 ## Ankara BAM 31. HD 2026/475 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1206402400)
 
 Davacı vekili; davalının ve diğer üçüncü kişilerin dahil olduğu bir konsorsiyum ile Bahreyn'de bir kombine çevrim gaz türbini enerji santrali yapım işinin üstlenildiğini, müvekkilinin sözleşmeden doğan yükümlüklerin yerine getirdiğinden muaccel hale gelen alacağının ödenmesini talep edildiğini, tarafların alacak konusunda mutabık kalmalarına rağmen ödeme yapılmadığından sözleşmede yer alan tahkim şartı uyarınca tahkim davası ikame edildiğini, tahkim kararında hükmedilen miktarların halen ödenmemesi üzerine kararın tanınması gerektiğini ileri sürerek, Milletler arası Ticaret odası, Milletler arası Tahkim Divanının, 12 Haziran 2023 tarihli ve Dava No: 27123/0S1/KFH (EPP) numaralı Kararının ve 19 Eylül 2023 tarihli Ek Karar ile düzeltilmiş halinin tenfizine karar verilmesini talep ve dava etmiştir.
 
@@ -147,6 +161,8 @@ Taraflar arasında imzalanan sözleşmede tahkim şartının bulunduğu, tahkim 
 
 ## İstanbul BAM 12. HD 2026/214 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1191861400)
+
 İLK DERECE MAHKEME KARARI:Mahkemece; Davacı tarafından taraflarca imzalanan Tahkim şartını içeren sözleşmenin tercümesi, yabancı hakem kararının apositil şerhli aslı, kararın tercüme edilmiş Türkçe aslı ve ve Hakem kurulu yazılarının davalıya tebliğ edildiğine dair belgelerin sunulduğu, New York sözleşmesinde iki grup tenfiz engeli düzenlendiği,birinci gruptakiler davalı tarafından savunma olarak ileri sürülmesi ve ispat edilmesi gereken tenfiz engelleri, ikinci gruptakiler ise mahkemece resen gözetilecek tenfiz engelleri olduğunu ,tenfizi talep edilen yabancı hakem kararının tahkime elverişli olduğu, kamu düzenine aykırı olmadığı anlaşıldığından ikinci grup tenfiz engeli bulunmadığı,davalı tarafından da tenfiz engellerine ilişkin bir savunma ileri sürülüp ispat edilmediği,Ukrayna ile Türkiye arasında mütekabiliyet anlaşması olduğu,kararın bağlayıcı olduğu anlaşıldığından, Davacının davasının kabulüne, ICC Uluslararası Tahkim Mahkemesinin 28250/HTG/YMK nolu kararının tenfizine karar verilmiştir.
 
 …
@@ -155,6 +171,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle: Davalı vekilinin istinaf başvurusunu
 
 ## İstanbul BAM 13. HD 2025/2181 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187018000)
+
 Lojistik arasında düzenlenmiştir. Sözleşmenin 29.maddesinde aradaki sözleşme ilişkisinden kaynaklanan her türlü uyuşmazlığın ICC Kuralları uyarınca Madrid'de tahkim yolu ile çözümleneceğinin kabul edildiği görülmektedir.... ... ile ... Lojistik Spain arasında kabul edilen tahkim şartı halefiyet hükümlerine göre davacı sigorta şirketleri bakımından da geçerli olduğundan bu davalı ile ilgili davanın da tahkim nedeniyle usulden reddine karar vermek gerektiği kanaatine varılarak, sonuçta her iki davalı hakkındaki davanın mahkememizin görevsizliği nedeni ile usulden reddine dair aşağıdaki şekilde hüküm tesis edilmiştir...."gerekçesi ile, ''1-Davalılar vekillerinin tahkim itirazının kabulü ile mahkememizin görevsizliği nedeni ile davanın USULDEN REDDİNE,'' karar verilmiş ve karara karşı esas davada davacı ve birleşen davada davacı vekilleri tarafından istinaf başvurusunda bulunulmuştur.
 
 …
@@ -162,6 +180,8 @@ Lojistik arasında düzenlenmiştir. Sözleşmenin 29.maddesinde aradaki sözle�
 Asıl davada davacının ve birleşen davada davacının istinaf başvurusunun 6100 sayılı HMK' nın 353/1-b-1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2025/1647 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1180260000)
 
 Davacılar vekili istinaf dilekçesinde özetle, ihtiyati tedbir talebinde bulunulabilmesi için talepte bulunanın gerçekten bir hakka sahip olunması gerektiğini, dava dilekçesinde de somut delillerle ortaya konulan vakıalar karşısında müvekkillerin haklı nedenle dönme yoluyla sözleşmeyi sona erdirdiklerini, dönmeye bağlı olarak davacı müvekkillerinin devrettikleri hisseleri geri alma ve geçen süre içerisinde davalılar tarafından elde edilen ve elde edilmesi ihmal edilmiş olan gelirler ile elde edilmesi ihmal edilen karları da talep haklarının bulunduğunu, ayrıca davalıların muvazaası ortaya konulan rakamlarla da açık olup ahlaka aykırılık nedeniyle de tazminat hak edildiğini, davalılardan ... ile ...
 
@@ -175,6 +195,8 @@ Davalı ... tarafından davacılar aleyhine ayıba dayalı olarak ve tahkim şar
 Davalılar ... ... ... Sanayi ve Dış Ticaret Anonim Şirketi ve ... ... ... adli yardım kararına yönelik istinaf başvurularının 6100 Sayılı HMK'un 341/1 ve 352 maddeleri uyarınca USULDEN REDDİNE, 2-Davacılar ve davalılar ... ... ... Sanayi ve Dış Ticaret Anonim Şirketi ve ... ... ... vekillerinin istinaf başvurularının 6100 sayılı HMK' nın 353/1-b1 maddesi gereğince ayrı ayrı ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2025/1461 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1178149800)
 
 Davacı vekili dava dilekçesinde özetle; davacı ile davalılar arasında 20/09/2012 tarihinde ... ... Sanayi ve Ticaret A.Ş Sermaye Payları Alım -SAtım Sözleşmesi imzalandığını, imzalanan sözleşmeye göre davacı ... ...
 

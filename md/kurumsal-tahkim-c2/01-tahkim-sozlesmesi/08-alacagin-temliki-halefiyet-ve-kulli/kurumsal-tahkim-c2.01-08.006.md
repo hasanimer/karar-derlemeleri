@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 12. HD 2024/1220 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1068818200)
+
 DAVA:Davacı vekili, müvekkili sigortalısı ...... .... Şti.'nin yurt dışında mukim ...'dan dökme ayçiçek tohumu satın aldığını, emtianın ...limanından mavnalara yüklenen emtianın ... Liman'ına nehir yoluyla ... sorumluluğunda taşındığını; burada donatan ... Şti.'ne ait...gemisine yüklenerek ...Liman'ına taşındığını; (taşıyan) ... ile (taşıma işleri komisyoncusu) ... Şirketi tarafından hem nehir hem de deniz taşımasının üstlenildiğini; emtianın nehir ve deniz taşımasının müvekkili tarafından ... numaralı poliçeyle teminat altına alındığını; (tefrik edilen) izafeten davalı olarak gösterilen.... Şti.'nin de ...'nin ve ...ın tahliye limanında acentelik hizmetlerini yerine getirdiğini; sigortalının survey şirketi tarafından hazırlanan raporda emtiada renk bozukluğu olduğu, …
 
 …
@@ -41,6 +43,8 @@ Tahkim iradesi açık olduğu sürece, tahkim şartı içerik itibariyle geçerl
 HÜKÜM: Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusunun HMK 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 12. HD 2024/534 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1020233300)
 
 DAVA: Davacı vekili; müvekkilinin sigorta poliçesi kapsamında sigortacısı olduğu ... IMO numaralı ... gemisinin kuru havuz bakım/onarım işlemlerinin yapılması için 13.11.2021 tarihinde ...
 Tersanesi iskelesine yanaştığını, 17.11.2021 tarihinde geminin yüzer havuza alındığını, havuzda gerçekleştirilen tamir işlemlerinden sonra 27.11.2021 tarihinde gemi yüzer havuzdan çıkarılarak, 28.11.2021 tarihinde yeniden tersane rıhtımına yanaştırıldığını, 29.11.2021 tarihinde bakım ve onarım işleri nedeniyle ana makinesi çalışır vaziyette olmayan ve bu nedenle de hiçbir surette denizde kendi kendine hareket kabiliyeti bulunmayan ...gemisinin hava muhalefeti nedeniyle yanaşık vaziyette bulunduğu beton iskelede rüzgâr ve dalgaların etkisiyle dövülmeye başladığını, gemiyi güvene almak için yeterli önlemler alınmadığını, geminin şiddetli bir şekilde su alması ve suyun tahliye edilememesi nedeniyle geminin batma tehlikesi ile karşı karşıya kalmasının engellenemediğini, geminin su almaya devam etmesi ve yardım çağrıları neticesinde gelen yardımların yetersiz kalması nedeniyle ... gemisinin 01.12.2021 saat 03:00 sularında iskele tarafına 30° yan yatarak su hattı çizgisine kadar denize battığını ve deniz dibine oturduğunu, bundan dolayı müvekkili sigorta şirketinin sigortalısının zararını tazmin ettiğini belirterek müvekkilinin yapmak zorunda kaldığı 2.008.397,00-USD ve 656.497,33-TL
@@ -63,6 +67,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusunu
 
 ## İstanbul BAM 12. HD 2024/229 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1042397500)
+
 DAVA : Davacı vekili; dava dışı sigortalı ... A.Ş.'nın Ukranya'da yerleşik ... şirketine Kalsiyum Karbonot sattığını, emtianın davalı tarafından işletilen gemi ile İskenderun Limanına getirilerek yüklendiğini, gemi ile Ukrayna'ya sevk edildiğini, varma yerinde emtianın hasarlı olduğunun belirlenmesi üzerine sigortalıya 5.865,75-USD ödeme yapıldığını ileri sürerek ödenen bedelin halefiyete dayalı olarak tahsili için başlatılan Bakırköy ... İcra Dairesi'nin ... Esas sayılı icra takip dosyasına yönelik itirazın iptaline, alacağın % 20'sinden az olmamak üzere icra inkar tazminatına hükmedilmesine karar verilmesini talep ve dava etmiştir.
 
 CEVAP: Davalı vekili; müvekkilinin ... isimli geminin işleteni olduğunu, 19/10/2017 tarihinde çarterparti gereği geminin bir sefer için davacı sigortalısına tahsis edildiğini, taraflar arasındaki sözleşme gereği tahkim anlaşmasının bulunduğunu, davacının aktif husumetini ispat edemediğini, müvekkiline emtia hasarına ilişkin usulüne uygun ihbarın yapılmadığını, yükün tam zayii olduğunun ispat edilemediğini ve dava konusu alacağın yargılama gerektirmesi nedeni ile icra inkar tazminatına hükmedilemeyeceğini belirterek davanın reddine karar verilmesini talep etmiştir.
@@ -79,6 +85,8 @@ Dosyaya sunulan dekontlara göre davacı ... tarafından 28/12/2017 tarihinde da
 HÜKÜM:Yukarıda açıklanan nedenlerle: Davalı vekilinin istinaf başvurusunun HMK'nun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İzmir BAM 14. HD 2024/69 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/981800700)
 
 Davalılar ... ve ... vekili tarafından verilen cevap dilekçesi ile özetle; Müvekkilleri ... ile ...Şti. kendi aralarında iş ortaklığı kurduklarını, kurulmuş olan ...-... Şti Ortak Girişim Ortaklığı ile ... Cemiyeti arasında 06.09.2004 tarihli .../... Huzurevi,Geriatri, Fizik Tedavi ve Rehabilitasyon Hastanesi İnşaatının yapılması için sözleşme imzaladıklarını, söz konusu sözleşme uyarınca müvekkillerince inşaatın yapımına başlandığını, müvekkillerince inşasına başlanan A,B ve C bloklara ait Mekanik Tesisat İşlerinin yapılması için davacı ... A.Ş, ile 08.09.2004 tarihinde sözleşme imzalandığını, davacı tarafça keşide edilen faturalar sonucunda taraflar arasında yapılan görüşmeler sonucunda 10.11.2006 tarihinde KDV dahil kesin alacak belirlendiğini ve bu konuda temlik sözleşmesi yapıldığını, bu temlik sözleşmesine göre; müvekkillerinin işveren ... Cemiyetinden olan alacaklarının KDV dahil 576.599,00.-YTLlik kısmını davacı firmaya temlik ettiğini, müvekkili firmalar ile davacı firma arasında imzalanan 08.09.2004 tarihli sözleşme konusunda taraflar arasında her hangi bir ihtilaf bulunmadığını, söz konusu sözleşme içeriğinde yer alan sözleşme ekleri bölümüne göre ; “...
 Cemiyeti ile ...-... Şti arasında yapılan sözleşme olduğunu, bu sözleşmedeki bütün şartların taşeron firmayı da bağladığını, taşeron firmanın sözleşmede kendisini ilgilendiren ve yukarıdaki bahsi gecen maddeler ve istisnalar ile kapsam dışı kalan iş ve malzemelerin dışında kalan maddeleri aynen uygulamak zorundadır.
@@ -114,10 +122,14 @@ davalı ...'ne yemin teklif etme hakkı bulunduğu hatırlatılarak sonucuna gö
 
 ## İstanbul BAM 44. HD 2023/1459 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/970163300)
+
 Muhalefet Şerhi: Taraflar arasında 21/01/2019 tarihli Lisans Sözleşmesi imzalandığı ve sözleşmenin 13.2 maddesinde; "İşbu Sözleşmeden ya da işbu Sözleşmenin müzakere edilmesinden, yorumlanmasından, geçerliliğinden, ihlalinden veya feshinden kaynaklanan ya da bunlarla bağlantılı olan ve tarafların ilk bildirimin gönderildiği tarihi izleyen 60 (atmış) gün içerisinde dostane yollarla çözüme kavuşturamadıkları bir anlaşmazlık, fikir ayrılığı ya da dava, kesin ve münhasır olarak tahkim yoluyla çözüme kavuşturulacaktır. Taraflar, savunma için başvurabilecekleri diğer yargılama yerlerini veya mahkeme yerlerini kapsam dışı bırakmakta ve bunlardan feragat etmektedirler. Ayrıca Taraflar, tahkim kararına itiraz etme hakkını kapsam dışı bırakmakta ve bu haktan feragat etmektedirler." hükmünün düzenlendiği anlaşılmaktadır. Dosya kapsamına sunulan delillerden, davacı tarafça davalıya 11/03/2021 tarihinde sözleşmeye aykırılık nedeniyle mail gönderildiği, 25/03/2021 tarihinde de ihtarname gönderilerek sözleşmenin feshedildiği anlaşılmıştır.
 Davacı vekilinin davada, lisans sözleşmesinin feshine taraflar arasında geçerli bir sözleşme bulunmamasına rağmen, davalı tarafça ...'deki ... mağazalarında, lisanssız ve izinsiz olarak davacıya ait repertuvarın kullanıldığından bahisle FSEK 68/1 maddesi uyarınca telif tazminatına hükmedilmesinin talep edildiği, uyuşmazlığın sözleşmenin 13.2 maddesi kapsamına dahil olan tahkimde çözümü gereken (sözleşmenin yorumu, geçerliliği, ihlali yada feshine bağlanan sonuçlardan kaynaklanmadığı) uyuşmazlıklardan bulunmadığı, ihlale konu fiilin Türkiye'de gerçekleştiği, davalının Türkiye'de yerleşik bir şirket olduğu uyuşmazlığın çözümünde Türk mahkemeleri ve yargısının görevli olduğu, mahkemece davalı tarafça ileri sürülen tahkim ilk itirazının reddi ile yargılamaya devam edilmesi gerekirken, davanın reddine karar verilmesinin usul ve yasaya aykırı olduğu kanaatinde olduğumdan, sayın çoğunluğun görüşüne katılmıyorum. 23/11/2023 …
 
 ## İstanbul BAM 7. HD 2023/743 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/886186800)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ: Yerel mahkemece "... Başakşehir Tapu Müdürlüğü'ne yazılan müzekkereye cevap verildiği, istenen bilgi ve belgelerin gönderildiği anlaşıldı.Davalının yetki itirazının taşınmazın aynına ilişkin olması sebebiyle davanın kesin yetki sebebiyle tahkim şartı olması nedeniyle taşınmazlarla iradi tahkim yolu kapalı olduğundan davalının tahkim ve yetki itirazının reddine karar verilmiştir.
 
@@ -130,6 +142,8 @@ DELİLLERİN DEĞERLENDİRİLMESİ VE GEREKÇE:Dava, satış vaadi sözleşmesin
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1-Davacı vekilinin istinaf başvurusunun 6100 Sayılı Hukuk Muhakemeleri Kanunu'nun 353/1-a/4.,6. maddeleri gereğince KABULÜNE,2-Bakırköy 1. Asliye Ticaret Mahkemesi'nin 10/09/2020 tarih, 2019/711 esas 2020/549 karar sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 43. HD 2023/17 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1043836500)
 
 DAVA: Davacı vekili dava dilekçesinde özetle; Davalı aleyhine borcundan dolayı İstanbul Anadolu ... İcra Müdürlüğü'nün ... Esas sayılı icra dosyası üzerinden icra takibi başlatıltığını, ancak davalının haksız itirazda bulunarak takibe ve borca itiraz ettiğini, müvekkilince ve diğer sigortalılarca müşterek sigortalanan 05/10 Mayıs 2016 tarihleri arasında Mersin ve Toros Tarım/Ceyhan limanında bulunan ... (IMO: ...) gemisinin sigortalı ... Tic. A.Ş tarafından Itacoatiara/Brezilya limanından getirilen toplam 26,139.550 kg dökme soya fasulyesi emtiasının tahliyesi gerçekleştirildiğini, tahliye bitiminde toplam 25.893.450 KG dökme soya fasulyesi emtiası tahliye edilerek sigortalı alıcı ... Tic. A.Ş'ye teslim edildiğini, tahliye bitiminde 246.100 kg eksiklik tespit edildiğini ve rapor tanzim edildiğini, sigorta poliçesi şartlarından "Beher hasarda sigorta bedeli üzerinden %0.30 oranında tenzili muafiyet uygulanacaktır'' maddesi gereğince tespit edilen bu eksikliğin 167.681 kilogramının muafiyet üstü kaldığını, davaya konu emtianın hasarlanması nedeniyle müvekkili sigortalısının zararına sebebiyet vererek müvekkil .... Sigorta dava dışı sigortalısı ...
 Gıda'ya 9.770,00-USD hasar tazminatı ödediğini, davanın kabulü ile borçlunun takibe asıl alacağa ve faize ilişkin haksız itirazlarının kaldırılmasına İstanbul Anadolu ... İcra Müdürlüğü'nün ... Esas sayılı icra dosyasındaki takibin devamına, davalı borçlunun %20’den aşağı olmamak üzere icra inkâr tazminatına mahkûm edilmesine, yargılama giderleri ve ücreti vekâletin davalı üzerinde bırakılmasına karar verilmesini talep ve dava etmiştir.
@@ -151,6 +165,8 @@ KARAR: Yukarıda ayrıntısı ile açıklanan nedenlerle; 1-Davacı vekilinin is
 
 ## İstanbul BAM 43. HD 2022/1406 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1047686800)
+
 DAVA: Davacı vekili dava dilekçesinde özetle; müvekkilinin sigortalısı ... A.Ş.ne ait 3.211,740 kg dökme pirinç kepeği emtiasının Temryuk/Rusya'dan TCDD/İzmir Limanına taşınması için yüklerin ... isimli gemiye tam, sağlam ve hasarsız olarak yüklendiğini, taşıma işinin davalılar tarafından yapıldığını, yüklerin İzmir Limanında tahliye işlemleri esnasında yükün 22.390 kg eksik olduğunun tespit edildiğini, müvekkilinin sigorta poliçesi kapsamında sigortalısının zararının tazmin ettiğini, 891,28USD tazminat ödemesi gerçekleştirerek ve sigortalısının haklarına halef olduğunu, yapılan görüşmelerde anlaşma sağlanamaması üzerine İstanbul Anadolu .. İcra Müdürlüğünün ... Esas sayılı dosyası ile icra takibine başlandığını, davalının itirazı üzerine takibin durduğunu beyanla İstanbul Anadolu .. İcra Müdürlüğünün ... Esas sayılı dosyasına yapılan itirazın iptaline ve %20 den aşağı olmamak üzere icra inkar tazminatına hükmedilmesini talep ve dava etmiştir.
 
 CEVAP: Davalılar vekili cevap dilekçesinde özetle; dava konusu uyuşmazlığın tahkim yargılamasına tabii olduğunu, bu nedenle tahkim itirazlarının bulunduğunu, müvekkili ... yönünden Mahkemenin yetkili olmadığını, yetkili Mahkemelerin Bandırma/Balıkesir Mahkemeleri olduğunu, arabuluculuk dava şartının yerine getirilmediğini, varlığı iddia edilen fire oranının, Olağan Fire Oranının altında kaldığını, fire oranının %5 olarak belirlendiğini, Çarter Sözleşmesi ve Recap kapsamında müvekkili şirketlerin herhangi bir sorumluluğunun bulunmadığını beyanla öncelikle her iki müvekkilini yönünden açılan davanın usulden reddine ve nihayetinde davanın esastan da reddine karar verilmesini talep etmiştir.
@@ -167,6 +183,8 @@ Genel işlem koşulları, bir sözleşme yapılırken düzenleyenin, ileride ço
 KARAR: Yukarıda ayrıntısı ile açıklanan nedenlerle; 1-Davacı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Adana BAM 9. HD 2022/724 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/768220900)
 
 Davalı ... Lojistik A.Ş. vekili cevap dilekçesi ile; müvekkili şirketin taşıma işini gerçekleştiren taşıyan/donatan/ileten firmalar tarafından değil yükün satıcısı ve geminin kiracısı olan ... ...
 

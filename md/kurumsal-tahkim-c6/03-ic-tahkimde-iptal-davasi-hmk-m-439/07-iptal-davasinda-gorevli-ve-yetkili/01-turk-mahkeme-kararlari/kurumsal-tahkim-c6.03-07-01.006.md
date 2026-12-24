@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 6. HD 2025/3750 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1192275700)
+
 Davacılar vekili dava dilekçesinde; taraflar arasındaki “Kahramanmaraş... ve Yağmursuyu Şebekesi İnşaatı İşi"ne ilişkin sözleşme sürecinde hakediş hesaplamalarının temel endeks (lo) olarak TUİK tarafından açıklanan Şubat 2024 endeksi kullanılarak yapılması hususunda uyuşmazlık çıktığını, uyuşmazlığın çözümü için hakeme başvurulduğunu ancak hakem tarafından emsal uygulamalar dikkate alınmadan hatalı değerlendirme yapıldığını, hakemin kararında yetkisini aşan bir tutum sergilediğini belirterek hakem heyeti kararının iptaline karar verilmesini talep etmiştir.
 
 …
@@ -40,6 +42,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemele
 
 ## Yargıtay 6. HD 2025/3740 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1192254900)
+
 Davacı vekili dava dilekçesinde; davacı iş sahibi ile davalı yüklenici arasında 12.10.2015 tarihli Proje ve Bina Yapım Koordinatörlüğü sözleşmesinin imzalandığını, sözleşme kapsamında davalı yüklenici ile dava dışı şirketler arasında alt yüklenicilik sözleşmesinin imzalandığını, davacı tarafından ayıplı ve eksik işler ile ilgili olarak dava açıldığını, yargılama sırasında sözleşmede tahkim şartının bulunması nedeniyle davanın usulden reddine karar verildiğini, kararın kesinleşmesi üzerine davacı tarafından tahkim başvurusunda bulunulduğunu, hakem heyetinin oluşturulduğunu ancak hakem heyeti tarafından aynı konuya ilişkin mahkemede görülmekte olan dava bulunması ve bu nedenle de tahkim yargılamasının etkisiz olacağı gerekçesiyle HMK'nın 435/1-c maddesi uyarınca tahkim yargılamasını sonlandırdığını belirterek ...
 
 …
@@ -55,6 +59,8 @@ Davaya konu olayda aynı hakem kararının iptaline ilişkin olarak bu dosyada t
 Temyiz olunan Bölge Adliye Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 6. HD 2025/3587 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182498600)
 
 Davacı vekili dava dilekçesinde; davalı ile ... .... İçme Suyu ve Kanalizasyon Şebekesi Yapım İşi Lot 1 kapsamında 22.10.2022 tarihli sözleşme imzalandığını, sözleşmenin 24. maddesi uyarınca taraflar arasında çıkacak uyuşmazlıkların hakem kararıyla çözüleceğinin kararlaştırıldığını, yaşanan deprem felaketi sonucunda işin ifasının imkansız hale gelmesi sebebiyle davalı tarafından 09.03.2023 tarihli 127 numaralı Cumhurbaşkanlığı Kararnamesi'nin 3-1-a maddesi gereği sözleşmenin tasfiye edilmesi talebinin davacı tarafından kabul edildiğini, yapılan tasfiye işlemi neticesinde davalının kesin hakedişe itiraz ederek hakeme başvurduğunu, hakem kararının oluşa ve hakkaniyete aykırı olduğunu, 6100 sayılı HMK'nın 439. maddesi kapsamında iptal şartlarının oluştuğunu belirterek, hakem kararının iptaline karar verilmesini talep etmiştir.
 
@@ -73,6 +79,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının HMK m. 370/1. md. uyarınca ON
 
 ## Yargıtay 6. HD 2025/3491 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182497000)
+
 Davacı vekili dava dilekçesinde; iş sahibi dava dışı ...
 
 …
@@ -88,6 +96,8 @@ Bölge Adliye Mahkemesi ilk derece mahkemesi sıfatıyla baktığı yukarıda ta
 Davacı vekilinin temyiz isteminin kabulü ile temyiz olunan Bölge Adliye Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 6. HD 2025/3461 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182109500)
 
 Davacı vekili dava dilekçesinde; davalı ile müvekkili arasında “..... Engelli ve Yaşlı Bakım Evi İkmal Projeleri Yapımı İşi"ne ilişkin sözleşmeden kaynaklı bir takım alacak talebi ile açılan ve İstanbul Tahkim Merkezinin 29.11.2024 tarihli kararı ile kısmen kabul kararı verilen hakem kararının Hukuk Muhakemeleri Kanununun 439/1 ve 439/2 maddesine aykırı olduğunu, ileri sürerek hakem kararının kısmen iptaline karar verilmesini talep ve dava etmiştir.
 
@@ -105,6 +115,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemele
 
 ## Yargıtay 3. HD 2025/3359 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1159082000)
+
 Davacı vekili; müvekkili şirket ile davalı arasında 01.06.2020 tarihli ve 3 yıl süreli elektrik enerjisi mal alımına ilişkin kamu ihale sözleşmesi imzalandığını, müvekkili şirketin tedarik sürecini sözleşmeye uygun olarak eksiksiz sürdürdüğünü, ancak pandemi sonrasında elektrik üretimindeki artışın arz ve talep dengesini bozması, sıcak hava ve kuraklığın etkileriyle birlikte üretimin azalması sonucu sürdürebilir olmayan fiyatlar nedeniyle zarara uğradığını, sözleşmenin kurulmasından sonra ortaya çıkan değişikliklerin öngörülemez, tahmin edilemez ve müvekkili şirket tarafından önlenemez nitelikte olduğunu, İdarece ek fiyat farkı ve artırımlı fiyat farkı verilmesine ilişkin yasal düzenlemeler yapıldığını, İdarenin, kendisine başvuran muhataplara, kanun ve Cumhurbaşkanlığı Kararlarında düzenlenen formüllere uygun bularak ilâve ödeme yapabileceğini, ek fiyat farkı ve artırımlı fiyat farkı için ...
 
 …
@@ -120,6 +132,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararıyla; ye
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri Kanunu’nun 370. maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 6. HD 2025/3291 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1180270100)
 
 Davacı yüklenici vekili dava dilekçesinde özetle; taraflar arasında "Isparta .... .... Yenileme Kamulaştırma Planı ve Arazi Edinim Planı Sözleşmesi" imzalandığını, finansmanın ....
 
@@ -137,6 +151,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemele
 
 ## Yargıtay 3. HD 2025/3205 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1158814600)
+
 Davacı vekili; davacının, davalıya ait taşınmazda 15.02.2019 tarihli kira sözleşmesi uyarınca kiracı olduğunu, davalının 14.02.2024 tarihinde İstanbul Tahkim Merkezine yaptığı başvuru ile 6098 sayılı Türk Borçlar Kanunu’nun (6098 sayılı Kanun) 344. maddesi uyarınca 34.087,50 TL + KDV olarak ödenmekte olan aylık kira bedelinin, 15.02.2024 tarihi itibariyle aylık 150.000,00 TL + KDV olacak şekilde arttırılmasını talep ettiğini, tahkim dosyasında yargılama sonucunda 29.07.2024 tarihli karar ile kiralananın aylık kira bedelinin 15.02.2024 tarihi itibariyle 110.700,00 TL + KDV olarak tespitine karar verildiğini, hakem kararına konu uyuşmazlığın tahkime elverişli olmadığını, tarafların dava konusu üzerinde serbestçe tasarruf edemeyeceklerini, kira bedelinin hakkaniyete uygun belirlenmediğini, tarafların eşitliği ilkesi ve hukuki dinlenilme hakkına riayet edilmediğini, kararın kamu düzenine aykırı olduğunu ileri sürerek, hakem kararının iptaline karar verilmesini talep etmiştir.
 
 …
@@ -152,6 +168,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararıyla; ta
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri Kanunu’nun 370. maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2025/3165 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1151149100)
 
 Davacı vekili dava dilekçesinde; davalının şikayeti üzerine WİPO Tahkim ve Arabuluculuk Merkezinin D2024/2365 sayılı kararı ile "duocap.com" alan adının davalı şikayetçiye devrine karar verildiğini, kararın hukuka aykırılık taşıdığını, davalının bu ibare üzerinde hak sahibi olmadığını ileri sürerek WIPO Alan Adı Uyuşmazlık Karar No: D2024-2365 Nihai Hakem Kararı'nın kaldırılmasına ve icrasının geri bırakılmasına karar verilmesini talep etmiştir.
 
@@ -169,6 +187,8 @@ Savaş Bozbel-İnternet Alan Adlarının (Domain Names) Korunmasında ICANN Tahk
 V. SONUÇ: Davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 11. HD 2025/3024 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1147082900)
 
 Davacı vekili dava dilekçesinde; dava konusu hakem heyeti karanının açıkça hukuka aykırı olduğunu, ipotek veren 3. kişi ...İnş. Tur. San. ve Tic.
 
@@ -188,6 +208,8 @@ V. SONUÇ: Davacının yerinde görülmeyen tüm temyiz itirazlarının reddi il
 
 ## Yargıtay 11. HD 2025/2959 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1159608800)
+
 Davacı vekili dava dilekçesinde; ...' ın 2021/DA-520 sayılı dosyası kapsamında görülen tahkim yargılamasında müvekkil şirketin asıl davası yönünden tüm taleplerinin reddedilmesi ve davalı/ karşı davacı şirketlerin açmış olduğu karşı tahkim taleplerinin kabul edilmesine karar verildiğini, hakem heyetinin taraflar arasındaki Avrupa Enerji Tacirleri Federasyonu Genel Sözleşme ve Seçim Listesi kapsamında fesih hesaplama yöntemine ilişkin madde yorumlanmasında yetkisini aştığını, hakem heyetinin tarafların eşitliği ilkesine aykırı davrandığını, hakem heyetinin müvekkil uzmanlarını duruşmada dinlemeyerek hukuki dinlenilme ilkesine aykırı hareket ettiğini, müvekkilin piyasa dalgalanmasına yönelik savunmalarına yönelik yeterli değerlendirme yapılmadığını ve hukuki dinlenilme hakkının ihlal edildiğini, hakem heyetinin tazminatta tenkis yoluna gidilmemesi yönündeki görüşünün yerinde olmadığını ileri sürerek hakem heyeti kararının iptalini talep etmiştir.
 
 …
@@ -204,6 +226,8 @@ verildiği, uzman beyanlarının hakem heyeti tarafından incelemeye alınıp de
 V. SONUÇ: Taraf vekillerinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 6. HD 2025/2795 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1176481500)
 
 Davacı vekili dava dilekçesinde; davaya konu hakem kurulu kararın HMK' nın 349/ğ maddesine aykırı olduğunu, karar ile ihale sonrası imzalanan 28.09.2017 tarihli Uygulama Sözleşmesinin 37. maddesinin (g) bendi gereği Teklif Verme Şartnamesinin bir parçası olan ve sözleşmeyle birlikte uygulanması zorunlu olan EK:4 Teknik Değerlendirme Tablosunun yok sayıldığını, bu durumun ise ihaleye katılan diğer tüm isteklilerin ve sonuç olarak da kamunun haklarının gaspı sonucunu doğurduğundan kamu düzenine aykırılık teşkil etmekte olduğunu öne sürerek hakem heyeti kararın iptaline karar verilmesini talep etmiştir.
 
@@ -223,6 +247,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemele
 
 ## Yargıtay 3. HD 2025/2730 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1144318100)
+
 Davacı vekili; müvekkilinin prim alacağının tahsili için tahkim yoluna başvurduğunu, talebinin reddedildiğini, açık sözleşme hükümlerinin uygulanmadığını, açık sözleşme hükmünün yorumlamaya tabi tutulmak suretiyle tarafların iradesinin yok sayıldığını, temel hak ve özgürlüklerden sözleşme özgürlüğü ve hukukun temel ilkelerinden hukuk güvenliği ilkesinin ihlal edilmesinin başlı başına kararı kamu düzenine aykırı hale getirdiğini, TFF Tahkim Kurulu tarafından yapılan yargılamada müvekkilinin ısrarlı talebine rağmen kurul tarafından duruşma açılmadığını, müvekkilinin hukuki dinlenilme hakkına riayet edilmediğini, duruşma talebinin reddine dair herhangi bir gerekçeye de yer verilmediğini belirterek kamu düzenine aykırılık barındıran, eşitlik ilkesini ve hukuki dinlenilme hakkını ihlal eden TFF Tahkim Kurulunun 19.04.2024 tarihli ve 2024/59 E., 2024/195 K. sayılı kararının iptalini talep etmiştir.
 
 …
@@ -239,6 +265,8 @@ Bölge Adliye Mahkemesi (İlk Derece) kararının 6100 sayılı Hukuk Muhakemele
 
 ## Yargıtay 6. HD 2025/2589 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187968500)
+
 Davacı vekili dava dilekçesinde; müvekkili ile davalı arasında 27.12.2019 tarihli ve “İmtiyaz Devri Yapmak Suretiyle Entegre Katı Atık Yönetimi Tesislerinin Yapımı ve İşletilmesi ile Evsel Katı Atıkların Taşınması ve Aktarma İstasyonlarının İşletilmesi İşi” konulu sözleşme düzenlendiğini, imtiyaz sözleşmesinin 28. maddesinde yer alan tahkim şartının ve ekli tahkim sözleşmesinin geçerliliği olmadığını, idari şartname hükmünün de değerlendirilmesi gerektiğini, hakem heyeti kararının kamu düzenine aykırı olduğunu ileri sürerek, hakem kararının iptaline karar verilmesini talep etmiştir.
 
 …
@@ -254,6 +282,8 @@ Bölge Adliye Mahkemesinin (ilk derece mahkemesi sıfatıyla) yukarıda tarih ve
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 370/1. maddesi hükmü uyarınca ONANMASINA …
 
 ## Yargıtay 6. HD 2025/2583 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187966000)
 
 Davacı vekili dava dilekçesinde; dava dışı arsa sahipleri ile müvekkili arasında 02.05.2012 tarihli arsa payı karşılığı inşaat sözleşmesi düzenlendiğini, müvekkili ile davalı şirket arasında ise 17.05.2012 tarihli “Hasılat Karşılığı Arsa Satış Sözleşmesi” ve 04.09.2013 tarihli ek protokol düzenlendiğini, davalının ek protokole dayalı olarak belirli bir iskonto oranı ile müvekkiline hasılat payı ödediğini, ancak 29.750.000,00 USD hasılat payının hangi tarihteki dolar kuru üzerinden hesaplamaya esas alınacağı hususunda taraflar arasındaki sözleşmelerde açık bir düzenleme bulunmadığını, hesabın ödemenin yapıldığı tarihteki kur üzerinden yapılması gerektiğini, sözü edilen uyuşmazlığın çözümü ile 19.07.2019 tarihinden sonra satılan ve henüz satılmamış olan bağımsız bölümlerden doğan hasılat payının ödenmesi için tahkim yoluna başvurulduğunu, ancak hakem heyetince taleplerinin reddedildiğini, verilen bu kararın hukuka aykırı olduğunu, sözleşme ve yasa hükümlerini hatalı yorumlandığını, tarafların eşitliği ilkesine ve hukuki dinlenilme hakkına açıkça aykırı hareket edildiğini, kararın kamu düzenine aykırı olduğunu ileri sürerek, hakem kararının iptaline karar verilmesini talep etmiştir.
 

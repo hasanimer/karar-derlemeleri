@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 14. HD 2023/610 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/886006200)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ İlk Derece Mahkemesince yapılan yargılama sonucunda; "... Dosyanın incelenmesinde İstanbul ...
 
 …
@@ -38,6 +40,8 @@ Basiretli bir tacir olan bankanın tahkim yoluna başvurmak yerine zorunlu arabu
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-HMK'nın 353/1.b.1. maddesi uyarınca, davacı vekilinin istinaf başvurusunun esastan reddine …
 
 ## Gaziantep BAM 17. HD 2023/526 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/900797800)
 
 Davacı vekili dava dilekçesinde özetle; ........... tarihinde ZMMS poliçesi olmayan dava dışı ............ sevk ve idaresindeki ........... plaka sayılı aracın müvekkiline ait ........... plaka sayılı araca çarpması neticesinde müvekkilinin yaralandığını belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla ............. TL kalıcı maluliyet olmak üzere toplam :............ TL tazminatın temerrüt tarihinden itibaren işletilecek yasal faizi ile birlikte davalıdan tahsiline, yargılama gideri ve vekalet ücretinin karşı tarafa yükletilmesini talep ve dava etmiştir.
 
@@ -57,6 +61,8 @@ Davalı vekilinin istinaf başvurusunun kabulü ile Gaziantep 1. Asliye Ticaret 
 
 ## İzmir BAM 17. HD 2023/523 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/882339500)
+
 " ...Tüm dosya kapsamı, tarafların iddia ve savunmaları, İzmir Arabuluculuk Bürosu'nun 2021/7082 Dosya 2021/134014 Arabuluculuk numaralı Arabuluculuk Son Anlaşamama Tutanağı, taraflar arasında imzalanan 24/01/2020 tarihli Mühendislik Hizmet Sözleşmesi, İzmir 6. Noterliğinin 22/03/2021 tarih ve 02245 yevmiye numaralı ihtarname sureti, İzmir 13. İcra Dairesinin 2021/3884 Esas sayılı icra takip dosyası, davacı şirkete ait ticaret sicil kayıtları, davalı şirkete ait ticaret sicil kayıtları ve sair deliller birlikte değerlendirildiğinde, dava konusu uyuşmazlığın taraflar arasında imzalanan 24/01/2020 tarihli Mühendislik Hizmet Sözleşmesi kapsamında davacı şirket tarafından üstlenilen ... İli, ... ilçesi sınırları içerisinde yer alan davalı ... Şirketine ait olan ... Önlisans numaralı ...
 Rüzgar Enerji Santraline İlişkin Kamulaştırması Yapılan Parsellerin Tescil İşlemlerinin Yapılması (Mera Vasıf Değişikliklerinin / tahsis Amacı Değişikliklerinin Yapılması, Kamulaştırma Tescillerinin Yapılması) İşinin sözleşme gereğince tüm edimlerinin eksiksiz olarak ifa edilmesine rağmen, davacı şirket tarafından davalı şirket adına düzenlenen 02/08/2020 tarihli GIB 2020000000035 numaralı fatura bedelinin ise 47.200,00-TL'lik kısmı ile 15/03/2021 tarihli GIB2021000000012 numaralı fatura bedelinin tamamının mesnetsiz iddiaların gerekçe gösterilmesi neticesinde ödenmediği iddiası çerçevesinde davacı şirket tarafından davalı şirket adına düzenlenen 02/08/2020 tarihli GIB 2020000000035 numaralı fatura bedelinin ise 47.200,00-TL'lik kısmı ile 15/03/2021 tarihli GIB2021000000012 numaralı fatura bedelinin tamamından kaynaklanan alacağın davalı şirkettten tahsili amacıyla davalı şirket aleyhine başlatılan icra takibine davalı şirket tarafından süresinde yapılan itirazın iptali ve asıl alacak miktarının %20'sinden az olmamak üzere icra inkar tazminatının davalı şirketten tahsili ile davacı şirkete verilmesi taleplerine ilişkin olduğu, taraflar arasında tanzim olunan ve imza altına alınan
 ve de dava dilekçesi ekinde sunulan 24/01/2020 tarihli Mühendislik Hizmet Sözleşmesinin 17/b. maddesinde sözleşmeden kaynaklanacak uyuşmazlıkların çözümü noktasında İzmir Tahkim Merkezi nezdinde oluşturulacak Hakem Heyetinin yetkili kılındığı, İzmir Ticaret ve Sanayi Odası nezdinde İzmir Tahkim Merkezi bulunduğu ve tahkim başvurusunun belirtilen kuruma yapılabileceği, dava konusu uyuşmazlığın tarafların serbestçe tasarruf edebilecekleri hususlardan olduğu, ancak sözleşmede uyuşmazlıkların çözümü açısından İzmir Tahkim Merkezi nezdinde oluşturulacak Hakem Heyeti yetkili kılınmasına rağmen davacı tarafça tahkime başvurulmaksızın iş bu davanın ikame edildiği, davalı vekilinin süresi içerisinde sunmuş olduğu cevap dilekçesinde tahkim itirazında bulunduğu, belirtilen gerekçeler dahilinde tahkim itirazının yerinde olduğu anlaşılmakla, tahkim ilk itirazı doğrultusunda davanın usulden reddine" şeklinde karar verilmiştir.
@@ -66,6 +72,8 @@ ve de dava dilekçesi ekinde sunulan 24/01/2020 tarihli Mühendislik Hizmet Söz
 İzmir 7. Asliye Ticaret Mahkemesi'nin 09/06/2022 tarih ve 2022/365 Esas 2022/489 Karar sayılı hükmü usul ve esas yönünden hukuka uygun bulunduğundan davacı vekilinin istinaf kanun yolu başvurusunun 6100 sayılı HMK'nın 353/(1)-b-1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## Ankara BAM 26. HD 2023/228 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/884291700)
 
 Davacı vekili dava dilekçesinde özetle, 22.12.2006 tarihinde plakası tespit edilmeyen aracın davacı yayaya çarpması sonucu davacının yaralandığını ve %100 malul kaldığını, davalı tarafından 28.05.2012 tarihinde 20.961,00 TL ödeme yapılmasına rağmen ödemeden sonra davacının durumunun kötüleştiğini ve omurilik felci (parapleji ) olduğunu, kazadan itibaren 8 yıl geçmesine rağmen gelişen durum ve ödeme nedeniyle zamanaşımının kesildiğini, davacının Sigorta Tahkim Komisyonu Hakem Heyetine sürekli işgöremezlik talebi ile 22.05.2019 tarihinde başvurmasına rağmen 21.01.2021 Tarih 2019/İHK 1104 dosyadan el çekildiğini, 18.03.2021 tarihinde arabuluculuk başvurusunun 31.03.2012 tarihli anlaşamama tutanağı ile sonuçlandığını belirterek HMK’nun 107 maddesi gereğince fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik 5.800,00 TL sürekli işgöremezlik tazminatı, 100,00 TL geçici işgöremezlik tazminatı ve 100,00 TL tedavi gideri olmak üzere toplam 6.000,00 TL maddi tazminatın temerrüt tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
 
@@ -85,6 +93,8 @@ Ve 2019/3655 sayılı kararı ile kaldırıldığı kaldırma kararı üzerine S
 Davacı vekilinin istinaf başvurusunun 6100 Sayılı HMK'nın 353/1-b-1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Ankara BAM 35. HD 2023/127 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/869713500)
 
 Davacı vekili dava dilekçesinde; 01/10/2019 tarihinde müvekkilinin aracı ile davalı tarafından ZMMS sigorta poliçesi ile sigortalanan aracın yapmış olduğu trafik kazasında müvekkilinin aracının tali, davalı sigorta şirketine ait aracın asli kusurlu olduğunu, kaza nedeniyle müvekkilinin aracında hasar meydana geldiğini, zararının karşılanması için davalıya müracaat ettiğini, zararının karşılanmadığını, bunun üzerine 15/11/2021 tarihinde Sigorta Tahkim Komisyonuna müracaat ettiğini, Sigorta Tahkim Komisyonu Uyuşmazlık Hakeminin 14/04/2022 tarihli kararı kararı ile "tahkim yargılama koşuları ve yetkileri sağlıklı bir yargılama yapılmasının mümkün olmaması ve dolayısı ile yargılamanın sürdürülmesinin imkansız bulunması, mevcut koşullara ve yargılama usulüne göre sağlıklı karar verilemeyeceği" gerekçesi ile dosyadan el çekilmesine karar verildiğini, tarafların sonrasında arabuluculuk yolu ile de anlaşamadıklarını, davalının zararlarından sorumlu olduğunu ileri sürerek, fazlaya ilişkin haklarını saklı tutarak, 1.000,00 TL hasar tazminatının 17/09/2021 tarihinden itibaren işleyecek avans faizi ile davalıdan tahsilini istemiştir.
 
@@ -110,6 +120,8 @@ Davacı vekilinin istinaf başvurusunun KABULÜ ile Ankara 10. Asliye Ticaret Ma
 
 ## Gaziantep BAM 17. HD 2022/1730 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/825737300)
+
 Davalı ..... vekili cevap dilekçesinde özetle; Davacının öncelikle hastaneye gittiğinde merdivenden düştüğünü ifade ettiği ve şikayet süresinin geçirilmesinden sonra kendisine aracın çarptığını belirterek şikayetçi olduğunu, bu durumun hayatın olağan akışına uygun olmadığını müvekkilinin sorumluluğunun bulunmadığını, sorumluluğu kabul etmemekle birlikte ilgili yerlerden gerekli raporların alınması gerekiğini belirterek davanın reddini savunmuştur.
 
 Mahkemece yapılan yargılama sonunda davanın pasif husumet yokluğundan reddine karar verilmiştir.
@@ -130,6 +142,8 @@ Gaziantep 1. Asliye Ticaret Mahkemesi'nin 30/06/2020 tarih ve 2019/213 esas ve 2
 
 ## İstanbul BAM 14. HD 2022/1618 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/848725600)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ İlk Derece Mahkemesince yapılan yargılama sonucunda; "...Tüm dosya kapsamı ve delilllerin değerlendirilmesi sonucunda; tenfizi istenen yabancı mahkeme kararının verildiği ülke kanuna göre kesinleştiği, Türk kamu düzenine aykırı olmadığı, ilamın Türk mahkemelerinin münhasır yetkisine girmeyen bir konuda olduğu anlaşıldığından davanın kabulüne, Singapur'da verilen 12/05/2017 tarihli 064/2015 SIAC Hakem kararının tanınmasına ve Tenfizine karar vermek gerekmiş ve aşağıdaki şekilde hüküm kurulmuştur." gerekçesiyle, davanın kabulüne, Singapur Uluslararası Hakem Merkezinin 12/05/2017 tarihli ve 064/2015 nolu kararının tanınmasına ve tenfizine, karar verilmiştir.
 
 …
@@ -148,6 +162,8 @@ HÜKÜM: Yukarıda açıklanan gerekçelerle;1-HMK'nın 353/1.b.1 maddesi uyarı
 
 ## İstanbul BAM 14. HD 2022/1373 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/828224700)
+
 Bahsi geçen sözleşmenin incelenmesinde; Önsöz kısmında 'Birinci tarafın finansal gücüne, Ticari ilişkilere, Çok sayıda şirkete ve çeşitli projelere sahip olması ve ikinci tarafın idari ve kanuni uzmanlığa, çok sayıda tanıdığı yatırımcılar Türkiye'de kamu ile ilişkilere, diğer ülkelerde çok sayıda ilişkilere sahip olmasından dolayı ve iki tarafın Türkiye cumhuriyeti ve civarındaki ülkelerde yebancılara yönelik danışmanlık, hukuki araştırmalar ,kanuni hizmetler ,arabuluculuk hizmetleri ve bundan doğacak ... Ticari ,Gayrimenkul ve finansal yatırım işlemlerini sunan limited şirketi kurmak istedikleri için ,biraraya gelip hür iradeleriyle ve akli dengeleri yerinde , Şeriat ve kanuna göre imza ehli oldukları halde bu sözleşmeyi aralarında Limited şirketi kurmak üzere aşağıdaki şartlara göre imzalanmıştır' ifadelerinin yer aldığı, Şirket unvanı başlıklı 6. Maddesinin '...
 İÇ VE DIŞ ncn'ın LİMİTED ŞİRKETİ' olduğu, Şirketten doğan anlaşmazlıkların çözümü başlıklı 22. maddesinin 'Bu şirketten ve bu sözleşmeden doğacak olan anlaşmazlıklarda arabuluculuğa başvurulur, her taraf bir belirler ve o kişiler üçüncü kişi seçerek tahkim heyeti oluşturur ve bu heyetin kararlarına iki tarafta kabul edeceğini taahhüt eder' düzenlemelerinin yer aldığı görülmekle, taraflar arasındaki bu sözleşmenin mahkememiz dosyasında hakkında davalının müdürü olup azlinin istenildiği şirket olduğu, tarafların bu şirketin kuruluşuna ilişkin olarak incelenen bu sözleşmeyi düzenlemiş oldukları, sözleşmenin 22.
 Maddesinde 2 bu şirketten ve bu sözleşmeden doğan anlaşmazlıklarda arabuluculuğa başvurulacağı belirtildikten sonra tahkim heyeti oluşturulacağı belirtilmekle, tahkim düzenlemesi yapıldığı, mahkememizden talep edilen yönetici azli hususunun da, incelenen bu sözleşme kapsamında tahkime bağlı olduğu kanaati ile, davalı tarafın tahkim ilk itirazının kabulü ile öncelikle tahkim yoluna başvurulması gerektiği anlaşılmakla, HMK.116/1-b, 413/1.maddeleri uyarınca Mahkememizin görevsizliği ile davanın usulden reddine..." gerekçesiyle, davalının tahkim ilk itirazının kabulü ile HMK'nın 116/1-b ve 413/1. maddeleri uyarınca mahkemenin görevsizliği nedeniyle davanın usulden reddine, karar verilmiştir.
@@ -162,6 +178,8 @@ Her taraf bir kişi belirler ve o kişiler üçüncü kişi seçerek tahkim heye
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1-HMK'nın 353/1.b.1 maddesi uyarınca, davacı vekilinin istinaf başvurusunun esastan reddine …
 
 ## Diyarbakır BAM 4. HD 2022/1210 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/802262400)
 
 Davacı vekili dava dilekçesinde, ... tarihinde sürücü ....'ın sevk ve idaresinde bulunan ve ..... ile davalı .... şirketine sigortalı ... plaka sayılı araç ile seyir hâlinde iken karşıdan karşıya geçmekte olan müvekkili 'ya çarparak ağır yaralanmasına ve özürlü kalmasına sebep olduğunu, sürücü hakkında taksirle yaralama suçundan başlatılan soruşturmanın devam ettiğini, kaza sonrası ....
 

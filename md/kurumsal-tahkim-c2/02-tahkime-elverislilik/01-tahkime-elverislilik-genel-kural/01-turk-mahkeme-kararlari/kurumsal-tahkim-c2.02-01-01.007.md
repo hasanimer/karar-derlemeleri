@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2025/306 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1116549900)
+
 Davacı vekili dava dilekçesinde; davalının taraflar arasındaki distribütörlük sözleşmesinde yer alan tahkim şartına rağmen ilamsız icra takibi başlattığını, itirazın iptali davalarının tahkime elverişli olmadıklarını, bu nedenle hakem kararının kamu düzenine aykırı olduğu ve iptali gerektiğini, davalının ilamsız takipte alacağının dayanağı olarak yalnızca ...
 
 …
@@ -40,6 +42,8 @@ Davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usu
 
 ## Yargıtay 11. HD 2024/8385 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1112751200)
+
 Davalı vekili cevap dilekçesinde; dava 1 aylık hak düşürücü süre içinde ikame edilmediğinden reddi gerektiğini, davacı tarafça hakem kararlarına riayet edilmediğini, hiçbir şekilde kabul anlamına gelmemekle beraber aksinin kabulü halinde dahi davacı vekili lehine ancak dilekçe yazım ücretine hükmedilebileceğini, hiçbir şekilde kabul anlamına gelmemekle beraber aksinin kabulü halinde dahi dava konusu işlemin tahkim hakemi kararından kaynaklı olup kendilerinin davanın açılmasına sebebiyet vermemesi ve kusurlu olmaması sebebiyle aleyhe vekâlet ücreti ve yargılama giderine hükmedilemeyeceğini savunarak davanın reddini istemiştir.
 
 …
@@ -52,6 +56,8 @@ hakem tarafından takdir hakkının kullanılarak ve tarafların yargılama sır
 Davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 11. HD 2024/5579 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1063309300)
 
 Davacı vekili dava dilekçesinde; 05.02.2020 tarihinde Pegasus Hava Yollarına ait yolcu uçağının Sabiha Gökçen Havalimanına sert iniş yaptığını, pistten çıkıp toprak zemine girerek üç parçaya ayrıldığını, uçakta yolcu olarak bulunan müvekkilinin malul kaldığını, Dokuz Eylül Üniversitesine müracaat sonucu düzenlenen raporda müvekkilinin %15 oranında malul ve 30 gün geçici iş göremezliğe malul kaldığının belirlendiğini, güç kaybı tazminatı şartlarının oluştuğunu, davalı ... şirketinin başvurularına cevap vermediğini ileri sürerek şimdilik maluliyet ve güç/efor kaybı nedeniyle 4.900,00 TL maluliyet, 100,00 TL geçici iş göremezlik tazminatının temerrüt tarihinden itibaren işleyecek ticari faizi ile birlikte tahsilini talep etmiştir.
 
@@ -72,6 +78,8 @@ Temyiz olunan Sigorta Tahkim Komisyonu İtiraz Hakem Heyeti kararının ONANMASI
 
 ## Yargıtay 11. HD 2024/5542 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1064685100)
+
 Davacı vekili dava dilekçesinde; müvekkili şirket ile davalı şirket arasında düzenlenen tek satıcılık sözleşmesinin davalı tarafça gereği gibi ifa edilmediğini, bu kapsamda müvekkili tarafından haklı nedenle feshedilen sözleşme kapsamında müvekkilinin oluşan olumlu zararının fazlaya ilişkin hakları saklı kalmak koşuluyla şimdilik 501.000,00 TL olarak davalıdan tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -87,6 +95,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile ta
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 6. HD 2024/3457 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1109179200)
 
 Davacılar vekili; müvekkilleri ile yüklenici dava dışı ... İnşaat Nakliye Gıda Turz. San. ve Tic. Ltd. Şti. arasında arsa payı karşılığı inşaat sözleşmesi imzalandığını, yüklenici olarak sözleşmeyi akdeden ... İnş. Nak. Gıda Turz.
 
@@ -119,6 +129,8 @@ SONUÇ: Yukarıda (1) numaralı paragrafta açıklanan nedenlerle, davalılar ve
 
 ## Yargıtay 6. HD 2024/3430 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1109185500)
+
 Asıl davada davacı vekili, müvekkili şirket ile davalı ...Yapı Emlak...A.Ş. ve dava dışı ... ve ...isimli yabancı şirket arasında 30.11.2010 tarihinde bir sözleşme düzenlendiğini, müvekkili şirketin yetkilisi olan ...'nun aynı zamanda davalı şirketin de hissedarı olduğunu, sözleşmenin konusunun; ...'nun davalı şirket ortaklığından ayrılması karşılığında, şirketteki hisselerini davalı şirkete devretmesi ve Pendik'teki yapı işlerinin sonuçlandırılması olduğunu, bu kapsamda, …
 
 …
@@ -141,6 +153,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle ilk derece mahkemesi kararı ile bu kar
 
 ## Yargıtay 3. HD 2024/3407 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1107601500)
+
 Davacılar vekili; davalı ile davacılar arasında 27.04.2018 tarihli vekalet sözleşmesi imzalandığını, konkordatoya yönelik işlemlerinin takibinde davalı vekilin özensiz davranması üzerine, 14.07.2020 tarihinde haklı olarak azlettiklerini, azil üzerine davalının İzmir 3. Asliye Ticaret Mahkemesinde açılan ve devam eden konkordatoya ilişkin davada alacak talebinde bulunduğunu, bu alacağa itiraz ettiklerini, davacılardan ... Kimya Şirketi ile ... yönünden konkordato talebinin tasdik edilmesi üzerine davalının, bu kez aleyhlerine İzmir 20. Asliye Hukuk Mahkemesinde vekalet ücreti istemli alacak davası açtığını, bu davada taraflar arasındaki sözleşmede tahkim şartı bulunduğundan bahisle davanın usulden reddine karar verildiğini, davalının bunun üzerine vekalet ücret alacağı talebiyle aleyhlerine TBB'de tahkim yoluna başvurması ile Hakem tarafından davanın kısmen kabulüne ilişkin nihai kararın verildiğini, verilen bu kararın kamu düzenine aykırılıklar içerdiğini, dövizle hüküm kurulamayacağını, KDV alacağının döviz cinsinden talep edilemeyeceğini, davacılardan ...
 Dış Ticaret Şirketi yönünden açılmış bir konkordato davası bulunmayıp azlin haklı olduğunu, takdir edilen ücretten indirim gerektiğini, Hakem kararında yetki ve görev aşımı yapılarak ödenen ve uyuşmazlık bulunmayan serbest meslek makbuzları uyarınca davalı lehine hüküm kurulduğunu, alacağa ticari faiz işletilmesinin kamu düzenine aykırı olduğunu, Hakem kararında müteselsil tahsile karar verilmiş ise de sözleşmede tüm imzaların aynı kişi tarafından atıldığını, yetkisiz temsil olduğunu, İzmir 3. Asliye Ticaret Mahkemesinin 01.04.2022 tarihli ve 2020/561 E. 2022/286 K. sayılı dosyasında, davacılar ... Kimya ile ... yönünden verilen konkordato tasdik kararında, çekişmeli davalı alacağının en fazla 689.934,07 TL olacağı belirtildiği halde, Hakem tarafından döviz cinsinden kurulan hükümle bu tutarın aşıldığını ileri sürerek, 26.10.2023 tarihli Hakem kararının iptaline karar verilmesini talep etmiştir.
 
@@ -158,6 +172,8 @@ Asliye Hukuk Mahkemesinin 2022/173 Esas sayılı dosyasında açılan ücret ala
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 370 inci maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2024/3281 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1041162500)
 
 Davacı vekili dava dilekçesinde; müvekkilinin yasal halefi ile davalılar arasında 26.12.2011 tarihinde imzalanan vekalet anlaşmasında tahkim şartı bulunan hüküm uyarınca açtığı davanın İsviçre Odaları Tahkim Kurumu tarafından kabul edilerek tahkim yargılaması sonucunda davalıların tazminat ödemekle yükümlü tutulduklarını ancak bu ödemenin yapılmadığını, İsviçre Odaları Tahkim Kurumu’nun uyuşmazlığa ilişkin 14.10.2014 tarihli kesin kararına karşı tarafların kanun yoluna başvurmadığını, İsviçre Federal Mahkeme Şansölyeliği’nin 19.02.2015 tarihli tasdiknamesi ile söz konusu hakem kararına karşı taraflarca yapılmış bir itirazın bulunmadığının teyit edildiğini, kararın kesinleştiğini ve taraflar arasında bağlayıcı olduğunu, yabancı hakem kararlarının Türkiye’de tenfızinde uygulanmasında Yabancı Hakem Kararlarının Tanınması ve Tenfızi ve İcrası Hakkındaki New York Sözleşmesi'nin uygulanması gerektiğini, Türkiye’nin de usulüne uygun olarak onaylayıp yürürlüğe koyduğu uluslararası anlaşma koşullarının sağlandığını ileri sürerek İsviçre Odaları Tahkim Kurumu'nun 14.10.2014 tarihli hakem kararının 5718 sayılı Milletlerarası Özel Hukuk ve Usul Hukuku Hakkındaki Kanun (5718 sayılı Kanun) ve
 New York Sözleşmesi uyarınca tenfizine karar verilmesini talep etmiştir.
@@ -179,6 +195,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 i
 
 ## Yargıtay 6. HD 2024/3178 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1109127200)
+
 4686 sayılı Milletlerarası Tahkim Kanunu'na (MTK) göre yapılan tahkim yargılamasında verilen kararlara karşı iptâl davası açılabilecektir. MTK’nın 15. maddesinde iptâl nedenleri tek tek sayılmıştır. Birinci bölümde yer alan iptâl sebepleri; tarafların ileri sürüp ispat edecekleri sebepler, ikinci bölümde ise; iptâl davasına bakacak mahkemenin de resen dikkate alacağı sebepler yer almaktadır. Uyuşmazlığın tahkime elverişli olmaması ve kamu düzenine aykırılık halleri re'sen dikkate alınabilecek sınırlı iki sebeptir.
 
 Bölge Adliye Mahkemesince iptal davası görülürken, re'sen dikkate alınacak iptal sebepleri olan uyuşmazlığın tahkime elverişli olmaması ve kararın kamu düzenine aykırı olması hususlarının incelenerek taraflar arasındaki uyuşmazlığın 03.02.2012 tarihli Artvin barajı ve Hidroelektrik Santralinin elektromekanik ve hidromekanik işlerinin yapımına ilişkin sözleşmeden kaynaklandığı ve tahkime elverişli olduğu tespit edilmiştir. Milletlerarası Tahkim Kanunu'na göre Türkiye'de bulunan taşınmaz mallar üzerindeki ayni haklar tahkime elverişli değildir. Taraflar arasındaki uyuşmazlık taşınmaz üzerindeki ayni haktan doğmamıştır. Bu yönü ile uyuşmazlık tahkime elverişlidir. Taşınmazlar dışındaki uyuşmazlıkların tahkime elverişli olmalarındaki temel ölçüt, uyuşmazlığın tarafların iradelerine tabi olmasıdır. Temel kıstasın tarafların üzerinde tasarrufta bulunacakları uyuşmazlıklar olduğu dikkate alındığından hakem kararına konu uyuşmazlığın, eser sözleşmesinden kaynaklandığı, tarafların iradelerine tabi olup, tahkime elverişli olduğu anlaşılmaktadır.
@@ -195,6 +213,8 @@ Tahkim dosyasının incelenmesinde, hakemlerce taraflara tahkim yargılaması s�
 Dava dosyası içerisindeki bilgi ve belgelere, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle Bölge Adliye Mahkemesince (İlk Derece Mahkemesi sıfatıyla) yapılan yargılama ve 4686 sayılı Milletlerarası Tahkim Kanunu'nun 15. maddesindeki düzenlemeler gözetildiğinde verilen kararda bir isabetsizlik olmadığının anlaşılmasına, dava şartları ve hukukun uygulanması bakımından da hükmün bozulmasını gerektirir bir neden ve kararın gerekçesinde dayanılan delillerin tartışılıp değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre yerinde olmayan bütün temyiz itirazlarının reddi ile usul ve yasaya uygun olan kararın HMK’nın 370/1. maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 6. HD 2024/2987 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1086634700)
 
 İlk derece mahkemesince, eser sözleşmesine dayalı tazminat davasında davacı ile davalı tarafından devralınan şirket arasındaki sözleşmede tahkim şartı olduğu, davalının süresinde tahkim ilk itirazında bulunduğu, tahkim sözleşmesinin hükümsüz, tesirsiz veya uygulanmasının imkansız olmadığı gerekçesiyle davanın usulden reddine karar verilmiştir.
 

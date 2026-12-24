@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 3. HD 2025/1519 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1163482600)
+
 Bölge Adliye Mahkemesi kararı davacı vekilince duruşmalı olarak temyiz edilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, 04.03.2025 tarihinde duruşma yapılmasına ve duruşma gününün taraflara davetiye ile bildirilmesine karar verilmiştir.
 
 …
@@ -54,6 +56,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 371. ma
 
 ## Yargıtay 6. HD 2024/955 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1083877800)
+
 Davacı dava dilekçesinde, hakem kararında yetkinin aşıldığı, başvuru esnasında talep edilmeyen ancak daha sonra talepte bulunulan bir konu hakkında karar verildiğini belirterek hakem kararının iptalini talep ve dava etmiştir.
 
 …
@@ -69,6 +73,8 @@ Kamu düzenine aykırılık hallerinin resen gözetildiği, istinaf nedenleriyle
 SONUÇ: Yukarıda açıklanan nedenlerle Antalya Bölge Adliye Mahkemesi 7. Hukuk Dairesi kararına ilişkin davacı vekilinin tüm temyiz sebeplerinin reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 6. HD 2023/4010 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/989657900)
 
 İptal davasında davacı vekili, davalı (tahkim davacısı) şirketin 15.01.2016 tarihli "GES EPC sözleşmesinin "11. maddesindeki tahkim şartına dayalı olarak davacı (tahkim davalısı) şirket aleyhine açmış olduğu dava neticesinde, …
 
@@ -92,6 +98,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanunun 370 inci
 
 ## Yargıtay 6. HD 2023/3901 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/989525600)
+
 Davacı vekili dava dilekçesinde özetle; taraflar arasında akdedilen 02.07.2014 tarihli yeminli mali müşavirlik denetim ve tasdik sözleşmesinin 30.06.2015 tarihinde sona erdiği, yeni dönem için sözleşme imzalanmadığı halde müşavir tarafından 10.07.2015 tarihli yeni sözleşmenin tek taraflı imzalanarak şirkete gönderildiğini, 04.08.2015 tarihli ihtarname ile sözleşmenin Haziran 2015 itibariyle feshedildiğini, uyuşmazlığın çözümü için hakem heyetine başvurulduğunu, başvurudan itibaren 1 ay içinde hakem kurulu oluşturulmadığından tahkim şartının hükümsüz kaldığını, uyuşmazlığın esası hakkında karar verilemeyeceğini, tebliğe göre her yıl için yeni sözleşme yapılması zorunluluğu bulunduğunu, buna göre sözleşmenin 8 nci maddesinin geçersiz olduğunu, yine maddede gelecek yılın ücretinin ilk ay karara bağlanacağının kararlaştırıldığını, taraflar arasında ücrete ilişkin karar alınmadığını, müşavirin sonraki dönem için geçersiz kalan sözleşmeye dayalı talepte bulunamayacağını, sözleşmenin 3.2 maddesinin sözleşme dönemi içindeki hizmetleri kapsayan bir madde olduğunu, sözleşmenin feshedildiği tespit edildiğine göre 3.2 maddeye göre ceza verilemeyeceğini, sözleşmenin 5.2 maddeye göre sözlemenin
 feshedilmesinin mali tabloların müşavir tarafından verilmesine engel olmadığını, her yıl sözleşme yapılması zorunluluğu karşısında sözleşmenin 5.2 maddesinin hükmünün bulunmadığını, matbu olarak düzenlenen sözleşmenin mükellefin kendi iradesiyle değil zarureten imzalandığından mükellef için bağlayıcı olmadığını, yargılama gideri hangi ölçüte göre nereye yapıldığının belirtilmediğini, itiraz süresinin hatalı gösterildiğini, HMK'nın 416 ncı maddesinin ihlal edildiğini, hakem heyeti kararının mevzuata aykırı kendi içinde çelişkili olduğunu ileri sürerek Hakem Kurulu'nun 23.11.2015 tarihli kararının iptaline karar verilmesini talep etmiştir.
 
@@ -108,6 +116,8 @@ Bölge Adliye Mahkemesi İlk Derece Sıfatıyla yukarıda tarih ve sayısı beli
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanunun 370 nci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2023/3131 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1005733700)
 
 Davacı vekili, müvekkilinin davalının vekili sıfatıyla trafik kazasından kaynaklanan tazminat davasını takip ettiğini, görevini özenle yerine getirmesine rağmen haksız olarak azledildiğini, vekalet ücreti ve yargılama giderlerinin tahsili için Türkiye Barolar Birliği (...) Tahkim Merkezi'ne başvurduğunu, Hakem kararı ile davalının gerek dava dilekçesinde gerek delil çizelgesinde tahkim anlaşmasına ilişkin bir belge sunmadığı, …
 
@@ -127,6 +137,8 @@ Kaldı ki, taraflar arasında düzenlenen Avukatlık Ücret Sözleşmesinin 8 in
 
 ## Yargıtay 6. HD 2023/2202 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/921063900)
+
 Davacı vekili dava dilekçesinde özetle; yüklenici olan davalı şirketin ihale dokümanında verilen projeler, mahal listesi ve teknik şartnamelerde eksiklikler bulunması veya doğru tanımlama yapılmaması sebebiyle uyuşmazlık oluştuğunu, genel kazı nakli tutarı, kazıdan çıkan malzemenin dökümü ve ilave iş artışları nedeniyle katlanmak durumunda kaldıkları maliyetleri belirterek talepte bulunduğunu ve 07.01.2021 tarihli dilekçesi ile uyuşmazlığın çözümü için Yüksek Fen Kurulundan görüş alınmasını talep ettiğini, talep gereğince Yüksek Fen Kuruluna başvurulduğunu, talebin reddine karar verildiğini, kurul kararlarının kesin ve yürütülebilir kararlar olduğunu, müvekkilinin kararla bağlı olduğunu, iptali için ancak idari yargıda dava açılabileceğini, hakem heyetinin yetkisi dışında karar verdiğini, sözleşmenin anahtar teslimi götürü bedelli olduğunu, yüklenicinin teklif ettiği bedelin uygulama projeleri ve mahal listelerinde yer alan işlerin tamamını kapsadığını, teknik şartnamede belirtilen tanımlara göre teklifin birim fiyatlı bir imalat gibi düşünülerek iş bedellerinin ayrı ayrı değerlendirilmesinin mümkün olmadığını öne sürerek hakem heyetinin 26.10.2022 tarihli kararının iptaline karar
 verilmesini talep etmiştir.
 
@@ -144,6 +156,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inc
 
 ## Yargıtay 6. HD 2023/872 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/886026700)
+
 Davacı vekili dava dilekçesinde; davalı ile aralarında yapılan 25.08.2017 tarihli restoran, kantin, kafeterya kiralama sözleşmesi gereğince kira bedeli karşılığında davalı personeline yemek verileceğinin kararlaştırılmasına rağmen davalının tek taraflı fesih iradesi ile kira bedellerinin ödenmediği gerekçesi ile sözleşmeyi feshettiği, buna ilişkin olarak tahkim heyetine başvurulduğu, ancak tahkim heyeti başkan ve üyelerinin bağlı bulunduğu İzmir Ticaret Odası başkanı ile davalı üniversite başkanının aynı kişi olduğunu bu nedenle heyetin tarafsız ve bağımsız olmadığını ileri sürerek İzmir Ticaret Odası Tahkimi 2019/4 Tahkim 2021/1 sayılı kararının iptaline karar verilmesini talep ve dava etmiştir.
 
 …
@@ -159,6 +173,8 @@ Davalı vekili cevap dilekçesinde; İZTO hakem heyetinin tarafların özgür ir
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2021/7348 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/729294600)
 
 Davacı vekili, davalının 4054 sayılı Kanun hükümlerini ihlali sabit görülerek Rekabet Kurulu tarafından nispi idari para cezası yaptırıma uğratıldığını, bir takım haksız fesih gerekçeleri gösterilerek 17-18 yıl süren müvekkili bayiliğinin davalı yanca feshedildiğini, bu haksız eylemlere karşı müvekkilinin Gaziantep Asliye Ticaret Mahkemesinde açtığı davanın tahkimin görevli olduğu gerekçesiyle görev yönünden reddedilip kesinleştiğini, görevsizlik kararı üzerine tahkimde açılan davada hakem heyetinin "rekabet ihlali nedeniyle açılan davanın reddine, bayiilik sözleşmesinin haksız feshi nedeniyle açılan tazminat davasının taleple bağlı kalınarak kabulüne" karar verdiğini, sözleşme feshine bağlı olarak belirlenen tazminatın eksik olduğunu, rekabet ihlaline yönelik talebin tümüyle reddinin haksızlık taşıdığını, Rekabet Kurulu kararlarının kamu düzenine ilişkin bulunmasından buna bağlı taleplerin hakemde görülemeyeceğini, tahkimin, rekabet ihlaline yönelik talebin tefriki ile görevsizlik kararı vermesi gerektiğini, hakem heyetinin, fahiş ve yasaya aykırı ücret belirlediklerini, keşif, bilirkişi incelemesi, tanık dinlenmesi, Rekabet Kurulu soruşturma dosyasının tümüyle celbi taleplerinin
 haksız reddedildiğini ileri sürerek hakem heyetinin görevsiz baktıkları rekabet ihlaline bağlı talep hakkında verilen hükmün iptalini, haksız feshe bağlı olup fazlaya ilişkin taleplerinin kabul edilmediği kısmının iptalini, hakem ücretine yönelik hükmün davacıdan alınmasına ilişkin bölümünün kısmen iptali ile 1.100.000.- TL harç değeri üzerinden düzeltilmesini, davacıya yükletilen vekalet ücretine ilişkin 4. bent ile masraflara ilişkin 5. bendin iptalini, bayilik sözleşmesinin haklı feshedildiğine ilişkin gerekçenin ve karşı oy şerhinin iptalini talep ve dava etmiştir.
@@ -177,6 +193,8 @@ Davalı tarafından aynı hakem kararının kısmen aynı maddelerinin iptali ta
 SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle kararın BOZULMASINA …
 
 ## Yargıtay 15. HD 2020/2913 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/613291900)
 
 Tahkim sözleşmesi ya da asıl sözleşme içerisinde yer alsa dahi tahkim şartı asıl sözleşmeden bağımsız, ondan ayrı bir anlaşmadır. Bunun sonucu olarak tahkim şartının geçerliliği, esas sözleşmenin geçerliliğine bağlı değildir. Asıl sözleşmenin geçersiz olması tahkim sözleşmesi veya şartının geçerliliğini etkilemeyeceği gibi, tahkim anlaşmasının herhangi bir sebeple geçersiz olması asıl sözleşmeyi etkilemez ve onu geçersiz kılmaz (Yargıtay Hukuk Genel Kurulu’nun 22.02.2012 gün 2011/11-742 Esas, 2012/82 Karar sayılı ilamı). Bunun sonucu olarak asıl sözleşmenin geçerli olması, sayılması ya da geçersizliğini ileri sürmenin hakkın kötüye kullanılması niteliğinde sayılması, ondan bağımsız olan tahkim anlaşması ya da şartının geçerli olması, sayılması ve geçersizliğini ileri sürmenin hakkın kötüye kullanılması niteliğinde olduğunun kabulünü gerektirmez.
 

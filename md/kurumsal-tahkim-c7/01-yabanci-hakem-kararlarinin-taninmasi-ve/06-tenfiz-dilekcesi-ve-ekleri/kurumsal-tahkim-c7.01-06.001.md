@@ -48,6 +48,8 @@ VI. SONUÇ: Yukarıda açıklanan nedenlerle, davalı ... Uluslararası Tic. ve 
 
 ## Yargıtay 11. HD 2025/6277 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1181602500)
+
 Davacılar vekili dava dilekçesinde; müvekkilleri, davalı ve dava dışı kişiler arasında 12.01.2010 tarihli Hissedarlar Sözleşmesi imzalandığını, sözleşmenin 13. maddesi ile taraflar arasındaki uyuşmazlıklar bakımından tahkim şartı öngörüldüğünü, ... A.Ş. tarafından İsviçre'de bulunan ICC Milletlerarası Ticaret Odası Tahkim Divanı nezdinde müvekkilleri ve dava dışı kişiler aleyhine tahkim davası açıldığını, yargılama neticesinde ICC Tahkim Divanı'nca verilen 23.10.2018 tarihli kararın 686.b ve 687.h numaralı hükümlerinde ... A.Ş.'nin müvekkilleri ile dava dışı ...'a 133.920,28 İsviçre frangı, 17.162,19 euro ve 1.083,73 İngiliz sterlini ödemesine karar verildiğini, işbu hakem kararının niteliğine nazaran New York Sözleşmesi'nin uygulama alanına girdiğini ve sözleşmede yer alan tüm tenfız şartlarını taşıdığını ileri sürerek ICC Uluslararası Tahkim Mahkemesinin 23.10.2018 tarihli 21294/EMT/GR sayılı tahkim kararının 686.b ve 687.h hükümlerinin tenfizine karar verilmesini talep etmiştir.
 
 …
@@ -63,6 +65,8 @@ Davalı vekili cevap dilekçesinde; tenfiz talebine konu tahkim kararının Tür
 VI. SONUÇ: Yukarda açıklanan nedenlerle, davalı vekilinin temyiz itirazlarının reddi ile Bölge Adliye Mahkemesince verilen kararın HMK'nın 370/1 hükmü uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2025/5484 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1186944400)
 
 Davacı vekili dava dilekçesinde; taraflar arasında Abay tedarik sözleşmesi ile 29.08.2016 tarihli taahhütname akdedildiğini, davalının sözleşme ve taahhütname hükümlerini ihlal etmesi sebebiyle müvekkilinin zarara uğradığını, taahhütnameye göre anlaşmazlık halinde uygulanacak hukukun İngiliz hukuku, tahkim yerinin Londra, tahkim dilinin İngilizce ve 1996 tarihli Tahkim Yasası hükümlerinin geçerli olduğunu, müvekkili tarafından 18.10.2018 tarihinde tahkim davası açıldığını, hakem kararında davalının sözleşmeyi ihlal ettiği belirtilerek müvekkiline 767.598.000 INR ödenmesine karar verildiğini, kararın kesinleştiğini belirterek 11.10.2021 tarihli kesinleşmiş hakem kararının tenfizine karar verilmesini talep etmiştir.
 
@@ -81,6 +85,8 @@ VI. SONUÇ: Yukarıda açıklanan nedenlerle, davalı vekilinin temyiz itirazlar
 
 ## Yargıtay 6. HD 2025/2213 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1160288600)
+
 Davacı vekili dava dilekçesinde; müvekkilinin 09.08.2018 tarihinde Milletlerarası Ticaret Odası Milletlerarası Tahkim Divanı (ICC) nezdinde ..../FS dava numarası ile davalılar aleyhine alacak davası açtığını, tahkim yargılaması neticesinde hakem heyeti tarafından taleplerinin kısmen dava dilekçesinde belirtildiği şekilde hüküm kurularak kesin olarak kabul edildiğini, ..... Noterliği'nin 04.03.2022 tarihli ve .... yevmiye numaralı ihtarnamesi ile davalıların hakem heyeti tarafından verilen kararı yerine getirmesini talep ettiklerini, ancak davalıların müvekkilinin talebini yerine getirmediklerini belirterek davalılardan olan alacağının tahsiline ilişkin verilen kararın tenfizini talep etmiştir.
 
 …
@@ -96,6 +102,8 @@ Davalı Türkerler İnşaat vekili cevap dilekçesinde; tenfiz talebine konu hak
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 370/1. maddesi hükmü uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2024/8873 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1105764500)
 
 Davacı vekili dava dilekçesinde; müvekkili şirketin uluslararası sularda kimyasal maddeler haricinde dökme kuru yük taşıması ile iştigal eden Malta'da yerleşik bir şirket olduğunu, taraflar arasında akdedilen sözleşme uyarınca Mersin limanından Libya ülkesinde bulunan Bingazi ve Trablus limanlarına çuval un taşınmak üzere davalı tarafından sözleşme konusu geminin müvekkili şirketten sefer esaslı kiralandığını, ancak bir kısım malların gemiden tahliye edilemediğini, bu durumun müvekkili şirkete bildirildiğini, tahliye edilemeyen kargonun kalan yükü ile Mersin'deki limana döndüğünü, geçen süreç içerisinde müvekkili şirketin Bingazi şehrinde meydana gelen demuraj bedeli, Mersin ilinde meydana gelen demuraj bedeli, Mersin şehrinde geminin alıkoyma bedeli, Mersin ilindeki liman masrafları ile tamamen davalı tarafından Mersin ilinde oluşan armatör masrafları ile müvekkilinin ciddi derecede kayıp ve zarara uğradığını, Londra'da gerçekleşen tahkim yargılaması neticesinde verilmiş ve kesinleşmiş olan 16 Mayıs 2013 tarihli hakem kararının 1958 Tarihli Yabancı Hakem Kararlarının Tanınması ve İcrası Hakkındaki New York Sözleşmesi ve 5718 sayılı Milletlerarası Özel Hukuk ve Usul Hukuku Hakkında
 Kanunu (5718 sayılı Kanun) uyarınca tenfizine karar verilmesini talep etmiştir.
@@ -113,6 +121,8 @@ Bölge Adliye Mahkemesince, davacı vekiline, 5718 sayılı Kanun'un 61 inci mad
 VI. SONUÇ: Yukarıda açıklanan nedenlerle, davacının temyiz itirazlarının reddi ile Bölge Adliye Mahkemesince verilen kararın 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2024/7846 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1092919600)
 
 Davacı vekili dava dilekçesinde; taraflar arasında imzalanan satım sözleşmesinde asıl borçlu Aston FFI (Suisse) S.A., kefilin ise ... şirketi olduğunu, sözleşmenin ihlali nedeniyle geçerli tahkim şartının icra ettirildiğini, davalı tarafın anılan tahkim yargılamasında savunmada bulunduğunu, uygun hakem teşkilinin sağlandığını, uyuşmazlığa ilişkin tahkim kararının kesinleştiğini, tahkim yolunun caiz olduğunu ve kamu düzenine aykırılık bulunmadığını ileri sürerek Londra'da gerçekleşen tahkim yargılaması neticesinde verilmiş ve kesinleşmiş olan 4634 numaralı ve 4 Ağustos 2020 tarihli ve 4634A numaralı ve 13 Ocak 2021 tarihli hakem kararlarının 1958 tarihli Yabancı Hakem Kararlarının Tanınması ve İcrası Hakkında Sözleşme (New York Sözleşmesi) ve Milletlerarası Özel Hukuk ve Usul Hukuku Hakkında Kanun uyarınca tenfizine karar verilmesini, yargılama giderlerinin davalılara tahmiline karar verilmesini talep etmiştir.
 
@@ -136,6 +146,8 @@ VI. SONUÇ: Yukarıda açıklanan nedenlerle, davalıların temyiz istemlerinin 
 
 ## Yargıtay 6. HD 2024/546 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1007516300)
+
 Davacı vekili dava dilekçesinde; müvekkili şirketin hidroelektrik santrallerinde kullanılmak üzere elektromekanik parçalar üretip sattığı ve hidroelektrik santrallerinin elektromekanik parçalarının bakım ve onarımını yaptığını, taraflar arasında Elektromekanik Teçhizatın Temini İçin Anahtar Teslim Ticari Sözleşme imzalandığını, sözleşme gereğince davalı şirkete 100.000,00 Euro tutarlı teminat mektubu verildiğini, teminat mektubunun geçerlilik süresinin geçici kabul tutanağının verildiği tarihe müteakip sonlandığını, davalı firmanın teminat mektubunu iade etmesi gerekirken, tesiste bir takım eksiklikler olduğunu ileri sürerek teminat mektubunu iade etmekten kaçındığını ve kötü niyetli olarak paraya çevirme yoluna gittiğini, müvekkili firmanın da davalının bu tutumu karşısında uğradığı zararların tazmini talebiyle ... Konfederasyonu bünyesinde bulunan ... Odaları Tahkim Kurumu'na başvurduğunu 09 Temmuz 2019 tarihli kararın verildiğini, kararın kesinleştiğini, kesinleşen bu kararın tenfizine karar verilmesini talep etmiştir.
 
 …
@@ -151,6 +163,8 @@ Davalı vekili cevap dilekçesinde; taraflar arasında imzalanan sözleşme uyar
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanunun 370 nci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2022/2843 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/770050500)
 
 Davacı vekili, müvekkili ile davalı şirket arasında 30/05/2017 tarihli sözleşme ve devamından kaynaklanan ihtilafın, sözleşmenin 10.2. bendi uyarınca Londra'da ICC Tahkim yolu ile sona erdirildiğini, tahkim nihai kararında, ''Davalı, davacıya 119.499,12 EURO + yıllık %7,5 taban faiz oranı ile 20 Kasım 2009'dan itibaren ödeme yapmasına mahkum edilmiştir. Tahkim duruşmaları için temsil ve diğer giderler ile ilgili tarafların yapmış oldukları makul harcamalar için davalının davalıya 55.534,69 EURO ödemeye mahkum edilmiştir.
 
@@ -174,6 +188,8 @@ SONUÇ: Yukarda açıklanan nedenlerle, davalı vekilinin temyiz isteminin reddi
 
 ## Yargıtay 19. HD 2016/2477 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/173616700)
+
 Davacı vekili, taraflar arasında akdolunan satım sözleşmesi kapsamında davalı şirketin yükümlülüklerini ifa etmemesi üzerine müvekkilince sözleşmedeki tahkim şartına istinaden görevli ve yetkili ... Mahkemesi'nde açılan dava sonrasında müvekkili lehine karar verildiğini, anılan mahkeme kararının nihai nitelikte olup, Türkiye'de infazı için tanıma ve tenfizi gerektiğini belirterek, bu kararın tanınması ve tenfizine ve 56.132,86 USD'nin davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, görevli mahkemenin ticaret mahkemesi olduğunu bildirerek, görev itirazında bulunmuş ve davaya konu kararın kesinleşmediğini, böylece infazı kabil bulunmadığını bildirerek, davanın reddini savunmuştur.
@@ -183,6 +199,8 @@ Mahkemece, davacı yanca dosyaya delil olarak sunulmuş bulunan tahkim mahkemesi
 Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 11. HD 2015/10984 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/129756500)
 
 Davacı vekili; müvekkilinin davalıya dava miktarı olan ücreti ödemesine rağmen, davalı şirketin yapması gereken işi yapmadığını ve aldığı avans tutarını iade etmediğini, Rusya Federasyonunda Eyalet Tahkim Mahkemesinde alacak davası açıldığını, mahkemenin 24.05.2011 tarihinde 33.172.253 Ruble (1.846.367 TL) alacağın ödenmesine ve 188.361 Ruble (10.512 TL) mahkeme masrafı ve harçların davalıdan alınmasına karar verdiğini, kararın 25.06.2011 tarihinde kesinleştiğini, ayrıca mahkemenin müvekkili ve R. şirketinin başvurusu üzerine yine müvekkili şirketin sahibi olduğu R.
 
@@ -203,6 +221,8 @@ Mahkemece, tenfizi istenen kararların mahkemece verilmiş olduğu gerekçesiyle
 SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenle temyiz isteminin reddine dair kararın kaldırılmasına …
 
 ## Yargıtay 19. HD 2015/8132 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/191849100)
 
 Mahkemece, toplanan delillere göre; tenfizi talep olunan yabancı ülke tahkim kararının apostille şerhli kesinleşmiş aslı ve noter tercümesinin dosyaya sunulduğu, tenfizi talep olunan yabancı tahkim ilamının ülkemiz kamu düzenine aykırı bir yönünün bulunmadığı, münhasıran Türk Mahkemelerinin yetkisine giren bir konuya ilişkin olmadığı, yargılama sırasında tenfizi talep olunan ülkenin usul hükümlerinin uygulanmasının doğal olup, yargılama sırasında adil yargılama hakkının ihlal edilmediği, usulüne uygun kesinleştiği, davalının, tenfizi talep edilen ilamın Türk kamu düzenini ilgilendiren vergi ve gümrük mevzuatına aykırı olduğuna ilişkin savunmasının tenfizi talep edilen ilamın temyiz safhası ve temyizden önceki safhada ileri sürüldüğü ve bu savunmanın yargılamada tartışılıp değerlendirildiği, Türk kamu düzenine aykırılık bulunmadığı gibi, İngiltere Devleti ile ülkemiz arasında aynı konuda çifte vergilendirmenin önlenmesine ilişkin uluslararası sözleşmenin varlığı karşısında davalının bunu ülkemizde dile getirip varsa mağduriyetini önleyebileceği, tenfiz davasında yerindelik denetimi yapılamayacağı, İngiltere Devleti ile ülkemiz arasında bu tür davalarla ilgili olarak gerek
 uluslararası sözleşme gerekse fiili uygulama bulunduğundan mütekabiliyet koşulunun gerçekleştiği gerekçeleriyle davanın kabulüne karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.

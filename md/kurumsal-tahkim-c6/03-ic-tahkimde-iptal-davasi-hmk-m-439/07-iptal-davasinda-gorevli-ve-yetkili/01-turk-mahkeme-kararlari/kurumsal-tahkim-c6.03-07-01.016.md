@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 15. HD 2018/3121 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/437163500)
+
 Mahkemece 04.02.2014 tarih 2013/84 Esas 2014/28 Karar sayılı karar ile ... mahkemelerinin yetkili olduğundan bahisle yetkisizlik kararı verilmiş, kararın davacı vekilince temyizi üzerine Dairemizin 26.10.2015 tarih 2015/3406 Esas 2015/5374 Karar sayılı ilamı karar bozulmuş ve mahkemece yeniden yapılan yargılamanın 24.03.2016 tarihli celsesinde bozmaya uyma kararı verilmiş ve yeniden yapılan yargılama sonucu 03.06.2016 tarih 2016/1 Esas 2016/284 Karar sayılı karar ile davanın reddine karar verilmiş, verilen karar davacı vekili tarafından yasal süresi içerisinde temyiz edilmiştir.Mahkemece bozmaya uyularak bozma ilamı doğrultusunda karar verilmiş olup, öncelikle bozmaya uyulmakla usulî kazanılmış hak doğup doğmadığının tartışılması gerekir.1086 sayılı HUMK'nın yürürlükte olduğu dönemde çıkarılan 09.05.1960 tarih 1960/21 Esas 1960/9 Karar sayılı Yargıtay İçtihadı Birleştirme Kararı'nda;
 Yargıtay bozma kararına uyulmakla orada belirtilen biçimde işlem yapılması yolunda lehine bozma yapılan taraf yararına usulî kazanılmış hak, aynı doğrultuda işlem yapılması yolunda yerel mahkeme için de zorunluluk doğacağı, usulî kazanılmış hakka ilişkin açık kanun hükmü olmasa da temyiz sonucu verilecek bozma kararının hakka ve usule uygun karar verilmesini sağlamaktan ibaret olan amacı ve muhakeme usulünün hakka varma ve hakkı bulma maksadıyla kabul edilmiş olması yanında hukuki alanda istikrar amacıyla kabul edilmiş bulunması bakımından usulî kazanılmış hak müessesesi usul hukukunun dayandığı ana esaslardan olup kamu düzeniyle de ilgili olduğu belirtilmiştir.
 
@@ -37,6 +39,8 @@ Yukarıda yapılan açıklama ve sözü edilen kural ışığında somut olay de
 
 ## Yargıtay 15. HD 2018/2361 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/428182000)
+
 Davanın 6100 sayılı HMK'nın yürürlüğe girdiği tarihten önce ya da Bölge Adliye Mahkemelerinin faaliyete geçtiği tarihten önce açılıp açılmadığının da bir önemi bulunmamaktadır. Aynı şekilde sözleşme tarihi itibariyle hakem kararlarına karşı iptâl davası veya temyiz yollarından hangisine gidilebileceği hususundaki görüş ayrılığı da, 13.04.2018 tarih ve 2016/2 Esas, 2018/4 Karar sayılı Yargıtay İçtihadı Birleştirme Kararı ile giderilip sözleşme tarihine bakılmaksızın iptâl davası olarak belirlenmiştir. 6100 sayılı HMK geçici 1/1. maddede bu kanunun yargı yolu ve göreve ilişkin hükümlerinin Kanun'un yürürlüğe girmesinden önceki tarihte açılmış davalarda uygulanmayacağı düzenlemesi, geçici 3/3. maddede ise, bu Kanun'da Bölge Adliye Mahkemelerine görev verilen hallerde bu mahkemelerin göreve başlama tarihine kadar 1086 sayılı Kanunun bu Kanuna aykırı olmayan hükümlerinin uygulanacağı düzenlemeleri bulunmakta ise de bu maddeler 6100 sayılı Kanun ile yapılan düzenlemelere ilişkin olup, 6100 sayılı Kanun'da değişiklik yapan 7101 sayılı Kanun hükümlerini kapsadığından söz edilemez.
 
 Yukarıda yapılan açıklama ve sözü edilen kurallarla birlikte somut olay değerlendirildiğinde hüküm verildikten sonra yapılan kanun değişikliği ile 6100 sayılı Kanun'un 439. maddesine göre açılmış olan Hakem Kurulu Kararının iptâl davasının Bölge Adliye Mahkemesi'nde görülmesi zorunlu hale gelmiş olmakla mahkemece görevsizlik kararı verilmesi gerektiğinden hükmün sair yönleri incelenmeksizin bozulması gerekmiştir.
@@ -45,9 +49,13 @@ SONUÇ: Yukarıda yazılı nedenlerle taraf vekillerinin temyiz itirazlarının 
 
 ## Yargıtay 20. HD 2017/7166 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/369784300)
+
 Somut olayda, ... 16. Asliye Ticaret Mahkemesi, HMK'nın 410 maddesi gereğince hakem kararlarının iptali isteminde görevli ve yetkili mahkemenin bölge adliye mahkemesi olduğu, bölge adliye mahkemelerin, 20.07.2016 tarihi itibariyle faaliyete başladığı, yine HMK'nın 361 ve 439/6 bent gereğince hakem kararının iptali isteminde verilecek hükmün temyize tabi olduğu, ayrıca görevin kamu düzenine ilişkin bulunduğu gerekçesiyle görevsizlik kararı verilmiş; ... Bölge Adliye Mahkemesi 14. Hukuk Dairesi (İlk Derece) Mahkemesi, hakem kararlarının iptali davalarına bakma görevi ilk derece mahkemesi asliye ticaret mahkemesine ait olduğundan ilk derece mahkemesinin gönderme kararının kaldırılması kararı verilmiştir. Buna göre mahkemeler arasında karşılıklı olarak verilmiş görevsizlik kararı bulunmamakta olup, olumsuz görev uyuşmazlığından bahsedilebilmesi için dosyanın gönderilmesine karar verildiği ... Bölge Adliye Mahkemesi 14. Hukuk Dairesi (İlk Derece) Mahkemesince de karşı görevsizlik kararı verilmesi ve bu kararın kesinleşmesi halinde merci tayini gerekeceğinden dosyanın mahalline iadesine karar vermek gerekmiştir.
 
 ## Yargıtay 15. HD 2017/3986 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/392336600)
 
 Bu tartışmanın sebebi ise 6545 sayılı Kanun'un bir "torba kanun” oluşu ve tüm torba kanunlardaki gibi pek çok hükmün yeteri kadar düşünülmeden, tartışılmadan ve doğuracağı sonuçlar değerlendirilmeden bu değişikliklerin alelacele yapılabilmesidir. Kanaatimce asliye ticaret mahkemelerinden verilen tahkimle ilgili kararlara karşı önce bölge adliye mahkemesine başvurulması ve ardından temyize gidilmesi, verilen kararların kesinleşme süresini uzatacak ve aynı zamanda gereksiz masraf yapılmasına da neden olacaktır. Bu uzun süreç tahkimin amacına da aykırı olacaktır. Uyuşmazlığın tahkim yolu ile çözümünü kararlaştırılan taraflar, hakemlerin kararından sonra önce asliye ticaret mahkemesinde iptâl davası açacak, daha sonra bölge adliye mahkemesinde istinaf yoluna başvurulacak ve ardından temyize gidilecektir. Bu tahammül edilemeyecek kadar uzun bir zaman alacaktır. İptâl davası ile tahkimin sonunda verilen kararların devlet mahkemeleri tarafından sınırlı bir denetime tâbi tutulması amaçlanırken bu denetim sonunda verilen kararlara karşı hem istinaf, hem de temyize başvurulması gereksizdir. Aksi takdirde tahkim yoluna başvurulurken tahkimin olumlu yönleri ortadan kalkmış olacaktır.
 Ayrıca istinaf yoluna başvurulduğunda, iptâl davası sonunda verilen hüküm bölge adliye mahkemesinde kaldırılarak yeniden bir yargılama yapılırsa daha fazla bir zaman kaybına ve masrafa neden olacaktır.
@@ -63,6 +71,8 @@ Gerek özel kanun-genel kanun ilişkisi, gerekse önceki kanun-sonraki kanun ili
 SONUÇ: Yukarıda açıklanan nedenlerle kararın davacı yararına BOZULMASINA …
 
 ## Yargıtay 15. HD 2017/2907 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/351755800)
 
 Dava, hakem kararının iptâli davasıdır.
 
@@ -84,6 +94,8 @@ Gerek özel kanun- genel kanun ilişkisi, gerekse önceki kanun- sonraki kanun i
 
 ## Yargıtay 15. HD 2017/2355 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/359690700)
+
 Dava, hakem kararının iptâli davasıdır.
 
 …
@@ -101,6 +113,8 @@ HMK’nın kabulünden sonra, 5235 sayılı Kanun’da yapılan bu değişiklikl
 
 ## Yargıtay 11. HD 2017/1923 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/357758300)
+
 Davacı vekili, 09.11.2015 tarihli Hakem kararının iptaline, kararın bütünüyle iptal edilmemesi halinde kabili iptal kısımlarının kısmen iptaline, HMK m. 439/f. 4 uyarınca, teminat karşılığında Hakem kararının icrasının durdurulmasına karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, görevli mahkemenin asliye ticaret mahkemesi olduğunu, davacının iptal talebinin dürüstlük kuralına ve HMK'nın 409. maddesine aykırı olduğunu, davanın, HMK 439. maddesine aykırı şekilde açıldığını, taraflar arasındaki tahkim şartına göre hakem heyeti kararları kesin olduğundan davacının dava açma hakkı olmadığını savunarak, davanın reddini istemiştir.
@@ -116,6 +130,8 @@ Dava, 09.11.2015 tarihli hakem kararının iptali istemine ilişkin olup, dava d
 SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle kararın BOZULMASINA …
 
 ## Yargıtay 23. HD 2017/1433 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/353533400)
 
 Davacı vekilince hakem kararının iptali talep edilmiş, davalı tarafça davanın reddine karar verilmesi savunulmuştur.
 
@@ -143,6 +159,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazların�
 
 ## Yargıtay 19. HD 2015/17128 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/193587400)
+
 Davacı vekili, taraflar arasında akdedilen bayilik sözleşmesini davalının ihlal ettiği gibi cari hesap borcunu da ödemediğini, cari hesap alacağının ve 100.000,00 Euro cezai şart bedelinin tahsili için Milletlerarası Tahkim Kanunu'na dayalı olarak... Ticaret Odası nezdinde tahkim başvurusunda bulunulduğunu, davalının karşı davası ile 100.000,00 Euro cezai şart istediğini, tahkim yargılaması sonunda asıl davada davacının cezai şart isteminin reddine, cari hesap alacağının 16.212,267 TL yönünden kısmen kabulüne, karşı davanın reddine karar verildiğini, oysa müvekkilinin tüm taleplerinin dosya kapsamından kabulü gerektiği gibi talebe rağmen kabul edilen cari hesap alacağına ihtar tarihi olan 28.05.2013'den itibaren faize hükmolunmamasının ve yine asıl dava kısmen kabul edildiği halde davacı yararına vekalet ücretine hükmolunmamasının doğru olmadığı belirterek tahkim kararının asıl dava yönünden iptaline karar verilmesini istemiştir.
 
 Mahkemece dosya üzerinden yapılan inceleme sonunda, Milletlerarası Tahkim Kanunu'nun (15.) maddesinde iptal sebeplerinin tahdidi olarak sayıldığı, davacı yanca ileri sürülen hususların bu sebepler içinde yer almadığı gibi hakem kararında mahkeme tarafından re'sen dikkate alınacak iptal sebeplerinin de bulunmadığı gerekçeleriyle istemin reddine karar verilmiş, hüküm davacı vekilince temyiz edilmiştir.
@@ -152,6 +170,8 @@ Dava, 4686 sayılı Milletlerarası Tahkim Kanunu'nun 15. maddesine dayalı hake
 SONUÇ:Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 11. HD 2012/3915 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1049428000)
 
 Davacı vekili, taraflar arasında davalının sahip olduğu Afyon Çimento San. A.Ş., Set Holding A.Ş. ve Set Beton A.Ş. hisselerinin müvekkiline satışına ilişkin 26.03.2008 tarihli bir sözleşme imzalandığını, anlaşma uyarınca ( 50.000,000 ) Euro ön ödeme tutarının davalıya ödendiğini, taraflar arasında görüşmeler devam ederken davalı tarafından 31.10.2008 tarihinde basın açıklaması yapılarak 21.10.2008 tarihi itibariyle sözleşmeyi feshettiklerinin bildirildiğini, davalı tarafından başlatılan tahkim sürecinde müvekkilinin itirazları yeterince incelenmeden, anlaşmanın geçerli ve davalının da geçerli feshine bağlı olarak ön ödeme tutarını elinde tutmaya hakkının olduğuna ve hakem kararının geçici olarak infaz edilebileceğine karar verildiğini, hakem kararının dava dilekçesinde bildirilen nedenlerle iptalinin gerektiğini ileri sürerek, 07.12.2010 tarihli hakem heyeti kararının iptalini talep ve dava etmiştir.
 

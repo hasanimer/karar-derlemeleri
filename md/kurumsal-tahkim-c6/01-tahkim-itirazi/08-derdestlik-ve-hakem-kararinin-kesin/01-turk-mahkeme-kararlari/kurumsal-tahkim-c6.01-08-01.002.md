@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 4. HD 2025/14063 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1190359600)
+
 Davacı vekili dava dilekçesinde; davacının yolcu olduğu davalı tarafından Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası (ZMSS) Poliçesi ile sigortalı olan aracın 15.05.2017 tarihinde karıştığı trafik kazası sonucu davacının yaralandığını belirterek fazlaya dair hakları saklı kalmak kaydı ile 15.000,00 TL sürekli iş göremezlik tazminatının temerrüt tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiş; ıslahla talebini 330.000,00 TL'ye yükseltmiştir.
 
 …
@@ -39,6 +41,8 @@ Yukarıda (1) numaralı bentte açıklanan nedenlerle temyiz olunan İtiraz Hake
 
 ## Yargıtay 4. HD 2025/10189 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188914800)
+
 Davacı vekili dava dilekçesinde; davalıya Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası (ZMSS) Poliçesi ile sigortalı aracın 19.04.2019 tarihinde dava dışı araçla karıştığı trafik kazası sonucu sigortalı araçta yolcu olarak bulunan müvekkilinin yaralandığını, geçici ve sürekli iş göremezliğe uğradığını, bakıcı ve tedavi giderinin oluştuğunu belirterek fazlaya dair hakları saklı kalmak kaydıyla 1.000,00 TL tazminatın davalıdan tahsiline karar verilmesini talep etmiş; ıslah dilekçesiyle talebini 116.356,52 TL’ye yükseltmiştir.
 
 …
@@ -51,6 +55,8 @@ Derdestliğe ilişkin olumsuz dava şartı uyuşmazlık hakem yargılaması sır
 
 ## Yargıtay 4. HD 2025/8576 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1177464700)
+
 Davalı vekili cevap dilekçesinde; davanın zamanaşımına uğradığını, ... Asliye Ticaret Mahkemesinin 2014/1571 Esas sayılı dosyasında yargılama aşamasında yapılan sulh protokolü kapsamında davalının davacı tarafa 05.03.2015 tarihinde 38.000,00 TL asıl alacak ve ferilerinin ödendiğini, sulhun davayı sonlandıran bir hukuki işlem olduğunu, sulh ve kesin hüküm nedeniyle davanın reddine karar verilmesi gerektiğini, davacı tarafından dosyaya sunulan maluliyet raporunun hüküm kurmaya elverişli olmadığını, müterafik kusur indirimi yapılması, kusur bilirkişi raporu alınması gerektiğini belirterek davanın reddine karar verilmesini istemiştir.
 
 …
@@ -62,6 +68,8 @@ Uyuşmazlık Hakem Heyetince, davacı tarafça ilk davanın karar tarihi olan 16
 Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile temyiz olunan İtiraz Hakem Heyeti kararının BOZULMASINA …
 
 ## Yargıtay 11. HD 2025/7479 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1199005800)
 
 Davacı vekili dava dilekçesinde; davalı tarafından ... Tahkim Merkezi (...) nezdinde başlatılan tahkim davası sonucu verilen ... 2024/DA ... no.lu hakem kararının iptalini yasal süre içerisinde talep ettiklerini, hakem kararına konu olayda karşı tarafın 01.11.2018 tarihli aracılık sözleşmesine dayalı olarak, müvekkilinden komisyon ve cezai şart alacağı bulunduğu iddiası ile tahkim yoluna başvurduğunu, yapılan yargılama sonunda davanın kısmen kabulüne karar verildiğini, konusunun; taraflar arasındaki sözleşme kapsamında müvekkilinin dava dışı şirkete satışını yaptığı ürünler bakımından davalıya komisyon ve cezai şart borcu olup olmadığının tespitine ilişkin olduğunu, davanın tarafları arasında daha önce ...
 
@@ -80,6 +88,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile ta
 V.SONUÇ: Davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 11. HD 2025/6461 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183507700)
 
 Davacı vekili dava dilekçesinde; davalının, tahkim davasına ilişkin dava dilekçesindeki iddialarının mesnetsiz olduğunu, hakikate aykırı iddialarla açtığı davada tüm taleplerin usulden ve esastan reddi gerekirken hakem heyetinin bazı talepler yönünden usulden ret, bazı talepler yönünden ise esastan kabul kararı verdiğini, dava konusu hakem kurulu kararının kamu düzenine aykırı olduğundan iptali gerektiğini, davanın tümden kesin hüküm nedeniyle reddine karar verilmesi gerekirken davanın bir kısmının kabulüne karar verilmesinin kamu düzeninden olan dava şartı kurallarına aykırı bulunduğunu, uyuşmazlıkta kesin hüküm bulunduğunu, gerekçeli hakem kararında ... A.Ş.'nin davalı ...
 A.Ş.'den olan alacağının 5.229.600,88 TL kabul edilmesinin hiçbir dayanağı bulunmadığını, teminat mektupları hakkında paraya çevrilmesinin önlenmesine dair birden çok tedbir kararı verildiğini, buna rağmen hakem heyetinin çoğunluğunun mektupların süresinin dolduğu ve hükümsüz hale geldiğinin tespitine yönelik kararının açıkça Devlet mahkemeleri tarafından verilen tedbir kararlarına ve 6100 sayılı Hukuk Muhakemeleri Kanunu'nun (HMK) 398. maddesine aykırı olduğunu, davacının alacağının en az 5.833,579,49 USD olduğunun istinaf ve Yargıtay denetiminden geçen hükümle sabit hale geldiğini, taraflar arasındaki sözleşmede kontrat fiyatının USD olarak belirlenemeyeceğinin belirtilmesi, fiyat farkı faturalarında seçimlik hakkında TL cinsten kullanıldığının iddia edilmesinin kabul edilemeyeceğini, derdestlik sebebiyle de davanın reddine karar verilmesi gerektiğini, hakem kurulunun kararında hukuki dinlenilme hakkının ihlal edildiğini, Milletlerarası Tahkim Kanunu yerine HMK kurallarının uygulanmasının kararın iptalini gerektirdiğini ileri sürerek ...
@@ -101,6 +111,8 @@ V. SONUÇ: Davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının re
 
 ## Yargıtay 4. HD 2025/5506 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1170894200)
+
 Davacı vekili dava dilekçesinde; davalı şirket nezdinde Zorunlu Mali Sorumluluk Sigortası (ZMSS) Poliçesi ile sigortalı olan aracın yaya konumunda olan davacıya çarpması sonucu meydana gelen kazada davacının yaralandığını ve malul kaldığını, Sigorta Tahkim Komisyonu'nun 08.10.2021 tarih ve K-2021/146645 sayılı dosyasında sigortalı araç sürücüsünün % 25 oranında tali kusuru esas alınarak davacı lehine tazminata hükmedildiğini, soruşturma dosyasında trafik bilirkişiden alınan kusur raporunda ise davalıya sigortalı araç sürücüsünün asli kusurlu olduğunun belirlendiğini belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla değişen kusur oranı nispetinde 40.000,00 TL sürekli iş göremezlik tazminatı, 25,00 TL geçici iş göremezlik tazminatı ve 25,00 TL geçici bakıcı gideri ile 50,00 TL Sosyal Güvenlik Kurumu (SGK) tarafından karşılanmayan tedavi gideri olmak üzere toplam 40.100,00 TL'nin temerrüt tarihinden itibaren işleyecek avans faizi birlikte davalıdan tahsilini talep etmiştir.
 
 …
@@ -116,6 +128,8 @@ Uyuşmazlık Hakem Heyetinin yukarıda belirtilen kararına süresi içinde dava
 Davacı vekilinin tüm temyiz itirazlarının reddi ile temyiz olunan İtiraz Hakem Heyeti kararının ONANMASINA …
 
 ## Yargıtay 4. HD 2025/5242 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1164506500)
 
 Davacı vekili dava dilekçesinde; 08.04.2019 tarihinde davacının sevk ve idaresindeki motosiklet ile davalıya Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası (ZMSS) Poliçesi ile sigortalı karşı aracın karıştığı çift taraflı trafik kazasında davacının yaralanarak malul kaldığını belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla belirsiz alacak olarak şimdilik 8.100,00 TL sürekli iş göremezlik tazminatının 12.09.2022 temerrüt tarihinden itibaren işleyecek yasal faiziyle birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
 
@@ -133,6 +147,8 @@ Uyuşmazlık Hakem Heyetince, davacının aynı uyuşmazlık kapsamında sürekl
 Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile temyiz olunan İtiraz Hakem Heyeti kararının BOZULMASINA …
 
 ## Yargıtay 6. HD 2025/4452 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1200458000)
 
 Bölge Adliye Mahkemesi (İlk Derece sıfatıyla) kararı katılma yoluyla davacı ... A.Ş. vekili tarafından duruşmalı, davalı ... A.Ş. vekili ile davalı ... İnşaat Ltd. Şti. vekili tarafından duruşmasız temyiz edilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, 23.12.2025 tarihinde duruşma yapılmasına ve duruşma gününün taraflara davetiye ile bildirilmesine karar verilmiştir.
 
@@ -152,6 +168,8 @@ Davalılar vekillerinin temyiz itirazlarının kabulü ile temyiz olunan Bölge 
 
 ## Yargıtay 4. HD 2025/3114 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1142220800)
+
 Davacı vekili dava dilekçesinde; 05.07.2020 tarihinde davalıya ZMMS ile sigortalı aracın, davacının yolcu konumunda olduğu araçla karıştığı çift taraflı trafik kazası sonucu davacının yaralanarak en az %5 oranında malul kaldığını, 120 gün geçici iş göremezliği ve 30 gün bakıcı ihtiyacı oluştuğunu, kazanın meydana gelmesinde karşı araç sürücüsünün asli ve tam kusurlu olduğunu, kusura ve maluliyete dair fazlaya ilişkin hakları saklı kalmak kaydıyla sunulan raporların hükme esas alınmasını talep etiklerini belirterek belirsiz alacak olarak şimdilik 7.800,00 TL sürekli ve 100,00 TL geçici iş göremezlik tazminatı ile 100,00 TL geçici bakıcı gideri olmak üzere toplam 8.000,00 TL maddi tazminatın temerrüt tarihinden itibaren işleyecek avans faiziyle birlikte davalıdan 327,00 TL adli rapor ücretiyle birlikte tahsiline karar verilmesini talep etmiş; 17.10.2022 tarihli bedel artırım dilekçesiyle sürekli iş göremezlik için 163.322,35 TL, geçici iş göremezlik için 9.298,80 TL ve bakıcı gideri için 2.943,00 TL olmak üzere toplam talebi 175.564,15 TL'ye yükseltmiştir.
 
 …
@@ -167,6 +185,8 @@ Uyuşmazlık Hakem Heyetinin yukarıda tarih ve sayısı belirtilen kararı ile;
 Yukarıda (2) numaralı bentte açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile Uyuşmazlık Hakem Heyeti kararının 3. bendinde yer alan "27.334,62" ibaresi çıkartılarak yerine "9.200,00" ibaresinin yazılmasına ve kararın bu şekliyle DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 4. HD 2025/3069 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1142249000)
 
 Davacı vekili dava dilekçesinde; davalıya Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası (ZMSS) Poliçesi ile sigortalı aracın 20.06.2021 tarihinde karıştığı çift taraflı kaza sonucu davacıların desteğinin vefat ettiğini, davacıların destekten yoksun kaldığını belirterek fazlaya ilişkin talep ve dava hakları saklı kalmak kaydıyla şimdilik davacılar ... ve ... için 4.000,00'er TL olmak üzere toplam 8.000,00 TL destekten yoksun kalma tazminatının 15.03.2022 tarihinden, davacılar ..., ... ve ... için 250,00'şer TL olmak üzere toplam 750,00 TL destekten yoksun kalma tazminatının 12.07.2021 tarihinden itibaren işleyecek avans faiziyle birlikte davalıdan tahsiline karar verilmesini talep etmiş; 11.02.2023 ıslah dilekçesiyle talebini ... için 35.496,70 TL, ... için 47.168,00 TL, ... için 170.686,40 TL, ... için 14.455,95 TL ve ... için 10.310,70 TL olmak üzere toplam 278.117,75 TL’ye yükseltmiştir.
 
@@ -185,6 +205,8 @@ aktüerya değerlerine göre hesaplama yapıldığı, bilirkişi rapordaki hesap
 Yukarıda (3) numaralı bentte açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile İtiraz Hakem Heyeti kararının (3) numaralı bendinde yer alan "26.602,90 TL" ibaresi çıkartılarak yerine "9.200,00 TL" ibaresinin yazılmasına ve kararın bu şekliyle DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 6. HD 2025/2840 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1176672800)
 
 Mahkemenin ilâm başlığında tarih ve sayısı belirtilen kararı ile taraflar arasında imzalanan sözleşme kapsamındaki tahkim yargılamasında yer alan talepler ile dava konusu taleplerin dayanaklarının farklı olması nedeniyle kesin hüküm koşullarının bulunmadığı, asıl davaya yönelik taraflar arasında imzalanan sözleşmede ödemelerin USD (Amerikan Doları) ve diğer para birimleri cinsinden yapılmasının kararlaştırıldığı, sözleşmenin 60/8. maddesine göre Türk Lirası cinsinden yapılacak ödemelerde ödemenin yapıldığı tarihteki Türkiye Cumhuriyet Merkez Bankası döviz alış kurunun esas alınacağının belirlendiği ve davalı idare tarafından da belirlenen usul uygulanarak hakediş ödemelerinin yapıldığı, bu hususun tarafların kabulünde olduğu, davacıların da itiraz kaydı koymadan ödemeleri kabul ettikleri, dövizin serbest piyasadaki kur farklılığı nedeniyle zarar talebinde bulunulmasının mümkün olmadığı; davacıların bir kısım alacaklarının sözleşme hükümlerine uygun şekilde USD alış kuru esas alınarak gelir ortaklığı senedi (GOS) ile ödenmesini kabul ettikleri, gelir ortaklığı senetlerinin nakde çevrilmesi sırsında birikmiş faizlerinin dikkate alınmaması ve yüksek iskonto ile paraya çevrilmesi ile
 ortaya çıkan zararların davalının eyleminden kaynaklanmadığı, sözleşmeye uygun şekilde ve çekince koymaksızın USD alacağın gelir ortaklığı senedi ile ödenmesi sonrasında oluştuğu öne sürülen zararların davalıdan tahsilinin mümkün olmadığı; hakediş ödemelerinin geç yapıldığı ileri sürülen tarihlerde davacıların kullandıkları kredilerin hangi tarihlerde, hangi tutarlarda, hangi faiz oranları ve vadede kullanıldığına ilişkin bilgi ve belgenin dosyada bulunmadığı gibi davacılara avans niteliğinde hakediş ödemesinin yapılmış olması nedeniyle de kullanılan kredilerin hakedişlerin geç ödenmesinden kaynakladığı hususu ile varsa zarar miktarının belirlenemediği, kredi kullanılmasının hakedişlerin geç ödenmesinden kaynaklandığı hususunun da ispat edilemediği; davacılar tarafından dosya kapsamında talep edilen teminat mektuplarının ve ihtiyat kesintilerinin iadesindeki gecikmeler nedeniyle doğan zararın hesaplanmasına esas olacak şekilde teminat mektuplarının miktarı, idareye teslim ediliş tarihleri, idarenin iade tarihleri ve bu teminat mektupları için banka yazıları ile komisyon oran ve tutarlarına ilişkin bilgi ve belgelerin dosyaya sunulmadığı, mevcut hali ile teminat mektuplarının

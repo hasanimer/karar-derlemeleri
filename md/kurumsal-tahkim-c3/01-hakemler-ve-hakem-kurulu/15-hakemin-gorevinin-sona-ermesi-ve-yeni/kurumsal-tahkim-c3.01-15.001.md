@@ -54,6 +54,8 @@ Başvurucu tarafından 8/1/2025 tarihinde ikinci ek beyan dilekçesi sunulmuştu
 
 ## Yargıtay 6. HD 2023/2839 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/958250700)
+
 İlk Derece Mahkemesi kararı davalılar vekili tarafından duruşma istemli temyiz edilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, 19.09.2023 tarihinde duruşma yapılmasına ve duruşma gününün taraflara davetiye ile bildirilmesine karar verilmiştir.
 
 …
@@ -88,6 +90,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanunun 370 nci 
 
 ## Yargıtay 11. HD 2015/5860 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/400781100)
+
 Yargılamanın iadesini talep eden vekili, taraflar arasında akdedilen protokol uyarınca, bu protokolden çıkacak uyuşmazlıkların çözümünün hakem tarafından yapılmasının kararlaştırıldığını, karşı tarafın hakeme müracaat ederek tazminat ve alacak talebinin hakem tarafından çözümlenmesini talep ettiğini, hakemin de karar verdiğini ancak, kararın müvekkili yurt dışında ikamet edip yaşadığından annesine tebliğ edildiğini, müvekkilinin 8.1.2012 tarihinde Türkiye'ye geldiğinde bu karardan haberdar olduğunu, dava konusu kararı veren hakemin usulüne uygun olarak hakemlik görevine başlamadığını, dolayısıyla kanuna uygun olarak teşekkül etmiş bir hakem kurumunun bulunmadığını, kararın reddi gereken bir hakem tarafından verildiğini, ifadesi karara esas alınan tanıkların yalan tanıklık yaptığının sabit olduğunu, karşı tarafın hileli davranışlarda bulunduğunu ileri sürerek, HMK'nın 375/1-a,b,ç,h, madde ve bentleri uyarınca hakem kararına ilişkin yargılamanın iadesi ile kesinleşmiş hakem kararının iptaline karar verilmesini talep ve dava etmiştir.
 
 Karşı taraf vekili, yargılamanın yenilenmesi ile ilgili kanunda belirtilen koşulların bulunmadığını savunarak, davanın reddini istemiştir.
@@ -102,6 +106,8 @@ SONUÇ: Yukarıda açıklanan nedenlerden dolayı, karşı taraf vekilinin büt�
 
 ## Yargıtay 15. HD 2015/1011 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/180273100)
+
 Dosyadaki yazılara Hakem heyetince uyulan bozma kararı gereğince inceleme yapılarak hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına ve bozmanın kapsamı dışında kalarak kesinleşen yönlere ilişen temyiz itirazlarının incelenmesinin artık mümkün bulunmamasına göre davacı-karşı davalılar yükleniciler vekillerinin aşağıdaki bendin kapsamı dışında kalan diğer temyiz itirazları yerinde görülmemiş, reddi gerekmiştir.
 
 Taraf vekillerince imzalanan 18.03.2010 tarihli “Protokol” başlıklı belge ile bozmadan sonra oluşturulan yeni hakem kurulunun oluşmasından sonra hakem ücreti olarak her bir hakem için net 50.000,00 TL'nin taraflarca yarı yarıya ödenmesi, serbest meslek makbuzu kesmeleri durumda buna ilave olarak KDV'nin de eklenmesi kararlaştırılmıştır. Bu protokoldeki hakem ücretinin taraflarca yatırıldığı anlaşılmaktadır. Davalı-karşı davacı vekilinin 10.02.2011 tarihli dilekçesine ekli “Ek Protokol” başlıklı belgede hakem ücretinin her bir hakem için net 30.000,00 TL artırılarak taraflarca yarı yarıya ödeneceği belirtilmiş ise de, bu ek protokol altında tarafların imzası bulunmadığı gibi dosya kapsamındaki belgelerden tarafların ek hakem ücreti belirleme konusunda mutabık kalmadıkları da anlaşılmaktadır. Buna rağmen hakem heyeti de 17.02.2011 tarihli ek kararla hakem ücretini 30.000,00'er TL artırmış, taraflarcada bu ek ücret yatırılmıştır. Hakem heyetince ilave hakem ücreti belirleyip hakem heyetine göndermeleri için taraflara süre verilmesine rağmen, taraflarca hakem ücretinin artırılarak yeniden belirlenmesine ilişkin bir protokol ibraz edilmemiş ve mutabakat sağlanmamıştır.
@@ -115,6 +121,8 @@ Ortak Girişimi veya taraflardan yarı yarıya oranında veya kararın tahkim ya
 SONUÇ:Yukarıda 1. bentte açıklanan nedenle davacı-karşı davalıların diğer temyiz itirazlarının reddine, 2. bent uyarınca kabulü ile hakem kararının temyiz eden davacı-karşı davalı yükleniciler yararına BOZULMASINA …
 
 ## Yargıtay 11. HD 2013/23752 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/616650300)
 
 Yargılamanın iadesini talep eden vekili, taraflar arasında akdedilen protokol uyarınca, bu protokolden çıkacak uyuşmazlıkların çözümünün hakem tarafından yapılmasının kararlaştırıldığını, karşı tarafın hakeme müracaat ederek tazminat ve alacak talebinin hakem tarafından çözümlenmesini talep ettiğini, hakemin de karar verdiğini ancak, kararın müvekkili yurt dışında ikamet edip yaşadığından annesine tebliğ edildiğini, müvekkilinin 8.1.2012 tarihinde Türkiye'ye geldiğinde bu karardan haberdar olduğunu, dava konusu kararı veren hakemin usulüne uygun olarak hakemlik görevine başlamadığını, dolayısıyla kanuna uygun olarak teşekkül etmiş bir hakem kurumunun bulunmadığını, kararın reddi gereken bir hakem tarafından verildiğini, ifadesi karara esas alınan tanıkların yalan tanıklık yaptığının sabit olduğunu, karşı tarafın hileli davranışlarda bulunduğunu ileri sürerek, HMK'nın 375/1-a,b,ç,h, madde ve bentleri uyarınca hakem kararına ilişkin yargılamanın iadesi ile kesinleşmiş hakem kararının iptaline karar verilmesini talep ve dava etmiştir.
 
@@ -132,6 +140,8 @@ SONUÇ:Yukarıda (1) numaralı bentte açıklanan nedenlerle, karşı taraf veki
 
 ## Yargıtay 15. HD 2010/5521 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/775730900)
+
 Dava, arsa payı karşılığı inşaat yapım sözleşmesi uyarınca gecikme tazminatı alacağının tahsili istemine ilişkindir. Mahkemenin davanın hakemde bakılması gerektiğinden dava dilekçesinin reddine dair verdiği karar, davacılar vekilince temyiz edilmiştir.
 
 Yanlar arasında Kadıköy 4. Noterliği’nde imzalanan 25.10.1995 gün 53516 yevmiye nolu Düzenleme Şeklinde Gayrimenkul Satış Vaadi ve Kat Karşılığı İnşaat Sözleşmesinin ihtilâfların halli başlıklı 12. maddesinde “Bu sözleşmeden doğacak ihtilâflar tahkim yoluyla çözümlenecektir.” denilmek suretiyle tahkim şartı konulmuş ve aynı maddenin devamında Avukat ... ve Avukat ... hakem olarak ismen belirlenmiştir. Davacılara vekâleten davayı açan Avukat ... hakemlerden birisi olduğu gibi aynı hakem 01.04.2009 gün ve 4746 yevmiye nolu ihtarname ile taraflardan birisinin vekilliğini üstlenmiş olması ve diğer sebeplerle hakemlik görevini kabul etmediğini davalı yükleniciye bildirmiş, davadan önce keşide edilen bu ihtarname 03.04.2009 günü tebliğ edilmiştir. Kural olarak hakem sözleşmeleri taraflar ile hakemler arasında yapılan iki yanlı sözleşmelerden olup Borçlar Kanunu’nun vekâlet sözleşmesi hükümlerine tabidir. Hukuki vasıflandırma bu şekilde olduğundan hakemlerden bir veya bir kaçının çekilmesi, tarafların avukatlığını yapmış olması sebebiyle reddedilip red isteminin kabul edilmesi veya ölmesi hallerinde hakemleri ismen belirleyen tahkim sözleşmesi hükümsüz hale gelir.
@@ -142,6 +152,8 @@ Somut olayda tahkim şartında ismen belirlenen Avukat ...’ın davacılar avuk
 SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile kararın davacılar yararına BOZULMASINA …
 
 ## Yargıtay 19. HD 2006/11983 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/890229500)
 
 Davacı tarafın belirlediği hakem ... hakemlik görevinden çekildiği ve verilen süre içerisinde davacı tarafın yeni bir hakem ismi bildirmeyeceğini beyan etmesi nedeniyle iki kişiye düşen heyetle hüküm kurulamayacağına dosyanın kararın taraflara tebliği için yetkili ve görevli ... Asliye Ticaret Mahkemesine tevdiine karar verilmiş, hüküm davalı vekilince temyiz edilmiştir.
 
@@ -166,6 +178,8 @@ Somut uyuşmazlıkta dosya kapsamına göre davacıların tacir olmadıkları an
 Davaya Manavgat 5.Asliye Hukuk Mahkemesince bakılması gerektiği halde davanın Alanya Asliye Ticaret Mahkemesi tarafından bakılması gerektiği belirtilerek görevsizlik kararı verilmesi usul ve yasaya aykırı olup, HMK'nın 353/1-a, 353/3.maddeleri gereğince Manavgat 5. Asliye Hukuk Mahkemesinin ... Esas, ...karar sayılı 28/11/2025 tarihli görevsizlik kararının KALDIRILMASINA …
 
 ## İstanbul BAM 15. HD 2021/981 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/662692900)
 
 GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ : Davacı vekili; taraflar arasında akdedilen ve Bakırköy .... Noterliğinin 17/05/2005 tarih ve ... yevmiye numarasında kayıtlı, Düzenlenme Şeklinde Gayrimenkul Satış Vaadive Kat Karşılığı İnşaat Sözleşmesinin 21. maddesinde kararlaştırılan tahkim şartının, HMK'nın 435 ve 439/7.maddeleri gereğince tahkim yargılaması neticesinde verilen hakem kararının mahkemece iptal edilmesi ve iptal kararının Yargıtay denetiminden geçerek kesinleşmesi nedeniyle taraflar arasındaki tahkim yargılamasının sona erdiği ve tarafların bir araya gelerek yeniden hakem belirleme yönünde ortak irade sergilememiş olmaları nedeniyle sona erdiğinin/geçersiz hale geldiğinin ve taraflar arasındaki ihtilafın artık genel mahkemelerde çözümlenmesi gerektiğinin tespitini ve taraflar arasındaki muarazanın bu şekilde giderilmesini, davanın halen başlamayan hakem yargılamasının hakem heyetini oluşturan ... ihbarına karar verilmesini talep etmiştir.
 

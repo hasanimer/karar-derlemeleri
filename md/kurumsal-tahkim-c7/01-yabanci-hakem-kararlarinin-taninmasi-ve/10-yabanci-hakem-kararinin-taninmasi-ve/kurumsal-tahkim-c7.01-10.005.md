@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 43. HD 2024/255 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1043069800)
+
 DAVA: Davacı vekili dava dilekçesinde özetle; ... (“...” veya “Davacı”), Cayman Adaları Ticaret Sicili'ne ... sicil numarası ile kayıtlı, Cayman Adaları adresinde bulunan yabancı bir tüzel kişi olduğunu, davacının tek pay sahibi olduğu, dava dışı ... Sanayi ve Dış Ticaret Anonim Şirketi' (“...”) ile davalılar arasında 9 Mart 2012 tarihinde bir Hisse Alım Sözleşmesi (“HAS”) imzalandığını ve davalılarınn dava ve uyuşmazlık dışı ... Anonim Şirketi ile ... İnşaat Petrol Gaz Ticaret Nakliyat Sanayi ve Ticaret Anonim Şirketi'ndeki hisselerinin ... tarafından devralındığını, ancak HAS'ın imzalanmasını takiben, davalıların hisse devri sürecinde, …
 
 …
@@ -50,6 +52,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle: Davacı vekilinin İstinaf başvurusun
 
 ## Ankara BAM 21. HD 2023/1460 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/951534200)
+
 İhtiyati haciz talep eden davacı vekili talep dilekçesinde özetle; davalının sırf Suudi Arabistan'daki borcundan dolayı ülkeden çıkışı ve borcunu ödememek için girdiği çaba dahi, mal kaçırma emaresi gösterdiğini, sırf bu sebeple dahi borcu olan 14.06.2023 tarihli güncel kura göre 355.407.101 Türk Lirası'na karşılık gelen ölçüde, banka hesaplarına, sahibi olduğu şirket sermayelerine, sahip olduğu menkul ve gayrimenkullerine ihtiyati haciz ve tedbir uygulanması gerektiğini, ayrıca, davalı ...'in... Şirketi, ... Anonim Şirketi,... Anonim Şirketi Ve ... Anonim Şirketleri'nde bulunan hisse ve sermayelerine de haciz koyulmasını talep ve dava etmiştir.
 
 Mahkemece 07/07/2023 tarihli ara kararı ile davacı tarafça onaylı örnekleri sunulan Suudi Arabistan ülkesi mahkeme kararının ve bu karara karşı istinaf yoluna başvurulması üzerine alınan istinaf mahkemesi kararının kesinleştiği, kesinleşmeye dair apostil şerhlerinin mevcut olduğu, her ne kadar yabancı mahkeme kararının henüz tenfiz edilmediği görülmekte ise de; İİK'nun 257. maddesinde yabancı mahkeme kararlarının tenfiz edilmesi koşulunun açıkça aranmadığı mahkememizce kabul edildiğinden, (benzer kararlar için Y.11.HD. 11.01/2016T., 2015/14304E., 2016/49K. Ve Ankara BAM 22. HD.
@@ -68,6 +72,8 @@ Hukuk Daires'inn 03/06/2022 tarih ve 2022/397 Esas 2022/757 Karar sayılı karar
 İhtiyati hacize itiraz eden davalı vekilinin istinaf başvurusunun 6100 Sayılı HMK'nın 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 45. HD 2023/578 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/885416500)
 
 DAVA Davacı vekili dava dilekçesi ile; Moskova Arbitraj Mahkemesi'nin ... sayılı kararı uyarınca Davalı ... İnşaat Aş'nin huzurdaki davada taraf olmayan ... Şirketi'ne 15.270.975,42 Ruble tutarında ana para ve 16.476.078,83 Ruble tutarında gecikme faizi ödemesine hükmedildiğini, Mezkûr kararın 12.01.2015 tarihinde kesinleştiğini, Moskova Arbitraj Mahkemesi'nin kararıyla hüküm altına alınan söz konusu alacak 20.12.2017 tarihinde müvekkil şirkete devir ve temlik edildiğini, Müvekkili Şirket devir ve temlik aldığı alacağını tahsil etmek amacıyla Türkiye'de tanıma ve tenfiz istemli dava ikame edildiğini, İstanbul 8.Asliye Ticaret Mahkemesinin 2018/144 E. sayılı dosyasından görülen tanıma ve tenfiz davası sonucunda Moskova Arbitraj Mahkemesinin ... sayılı kararının tanınmasına ve tenfizine karar verildiğini kararın 05.07.2019 tarihinde kesinleşme şerhi alındığını, alacağın tahsilini teminen İstanbul ...İcra Müdürlüğünün ...
 E.sayılı dosyasında nezdinde devam eden ilamlı icra takibi neticesinde davalı şirketin müvekkili şirketin alacağını ödemediğini dava tarihi itibariyle alacağın tahsil edilmediğini, İcra dairesine bir iflas takip talebinde bulunulmadan doğrudan ticaret mahkemesinde iflas davası açılabileceğini, İİK.177/f.4.hükmü gereğince ilama dayalı alacağın icra emri ile istenildiği halde ödenmemiş olması durumunda alacaklı doğrudan takipsiz iflas davası açılabileceğini, ilamlı icra takibinde borçluya ödeme emrinin 30.11.2018 tarihinde tebliğ edildiğini, borcun ödenmediğini, bu nedenlerle davanın kabulü ile davalı şirketin iflasına karar verilmesi, talep ettikleri muhafaza tedbirlerinin kabulüne karar verilmesini talep etmiştir.
@@ -88,6 +94,8 @@ H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davacı ve davalı ve
 
 ## İstanbul BAM 14. HD 2022/1618 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/848725600)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ İlk Derece Mahkemesince yapılan yargılama sonucunda; "...Tüm dosya kapsamı ve delilllerin değerlendirilmesi sonucunda; tenfizi istenen yabancı mahkeme kararının verildiği ülke kanuna göre kesinleştiği, Türk kamu düzenine aykırı olmadığı, ilamın Türk mahkemelerinin münhasır yetkisine girmeyen bir konuda olduğu anlaşıldığından davanın kabulüne, Singapur'da verilen 12/05/2017 tarihli 064/2015 SIAC Hakem kararının tanınmasına ve Tenfizine karar vermek gerekmiş ve aşağıdaki şekilde hüküm kurulmuştur." gerekçesiyle, davanın kabulüne, Singapur Uluslararası Hakem Merkezinin 12/05/2017 tarihli ve 064/2015 nolu kararının tanınmasına ve tenfizine, karar verilmiştir. Bu karara karşı, davalı vekili tarafından istinaf başvurusunda bulunulmuştur.
 
 …
@@ -100,6 +108,8 @@ Singapur ve Türkiye'nin Yabancı Hakem Kararlarının Tanınması ve Tenfizi Ha
 HÜKÜM: Yukarıda açıklanan gerekçelerle;1-HMK'nın 353/1.b.1 maddesi uyarınca, davalı vekilinin istinaf başvurusunun esastan reddine …
 
 ## İzmir BAM 14. HD 2022/1532 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/831601600)
 
 İlk derece mahkemesinin 03.06.2022 tarih ve 2022/119 Esas, 2022/545 Karar sayılı kararı ile özetle; ''...Davanın kabulüne, Çin Uluslararası Ekonomi ve Ticari Tahkim Heyeti’nin P20130375 numaralı davada davalı şirket hakkında verdiği (2015) CIETAC-BJ 1435 numaralı ve 23/12/2015 tarihli kararın tenfizine'' dair karar verilmiştir.
 
@@ -128,6 +138,8 @@ Yukarıda da belirtildiği şekilde yabancı hakem kararlarının tenfizi MÖHUK
 İzmir 4. Asliye Ticaret Mahkemesi'nin 03.06.2022 tarih ve 2022/119 Esas, 2022/545 Karar sayılı kararı, usul ve esas yönünden hukuka uygun bulunduğundan davalı avukatının bu karara karşı yapmış olduğu istinaf kanun yoluna başvurusunun, 6100 sayılı HMK'nın 353/(1)-b-1. maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 14. HD 2022/1376 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/828235200)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ İlk Derece Mahkemesince yapılan yargılama sonucunda; "...Türk Hukuku'nda yabancı hakem kararlarının tenfizi Türkiye'nin taraf olduğu yabancı hakem kararlarının tanınması ve tenfizi hakkında 1958 tarihli New York Anlaşması veya 5718 sayılı MÖHUK hükümleri çerçevesinde gerçekleştirilmektedir. New York Anlaşması, Türkiye tarafından 08.05.1991 tarih ve 3732 sayılı kanun ile onaylanmış ve 25.09.1991 tarihli Resmî Gazetede yayınlanarak yürürlüğe konulmuştur. Türkiye, New York Anlaşmasının I/3 maddesi hükmü uyarınca anlaşmayı çekince ile onaylamış olup, bu sebeple anlaşma Türkiye'de, sadece Türk Hukuku'na göre ticarî sayılan işlem ve ilişkilerden doğan uyuşmazlıklarla ilgili olarak anlaşmaya taraf olan devletlerde verilen hakem kararlarının tanınması ve tenfizine uygulanacaktır. Somut olayda davaya konu kararın verildiği ülke Amerika Birleşik Devletleri olup, New York Anlaşması'nın tarafıdır. Bu durum karşısında iş bu davada New York Anlaşması hükümlerinin uygulanması gerekmektedir. Somut olayda hakem kararının tenfizi talep edilmiştir.
 Tenfiz, yabancı karara devletin cebri icra organları marifeti ile icraîlik gücünün verilmesi ve dolayısı ile bu vasfı kazanan yabancı kararın yerine getirilmesidir. Prensip olarak yabancı hakem kararlarının tenfizi istemlerinde tenfizi istenen kararın şeklî ve maddî anlamda kesinleşmesi gerekir. New York Anlaşması'nın IV/1-e maddesinde de yabancı hakem kararının tenfizi kararın taraflar açısından 'Bağlayıcı' hale gelmiş olması şartına bağlanmıştır.

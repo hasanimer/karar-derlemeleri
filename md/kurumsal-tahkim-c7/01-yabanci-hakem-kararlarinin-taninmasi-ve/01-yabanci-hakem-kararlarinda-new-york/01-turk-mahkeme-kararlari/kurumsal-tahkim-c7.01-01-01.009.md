@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Ankara BAM 21. HD 2023/1322 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/954050500)
+
 Davacı vekili dava dilekçesinde özetle; müvekkili ... şirketinin Umman Sultanlığı ticaret siciline kayıtlı olduğunu, müvekkili ile ... arasında imzalanan 17/05/2013 tarihli sözleşmeyle başta Katar ve Umman olmak üzere körfez ülkeleri için Havelsanın üreteceği simülatör projelerinin pazarlanması ve tanıtımı konusunda ...'ın satış temsilcisi ve bu işteki danışmanı olarak belirlendiğini, son ödemeye ait 259.652,35 USD’nin ödenmediğini ve sözleşmenin 11.maddesi gereğince Uluslararası Ticaret Odası Uluslararası Tahkim Mahkemesine (ICC) başvurulduğunu, yargılama sonunda, 03/06/2019 tarih ve CASE No.23574/AYZ numaralı kararın İngilizce aslının Kadıköy 32.Noterliğinin 09/08/2019 tarih ve 25602 yevmiye numaralı ile onaylandığını iddia ederek bu kararın MÖHUH 60 ve devamı maddeleri ile Yabancı Hakem Kararlarının Tanınması ve İcrası Hakkındaki 10 Haziran 1958 tarihli New York Sözleşmesinin ilgili maddeleri uyarınca tanınmasına ve tenfizine karar verilmesini talep ve dava etmiştir.
 
 …
@@ -48,6 +50,8 @@ Dava, yabancı hakem kararının tanınması ve tenfizi istemine ilişkindir.
 Davalı vekilinin istinaf başvurusunun HMK'nın 353/(1)-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 17. HD 2023/1287 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/974455300)
 
 GEREĞİ DÜŞÜNÜLDÜ: Davacı vekili dava dilekçesinde özetle; İspanya Futbol Federasyonuna kayıtlı menajerlik faaliyetleri yürüten müvekkili ile davalı ... A.Ş. arasında imzalanan sözleşme gereği, davalı ... A.Ş.'nin futbolcusu ...'ye transferi karşılığında, müvekkiline hizmet bedeli ödemeyi taahhüt ettiğini, davalı tarafça borcun zamanında ödenmemesi üzerine davalı aleyhine İsviçre Lozan şehrinde bulunan Spor Tahkim Mahkemesi'nde ( ...) açılan alacak davasının kabulüne karar verildiğini, Türkiye Cumhuriyeti'nin Yabancı Hakem Kararlarının Tanınması ve İcrası Hakkındaki New York Sözleşmesi'ne taraf olduğunu, anılan kararın, Türkiye'de icra edilebilmesi için tenfizine karar verilmesi gerektiğini ileri sürerek dilekçesinde bildirdiği diğer nedenlerle 03/01/2018 tarihli ve 2017/O/5263 sayılı hakem kararının tenfizine karar verilmesini talep ve dava etmiştir.
 
@@ -84,6 +88,8 @@ MÖHUK'un 60. maddesinde yer alan; "Kesinleşmiş ve icra kabiliyeti kazanmış 
 
 ## Adana BAM 9. HD 2023/963 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/953829800)
+
 Davalı vekili cevap dilekçesinde; yabancı ülke tahkim kararında hükmedilen tazminat miktarı için açılacak tenfiz davalarının arabuluculuk kapsamında olup, arabuluculuk sürecinin usulüne uygun olmadığını, ayrıca davacının Londra'da gerçekleşen tahkim yargılaması neticesinde verilmiş ve kesinleşmiş olduğunu iddia ettiği 16/05/2013 tarihli hakem kararına konu olayın Denizcilik İhtisas Mahkemesi sıfatıyla Mersin 1.Asliye Ticaret Mahkemesinin 21/12/2018 tarih ... E. ...
 
 …
@@ -95,6 +101,8 @@ DAVACI VEKİLİ TARAFINDAN İLERİ SÜRÜLEN İSTİNAF SEBEPLERİ:
 MÖHUK'un 60. maddesinde yer alan; "Kesinleşmiş ve icra kabiliyeti kazanmış veya taraflar için bağlayıcı olan yabancı hakem kararları tenfiz edilebilir." düzenlemesi uyarınca öncelikle tenfizi talep edilen yabancı hakem kararının kesinleşmiş veya taraflar için bağlayıcı olması gerekmektedir. Yabancı Hakem Kararlarının Tanınması ve İcrası Hakkında New York Sözleşmesi'nin tenfiz talebine eklenecek belgeler ile ilgili IV. maddesi MÖHUK'un 61. maddesi ile, tenfiz talebinin red sebeplerini düzenleyen V. maddesi ise MÖHUK'un 62. maddesi ile benzer düzenlemeleri içermektedir. Buna göre MÖHUK'un 61. ve New York Sözleşmesi'nin IV. maddesi uyarınca, yabancı hakem kararının tenfizinin talep edilmesi halinde; tahkim sözleşmesi veya şartının aslı yahut usulüne göre onanmış örneğinin, hakem kararının usulen kesinleşmiş ve icra kabiliyeti kazanmış veya taraflar için bağlayıcılık kazanmış aslı veya usulüne göre onanmış örneğinin, söz konusu tahkim sözleşmesi veya şartı ile hakem kararının yeminli tercüman tarafından tercüme edilmiş ve usulen onanmış örneklerinin Mahkemeye sunulması gerekmektedir.
 
 ## İstanbul BAM 45. HD 2023/910 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/913258600)
 
 İLK DERECE MAHKEMESİ KARARI Mahkemece; "Dava konusu somut uyuşmazlıkta yabancı hakem kararının konusunun taraflar arasında yapılmış geçici transfere ilişkin düzenlenen sözleşmeden kaynaklandığı, bu bilgiler ışığında Yargıtayın (19. Hukuk Dairesinin 26/01/2007 tarih, 2016/11095 Esas, 2007/451 Karar) yerleşik içtihat ve uygulamaları ile esas uyuşmazlığın konusuna göre mahkememiz işbu davaya bakmaya görevli olduğu anlaşıldığından, davalı tarafın görev itirazının reddine karar verilmiştir.
 
@@ -116,6 +124,8 @@ HÜKÜM: Gerekçesi Yukarıda Açıklandığı Üzere 1-Davacı vekilinin istina
 
 ## İstanbul BAM 15. HD 2023/549 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/905379900)
+
 3\. ..., ...'e haksız yere kullandığı banka teminatı kapsamında 7.037.500 Euroyu, aşağıda belirtilen ödeme tarihleri esas alınarak her bir haksız ödeme için yıllık %5 oranındaki gecikme faizi ile ödemekle yükümlüdür.
 17 Haziran 2016 tarihinden itibaren %5 gecikme fazi ile 1.407.500 Euro, 09 Eylül 2016 tarihinden itibaren %5 gecikme fazi ile 1.407.500 Euro, 16 Eylül 2016 tarihinden itibaren %5 gecikme fazi ile 1.407.500 Euro, 14 Ekim 2016 tarihinden itibaren %5 gecikme fazi ile 1.407.500 Euro, 14 Ekim 2016 tarihinden itibaren %5 gecikme fazi ile 1.407.500 Euro, 4...., ...'e banka teminatının ortak deneme çalışmasına ilişkin haksız kullanımı kapsamında 2.134.049 Euroyu 28 Nisan 2016 tarihinden itibaren yıllık %5 oranındaki gecikme fazi ile ödemekle yükümlüdür. 5. ..., ...'e ortak deneme çalışması kapsamında masraf hesaplamasına ilişkin 180.213 Amerikan doları 12 Mayıs 016 tarihinden itibaren hesaplanan %5 oranındaki gecikme fazi ile ödemekle yükümlüdür; ayrıca ..., ...'e ortak deneme kapsamında kâr kaybına ilişkin 500.000 Amerikan Doları 12 Mayıs 2016 tarihinden itibaren yıllık %5 oranındaki gecikme faizi ile ödemekle yükümlüdür, fazlaya ilişkin taleplerin reddine, 6. ..., kendisi tarafından teyit ve kabul edilen alacaklar olan 2.734.038 Euro tutarındaki meblağı ...'E 15 Ocak 2016 tarihinden itibaren yıllık %5 oranındaki gecikme faizi ile birlikte ödemekle yükümlüdür. 7. ...'ın karşı dava
 dilekçeleri reddedilmiştir. 9. Tarafların diğer talepleri ve dilekçeleri reddedilmiştir. " şeklinde karar verildiği anlaşılmaktadır. Yabancı hakem kararlarının tanınması ve tenfizi 5718 sayılı Milletlerarası Özel Hukuk ve Usul Hukuku Hakkında Kanun'un 60-63. maddeleri arasında düzenlenmiştir. Öte yandan “Türkiye’de Yabancı Hakem Kararlarının Tanınması ve İcrası Hakkındaki 10 Haziran 1958 tarihli New York Sözleşmesi” 08.05.1991 tarih ve 3731 sayılı Resmi Gazete'de yayınlanarak yürürlüğe girmiş olup, yabancı hakem kararlarının tanınması ve tenfizinde bu sözleşme hükümlerinin öncelikle uygulanması gerekmektedir.
@@ -127,6 +137,8 @@ Yabancı hakem kararlarının Türkiye’de icra edilebilmesi tenfiz prosedürü
 Maddesinde taraflar arasındaki uyuşmazlığın münhasıran ve kesin olarak Zürih şehrinde bulunan bir tahkim mahkemesi kanalıyla, anlaşmazlık tarihinde geçerli ICA tahkim yönetmeliğine göre atınmış 3 adet tahkim hakimi tarafından anlaşmazlık tarihinde geçerli ICC tahkim yönetmeliği uyarınca çözümleneceği, dava dilinin Almanca olduğu kararlaştırılmıştır. Adil yargılanma hakkı, iç hukuk kapsamındaki uyuşmazlıklar yanında, yabancı unsurlu uyuşmazlıkları da ilgilendirmektedir. Bu hak, ülkemizin de tarafı olduğu AİHS’in 6. Maddesinde “temel insan hakları” arasında sayıldığı gibi, 1982 Anayasamızın 36.maddesinde de temel insan hakları arasında sayılmıştır. Bu bağlamda adil yargılanma hakkının temel unsurları arasında “hukuki dinlenilme hakkı” ile “mahkemeye erişim ve yargılamanın aleniyeti ilkesi” bulunmaktadır.
 
 ## İzmir BAM 14. HD 2022/1532 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/831601600)
 
 İlk derece mahkemesinin 03.06.2022 tarih ve 2022/119 Esas, 2022/545 Karar sayılı kararı ile özetle; ''...Davanın kabulüne, Çin Uluslararası Ekonomi ve Ticari Tahkim Heyeti’nin P20130375 numaralı davada davalı şirket hakkında verdiği (2015) CIETAC-BJ 1435 numaralı ve 23/12/2015 tarihli kararın tenfizine'' dair karar verilmiştir.
 
@@ -158,6 +170,8 @@ Ayrıca dostane çözümün ne şekilde olacağı sözleşmede detaylandırılma
 İzmir 4. Asliye Ticaret Mahkemesi'nin 03.06.2022 tarih ve 2022/119 Esas, 2022/545 Karar sayılı kararı, usul ve esas yönünden hukuka uygun bulunduğundan davalı avukatının bu karara karşı yapmış olduğu istinaf kanun yoluna başvurusunun, 6100 sayılı HMK'nın 353/(1)-b-1. maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 12. HD 2022/1427 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/815622100)
 
 İLK DERECE MAHKEMESİ KARARI: Mahkemece ilk olarak 13/02/2020 tarihli kararıyla, tenfizi talep olunan yabancı tahkim ilamının ülkemiz kamu düzenine aykırı bir yönünün bulunmadığı, yargılama sırasında tenfizi talep olunan kararın verildiği ülkenin usul hükümlerinin uygulanmasının doğal olduğu, yargılama safhasında adil yargılama hakkının ihlal edilmediği, usulüne uygun kesinleştiği, 5718 Sayılı Kanunu'nun 54. maddesinde belirtilen tüm tenfiz şartlarının bulunduğu gerekçesiyle davanın kabulüne, Kore Tahkim Kurulu'nun 17/05/2018 tarihli ... numaralı kararının tenfizine karar verilmiştir.
 

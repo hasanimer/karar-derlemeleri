@@ -61,6 +61,8 @@ Davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının HMK'nı
 
 ## Yargıtay HGK 2025/591 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1180513000)
+
 İlk Derece Mahkemesince verilen kararın taraf vekilleri tarafından istinaf edilmesi üzerine, Bölge Adliye Mahkemesince istinaf başvurularının ayrı ayrı esastan reddine karar verilmiştir.
 
 …
@@ -105,6 +107,8 @@ Temyiz olunan Bölge Adliye Mahkemesi (İlk Derece) kararının davacı yararın
 
 ## Yargıtay 3. HD 2026/129 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1193824100)
+
 Davacı vekili; müvekkilinin davalı ...'i Ankara 4.
 Asliye Ticaret Mahkemesi'nin 2022/223 E. sayılı dosyasında vekil olarak temsil ettiğini, vekalet ücreti alacaklarının tahsili talebi ile açılan icra dosyaları nedeniyle borçlu olunmadığının tespiti ve avukatlık ücret sözleşmesinde belirlenen vekalet ücreti ile avansın iadesi talebiyle davalı tarafından müvekkili aleyhine Türkiye Barolar Birliği Tahkim Merkezi'ne başvurulduğunu, taraflar arasındaki 01.03.2022 tarihli sözleşmeden kaynaklanan ve Ereğli (Konya) İcra Müdürlüğünün 2023/4402 Esas sayılı dosyası ile icra takibine konu edilen uyuşmazlık yönünden tahkim anlaşmasının geçerli ve hakemin yetkili olduğu kabul edilerek, davanın kısmen kabulüne karar verildiğini, menfi tespit talebiyle açılan davada uyuşmazlığın çözümünde Ankara Mahkemelerinin görevli olduğunu, tahkim süresinin üç ay olarak belirlenmesine rağmen belirlenen sürede uyuşmazlığın çözülmediğini, tahkim süresinin aşıldığını, tahkim yargılamasında tarafların eşitliği ve adil yargılanma ilkelerine aykırı hareket edildiğini, hakemin taraflı davrandığını, 1136 sayılı Avukatlık Kanunu'nun 174/2 maddesine ve Yargıtay kararlarına aykırı olarak vekalet ücreti alacağının tamamına hak kazanamadığının kabul edildiğini, eşitlik,
 hakkaniyet, silahların eşitliği ilkelerine aykırı davranıldığını, hakem kararının hukuka aykırı olduğunu ileri sürerek; hakem kararının iptaline karar verilmesini talep etmiştir.
@@ -125,6 +129,8 @@ Alternatif uyuşmazlık çözüm yolu olarak arabuluculuk, özel hukuk uyuşmazl
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 370/1 ve 373/5 maddeleri uyarınca ONANMASINA …
 
 ## Yargıtay 6. HD 2025/3741 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1192259300)
 
 Davacı vekili dava dilekçesinde; davacı yüklenici ile davalı işveren arasında 12.10.2015 tarihli Proje ve Bina Yapım Koordinatörlüğü sözleşmesinin imzalandığını, sözleşme kapsamında davacı yüklenici ile dava dışı şirketler arasında alt yüklenicilik sözleşmesinin imzalandığını, davalı tarafından ayıplı ve eksik işler ile ilgili olarak dava açıldığını, yargılama sırasında sözleşmede tahkim şartının bulunması nedeniyle davanın usulden reddine karar verildiğini, kararın kesinleşmesi üzerine davalı tarafından tahkim başvurusunda bulunulduğunu, hakem heyetinin oluşturulduğunu ancak hakem heyeti tarafından aynı konuya ilişkin mahkemede görülmekte olan dava bulunması ve bu nedenle de tahkim yargılamasının etkisiz olacağı gerekçesiyle HMK'nın 435/1-c maddesi uyarınca tahkim yargılamasını sonlandırdığını, hukukçulardan oluşan hakem heyetinin tahkim yargılaması sonucunda vereceği kararın çelişkili olabileceği ve etkili olmayacağına ilişkin gerekçesinin hatalı olduğunu belirterek ... Ticaret Odası Tahkim Merkezi'nin 2024/1 dosya, 2025/1 Karar sayılı kararının iptaline karar verilmesini talep etmiştir.
 
@@ -151,6 +157,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 3. HD 2025/1518 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1163482200)
+
 Bölge Adliye Mahkemesi kararı davacı vekili tarafından duruşma talepli temyiz edilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, 11.03.2025 tarihinde duruşma yapılmasına ve duruşma gününün taraflara davetiye ile bildirilmesine karar verilmiştir.
 
 …
@@ -175,6 +183,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370/1 m
 
 ## Yargıtay 6. HD 2024/4130 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1112395000)
+
 İlk derece mahkemesince, alacağın tahsili için başlatılan icra takibinde itirazın iptali istemli davada taraflar arasında noterde düzenleme şeklinde arsa bedeli karşılığı hasılat paylaşımlı inşaat yapım sözleşmesi akdedildiği, sözleşmenin 16. maddesinde "taraflar arasında çıkabilecek her türlü ihtilaf hakem heyeti tarafından çözülecektir." düzenlemesine yer verilmiş olup bunun tahkim sözleşmesi niteliği taşıdığı, HMK m.412'de sayılan şartları haiz olduğu, eldeki davanın taşınmazın aynına ilişkin bir uyuşmazlık taşımaması nedeniyle HMK m.408'e uygun olarak tahkime elverişli olduğu, bu nedenle uyuşmazlığın tahkim yoluyla da çözümlenebileceği, tahkim itirazının ilk itiraz olması nedeniyle mahkemece kendiliğinden göz önüne alınamayacağı fakat davalı tarafın cevap dilekçesiyle tahkim ilk itirazını ileri sürdüğü, ön inceleme duruşmasında bu itirazın reddine karar verilmesinin taraflar nezdinde bir usuli müktesep hak yaratmayacağı, ara karar mahiyetinde olup nihai hükme kadar göz önüne alınabileceği anlaşıldığından HMK m.413 gereğince itirazın kabulüne karar verilmesi gerektiği, her ne kadar sözleşme tarihinde HMK yürürlükte değilse de usul hukukuna ait kuralların derhal uygulanması
 gerektiği gerekçesiyle, davanın usulden reddine karar verilmiştir.
 
@@ -183,6 +193,8 @@ gerektiği gerekçesiyle, davanın usulden reddine karar verilmiştir.
 SONUÇ: Yukarıda açıklanan nedenlerle İstnabul Bölge Adliye Mahkemesi 3. Hukuk Dairesi kararına ilişkin davacı vekilinin tüm temyiz istemlerinin reddiyle usul ve kanuna uygun bulunan kararın ONANMASINA …
 
 ## Yargıtay 6. HD 2024/3430 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1109185500)
 
 Asıl davada davacı vekili, müvekkili şirket ile davalı ...Yapı Emlak...A.Ş. ve dava dışı ... ve ...isimli yabancı şirket arasında 30.11.2010 tarihinde bir sözleşme düzenlendiğini, müvekkili şirketin yetkilisi olan ...'nun aynı zamanda davalı şirketin de hissedarı olduğunu, sözleşmenin konusunun; ...'nun davalı şirket ortaklığından ayrılması karşılığında, şirketteki hisselerini davalı şirkete devretmesi ve Pendik'teki yapı işlerinin sonuçlandırılması olduğunu, bu kapsamda, …
 

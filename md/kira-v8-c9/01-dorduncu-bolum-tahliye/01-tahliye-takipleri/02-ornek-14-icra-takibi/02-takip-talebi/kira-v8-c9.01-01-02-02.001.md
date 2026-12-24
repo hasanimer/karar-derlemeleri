@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2013/278 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/85831300)
+
 … İşin esasına gelince, davacı alacaklılar S.. D.., N.. K.., D.. D..-İ.. D.. tarafından, 2004 sayılı İcra İflas Kanunu'nun 269.vd. maddeleri uyarınca İzmir 27.İcra Müdürlüğü'nün 2011/20569 Esaslı icra dosyası ile borçlu Tarancı Lpg vs. Şti.aleyhine 31.10.2011 tarihli takip başlatıldığı, takip talebinde K.. D.. Mahallesi Zafer Cad no: 13/B B../İzmir adresindeki taşınmazın tahliye ve boş olarak teslimini, 1.2.2008 başlangıçlı 60 ay süreli yazılı kira sözleşmesi, 17.10.2011 tarihli tahliye taahhüdüne dayalı olarak istedikleri, yazılı sözleşme ile kiralanan taşınmazın 14 örnek nolu 31.10.2011 tarihli tahliye emrinin davalı şirkete, gönderildiği, 17.11.2011 tarihinde borçluya tebliğ edildiği, borçlu şirket tarafından 22.11.2011 tarihli dilekçe ile takip dayanağı tahliye taahhüdünün sahte olduğu, imza ve yazıların şirket temsilcilerine ait olmadığı iddiaları ile itiraz edildiği ve 02.01.2012 tarihinde takibin durduğu anlaşılmıştır.
 
 Davalı hükmü, dava dilekçesinin kendilerine tebliğ edilmediği,usul işlemleri tamamlanmadan davanın esastan reddedildiği, lehlerine vekalet ücretine hükmedilmediği iddiaları ile temyiz etmiştir.
@@ -36,11 +38,15 @@ Bilindiği üzere, kiralanan taşınmazların tahliyesine ilişkin olarak 2004 s
 
 ## Yargıtay 12. HD 2024/10670 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1105792900)
+
 … İİK’nın 269/a maddesi; “Borçlu itiraz etmez, ihtar müddeti içinde kira borcunu da ödemezse ihtar müddetinin bitim tarihini takip eden altı ay içinde alacaklının talebi üzerine icra mahkemesince tahliyeye karar verilir.” şeklinde düzenlenmiştir. Temerrüt nedeniyle tahliyenin ön şartı; 1-kira alacağı olacak, 2-takip talebiyle birlikte açıkça tahliye de istenecek, 3-borçlu/kiracıya haciz ve tahliye istemli Örnek 13 ödeme emri tebliğ edilecek, 4-Çatılı iş yeri ve binalar için 30 gün veya hasılat kiralarında 60 gün vs. borçluya ödeme emri tebliğinden itibaren ödeme müddeti verilecek, 5-yasal ödeme müddeti içerisinde takip konusu kiracı borcu ödenmezse 6 ay içinde icra mahkemesinden itirazın kaldırılması ve temerrüte dayalı tahliye talep edilecek. Görüldüğü gibi temerrüt nedeniyle açılacak TAHLİYE davalarında yukarıda sayılan beş ön şart gerçekleşmeden davanın görülmesi mümkün olamayacaktır.
 
 Dayanak takip dosyasında bulunan Örnek 1 nolu takip talebinde alacaklı, takip konusu alacak miktarı için haciz ve (İİK’nın 269/a maddesi gereğince temerrüt nedeniyle) tahliye talep etmiştir. Temerrüt nedeniyle tahliye davasının şartları yukarıda yazılmıştır. Buna göre temerrüt nedeniyle tahliyenin talep ve takip tarihi 03.10.2023’tür. Yıllık kira miktarının 8000-Euro olduğu konusunda taraflar arasında bir uyuşmazlık bulunmamaktadır. Ön sorun; yıllık kira miktarının saptanmasında takibin içerisinde istenen yıla ait yıllık kira miktarı mı yoksa takip tarihindeki yıllık kira miktarı mı dikkate alınacak? Takip tarihi itibariyle yıllık kira miktarı 8000-Euro x 03.10.2023 takip tarihi itibariyle Merkez Bankası Euro Efektif Satış Kuru 28.74TL=229.920,00 TL’dir. Bölge Adliye Mahkemesi karar tarihine göre temyiz kesinlik sınırının tespiti açısından 107.929,94 TL itirazın kaldırılmasına konu asıl alacak olan kira miktarı ile takip tarihi itibariyle yukarıda hesaplanan 229.920,00 TL bir yıllık kira miktarından oluşan toplam 337.849,94TL dikkate alındığında ise karar miktar itibariyle kesindir. …
 
 ## Yargıtay 12. HD 2024/8859 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1100064100)
 
 … İİK’nın 269/a maddesi; “Borçlu itiraz etmez, ihtar müddeti içinde kira borcunu da ödemezse ihtar müddetinin bitim tarihini takip eden altı ay içinde alacaklının talebi üzerine icra mahkemesince tahliyeye karar verilir.”şeklinde düzenlenmiştir. Temerrüt nedeniyle tahliyenin ön şartı; 1-kira alacağı olacak, 2-takip talebiyle tahliye istenecek, 3-borçlu/kiracıya haciz ve tahliye istemli Örnek 13 ödeme emri tebliğ edilecek, 4-30/60 günlük ödeme müddeti verilecek, 5-ödeme müddeti içerisinde kiracı borcunu ödemezse 6 ay içinde temerrüde dayalı tahliye talep edilecek. Görüldüğü gibi bu davanın mihenk taşı takip talebiyle açıkça tahliye isteminin gerekliliğidir.
 
@@ -52,6 +58,8 @@ Yukarıda açıklanan nedenlerle; tahliye istemi yönünden en erken takip tarih
 
 ## Yargıtay 8. HD 2018/13947 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/429664300)
+
 … İİK 272/1 maddesi; “Mukavelename ile kiralanan bir gayrımenkulün müddeti bittikten bir ay içinde mukavelinin icra dairesine ibrazı ile tahliyesi istenebilir.” hükmünü içerir. Yasa hükmüne göre takip talebinde bulunma süresi kira süresinin bitiminden itibaren bir aydır. Bir aylık süre hak düşürücü nitelikte olup gerek icra dairesi gerek icra müdürlüğü tarafından resen gözetilir.
 
 Somut olayda davacı vekili 31.10.2014 tarihinde başlattığı icra takibi ile 17.05.2009 başlangıç tarihli, arsa vasıflı taşınmazın baz istasyonu kurulması ve işletilmesi amacı ile 5 yıl süreli imzalanan yazılı kira sözleşmesinin süre bitimi nedeniyle tahliye isteminde bulunmuştur. Bu durumda takip yasanın öngördüğü bir aylık hak düşürücü süre içinde yapılmamıştır. Mahkemece takibin yasal süresi içinde yapılmadığından davanın reddine karar verilmesi gerekirken yazılı gerekçe ile davanın kabulüne karar verilmesinin hatalı olduğu bu seferki incelemede anlaşıldığından davalı vekilinin karar düzeltme isteminin kabulü gerekmiştir.
@@ -60,25 +68,37 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davalı vekilinin karar düzeltme itir
 
 ## Yargıtay 12. HD 2014/26824 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/86404200)
+
 İİK'nun 272-275. madde hükümleri konut ve çatılı iş yeri dışındaki kiralarda, taşınmazların tahliyesi için tam uygulanır. Konut ve çatılı iş yeri kiralarında ise kiracı belirli süreli işlemlerin süresinin bitiminden en az on beş gün önce bildirimde bulunmadıkça sözleşme aynı koşullarda bir yıl için uzatılmış sayılır. Türk Borçlar Kanunu'nun 347/1. fıkrası hükmüne göre kiraya veren sözleşme süresinin bitimine dayanarak sözleşmeyi sona erdiremez. Bunun için anılan kanunun 339. vd. maddeleri uyarınca borçludan tahliye taahhüdü almış olması gerekir. Buna göre de kiraya veren yazılı tahliye taahhüdü olmadan yalnız kira sözleşmesine dayanarak İİK'nun 272-279. madde hükümlerine göre kira süresinin bitmesi nedenine dayalı olarak ilamsız tahliye takibi yapamaz. Yaparsa icra dairesinin takip talebini reddetmesi gerekir. İcra dairesi kiracıya tahliye emri gönderir ise kiracı takibin iptali için süresiz şikayet yoluna gidebileceği gibi tahliye emrine karşı icra dairesinde itiraz da edebilir(Kuru, Baki, İcra ve İflas Hukuk. El Kitabı, Ankara 2013 s. 870).
 
 ## Yargıtay 6. HD 2014/8758 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/305805700)
 
 İncelenmesi gereken gerekçeli karar tebliğine ilişkin tebligat parçaları, kira sözleşmesi, tahliye taahhüdü, icra takip talebi ve Örnek 14 tahliye emri elektronik ortamdan gönderilen dosya içerisinde bulunmamaktadır.
 
 ## Yargıtay 6. HD 2014/8755 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/305751300)
+
 İncelenmesi gereken gerekçeli karar tebliğine ilişkin tebligat parçaları, kira sözleşmesi, tahliye taahhüdü, icra takip talebi ve Örnek 14 tahliye emri elektronik ortamdan gönderilen dosya içerisinde bulunmamaktadır.
 
 ## Yargıtay 6. HD 2014/8754 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/305728300)
 
 İncelenmesi gereken gerekçeli karar tebliğine ilişkin tebligat parçaları, kira sözleşmesi, tahliye taahhüdü, icra takip talebi ve Örnek 14 tahliye emri elektronik ortamdan gönderilen dosya içerisinde bulunmamaktadır.
 
 ## Yargıtay 6. HD 2014/8752 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/305743900)
+
 İncelenmesi gereken gerekçeli karar tebliğine ilişkin tebligat parçaları, kira sözleşmesi, tahliye taahhüdü, icra takip talebi ve Örnek 14 tahliye emri elektronik ortamdan gönderilen dosya içerisinde bulunmamaktadır.
 
 ## Yargıtay 12. HD 2008/10729 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/71838700)
 
 Alacaklı noterden verilmiş 09.07.2007 tanzim tarihli ve 25.12.2007 tarihinde kiralanan taşınmazın kayıtsız ve şartsız tahliye edileceğine dair kiracılar tarafından verilen tahliye taahhüdüne dayalı olarak kiracılar aleyhinde takip yapmıştır. Bu takip İİK.nun 272 ve takip eden maddelerine dayalı olup borçluya örnek 14 nolu tahliye emri çıkarılması gerekirken ilamlı takip yapılmışcasına örnek 2 nolu icra emri gönderilmesi yerinde değildir. Bu halde icra mahkemesince takip talebine aykırı olarak çıkartılan icra emrinin iptaline karar vermesi yerine takibin iptaline yönünde hüküm tesisi isabetsizdir.
 

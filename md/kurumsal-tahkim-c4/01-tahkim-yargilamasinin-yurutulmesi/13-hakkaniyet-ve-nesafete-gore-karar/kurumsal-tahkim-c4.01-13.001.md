@@ -59,6 +59,8 @@ Davalı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel D
 
 ## Yargıtay 3. HD 2024/1178 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1044207900)
+
 Davacı vekili; davalı ile 25.12.2018 tarihli "Sertifikalı Yonca Tohumluk Üretim Sözleşmesi" imzalandığını, sözleşme hükümleri gereğince 2022 yılı yonca tohumu hasat sezonuna kadar olan diğer sezonlarda sözleşmede belirtilen şartlara uygun şekilde yetiştirilen yonca tohumlarının davalı tarafından satın alındığını, 2022 yılına gelindiğinde yine usulüne uygun şekilde yonca tohumu yetiştirildiğini, ancak davalı tarafından sözleşme hükümlerine uyulmadığını, davalıya yapılan başvurunun sonuçsuz kaldığını, sözleşmede bulunan tahkim şartına bağlı olarak Türkiye Tohumcular Birliği Hakem Kuruluna başvurulduğunu, Aksaray İl Tarım ve Orman Müdürlüğü tarafından yapılan analiz sonucunda, …
 
 …
@@ -85,6 +87,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 371 i
 
 ## Yargıtay 13. HD 2019/1333 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/479706500)
+
 Davacı, davalı kulüp ile aralarında 2014/2015 basketbol sezonu için yaptıkları sözleşmeye göre, muaccel hale gelen 10.08.2014 tarihinden 10.05.2015 tarihine kadar vadelendirilmiş toplam 264.000,00 TL ücret alacağının, keşide edilen ihtarnameye rağmen, davalı kulüp tarafından ödenmediğini ileri sürerek; fazlaya dair haklar saklı tutulmak suretiyle 10.000,00 TL'nin tahsiline karar verilmesini istemiştir.
 
 Davalı kulüp vekili, sözleşmede ... Tahkim Kurulu'na ilişkin tahkim şartı bulunduğunu savunarak; davanın reddini dilemiştir.
@@ -101,6 +105,8 @@ Tahkim işmeleri, tarafların ikamet adresi ne olursa olsun, İsviçre Özel Mil
 SONUÇ: Yukarıda açıklanan nedenlerle, temyiz olunan hükmün BOZULMASINA …
 
 ## Yargıtay 18. HD 2006/10656 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/884082900)
 
 Davacı, dava dilekçesinde; üyesi olduğu T.C.Merkez Bankası Mensupları Sosyal Güvenlik ve Yardımlaşma Sandığı Vakfının senedine göre ek emeklilik aylığı için gerekli süreyi doldurmadan bankadan emekli olduğundan vakıf üyeliğinin hariç üye olarak devam ettiğini ileri sürerek, on yıllık prim ödeme sonunda kendisine ek emeklilik aylığı bağlanması gerektiğine karar verilmesini talep ve dava etmiştir.
 
@@ -120,12 +126,16 @@ doğru değil ise de; bu hususun düzeltilmesi yeniden yargılama yapılmasını
 
 ## İstanbul BAM 15. HD 2023/549 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/905379900)
+
 …
 
 iş sağlığı ve güvenliği ile çevre ve yangın mevzuatı anlamında açıkça kamu düzenine aykırı olduğunu, tesiste çalışanların can güvenliğini tehdit eden sözleşmeye aykırılıkların kamu düzenini ilgilendirmediği yönündeki gerekçenin açıkça hukuka aykırı olduğunu, hakem kararı tesis edilirken eşitlik ve hakkaniyet kaidelerinin gözetilmediğini, davalı şirketin savunma hakkının açıkça kısıtlandığını ve adil yargılanma hakkının ihlal edildiğini, bu durumun tahkim kararının usuli anlamda kamu düzenine aykırı olduğunu, tahkim öncesi sulh görüşmelerinin yürütülmesi zorunluluğunun ihlal edildiğini, bu durum bir tenfizi ret sebebi olmasına rağmen kararda üst düzey yöneticiler arasında görüşme yapılması talebi olduğundan ve bu hususun tahkim davasında öne sürülmediğinden bahisle itirazın yerinde olmadığına kanaat getirilmesinin kabul edilemeyeceğini, tahkim şartının geçerliliği noktasında Türk Hukuku uygulanacağından, mahkemenin tahkim anlaşmasının 805 sayılı Kanuna aykırı olmasının tahkim anlaşmasının geçerliliğini etkilemeyeceği yönündeki gerekçesinin hatalı olduğunu, Türk hakiminin tahkim anlaşmasının geçerliliğini incelerken lex fori'yi esas alarak Türk Hukuku kurallarının uygulayacağının
 açık olduğunu, mahkemenin bu durumda İsviçre Hukuku'nun uygulanacağı yönündeki gerekçesinin hatalı olduğunu belirterek, istinaf incelemesinin duruşmalı olarak yapılmasına, tesis edilen İstanbul 16. Asliye Ticaret Mahkemesi'nin 2018/1157 E., 2021/997 K. sayılı ve 30.12.2021 tarihli kararının ortadan kaldırılmasına ve tenfiz talebinin reddine karar verilmesini talep etmiştir.Taraflar arasındaki uyuşmazlık, 6098 sayılı Türk Borçlar Kanunu 470 ve devamı maddelerinde düzenlenen eser sözleşmesinden kaynaklanmaktadır.
 
 ## İstanbul BAM 44. HD 2021/1047 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/691430000)
 
 GEREĞİ DÜŞÜNÜLDÜ: Davacı vekili dava dilekçesi ile;
 Davacı vekili tarafından davalı aleyhine açılan ( Dairemizin kaldırma kararı öncesi 03/05/2017 tarih 2017/28 E- 2017/437 Karar ) davanın dava dilekçesinde özetle, müvekkili ile davalı arasında 20/04/2007 tarihli, gayrimenkul satış sözleşmesinden kaynaklanan uyuşmazlık hakkında 22/12/2016 tarihli hakem heyeti kararı tesis edildiğini, sözleşmeye göre uyuşmazlığın hak ve nesafet kurallarına göre çözümlenmesi gerekir iken hakem heyetinin salt maddi hukuk kurallarını baz alarak karar verdiğini, bu yönü ile iptali gerektiğini, Yargıtay içtihatlarına göre de hakemlerin hak ve nesafet kurallarını dikkate almaları gerektiğini, hakem heyeti kararında sözleşmenin 6.5.maddesinde taşınmazın teslim alma yükümlülüğü alıcıya ait ve alıcı tarafından başvuru yapılmamasına rağmen davalının tesliminden kaynaklanan taleplerinin kabul edilmesinin hukuka aykırı olduğunu, hakem heyeti kararında 20/04/2009 ile 28/02/2014 tarihleri arasında kira bedeli hesaplandığını, ancak söz konusu taşınmazların 28/02/2014 tarihinden önce fiilen davalıya teslim edildiğini, fiili teslim tarihinin dikkate alınmadığından kararın hukuka uygun olmadığını, yine hakem heyetinde temerrüt tarihinin yanlış değerlendirildiğini,

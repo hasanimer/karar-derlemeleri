@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 14. HD 2023/1559 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/948489500)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ İlk Derece Mahkemesince yapılan yargılama sonucunda; "... Somut olayımızda hakem İsviçre Hukukuna göre yetki sınırlarını belirlerken ihtilafın aslına ilişkin inceleme yapılması gerektiği gerekçesiyle yetki itirazını esas ile birlikte görmeye ara karar ile karar vererek esas ile birlikte bu hususta karar verilmiş olup, hakem kararı incelendiğinde uyuşmazlığın özelliklerine göre yetki itirazının esas ile birlikte görülmesinin gerektiği buna göre davalı tarafın savunma hakkının kısıtlandığı itirazının yerinde olmadığı anlaşılmıştır.
 
 …
@@ -50,6 +52,8 @@ Somut olayda, davacı vekiline, MÖHUK'nun 61.maddesi uyarınca tahkim sözleşm
 
 ## Adana BAM 9. HD 2023/963 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/953829800)
+
 Davalı vekili cevap dilekçesinde; yabancı ülke tahkim kararında hükmedilen tazminat miktarı için açılacak tenfiz davalarının arabuluculuk kapsamında olup, arabuluculuk sürecinin usulüne uygun olmadığını, ayrıca davacının Londra'da gerçekleşen tahkim yargılaması neticesinde verilmiş ve kesinleşmiş olduğunu iddia ettiği 16/05/2013 tarihli hakem kararına konu olayın Denizcilik İhtisas Mahkemesi sıfatıyla Mersin 1.Asliye Ticaret Mahkemesinin 21/12/2018 tarih ... E. ...
 
 …
@@ -61,6 +65,8 @@ DAVACI VEKİLİ TARAFINDAN İLERİ SÜRÜLEN İSTİNAF SEBEPLERİ:
 MÖHUK'un 60. maddesinde yer alan; "Kesinleşmiş ve icra kabiliyeti kazanmış veya taraflar için bağlayıcı olan yabancı hakem kararları tenfiz edilebilir." düzenlemesi uyarınca öncelikle tenfizi talep edilen yabancı hakem kararının kesinleşmiş veya taraflar için bağlayıcı olması gerekmektedir. Yabancı Hakem Kararlarının Tanınması ve İcrası Hakkında New York Sözleşmesi'nin tenfiz talebine eklenecek belgeler ile ilgili IV. maddesi MÖHUK'un 61. maddesi ile, tenfiz talebinin red sebeplerini düzenleyen V. maddesi ise MÖHUK'un 62. maddesi ile benzer düzenlemeleri içermektedir. Buna göre MÖHUK'un 61. ve New York Sözleşmesi'nin IV. maddesi uyarınca, yabancı hakem kararının tenfizinin talep edilmesi halinde; tahkim sözleşmesi veya şartının aslı yahut usulüne göre onanmış örneğinin, hakem kararının usulen kesinleşmiş ve icra kabiliyeti kazanmış veya taraflar için bağlayıcılık kazanmış aslı veya usulüne göre onanmış örneğinin, söz konusu tahkim sözleşmesi veya şartı ile hakem kararının yeminli tercüman tarafından tercüme edilmiş ve usulen onanmış örneklerinin Mahkemeye sunulması gerekmektedir.
 
 ## İstanbul BAM 45. HD 2023/910 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/913258600)
 
 İLK DERECE MAHKEMESİ KARARI Mahkemece; "Dava konusu somut uyuşmazlıkta yabancı hakem kararının konusunun taraflar arasında yapılmış geçici transfere ilişkin düzenlenen sözleşmeden kaynaklandığı, bu bilgiler ışığında Yargıtayın (19. Hukuk Dairesinin 26/01/2007 tarih, 2016/11095 Esas, 2007/451 Karar) yerleşik içtihat ve uygulamaları ile esas uyuşmazlığın konusuna göre mahkememiz işbu davaya bakmaya görevli olduğu anlaşıldığından, davalı tarafın görev itirazının reddine karar verilmiştir.
 
@@ -74,6 +80,8 @@ Taraflarca iddia ve ispat edilecek tenfiz engelleri ise 1-Tahkim anlaşmasının
 HÜKÜM: Gerekçesi Yukarıda Açıklandığı Üzere 1-Davacı vekilinin istinaf talebinin 6100 sayılı HMK'nın 353/1.b.2 maddesi uyarınca KABULÜNE, 2-İstanbul 11. Asliye Ticaret Mahkemesi'nin 21/11/2019 tarihli 2018/987 E. 2019/927 K. sayılı kararının KALDIRILMASINA ve DAİREMİZCE YENİDEN HÜKÜM TESİS EDİLMESİNE …
 
 ## İstanbul BAM 15. HD 2023/252 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/877864100)
 
 Yüklenici olan ihtiyati haciz talep eden şirket iş bedelini alamadığı iddiası ile taraflar arasındaki sözleşme gereğince uluslararası tahkime başvurmuş, tahkim kurulu tarafından yapılan inceleme neticesinde karar verilmiş, tahkim kurulu tarafından verilen kararın tenfizi için İstanbul 16. Asliye Ticaret Mahkemesinde açılan dava sonucunda mahkemenin 30.12.2021 tarih ve 2018/1157 esas, 2021/997 karar sayılı kararı ile davanın kabulüne, tahkim kurulu kararının tenfizine karar verilmiştir.
 İhtiyati haciz talep eden tarafça, yerel mahkeme kararı ile tenfizine kararı verilen alacak için ihtiyati haciz talebinde bulunulmuş olduğu anlaşılmaktadır.Dosya kapsamına göre, yerel mahkemece 25.02.2022 tarihinde ihtiyati haciz kararı verilmiş, henüz yasal olarak itiraz süresi içerisinde ve mahkemece belirlenen teminatın yatırılması için ve icra takibine başlanması için gereken süreler dolmadan önce, aleyhine ihtiyati haciz kararı verilen şirket vekili tarafından verilen dilekçe üzerine, mahkemece 01/03/2022 tarihli ek karar ile İİK'nın 266 maddesi kapsamında, 400.000.000,00 TL teminat karşılığında ihtiyati haciz kararının kaldırılmasına karar verilmiştir.Mahkeme tarafından İİK 257 maddesi gereğince ihtiyati haciz talebi kabul edilerek %15 teminat yatırılması halinde ihtiyati hacize karar verilmiştir. Mahkemenin vermiş olduğu ihtiyati haciz kararına karşı itiraz İİK'nın 265. maddesinde düzenlenmiş olup, bu maddeye göre, borçlu, kendisi dinlenmeden verilen ihtiyati haczin dayandığı sebeplere, mahkemenin yetkisine ve teminata karşı itiraz edebilecektir.
@@ -90,6 +98,8 @@ Hukuk Dairesinin 23/03/2015 tarih ve 2015/1656 esas, 2015/4049 karar sayılı ka
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1-İhtiyati haciz talep eden vekilinin istinaf başvurusunun KISMEN KABULÜNE, karşı taraf vekilinin istinaf başvurusunun REDDİNE, 2-İstanbul 16. Asliye Ticaret Mahkemesi'nin 03/10/2022 tarih, 2022/66 D.iş, 2022/68 Karar sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 12. HD 2023/122 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/863305000)
 
 TALEP: Davacı vekili; müvekkilinin Yunanistan'da faaliyet gösteren Bulgar menşeli bir firma olduğunu, müvekkilinin davalı şirket ile yaptığı elektrik malzemesi satışı mukabilinde 63.780,23 -euro fatura alacağının olduğunu, bu alacağın Atina Tek Hakimli Asliye Hukuk mahkemesinin 05/07/2021 tarih ve 6515/2021 sayılı kararı ile sabit olduğunu, mahkeme kararının davalının herhangi bir kanun yoluna müracaat etmediğinden Yunan hukukuna göre kesinleştiğini, Yunan Mahkemesi tarafından verilen ve kesinleşmiş bulunan ilamın Türkiye'de icra olunabilmesi için yetkili Türk mahkemesi tarafından tenfiz kararı verilmesi gerektiğini , öncelikle davalının işbu tenfiz davasından haberdar olup mahkemenin tenfiz kararı verilip kesinleşene kadar malvarlığını kaçırma teşebbüsünde bulunması hasebiyle 63.780,23-euro bedel için davalının borca yetecek miktarda menkul ve gayrimenkul malları ile 3. şahıslardaki hak ve alacaklarının ihtiyati haczine karar verilmesini talep etmiştir.
 
@@ -108,6 +118,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle: 1-İhtiyati haciz talep eden davacı v
 
 ## Ankara BAM 31. HD 2023/9 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/861188100)
+
 Davacı vekili tarafından verilen 31/01/2020 havale tarihli dava dilekçesinde özetle; işbu davanın, Moskova Bölge Arbitraj (Ticaret) Mahkemesi'nin A41-79068/17 numaralı dosya üzerinden verdiği 26.09.2018 tarihli ve 12.12.2018 tarihinde kesinleşmiş yabancı mahkeme kararının tenfizine ilişkin olduğunu, müvekkili ... A.Ş. ile davalının, 07.11.2012 tarih ve 552y/90 no.lu Genel Taahhüt Sözleşmesi'ni imzaladığını, bu sözleşmeye göre davalının, Rusya'nın Nizhniy Tagil şehri Dzerzhinskiy ilçesinde yeni polikliniğin "anahtar teslimi" donatılması ve bununla ilgili işlerin ifasını taahhüt ettiğini, davalının sözleşme tahtında ifa etmesi gereken bazı yükümlülüklerini ifa etmemesi üzerine ...
 
 …
@@ -119,6 +131,8 @@ Davalı vekili tarafından verilen 16/03/2020 havale tarihli cevap dilekçesinde
 Yukarıda belirtilen gerekçelerle; Tüm dosya kapsamına göre, tenfizi talep edilen yabancı mahkeme kararının appostille şerhli kesinleşmiş asıl ile noter onaylı tercümesinin sunulduğu, tenfizi talep edilen yabancı mahkeme kararının kamu düzenine aykırı bir yönünün bulunmadığı, münhasıran Türk mahkemelerinin yetkisine giren bir konu olmadığı, adil yargılanma hakkının ihlal edilmediği, yabancı mahkeme ilamının davalı yana usulüne uygun olarak tebliğ edildiği ve usulüne uygun olarak kesinleştiği, MÖHUK 54/1 maddesine aykırılık bulunmadığı, Rusya ile Türkiye arasında tenfize ilişkin fiili uygulamanın bulunduğu anlaşılmakla davanın kabulü ile; Moskova Bölge Arbitraj (Ticaret) Mahkemesi'nin 26/09/2018 tarih ve A41-79068/17 numaralı ve 12/12/2018 tarihinde kesinleşen kararının tenfizine dair karar verildiği görülmüştür.
 
 ## İzmir BAM 14. HD 2022/1532 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/831601600)
 
 Davalı vekili tarafından verilen dava dilekçesine yanıt dilekçesi ile özetle; Taraflar arasında uyuşmazlıklar çıktığını, davacı tarafın işin bitiş tarihi, yapılan işlem, elektrik panelleri hasarı, temizlik, kalite teminatı, masraflar vb. konularda tahkim yoluna başvurduğunu, tenfiz isteminin 5718 sayılı MÖHUK hükümlerine aykırı olduğunu, zira;
 Çin Halk Cumhuriyeti’nde verilmiş bir hakem kararının tenfizi için adli yardımlaşma anlaşması ve MÖHUK’da yer alan hakem kararlarının tenfizine ilişkin hükümlerin dikkate alınacağını, adli yardımlaşma anlaşmasının 24/1.maddesine göre hakem kararlarının tanınması ve tenfizinin istekte bulunulan akit tarafın mahkemelerince kendi milli kanununun usullerine göre kararlaştırılacağını, davacı tarafın tahkime gitmek için ön şart olan iyiniyetle müzakere yolunu tüketmediğini, tenfiz engellerinden olan tahkim şartına başvurunun mevsimsiz olması, savunma/adil yargılanma/hukuki dinlenilme hakkının kullanımı, usule aykırılık ve kamu düzenine aykırılık sebebiyle hakem kararının tenfizinin reddinin gerektiğini, red sebeplerinin MÖHUK’un 62.maddesinde sayıldığını, taraflar arasında iyiniyet ve müzakere konusunda e-posta yazışmalarının olduğunu, tahkim şartına başvuru için ön şartın yerine getirilmediğini, müzakere şartına uyulmadan hakeme gidildiğini, hakem heyeti kararının taraflar arasındaki sözleşmeye, yasaya ve usule aykırı olarak alındığını, müvekkili tarafından hakem heyeti içerisinde öncelikle bir Türk hakemin olması isteğinde bulunulduğunu, ancak ne hakem kurulunun ne de davacının onay
@@ -143,6 +157,8 @@ yabancı hakem kararının tenfizi isteminin mahkemece reddedileceği” düzenl
 İzmir 4. Asliye Ticaret Mahkemesi'nin 03.06.2022 tarih ve 2022/119 Esas, 2022/545 Karar sayılı kararı, usul ve esas yönünden hukuka uygun bulunduğundan davalı avukatının bu karara karşı yapmış olduğu istinaf kanun yoluna başvurusunun, 6100 sayılı HMK'nın 353/(1)-b-1. maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 12. HD 2022/981 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1046308800)
 
 İLK DERECE MAHKEMESİ KARARI: Mahkemece; 28/09/2020 tarihli çarterparti ile 08/10/2021 hakem kararının Türkçe tercümesinden; davacı ile davalı arasında akdedilen 28.09.2020 tarihli çarterparti sözleşmesi ile davacının donatanı olduğu “...” isimli gemiyi yükün 9-12 Ekim 2020 tarihleri arasında Suudi Arabistan’dan, İskenderun'a taşınması için davalıya kiraladığı, çarterparti koşullarını belirleyen bağlantı özetinin ek maddelerinde ve bağlantı özetinde atıf yapılan ... çarterpartinin 19. maddesinde bu ihtilâfların tahkimde çözümleneceğinin düzenlendiği, hakem kararının davalıya tebliğ edildiği ve kesinleştiği, ihtiyati haciz kararı verilebilmesi için yabancı hakem kararının tenfiz edilmiş olması koşulunun aranmasına gerek bulunmadığı, hakem kararında hüküm altına alınan alacak yönünden İİK'nın 257. maddesi gereğince ihtiyati haciz koşullarının oluştuğu gerekçesiyle, alacağın %10'u oranında teminat karşılığında davacı vekilinin ihtiyati haciz talebinin kabulüne karar verilmiştir.
 

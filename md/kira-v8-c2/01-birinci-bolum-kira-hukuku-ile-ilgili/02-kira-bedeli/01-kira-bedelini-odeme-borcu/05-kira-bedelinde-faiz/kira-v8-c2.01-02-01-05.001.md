@@ -23,9 +23,13 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2020/591 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/615851400)
+
 Bir “teminat bonosu”ndan söz edilebilmesi için, ya bonoyu düzenleyen kişinin temel ilişkiden kaynaklanan ediminin (cezai şart öngörülen durumlar dışında) doğrudan doğruya belirli bir para borcunun ödenmesi olmaması yani paradan başka bir edim olması, ya da alacaklının uğrayacağı muhtemel zararları güvenceye bağlamak amacı ile bonoyu vermiş olması gerekir. Öğretide verilen örneklerde, örneğin bir müteahhidin inşaatı zamanında bitirememesi durumunda ödemek zorunluluğunda kalacağı cezai şart karşılığında verdiği bono bir teminat bonosu olduğu gibi, satın alınıp, bedeli ödenmekle birlikte tapuda henüz devri yapılmadığı için satın alan kişinin adına tescil edilemeyen bir taşınmazın bedeline ilişkin olarak düzenlenip alıcıya verilen ve devir gerçekleştikten sonra karşılıksız kalacağı öngörülen bir bono da bu niteliktedir. Aynı şekilde, kiracının, kiralanana vereceği muhtemel zararların teminatı olarak kiralayana verdiği bono da bu anlamda bir teminat bonosudur (Türk, A.: Kambiyo Senedi Borçlusu Tarafından Açılan Bedelsizliğe ve Hükümsüzlüğe Dayalı Menfi Tespit Davalarının Gösterdiği Özellikler, Dokuz Eylül Üniversitesi Hukuk Fakültesi Dergisi, Yıl 2005, Cilt 7, s. 329, 330).
 
 ## Yargıtay HGK 2015/1249 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/113759800)
 
 … Uyuşmazlığa uygulanması gereken mülga 818 sayılı Borçlar Kanunu (BK)nun 260. maddesinin birinci fıkrası hükmüne göre kiracı, kira müddetinin hitamından önce muacceliyet kesbeden kiraları tediye etmemiş bulunursa, kiralayan, altı ay ve daha fazla müddetli kiralarda otuz günlük ve daha az müddetli kiralarda altı günlük bir mehil tayin ederek birikmiş olan kira bu müddet zarfında verilmediği takdirde mehilin hitamında akdi feshedeceğini kiracıya ihtar edebilir.
 
@@ -41,6 +45,8 @@ Hal böyle olunca, yerel mahkemece; borçlu tarafından 30 günlük temerrüt s�
 
 ## Yargıtay HGK 2014/535 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/84190800)
+
 … Yukarıda belirtildiği gibi dava, kar kaybı zararı ve cezai şart alacağının tahsili istemleriyle açılmıştır. Gerçekten dava dilekçesine göre, davacının kiralananın terk edildiği 30.09.2001 tarihinden başlayarak bir yıl için sözleşmenin 4.2 maddesine dayanarak gelir kaybı talep ettiği görülmektedir. Mahkemenin hüküm altına aldığı 54.000 USD ise sözleşmenin yürürlük tarihi olan 01.01.2001 ile işletmenin terk edildiği 30.09.2001 tarihlerini kapsayan kira alacağıdır.
 
 Dava, başlangıçta, kar yoksunluğu zararıyla cezai şart alacağının tahsili istemleriyle açılmış ise de, davacı kira alacağı için ayrı bir dava açmış ya da mevcut davasını yöntemince ıslah etmiş değildir.
@@ -53,9 +59,13 @@ Davalının bu hususu amaçlayan temyiz itirazları yerinde olduğundan, kararı
 
 ## Yargıtay HGK 2013/232 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/52030300)
+
 Ne var ki, dava konusu icra takip talebinde, borçluların karşı çıkmadığı kira sözleşmesinin “Özel Şartlar” bölümünde yer alan muacceliyet şartına da dayanıldığından, uyuşmazlığın çözümünde 01.07.2012 tarihinde yürürlüğe giren 6098 sayılı Türk Borçlar Kanunu’nun 346.maddesinin uygulama yeri bulunup bulunmadığı hususunun değerlendirilmesi gerekmektedir.
 
 ## Yargıtay HGK 2012/829 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/77451600)
 
 … Kira tespiti kararı kira akdinin ücret unsurunu oluşturur. Gerçekten kiralayanın kirayı isteme hakkı veya kiracının kirayı ödeme borcu, kiranın tespitine ilişkin karardan değil, kira sözleşmesinden kaynaklanır. Bu nedenle bazı olaylarda yeni dönemin kirası başlangıç günü de gösterilmek suretiyle mahkemece tespit edilmiş ve hatta buna dair karar kesinleşmiş olsa bile ödeme gününün gelmemiş olması nedeniyle kirayı isteme hakkı henüz doğmamış olabilir. Bu gibi durumlarda alacaklı, elinde tespit ilamı olmasına rağmen kiranın ödeme gününün gelmesini bekleyecek ve o gün gelmeden de kiracı aleyhine icraya başvuramayacağı gibi BK.nun 260. maddesinde gösterilen biçimde ihtar da gönderemeyecektir.
 
@@ -72,6 +82,8 @@ Sözleşmenin özel şartlar 1.maddesinde ise, kira bedelinin yılın ilk haftas
 Davacı tarafından açılan, Beyoğlu 4.Sulh Hukuk Mahkemesi’nin 2009/38-585 esas sayılı kararı ile ‘…mecurun 01.01.2009 tarihinden itibaren aylık kirasının 950.TL olarak tespitine…’ karar verilmiş; bu karar Yargıtay 3. …
 
 ## Yargıtay HGK 2012/645 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/77369300)
 
 … Anılan kira sözleşmesinin “Özel Koşullar” 4. maddesi gereğince bir kira ödenmediği takdirde gelecek kiraların muacceliyet kesbedeceği kararlaştırılmıştır. Alacaklı kiralayan kira sözleşmesinin muacceliyet koşulunu içeren 4. maddesine dayalı olarak 13.02.2007 tarihinde 6.690,00TL asıl alacak üzerinden takip başlatmıştır. Borçlu kiracı süresinde yaptığı itirazında kiralananı 30.11.2006 tarihinde kiralayana önceden haber vermek suretiyle tahliye ettiğini, borcu bulunmadığını belirtmiştir.
 
@@ -91,11 +103,15 @@ Kira sözleşmelerinde kiralayana ait edim, kiralananı kiracıya teslim etmek v
 
 ## Yargıtay HGK 2008/714 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16751500)
+
 … Yönetim Kurulu kooperatifin temsilcisi, bir yerde de vekilidir. Vekil, temsil yetkisini kasten, vekillik verenin zararına, kendisinin veya elbirliği ile hareket ettiği başka birinin yararına kullandığı taktirde yapılan iş, temsil yetkisinin sınırları içinde kalsa bile böyle bir işlemin vekillik vereni bağlamasından ve yapılan işlemin geçerli olduğundan söz edilemez. Davalılar iyiniyet savunmasında bulunmuşlarsa da, davalılar yolsuz tescile güvenerek taşınmaz mülkiyetini iktisap eden üçüncü kişi olmayıp, bizzat yolsuz tescile esas satış işleminin tarafı olduklarından iyiniyetli olup olmadıkları bu davada önemli olmadığı gibi, taşınmazları gerçek değerinin çok altında bir bedelle satın aldıkları dikkate alındığında Yönetim Kurulu üyeleri ile iş ve elbirliği içinde hareket ettiklerini kabul etmek gerektiğinden iyiniyetli oldukları da söylenemez.
 
 Hal böyle olunca mahkemece az yukarıda açıklanan maddi ve hukuki olgular dikkate alınarak müdahil davacı S.S. …
 
 ## Yargıtay HGK 2007/104 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16597700)
 
 Tarafların karşılıklı iddia ve savunmalarına, dosyadaki tutanak ve kanıtlara, bozma kararında açıklanan gerektirici nedenlere ve özellikle; taraflar arasındaki kira sözleşmesinde her bir ayın kira parasının ait olduğu ayın 20'sinde peşin ödeneceğinin, herhangi bir ayın kira parası zamanında ödenmediği takdirde, dönem sonuna kadar geçecek diğer aylara ait kira paralarının da muaccel hale geleceğinin açıkça belirtilmiş olmasına, tacir olan davalı/borçlu kiracının 2005 yılı Mayıs ayı kira parasını 20.05.2005 tarihinde ödemediğinin çekişmesiz bulunmasına; bu durumda, sözleşmedeki muacceliyet hükmü gereğince, dönem sonuna kadarki tüm ayların kira paralarının muacceliyet kazanmış ve takip talepnamesinde, 2005 yılı Mayıs ayı kirasıyla birlikte, muaccel hale gelen kira paralarının da ödenmesinin istenilmiş olmasına; ödeme emrinde verilen 30 günlük yasal süre içerisinde salt anılan aya ait kira parasını ödemesinin davalıyı temerrüde düşmekten kurtarmaya yeterli bulunmamasına, muacceliyet kazanan kira paralarını söz konusu yasal süre içerisinde ödememesi nedeniyle temerrüt olgusunun gerçekleştiğinin kabulünde zorunluluk bulunmasına göre, Hukuk Genel Kurulu'nca da benimsenen Özel Daire Bozma
 kararına uyulmak gerekirken, önceki kararda direnilmesi usul ve yasaya aykırıdır. Bu nedenle direnme kararı bozulmalıdır.
@@ -106,21 +122,31 @@ Dava tarihinde yürürlükte bulunan 6102 sayılı Türk Ticaret Kanunu'nun 22. 
 
 ## Yargıtay 6. HD 2026/43 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207095300)
+
 1.3. Somut uyuşmazlıkta kararlaştırılan cezai şart ifanın geciktirilmesi halinde ifaya ekli olarak kararlaştırılan bir şart olup sözleşmenin geriye etkili feshi halinde ifadan vazgeçildiğinden gecikme cezası istenemeyecektir. Mahkemece taraflar arasında imzalanan sözleşmenin villa parsellerine ilişkin kısmı geriye etkili olarak feshedildiği halde ifa ile birlikte ve sözleşme feshedilmediği sürece istenilebilecek müspet zarar niteliğinde olan kira kaybı tazminatına hükmedilmesi hatalı olmuş, karar düzeltme talebi bu yönüyle haklı görüldüğünden kararın bozulması gerekmiştir.
 
 ## Yargıtay 6. HD 2025/2802 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1178830900)
 
 2.2. Somut uyuşmazlıkta yerel mahkemece her ne kadar sözleşmede kararlaştırılan cezai şart ile birlikte gecikme bedeline (kira alacağı) hükmedilmiş ise de; sözleşmede kararlaştırılan cezai şart borcun zamanında ifa edilmemesi halinde ödenmek üzere kararlaştırıldığından, TBK'nın 179/2. maddesi gereğince ifaya ekli ceza niteliğindedir. Borcun zamanında ifa edilmemesi nedeniyle bir ceza kararlaştırılmış ise temerrüt halinde bu cezanın ödenmesi gerekir. Ancak alacaklı bu cezayı aşan bir zarara uğradığını ve borçlunun da kusuru bulunduğunu ispat etmesi halinde TBK'nın 180/2. maddesi gereğince ayrıca bu zararı da isteyebilir.
 
 ## Yargıtay 3. HD 2025/797 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1142268800)
+
 Taraflar arasında 2886 sayılı Kanun uyarınca yapılan ihale sonucunda 17.05.2018 başlangıç tarihli ve 1 yıl süreli kira sözleşmesi imzalanmış olup, davalı tarafça kiralanan sözleşmenin süresi sona erdikten sonra da kullanılmış ve 06.12.2019 tarihinde geç tahliye edilmiştir. Sözleşmenin 17. maddesinde geç tahliye hali için öngörülen cezai şart hükmü, tacir olan davacıyı bağlayıcıdır. Bu itibarla, Bölge Adliye Mahkemesince davalının cezai şart bedelinden sorumlu olacağına dair belirleme yerinde ise de, davacı cezai şart tutarının ekonomik mahvına neden olacağını iddia etmekle bu hususun alanında uzman bilirkişilerce yapılacak teknik inceleme ile tespit edilmesi gerekir.
 
 ## Yargıtay 3. HD 2024/4066 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1117387500)
+
 O halde İlk derece Mahkemesince; taraflar arasında imzalanan kira sözleşmesi bir bütün halinde değerlendirilerek, taraflarca sözleşmede cezai şart kararlaştırılmış olması halinde, alacaklı hiçbir zarara uğramamış olsa bile 6098 sayılı Kanun'un 180 inci maddesi gereğince kararlaştırılan cezanın ifasını talep edebileceği gözetilerek, kararlaştırılan cezai şartın davalının iktisaden mahvına neden olup olmayacağı yönünde taraflarca bilirkişi raporuna yapılan itirazlar da değerlendirilerek, bu konuda gerekirse yeniden bilirkişi raporu alınmak suretiyle davacının talebi doğrultusunda bir karar verilmesi gerekirken, yazılı şekilde hüküm tesisi usul ve yasaya aykırı olup, bozmayı gerektirmiştir.
 
 ## Yargıtay 11. HD 2024/3529 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1053286500)
 
 Mahkemenin yukarıda tarih ve numarası belirtilen karar ile davacının bir yıllık süre dolmadan fesih ihtarnamesi gönderdiği, bu durumda haklı bir fesih bulunmadığı, cezai şart ile kar mahrumiyeti talep edilemeyeceği, davalının taraflar arasında akdedilmiş akaryakıt bayilik ön sözleşmesinin 5 inci maddesinde akaryakıt istasyonundaki otomasyonu yapmayı yükümlendiğini, sadece davacı tarafından yapılacak otomasyonun periyodik bakım servis bedellerinin müvekkili şirket tarafından ödeneceğinin hüküm altına alındığını ileri sürmekte ise de sunulan ön sözleşmede davacının imzasının bulunmadığı, bu sözleşmenin davacı tarafça kabul edilmediği görülmekle, bu savunmaya itibar edilmediği, ancak Yargıtay (Kapatılan) 19.
 Hukuk Dairesi'nin 2017/4082 E., 2019/1663 K. sayılı karar düzeltme ilamı kapsamında ön protokole göre davalı otomasyon sisteminin kullanımından dolayı kira ödeyeceğinden ve bu durumda otomasyon tesis bedelinin cari hesap içerisinde borç olarak kaydedilmesi mümkün olmadığından bozma doğrultusunda tekrar değerlendirilme yapıldığı, dosyanın bilirkişiye tevdii edildiği, cari hesap alacağının 4.114,49 TL olduğu gerekçesiyle davanın kısmen kabulüne, cezai şart ve kar mahrumiyeti alacağı talebinin reddine, cari hesap yönünden 4.114,49 TL'nin dava tarihinden itibaren işleyecek ticari faiziyle birlikte davalıdan tahsiline karar verilmiştir.
@@ -129,6 +155,8 @@ Hukuk Dairesi'nin 2017/4082 E., 2019/1663 K. sayılı karar düzeltme ilamı kap
 
 ## Yargıtay 3. HD 2024/3382 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1098398000)
+
 … 6.2. İlk kira süresi (bir yıl ) içinde kiracının tek taraflı fesih hakkı yoktur. Kiracı en az bir yıl süre ile kiracı olarak kalmayı kabul ve taahhüt etmiştir. Ancak kiracı sözleşmeyi fesih eder ve kira süresi içinde taşınmazı erken tahliye ederse, kira başlangıç tarihi ile tahliye edilen tarih aralığındaki her ay için 3.000.-USD (ÜçbinAmerikandoları) ve %18 Katma Değer vergisi ve tahliye tarihi ile kira süresinin hitamındaki bakiye süre için aylık 15.000,00.-USD (-OnbeşbinAmerikandoları) ve %18 Katma Değer vergisini cezai şart olarak kiralayana gayrikabili rücü ödemeyi kabul, beyan ve taahhüt etmiştir. Cezai şart dışında kiralayanın başkaca herhangi bir tazminat talep hakkı olmayacaktır.
 
 6.3. Kira süresinin sona ermesinden sonraki kira dönemlerinde kiracı tazminatsız ve cezai şartsız olarak tek taraflı olarak sözleşmeyi fesih edip kiralananı erken tahliye edebilir.” hükmü düzenlenmiş olup, taraflar tacir olduğundan cezai şart hükmü geçerlidir. Davalı kiracının sözleşmeyi tek taraflı olarak bir yıllık kira süresi dolduktan ancak iki yıllık kira süresi dolmadan tahliye ettiği hususu da uyuşmazlık konusu değildir.
@@ -136,6 +164,8 @@ Hukuk Dairesi'nin 2017/4082 E., 2019/1663 K. sayılı karar düzeltme ilamı kap
 3\. Somut olayda sözleşmenin (6.2) maddesinde; kiracının kiralananda en az bir yıl süre ile kiracı olarak kalmayı taahhüt ettiği, "ancak" ifadesine yer verilerek devam eden cümleden, kiracı sözleşmeyi fesheder ve kira süresi içinde kiralananı tahliye etmesi ihtimaline yönelik düzenlenen cezai şartın buna göre ilk kira süresine ilişkin olduğu değerlendirilmiştir. O halde İlk Derece Mahkemesince; davalı kiracı tarafından davalıya gönderilen 08.09.2015 tarihli ihtarda, kira sözleşmesinin 31.10.2015 tarihi itibariyle feshedildiği beyanı ve bu tarihe kadarki kira bedellerinin ödenmesi, sözleşmede ilk kira yılından sonraki dönemde kira sözleşmesini tazminatsız fesih hakkı verildiği hususları birlikte değerlendirilerek, davacı kiraya verenin cezai şarta ilişkin talebinin reddine karar verilmesi gerekirken, hatalı değerlendirme sonucu yazılı şekilde karar verilmesi doğru görülmemiş, bozmayı gerektirmiştir. …
 
 ## Yargıtay 3. HD 2024/3305 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1094641900)
 
 … V. TEMYİZ
 
@@ -173,10 +203,14 @@ Mahkemece uyulan bozma kararında belirtilen hukuki esaslar gereğince hüküm v
 
 ## Yargıtay 3. HD 2024/1389 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1061101300)
+
 Mahkemenin yukarıda tarih ve sayısı belirtilen kararıyla, Yargıtay bozma İlamı, mahallinde yapılan keşif sonucu alınan bilirkişi raporu dikkate alınarak açılan davanın kısmen kabulü ile davaya konu olan taşınmazda oluşan zararlar ve eksikliklerin giderilmesi için 2.000,00 TL'nin ve taşınmazın geç tesliminden kaynaklanan ve Yargıtay bozma ilamında belirtildiği üzere anahtar teslim tarihi 14.11.2011 tarihli duruşmada anahtarın notere teslim edildiği tarih esas alınarak bu tarih itibariyle 6 ay 14 günlük cezai şart miktarı olan 9.700,00 TL'nin, Yargıtayca Borçlar Kanunu'nun 161 son maddesi gereğince indirim uygulanabileceği belirtilmiş ise de davalının taşınmazı tahliye etmesi gerekirken , tahliye etmeyip oturmaya devam ettiği, bedelsiz olarak kullandığı, bu bedelin aslen kira bedeli miktarı kadar olduğu, cezai şart gibi görünse de kullanım bedeli karşılığı olduğu, davacının mağduriyeti de nazara alınarak cezai şarttan indirim uygun görülmeyerek; davanın kısmen kabulüne, davaya konu olan taşınmazda oluşan zararlar ve eksikliklerin giderilmesi için 2.000,00 TL'nin ve taşınmazın geç tesliminden kaynaklanan ve Yargıtay Bozma ilamında belirtildiği üzere anahtar teslim tarihi 14.11.2011
 tarihli duruşmada anahtarın notere teslim edildiği tarih esas alınarak bu tarih itibari ile 6 ay 14 günlük cezai şart miktarı olan 9.700,00 TL'nin dava tarihinden itibaren işleyecek yasal faiz ile davalıdan tahsiline, cezai şarttan indirim yapılmasına gerek olmadığına karar verilmiştir.
 
 ## Yargıtay 6. HD 2024/1243 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1093427300)
 
 … 4. Borçlu ile davacı arasında kira alacağına ilişkin takip ve davalar olduğu, kiralananın içinde bulunan makinelerin tahliye edilmemesi nedeni ile işletme rehini sahibi olan bankalara ihtarname çekildiği ve yine tahliye edilmemesinden kaynaklanan zarar nedeni ile ecrimisil davası açıldığı sabittir. Davacı ile borçlu arasındaki hukuki ilişki bölge adliye mahkemesinin de kabulünde olmasına rağmen takibin kira alacağına ilişkin değil cezai şart ile makine tahliye masraflarından kaynaklandığı ve buna ilişkin dosyaya bilgi ve belge sunulmadığı gerekçesi ile muvazaa iddiası yerinde görülerek davanın reddine karar verilmiş ise de ilk derece mahkemesinin de kabulünde olduğu üzere makinaların kiralananı işgal etmesi nedeni ile cezai şart faturası kesilmesinin ecri misil talebi niteliğinde olduğu, ispat yükünün muvazaanın varlığını iddia eden tarafa ait olduğu dikkate alındığında davanın kabulüne karar verilmesi gerekirken, yazılı gerekçe ile reddine karar verilmesi doğru görülmemiş, kararın bu nedenle bozulması gerekmiştir.
 
@@ -188,10 +222,14 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının BOZULMASINA, …
 
 ## Yargıtay 11. HD 2024/821 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1030655100)
+
 … Şti. hakkında açılan davaların sıfat yokluğundan (husumetten) reddine, Şahaner Hazır Beton... A.Ş., ... ve ... aleyhine açılan davada; cezai şart istemi ile açılan davada; 100.000,00 TL'nin 22.03.2013 olan dava tarihinden itibaren işleyecek avans faizi ile birlikte davalılardan ... Şahiner'den tahsili ile davacıya verilmesine, diğer davalılar ile ilgili istemin reddine; kira mahrumiyeti istemi ile açılan davada; 81.720,00 TL'nin (60.000,00 TL'lik kısmının 27.03.2013 olan dava tarihinden, 21.720,00 TL'lik kısmına 10.11.2015 olan ıslah tarihinden itibaren avans faizi uygulanmak ve davalılardan ... ... ile Şahaner Hazır Beton ... A.Ş.'nin sorumluluğu 30.200,00 TL ile sınırlı olmak kaydıyla) işleyecek avans faizi ile birlikte davalılardan tahsili ile davacıya verilmesine, davacıya ait 4 adet bağımsız bölüm ile bu bağımsız bölümlerden ötürü binadaki paya karşılık gelen eksiklik ve kusurlu işler nedeniyle, davanın kabulü ile;
 180.014,00 TL'nin (100.000,00 TL'lik bölümünün 27.03.2013 olan dava tarihinden, 80.017,00 TL'lik bölümünü 10.11.2015 olan ıslah tarihinden itibaren) avans faizi uygulanmak suretiyle davalılardan tahsili ile davacıya verilmesine, dairelerin iskansız olması nedeniyle oluşan değer kaybının istemi ile açılan davada 200.000,00 TL'nin (30.000,00 TL'lik bölümünün 27.03.2013 olan dava tarihinden, 170.000,00 TL'lik bölümünü 10.11.2015 olan ıslah tarihinden itibaren) avans faizi uygulanmak suretiyle davalılardan tahsili ile davacıya verilmesine, kira mahrumiyetini aşan (munzam zarar) istemi ile m² olarak meydana gelen değer kaybı istem ile ilgili olarak açılan davanın reddine; Birleşen davanın kısmen kabulü ile; 44.317,20 TL asıl alacağa yönelik itirazın iptali ile, asıl alacağa takip tarihinden itibaren yıllık %9 oranında yasal faizi uygulanmak suretiyle takibin devamına, 44.317,20 TL asıl alacağa % 20'si tutarında olan 8.863,44 TL icra inkar tazminatının davalıdan tahsili ile davacıya verilmesine, fazlaya ilişkin istemin reddine karar verilmiştir. …
 
 ## Yargıtay 3. HD 2023/2729 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/976575400)
 
 Davacı; taraflar arasında düzenlenen 04.07.2008 tarihli ve 05.12.2007 tarihli iki adet araç kiralama sözleşmesi ile 5 adet aracın davalıya kiralandığını, davalının kira borçlarını düzensiz ödemesi nedeniyle kira sözleşmelerinin 02.07.2009 tarihli ihtarname ile feshedildiğini, sözleşmelerin ilgili hükümleri uyarınca fesih nedeniyle araç başına kalan kira alacaklarının cezai şart olarak 10.07.2009 tarihli ve 79.179,18 TL bedelli fatura ile davalıdan talep edildiğini, davalının faturayı iade ettiğini, bu faturaya dayanarak başlattıkları takibin davalının haksız itirazı üzerine durduğunu ileri sürerek; davalının itirazının iptaline, takibin devamına ve icra inkar tazminatına karar verilmesini istemiş, ıslah dilekçesi ile itirazın iptali olan dava türünü alacak davasına dönüştürdüklerini beyan ederek, 79.179,18 TL tutarlı alacağın işleyecek ticari avans faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiştir. …
 
@@ -206,13 +244,19 @@ iddialarını kanıtlama yönünden delil listesinde “ taraf ticari defter ve 
 
 ## Yargıtay 3. HD 2023/2164 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/963539300)
+
 Kira sözleşmesinin 68 ... maddesinde; “İşletme süresi sonunda ya da sözleşme şartlarına uyulmaması nedeni ile tesisin boşaltılması istenildiğinde işletmeci tesisi 10 ... içinde idareye teslim etmek zorundadır. İşletmeci bu sürenin sonnuda boşaltmadığı takdirde İdarece boşaltırılır. 10 günlük idareye teslim süresinden boşaltma tarihine kadar geçen her ... için işletmeci işletme bedelinin güne tekabül eden miktarının 50 katını ceza olarak öder. ” şeklindedir. Kira sözleşmesinin belirtilen 68 ... maddesi hükmü, cezai şart niteliğindedir. Davalı kiracı hakkında ... Sulh Hukuk Mahkemesinin 2008/390 E., 2009/159 K., sayılı kararı ile kiralananın tahliyesine karar verilmiştir. Kiracının temerrüt nedeniyle tahliyesine karar verilmiş olmakla davalının kira bedelini ödemeyerek sözleşme şartlarına uymadığı mahkeme kararı ile belirlenmiştir. Bu halde davalı kiracı sözleşmede kararlaştırılan cezai şart bedelinden sorumludur. Davacı kiraya verenin, tahliye ilamını infaz ettirmemesi sonucu değiştirmeyeceği gibi davacının ilama dayalı tahliye istemli olarak 16.07.2009 tarihinde takip başlattığı, davalının takip dosyasında tahliye edildiği anlaşılmıştır.
 Buna karşılık, tacir sıfatını haiz borçlu cezai şarttan indirim isteyemez ise de yerleşmiş Yargıtay uygulamasına göre, belirlenen cezai şart miktarının, tacir olan borçlunun mahvına ve ekonomik yıkımına sebep olacağının tespit edilmesi halinde cezai şart miktarında indirim yapılabileceğinin Mahkemece gözetilmesi gerekmektedir. Bu nedenle, davalının cezai şart bedelinden sorumlu olduğu kabul edilerek, davalının cezai şartın fahiş olduğu ve indirim yapılması gerektiği yönündeki savunması üzerinde durularak sonucuna göre bir karar verilmesi gerekirken, tahliye kararına rağmen icra takibi yaparak davalıyı tahliye etmeyen davacının zararın doğmasına ve artmasına sebep olduğu yönündeki yanılgılı gerekçe ile istemin tümden reddine karar verilmesi usul ve yasaya aykırıdır.
 
 ## Yargıtay 12. HD 2023/1080 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/897799400)
+
 3\. 31.01.2022 tarihli bilirkişi raporu dikkate alındığında, davacının icra takibindeki talebi ile bağlı olarak 20.000,00 TL kira alacağının bulunduğu, davalının şirket olup tacir olduğu, TTK 3. ve 19. madde uyarınca kural olarak tacirlerin borçlarının ticari olduğu, tüzel kişi tacirlerde bunun mutlak kural olduğu, bu nedenle ticari işlerde özel hüküm niteliğinde olan TTK'nın 8. ve 9. maddenin uygulanması halinde TBK'nın 88 ve 120. maddenin uygulanmayacağından, sözleşme hükmünün tarafları bağladığı bu nedenle talep edilecek cezai şartın 155.046,58 TL olduğu belirtilmekle, davalının şirket olup tacir olması nedeniyle sözleşmenin 8. maddesinde belirtilen cezai şart tarafları bağlayacağından bilirkişice hesaplanan bu cezai şart miktarı dikkate alınarak karar verilmesi gerekirken faiz tutarı olarak 8.721,37 TL ye hükmedilmesinin hatalı olduğu,…
 
 ## Yargıtay 3. HD 2023/959 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/935806600)
 
 Cezai şart geçerli bir borcun yerine getirilmemesi veya eksik yerine getirilmesi ya da belli bir yerde belirli bir zamandan yerine getirilmemesi durumunda, borçlunun ödemesi gereken bir edimdir. Tarafların serbest iradesi ile kararlaştırılan bu cezai şart geçerli olup tarafları bağlar. Taraflarca cezai şart kararlaştırılmış olması halinde, alacaklı hiçbir zarara uğramamış olsa bile 6098 sayılı Türk Borçlar Kanunu'nun (6098 sayılı Kanun) 180 inci maddesi gereğince kararlaştırılan cezanın ifasını talep edebilir. Taraflar arasında düzenlenen kira sözleşmesinin (19.1) ve (19.2) maddelerinde; sözleşme süresi dolmadan, kiracının sözleşmeyi feshetmesi halinde kiracının, 6 aylık asgari kira bedeli miktarında cezai şart ödemek zorunda olduğu düzenlenmiş olup; anılan sözleşme hükümleri 6098 sayılı Kanun'un 179 ve devamı maddelerinde düzenlenen cezai şart niteliğindedir.

@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2022/8276 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/868479700)
+
 Bölge Adliye Mahkemesince, ilk derece mahkemesi sıfatıyla yapılan yargılama, iddia, savunma ve tüm dosya kapsamına göre, davacının imzaladığı Şahsi Garanti Anlaşmasının Süresinin Uzatılması başlıklı belgenin 5. maddesinde “Şahsi garanti anlaşmasının 16. maddesi aşağıdaki şekilde değiştirilmiştir. Bu sözleşmeden doğan ya da bu sözleşme ile ilgili olarak tüm ihtilaflar Milletlerarası Ticaret Odası (ICC) Tahkim Kuralları uyarınca, bu kurallara göre atanan bir veya birden fazla hakem tarafından çözümlenir. Tahkim Yeri İstanbul, Türkiye'dir.
 Yargılamanın dili İngilizcedir” hükmüne yer verildiğini, tahkim düzenlemesinin davalı bankanın davacı ile paylaştığı uzatma taslağına dahil edildiği, şahsi garanti anlaşmasının süresinin uzatılması başlıklı tahkim düzenlemesinin yer aldığı süre uzatım belgesinin 15.03.2020 tarihinde davacı yanca imzalandığı, tahkim düzenlemesini içeren belgenin imzalanmış elektronik halinin 15.03.2020 tarihinde ve ardından da orjinalinin 18.03.2020 tarihinde davalı (temlik eden) bankaya iletildiği, tahkim sözleşmesini içerir belgenin MTK’nın 4/2. maddesi uyarınca değiş-tokuş edildiği, bu hali ile tahkim anlaşmasının geçerli olduğu, tahkim anlaşmasının esası yönünden bağlantılı Alman Hukukunun usulen uygulanmasında MTK’ya aykırılık görülmediği, hakemin, itirazın iptaline ve icra inkar tazminatına hükmetme yetkisi ve vekalet ücretine ilişkin kısmın iptal edilmesi gerektiği yönündeki iptal sebeplerinin kamu düzenine aykırılık teşkil etmediği, hakemin alacak miktarını ispatlaması için davalıya yardım etmesinin hakemin tarafsızlığına aykırı olduğu yönünde tahkim yargılaması sırasında itiraz olmadığı gibi delil de bulunmadığı, uyuşmazlığın niteliği itibariyle Türk hukukuna göre tahkime elverişli olduğu,
 4686 sayılı MTK 15/2-a m. kapsamında iptal nedeninin söz konusu olmadığı, iptal davasında ancak uluslararası hukuk kuralları uyarınca esasa ilişkin olarak yanlış ülke hukukunun uygulanmış olması halinin kamu düzenine ilişkinliği sebebiyle incelenebileceği, yanlış hukukun uygulanması söz konusu olmadığından, davacının bu yöne ilişkin iptal talebinin yerinde görülmediği, re'sen incelenmesi gereken kamu düzenine aykırılık ve tahkime elverişli olmama hali bulunmadığı gibi, davacının ileri sürdüğü iptal sebeplerinin 4686 sayılı MTK’nun 15. maddesinde belirtilen sebepler arasında yer almadığı, davanın esasına yönelik olduğu, iptal davası nedenleri dışında kaldığı gerekçesiyle davanın reddine karar verilmiştir.
@@ -32,6 +34,8 @@ Yargılamanın dili İngilizcedir” hükmüne yer verildiğini, tahkim düzenle
 SONUÇ: Yukarda açıklanan nedenlerle, davacı vekilinin temyiz isteminin reddi ile Bölge Adliye Mahkemesince verilen kararın ONANMASINA …
 
 ## Yargıtay 11. HD 2022/8232 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/871496300)
 
 Davacı vekili; müvekkili şirketin Almanya'da mukim bir sigorta şirketi olduğunu, Stahlrohr GmbH adlı firmanın ise müvekkilinin sigortalısı olduğunu, davacı müvekkili ile sigotalısı arasında nakliyat sigortası mevcut olup, sigortalı firma tarafından davalı ... şirketinden çelik borular satın aldığını ve bu malların bedelini-semeni ödediğini, çelik boruların 21.02.2014 tarihinde davalı ... tarafından Mersin Limanı'nda davalı ... ...'ın gemisine yüklendiğini, Mersin Limanı'nda çelik boruların yüklenmesi esnasında davalı ... firmasının gemi kaptanı tarafından mallarda 6 adet boruda deformasyonlar tespit edildiğini, tutanak tutulduğunu, emtianın Hollanda'nın Moerdijk limanına hasarlı teslim edildiğini, malın varışından itibaren ekspertiz incelemeleri yapıldığı ve akabinde hasarlı boruların mümkün olan en iyi şekilde değerlendirilmesine çalışıldığını, müvekkili tarafından sigortalının zararının karşılandığını ve alacağın temlik alındığını, Battermann&Tillery ekspertiz şirketinin eksper raporuna göre hasarın sebebinin yetersiz yük emniyeti ve istif hatası olduğu ve göndericinin sorumlu olduğu gibi ayrıca taşıyıcının da yüke nezaret yükümü bulunduğunu, zarardan davalıların müteselsilen
 sorumlu olduğunu ileri sürerek davalıların icra takibine haksız itirazlarının iptaline ve 94.215,5 Euro asıl alacak ve sigortacı olan müvekkilinin ödeme tarihi olan 22.01.2015 tarihinden işlemiş faiz 831,16 Euro olmak üzere toplam 95.046,66 Euro'nun davalılardan icra takibi tarihinden itibaren işleyecek kamu bankaları tarafından uygulanan en yüksek Euro faizi ile müteselsilen tahsiline, alacağın %20'sinden az olmamak üzere icra inkar tazminatına hükmedilmesine karar verilmesini talep ve dava etmiştir.
@@ -47,6 +51,8 @@ Davalı ... Çelik Boru Sanayi Ticaret Taahhüt A.Ş. vekili; müvekkilinin dava
 Daire Bozma ilamının 1 no'lu bendindeki tahkim şartının konişmento hamili tarafından donatana karşı ileri sürülebilmesi için ya tahkim şartının mutlaka konişmento metninde yer alması, ya da atıf yapılan çarterpartinin bir suretinin konişmento hamiline verildiğinin ispatı gerektiği halde ispat edilemediği ve bu nedenle 6102 sayılı TTK'nın 1237/3. maddesindeki açık düzenleme ve Dairemizin yerleşik içtihatları doğrultusunda tahkim koşulunun geçersiz olduğu, mahkemece Monteverde yönünden de işin esasının incelenerek esas hakkında karar verilmesi gerektiğine ilişkin Bozma görüşüne ben de katılıyorum. Ancak sorumluluk gerek zararın miktarı, gerekse taşıtan ... ve taşıyanın Monteverde'nin şekli ve oranı yönünden sorumluluğunun boyut ve oranının birlikte değerlendirilmesi, özellikle tamamen yükleme ve istif hatasından mı, yüklemeye nezaret borcundan mı, yoksa konişmentodaki Clean On Board kaydına ithafen tamamen taşıyıcıda mı olduğunun Monteverde hakkında görülecek davada birlikte tartışılması gerektiğini düşündüğümden, davalı ...'ı sorumlu tutan hükmün peşinen onanmasına ilişkin 2 no’lu bozma gerekçesini isabetli bulmuyorum.
 
 ## Yargıtay 11. HD 2022/6927 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/842921400)
 
 Davacı vekili asıl dosyada, müvekkili şirketin davalıların ortağı olduğu Semteks Makine ve Teknoloji San. Tic. A.Ş.'ni hisse alım sözleşmesi ile 27/03/2008 tarihinde satın aldığını, satım sözleşmesi gereğince Semteks Makine ve Teknoloji San.
 
@@ -70,6 +76,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz isteminin red
 
 ## Yargıtay 11. HD 2022/6134 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/838267600)
+
 Davacı vekili; müvekkili ile davalılarla arasında görülen tahkim davasında verilen kararın 6100 sayılı HMK'nın 439. maddesi ve ilgili diğer maddeleri gereğince iptali gerektiğini ileri sürmüş, tahkim süresi sona erdikten sonra verildiğini, tahkim süresinin uzatılmasına ilişkin ...'in talebinin mahkeme tarafından reddedilmesinden ve dolayısıyla tahkim yargılamasının sona ererek hakem heyetinin yetkisinin ortadan kalkmasından sonra verilen çoğunluk kararının HMK 439/2-c maddesi gereğince iptali gerektiğini, ayrıca dava dilekçesinde yazılı diğer hususlar yönünden de kararın iptal edilmesi gerektiğini ileri sürmüştür.
 
 Davalılar vekili; Tahkim davasının süresinin uzatılmasının, ICC Kuralları'na tabi olduğunu, bu sebeple İstanbul 1.
@@ -86,6 +94,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davalılar vekilinin temyizi itirazın�
 
 ## Yargıtay 11. HD 2022/3980 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/790616300)
+
 İlk Derece Mahkemesince, davaya konu icra takip dosyalarındaki alacağın dayanağının TTK 1472. maddesinde açıklanan halefiyet ilkesi gereğince sigortalısına ödeme yapan sigortacının rücuen tazminat alacağı olduğu, TTK 1472.maddesi gereğince sigortacı ödeme yaptığı sigortalı - lehtarın hak ve yükümlülüklerine aynen sahip olup, dava dışı sigortalının davalı ile imzaladığı 07/10/2010 tarihli tedarik sözleşmesinin 18.maddesinde uyuşmazlıkların çözümünde 'Uluslararası Ticaret Odası'nın tahkim kuralları uyarınca uyuşmazlık bağlayıcı tahkime sunulacaktır.
 
 …
@@ -100,6 +110,8 @@ SONUÇ: Yukarda açıklanan nedenlerle, davacı vekilinin temyiz isteminin reddi
 
 ## Yargıtay 3. HD 2022/3180 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/765706800)
+
 Davacı, ...
 Spor Kulübünün Bay ... ... ile 9 Haziran 2014 tarihinde sözleşme imzaladıklarını, bu sözleşme gereği ...'ın Bay ...'i çeşitli iş ortaklıkları kurmak, oyuncu transferi veya satışı konusunda anlaşmalar yapmak ve bu konularda araştırma yapmak için vekil tayin ettiğini, vekilin görevlerini ihlal etmesi durumunda ...'ın tek taraflı olarak sözleşmeyi bozabileceğinin kararlaştırıldığını, Bay ...'in bazı ticari imkanları araştırmak gayesi ile Katar'a seyahat etmek istediğini, 11 Haziran 2014 tarihli mektubu ile dönemin Yönetim Kurulu Başkanı ...'ı yapmak istediği iş seyahati hakkında bilgiledirdiğini, bazı hususlar hakkında bilgi talep ettiğini, kendisine herhangi bir cevap verilmediğini, Bay ...'ın ...'a çeşitli e-mail, yazı, ve çeşitli mektuplar gönderip herhangi bir yanıt alamaması halinde sözleşmeyi feshedeceğini bildirdiğini, 25 Temmuz 2014 Tarihinde taahhütlü bir mektup ile ...'a en geç 7 Ağustos 2014 tarihinde ödenmesi gereken 24.000.000,00 Euro'nun ödenmesi amacıyla bir fatura gönderdiğini, 10 Ağustos 2015 tarihli kararda tarafların katılımıyla yapılan esasa ilişkin yargılama sonucu verilen kararda, davacı ... talebinin reddedildiğini, Bay ...'in talebinin kısmen kabul edildiğini,
 alacağı temlik alması nedeniyle bu davada aktif husumet ehliyetine haiz olduğunu, hakem kararının tenfizinin ... Sözleşmesi'ne tabi olduğunu ileri sürerek, hakem heyeti kararının tanınması ve tenfizine karar verilmesini talep etmiştir.
@@ -111,6 +123,8 @@ Davalı, ... ile Bay ... arasında imzalanan sözleşmenin geçerli olmadığın
 SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle davalının temyiz itirazlarının REDDİNE, ikinci bentte açıklanan nedenlerle temyiz olunan bölge adliye mahkemesi kararının hüküm fıkrasının 3 numaralı bendine " ilk derece mahkemesince alınan 70.785,30 TL harcın davacı tarafa iadesine " cümlesinin eklenmesine, kararın düzeltilmiş bu şekliyle ONANMASINA …
 
 ## Yargıtay 11. HD 2022/2796 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/767155900)
 
 Davacı vekili, müvekkili şirket ile davalı şirketin 20 Mart 2018 tarihinde rus menşeili buğday emtiası için satış sözleşmesi akdettiğini, sözleşmenin davalı tarafça fesih edilmesi ve sözleşme yükümlülüklerinin yerine getirilmemesi sonucu İskenderun Limanına taşınmış olan 9.000 tonu aşkın buğday emtiasının müvekkilince 3. kişilere düşük fiyattan satılmak zorunda kaldığını, tahliye ardiye ücretleri gibi zararların doğduğunu, taraflar arasında anlaşma sağlanamadığından Londra'da tahkime gidildiğini, Tahkim mahkemesinin, davalının müvekkiline 131.072,67 ABD Doları tutarında tazminat ödeme yükümlülüğünün bulunduğunu karara bağladığını, Tahkim Kararı’nda hükmedilen tutarların ödenmesi için davalıya gönderilen ihtarın ve akabinde başlatılan arabuluculuk sürecinin sonuçsuz kaldığını ileri sürerek 29 Ocak 2019 tarihli Gafta Tahkim Kararı'nın tenfizine karar verilmesini talep ve dava etmiştir.
 
@@ -132,6 +146,8 @@ SONUÇ: Yukarda açıklanan nedenlerle, davalı vekilinin temyiz isteminin reddi
 
 ## Yargıtay 6. HD 2022/1811 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/752895900)
+
 Davacı vekili dava dilekçesinde özetle; taraflar arasında akdedilen Sivas - Malatya Doğalgaz İletim Hattı işinin müvekkili tarafından üstlenildiğini, işin geçici kabulünün 29.08.2005 ve kesin kabulünün 07.05.2007 tarihinde yapıldığını, davalının 2015 yılında yaptığı akıllı pig kontrolü sonucu 122. kilometrede çentik bulunduğunun belirlendiğini, ayıbın müvekkili tarafından gizlendiğini belirterek zararın giderilmesini talep ettiğini, takiben tahkim yargılaması başlattığını, hakem heyetinin hukuka aykırı biçimde zararın 774.844,50 TL olduğunun tespitine karar verdiğini, davacının talep sonucunu değiştiremeyeceğini, davanın zamanaşımına uğradığını, müvekkilinin ağır kusurlu olarak kabul edilerek 20 yıllık zamanaşımı süresinin uygulanamayacağını, davacı tarafça zararın tazmini talep edildiği halde hakem heyetinin talep sonucunu açıklatması neticesinde davanın tespit davasına dönüştürüldüğünü, hakem heyetinin aydınlatma ödevinden bahisle ihsası reyde bulunduğunu, zararın oluşmadığını, müvekkilinin 190.000 TL mobil kompresör bedeli ve varsayıma dayanarak 417.024,50 TL havaya salınan gaz bedelinden sorumlu tutulduğunu, çentiğin gizlenmesinin mümkün olmadığını, imalatta çentik bulunması
 halinde 2005 yılında yapılan pig kontrolünde de cihazın takılması ve hattın ilerisini ölçememesi gerektiğini, sözleşmenin 46.2 maddesi gereğince taraflar kendi hakemlerinin masraflarından ve tahkim talebinde bulunan taraf 3. hakem ile tahkime ilişkin masraflardan sorumlu olduğu halde hakem heyetinin davacı hakemi ile heyet başkanının ücretinden de müvekkilini sorumlu tuttuğunu, hakem heyetinin tarafsızlığını kaybettiğini, yetkisini aştığını öne sürerek hakem heyeti kararının iptaline karar verilmesini talep etmiştir.
 
@@ -143,6 +159,8 @@ Bölge Adliye Mahkemesi ilk derece sıfatıyla yaptığı yargılama sonucunda v
 
 ## Yargıtay 11. HD 2022/1197 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/748892400)
+
 Davalılar vekili, taraflar arasında imzalanan sözleşmenin 7.maddesinde yer alan "Tahkim Şartı" nedeniyle davanın usulden reddi gerektiğini, müvekkilleri ... ve ...'nın sözleşmede taraf olmadıklarını, yalnızca diğer iki davalı şirketin ortakları olmalarından ötürü kendilerine husumet yöneltilemeyeceğini belirterek davanın reddini istemiştir.
 
 İlk Derece Mahkmesince iddia, savunma ve tüm dosya kapsamına göre; sözleşmenin "Anlaşmazlığın Hakem Yoluyla Çözülmesi" başlıklı 7. maddesinde yer alan, uyuşmazlığın Belarus Cumhuriyeti Ticaret ve Sanayi Odası Uluslararası Ticaret Hakem Heyeti Mahkemesi'nde çözüleceği şartına göre yapılan değerlendirmede, davacı tarafından Belarus Ticaret ve Sanayi Odası Uluslararası Ticaret Mahkemesi adına düzenlenmiş 19.04.2017 tarihli yazı da, Belarus Ticaret ve Sanayi Odası'nda herhangi bir arabuluculuk merkezinin veya anlaşmazlık çözme uluslararası tahkim heyetinin bulunmadığı belirtilmiş ise de, aynı kurum tarafından düzenlenen 22.08.2017 tarihli yazı da, sözleşmelerin uygulanması esnasında meydana gelen anlaşmazlıkların incelenmesi ve çözülmesi amacıyla BelSTO'ya bağlı Uluslararası Tahkim Mahkemesi'nin kurulduğunun belirtildiği, bu sebeple taraflar arasındaki uyuşmazlığın anılan BelSTO'ya bağlı uluslararası tahkim mahkemesinde çözümlenmesi gerektiği kanaatine varıldığı gerekçesiyle davalı şirketler hakkında açılan davanın tahkim şartı nedeniyle usulden reddine, davalılar ... ile ... hakkında açılan davanın hukuki yarar yokluğundan usulden reddine karar verilmiştir.
@@ -152,6 +170,8 @@ Davalılar vekili, taraflar arasında imzalanan sözleşmenin 7.maddesinde yer a
 SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle İlk Derece Mahkemesince verilen karara yönelik istinaf başvurusunun esastan reddine ilişkin Bölge Adliye Mahkemesi kararının re’sen BOZULMASINA …
 
 ## Yargıtay 11. HD 2022/618 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/729418000)
 
 Davacı vekili, ... biriminin ihtiyacı olan geniş Hat Akülü Lokomotiflerin Phs Storojarne A.Ş. isimli şirketten temin edildiğini, Kozlu müessesesinin lokomotif garajında bulunan Akdeniz ve Ege adlı lokomotiflerin arıza ve noksanlıkları giderilemediğinden geçici kabul işlemlerini yapamadığını, davalı şirketten temsilcisi Labristen Firması aracılığı ile sözleşmeye uygun biçimde temin edilemeyen 2 adet lokomotifin ücreti ve masraflarının yasal faizleri ile birlikte talep edildiğini, ancak süresi içerisinde bir cevap alınamadığını, bu nedenle dava açılma zorunluluğu doğduğunu ileri sürerek sözleşmenin feshi nedeniyle müvekkil idarenin uğradığı (06.02.2013 tarihli T.C. M. B.
 
@@ -173,6 +193,8 @@ SONUÇ: Yukarda açıklanan nedenlerle, davacı vekilinin temyiz isteminin reddi
 
 ## Yargıtay 11. HD 2022/211 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/729460500)
+
 Davacı vekili, davacı ile davalı arasında mercimek alım satımına ilişkin sözleşme imzalandığını, bu sözleşmeden doğan uyuşmazlık nedeniyle İngiltere’de yerleşik Hububat ve Yem Ticaret Birliği nezdinde tahkim yoluna gidildiğini, tahkim kararı ile davalının davacıya 525.658,48 ABD doları asıl alacak, bu asıl alacağa 28 Ocak 2011 tarihinden itibaren fiili ödeme gününe kadar her üç ayda bir bileşik olarak hesap edilecek yıllık % 4 faiz ve 10.592,00 İngiliz Sterlini yargılama gideri ödemesine karar verildiğini, davalıya söz konusu hakem kararına konu borcu ödemesinin bildirilmesine karşılık davalı tarafından borcun ödenmediğini ileri sürerek, söz konusu kesinleşmiş hakem kararının tanıma ve tenfizine karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, MÖHUK’un 53. maddesi gereği, yabancı hakem kararının aslı ibraz edilmediği gibi ilamın kesinleştiğini gösteren o ülke mercilerince usulen onanmış tercümesinin de bulunmadığını, tarafların tahkim yolunu seçebilmeleri için MÖHUK’un 62/a maddesi uyarınca tahkim sözleşmesi yapmaları gerektiği, …
@@ -182,6 +204,8 @@ Davalı vekili, MÖHUK’un 53. maddesi gereği, yabancı hakem kararının asl�
 Mahkemece bozma ilamına uyularak yapılan yargılamaya göre, davalının sözleşmeye ve tahkim şartına itirazının bulunduğu, ancak tarafların belirtilen sözleşme kapsamında hareket ettikleri ve bu minvalde ticari ilişki içinde oldukları anlaşıldığı, bu iddianın TMK’nın 2. maddesine aykırılık teşkil ettiği, taraflar arasındaki sözleşmede uyuşmazlıkların çözümünde tahkim yoluyla çözüleceği hususunda hükmün yer aldığı gerekçesiyle davanın kabulüne dair verilen karar, davalı vekilince temyiz edilmesi üzerine bozulmuştur.
 
 ## Yargıtay 15. HD 2021/148 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/632384900)
 
 Bu durumda 5625 sayılı Yasa'nın 2. maddesi ile 4283 sayılı Kanun'un geçici 4. maddesine eklenen fıkra ile 20.08.2002 tarihli sözleşmenin tarafı olan konsorsiyuma yasanın çıktığı tarihte yürürlükte bulunan 6762 sayılı Türk Ticaret Kanunu'na göre şirket kurma hakkı ve bu şekilde kurulacak şirkete su kullanım hakkı ile elektrik üretim lisansı verilmesi imkanı sağlanmış olduğundan, ... Enerji Üretim A.Ş.'nin sözleşmenin tarafı haline gelmiş olması sebebiyle açtığı tahkim davası ve aleyhine açılan iptâl davasında taraf sıfatı olduğu ve Dairemiz'in adı geçen şirketin taraf sıfatının bulunmadığına dair kabulü açıkça maddi hataya dayalı olduğundan, Dairemiz'in gerekçenin değiştirilip, düzeltilmek suretiyle onama kararı kaldırılarak hakem davası davacısının/iptâl davası davalısının temyiz itirazlarının incelenmesine geçilmiştir.
 

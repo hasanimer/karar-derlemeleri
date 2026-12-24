@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 12. HD 2021/1545 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/694526800)
+
 İLK DERECE MAHKEMESİ KARARI:
 Mahkemece, davalının faturalarda atıf yapılan internet sitesindeki tahkim şartı metninin varlığına bir itiraz bulunmadığı, bir çok kez gönderilen faturalardaki bu kayda bir itiraz olunmaksızın ticari ilişkinin devam ettirildiği, hakem kararında da bu hususa değinilerek tahkim şartının, tüm sipariş onayları ve faturalarda atıf suretiyle konulmuş olduğu, davalı tarafın tahkim yargılamasının her aşamasında bulunduğu, tahkim şartının geçersizliğine ilişkin bir itirazda bulunmadığı, davalının hakemin tayininden veya hakemlik prosedüründen usulü dairesinde haberdar edilmemiş olduğunun ispatlanamadığı, gerekli bildirimlerin ... ile davalı tarafa yapıldığı, davalıya savunma hakkı tanınmadığı iddialarının hakem kararının bu hususa ilişkin ayrıntılı içeriğinin aksine ispatlanamadığı, tahkim kararının tebliğ edilmiş olduğu, davalının tahkim kararına karşı kanun yoluna başvurmadığı, kararın tebliğ edildiği davalı adresindeki ...'in davalı şirket çalışanı olmadığı beyan edilse de tahkim kararında bahsedilen 2 ayrı tebligatın yine ...'e yapıldığının sabit olduğu, New York Sözleşmesi hükümlerinin nazara alınacağı, MÖHUK hükümleri gereğince de bir eksiklik olmadığı, New York Sözleşmesinin 5.
 maddesinde hangi durumlarda tenfiz talebinin reddedileceğinin tek tek sayıldığı, dava konusu yabancı hakem heyeti kararında tenfize engel bir durum bulunmadığı gerekçesiyle davanın kabulüne karar verilmiştir.
@@ -36,6 +38,8 @@ Bu nedenle taraflar arasında New York Sözleşmesi'nin II. Maddesinde belirtild
 HÜKÜM:Yukarıda açıklanan nedenlerle: Davalı vekilinin istinaf başvurusunun KABULÜNE; İstanbul 14. Asliye Ticaret Mahkemesi'nin 11/03/2021 Tarih 2019/654 Esas 2021/197 Karar sayılı kararın HMK.'nın 353(1)b-2 gereği KALDIRILMASINA; "Davanın REDDİNE" İlk Derece yargılamasına ilişkin olarak; Alınması gereken 59 …
 
 ## İstanbul BAM 13. HD 2021/1223 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1046744500)
 
 Konşimentonun ön yüzünde "Çarter Parti ile birlikte kullanılmak üzere" kaydının yer aldığı, konşimentonun arka yüzünde yer alan taşıma şartlarının 1.maddesinde de çarter partinin uygulanacak hukuk ve tahkim klozları dahil tüm hüküm ve koşullarının geçerli olduğunun belirtildiği atıf yapılan çarter partinin 42.maddesinde de taşımadan kaynaklanan ihtilafların Londra'da tahkim yoluyla çözümleneceğinin kabul edildiği tespit edilmiştir.
 
@@ -63,6 +67,8 @@ Somut olayda davacı yüklenici, davalı iş sahibi olup, 08.05.2014 tarihli sö
 
 ## İstanbul BAM 14. HD 2021/839 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/670753000)
+
 İLK DERECE MAHKEMESİ KARARI ÖZETİ İlk Derece Mahkemesince yapılan yargılama sonucunda; "...Davalı vekilinin 24/06/2020 tarihli dilekçesi ekinde ibraz ettiği konişmentonun arka yüzünde, taşıma şartlarının yer aldığı birinci maddede 'ön yüzde tarihi belirtilmiş olan çarter partinin tüm şartları imtiyaz ve istisnaları, hukuk ve tahkim klozu dahil olmak üzere geçerli kılınmıştır' hükmü düzenlenmiş olup, sayfa altında davacının sigortalısı ... AŞ'nin kaşe ve imzası yer almaktadır.
 
 …
@@ -75,6 +81,8 @@ Bu nedenle, konişmentodaki tahkim şartı davacı için bağlayıcıdır. Taraf
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-HMK'nın 353/1.b.1. maddesi uyarınca, davacı vekilinin istinaf başvurusunun esastan reddine …
 
 ## İstanbul BAM 13. HD 2020/908 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/595274700)
 
 Dava konusu hakem kararının tenfizi koşullarının oluşup oluşmadığına ilişkin olarak konusunda uzman bilirkişi Prof Dr ...'den alınan 05/07/2019 tarihli bilirkişi raporunda, ayrıntılı şekilde yapılan değerlendirmeler neticesinde Londra'da verilen hakem kararının kesinleşmiş olup olmadığı hususunun 1996 İngiliz Tahkim Kanununa göre belirlenmesi gerektiği, hakem kararının bu kapsamda kesinleşmiş olduğuna dair belgelerin dosyada yer aldığı, bu nedenle hakem kararının taraflar açısından bağlayıcı ve kesinleşmiş olduğu, hakem kararının çarter parti ve nihai bağlama özetine ilişkin olması sebebiyle uyuşmazlığın Türk Hukukuna göre tahkime elverişli olduğu, bu niteliği gereğince tenfiz engelinin bulunmadığı, ancak hakem kararının bileşik faize ilişkin kısmının kamu düzenine aykırı olduğu sonucuna varılabileceği, bunun dışında kararın diğer yönlerden kamu düzenine aykırı olmadığı yönünde görüş ve kanaat bildirilmiştir.
 Dosya kapsamı ile bilirkişi raporunun birlikte değerlendirilmesi neticesinde; dava konusu yabancı hakem kararında tenfiz engelinin bulunup bulunmadığının Türkiye Cumhuriyeti ile İngiltere'nin taraf olduğu yabancı hakem kararlarının tanınması ve tenfizi hakkındaki New York Konvansiyonu hükümlerine göre belirleneceğinden konvansiyonun IV/1.maddesine göre tenfiz talep eden tarafın yabancı hakem kararı ve tahkim anlaşmasının aslını veya usulüne göre onanmış sureti ile tercümelerini dosyaya sunması gerektiği, bu kapsamda davacı tarafça hakem kararı ile tercümelerinin ibraz edildiği, tahkim klozunun yer aldığı nihai bağlama özeti (fixture recap) ve çarter parti ile bunların Türkçe tercümeleri de dosyada mevcut olduğundan konvansiyonun IV.maddesinde aranan şartın yerine getirildiği tespit edilmiştir.
@@ -90,6 +98,8 @@ Davalı taraf bir başka itiraz nedeni olarak hakemin Yemen'deki çatışmaları
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davalının istinaf başvurusunun 6100 Sayılı HMK' nın 353/1-b1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 12. HD 2020/189 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/569939100)
 
 İLK DERECE MAHKEMESİ KARARI: Mahkemece, davacının dava dışı şirket ile davalı arasında Çarterparti, Bağlantı Teyidi şeklinde akdededildiği, konişmento ön yüzünde "Çarterpartilerle birlikte kullanılacaktır" kaydının yanısıra " navlun 19/10/2017 tarihli Çarterparti uyarınca ödenecektir" kaydının yer aldığı, konşimento örneğinin arka yüzünde yer alan taşıma şartlarının 1.
 
@@ -121,6 +131,8 @@ Tahkim itirazının ileri sürülmesi ve tahkim anlaşmasının geçerliliğine 
 
 ## İstanbul BAM 14. HD 2018/1434 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/456946400)
+
 Davacı vekili dava dilekçesinde özetle; müvekkil şirketin, ... ve ...markalarının Türkiye işletmecisi olduğunu, davalılar ile 25/09/2014 tarihli Franchise Sözleşmesi akdederek müvekkil şirketin sahip olduğu ... ve ... markaların Karabük ilinde kullanım hakkını 10 yıl süreyle kullanmaları için davalıları yetkili kılındığını, sözleşme uyarınca satış yapılan tüm ürünler üzerinden hesaplanan brüt cironun aylık %5 + KDV aylık Franchising bedelini müvekkil şirkete ödenmesi gerektiğini, ancak ödeme yapılmadığını, ayrıca gizli müşteri yoluyla sisteme bir kısım satışların girilmediğinin tespiti üzerine, sözleşmeye aykırılık nedeniyle davalılara sözleşmenin feshedileceğinin bildirilip sözleşmeye aykırılık nedeniyle 10.000 USD cezai şart bedelinin ödenmesinin talep edildiğini ancak cezai şart ve cari hesap borcunun ödenmemesi nedeniyle İstanbul ....
 
 …
@@ -137,6 +149,8 @@ HMK'nın 353/1.a.4. maddesi uyarınca, ilk derece mahkemesinin istinafa konu kar
 
 ## İstanbul BAM 15. HD 2018/1330 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/441353500)
+
 Taraflar arasında düzenleme şeklinde 12.08.2008 tarihli Kat Karşılığı İnşaat Sözleşmesi ve 18.10.2012 tarihli Satış Vaadi ve Taahhüt Sözleşmesi imzalanmış olduğu ihtilafsızdır. Davacı arsa sahibince açılan davada her iki sözleşmeye dayalı alacak ve tazminat talebinde bulunulmuştur.12.08.2008 tarihli Kat Karşılığı İnşaat Sözleşmesinin 7.04 maddesinde bu sözleşmeden doğan ihtilaflar için tahkim şartı kabul edilmiş ise de 18.10.2012 tarihli 2.sözleşmenin "Uyuşmazlık" başlıklı 15.maddesinde bu sözleşmenin yorum ve uygulaması dolayısıyla usule gelen ihtilaflarda İstanbul Mahkeme ve İcra Dairelerinin yetkili olacağının kabul edildiği görülmüştür.
 Her iki sözleşmede aynı taşınmaza ilişkin olup, dava konusu uyuşmazlığın çözümünde her iki sözleşme birlikte yorumlanacağı Yargıtay Yerleşik İçtihatlarında da belirtildiği üzere tahkim şartının geçerli olması için tahkim iradesinin açık ve kesin olması gerekeceğinden 18.10.2012 tarihli sözleşmede de tahkim şartı bulunmadığı görülmüş olmakla mahkemesince davanın esası incelenerek karar verilmesi gerekirken Kat Karşılığı İnşaat Sözleşmesindeki tahkim şartına atıfla davanın görev yönünden usulden reddine karar verilmesi doğru olmamış, davanın esası incelenerek hüküm kurulmak üzere mahal mahkemesi kararı kaldrılarak dosyanın mahkemesine gönderilmesi gerektiği kanaatine varılmış aşağıdaki hüküm kurulmuştur.
 
@@ -145,6 +159,8 @@ Her iki sözleşmede aynı taşınmaza ilişkin olup, dava konusu uyuşmazlığ�
 İstanbul 8. Asliye Ticaret Mahkemesi'nin 24/05/2018 tarih, 2017/1149 Esas, 2018/496 Karar sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 15. HD 2018/1198 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/433953500)
 
 Davalı cevap dilekçesinde; taraflar arasında 10.04.2017 tarihli yazılı sözleşmenin bulunduğu ve sözleşmenin D bendine göre de taraflar arasında çıkacak uyuşmazlığın tahkime tabi olduğunu belirterek tahkim itirazıyla birlikte davacının sözleşmeye aykırı davrandığı eksik ve ayıplı ve süresinde edimini ifa etmediğini, bu nedenle davacıya borçlu olmadığını belirterek davanın reddi ile kötü niyet tazminat talebinde bulunulmuştur.
 

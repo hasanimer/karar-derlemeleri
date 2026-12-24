@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2015/13421 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/158496500)
+
 Davacı vekili, yurtdışında mukim müvekkilinin "... ..." gemisini Ukrayna-Yarımca seferi için kiraladığını, ancak geminin yanlış yükleme sebebiyle Yarımca Limanı'na giremediğini, böylece İgsaş Limanı'na yönlendirildiğini, dolayısıyla yükün burada boşaltılarak Yarımca'ya kara yoluyla taşıtıldığını, yükün İgsaş'ta boşaltılması ve kara yolu taşıması sebebiyle müvekkilinin 71.225 USD zarar gördüğünü, uyarılara rağmen sözleşmedeki edimi yerine getirmeyen davalının bu ihlalinin TTK'nın 1235/7 maddesi uyarınca gemi alacaklısı hakkı ve 1236. madde uyarınca kanuni rehin hakkı tesisi imkanı verdiğini ileri sürerek şimdilik 71.225 USD bankaların Usd'ye uyguladığı en yüksek ticari faiz oranı dikkate alınarak hesaplanacak işlemiş faizi ile birlikte fiili ödeme günündeki TCMB döviz efektif satış kuru üzerinden TL karşılığının davalıdan tahsilini, "... ... " gemisi üzerinde TTK'nın 1235/7 ve 1236 maddeleri hükmü çerçevesinde kanuni rehin hakkı tesisini talep ve dava etmiştir.
 
 Davalı vekili, bağlantı sözleşmesinde atıf yapılan çartır parti ve bağlantı sözleşmesinde tahkim şartı bulunduğunu, buna göre uyuşmazlığın Londra'da ve İngiliz Hukukuna göre çözüleceğini savunarak tahkim itirazında bulunmuş, ayrıca karşı davasında haksız ihtiyati tedbirden zarar gördüklerini ileri sürerek 72.447,92 USD'nin en yüksek ticari faizi ile tahsilini istemiştir.
@@ -39,6 +41,8 @@ Somut olayda ise uyuşmazlık yükün anlaşmada belirtilenden başka bir limana
 SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile kararın davacı yararına BOZULMASINA …
 
 ## Yargıtay 11. HD 2005/599 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16446600)
 
 Davacı vekili, davalı şirketin, müvekkiline karşı İstanbul Ticaret Odası tahkim Bürosu'nda, 2000/5 esas sayılı dosya ile tahkim davası açtıklarını, oysa davalı şirket ile müvekkili arasında bir tahkim sözleşmesi olmadığı ve belgedeki tahkime konu anlaşmazlık ile taraflar arasındaki anlaşmazlık konusunun bir ilgisinin bulunmadığını ileri sürerek, bu davanın hakemde görülemeyeceği nedeni ile tahkim başvurusunun geçersizliğinin tespitine ve bu davadaki tüm usul işlemlerinin geçersizliğine ve iptaline karar verilmesi talep ve dava olunmuştur.
 

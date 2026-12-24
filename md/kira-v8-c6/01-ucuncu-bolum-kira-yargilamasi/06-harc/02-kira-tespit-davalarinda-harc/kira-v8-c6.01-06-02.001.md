@@ -21,13 +21,19 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 6. HD 2015/8924 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/123385600)
+
 492 sayılı Harçlar Kanunu’nun Yargı Harçları ile ilgili 1 sayılı tarifesinde nispi karar ve ilam harcının “Konusu belli bir değerle ilgili bulunan davalarda esas hakkında karar verilmesi halinde hüküm altına alınan anlaşmazlık konusu değer üzerinden” alınacağı belirtilmiştir. Kira tespiti davalarında tespite konu dönemde ödenen brüt kira parası ile tespiti istenen kira parasının brüt tutarı arasındaki fark anlaşmazlık konusu olup dava değerini oluşturur. Nispi karar harcının, uyuşmazlık konusu olup kabul edilen miktar üzerinden alınması gerekir.
 
 ## Yargıtay 6. HD 2015/3870 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/148191200)
+
 492 sayılı Harçlar Kanunu’nun Yargı Harçları ile ilgili 1 sayılı tarifesinde nispi karar ve ilam harcının “Konusu belli bir değerle ilgili bulunan davalarda esas hakkında karar verilmesi halinde hüküm altına alınan anlaşmazlık konusu değer üzerinden” alınacağı belirtilmiştir. Kira tespiti davalarında tespite konu dönemde ödenen brüt kira parası ile tespiti istenen kira parasının brüt tutarı arasındaki fark anlaşmazlık konusu olup dava değerini oluşturur. Nispi karar harcının, uyuşmazlık konusu olup kabul edilen miktar üzerinden alınması gerekir. Avukatlık Asgari Ücret Tarifesinin 9. Maddesi gereğince tespit olunan kira bedeli farkının bir yıllık tutarı üzerinden davacı yararına reddedilen kısmın bir yıllık tutarı üzerinden ise davalı yararına vekalet ücreti hesaplanması gerekir.
 
 ## Yargıtay 3. HD 2012/22404 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/487076700)
 
 Hükme esas alınan bilirkişi raporunda, dava konusu (7 katlı mobilya mağazası) taşınmazın yeniden ve boş olarak kiraya verilmesi halinde (tamamı için) aylık 21.000 TL getirebileceği belirtilmiştir. Taşınmaza ilişkin kira sözleşmesinde, tamamına veya hisseye ilişkin olup olmadığı belirtilmemiştir.Mahkemece; kira sözleşmesinin taşınmazın tamamına yönelik olup olmadığı, davacının taşınmazda hissesi olduğu anlaşıldığından, hissesine ilişkin kira tespiti talep edip etmediği ve sözleşmenin davacı hissesine yönelik yapılıp yapılmadığı araştırılarak, sonucuna göre hüküm kurulması gerekirken, eksik inceleme ile karar verilmesi doğru görülmemiştir.Bundan ayrı olarak, kira parasının aylık olarak tespitinin talep edildiği davalarda aylık kira farkı üzerinden harç alınması gerektiği gözetilmeden yıllık fark üzerinden harç alınması da doğru görülmemiştir.Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.
 

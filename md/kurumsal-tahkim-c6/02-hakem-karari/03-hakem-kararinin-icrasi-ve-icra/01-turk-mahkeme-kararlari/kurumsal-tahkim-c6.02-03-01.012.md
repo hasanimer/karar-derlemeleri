@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 12. HD 2018/909 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/416088600)
+
 İTİRAZ:Muteriz borçlu vekili ihtiyati haciz talep edenler ile 24/01/2015 tarihinde hisse alım satım sözleşmesi uyarınca itiraz edenin, adı geçen şahısların .. ..AŞ'deki hisselerinin tamamını 39 milyon TL bedelle satın aldığını,satış bedelinin yarısını 10 Şubat 2015 tarihinde alacaklılara ve dava dışı ...'a ödediğini, tarafların, alacaklıların da belirttiği gibi bakiye tutarın 2016,2017 ve 2018 yıllarında 3 taksitte ödenmesi konusunda anlaştıklarını, şirketin mali durumunun, alacaklıların taahhüt ettiği gibi olmadığını ve hisse devri bedelinin olması gerekenden fazla hesaplandığının tespit edildiğini, sonuç olarak itiraz edenin, alacaklılara ayıp definde bulunarak bakiye hisse devir bedelini ödemediğini, bunun üzerine alacaklıların İst. ...İcra Dairesinin ... esas sayılı dosyası ile icra takibi başlatıldığını ve ..AŞ tarafından itiraz üzerine takibin durduğunu, sözleşme uyarınca itiraz eden ..AŞ tarafından alacaklılar ve dava dışı şahısa karşı MTO da tahkim yargılaması başlattığını, tahkim sonucunda verilen nihai hakem kararı ile alacaklıların bazı taleplerinin kabul edildiğini, nihai hakem kararının kamu düzenine aykırılıklar içerdiğinden İst.
 
 …
@@ -41,6 +43,8 @@ Hakem kararı ile hisse devrinden kaynaklanan alacaklar için başlatılan ilams
 Muteriz vekilinin istinaf başvurusunun HMK 'nun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 14. HD 2018/129 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/393926900)
 
 Davalı vekili, çarterpartinin ve gerekse tahkim yargılamasının tarafı dava dışı ... olup, davanın tahkim yargılamasının tarafı olmayan şirket tarafından açıldığını, bu nedenle davacının aktif husumet ehliyetinin bulunmadığını, kabul anlamına gelmemek kaydıyla tahkim yargılamasına konu çarter partide tahkim şartına yer verilmiş ise de, sözleşmeyi paraflayan ... olup, bu kişinin müvekkili şirket adına tahkim sözleşmesini imza etmek konusunda özel yetkisinin bulunmadığını, bu bakımdan geçerli bir tahkim sözleşmesinden bahsedilemeyeceğini, kaldı ki garantör konumundaki müvekkili yönünden tahkim şartının bağlayıcılığının bulunmadığını, davanın maktu harç yatırılarak açıldığını, oysaki davanın nisbi harca tabi olduğunu, tenfize konu hakem kararının müvekkili şirkete tebliğ edilmediğini, savunma ve kanun yolu hakkının kısıtlandığını, geçerli olmayan tahkim sözleşmesi çerçevesinde ve yalnızca garantör sıfatı bulunan müvekkili şirket hakkında hakem kararının tenfizinin kamu düzenine aykırı olduğunu belirterek davanın reddine karar verilmesini istemiştir.
 

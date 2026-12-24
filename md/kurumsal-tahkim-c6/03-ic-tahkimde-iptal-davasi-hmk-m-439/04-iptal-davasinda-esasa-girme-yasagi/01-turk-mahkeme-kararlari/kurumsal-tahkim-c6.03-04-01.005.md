@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 3. HD 2023/831 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/981140300)
+
 Davacı, davalı ile arasında imza edilen yazılı bir sözleşme bulunmadığını, HMK’nın 412 nci maddesinde de belirtildiği gibi tahkim sözleşmesinin yazılı şekilde yapılması gerektiğini, hakem kararında anlaşmanın elektronik ortamda yapıldığı kabul edilmiş ise de, taraflar arasında elektronik ortamda teati edilmiş bir sözleşmenin söz konusu olmadığını, davalıya ilettiği bir whatsapp mesaj içeriğinden tahkim şartının var olduğunun yorumlanmasının hukuka aykırı olduğunu, tek bir ''sözleşmemiz doğru'' ifadesi çerçevesinde hüküm kurulduğunu, bununla birlikte taraflar arasında geçerli bir vekaletname dahi bulunmazken tarafların imzasını taşımayan bir ücret sözleşmesinin varlığından bahisle davanın kabulüne karar verilmesinin yerinde olmadığını, Avukatlık Kanununun 171/son maddesi gereğince tevkil eden ve tevkil olunan avukatların harcadıkları mesai oranında tek bir vekalet ücreti talep edebileceklerini, ne var ki tahkim kararında hatalı değerlendirme ile taraflar arasında imza edilmeyen sözleşmeye itibar edilerek hüküm kurulduğunu, kabul anlamına gelmemek kaydıyla taraflar arasında yazılı bir sözleşme bulunmadığından tevkil veren ilk avukat...’e yapılan vekalet ücreti ödemesinin mahsubunun
 gerektiğini, tahkim sürecindeki itirazlarına rağmen davanın kabulüne karar verilmesinin yerinde olmadığını ileri sürerek, Türkiye Barolar Birliği Tahkim Merkezinin 2021/53 E. ve 17.06.2022 tarihli kararının iptalini istemiştir.
 
@@ -40,6 +42,8 @@ olmadığı gerekçesiyle davanın reddine karar verilmiştir.
 ... Bölge Adliye Mahkemesi 4. Hukuk Dairesince (İlk Derece) verilen 17.11.2022 tarihli ve 2022/8 E., 2022/9 K. sayılı kararın ONANMASINA;
 
 ## Yargıtay 3. HD 2023/562 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/897381800)
 
 Davacı vekili; davalı tarafından aralarında düzenlenen sözleşmelere bilgisi ve izni olmadan eklemeler yapıldığını, 06.02.2017, 09.04.2018 ve 19.02.2019 tarihli sözleşmelerin "Ücretin Tutarı ve Ödeme Şekli" başlıklı 2 inci maddesindeki ilk boşluğa davalı tarafından "beyannamede yer alan KDV iade tutarının %10 net" ibaresinin eklendiğini, ancak anlaşmanın raporun verilmesinden sonra vergi dairesi tarafından ödenecek olan tutarın %10'unun ödenmesi şeklinde olduğunu, 19.08.2016 tarihli sözleşmenin anlaşma doğrultusunda bu şekilde düzenlendiğini, beyannamede yer alan tutarın %10'unun davalıya ödenmesinin hayatın olağan akışına ve ticari hayatın teamüllerine aykırı olduğunu, beyannamede yer alan tutarın hepsini alıp almayacağı ya da herhangi bir tutarın alınıp alınmayacağının belirsiz olduğunu, işin gerektiği gibi yapılmaması durumunda iadenin de söz konusu olmayacağını, bu nedenle ücret sözleşmesinin "beyannamede yer alan KDV iade tutarının %10 net" olarak düzenlenmesinin imkansız olduğunu, bu konudaki itirazlarının dinlenmediğini, bu durumun esasa etkili olduğunu, Tahkim Kurulu Başkanlığı tarafından pandemi sebebi ile duruşmaların 6100 sayılı Hukuk Muhakemeleri Kanunu'nun (6100 sayılı
 Kanun) 149 uncu maddesi gereğince online duruşma düzenine uygun olarak yapılmasına karar verildiğini, bu kararın tüm ilgililere tebliğ çıkartıldığını, ancak;
@@ -66,6 +70,8 @@ Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, uy
 
 ## Yargıtay 9. HD 2022/15390 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/858277400)
+
 Davacı vekili dava dilekçesinde; 4857 sayılı ... Kanunu'nun (4857 sayılı Kanun) sporculara uygulanamayacağının 4857 sayılı Kanun'un 4 üncü maddesinin birinci fıkrasının (g) bendi ile hüküm altına alındığını, tahkim yargılamasında müvekkili Kulüp tarafından davalı sporcuya uygulanan disiplin cezasının hukuka uygunluğu incelenirken ... Hakem tarafından 4857 sayılı Kanun'un 38 inci maddesi esas alınarak değerlendirme yapıldığını, bu hâlde kamu düzenine aykırı hareket edildiğini, ayrıca davalı sporcuya uygulanan para cezasına ilişkin maddi vakanın açıklanabilmesi için tanık deliline dayanılarak tanık beyanının yazılı olarak dosyaya sunulduğunu ve tanığın bizzat hazır edileceğinin bildirildiğini; ancak ...
 
 …
@@ -82,6 +88,8 @@ Temyiz olunan Bölge Adliye Mahkemesi (İlk Derece Mahkemesi sıfatıyla) karar�
 
 ## Yargıtay 11. HD 2022/8276 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/868479700)
+
 Bölge Adliye Mahkemesince, ilk derece mahkemesi sıfatıyla yapılan yargılama, iddia, savunma ve tüm dosya kapsamına göre, davacının imzaladığı Şahsi Garanti Anlaşmasının Süresinin Uzatılması başlıklı belgenin 5. maddesinde “Şahsi garanti anlaşmasının 16. maddesi aşağıdaki şekilde değiştirilmiştir. Bu sözleşmeden doğan ya da bu sözleşme ile ilgili olarak tüm ihtilaflar Milletlerarası Ticaret Odası (ICC) Tahkim Kuralları uyarınca, bu kurallara göre atanan bir veya birden fazla hakem tarafından çözümlenir. Tahkim Yeri İstanbul, Türkiye'dir.
 Yargılamanın dili İngilizcedir” hükmüne yer verildiğini, tahkim düzenlemesinin davalı bankanın davacı ile paylaştığı uzatma taslağına dahil edildiği, şahsi garanti anlaşmasının süresinin uzatılması başlıklı tahkim düzenlemesinin yer aldığı süre uzatım belgesinin 15.03.2020 tarihinde davacı yanca imzalandığı, tahkim düzenlemesini içeren belgenin imzalanmış elektronik halinin 15.03.2020 tarihinde ve ardından da orjinalinin 18.03.2020 tarihinde davalı (temlik eden) bankaya iletildiği, tahkim sözleşmesini içerir belgenin MTK’nın 4/2. maddesi uyarınca değiş-tokuş edildiği, bu hali ile tahkim anlaşmasının geçerli olduğu, tahkim anlaşmasının esası yönünden bağlantılı Alman Hukukunun usulen uygulanmasında MTK’ya aykırılık görülmediği, hakemin, itirazın iptaline ve icra inkar tazminatına hükmetme yetkisi ve vekalet ücretine ilişkin kısmın iptal edilmesi gerektiği yönündeki iptal sebeplerinin kamu düzenine aykırılık teşkil etmediği, hakemin alacak miktarını ispatlaması için davalıya yardım etmesinin hakemin tarafsızlığına aykırı olduğu yönünde tahkim yargılaması sırasında itiraz olmadığı gibi delil de bulunmadığı, uyuşmazlığın niteliği itibariyle Türk hukukuna göre tahkime elverişli olduğu,
 4686 sayılı MTK 15/2-a m. kapsamında iptal nedeninin söz konusu olmadığı, iptal davasında ancak uluslararası hukuk kuralları uyarınca esasa ilişkin olarak yanlış ülke hukukunun uygulanmış olması halinin kamu düzenine ilişkinliği sebebiyle incelenebileceği, yanlış hukukun uygulanması söz konusu olmadığından, davacının bu yöne ilişkin iptal talebinin yerinde görülmediği, re'sen incelenmesi gereken kamu düzenine aykırılık ve tahkime elverişli olmama hali bulunmadığı gibi, davacının ileri sürdüğü iptal sebeplerinin 4686 sayılı MTK’nun 15. maddesinde belirtilen sebepler arasında yer almadığı, davanın esasına yönelik olduğu, iptal davası nedenleri dışında kaldığı gerekçesiyle davanın reddine karar verilmiştir.
@@ -91,6 +99,8 @@ Yargılamanın dili İngilizcedir” hükmüne yer verildiğini, tahkim düzenle
 SONUÇ: Yukarda açıklanan nedenlerle, davacı vekilinin temyiz isteminin reddi ile Bölge Adliye Mahkemesince verilen kararın ONANMASINA …
 
 ## Yargıtay 11. HD 2022/6806 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/850813600)
 
 Davalı vekili; Hakem Heyetinin tarafsız ve bağımsız olmadığı yönündeki iddiasının gerçeği yansıtmadığını, Hakem Heyeti üyelerinden herhangi biri ile müvekkili arasında herhangi bir ilişki ispat edilemediğini, davacının hakem heyetinin teşekkülüne herhangi bir itirazda bulunulmadığını, davalının 4875 sayılı Doğrudan Yabancı Yatırımlar Kanunu kapsamında kaldığını, davalı ile Gazprom arasında görülen tahkim yargılaması neticesinde tesis edilen kararın takdiri delil olarak değerlendirildiğini, kararın yabancı hakem kararına dayanılarak tesis edilmediğini, mahkeme tarafından Tahkim'e konu uyuşmazlığın esasına ilişkin bir inceleme yapılması mümkün olmayıp, 20/06/2016 tarihli zeyilnamenin yorumlanmasının iptal sebebi olmadığını belirterek davanın reddini talep etmiştir.
 
@@ -102,6 +112,8 @@ faturalara itirazı nedeniyle zeyilname eksikliğine dayanılması Hakem Heyetin
 SONUÇ: Yukarda açıklanan nedenlerle, davacı vekilinin temyiz isteminin reddi ile Bölge Adliye Mahkemesince verilen kararın ONANMASINA …
 
 ## Yargıtay 11. HD 2022/6217 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/838289000)
 
 Davacı vekili, davalıların sorumluluğunda taşınan emtianın hasarlanması üzerine sigortalıya ödenen sigorta bedelinin tahsili amacıyla başvurulan hakem heyeti tarafından geçerli bir tahkim anlaşması bulunmadığı gerekçesi ile hakem heyetinin uyuşmazlığın çözümünde yetkili olmadığına oy çokluğu ile karar verildiğini, oysa konişmentonun ön yüzünde yer alan "Çarter parti ile birlikte kullanılır" ve arka yüzünde yer alan "uygulanacak hukuk ve tahkim klozu dahil çarter partinin tüm hükmü konişmentoya dahil edilmiştir" klozları gereğince çarter partiye açıkça atıf yapılmış olduğundan, konişmento hamili Sheel Processing (Midlands) Ltd.'nin tahkim şartı ile bağlı olduğunu, bu nedenle aksi yöndeki hakem heyeti kararının iptali gerektiğini, tahkim şartının geçersizliğinin yalnızca konişmento hamili gönderilen Sheel Processing (Midlands) Ltd. tarafından ileri sürülebileceğini, tahkim yoluna konişmento hamilinin halefi sıfatıyla sigortacı başvurduğundan, çarter partiye atıf yapılıp yapılmadığının önemi olmadığını, TTK 1237/3 maddesi hükmünün konişmento hamilini korumak amacıyla düzenlendiğini, taşıyanın kendi imzaladığı çarter parti hükümlerinden kurtulması için gerekçe olamayacağını, taşıyanın
 kendi hazırladığı çarter partide yer verdiği tahkim şartının geçersizliğini iddia etmesinin dürüstlük kuralının düzenlendiği MK 2. maddeye aykırı olduğunu, hakem heyeti kararının bu sebeple iptali gerektiğini, davalı tarafın benzer carter partilerin kullanıldığı başka olaylarda hukuk mahkemeleri nezdinde açılan davalarda tahkim itirazında bulunduğunu, tahkim davası açıldığında ise tahkim şartının geçersizliğini ileri sürdüğünü, çelişkili davranış yasağına aykırı ve kötü niyetli itirazı dikkate alındığında tahkim şartının geçersiz olduğuna karar verilmesinin haksız olup iptali gerektiğini, dava konusu taşıma kapsamında tek bir çarter parti düzenlendiğinden konişmentoda çarter partinin tarihine atıf yapılmasının gerekmediğini, bu nedenle de hakem heyeti kararının iptali gerektiğini ileri sürerek hakem heyetinin 03/12/2020 tarihli kararının Milletlerarası Tahkim Kanununu 15/1-d maddesi uyarınca iptaline ve hakem heyetinin yetkili olduğuna karar verilmesini talep etmiştir.
@@ -123,6 +135,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz isteminin kabu
 
 ## Yargıtay 11. HD 2022/3708 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/792163100)
+
 Davalı vekili, Covid-19 salgının sözleşmenin ifasının imkansız hale getiren mücbir sebep olduğu, EPDK'nın 02.04.2020 tarihli kararı ile Elektrik Piyasası Yönetmeliğinin 35. Maddesi ve Elektrik Piyasasında Lisansız Elektrik Üretim Yönetmeliğinin 19. maddesi kapsamında salgının mücbir sebep olarak kabul edilmesinin zorunlu olduğu, bu nedenle sözleşmenin mücbir sebebe dayalı olarak haklı nedenle feshedildiğini savunarak davanın reddini istemiştir.
 
 …
@@ -136,6 +150,8 @@ yerinde olup olmadığı veya hukukun doğru uygulanıp uygulanmadığı hususla
 SONUÇ: Yukarda açıklanan nedenlerle, davacının temyiz isteminin reddi ile Bölge Adliye Mahkemesince verilen kararın ONANMASINA …
 
 ## Yargıtay 11. HD 2022/2867 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/770798600)
 
 Davacı vekili, taraflar arasında imzalanan taşıma sözleşmesinden kaynaklanan uyuşmazlığın çözümü için sözleşme gereğince hakeme başvurulduğunu,taraflar arasında düzenlenen sözleşmenin 13.maddesi hükmü uyarınca İngiliz Hukukunun uygulanması gerektiği halde uygulanmadığını, hakem heyetince İngiliz Hukukunun uygulanmamasının HMK. 439/2.e maddesine aykırı olduğunu, talep edilmeyen ve hukuken ödeme tehdidi bulunmayan bir tutar için menfi tespit davası açılmasında hukuki yararın bulunmadığını, müvekkilinin 100.000 USD'lik teminat mektubunun sadece 76.347.56 USD'lik kısmı bakımından teminatın paraya çevrilmesini istediğini, kalan 23.652.44 USD yönünden zaten talebinin olmadığını, bu kısım için teminat mektubunun süresinin dolduğunu, davalının bu miktar yönünden hukuki yararının kalmadığını, davalı şirketin Ankara 30.
 
@@ -153,6 +169,8 @@ SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin bütün tem
 
 ## Yargıtay 11. HD 2022/1703 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/748881500)
+
 Davalı-karşı davacı vekili, asıl davanın reddini, karşı davada ise işletme sözleşmesinin haksız feshi nedeniyle cezai şart alacağı ve cari hesaba dayalı takibe yapılan itirazın iptalini talep etmiştir.
 
 …
@@ -166,6 +184,8 @@ Bölge Adliye Mahkemesince, davalı-karşı davacı vekili tarafından açılan 
 SONUÇ: Yukarda açıklanan nedenlerle, davalı-karşı davacı vekilinin temyiz isteminin reddi ile Bölge Adliye Mahkemesince verilen kararın ONANMASINA …
 
 ## Yargıtay 11. HD 2022/443 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/740466900)
 
 Mahallesi ... Caddesi ... Palas No:59/7 Taksim/İSTANBUL adresinde yapıldığı, takip eden toplantının da aynı yerde yapıldığı, daha sonra ... Mahallesi ...
 Caddesi No.127 ... /İSTANBUL adresinde toplantılar yapıldığı, son duruşmanın da bu son adreste 29.03.2019 tarihinde her iki taraf vekilinin katılımıyla yapıldığı ve hüküm verildiği, davacının hakem toplantılarının yapılacağı yerlerden haberdar edilmediğine ve toplantılara katılmasına imkan sağlanmadığına dair bir iddiası bulunmadığı, tahkim yerinin İstanbul olarak hakemlerce belirlenip, farklı adreslerde toplantıların tarafların bilgisi dahilinde yapıldığı anlaşıldığından bu iptal sebebinin de yerinde görülmediği, davacı vekilinin, hakem kurulunun yargılama sırasında tebligatları HMK'nın 438. maddesindeki düzenlemeye rağmen Tebligat Kanunu hükümlerine göre yapmayıp elektronik tebligat yolunu seçtiğini, güvenli elektronik tebligat şeklinde tebligat yapmayıp internet üzerinden tebligatlar yaparak yargılamayı sürdürdüğünü belirterek, HMK'nın 439/2.b maddesi uyarınca, hakem kararının iptaline karar verilmesini istediği, HMK'nın 438. maddesi uyarınca, taraflarca aksi kararlaştırılmamışsa tebligatın, 7201 sayılı Tebligat Kanunu hükümlerine göre yapılacağı, yasal düzenlemenin emredici olmadığı, taraflarca aksinin kararlaştırabileceği, tarafların bu konudaki anlaşmasının açık bir sözleşme

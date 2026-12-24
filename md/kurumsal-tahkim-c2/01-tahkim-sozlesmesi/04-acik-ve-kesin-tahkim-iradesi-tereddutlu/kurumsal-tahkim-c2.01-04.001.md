@@ -118,6 +118,8 @@ Davalı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel D
 
 ## Yargıtay HGK 2025/591 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1180513000)
+
 İlk Derece Mahkemesince verilen kararın taraf vekilleri tarafından istinaf edilmesi üzerine, Bölge Adliye Mahkemesince istinaf başvurularının ayrı ayrı esastan reddine karar verilmiştir.
 
 …
@@ -139,6 +141,8 @@ kaldırılıp işin esasının incelenmesi gerektiğinden yeniden yargılama yap
 
 ## Yargıtay HGK 2025/584 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1179690000)
+
 Davacı vekili; tahkim şartının açık ve kesin olmaması nedeniyle geçersiz olduğunu, Özel Daire ve Mahkemece sadece tahkim şartının açık ve kesin olup olmadığı üzerinde durulduğunu, oysa denkleştirme hakkını tanımayan bir hukukun uygulanması ihtimali de gözetilerek tahkim şartının geçersizliğinin MÖHUK 6. maddesi kapsamında değerlendirilmesi gerektiğini, aksi durumun kanunun amacına aykırılık taşıyacağını, MÖHUK'un 24/4. maddesi gereğince Türk mahkemelerinde Türk hukukunun uygulanması gerektiğini, müvekkilinin tahkim şartının geçersiz olduğu kanaatiyle tahkim yargılamasına iştirak etmediğini ileri sürerek direnme kararının bozulmasını talep etmiştir.
 
 …
@@ -150,6 +154,8 @@ Hâl böyle olunca, 25.06.1985 tarihli sözleşmenin tahkime ilişkin hükümler
 Davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının yukarıda açıklanan değişik gerekçe ve nedenlerden dolayı 6100 sayılı Kanun'un 371. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2022/285 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/766022600)
 
 4\.
 
@@ -166,6 +172,8 @@ Tahkim kelimesi Arapça kökenli olup, kelime anlamı; muhkem hâle getirme, sa�
 Davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının yukarıda açıklanan değişik gerekçe ve nedenlerle 6217 sayılı Kanun’un 30. maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu’na eklenen “Geçici Madde 3” atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 429. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2021/1710 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/736943200)
 
 4\.
 

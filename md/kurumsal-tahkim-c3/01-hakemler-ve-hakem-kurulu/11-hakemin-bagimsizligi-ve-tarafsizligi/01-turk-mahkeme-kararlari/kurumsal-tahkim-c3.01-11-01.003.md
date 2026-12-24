@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 3. HD 2024/2025 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1092702000)
+
 Davacı vekili; davalı futbolcu ve davalı Kulüp aleyhine feshin haksızlığının tespiti ile Profesyonel Futbolcuların Statüsü ve Transferleri Talimatının 30 uncu maddesi ve ilgili Talimat hükümleri doğrultusunda sportif ceza ve disiplin cezası uygulanması ve 750.000,00 TL tazminat istemleriyle Uyuşmazlık Çözüm Kuruluna başvuru yapıldığını, karşı dava olarak davalı futbolcu tarafından fesih tazminatı istemli dava açıldığını ve Uyuşmazlık Çözüm Kurulu tarafından yapılan yargılama neticesinde verilen karar ile; asıl davanın reddine, feshin haklılığının tespitine, karşı davanın kabulü ile 339.021,53 TLnin davacı/karşı davalı Kulüpten alınarak davalı/karşı davacı futbolcuya ödenmesine karar verildiğini, ilgili karara karşı Tahkim Kuruluna başvurulduğunu, Tahkim Kurulu tarafından 2022/573 E., 2023/249 K. sayılı dosyası üzerinden yapılan yargılama neticesinde Uyuşmazlık Çözüm Kurulu kararının onanmasına karar verildiğini, halbuki müvekkili tarafından düzeltmeye ilişkin işlemlerin yapıldığını ve futbolcunun alacağının ödendiğini, yapılan feshin haksız olduğunu, davalılar aleyhine sportif cezaya hükmedilmesini talep ettiklerini, bu taleplerin tazminat talebinden bağımsız talimatta
 kararlaştırılan usule göre değerlendirilmesi gerektiğini, davalı Kulüpten tüm protokol ve ödeme belgelerinin celbinin gerektiğini, ezbere bir şekilde takdiri indirim uygulanmış olmasının da kabul edilebilir olmadığını, kararın bu nedenle iptalinin gerektiğini, hukuki dinlenilme hakkının ihlal edildiğini, bu sebeplerle 6100 sayılı Hukuk Muhakemeleri Kanunu'nun (6100 sayılı Kanun) 439 uncu maddesi uyarınca kararın iptaline karar verilmesini talep etmiştir.
 
@@ -41,6 +43,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 i
 
 ## Yargıtay 3. HD 2024/1358 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1061068500)
+
 Davacı vekili; taraflar arasında imzalanan sözleşme gereğince Türkiye Tohumcular Birliği Hakem Kuruluna başvuruda bulunduklarını ancak, Hakem Kurulunun 07.01.2023 tarihinde yapılan oturumunda düzenli bir tutanağın yazılmadığını, iddia ve savunmanın özünü teşkil eden beyanlarının eksik şekilde tutanağa geçirildiğini, kararın duruşmada alınmadığını ve içeriği hakkında bilgi verilmediğini, Kurulun usul hukuka aykırı işlem yaptığını, soruşturmayı eksik yaptığını, delil toplamadan yanlı ve hukuka aykırı kararla tespiti istemediklerine karar verdiğini, sözleşmeye aykırılığın ve gizli ayıbın tespiti için sundukları delillerin toplanmadığını, tahkim yargılamasında yerinde keşif yapılması gerekirken bu konuda bir işlem yapılmadığını, delil tespiti ile sunulan bilgi ve belgelerin görmezden gelindiğini, TBK'nın 221 inci maddesine göre, satıcı, satılanın ayıbını alıcıdan hile ile gizlemiş ise, satımda tekeffül hükmünü kaldıran veya sınırlayan her türlü şartın batıl olduğunu, bu durum kamu düzenini ilgilendirdiğinden HMK'nın 439/2-ğ maddesi gereğince Hakem Heyeti kararının iptal edilmesi gerektiğini, davalının sözleşmenin başında mikado cinsi kayısılarda aşı-anaç uyuşmazlığını bilmesi veya
 bilebilecek durumda olması halinde zarardan sorumlu olacağını ileri sürerek, Türkiye Tohumcular Birliği Hakem Kurulunun 13/06/2023 tarih ve HK-2023/95 sayılı dosyada verilen kararının HMK'nun 439/2-(d) ve (ğ) maddesine aykırılığının tespiti ile kararın iptaline karar verilmesini istemiştir.
 
@@ -54,6 +58,8 @@ Tahkim dosyasının incelenmesinde; Türkiye Tohumcular Birliği Hakem Kurulu Ko
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 371 inci maddesi uyarınca BOZULMASINA …
 
 ## Yargıtay 11. HD 2024/1042 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1124315700)
 
 Davacılar vekili dava dilekçesinde, taraflar arasında 26 Ekim 2020 tarihli bir pay devri sözleşmesi akdedildiğini, sözleşmede ISTAC Tahkim Kurallarının uygulanacağına dair tahkim anlaşması olduğunu, akit sonrası taraflar arası sözleşmesel alacak iddiasının meydana geldiğini, bu suretle yapılan tahkim yargılamasında hakemin usulüne uygun seçilmediğini, hakem seçiminde davalı vekilinin etkin rol oynadığını, sundukları delillerin hiçbirinin hükümde tartışılmadığını ve bu durumun kamu düzenini zedeler nitelikte olduğunu, dava konusu idari para cezasının tebliği tarihinin hakemce yanlış belirlendiğini, iki kez vekalet ücretine hükmedildiğini, hakemin taraflı olduğunu, tahkim yargılaması sonrasındaki vergisel yükümlülüklerin usule aykırı belirlendiğini ileri sürerek hakem kararının iptaline, karar verilmesini talep etmiştir.
 
@@ -71,6 +77,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının ONANMASINA …
 
 ## Yargıtay 4. HD 2023/6000 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1000745800)
+
 Davacı vekili dava dilekçesinde; sürücüsü ve plakası tespit edilemeyen aracın yaya olan davacıya çarpması sonucu davacının yaralandığını ve % 13 oranında malul kaldığını belirterek, fazlaya ilişkin hakları saklı kalmak kaydıyla 40.000,00 TL sürekli iş göremezlik zararının kaza tarihinden itibaren işleyecek yasal faiziyle birlikte davalıdan tahsilini talep etmiş; ıslah dilekçesiyle taleplerini 53.829,87 TL'ye yükseltmiştir.
 
 …
@@ -87,6 +95,8 @@ Davalı vekilinin tüm temyiz itirazlarının reddi ile temyiz olunan ... karar�
 
 ## Yargıtay 11. HD 2023/4366 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/956334700)
+
 Davalı vekili cevap dilekçesinde; davacıların, tahkim yargılaması sürecinde hakemin şahsına ve niteliklerine yönelik herhangi bir itirazda bulunmadıklarını ve hakem seçimine ilişkin kararın kesinleştiğini, davacı yanın iddia ettiği gibi taraflar arasında çerçeve niteliğinde bir tek satıcılık sözleşmesi ve bu sözleşmeden bağımsız birel satış sözleşmeleri bulunmadığını, sadece tek satıcılık sözleşmesi bulunduğunu, ticari ilişkinin bu sözleşme tahtında kurulup sürdürüldüğünü ve uyuşmazlığın da münhasıran bu sözleşmeden kaynaklandığını, taraflar arasındaki uyuşmazlığın sınırlarının, tahkim şartının ve yargılama sürecinde dair sair hususların tek hakem tarafından tanzim edilen ve taraflarca imzalanan görev belgesiyle belirlendiğini, davacıların tahkim yargılaması sürecinde bu belgeye ilişkin olarak da herhangi bir şekilde itirazda bulunmadıklarını, davacılarca iptal sebebi olarak ileri sürülen diğer hususların ise uyuşmazlığın esasına ilişkin olup işbu iptal davasında değerlendirilemeyeceğini savunarak davanın reddini istemiştir.
 
 …
@@ -99,6 +109,8 @@ dolayısıyla iptal davasında hakemle ilgili bir red sebebinin ileri sürüleme
 Davacılar vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 6. HD 2023/4290 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/990808900)
 
 Bölge Adliye Mahkemesince bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın reddine karar verilmiştir.
 
@@ -125,6 +137,8 @@ kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 6. HD 2023/2839 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/958250700)
+
 İlk Derece Mahkemesi kararı davalılar vekili tarafından duruşma istemli temyiz edilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, 19.09.2023 tarihinde duruşma yapılmasına ve duruşma gününün taraflara davetiye ile bildirilmesine karar verilmiştir.
 
 …
@@ -145,6 +159,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanunun 370 nci 
 
 ## Yargıtay 11. HD 2022/8276 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/868479700)
+
 Bölge Adliye Mahkemesince, ilk derece mahkemesi sıfatıyla yapılan yargılama, iddia, savunma ve tüm dosya kapsamına göre, davacının imzaladığı Şahsi Garanti Anlaşmasının Süresinin Uzatılması başlıklı belgenin 5. maddesinde “Şahsi garanti anlaşmasının 16. maddesi aşağıdaki şekilde değiştirilmiştir. Bu sözleşmeden doğan ya da bu sözleşme ile ilgili olarak tüm ihtilaflar Milletlerarası Ticaret Odası (ICC) Tahkim Kuralları uyarınca, bu kurallara göre atanan bir veya birden fazla hakem tarafından çözümlenir. Tahkim Yeri İstanbul, Türkiye'dir.
 Yargılamanın dili İngilizcedir” hükmüne yer verildiğini, tahkim düzenlemesinin davalı bankanın davacı ile paylaştığı uzatma taslağına dahil edildiği, şahsi garanti anlaşmasının süresinin uzatılması başlıklı tahkim düzenlemesinin yer aldığı süre uzatım belgesinin 15.03.2020 tarihinde davacı yanca imzalandığı, tahkim düzenlemesini içeren belgenin imzalanmış elektronik halinin 15.03.2020 tarihinde ve ardından da orjinalinin 18.03.2020 tarihinde davalı (temlik eden) bankaya iletildiği, tahkim sözleşmesini içerir belgenin MTK’nın 4/2. maddesi uyarınca değiş-tokuş edildiği, bu hali ile tahkim anlaşmasının geçerli olduğu, tahkim anlaşmasının esası yönünden bağlantılı Alman Hukukunun usulen uygulanmasında MTK’ya aykırılık görülmediği, hakemin, itirazın iptaline ve icra inkar tazminatına hükmetme yetkisi ve vekalet ücretine ilişkin kısmın iptal edilmesi gerektiği yönündeki iptal sebeplerinin kamu düzenine aykırılık teşkil etmediği, hakemin alacak miktarını ispatlaması için davalıya yardım etmesinin hakemin tarafsızlığına aykırı olduğu yönünde tahkim yargılaması sırasında itiraz olmadığı gibi delil de bulunmadığı, uyuşmazlığın niteliği itibariyle Türk hukukuna göre tahkime elverişli olduğu,
 4686 sayılı MTK 15/2-a m. kapsamında iptal nedeninin söz konusu olmadığı, iptal davasında ancak uluslararası hukuk kuralları uyarınca esasa ilişkin olarak yanlış ülke hukukunun uygulanmış olması halinin kamu düzenine ilişkinliği sebebiyle incelenebileceği, yanlış hukukun uygulanması söz konusu olmadığından, davacının bu yöne ilişkin iptal talebinin yerinde görülmediği, re'sen incelenmesi gereken kamu düzenine aykırılık ve tahkime elverişli olmama hali bulunmadığı gibi, davacının ileri sürdüğü iptal sebeplerinin 4686 sayılı MTK’nun 15. maddesinde belirtilen sebepler arasında yer almadığı, davanın esasına yönelik olduğu, iptal davası nedenleri dışında kaldığı gerekçesiyle davanın reddine karar verilmiştir.
@@ -154,6 +170,8 @@ Yargılamanın dili İngilizcedir” hükmüne yer verildiğini, tahkim düzenle
 SONUÇ: Yukarda açıklanan nedenlerle, davacı vekilinin temyiz isteminin reddi ile Bölge Adliye Mahkemesince verilen kararın ONANMASINA …
 
 ## Yargıtay 11. HD 2022/6806 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/850813600)
 
 Davalı vekili; Hakem Heyetinin tarafsız ve bağımsız olmadığı yönündeki iddiasının gerçeği yansıtmadığını, Hakem Heyeti üyelerinden herhangi biri ile müvekkili arasında herhangi bir ilişki ispat edilemediğini, davacının hakem heyetinin teşekkülüne herhangi bir itirazda bulunulmadığını, davalının 4875 sayılı Doğrudan Yabancı Yatırımlar Kanunu kapsamında kaldığını, davalı ile Gazprom arasında görülen tahkim yargılaması neticesinde tesis edilen kararın takdiri delil olarak değerlendirildiğini, kararın yabancı hakem kararına dayanılarak tesis edilmediğini, mahkeme tarafından Tahkim'e konu uyuşmazlığın esasına ilişkin bir inceleme yapılması mümkün olmayıp, 20/06/2016 tarihli zeyilnamenin yorumlanmasının iptal sebebi olmadığını belirterek davanın reddini talep etmiştir.
 
@@ -166,6 +184,8 @@ SONUÇ: Yukarda açıklanan nedenlerle, davacı vekilinin temyiz isteminin reddi
 
 ## Yargıtay 6. HD 2022/4699 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/839164900)
+
 İlk derece mahkemesince tedbir kararı verilmesinin ardından, taraflar arasındaki sözleşme ile belirlendiği şekilde Milletlerarası Ticaret Odası (ICC) Uluslararası Tahkim Mahkemesinde (International Court Of Arbitration) dava açılmıştır. İhtiyati tedbir talebine itiraz edilmesi üzerine, mahkemece itirazın asıl uyuşmazlığa bakan yabancı hakem heyeti tarafından değerlendirilmesi gerektiğine karar verilmiştir.
 
 …
@@ -173,6 +193,8 @@ SONUÇ: Yukarda açıklanan nedenlerle, davacı vekilinin temyiz isteminin reddi
 Geçici hukuki koruma önlemleri açısından yaratılan bu farklılıkta milli ve milletlerarası tahkimin ayırıcı vasıflarının da dikkate alındığı anlaşılmaktadır. Daha sonra Milletlerarası Tahkim Kanunu'nda yapılan değişikliklerde bu farklılığın giderilmemesi de dikkate alındığında, bu farklılığın bilinçli olarak oluşturulduğu anlaşılmaktadır. Bu konuda HMK’ya dayalı tahkim yargılamasının Türkiye’de yapılması nedeniyle her zaman Türk mahkemelerinin yardımına başvurulacak olması, hakem kararına karşı itiraz edilmesinin ve temyiz yolunun Türkiye de icra edilecek olması ve Türk mahkemelerinin verdiği kararlar üzerinde ülke dışında hakem heyetlerinin karar vermesinin Türk Mahkemelerinin bağımsızlığı açısından yerinde görülmemesi gibi sebeplerin etkili olduğu anlaşılmaktadır.
 
 ## Yargıtay 11. HD 2022/4259 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/791248600)
 
 Davacı vekili, davacı ortaklığın taahhüdü altında yapılan “Mersin Mut Kurtsuyu Deresi Islahı” işine ilişkin yapım çalışmaları devam ederken, 12.03.2017 tarihinde meydana gelen sel olayı akabinde oluşan hasarın/zararın davalı ... tarafından tanzim edilen 200200020174002 no.'lu İnşaat Tüm Riskler (Car) Sigorta Poliçesi kapsamında davalı ... tarafından karşılanması gerektiğini ileri sürerek, fazlaya ilişkin haklar saklı kalmak kaydıyla 833.531,81 TL’nin faiz ve ferileriyle birlikte davalıdan tahsilini talep etmiştir.
 
@@ -183,6 +205,8 @@ Davalı ... vekili, ... no.'lu İnşaat Tüm Riskler (Car) Sigorta Poliçesi kap
 Sigortacılık Kanunu'nun genel gerekçesinin 2. paragrafında "yargı sürecinin uzun zaman alması ve masraflı olması, sigortalıların mağduriyetine neden olmakta ve zararın telafisi uzun zaman aldığından sigortanın varolma amacına aykırılık oluşmaktadır. Bu nedenle sigortalılar bazı uyuşmazlıklarda, riski üstlenen tarafın (sigortacının) haksızda olsa önerdikleri tazminatı kabul etmek zorunda kalmaktadır. Bu durum sigortacılık sektörüne duyulan güveni sarsan bir faktör olarak karşımıza çıkmaktadır. Öncelikle riski üstlenen taraf açısından kararların belli bir miktara kadar bağlayıcı olması dikkate alınarak..., sigortalıların sistemin, tarafsızlığına olan güveninin sağlanması ile mümkün olabilecektir... Tahkim komisyonuna başvuru için öncelikle sigorta şirketine ya da riski üstlenen tarafa başvurulması ve kişinin talebinin kısmen veya tamamen olumsuz sonuçlandığının belgelenmiş olması şartı aranmıştır. Sistemin gereksiz kullanımından kaçınmak amacıyla başvuruda bulunacak SİGORTA ETTİRENLER veya SİGORTA SÖZLEŞMESİNDEN MENFAAT SAĞLAYAN KİŞİLERDEN müsteşarlıkça belirlenen oranda CÜZ'İ bir ücret alınması tasarlanmıştır." ifadeleri kullanılmıştır.
 
 ## Yargıtay 6. HD 2021/1702 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/712419800)
 
 Davalı vekili asıl ve birleşen davalarda, taraflar arasında özgür iradeleri ile imza ettikleri yazılı sözleşme ile uyuşmazlığın çözümü için İZTO Hakem heyetinin yetkili kılındığını, davacının tacir olduğunu, uyuşmazlığın hakem yolu ile çözümleneceğini sözleşme ile kabul ettiğini, hiçbir ihtirazi kayıt koymadan hakemini seçip davasını açtığını, davacının HMK m.
 409, 412/3 ve 422/3 öngörülen sürede hiçbir itirazda bulunmadığını, davası reddedilmeden önce yargılama sırasında hiçbir şekilde dile getirmediği iddialarını, davası aleyhine sonuçlandıktan sonra belirtmesinin kötü niyetli olduğunu, davacının hakem heyetinin davalı ile organik ilişkisi olduğunu, tarafsız olmadığını, yargılama sırasındaki bilirkişinin hakemlerden birinin eski stajyeri olduğunu belirterek hakem kurulunun bağımsız ve tarafsızlığına, bilirkişi seçimine ve ara karar ile bilirkişi incelemesine yönelik iddialarının hiçbirini kesinlikle kabul etmemekle birlikte iş bu itirazların yargılama aşamasında dile getirilmediğini, davacının HMK 409, 412/3 gereği bu yöndeki itirazlarını yasa hükmü gereği yapmadığını, bu nedenle bu itiraz hakkından da feragat etmiş sayılacağını, kaldı ki bilirkişinin reddi veya çekinmesini gerektiren sebepler arasında hakemlerin yanında eskiden staj yapılmış olması gibi bir sebebin sayılmadığını, bilirkişinin reddi veya çekinmesi sebeplerinin HMK da açıkça belli olduğunu, davanın esası hakkında ise davacı ile kurum 15.11.2015 tarihinde sözleşme yapıldıktan sonra 12.05.2016 tarihinde inşaatın Balçova Belediyesi tarafından mühürlenerek durdurulduğunu,

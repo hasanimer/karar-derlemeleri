@@ -34,6 +34,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2025/584 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1179690000)
+
 Davacı vekili; müvekkili ile ... Limited arasında imzalanan 25.06.1985 tarihli tek satıcılık sözleşmesi ile müvekkilinin ... markalı araçların Türkiye bölgesinde satışı hususunda münhasır yetkili kılındığını, 25.02.2013 tarihli sözleşme ile davalı ...’in ...
 Limited’in 25.06.1985 tarihli sözleşme ile üstlendiği borçları devraldığını, ... grubunun 21.08.2012 tarihli fesih bildirimi ile tek satıcılık sözleşmesini 20.08.2014 tarihi itibariyle şeklen sona erdirmişse de müvekkiliyle 2014-2015 yıllarına ilişkin projeksiyonları paylaşıp markanın Türkiye’deki geleceği hakkında görüş alışverişinde bulunmak gibi eylemleriyle müvekkiliyle çalışmaya devam edeceği yönünde güven oluşturduğunu ve müvekkilinin bu nedenle yatırım yapmaya devam ettiğini, ancak tek satıcılık yetkisini dava dışı şirkete verdiğini, sulh görüşmelerinde müvekkilinin haklı talepleri kabul edilmediği gibi International Council For Commercial Arbitration (ICCA) nezdinde bir tahkim davası açılıp Türk Mahkemelerinde de iki ayrı tedbir talep edildiğini, taraflar arasında tahkim sözleşmesi yapma iradelerinin olmadığını, sözleşmenin sadece İngilizce yapıldığını, tahkim şartının tahkim iradesinin açık ve kesin ortaya konulmamış olması nedeniyle geçersiz olduğunu, zira tahkim şartının hemen akabindeki maddede İngiliz mahkemelerinin yetkisi tanındığından tahkim şartının açık ve tereddütsüz olmadığını ve geçerli kabul edilemeyeceğini, tahkim itirazında amacın müvekkilini denkleştirme
 tazminatı hakkından mahrum bırakmak olduğunu, 5718 sayılı Milletlerarası Özel Hukuk ve Usul Hukuku Hakkında Kanun'un (MÖHUK) 6. maddesi gereğince de 6102 sayılı Türk Ticaret Kanunu'nun (TTK)’nın 122. maddesinin uygulanmaması sonucunu doğuracak tahkim şartının geçersiz olacağını, müvekkilinin denkleştirme tazminatına hak kazandığını ileri sürerek şimdilik; TTK’nın 122. maddesi uyarınca 100.000,00 TL’nin tahsiline, müvekkilinin ödemek zorunda kaldığı ve hâlen yükümlülük tehlikesi altında bulunduğu tazminatlar sebebiyle rücuen ödenmesi gereken tazminat miktarının tespiti ile 100.000,00 TL’sinin tahsiline, yedek parça stokunun davalı yanca geri alınması gerektiğinin tespiti ile 23.314,00 İngiliz Sterlininin tahsiline, anılan meblağlara davalıya gönderilen 01.10.2014 ihtarname tarihinden itibaren 3095 sayılı Kanuni Faiz ve Temerrüt Faizine İlişkin Kanun'un (3095 sayılı Kanun) 2/2 ve 4/A maddeleri gereğince temerrüt faizi işletilmesine karar verilmesini talep etmiştir.
@@ -63,6 +65,8 @@ Davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının yukarı
 
 ## Yargıtay 6. HD 2024/3178 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1109127200)
+
 Bölge Adliye Mahkemesince iptal davası görülürken, re'sen dikkate alınacak iptal sebepleri olan uyuşmazlığın tahkime elverişli olmaması ve kararın kamu düzenine aykırı olması hususlarının incelenerek taraflar arasındaki uyuşmazlığın 03.02.2012 tarihli Artvin barajı ve Hidroelektrik Santralinin elektromekanik ve hidromekanik işlerinin yapımına ilişkin sözleşmeden kaynaklandığı ve tahkime elverişli olduğu tespit edilmiştir. Milletlerarası Tahkim Kanunu'na göre Türkiye'de bulunan taşınmaz mallar üzerindeki ayni haklar tahkime elverişli değildir. Taraflar arasındaki uyuşmazlık taşınmaz üzerindeki ayni haktan doğmamıştır. Bu yönü ile uyuşmazlık tahkime elverişlidir. Taşınmazlar dışındaki uyuşmazlıkların tahkime elverişli olmalarındaki temel ölçüt, uyuşmazlığın tarafların iradelerine tabi olmasıdır. Temel kıstasın tarafların üzerinde tasarrufta bulunacakları uyuşmazlıklar olduğu dikkate alındığından hakem kararına konu uyuşmazlığın, eser sözleşmesinden kaynaklandığı, tarafların iradelerine tabi olup, tahkime elverişli olduğu anlaşılmaktadır.
 
 Hakem kararının kamu düzenine aykırı olması da kararın iptalini gerektiren nedenlerdendir. Milletlerarası Tahkim Kanunu'nun uygulaması bakımından kamu düzenine aykırılığın Türk kamu düzenine göre değerlendirilmesi gerekir. Kanununun açıkça emredici olan hükümlerine aykırılık kamu düzenine de aykırılık oluşturur. Bu anlamda hakem kararının konusunun ahlaka aykırı olması, kişilik haklarına aykırılık teşkil etmesi durumunda kamu düzenine aykırı olacağı söylenebilecektir.
@@ -76,6 +80,8 @@ Hakem kararındaki ispata ilişkin değerlendirmelerin ve maddi hukuk uygulamala
 Dava dosyası içerisindeki bilgi ve belgelere, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle Bölge Adliye Mahkemesince (İlk Derece Mahkemesi sıfatıyla) yapılan yargılama ve 4686 sayılı Milletlerarası Tahkim Kanunu'nun 15. maddesindeki düzenlemeler gözetildiğinde verilen kararda bir isabetsizlik olmadığının anlaşılmasına, dava şartları ve hukukun uygulanması bakımından da hükmün bozulmasını gerektirir bir neden ve kararın gerekçesinde dayanılan delillerin tartışılıp değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre yerinde olmayan bütün temyiz itirazlarının reddi ile usul ve yasaya uygun olan kararın HMK’nın 370/1. maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2019/4946 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/517390500)
 
 Asıl ve birleşen davada davacı vekili; asıl davada taraflar arasındaki 29/05/2008 tarihli gemi yapım sözleşmesi gereğince kararlaştırılan bedelin yarısının müvekkilince ödendiğini, ancak davalının gemiyi tamamlamayarak müvekkiline teslim etmediğini, geminin süresinde teslim edilmemesi nedeniyle müvekkilinin 1.350.000 Euro zararının ortaya çıktığını, uyuşmazlığın çözümü için sözleşmedeki şart uyarınca İngiltere’de tahkimde dava açtıklarını, 18/04/2011 tarihinde verilen karar ile geminin tesliminde temerrüde düşüldüğünün kabul edildiğini, 1.350.000 Euro asıl alacak ve ferilerinin davalıdan tahsiline hükmedildiğini ileri sürerek öncelikle İngiliz Hakem Kararının tenfizine, mahkemenin 2011/8 D. İş sayılı dosyası üzerinden verilmiş bulunan geminin sicil kaydına ferağdan men yönündeki ihtiyati tedbir kararının devamına, tahkim kararı uyarınca teminat altına alınamayan şimdilik 227.750 Euro tutarındaki gecikme faizi alacağı yönünden tedbiren geminin seferden men edilmesine karar verilmesini talep ve dava etmiştir.
 
@@ -93,6 +99,8 @@ SONUÇ: Yukarıda açıklanan nedenlerden dolayı, asıl ve birleşen davada dav
 
 ## Yargıtay 19. HD 2011/2784 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/809279300)
+
 Davacı vekili, taraflar arasında imzalanan 15.02.2006 tarihli sözleşme uyarınca müvekkili firma tarafından 40.000 ton kömürün iki parti halinde davalı tarafın bedeli akreditif ile ödemek üzere satıldığını, ancak davalının borçlarını ödememesi üzerine sözleşmenin 12.maddesi uyarınca müvekkilinin Londra’da İngiliz Hukuku’na göre tahkim yoluna gittiğini ve hakem yargılaması sonucu 04.02.2008 tarihli nihai kararla müvekkilinin davalıdan alacaklı olduğunun belirlendiği ve bu kararın kesinleştiğini, iş bu yabancı hakem kararının Türkiye’de icra olunabilmesi için MÖHUK.nun 60.maddesi uyarınca dava açılması gerektiğini belirterek hakem kararının tanınmasına ve tenfizine karar verilmesini talep etmiştir.
 
 Davalı vekili, hakem kararının kamu düzenine aykırı olduğunu, zira tahkim yargılamasının sadece davacının kendi hakemini seçmesi sureti ile tek hakemle yürütülüp sonuçlandırıldığını, oysa ki tahkim davasının davacının kendi hakemini tayin edip, müvekkiline tebliğ etmesi, …
@@ -104,6 +112,8 @@ Mahkemece yapılan yargılama sonunda, davanın 5718 Sayılı “Milletlerarası
 Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA …
 
 ## İstanbul BAM 43. HD 2025/1853 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187942700)
 
 DAVA: Davacı vekili dava dilekçesinde özetle, Davacı vekili dava dilekçesinde özetle; ... (TMSF/Fon)'nun “Fetullahçı Terör Örgütü" (FETÖ/PDY) silahlı terör örgütüne üye olmak ve terörizmin finansmanı suçlarından dolayı yürütülen soruşturma kapsamında İstanbul 6. Sulh Ceza Hakimliği'nin 23.01.2017 tarih ve 2017/236 Değişik İş sayılı kararı ve İstanbul 9. Sulh Ceza Hâkimliği'nin 02.02.2017 tarih ve 2017/353 Değişik İş sayılı kararı ile ... ... Giyim Sanayi ve Ticarel Anonim Şirketi'ne (... Giyim) ve ... Grup bünyesinde bulunduğu tespit edilen diğer 11 şirkete kayyım olarak atandığını, ...
 Giyim hisselerinin %4'lük kısmının sahibi olduğunu iddia eden Kuveyt vatandaşı ... tarafından Türkiye Cumhuriyeti Hükümeti ile Kuveyt Devleti Hükümeti arasında akdedilen Yatırımların Karşılıklı Teşviki ve Korunması Anlaşması yükümlülüklerinin Türkiye Cumhuriyeti tarafından ihlal edildiği gerekçesiyle Türkiye Cumhuriyeti aleyhine Birleşmiş Milletler Uluslararası Ticaret Hukuku Komisyonu (...) nezdinde 30.09.2019 tarihinde tahkim başvurusunda bulunulduğunu, Cumhurbaşkanlığı İdari İşler Başkanlığı Hukuk ve Mevzuat Genel Müdürlüğü'nün 11.10.2019 tarihli ve 166740 sayılı yazısı ile söz konusu tahkim davasında uyuşmazlık konusu yapılan hususların, Kurumlarının görev alanına girmesi ve her türlü bilgi ve belgenin Kurumlarında bulunması sebebiyle;
@@ -131,6 +141,8 @@ Görevlendirme yazısı kapsamında kamu tüzel kişiliğine haiz, idarî ve mal
 Davacı vekilinin istinaf başvurusunun KABULÜ İLE, istinaf incelemesine konu İlk Derece Mahkemesi kararının HMK'nın 353(1)a-6 maddesi uyarınca USULDEN KALDIRILMASINA …
 
 ## İstanbul BAM 13. HD 2025/861 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1151513000)
 
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ:İlk Derece Mahkemesi'nin 22/06/2022 tarih 2022/74 Esas- 2022/400 Karar sayılı kararında;"Dava; Londra Denizcilik Hakemleri Birliği tarafından verilen 24 Eylül 2021 tarihli hakem kararının tenfizi istemine ilişkindir.
 

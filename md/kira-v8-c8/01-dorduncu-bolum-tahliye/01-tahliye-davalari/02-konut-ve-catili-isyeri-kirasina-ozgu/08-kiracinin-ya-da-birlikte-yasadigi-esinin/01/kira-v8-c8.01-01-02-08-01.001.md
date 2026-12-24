@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2013/859 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/77430100)
+
 … Kiracıdan kaynaklanan sebepler, TKB'nun 352.maddesinde tahliye taahhüdü iki haklı ihtar, kiracının veya birlikte yaşadığı eşinin aynı ilçe veya belediye sınırları içinde oturmaya elverişli bir konutunun bulunması olarak sayılmıştır.
 
 Bunun dışında birinci ayrımda düzenlenen genel hükümler (adi kira), ikinci ayrımda düzenlenen konut ve çatılı işyeri kiralarındaki özel hükümlere aykırı olmamak koşuluyla uygulanacağından TBK'nun 315.maddesinde düzenlenen kiracının temerrütü ve 316.maddesinde düzenlenen özenle kullanma ve komşulara saygı gösterme borcuna aykırılık sebebiyle sözleşme sonlandırılabilecektir.
@@ -35,9 +37,13 @@ Belirtilen nedenlerle Dairemiz Bozma kararı yerindedir. Yerel mahkemenin direnm
 
 ## Yargıtay 6. HD 2014/10415 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/97228300)
+
 Davada dayanılan ve hükme esas alınan 01.08.2006 başlangıç tarihli ve bir yıl süreli kira sözleşmesi konusunda taraflar arasında bir uyuşmazlık bulunmamaktadır. Bu sözleşme ile kiralayan kiralanan şeyi belli bir süre için kullanmak üzere kiracıya bırakmış, kiracı da buna karşılık kiralayana bir bedel ödemeyi kabul etmiştir. Sözleşme tüm unsurları itibariyle kira sözleşmesi niteliğindedir. Kira sözleşmesinin özel şartlar 2. maddesinde kiracıya sadece ilk altı ay için kira ödeme yükümlüğü getirilmesine, ikinci altı ayda kira bedeli ödenmeyeceğine, ancak diğer mirasçılara kira paralarının kiralayan tarafından yatırılacağına ve kiralananın satış vaadi sözleşmesi ile kiracıya devredileceğine ilişkin anlaşma sözleşmeyi kira sözleşmesi olmaktan çıkarmaz. Dava, 6098 sayılı TBK 352. maddesine dayalı tahliye davasıdır. Uyuşmazlığın bu niteliğine göre görevli mahkeme Sulh Hukuk Mahkemesidir. Mahkemece işin esası incelenerek sonucuna göre karar verilmesi gerekirken yazılı gerekçe ile görevsizlik karar verilmesi doğru değildir.
 
 ## Yargıtay 6. HD 2013/5781 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/404288100)
 
 … Dava yoluyla sona erme de, kiraya verenden kaynaklanan sebeplerle ve kiracıdan kaynaklanan sebeplerle olmak üzere, iki ana başlıkta düzenlenmiştir. Kiraya verenden kaynaklanan sebepler, TBK.nun 350 ve 351.maddelerinde, konut veya işyeri gereksinimi, kiralananın yeniden inşası veya imarı amacıyla esaslı onarımı, yeni malikin konut ya da işyeri gereksinimi olarak sayılmıştır. Kiracıdan kaynaklanan sebepler, TBK.nun 352. maddesinde tahliye taahhüdü, iki haklı ihtar, kiracının veya birlikte yaşadığı eşinin aynı ilçe veya belediye sınırları içinde oturmaya elverişli bir konutunun bulunması olarak sayılmıştır. Bunun dışında, birinci ayırımda düzenlenen genel hükümler (adi kira), ikinci ayırımda düzenlenen konut ve çatılı işyeri kiralarındaki özel hükümlere aykırı olmamak koşuluyla uygulanacağından, TBK.nun 315. maddesinde düzenlenen kiracının temerrüdü ve 316. maddesinde düzenlenen özenle kullanma ve komşulara saygı gösterme borcuna aykırılık yani sözleşmeye aykırılık nedeniyle sözleşme sona erdirilebilir.
 

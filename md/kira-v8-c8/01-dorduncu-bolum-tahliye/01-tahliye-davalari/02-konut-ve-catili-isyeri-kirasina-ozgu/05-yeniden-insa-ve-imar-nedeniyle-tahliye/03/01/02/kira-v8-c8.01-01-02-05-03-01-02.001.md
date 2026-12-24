@@ -25,6 +25,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 3. HD 2025/5038 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187874500)
+
 … 2. Kiralananın yeniden inşası veya imarı amacıyla esaslı onarımı, genişletilmesi ya da değiştirilmesi gerekli ve bu işler sırasında kiralananın kullanımı imkânsız ise,belirli süreli sözleşmelerde sürenin sonunda, belirsiz süreli sözleşmelerde kiraya ilişkin genel hükümlere göre fesih dönemine ve fesih bildirimi için öngörülen sürelere uyularak belirlenecek tarihten başlayarak bir ay içinde açacağı dava ile sona erdirebilir.” ;
 
 351/1 maddesinde; “Kiralananı sonradan edinen kişi, onu kendisi, eşi, altsoyu, üstsoyu veya kanun gereği bakmakla yükümlü olduğu diğer kişiler için konut veya işyeri gereksinimi sebebiyle kullanma zorunluluğu varsa, edinme tarihinden başlayarak bir ay içinde durumu kiracıya yazılı olarak bildirmek koşuluyla, kira sözleşmesini altı ay sonra açacağı bir davayla sona erdirebilir.”;
@@ -35,6 +37,8 @@ Daha önce, Bursa Bölge Adliye Mahkemesi 4. Hukuk Dairesi ile İstanbul Bölge 
 
 ## Yargıtay 6. HD 2016/3822 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/210292200)
+
 … 6098 sayılı Türk Borçlar Kanunu'nun "Kiraya verenden kaynaklanan sebeplerle Gereksinim, yeniden inşa ve imar başlıklı 350. maddesinde; "Kiraya veren, kira sözleşmesini kiralananı kendisi, eşi, altsoyu, üstsoyu veya kanun gereği bakmakla yükümlü olduğu diğer kişiler için konut ya da işyeri gereksinimi sebebiyle kullanma zorunluluğu varsa, kiralananın yeniden inşası veya imarı amacıyla esaslı onarımı, genişletilmesi ya da değiştirilmesi gerekli ve bu işler sırasında kiralananın kullanımı imkânsız ise, belirli süreli sözleşmelerde sürenin sonunda, belirsiz süreli sözleşmelerde kiraya ilişkin genel hükümlere göre fesih dönemine ve fesih bildirimi için öngörülen sürelere uyularak belirlenecek tarihten başlayarak bir ay içinde açacağı dava ile sona erdirebilir." şeklinde düzenlenmiştir.
 
 HMK'nun 331/1 maddesi gereğince; Dava açıldıktan sonra ortaya çıkan bir olay nedeniyle artık dava konusu edilen talep hakkında olumlu ya da olumsuz bir karar verilmesine gerek ya da neden kalmıyorsa, burada davanın konusuz kalmasından söz edilebilir. Böyle bir durum söz konusu olduğunda mahkemenin bir tespit hükmü niteliğinde olarak esas hakkında karar verilmesine yer olmadığına ve davanın açıldığı tarihteki haklılık durumuna göre yargılama giderleri hakkında bir karar vermesi gerekir.
@@ -42,6 +46,8 @@ HMK'nun 331/1 maddesi gereğince; Dava açıldıktan sonra ortaya çıkan bir ol
 Avukatlık Asgari Ücret Tarifesinin 6. maddesi hükmü "Anlaşmazlık, davanın konusuz kalması, feragat, kabul, sulh veya herhangi bir nedenle; ön inceleme tutanağı imzalanıncaya kadar giderilirse, tarife hükümleriyle belirlenen ücretlerin yarısına, ön inceleme tutanağı imzalandıktan sonra giderilirse tamamına hükmolunur. Bu madde yargı mercileri tarafından hesaplanan akdi avukatlık ücreti sözleşmelerinde uygulanmaz" şeklinde düzenlenmiştir. …
 
 ## Yargıtay 6. HD 2016/3259 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/209603000)
 
 … 6098 sayılı Türk Borçlar Kanunu'nun "Kiraya verenden kaynaklanan sebeplerle Gereksinim, yeniden inşa ve imar başlıklı 350. maddesinde; "Kiraya veren, kira sözleşmesini kiralananı kendisi, eşi, altsoyu, üstsoyu veya kanun gereği bakmakla yükümlü olduğu diğer kişiler için konut ya da işyeri gereksinimi sebebiyle kullanma zorunluluğu varsa, kiralananın yeniden inşası veya imarı amacıyla esaslı onarımı, genişletilmesi ya da değiştirilmesi gerekli ve bu işler sırasında kiralananın kullanımı imkânsız ise, belirli süreli sözleşmelerde sürenin sonunda, belirsiz süreli sözleşmelerde kiraya ilişkin genel hükümlere göre fesih dönemine ve fesih bildirimi için öngörülen sürelere uyularak belirlenecek tarihten başlayarak bir ay içinde açacağı dava ile sona erdirebilir." şeklinde düzenlenmiştir.
 

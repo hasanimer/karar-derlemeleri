@@ -73,6 +73,8 @@ Davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının yukarı
 
 ## Yargıtay HGK 2025/618 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1186890900)
+
 Davacılar vekili; taraflar arasında yapılan 13.05.2015 tarihli "münferit hisse satış sözleşmesi"nin cezai hüküm başlıklı 8.1 maddesinde taraflardan birinin sözleşme kapsamındaki yükümlülüğünü yerine getirmemesi hâlinde diğer tarafa cezai şart ödeyeceğinin kararlaştırıldığını, yine aynı tarihli "hisse satış sözleşmesi"nin 9.2 maddesinde de cezai şart hükmüne yer verildiğini, davalı tarafın sözleşmeye aykırı davranarak hisse satış bedelini ödemediğini, hisse devrine konu ... ... Enerji Üretim Pazarlama A.Ş'yi (... A.Ş.) geliştirmek için yapılandırma yapmadığını, projenin geliştirilmesi için şirkete kredi niteliğinde borç verilmediğini, genel kurulu toplamadığını, sözleşmedeki yükümlülükleri yerine getirmediğini, bu nedenle kararlaştırılan cezai şartı davalı tarafın ödemekle yükümlü olduğunu, müvekkillerinin davalı borçludan olan cezai şart alacağının tahsili için İstanbul 1.
 
 …
@@ -86,6 +88,8 @@ gerekçesiyle yetkili icra dairesinde yapılmış geçerli bir icra takibinin va
 Direnme kararının yukarıda belirtilen değişik gerekçe ve nedenlerden dolayı 6100 sayılı Kanun’un 371. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2025/591 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1180513000)
 
 İlk Derece Mahkemesince verilen kararın taraf vekilleri tarafından istinaf edilmesi üzerine, Bölge Adliye Mahkemesince istinaf başvurularının ayrı ayrı esastan reddine karar verilmiştir.
 
@@ -120,6 +124,8 @@ Bu nedenle davacıların öncelikle tahkime başvurarak alacağın varlığını
 Davalılar vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı HMK'nın 371. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2025/584 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1179690000)
 
 Davacı vekili; müvekkili ile ... Limited arasında imzalanan 25.06.1985 tarihli tek satıcılık sözleşmesi ile müvekkilinin ... markalı araçların Türkiye bölgesinde satışı hususunda münhasır yetkili kılındığını, 25.02.2013 tarihli sözleşme ile davalı ...’in ...
 Limited’in 25.06.1985 tarihli sözleşme ile üstlendiği borçları devraldığını, ... grubunun 21.08.2012 tarihli fesih bildirimi ile tek satıcılık sözleşmesini 20.08.2014 tarihi itibariyle şeklen sona erdirmişse de müvekkiliyle 2014-2015 yıllarına ilişkin projeksiyonları paylaşıp markanın Türkiye’deki geleceği hakkında görüş alışverişinde bulunmak gibi eylemleriyle müvekkiliyle çalışmaya devam edeceği yönünde güven oluşturduğunu ve müvekkilinin bu nedenle yatırım yapmaya devam ettiğini, ancak tek satıcılık yetkisini dava dışı şirkete verdiğini, sulh görüşmelerinde müvekkilinin haklı talepleri kabul edilmediği gibi International Council For Commercial Arbitration (ICCA) nezdinde bir tahkim davası açılıp Türk Mahkemelerinde de iki ayrı tedbir talep edildiğini, taraflar arasında tahkim sözleşmesi yapma iradelerinin olmadığını, sözleşmenin sadece İngilizce yapıldığını, tahkim şartının tahkim iradesinin açık ve kesin ortaya konulmamış olması nedeniyle geçersiz olduğunu, zira tahkim şartının hemen akabindeki maddede İngiliz mahkemelerinin yetkisi tanındığından tahkim şartının açık ve tereddütsüz olmadığını ve geçerli kabul edilemeyeceğini, tahkim itirazında amacın müvekkilini denkleştirme
@@ -158,6 +164,8 @@ Davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının yukarı
 
 ## Yargıtay HGK 2023/1348 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/984243600)
+
 Davalı vekili cevap dilekçesinde; davacının İstanbul 15.
 
 …
@@ -172,6 +180,8 @@ Bu kapsamda eldeki davadan önce davalı ... İnşaat Savunma Sanayi ve Ticaret 
 Hukuk Dairesi vermiş olduğu kararda özetle ... ... taraf sıfatı bulunmadığı, taraf sıfatının bulunmamasının da kamu düzenine ilişkin olduğu bu nedenle de davanın kabulüne karar verilmesi gerektiği gerekçesiyle davanın reddine karar veren Bölge Adliye Mahkemesi kararını bozmuştur ve bu karara direnilmiştir.
 
 ## Yargıtay HGK 2023/1185 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/984226400)
 
 Davalı vekili; taraflar arasında ilk olarak 01.06.2005 tarihinde distribütörlük sözleşmesinin imzalandığını, daha sonra 01.01.2007 tarihinde ilk sözleşmeyle son derece benzer hüküm ve koşullar içeren ikinci distribütörlük sözleşmesinin imzalandığını, son olarak 01.01.2008 tarihinde üçüncü distribütörlük sözleşmesinin imzalandığını, taraflar arasında bu tarihten sonra herhangi bir sözleşme imzalanmadığını ve ilişkinin 2008 tarihli sözleşmenin hüküm ve koşulları uyarınca devam ettiğini, tüm sözleşmelerde sözleşmenin Kore hukukuna tâbi olduğunun ve sözleşmeden ... uyuşmazlıkların Kore Ticari Tahkim Kurulunun Ticari Tahkim Kuralları uyarınca tahkim yoluyla çözüleceğinin hükme bağlandığını, geçerli tahkim şartı nedeniyle davanın reddi gerektiğini, öte yandan müvekkilinin sözleşmeden kaynaklı yükümlülüklerini yerine getirdiğini, davacının sözleşmeye aykırı tutum ve eylemlerinden dolayı müvekkili tarafından sözleşmenin haklı nedenle feshedildiğini ileri sürerek davanın reddini savunmuştur.
 
@@ -188,6 +198,8 @@ Görüldüğü üzere tahkim yerinin Türkiye dışında belirlendiği bir uyuş
 Özel hukuka ilişkin uyuşmazlıkların mahkemeler dışında tahkim yolu ile çözümü, tarafların yapacağı bir tahkim sözleşmesi ile mümkündür. Başka bir deyişle tahkim sözleşmesi, tahkim yargılamasının temelini oluşturur. 6100 sayılı Kanun'un 412/1 maddesi gereğince tahkim sözleşmesi, tarafların, sözleşme veya sözleşme dışı bir hukuki ilişkiden doğmuş veya doğabilecek uyuşmazlıkların tamamı veya bir kısmının çözümünün hakem veya hakem kuruluna bırakılması hususunda yaptıkları anlaşmadır. Tahkim sözleşmesi, taraflar arasındaki sözleşmenin bir şartı veya ayrı bir sözleşme şeklinde yapılabilir (6100 sayılı Kanun m. 412/2). Görüldüğü üzere taraflar bağımsız bir tahkim sözleşmesi yapmak yerine aralarındaki ilişkiyi düzenleyen asıl sözleşmeye bir madde (şart) ekleyerek bu sözleşmeden kaynaklanan uyuşmazlıkların tahkim yoluyla çözülmesini kararlaştırmaları mümkündür.
 
 ## Yargıtay HGK 2022/129 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/757615900)
 
 4\.
 

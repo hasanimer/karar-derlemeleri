@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 16. HD 2025/1126 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1169577300)
+
 DAVA: Davacı vekili dava dilekçesinde; ABD de mukim davacı şirket ile davalılar arasındaki sözleşmeler kapsamında, lakin davalılardan ... adına Türkiye'de tescilli müvekkili şirketin Türkiye’de hak sahibi olduğu markalarla ilgili olarak çıkan ihtilafın çözümü amacı ile davacının MEKSİKA Milletlerarası Ticaret Odası Milletlerarası Tahkim Divanı’na başvurduğunu, başvurunun ...
 Esas numarası ile kaydedildiğini, tahkim kuralları uyarınca, tarafların katılımları ile yapılan yargılama sonucunda 13 Haziran 2019 günü nihai karar verildiğini, Hakem Kararının taraflara tebliğ edilerek usule uygun şekilde kesinleştiğini ve bağlayıcılık kazandığını, kesinleşen Tahkim Kararının Türkiye’de infazının sağlanması bakımından işbu kararın tanıma ve tenfiz edilmesinin gerekli olduğunu belirterek, MEKSİKA Milletlerarası Ticaret Odası Milletlerarası Tahkim Divanı tarafından atanan Hakem tarafından tesis olunan Esas:... numaralı, 13 Haziran 2019 tarihli kesinleşmiş kararın tanınmasına ve tenfizine, kararın kesinleşmesine müteakip kararın tanınıp tenfiz olduğu hususunun Yabancı Hakem kararının altına yazılarak mühürlenip imzalanmasına, her türlü yargılama gideri ve vekalet ücretinin karşı tarafa yükletilmesine, her türlü talep ve dava hakları saklı kalmak kaydı ile karar verilmesini talep ve dava etmiştir.
 
@@ -57,6 +59,8 @@ Davacı vekilinin istinaf başvurusunun ESASTAN REDDİNE …
 
 ## Sakarya BAM 7. HD 2025/371 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1129137500)
+
 Davacı vekili dava dilekçesinde özetle; Müvekkillerinin 19.10.2022 tarihinde Oyak NYK Roro Liman İşletmeleri A.Ş.
 
 …
@@ -68,6 +72,8 @@ Davacı vekili dava dilekçesinde özetle; Müvekkillerinin 19.10.2022 tarihinde
 6100 sayılı yasanın 408/1.maddesine göre; taşınmaz mallar üzerindeki ayni haklardan veya iki tarafın iradelerine tabi olmayan işlerden kaynaklanan uyuşmazlıklar tahkime elverişli değildir. Eldeki olayda dispeç raporunun onaylanması işi 6100 sayılı yasanın 382.maddesinde sayılan çekişmesiz yargı işlerinden olup, tarafların dava konusu üzerinde kabul veya sulh yolu ile serbestçe tasarruf edemeyecekleri hallerde, tahkim mümkün değildir. (Yargıtay 15. Hukuk Dairesinin 29.06.2020 tarihli ve 2019/3450 E., 2020/1932 K. sayılı kararı) Bu nedenle eldeki olayda tahkime yönelik itirazların yerinde olmadığı anlaşılmıştır.
 
 ## Ankara BAM 31. HD 2025/206 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1126672000)
 
 Davacılar vekili tarafından verilen dava dilekçesinde özetle; Müvekkili İş Ortaklığı ile ... A.Ş. (...) arasında Şubat 2008 tarihinde 4.723.000,00 (Euro) bedelli "... Şebekeleri Rehabilitasyon Projesi 1. Safha 3. Grup Paket 2 Yeşilırmak-V \[Ünye-lll (Ordu)] AG+YG{OG) Elektrik Tesisi İşi" sözleşmesinin imzalanmış olduğunu, sözleşmenin teklif birim fiyat esasına göre hazırlanmış olduğunu ve madde 2.1'de ödemelerin "yalnız birim fiyat çizelgelerinde gösterilen birim fiyatlara göre yapılacağının belirtilmiş olduğunu, sözleşmeye konu işlerin müvekkillerince zamanında tamamlandığını, işlerin kesin kabulünün 13.05.2015 tarihinde onaylandığını ve sözleşmenin ifa yoluyla sona erdiğini, davalı ...'ca yapılan ihalenin dış finansman kullanılarak FIDIC kurallarına göre yapılmış olması nedeniyle 4734 sayılı Kanunun 3/c maddesinde sayılan istisna kapsamında olduğunu, sözleşmenin 4735 sayılı Kamu ihale Sözleşmeleri Karıunu'nun "Amaç" ve "Kapsam" maddeleri hükümleri gereği bu Kanuna da tabi olamayacağının anlaşıldığını, bu hususun 11.11.2009 tarih ve 27403 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren ... A Ş.
 Genel Müdürlüğü ve Bağlı Dağıtım Şirketlerinin 4734 sayılı Kamu İhale Kanunu'nun 3'üncü Maddesinin (g) Bendi Kapsamında Yapacağı Mal ve Hizmet Alımları Hakkında Yönetmelik hükümleriyle de sabit olduğunu, buna göre taraflar arasında imzalanan sözleşmenin Yapım İşleri Genel Şartlarına tabî olmadığını ve kendisine özgü genel ve özel şartlar içerdiğini, taraflar arasındaki uyuşmazlığın, imalatı yapılan bazı işlerin davalı yanca keyfi ve sözleşmeye aykırı olarak, birim fiyat cetvelinde gösterilen fiyatlar dışında hesaplama yapılması ve bir kısım imalatların göreceli olarak daha düşük fiyatlı imalat şeklinde gösterilmesinden kaynaklandığını, nitekim müvekkillerince Ankara 30.
@@ -93,12 +99,16 @@ Ankara 4. Asliye Ticaret Mahkemesi'nin 28/09/2022 tarihli ve 2016/254 Esas 2022/
 
 ## İstanbul BAM 14. HD 2024/904 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1034918300)
+
 İkinci olarak, tahkim sözleşmesinin konusu, tahkime elverişli her türlü hukuki uyuşmazlıklardır. Uyuşmazlığın sözleşmeden, haksız fiilden, sebepsiz zenginleşmeden ya da kanundan doğmuş olmasının bir önemi yoktur. Hangi konuların tahkime elverişli olduğu HMK'nın 408 Milletlerarası Tahkim Kanunu'nun 1/4 maddelerinde düzenlenmiştir. Madde hükümlerine göre, taşınmaz mallar üzerindeki ayni haklardan veya iki tarafın iradelerine tabi olmayan işlerden kaynaklanan uyuşmazlıklar tahkime elverişli değildir. Somut olayda, taraflar arasındaki çimento alım satım sözleşmesinin tahkime elverişli olduğu anlaşılmıştır. Tahkim sözleşmesinin (şartının), açık ve kesin şekilde taraflar arasındaki her türlü uyumazlığın tahkim yoluyla çözüleceğini öngördüğü ve sözleşmenin geçerli olduğu anlaşılmıştır. Eldeki uyuşmazlıkta, uyuşmazlık konusunun tahkime elverişli olduğu, taraflar arasındaki 12.09.2020 tarihli sözleşmeden kaynaklanan uyuşmalıkların tahkimde çözülmesi konusunda tarafların açık iradesinin bulunduğu, tahkim şartının geçerli olduğu, süresinde tahkim ilk itirazının ileri sürüldüğü anlaşılmakla, davacı vekilinin istinaf sebepleri yerinde görülmemiştir.
 Açıklanan bu gerekçelerle, HMH'nın 353/1.b.1 maddesi uyarınca dosya üzerinden yapılan istinaf incelemesi sonucunda, ilk derece mahkemesince verilen istinafa konu karar usul ve yasaya uygun olup davacı vekilinin istinaf sebepleri yerinde görülmediğinden, davacı vekilinin istinaf başvurusunun esastan reddine dair aşağıdaki hüküm verilmiştir.
 
 HÜKÜM: Yukarıda açıklanan gerekçelerle; 1-HMK'nın 353/1.b.1. maddesi uyarınca, davacı vekilinin istinaf başvurusunun esastan reddine …
 
 ## İzmir BAM 11. HD 2024/676 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1012085700)
 
 ASIL ve BİRRLEŞEN DAVA : Davacı vekili, davacıya ait davalı nezdinde kasko sigortalı aracın karıştığı trafik kazası neticesinde zarar gördüğünü, davalının zararı karşılama yükümlülüğü bulunduğunu, davalı tarafından yapılan teklifin kabul edildiğini, eksik ödeme yapıldığını belirterek; asıl davada fazlaya ilişkin hakları saklı kalmak kaydıyla 50,000,00-TL'nin birleşen davada 45.000,00-TL temerrüt tarihinden işleyecek avans faiziyle davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
 
@@ -116,6 +126,8 @@ Ancak, taraflar arasında düzenlenen "İbraname Mutabakatname ve Tazminat Makbu
 Asıl ve birleşen davada davalının istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddesi uyarınca AYRI AYRI ESASTAN REDDİNE …
 
 ## İstanbul BAM 43. HD 2024/269 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1014738900)
 
 DAVA: Davacı vekili dava dilekçesinde özetle, müvekkili ve ailesinin 2015 yılında ... - ... San. Ve Tic. Aş.'deki hisselerinin satışı için ...
 Sanayi ve Ticaret Aş. ile görüşmelere başlandığını, Kasım 2015 tarihinde ise anlaşmaya varıldığını, görüşmeler sonucu şirketin değerinin 4.500.000 USD olarak belirlendiğini ve bu meblağın yaklaşık %82 bedeline karşılık 3.680.000 USD'sinin peşin olarak ödendiğini, bakiyesinin daha sonra ödenmesinin kararlaştırıldığını, yani şirket değerinin yaklaşık %18 bedeline tekabül eden 820.000 USD'nin ödenmesinin ileri tarihe bırakıldığını, genelde yabancı şirketlerin Türk şirketlerini satın alırken, eski hissedarın tüm hisselerini satıp şirketten çıkmasına izin vermediklerini, en az 1 yıl eski hissedarını içeride tuttuklarını, hem şirket hakkında doğru bilgi akışını sağlamaya devam ettiklerini hem de hissedarını içeride tutarak doğrudan kendisine rakip olabilecek faaliyetlerini engellemiş olduklarını, davalı tarafın şirketin %18 civarında hisse bedelinin ödenmediğini, %18'lik şirket hissesinin rehin edilerek bir yediemine bırakılmasının kararlaştırıldığını, daha sonra şirketin mevcut davalarından dolayı bu oranın yarıya indirilerek %9'lar civarına indirildiğini, şirketin bedeli ödenmeyen %18'lik hisse kısmının %9 'unun alıcı şirkette, %9'unun da satıcılarda kalmasının
@@ -135,6 +147,8 @@ Aş.'de hissedar olduğunun tespiti istemine dayanmaktadır. Bu halde sözleşme
 KARAR:Yukarıda açıklanan nedenlerle: 1-Davacı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 16. HD 2023/1132 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/918595900)
 
 DAVA: Davacı vekili dava dilekçesinde özetle; davalı ...
 Hollanda şirketi ile müvekkili ... arasında 18.09.2019 tarihli Franchise Sözleşmesinin imzalandığını, bu sözleşme gereğince müvekkilinin sözleşmede belirtilen ödemeler karşılığında davalının ... markası altında sandviç, pizza ve salataların arzını kapsayan restoranların kurulumunu ve işletilmesi için sisteme dahil edildiğini, sözleşme süresinin 20 yıl olarak öngörüldüğünü, müvekkilinin sözleşmede öngörülen süre içinde davalıya ait marka altında tüm gerekleri yerine getirerek restoranı işletmeye başladığı ve bu süreçte her türlü edimlerini eksiksiz yerine getirmiş olmasına karşılık, davalı tarafça haksız ve hatta sözleşmede öngörülen usule aykırı bir biçimde sözleşmenin feshi yoluna gidildiğini, davacı müvekkilinin, 20 yıllık bir sözleşme imzaladığı ve bu nedenle franchise ödemesinde bulunduğunu, ancak davalının haksız feshi nedeniyle 18.09.2019 tarihinde imzalanan ve hüküm sonuç doğuran sözleşmenin 18.09.2039 yılına kadar geçerli olduğunu, bu nedenle davalı tarafın sözleşmeyi haksız fesih tarihi olan 15.10.2021 tarihinden 18.09.2039 tarihine kadar oluşan her türlü zararın karşılanmasının usul ve yasal bir bir zorunluluk olduğunu, davacının bu çerçevede her yıl elde ettiği karın
@@ -156,6 +170,8 @@ Yargıtay’ın tahkim iradesinin açık ve kesin olması hususunda ölçüsü i
 HÜKÜM: Yukarıda açıklanan nedenlerle;1-Davacı vekilinin istinaf talebinin HMK'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 14. HD 2023/610 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/886006200)
 
 Somut olayda, tahkim sözleşmesinin geçerliliği bakımından bu üç koşulun gerçekleşip gerçekleşmediğinin açıklığa kavuşturulması gerekir. Taraflar arasında imzalandığı ihtilafsız olan kefalet sözleşmesinin 4. maddesinde, taraflar arasında kefalet sözleşmesinden kaynaklanan uyuşmazlıkların tahkim yoluyla çözüleceği belirlenmiştir. Eldeki davaya konu uyuşmazlığı kapsayan yazılı bir tahkim sözleşmesinin bulunduğu ve geçerlilik bakımından yazılılık koşulunun sağlandığı açıktır. İkinci olarak, tahkim sözleşmesinin konusu, tahkime elverişli her türlü hukuki uyuşmazlıklardır. Uyuşmazlığın sözleşmeden, haksız fiilden, sebepsiz zenginleşmeden ya da kanundan doğmuş olmasının bir önemi yoktur. Hangi konuların tahkime elverişli olduğu HMK'nın 408. maddesinde düzenlenmiştir. Madde hükmüne göre, taşınmaz mallar üzerindeki ayni haklardan veya iki tarafın iradelerine tabi olmayan işlerden kaynaklanan uyuşmazlıklar tahkime elverişli değildir. Bu hüküm, MTK'nın 1. maddesinin 4. fıkrasında, "Bu Kanun, Türkiye’de bulunan taşınmaz mallar üzerindeki aynî haklara ilişkin uyuşmazlıklar ile iki tarafın iradelerine tâbi olmayan uyuşmazlıklarda uygulanmaz" şeklinde tekrarlanmıştır.
 Bu yasal düzenlemelere göre taraflar arasındaki kefalet sözleşmesinin tahkime elverişli olduğu anlaşılmıştır. Tahkim sözleşmesinin, açık ve kisin şekilde taraflar arasındaki her türlü uyumazlığın hakem yoluyla çözülmesini öngördüğü ve sözleşmenin geçerli olduğu anlaşılmıştır.

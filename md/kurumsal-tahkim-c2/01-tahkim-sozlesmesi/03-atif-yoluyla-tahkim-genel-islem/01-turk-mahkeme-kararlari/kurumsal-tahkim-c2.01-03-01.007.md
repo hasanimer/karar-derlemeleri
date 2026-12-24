@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 14. HD 2026/126 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194466700)
+
 Davalı ... gemisi donatanı taşıyan ...Ltd. savunmasında özetle; yük hasarının yerinde tespit edilmemiş olduğunu, yapılan incelemenin de davalı taraflara bildirim yapılmadan tek taraflı olarak yapıldığını, gemi kaptanına veya davalılara hasara ilişkin hiçbir hasar ihbarı yapılmadığını, yüke ilişkin hasar tespitinin, yükün kara yolu taşıması sonunda alıcısının tesislerinde yapıldığını ve tutanak altına alındığını, tutanakların gönderen ile alıcı arasındaki mahsuptaşma evrakları olduğunu, davacı tarafından tek taraflı olarak sunulan hasar tespit tutanaklarının kanıt sayılamayacağını, gemide oluşmuş hasarların tespitinin, gemi ve yük tarafının birlikte yapacakları bir ekspertiz ile tespit edileceğini ve ortak rapor ile tespit edilmiş hasarların kanıt teşkil edebileceğini, gönderilenin yüklerde hasar bulunduğunu taşıyana veya boşaltma limanındaki temsilcisine yazılı olarak ve yüklerin teslim edildiği zamanda ihbar etmediklerini, yazılı ihbarın yapılmadığını, yüklerin yüklenmesi, tahliyesi, istifi ve bağlanması-sökülmesi sırasındaki işlemlerden geminin kusurlu olmadığını, sefer sırasında gemi kaptanının herhangi bir operasyonel hatasından söz etmenin, gemi ambarlarının kapalı ve bir
 işleme tabi olmamasından dolayı söz edilemeyeceğini, tahliye limanında ortaya çıktığı belirlenmiş hasarların gemi kaptanının hatalarından dolayı olduğunun davacı tarafından ortaya konulamadığını savunarak, davanın reddine karar verilmesini talep etmiştir.
 
@@ -63,6 +65,8 @@ Bölge Adliye Mahkemesince, davalı tarafın davada haksız olduğu dolayısıyl
 
 ## İstanbul BAM 13. HD 2025/1645 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1180264500)
+
 Davacı vekili dava dilekçesinde özetle; Müvekkillerine ait 2.813,114 Kg mermer ve traverten emtiasının Aliağa İzmir Limanı'ndan, Port ... Miami ABD Limanı'na ... isimli gemi ile taşınması için müvekkilleri ile dava dışı akdi taşıyanlar ... Lojistik Ltd Şti. ve ... ...
 
 …
@@ -75,6 +79,8 @@ GMBH'nın tahkim itirazının yerinde olduğu değerlendirilerek, bu doğrultuda
 Davacıların istinaf başvurusunun KABULÜ ile; İstanbul 17. Asliye Ticaret Mahkemesi'nin 14/05/2025 tarih ve 2023/523 Esas ve 2025/368 Karar sayılı kararının HMK'nın 353/1-a6 maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 14. HD 2025/1252 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1160155000)
 
 Dava, davacı sigorta şirketince nakliyat sigorta poliçesi ile sigortalanan emtianın davalı sorumluluğunda gemi ile taşınması sırasında emtianın kaybı sebebiyle doğduğu iddia edilen ve bu sebeple sigortalısına ödenen tazminatın davalıdan rücuen tahsili talebiyle başlatılan icra takibine vaki itirazın iptali istemine ilişkindir. İlk derece mahkemesince yapılan yargılama sonucunda davanın usulden reddine karar verilmiş; bu karara karşı, davacı vekilince, yasal süresi içinde istinaf başvurusunda bulunulmuştur. İstinaf incelemesi, HMK'nın 355. maddesi uyarınca, ileri sürülmüş olan istinaf nedenleriyle ve kamu düzeni yönüyle sınırlı olarak yapılmıştır. Davalı vekili esasa cevap süresi içerisinde ihtilafın İngiliz Hukuku'na göre Londra'da tahkim yoluyla çözümlenmesi gerektiğinden bahisle davanın usulden reddine karar verilmesini talep etmiştir. Dosya içerisinde 14.02.2022 tarihli satış faturası bulunmakta olup alıcının ...San.ve Tic. AŞ, satıcının yabancı ülkede mukim Uralkalı ... olduğu görülmektedir. Davacı tarafından dosyaya ibraz edilen dava konusu 01 numaralı konşimentonun incelenmesinde; yükleyicinin Uralkalı ..., bildirim adresinin ''...Sanayi ve Ticaret AŞ ... ...
 Şişli İstanbul, Turkey'' olduğu, geminin ... isimli gemi, yükleme limanın Norossıyksk/Rusya, boşaltma limanının Türkiye olduğu, konşimento üzerinde "navlun karşılığı alındı" ve ''kiralama sözleşmesine göre ödenecek navlun'' şeklinde ibarelerin yazıldığı, yine konşimentonun ön yüzünde ''... DD 25.01.2022'' yazıldığı, bunun kiralama parti anlamına geldiği, konişmentonun ... kaptanınca imzalandığı, davalının donatanın acentesi olduğu, taşımaya ilişkin konşimentoda sigortalının alıcı, davalının donatanın acentesi olduğu anlaşılmaktadır. Bilindiği üzere, taşıyan ile gönderilen arasındaki hukuki ilişkide konşimento; taşıyan ile taşıtan arasındaki hukuki ilişkide ise navlun sözleşmesi hükümleri bağlayıcıdır. Çarter sözleşmesi taşıyanın geminin tümünün ya da bir bölümünün veya belirli bir yerini taşıtana taahhüt ederek denizde eşya taşımayı yükümlendiği sözleşmedir. Başka bir deyişle eşya taşımak amacıyla geminin bir bölümü çarter sözleşmesi ile tahsis edilir.
@@ -91,6 +97,8 @@ HÜKÜM:Yukarıda açıklanan gerekçelerle; 1-HMK'nın 353/1.b.1. maddesi uyar�
 
 ## İstanbul BAM 12. HD 2025/1045 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1154027300)
+
 İLK DERECE MAHKEME KARARI: Mahkemece; asıl ve birleşen dosyalarda davalılara izafeten dava yöneltilen ...Ltd. Şti. vekili cevap dilekçelerinde, uyuşmazlığa konu gemi donatanları ve taşıyıcının acentesi olmadığını, bu nedenle müvekkili şirkete yapılan tebligatı kabul etmediklerini ileri sürmüş ise de; ... vekilinin tüm davalara ilişkin olarak sunulan 14.12.2023 tarihli dilekçesinde ... Denizciliğin yükün tahliye işlemlerini gerçekleştirmek üzere atandığını beyan etmesinden dolayı TTK'nın 103. Maddesi gereğince acentelik hükümlerine tabi olduğu, tüm dosyalar bakımından taraf teşkilinin sağlandığının kabul edildiği, …
 
 …
@@ -101,6 +109,8 @@ Açıklanan nedenlerle tahkim klozu bulunan bağlama notunun sigortalıya ibraz 
 HÜKÜM:Yukarıda açıklanan nedenlerle: Asıl ve birleşen davalarda davacı vekilinin istinaf başvurusunun HMK'nun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 43. HD 2025/1026 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1160537300)
 
 DAVA: Davacı vekili dava dilekçesinde özetle; müvekkili tarafından ...'ya ait "ethyl hexanol" emtiasının, taşıma sırasında oluşabilecek rizikolara karşı Nakliyat Emtia Sigorta Poliçesi ile teminat altına alındığını, müvekkili şirket sigortalısının Türkiye'de yerleşik ... A.Ş. firmasına ethyl hexanol emtiası ihraç ettiğini, sözkonusu emtia ...
 IMO numaralı ... gemisine yüklendiğini, sözkonusu emtianın gemi tanklarına yüklenmesi sırasında emtianın yüklendiği tankın kontamine olduğunun tespit edildiğini,zira kontaminasyonun sebebinin sorumluluğundaki geminin ambarlarının ve gemi iç hatlarında biriken suyun yeterince temizlenmemesi olduğunun tespit edildiğini, davalı şirket taşımaya ilişkin 1,2,3 numaralı 26.08.2021 tarihli konişimentoları düzenlemek ve taşıma işlemini fiilen gerçekleştirmek suretiyle somut olaya konu taşımada "fiili taşıyan" olarak hareket ettiğini aynı zamanda navlun faturası düzenlemesi sebebiyle TTK md 1138 ve Yargıtay içtihatları gereğince somut olaya konu taşımada "akdi taşıyan" olarak hareket etmiş olduğundan sorumluluğu söz konusu olduğunu, davalı fiili/akdi taşıyan sıfatına haiz olduğundan sözkonusu hasar sebebiyle sorumluluğu bulunduğunu, sözkonusu hasara ilişkin olarak müvekkili şirketin sigortalısına hasar ödemesi gerçekleştirmiş olduğunu, akabinde ise hem davalıya hem de ...
@@ -123,6 +133,8 @@ KARAR: Yukarıda ayrıntısı ile açıklanan nedenlerle; 1-Davacı vekilinin is
 
 ## İstanbul BAM 13. HD 2025/865 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1160302100)
+
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ:İlk Derece Mahkemesi 22/03/2022 tarih ve 2018/518 Esas- 2022/140 Karar sayılı kararında;"Dava,Tarafların aktif ve pasif husumet ehliyetinin bulunup bulunmadığı, sigorta sözleşmesinin geçerli olup olmadığı, geçerli bir sözleşme uyarınca ödemenin yapılıp yapılmadığı, hasara ilişkin süresinde ve geçerli bir ihbarın bulunup bulunmadığı ve hasarın deniz taşıması esnasında meydana gelip gelmediği, hasardan davalıların sorumlu olup olmadığı ve hasarın miktarının tespiti ile Milletlerarası yetki noktasında toplandığı görülmüştür....sayılı dosyasının incelenmesinde; alacaklısının davacı ... A.Ş. olduğu, borçluların davalı ... Ltd ... Şti. ve... Numaralı... Ltd ne... Ltd. Şti. olduğu, 11.018,92.EURO (61.757,74TL)'nin tahsili için 25/07/2018 tarihinde takibe geçildiği, …
 
 …
@@ -132,6 +144,8 @@ davalı tarafından dosyaya sunulan temiz bağlama özetinin sigortalı ile dava
 HÜKÜM:Yukarıda açıklanan nedenlerle;1-Davacı ve Davalı ... numaralı ... gemisi donatanı ... Ltd.’e izafeten ... Şti'nin istinaf başvurusunun istinaf başvurusunun 6100 sayılı HMK' nın 353/1-b1 maddesi gereğince ayrı ayrı ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2025/861 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1151513000)
 
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ:İlk Derece Mahkemesi'nin 22/06/2022 tarih 2022/74 Esas- 2022/400 Karar sayılı kararında;"Dava; Londra Denizcilik Hakemleri Birliği tarafından verilen 24 Eylül 2021 tarihli hakem kararının tenfizi istemine ilişkindir. Davacı tarafın iddiaları ile dosyaya sunulan delillerden, 30 Eylül 2020 Tarihli ... sözleşmesi ile davacının, ...'den İskenderun'a Gübre yükü taşınması için Davalı'ya ... isimli gemiyi kiraladığı, taraflar arasında bağıtlanan ...
 

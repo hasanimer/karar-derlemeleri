@@ -21,14 +21,20 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2013/579 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/86664100)
+
 Anılan maddenin gerekçesinde ise "Bu madde ile İsviçre Medenî Kanunu'nun 169'uncu maddesine uygun olarak eşlerin hukukî işlemlerinde 193'üncü maddeyle kabul edilen genel kuralın bir istisnasına yer verilmiştir. Madde eşlerin aile konutlarıyla ilgili hukukî işlemlerde eşlerin serbestliği ilkesine istisna getirmiş ve böylece aile konutu ile ilgili bazı hukukî işlemlerin diğer eşin rızasına bağlı olduğu kabul edilmiştir. Aile konutu eşlerin bütün yaşam faaliyetlerini gerçekleştirdiği, yaşantısına buna göre yön verdiği, acı ve tatlı günleri içinde yaşadığı, anılarla dolu bir alandır. Bu nedenle bu denli önemli bir malvarlığıyla ilgili olarak eşlerin tek başlarına hukukî işlemleri yapması diğer eşin önemli yararlarını etkileyebilir. Bunun sonucu olarak madde, konutla ilgili kira sözleşmesinin feshini, bu konutun başkalarına devrini ya da konut üzerindeki hakları ve buna benzer diğer hukukî işlemlerle tamamen ya da kısmen sınırlanmasını diğer eşin rızasına bağlamıştır. Maddede, aile konutunu eşlerden birinin kiralaması hâlinde, diğer eşin bir bildirimle sözleşmenin tarafı hâline gelmesi öngörülmektedir.
 Bu konu İsviçre Medenî Kanununda 7 Temmuz 1998 tarihli Kanunla yapılan değişiklikle "boşanmanın sonuçları" ile ilgili 121'inci maddede üç fıkra hâlinde düzenlenmiştir. Ancak bizde evliğinin devamı sırasında da kira sözleşmesine taraf olmayan eşin mağdur olması gündeme gelebilmektedir. Bu nedenle söz konusu hüküm evlenmenin hükümleri kısmında ele alınmıştır.
 
 ## Yargıtay HGK 2010/251 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/76853800)
+
 Öte yandan, davacı oğluna evde oturması için olur vermiştir. İhtarnameyi oğluna çekmesi gerekirdi. Ancak, bu halde verdiği oluru geri almış olabilirdi. Davalıya gönderilen ihtarname ile olurun geri aldığının kabulüne olanak bulunmamaktadır. Zira oturulan yer aile konutudur. TMK.m.194 devreye girer. Davacı ihtarnameyi oğluna göndermiş olsaydı, dava dışı oğlu haksız işgalci durumuna düşerdi. Bu durumda dahi evin aile konutu olması ve boşanma kesinleşinceye kadar hukuki varlığını sürdürmesi gerektiğinden tahliyeden önce kira yerine geçecek haksız işgal tazminatı isteyebilirdi.
 
 ## Yargıtay HGK 2006/624 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16204800)
 
 … ^r eşin önemli yararlarını etkileyebilir. Bunun sonucu olarak madde, konutla iljgili kira sözleşmesinin feshini, bu konutun başkalarına devrini ya da konut Çizerin deki hakları ve buna benzer diğer hukukî işlemlerle tamamen ya da kısmer sınırlanmasını diğer eşin rızasına bağlamıştır. Maddede, aile konutunu eşlerden birinin kiralaması halinde, diğer eşin bir bildirimle sözleşmenin tarafı ha line gelmesi öngörülmektedir. Bu konu İsviçre Medenî Kanununda 71 Tem-muz 1998 tarihli Kanunla yapılan değişiklikle "boşanmanın sonuçları)' ile il; gili 121. maddede üç fıkra halinde düzenlenmiştir.
 
@@ -42,13 +48,19 @@ Bu kadar önemli olduğu açık olan bir malvarlığıyla ilgili olarak eşlerin
 
 ## Yargıtay 2. HD 2025/10574 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204002500)
+
 Somut olayda; davacı kadın tarafından, aile konutu olduğunun tespiti talep edilen taşınmazda davacı kadın ile davalılardan ...'in kira sözleşmesi ile oturdukları, davalı ...'in dava konusu taşınmazın maliki olmadığı, davacının 4721 sayılı Kanun'un 194 üncü maddesinin üçüncü fıkrasındaki korumadan ancak davalı eşin dava konusu taşınmazın mülkiyetine sahip olması durumunda faydalanabileceği; yine kira sözleşmesi ile oturulan ev için kiralayana tek taraflı bildirimde bulunarak sözleşmenin tarafı olunabileceği, davacının bu hakkını kullanarak kira sözleşmesinin tarafı haline geldiği ve kiralanan taşınmazın aile konutu olduğu yönünde eşler arasında çekişme bulunmadığı, bu durumda davacının davalı eşe karşı dava açmakta hukuki yararının olmadığı anlaşılmaktadır. O halde, davalı ...'e karşı açılan aile konutunun tespiti davası yönünden hukuki yarar yokluğundan davanın usulden reddine karar verilmesi gerekirken yazılı şekilde davalı ... yönünden davanın kabulüne karar verilmesi doğru olmayıp, bozmayı gerektirmiştir.
 
 ## Yargıtay 2. HD 2025/10571 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204005700)
+
 Somut olayda; davacı kadın tarafından, aile konutu olduğunun tespiti talep edilen taşınmazda davacı kadın ile davalı ...'nın kira sözleşmesi ile oturdukları, davalı ...'nın dava konusu taşınmazın maliki olmadığı, davacının 4721 sayılı Kanun'un 194 üncü maddesinin üçüncü fıkrasındaki korumadan ancak davalı eşin dava konusu taşınmazın mülkiyetine sahip olması durumunda faydalanabileceği; yine kira sözleşmesi ile oturulan ev için kiralayana tek taraflı bildirimde bulunarak sözleşmenin tarafı olabileceği halde davacının bu yola başvurmadığı, kiralanan taşınmazın aile konutu olduğu yönünde eşler arasında çekişme bulunmadığı, bu durumda davacının davalı ...'ya karşı dava açmakta da hukuki yararının olmadığı anlaşılmaktadır. O halde, davalı ...'ya karşı açılan aile konutunun tespiti davası yönünden de hukuki yarar yokluğundan davanın usulden reddine karar verilmesi gerekirken yazılı şekilde davalı ... yönünden davanın kabulüne karar verilmesi doğru olmayıp, bozmayı gerektirmiştir.
 
 ## Yargıtay 12. HD 2025/7775 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1201154700)
 
 … TBK'nın 349 maddesinin birinci fıkrası TMK 194/1 de olduğu gibi "Aile Konutu olarak kullanılmak üzere kiralanan taşınmazlarda kiracı eşinin açık rızası olmadıkça kira sözleşmesini feshedemez" hükmü düzenlenmiştir. Aynı maddenin son fıkrasında "Kiracı olmayan eşin kiraya verene bildirimde bulunarak kira sözleşmesinin tarafı sıfatını kazanması halinde kiraya veren, fesih bildirimi ile fesih ihtarına bağlı bir ödeme süresini kiracıya ve eşine ayrı ayrı bildirmek zorundadır." ifadesine yer verilmiştir. Böylece evlilik birliğinin korunması amacıyla eşlerde birinin kiracı sıfatıyla tek başına hareket ederek diğer eşin açık rızası olmaksızın sözleşmeyi sona erdirmesi önlenmek istenmiştir.
 
@@ -60,6 +72,8 @@ Türk Medeni Kanunu'nun 164. maddesi ile TBK'nın 349. maddesi İİK'nın 276/so
 
 ## Yargıtay 3. HD 2025/4997 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187870600)
+
 … Zira bu bildirim öncesi kiraya veren lehine oluşan hakların ortadan kaldırılması mümkün değildir. Kural olarak hukuki işlemlerin, sözleşmelerin meşruluğu ile geçerliliği yapıldıkları , ortaya çıktıkları , düzenlendikleri andaki geçerli olan kurallara, şartlara ve duruma göre değerlendirilir. Kanunlarda açıkça geçmişe etkili olacak şekilde bir düzenleme bulunmadığı durumda kazanılmış hakları ortadan kaldırabilecek şekilde uygulama yapılması mümkün değildir. Kiralananın konut olarak kullanılmak üzere kiralandığı durumda evli olmayan kiracının kiralananın kendisine teslimi sonrasında diğer şartlarında bulunması ile yazılı tahliye taahhüdünün geçerli olarak düzenlenmesi sonrasında evlenip kiralananın aile konutu olarak kullanılmaya başlanması ile kiraya verene diğer eşin aile konutu bildiriminde bulunması ile bu bildirim sonrası kiralanan kiraya veren nezdinde aile konutu özelliği kazanmış olur. Bu aile konutu bildirimi öncesinde sözleşme tarafı olan eş tarafından kanundaki geçerlilik şartlarına uygun olarak verilen yazılı tahliye taahhüdüyle kiracı eşin fesih iradesi ortaya çıkmış olur.
 Sözleşme akidi eş tarafından kanuna uygun olarak yapılan kira sözleşmesinin ileri tarihli feshi niteliğinde olan tahliye taahhüdünü geçersiz hale getirmez.
 
@@ -67,13 +81,19 @@ Başlangıçta kira sözleşmesinin tarafı olan eş tarafından kiralanan konut
 
 ## Yargıtay 2. HD 2025/4753 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1159293600)
+
 Somut olayda eşler arasında kiralanan taşınmazın aile konutu olup olmadığı yönünde herhangi bir uyuşmazlık bulunmamaktadır. Uyuşmazlık davacı kadının kira sözleşmesine taraf olup olmadığına ilişkindir. Bu konuda davacı eşin hakları 4721 sayılı Kanun'un 194 üncü maddesinde bellidir. 4721 sayılı Kanun'un 194 üncü maddesinin dördüncü fıkrasında, konutun eşlerden biri tarafından kira ile sağlanmış ise sözleşmenin tarafı olmayan eşin, kiralayana yapacağı bildirimle sözleşmenin tarafı haline geleceği düzenlenmiştir. Davacı, kiralayan davalı tarafa bir bildirimde bulunmadığından kira sözleşmesinin tarafı haline gelmemiştir. Davacı, kira sözleşmesine 4721 sayılı Kanun'un 194 üncü maddesinin dördüncü fıkrasına göre taraf olmadığından, eşler arasında da kiralanan taşınmazın aile konutu olup olmadığı yönünde herhangi bir uyuşmazlık bulunmadığından, dahili davalı eşe karşı açılan dava konusu taşınmazın aile konutu olduğunun tespitine ilişkin davada da hukuki yarar bulunmamaktadır. Dahili davalı ... yönünden davanın usulden reddine karar verilmesi gerekirken, yazılı gerekçe ile taşınmazın aile konutu olduğunun tespitine karar verilmesi doğru olmayıp, bozmayı gerektirmiştir.
 
 ## Yargıtay 2. HD 2025/4354 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1158954400)
+
 Somut olayda; davacı erkek tarafından, aile konutu olduğunun tespiti talep edilen taşınmazda davacı erkek ile davalı ...'ün kira sözleşmesi ile oturdukları, davalı ...'ün dava konusu taşınmazın maliki olmadığı, davacının 4721 sayılı Kanun'un 194 üncü maddesinin üçüncü fıkrasındaki korumadan ancak davalı kadının dava konusu taşınmazın mülkiyetine sahip olması durumunda faydalanabileceği; yine kira sözleşmesi ile oturulan ev için ev sahibine tek taraflı bildirimde bulunarak sözleşmenin tarafı olabileceği halde yapmadığı gibi kiralanan taşınmazın aile konutu olduğu yönünde eşler arasında çekişme bulunmadığı, bu durumda davacının davalı ...'e karşı da dava açmakta hukuki yararının olmadığı anlaşılmaktadır. O halde, davalı ...'e karşı açılan aile konutunun tespiti davası yönünden de hukuki yarar yokluğundan davanın usulden reddine karar verilmesi gerekirken yazılı şekilde davalı ... yönünden davanın kabulüne karar verilmesi doğru olmayıp, bozmayı gerektirmiştir.
 
 ## Yargıtay 2. HD 2024/9870 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1119793300)
 
 … 4721 sayılı Kanun\`un 194 üncü maddesinin dördüncü fıkrasına göre aile konutu eşlerden biri tarafından kira ile sağlanmışsa, sözleşmenin tarafı olmayan eş, kiralayana yapacağı bildirimle sözleşmenin tarafı haline gelir.
 
@@ -82,6 +102,8 @@ Bir davada, hukuki yarar ilkesinin dava şartı olarak gözetilmesinin, yargıla
 Somut olayda davacı tarafın kira sözleşmesine 4721 sayılı Kanun'un 194 üncü maddesinin dördüncü fıkrasına göre taraf olma imkanı varken, davalı ev sahibine karşı açılan dava konusu taşınmazın aile konutu olduğunun tespitine ilişkin davada hukuki yararı bulunmamaktadır. …
 
 ## Yargıtay 2. HD 2024/1124 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1011287800)
 
 … 4721 sayılı Kanun’un 194/son maddesine göre," Aile konutu eşlerden biri tarafından kira ile sağlanmışsa sözleşmenin tarafı olmayan eş, kiralayana yapacağı bildirimle sözleşmenin tarafı haline gelir ve bildirimde bulunan eş diğeri ile müteselsilen sorumlu olur"
 
@@ -113,11 +135,15 @@ Dava, aile konutu olduğunun tespiti davası olup, uyuşmazlık, husumetin doğr
 
 ## Yargıtay 11. HD 2023/2852 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/932921200)
+
 … 4721 sayılı Kanun'un Aile Konutu başlıklı 194 üncü maddesi "Eşlerden biri, diğer eşin açık rızası bulunmadıkça, aile konutu ile ilgili kira sözleşmesini feshedemez, aile konutunu devredemez veya aile konutu üzerindeki hakları sınırlayamaz. Rızayı sağlayamayan veya haklı bir sebep olmadan kendisine rıza verilmeyen eş, hâkimin müdahalesini isteyebilir.Aile konutu olarak özgülenen taşınmaz malın maliki olmayan eş, tapu kütüğüne konutla ilgili gerekli şerhin verilmesini tapu müdürlüğünden isteyebilir. Aile konutu eşlerden biri tarafından kira ile sağlanmışsa, sözleşmenin tarafı olmayan eş, kiralayana yapacağı bildirimle sözleşmenin tarafı hâline gelir ve bildirimde bulunan eş diğeri ile müteselsilen sorumlu olur." düzenlemesini içermektedir.
 
 3.Anılan Kanun hükmü uyarınca mahkemece yapılması gereken tapuda arsa olarak görünen taşınmaz üzerinde aile konutu bulunup bulunmadığının keşif yapılarak tespit edilmesi ve konut var ise yukarıda belirtilen Kanun hükmü uyarınca sonucuna göre karar verilmesi gerekirken eksik inceleme ile davanın reddine karar verilmesi doğru olmamış kararın davacı yararına bozulması gerekmiştir. …
 
 ## Yargıtay 12. HD 2018/3319 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/420283400)
 
 … TMK'nun 194.maddesinin son fıkrasında; "Aile konutu eşlerden biri tarafından kira ile sağlanmışsa, sözleşmenin tarafı olmayan eş, kiralayana yapacağı bildirimle sözleşmenin tarafı haline gelir ve bildirimde bulunan eş diğeri ile müteselsilen sorumlu olur" düzenlemesine yer verilmiştir.
 
@@ -129,6 +155,8 @@ Bu nedenle, mahkemece, takip alacaklısına süre verilmek suretiyle şikayetçi
 
 ## Yargıtay 12. HD 2017/3837 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/323041700)
+
 … TMK'nun 194.maddesinin son fıkrasında; "Aile konutu eşlerden biri tarafından kira ile sağlanmışsa, sözleşmenin tarafı olmayan eş, kiralayana yapacağı bildirimle sözleşmenin tarafı haline gelir ve bildirimde bulunan eş diğeri ile müteselsilen sorumlu olur." düzenlemesine yer verilmiştir.
 
 Somut olayda; taşınmazla ilgili olarak hakkında takip yapılan borçlunun eşi şikayetçinin taşınmazın aile konutu olduğunu alacaklıya ihtar ettiği ve sözleşmenin tarafı haline geldiği görülmektedir.
@@ -137,9 +165,13 @@ Somut olayda; taşınmazla ilgili olarak hakkında takip yapılan borçlunun eş
 
 ## Yargıtay 6. HD 2014/5631 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/97433500)
+
 Davada dayanılan ve hükme esas alınan 15/02/2007 başlangıç tarihli ve 3 yıl süreli kira sözleşmesinde kiracı davalılardan N.. A.. olup davalı B.. A.. sözleşmenin tarafı ve kiracı değildir. Her ne kadar davalı B.. A..’nın diğer davalı kiracı N.. A..’nın eşi olduğu dosya kapsamından anlaşılsa da davalı ... Kanunu’nun 194/4. maddesi uyarınca konutu eşi ile birlikte kullandıklarına ve aile konutu olduğuna dair kiralayana bildirimde bulunmadığından kira sözleşmesinin tarafı haline gelmemiştir. Kira sözleşmesinin tarafı olmayan ve kiracı sıfatı bulunmayan B.. A.. hakkındaki davanın reddine karar verilmesi gerekirken bu davalı hakkında da tahliye kararı verilmesi doğru olmadığından hükmün bu sebeple bozulması gerekmiştir.
 
 ## Yargıtay 6. HD 2009/10160 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16879400)
 
 … Medeni Kanunu'nun 194/4. maddesi uyarınca kiralayana ihtar gönderip konutu eşi ile birlikte kullandıklarını aile konutu olduğunu bildirmediğinden kira sözleşmesinin tarafı olmamıştır. Kira sözleşmesinin tarafı olmayan Ş. hakkındaki davanın reddine karar verilmesi gerekirken tahliyesine karar verilmesi doğru olmadığından hükmün bozulması gerekmiştir.
 
@@ -161,11 +193,15 @@ Davalının ne kira sözleşmesinin imzalanmasında ne de tahliye taahhütnamesi
 
 ## İzmir BAM 6. HD 2023/2165 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/970535200)
+
 … TMK' nun 194. maddesinde ''Eşlerden biri, diğer eşin açık rızası bulunmadıkça, aile konutu ile ilgili kira sözleşmesini feshedemez, aile konutunu devredemez veya aile konutu üzerindeki hakları sınırlayamaz. Rızayı sağlayamayan veya haklı bir sebep olmadan kendisine rıza verilmeyen eş, hâkimin müdahalesini isteyebilir. Aile konutu olarak özgülenen taşınmaz malın maliki olmayan eş, tapu kütüğüne konutla ilgili gerekli şerhin verilmesini tapu müdürlüğünden isteyebilir. Aile konutu eşlerden biri tarafından kira ile sağlanmışsa, sözleşmenin tarafı olmayan eş, kiralayana yapacağı bildirimle sözleşmenin tarafı hâline gelir ve bildirimde bulunan eş diğeri ile müteselsilen sorumlu olur.'' şeklinde düzenlenmiştir.
 
 Somut olayda; Dava, aile konutu üzerine konulan ipoteğin kaldırılması ve tapu kaydına aile konutu şerhi konulması istemine ilişkindir. Davacı ... ile davalı ... evlidirler. Uyuşmazlığın fiilen aile konutu olarak kullanılan taşınmaza ilişkin olduğu, davalılar arasında davacının eşinin de bulunduğu anlaşılmaktadır. 4787 sayılı Aile Mahkemelerinin Kuruluş Görev ve Yargılama Usullerine Dair Kanunu'nun, 5133 sayılı Kanunla değişik 4/1. maddesi uyarınca, 4721 sayılı Tük Medeni Kanunu'nun üçüncü kısmı hariç olmak üzere, ikinci kitabından kaynaklanan davalara aile mahkemelerinde bakılır. Buna göre uyuşmazlığın aile mahkemesince görülüp sonuçlandırılması gerekmektedir. …
 
 ## İstanbul BAM 16. HD 2021/847 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/648411800)
 
 G E R E K Ç E : Dava, aile konutu olduğu iddia edilen taşınmaz üzerinde tesis edilen ipoteğin geçersiz olduğundan bahisle ipoteğin terkini talebi ile açılmıştır. Mahkemece TMK 194. Maddeye dayalı olarak açılan davada, Ticaret Mahkemelerinin görevli olmadığı, Aile Mahkemelerinin görevli olduğundan bahisle, davanın usulden reddine, dosyanın İstanbul Aile Mahkemesi'ne gönderilmesine karar verilmiştir.Davacı vekili istinaf dilekçesinde, ipoteğin sadece aile hukukundan doğan sebeplerle değil ticaret hukuku ile ilgili sebeplerle de geçersiz olduğunu ileri sürdüklerini, ipoteğin teminat teşkil ettiği, Finansal Kiralama Sözleşmesinin ipotek işleminden önce feshedildiğini, yine ipoteğin teminat teşkil ettiği protokolün de noterlikte yapılmadığından geçersiz olduğunu ileri sürdüklerini, görevsizlik kararının isabetli olmadığını ileri sürmüştür.Davaya konu İstanbul ili, ... İlçesi , ..., ... ada, ... cilt, ... sahifede kayıtlı E 34 Blok,14 nolu bağımsız bölümün tapu kaydı örneğinden ... adına kayıtlı olduğu ve taşınmaz üzerine .... Adına 12/05/2011 tarihinde 450.000,00 USD bedelli ipotek tesis edildiği anlaşılmıştır.
 Dosya kapsamında bulunan 20/05/2011 tarihli protokol ve ihtarnamelerden, davacının Finansal Kiralama Sözleşmesinin ve protokolün tarafı olmadığı anlaşılmaktadır. …

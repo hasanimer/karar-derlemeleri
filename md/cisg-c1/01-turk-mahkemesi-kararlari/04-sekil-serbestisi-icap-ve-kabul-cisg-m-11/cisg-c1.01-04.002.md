@@ -34,6 +34,8 @@ sözleşmenin kurulduğu kanaatine varılmıştır.
 
 ## Yargıtay HGK 2021/1129 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/709861200)
+
 4\.
 
 …
@@ -69,6 +71,8 @@ Açıklanan nedenlerle, 25/6/2001 tarihli ve 4688 sayılı Kamu Görevlileri Sen
 Maddenin dava konusu üçüncü fıkrasında ise bu madde ve 2914 sayılı Kanun’un 16. maddesine göre yükseköğretim kurumlarında sözleşme ile görevlendirilecek yabancı uyruklu öğretim elemanı sayısının dolu öğretim elemanı kadrosu sayısının %2’sini geçemeyeceği, bu kapsamdaki yabancı uyruklu öğretim elemanının yükseköğretim kurumları itibarıyla dağılımı, isim, ücret ve sözleşme örneğinin vizesi, sözleşme süresinin uzatılması ve sona erdirilmesinin YÖK tarafından yapılacağı hüküm altına alınmıştır.
 
 ## Yargıtay HGK 2020/202 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/602263500)
 
 Davacı ... vekili 08.10.2012 havale tarihli dava dilekçesinde; davalı işverence işyerinde çalışanların ücretlerinin son iki yıldır zamanında ödenmediğini, 2012 yılı Ocak ayından itibaren ücretlerini alamayan bir kısım işçilerin davalı aleyhine icra takibi başlattığını, davalı işverenin 17.08.2012 tarihinde işyerinde çalışıp ücret alacaklarını tahsil edebilmek için hukuki yollara başvurmayan 20 işçiye iki aylık ücretleri tutarında ücret ödemesi yaparken sekiz aydır ücretini alamadığı için yasal yollara başvuran 44 işçiye hiç ödeme yapmayarak eşit davranma ilkesine aykırı davrandığını ileri sürerek ayrımcılık tazminatının davalıdan tahsiline karar verilmesini talep etmiştir.
 
@@ -112,6 +116,8 @@ Mahkememizce yapılan yargılama, toplanan taraf delilleri, hükme elverişli bu
 müşterilerinin nakliye masraflarını ödediği iddiasının kanıtlanamadığı, yine davacının kazanç mahrumiyeti iddiası yönünden bu zararın ve nedensellik bağının dosyada sübut bulmadığı, davacının satıcının temerrüdü nedeniyle dönme hakkına sahip olarak bedel iadesini talep edebileceği, davacının ödeme tarihinden itibaren faiz talep ettiği, davacının sözleşmeden dönme iradesinin bildirimi ile ödenen avansın iadesi için keşide ettiği Beyoğlu 5. Noterliğinin 06.06.2020 tarihli ihtarnamesini davalıya 10.06.2020 tarihinde tebliğ olduğu, ihtarnamede üç iş günü süre verilmiş olmakla 15.06.2020 tarihinde temerrüdün gerçekleştiği anlaşıldığından davanın kısmen kabulüne, 299.882-EURO avans alacağının temerrüt tarihi olan 15/06/2020 tarihinden itibaren 3095 sayılı kanunun 4/a maddesi uyarınca faiz işletilmek suretiyle davalıdan tahsili ile davacıya verilmesine, fazlaya ilişkin istemin reddine karar verilmesi gerektiği sonuç ve kanaatine varılmıştır.
 
 ## Yargıtay HGK 2020/690 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/615806900)
 
 4\.
 

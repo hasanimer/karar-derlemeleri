@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 8. HD 2017/8827 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/352131100)
+
 Borçlu vekili, müvekkili aleyhine ilamlı icra takibi yapıldığını ancak dayanak gösterilen hakem heyeti kararının kesinleşmediğini, kesinleşmeden takibe konu edilmesinin mümkün olmadığını belirterek takibin iptalini talep etmiştir.
 
 Alacaklı vekili, borçlu tarafın takip konusu Hakem kararının iptali için dava açtığını, buna ilişkin bilgiyi İcra Müdürlüğü’ne vermeleri sonucu İcra Müdürlüğü’nün takibin durmasına karar verdiğini davacının gerek hukuki yararının bulunmaması ve gerekse de konusuz kalmış olması nedeniyle şikayetin reddine karar verilmesini talep etmiştir.
@@ -41,6 +43,8 @@ SONUÇ: Borçlu vekilinin temyiz itirazlarının kabulü ile mahkeme kararının
 
 ## Yargıtay 11. HD 2017/7372 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/389585600)
+
 Davacılar vekili, davalı tarafça müvekkilleri ile dava dışı BTK aleyhine Uluslararası Ticaret Odası Uluslararası Tahkim Divanı nezdinde dava açıldığını, bu davada verilen kararın 4686 sayılı Kanun uyarınca iptalinin gerektiğini, zira kararda kamu düzenine aykırılık ve yetki aşımının bulunduğunu, tahkim şartı ile bağlı olmayan müvekkilleri hakkında karar verilmesinin yetki aşımı oluşturduğunu, sözleşmenin 51. maddesine göre Lisans Koordinasyon Kuruluna başvuru yolu tüketilmeden tahkime gidildiğini, Tahkim Mahkemesi kararının kamu düzenine de aykırılık teşkil ettiğini ileri sürerek, Uluslararası Tahkim Mahkemesi tarafından verilen kararın iptalini talep ve dava etmiştir.
 
 Davalı vekili, tahkim kararının iptali için yasada sayılan koşulların oluşmadığını, davacıların tahkim şartı ile bağlı bulunduklarını savunarak, davanın reddini istemiştir.
@@ -57,9 +61,13 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davacılar vekilin
 
 ## Yargıtay 15. HD 2017/4424 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/387056300)
+
 Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle 4686 sayılı ... Tahkim Kanunu'nu 15/A.1-f maddesi gereğince tahkim yargılamasının ... Tahkim Kanunu hükümlerine uygun olarak yürütülmediği ve en son karar toplantısı taraf hakemlerinden birisinin yokluğunda yapılmış olup, verilen kararın oyçokluğuyla verilmiş bir karar sayılmasının mümkün bulunmamasına ve bu durumun kararın esasına etkili bulunduğunun anlaşılmasına göre yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 4686 saylı Kanun'un 15-A.2.b'nin 5. fıkrası uyarınca karar düzeltme yolu kapalı olmak üzere 14.12.2017 gününde oybirliğiyle karar verildi.
 
 ## Yargıtay 13. HD 2017/3322 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/353631000)
 
 Davacı, davalı şirket ile davacı kurum arasında 10.03.2006 TARİHLİ imtiyaz sözleşmesi imzalandığını, bu sözleşmenin bazı maddelerinin uygulanması konusunda ortaya çıkan itilaf nedeniyle davalı şirket tarafından ... nezdinde Milletlerarası Tahkim Mahkemesinde 18632/GZ/MHM numaralı dava açıldığını, hakem kararına konu olan uyuşmazlığın Danıştay'da çözümlenmesi gerektiği, bu nedenle hakem kurulunun yetkisiz olduğunu, tahkime konu alacağın ... Müsteşarlığını alacaklarına ilişkin olduğunu, bu nedenle husumeti bulunmadığını, telsiz kullanım ücretini brüt satışlardan çıkararak vergi matrahının azaltılması suretiyle katkı payı ve ... payının düşürülmesinin Telekominikasyon Kurumunun gelir kaybına yol açacağını, gelir kaybına yol açacak şekilde hakem kararı verilmesinin kamu düzenine aykırı olduğunu ileri sürerek tahkim heyeti kararının Milletlerarası Tahkim Kanunun 15 maddesi gereğince iptalini istemiştir.
 
@@ -88,6 +96,8 @@ SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle hükmün davacı yararı
 
 ## Yargıtay 15. HD 2017/2907 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/351755800)
+
 Mahkemece, hakem kararın iptâli talebiyle açılan davada asliye ticaret mahkemesinin değil bölge adliye (istinaf) mahkemesinin görevli olduğundan bahisle dava dilekçesinin görev yönünden reddine karar verilmiştir. Uyuşmazlık hakem kararının iptâli talebiyle açılan davada asliye ticaret mahkemesinin mi? bölge adliye (istinaf) mahkemesinin mi? görevli olduğu noktasında toplanmaktadır.
 
 …
@@ -95,6 +105,8 @@ Mahkemece, hakem kararın iptâli talebiyle açılan davada asliye ticaret mahke
 Bu durumda 5235 sayılı kanun 5. madde değişikliğinden önceki düzenlemelere göre hakem kararının iptali davalarında görevli mahkeme konusunu ikiye ayırmak gerekir. Yabancılık unsuru taşıyan tahkimde yani 4686 sayılı Milletlerarası Tahkim Kanununa göre açılan iptal davalarında ticari dava ise asliye ticaret mahkemesi, ticari dava değil ise asliye hukuk mahkemesi görevlidir. HMK 407. madde nedeniyle HMK hükümleri uygulanamayacağı ve 4686 sayılı Kanun'da da HMK’ya uygun değişiklik yapılmadığından bölge adliye mahkemeleri görevli hale gelmemiştir.
 
 ## Yargıtay 15. HD 2017/2237 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/359698400)
 
 Davalı iş sahibi, dava dışı yüklenici ile 21.10.2004 tarihli protokol yaptığını, bu protokol gereğince işi gerçekleştirebilmek için yüklenici nam ve hesabına ödemeler yaptığını, bu ödemelerin hakedişlerden tenzili gerektiğini, protokol gereği yapılan ödemeler düşüldüğünde yüklenici adına hakediş doğmadığını ve temliklerin konusuz kaldığını ileri sürerek davanın reddi gerektiğini savunmuştur.
 
@@ -114,6 +126,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile hük
 
 ## Yargıtay 11. HD 2017/1922 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/357757600)
+
 Davacı vekili, müvekkilinin ... İnşaat ve Turizm Ticaret A.Ş'nin eski genel müdürü olduğunu, davalının ise ... İnşaat ve Turizm Ticaret A.Ş'nin yabancı hakim ortağı olduğunu, müvekkilinin hakim ortağın insiyatifi ile 28.02.2011 tarihinde ... Emlak'tan ihbarsız bir şekilde haklı bir gerekçe gösterilmeden işten çıkartıldığını ve yeni başladığı iş gerekçe gösterilerek müvekkiline karşı tahkim yoluna başvurduğunu, müvekkili hakkında 400.000 Euro cezai şarta hükmedildiğini ileri sürerek, Milletlerarası Tahkim Kanunu'nun 15. maddesi uyarınca hakem kararının iptaline karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, Milletlerarası Tahkim Kanununda düzenlenen iptal sebeplerinin mevcut olmadığını, tahkim şartının geçerli olup, hakem heyetinin seçiminde gerekli usule uyulduğunu, kararın tahkim süresi içerisinde verildiğini, tahkim şartı dışında kalan bir konuda verilmediğini, hakem heyetinin kararını Türkiye Cumhuriyeti Hukukuna dayandırdığını, tarafların eşitlik ilkesine özen gösterildiğini, hakem kararına konu olan uyuşmazlığın tahkime elverişli olduğunu savunarak, davanın reddini istemiştir.
@@ -128,6 +142,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin tüm temyiz itirazla
 
 ## Yargıtay 23. HD 2017/1433 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/353533400)
+
 Mahkemece HMK 410 maddesi uyarınca hakem kararlarının iptal davalarına 20.07.2016 tarihinden itibaren ilk derece mahkemesi olarak bölge adliye mahkemelerinde bakılacağı gerekçe gösterilerek görevsizlik nedeniyle davanın usulden reddine karar verilmiştir. Karara karşı davacı vekili tarafından istinaf yoluna başvurulması üzerine, dosya kendisine gönderilen ...
 
 …
@@ -140,6 +156,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazların�
 
 ## Yargıtay 19. HD 2016/12995 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/278124500)
+
 Davalı vekili, davacı itirazlarının kararın esasına yönelik olduğunu , 4686 sayılı Milletlerarası Tahkim Kanunu'na göre, mahkemenin sadece şekli denetim yetkisi bulunup, esastan denetim yapılamayacağını belirterek davanın reddini istemiştir.
 
 Mahkemece, toplanan deliller ve tüm dosya kapsamına göre, iptali istenen hakem kurulu kararında, davacının tüm taleplerinin değerlendirildiği, yargılamanın taraflarca kararlaştırılan usul kurallarına göre, hakem kurulunun yargı yetkisi sınırları dahilinde yürütüldüğü, kararda usulen bir eksiklik ya da hata bulunmadığı, öte yandan, Milletlerarası Tahkim Kanunu'nun 15.maddesine göre, davacının esasa yönelik itirazlarının dinlenilemeyeceği gerekçeleriyle, talebin reddine karar verilmiş, hüküm davacı vekilince temyiz edilmiştir.
@@ -148,9 +166,13 @@ Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, deli
 
 ## Yargıtay 11. HD 2016/9426 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/273843800)
+
 Hukuk Usulü Muhakemeleri Kanun’nun 440.maddesinin 3.fıkrasının 4 numaralı bendi uyarınca hakemlerin verdiği hükümlerin ve bu Kanun’un tahkim hükümlerine göre mahkemece verilecek kararların onanması veya bozulması kararına karşı karar düzeltme isteminde bulunulamaz.Ayrıca, 4686 sayılı Milletlerarası Tahkim Kanunu'nun 15 nci maddesi " İptal davası hakkında verilen kararlara karşı Hukuk Usulü Muhakemeleri Kanunu hükümlerine göre temyiz yolu açık olmakla birlikte, karar düzeltme yoluna gidilemez."hükmünü haizdir. Davalı vekilinin karar düzeltme istemi ise; mahkemenin, Uluslararası Tahkim Mahkemesi tarafından verilen kararın iptali isteminin 21.04.2014 tarihli red kararını bozan 25.06.2015 tarihli Dairemizin kararına karşı olduğundan, anılan Yasa hükümleri gereğince davalı vekilinin dilekçesinin reddine karar vermek gerekmiştir.
 
 ## Yargıtay 11. HD 2016/8731 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/277504900)
 
 Davacı, kendisi ile davalılardan ...'ın dava dışı .. ... ....Ltd. Şti'nin ortağı olduklarını, müvekkili ile davalılardan ... ve ...’ın şirket müdürü olduklarını, davalılardan ... ile ... .... arasında ........2013 tarihinde tesis edilen hakem kararı ile müvekkilinin şirket hisselerine dair bir takım kararlar alındığını, şirket tarafı olmayan kişilerce hisse devrine dair verilemeyeceğini, hakem kararının geçersiz olduğunu ileri sürerek, ........2013 tarihli hakem kararının ve bu karara dayanarak yapılmış tüm işlemlerin geçersizliğinin tespitine karar verilmesini talep ve dava etmiştir.
 
@@ -172,6 +194,8 @@ SONUÇ: Yukarıda (...) nolu bentte açıklanan nedenlerle hükmün re'sen BOZUL
 
 ## Yargıtay 8. HD 2015/22651 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/157090600)
+
 Mahkemece, Uluslararası Tahkim Heyeti kararının iptali için açılan davada verilen kararın temyizden feragat edilmesi nedeniyle ... tarihinde kesinleştiği, bu konudaki şikayetin yerinde olmadığı, takipte fazla talebin bulunmadığı, tahkim kararındaki eksiklik veya yanlışlıkların icra hukuk mahkemesinde ileri sürülemeyeceği, infazın da tercüme edilen evrak ile sınırlı olması gerektiği, takipte Yasa'ya ve usule aykırılık bulunmadığı gerekçesiyle şikayetin reddine karar verilmiş, hüküm borçlu vekili tarafından temyiz edilmiştir.
 
 …
@@ -186,6 +210,8 @@ SONUÇ: Borçlu vekilinin temyiz itirazının kabulü ile Mahkeme kararının yu
 
 ## Yargıtay 8. HD 2015/19388 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/131039700)
+
 Mahkeme'ce, tahkim davasının tarihi itibari ile yürürlükte olan İstanbul Ticaret Odası Tahkim...Yönetmeliği 34.maddesi, HMK'nun 439/4.maddesi hükmü gereğince hakem kararına karşı iptal davası açılmasının kararın icrasını durdurmayacağı gerekçesiyle şikayetin reddine karar verilmiş, hüküm borçlu vekili tarafından temyiz edilmiştir.
 
 …
@@ -193,6 +219,8 @@ Mahkeme'ce, tahkim davasının tarihi itibari ile yürürlükte olan İstanbul T
 SONUÇ: Borçlu vekilinin temyiz itirazlarının kabulü ile Mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve 6100 sayılı HMK'nun Geçici 3. maddesi yollamasıyla 1086 sayılı HUMK'nun 428. maddeleri uyarınca BOZULMASINA …
 
 ## Yargıtay 19. HD 2015/17128 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/193587400)
 
 Davacı vekili, taraflar arasında akdedilen bayilik sözleşmesini davalının ihlal ettiği gibi cari hesap borcunu da ödemediğini, cari hesap alacağının ve 100.000,00 Euro cezai şart bedelinin tahsili için Milletlerarası Tahkim Kanunu'na dayalı olarak...
 
@@ -205,6 +233,8 @@ Dava, 4686 sayılı Milletlerarası Tahkim Kanunu'nun 15. maddesine dayalı hake
 SONUÇ:Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 11. HD 2015/8707 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/135490400)
 
 Davacılar vekili, davalı tarafça müvekkilleri ile dava dışı BTK aleyhine Uluslararası Ticaret Odası Uluslararası Tahkim Divanı nezdinde dava açıldığını, bu davada verilen kararın 4686 sayılı Kanun uyarınca iptalinin gerektiğini, zira kararda kamu düzenine aykırılık ve yetki aşımının bulunduğunu, tahkim şartı ile bağlı olmayan müvekkilleri hakkında karar verilmesinin yetki aşımı oluşturduğunu, öte yandan kesinleşmiş karar ve Yargıtay ilamları ile çelişkili olması karşısında kararın kamu düzenine de aykırılık teşkil ettiğini ileri sürerek, Uluslararası Tahkim Mahkemesi tarafından verilen 12.04.2013 tarihli kararın iptaline karar verilmesini talep ve dava etmiştir.
 
@@ -224,9 +254,13 @@ Tüm bu nedenlerle yerel mahkeme kararının onanmasına karar verilmesi görü�
 
 ## Yargıtay 3. HD 2015/6395 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/143634700)
+
 Davada, Hakem kararının usulüne uygun verilmediği ileri sürülerek; iptali istenilmiştir. 4686 sayılı Yasa'nın 15.maddesi; "İptal davası hakkında verilen kararlara karşı Hukuk Usulü Muhakemeleri Kanunu hükümlerine göre temyiz yolu açık olmakla birlikte, karar düzeltme yoluna gidilemez." hükmüne amirdir.
 
 ## Yargıtay 15. HD 2015/6354 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/138041200)
 
 Asıl ve karşı dava, 4686 sayılı Kanun kapsamında teşekkül etmiş bulunan hakem kurulu kararının iptâli istemine ilişkin olup; mahkemece asıl ve karşı davanın reddine dair verilen karar, davacı karşı davalı iş sahibi idare vekilince temyiz edilmiş, Dairemizden verilen 16.03.2015 tarih, 2015/375-1233 Esas ve Karar sayılı ilâmla bozulmasına karar verilmiştir. Davacı karşı davalı iş sahibi idare vekilince bu kez bozma kapsamı dışında kalan yönler bakımından bozma kararı verilmesi gerektiği gerekçesiyle karar düzeltme yoluna başvurulmuştur.
 
@@ -235,5 +269,7 @@ Asıl ve karşı dava, 4686 sayılı Kanun kapsamında teşekkül etmiş bulunan
 SONUÇ: Yukarıda açıklanan nedenlerle davacı karşı davalı iş sahibi idare vekilinin karar düzeltme dilekçesinin 4686 sayılı Milletlerarası Tahkim Kanunu'nun 15. maddesi uyarınca REDDİNE, ödediği karar düzeltme peşin harcının istek halinde karar düzeltme isteyen davacı k.davalıya geri verilmesine 14.12.2015 gününde oybirliğiyle karar verildi.
 
 ## Yargıtay 15. HD 2015/3578 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/137277600)
 
 Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 4686 sayılı Milletlerarası Tahkim Kanunu'nun 15/A-8 fıkrasına göre karar düzeltme yolu kapalı olmak üzere 23.06.2015 gününde oybirliğiyle karar verildi.

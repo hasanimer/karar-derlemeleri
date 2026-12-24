@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 15. HD 2024/406 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1036126200)
+
 GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
 Davacı Vekili, Davacı şirketin yat inşası tamiri ve bakımı sektöründe hizmet veren bir tersane olduğunu, davalı maliki olduğu “...” isimli yatın tamamlanması için anlaştıklarını, taraflar arasında 21.01.2021 tarihli sözleşmesi akdedildiğini, sözleşme bedeli olarak 18.975.610,00 Euro belirlendiğini, iş bedeli on iki taksitte yapılması kararlaştırıldığını, sözleşme gereğince yat maliki borçlunun yetkili temsilcisi olarak ...'in atandığını, davacı şirketin sözleşme kapsamındaki tüm yükümlülüklerini yerine getirmesine ve projeye devam etmesine rağmen borçlu tarafından 03.03.2022 tarihli e-posta ile yatının tamamlanmasına ilişkin projeye daha fazla bütçe sağlanamayacağı bu itibarla devam edilmeyeceği bildirildiğini, sözleşme ile belirlenen on iki taksitten yalnızca beş taksidinin ödendiğini, kalan ödemelerin yapılmaması ve yatın tersane sahasında terk edilmesi nedeniyle sözleşme uyarınca elde edeceği kârdan mahrum kaldığını, bu durum yatın tersanede öngörülenden çok daha uzun süre kalmasına sebebiyet verdiğini, sözleşmenin öngörülen süreden önce feshedilmesi nedeniyle davacı şirketin tedarikçileri ile sözleşmelerinin feshedilmesi nedeniyle ilâve zararlara uğradığını, bu görüşmelerden
 bir sonuç alınamaması ve borçlunun sözleşmeye aykırı davranmaya devam etmesi nedeniyle davacı şirketin sözleşmenin 17.maddesi uyarınca borçlu şirkete 04.10.2022 tarihinde temerrüt ihtarı gönderildiğini, borçlunun yatın üçüncü bir kişiye satışı için uğraştığı yönünde beyanlar ile davacının bir yıla yakın süre boyunca oyaladığını, davacı şirket tarafından borçluya iletilen 04.03.2023 tarihli bir ihbar yazısı ile projenin finanse edilmeyeceğinin bildirildiği tarihten bu yana sözleşmeyi ifaya devam etmediği için sözleşmenin sona erdirildiği bildirildiğini, borçlu tarafından sözleşmenin haksız şekilde sona erdirilmesi üzerine, oluşan zararların tazmini amacıyla sözleşmede yer alan tahkim şartı gereğince davacı şirketin borçlu aleyhine Londra’da tahkim yargılaması başlattığını, davacı şirketin İngiltere’de derdest tahkim yargılamasına konu alacağı yatın yeniden yapımı, …
@@ -32,6 +34,8 @@ bir sonuç alınamaması ve borçlunun sözleşmeye aykırı davranmaya devam et
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-Davalı vekilinin istinaf başvurusunun KABULÜNE, 2-İstanbul 17. Asliye Ticaret Mahkemesi'nin 20/12/2023 tarih, 2023/117 D.iş, 2023/116 Karar sayılı kararının KALDIRILMASINA …
 
 ## Ankara BAM 20. HD 2024/339 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1009711700)
 
 Davalı vekili, davanın yetkisiz mahkemede açıldığını, İstanbul Anadolu Mahkemelerinin yetkili olduğunu, davacılar tarafından Sigorta Tahkim Komisyonu nezdinde açılan davanın, kazanın şehir içinde meydana gelmesi sebebiyle reddedildiğini, dolayısıyla davanın kesin hüküm nedeniyle reddinin gerektiğini, müteveffanın kaza esnasında emniyet kemeri takmaması sebebiyle müterafik kusurunun bulunduğunu savunarak, davanın reddini istemiştir.
 
@@ -49,6 +53,8 @@ Davacılar vekilinin istinaf başvurusunun HMK'nın 353/1-b.1 maddesi gereğince
 
 ## İzmir BAM 11. HD 2024/319 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/998864300)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma, benimsenen bilirkişi raporu ve tüm dosya kapsamına göre, davacı tarafından dava konusu kazaya ilişkin dava açılmadan önce 03/10/2019 tarihinde Sigorta Tahkim Komisyonu'na başvurulduğu ve K-2020/47741 sayılı 02/06/2020 tarihli Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyeti kararı ile hasar bedeli için fazlaya ilişkin hakları saklı kalmak kaydıyla bakiye 10,00-TL'nin 20/12/2019 tarihinden itibaren işleyecek yasal faiziyle birlikte sigorta şirketinden tahsili ile başvuru sahibine verilmesine kesin olarak karar verildiği, tahkim heyeti tarafından verilen kararın ilam niteliğinde ve kesin kararlardan olduğu, tahkime konu uyuşmazlığın taraflarının, konusunun ve talep sonucunun aynı olduğu, bu dava yönünden kesin hüküm teşkil ettiği, belirtilerek; aynı davanın daha önce kesin hükme bağlanmış olması nedeniyle davanın dava şartı yokluğundan usulden reddine karar verilmiştir.
 
 …
@@ -61,6 +67,8 @@ Davacılar vekilinin istinaf başvurusunun HMK'nın 353/1-b.1 maddesi gereğince
 
 ## İstanbul BAM 14. HD 2024/212 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1042840100)
+
 Eda kararlarının ise hem tanınmaları hem de tenfizleri mümkündür. Tanımada amaç sadece kararın maddi anlamda kesinliğinden yararlanılmasıdır (Yargıtay HGK'nun 30/11/2011 tarihli 2011/2-593 esas, 2011/726 karar sayılı kararı). Eldeki dosyada, tanınması istenilen "davacının hakemi olarak görevlendirildiğim ve sonradan tek hakem olarak atandığım işbu yargılamadaki görevlendirilmemin geçersiz olduğu, davacı ve davalı arasındaki ihtilafı karara bağlama yetkimin bulunmadığı" şeklindeki hakem kararı maddi anlamda kesin hüküm kuvvetine haiz bir karar niteliğinde olmadığından bu kararın tanınması sözkonusu olamayacaktır. Ayrıca, bahse konu hakem kararı icra edilebilir bir karar da olmadığından yani eda hükmü taşımadığından tenfiz edilmesi de mümkün değildir. Tanınması ve tenfizi istenilen ikinci hakem kararı ise yukarıda bahsedilen tahkim yargılamasındaki masraflara ilişkin olup, İngiliz hakem tarafından tahkim masraflarının davalıdan tahsiline karar verildiği görülmektedir. Davalı tarafın beyanları ve dosyaya sunulan karar örneklerinden tahkim masraflarına ilişkin olarak davacı ... Ltd'nin talebi üzerine İstanbul 10 ATM'nin 2019/654 D İş sayılı dosyası üzerinden ...
 Ltd'nin borca yeter miktarda taşınır ve taşınmaz mallarının ihtiyaten haczine karar verildiği, daha sonra ihtiyati hacze konu hakem masraflarının taraflararasında imzalanan 17/10/2019 tarihli sulh ve ibra sözleşmesi ile haricen tahsil edildiği dosya kapsamından anlaşılmaktadır. New York Konvansiyonunda düzenlenmeyen usule ilişkin konularda MÖHUK hükümleri ile diğer usule ilişkin hükümler uygulanmalıdır.
 
@@ -69,6 +77,8 @@ Ltd'nin borca yeter miktarda taşınır ve taşınmaz mallarının ihtiyaten hac
 HÜKÜM:Yukarıda açıklanan gerekçelerle; HMK'nın 353/1.b.2 maddesi uyarınca davacı vekilinin istinaf başvurusunun kısmen kabulü ile ilk derece mahkemesinin istinafa konu kararının düzeltilmek üzere kaldırılmasına …
 
 ## Ankara BAM 35. HD 2024/162 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/998525600)
 
 Davacı vekili dava dilekçesi ile, 17/04/2016 tarihinde davalı sigorta şirketi nezdinde ZMMS poliçesi ile sigortalı ... plaka sayılı aracın yaya olan ve karşıdan karşıya geçmekte olan müvekkiline çarpması sonucu tek taraflı, yaralanmalı trafik kazası meydana geldiğini, meydana gelen trafik kazasında ağır şekilde yaralanan müvekkilinin kazanın meydana gelmesinde kusurunun bulunmadığını, zararından davalı sigorta şirketinin sorumlu olduğunu, zararın karşılanması için davalı sigorta şirketine başvuru yapıldığını, ancak ödeme yapılmadığını belirerek fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik 6.000,00 TL daimi işgöremezlik tazminatın 07/02/2020 tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiş, 04/04/2022 tarihli dilekçesi ile alacak taleplerini 106.872,82 TL'ye yükseltmiştir.
 
@@ -87,6 +97,8 @@ Açıklanan nedenlerle; davalı sigorta vekilinin istinaf başvurusunun kabulü 
 Davalı vekilinin istinaf başvurusunun KABULÜ ile; Ankara 7 Asliye Ticaret Mahkemesi tarafından verilen 18/04/2022 tarihli, 2021/113 Esas - 2022/259 Karar sayılı kararın, HMK’nın 353/1-a-6. maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 12. HD 2024/77 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/989811800)
 
 İLK DERECE MAHKEME KARARI: Mahkemece, eldeki davanın 10/02/2020 tarihinde açılmasından önce aynı kaza nedeniyle davacının davalıya karşı 26/11/2018 tarihinde Sigorta Tahkim Komisyonu'na başvurduğu, 5.000- TL araç hasar bedeli talep ettiği, Uyuşmazlık Hakemi'nin K-2019/1793 sayılı 09/02/2019 tarihli kararıyla başvurunun reddine karar verildiği, davacı vekilinin karara itirazı üzerine İtiraz Hakem Heyeti'nin 2019/İHK-5518 sayılı 13/05/2019 tarihli kararıyla itirazın reddine karar verildiği ancak Sigorta Tahkim Komisyonu'na yazılan 23/03/2023 tarihli müzekkere cevabında hakem kararının Yargıtay 11.
 HD'nin 2020/1762 E., 2022/3115 K. sayılı ve 18/04/2022 tarihli ilamıyla bozulması üzerine yargılamanın devam ettiği belirtildiğinden kararın kesinleşmediğinin anlaşıldığı; işbu dava ile Sigorta Tahkim Komisyonu İtiraz Hakem Heyetinin 2019/İHK-5518 sayılı 13/05/2019 tarihli kararına konu başvurudaki davanın tarafları ile konusunun ve dava sebebinin aynı olduğu, Tahkim Heyeti tarafından verilen kararın henüz kesinleşmediğinden olumsuz dava şartı olan derdestliğin bulunduğu gerekçesiyle, davanın HMK'nın 114/1-ı ve 115. maddeleri gereğince dava şartı yokluğu nedeniyle usulden reddine karar verilmiştir.
@@ -114,6 +126,8 @@ Davacılar ... , ... , ... , ...'nin istinaf nedenleri yerinde görülmediğinde
 
 ## Sakarya BAM 3. HD 2023/1818 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/980717300)
+
 Davacı vekili dava dilekçesinde, davacının 15.11.2015 tarihinde motosikleti ile seyir halindeyken U dönüşü yapmaya çalışan sigortalı sürücü ...'in kullandığı ... plakalı araçla çarpışarak kaza geçirdiğini, Kocaeli Üniversitesi Tıp Fakültesi Araştırma ve Uygulama Hastanesi Adli Tıp Ana Bilim Dalından alınan 17.06.2020 tarih ve 2020/723 sayılı engellilik raporu ile davacının kaza nedeniyle sürekli engel oranının %5,92 ve 9 aylık geçici iş göremezlik süresinin 3 ayı boyunca da başkasının bakımına muhtaç olduğunun tespit edildiğini beyan ederek fazlaya ilişkin hakları saklı kalmak kaydı ile sürekli iş göremezliği için 500,00 TL, 9 ay geçici iş göremezlik süresi için 500,00 TL, 3 aylık geçici bakıcı gideri için 500,00 TL, Adli Tıp Ana Bilim Dalından alınan engellilik raporu ücreti için 550,00 TL olmak üzere şimdilik toplam 2.050,00 TL'nin 27.06.2020 temerrüt tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsilini talep etmiştir.
 
 Davalı vekili cevap dilekçesinde, öncelikle görev itirazları bulunduğunu, davacı tarafından bu dava açılmadan önce Sigorta Tahkim Komisyonuna başvurulduğunu, taleplerinin esastan reddedildiğini, bu sebeple kesin hüküm bulunduğundan davanın dava şartı yokluğu nedeni ile usulden reddini talep ettiklerini beyan etmiştir.
@@ -125,6 +139,8 @@ Davalı vekili cevap dilekçesinde, öncelikle görev itirazları bulunduğunu, 
 Eldeki davada; Sigorta Tahkim Komisyonu İtiraz Hakem Heyeti tarafından kanun yolu açık olmak üzere verilen 21.03.2021 günlü itirazın kabulü ile davanın reddine ilişkin kararın, kararı saklamakla görevli İstanbul Anadolu Asliye Ticaret Mahkemesi'ne gönderilmediği, bu durumda taraflara da usulüne uygun tebliğ edilmediğinden temyiz süresinin başlamadığı, sigorta tahkim dosyasının halen derdest olduğu, anılan dosya ile eldeki davanın taraflarının, dava konusunun ve talep sonucunun aynı olduğu ve eldeki davadan önce açıldığı, davacı tarafça istinaf dilekçesinde de bu hususun kabul edildiği anlaşılmıştır.
 
 ## Adana BAM 3. HD 2023/1705 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/938968100)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ: Mahkemece davanın usulden reddine karar verilmiştir.
 
@@ -138,6 +154,8 @@ Davacı vekilinin istinaf başvurusunun 6100 Sayılı HMK'nın 353/1.a-6. maddes
 
 ## İzmir BAM 11. HD 2023/1669 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/966209700)
+
 DAİREMİZİN KALDIRMA KARARI: Dairemizin 12.04.2022 tarihli 2022/508 E.
 2022/615 K. sayılı ilamı ile, ilk derece mahkemesince her ne kadar Sigorta Tahkim Komisyonu İtiraz Hakem Heyeti'nin itirazın reddine ilişkin 14.05.2018 tarihli kararı kesin olarak verilmiş ise de, davacı tarafça Sigorta Tahkim Komisyonuna fazlaya ilişkin haklar saklı kalmak kaydıyla 10.000,00 TL destekten yoksun kalma nedeniyle tazminat talep edilmiş olup, 40.000,00 TL'nin üzerindeki talepler bakımından yargı yolu açık olduğundan, ilk derece mahkemesince öncelikle İtiraz Hakem Heyeti dosyası getirtilip incelenerek, öncelikle 14.05.2018 tarihli İtiraz Hakem Heyeti kararının usulüne uygun şekilde tebliğe çıkarılıp çıkarılmadığı, usulüne uygun şekilde tebliğe çıkarılmış ise bu karara karşı yargı yoluna başvurulup başvurulmadığı, başvurulmuş ise sonucunun ne olduğu, kararın kesinleşip kesinleşmediği araştırılıp eldeki dava yönünden kesin hüküm oluşturup oluşturmadığı değerlendirilerek sonucuna göre bir karar verilmesi gerekirken, İtiraz Hakem Heyeti Kararının kesin hüküm teşkil ettiği gerekçesiyle dava şartı yokluğu sebebiyle davanın usulden reddine karar verilmesinin yerinde olmadığı sonucuna varılarak HMK'nın 353/1-a-6 maddesi uyarınca istinaf başvurusunun esasa ilişkin hususlar
 incelenmeksizin kabulüne, ilk derece mahkemesi kararının kaldırılmasına karar verilmiştir.
@@ -147,6 +165,8 @@ incelenmeksizin kabulüne, ilk derece mahkemesi kararının kaldırılmasına ka
 Davacılar vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Ankara BAM 35. HD 2023/1232 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/949836600)
 
 Davacılar vekili dava dilekçesinde; davacıların müşterek çocukları olan ...'ün 23/11/2018 tarihinde, davalı ... sevk ve idaresindeki, davalı sigorta şirketi tarafından ZMMS ile sigortalı ve diğer davalı şirketin işleteni olduğu araç içinde yolcu olarak bulunduğu sırada, araç sürücüsünün tam kusuru ile meydana gelen çift taraflı trafik kazası sonucunda hayatını kaybettiğini, meydana gelen ölüm nedeniyle müvekkillerinin ölenin desteğinden mahrum kaldıklarını, desteğin bu kazanın meydana gelmesinde herhangi bir kusuru olmadığını, kazanın ardından taraflarınca ilgili sigorta şirketine başvuru yapıldığı ancak olumlu sonuç alınamadığını, yasal zorunluluk olan arabuluculuk sürecinin işletildiği ancak anlaşma sağlanamadığını, davacılar için 100.000,00'er TL olmak üzere toplam 200.000,00 TL manevi tazminatın davalılar ... ve ... .... Ltd.
 
@@ -161,12 +181,16 @@ Bu durumda öncelikle, meydana gelen ölüm nedeniyle ayrı ayrı açılan deste
 
 ## İstanbul BAM 40. HD 2023/1196 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/937074800)
+
 Manevi tazminata ilişkin itirazları; Somut uyuşmazlıkta olay tarihi, kazanın oluş şekli, kusur durumu ile tarafların dosyaya yansıyan ekonomik ve sosyal durumları, manevi tazminatın belirlenmesine hakim olan ilkeler ile İlk Derece Mahkemesi kararının gerekçesi birlikte değerlendirildiğinde, TBK'nin 56/2.maddesi kapsamında davacılar lehine belirlenen manevi tazminat miktarının, manevi tazminat müessesinin amacına ve hakkaniyete uygun ve yeterli olduğu kanaatine varıldığından bu yöne değinen davalılar vekilinin istinaf itirazının reddine karar verilmiştir. Davalı ... Sigorta Şirketi vekilinin istinaf başvurusu yönünden: Davalı vekilinin davacı ... yönünden itirazları; HMK'nin 114/ı maddesi gereğince 'aynı davanın daha önce kesin hükme bağlanması' dava şartı olarak belirlenmiş ve HMK'nin 115/2. maddesinde de davanın dava şartı yokluğu nedeniyle usulden reddedileceği açıklanmıştır. Hal böyle olunca, davacı ...'ın başvurusu üzerine verilen Uyuşmazlık Hakem Heyetinin 09/01/2015 - K -2015/2010 tarih- sayılı kararı işbu davada kesin hüküm niteliğindedir.
 Bu itibarla, davacının davasının dava şartı yokluğu nedeniyle reddedilmesi ve maktu vekalet ücreti belirlenmesi isabetli olup davalı vekilinin bu yöne değinen istinaf itirazının reddine karar verilmiştir. Davalı ... Sigorta Şirketi vekilinin davacı ... yönünden itirazları incelendiğinde; Yukarıda açıklandığı üzere, yeniden değerleme oranındaki artış sonucu yerel mahkeme hükmünün verildiği 2022 yılı için HMK'nin 341/2. maddesindeki kesinlik sınırı 8.000 TL olup davacı ... yönünden dava değeri 5.000 TL'dir. Adı geçen davacı bakımından davanın reddedilen kısmı kararın verildiği 2022 yılı için öngörülen kesinlik sınırının altında kalmaktadır. Bu durumda asıl dava değerinin ferii niteliğindeki vekalet ücreti bakımından davalının HMK'nin 341/4. maddesi gereğince istinaf hakkı yoktur.
 
 KARAR: Gerekçesi yukarıda açıklandığı üzere; 1-Davalı ... vekili ile davalı ... vekilinin maddi tazminata ilişkin istinaf başvurularının HMK'nin 352/1-b maddesi gereğince ayrı ayrı reddine,2-Davacı vekili ile davalı ... vekilinin manevi tazminata ilişkin istinaf başvurularının HMK'nin 353/1-b/1. maddesi gereğince esastan reddine …
 
 ## Ankara BAM 35. HD 2023/1161 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/939876100)
 
 Davacı vekili dava dilekçesinde; 09/10/2018 günü saat 19:18 sıralarında davalı tarafından ZMMS ile sigortalı aracın, kavşakta karşıdan karşıya geçmek isteyen müvekkili yaya ...'e çarpması neticesinde tek taraflı yaralamalı ve maddi hasarlı trafik kazasının meydana geldiğini, meydana gelen kazada müvekkilinin ağır şekilde yaralandığını, kaza tespit tutanağında müvekkilinin asli ve tam kusurlu bulunduğunu, söz konusu trafik kazası sonucunda müvekkili ...'ün basit tıbbi müdahale ile giderilemeyecek ölçüde yaralandığını, davalının müvekkilinin zararlarından sorumlu olduğunu, ileri sürerek, fazlaya dair haklarının saklı kalması kaydıyla 5.900.00-TL daimi maluliyet (sakatlık) tazminatı ve 100,00-TL geçici maluliyet tazminatı olmak üzere toplam 6.000.00-TL tazminatın davalı sigorta şirketinden başvuru tarihi olan 23/01/2020 tarihinden itibaren işleyecek ticari faizi ile birlikte tahsilini istemiştir.
 
@@ -182,6 +206,8 @@ olduğundan ve kesin verilen kararların kesin hüküm teşkil etmeyecek olması
 Sigorta Tahkim Komisyonu tarafından, aynı taraflar arasında ve aynı uyuşmazlığa ilişkin esasa ilişkin kararlar da, eldeki davada kesin hüküm oluşturacağından, davacının kararın kesinleşmediğine yönelik iddia ve itirazları da olmamasına göre davacının sunduğu Sigorta Tahkim Komisyonu kararı çerçevesinde, eldeki davanın HMK'nın 114/-i ve 115/2 maddeleri gereğince, dava şartı yokluğu nedeniyle reddine karar verilmesi gerekirken, mahkemece, temyiz yolu açık olmayan Sigorta Tahkim Komisyonu Hakem Heyeti Kararlarının, kesin hüküm oluşturmayacağına dair herhangi bir yasal dayanağı olmayan gerekçe ile dava esastan değerlendirilerek, kazanın meydana gelmesinde davalı tarafından sigortalı araç sürücüsünün kusuru bulunmadığından, davanın reddine karar verilmiş olması doğru görülmemiştir.
 
 ## Ankara BAM 26. HD 2023/948 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/973391000)
 
 Davacı vekili, 06.09.2021 tarihinde dava dışı ...'ın idaresinde olup davalı sigorta şirketine zorunlu mali sorumluluk sigorta poliçesi ile sigortalı ...plakalı araç ile geri geri giderken davacıya ait ... plakalı park halindeki araca çarpması sonucunda kaza meydana geldiğini, kazada dava dışı sürücünün %100 oranında kusurlu olduğunu, davacı tarafından değer kaybının hesaplanması için eksper raporu alındığını, rapora göre aracın kaza önceki değerinin 302.000,00 TL, kaza sonrası değerinin 292.500,00 TL olarak tespit edildiğini, araçta 9.500,00 TL değer kaybı meydana geldiğini, davacı tarafından Sigorta Tahkim Komisyonuna müracaatta bulunulduğunu ve değer kaybının 5.500,00 TL olarak belirlendiğini, 4.572,50 TL ödeme yapıldığı iddia edildiğini, ancak davacıya ödeme yapılmadığını, tahkim komisyonuna bu yönde yapılan itirazın reddedildiğini ileri sürerek fazlaya ilişkin hakları saklı kalmak kaydıyla 100,00TL değer kaybından kaynaklı sebepsiz zenginleşme tazminatının kaza tarihinden itibaren yasal faizi ile birlikte davalı sigorta şirketinden tahsiline karar verilmesini istemiştir.
 

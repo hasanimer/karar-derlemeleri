@@ -40,6 +40,8 @@ Anayasa'ya rağmen genişletilmesi anlamına geldiği; Anayasa'nın izin verdiğ
 
 ## Danıştay İDDK 2021/2780 E., 2022/3873 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/938510600)
+
 Davacı tarafından düzenlenen dilekçelere bakıldığında; … Bakanlığı ile 28/10/1998 tarihli İmtiyaz Sözleşmesinin; … ile 19/11/1999 tarihli Gaz Satış Anlaşmasının imzalandığının ve … ile 19/11/1999 tarihli …'nın parafe edildiği; 4501 sayılı Kamu Hizmetleri İle İlgili İmtiyaz Şartlaşma ve Sözleşmelerinden Doğan Uyuşmazlıklarda Tahkim Yoluna Başvurulması Halinde Uyulması Gereken İlkelere Dair Kanun'un 22/01/2000 günlü, 23941 sayılı Resmî Gazete'de yayımlanarak yürürlüğe girmesi ile anılan Kanunda öngörülen şartlar dahilinde özel hukuk hükümlerine tâbi olmak için Enerji ve Tabii Kaynaklar Bakanlığına başvuru yaptıkları, adı geçen Bakanlığın özel hukuk hükümlerine göre düzenlenecek "Uygulama Sözleşmesi"ni uzunca bir süre müzakere konusu yaptığı, bu müzakerelerde davalı Bakanlığın öne sürdüğü taleplerin hepsinin taraflarınca kabul edildiği;
 28/10/2000 tarihli, 24214 sayılı Resmî Gazete'de yayımlanan 2000/1397 sayılı Bakanlar Kurulu kararıyla projenin özel hukuk hükümlerinden yararlandırılmasının onaylandığı ve Uygulama Sözleşmesi ekleri üzerinde çalışmaya başlanıldığı, Bakanlığın talepleri doğrultusunda hazırlanıp parafe edilen Bakanlar Kurulu'na da sunularak onaylanmış olan Uygulama Sözleşmesine rağmen Bakanlığın sözleşmeyi tekrar müzakereye açtığı ve mâkul ölçüleri aşan başka taleplerde bulunduğu, bu süreçte 4628 sayılı Kanun'un yürürlüğe girdiği, Bakanlığın 4501 sayılı Kanun'da sözleşmelerin müzakeresi için öngörülen üç aylık sürenin dolmasına dört gün kala daha önce üzerinde mutabık kalınan sözleşme yerine farklı hükümleri içeren yeni bir uygulama sözleşmesini parafe etmek üzere taraflarına gönderdiği, kendilerinin daha önceki hükümlerden farklı hususları içeren kısımları çıkartmak suretiyle sözleşmeyi parafe edip 27/04/2001 tarihinde Bakanlığa gönderdiklerini ancak Bakanlığın 31/05/2001 günlü, 8094 sayılı yazısıyla Uygulama Sözleşmesi üzerinde mutabık kalınamadığını bildirdiği; kendilerinin projenin gerçekleştirilmesi için iyi niyetli her türlü çabayı gösterdikleri, davalı idarenin 08/10/2001 tarihli Protokolden
 de anlaşılacağı üzere projenin gerçekleştirilmesi yönündeki iradesinin aslında çok uzun zaman önce ortadan kalktığından bahisle projenin davalı idarenin kusuru nedeniyle gerçekleştirilemediğinin tespitinin talep edildiği anlaşılmaktadır.
@@ -56,6 +58,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Danıştay Onüçünc
 
 ## Danıştay 13. D. 2009/333 E., 2011/876 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/18456900)
+
 Davacı bu maddenin nükleer santral tipi ile bu tipte bir santral kuracak şirketin taşıması gereken şartlara ilişkin hükümler içermemesi nedeniyle yetersiz olduğunu; şirketin yeterlilik şartlarına ait düzenlemelerin şartname ve sözleşmelere bırakılmasının işin doğasına aykırı olduğunu iddia etmektedir.
 
 …
@@ -67,6 +71,8 @@ Bu kural uyarınca yürürlüğe konulan 4501 sayılı "Kamu Hizmetleri ile İlg
 Açıklanan nedenlerle; Yönetmeliğin 5 ve 10. maddeleri ile 7. maddesinin birinci fıkrasında yer alan "veya anlaşma yapılacağına dair niyet mektuplarının" sözcükleri ile "süpervizörlük anlaşmasının" sözcüklerinden sonra gelen "veya anlaşma yapılacağına dair niyet mektuplarının" sözcüklerinin iptaline …
 
 ## Danıştay 10. D. 2001/598 E., 2004/5220 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17866500)
 
 Şirket İmtiyaz Sözleşmesinin 3 üncü Maddesine göre … İnşaat A.Ş.nin de içinde yer aldığı, … Enerji ve Ticaret A.Ş.ni kurmuştur. Ayrıca 25.2.2000 tarihinde DSİ ile Su Kullanım Anlaşmasını imzalamıştır.
 
@@ -80,10 +86,14 @@ Açıklanan nedenlerle, davanın reddine …
 
 ## Danıştay 1. D. 2000/84 E., 2000/90 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17864200)
+
 Sözü edilen sözleşmelerde öngörülen süreler dolmuş olmasına karşın, Şirketlerce gerekli işlemlerin tamamlanamadığı ve süre uzatımı için sözleşme hükmüne uygun olarak Bakanlığa başvurulduğu, bu arada 21.1.2000 tarihinde 4501 sayılı Kamu Hizmetleriyle İlgili İmtiyaz Şartlaşma ve Sözleşmelerinden Doğan Uyuşmazlıklarda Tahkim Yoluna Başvurulması Halinde Uyulması Gereken İlkelere Dair Kanunun yürürlüğe girdiği ve bu Yasanın 7. maddesi ile değiştirilen 8.6.1994 tarihli ve 3996 sayılı Kanunun Geçici 1. maddesinin ikinci fıkrasında yer alan "Ancak, birinci fıkrada belirtilen proje ve işler ile 4.12.1984 tarihli ve 3096 sayılı Türkiye Elektrik Kurumu Dışındaki Kuruluşların Elektrik Üretimi, İletimi, Dağıtımı ve Ticareti ile Görevlendirilmesi Hakkında Kanun ve 28.5.1988 tarihli ve 3465 sayılı Karayolları Genel Müdürlüğü Dışındaki Kuruluşların Erişme Kontrollü Karayolu (Otoyol) Yapımı, Bakımı ve İşletilmesi ile Görevlendirilmesi Hakkında Kanuna tabi proje ve işlere de bu Kanunun 5 inci maddesi hükmünün uygulanmasına, görevli veya sermaye şirketinin, Kanunun yayım tarihinden itibaren bir ay içinde başvurusu ve ilgili idarenin müracaatı üzerine Bakanlar Kurulu karar verebilir.
 Bu durumda idare ile görevli veya sermaye şirketi arasında yapılmış olan sözleşme, uluslararası finansman temini kriterleri ve idarenin yürürlükteki benzer uygulama sözleşmeleri de dikkate alınarak, özel hukuk hükümlerine göre, Bakanlar Kurulu kararının yayımından itibaren üç ay içinde yeniden düzenlenir. Bu süre, tarafların mutabakatı ile en çok üç ay daha uzatılabilir." hükmü uyarınca, görevli şirketlerin özel hukuk hükümlerine tabi olmak için başvurdukları ancak, maddede öngörülen Bakanlar Kurulu kararının alınabilmesi için gerekli çalışmaların devam ettiği anlaşılmaktadır.
 
 ## Danıştay 1. D. 2000/68 E., 2000/76 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17864300)
 
 Sözleşmesi Danıştay onayından geçmiş ancak henüz imzalanmamış, Bakanlıkça tarife onayı alınmış, ancak diğer aşamalarda idari işlemleri devam etmekte olan ve Bakanlığa müracaat edilmiş olup da teklifleri halen değerlendirme aşamasında bulunan projelerin, 4501 sayılı Kamu Hizmetleri ile İlgili İmtiyaz Şartlaşma ve Sözleşmelerinden Doğan Uyuşmazlıklarda Tahkim Yoluna Başvurulması Halinde Uyulması Gereken İlkelere Dair Kanunun Geçici 1 inci maddesi gereğince, bu Kanunun yürürlüğe girmesinden önce başlatılmış proje ve işler olarak mütalaa edilip edilemeyeceği hususunda düşülen duraksama konusunda istişari düşünce istemine ilişkin Başbakanlık Kanunlar ve Kararlar Genel Müdürlüğünün 14.4.2000 günlü ve 1783 sayılı yazısının eki Enerji ve Tabii Kaynaklar Bakanlığı Enerji İşleri Genel Müdürlüğünün 11.4.2000 günlü ve 1676 sayılı yazısında aynen:
 
@@ -98,11 +108,15 @@ Oysa, duraksamaya konu olan ve istem yazısında belirtilen hukuksal sorun, 4501
 
 ## Danıştay 1. D. 2000/60 E., 2000/55 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/18219600)
+
 Anayasa'nın 125 inci maddesinin birinci fıkrasına eklenen hükümle, kamu hizmeti imtiyaz şartlaşma ve sözleşmelerinden doğan uyuşmazlıkların milli ve milletlerarası tahkim yoluyla çözülmesinin öngörülebileceği belirlenmiş, …
 
 Anayasa'nın 155 inci maddesinin ikinci fıkrasında yapılan değişiklikle de Danıştay'ın imtiyaz şartlaşma ve sözleşmelerini inceleme yetkisi düşünce bildirmeye dönüştürülmüş, bulunmaktadır.
 
 ## Yargıtay HGK 2015/2020 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/114692000)
 
 Davalı, Hakem Heyetince verilmiş olan kararın iptalini gerektirecek şartların mevcut olmadığını, kararda kamu düzenine aykırı bir hususun da bulunmadığını, Tahkim Heyeti üyelerinin dallarında uzman kişiler olduğunu, tarafların uyuşmazlığın çözümünde devlet yargısı yerine milletlerarası tahkimi seçmiş olmaları nedeniyle davacının, karara bağlanmış bir uyuşmazlığı yeniden yargılama konusu yapamayacağını savunarak, Milletlerarası Ticaret Odası Tahkim Kararının iptaline yönelik talebin reddini dilemiştir.
 
@@ -139,6 +153,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanunun 371. mad
 
 ## Yargıtay 6. HD 2022/4699 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/839164900)
+
 İlk derece mahkemesince tedbir kararı verilmesinin ardından, taraflar arasındaki sözleşme ile belirlendiği şekilde Milletlerarası Ticaret Odası (ICC) Uluslararası Tahkim Mahkemesinde (International Court Of Arbitration) dava açılmıştır. İhtiyati tedbir talebine itiraz edilmesi üzerine, mahkemece itirazın asıl uyuşmazlığa bakan yabancı hakem heyeti tarafından değerlendirilmesi gerektiğine karar verilmiştir.
 
 …
@@ -154,6 +170,8 @@ Bu Kanun, Türkiye’de bulunan taşınmaz mallar üzerindeki aynî haklara ili�
 MTK Madde 2 – Aşağıdaki hâllerden herhangi birinin varlığı, uyuşmazlığın yabancılık unsuru taşıdığını gösterir ve bu durumda tahkim, milletlerarası nitelik kazanır.
 
 ## Yargıtay 11. HD 2015/8707 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/135490400)
 
 Davacılar vekili, davalı tarafça müvekkilleri ile dava dışı BTK aleyhine Uluslararası Ticaret Odası Uluslararası Tahkim Divanı nezdinde dava açıldığını, bu davada verilen kararın 4686 sayılı Kanun uyarınca iptalinin gerektiğini, zira kararda kamu düzenine aykırılık ve yetki aşımının bulunduğunu, tahkim şartı ile bağlı olmayan müvekkilleri hakkında karar verilmesinin yetki aşımı oluşturduğunu, öte yandan kesinleşmiş karar ve Yargıtay ilamları ile çelişkili olması karşısında kararın kamu düzenine de aykırılık teşkil ettiğini ileri sürerek, Uluslararası Tahkim Mahkemesi tarafından verilen 12.04.2013 tarihli kararın iptaline karar verilmesini talep ve dava etmiştir.
 
@@ -175,6 +193,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davacılar vekilinin temyiz itirazlar�
 
 ## İstanbul BAM 44. HD 2021/1473 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/706739200)
+
 İlk Derece Mahkemesince; ''Davanın, taraflar arasında bağıtlanan tescilli/ patentli marka olan ...'ın Alt İmtiyaz Franchise Sözleşmesinin davalı tarafın sözleşme yükümlülüklerine aykırılığı sonucu oluşan ve davacıdan haksız alındığı iddia olunan bedelin tahsili için başlatılan İstanbul ... İcra Dairesi' nin ... sayılı takibe yapılan itirazın iptali ve davacı lehine icra inkar tazminatına hükmolunmasına ilişkin olduğu, Taraflar arasındaki sözleşmenin 8. maddesinde;
 İhtilaf halinde tahkim yolu ile ihtilafın giderileceği, ...'ın tayin edeceği biri avukat üç kişilik hakem heyetinin karar vereceği, kararın bağlayıcı olacağı, karara uyulacağının kabul ve taahhüt edildiği, maddenin çekincesiz taraflarca kabul edilerek imzalandığı, Somut olayda; taraflar arasındaki emlak alım satımına aracılık alt imtiyaz franchise sözleşmesinden kaynaklanan ihtilafın hakem usulüyle çözüleceğinin sözleşmenin 8. maddesinde kayıtsız şartsız kararlaştırılarak tahkim şartına/ sözleşmesine yer verildiği, davalı tarafça tahkim ilk itirazının yasal cevap süresi içerisinde ileri sürüldüğü, tahkim şartının tarafların iradeleri ile oluşturulduğu gözetildiğinde, geçerli olduğu, aksine dair bilgi ve belge bulunmadığı gibi davacının tahkimin geçerli olmadığına yönelik iddiasının soyut kaldığı ve dürüstlük kuralı gereğince dinlenemeyeceği anlaşılmakla; davalının tahkim ilk itirazının kabulüne, davacı tarafından davacıya karşı açılan davanın 6100 Sayılı HMK'nun 413/1 fıkrası uyarınca usulden'' reddine karar verilmiştir.
 
@@ -183,6 +203,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davacılar vekilinin temyiz itirazlar�
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1- Usûl ve yasaya uygun İstanbul 6. Asliye Ticaret Mahkemesi'nin 29/04/2021 tarih ve 2020/749 E. 2021/376 K. Sayılı kararına karşı davacı vekili tarafından yapılan istinaf talebinin 6100 Sayılı HMK'nın 353/1-b/1. maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 14. HD 2021/839 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/670753000)
 
 İLK DERECE MAHKEMESİ KARARI ÖZETİ İlk Derece Mahkemesince yapılan yargılama sonucunda; "...Davalı vekilinin 24/06/2020 tarihli dilekçesi ekinde ibraz ettiği konişmentonun arka yüzünde, taşıma şartlarının yer aldığı birinci maddede 'ön yüzde tarihi belirtilmiş olan çarter partinin tüm şartları imtiyaz ve istisnaları, hukuk ve tahkim klozu dahil olmak üzere geçerli kılınmıştır' hükmü düzenlenmiş olup, sayfa altında davacının sigortalısı ... AŞ'nin kaşe ve imzası yer almaktadır. Konişmentonun ön ve arka yüzünde atıf yapılan çarter partinin 19.maddesindeki tahkim klozunda da uyuşmazlıkların Londra'da tahkim yoluyla çözüleceği kabul edilmiştir.
 Buna göre, konişmento hükümleri ile konişmentonun arka yüzünde yer alan taşıma koşullarında açıkça atıf yapılan çarter partideki tahkim klozuna göre dava konusu uyuşmazlığın Londra'da tahkim yoluyla çözümlenmesi gerektiği, tahkim şartının davacının sigortalısı ile halefiyet koşulları gereğince davacı sigorta şirketini bağlayacağı kanaatine varıldığından, davalı vekilinin tahkim itirazının kabulü ile mahkememizin görevsizliği nedeniyle davanın usulden reddine..." gerekçesiyle, tahkim ilk itirazının kabulü ile konişmentodaki tahkim şartına göre mahkemenin görevsizliği nedeniyle davanın usulden reddine, karar verilmiştir. Bu karara karşı davacı vekili istinaf başvurusunda bulunulmuştur.

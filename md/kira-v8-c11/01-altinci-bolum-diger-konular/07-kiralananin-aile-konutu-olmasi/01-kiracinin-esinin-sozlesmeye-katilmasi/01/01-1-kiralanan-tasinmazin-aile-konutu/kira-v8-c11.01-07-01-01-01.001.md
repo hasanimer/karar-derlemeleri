@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 3. HD 2025/4997 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187870600)
+
 Aile konutunun eşlerden biri tarafından kiralanması halinde, kiracı olmayan eşin 4721 sayılı kanun’un 194. Maddesi uyarınca sonradan kiraya verene yapacağı bildirim ile sözleşmenin tarafı haline gelmiş olmasının, kiracı eş tarafından bu bildirim öncesinde verilen yazılı tahliye tahhütnamesinin geçerliliğine bir etkisinin bulunmadığına..
 
 … Hukuk Dairesinin yukarıda tarih ve sayılı belirtilen kararıyla; “dosya içerisindeki bilgi ve belgelere, mahkeme kararındaki gerekçeye, yasal gerektirici nedenlere göre; taraflar arasında 15.10.2020 başlangıç tarihli ve 1 yıl süreli kira sözleşmesi bulunduğu, davalı tarafından 10.03.2022 düzenleme ve 14.01.2023 tahliye tarihli taahhüdün davacı tarafa verildiği hususlarında uyuşmazlık bulunmadığı, taahhüde yönelik imza inkarı bulunduğu, Samsun Cumhuriyet Başsavcılığı' nca yapılan 2024/14744 soruşturma sayılı soruşturma dosyası kapsamında alınan bilirkişi raporuna göre imzanın davalı eli ürünü olduğunun anlaşıldığı,

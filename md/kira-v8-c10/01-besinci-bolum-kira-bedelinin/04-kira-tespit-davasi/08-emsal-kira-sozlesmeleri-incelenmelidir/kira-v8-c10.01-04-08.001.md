@@ -33,8 +33,12 @@ VI. KARAR
 
 ## Yargıtay 3. HD 2025/4808 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184948800)
+
 Hal böyle olunca Bölge Adliye Mahkemesince; davalı tarafın bilirkişi raporuna yönelik istinaf sebebinin kabulü ile emsal olarak değerlendirilen taşınmazların varsa kira sözleşmeleri dosyaya alınarak, **tesbiti istenen döneme yakın başlangıç tarihli emsal kira sözleşmelerinin bildirmeleri için taraflara yeniden fırsat verilmesi**…
 
 ## Yargıtay 3. HD 2021/8864 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/697825000)
 
 … Buna göre; mahkemece, taşınmazın galip vasfının çatılı iş yeri olduğu tespit edildiği takdirde, yeniden bilirkişi görüşüne başvurulması ve belirlenecek kira bedelinden davalının eski kiracı olduğu gözetilerek %5 - %20 oranında hakkaniyete uygun bir miktarda indirim yapması gerekirken eksik inceleme ile yazılı şekilde karar verilmesi doğru görülmemiş, bozmayı gerektirmiştir. …

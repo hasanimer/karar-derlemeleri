@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 6. HD 2023/3097 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/984939300)
+
 Davacı vekili dava dilekçesinde özetle; davacı şirket ve davalı ... ortaklık şirketleri arasında 1915 Çanakkale köprüsünün yaklaşım viyadüklerinin yapımı konusunda iki ayrı sözleşme imzaladıklarını, sözleşme gereğince edimlerin yerine getirilmemesi üzerine sözleşmenin tahkim maddesi kapsamında tahkim yoluna başvuruda bulunduklarını, tek hakem tarafından yapılan yargılama neticesinde 26 Temmuz 2022 tarihli kararın verilerek 1.8.2022 tarihinde tebliğ edildiğini, MTK'nın 15. maddesi gereğince hakem kararının iptali gerektiğini, tarafların ehliyetsiz ve yetki sahibi olmaması nedeniyle tahkim anlaşmasının geçersiz olduğunu, taraflar arasında imzalanan sözleşmelerin davalı ... oluşturan şirket temsilcileri ..., ..., ..., ...tarafından imzalandığını, ancak imza atan kişilerin tahkim şartı içeren sözleşmeleri imzalamaya yetkilerinin olmadığını, yerleşik içtihatlar gereğince tahkim şartı içeren sözleşmeleri imzalayanların TBK'nın 504/2 maddesi gereğince özel yetki içeren vekaletnamesinin bulunması gerektiğini, sözleşmeyi imzalayanların bu yetkisinin bulunmadığını, tahkim şartı olarak adlandırılan maddenin, standart form sözleşme içerisindeki uyuşmazlık halli metninin sadece bir kısmı
 olduğunu, yani kararın yalnızca 19.3 maddesine atıf yaptığını, taraflar arasındaki sözleşmenin tahkim maddesinin ingilizce dilinde karmaşık birçok ön aşama içeren tarih sınırlamaları olan kısıtlı bir kapsam ortaya koyan bir sözleşme hükmünde olduğunu ve tamamen tartışma ve karışıklığa sebep olacak nitelikte olduğunu, 805 sayılı kanuna aykırı olan düzenlemelerin tahkim şartını geçersiz kıldığını, tahkim öncesi uzlaştırma yollarının usulüne uygun şekilde tüketilmediğini, hakemin bu kontrolü yapmadan davayı sonuçlandırdığını, tahkim hakeminin taleplerinin tümü hakkında karar vermediğini, davalı tarafın karşı dava taleplerinden demir israfı beyanına karşın, davacı bu demirlerin satışının mümkün olduğunu ve dosyaya sunulan ortalama fiyatları içerir tablo çerçevesinde davalının karşı dava talebinden mahsup edilmesi talebinde bulunulduğunu, hakem tarafından hiçbir şekilde değerlendirmediğini belirterek ICC 26546/AYZ/ELU (c-26547/AYZ) nolu hakem kararının iptaline karar verilmesini talep ve dava etmiştir.
 
@@ -44,6 +46,8 @@ Alt sözleşmenin özel koşullarında belirtilen tahkim yerinde yürütülür. 
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanunun 370 nci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2023/2361 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/933425200)
 
 Davacı vekili dava dilekçesinde; müvekkilinin deniz yük sigorta poliçesi ile Habaş Sınai ve Tıbbi Gazlar İstihsal Endüstrisi A.Ş. tarafından İspanya'da kurulu Aceros Jose Agustin Ormazabal SA firmasına satılan galvanizli rulo cinsi yükü nakliye rizikolarına karşı sigortaladığını, yükün alıcısına teslimi amacıyla Aliağa İzmir'den teslim yeri Bilboa İspanya'ya deniz yolu ile taşınmasının davalının donatanı olduğu M/V Polarnet gemisi aracılığıyla gerçekleştirildiğini, gemi kaptanı adına acentesi Mertaş Turizm Denizcilik İşletmeciliği Nakliyat ve Tic.
 A.Ş. tarafından konişmentonun düzenlendiğini, sigorta konusu yükün taşıma sonrası alıcısına teslim edildiğinde tahliye sırasında yapılan kontrollerde taşınan 172 bobin galvanizli rulodan bir kısmının paslanmış olduğunun ve hasarlandığının tespit edildiğini, tahliye gözetim raporunda bobinlerin gümüş nitrat testine tabi tutulduğunu ve gümüş nitrat testinin pozitif çıktığını, sözkonusu hasar nedeniyle müvekkilinin sigortalısına 45.346,82 euro sigorta ödemesinde bulunduğunu, hasarın tazmini için müvekkilinin gönderdiği ihtarnamelerin sonuçsuz kaldığını, bu nedenle davalıya yönelik icra takibinin ikame edildiğini, ancak davalının itirazı üzerine takibin durduğunu belirterek haksız itirazın iptaline ve takibin devamına, alacağın % 20'sinden az olmamak üzere hükmedilecek tazminatın davalıdan tahsiline karar verilmesini talep etmiştir.
@@ -71,6 +75,8 @@ Somut olayda Türk olan taraflar arasındaki tahkim şartını içeren çarter p
 
 ## Yargıtay 11. HD 2022/9061 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/868133400)
+
 Davacı vekili, müvekkili şirketin Mayıs 2004’ten bu yana davalı şirket ürünlerini Türkiye Bölgesi ile sınırlı olmak kaydıyla “münhasıran yetkiyle” distribütör olarak satmak şeklinde ticari ilişkisi bulunduğunu, son zamanlarda davalıdan satın alınarak müşterilerine satılan pompalarda arızalara yönelik sayısız şikayet ve ayıp bildirimi aldığını, davalının gizli ayıplı mal satmaya devam ettiğini, ticari ilişkinin haklı nedenlerle feshedildiğini, sürekli arıza yapan ve arızaları davalı tarafından giderilmeyen uzaktan kumanda ve alıcı (reciever) arızaları aşırı ısınma (hararet) sorunlarının müvekkilinin 5 yıl boyunca uğradığı zarar tazmin edilmeksizin sadece teknik açıdan ve kısmi şekilde çözüme kavuşturulan “Pumping Piston” (Pompalama Pistonu) arızalarının fazla gürültülü çalışma ve titreme sorunlarının ortaya çıkmasına neden olduğunu, müvekkiline zararların karşılanmasına yönelik taleplere ilişkin mutabakata rağmen ödeme yapılmadığını, ayıbın bilirkişi raporu ile tespit edildiğini, Bakırköy 2. Sulh Hukuk Mahkemesi’nin 2016/71 D.
 İş sayılı dosyası ile davalının Yeşilköy CNR Expo Fuar Merkezi’nde düzenlenen Ankomak 2016 Uluslararası İş Makine ve İnşaat Teknolojileri Fuarı’nda Stetter marka beton mikserlerinin Beta İş Mak. San. ve Tic. Ltd.
 Şti.’ standında satışa sunulmak üzere sergilendiğinin tespit edildiğini, davalının üçüncü bir kişiyi yetkilendirdiğini ve tanınan tek satıcılık yetkisinin ihlal edildiğini, müvekkilinin davalı Schwing ürünlerini marka haline getirdiğini, TTK 122. maddesi uyarınca portföy tazminatını hak ettiğini, ayıplı ve gizli ayıplı mallardan kaynaklı davalı tarafça kabul edilmesine rağmen ödenmeyen garanti ve ihtilaflı masraflar için şimdilik 60.311,51 Euro karşılığı 371.651,58 TL, ticari ilişkinin davalı tarafın kusuru nedeniyle sona erdirildiğinden iade alınması gereken davacı stoklarında bulunan yedek parça bedellerinin karşılığı olarak 650.000,00 Euro karşılığı 4.005.430,00 TL, davacının hak kazandığı portföy tazminatı için şimdilik 1.000,00 Euro karşılığı 6.162,20 TL, rekabet yasağına aykırılık nedeniyle tazminat tutarı için şimdilik 1.000,00 Euro karşılığı 6.162,20 TL olmak üzere toplam 712.311,51 Euro karşılığı 4.389.405,98 TL'nin temerrüt tarihinden itibaren işleyecek faizi ile birlikte tahsiline karar verilmesini talep ve dava etmiştir.
@@ -84,6 +90,8 @@ Davalı vekili, davacının tüm söylemleri ve istemlerinin taraflar arasındak
 SONUÇ: Yukarıda açıklanan nedenlerle, davacının temyiz isteminin kabulü ile İlk Derece Mahkemesince verilen karara yönelik istinaf başvurusunun esastan reddine ilişkin Bölge Adliye Mahkemesi kararının BOZULARAK KALDIRILMASINA …
 
 ## Yargıtay 11. HD 2022/648 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/731806500)
 
 Davacı vekili, müvekkilinin 03.03.2010 tarihinde davalı IATA acenteliğine kabul edildiğini ve bu tarihten itibaren uçak bileti düzenleme yetkisine sahip olduğunu, müvekkilinin IATA’ya üyelik başvurusunda havayolu şirketlerine karşı olası borçlarının teminatı için 23.02.2010 tarihli 261.000-USD bedelli bir teminat mektubunu IATA’ya teslim ettiğini, müvekkilinin düzenlenen biletlere ilişkin olarak havayolu şirketleri ile arasındaki hesabını sadece BSP elektronik platformu üzerinden gerçekleştirebilmekte olduğunu, bu kapsamda havayolu şirketinin acentenin hesabı ile kendi hesabı arasında bir fark görmesi halinde bu platform üzerinden acente borç dekontu veya acente alacak dekontu düzenlemekte olduğunu, havayolu şirketlerinin alacaklı görünmesi durumunda ise davalı IATA’nın herhangi bir inceleme yapmadan acentelerin sundukları banka teminat mektuplarını nakde çevirerek havayolu şirketine ödeme yapmakta olduğunu, müvekkilinin yaklaşık 8 yıldır kredi kartı ile satış yapmamakta sadece nakit satış yapmakta olduğunu, ancak müvekkilinin bilgisi ve onayı olmadan kredi kartı ile bilet satış işlem kaydı yapıldığını ve davalı IATA’dan bu kaydın düzeltilmesinin istenildiğini, ancak davalı
 havayolu şirketinin basiretli bir tacir gibi davranmadığını ve bu kredi kartı satış işlemleri nedeniyle müvekkilinin cari hesabına borç kaydettiğini, platform üzerinden de müvekkiline acente borç dekontu(ADM) düzenlediğini, bu nedenle müvekkilinin uçak bileti düzenleme yetkisinin sonlandırıldığını ve IATA üyeliğinin askıya alındığını, cari hesap farkının kapatılması için 31.12.2018 tarihine kadar süre tanındığını, aksi halde teminat mektubunun paraya çevrileceğini ileri sürerek müvekkilinin haksız ve hukuka aykırı düzenlenen 159.676,64.-TL tutarındaki acente borç dekontları nedeniyle davalılara borçlu olmadığının tespitine karar verilmesini talep ve dava etmiştir.
@@ -105,6 +113,8 @@ Bölge Adliye Mahkemesince, sözleşmede yer alan tahkim şartının geçerli ol
 SONUÇ: Yukarda açıklanan nedenlerle, asıl ve birleşen davada davacı vekilinin temyiz isteminin reddi ile Bölge Adliye Mahkemesince verilen kararın HMK'nın 370/1. maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2019/842 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/485455800)
 
 Davacı vekili, davalı ile müvekkili arasında acentelik sözleşmesi olduğunu, davalının üç aylık olağan fesih hakkını kullanarak sözleşmeyi sona erdirdiğini, müvekkilinin fesihte kusuru olmadığını, ... 122. madde gereği denkleştirme alacağı alma hakkı olduğunu ileri sürerek şimdilik 200.000 ... Doları veya tahsil tarihindeki TL karşılığı tutarında denkleştirme tazminatının dava tarihinden itibaren işleyecek faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
 
@@ -128,6 +138,8 @@ SONUÇ: Yukarıda açıklanan gerekçelerle, davacı vekilinin temyiz itirazın�
 
 ## Yargıtay 11. HD 2014/3815 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/357049000)
+
 Davacı vekili, davacı şirketin ... 250 mg (6 ve 12) Vajinal Tablet isimli ürünün lisans hakkı sahibi olduğunu; davacı ile davalı arasında, söz konusu ürünün ithali, pazarlanması ve dağıtılması ile ilgili olarak 15.09.2003 tarihinde lisans ve distribütörlük sözleşmesi imzalandığını; söz konusu sözleşme ile davalının, davacıya ait ürünün Türkiye'ye ithali ve reçete ile satılması yetkisini 01.09.2004 tarih, 116 cilt ve 27 yaprak sayılı yabancı tıbbi müstahzarlar ruhsatnamesi ile aldığını;
 
 …
@@ -144,6 +156,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davalı vekilinin temyiz itirazların�
 
 ## Yargıtay 11. HD 2013/3972 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/453816100)
+
 Davacı vekili, müvekkili şirketin ... isimli ürünün dünya üzerindeki sahibi olduğunu, müvekkili ile davalı şirket arasında müvekkile ait ürünün Türkiye' de pazarlanması ve dağıtılmasına ilişkin ....03.2009 tarihli lisans ve distribütörlük sözleşmesi imzalandığını, bu sözleşme kapsamında ürünün Türkiye'de ruhsatlandırılması için müvekkili tarafından ürün dosyasının ve tek satıcılık yetkisinin davalıya gönderildiğini, davalının da T.C. Sağlık Bakanlığı'na ruhsatname başvurusu yaptığını, 2009 yılının sonundan itibaren davalı ile irtibatın koptuğunu, yapılan araştırmalarda davalının ekonomik olarak zor durumda olduğunu tespit ettiklerini, borca batık olduğu ve ürünü pazarlama yetkisinin kaybettiğini öğrendiklerini, bu nedenle sözleşmeyi feshettiklerini, ileri sürerek ....03.2009 tarihli lisans ve distribütörlük sözleşmesinin haklı nedenle fesih edildiğini ve tek satıcılık yetkisinin geri alındığının tespitine, davalı yana teslim edilen mevcut ürün dosyasının tüm bilgi ve belgelerin iadesine, T.C.
 Sağlık Bakanlığı İlaç ...Genel Müdürlüğü nezdindeki ruhsat başvuru dosyasının müvekkilinin tek satıcılık yetkisi tanıdığı/tanıyacağı Türkiye dahilinde sanat icrasından mezun başka bir firmaya devrine veya müvekkiline devir hakkı tanınmasına karar verilmesini talep ve dava etmiştir.
 
@@ -158,6 +172,8 @@ Mahkemece, iddia, savunma ve tüm dosya kapsamına göre, davalı vekilinin sür
 SONUÇ: Yukarıda 1 numaralı bentte açıklanan nedenlerle, davacı vekilinin sair temyiz itirazlarının reddine, ... numaralı bentte açıklanan nedenle kararın davacı yararına BOZULMASINA …
 
 ## Yargıtay 11. HD 2012/4073 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1049572400)
 
 Davacı vekili, müvekkili ile davalı arasında imzalanan 28/03/2007 tarihli taşeron sözleşmesi uyarınca müvekkili tarafından sözleşmede belirtilen işlerin yerine getirildiğini, müvekkilinin 149.742,00 USD alacağının ödenmediğini belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik 9.000,00 TL’nın ticari reeskont faizi ile birlikte davalıdan tahsiline karar verilmesini istemiştir.
 

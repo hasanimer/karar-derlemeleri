@@ -96,6 +96,8 @@ Bölge Adliye Mahkemesi kararının 6100 sayılı Kanunun 370/1 maddesi uyarınc
 
 ## Yargıtay 11. HD 2025/7649 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1199933400)
+
 Davacı dava dilekçesinde; dava dışı ... Üretim ve Ticaret Anonim Şirketi'ne ait ... İli, ...
 İlçesi, ... mevkinde bulunan...santralinin, müvekkili şirket tarafından 24.07.2021-24.07.2022 vadeli, ... numaralı kâr kaybı sigorta poliçesi ile sigorta örtüsü altına alındığını, elektrik santralinde ... numaralı türbinlerde rulman arızası meydana gelmesi nedeniyle türbinlerin tamamen durması sonucu enerji üretilemediğini veya limitli üretim yapıldığından bu süre içerisinde kâr kaybı zararı oluştuğunu, 01.06.2022 tarihinde ... numaralı türbinin vibrasyon uyarısı vererek stop ettiğini, türbinde main bearing rulmanında hasar tespit edildiğini, rulmanın bilya ve kafesinden parçaların koptuğunun belirtildiğini, değişime karar verildiğini ve diğer 9 türbinin kontrol edildiğini, vibrasyon değerlerinin incelendiğini, ... numaralı türbinlerde bulunan rulmanlarda hasar başlangıç bulgusuna rastlandığını, türbinlerin durması sonucu enerji üretimi azaldığından dolayı kâr kaybı zararı oluştuğunu, kâr kaybı zararının ... klozu kapsamında müvekkili şirketçe karşılanması talebi ile hasarın taraflarına ihbar edilmesi üzerine gecikmeksizin hasar dosyalarının açıldığını, müvekkili şirket tarafından yaptırılan ekspertiz incelemeleri sonucunda zarar miktarlarının tespit edildiğini, 06.12.20 22...
 .03.2023 tarihli eksper raporları ile söz konusu olay neticesinde oluşan zarar miktarının, brüt kâr marjı dikkate alınarak muafiyet tenzili ile birlikte tespit edildiğini, buna istinaden dava dışı müvekkili şirket sigortalısı ile 16.12.2022 tarihli ibraname karşılığında toplam 326.283,74 euro tazminat tutarının 22.12.2022 tarihinde 20.03.2023 tarihli ibranameler karşılığı toplam 126.275,28 euro tazminat tutarının da 11.04.2023 tarihinde dava dışı sigortalı hesabına ödendiğini, müvekkil şirketin, sigortalısına yapmış olduğu ödeme neticesinde sigortalısının haklarına akdi ve kanuni halef olduğunu, 16.12.2022, 20.03.2023 tarihli ibraname içerikleri gereğince temlik esasına göre sigortalısının haklarını devralmış olduğundan ödediği zarar bedelini meydana gelen hasardan sorumlu olanlardan müştereken, müteselsilen ve rücuen talep ve dava hakkı bulunduğunu ileri sürerek 452.559,02 euro tutarın fiili ödeme günündeki kur üzerinden karşılığı ile 326.283,74 euro tutarındaki kısmına ödeme tarihi olan 22.12.2022 tarihinden, 126.275,28 euro tutarındaki kısmına ödeme tarihi olan 11.04.2023 tarihinden itibaren Devlet bankalarının bir yıl vadeli döviz mevduatına uyguladıkları en yüksek faiz oranı
@@ -122,6 +124,8 @@ VI. SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlar�
 
 ## Yargıtay 11. HD 2025/4208 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1164512700)
+
 Davacı vekili dava dilekçesinde; taraflar arasında 19.01.2023 tarihli Satış ve Alım Sözleşmesi akdedildiğini, müvekkilinin sözleşmedeki tüm taahhütlerini eksiksiz olarak yerine getirdiğini, davalının 43.870,70 USD tutarındaki malı teslim etmediğini belirterek şimdilik 1.000,00 USD'lik kısmının dava tarihinden itibaren 3095 sayılı Kanun'un 4/a maddesi gereğince fiili ödeme tarihine kadar devlet bankalarının USD ile açılmış bir yıl vadeli mevduat hesabına ödediği en yüksek faiz oranına göre faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -138,6 +142,8 @@ VI. SONUÇ: Yukarıda açıklanan nedenlerle, taraf vekillerinin temyiz itirazla
 
 ## Yargıtay 6. HD 2024/514 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1007218900)
+
 Davacı vekili dava dilekçesinde özetle; taraflar arasında imzalanan 04/02/2020 tarihli İnşaat Yapım Sözleşmesinin haksız feshi nedeni ile davacı şirketin uğradığı kar kaybı ile sözleşme nedeni ile alınan teminat mektuplarının iadesi için hakem heyeti oluşturularak hakem heyetine başvurulduğunu, hakem heyetinin 17.06.2021 tarihli kararı ile taleplerin reddettiğini belirterek hakem heyetinin 02.06.2022 tarihli kararının iptaline karar verilmesini talep etmiştir.
 
 …
@@ -153,6 +159,8 @@ Bölge Adliye Mahkemesi ilk derece mahkemesi sıfatıyla baktığı 12.04.2023 t
 Davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 6. HD 2024/504 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/998959700)
 
 Bölge Adliye Mahkemesi kararı davalı vekili tarafından duruşmalı temyiz edilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, 05/02/2024 tarihinde duruşma yapılmasına ve duruşma gününün taraflara davetiye ile bildirilmesine karar verilmiştir.
 

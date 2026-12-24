@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 19. HD 2011/6178 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/812399600)
+
 Davalılar vekili, uyuşmazlığın Güney Kore hukukuna tabi olup münhasıran Kore Cumhuriyeti Tahkim Kurumunda görülmesi gerektiği, Hyosung Corparation Manufacturer Exporter firmasının Türkiye’de bir temsilciliği bulunmadığı, her iki tarafın imzasını içeren proforma faturalarda ihtilafın Kore Ticaret Odası Kurulundan Ticari Tahkim kurallarına göre Kore’de çözüleceğinin kararlaştırıldığı, bunun 4686 sayılı Kanun’un 4.maddesinin 2.fıkrasına uygun olduğu, ayrıca 5718 sayılı Kanunun 4/1.maddesinde “Sözleşmeden doğan borç ilişkileri tarafların açık olarak seçtikleri hukuka tabidir.
 
 …
@@ -39,6 +41,8 @@ SONUÇ : Yukarıda açıklanan nedenlerle hükmün taraflar yararına BOZULMASIN
 
 ## Yargıtay 19. HD 2010/2367 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/814977600)
+
 Davalılar vekili, davaya bakma görevinin mahkemeye ait olması nedeni ile görev itirazında bulunduklarını, davacının talebinin sözleşmeye dayanmadığından, sözleşmedeki tahkim şartının bu uyuşmazlığı ilgilendirmediğini, bu nedenle davanın mahkemede görülmesi gerektiğini, ayrıca ipotek borçlusu davalı ...’in tahkim şartını içeren sözleşmede imzasının bulunmadığını öne sürerek davanın reddi gerektiğini savunmuştur.
 
 ... Ticaret Odası Tahkim Merkezi Hakem Heyetince 28.07.2009 tarihinde, davacının MK’nun 887.maddesi uyarınca davalı ipotek borçlusu ...’e muacceliyet ihtarı keşide etmeden takibe geçtiği, bu nedenle ortada geçerli bir takip bulunmadığından davaya alacak davası olarak bakılması gerektiği, yapılan araştırma sonunda, davacı şirketin tek satıcılık sözleşmesi nedeni ile davalı şirketten alacaklı olduğu ve alacak iddiasının kaynağının, ipotek akit tablosu olmayıp, tek satıcılık sözleşmesi olduğu gerekçesi ile davanın davalı ipotek borçlusu ... yönünden husumet nedeni ile reddine, davalı şirket yönünden ise 523.162.38 TL üzerinden davanın kabulüne karar verilmiş, bu karar ... Asliye Ticaret Mahkemesince taraflara tebliğ edilmiş ve davalılar vekilince temyiz edilmiştir.
@@ -48,6 +52,8 @@ Davalılar vekili, davaya bakma görevinin mahkemeye ait olması nedeni ile gör
 SONUÇ:Yukarıda açıklanan nedenlerle davalılar vekilinin temyiz itirazlarının kabulü ile Hakem heyeti kararının BOZULMASINA …
 
 ## Yargıtay 19. HD 2009/8256 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16947800)
 
 Davacı vekili, taraflar arasında milletlerarası tahkim sözleşmesini ihtiva eden 31 Mart 2006 tarihli İngiltere Birleşik Kraliyeti İzmir Başkonsoloslugu'nca tasdikli Tedarik ve Satın Alım Münhasır Genel Bayiliği Sözleşmesi (EPAA) yapıldığını, sözleşmenin davalı yanca ihlalleri ve faturalanmış borçlarını da ödememesi nedeniyle davacının tahkim maddesi gereği davalı aleyhine (ICC) Milletlerarası Tahkim Mahkemesinde dava açtığı, mahkemece davalı aleyhine tazminata hükmolunup kararın kesinleştiğini belirterek tahkim mahkemesi kararının tenfizine karar verilmesini talep ve dava etmiştir.
 

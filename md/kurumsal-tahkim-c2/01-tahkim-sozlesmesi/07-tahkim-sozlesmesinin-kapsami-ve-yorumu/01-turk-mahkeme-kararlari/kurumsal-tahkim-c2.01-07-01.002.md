@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2006/656 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/77077300)
+
 D maddesinde Uyuşmazlığın konusu “İş bu tahkim Sözleşme uyarınca ortaya çıkmış çeşitli alanlardaki teknik konuların, sözleşmenin yorumlanması ve değerlemesi gibi pek çok olayı içeren geniş ve karmaşık bir uyuşmazlığın çözümlenmesi için Antalya’da görülmekte olan ve Türkiye’nin 4686 sayılı Milletlerarası Tahkim Kanununa tabi uluslararası bir ad hoc tahkimdir.” Olarak belirtilmiş; F maddesinde “İş bu tahkim, Türkiye’nin 4686 sayılı Milletlerarası Tahkim Kanununa tabi, Antalya’da görülmekte olan uluslar arası bir ad hoc tahkimdir.”; G maddesinde “Başlangıç tarihi ve Tahkimin süresi” başlığı altında “iş bu tahkim yargılamasının başlangıç tarihi 12 Eylül 2002 dir. Tahkim yargılamasının süresi bir yıldır. Tarafların anlaşması veya Türk Mahkemelerinden verilecek bir karar üzerine bu süre uzatılabilir.” Denildikten sonra, Hakem Heyeti nezdinde Gerçekleştirilen süreç te 6 ila 17 maddeler arasında açıklanmıştır.
 
 …

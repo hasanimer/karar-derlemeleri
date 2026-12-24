@@ -22,10 +22,14 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 3. HD 2021/2580 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/687818900)
+
 Davacı vekilince verilen istinaf dilekçesinde özetle; müvekkili şirket ile davalı arasında kurulan adi ortaklık kapsamında üstlenilen işe ilişkin tüm maliyetlerin yalnızca müvekkil şirket tarafından yerine getirilmiş olması nedeniyle, Müvekkili Şirketin karşılamış olduğu 3.323.249,10 TL giderin tahsili için başlatılan Büyükçekmece ... İcra Müdürlüğü'nün ... Esas sayılı icra takibine Davalı tarafından haksız şekilde itiraz edilmesi sonucu açılan itirazın iptali davasında, Davalı cevap dilekçesinde tahkim itirazında bulunması sebebiyle mahkemece, ön inceleme duruşmasından önce, re'sen 29.04.2021 tarihinde tahkim ilk itirazının kabulü ile davanın usulden reddine karar verdiğini,kararın hatalı olduğunu ,davanın tahkime elverişli olmadığı,Mahkemenin, tahkim itirazına ilişkin açıklamalarının hiçbirini dikkate almadığı, kararını gerekçelendirmediği, oysa taraflar arasındaki sözleşmenin ilgili maddesi, geçerli bir tahkim hükmü olmadığı gibi, davalının aslen adi ortaklık'a karşı borçlarını yerine getirmemesi nedeniyle ortaya çıkan davacı alacağının tahkime konu edilebilecek bir uyuşmazlık olmadığı,davalının da aleyhine ikame edilen Büyükçekmece ... İcra Müdürlüğü'nün ... E.
 Sayılı icra takibine sunduğu itirazda tahkim itirazı ileri sürmediği, devamında itirazın iptali davası açılmadan önce Arabuluculuk Başvurusu yapılmış olduğu , anlaşmaya varılamadığı için arabuluculuk sürecinin sonlandırıldığı, arabuluculuk sürecinde de davalı vekilinin tahkim itirazında bulunmadığı, Öte yandan davalının cevap dilekçesini de süresinde sunmadığı, Mahkemenin davanın "itirazın iptali davası" niteliğinde bir dava olması nedeniyle, tahkime konu edilemeyeceği hususundaki açıklamaları da adeta yok saydığı, davanın itirazın iptaline ve takibin devamına karar verilmesi talepli, icra hukukuna özgü bir tespit davası olduğu, Yargıtay 19. Hukuk Dairesi, 2000/5610 E. – 2000/8669 K. sayılı ve 14.12.2000 tarihli kararında itirazın iptali davasının tahkimde görülemeyeceğine ilişkin kararının bulunduğu, buna göre ; “Davacı haciz yoluyla ilamsız icra takibine geçmiş, davalı uyuşmazlığın hakem aracılığıyla çözümleneceğinin kararlaştırıldığını bu nedenle icra takibine girişilemeyeceğini belirterek takibe itiraz ettiği, bu durumda davacı, hakemde itirazın iptali davası açamaz.
 
 ## İstanbul BAM 15. HD 2021/2345 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/716632500)
 
 GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ: Dava, taraflar arasında düzenlenen eser sözleşmesinden kaynaklanan bakiye iş bedeli alacağının tahsili için yapılan icra takibine vaki itirazın iptal talebine ilişkin olup, mahkemece davanın tahkim şartı nedeniyle usulden reddine dair verilen karara karşı, davacı tarafça istinaf başvurusunda bulunulmuştur. Davacı vekili, müvekkil ... Ltd. Şti. İle ...’nı oluşturan davalı borçlular ... A.Ş. ve ...
 A.Ş. arasında ... ında elektrik işleri için 19.08.2016 tarihli "..."'nın imzalandığını, müvekkili şirketin, taraflar arasında imzalanan sözleşmeden doğan edim borcunu tam ve gereği gibi ifa ederek, davalı tarafa işin teslimini gerçekleştirdiğini, müvekkili şirketin, davalı tarafa işin teslimini gerçekleştirmesine karşın, davalı şirketin, sözleşmeden doğan bedel ödeme borcunu yerine getirmediğini, müvekkilinin hak kazandığı 194.237,00TL bedeli ödemediğini, ne var ki, müvekkilinin hak kazandığı 194.237,00 TL alacağın, davalı tarafından müvekkili şirkete gönderilen e-postalardaki mutabakat metni ile de kabul edildiğini, yine davalı şirket tarafından geçici kabul ve nihayetinde kesin kabul sürecinin de gerçekleştirildiğini, buna karşın, davalı şirketin, işin tesliminden sonra bedel ödeme borcunu yerine getirmeyerek, 6098 sayılı Türk Borçlar Kanunu'nun 117.maddesi uyarınca borçlu temerrüdüne düştüğünü, bu hususta taraflarınca, davalı şirkete gönderilen e-postalar ve ihtarnameler ile, bedel ödeme borcunun muaccel hâle geldiğinin bildirildiğini, ancak davalı şirket tarafından müvekkiline herhangi bir ödeme yapılmadığını, bu nedenle, taraflarınca, İstanbul ... İcra Müdürlüğü’nün ...
@@ -36,6 +40,8 @@ Esas sayılı dosyasında icra takibi başlatılarak, davalı şirkete ödeme em
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; A)1-Davacı vekilinin istinaf talebinin kısmen KABULÜNE, 2-İstanbul 19. Asliye Ticaret Mahkemesi'nin 08/03/2021 tarih ve 2020/596 Esas, 2021/244 Karar sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 12. HD 2021/912 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/670673300)
 
 TALEP: Davacı vekili, davalının elinde bulunan, istinaf ilamı ile iptal olmuş teminat senetleri ile başlattığı İstanbul ... İcra Dairesinin ... ve ... Esas sayılı icra takiplerinin durdurulmasını talep ettiklerini,geçen 3 yıllık süre içinde bütün mahkeme ve savcılıklara takibe konu senetlerin müvekkilinden silahlı adamların tehdidi altında alındığını,iradesinin sakatlandığını beyan ettiklerini, bir sonuç alamadıklarını, istinaf ilamı ile iptal edilen tahkim heyeti üyelerinden ...'ın yargılama sürecinde senetlerin silah zoruyla alınmadığını iddia ettiğini, ancak ...'ın davalı ... hakkında Bakırköy C. Başsavcılığı'nın 2021/25457 dosyası ile organize suç örgütü kurmak, silahlı tehdit, yağmaya teşebbüs suçları ile ilgili suç duyurusunda bulunduğunu, tahkim heyeti üyesi ...'ın müvekkiline iftira attığını, ancak silahlar kendisine çevrilince her şeyi itiraf ederek ve davalı ...'nun insanların malları üzerine silahlı tehditle konmaya çalıştığının ortaya çıktığını, müvekkilinden de senetlerin bu yöntemle alındığını beyanla, icra takiplerinin durdurulmasına karar verilmesini talep etmiştir.
 
@@ -49,6 +55,8 @@ Kanunun açık hükmüne rağmen takibin durdurulmasına karar verilemeyecektir.
 HÜKÜM: Yukarıda açıklanan nedenlerle: Davacı/ihtiyati tedbir isteyen vekilinin istinaf başvurusunun HMK 'nun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 17. HD 2021/766 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/665382600)
 
 GEREĞİ DÜŞÜNÜLDÜ: Davacı vekili dava dilekçesinde özetle; Maliki İflas halinde ... Ticaret A.Ş. olan taşınmazın davalı ... tarafından 21.08.2008-21.05.2009 tarihleri arasında 2363-30183449 sayılı işyeri güvencesi yangın sigorta poliçesi ile sigortalandığını, taşınmazda 06.04.2009 tarihinde meydana gelen dahili su basması sonucu hasar meydana geldiğini, bu hasar bedelinin tahsili için dain ve mürtehin sıfatıyla ... adına İstanbul 8. Asliye Ticaret Mahkemesinin 2009/692 E. 2012/255 K. sayılı dosyası ile dava açıldığını, iş bu dava sonucunda, Mahkeme davanın, davacının aktif husumet yokluğu nedeniyle reddine karar verdiğini, daha sonra davalı tarafa Beyoğlu ... Noterliğinin 26.09.2014 tarihli ... yev.
 
@@ -69,6 +77,8 @@ H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere;1-İstanbul 15. Asliye T
 
 ## İstanbul BAM 14. HD 2021/564 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/653330200)
+
 İtiraz eden ... vekili, icra takibinin yetkisiz icra takibinde açıldığını, müvekkili tarafından düzenlenen belge uyarınca somut olaya NSAB 2000 standart koşullarının uygulanacağı, söz konusu hükümler uyarınca Fin Hukukuna göre çözülecek uyuşmazlıkta tahkim şartı bulunduğunu ve tahkim yerinin Helsinki olarak kararlaştırılmış olduğunu, icra takibi açan alacaklının hem sigortalısı ile ilişkiyi hem de müvekkilleri ile sigortalısı arasındaki ilişkiyi ortaya koymakla yükümlü olduğunu, husumet itirazlarının bulunduğunu, müvekkiline ödeme emrine açıklayıcı bir bilgi gönderilmediğinden müvekkilinin takip alacaklısına bir borcu bulunmadığını, müvekkilinin ödeme emri ile asıl alacak olarak talep edilen 291.500 Euro 16.659,42 Euro işlemiş faize ve harca esas değere tabi olan toplamda 308.159.42 Euro'ya yani tüm borç ve ferilerine itiraz etmiş olduğu bildirilmiştir.
 
 …
@@ -78,6 +88,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-HMK'nın 353/1.b.1. mad
 …
 
 ## İstanbul BAM 43. HD 2021/104 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/634076400)
 
 DAVA: Davacı vekili, müvekkili şirket ile dava dışı temlik eden ... San. A.Ş. arasında akdedilen temlik sözleşmesi gereğince, temlik eden dava dışı şirketin davalı şirketten alacağı olan 46.151,86 USD'ni temlik alındığını, davalı şirket ile dava dışı temlik eden şirket arasında ise ... model 270 watt polkristal ürünün satımı ile ilgili 22.08.2017 tarihli satış sözleşmesi akdedidiğini, dava dışı şirket tarafından ürünlerin davalı şirkete teslim edilmesine rağmen davalı şirket tarafından ürün bedellerinin ödenmediğini, temlik sözleşmesine konu alacağın tahsili için davalı aleyhine başlatılan icra takibinin davalının itirazı sonucu durduğunu ileri sürerek itirazın iptali ile takibin devamına ve icra inkar tazminatına karar verilmesini talep ve dava etmiştir.
 
@@ -96,6 +108,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle: 1-Taraflar vekillerinin istinaf başvu
 
 ## İstanbul BAM 17. HD 2020/2053 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/608940400)
+
 GEREĞİ DÜŞÜNÜLDÜ: Davacı vekili 02.05.2017 tarihli dava dilekçesinde, müvekkili şirketin, davalı borçlu şirket hakkında Kartal .... İcra Müdürlüğünün ( İstanbul Anadolu .... İcra Müdürlüğü ) ... Esas sayılı dosyasında icra takibi başlattığını, davalının takibe karşı yetki ve borca itiraz ettiğini, müvekkili şirket ile davalı şirket arasında 18.04.2010 başlangıç tarihli, 18.04.2011 bitiş tarihli Yangın sigorta poliçesi düzenlendiğini, poliçede hırsızlık klozunun mevcut olduğunu, müvekkili şirketin, Pendik / İstanbul adresindeki yaklaşık 5800 metre kare alana sahip fabrikasından, 18.05.2010 tarihinde meydana gelen hırsızlık olayı neticesinde, …
 
 …
@@ -113,11 +127,15 @@ Ancak, İcra takip talebinden sonra her ne kadar itiraz dilekçesi tebliğ edilm
 
 ## İstanbul BAM 3. HD 2020/1876 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/615825700)
+
 GEREĞİ DÜŞÜNÜLDÜ: Davacı vekili dava dilekçesinde; müvekkilinin ortağı olan ve birlikte işler yaptığı ... ile birlikte davalılar ile iki adet sözleşme ile bir ortaklık antlaşması yaptıklarını, yazılı sözleşmelerden de anlaşılacağı üzere,davalı taraflar ... (... A.Ş. ortağı sıfatıyla), ... (şahsen ve ... A.Ş. ortağı sıfatıyla), ... şahsen ve ... şahsen olarak ortaklığa iştirak ettiklerini, sözleşmelerde ... A.Ş. ya da ... firmaları ya da şirketlerinin herhangi bir ortaklığı veya bağlantısının söz konusu olmadığını, hal böyle iken müvekkilinin bizzat kendi kişisel hesaplarından ve elden olmak üzere bu ortaklık sözleşmeleri gereği; gerek ...
 A.Ş. çalışanına elden, gerekse borçlarına karşılık ... faturalarını ödeme olarak ya da bizzat ... kişisel hesabına olmak üzere tamamı belgeli olmak üzere 1.396.460 ,- TL nakden ödeme yaptığını, ancak bu ortaklığın gerçekleşmediğini, müvekkili ile ortağı ... arasında anlaşmazlık çıkması üzerine taraflarca tayin edilen Hakem Heyetinin yanlı tutum ve uygulamaları nedeniyle müvekkili tarafından reddedildiğini, buna rağmen yasa dışı olarak aldığı kararları müvekkiline dayattığını, müvekkilinden alınan teminat senetlerini ...'ya teslim ettiği ve müvekkili hakkında takipler yapılmasına ve tüm mal varlığına el konulmasına sebep olduğunu, süreç içerisinde davalı ... tarafından bu hakem heyetine emanet olarak teslim edilen 15.000.000 TL bedelli bir adet bono (icra takibine konu edilen), 880.000 Euro bedelli bir adet bono (icra takibine konu edilen), tedbiren kendisine devir edilen ...
 A.Ş.ye ait % 50 hissenin müvekkiline iadesi gerekirken iade edilmediği gibi, müvekkiline karşı kullanılmaya devam ettiğini, bununla ilgili yasal sürecin devam ettiğini, bu durum devam ederken müvekkilinin haricen kendi ödediği paraların ortağı ... tarafından ...'dan tahsil edilmeye çalışıldığını öğrendiklerini ileri sürerek, fazlaya ilişkin hakları saklı kalmak üzere şimdilik davalı ...'dan şahsen ve ... A.Ş. ortağı sıfatıyla alacağın tümünden, davalı ...'dan şahsen ve ... A.Ş. ortağı sıfatıyla alacağın tümünden, davalı ... varsa ...'dan şahsen ve ... A.Ş.den tahsil ettiği miktarla sorumlu olmak üzere 114.583.00 TL alacağın davalılardan ödeme tarihi itibarıyla ticari faizi ile birlikte tahsiline karar verilmesini talep ve dava etmiştir.
 
 ## İstanbul BAM 17. HD 2020/1837 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/596241900)
 
 DAVA: Davacı vekili dava dilekçesi ile, Müvekkili şirket ile davalı arasında "Yazılım Bakım ve Destek Sözleşmeleri" gereği 04.07.2018, 20.07.2018, 15.10.2018, 26.12.2018, 31.01.2019, 04.04.2019, 18.06.2019, 04.07.2019 tarihli faturaların düzenlendiğini, fatura bedellerinden bakiye 5.310,89 TL'nin müvekkili şirkete ödenmediğini, borçlu aleyhine İstanbul ... İcra müdürlüğü'nün ... Esas sayılı dosyası ile icra takibi yaptıklarını borçlunun itirazı üzerine takibin durduğunu belirterek itirazın iptaline karar verilmesini talep ve dava etmiştir.
 
@@ -131,6 +149,8 @@ DELİLLERİN DEĞERLENDİRMESİ VE HUKUKİ NİTELENDİRME: Davacı tarafından d
 Bu yasal düzenlemeler karşısında, kanun yoluna başvurusu konu edilen kararın, karar tarihi itibariyle kesin nitelikte olması nedeniyle istinafa kabil bir karar bulunmadığından davalının istinaf dilekçesinin reddine dair karar verilmesi gerekmekle aşağıdaki şekilde hüküm kurulmuştur.
 
 ## İstanbul BAM 17. HD 2020/1123 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/585931700)
 
 DAVA: Davacı vekili dava dilekçesinde özetle; müvekkili şirket ile Ulaştırma Bakanlığı arasında 27/04/1998 tarihinde " GSM Pan Avrupa Mobil Telefon Sitemlerinin Kurulması ve işletilmesi ile İlgili Lisans Verilmesine İlişkin İmtiyaz Sözleşmesi” imzalandığını, 24/05/2006 tarihinde TMSF tarafından yapılan cebri satış ile lisans sözleşmesinin ... A.Ş,'ne geçişine kadar, müvekkili şirketin mobil telefon sisteminin kurulması ve işletilme konularında lisans hakkına sahip olduğunu, lisans sözleşmesi gereğince 24/05/2006 tarihine kadar, müvekkiline tahsis edilen ... arasındaki alan kodları ile cep telefonu servis sağlayıcılığı hizmeti verildiğini, davalının da aynı şekilde kendisine tahsisi edilen alan kodları ile cep telefonu servis sağlayıcılığı hizmeti verdiğini, her iki şirketin imtiyaz sözleşmeleri gereğince faaliyet göstermekte iken, aralarında öncelikle 04/10/1999 tarihli “Şebekeler Arası İrtibat ve İşbirliği Sözleşmesini "imzaladıklarını, daha sonra 23/05/2003 tarihli Resmi Gazetede yayımlanarak yürürlüğe giren '‘Erişim ve Ara Bağlantı Yönetmeliği" nin geçici 1.
 Maddesi uyarınca, 04/10/1999 tarihinde imzaladıkları “Şebekeler Arası İrtibat Ve İşbirliği Sözleşmesi" nin yenilenmesi amacıyla, öncelikle 09/10/2003 tarihinde “EK PROTOKOL" düzenlendiğini, hemen akabinde de Telekomünikasyon Kurumu’nun 13/10/2003 tarih ve 19670-8507 sayılı yazısı ile bildirilen 23/09/2003 tarih 2003/383 ve 11/10/2003 tarih, 2003/437 sayılı kararları gereğince de 21/11/2003 tarihinde “EK PROTOKOL’e EK PROTOKOL" 'ün amza altına alındığını, karşılıklı olarak imzalanan işbu sözleşme ve ek protokoller kapsamında tarafların, birbirlerinin abonelerinin karşılıklı konuşma trafiği nedeniyle, kendi santrallerinde sonlanan çağrı sonlanması (konuşma sonlanması) ve SMS sonlanması (kısa mesaj sonlanması) nedeniyle, aylık ara bağlantı ücreti faturalarını düzenleyerek karşılıklı olarak birbirlerine göndererek mahsuplaşma yaptıklarını, her ay sonunda oluşan tahakkuk nedeniyle iki şirketten hangisi alacaklı ise alacak miktarı kadar mahsup yapıldığını ve aylık olarak yapılan mahsuplaşmada ... A.Ş. abonelerinin fazlalığı nedeniyle müvekkili şirket nezdinde sonlanan ...

@@ -102,6 +102,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 3. HD 2026/301 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1198264900)
+
 Davalı vekili; hakem kurulu kararının tamamen hukuka aykırı olduğunun ve iptalinin gerektiğini, iptali için Ankara Bölge Adliye Mahkemesi 24. Hukuk Dairesinde 2025/3 E. sayılı davayı açtıklarını, cezai şart koşullarının oluşmadığını, adi ortaklık tarafından dava dışı Organize Sanayi Bölgesi Yönetim Kurulu aleyhine muarazanın giderilmesi ve tazminat davası ile sözleşmenin feshinden kaynaklanan alacakların tazmini davası açıldığını, bu davaların birleşerek Çorlu 3.
 
 …
@@ -117,6 +119,8 @@ Dava dosyasının incelenmesinden; davacı tarafından ileri sürülen hususlar�
 Temyiz olunun Bölge Adliye Mahkemesi kararının 6100 sayılı Kanunun 370/1 maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2026/130 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1193825700)
 
 Davacı vekili; davalı Kulüp'ün profesyonel futbolcu transfer sözleşmesi uyarınca transfer ücreti tahsili istemini içerir davasını TFF Uyuşmazlık Çözüm Kurulu nezdinde ikame ettiğini, UÇK'nın 2014/141 E., 2024/247 K. sayılı kararıyla, 1.000.000,00 TL'nin 02.03.2024 tarihinden işleyecek avans faiziyle birlikte müvekkili Kulüp'ten tahsiline karar verildiğini, müvekkili Kulüp'ün işbu karara, taraflar arasında akdedilen sözleşmede vadenin kararlaştırılmadığı, kendilerine mehil verilmeksizin alacağa faiz işletilmesinin doğru olmadığı hususlarında itirazda bulunduğunu, TFF Tahkim Kurulunun 2024/319 E., 2024/340 K. sayılı kararıyla UÇK kararının onandığını, verilen kararın 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 439. maddesinin (f) ve (ğ) bentlerine, kamu düzenine aykırı olduğunu, uyuşmazlık konusu sözleşmesel alacağa ilişki olmasına rağmen sözleşme hükümlerinin uygulanmadığını, sözleşme özgürlüğünün ihlal edildiğini, sözleşmede maç başlarına ilişkin belirli vade belirlenmediğinden borçlunun temerrüde düşürülmesi için mehil verilmesi gerektiğini, davalı Kulüp tarafından talep edilen transfer alacağına işletilen faizin açıkça kanuna aykırı olduğunu, müvekkili Kulüp'ün sunmuş olduğu ve
 talep ettiği belgelerin incelenmediğini, müvekkilinin hukuki dinlenilme hakkına riayet edilmediğini, T.C.
@@ -134,6 +138,8 @@ Mahkemenin yukarıda tarih ve sayısı belirtilen kararıyla; TFF Tahkim Kurulun
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 370/1 maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2026/129 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1193824100)
 
 Davacı vekili; müvekkilinin davalı ...'i Ankara 4.
 
@@ -153,6 +159,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemele
 
 ## Yargıtay 11. HD 2025/7479 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1199005800)
+
 Davacı vekili dava dilekçesinde; davalı tarafından ... Tahkim Merkezi (...) nezdinde başlatılan tahkim davası sonucu verilen ... 2024/DA ... no.lu hakem kararının iptalini yasal süre içerisinde talep ettiklerini, hakem kararına konu olayda karşı tarafın 01.11.2018 tarihli aracılık sözleşmesine dayalı olarak, müvekkilinden komisyon ve cezai şart alacağı bulunduğu iddiası ile tahkim yoluna başvurduğunu, yapılan yargılama sonunda davanın kısmen kabulüne karar verildiğini, konusunun; taraflar arasındaki sözleşme kapsamında müvekkilinin dava dışı şirkete satışını yaptığı ürünler bakımından davalıya komisyon ve cezai şart borcu olup olmadığının tespitine ilişkin olduğunu, davanın tarafları arasında daha önce ...
 
 …
@@ -171,6 +179,8 @@ V.SONUÇ: Davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının red
 
 ## Yargıtay 3. HD 2025/6253 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207422500)
+
 Davacı vekili; davalı futbolcunun, taraflar arasında imzalanan Profesyonel Futbolcu Sözleşmesi uyarınca müvekkili Kulüp'ten olan ücret alacaklarını tahsil etmek amacıyla TFF Uyuşmazlık Çözüm Kurulunda dava açtığını, peşinat ücretinin tahsiline karar verildiğini, müvekkili tarafından TFF Tahkim Kuruluna başvurulduğunu ve kararın onandığını, verilen kararın HMK'nın 439-(b)-(f) ve (ğ) maddelerine aykırı olduğunu, TFF Hakem Kurulunun TFF Statüsünün 61. maddesine aykırı şekilde oluşturulduğunu, 2024 yılı içerisinde TFF Tahkim Kurulundan iki kurul üyesinin istifa ettiğini ancak yerlerine yedek üyeler arasından seçilen kişiler değil, Yönetim Kurulu tarafından yapılan atamalarla iki kişi getirildiğini, Tahkim Kurulu tarafından verilen kararın kamu düzenine aykırı olduğunu, uyuşmazlık konusuna sözleşme hükümlerinin uygulanmadığını, müvekkili Kulüp'ün temerrüde düşürülmediğini, müvekkilinin hukuki dinlenilme hakkının ihlal edildiğini, futbolcunun maaş hesabının incelenmediğini, dosyada delil toplanmadığını belirterek, Tahkim Kurulu tarafından verilen 20.09.2024 tarihli ve 2024/320 E., 2025/352 K. sayılı kararın iptalini istemiştir.
 
 …
@@ -186,6 +196,8 @@ Mahkemenin yukarıda tarih ve sayısı belirtilen kararıyla; davacı Kulüp'ün
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 370/1 maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2025/5907 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204900600)
 
 Davacı vekili; müvekkili şirket ile davalı şirket arasında, müvekkili şirketin sahibi olduğu maden işletme izni ile ruhsatlandırılmış bulunan demir cevheri maden sahasının işletmeye alınması, işletme için gerekli araç gereç, makine ve ekipmanın temini, %60-62 tenörde demir cevherinin maden sahasından istihsali ve satışını en az 600.000 metrik ton miktarına ulaşıncaya kadar işletilmesi konulu adi ortaklık sözleşmesinin 27.05.2021 tarihinde imzalandığını, sözleşmede tahkim yerinin İstanbul olarak belirlendiğini, davalının sözleşmesel edimini yerine getirmediği halde haksız olarak 30.07.2024 tarihinde ad-hoc tahkim yoluna başvurduğunu, baş hakem seçilemediğinden dolayı tahkim baş hakeminin Mahkeme kararı ile belirlendiğini, hakem heyeti başkanı ile hakem heyeti üyesi tahkim duruşmasında açıkça ihsası reyde bulundukları için 07.04.2025 tarihinde reddi hakim talebinde bulunduklarını, ancak henüz bir karar verilmediğini ve reddedilen hakemler karar çoğunluğunu ortadan kaldıracak sayıda olduğundan reddi hakem talebi hakkında karar verilmesi için reddi hakem davası açarak suç duyurusunda bulunduklarını, müvekkili adına davalı şirket aleyhine aynı tahkim dosyasından karşı tahkim davası
 açtıklarını, ancak karşı tahkim davasının asıl dava ile birlikte yürütülmesi gerekirken kamu düzenine aykırı olarak tefrik kararı verildiğini, tahkim dosyası tefrik edildikten sonra davanın atiye bırakıldığı, harcı ödenmediği ve ıslah da yapılmadığı halde açılmamış sayılmasına karar verilerek 571.244.000,00 TL hakem kurulu ücretine, 30.000,00 TL maktu vekalet ücretine, 2.100,00 TL fotokopi ve dosyalama giderine hükmolunduğunu, harcı ödenmemiş bir dava için ancak 6100 sayılı Hukuk Muhakemeleri Kanunu (6100 sayılı Kanun) tarifesine göre maktu ücrete hükmedilmesi gerekirken fahiş miktarda nispi ücretlere hükmedilmesinin yerinde olmadığını ileri sürerek; müvekkili ile davalı şirket arasında adi ortaklıktan kaynaklanan uyuşmazlık neticesinde ad-hoc tahkim olarak devam eden tahkim yargılamasında asıl dosya ile görülmesi gereken karşı tahkim davasına ilişkin olarak verilen 19.03.2025 tarihli tefrik ara kararı ile 20.03.2025 tarihli nihai hakem kararının 6100 sayılı Kanunun 439. maddesinin 2/f, ğ fıkraları kapsamında iptaline karar verilmesi talep etmiştir.

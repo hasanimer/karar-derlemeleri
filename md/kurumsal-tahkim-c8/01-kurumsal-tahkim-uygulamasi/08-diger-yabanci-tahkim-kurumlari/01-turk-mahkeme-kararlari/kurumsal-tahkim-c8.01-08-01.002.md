@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 3. HD 2025/1581 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1163670200)
+
 Davacı vekili; davalının icra takibine dayanak gösterilen 17.07.2019 tarihli danışmanlık sözleşmesine taraf olmadığını, işbu danışmanlık sözleşmesinin dava dışı ... Menajerlik Danışmanlık Tic.Ltd.Şti. ile müvekkili arasında imzalandığını, davalı takibe dayanak sözleşmede taraf sıfatını haiz olmadığından alacaklı olamayacağını, danışmanlık sözleşmesinde, …
 
 …
@@ -40,6 +42,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemele
 
 ## Yargıtay 11. HD 2024/2257 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1051323200)
+
 Davalılar davaya cevap vermemişlerdir.
 
 …
@@ -51,6 +55,8 @@ Hal böyle olmakla birlikte, Mahkemece tenfizi istenen Uluslararası İhtilaf Ç
 İlk Derece Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 3. HD 2024/1372 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1061078100)
 
 Davacı vekili; müvekkili, davalılar ve dava dışı şirket arasında atık su arıtma tesisi projesi işinin danışmanlık hizmetlerini üstlenmek amacıyla konsorsiyum sözleşmesi imzalandığını, TEMPO ismiyle temsile yetkili şirket olarak belirlenen davalıların işin yapılması sırasında yetkisini kötüye kullanarak hakedişlerden müvekkiline ait ortak giderlerden paylarını ödemekten imtina ettiklerini, giderler ve hakedişlere ilişkin bilgi verilmediğini ileri sürerek; yargılama sonuna kadar temsil yetkisinin tedbiren kısıtlanmasına, işlerin devamı için davacı şirkete ortaklığı iş sahibine karşı temsil yetkisi tanınması ile davalının sözleşmeden kaynaklı temsil yetkilerinin davacıya devredilmesine, tarafların üstlendiği ortak personel giderleri ile işin yapımına ilişkin genel giderlerden kaynaklanan gelirlerden davacının payına düşen kısmının ödenmemesi nedeni ile fazlaya ilişkin hakları saklı kalmak kaydı 5.000,00 Euro'nun davalılardan tahsilini talep etmiş, 02.02.2022 tarihli ıslah dilekçesi ile 35.000,00 Euro’nun davalılara hakkedişlerin ödenmesinden itibaren işleyecek reeskont faizi ile birlikte müştereken ve müteselsilen davalılardan tahsiliyle davacıya ödemenin yapılacağı tarihteki döviz
 kuru üzerinden ödemesine karar verilmesini talep etmiştir.
@@ -69,6 +75,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inc
 
 ## Yargıtay 6. HD 2024/504 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/998959700)
+
 Davalı vekili cevap dilekçesinde özetle; tenfiz isteminin 5718 sayılı ... hükümlerine aykırı olduğunu, zira; ...
 
 …
@@ -84,6 +92,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanunun 370 nci 
 
 ## Yargıtay 6. HD 2024/387 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1007238700)
+
 Geçici Hukuki Koruma Önlemleri; ... Tahkim Merkezi (...) Tahkim Kuralları'nın 31.maddesinde düzenlenmiştir. Maddede; taraflarca aksi kararlaştırılmadıkça, tek hakem veya hakem kurulunun göreve başlamasının beklenemeyeceği ölçüde acil bir durumun varlığı halinde, geçici …
 
 …
@@ -91,6 +101,8 @@ Geçici Hukuki Koruma Önlemleri; ... Tahkim Merkezi (...) Tahkim Kuralları'nı
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanunun 370 nci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 6. HD 2023/4009 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/989657000)
 
 Bölge Adliye Mahkemesi ilk derece mahkemesi sıfatıyla baktığı yukarıda tarih ve sayısı belirtilen kararı ile dosya kapsamına göre, tek hakem tarafından verilen 04/01/2023 tarihli nihai kararın Sekreteryaya iletilmesi akabinde 05/01/2023 tarihinde taraflara e-tebliğe çıkarıldığı, tahkim yargılamasının sözleşmenin 19. maddesi gereğince Türk Hukuk Kuralları kapsamında yazılı usulde yapıldığı ve İSTAÇ Seri Tahkim Kuralları gereğince tek hakem tarafından seçildiği 15/09/2022 tarihinden itibaren yargılamaya başladığı ve tarafların mutabakatı ile 04/01/2023 tarihinde karar verildiği, dolayısıyla dosya kapsamında bulunan belgelerden hakemin yasaya ve sözleşmeye uygun olarak oluşturulduğu, süresi içerisinde yargılamaya başlandığı ve yargılamanın süresi içerisinde bitirildiğinin tespit edildiği, iptal davasında davacı yanın hakem kararının taraflarca da kabul edilen 04/01/2023 tarihinden sonraki bir tarihte verildiğine yönelik iddiayı ispatlayacak bir delil ya da belgenin dosyaya sunulamadığı, yapılan incelemede hakem yargılamasının usulü hükümlere uygun şekilde yürütüldüğü, İnsan Hakları Sözleşmesi'nin 6.maddesinde düzenlenen "adil yargılanma ilkesi" ile Anayasa'nın 36.maddesinde düzenlenen
 "hak arama hürriyeti" nin ihlali sonucunu doğuracak herhangi bir uygulama ya da kamu düzenine aykırı bir işlem yapılmadığı sonucuna varıldığı, açılan iptal davasında re'sen incelenmesi gereken kamu düzenine aykırılık ve tahkime elverişli olmama hali bulunmadığı gibi, davacı tarafça ileri sürülen iptal sebebi ve Dairece HMK'nın 439. madde kapsamında incelenmesi gereken sebepler yönünden usul ve yasaya aykırılık bulunmadığı anlaşıldığından açılan iptal davasının reddine karar verilmiştir.
@@ -100,6 +112,8 @@ Bölge Adliye Mahkemesi ilk derece mahkemesi sıfatıyla baktığı yukarıda ta
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanunun 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2023/3067 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/970757900)
 
 Davacı vekili; davacı ile Elektrik Enerjisi Alım İhalesi sonucunda ihaleyi kazanan davalı yüklenici arasında 05.03.2021 tarihinde mal alımına ilişkin sözleşme imzalandığını, bu sözleşme uyarınca davalı tarafın 01.04.2021-31.03.2022 tarihleri arasında ihale teknik ve idari şartnamesinde yazılı koşullarla elektrik enerjisi vermeyi kabul ve taahhüt ettiğini, ilk olarak Nisan 2021 döneminde elektrik verildiğini ve ihaleye uygun şekilde hak edişlerinin kendilerine ödendiğini, sözleşmenin 14 üncü maddesinde ve ihaleye ilişkin idari şartnamenin 46 ncı maddesinde ihale konusu ... için sözleşmenin uygulanması sırasında fiyat farkı hesaplanmayacağının açıkça yazılmış olmasına rağmen davalı tarafın ilk olarak 05.08.2021 tarihinde yazılı olarak başvurarak enerji maliyetlerinin öngörülemeyecek oranda arttığını ileri sürerek fiyat farkı ödenmesini talep ettiğini, fiyat farkı uygulanmasının mümkün olmadığına dair cevap verilmesi üzerine davalı tarafın tahkim başvurusunda bulunduğunu, ...
 
@@ -113,6 +127,8 @@ Tahkim Merkezi kararında kamu düzenine aykırı bir hususun bulunmadığı ve 
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inci maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2023/3066 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1111046700)
 
 Davacılar vekili dava dilekçesinde; müvekkillerinin Uluslararası Hava Taşımacıları Birliğine akredite turizm acenteleri olup online seyahat sistemleri vasıtasıyla acenteler ile hava yolu şirketleri gibi seyahat ürün tedarikçilerini buluşturarak uçak bileti, …
 
@@ -130,6 +146,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 i
 
 ## Yargıtay 11. HD 2023/1586 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/936333000)
+
 Davacı vekili dava dilekçesinde; taraflar arasındaki sözleşmenin davalı tarafından haksız feshedildiğini ileri sürerek zararının tazminini istemiştir.
 
 …
@@ -141,6 +159,8 @@ Davacı vekili dava dilekçesinde; taraflar arasındaki sözleşmenin davalı ta
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2023/104 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/894607300)
 
 Bölge Adliye Mahkemesince bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın kısmen kabulüne karar verilmiştir.
 
@@ -174,6 +194,8 @@ Davalı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usu
 
 ## Yargıtay 11. HD 2022/3708 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/792163100)
+
 Davalı vekili, Covid-19 salgının sözleşmenin ifasının imkansız hale getiren mücbir sebep olduğu, EPDK'nın 02.04.2020 tarihli kararı ile Elektrik Piyasası Yönetmeliğinin 35. Maddesi ve Elektrik Piyasasında Lisansız Elektrik Üretim Yönetmeliğinin 19. maddesi kapsamında salgının mücbir sebep olarak kabul edilmesinin zorunlu olduğu, bu nedenle sözleşmenin mücbir sebebe dayalı olarak haklı nedenle feshedildiğini savunarak davanın reddini istemiştir.
 
 …
@@ -188,6 +210,8 @@ SONUÇ: Yukarda açıklanan nedenlerle, davacının temyiz isteminin reddi ile B
 
 ## Yargıtay 11. HD 2022/2988 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/770794900)
+
 Buna göre taraflar, hisse devir sözleşmesinden doğan ihtilafların MTO Milletlerarası Tahkim Divanı nezdinde oluşturulacak hakem heyeti eliyle çözümlenmesini kararlaştırdıkları, taraflar arasında geçerli bir tahkim sözleşmesinin bulunduğu ve yabancılık unsuru taşıyan bu tahkim uyuşmazlığının 4686 sayılı Kanun'un 1. maddesin uyarınca, bu Kanun'a tabi olduğu, bu bağlamda iptal davasının esasının incelenmesi gerektiği, iptal davasının süresi içinde açıldığı, dosyanın basit yargılama usulüne göre dosya üzerinden sonuçlandırıldığı, hakem kararlarının hangi halde iptal edilebileceğinin 4686 sayılı Kanun'un 15. maddesinde düzenlendiği, eldeki uyuşmazlığın tahkime elverişli olduğu, davacılar vekilinin, Türk kamu düzeninin ihlal edildiği iddiasını çeşitli sebeplere dayandırdığı, öncelikle tanık ...'nın video konferans yöntemiyle dinlenmesi talebinin reddine dair kararın savunma hakkını ihlal ettiği, bu nedenle kararın kamu düzenine aykırı olduğunun iddia edildiği, duruşma tutanakları ve taraf beyanlarına göre davacının bu tanığı, hakem heyetinin belirlediği günde duruşmada fiziken hazır bulundurmadığı, hakem heyetinin, tanığın, davacı vekilinin daha önce sunduğu yazılı beyanıyla
 yetinilmesine karar verdiği, MTO Tahkim Kuralları’nın 5.6 maddesi uyarınca tanık gösteren tarafın tanığı hakem heyeti huzurunda hazır bulundurması gerekirken, tanığın davacı tarafından hakem huzuruna getirilmediği, tanığın duruşmaya katılmamasının sebeplerinin, hakem heyetince verilen sürelere rağmen belgelendirilmediği, kaldı ki bu tanığın yazılı ifadesinin de sunulmuş olup hakem heyetince yazılı tanık ifadesinin delil olarak kabul edildiği dikkate alındığında, davacının ispat hakkının ve hukuki dinlenilme hakkının ihlal edildiğinden söz edilemeyeceği, kamu düzeninin ihlal edildiğine dair davacı iddiasının yerinde görülmediği, davacının kamu düzeniyle ilişkilendirdiği diğer iddianın ise Socar Türkiye'nin müzakereleri yürütmek üzere görevlendirdiği ...'nın dinlenmediği iddiası olduğu, bu kişinin tanık olarak gösterilmediği, bu kişinin dinlenmesinin hakem heyetinin kararıyla mümkün olacağı belirtilmiş ise de davacının bu kişiyi hakem heyetinin önüne getirmediği, kendisinin bu şahsa ulaşamadığını bildirdiği, usulünce tanık olarak gösterilmemiş bir kişiyi hakem heyetinin çağırması ve dinlemesinin beklenemeyeceği, bu konuda kamu düzeninin ihlal edildiği iddiasının yerinde görülmediği,
 davacının savunma hakkının ve dolayısıyla kamu düzeninin ihlal edildiğine dair üçüncü iddiasının, hisse senetlerinin hiç basılıp basılmadığına yönelik iddianın araştırılmadığı yönünde olduğu, Socar Elektrik ...
@@ -200,6 +224,8 @@ arasında hisse devri konusunda uyuşmazlık çıktığında, davalı ...
 SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 11. HD 2022/2796 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/767155900)
 
 Davacı vekili, müvekkili şirket ile davalı şirketin 20 Mart 2018 tarihinde rus menşeili buğday emtiası için satış sözleşmesi akdettiğini, sözleşmenin davalı tarafça fesih edilmesi ve sözleşme yükümlülüklerinin yerine getirilmemesi sonucu İskenderun Limanına taşınmış olan 9.000 tonu aşkın buğday emtiasının müvekkilince 3. kişilere düşük fiyattan satılmak zorunda kaldığını, tahliye ardiye ücretleri gibi zararların doğduğunu, taraflar arasında anlaşma sağlanamadığından Londra'da tahkime gidildiğini, Tahkim mahkemesinin, davalının müvekkiline 131.072,67 ABD Doları tutarında tazminat ödeme yükümlülüğünün bulunduğunu karara bağladığını, Tahkim Kararı’nda hükmedilen tutarların ödenmesi için davalıya gönderilen ihtarın ve akabinde başlatılan arabuluculuk sürecinin sonuçsuz kaldığını ileri sürerek 29 Ocak 2019 tarihli Gafta Tahkim Kararı'nın tenfizine karar verilmesini talep ve dava etmiştir.
 

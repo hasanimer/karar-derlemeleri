@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2007/554 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/76592000)
+
 Yanlar arasındaki 02.12.1993 tarihli sözleşmenin, 5.7.2001 günlü Resmi Gazetede yayımlanarak aynı gün yürürlüğe giren 4686 sayılı Milletlerarası Tahkim Kanunu’ndan önce imzalandığı, uyuşmazlık konusu değildir.
 
 Taraflar arasındaki sözleşme 4686 sayılı Kanundan önce akdedilmiş olmakla sözleşmede 4686 sayılı Kanunun uygulanacağı yönünde açık bir hüküm de bulunmamaktadır.
@@ -35,6 +37,8 @@ Yine, Hakem Kurulunca düzenlenen görev belgesinin sözleşmeyi değiştirip de
 S O N U Ç : Davalı vekilinin temyiz itirazlarının kabulü ile, direnme kararının yukarıda ve Özel Daire bozma kararında gösterilen nedenlerden dolayı H.U.M.K.nun 429.maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2006/656 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/77077300)
 
 “Taraflar arasında 25.11.1996 tarihinde imzalanan sözleşmede 10/4 maddede taraflar arasındaki uyuşmazlığın tahkim yolu ile çözümleneceğinin kabul edildiği, bu tahkimin HUMK’ da düzenlenen tahkim ise de, sözleşme tarihinden sonra 4686 sayılı Kanunun yürürlüğe girdiği, uyuşmazlığın 4686 sayılı Kanunun uygulanabilecek yabancılık unsuru taşıyan nitelikte olduğu, tarafların 16 Kasım 2002 tarihli imzaladıkları görev belgesinde 4686 sayılı Milletlerarası Tahkim Kanunun uygulanmasını kabul ettiklerinin anlaşıldığı, 25.11.1996 tarihli sözleşmeden sonra taraf vekillerince yapılan ve 4686 sayılı Kanunun 10/E maddesine göre hazırlanan görev belgesinin D ve F bölümlerinde 4686 Sayılı Yasanın uygulanacağının kararlaştırılıp imzalandığı, böylece ilk sözleşmenin hükmünü değiştiren yeni bir protokol yaparak ilk sözleşmeyi yine yazılı olarak değiştirdikleri, bu nedenlerle, uygulanması gereken tahkimin HUMK’ daki tahkim olmayıp, 4686 Sayılı Kanundaki tahkim olduğu ve davanın bu Kanuna dayalı iptal davası olduğu sonucuna varılarak; iptal istemi bu çerçevede incelenmiş ve sonuçta da 4686 sayılı Yasa’nın 15. maddesine bir aykırılık bulunmadığı”
 
@@ -209,6 +213,8 @@ Davacı vekilinin temyiz itirazlarının kabulü ile temyiz olunan Bölge Adliye
 
 ## Yargıtay 11. HD 2025/6398 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184906800)
+
 Davacı vekili dava dilekçesinde; ...
 
 …
@@ -222,6 +228,8 @@ Taraflar arasındaki tahkim yargılamasının konusu, ticari satıma dair yapıl
 VI. SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazlarının reddi ile Bölge Adliye Mahkemesince verilen kararın HMK'nın 370/4 hükmü uyarınca gerekçesi DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 3. HD 2025/5792 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204751900)
 
 Davacı vekili; müvekkili Kulübün Türkiye .... Basketbol Süper Liginde kadın basketbol branşında 2012/2013 sezonundan 2020/2021 sezonuna kadar 9 yıl boyunca mücadele ettiğini, davalı tarafından 2020/2021 sezonu için 75.714,29 TL tutarında yayın geliri makbuzu kesmesinin istenmesi üzerine müvekkili Kulübün 30.10.2020 tarihli ve 587 nolu makbuzu keserek gönderdiğini, davalı tarafından bu bedelin ödendiğini, bunun dışında başka bir yayın gelir makbuzu kesmelerinin talep edilmediğini, ödenen yayın geliri ücretinin sponsor firma tarafından verilen yayın geliri ücreti ile karşılaştırıldığında hakkaniyet ölçüsüne aykırı olduğunu belirterek, şimdilik 1.000,00 TL alacağın davalıdan tahsilini talep etmiştir.
 

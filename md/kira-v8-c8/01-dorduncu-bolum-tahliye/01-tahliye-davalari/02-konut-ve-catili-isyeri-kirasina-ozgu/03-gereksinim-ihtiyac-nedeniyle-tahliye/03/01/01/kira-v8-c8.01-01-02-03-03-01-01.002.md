@@ -26,22 +26,32 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 6. HD 2010/7021 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/665672600)
+
 İhtiyaç iddiasına dayalı davalarda tahliyeye karar verilebilmesi için ihtiyacın gerçek, samimi ve zorunlu olduğunun kanıtlanması gerekir. Devamlılık arzetmeyen geçici ihtiyaç tahliye nedeni yapılamayacağı gibi henüz doğmamış veya gerçekleşmesi uzun bir süreye bağlı olan ihtiyaç da tahliye sebebi olarak kabul edilemez. Davanın açıldığı tarihte ihtiyaç sebebinin varlığı yeterli olmayıp, bu ihtiyacın yargılama sırasında da devam etmesi gerekir. Kimlerin ihtiyacı için tahliye davası açılabileceği 6570 Sayılı Yasanın 7/b ve c maddelerinde sınırlı olarak sayılmıştır. Sözü edilen madde hükmüne göre kiralayan veya kiralayan durumunda olmayan malik ancak kendisinin, eşinin ve çocuklarının konut veya işyeri ihtiyacı için dava açabilir.
 
 ## Yargıtay 6. HD 2010/7020 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/665672200)
 
 İhtiyaç iddiasına dayalı davalarda tahliyeye karar verilebilmesi için ihtiyacın gerçek, samimi ve zorunlu olduğunun kanıtlanması gerekir. Devamlılık arzetmeyen geçici ihtiyaç tahliye nedeni yapılamayacağı gibi henüz doğmamış veya gerçekleşmesi uzun bir süreye bağlı olan ihtiyaç da tahliye sebebi olarak kabul edilemez. Davanın açıldığı tarihte ihtiyaç sebebinin varlığı yeterli olmayıp, bu ihtiyacın yargılama sırasında da devam etmesi gerekir. Kimlerin ihtiyacı için tahliye davası açılabileceği 6570 Sayılı Yasanın 7/b ve c maddelerinde sınırlı olarak sayılmıştır. Sözü edilen madde hükmüne göre kiralayan veya kiralayan durumunda olmayan malik ancak kendisinin, eşinin ve çocuklarının konut veya işyeri ihtiyacı için dava açabilir.
 
 ## Yargıtay 6. HD 2010/2883 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/630545900)
+
 6570 Sayılı Yasanın 7/d maddesine göre iktisap ve işyeri ihtiyacı nedeniyle tahliye istenebilmesi için ihtiyacın gerçek, samimi ve zorunlu olması ve ihtiyaç iddiasının kanıtlanması gerekir. İhtiyaçlının boşta olması ihtiyacın varlığına karine teşkil eder. Ancak kiralananında yapılacak işe uygun olması gerekir. Yargılamada dinlenen davacı tanıklarının beyanlarından davacının boşta olduğu, herhangi bir işinin bulunmadığı anlaşılmaktadır. Mahallinde yapılan keşif sonucu düzenlenen bilirkişi raporu ile de kiralananın yapılacak işe uygun olduğu tespit edilmiştir. Davalı ihtiyaç iddiasının gerçek ve samimi olmadığını savunmuş ise de, bu savunmasını kanıtlayamamıştır.Dosyada mevcut deliller karşısında boşta olan davacının işyeri ihtiyacının gerçek, samimi ve zorunlu olduğunun kabulü gerekir. Bu durumda mahkemece subut bulan davanın kabulüne karar verilmesi gerekirken, yazılı gerekçeyle davanın reddine karar verilmesi hatalı olmuştur.
 
 ## Yargıtay 6. HD 2010/2855 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16952100)
 
 Olayımıza gelince; davada dayanılan ve hükme esas alınan 15.03.1999 başlangıç tarihli ve iki yıl süreli kira sözleşmesi konusunda taraflar arasında uyuşmazlık bulunmamaktadır. Kiracılık ilişkisinin devamı sırasında kiralananda halen kirada mobilya imalat işi yapan davacının eşi Süleyman'ın nalburiye \\ş\\ yapacak olması nedeniyle işyeri ihtiyacına dayalı olarak açılan tahliye davası Bakırköy Sekizinci Sulh Hukuk Mahkemesi'nin 25.12.2008 gün ve 2008/321-1369 sayılı kararı ile kiralananın yapılacak işe uygun olmaması ve ihtiyacın samimi görülmemesi nedeniyle ret edilmiş ve bu hüküm 04.02.2009 tarihinde kesinleşmiştir. Yukarıda açıklandığı üzere tarafları, konusu ve sebebi aynı olan bir tahliye davası sonucu verilen hüküm, diğer bir dava için kesin hüküm anlamını taşır. Ancak ihtiyaç nedeniyle açılmış tahliye davasının ret edilmesi ve bu kararın kesinleşmesi, yeni ihtiyacın önceki davadaki ihtiyaç sebebinden başka olması ya da önceki davanın reddinden sonra koşullarda değişme olması halinde yeni bir davanın açılmasına engel oluşturmaz.
 Ret ile so-nuçlanan önceki davada ihtiyaçlının kiralananda nalburiye işi yapacağı be-lirtilmiş iken, işbu davada mobilya aksesuarı ve kapı kolları satış işi yapılacağı ileri sürülmüştür. Davada artık yeni bir ihtiyaç sebebine dayanıldığından kesin hükmün varlığından söz edilemez. Bu durumda mahkemece iddia ve savunma doğrultusunda taraf delilleri toplanarak işin esası hakkında bir karar verilmesi gerekirken kesin hüküm nedeniyle davanın ret edilmesi doğru görülmediğinden hükmün bozulması gerekmiştir.
 
 ## Yargıtay 6. HD 2010/81 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/599925900)
 
 İhtiyaç iddiasına dayalı davalarda tahliyeye karar verilebilmesi için ihtiyacın gerçek, samimi ve zorunlu olduğunun kanıtlanması gerekir. Devamlılık arzetmeyen geçici ihtiyaç tahliye nedeni yapılamayacağı gibi henüz doğmamış veya gerçekleşmesi uzun bir süreye bağlı olan ihtiyaç da tahliye sebebi olarak kabul edilemez. Davanın açıldığı tarihte ihtiyaç sebebinin varlığı yeterli olmayıp, bu ihtiyacın yargılama sırasında da devam etmesi gerekir. Kimlerin ihtiyacı için tahliye davası açılabileceği 6570 Sayılı Yasanın 7/b ve c maddelerinde sınırlı olarak sayılmıştır. Sözü edilen madde hükmüne göre kiralayan veya kiralayan durumunda olmayan malik ancak kendisinin, eşinin ve çocuklarının konut veya işyeri ihtiyacı için dava açabilir.
 

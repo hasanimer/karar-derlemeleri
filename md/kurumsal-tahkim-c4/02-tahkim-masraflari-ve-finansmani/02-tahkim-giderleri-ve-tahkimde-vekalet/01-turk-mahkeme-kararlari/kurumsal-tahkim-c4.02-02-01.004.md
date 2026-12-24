@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 8. HD 2023/2093 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/982517800)
+
 Sigortanın taraf gösterildiği, tahkim masraflarının yargılama gideri kapsamında olduğu ve tahkim masraflarından da davalı sigortanın sorumlu olduğu davalılardan ... her ne kadar İstanbul Anadolu Cumhuriyet Başsavcılığına yapmış olduğu şikayetinde davacılar tarafından daha önce tutulan kaza tespit tutanağından farklı bir tutanağın imzalatıldığını iddia etmiş ise de soruşturma sonucunda ...'ün soyut iddiası dışında delil bulunmadığından kovuşturmaya yer olmadığına dair karar verildiği,Sonuç olarak araçta meydana gelen 13.158,52 TL hasar bedelinden davalı sigorta tarafından yapılan 1080,56 TL lik ödemenin mahsubu sonucu 12.077,96 TL hasar bedelinden tüm davalıların sorumlu olduğu, davacının sigorta tahkim komisyonu kararı gereğince değer kaybı talebinde bulunamayacağı araçta oluşan 1700-TL kazanç kaybından davalı ... Sigortanın poliçe kapsamında sorumlu olmadığı ancak diğer davalıların sorumlu olduğu, davalılardan ... şirketi davacının ıslah dilekçesine karşı zamanaşımı definde bulunduğu ve kazanın meydana geldiği 27/05/2017 tarihile 17/06/2019 tarihi arasında KTK 109/1 maddesi uyarınca iki yıllık zamanaşımı süresinin dolduğu, bu nedenle davalı ...
 
 …
@@ -29,6 +31,8 @@ Sigortanın taraf gösterildiği, tahkim masraflarının yargılama gideri kapsa
 GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca,I/Başlıkta bilgileri yazılı bulunan ilk derece mahkemesi kararına karşı davalı sigorta şirketi vekili, ... Tic. Ltd. Şti vekili ve davalı asil ... tarafından yapılan istinaf başvurularının yukarıda (1) nolu bentte açıklanan nedenlerle 6100 sayılı HMK.nun 353/(1)-b-1 maddesi uyarınca ayrı ayrı ESASTAN REDDİNE …
 
 ## İzmir BAM 14. HD 2022/1532 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/831601600)
 
 İlk derece mahkemesinin 03.06.2022 tarih ve 2022/119 Esas, 2022/545 Karar sayılı kararı ile özetle; ''...Davanın kabulüne, Çin Uluslararası Ekonomi ve Ticari Tahkim Heyeti’nin P20130375 numaralı davada davalı şirket hakkında verdiği (2015) CIETAC-BJ 1435 numaralı ve 23/12/2015 tarihli kararın tenfizine'' dair karar verilmiştir.
 
@@ -49,6 +53,8 @@ Yukarıda da belirtildiği şekilde yabancı hakem kararlarının tenfizi MÖHUK
 İzmir 4. Asliye Ticaret Mahkemesi'nin 03.06.2022 tarih ve 2022/119 Esas, 2022/545 Karar sayılı kararı, usul ve esas yönünden hukuka uygun bulunduğundan davalı avukatının bu karara karşı yapmış olduğu istinaf kanun yoluna başvurusunun, 6100 sayılı HMK'nın 353/(1)-b-1. maddesi gereğince ESASTAN REDDİNE …
 
 ## İzmir BAM 14. HD 2022/1190 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/810032800)
 
 Davalı vekili cevap dilekçesinde; Davalı ... A.Ş ile talepte bulunan arasında, 27.05.2015 tarihli taşeron sözleşmesi imzalandığını, 04.08.2015 tarihinde ise sözleşmenin davalı şirket tarafından haklı sebeple feshedildiğini, taraflar arasında bu sözleşme kapsamında hukuki ilişki bulunduğunu ancak talepte bulunanın gerek ihtarname gerekse dava dilekçesinde belirttiği gibi; sözleşmenin haksız olarak değil aksine haklı olarak feshedildiğini ,27.05.2015 tarihinde imzalanan Taşeron Sözleşmesinin, Karşıyaka 5.
 
@@ -87,6 +93,8 @@ Ankara 1. Asliye Ticaret Mahkemesi'nin 28.04.2021 gün ve 2020/461Esas 2021/294 
 
 ## İstanbul BAM 12. HD 2021/926 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/668299300)
+
 İLK DERECE MAHKEMESİ KARARI: Mahkemece, davalının dava dışı sigortalıdan eksik prim tahsil ettiği, bu nedenle kusurunun olduğu ve TTK'nın 109. maddesi uyarınca eksik tahsil ettiği prim borcundan sorumlu olduğu gerekçesiyle, 33,34 TL eksik prim bedeli ve 230-TL yargılama gideri olmak üzere toplam 263,64 TL üzerinden davanın kısmen kabulüne karar verilmiştir.
 
 …
@@ -99,10 +107,14 @@ HÜKÜM: Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusun
 
 ## İstanbul BAM 14. HD 2020/74 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/569485600)
+
 İlk derece mahkemesince davanın kabulüne karar verilmiş, bu karara karşı davalılar vekili tarafından yasal süresi içinde istinaf kanun yoluna başvurulmuştur. İstinaf incelemesi, HMK'nın 355. maddesi uyarınca, davalılar vekili tarafından ileri sürülmüş olan istinaf başvuru nedenleriyle ve kamu düzeni yönüyle sınırlı olarak yapılmıştır. Davacı, hisse devir sözleşmesi çerçevesinde ... A.Ş. nezdindeki hisselerin davalılardan satın alındığını, daha sonradan satın alınan hisselerin iadesi ve tazminat istemli olarak hisse devir sözleşmesindeki tahkim şartına dayalı olarak davalılar tarafından davacı aleyhine ikame olunan tahkim davasının sonucunda, davacının tahkim davası nedeniyle katlanmış olduğu tahkim gider ve masraflarına hükmedildiğini, süresi içinde iptal davası açılmayan kararın kesinleştiğini ileri sürerek 9 Mart 2018 tarihli hakem kararının aynen tenfizini istemiş, davalılar ise tenfiz şartlarının oluşmadığını belirterek, davanın reddine karar verilmesini istemiştir.
 Taraflar arasında imzalanan hisse alım-satım sözleşmesinde tahkim yeri olarak İsviçre/Zürih'in gösterildiği, Türkiye Cumhuriyeti Kanunlarının geçerli olacağı ve sözleşmeden kaynaklı ihtilafların Paris’teki Uluslararası Ticaret Odası Tahkim kuralları doğrultusunda, üç hakem tarafından nihai olarak çözüme kavuşturulacağı öngörülmüştür. Taraflar arasındaki uyuşmazlık, tenfizi istenen yabancı hakem kararında, davacı lehine belirlenen tahkim gider ve masraflarının hakem heyetince usulüne uygun olarak belirlenip belirlenmediği ve ilgili kararın tenfiz koşullarının oluşup oluşmadığı noktasında toplanmaktadır.
 
 ## İstanbul BAM 9. HD 2018/1891 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/460912200)
 
 Dava ve uyuşmazlık konusu olan ve tenfizi talep ve dava edilen yabancı tahkim kararı incelendiğinde; iş bu davanın davalısı olan şirket ve gerçek kişiler tarafından davacı sıfatıyla, davalı Türkmenistan Cumhuriyeti aleyhine Türkmenistan'da yaptıkları yatırım ve inşaatların davalı Türkmenistan Cumhuriyeti tarafından kanunsuz bir şekilde kamulaştırılması nedeniyle oluşan zararlarının tazmini talebiyle Uluslararası Daimi Tahkim Mahkemesine başvurduğu, Mahkemenin başvurunun reddine ve tahkim masrafı 356.843,98 Avro ve avukatlık ücreti 700.000 USD'nin davalıya ödenmesine karar verdiği anlaşılmaktadır.
 

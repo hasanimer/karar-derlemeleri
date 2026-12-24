@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 19. HD 2008/4783 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/887416400)
+
 Davacılar vekili, müvekkillerinden oluşan hakem heyetinin davalılar arasındaki bir uyuşmazlığı karara bağladığını, hakemlik ücretinin tahkim yargılamasının sona ermesi ile hak edildiğini, 15.03.2004 tarihinde yürürlüğe giren tarifeye göre 81.302.66.-YTL. ücrete hak kazandıklarını, davalıların ödeme yapmadığını ileri sürerek hakem ücretinin tespitine, fazlaya ilişkin haklar saklı kalmak kaydıyla tespit edilen ücretin davalılardan tahsiline karar verilmesini talep ve dava etmiştir.
 
 Davalı ... Elektrik A.Ş.vekili cevabında, mahkemenin yetkisiz olduğunu, sadece ücretin tespiti ile ilgili talebin tefrik edilmesi gerektiğini, hakemlerin sarfettikleri mesainin yüksek ücret tayin ve takdirini gerektirecek nitelikte olmadığını, milletlerarası Tahkim Ücret Tarifesi’nin olayda uygulama yeri bulunmadığını belirterek davanın reddini istemiştir.
@@ -30,6 +32,8 @@ Mahkemece iddia, savunma ve toplanan delillere göre hakemlerin uyuşmazlıkla i
 Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı ... A.Ş. vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 19. HD 2006/2963 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/890031500)
 
 Davacı vekili, taraflar arasında tahkim şartı bulunan sözleşme imzalandığını uyuşmazlık çıkması üzerine davalının Alman Ticaret Odası Tahkim Kurallarına göre hakeme müracaat ettiğini, hakemlerin 10.7.2001 tarihli kararıyla davanın reddedildiğini ve davayı kaybeden taraf aleyhine yargılama giderine hükmedildiğini, müvekkili lehine 65.833,05 DM ve 63.256.05 Danimarka kronu yargılama giderinin tahsiline karar verildiğini, davalının ödeme yapmadığını ileri sürerek hakem kararının yargılama giderine ilişkin bölümünün tenfizine karar verilmesini talep ve dava etmiştir.
 
@@ -71,6 +75,8 @@ Söz konusu sigorta poliçesinin 5. Sayfasında Hukuksal Koruma sigorta Konusu b
 
 ## Ankara BAM 31. HD 2024/1071 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1096702700)
+
 Bu itibarla, taraflar arasındaki sözleşme hükümleri, hak ediş belgeleri ve faturalar ile bilirkişi heyeti asıl ve raporları birlikte gözetildiğinde; taraflar arasında tanzim edilen taşeronluk sözleşmesine istinaden davacının, davalının dava dışı idare ile yaptığı eser sözleşmesi uyarınca yüklendiği yol yapım işinin stabilize malzeme serim ve sıkıştırma işini yüklendiği, davalının iddiasının ve Şemdinli Sulh Hukuk Mahkemesi'nin 2010/3 D.İş sayılı dosyasında alınan bilirkişi raporundaki tespitlerin aksine ayrıca asfalt yapım işinin davacı taşeronun yükleniminde olmadığı, yukarıda ayrıntılı olarak değinildiği üzere; değinilen delil tespit dosyasındaki bilirkişi raporundaki tespitlerin Mahkemece hükme esas alınamayacağı, davacı tarafından işin yapılarak teslim edilmesine rağmen bedelin bir kısmının ödenmediği iddiasıyla ödenmeyen bedelin faiziyle birlikte tahsili talebiyle derdest davanın açıldığı, istinaf dairesi 2.kaldırma kararı sonrasında bilirkişi heyetinden alınan 13/01/2024 tarihli ek rapor taraf ve Mahkememiz denetimine elverişli ve dosya kapsamındaki teknik veriler ve özellikle de sözleşme hükümleri ile dava dışı idare ile davalı asıl yüklenici arasındaki 3 no'lu hakedişe
 uygun olarak tanzim edilerek;
 Mahkemece de benimsenerek hükme esas alınmak gerektiğinin anlaşıldığı; davacının sözleşme kapsamında belirlenen işin % 76,318 oranındaki kısmını yapmış olduğu, kalan imalatı ise; ifa etmediğinin sabit olduğu, buna göre sözleşme bedeli olan 1.500.000,00 TL bedelden işin ifa edilen kısmına tekabül eden miktarı davacı taşeronun davalı yükleniciden talep etme hakkının bulunduğu, bu miktara KDV ilave edilerek ve KDV Tevkifatı ile taraflarca kabul edilen yine belgeye dayanan davalı ödemeleri tenzil edildiğinde davacının 345.496,50 TL alacağı bulunduğu kanaatine varılmakla; bu bedelin icra takip tarihi itibariyle davalı tarafın temerrüde düşmüş olması nedeniyle icra takip tarihi olan 26/07/2010 tarihinden itibaren işleyecek ticari faiziyle birlikte davalıdan tahsili ile davacıya verilmesine , yine hakem yargılamasında 29/03/2016 tarihli ikinci hakem kararında yapıldığı tespit edilen toplam 146.954,05 TL giderin tahkim sürecinin sonuçsuz kalması üzerine açılan işbu davada davacının haklılığının kanıtlandığı ve sözkonusu yargılama giderlerinden 6100 sayılı HMK'nın 326/2.m. gereğince davalının kendi yatırdığı giderler mahsup edildikten sonra davacının yatırdığı yargılama giderlerinden
@@ -97,6 +103,8 @@ Davaya konu alacak Ankara 25. Asliye Hukuk Mahkemesinin 2011/250 Esas sayılı d
 Ankara 1. Asliye Ticaret Mahkemesi'nin 28.04.2021 gün ve 2020/461Esas 2021/294 Karar sayılı kararının HMK'nın 353/1-a.4 ve 353/1-a.6 maddeleri gereğince kaldırılmasına …
 
 ## Ankara BAM 27. HD 2022/361 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/750047700)
 
 Davacı vekili özetle; müvekkili ile davalıların oluşturduğu iş ortaklığı arasında Hanak Kompresör İstasyonu ve Türkgözü Ölçüm Merkezi projesine ilişkin 23.09.2005 tarihli eser sözleşmesinin akdedildiğini, davalı tarafça uyuşmazlığın çözümü için tahkime başvurulduğunu, davalıların Prof. Dr. ...'nu, müvekkilinin Prof. Dr. ...'yı hakem tayin ettiğini, üçüncü hakem olarak Prof. Dr. ...'in seçildiğini, hakem heyetinin verdiği 14.10.2009 tarihli kararın iptali için müvekkili tarafından Ankara 6. Asliye Ticaret Mahkemesinin 2009/737 esas sayılı davasında kamu düzenine aykırılık nedeniyle hakem heyeti kararının iptaline karar verildiğini, Yargıtay 15. Hukuk Dairesinin kararı onadığını, davalı iş ortaklığı tarafından belirlenen hakem Prof. Dr. ...'nun hakem ücretinin tahsili talebiyle Ankara 11. Asliye Hukuk Mahkemesinin 2011/54 esas sayılı davasını açtığını, mahkemece 102.582,43 TL'nin müvekkili ve davalılardan müteselsilen tahsiline karar verildiğini, Yargıtay 15.
 Hukuk Dairesinin 2012/4550 E- 7982 K sayılı ilam ile kararın bozulmasına karar verdiğini, bozma üzerine mahkemece müvekkili yönünden 86.938,50 TL'nin tahsiline karar verildiğini, kararın onanmak ve karar düzeltme talebinin reddine karar verilmekle kesinleştiğini, hakem ...'nun Ankara 28. İcra Müdürlüğünün 2012/4671 sayılı dosyası üzerinden icra takibi başlattığını, müvekkilinin icra dosyasına 154.153,03 TL ödediğini ve serbest meslek makbuzuyla da 6.701,37 TL ödeme yaptığını, ayrıca müvekkilinin mahkeme kararı gereğince 4.564,15 TL karar harcı, 4.453,80 TL onama harcı, 226 TL karar düzeltme para cezası ödediğini, müvekkili tarafından yapılan toplam ödemenin 170.098,35 TL olduğunu, sözleşmede tahkim yargılama giderlerinden ve hakem kararının iptal edilmesi halinde masraflardan hangi tarafın sorumlu olacağına dair açık bir düzenleme bulunmadığını öne sürerek 170.098,35 TL'nin tahsiline ve her bir alacak kalemi için belirtilen tarihlerden itibaren faiz yürütülmesine karar verilmesini talep etmiştir.

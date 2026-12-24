@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2015/5860 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/400781100)
+
 Mahkemece iddia, savunma ve tüm dosya kapsamına göre, hakemin davalıyı dinlemeden, davalıya tebligat yapmadan ve kendisi göz altında iken karar verdiği, bu hususun da karşı tarafın hilesinin en belirgin kanıtı olduğu, her ne kadar hakem kararlarına karşı yargılamanın iadesi nedenleri arasında hukuki dinlenilme hakkı bulunmamakta ise de, HMK'nın 375/1-h bendi uyarınca hakemin karar verdiği sırada göz altında olup, dosyaya ulaşmasının ve bu şekilde bir karar yazıp vermesinin mümkün olamayacağı, bu hususların lehine karar verilenin hilesi olduğu gerekçesiyle, talebin kabulüne ve hakem kararının iptaline karar verilmiştir.
 
 Kararın, karşı taraf vekili tarafından temyiz edilmesi üzerine Dairemizin 30.12.2013 tarih ve 2013/9627 esas – 2013/23752 karar sayılı ilamı ile “sadece iptal hükmü ile yetinilmesi gerekirken yeniden hakem seçimine yönelik hüküm tesis edilmesinin ve HMK'nın 421. maddesi hükmü karşısında yeniden taraflarca bir hakem seçilerek hakem seçildiğinde dosyanın seçilen hakeme gönderilmesi yönünde karar verilmesinin doğru görülmediği” gerekçesiyle kararın bozulmasına karar verilmiştir. Mahkemece bozma ilamı doğrultusunda, yargılamanın iadesi isteminin kabulü ile hakem kararının iptaline karar verilmiştir.
@@ -32,6 +34,8 @@ Kararın, karşı taraf vekili tarafından temyiz edilmesi üzerine Dairemizin 3
 SONUÇ: Yukarıda açıklanan nedenlerden dolayı, karşı taraf vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 23. HD 2015/5113 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/201353600)
 
 Davacı vekili, müvekkili ile davalı arsa sahibi arasında düzenlenen 17.04.2009 günlü asıl 15.05.2010 günlü ek sözleşme ve 11.10.2011 günlü gayrimenkul devir sözleşmesi uyarınca, müvekkilinin edimini yerine getirdiğini, arsa sahibinin devretmesi gereken arsa paylarını süresinde devir etmediğini, sözleşmedeki hakem şartına rağmen inşaatın gerçekleşme seviyesi konusunda anlaşamayan tarafların ayrı ayrı mahkemelerden tespit istediklerini, raporlardaki seviyenin farklı olmasına rağmen davalının 28.02.2013 tarihli ihtarla tek yanlı olarak fesh ederek teminat mektubunun nakde çevrildiğini ileri sürerek, sözleşmeye aykırı şekilde yapılan feshin geçersizliğinin tespitine ve nakde çevrilen teminat mektubu bedelinin faiziyle birlikte tahsiline karar verilmesini talep ve dava etmiştir.
 
@@ -48,6 +52,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının
 
 ## Yargıtay 9. HD 2014/18315 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/99834100)
+
 Davacı, işyeri yetkilileri tarafından davacıya iş akdinin feshedileceği ancak yasal haklarının ödenebilmesi için bir sözleşme imzalaması gerektiğinin söylendiğini, 07/02/2013 tarihli iş sözleşmesinin mutabakat yoluyla feshi ve feshin sonuçlarına ilişkin sözlemenin baskı ve kandırma ile imzalatıldığını, hukuki bilgiye sahip olmaması ve davalı şirket yetkililerinin kötü niyetli davranacaklarını düşünmediğinden sözleşmeyi imzaladığını, iş akdi feshedilen davacının sözleşmeye şerh düşerek imza attığını, yanıldığını ve kandırıldığını anlayınca da noter aracılığı ile davalı şirkete sözleşmeyi feshettiğine dair ihtarname gönderildiğini, işverenin amacının açacağı davaları etkisiz hale getirmek olduğunu, sözleşmeyi imzaladığından dolayı işsizlik sigortasından da yararlanamadığını, ikale sözleşmesi olarak geçen bu sözleşmenin, davacının işten ayrılma iradesi yokken imzalatıldığını, yasal haklarını alabilmesi için bu sözleşmeye imza atması gerektiğinin söylendiğini, yapılan feshin anlaşmalı fesih olmadığını, iş akdinin davalı tarafından feshedildiğini belirterek, davacının iş akdinin feshinin haksız ve geçersiz olduğunun tespitine ve davacının işe iadesine, işe iade kararına rağmen davacının
 bir ay içinde işe başlatılmaması halinde ödenmesi gerekli tazminat miktarının 8 aylık ücret olarak tespitine, kararın kesinleşmesine kadar olan dönem için 4 dört aylık ücret ve diğer hakların davalıdan tahsiline karar verilmesini talep etmiştir.
 
@@ -62,6 +68,8 @@ Temyiz olunan kararın, yukarıda yazılı sebepten dolayı BOZULMASINA …
 
 ## Yargıtay 15. HD 2014/312 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/105723000)
+
 …
 
 yönünden davacı, karşı taraf E... A.Ş. ise davalı konumundadır. Dava hakemde değilde mahkemede açılsa idi yetkili mahkeme hangi mahkeme olacaksa hakem tayini davasının da o yer mahkemesinde açılması gerekir. Davacı B.... Ltd. Şti.'nin ikametgâhı Eskişehir, tahkim yargılaması açısından davalı konumunda olan E... A.Ş.'nin ikametgâhı ise Osmaneli'dir. Dava davalının ikametgâhı ve aynı zamanda akdin ifa mahalli olan Osmaneli Asliye Hukuk Mahkemesi'nde açıldığından işin esasına girilerek sonucuna göre bir karar verilmesi gerekirken tahkim yargılamasını başlatan tarafın işsahibi E... A.Ş. olduğunun kabulü suretiyle yazılı şekilde yetkisizlik kararı verilmesi doğru olmamış kararın bozulması gerekmiştir.
@@ -69,6 +77,8 @@ yönünden davacı, karşı taraf E... A.Ş. ise davalı konumundadır. Dava hak
 SONUÇ: Yukarıda açıklanan nedenlerle kararın BOZULMASINA …
 
 ## Yargıtay 11. HD 2013/23752 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/616650300)
 
 Mahkemece iddia, savunma ve tüm dosya kapsamına göre, hakemin davalıyı dinlemeden , davalıya tebligat yapmadan ve kendisi göz altında iken karar verdiği, bu hususun da karşı tarafın hilesinin en belirgin kanıtı olduğu, her ne kadar hakem kararlarına karşı yargılamanın iadesi nedenleri arasında hukuki dinlenilme hakkı bulunmamakta ise de, HMK'nın 375/1-h bendi uyarınca hakemin karar verdiği sırada göz altında olup, dosyaya ulaşmasının ve bu şekilde bir karar yazıp vermesinin mümkün olamayacağı, bu hususların lehine karar verilenin hilesi olduğu gerekçesiyle, talebin kabulüne ve hakem kararının iptaline karar verilmiştir.
 
@@ -81,6 +91,8 @@ Ancak, davacı tarafın yargılamanın yenilenmesi isteminin hukuki nedenlerini,
 SONUÇ:Yukarıda (1) numaralı bentte açıklanan nedenlerle, karşı taraf vekilinin sair temyiz itirazlarının REDDİNE, (2) ve (3) numaralı bentlerde açıklanan nedenlerle, karşı taraf vekilinin temyiz itirazlarının kabulü ile, kararın karşı taraf yararına BOZULMASINA …
 
 ## Yargıtay 11. HD 2013/16901 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1042316300)
 
 Davacı vekili, taraflar arasında 04/04/2008 tarihli sözleşmenin 19. maddesi gereği aradaki sözleşmeden kaynaklanan ihtilafın hallini iki tarafın uygun göreceği hakem heyeti ile halledilmesinin kararlaştırıldığını, müvekkilinin aradaki borç alacak ilişkisinin halli için kendi hakemini tayin ettiğini, davalılara da hakemlerini tayin etmeleri için 1 aylık süre verildiğini, ancak davalıların kendi hakemlerini seçmediğini, ihtarnamelerine cevap vermediklerini ileri sürerek, iki hakem tayini taleplerinin kabulü hususunda karar verilmesini talep ve dava etmiştir.
 
@@ -97,6 +109,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle davalılar vekilinin temyiz itirazının
 
 ## Yargıtay 11. HD 2013/14728 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1043594500)
+
 Davacı vekili, müvekkili şirket ile ..., ... ve ... arasında Mün'akid 16.10.2007 tarihli ortaklık sözleşmesi ve 29.02.2008 tarihli Ortaklık Ek Sözleşmesinin "L. İhtilaflar " maddesinin 2.
 
 …
@@ -111,6 +125,8 @@ kazanmamış veya verildiği yerin yetkili mercii tarafından iptal edilmiş ise
 SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazlarının kabulü ile hükmün davacı yararına BOZULMASINA …
 
 ## Yargıtay 11. HD 2013/7002 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/497083400)
 
 Davacı vekili, müvekkilinin borç sözleşmeleri ve bunları takip eden garanti sözleşmelerinden doğan alacaklarına yönelik olarak Sofya' da bulunan Bulgaristan Ticaret Sanayi Odası Hakem Mahkemesi'ne başvurusu üzerine görülen uluslararası hakem davası üzerine verilen ve kesinleşen 23.02.2010 tarihli 14/2009 sayılı Sofya'daki Bulgaristan Ticaret Sanayi Odası Hakem Mahkemesi kararına istinaden alacağının tahsiline karar verildiğini, hakem mahkemesi kararına konu borç sözleşmelerinde ve ek olarak davalıların imzaladıkları garanti sözleşmelerinde hakem şartı öngörüldüğünü, borçluların borçlarını ödemediklerini, ayrıca davalıların sahibi ve ortağı oldukları Bulgaristan kökenli Ace İnternatıonel ODD şirketinin hakem kararında 3. borçlu konumunda olup şirketin iflasına karar verildiği için bu şirketten alacaklarının tahsil imkanı kalmadığını, hakem kararının 23.03.2010 tarihinde kesinleştiğini, ileri sürerek Bulgaristan Ticaret Sanayi Odası Hakem Mahkemesi'nin 23.02.2010 tarih 14/2009 sayılı kesinleşmiş kararının tenfizini ve borca yetecek miktarda davalıların mallarına ihtiyati haciz konulmasını, talep ve dava etmiştir.
 
@@ -131,6 +147,8 @@ SONUÇ: Yukarda açıklanan nedenlerle, davacı vekilinin temyiz itirazlarının
 
 ## Yargıtay 15. HD 2013/3211 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/256549000)
+
 Asıl dava 09.07.2012, birleşen dava 17.08.2012 tarihinde açılmıştır. Sözleşmenin yapıldığı tarihte yürürlükte bulunan 1086 Sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 516 ve devamı maddelerinde hakem kararlarına karşı temyiz yoluna başvurulabileceği kabul edilerek, bozma sebepleri düzenlemiştir. 01.10.2011 günü yürürlüğe giren 6100 Sayılı Hukuk Mahkemeleri Kanunu’nun 439. maddesinde hakem kararına karşı yalnızca iptâl davası açılabileceği hükmü getirilmiş ve iptâl sebepleri sayılmıştır.
 
 Tahkim şartını düzenleyen sözleşmenin 23. maddesinde, uyuşmazlıkların hakem marifetiyle halledileceği, her iki tarafın seçeceği birer hakemin üçüncü bir hakemi seçerek konuyu çözecekleri, hakemler aralarında üçüncü hakemi seçemezlerse hakemin ... Ticaret Mahkemesi'nce seçileceği, üçüncü hakemin heyetin başkanı olduğu, hakemlerin uyuşmazlığı Hukuk Usulü Muhakemeleri Kanunu hükümleri uyarınca halledecekleri kararlaştırılmıştır. Bu düzenlemenin dışında tahkimle ilgili taraflar arasında yeni bir sözleşme ve ihtilâfın Hukuk Mahkemeleri Kanunu’na göre çözümlenmesini kabul ettiklerine dair bir anlaşmanın varlığı da ileri sürülmemiştir. Her iki tarafın da iptâl davası açmış olması nedeniyle iradelerin birleştiği düşünülebilir ise davaları açan vekillerin vekâletnamelerinde sözleşme hükümlerini değiştirmek ve tahkim anlaşması yapmak konusunda özel yetkileri bulunmadığından yeni bir tahkim sözleşmesi oluşturulduğu ve sözleşmenin değiştirildiği kabul edilemez.
@@ -143,9 +161,13 @@ SONUÇ:Yukarıda açıklanan nedenlerle davacı-birleşen dosya davalısının t
 
 ## Yargıtay 17. HD 2011/11441 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/794224600)
+
 Somut olayda, Davacı ile davalının yaptıkları sözleşme uyarınca meydana gelen uyuşmazlıkların tahkim yoluyla çözümleneceğinin belirlendiği, davalıya hakemini tayin etmesi için ihtar gönderildiği halde davalının hakem tayin etmemesi üzerine hakem tayin edilmesi için mahkemeye başvurduğu anlaşılmaktadır. Açılan davanın tevzien Ankara 9.Asliye Hukuk Mahkemesi esasına kaydedildiği, bu mahkemece Davanın tahkim ile ilgili olması nedeniyle iş bölümüne göre gönderme kararı verildiği anlaşılmaktadır.
 
 ## Yargıtay 15. HD 2011/3680 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/766458800)
 
 Hakemlerce yapılan yargılama sonucunda verilen karar taraf vekillerince temyiz edilmiştir. Yanlar arasında imzalanan sözleşmede oluşacak ihtilâfların taraflarca seçilecek birer hakem ve hakemlerin seçeceği bir hakemden oluşacak üç kişilik hakem kurulunca çözümlenmesi kararlaştırılmıştır. HUMK'nın 529. maddesi uyarınca hakemlerin ilk içtimalarından itibaren altı ay zarfında karar verme zorunluluğu bulunmaktadır. Aksi halde yapılan muameleler batıl olup münazaanın selahiyetli mahkemece halli gerekir.
 
@@ -155,6 +177,8 @@ SONUÇ:Yukarıda açıklanan sebeplerle tarafların temyiz itirazlarının kabul
 
 ## Yargıtay 19. HD 2010/11932 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/815295300)
+
 Asıl karara yönelik temyiz itirazlarına gelince, feragat iki taraftan birinin netice-i talepten vazgeçmesidir. Her ne kadar HUMK 63.maddesinde (BK 388/II ayın yönde) özel yetki verilmedikçe vekilin sulhe, hakeme gitmeye, davayı kabule, davadan feragate, ibraya yemin tevcihine dava konusunu tahsile yetkili olmadığı gösterilmişse de, bu madde avukatlara ilişkin olduğundan, ticari mümessiller bu kapsamın dışında kalır ve BK 449 vd. daki özel hükümlere tabi olur. Dolayısıyla ticari mümessil işletmenin gayesine dahil hususlarda aktif ve pasif yetkisine haiz olduğu gibi, tahkime, sulhe, davayı kabule, davadan feragata, temyiz başvurusunda bulunmaya, ibraya konkordatoyu kabul ve reddetmeye, icra takibinde bulunmaya, hakem tayinine, yemin tevcihine ve reddine ve yemine muhatap olmaya da yetkilidir.
 
 …
@@ -163,9 +187,13 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle 13.7.2009 tarihli ek ka
 
 ## Yargıtay 11. HD 2010/9076 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1027715900)
+
 Hukuk Usulü Muhakemeleri Kanun'un 440.maddesinin III. fıkrasının 3 numaralı bendi uyarınca görevsizlik kararlarının onanması veya bozulması kararına karşı karar düzeltme isteminde bulunulamaz. Davacı vekilinin karar düzeltme istemi ise, Bursa 1. Asliye Ticaret Mahkemesinin dava konusu Teknik 20 Makine Ltd. Şti. anasözleşmesinin 18. maddesinde "hissedarlar arasında ve hissedarlarla şirket arasında çıkacak ihtilafların tahkim yoluyla halledileceğinin, hakem seçimi ve meselenin çözümünün HUMK'nun belirtilen usullere göre yapılacağının" belirtildiği gerekçesiyle mahkemenin görevsizliğine dair kararın bozulmasına ilişkin 15.02.2010 tarihli Dairemizin kararına karşı olduğundan, anılan Yasa hükmü gereğince davalılar vekilinin dilekçesinin reddine karar vermek gerekmiştir.
 
 ## Yargıtay 15. HD 2010/4960 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/774725200)
 
 Dava, kat karşılığı inşaat sözleşmesine dayalı cezai şart alacağının tahsili istemine ilişkin olup, mahkemece sözleşmedeki tahkim şartı nedeniyle dava dilekçesinin görev yönünden reddine dair verilen karar davacı vekilince temyiz edilmiştir.
 
@@ -177,6 +205,8 @@ Görüldüğü üzere, davacı tarafından açılan davada “tahkim itirazında
 SONUÇ: Yukarıda açıklanan sebeplerle davacının temyiz itirazlarının kabulüne, kararın davacı yararına BOZULMASINA …
 
 ## Yargıtay 11. HD 2010/1648 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1008673000)
 
 Davacı vekili, müvekkilinin dava dışı Teknik 20 Makine San. Ltd.
 
@@ -198,6 +228,8 @@ SONUÇ: Yukarıda (1) no’lu bentte açıklanan nedenle davacı vekilinin temyi
 
 ## Yargıtay 15. HD 2009/7005 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/858455300)
+
 Yanlar arasında yapılan 30.07.1996 tarihli ve “Kat Karşılığı (Konut) Yapımına İlişkin Taşeronluk Sözleşmesi” başlıklı adî yazılı sözleşmenin 32. maddesi hükmü “Bu sözleşme ve eklerinin uygulanmasından ve yorumlanmasından doğabilecek ihtilaflar hakem kurulu tarafından çözülecektir. Tarafların seçecekleri birer hakemin üçüncü hakemin seçilmesinde anlaşamamaları halinde üçüncü hakem Tarsus Adli mercilerince seçilecektir” hükmünü içermektedir. Sözleşmenin 32. maddesi hükmünde düzenlenen tahkim şartı, kesin nitelikte olup; iki hakemin sözleşmenin taraflarınca üçüncü hakemin ise, seçilen taraf hakemlerince seçilmesi gerektiği öngörülmüştür. Sözleşme hükümleri uyarınca davalıya usulünce yapılan tebligata karşın davalının, süresi içinde hakemini seçmemesi sonucu davalı hakeminin mahkemece seçilmesi doğru olmuştur (HUMK mad. 520).
 
 Ancak, az yukarıda açıklandığı üzere; üçüncü hakemin seçilen iki hakem tarafından seçilmemesi, başka bir anlatımla üçüncü hakemin seçiminde anlaşamamaları halinde mahkemece, üçüncü hakem seçilebilir. Oysa, henüz tahkim şartında öngörülen koşul gerçekleşmemiştir. O halde, mahkemece, Prof. Dr. ...’ın başkan hakem olarak seçilmesi doğru olmamıştır. Kararın açıklanan sebeple bozulması gerekir ise de; mahkemece düşülen yanlışlığın düzeltilmesi yeniden yargılamayı gerektirmediğinden HUMK’nın 438/VII. maddesi gereğince kararın düzeltilerek onanması uygun görülmüştür.
@@ -205,6 +237,8 @@ Ancak, az yukarıda açıklandığı üzere; üçüncü hakemin seçilen iki hak
 SONUÇ: Yukarıda (1.) bendde belirtilen nedenlerle davalı vekilinin sair temyiz itirazlarının reddine; (2.) bendde açıklanan sebeplerle kararın hüküm fıkrasının birici bendinin “Prof. Dr. ...’ın başkan hakem, Doç. Dr. ... ile Av. ...’in hakem olarak seçilmelerine” içerikli ikinci paragrafının hüküm fıkrasından çıkarılmasına ve yerine “Doç. Dr. ... ile Av. ...’in hakem olarak seçilmelerine” cümlesinin yazılmasına ve kararın değiştirilmiş bu şekliyle DÜZELTİLEREK ONANMASINA, 22.12.2009 gününde oybirliğiyle karar verildi.
 
 ## Yargıtay 15. HD 2009/2571 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/854280600)
 
 HUMK’nın 516. maddesi uyarınca iki tarafın aralarındaki uyuşmazlığın çözümü için hakem tayin etmeleri mümkündür. Tahkime gidileceği özel bir sözleşmede kararlaştırılabileceği gibi, asıl sözleşmeye tahkim şartı da konulabilir. Yine aynı Yasa’nın 517. maddesine göre, tahkimin yazılı olması gerekir. Tahkim sözleşmesi ve şartı yazılı olarak yapılmadıkça geçersizdir. Bunların yanında tahkim şartı ya da hakem sözleşmesinin geçerli olabilmesi için açık ve kuşkuya yer vermeyecek şekilde kararlaştırılması gereklidir. Eldeki davada yanlar arasında imzalanan tarihsiz sözleşmenin 27. maddesinin 2. cümlesinde “anlaşmazlık halinde ... ve eşi hakem olacaklardır” yazılı olup bundan başka tahkimle ilgili bir hüküm bulunmamaktadır. Sözleşmede uyuşmazlığın hakemde bakılarak çözümleneceği açık ve kesin biçimde kabul edilmediği gibi, hakemlerin açık kimlikleri de belirtilmediğinden geçerli bir tahkim şartının varlığının kabulü mümkün değildir.
 
@@ -214,6 +248,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile karar
 
 ## Yargıtay 15. HD 2008/5617 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/858134200)
+
 Tarafların, aralarında düzenledikleri sözleşmenin bir maddesi ile (tahkim şartı) veya müstakil bir anlaşma ile (tahkim sözleşmesi) kamu düzenine ilişkin bulunmayan bir ihtilâfın hakemlerce çözümlenmesini kararlaştırmaları mümkündür. Ancak, ihtilâfın kural olarak mahkemelerde çözümlenmesi esas olduğundan, tahkim düzenlemesinin de bu doğrultuda tereddüte yer vermeyecek şekilde belirgin olması gerekir. Dava konusu 15.06.2004 tarihli ...13. Noterliği’nin 009094 yevmiye sayısı ile düzenlenen kat karşılığı inşaat sözleşmesinin “Hakem Tayini” başlıklı 25. maddesinde taraflar sözleşmenin uygulanmasında çıkabilecek sorunların çözümünde hakem olarak ...’in kabul edildiği, sorunlarında çözüm sağlanamadığı takdirde mahkemeye gidileceğini kararlaştırmış oldukları için tahkim şartı kesinlik taşımadığından geçersizdir.
 
 …
@@ -221,6 +257,8 @@ Tarafların, aralarında düzenledikleri sözleşmenin bir maddesi ile (tahkim �
 SONUÇ: Yukarıda açıklanan nedenlerle temyiz olunan kararın BOZULMASINA …
 
 ## Yargıtay 15. HD 2008/4439 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/857846100)
 
 Taraflar arasında biçimine uygun düzenlenen arsa payı karşılığı bina yapım sözleşmesinin uyuşmazlıklar başlıklı 20. maddesinde "... taraflar arasında ihtilaf çıktığı takdirde taraflar bir araya gelerek ihtilafı çözümleyemezler ise bu ihtilaf hakemde çözülür, Tahkim yeri ...'dir." hükmü yer almıştır. Bu haliyle tahkim anlaşmasının varlığı sabit olduğundan davacı hakem seçimi konusunda mahkemeye müracaat etmekte haklıdır (HUMK. 520 md). Ne var ki; davada hangi uyuşmazlık konusunda hakeme gidileceği açık seçik belirtilmiş değildir. Kamu düzenine ilişkin hususlarda hakeme gidilemez. Dairemizin yerleşen uygulaması da bu yöndedir. Ancak gerek kamu düzenini ilgilendiren gerekse yasalarda mahkemelerin görevleri dışında kalan, yalnızca tarafların iradelerine tabii konularda tahkime gidilebilir. O halde tahkimde götürülecek uyuşmazlığın açıkça ortaya konulması gerekir. Zira uyuşmazlığın niteliğine göre mahkemenin hakem seçimini yapacağı ve görevlendireceği açıktır. O halde, davacıdan hakeme götürülecek uyuşmazlık konularında açıklama yapmasının istenilmesi, böylece saptanacak uyuşmazlık konularına göre hakem seçimine gidilmesi gerekir.
 Her nekadar taraflar arasında mahkemede devam eden dava var ise de kamu düzenine ilişkin olduğu tartışmasız olan tapu iptal tescil davasının zorunlu olarak mahkemede görülmesi tarafların tahkim anlaşmasını değiştirerek mahkemenin görevli olduğunu kabul ettiklerinde iradelerin birleştiğinden söz edilemez. Az yukarda değinildiği gibi tapu iptal tescil davası kamu düzenini ilgilendirdiğinden mahkemelerin görevli olduğu uyuşmazlık konusu değildir. Tüm bu nedenlerle eksik incelemeye dayalı mahkeme kararı usul ve yasaya aykırı olmuş, kararın bozulması uygun bulunmuştur.

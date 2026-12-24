@@ -55,6 +55,8 @@ Adi kiraya ve hasılat kiralarına ait örnek 13 ilamsız takipte alacaklının,
 
 ## Yargıtay 12. HD 2026/1632 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1209168000)
+
 … Adi kiraya ve hasılat kiralarına ait örnek 13 nolu ilamsız takipte, borçluların takibe itirazı üzerine alacaklının itirazın kaldırılması, tahliye ve tazminat istemiyle icra mahkemesine başvurduğu, mahkemece, 1.617.259,89 TL asıl alacak ile 13.546,84 TL işlemiş faiz yönünden itirazın kaldırılmasına, taşınmazın tahliyesine ve asıl alacağın %20’si olan 326.161,34 TL icra inkar tazminatının borçlu taraftan alınarak alacaklıya verilmesine karar verildiği, verilen karara karşı alacaklı ve borçlu tarafından istinaf yoluna başvurulduğu, ancak borçlunun istinaf harç ve giderlerini tamamlamadığından 03.03.2025 tarihinde istinaf isteminden vazgeçmiş sayılmasına karar verildiği anlaşılmıştır.
 
 6100 sayılı Yasa ile hukukumuza giren “istinaf kanun yolu“ 6100 sayılı Yasa’nın 341 vd. maddelerinde düzenlenmiştir.
@@ -73,6 +75,8 @@ isteminden vazgeçmiş sayılmasına karar verilen borçlunun istinaf sebeplerin
 
 ## Yargıtay 12. HD 2026/864 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204922000)
+
 … 2024/5631 K. sayılı ilamı ile borçlu tarafından yapılan itirazda kira sözleşmesindeki imzaya açıkça itiraz edilmediği ve taraflar arasında akdi bir ilişki bulunduğunun inkar edilmediği, bu suretle kira ilişkisinin ve kira miktarının (borçlu tarafından kabul edilen tutar yönünden) kesinleştiği anlaşıldığından borçlu tarafından yapılan ödemelerin takipten sonra olduğu ve alacaklıların takip tarihi itibariyle 482.650,25 TL yönünden takip yapmakta haklı oldukları nazara alınarak, bu tutar yönünden haklı takibe yapılan itirazın kaldırılması gerektiği gerekçesi ile bozulduğu, İlk Derece Mahkemesince, bozma ilamına uyulmasına karar verilerek, alacaklıların itirazın kaldırılması talebinin kabulü ile itirazın 482.650,25-TL yönünden kaldırılmasına, borçlu tarafından yapılan ödemelerin icra müdürlüğünce dosya hesabında dikkate alınmasına, tahliye talebinin reddine, 482.650,25 TL’nin %20’si oranında tazminatın davalı borçludan alınarak davacı alacaklılara verilmesine karar verildiği, kararın borçlu tarafından temyiz edildiği görülmüştür.
 
 Bir mahkeme kararının gerekçesi, o davaya konu maddi olguların mahkemece nasıl nitelendirildiğini, kurulan hükmün hangi nedenlere ve hukuksal düzenlemelere dayandırıldığını ortaya koyar; kısaca, maddi olgular ile hüküm arasındaki mantıksal bağlantıyı gösterir.
@@ -83,6 +87,8 @@ Yargıtay Hukuk Genel Kurulunun 28.04.2010 gün ve 2010/11-195 E. …
 
 ## Yargıtay 12. HD 2025/8454 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1201406400)
+
 … İİK'nın 269/b-1 maddesi gereğince alacaklı kiraya veren adi yazılı bir kira sözleşmesine dayanmış ve borçlu ödeme emrine itirazında bu sözleşmedeki imzayı inkar (ret) etmiş ise, alacaklı kiraya veren, icra mahkemesinden itirazın kaldırılmasını ve tahliye isteyemez. (Dr. ..., Ankara 2009, Kiralanan Taşınmazların İlamsız Tahliyesi, s. 364-365.) Borçlu itirazında kira akdini ve varsa mukavelenamede kendisine izafe olunan imzayı reddettiği takdirde alacaklı; noterlikçe re'sen tanzim veya imzası tasdik edilmiş bir mukavelenameye istinat ediyorsa merciden itirazın kaldırılmasını ve ihtar müddeti içinde paranın ödenmemesi sebebiyle kiralananın tahliyesini isteyebilir.
 
 Somut olayda, 15.11.2018 başlangıç tarihli beş yıl süreli adi yazılı kira sözleşmesine istinaden başlatılan icra takibinde, borçlu takibe itirazında “... alacaklı tarafça sunulan kira sözleşmesinde müvekkil şirket yetkilisinin imzasının ve isminin mevcut olmadığı ... ,kira sözleşmesindeki imzaya ... itiraz ederiz” diyerek takibe dayanak yapılan kira sözleşmesindeki imzaya itiraz etmiştir. Mahkemece, aynı taraflar arasında görülen 2024/112 Esas sayılı itirazın kaldırılması ve tahliye istemli dosyada, aynı kira ilişkisine itiraz edilmediğinden kira ilişkisinin taraflar arasında sabit olduğu gerekçesi ile hüküm kurulmuş ise de, takip dosyalarının konusu olan kira bedellerinin farklı aylara ilişkin olduğundan, 2024/112 Esas sayılı dosyanın konusu olan kira sözleşmesine ve sözleşmedeki imzaya itiraz edilmemiş olmasından, artık bu dosya için de kira sözleşmesindeki imzaya itiraz edilemeyeceği sonucuna varılamaz.
@@ -91,9 +97,13 @@ O halde, borçlu itirazında taraflar arasındaki adi yazılı kira sözleşmesi
 
 ## Yargıtay 12. HD 2025/8337 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1201386000)
+
 Adi kiraya ve hasılat kiralarına ait örnek 13 nolu ilamsız takipte, borçluların takibe itirazı üzerine alacaklının itirazın kaldırılması, tahliye ve tazminat istemiyle icra mahkemesine başvurduğu, mahkemece, 479.692,02 TL asıl alacak yönünden itirazın kaldırılmasına, taşınmazın tahliyesine ve takip konusu alacağın %20’si oranında icra inkar tazminatının borçlulardan alınarak alacaklıya verilmesine karar verildiği, borçlular tarafından istinaf yoluna başvurulduğu, Bölge Adliye Mahkemesince istinaf başvurusunun esastan reddine karar verildiği görülmektedir.
 
 ## Yargıtay 12. HD 2025/6027 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1178913800)
 
 … İcra ve İflas Kanunu'nun 269/2. maddesi hükmü gereğince ödeme emrinin tebliği üzerine borçlu yedi gün içinde itiraz sebeplerini aynı yasanın 62. maddesi hükümleri dâhilinde icra dairesine bildirmeye mecburdur. Borçlu itirazında kira akdini ve varsa buna ait mukavelenamedeki imzasını açık ve kesin olarak reddetmez ise, akdi kabul etmiş sayılır. İcra ve İflas Kanunu'nun 269/c maddesine göre borçlu akdi reddetmeyip kiranın ödendiğini veya sair bir sebeple istenemeyeceğini bildirerek itiraz etmiş ise, itiraz sebeplerini ve isteğini noterlikçe re'sen tanzim veya imzası tasdik edilmiş veya alacaklı tarafından ikrar olunmuş bir belge ile ispat etmeye mecburdur.
 
@@ -105,9 +115,13 @@ Bu durumda davalı borçlu kiranın ödendiğini veya sair bir sebeple istenemey
 
 ## Yargıtay 12. HD 2025/5731 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1175628400)
+
 Her ne kadar Bölge Adliye Mahkemesinin, alacağın yabancı para üzerinden talep edilmesi nedeniyle, takip talebinde harca esas değerin TL karşılığının gösterilmediğinden bahisle kamu düzenine ilişkin olan bu husus re'sen nazara alınarak itirazın kaldırılması isteminin reddine karar verilmesi gerektiğine yönelik gerekçesi yerinde ise de; icra mahkemesine yapılan başvuru, itirazın kaldırılması ve tahliye talebine ilişkin olup şikayet niteliğinde olmadığından, mahkemece, itirazın kaldırılması ve tahliye isteminin reddi ile yetinilmesi gerekirken, re'sen takibin iptaline de hükmedilmesi doğru bulunmamıştır. Bölge Adliye Mahkemesinin gerekçeli kararında, ödeme emrinin iptaline dair hükme esas alınan Dairemizin 2023/8594 Esas sayılı içtihadı, icra mahkemesine yapılan şikayete ilişkin olup, temyiz incelemesine konu olan iş bu itirazın kaldırılması ve tahliye talebinde uygulama yeri yoktur. Kaldı ki; borçlunun, İİK’nın 58. maddesine dayalı olarak takibin iptalini süresiz olarak şikayet etme hakkının bulunduğu da tabiidir.
 
 ## Yargıtay 12. HD 2025/4964 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1166408400)
 
 … Bölge Adliye Mahkemesinin gerekçeli kararında, ödeme emrinin iptaline dair hükme esas alınan Dairemizin 2023/8594 Esas sayılı içtihadı, icra mahkemesine yapılan şikayete ilişkin olup, temyiz incelemesine konu olan iş bu itirazın kaldırılması ve tahliye talebinde uygulama yeri yoktur. Kaldı ki; borçlunun, İİK’nın 58. maddesine dayalı olarak ödeme emrinin iptalini süresiz olarak şikayet etme hakkının bulunduğu da tabiidir.
 
@@ -115,15 +129,21 @@ O halde Bölge Adliye Mahkemesince; İlk Derece Mahkemesi kararı kaldırılarak
 
 ## Yargıtay 12. HD 2025/4963 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1166407000)
+
 Kiracı ... ... Ltd.
 Şti. ile kefil ... hakkında adi kiraya ve hasılat kiralarına ilişkin örnek 13 ilamsız icra takibi başlatıldığı, borçluların yasal süresi içerisinde borca itiraz etmeleri üzerine alacaklının itirazın kaldırılması ve tahliye istemleriyle icra mahkemesine başvurduğu, İlk Derece Mahkemesince, itirazın kaldırılması talebinin borçlu şirket yönünden kısmen kabulü ile 116.000,00 TL asıl alacak ve 3.162,74 TL işlemiş faiz için takibin devamına, borçlu şirket aleyhine itirazın kaldırılmasına hükmedilen asıl alacak tutarının % 20’si oranındaki tazminata hükmedilmesine, borçlu şirketin taşınmazdan tahliyesi talebinin ve kefil yönünden itirazın kaldırılması talebinin ise reddine karar verildiği, kararın alacaklılar ve borçlular tarafından istinaf edildiği, Bölge Adliye Mahkemesince, alacaklıların istinaf başvurularının esastan reddine hükmedildiği, borçluların istinaf başvurularının ise kabulü ile mahkeme kararı kaldırılarak yeniden hüküm kurulmak suretiyle, itirazın kaldırılması talebinin borçlu şirket yönünden kısmen kabulü ile 93.333,36 TL asıl alacak ve 2.649,84 TL işlemiş faiz için takibin devamına, borçlu şirket aleyhine itirazın kaldırılmasına hükmedilen 93.333,36 TL asıl alacak
 tutarının, alacaklılar aleyhine ise borçlu şirket yönünden reddedilen 42.666,64 TL’nin, borçlu ... yönünden reddedilen 136.000,00 TL’nin % 20’si oranındaki tazminata hükmedilmesine, borçlu şirketin taşınmazdan tahliyesi talebinin ise reddine karar verildiği, kararın alacaklılar tarafından temyiz edildiği görülmüştür.
 
 ## Yargıtay 12. HD 2025/4590 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1164175600)
+
 Borçlu kiracı hakkında tahliye taahhütnamesine dayanarak başlatılan örnek 14 icra takibine, borçlu kiracının itirazı üzerine alacaklı kiralayanın icra mahkemesine başvurusunda; itirazın kaldırılması ile kiralanan taşınmazın tahliyesini talep ettiği, İlk Derece Mahkemesince davanın kabulüne, itirazın kaldırılması ile kiralanan taşınmazın tahliyesine karar verildiği, karara karşı borçlu kiracı tarafından istinaf yoluna başvurulması üzerine Bölge Adliye Mahkemesince, gerekçe değiştirilmek suretiyle istinaf başvurusunun esastan reddine karar verildiği, kararın borçlu tarafından temyiz edildiği anlaşılmıştır.
 
 ## Yargıtay 12. HD 2025/4545 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1164011400)
 
 … İcra ve İflas Kanunu'nun 269/2. maddesi hükmü gereğince ödeme emrinin tebliği üzerine borçlu yedi gün içinde itiraz sebeplerini aynı yasanın 62. maddesi hükümleri dâhilinde icra dairesine bildirmeye mecburdur. Borçlu itirazında kira akdini ve varsa buna ait mukavelenamedeki imzasını açık ve kesin olarak reddetmez ise akdi kabul etmiş sayılır.
 
@@ -133,6 +153,8 @@ Somut uyuşmazlıkta, alacaklı tarafından temerrüt ihtarına dayalı olarak a
 
 ## Yargıtay 12. HD 2025/3284 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1148727600)
+
 … TBK’nın 310. maddesinde; “Sözleşmenin kurulmasından sonra kiralanan herhangi bir sebeple el değiştirirse, yeni malik kira sözleşmesinin tarafı olur. “ hükmü yer almaktadır. Madde metninden de anlaşılacağı üzere kiralanan şeyin mülkiyetinin geçişiyle birlikte, eski malik(kiralayan) sözleşmeden çıkarak, yeni malik kiralayan sıfatıyla kira sözleşmesinin tarafı olmaktadır. Yani sözleşme içerik bakımından aynı kalmakla birlikte sadece tarafı değişmektedir.
 
 Öte yandan kiracı, devir öncesi mevcut muaccel ödenmemiş kira bedeli borçlarından dolayı kiralananı devreden kiralayana karşı, devir tarihinden sonra ise yeni malike karşı sorumludur. Kiralananı satın alan kişi TBK'nın 310. maddesi gereğince önceki malik kiralayanın haklarına halef olmuş ise de bunun için öncelikle kiralananı satın aldığı ve kira paralarının bundan sonra kendisine ödenmesi yönünde kiracıya bildirimde bulunması gerekir. Yeni malik tarafından kiracıya ihtar gönderilmesinden önce kiracının kira paralarını önceki malike ödemesi halinde, önceki malike yapılan ödeme miktarınca kiracı sorumluluktan kurtulacaktır.
@@ -141,9 +163,13 @@ Somut uyuşmazlıkta, alacaklı tarafından temerrüt ihtarına dayalı olarak a
 
 ## Yargıtay 12. HD 2025/2559 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1142305800)
+
 Adi kiraya ve hasılat kiralarına ilişkin olarak başlatılan ilamsız icra takibinde, borçlunun takibe itirazı üzerine alacaklının itirazın kaldırılması, tazminat ve tahliye istemiyle icra mahkemesine başvurduğu, İlk Derece Mahkemesince, talebin kabulü ile itirazın kaldırılmasına ve alacak miktarı olan 617.030,00 TL’nin %20’si oranında hesaplanan 123.406,00 TL icra inkar tazminatının borçludan alınarak alacaklıya verilmesine, taşınmazın da tahliyesine karar verildiği, kararın borçlu tarafından istinaf edilmesi sonucunda Bölge Adliye Mahkemesince, başvurunun esastan reddine hükmedildiği, kararın borçlu tarafından temyiz edildiği görülmüştür.
 
 ## Yargıtay 12. HD 2025/2027 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1137395900)
 
 Alacaklının, 25.06.2020 tarihli yazılı kira sözleşmesine dayanarak 07.10.2021 tarihinde haciz ve tahliye talepli olarak başlattığı adi kira ve hasılat kiralarına dair ilamsız icra takibinde, 77.260,50 TL kira zam farkı ile 12.876,75 TL işlemiş faiz olmak üzere toplam 90.137,25 TL’nin tahsilini talep ettiği ve örnek 13 numaralı ödeme emrinin borçluya tebliği üzerine borçlunun yasal süresi içerisinde borca ve fer'ilerine itiraz ettiği, alacaklının icra mahkemesine başvurarak itirazın kaldırılması ve tahliye isteminde bulunduğu, İlk Derece Mahkemesince, istemin kısmen kabulü ile 75.030,30 TL asıl alacak ile takip talebinde belirtilen işlemiş faiz miktarı bakımından itirazın kaldırılmasına, kabulüne karar verilen 75.030,30 TL’nin %20’si oranındaki tazminatın borçludan alınarak alacaklıya, reddine hükmedilen 2.230,20 TL’nin %20’si oranındaki tazminatın ise alacaklıdan alınarak borçluya verilmesine, tahliye isteminin de reddine karar verildiği, kararın taraflarca istinaf edilmesi sonucunda Bölge Adliye Mahkemesince, tarafların istinaf başvurularının ayrı ayrı esastan reddine hükmedildiği, kararın taraflarca temyiz edildiği görülmüştür.
 
@@ -152,6 +178,8 @@ Alacaklının, 25.06.2020 tarihli yazılı kira sözleşmesine dayanarak 07.10.2
 … Alacaklının temyiz itirazlarının kısmen kabulü ile yukarıda yazılı nedenlerle 5311 sayılı Kanun ile değişik İİK'nın 364/2. maddesinin göndermesiyle uygulanması gereken 6100 sayılı HMK'nın 373/1. maddesi uyarınca, İstanbul Bölge Adliye Mahkemesi 59. Hukuk Dairesinin 25.11.2024 tarih ve 2024/3906 E. - 2024/1327 K. sayılı kararının (KALDIRILMASINA)
 
 ## Yargıtay 12. HD 2025/1978 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1149760600)
 
 … Alacaklı İstanbul Anadolu 24. İcra Müdürlüğü'nün 2022/529 Esas sayılı dosyası üzerinden başlattığı genel haciz yolu ile icra takibinde, eksik istenen kira bedeli alacağı açıklaması ile 2018 yılının 11. ve 13. ayları ile 2019 yılı ve 2020 yılının 1. ve 2. aylarına ilişkin kira bedellerini ve ferilerinin yabancı para (Dolar) cinsinden tahsilini talep ettiğini, takipte belirtilen aylık kira dönemleri ile İstanbul Anadolu 4.
 İcra Müdürlüğü'nün 2019/22248 Esas ve 2019/22373 Esas sayılı dosyalardan istenen aylık kira dönemlerinin örtüştüğü, borçlunun ödeme emrine karşı süresinde icra müdürlüğüne verdiği itiraz dilekçesinde alacaklının daha önce başlatılan icra dosyaları ile takibe koyup tahsil ettiği kira alacaklarını yeniden takibe konulmasının haksız ve usulsüz olduğunu ileri sürerek borca ve faize tüm ferilerine itiraz ettiği, alacaklının icra mahkemesinde itirazın kaldırılmasını talep ettiği, icra mahkemesince itirazın kaldırılması isteminin diğer icra dosyalarında Türk Lirası cinsinden tahsil edilen aynı kira dönemine ilişkin kira alacaklarının bu kez yabancı para (Dolar) cinsinden yeniden belirlenecek eksik kira alacağı adı altında yeniden takibe konulmasının hukuka aykırı olduğu gerekçesi ile reddedildiği kararın alacaklı ve borçlu tarafından istinaf edildiği, Bölge Adliye Mahkemesince işin yargılamayı gerektiği gerekçesi ile icra mahkeme kararını kaldırıp "davanın reddine" karar verildiği, bu kararın alacaklı ve borçlu vekilince temyiz konusu yapıldığı görülmektedir.
@@ -164,13 +192,19 @@ SONUÇ : Alacaklının temyiz isteminin kabulü ile İstanbul Bölge Adliye Mahk
 
 ## Yargıtay 12. HD 2025/1434 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1140327700)
+
 Alacaklılar tarafından borçlu hakkında kira sözleşmesine dayalı olarak başlatılan adi kira ve hasılat kiralarına ilişkin icra takibinde borçlunun itirazı üzerine alacaklının icra mahkemesine başvurusunda; itirazın kaldırılması ile temerrüt nedeniyle kiralanan taşınmazın tahliyesini talep ettiği, İlk Derece Mahkemesince davanın kabulüne, itirazın kaldırılması ile kiralanan taşınmazın tahliyesine karar verildiği, karara karşı borçlu tarafından istinaf yoluna başvurulması üzerine Bölge Adliye Mahkemesince, istinaf başvurusunun esastan reddine karar verildiği, kararın borçlu tarafından temyiz edildiği anlaşılmıştır.
 
 ## Yargıtay 12. HD 2025/379 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1118540900)
+
 Alacaklılar tarafından asıl borçlu ve kefil aleyhine kira alacağının tahsili amacıyla tahliye istemli olarak başlatılan icra takibine vaki itiraz üzerine alacaklının icra mahkemesine başvurarak itirazın kaldırılması ve tahliye isteminde bulunduğu, İlk Derece Mahkemesince; davanın kısmen kabulü ile 159.307,20 TL asıl alacak ile 2.746,70 TL işlemiş faiz yönünden itirazın kaldırılması ve tahliyeye hükmedildiği, asıl borçlu ve kefil tarafından istinaf yoluna başvurulması üzerine Bölge Adliye Mahkemesince; istinaf başvurularının esastan reddine karar verildiği görülmektedir.
 
 ## Yargıtay 12. HD 2025/357 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1117350700)
 
 … İcra ve İflas Kanunu' nun 269/2. maddesi hükmü gereğince ödeme emrinin tebliği üzerine borçlu yedi gün içinde itiraz sebeplerini aynı yasanın 62. maddesi hükümleri dâhilinde icra dairesine bildirmeye mecburdur. Borçlu itirazında kira akdini ve varsa buna ait mukavelenamedeki imzasını açık ve kesin olarak reddetmez ise akdi kabul etmiş sayılır.
 
@@ -182,22 +216,32 @@ kira borcu olmasa bile kira sözleşmesine itiraz edilmediği için takip talebi
 
 ## Yargıtay 12. HD 2024/10670 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1105792900)
+
 Yargıtay 12. Hukuk Dairesinin istikrarlı uygulaması; itirazın kaldırılması ve tahliye istemlerinde itirazın kaldırılmasına konu asıl alacak miktarı ile bir yıllık kira miktarı dikkate alınmaktadır (Zira Dairemizin 2024/4113 Esas, 2024/7167 Karar sayılı kararında; “Temyize konu uyuşmazlık; Örnek 14 nolu takibe yapılan itirazın kaldırılması ve tahliye talebine ilişkindir. Takibe dayanak 01.01.2018 başlangıç tarihli kira sözleşmesinde, örnek 1 nolu takip talebinde ve Örnek 14 nolu tahliye emrinde aylık kira bedeli 10.000,00 TL+KDV, 5yıl+5yıl süreli (ikinci 5 yıl opsiyonlu olmak üzere) bir yıllık kira bedelinin120.000,00 TL+KDV olarak belirlendiği” halde 18.04.2024 Bölge Adliye Mahkemesi karar tarihine göre temyizen işin esasına girilerek kararın esastan ONANMASINA karar verildiği görülmüştür.)…
 
 ## Yargıtay 12. HD 2024/9268 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1094142400)
 
 Borçluya ödeme emri tebliğ edilmediği için 30 günlük ödeme süresi başlamayacağından ve dolayısı ile alacaklının icra mahkemesine başvuru zamanında borçlunun temerrüde düşmesi söz konusu olmadığından tahliye yönünden istemin reddi kararı doğrudur. Ancak ödeme emri tebliğ edilmemiş olsa da borçlunun takibi haricen öğrenerek icra dairesinde yaptığı borca itirazı geçerli olup, itirazla takip durduğundan, alacaklı itirazın kaldırılmasını istemekle takibin sürdürülmesi iradesini gösterdiğine göre itirazın kaldırılmasını istemekte alacaklının hukuki yararı vardır. Aksinin kabulü halinde ödeme emrinin tebliğinden önceki safhada borçlunun itirazı geçerli olmayacak ödeme emrinin tebliğinden sonra borçlu yeniden icra dairesinde itiraz etmek durumunda kalacaktır. Ödeme emri tebliğ üzerine borçlu daha önce itiraz ettiğini düşünerek belki de ilamsız icra takibine hiç itiraz etmeyecek ve bu durum hak kaybına yol açacaktır. Öte yandan ödeme emri tebliğ edilmediği gerekçesiyle itirazın kaldırılması istemi reddedilen alacaklı, ödeme emri tebliğ sonrasında yapılacak ikinci itiraz üzerine yeniden itirazın kaldırılması isteminde bulunmak durumunda kalacaktır.
 Bu durum usul ekonomisine aykırı olup alacaklının itirazın kaldırılması suretiyle takibi kesinleştirip alacağın tahsil edilmesini geciktirecektir. İcra mahkemesinin itirazın kaldırılmasına ve ancak tahliye isteminin reddine karar vermesi gereklidir. Bu karar tahliye yönünden kesin hüküm niteliği taşımadığı için ödeme emrini tebliğinden itibaren 30 günlük süreden sonra ve ancak İtirazın kaldırılması süresi içerisinde tahliye isteminde bulunmak mümkündür. Yargıtay 12. Hukuk Dairesinin 1.3.1984 gün 6441/8950 sayılı kararı bu yöndedir (Kuru Baki İcra ve İflas Hukuku 2 cilt sayfa 1885) Yargıtay 12.Hukuk Dairesinin genel haciz yoluyla ilamsız icra takibinde ödeme emri tebliğ edilemeden iadesi durumunda borçlunun icra dairesinde takibe itiraz edilmesi halinde alacaklının borçlu hakkında takibi için adı geçenlerin itirazının süresinde kabul edilerek itirazın kaldırılması talebini esastan incelenmesini mümkün olduğuna karar vermiştir. (Yargıtay 12. HD’nin 13.01.2022 tarih 2021/7314E., 2022/376K. sayılı kararı).
 
 ## Yargıtay 12. HD 2024/7058 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1086357900)
+
 Adi kiraya ve hasılat kiralarına ait 13 örnek takipte, alacaklının 01.08.2020 başlangıç tarihli yazılı kira sözleşmesine dayanarak, haciz talepli olarak başlattığı icra takibi ile 2021 yılı Nisan, Mayıs, Haziran, Temmuz, Ağustos ayları kira bedellerinin faiziyle tahsilini talep ettiği, ödeme emrinin borçluya tebliğ edildiği, borçlunun itiraz dilekçesinde de, herhangi bir borçlarının bulunmadığını bildirerek borca, faize ve ferilerine itiraz ettiği, alacaklının itirazın kaldırılması ve tahliye istemiyle icra mahkemesine başvurduğu, İlk Derece Mahkemesince itirazın kaldırılmasına, takibin devamına, davalının taşınmazdan tahliyesine, takip konusu asıl alacağın %20'si oranında icra inkar tazminatının davalıdan alınarak davacıya verilmesine karar verildiği, borçlu tarafından istinaf yoluna başvurulması üzerine Bölge Adliye Mahkemesince, istinaf başvurusunun esastan reddine karar verildiği, borçlunun temyiz talebinde bulunduğu anlaşılmıştır.
 
 ## Yargıtay 12. HD 2024/6930 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1089582800)
 
 Borçluya ödeme emri tebliğ edilmediği için 30 günlük ödeme süresi başlamayacağından ve dolayısı ile alacaklının icra mahkemesine başvuru zamanında borçlunun temerrüde düşmesi söz konusu olmadığından Bölge Adliye Mahkemesinin tahliye yönünden istemin reddi kararı doğrudur. Ancak ödeme emri tebliğ edilmemiş olsa da borçlunun takibi haricen öğrenerek icra dairesinde yaptığı borca itirazı geçerli olup, itirazla takip durduğundan, alacaklı itirazın kaldırılmasını istemekle takibin sürdürülmesi iradesini gösterdiğine göre itirazın kaldırılmasını istemekte alacaklının hukuki yararı vardır. Aksinin kabulü halinde ödeme emrinin tebliğinden önceki safhada borçlunun itirazı geçerli olmayacak ödeme emrinin tebliğinden sonra borçlu yeniden icra dairesinde itiraz etmek durumunda kalacaktır. Ödeme emri tebliğ üzerine borçlu daha önce itiraz ettiğini düşünerek belki de ilamsız icra takibine hiç itiraz etmeyecek ve bu durum hak kaybına yol açacaktır. Öte yandan ödeme emri tebliğ edilmediği gerekçesiyle itirazın kaldırılması istemi reddedilen alacaklı, ödeme emri tebliğ sonrasında yapılacak ikinci itiraz üzerine yeniden itirazın kaldırılması isteminde bulunmak durumunda kalacaktır.
 Bu durum usul ekonomisine aykırı olup alacaklının itirazın kaldırılması suretiyle takibi kesinleştirip alacağın tahsil edilmesini geciktirecektir. İlk Derece Mahkemesinin kararında olduğu gibi itirazın kaldırılmasına ve ancak tahliye isteminin reddine karar vermesi gereklidir. Bu karar tahliye yönünden kesin hüküm niteliği taşımadığı için ödeme emrini tebliğinden itibaren 30 günlük süreden sonra ve ancak İtirazın kaldırılması süresi içerisinde tahliye isteminde bulunmak mümkündür. Yargıtay 12. Hukuk Dairesinin 1.3.1984 gün 6441/8950 sayılı kararı bu yöndedir(Kuru Baki İcra ve İflas Hukuku 2 cilt sayfa 1885). Yargıtay 12. Hukuk Dairesinin genel haciz yoluyla ilamsız icra takibinde ödeme emri tebliğ edilemeden iadesi durumunda borçlunun icra dairesinde takibe itiraz edilmesi halinde alacaklının borçlu hakkında takibi için adı geçenlerin itirazının süresinde kabul edilerek itirazın kaldırılması talebini esastan incelenmesini mümkün olduğuna karar vermiştir. (Yargıtay 12. HD’nin 13.01.2022 tarih 2021/7314E., 2022/376K. sayılı kararları).
 
 ## Yargıtay 12. HD 2024/5863 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1070104900)
 
 Alacaklı tarafından borçlu aleyhine kira alacağının tahsili amacıyla başlatılan genel haciz yolu ile ilamsız icra takibine vaki itiraz üzerine, alacaklının icra mahkemesine başvurarak itirazın kaldırılması isteminde bulunduğu, mahkemece davanın kısmen kabulü ile borçlunun itirazının 1.359.956,98 USD kira bedeli asıl alacağı, 95.862,28 işlemiş USD faizler toplamı, 8.414.652,21 TL kira bedeli asıl alacağı, 650.022,25TL işlemiş TL faizler toplamı yönünden kaldırılmasına, fazlaya dair istemin reddine, itirazın kaldırılmasına karar verilen asıl alacak tutarının (1.359.956,98 USD ve 8.414.652,21 TL'nin) %20'si oranında tazminatın davalıdan alınarak davacıya verilmesine, karar verildiği, bu karara karşı taraflarca istinaf yoluna başvurması üzerine Bölge Adliye Mahkemesince istinaf başvurusunun esastan reddine karar verildiği anlaşılmaktadır.

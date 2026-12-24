@@ -84,6 +84,8 @@ Bu düzenleme ile sigortacıya başvuru bir dava şartı olarak getirilmiştir. 
 
 ## Kayseri BAM 3. HD 2026/559 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1201633300)
+
 Davalı vekili cevap dilekçesinde özetle; davacı tarafından başvuru şartı yerine tam olarak getirilmediğini, müvekkili kurum tarafından davacıya yapılan ödeme doğrultusunda müvekkili kurumun kaza nedeniyle sorumluluğu kalmadığını, davacı tarafından taleplerinin somutlaştırılması gerektiğini, kazanın oluşumunda kusur oranı tespit edilmesi gerektiğini, kaza nedeniyle davacı ...'in maluliyeti oluşup oluşmadığı ve oluşmuşsa bunun kaza nedeniyle olup olmadığının tespit edilmesi gerektiğini, sosyal güvenlik kurumu tarafından kaza nedeniyle davacıya maddi tazminata mahsuben ödeme yapılıp yapılmadığı hususunun sorulması gerektiğini, müvekkili kurumun sorumluluğu teminat limitleri dahilinde olduğunu, sorumluluğu aşar nitelikte karar verilmemesi gerektiğini, müvekkili kurumun temerrüdü dava tarihi itibariyle oluşmuş olup müvekkil kurum ticari şirket olmadığından yasal faize hükmedilmesi gerektiğini talep ve dava etmiştir.
 
 …
@@ -101,6 +103,8 @@ istinafının yerinde olmadığı, davalı ...'nın kısmi ödeme tarihi olan 20
 1-) Davalı vekilinin istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b/1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Kayseri BAM 3. HD 2026/503 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1199964200)
 
 Davacı vekili dava dilekçesinde özetle; Sürücü ..., ... tarihinde 09:45 civarında yönetimindeki ... plakalı minibüs nitelikli aracı aracı ile Kayseri ili ... İlçesi ... Mahallesi istikametinden ...
 
@@ -158,6 +162,8 @@ HMK'nın 353/1.b.1. maddesi uyarınca, asıl ve birleşen davalarda her iki tara
 
 ## Kayseri BAM 3. HD 2026/320 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1195889300)
+
 Davalı vekili cevap dilekçesinde özetle; davacının dava öncesi ek tazminat talebiyle KTK 97.maddesi uyarınca başvuru yapmadığını, davacıya 18.852,00 TL tazminat ödemesi yapıldığını, davacının itirazı olmadan ödemeyi kabul ettiğini, davanın yetkisiz mahkemede açıldığını, davacı tarafın aşan zararını ispat etmesi gerektiğini, ibraname ile borcun sona erdiğini, bu nedenlerle kazaya sebebiyet veren araç sürücüsü ve işletenine davanın ihbarına, dava şartı yokluğundan dolayı davanın reddine, yetkisizlik nedeniyle reddine, esas bakımından davanın reddine karar verilmesini talep etmiştir.
 
 …
@@ -169,6 +175,8 @@ Davalı vekili cevap dilekçesinde özetle; davacının dava öncesi ek tazminat
 1-) Davalı vekilinin istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b/1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Kayseri BAM 3. HD 2026/232 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1192973100)
 
 Davalı ... vekili cevap dilekçesinde özetle; Sarıoğlan Mahkemelerinin yetkili olması nedeni ile yetki itirazları ve zamanaşımı defilerinin olduğunu, davacı ..., ... tarihinde, saat 15.00 sıralarında, sevk ve idaresindeki ... plakalı araç ile kendisinden beklenen dikkat ve özen yükümlülüğüne riayet etmeyerek davalıya ait ... plakalı araca çarparak kazaya sebebiyet vermiş olduğunu, öncelikle davacı tarafın söz konusu haksız davasına dayanak olarak kaza tespit tutanağında ve Kayseri 1.Ağır Ceza Mahkemesi 2019/397 E. 2020/21 K.
 

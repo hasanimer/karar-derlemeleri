@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 12. HD 2021/1832 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/713758500)
+
 DAVA: Davacı vekili; davacı şirketinin eski ünvanının "... Şirketi'' olduğunu, 31.08.2016 tarihinde alınan karar gereğince şirketin ticaret ünvanının ''... Şirketi'' olarak değiştirildiğini, davacı ile davalıların ortağı olduğu "... Şirketi ve ..." şirketi arasında 16 Aralık 2013 tarihli bir sözleşme bulunduğunu ve bu sözleşmeden çıkacak olası anlaşmazlıkların çözüm yerinin Rusya Federasyonu Ticaret ve Sanayi Odası Uluslararası Tahkim Mahkemesi olacağının kararlaştırıldığını, taraflar arasında çıkan uyuşmazlık nedeniyle davacı şirketin Rusyada tahkime başvurduğunu , bu yargılamada davalı şirketin temsil edildiğini, iki ayrı uyuşmazlığa ilişkin iki ayrı yargı kararı verildiğini, 17.06.2016 tarih, 169/2015 sayılı karara göre;
 
 …
@@ -42,6 +44,8 @@ verildi. 09/12/2021 …
 
 ## İstanbul BAM 14. HD 2021/1363 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/699916000)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ İlk Derece Mahkemesi kararında özetle; "...Her iki dava, İİK 67.maddesi gereğince itirazın iptali istemine ilişkindir. Mahkememiz asıl dava dosyasında; İstanbul ... İcra Dairesinin ... ve ... numaralı takip dosyalarında Mahkememiz dosyası ile birleşen stanbul 2 Asliye Ticaret Mahkemesi 2018/236-377 sayılı dosyasında İstanbul ... İcra Dairesinin ... Esas sayılı takip dosyasında Davacı alacağının dayanağı, TTK 1472.maddesinde açıklanan halefiyet ilkesi gereğince sigortalısına ödeme yapan sigortacının rücuen tazminat alacağıdır. TTK 1472.maddesi gereğince sigortacı ödeme yaptığı sigortalı - lehtarın hak ve yükümlülüklerine aynen sahip olmaktadır. Dava dışı sigortalının bağıtladığı 07/10/2010 tarihli tedarik sözleşmesinin 18.maddesinde uyuşmazlıkların çözümünde "Uluslararası Ticaret Odası'nın tahkim kuralları uyarınca uyuşmazlık bağlayıcı tahkime sunulacaktır. Tüm tahkim süreci Fransa'da Paris şehrinde ve İngilizce dilinde olacaktır." şeklinde tahkim anlaşması yapıldığı görülmüştür. Davalı taraf her iki davada HMK 116/1-b maddesi gereğince tahkim anlaşmasını ilk itiraz olarak ileri sürmüştür. İtiraz sözleşmeye ve yasaya uygundur.
 Bu nedenle dava dosyasında ilk itirazın kabulü ile asıl ve birleşen davanın usulen reddine karar vermek gerekmiştir. Davacı vekilinin mahkememizin 2018/153 Esas sayılı dosyasının sonucunun bekletme talebi mahkememizce dosya karara bağlandığından kabul edilmemiş..." asıl ve birleşen davanın usulden reddine karar verilmiştir. Bu karara karşı asıl ve birleşen davanın davacı vekili tarafından istinaf başvurusunda bulunulmuştur.
 
@@ -56,6 +60,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-HMK'nın 353/1.b.1. mad
 
 ## İstanbul BAM 45. HD 2021/934 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/686840100)
+
 İhtiyati tedbire itiraz eden taraf vekili 24/07/2020 tarihli dilekçesinde taraflar arasında, Belarus Cumhuriyeti, Minsk şehrinde inşa edilecek çok fonksiyonlu kompleksin tasarım işlerine yönelik 15/04/2019 tarihinde sözleşme imzalandığını, sözleşmeye göre müvekkilinin yüklenici, tedbir isteyenin ise tasarım danışmanı olarak projede yer aldığını, sözleşmenin Türk Hukukuna tabi olmayıp taraflarca yabancı hukuk seçiminin yapıldığını ayrıca doğacak ihtilafların halli için Milletlerarası Ticaret Odası nezdinde tahkim yolunu seçtiklerini, sözleşmenin 7.4 numaralı maddesinde de belirtildiği üzere yüklenici ...'nin yorumları üzerine tahsis işlemlerinin ... tarafından yapılmasının zorunlu olduğunu, sözleşmeye göre ...nun tayin edilen sürelerde tasarım işlerini tamamlayamaması halinde sözleşmenin 7.4 ek m.11.2 uyarınca sözleşme bedelinin %0,2'si kadar ceza ödemesi gerektiğini, sözleşme imzalandıktan sonra müvekkilince ...'na avans mahiyetinde 492.152,00 USD ödeme yapıldığını, bu ödemeye karşılık olarak da ... tarafından müvekkiline aynı miktarla iki adet avans banka teminat mektubu teslim edildiğini, müvekkilinin ...'na yapmış olduğu ödeme miktarının 660.352,00 USD'ye ulaştığını ancak
 ...'nun sözleşme kapsamındaki yükümlülüklerini gereği gibi yerine getirmediğini, mahkemenin ihtiyati tedbir kararı bakımından yetkili olmadığını, tedbir kararının tamamlayıcı merasiminin gereği gibi gerçekleştirilmediğini, süresinde dava açılmadığından tedbir kararının kaldırılması gerektiğini, tedbir isteyenin dava açma yoluna başvurmayıp tahkime müracaat ettiğini, tedbir kararı için yaklaşık ispat koşullarının oluşmadığını, uyuşmazlığın esasını çözecek nitelikte tedbir kararı verilemeyeceğini, uyuşmazlığın yargılamayı gerektirdiğini belirterek ihtiyati tedbir kararının kaldırılmasını talep etmiştir.
 
@@ -68,6 +74,8 @@ H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-İhtiyati tedbire iti
 
 ## İstanbul BAM 14. HD 2020/74 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/569485600)
+
 İLK DERECE MAHKEMESİNİN KARAR ÖZETİ İlk derece mahkemesince yapılan yargılama ve toplanan deliler sonucunda, tenfizi talep edilen ilamın Türk kamu düzenine aykırılık teşkil ettiği iddiasının soyut ve dayanaksız olduğu, hakem heyeti kararında, talep edilen masrafların ICC Tahkim Kurallarının 37. maddesine uygun olduğunun tespit edildiği, kaldı ki hakem kararlarının maddi hukuk bakımından içeriği ve doğruluğunun tenfiz mahkemesi tarafından incelenemeyeceği gerekçesiyle, Milletlerarası Ticaret Odası (MTD/ICC) nezdinde görülmüş olan ... numaralı tahkim yargılaması çerçevesinde verilen 09.03.2018 tarihli yabancı hakem kararının MÖHUK'un 60 vd. maddeleri uyarınca ve New York Sözleşmesi uyarınca tenfizine karar verilmiştir. Bu karara karşı davalılar vekili tarafından istinaf başvurusunda bulunulmuştur.
 
 …
@@ -76,6 +84,8 @@ H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-İhtiyati tedbire iti
 Taraflar arasında imzalanan hisse alım-satım sözleşmesinde tahkim yeri olarak İsviçre/Zürih'in gösterildiği, Türkiye Cumhuriyeti Kanunlarının geçerli olacağı ve sözleşmeden kaynaklı ihtilafların Paris’teki Uluslararası Ticaret Odası Tahkim kuralları doğrultusunda, üç hakem tarafından nihai olarak çözüme kavuşturulacağı öngörülmüştür. Taraflar arasındaki uyuşmazlık, tenfizi istenen yabancı hakem kararında, davacı lehine belirlenen tahkim gider ve masraflarının hakem heyetince usulüne uygun olarak belirlenip belirlenmediği ve ilgili kararın tenfiz koşullarının oluşup oluşmadığı noktasında toplanmaktadır.
 
 ## İstanbul BAM 12. HD 2019/1638 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/554781900)
 
 CEVAP: Asıl ve birleşen davada davalı ... vekili, taraflar arasındaki tahkim sözleşmesi uyarınca uyuşmazlığın tahkim mahkemesinde çözümü zorunlu olup mahkemenin görevsiz olduğunu, Sözleşmenin ayrılmaz parçası olan Seyahat Acentesi El Kitabının 812 nolu kararının 12.2.3. bölümündeki düzenlemeye göre davacı 2.bölgede bulunduğundan Türkiyede’ki acenteler için Cenevre veya İsviçre tahkim merkezlerinin görevli ve yetkili olacağını, öte yandan müvekkiline husumet yöneltilemeyeceğini, zira müvekkili davacıdan alacaklı olmadığı gibi davacıya borcunun da olmadığını, ayrıca davacının gerekli önlemleri almadığını ve iddia ettiği zarara kendi kusuruyla neden olduğunu savunarak davanın reddini istemiştir.
 
@@ -93,6 +103,8 @@ doğan veya o kararla bağlantılı olarak ortaya çıkan tüm ihtilafların, ni
 HÜKÜM: Yukarıda açıklanan nedenlerle; Asıl ve birleşen dava davacısı vekilinin istinaf başvurusunun HMK 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 15. HD 2018/1749 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/457091400)
 
 İhtiyati tedbir talep eden vekili, müvekkili ile karşı taraf arasında imzalanan 26/07/2013 tarihli sözleşme uyarınca müvekkilinin işin yapımına devam ederken karşı tarafça sözleşmenin askıya alındığı ve mücbir sebep ilan edildiği, müvekkilince iadesi istenen teminat mektuplarının iade edilmediği, yapılan görüşmeler neticesinde kesin teminat mektubunun kademeli olarak 100.000 USD'ye, avans teminat mektubunun ise 953.000 USD'ye düşürüldüğünü, 3 yılı aşkın süredir mücbir sebebin ortadan kalkmadığını, müvekkilinin yaptığı harcamaların ödenmediğini, taraflar arasında imzalanan sözleşme gereğince uyuşmazlıkların tahkim yoluyla çözülmesinin kararlaştırıldığını, ancak henüz tahkim yargılamasına başlanmadığını ileri sürerek, teminat mektuplarının vadesinin 29/12/2017 ve karşı tarafın adresinin Channel Adaları olduğu dikkate alındığında telafisi güç zararların meydana gelmemesi bakımından halen karşı taraf uhdesinde bulunan .. .
 

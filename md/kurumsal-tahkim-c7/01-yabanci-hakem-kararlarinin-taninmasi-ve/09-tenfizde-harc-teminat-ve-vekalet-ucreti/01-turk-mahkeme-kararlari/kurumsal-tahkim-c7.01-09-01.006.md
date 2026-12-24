@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Ankara BAM 21. HD 2025/1321 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182233300)
+
 Davalı vekili cevap dilekçesinde özetle; davanın belirsiz alacak davası yoluyla açılamayacağını, zaman aşımı ve husumet itirazlarında bulunduklarını, davalı Bankanın teminat mektubundan kaynaklı sorumluluğunun teminat mektubunun iadesi, Bankanın ibrası, vadenin sona ermesi ve teminat mektubunun hükümsüz kalması durumlarında bir tazmin gerekmeksizin sona ereceğini, dava konusu edilen teminat mektubu incelendiğinde ilk yazılı talepte bulunulması için bir vade öngörülmüş olduğunu, bu vade tarihi teminat mektubunun 6. paragrafından da açıkça anlaşılacağı üzere en geç 29/03/2016 tarihi olduğunu, ancak bu tarihte teminat mektubu hükümsüz kalmadığını, müvekkili Bankanın teminat mektubundan kaynaklı sorumluluğunun 20/07/2016 tarihine kadar devam ettiğini, yani dava konusu edilen teminat mektubunun 20/07/2016 tarihinde hükümsüz hale geldiğinin teminat mektubu metninden açıkça anlaşıldığını, her ne kadar davacı tarafından muhatabın teminat mektubunu iade etmemesi üzerine Uyuşmazlık Çözüm Kurulu'na başvurularak mektubun iadesine ilişkin kesin karar alındığını ve bunun da Bankanın ...
 
 …
@@ -45,6 +47,8 @@ Davacı vekilinin istinaf başvurusunun HMK'nın 353/(1)-b.1 maddesi gereğince 
 
 ## Kayseri BAM 6. HD 2025/1298 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1156287800)
+
 Davacı vekili dava dilekçesinde özetle; Müvekkili şirket ile tedarikçi davalı şirket arasında 17/07/2019 tarihli ... numaralı sözleşmenin akdedildiğini, müvekkilinin sözleşme doğrultusunda 1.997.169,21 Euro tutarında ödeme yaptığını, ancak davalının mal tesliminden kaçındığını bunun üzerine Moskova Tahkim Mahkemesi'ne başvurulduğunu ve Moskova Tahkim Mahkemesi'nin A-41-100183/22 dosya numaralı 12.04.2024 tarihli kararı ile davalının 641.997,08 EUR ve 200.000 Rus Rublesini ödemesine karar verildiğini, kararın kesinleştiğini ileri sürerek, Moskova Tahkim Mahkemesi'nin A-41-100183/22 dosya numaralı 12.04.2024 tarihli kararının tanıma ve tenfizine karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili cevap dilekçesinde özetle;
@@ -61,6 +65,8 @@ KAYSERİ 2. ASLİYE TİCARET MAHKEMESİ'nin istinafa konu edilen 25/03/2025 tari
 
 ## İstanbul BAM 14. HD 2025/1293 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1159300900)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ İlk Derece Mahkemesince yapılan yargılama sonucunda; "...Somut olayda; icra edilebilirliğine ilişkin Mahkememizden belge verilmesi istenilen talep konusu Milletlerarası Ticaret Odası Tahkim Divanı tarafından ... numaralı dosyanın tahkim yargılaması sonucunda 26 Ekim 2023 tarihli hakem kararına karşı iptal talebi ile karşı tarafın başvuru yaptığı ve yargılama sonucu İstanbul Bölge Adliye Mahkemesi 14. Hukuk Dairesi 2023/5 Esas, 2024/5 Karar sayılı dosyası ile davanın reddine karar verildiği, karşı tarafın bu sefer temyiz yoluna başvurduğunu ve bu temyiz incelemesi sonucu Yargıtay 11.
 
 …
@@ -73,6 +79,8 @@ kanun yolu giderinin, talep edenlerden alınıp karşı tarafa verilmesine, 8-Ge
 
 ## Ankara BAM 31. HD 2025/1007 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1179959400)
+
 Davacı vekili; taraflar arasında aktedilen 09/10/2019 tarihli sözleşmenin 18. maddesinde sözleşme kapsamındaki uyuşmazlıkların çözümünde Viyana'da bulunan Federal Ekonomi/Ticaret Odası'nın, Uluslarası Tahkim Heyeti tarafından çözüleceğinin kararlaştırıldığını, sözleşme kapsamında ortaya çıkabilecek uyuşmazlıkların çözümü için Viyana'da bulunan Avusturya Federal Ticaret Odası Uluslarası Tahkim Merkezi'nin (VIAC) yetkili kılındığını, davalı tarafça başvurulan tahkim neticesinde oluşan hakem heyeti tarafından verilen 22/12/2023 tarihli karar ile davanın yetkisizlikle reddedildiğini, lehlerine tahkim masrafları ile yargılama giderine hükmedildiğini ve kararın 23/04/2024 tarihinde kesinleştiğini. İş bu hakem heyeti kararı ile kesinleşme şerhinin apostil onaylı belgelerinin yeminli tercüman ... tarafından tercüme edilerek, Ankara 6.
 
 …
@@ -80,6 +88,8 @@ Davacı vekili; taraflar arasında aktedilen 09/10/2019 tarihli sözleşmenin 18
 Anayasa Mahkemesinin, 09/01/2025 tarih 32777 sayılı Resmi Gazetede yayınlanan, 17/10/2024 günlü 2024/104 Esas ve 2024/173 sayılı kararında özetle; 492 Sayılı Harçlar Kanunun "Yabancı mahkeme ilamları" başlıklı 4. Maddesinde düzenlenen "Yabancı bir mahkeme tarafından verilen ilamların tenfizi için açılacak davalardan, bu ilamlarda hükmolunmuş şeyin değeri, nevi ve mahiyetine göre (1) sayılı tarife gereğince harç alınır." hükmünde yer alan "değeri" ibaresinin Anayasaya aykırı olmadığına karar verilmiştir.
 
 ## İstanbul BAM 13. HD 2025/861 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1151513000)
 
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ:İlk Derece Mahkemesi'nin 22/06/2022 tarih 2022/74 Esas- 2022/400 Karar sayılı kararında;"Dava; Londra Denizcilik Hakemleri Birliği tarafından verilen 24 Eylül 2021 tarihli hakem kararının tenfizi istemine ilişkindir. Davacı tarafın iddiaları ile dosyaya sunulan delillerden, 30 Eylül 2020 Tarihli ... sözleşmesi ile davacının, ...'den İskenderun'a Gübre yükü taşınması için Davalı'ya ... isimli gemiyi kiraladığı, taraflar arasında bağıtlanan ...
 
@@ -95,6 +105,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle;1-Davalının istinaf başvurusunun 610
 
 ## Ankara BAM 31. HD 2025/835 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1169919100)
+
 Davacı vekili; davalının ve diğer üçüncü kişilerin dahil olduğu bir konsorsiyum ile Bahreyn'de bir kombine çevrim gaz türbini enerji santrali yapım işinin üstlenildiğini, müvekkilinin sözleşmeden doğan yükümlüklerin yerine getirdiğinden muaccel hale gelen alacağının ödenmesini talep edildiğini, tarafların alacak konusunda mutabık kalmalarına rağmen ödeme yapılmadığından sözleşmede yer alan tahkim şartı uyarınca tahkim davası ikame edildiğini, tahkim kararında hükmedilen miktarların halen ödenmemesi üzerine kararın tanınması gerektiğini ileri sürerek, Milletler arası Ticaret odası, Milletler arası Tahkim Divanının, 12 Haziran 2023 tarihli ve Dava No: 27123/0S1/KFH (EPP) numaralı Kararının ve 19 Eylül 2023 tarihli Ek Karar ile düzeltilmiş halinin tenfizine karar verilmesini talep ve dava etmiştir.
 
 …
@@ -106,6 +118,8 @@ Davalı vekili; hakem kararında alacaktan bahsedildiğinden arabuluculuk dava �
 Yukarıda açıklanan Anayasa Mahkemesi kararı ve Yargıtay 6. Hukuk Dairesinin 2023/1992 Esas ve 2024/3909 sayılı kararı ve benzer kararlar dikkate alındığında yabancı bir mahkeme tarafından verilen ilamların tenfizi için açılan davaların nispi harca tabi olduğu anlaşılmaktadır. Bu itibarla; mahkemece, yabancı mahkemede hükmolunan değer üzerinden nispi harç tamamlattırılarak yargılamaya devam edilerek sonucuna göre bir hüküm kurulması gerekirken, eksik harç alınmak suretiyle yargılama faaliyetinin sonuçlandırılması hatalı olmuştur.
 
 ## Ankara BAM 31. HD 2025/264 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1129274500)
 
 Mahkemece 12/12/2024 tarihli ara karar ile; davacı vekilinin ihtiyati haciz talebinin kabulü ile 1.838.631,62 USD tutarındaki alacak için Merkez Bankası Efektif Satış Kuru karşılığı olarak hesaplanan 64.205.016,17 TL'lik alacak yönünden talep ilama dayalı olduğundan İİK'nın 259/2. Maddesi uyarınca teminatsız olarak davalının menkul ve gayrimenkul malları ile 3.
 
@@ -151,6 +165,8 @@ Davacı vekili ve davalı vekilinin İlk Derece Mahkemesi kararına ilişkin ist
 
 ## İstanbul BAM 13. HD 2024/1693 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1088050500)
+
 Bu çerçevede, Türkiye’de dava açan veya davaya katılan Liberya vatandaşlarına teminat yatırmaktan muafiyet tanınıp tanınmayacağı hususunun yargı yetkisi ve takdir hakkı dâhilinde değerlendirmesinin mahkemesine ait olduğu düşünülmektedir." denilmek suretiyle müzekkereye cevap verildiğini, Adalet Bakanlığı Dış İlişkiler ve Avrupa Birliği Genel Müdürlüğünün müzekkerede fiili mütekabiliyet kapsamında Dışişleri Bakanlığından alınan 03.02.2014 tarihli ve 2014/4254792 sayılı yazıya atıfta bulunmuştur. (müzekkere ekinde dosya içeriğine sunulmuştur.) Bu görüş yazısı incelediğinde ilgili yazıda özetle;" Ülkemizle Liberya arasında teminattan muafiyet hususunda akdi mütekabiliyet bulunmadığı , fiili mütekabiliyet kapsamında da ; ... adayının , Liberya'da dava açan Türk vatandaşı veya tüzel kişilerin teminat gösterme zorunluluğunun bulunup bulunmadığı konusunda ...'da kain ve daha önce Türk vatandaşının Liberya'da dava açtığı davayı takip eden bir Türk avukatla görüşerek, kendisinden Liberya 'da dava açan Türk vatandaşlarının veya tüzel kişilerin teminat gösterme zorunluluğunun bulunmadığı bilgisini aldığı kaydedilmektedir.
 " denilmek suretiyle görüş bildirilildiğini, İlgili bu yazıdan da anlaşılacağı üzere iki ülke arasında bu hususta akdi bir düzenleme olmadığını, fiili mütekabiliyet hususunun ise bu yazından anlaşıldığı üzere belgeye dayalı olmadığını,Fiili mütekabiliyetin dayanağının Monrovia'da yaşayan bir Türk avukatının vermiş olduğu bilgi olduğunu, bu haliyle iki ülke arasında teminat hususunda fiili mütekabiliyet durumunun müphem olduğunu, hukuki bir delille, ibraz edilen ve kesinleşen bir mahkeme kararıyla somutlaştırılmadığını,Bu kapsamda yargılamayı yapan mahkemece ;özellikle davacı ilgili ülkedeki uygulamacılardan yardım isteyerek daha önce Türk mahkemesinden verilmiş bir kararın tenfiz edildiğini ortaya koyan kararı Türk mahkemesine sunulmasını istemeli ve bu konuda gerekli araştırmayı yapması gerektiğini, tüm bu aşamalar tamamlanmadan, belgeye dayalı olmadan, ilgili yazıda yer aldığı şekilde bir bilgiye dayalı olarak fiili mütakabiliyetin varlığından cihetle teminatsız bir şekilde yargılamanın yapılması ve karara tesis edilmesinin hatalı olduğunu, tahkim sözleşmesinin geçerli şekil şartlarını barındırmadığını,Türk hukukunda tahkim sözleşmesinin yazılı olarak yapılması geçerlilik şartı
 olarak kabul edildiğini, bu kapsamda taraflar arasında geçerli olduğu iddia edilen tahkim yoluna başvuru hususuna ilişkin sözleşme müvekkkilini bağlamadığını, bahsi geçen tahkim yoluna tespit edilen sözleşmede müvekkilinin yazılı bir imzası olmadığı UYAP üzerinden incelenen dosya münderacatından anlaşılacağını, yine davacı tarafın dava dilekçesinde yer aldığı üzere söz konusu tüm süreçlerin dava dışı... isimli broker şirket üzerinden yürütüldüğünü, davalı müvekkili şirketin tahkim hususunda davaya dayanak sunulan tahkim sözleşmesininden kaynaklı sorumlu olduğunu, gerçek bir iradeye dayalı muvafakati olduğunun kabul edilmediğini,Tahkim sözleşmesinin geçerli olduğunu kabul anlamına gelmemek kaydıyla velev ki bu sözleşmenin geçerli olduğu kabul edilecek olsa dahi ;Tahkimden kaynaklı Tenfizi istenen karar; davalı müvekkili şirket ile davacı arasından ticari ihtilafın Türk Hukuku bakımından yargılamayı gerektirdiğini, müvekkilinin tahkim sürecine dahil olmaması, cevap vermemesinin davacı tarafın tüm iddia ve taleplerini inkar ettiğini, kabul etmediği manasına geldiğini, bu kapsam da bir değerlendirme yapılması gerektiğini, aksi bir değerlendirme yoluna gidilerek müvekkili aleyhine karar
@@ -161,6 +177,8 @@ tesis edilmesinin hatalı olduğunu, yine söz konusu süreç içerisinde yapıl
 HÜKÜM:Yukarıda açıklanan nedenlerle; 1-Davalının istinaf başvurusunun 6100 sayılı HMK' nın 353/1-b-1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 43. HD 2024/1367 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1072270400)
 
 DAVA: Davacı vekili dava dilekçesinde özetle; taraflar arasındaki uyuşmazlığın ticari satım ilişkisinden kaynaklandığını, bu durumda tarafların tacir olmasına, uyuşmazlığın ticari işten kaynaklanmasına göre davaya bakmakla görevli mahkeme Asliye Ticaret Mahkemesi olduğunu, davanın yabancı mahkeme ilamının tanınması ve tenfizi istemine ilişkin olduğunu, yabancı mahkemece, davacı bankanın davalının cari hesabı üzerinden tanzim ederek kredi kullandırdığı, …
 

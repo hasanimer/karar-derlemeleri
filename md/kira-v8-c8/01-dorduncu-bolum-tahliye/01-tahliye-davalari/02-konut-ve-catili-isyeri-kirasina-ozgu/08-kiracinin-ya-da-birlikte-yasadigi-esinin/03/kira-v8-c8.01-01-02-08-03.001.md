@@ -23,13 +23,19 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 3. HD 2018/1840 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/410160900)
+
 2- Davalının birleşen davaya yönelik temyiz itirazlarının incelenmesinde; Türk Borçlar Kanununun 352/son maddesi uyarınca açılacak davada dava hakkı kiraya verene ait olup, açılan tahliye davasında tahliye kararı verilebilmesi için kiracının veya birlikte yaşadığı eşinin aynı ilçe veya belde belediye sınırları içinde oturmaya elverişli bir konutunun bulunması ve davalının sosyal durumu, aile nüfus sayısı itibariyle oturmasına elverişli bulunması gerekir. Bu iki koşulun bir arada bulunması zorunludur.
 
 ## Yargıtay 3. HD 2017/12337 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/367438100)
+
 Türk Borçlar Kanununun 352/son maddesi uyarınca açılacak davada dava hakkı kiraya verene ait olup, açılan tahliye davasında tahliye kararı verilebilmesi için kiracının veya birlikte yaşadığı eşinin aynı ilçe veya belde belediye sınırları içinde oturmaya elverişli bir konutunun bulunması ve davalının sosyal durumu, aile nüfus sayısı itibariyle oturmasına elverişli bulunması gerekir. Bu iki koşulun bir arada bulunması zorunludur.
 
 ## Yargıtay 6. HD 2013/5781 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/404288100)
 
 … Dava yoluyla sona erme de, kiraya verenden kaynaklanan sebeplerle ve kiracıdan kaynaklanan sebeplerle olmak üzere, iki ana başlıkta düzenlenmiştir. Kiraya verenden kaynaklanan sebepler, TBK.nun 350 ve 351.maddelerinde, konut veya işyeri gereksinimi, kiralananın yeniden inşası veya imarı amacıyla esaslı onarımı, yeni malikin konut ya da işyeri gereksinimi olarak sayılmıştır. Kiracıdan kaynaklanan sebepler, TBK.nun 352. maddesinde tahliye taahhüdü, iki haklı ihtar, kiracının veya birlikte yaşadığı eşinin aynı ilçe veya belediye sınırları içinde oturmaya elverişli bir konutunun bulunması olarak sayılmıştır. Bunun dışında, birinci ayırımda düzenlenen genel hükümler (adi kira), ikinci ayırımda düzenlenen konut ve çatılı işyeri kiralarındaki özel hükümlere aykırı olmamak koşuluyla uygulanacağından, TBK.nun 315. maddesinde düzenlenen kiracının temerrüdü ve 316. maddesinde düzenlenen özenle kullanma ve komşulara saygı gösterme borcuna aykırılık yani sözleşmeye aykırılık nedeniyle sözleşme sona erdirilebilir.
 

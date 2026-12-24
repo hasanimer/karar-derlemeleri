@@ -53,6 +53,8 @@ Bu nedenlerle İstinaf Mahkemesinin direnme kararının onanması gerekirken boz
 
 ## Yargıtay HGK 2023/1066 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/978424300)
+
 Mahkemece, 13.12.2012 tarihli hakem kararının Türk mahkemelerince verilmiş ve kesinleşmiş mahkeme kararı ile çeliştiği, 19.12.2013 (doğrusu 19.06.2013) tarihli kararın ise adil yargılanma hakkının ihlali suretiyle yapılan tahkim yargılaması sonucu verildiği ve kamu düzenine aykırı olduğu gerekçesi ile davanın reddine karar verilmiştir.
 
 …
@@ -64,6 +66,8 @@ Tanıma ve tenfiz talebine konu yabancı hakem kararının Türk kamu düzenine 
 Yukarıda (B) bendinde (§17-43) belirtilen gerekçeyle MTO hakem heyetinin 13.12.2012 tarihli kararına yönelik davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı 6217 sayılı Kanun’un 30 uncu maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu’na eklenen geçici 3 üncü maddesi atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 429 uncu maddesi gereğince BOZULMASINA oy çokluğuyla …
 
 ## Yargıtay HGK 2012/93 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/77097100)
 
 Davalı temsilcisi cevap dilekçesinde davanın reddi gerektiğini savunmuş, davalı vekili düplik dilekçesi ile taraflar arasındaki sözleşme hükmü gereğince uyuşmazlığın tahkim yolu ile çözümlenmesi gerektiğini belirterek davanın görev yönünden reddini istemiştir.
 
@@ -120,6 +124,8 @@ Temyiz olunan Bölge Adliye Mahkemesi (İlk Derece) kararının BOZULMASINA …
 
 ## Yargıtay 6. HD 2025/4415 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1200252700)
+
 Mahkemece bozmaya uyularak verilen karar, taraf vekillerince duruşmalı olarak temyiz edilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, 16.12.2025 tarihinde duruşma yapılmasına ve duruşma gününün taraflara davetiye ile bildirilmesine karar verilmiştir.
 
 …
@@ -140,6 +146,8 @@ Yukarıda 2. bentte açıklanan sebeplerle temyiz olunan Mahkeme kararının BOZ
 
 ## Yargıtay 6. HD 2025/3587 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182498600)
+
 Davacı vekili dava dilekçesinde; davalı ile ... .... İçme Suyu ve Kanalizasyon Şebekesi Yapım İşi Lot 1 kapsamında 22.10.2022 tarihli sözleşme imzalandığını, sözleşmenin 24. maddesi uyarınca taraflar arasında çıkacak uyuşmazlıkların hakem kararıyla çözüleceğinin kararlaştırıldığını, yaşanan deprem felaketi sonucunda işin ifasının imkansız hale gelmesi sebebiyle davalı tarafından 09.03.2023 tarihli 127 numaralı Cumhurbaşkanlığı Kararnamesi'nin 3-1-a maddesi gereği sözleşmenin tasfiye edilmesi talebinin davacı tarafından kabul edildiğini, yapılan tasfiye işlemi neticesinde davalının kesin hakedişe itiraz ederek hakeme başvurduğunu, hakem kararının oluşa ve hakkaniyete aykırı olduğunu, 6100 sayılı HMK'nın 439. maddesi kapsamında iptal şartlarının oluştuğunu belirterek, hakem kararının iptaline karar verilmesini talep etmiştir.
 
 …
@@ -157,6 +165,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının HMK m. 370/1. md. uyarınca ON
 
 ## Yargıtay 6. HD 2025/3478 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182185300)
+
 Davacı vekili dava dilekçesinde; taraflar arasında düzenlenen Ortak Transit Sistemi Sözleşmesi kapsamında davalının taşıyıcı müvekkiline ücreti mukabilinde kendi sisteminde üzerinden Ortak Transit Sistemini kullanmasına izin verdiğini, müvekkilinin dava dışı gönderici ile taşıma anlaşması yaptığını, emtiaları belirlenen şart ve koşullarda İspanya’daki alıcısına teslim ettiğini, davalının dava dışı İspanya Gümrük Müdürlüğü’ne yaptığı ödemelerden müvekkiline husumet yöneltilemeyeceğini, taşıyıcı müvekkilinin gümrük işlemlerini yapmadığını bu işlemlerin gönderici ve alıcı tarafından yapıldığını, hakem kurulu kararının kamu düzenine aykırı olduğunu, tahkim davasına konu talebin zamanaşımına uğradığını, itirazın iptali davasının tahkim yargılamasına konu edilemeyeceğini, itirazın iptali olarak açılan davada talep sonucunun değiştirilmesinin mümkün olmadığını, davalı hakkında kötüniyet tazminatına hükmedilmesi gerekirken reddedilmesinin hatalı olduğunu, bilirkişi raporunda yapılan hesaplamalarda hatalar yapıldığını, davalının sigorta şirketinden tüm zararını tazmin etmesine rağmen aynı bedelleri hakkı olmamasına rağmen mükerrer olarak talep ettiğini ileri sürerek; ....
 
 …
@@ -172,6 +182,8 @@ Davaya konu olayda iptal davası davalısı katılma yoluyla temyiz yoluna başv
 Davalı vekilinin temyiz itirazlarının kabulü ile temyiz olunan Bölge Adliye Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 11. HD 2025/2983 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1152765300)
 
 Davacı vekili dava dilekçesinde; davalı şirkette fabrika müdürü olarak görev yaptığını, 13.06.2022-16.09.2022 tarihleri arasında fikri mülkiyet haklarına konu buluşlar gerçekleştirdiğini, 6769 sayılı Sınai Mülkiyet Kanunu (SMK) uyarınca çalışan buluşu kapsamındaki işbu buluşlarıyla ilgili davalı ile sözlü pazarlıkların sürdüğü süreçte davalı tarafından iş akdinin tek taraflı olarak feshedildiğini, iş akdinin feshedilmesi üzerine vakit geçirmeksizin davalıya keşide ettiği ihtarname ile görev yaptığı dönemde gerçekleştirdiği buluşlarla ilgili SMK'nın 114. maddesi kapsamında gerekli bildirimlerin yapıldığını, davalının ise cevabi ihtarnamesinde bahse konu buluşlar hakkında tam hak talebinde bulunduğunu, ancak davalı tarafın tam hak talebini SMK'nın 115. maddesinde belirtilen 4 aylık sürede yapmadığını, davalının tam hak talebini zamanında yaptığında ısrarcı olması üzerine, tam hak talebinin zamanında yapılıp yapılmadığının tespiti için tahkim yargılaması yoluna gitme zaruretinin oluştuğunu, Hakem Heyetinin 6100 sayılı Hukuk Muhakemeleri Kanunu'nun (HMK) 439. maddesi kapsamına giren ve kararı etkileyen usul ihlalleri yaptığını ve sonuçta Anayasa'ya ve kanunlara aykırı karar verdiğini,
 yargılama masrafları ile ilgili karar verilmemesinin de hukuka aykırı olduğunu ileri sürerek 20.02.2024 tarihli Hakem Heyeti kararının iptaline karar verilmesini talep etmiştir.
@@ -190,6 +202,8 @@ V. SONUÇ: Davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının re
 
 ## Yargıtay 6. HD 2025/950 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1144122100)
+
 Davalı vekili cevap dilekçesinde, müvekkili ile ... arasında Karabük 1.
 
 …
@@ -203,6 +217,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemele
 
 ## Yargıtay 11. HD 2025/620 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1148058300)
+
 Davacılar vekili dava dilekçesinde; müvekkilleri ile davalı arasında 17.03.2010 tarihinde ... Petrol Ticaret ve Nakliyat A.Ş.'nin hisselerinin tamamının davalıya devredilmesine ilişkin Hisse Alım Satım Sözleşmesi imzalandığını, ... A.Ş.'nin gaz markasının ... olduğunu, bu sözleşme çerçevesinde müvekkillerinin, ...
 
 …
@@ -210,6 +226,8 @@ Davacılar vekili dava dilekçesinde; müvekkilleri ile davalı arasında 17.03.
 Burada örnekleme yoluyla; feragat edilemez kırmızı liste, feragat edilebilir kırmızı liste, Turuncu ve Yeşil liste olmak üzere dört ana başlık altında hakemlerin bildirim yükümlülüğü halleri açıkça sıralanmıştır.
 
 ## Yargıtay 11. HD 2024/1088 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1018134100)
 
 Davacı vekili dava dilekçesinde; müvekkilinin Norveç Bayraklı Siem Pilot isimli römorkörün maliki ve donatanı olduğunu, römorkörün 31 Ekim 2016 tarihli LOF 2000 formunda düzenlenmiş olan kurtarma sözleşmesi tahtında Bolivya Bayraklı United Ocean adlı gemiye ve içindeki 3075 mt hurda ... eşyasına Akdenizde kurtarma hizmeti verdiğini, gemi ve eşyayı emniyete alarak kurtarma ücretine hak kazandığını, kurtarma sözleşmesinde ihtilaflar için Lloyds’s Standart Kurtarma ve Tahkim Kurallarının uygulanarak Londra'da tahkim yoluyla çözüleceğinin kabul edildiğini, davalı şirketin kurtarma hizmeti verilen gemide yüklü bulunan hurda ... emtiasının gönderileni ve maliki olduğunu, müvekkilinin geminin donatanı ile gemiye isabet eden kurtarma ücretleri ve masrafından dolayı haricen sulh olunduğunu, ancak davalı ile sulh olunamadığını, bu nedenle yüke ilişkin kurtarma ücreti alacağından dolayı Londra'da tahkim davası başlatıldığının davalıya bildirildiğini, ... ...
 
@@ -228,6 +246,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 .
 
 ## Yargıtay 6. HD 2024/387 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1007238700)
+
 …
 
 uygun bir teminat verilmesine bağlı kılabileceği, dosyanın tek hakem veya hakem kuruluna havalesinden önce veya sonra tarafların, mahkemeden de geçici hukuki koruma talebinde bulunulabileceği, bu durumun tahkim anlaşmasına aykırılık teşkil etmeyeceği, tahkim anlaşmasından feragat anlamı taşımadığı ve tek hakem veya hakem kurulunun sahip olduğu yetkileri etkilemediği kabul edilmiştir. Görüldüğü gibi, düzenlemede tek hakem veya hakem kurulunca geçici hukuki koruma önlemine karar verilebileceği düzenlenmiş olmakla birlikte, verilen bu kararlara karşı itiraz ve itiraz üzerine verilebilecek kararlara karşı yasa yolları gösterilmemiştir.
@@ -237,6 +257,8 @@ uygun bir teminat verilmesine bağlı kılabileceği, dosyanın tek hakem veya h
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanunun 370 nci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2023/6518 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/981191300)
 
 Davacı vekili dava dilekçesinde; taraflar arasında düzenlenen 29.08.2008 tarihli alım satım sözleşmesi uyarınca müvekkilinin davalıya dökme paletli buğday kepeği sattığını, 1.638.008,10 USD tutarlı faturanın 909.826,10 USD’lik kısmının ödenmediğini ayrıca 62.011,55 USD demuraj ve navlun masrafı doğduğunu, müvekkilinin sözleşmedeki atıf uyarınca Gafta Tahkim ve Temyiz Kuralları No: 125 uyarınca İngiltere’de tahkim yargılaması başlattığını, usulüne uygun bildirimlere rağmen davalının yargılamaya katılmadığını, Tahkimin 11.06.2010 tarihli kararıyla davalının 909.826,10 USD fatura alacağını, 62.011,55 USD demuraj ve navlun alacağını ayrıca hakem ücretleri ile tahkim masraflarını ödemesine karar verdiğini, kararın davalıya tebliğ edilmesinden sonra temyiz yoluna başvurulmadığından tahkim kararının kesinleştiğini ileri sürerek 11.06.2010 tarihli Hakem Kararının tenfizini talep etmiştir.
 

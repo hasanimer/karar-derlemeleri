@@ -80,6 +80,8 @@ Davalı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel D
 
 ## Yargıtay HGK 2025/675 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1178812500)
+
 Hakemlerin direnmesini mümkün görmek, uyuşmazlığa düşen tarafların resmî yargıyı bırakarak, uyuşmazlığı bir an önce hallettirmek için anılan iradi alternatif çözüm yolunu seçmedeki amacına da aykırıdır (İbrahim, Özbay: Hakem Kararlarının Temyizi, Ankara 2004, s. 372 vd.). Sigortacılık Kanunu’nun sigorta konusundaki uyuşmazlıkların uzman kişiler tarafından az maliyetle, hızlı ve adil şekilde çözüme kavuşturularak sigortacılık sektörüne olan güvenin artırılması yönünde güttüğü gayeye de uygun düşmemektedir. Zira bozma kararından sonra sistemlerine göre yeniden seçilen hakemler bozma kapsamıyla sınırlı olarak inceleme yapmaktadır (Yargıtay İçtihadı Birleştirme Hukuk Genel Kurulunun 23.10.1972 tarihli ve 1972/2 Esas, 1972/12 Karar sayılı İBK kararı).
 
 …
@@ -87,6 +89,8 @@ Hakemlerin direnmesini mümkün görmek, uyuşmazlığa düşen tarafların resm
 Direnme kararının 6100 sayılı Hukuk Muhakemeleri Kanunu gereğince usulden BOZULMASINA …
 
 ## Yargıtay HGK 2025/618 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1186890900)
 
 Davacılar vekili; taraflar arasında yapılan 13.05.2015 tarihli "münferit hisse satış sözleşmesi"nin cezai hüküm başlıklı 8.1 maddesinde taraflardan birinin sözleşme kapsamındaki yükümlülüğünü yerine getirmemesi hâlinde diğer tarafa cezai şart ödeyeceğinin kararlaştırıldığını, yine aynı tarihli "hisse satış sözleşmesi"nin 9.2 maddesinde de cezai şart hükmüne yer verildiğini, davalı tarafın sözleşmeye aykırı davranarak hisse satış bedelini ödemediğini, hisse devrine konu ... ... Enerji Üretim Pazarlama A.Ş'yi (... A.Ş.) geliştirmek için yapılandırma yapmadığını, projenin geliştirilmesi için şirkete kredi niteliğinde borç verilmediğini, genel kurulu toplamadığını, sözleşmedeki yükümlülükleri yerine getirmediğini, bu nedenle kararlaştırılan cezai şartı davalı tarafın ödemekle yükümlü olduğunu, müvekkillerinin davalı borçludan olan cezai şart alacağının tahsili için İstanbul 1.
 
@@ -100,6 +104,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile; b
 Direnme kararının yukarıda belirtilen değişik gerekçe ve nedenlerden dolayı 6100 sayılı Kanun’un 371. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2025/591 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1180513000)
 
 İlk Derece Mahkemesince verilen kararın taraf vekilleri tarafından istinaf edilmesi üzerine, Bölge Adliye Mahkemesince istinaf başvurularının ayrı ayrı esastan reddine karar verilmiştir.
 
@@ -121,6 +127,8 @@ kaldırılıp işin esasının incelenmesi gerektiğinden yeniden yargılama yap
 
 ## Yargıtay HGK 2025/584 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1179690000)
+
 Davacı vekili; tahkim şartının açık ve kesin olmaması nedeniyle geçersiz olduğunu, Özel Daire ve Mahkemece sadece tahkim şartının açık ve kesin olup olmadığı üzerinde durulduğunu, oysa denkleştirme hakkını tanımayan bir hukukun uygulanması ihtimali de gözetilerek tahkim şartının geçersizliğinin MÖHUK 6. maddesi kapsamında değerlendirilmesi gerektiğini, aksi durumun kanunun amacına aykırılık taşıyacağını, MÖHUK'un 24/4. maddesi gereğince Türk mahkemelerinde Türk hukukunun uygulanması gerektiğini, müvekkilinin tahkim şartının geçersiz olduğu kanaatiyle tahkim yargılamasına iştirak etmediğini ileri sürerek direnme kararının bozulmasını talep etmiştir.
 
 …
@@ -132,6 +140,8 @@ Direnme yoluyla Hukuk Genel Kurulu önüne gelen uyuşmazlık; 25.06.1985 tarihl
 Davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının yukarıda açıklanan değişik gerekçe ve nedenlerden dolayı 6100 sayılı Kanun'un 371. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2025/223 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1152349800)
 
 Davacılar vekilleri, müvekkili ... ile davalı arasında Hamzabeyli sınır kapısında faaliyet gösteren sosyal tesislerin işletilmesine ilişkin 22.07.2010 tarihli sözleşme bulunduğunu, diğer müvekkilin ise temlik alan olduğunu, müvekkili kiracının şartname çerçevesinde hem tadilata başlayıp hem de işyeri açma ve çalışma ruhsatı için başvuru yaptığını, ancak kiralananın yapı kullanım izin belgesinin bulunmaması nedeniyle işyeri açma ve çalışma ruhsatı alamadığından 2011 yılı Şubat ayında işyerindeki faaliyetini durdurup 09.03.2011 tarihli ihtarname ile de durumu davalıya bildirdiğini, davalı tarafça yapı kullanım izninin temini sağlanmadığından kiralananda ticari faaliyetin sürdürülemeyeceğinin anlaşılması üzerine faydalı masrafların tespiti için delil tespiti yaptırıldığını, davalı tarafından belirlenen ve bakiye borcun 65.134,92 TL olduğuna dair 04.03.2011 tarihli yazının kabul edilmemesi üzerine bu defa davalı tarafça 18.03.2011 tarihli ihtar ile kira sözleşmesinin tek taraflı olarak feshedildiğini, davalının haksız ve kötüniyetli davranışları nedeniyle müvekkilinin zarara uğratıldığını, bundan ayrı işyerinin gerçek anlamda hiç faaliyete geçirilememesi nedeniyle sözleşmenin
 sonlanacağı tarihe kadar elde edilmesi gereken kârdan da yoksun kalındığını ileri sürerek 289.155,98 TL maddi tazminatın, fazlaya ilişkin hakları saklı kalmak kaydıyla 1.000,00 TL yoksun kalınan kâr ve 50.000,00 TL manevi tazminat olmak üzere toplam 340.155,98 TL'nin dava tarihinden itibaren işleyecek ticari faizi ile birlikte davalıdan tahsili ile davacı ...'ne ödenmesine; davacılar arasındaki temlik sözleşmesi çerçevesinde ... lehine yoksun kalınan kâr da dahil hükmedilecek maddi ve manevi tazminatın 195.000,00 TL'lik kısmının dava tarihinden itibaren işleyecek ticari faizi ile birlikte davalıdan tahsili ile davacı temlik alacaklısına ödenmesine karar verilmesini talep etmişler ancak yargılama sırasında ıslah suretiyle yoksun kalınan kâr talebi yönünden dava değeri 103.654,84 TL olarak artırılmıştır.
@@ -145,6 +155,8 @@ Direnme yolu ile Hukuk Genel Kurulu önüne gelen uyuşmazlık; İlk Derece Mahk
 İlk derece mahkemesince davacı şirketin talebi ilk 195.000,00 TL’lik miktar olduğu kabul edilerek temlik sözleşmesinin varlığından söz edilerek alacaklı sıfatının bulunmaması nedeniyle davanın reddi yönünde iken bölge adliye mahkemesinin bu hüküm kısmı yönünden gerekçesi davacı ... somut uyuşmazlıktaki alacağın 195.000,00 TL'sini diğer davacıya temlik ettiğinden ve hükmedilen tazminat tutarı toplamının, temlike konu alacağın altında kaldığından davacı ... yönünden davanın reddine karar verilmesinde bir isabetsizlik bulunmadığı şeklindedir.
 
 ## Yargıtay HGK 2023/1348 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/984243600)
 
 Davalı vekili cevap dilekçesinde; davacının İstanbul 15.
 
@@ -160,6 +172,8 @@ Hukuk Dairesi vermiş olduğu kararda özetle ... ... taraf sıfatı bulunmadı�
 
 ## Yargıtay HGK 2023/1066 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/978424300)
+
 Mahkemece, 13.12.2012 tarihli hakem kararının Türk mahkemelerince verilmiş ve kesinleşmiş mahkeme kararı ile çeliştiği, 19.12.2013 (doğrusu 19.06.2013) tarihli kararın ise adil yargılanma hakkının ihlali suretiyle yapılan tahkim yargılaması sonucu verildiği ve kamu düzenine aykırı olduğu gerekçesi ile davanın reddine karar verilmiştir.
 
 …
@@ -172,6 +186,8 @@ Yukarıda (B) bendinde (§17-43) belirtilen gerekçeyle MTO hakem heyetinin 13.1
 
 ## Yargıtay HGK 2022/1844 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/863720900)
+
 Davalı vekili cevap dilekçesinde; iptali istenen hakem heyeti kararının usul ve yasaya uygun olduğunu, tarafların özgür iradeleri ile imzaladıkları yazılı sözleşmede ...
 
 …
@@ -183,6 +199,8 @@ Direnme yolu ile Hukuk Genel Kurulu önüne gelen uyuşmazlık; somut olayda, 61
 Somut olayda; Bölge Adliye Mahkemesince ilk derece mahkemesi sıfatıyla yapılan yargılama sonucu davanın kabulüne, HMK’nın 439/2-a maddesinde düzenlenen “Tahkim sözleşmesinin taraflarından birinin ehliyetsiz ya da tahkim sözleşmesinin geçersiz olduğu” ve 439/2-f maddesinde düzenlenen “Tarafların eşitliği ilkesi ve hukuki dinlenilme hakkına riayet edilmediği” gerekçesiyle ... Ticaret Odası Hakem Heyetinin 2019/2 ve birleşen 2019/3 Tahkim sayılı dosyalarına ilişkin 05.03.2021 tarihli kararının iptaline dair verilen karar davalı vekilinin temyizi üzerine …
 
 ## Yargıtay HGK 2022/973 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/794717600)
 
 Davacı vekili dava dilekçesinde; müvekkilinin Malatya’da Devlet Su İşleri Genel Müdürlüğüne (DSİ) ait olan Derme Sulama Sisteminin işletmesini 2005 yılında devraldığını, devir kapsamında tarımsal sulama şebekesinin büyük bir kısmının bakım, onarım ve işletmesini yaparak tarımsal sulama suyunu çiftçilere tevzi ettiğini, sulama kanalının davalı Türkiye Şeker Fabrikaları A.Ş.’nin (Şeker Fabrikası) akıttığı sular nedeniyle çamur ve atıkla dolduğunu, bu durumunun Malatya 1. Sulh Hukuk Mahkemesinin 2007/160 D.
 
@@ -200,6 +218,8 @@ Davalı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel D
 
 ## Yargıtay HGK 2022/129 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/757615900)
+
 4\.
 
 …
@@ -216,6 +236,8 @@ Davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel D
 
 ## Yargıtay HGK 2018/1365 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/457008400)
+
 Davalı vekili, iptal davasında maddi hukuk esaslarının incelenemeyeceğini, hakem kararının üç profesör tarafından oy birliği ile verildiğini, ihtara rağmen davacı hakemini seçmeyince mahkeme tarafından hakem atandığını, tahkim yargılamasının usulüne uygun yürütüldüğünü, kamu düzenine aykırılık bulunmadığını, yürürlüğe girişinden sonra HMK hükümlerinin uygulanmasının yerinde olduğunu savunarak davanın reddini istemiştir.
 
 Mahkemece Dairemiz bozma ilamına uyularak yapılan yargılamaya göre; hakemlerin seçilme usulünde yasa ve sözleşmeye aykırılık bulunmadığı, CD ortamında kaydedilen duruşma tutanaklarının sonrasında deşifre edilerek dosyaya konulmuş olduğu, davalı alacaklının tahkim usulünden feragat etmediği, ancak HMK 431. maddesine göre hakemlerin uzmanlıkları olmayan bir alanda tahkim sürecinde bilirkişi raporu alınmasına karar verebileceği, uyuşmazlık kapsamında haksız fesih nedeniyle tazminat hesabı yapılmasının uzmanlık gerektirdiği, tarafların ticari defter ve kayıtları incelenerek ek sözleşmenin 4. maddesi doğrultusunda hesaplama yapılması gerektiği, hukukçulardan oluşan ve aralarında hesap uzmanı bulunmayan hakem heyetinin bu hesaplamayı yapamayacağı ve ayrıca Borçlar Kanunu 161/son fıkrası uyarınca tazminattan tenkis yapılması durumun resen dikkate alınması gerektiği ve kamu düzeninden olduğu gerekçesiyle davanın kabulü ile 13.01.2014 tarihli hakem kararının HMK'nın 439/2-e-ğ bendi gereği iptaline karar verilmiştir.
@@ -230,6 +252,8 @@ SONUÇ: Direnme kararının yukarıda açıklanan değişik gerekçe ve nedenler
 
 ## Yargıtay HGK 2017/1400 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/382500100)
+
 Davacı ... vekili asıl ve birleşen dava dilekçesinde tıbbi bir zorunluluk olmamasına rağmen davalı hastaneler tarafından talep edilerek kullanılan dual meshler için tıbbi malzeme firmaları ile şahıslara yapılan ödemelerin kurum zararına sebebiyet verdiği belirtilerek bilirkişi tarafından hesaplanan zarar miktarının yasal faizi ile birlikte davalılardan tahsiline karar verilmesini talep etmiştir.
 
 Davalı Sağlık Bakanlığı vekili davanın süresi dolduktan sonra açıldığını, davalı hastanelerin bir gelir elde etmediğini, tıbbi gerekliliğin heyet raporu ile belgelendirilmesine ve mevzuata uygun şekilde faturalama işlemi yapılmasına rağmen yapılan işlemin kurum zararı olarak değerlendirilmesinin usul ve yasaya aykırılık teşkil ettiğini belirterek davanın reddini savunmuştur.
@@ -241,6 +265,8 @@ Yerel Mahkemece dava konusu somut olayda hastaların tedavi edildiği 26.05.2005
 Hukuk Genel Kurulunda yapılan görüşmeler sırasında bozma kararının yerinde olduğu, somut uyuşmazlığın mecburi tahkim usulüne uygun olarak çözümlenmesi gerektiği görüşü ileri sürülmüş ise de bu görüş Kurul çoğunluğu tarafından yukarıda açıklanan nedenlerle benimsenmemiştir.
 
 ## Yargıtay HGK 2012/93 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/77097100)
 
 Davalı temsilcisi cevap dilekçesinde davanın reddi gerektiğini savunmuş, davalı vekili düplik dilekçesi ile taraflar arasındaki sözleşme hükmü gereğince uyuşmazlığın tahkim yolu ile çözümlenmesi gerektiğini belirterek davanın görev yönünden reddini istemiştir.
 

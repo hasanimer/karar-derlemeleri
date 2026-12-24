@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 19. HD 2013/12455 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/528654400)
+
 Davacı vekili; davalıyla müvekkili arasında Ukrayna buğday yükü satımına ilişkin ticari ilişki bulunduğunu, davalının anlaşmaya aykırı davranarak gemiye sevkiyata ilişkin belgelerin sunumuna rağmen ödeme yapmayarak müvekkilini zarara uğrattığını, hakem huzurunda açılan davanın kabulüne karar verildiğini belirterek kesinleşmiş hakem kararının tenfizine karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, dayanak alınan hakem heyeti sözleşmesindeki imzanın müvekkili şirketin yetkilisine ait olmadığını bildirerek davanın reddini istemiştir.
@@ -38,6 +40,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün temyiz eden taraflar yararına
 
 ## Yargıtay 12. HD 2012/10395 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/58461600)
+
 5718 Sayılı Milletlerarası Özel Hukuk ve Usul Hukuku Hakkında Kanun'un 63. maddesinde, yabancı hakem kararlarının tanınmasının tenfize ilişkin hükümlere tabi olduğu belirtilmiştir. Aynı kanunun tenfiz kararlarının yerine getirilmesine ilişkin 57/2. maddesinde ise, tenfiz kararının temyizinin, onun yerine getirilmesini durduracağı, bir başka anlatımla tenfiz kararlarının kesinleşmeden takibe konulamayacağı düzenlemesi getirilmiştir.
 
 Somut olayda, icra takibinin dayanağı olan İzmir 4. Asliye Ticaret Mahkemesi'nin 14.04.2011 tarih ve 2009/821-2011/145 sayılı yabancı hakem (Uluslararası Tahkim Mahkemesi) kararının tenfızine ilişkin hükmünün henüz kesinleşmediği (dayanak ilamın borçlu tarafından temyiz edildiği ilgili mahkeme yazı işleri müdürlüğünün 25.05.2011 tarihli derkenar yazısında) anlaşılmaktadır.
@@ -47,6 +51,8 @@ Somut olayda, icra takibinin dayanağı olan İzmir 4. Asliye Ticaret Mahkemesi'
 SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 11. HD 2011/12200 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1032727100)
 
 Davacı vekili, davalı taraf aleyhine Rusya Federasyonu Kuzmiskiy Mahkemesi'nin 23.11.2007 gün 2-3231-07 Esas No'lu kararıyla 13.645.049,64 Ruble asıl ve 20.000 Ruble yargılama gideri olmak üzere toplam 13.665.049,64 Ruble olarak hüküm altına alınmış ve kesinleşmiş olan alacağın Türkiye'de icra edilebilmesi için tenfizine karar verilmesini talep ve dava etmiştir.
 
@@ -67,6 +73,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davacı vekilinin 
 
 ## Yargıtay 13. HD 2010/5 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/694577800)
+
 Davacı, 17.7.1991 tarihli sözleşme ile davalıların davacı taraftan sığır yetiştirme tesisini satın aldıklarını, davalıların bu sözleşme ile sığır yetiştirme çiftliği için davacının Deutsche Genossensehaft bank'tan aldığı 707.000 DM krediyi 1.6.1991 tarihinden itibaren tahakkuk eden faizi ile ödemeyi taahhüt ettiğini, bu konuda ...Asliye Hukuk Mahkemesinde açtıkları davada 11.7.2007 tarihli kararla borcun sorumlusunun davalı olduğuna karar verildiğini, bu kararın 12.10.1996 tarihinde kesinleştiğini belirterek kararın tenfizine karar verilmesini, 21.10.2007 tarihli dilekçesi ile tenfizin mümkün olmaması halinde Almanya Mahkemesi kararının Türkiyede açılarak bir davada kesin delil niteliğinde kullanılabilmesi için tanınmasına karar verilmesini istemiştir.
 
 Davalı, Almanya mahkemesi kararının tenfizi ve tanınması için yasal koşulların oluşmadığı, tenfiz talebinin reddi konusunda kesin hüküm olduğu gerekçesiyle davanın reddini istemiştir.
@@ -81,9 +89,13 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerde davalının sair temyiz
 
 ## Yargıtay 20. HD 2008/16857 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/904070900)
+
 Dosya kapsamından; davacının donatanı bulunduğu "GEORNİK" isimli geminin kiracı davalı tarafından davacıya iadesi gerektiğine ilişkin hakem kararlarının Türkiye'nın de taraf olduğu "Yabancı Hakem Kararlarının Tanınması ve İcrası Hakkında 10.06.1958 tarihinde New-York'ta yapılan konvansiyon" uyarınca TENFİZ'ini istediği anlaşılmaktadır.
 
 ## Yargıtay 2. HD 2007/4715 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/424229800)
 
 Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle \*isteğin münhasıran vasiyetnamenin tanınmasına ilişkin olmasına, 2675 Sayılı Milletlerarası Özel Hukuku ve Usul Hukuku Hakkındaki Yasanını 34 ve 42. maddeleri uyarınca ancak yabancı mahkeme ile hakem kararlarının tenfiz ve tanınmasının imkan dahilinde bulunmasına, vasiyetnamenin bu özelliği taşımamasına, mirasın ölenin milli hukukuna tabi olup Türkiyedeki taşınmazlar hakkında Türk Hukukunun uygulanacağına ve bu vasiyetnamenin Medeni Kanununun 589, 596 maddeleri uyarınca uygun olarak açılmamış bulunmasına göre yerinde bulunmayan temyiz isteğinin reddiyle usul ve kanuna uygun olan hükmün ONANMASINA,aşağıda yazılı onama harcının temyiz edene yükletilmesine peşin alınan harcın mahsubuna iş bu kararın tebliğinden itibaren 15 gün içerisinde karar düzeltme yolu açık olmak üzere oyçokluğuyla karar verildi.22.03.2007 …
 
@@ -170,6 +182,8 @@ Bunların yanı sıra, mahkeme uyuşmazlığın konusunun tenfiz talep edilen ü
 Davalı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Ankara BAM 24. HD 2026/848 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1209859500)
 
 TALEP: Davacı vekili; davalı ... İnşaat ile Ankara Büyükşehir Belediyesine ait M2 Kızılay-Çayyolu ve M3 Batıkent-Sincan metro projeleri kapsamında kurulan adi ortaklık ilişkisi çerçevesinde taraflar arasında yapılan tasfiye ve hisse devri sözleşmelerine rağmen davalının ödeme yükümlülüklerini yerine getirmediğini, bu kapsamda taraflar arasındaki sözleşmeler uyarınca uyuşmazlığın ICC tahkimi yoluyla çözümlendiğini ve verilen hakem kararı ile davalının toplam 2.961.200 Euro ödeme yükümlülüğü altına girdiğini, ayrıca teminat amacıyla düzenlenen ve davalı tarafından verilen 436.660 Euro ve 263.340 Euro bedelli iki adet bono (toplam 700.000 Euro) bulunduğunu, davalının bu borçları ödemekten kaçındığını ileri sürerek, 06/03/2023 tarihli hakem kararının 5718 sayılı MÖHUK hükümleri uyarınca Türkiye'de aynen tanınması ve tenfizi ile icra kabiliyeti kazanmasına karar verilmesini talep etmiştir.
 

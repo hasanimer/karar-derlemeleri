@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 15. HD 2007/8164 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16705700)
+
 Mahkemece, davalı tarafından süresinde yapılan tahkim itirazının kabulü ile HUMK’nın 516-536.maddeleri gereğince davanın reddine karar verilmiş ve verilen karar, davacılar vekilince temyiz edilmiştir.
 
 …
@@ -35,6 +37,8 @@ SONUÇ:Yukarıda açıklanan sebeplerle davacılar vekilinin temyiz itirazların
 
 ## Yargıtay 19. HD 2007/7397 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/889484600)
+
 Davacı vekili, müvekkili ile davalı şirket arasında Elektrik alışverişinin 12.6.2003 tarihine kadar sürdürüldüğü, Enerji veTabii Kaynaklar Bakanlığının 11.6.2003 tarih 9177 sayılı işlemi ile feshine karar verilen imtiyaz sözleşmesinin fesih işleminin davalıya tebliğ edildiğini sözleşme kapsamında yürütülmekte olan tüm faaliyetlere Bakanlıkça el konulduğunu, Nisan, Mayıs,Haziran 2003 dönemine ilişkin olarak davalıya satılan elektrik enerji bedelinin davalı tarafından ödenmediğini 20.6.1998 tarihli anlaşma uyarınca bu durumda tahkim yoluna başvurulması gerektiğini HUMK.nun 516 ve devamı maddeleri uyarınca müvekkilinin seçtiği hakemin noter kanalı ile davalıya bildirildiğini ancak davalının kendi hakemini (7) gün içinde belirlemediğini , davalının bu nedenle seçim hakkını kaybettiğini, hakem tayin yetkisinin mahkemeye ait olduğunu belirterek, davalı şirket tarafından seçilecek ikinci hakem ile her iki hakemin birlikte belirleyeceği üçüncü hakemin mahkeme tarafından belirlenmesini talep ve dava etmiştir.
 
 Davalı vekili, HUMK.nun 520.maddesinin emredici kural olmadığını, ayrıca süreninde hak düşürücü nitelikte bulunmadığını öne sürerek davanın reddi gerektiğini istemiştir.
@@ -44,6 +48,8 @@ Mahkemece yapılan yargılama sonunda taraflar arasında 20.6.1988 tarihinde“ 
 Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 19. HD 2007/3199 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/891727900)
 
 Davacı vekili, ...’da mukim ve gıda ürünü alım-satımı ile uğraşan müvekkili ile davalı arasında fındık alımı konusunda sözleşmeler imzalandığını, davalının sözleşmeler ile üstlendiği edimini yerine getirmediğini sözleşmede de yer alan tahkim şartı gereği hakeme başvurulduğunu, hakem heyetinin müvekkilini haklı gördüğünü ve hakem kararının kesinleştiğini belirterek 30.6.2004 tarihli hakem kararının tenfizini talep etmiştir.
 
@@ -56,6 +62,8 @@ Uyuşmazlık 17.2.2003 tarihli Bu 31725 ve Bu 31726 numaralı ve 10.4.2003 tarih
 SONUÇ:Yukarıda açıklanan nedenlerle davacı vekilinin temyiz isteminin kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 13. HD 2006/14881 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/845002400)
 
 Davacı bakanlık, davalı ile 1.2.1999 tarihinde düzenlenen protokol gereği ABD de üç ayrı merkezde ülkemiz müzelerine ait eserlerden oluşan sergi nedeniyle serginin ödünç alımı için davalının davacı bakanlığa 1.000.000 ABD doları ve ayrıca satıştan pey vereceğinin, taraflar arasında anlaşmazlık halinde anlaşmazlıkların Hakem Komitesinde çözüleceğinin karalaştırıldığını, ancak davalının ödemeleri yapmadığını, hakemlerini belirleyip davalıya bildirmelerine rağmen davalının bildirmediğini ileri sürerek karşı tarafın hakeminin atanmasına karar verilmesini istemiştir.
 
@@ -77,6 +85,8 @@ SONUÇ : Yukarıda açıklanan nedenlerle temyiz olunan kararın davacı yararı
 
 ## Yargıtay 15. HD 2006/7535 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/865017100)
+
 Davalı cevabında; davacının görevinin donanım ve yazılım teminine yönelik olduğunu, iki adet kişisel bilgisayar dışında hiçbir donanım temin olunmadığını, bilgisayarların da şirket elemanlarınca kullanıldığını, yazılım yapılmadığını, otomasyon için hiçbir ön çalışma bile yapılmadığını v.s. savunarak feshin haklı nedenlere dayandığını, müspet menfi zarar istemeyeceğini belirterek davanın reddini istemiştir.
 
 Oluşturulan hakem kurulunca; sözleşmenin haksız feshi nedeniyle 275.900.543.750 TL.nın %80’i olan 220.720.435.000 ilâ kâr kaybının davalıdan tahsiline, 8000 USD teminatın davacıya iadesine, program yazılım bedelinin iadesi isteminin reddine oyçokluğuyla karar verilmiş, karar taraflarca temyiz olunmuştur.
@@ -90,6 +100,8 @@ Sözleşmede mevcut bu hükümler karşısında ihtilâfın hallinde ve temyiz i
 SONUÇ:Yukarıda açıklanan nedenlerle hakem kararının temyiz eden davalı ... Hizmetleri Güçlendirme Vakfı yararına BOZULMASINA …
 
 ## Yargıtay 15. HD 2006/3124 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/863831300)
 
 HUMK.nun 523. maddesine göre, davacının hakemini seçip, davalıya kendi hakemini bildirdiği ve davalıdan hakemini seçmesini istediği 21.04.2005 tarihidir. İstanbul 7 Asliye Ticaret Mahkemesinin görevsizlik kararının kesinleşme tarihinden itibaren HUMK.nun 193. maddesinde belirtilen 10 günlük süre içerisinde hakemlere dava açılmadığından, bu davayı 7. Asliye Ticaret Mahkemesinde açılan ve görevsizlik kararıyla sonuçlanan davanın devamı kabul etmek mümkün değildir.
 
@@ -135,6 +147,8 @@ Davalıların gerekçeli karara, davalı ...'nun tashih kararına karşı istina
 
 ## Sakarya BAM 7. HD 2025/1295 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1158873400)
+
 Davalı vekili cevap dilekçesinde özetle; işbu uyuşmazlıkta Gebze Mahkemelerinin yetkili olduğunu, öncelikle ilk itirazlardan yetki itirazlarının göz önüne alınmasını talep ettiklerini, taraflarının hakemler önünde usulüne uygun bir şekilde temsil edilemediğini, müvekkilinin cevap dilekçesi sunduğunu, daha sonra hakem heyetine ulaşma çabalarının Rusya ve Ukrayna arasındaki savaş sebebiyle sekteye uğradığını, gerekçeli karar incelendiğinde müvekkili tarafından cevap ve akabinde bir adet beyan dilekçesi sunulduğunu, fakat ardından müvekkilli ile bağlantının bıçak gibi kesildiğini, bunun yanı sıra, sözlü duruşmanın Rusya sınırları içerisinde yapılmasının tek başına dinlenilme haklarının ihlal edildiğinin ispatı olduğunu, müvekkilinin yine Rusya'daki savaş yüzünden karara itiraz etme imkanını bulamadığını, davacının tenfizini istediği hakem heyeti kararı üzerinde apostil bulunmadığını, müvekkili şirketin genel müdürü olan ...'un eşinin Ukraynalı olması ve kendisinin avukat olmasına rağmen Rusya Federasyonu Ticaret Tahkim Mahkemesinde vekil olarak yer almasına izin verilmediğini, davanın İlter Makine Sanayi ve Ticaret Ltd.
 
 …
@@ -151,6 +165,8 @@ New York Sözleşmesi uyarınca bu kapsamda davaya konu hakem kararına konu ola
 
 ## Ankara BAM 31. HD 2025/1007 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1179959400)
+
 Davacı vekili; taraflar arasında aktedilen 09/10/2019 tarihli sözleşmenin 18. maddesinde sözleşme kapsamındaki uyuşmazlıkların çözümünde Viyana'da bulunan Federal Ekonomi/Ticaret Odası'nın, Uluslarası Tahkim Heyeti tarafından çözüleceğinin kararlaştırıldığını, sözleşme kapsamında ortaya çıkabilecek uyuşmazlıkların çözümü için Viyana'da bulunan Avusturya Federal Ticaret Odası Uluslarası Tahkim Merkezi'nin (VIAC) yetkili kılındığını, davalı tarafça başvurulan tahkim neticesinde oluşan hakem heyeti tarafından verilen 22/12/2023 tarihli karar ile davanın yetkisizlikle reddedildiğini, lehlerine tahkim masrafları ile yargılama giderine hükmedildiğini ve kararın 23/04/2024 tarihinde kesinleştiğini. İş bu hakem heyeti kararı ile kesinleşme şerhinin apostil onaylı belgelerinin yeminli tercüman ... tarafından tercüme edilerek, Ankara 6.
 
 …
@@ -160,6 +176,8 @@ Davacı vekili işbu İngilizce yazılı tahkim kararı ile kesinleşme şerhini
 Taraflar arasında tahkim sözleşmesi yapıldığı, talebe konu hakem kararının genel ahlaka veya kamu düzenine aykırı olmadığı, eser sözleşmesinden kaynaklandığı, hakem kararına konu olan uyuşmazlığın Türk Kanunları'na göre tahkim yolu ile çözümü mümkün olmayan uyuşmazlıklardan olmadığı, tarafların hakemler önünde usulüne göre temsil edildiği, hakem seçiminden usulen haberdar edildikleri, kanuna veya o ülke hukukuna göre hükümsüz bir tahkim sözleşmesi mevcut olmadığı, kararın usul ve yasaya uygun olduğu, hakem kararının hakem sözleşmesi kapsamında tesis edildiği görülmüş olup, davalı tarafın itirazları yerinde olmadığı, yine davalı tarafın özellikle hakem kararının kamu düzenine aykırı olduğu yönündeki savunmasının sözleşmeden kaynaklı bir uyuşmazlık olduğundan yerinde olmadığı yine uygulanan hukuki düzenlemenin tahkim sözleşmesine aykırılığı savunması yerinde olmadığı anlaşılmıştır.
 
 ## İstanbul BAM 13. HD 2025/861 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1151513000)
 
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ:İlk Derece Mahkemesi'nin 22/06/2022 tarih 2022/74 Esas- 2022/400 Karar sayılı kararında;"Dava; Londra Denizcilik Hakemleri Birliği tarafından verilen 24 Eylül 2021 tarihli hakem kararının tenfizi istemine ilişkindir.
 
@@ -206,6 +224,8 @@ Dava, eser sözleşmesi uyarınca kararlaştırılan tahkim şartı nedeniyle ha
 Karar sayılı ilamı ile .......Karar sayılı emsal kararları da dikkate alınarak, davalı tarafından açılan 3. hakem tayinine ilişkin davanın... tarihinde reddedilmesine ve geçen bu zamana kadar kanun yoluna başvurulmaması ve kesinleşmesi için gerekli işlemlerin başlatılmamış olmasına göre, taraflara .... esas sayılı dosyasının kesinleştirilmesi için gerekli işlemleri yapmak, aksi halde davaya devam edileceği ihtarını içerir usulüne uygun süre verilerek, bu süre içerisinde kesinleştirme işlemlerine başlanması halinde sonucunun beklenmesi, aksi halde yargılamaya devamla esas hakkında karar verilmesi gerekirken yazılı şekilde karar verilmesi yerinde görülmemiştir. Bu nedenle, sair istinaf sebepleri incelenmeksizin mahkemece verilen kararın kaldırılmasına karar verilmiştir." gerekçesiyle mahkemenin kararının kaldırılmasına karar vermiştir.
 
 ## İstanbul BAM 17. HD 2024/294 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1007429700)
 
 GEREĞİ DÜŞÜNÜLDÜ: Davacı vekili dava dilekçesi ile; taraflar arasında 23/02/2022 tarihli "Danışmanlık Hizmetleri Sözleşmesi" ile 24/02/2022 tarihli "Banka Garantisi ve Sigorta Sertifikası Düzenleme Sözleşmesi" düzenlendiğini, tarafların bir araya gelmelerini sağlayan esas iradelerinin ortaya çıktığı ve taahhüt ve yükümlülüklerinin yer aldığı sözleşmenin, Banka Garantisi ve Sigorta Sertifikası Düzenleme Sözleşmesi olduğunu, Danışmanlık Hizmetleri Sözleşmesinin ise esas sözleşmenin bir unsuru ve ücret sözleşmesi niteliğinde olduğunu, Banka Garantisi ve Sigorta Sertifikası Düzenleme Sözleşmesi ile, davalı şirketin dava dışı ...
 Holding ile birlikte kuracakları şirketin öz sermayesine koyacağı payın müvekkili tarafından sağlanacak hizmet yardımıyla gerçekleşmesi için yapılacak işlerin düzenlendiğini, buna göre müvekkilinin davalı şirketin payına düşen öz sermayenin sağlanabilmesi için davalı lehine banka kredisi ve garantisi sağlayacağını, ancak davalı şirketin ücret sözleşmesine aykırı davrandığını, davalı şirketin müvekkili şirketten danışmanlık hizmeti alması için aracılık ettiği şirketlere danışmanlık hizmeti verdiklerini, sözleşme gereği konaklama, seyahat gibi masrafların davalı tarafından ödeneceğini, ayrıca sözleşmeye konu hizmetler için toplam yıllık 120.000,00 Euro ödeneceğini, İstanbul ... İcra Dairesi'nin ... Esas, ... Esas, ... Esas, ... Esas ve... Esas sayılı dosyalarında bu alacakları için davalı aleyhine takip başlattıklarını, davalının takiplere haksız itiraz ettiğini ileri sürerek takiplere itirazın iptali ile takibin devamına, % 20'den az olmamak üzere icra inkar tazminatına hükmedilmesine karar verilmesini talep ve dava etmiştir.

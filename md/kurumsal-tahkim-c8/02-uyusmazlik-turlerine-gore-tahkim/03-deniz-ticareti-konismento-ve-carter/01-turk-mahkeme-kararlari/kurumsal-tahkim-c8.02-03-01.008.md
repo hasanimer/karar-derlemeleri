@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 43. HD 2025/907 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1160536300)
+
 DAVA:Davacı vekili dava dilekçesinde özetle;Müvekkili şirketin sigorta şirketi işi ile iştigal eden Türkiye'nin önde gelen şirketlerinden birisi olduğunu, müvekkili tarafından sigortalısı ... San ve Tic A.ş. tarafından satın alınan "..." emtiası taşıma sırasında oluşabilecek rizikolara karşı nakliyat emtia sigorta poliçesi ile teminat altına alındığını, taşınan sıcak heddelenmiş çelik demet emtiası 24.06.2022 tarihli ve 1 numaralı deniz taşıma senedi tahtında İspanya'dan Türkiye'ye taşınmak üzere "..." gemisine hasarsız bir şekilde yüklendiğini, emtianın tahliyesi sırasında profillerin ezilmesi sebebiyle emtiaların hasarlandığının tespit edildiğini, davalıların konişimentoyu düzenlemek ve taşıma işlemini fiilen gerçekleştirmek suretiyle somut olaya konu taşımada taşıyan sıfatına haiz olduğunu, müvekkili şirketinin hasar nedeniyle sigortalısının uğradığı zarar ve ziyanı tazmin etmiş olduğunu, taşıyan sıfatını haiz davalı hem kendisinden beklenen dikkat ve özeni göstermediğini hem de hasar eşyanın kendi hakimiyetinde bulunduğu sırada meydana geldiğini, borçlu aleyhine Beykoz İcra Müdürlüğü'nün ...
 Esas sayılı dosyası ile başlattığı takibe davalı borçlu tarafından yapılmış olan itirazın haksız olduğunu beyanla, Beykoz icra müdürlüğünün ... esas sayılı dosyasına borçlular davalılar tarafından yapılan haksız itirazların iptali ile takibin devamını, haksız itirazı ile takibin durmasına sebebiyet veren borçlular/ davalılar aleyhine %20'den aşağı olmamak üzere icra inkar tazminatına hükmedilmesini, yargılama giderleri ile vekalet ücretinin davalılar yükletilmesine karar verilmesini talep ve dava etmiştir.
 
@@ -46,6 +48,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle: 1-Davacı vekilinin istinaf başvurusu
 
 ## İstanbul BAM 12. HD 2025/868 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1160030000)
+
 DAVA: Davacı vekili; dava dışı ...A.Ş ye ait emtianın, nakliyat sigorta poliçesi müvekkili tarafından sigortalandığını, sigortalıya ait alçı plaka emtiasının, 10.04.2017 tarih ve 1 nolu konşimento tahtında ... isimli gemiye yüklendiğini, Mersin'den İsrail/Ashdod'a taşındığını, bir kısım emtianın tahliye sırasında kırılarak hasarlandığını, hasarın davalıya ihbar edildiğini ve tutanak tutulduğunu, davalının navlun faturası düzenlediğini,konşimentoda taşıyan durumunda olduğunu, sigortalının uğradığı zararın müvekkili tarafından tazmin edildiğini ve müvekkilinin TTK'nın 1472. maddesine göre hukuken ve ayrıca düzenlenen ibraname ile sigortalının haklarına halef olduğunu,hasarın, emtianın taşıyanın hakimiyetinde bulunduğu sırada meydana geldiğini ve TTKnın 1478 maddesine göre taşıyanın sorumlu bulunduğunu, davalı aleyhine İstanbul Anadolu ... İcra Dairesi'nin ... sayılı dosyasında başlatılan takibe davalı tarafından itiraz edildiğinden takibin durduğunu belirterek davalının itirazının iptaline , alacağın %20'sinden aşağı olmamak üzere icra inkar tazminatına hükmedilmesini talep etmiştir.
 
 CEVAP: Davalı vekili; sigorta şirketi tarafından açılan davada öncelikle aktif husumeti bulunduğunun ispatlanması gerektiğini, müvekkili şirketin iddia edilen hasarda kusur ve sorumluluğu bulunmadığını,taşımaya ilişkin olarak düzenlenen konşimentodaki ... klozu uyarınca yükleme ve boşaltmadaki sorumluluğunun yükleten ve gönderilen alıcının üzerinde olduğunu, buna göre yükleme ve boşaltmadan taşıyanın değil, taşıtan veya yük ilgililerinin sorumlu olduğunu belirterek davanın reddine karar verilmesini talep etmiştir.
@@ -57,6 +61,8 @@ CEVAP: Davalı vekili; sigorta şirketi tarafından açılan davada öncelikle a
 HÜKÜM:Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Adana BAM 9. HD 2025/699 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1139202900)
 
 Davacı vekili dava dilekçesinde özetle; taraflar arasında Londra’da görülen tahkim yargılaması sonucunda 15.01.2024 tarihli hakem kararı ile davacı şirketin alacaklı olduğuna hükmedildiğini, hakem kararının tanınması ve tenfizi istendiğini, karara konu alacağın rehin veya başka şekilde güvence altına alınmadığı ileri sürülerek teminat aranmaksızın 55.495,80 USD alacağı karşılayacak şekilde borçlunun taşınır ve taşınmaz malları ile üçüncü kişilerdeki hak ve alacaklarının ihtiyaten haczine karar verilmesi talep edilmiştir.
 
@@ -70,6 +76,8 @@ Somut olayda, davacı tarafından, taraflar arasındaki sözleşme kapsamında d
 dair verilen ara kararda isabetsizlik yoktur. Bu sebeplerle, davacı vekilinin aksi yöndeki istinaf sebepleri yerinde görülmemiştir.
 
 ## Sakarya BAM 7. HD 2025/450 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1129275300)
 
 Davalı vekili cevap dilekçesinde özetle; öncelikle davanın yetkisiz ve görevsiz mahkemede açıldığını, yetkili ve görevli mahkemelerin Londra tahkim mahkemeleri olduğunu, uygulanması gereken hukukun ise ingiliz hukuku olduğunu, dava konusu taşıma kurallarını havi Çarter Partinin 14. maddesi klozundan da açıkça anlaşılacağı üzere taraflar arasındaki her türlü uyuşmazlığın Londra'da Tahkim Mahkemesinde İngiltere hukuku uyarınca çözümlenmesi gerektiğini, iş bu sebeplerle gerek kanun gerekse de taraflar arasındaki sözleşme uyarınca, Türkiye Cumhuriyeti mahkemeleri taraflar arasındaki dava konusu taşıma ilişkisine ilişkin davayı görmeye yetkili olmadığını, bu nedenle davanın esasa girilmeksizin usulden reddini talep ettiklerini, davacı halefiyet koşullarını sağladığını ispat edemediğinden dava açma ehliyetini haiz olmadığını, bu nedenle davanın aktif husumet ehliyeti bakımından reddini gerektiğini, davacı, dava dilekçesinde TTK m.
 
@@ -88,6 +96,8 @@ Yerleşik yargı uygulamalarında çarter partinin konişmentoyla birlikte taş�
 
 ## Sakarya BAM 7. HD 2025/449 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1129276900)
+
 Davacı vekili dava dilekçesinde özetle; Müvekkili Bek Tarım Turizm İnşaat Tah. Tic. San. Ltd. Şti. ile İsviçre Kanun'ları kapsamında kurulan Virtus Commodities AG arasında 03.10.2021 tarihli 7.694,870 mt buğday satış sözleşmesi imzalandığı, buna göre Virtus, Müvekkiline 7000 mt dökme buğday yükünün satış ve en geç 20 Eylül 2021 tarihi itibarıyla teslimi edimini üstlendiğini, sözleşme kapsamında tedariki Virtus tarafından üstlenilen 7000 mt dökme buğday yükünün Kherson Limanından Marmara Denizinde belirlenecek bir limanda Müvekkiline teslimi için karşı tarafa ait EYUP gemisinin, satış sözleşmesine taraf olan Virtus ve Bek Tarım 14.09.2021 tarihli e-posta ile tayin edilmesi konusunda anlaşmaya varıldığı, …
 
 …
@@ -104,6 +114,8 @@ Eldeki uyuşmazlıkta 28.09.2021 tarihli konşimentonun ön yüzünde "çarter p
 Yerleşik yargı uygulamalarında çarter partinin konişmentoyla birlikte taşınan malların gönderileni olan alıcıya çarter parti sözleşmesinin de verildiğini iddia ve ispat edilmesi gerektiği, Çarter parti hükümlerinin konişmento hamili davacı gönderilene uygulanması için, konişmentoda çarter partiye atıf (gönderme) yapılmasının yeterli görülmediği, yerleşik uygulamadır. 6102 s. TIK'nın 1237/3 maddesindeki açık düzenlemede bu doğrultudadır. (Benzer yönde Yargıtay 11. Hukuk Dairesinin 2016/1662 esas 2017/4494 karar sayılı ilamı, Yargıtay 11. Hukuk Dairesinin 2016/13105 esas 2018/146 karar sayılı ilamı) (Yrd. Doç Dr. Hüseyin Afşin İlhan; Konişmentoda ve Çarter Sözleşmelerinde Bulunan Tahkim Şartının Yük İlgilerine Etkisi; Yeditepe Üniversitesi Hukuk Fakültesi Dergisi, Cilt: XIII, Sayı: 2, Yıl: 2016) Ancak bu takdirde çarter parti sözleşmesinde yer alan hükümleri, nitelikleri elverdiği ölçüde konişmento hamiline karşı da ileri sürülebilir.
 
 ## İstanbul BAM 12. HD 2024/1221 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1078031300)
 
 DAVA: Davacı vekili, müvekkilinin dava dışı sigortalısı ... Ltd. Şti.'ye ait dökme ay çiçek tohumu emtiasının Sırbistan Novi Sad limanından önce Constanta/Romanya limanına taşındığını, oradan da Türkiye'ye taşınmak üzere ... gemisine yüklendiğini, bu limanda ... isimli gözetim firmasının düzenlendiği raporda emtianın hasar gördüğünün tespit edildiğini, ... Gemisi donatanı ... Ltd'.ye izafeten ... Ltd. Şti.'nin fiili taşıyan olarak hasardan sorumlu olduğunu, navlun faturasını düzenleyen ...'a izafeten ... Ltd. Şti.'nin TTK nın 1138 uyarınca akdi taşıyan olarak hareket ettiğini ve yine ...'e izafeten.... Ltd. Şti.'nin de emtianın Sırbistan'dan Romanya'ya nehir yolu ile getirilmesi ve Romanya'dan Bandırma'ya getirilmesi işini üslendiğinden fiili taşıyan olduklarını;
 
@@ -125,6 +137,8 @@ Sigortalının Sırbistan'dan satın aldığı ayçekirdeği emtiasının,Romany
 HÜKÜM: Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusunun HMK 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 12. HD 2024/1220 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1068818200)
 
 DAVA:Davacı vekili, müvekkili sigortalısı ...... .... Şti.'nin yurt dışında mukim ...'dan dökme ayçiçek tohumu satın aldığını, emtianın ...limanından mavnalara yüklenen emtianın ... Liman'ına nehir yoluyla ... sorumluluğunda taşındığını; burada donatan ... Şti.'ne ait...gemisine yüklenerek ...Liman'ına taşındığını; (taşıyan) ... ile (taşıma işleri komisyoncusu) ... Şirketi tarafından hem nehir hem de deniz taşımasının üstlenildiğini; emtianın nehir ve deniz taşımasının müvekkili tarafından ... numaralı poliçeyle teminat altına alındığını; (tefrik edilen) izafeten davalı olarak gösterilen.... Şti.'nin de ...'nin ve ...ın tahliye limanında acentelik hizmetlerini yerine getirdiğini; sigortalının survey şirketi tarafından hazırlanan raporda emtiada renk bozukluğu olduğu, …
 
@@ -148,6 +162,8 @@ HD'nin 2023/4281-4926 esas karar sayılı ve 13/09/2023 tarihli ilamı)Tahkim ş
 HÜKÜM: Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusunun HMK 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İzmir BAM 17. HD 2024/939 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1039574900)
 
 İhtiyati hacze itiraz eden tarafın diğer itirazları olan taraflar arasında İngiliz Hukuku uygulanacağı ve çarter party de buna ilişkin hüküm bulunduğu belirtilmiş ise de; TTK m. 1355/1 b gereğince yabancı bayraklı bir gemi hakkında TTK m. 1352 de ki şartların bulunması halinde ihtiyati haciz kararı verilmesinde mahkememizin yetkisi bulunmaktadır. Taraflar arasında çarter party de yer alan İngiliz Hukukunun uygulanmasına ilişkin hükümler bulunduğu belirtilmekle birlikte yapılacak yargılamanın da tahkim usulüne tabi olduğu tespit edilmiş olup, ihtiyati haciz talep eden taraf da 01.02.2024 tarihli dilekçesiyle tahkime başvurulduğuna dair evrakların Türkçe tercümelerini dosyaya ibraz etmiştir.
 

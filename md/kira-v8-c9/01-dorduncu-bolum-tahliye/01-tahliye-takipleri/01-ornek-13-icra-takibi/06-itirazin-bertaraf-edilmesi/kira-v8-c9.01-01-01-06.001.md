@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 8. HD 2017/11445 E., 2017/9439 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/353146200)
+
 Davacı alacaklı tarafından davalı borçlu aleyhine kira alacağı ve tahliye istemli olarak başlatılan icra takibine davalı borçlunun itirazı üzerine davacı icra mahkemesinden itirazın kaldırılması ve tahliye isteminde bulunmuş, Mahkemece davanın reddine karar verilmiş, karar davacı alacaklı tarafından temyiz edilmiştir. …
 
 … Her ne kadar 15/12/2014 tarihli dilekçe davacı alacaklı vekilinin feragat beyanını kapsıyor ise de beyan içeriğinden hakkın özünden ve davanın esasından feragat edilmediği, davanın süresinden önce açılmasından dolayı feragat edildiği, tahliye davasından ileriye dönük feragat edilmediği bu durumda 6100 sayılı HMK.nun 309. maddesi anlamında bir feragatten bahsedilemeyeceği değerlendirilip işin esası incelenerek sonucuna göre karar verilmesi gerekirken yazılı gerekçe ile davanın reddine karar verilmesi doğru değildir.

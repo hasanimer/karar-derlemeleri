@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2025/584 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1179690000)
+
 İstanbul Bölge Adliye Mahkemesi 13. Hukuk Dairesinin 10.06.2021 tarihli ve 2021/899 Esas, 2021/884 Karar sayılı kararı ile; tahkim şartının ilk itiraz olarak usulüne uygun şekilde ileri sürüldüğü, davaya konu uyuşmazlığın sözleşmeye göre açık ve net bir şekilde tahkim koşuluna bağıtlandığı, tarafların İngiliz Mahkemelerinin gayri münhasır yetkilerini kabul ederler düzenlemesinden tahkime ilişkin usul hükümlerinde İngiliz Mahkemelerinin yetkili olduğunun anlaşılması gerektiği, 25.02.2013 tarihli sözleşmeyle ... ... Exports Limited’in ilk sözleşmeden doğan tüm hak, borç ve yükümlülüklerini olduğu gibi davalıya devredildiği, dolayısıyla 25.06.1985 tarihli sözleşmedeki tahkim şartının da geçerli olup davacı vekilinin tahkim şartının geçerli olmadığına yönelik istinaf sebebinin yerinde olmadığı gerekçesiyle davacı vekilinin istinaf başvurusunun esastan reddine karar verilmiştir.
 
 …
@@ -29,6 +31,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 Davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının yukarıda açıklanan değişik gerekçe ve nedenlerden dolayı 6100 sayılı Kanun'un 371. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2023/1066 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/978424300)
 
 Mahkemece, 13.12.2012 tarihli hakem kararının Türk mahkemelerince verilmiş ve kesinleşmiş mahkeme kararı ile çeliştiği, 19.12.2013 (doğrusu 19.06.2013) tarihli kararın ise adil yargılanma hakkının ihlali suretiyle yapılan tahkim yargılaması sonucu verildiği ve kamu düzenine aykırı olduğu gerekçesi ile davanın reddine karar verilmiştir.
 
@@ -43,6 +47,8 @@ Bu itibarla dava konusu yabancı hakem kararının tanıma ve tenfiz şartların
 Yukarıda (B) bendinde (§17-43) belirtilen gerekçeyle MTO hakem heyetinin 13.12.2012 tarihli kararına yönelik davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı 6217 sayılı Kanun’un 30 uncu maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu’na eklenen geçici 3 üncü maddesi atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 429 uncu maddesi gereğince BOZULMASINA oy çokluğuyla …
 
 ## Yargıtay HGK 2009/208 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/76757200)
 
 Davalı O..AG vekili cevabında, ..Ltd.Şti.nin müvekkili şirketi temsil yetkisi bulunmadığını, davacının tespit davası açmakta hukuki yararı olmadığını, tespit davası ile sağlanacak hukuki korumanın başka bir yol veya dava ile sağlanmasının mümkün bulunduğunu, yabancı hakem kararının tenfizinin talep edilmesi halinde tüm iddialarını savunma imkanı bulunduğunu, tahkim sözleşmesinin geçerliliğinin tahkim yeri hukukuna göre belirleneceğini, hakem şartının geçerliliği konusunda Newyork Eyaleti hukukunun uygulanacağını, hakem kararının hükümsüzlüğünün tahkim yeri mahkemesinden istenebileceğini, taraflar arasında geçerli olarak kurulmuş yazılı tahkim şartının mevcut bulunduğunu, 14.05.2001 tarihli mektubun yeni bir icap olmadığını, belgede nihai satış teyidi ifadesi yer aldığını, tahkim yargılaması ve tahkim kararının kamu düzenine aykırı olmadığını belirterek davanın reddini istemiştir.
 
@@ -84,6 +90,8 @@ Hakem kararlarının infazı lazım geldiğine dair şerh verilmesi iç tahkim k
 
 ## Yargıtay 11. HD 2025/2754 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1148271600)
+
 Davacı vekili dava dilekçesinde; Milletlerarası Ticaret Odası nezdinde Paris Fransa'da gerçekleşen tahkim yargılaması neticesinde verilen 20548/.../... numaralı ve 8 Ocak 2018 tarihli kararın ve 3 Mayıs 2018 tarihli Zeyilname'nin tanınmasına ve tenfizine karar verilmesini talep etmiştir.
 
 …
@@ -101,6 +109,8 @@ Konvansiyonu'nun V/1-b ve V 2-b uyarınca Türk kamu düzenine açıkça aykır�
 VI.SONUÇ: Yukarıda açıklanan nedenlerle, davalılar vekillerinin tüm temyiz itirazlarının ayrı ayrı reddi ile Bölge Adliye Mahkemesince verilen kararın HMK'nın 370/1 hükmü uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2024/7989 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1095983600)
 
 Davacı vekili dava dilekçesinde; müvekkilinin M/V "..." gemisi donatanı ... S.A.
 İngiliz Virgin Adalarında mukim uluslararası deniz taşımacılığı ile iştigal eden bir kuruluş olduğunu, davalının demir çelik sektöründe faaliyet gösterdiğini, taraflar arasında 1994 Gencon formatına uygun olarak akdedilmiş olan 03.08.2008 tarihli Çarterparti (gemi kiralama sözleşmesi) uyarınca müvekkilinin ... ismli gemiyi Türkiye-İskenderun limanından Sudiarabistan-Jeddah limanına inşaat demiri taşınmak üzere kiraladığını, gemi kira sözleşmesi uyarınca iş bu sözleşmeden kaynaklanan her türlü uyuşmazlığın Londra'da İngiltere kanunları uyarınca tahkim ile çözüleceğinin kararlaştırıldığını, müvekkiline ait "M/V ..." gemisi ile üzerinde anlaşılan taşımanın gerçekleştirildiğini, ancak taşıma konusu emtianın tahliye işlemleri ve bu işlemlere uygulanacak kurallarda anlaşmazlık yaşanması üzerine müvekkili tarafından davalıya karşı tahkim prosedürünün başlatıldığını, atanan hakem heyeti tarafından 09.06.2015 tarihinde taraflar arasındaki uyuşmazlığa ilişkin nihai hakem kararının verildiğini, işbu dosya ile anılan hakem heyeti kararının tenfizine, 260.000,00 ABD Doları tutarındaki alacağın 01.11.2008 tarihinden itibaren üç aylık bileşik tutar üzerinden yıllık %4,5 oranında tahakkuk eden
@@ -121,6 +131,8 @@ VI.SONUÇ: Yukarda açıklanan nedenlerle, davalının temyiz itirazlarının re
 
 ## Yargıtay 11. HD 2024/7837 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1098285100)
+
 Davalı vekili cevap dilekçesinde; şirketin yerleşim yeri adresinin Ankara olması nedeniyle yetkiye itiraz ettiklerini, ayrıca müvekkilinin tahkim yargılamasından ve hakem kararından haberdar olmadığını, savunma hakkının engellendiğini, 5718 sayılı Kanunu'nun 62 nci maddesinin birinci fıkrasına göre yabancı hakem kararlarının tenfizini engelleyen hallerin tek tek gösterildiğini, sunulan sözleşmedeki evrakların altında müvekkil şirket yetkilisine ait imzayı kabul etmediklerin, zira bu imzanın şirketin asıl yetkililerine ait olmadığını, bu nedenle sözleşmenin şirketi bağlamadığını belirterek davanın reddini istemiştir.
 
 …
@@ -137,6 +149,8 @@ Hukuk Dairesinin 06.12.2021 Tarih 2020/4516 E., 2021/6853 K. sayılı ilamı), d
 VI.SONUÇ: Yukarda açıklanan nedenlerle, tarafların temyiz istemlerinin reddi ile Bölge Adliye Mahkemesince verilen kararın 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2024/6919 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1088067800)
 
 Davacı vekili dava dilekçesinde; müvekkili ile davalılar arasında 05.10.2018 tarihinde mısır alım satım sözleşmesinin imzalandığını, avans olarak 700.000,00 euro tutarında ön ödeme karşılığında müvekkiline sözleşme uyarınca ürün teslimatı yapılmadığı gibi avans bedelinin de iade edilmediğini ileri sürerek müvekkili tarafından teslim alınan yaklaşık 133 ton kanola bedelinin mahsup edilerek davalılardan Tarbigem’e ödenmiş olan bedel ile haksız fiil neticesinde müvekkilinin uğramış olduğu zarar ve yoksun kalınan kara karşılık olarak şimdilik 250.000,00 TL’nin, haksız fiilin gerçekleştiği tarihten itibaren işleyecek ticari temerrüt faizi ile birlikte davalılardan müştereken ve müteselsilen tahsiline, bunun mümkün olmaması halinde, yine müvekkili tarafından teslim alınan yaklaşık 133 ton kanola bedelinin mahsubu ile müvekkili tarafından davalılardan Tarbigem’e yapılmış olan ödemelerin temerrüt faizi ile birlikte sebepsiz zenginleşme hükümleri gereğince davalıdan tahsiline karar verilmesini talep etmiştir.
 
@@ -158,6 +172,8 @@ VI. SONUÇ: Yukarda (1) numaralı bentte açıklanan nedenlerle davacı vekilini
 
 ## Yargıtay 6. HD 2024/3264 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1109283500)
+
 Davacı dava dilekçesinde özetle; Rusya Federasyonu Sverdllovsk Bölgesi Tahkim Mahkemesi tarafından davalıdan olan alacağının tahsiline ilişkin verilen kararın tenfizini talep ve dava etmiştir.
 
 …
@@ -173,6 +189,8 @@ Bölge Adliye Mahkemesi kararı, davacının tenfizini istediği kararın Rusya 
 SONUÇ: Yukarıda açıklanan nedenlerle Ankara Bölge Adliye Mahkemesi 23. Hukuk Dairesinin ilk derece mahkemesince verilen kararın kaldırılarak yeniden esas hakkında verdiği karar usul ve yasaya aykırı görüldüğünden BOZULMASINA. HMK'nın 373/2. maddesi gereğince dosyanın Ankara Bölge Adliye Mahkemesi 23.Hukuk Dairesine GÖNDERİLMESİNE …
 
 ## Yargıtay 11. HD 2024/1567 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1030884900)
 
 Davacı vekili dava dilekçesinde; müvekkili ile davalı arasında mercimek alım satımına ilişkin sözleşme imzalandığını, bu sözleşmeden doğan uyuşmazlık nedeniyle İngiltere’de yerleşik Hububat ve Yem Ticaret Birliği nezdinde tahkim yoluna gidildiğini, tahkim kararı ile davalının davacıya 525.658,48 usd asıl alacak, bu asıl alacağa 28 Ocak 2011 tarihinden itibaren fiili ödeme gününe kadar her üç ayda bir bileşik olarak hesap edilecek yıllık % 4 faiz ve 10.592,00 İngiliz Sterlini yargılama gideri ödemesine karar verildiğini, davalıya söz konusu hakem kararına konu borcu ödemesinin bildirilmesine karşılık davalı tarafından borcun ödenmediğini ileri sürerek, söz konusu kesinleşmiş hakem kararının tanıma ve tenfizine karar verilmesini talep etmiştir.
 
@@ -194,6 +212,8 @@ Davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usu
 
 ## Yargıtay 6. HD 2023/4212 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/989775900)
+
 Davacı vekili dava dilekçesinde; taraflar arasında 18.06.2012 tarihli kalsiyum amonyum nitrat ve amonyum nitrat ile nitrik asit tesisi üretimi için tesis inşasına ilişkin bir sözleşme imzalandığını, sözleşmenin 21.1 maddesi uyarınca tarafların bu sözleşmeden ve bu sözleşme ile ilgili olarak aralarında çıkacak tüm anlaşmazlıkları öncelikle üst düzey yöneticilerinin karşılıklı görüşmeleri ile çözmeyi ve bir tarafın açık ve yazılı olarak sulh görüşmesi talep etmesinin üzerinden bir ay geçtiği halde taraflar arasında herhangi bir mutabakata varılmaması halinde sözleşmenin 21.2. maddesinde düzenlenen tahkim şartının geçerli olacağının, münhasıran ve kesin olarak Zürih şehrinde bulunan bir tahkim mahkemesi kanalıyla anlaşmazlık tarihinde geçerli ICC Tahkim Yönetmeliğine göre atanmış 3 (üç) adet tahkim hakimi tarafından ve anlaşmazlık tarihinde geçerli ICC Tahkim Yönetmeliği uyarınca çözümleneceğinin kararlaştırıldığını,müvekkilinin 11.05.2016 tarihinde davalıya karşı Milletlerarası Ticaret Odası nezdinde bir tahkim davası ikame ettiğini, tahkim davasının konusunun, sözleşme kapsamında tesisin devir tesliminin gerçekleştiğinin tespiti ile bunun sonucunda muaccel hale gelen son taksit
 tutarının ödenmesi, davalı tarafından gecikme iddiasıyla haksız biçimde paraya çevrilen banka teminatı tutarlarının iadesi, davalı tarafından ortak deneme çalışması kapsamında hak ettiğini iddia ettiği prim alacağı için haksız biçimde paraya çevrilen banka teminatı tutarının iadesi ve davalı tarafından davacıya ortak deneme çalışmasından doğan prim alacağının ödenmesi ile varlığı ikrar edilip de davacıya ödenmemiş tutarların ödenmesi talepleri olduğunu, davalı tarafta tahkim davası kapsamında müvekkiline karşı dava açtığını, hakem heyetinin 23.08.2018 tarihinde karar tesis ettiğini, davalının yasal süresi içerisinde karara karşı iptal davası açmaması sebebiyle kesinleştiğini, tahkim hakem kararının kesinleşmiş olması sebebiyle tarafları açısından bağlayıcı hale geldiğini, hakem kararının bir eda hükmü içermekte olduğunu ve davalının mal varlığının bulunduğu Türkiye'de hüküm doğurabilmesi için tenfiz edilmesi gerektiğini ileri sürerek, 23.08.2018 tarihli yabancı hakem heyeti kararının tenfizine karar verilmesini talep etmiştir.
 
@@ -207,6 +227,8 @@ yeminli tercümesi sunulan sicil kaydı ve bu kayıtlar içerisinde bulunan Note
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanunun 370 nci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 6. HD 2023/3789 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/985289400)
 
 Davacı vekili; müvekkili şirket ile davalı şirket arasında 10.02.2017 tarihinde turizm hizmet sözleşmesi imzalandığını, müvekkili tarafından yapılan başvurulara rağmen davalı şirketin ödeme yapmadığını, bunun üzerine davalı şirkete karşı tahkim mahkemesine başvurmak zorunda kalındığını, Ukrayna Uluslararası Ticaret Tahkim Mahkemesinin 82/2019 sayılı 17 Nisan 2020 tarihli kararı ile; müvekkilinin davalı şirketten 958.135,35 ABD dolar alacağının tahsiline kesin olarak karar verildiğini ileri sürerek alacağın tahsil edilebilmesi için Ukrayna Uluslararası Ticaret Tahkim Mahkemesi 82/2019 sayılı kararının Türkiye'de tenfizine karar verilmesini talep ve dava etmiştir.
 
@@ -223,6 +245,8 @@ Davalı vekili; tahkim kararının tahkim mahkemesi tarafından müvekkiline teb
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanunun 370 nci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2023/1334 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/954101400)
 
 Davacı vekili dava dilekçesinde; müvekkilinin 2.860 mt. dökme arpa yükünün Azov, Rusya'dan Khoms, Libya'ya taşınması amacı ile TURA isimli gemiyi davalı gemi donatanı Target Shıpping&Tradıng Corp şirketinden kiraladığını ve yükün Tura isimli gemiye yüklendiğini, navlun ödemesi yapıldıktan sonra geminin İstanbul Boğazı geçişinde teknik arızalar nedeniyle gecikme yaşandığını ve bir süre sonra geminin bulunduğu mevki ile ilgili haber alınamadığı taşıma nedeniyle uğradığı zararların tazmini amacıyla İngiltere'de Londra Deniz Hakemleri Birliğine müracaat ettiğini, yabancı hakem kararı gereğince, müvekkili lehine 340.960,92 USD ve 10.099,04 euronun 15.09.2013 tarihinden itibaren ödeme gününe kadar üç ayda bir taahhuk edecek şekilde yıllık %5 oranında işlemiş bileşik faizi ile birlikte ve müvekkili şirket tarafından tahkim yargılaması için ödenen 3.085,00 İngiliz Sterlininin davalı gemi donatanından tahsiline hükmedildiğini, bu doğrultuda, karar ile tahsiline karar verilen tutarların, dava tarihi olan 16.06.2014 tarihine kadar işlemiş faizi ile birlikte, 374.257,00 USD ve 11.085,00 euro ile birlikte 3.085,00 İngiliz Sterlini'ne tekabül ettiğini ileri sürerek, fazlaya ilişkin hakları saklı
 kalmak kaydı ile 25.03.2014 tarihli İngiltere'de Londra Deniz Hakemleri Birliği hakemi J.C Sheppard tarafından verilen hakem kararının tenfizine karar verilmesini talep etmiştir.

@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay İBK 10.02.2012 tarihli, 2010/1 E., 2012/1 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/43582300)
+
 Yargıtay 2. Hukuk Dairesi’nin 08.06.2006 gün ve E:2006/2612 K:2006/9147 sayılı kararında; tanıma ve tenfizde yabancı mahkeme kararının doğruluğunun, uygulanmış olan usul hükümlerinin, maddi ve hukuki tespitlerin inceleme dışında tutulması gerektiği, kamu düzenine açıkça aykırılığın ancak, Anayasa ile düzenlenen temel hak ve hürriyetlere, milletlerarası hukukta kabul edilen temel ilkelere, adil yargılanma ve savunma hakkına, genel ahlaka, Türk hukuk düzeninin temelini oluşturan ve devletin vazgeçemeyeceği ilkelere aykırılık halleri ile sınırlı bulunduğu, bu itibarla yabancı mahkeme ilamının gerekçesiz olmasının kamu düzenine aykırı ve dolayısıyla tenfize engel kabul edilemeyeceği belirtilmiş, anılan Daire Başkanlığı’nca da istikrarlı son uygulamalarının bu yönde olduğu açıklanmıştır.
 
 Yargıtay 13. Hukuk Dairesi’nin 05.12.2001 gün ve E:2001/9007 K:2001/11406 ve 02.10.2003 gün ve E:2003/6226 K:2001/11095 sayılı kararlarında; yabancı mahkeme ilamlarının gerekçe ihtiva etmemesinin Anayasa ve kamu düzenine aykırı olması nedeniyle tanıma ve tenfize engel teşkil edeceği benimsenmiş, görüş yazılarında da aynı yöne işaret edilmiştir.
@@ -40,6 +42,8 @@ Burada yabancı mahkeme ilamının tenfizinin reddini temin edebilecek tek imkâ
 Diğer bir değişle, ilamda bir gerekçenin bulunması veya bulunmaması ilamda yer alan hükmün kamu düzenine aykırılığını belirlemede önem taşımamaktadır. Tenfizi talep edilen yabancı mahkeme ilamında Türk Usul Hukuku’nun anladığı anlamda bir gerekçenin bulunması ya da bulunmaması Türk Kamu düzeninin müdahalesi bakımından tenfiz için ne etkilidir ne de gereklidir. Aksinin kabulü, yeniden yargılama yapmak sonucunu doğuracağı gibi yabancı ilamı ittihaz eyleyen mahkemenin de denetim ve inceleme organı haline gelmek gibi istenilmeyen bir durum belirecektir.
 
 ## Yargıtay HGK 2024/538 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1103308000)
 
 Davacı vekili dava dilekçesinde; Frankfurt am Main Noteri Dr. ...’ın huzurunda düzenlenen 30.12.2003 tarihli vasiyetnamenin açılıp okunmasını ve terekede gerekli önlemlerin alınmasına karar verilmesini talep etmiştir. Davacı vekili, 26.06.2019 tarihli celsede ise davanın tanıma tenfiz davası olarak ıslahını talep etmiştir.
 
@@ -61,6 +65,8 @@ Her mahkeme kararının kesin delil ve kesin hüküm olmak üzere iki sonucu var
 Davalı mirasçı ... vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı 6100 sayılı Kanun'un 371 inci maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2019/1394 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/579490500)
 
 “…Davacı vekili, Almanya Heilbornn Eyalet Mahkemesi tarafından verilen 11.01.2010 tarih ve 5 O 234/09 St numaralı kararın kesinleştiğini ileri sürerek bu kararın tenfizine karar verilmesini talep ve dava etmiştir …
 
@@ -86,6 +92,8 @@ SONUÇ: Davalı vekilinin temyiz itirazlarının kabulü ile direnme kararının
 …
 
 ## Yargıtay HGK 2019/812 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/520338900)
 
 Mahkemece, toplanan delillere göre; tenfizi talep olunan yabancı ülke tahkim kararının apostille şerhli kesinleşmiş aslı ve noter tercümesinin dosyaya sunulduğu, tenfizi talep olunan yabancı tahkim ilamının ülkemiz kamu düzenine aykırı bir yönünün bulunmadığı, münhasıran Türk Mahkemelerinin yetkisine giren bir konuya ilişkin olmadığı, yargılama sırasında tenfizi talep olunan ülkenin usul hükümlerinin uygulanmasının doğal olup, yargılama sırasında adil yargılama hakkının ihlal edilmediği, usulüne uygun kesinleştiği, davalının, tenfizi talep edilen ilamın Türk kamu düzenini ilgilendiren vergi ve gümrük mevzuatına aykırı olduğuna ilişkin savunmasının tenfizi talep edilen ilamın temyiz safhası ve temyizden önceki safhada ileri sürüldüğü ve bu savunmanın yargılamada tartışılıp değerlendirildiği, Türk kamu düzenine aykırılık bulunmadığı gibi, İngiltere Devleti ile ülkemiz arasında aynı konuda çifte vergilendirmenin önlenmesine ilişkin uluslararası sözleşmenin varlığı karşısında davalının bunu ülkemizde dile getirip varsa mağduriyetini önleyebileceği, tenfiz davasında yerindelik denetimi yapılamayacağı, İngiltere Devleti ile ülkemiz arasında bu tür davalarla ilgili olarak gerek
 uluslararası sözleşme gerekse fiili uygulama bulunduğundan mütekabiliyet koşulunun gerçekleştiği gerekçeleriyle davanın kabulüne karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
@@ -136,6 +144,8 @@ Davalı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usu
 
 ## Yargıtay 11. HD 2025/6396 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182935000)
+
 Davacı vekili dava dilekçesinde; müvekkili ile dava dışı ... arasında, ... isimli geminin satışı konulu 3.014.853,00 USD bedelli ve 23.01.2020 tarihli gemi alım satım sözleşmesi akdedildiğini, 23.01.2020 tarihinde yine müvekkili, .... arasında üç taraflı bir sözleşme akdedildiğini ve üçlü sözleşme'nin, İngiliz Hukuku’na tabi olduğunu, taraflar arasında üçlü sözleşme nedeniyle doğabilecek her türlü uyuşmazlığın, 1996 tarihli İngiliz Tahkim Kanunu hükümlerine göre, Londra şehrinde yapılacak tahkim yargılamasıyla nihai olarak çözüleceğini, tahkim yargılamasına, Londra Deniz Tahkim Derneği’nin usul kurallarına göre bakılacağı kararlaştırıldığını, taraflar arasında akdedilen sözleşmeler uyarınca, gemi satış bedelinden depozito olarak ödenmesi kararlaştırılan 904.455,90 USD'nin müvekkili şirket tarafından ödendiğini, karşı tarafça sözleşmeye konu gemi teslim edilmediği gibi ödenen depozito bedelinin de sadece 49.985,00 USD'sinin iade edildiğini, bakiye bedelin ise yazılı ve sözlü tüm uyarılara rağmen müvekkili şirkete ödenmediğini, Londra Denizcilik Hakem Birliği (LMAA) Tahkim Mahkemesi tarafından gerçekleştirilen tahkim yargılaması neticesinde müvekkilinin talebinin kabulüne karar
 verildiğini, tahkim kararının kesinleştiğini ileri sürerek fazlaya ilişkin tüm talep ve dava hakları saklı kalmak kaydıyla, Tahkim Mahkemesi tarafından verilen 03.09.2020 tarihli kesinleşmiş hakem kararının, Türkiye ve İngiltere’nin taraf olduğunu,Yabancı Hakem Kararlarının Tanınması ve Tenfizi Hakkındaki New York Anlaşması’na göre aynen tenfizine karar verilmesini talep etmiştir.
 
@@ -153,6 +163,8 @@ VI. SONUÇ: Yukarıda açıklanan nedenlerle, davalı vekilinin temyiz itirazlar
 
 ## Yargıtay 11. HD 2025/4500 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1167445000)
+
 Davacı vekili dava dilekçesinde; taraflar arasında 08 Nisan 2019 tarihli pamuk alım satım sözleşmesi imzalandığını, sözleşmede pamuğun kalitesi ile ilgili olarak ortaya çıkabilecek her türlü ihtilafın International .. .. Ltd.'nin (...) tüzükleri uyarınca tahkimle çözüleceğinin kararlaştırıldığını, davalının müvekkiline kalitesiz pamuk teslim ettiğini, tüm uyarılara rağmen zararı ödenmeyen müvekkilinin ihtilafların çözümü için ...'ne tahkim başvurusu yaptığını, yapılan tahkim yargılaması neticesinde müvekkili zararının karşılanmasına karar verildiğini ileri sürerek 18.02.2020 tarihli ... Ltd. ..-19B no'lu tahkim kararı ve 17.07.2020 tarihli ... Ltd. AO1 .. .. no'lu tahkim kararının Türkiye'de tanınması ve tenfizine karar verilmesini talep etmiştir.
 
 …
@@ -168,6 +180,8 @@ Davalı vekili cevap dilekçesinde; davacının teminat yatırması gerektiğini
 VI. SONUÇ: Yukarda açıklanan nedenlerle, davalı vekilinin temyiz itirazlarının reddi ile Bölge Adliye Mahkemesince verilen kararın HMK'nın 370/1 hükmü uyarınca ONANMASINA …
 
 ## Yargıtay 6. HD 2023/298 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/885428300)
 
 Davacı yüklenici vekili dava dilekçesinde özetle; müvekkili ile davalı arasında düzenlenen 08.05.2014 tarihli sözleşme ile yapımı üstlenilen namlu düzleştirici makinesinin tesliminin yapıldığını, ancak davalının makineyi iade etmek istemesi üzerine yapılan tahkim yargılaması sonucunda davalının tahkim başvurusunun reddine, tahkim masraflarının ve avukatlık ücretinin müvekkiline ödenmesine karar verildiğini, kararın icra edilebilirlik şerhi alındığı halde bedelin ödenmediğini ileri sürerek, 17/03/2019 tarihli Ad Hoc Tahkim kararı ve Zürih Kantonu Yüksek Mahkemesinin PG190006-O/u işletme numaralı icra edilebilirlik kararının tanıma ve tenfizine karar verilmesini talep etmiştir.
 
@@ -185,6 +199,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanunun 370 nci 
 
 ## Yargıtay 11. HD 2020/5051 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/630260200)
+
 Davacı vekili, davalının yurt dışında araçlarına yakıt temini ve sair ihtiyaçlarının giderilmesi için davacı ile ticari ilişki kurduğunu, davalının davacıya olan borcunu ödememesi üzerine dava açıldığını, Steyr Bölge Mahkemesinde görülen dava sonucunda davalının davacıya 270.987,87 Euro borçlu olduğuna karar verildiğini ileri sürerek, Steyr Bölge Mahkemesinin 29.04.2016 tarihli ve 3 Cg 15/13 a-84 sayılı kararının tanınmasına ve tenfizine karar verilmesini talep ve dava etmiştir.
 
 Davalı temsilcisi, taraflar arasındaki sözleşmeden doğacak tüm ihtilaflara Türk Hukukunun uygulanacağını, yetkili mahkemenin İstanbul Mahkemeleri olduğunu, ayrıca tenfizi istenen kararın tenfiz şartlarına haiz olmadığını belirterek, davanın reddini istemiştir.
@@ -198,6 +214,8 @@ Her ne kadar tanıma ve tenfize ilişkin olarak Bölge Adliye Mahkemesince daval
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 19. HD 2019/5237 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/559133900)
 
 Davacı vekili, taraflar arasındaki 11/02/2011 ve 01/08/2011 tarihli sözleşmeler uyarınca davalıya satılan ... bedelinin ödenmemesi üzerine anlaşmazlığın çözümü için Uluslararası ... Birliği Takhim Heyetine başvurduğunu, Uluslararası ... Birliği Tahkim Heyeti tarafından davacının haklı bulunmasına yönelik verilen kararın davalının temyizi üzerine Uluslararası ... Birliği Tahkim Heyeti Teknik Temyiz Heyeti tarafından verilen 12/06/2013 tarihli kararın taraflara tebliğ edilerek kesinleştiğini ileri sürerek, Uluslararası ... Birliği Tahkim Heyeti Teknik Temyiz Heyeti kararının tenfizine karar verilmesini talep ve dava etmiştir.
 

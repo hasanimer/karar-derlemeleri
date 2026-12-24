@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 4. HD 2025/4065 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1164358000)
+
 Davacı vekili dava dilekçesinde; 20.10.2020 tarihinde davacının oğlunun sevk ve idaresindeki araç ile davalı ... tarafından zorunlu mali sorumluluk sigortası yapılan aracın karıştığı trafik kazasında davacının desteği oğlunun vefat ettiğini, davacının oğlunun desteğinden yoksun kaldığını, zararın giderilmesi için sigorta şirketine başvuru yapıldığını ancak başvuruya olumlu yanıt verilmediğini ileri sürerek fazlaya ilişkin hakları saklı kalmak kaydı ile 15.000,00 TL destekten yoksun kalma tazminatının kaza tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsilini talep etmiş, talebini 168.255,00 TL' ye ıslah etmiştir.
 
 …
@@ -39,6 +41,8 @@ Yukarıda (2) ve (3) numaralı bentlerde açıklanan sebeplerle davacı vekilini
 
 ## Yargıtay 11. HD 2025/2937 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1168289200)
+
 Davacı vekili dava dilekçesinde; davacının “... 3” isimli ... yatını davalı ... nezdinde sigortaladığını, ... priminin ödendiğini, ...’te bulunan yatın 07.09.2018'de bilinmeyen bir sebepten tamamen yanarak battığını, hasar bildirimi yapıldığını, ... şirketinin 04.12.2018 tarihli cevabında yatın ticari amaçlar ile kullanılması halinde poliçe ile verilen teminatın geçersiz olacağı klozuna istinaden teminat dışı kaldığının belirtildiğini, oysa ki yatın şirket yetkilileri ve ailelerinin kullanmasına özgülenmiş olduğunu ileri sürerek şimdilik 550.000,00 TL tazminatın riziko gerçekleşme tarihinden itibaren yasal faiziyle davalıdan tahsiline karar verilmesini istemiştir.
 
 …
@@ -55,6 +59,8 @@ Tahkim Komisyonları, vekalet ücretine hükmederken, bu Tarifenin ikinci kısm�
 Davalı vekilinin temyiz itirazlarının kabulü ile ... Tahkim Komisyonu İtiraz Hakem Heyeti kararının hüküm fıkrasının (2) numaralı bendinde yer alan “07.09.2018” ibaresinin çıkartılarak yerine “04.12.2018” ibaresinin, (5) numaralı bendinde yer alan "2.510,00 TL" ibaresinin çıkartılarak yerine "3.920,00 TL" ibaresinin, (4) numaralı bendinde yer alan "31.050,00 TL" ibaresinin çıkartılarak yerine "13.170,00 TL" ibaresinin yazılması suretiyle DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 3. HD 2025/2729 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1144317600)
 
 Davacı vekili; müvekkilinin prim alacağının tahsili için tahkim yoluna başvurduğunu, talebinin reddedildiğini, açık sözleşme hükümlerinin uygulanmadığını, açık sözleşme hükmünün yorumlamaya tabi tutulmak suretiyle tarafların iradesinin yok sayıldığını, temel hak ve özgürlüklerden sözleşme özgürlüğü ve hukukun temel ilkelerinden hukuk güvenliği ilkesinin ihlal edilmesinin başlı başına kararı kamu düzenine aykırı hale getirdiğini, TFF Tahkim Kurulu tarafından yapılan yargılamada müvekkilinin ısrarlı talebine rağmen kurul tarafından duruşma açılmadığını, müvekkilinin hukuki dinlenilme hakkına riayet edilmediğini, duruşma talebinin reddine dair herhangi bir gerekçeye de yer verilmediğini belirterek kamu düzenine aykırılık barındıran, eşitlik ilkesini ve hukuki dinlenilme hakkını ihlal eden TFF Tahkim Kurulunun 16.02.2024 tarihli ve 2023/510 E., 2024/77 K. sayılı kararının iptalini talep etmiştir.
 
@@ -74,6 +80,8 @@ Temyiz olunan Bölge Adliye Mahkemesi (İlk Derece) kararının hüküm fıkras�
 
 ## Yargıtay 3. HD 2025/2605 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1158063300)
+
 Davacı vekili; taraflar arasında yapılan 26.12.2013 tarihli sözleşme gereğince davacı avukatın davalıların taraf olduğu ... - ... Metro hattı ihalesine ilişkin ... Büyükşehir Belediyesi Başkanlığı aleyhine yürütülen Milletlerarası Tahkim dosyasında vekil olarak yer aldığını, tahkim dosyasının başarı ile sonuçlandığını, davalılar lehine 33.791.730,66 Euro bedelin, ...
 
 …
@@ -90,6 +98,8 @@ Asliye Hukuk Mahkemesinin 2022/176 E. sayılı dosyası üzerinden dava açıld�
 İlk Derece Mahkemesi Kararının hüküm fıkrasının (4) ve (5) numaralı bentlerinin hükümden çıkartılarak yerlerine (4) bentte " Karar tarihinde yürürlükte bulunan Harçlar Tarifesi gereğince alınması gereken 1.127.384,14 TL harçtan, peşin olarak alınan 212.225,15 TL harcın mahsubuna, eksik 915.159,00 TL harcın davalılardan tahsili ile Hazineye irat kaydına"; (5) bentte" Karar tarihinde yürürlükte bulunan ...Ü.T. gereğince hesaplanan 478.592,00 TL vekalet ücretinin davalılardan tahsili ile davacıya ödenmesine," cümlelerinin yazılması suretiyle hükmün DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 4. HD 2025/2110 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1151655200)
 
 Davacı vekili dava dilekçesinde; davalının ZMSS poliçesi ile sigortaladığı aracın, yaya olan davacıya 29.04.2018 tarihinde çarpması sonucunda yaralamalı trafik kazasının meydana geldiğini ve kaza nedeniyle davacının malul kaldığını, davalı tarafa yapılan başvuru sonucunda davalı tarafça 18.885,47 TL ödeme yapılsa da yapılan ödemenin davacının zararını karşılamadığını beyanla fazlaya ilişkin hakların saklı kalması kaydıyla şimdilik 7.800,00 TL sürekli iş göremezlik tazminatı ve 200,00 TL geçici iş göremezlik tazminatı olmak üzere toplam 8.000,00 TL tazminatın temerrüt tarihinden itibaren işleyecek avans faizi ile birlikte tahsilini talep etmiş ve ıslah dilekçesiyle talebini 348.171,37 TL'ye yükseltmiştir.
 
@@ -109,6 +119,8 @@ Yukarıda (1) numaralı bentte açıklanan nedenlerle davalı vekilinin temyiz i
 
 ## Yargıtay 6. HD 2025/2024 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1157569200)
+
 1\.
 
 …
@@ -123,6 +135,8 @@ Yukarıda (7) no'lu bentte yazılı sebeplerle temyiz olunan Bölge Adliye Mahke
 
 ## Yargıtay 6. HD 2025/1758 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1152551700)
+
 Davalı vekili cevap dilekçesinde; müvekkilinin Libya'da mukim "Libya İdare Merkezleri Kalkındırma ve Geliştirme İdaresi" (ODAC) ile 28.8.1375 (miladi 2007) tarihli sözleşmeyi akdederek, Trablus kentindeki Al-Fateh Üniversitesi’nin bazı fakülte binalarının onarım işlerini üstlendiğini ve bu kapsamda mühendislik fakültesinin onarım işçiliğini de 15.01.2008 tarihli taşeron sözleşmesi ile davacıya verdiğini, davacının sözleşme uyarınca 28 tane işçisini 2008-2009 yıllarında Libya'da çalıştırdığını ancak, Libya'da başlayan iç karışıklıklar nedeniyle müvekkilinin şantiyelerini kapatarak Libya’yı terk etmek zorunda kaldığını, davacının işçilerinin de hizmet sözleşmelerinin son bulduğunu, bu kapsamda 17 işçi tarafından açılan davaların sonucunda başlatılan ilamlı icra takiplerine istinaden müvekkili şirketin 2019 - 2021 yılları arasında davacının 17 tane işçisine toplamda 525.770,87 TL kıdem ve ihbar tazminatı, faiz, yargılama gideri ve icra masrafı, ilam ve icra vekalet ücreti ödemek zorunda kaldığını, akabinde müvekkilinin davacı işçilerine yapmak zorunda kaldığı söz konusu ödemeleri genel hükümler ve sözleşmenin ilgili maddeleri uyarınca davalıya rücu etmek için davacı aleyhine Ankara 4.
 
 …
@@ -134,6 +148,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile, h
 Temyiz olunan Bölge Adliye Mahkemesi kararının HMK’nın 370/1. maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2025/1519 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1163482600)
 
 Davacı vekili; davacı şirket ile davalı avukat arasında 28.04.2020 tarihli tahkim-danışmanlık hizmet sözleşmesi imzalandığını, yapılan karşılıklı anlaşma ile vekalet ilişkisinin sonlandırılmasına karar verildiğini, 24.07.2020 tarihinde davalı tarafın vekillikten azledildiğini, akabinde davalı tarafça İstanbul Tahkim Merkezine yapılan başvuru neticesinde 02.03.2021 tarihinde davanın kısmen kabulüne karar verildiğini, kararın Ankara 16.
 
@@ -147,6 +163,8 @@ Hakem kararı nihaidir." şeklinde düzenlemenin yer aldığı, taraflar arasın
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 371. maddesi davacı yararına BOZULMASINA …
 
 ## Yargıtay 4. HD 2025/1505 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1151362900)
 
 Davacı vekili dava dilekçesinde; 10.02.2021 tarihinde davacının yolcu olduğu ve davalı ...Ş.' nin zorunlu mali sorumluluk sigorta poliçesini düzenlediği araç ile davalı ...Ş.'nin zorunlu mali sorumluluk sigortasını düzenlediği aracın karıştığı trafik kazasında davacının yaralandığını ve malul kaldığını, davalı ... şirketlerine yapılan başvuruya olumlu yanıt verilmediğini iddia ederek, fazlaya ilişkin haklarını saklı tutarak, 5.000,00 TL sürekli iş göremezlik tazminatının ... Sigorta A.Ş.'den, 5.000,00 TL sürekli iş göremezlik tazminatının davalı ...Ş.'den temerrüt tarihinden itibaren işleyecek avans faizi ile birlikte tahsilini talep etmiş, davalı ...Ş. yönünden sürekli iş göremezlik tazminatı talebini 430.000,00 TL'ye, davalı ...Ş. yönünden sürekli iş göremezlik tazminatı talebini 144.061,30 TL'ye ıslah etmiştir.
 
@@ -165,6 +183,8 @@ Yönünden 249.392,90 TL sürekli iş göremezlik tazminatının 30.03.2022 tari
 Yukarıda (2) numaralı bentte açıklanan nedenlerle davalı ...Ş. vekilinin temyiz itirazlarının kabulü ile temyiz olunan İtiraz Hakem Heyeti kararının BOZULMASINA …
 
 ## Yargıtay 11. HD 2025/1117 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1136376200)
 
 Davacı vekili dava dilekçesinde; Çin Uluslararası Ekonomik ve Ticaret Hakemlik Komisyonu'nun 11.06.2018 tarihinde vermiş olduğu hakem kararının tenfizine karar verilmesini talep etmiştir.
 
@@ -189,6 +209,8 @@ V. SONUÇ: Yukarda açıklanan nedenlerle, davalılar vekilinin temyiz itirazlar
 
 ## Yargıtay 4. HD 2025/1019 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1144850300)
+
 Davacı vekili dava dilekçesinde; 05.08.2019 tarihinde davacının sevk ve idaresindeki motosiklet ile davalı ... tarafından zorunlu mali sorumluluk sigortası yapılan aracın karıştığı trafik kazasında davacının yaralandığını ve malul kaldığını, davalı ... şirketine yapılan başvuruya olumlu yanıt verilmediğini iddia ederek, fazlaya ilişkin haklarını saklı tutarak, 42.000,00 TL sürekli iş göremezlik tazminatının temerrüt tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsilini talep etmiş, sürekli iş göremezlik tazminatı talebini 390.000,00 TL'ye ıslah etmiştir.
 
 …
@@ -204,6 +226,8 @@ Uyuşmazlık Hakem Heyetinin yukarıda belirtilen kararına karşı süresi içi
 Yukarıda (2) ve (3) numaralı bentlerde açıklanan nedenlerle taraf vekillerinin, (4) numaralı bentte açıklanan nedenle davalı vekilinin temyiz itirazlarının kabulü ile temyiz olunan İtiraz Hakem Heyeti kararının BOZULMASINA …
 
 ## Yargıtay 3. HD 2025/671 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1127107200)
 
 Davacı vekili; müvekkili ile davalı arasında 25.12.2018 tarihinde "Sertifikalı Yonca Tohumluk Üretim Sözleşmesi" imzalandığını, müvekkili tarafından 2022 hasat sezonuna kadar sözleşmede belirtilen şartlara uygun olarak yonca tohumunun yetiştirildiğini ve davalı tarafından satın alındığını, 2022 yılında ise davalı şirket yetkililerinin sözleşme hükümlerine uymadığını, taraflar arasındaki sözleşmede tahkim şartı bulunduğundan, yetiştirilen yonca tohumlarının davalı tarafından usulüne uygun şekilde sözleşmede belirtilen miktar üzerinden satın alınması için Türkiye Tohumcular Birliği Hakem Kuruluna başvurulduğunu, sözleşmede yazılı olarak ürün fiyatı kararlaştırılmasına rağmen Hakem Kurulunca re'sen fiyat araştırması yoluna gidildiğini, hakemlerin yetkisinin dışına çıkarak karar verdiğini, Hakem Kurulu tarafından verilen kararın tahkim taleplerinin tamamını kapsamadığını, yonca tohumlarının sözleşmeye uygun üretildiği yolundaki kararın rapora dayalı olduğunu ve yerinde olduğunu, taraflar arasında fiyat anlaşmazlığı bulunsa dahi esas alınması gerekenin sözleşme hükümleri olduğunu belirterek, Türkiye Tohumcular Birliği Hakem Kurulu tarafından 2022/10 E. sayılı dosyadan 10.05.2023
 tarihinde verilen kararın HMK'nın 439/3. maddesi uyarınca, yonca tohumu fiyatı, tahkim ücreti, yargılama gideri ve vekalet ücreti yönünden iptalini istemiştir.
@@ -222,6 +246,8 @@ vekili temyiz isteminde bulunmuştur.
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 370. maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 4. HD 2024/13794 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1129309000)
 
 Davacı vekili dava dilekçesinde; aleyhine başvurulan sigorta şirketinin Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigorta poliçesi tanzim ettiği aracın karıştığı trafık kazasında yaya konumundaki davacının yaralanarak malul kaldığını, bu nedenle 5.000,00 TL sürekli iş göremezlik tazminatının temerrüt tarihinden itibaren yasal faizi ile tahsilini talep etmiş, ıslah dilekçesi ile talebini 390.000,00 TL'ye yükseltmiştir.
 

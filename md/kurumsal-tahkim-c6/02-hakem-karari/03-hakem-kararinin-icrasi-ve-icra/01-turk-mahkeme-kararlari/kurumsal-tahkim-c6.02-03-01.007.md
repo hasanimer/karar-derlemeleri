@@ -23,9 +23,13 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 15. HD 2017/314 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/295730100)
+
 Heyetçe incelemesine gerek görüldüğü ve tanıma ile tenfizi istenen yabancı hakem kararının iptali için iptâl davası açıldığı anlaşıldığı ve taraflarca bu davanın da sonuçlandığı ileri sürüldüğünden mahkemece taraflardan ayrı ayrı açılan tenfizi istenen hakem kararının iptâl davasıyla ilgili verilen kararın kesinleşme ya da icra edilebilirlik şerhini taşıyan ve şerhi bulunan aslı ve tasdikli tercümesi istenip temin edildikten sonra dosyanın Dairemize gönderilmesi için mahalline GERİ ÇEVRİLMESİNE, 26.01.2017 gününde oybirliğiyle karar verildi.
 
 ## Yargıtay 13. HD 2016/2301 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/226699100)
 
 Davacı, davalı tüketicinin kendilerinden satın aldığı araçta turbo şarz arızasının meydana geldiğini, araç bakımlarının zamanında yapılmaması nedeniyle garanti kapsamında ücretsiz onarılmasının kabul edilmemesi nedeniyle hakem heyetine başvurduğunu, Varto Hakem Heyetinin 21.11.2013 tarihli kararı ile ... plakalı ford connect aracın arızasının garanti kapsamında giderilmesine karar verildiğini, bu kararın hukuka aykırı olduğunu ileri sürerek iptaline karar verilmesini istemiştir.
 
@@ -38,6 +42,8 @@ Dava satıcının hakem heyeti kararına itirazına ilişkindir. İtiraza konu h
 SONUÇ: Yukarıda açıklanan nedenlerle kararın BOZULMASINA …
 
 ## Yargıtay 15. HD 2016/2050 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/194807300)
 
 Davacı şirket vekili, taraflar arasında 31.01.1997 tarihinde ".... Hafif Raylı Sistem 1. Aşama Yapım Projesi Sözleşmesi" imzalandığını, bu sözleşmeden kaynaklanan ihtilâfların halli için Uluslararası Ticaret Odası (ICC) nezdinde tahkim davası ikame ettiklerini, ICC Tahkim kuralları çerçevesinde oluşturulan hakem heyetinin oyçokluğuyla Hollanda/Lahey'de 23.12.2005 tarihinde nihai kararını verdiğini belirterek yabancı hakem kararı niteliğindeki bu kararın tenfizini talep etmiştir.
 
@@ -54,6 +60,8 @@ SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davacının temyiz isteminin 
 
 ## Yargıtay 8. HD 2015/22651 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/157090600)
+
 Borçlu vekili, müvekkili hakkında Uluslararası Tahkim Mahkemesi'nin 05.01.2004 tarihli 12174 sayılı kararına dayanılarak takip başlatıldığını, Milletlerarası Tahkim Kanunu'na göre verilen hakem kararlarının icrasının, karar hakkında iptal davası açılıp açılmadığına göre değiştiğini, iptal davası açılmaz ise veya iptal davası açılmaktan vazgeçilmesi halinde tahkim kararının kesinleşeceğini, dolayısıyla kesin olarak verilen tahkim kararı için asliye hukuk mahkemesince talep üzerine taraflara hakem kararının icra edilebilirliğine ilişkin belge verildiğini, iptal davası açılması halinde ise bu dava sonucunda verilecek kararın kesinleşmesi halinde belge verildiğini, bu belgenin harca tabi olmadığını, ancak hakem kararının icrası halinde Harçlar Kanunu hükümlerinin uygulandığını, somut olayda müvekkili şirket tarafından aleyhine olan kısımlar için iptal davası açıldığını, dava sonucu tahkim kararının bir kısmının iptaline karar verildiğini, alacaklı tarafından iptal davasının ve tahkim kararının icra edilebilirliğine ilişkin belge icra dosyasına sunulmadığından, karar ilam niteliğinde olmadığı gibi, bu belgenin dosyaya sunulmaması nedeniyle, anılan tahkim kararının icraya konulmasının da
 mümkün olmadığını, bu nedenle takibin iptali gerektiğini; kabul anlamına gelmemek kaydı ile takipte talep edilen alacak ve işleyecek faizin de yanlış hesaplandığını, icra emrine konu tahkim kararının Türkçe tercümesinin de hatalı olduğunu, hatalı tercümeye dayanarak hükmedilen tutarın yanlış yorumlanmasının Yasa'ya açıkça aykırılık teşkil ettiğini, öncelikle takibin durdurularak taleplerinin kabulü ile takibin ve icra emrinin iptaline karar verilmesini talep etmiştir.
 
@@ -69,6 +77,8 @@ SONUÇ: Borçlu vekilinin temyiz itirazının kabulü ile Mahkeme kararının yu
 
 ## Yargıtay 8. HD 2015/19388 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/131039700)
+
 Alacaklı tarafından borçlu aleyhine başlatılan ilamlı takipte borçlu vekili İcra Mahkemesi'ne başvurusunda; takibin dayanağı olan hakem kararının infaz edilebilmesi için 4686 sayılı Yasa'nın 15. maddesi hükmü gereğince Asliye Hukuk Mahkemesi'nden karar alınması gerektiğini, ayrıca ilgili hakem kararının iptali için İstanbul 24. Asliye Hukuk Mahkeme'sinin 2013/476 Esas sayılı dosyasında açtıkları davanın derdest olduğunu açıklayarak takibin iptaline karar verilmesini talep etmiştir.
 
 Mahkeme'ce, tahkim davasının tarihi itibari ile yürürlükte olan İstanbul Ticaret Odası Tahkim...Yönetmeliği 34.maddesi, HMK'nun 439/4.maddesi hükmü gereğince hakem kararına karşı iptal davası açılmasının kararın icrasını durdurmayacağı gerekçesiyle şikayetin reddine karar verilmiş, hüküm borçlu vekili tarafından temyiz edilmiştir.
@@ -83,6 +93,8 @@ SONUÇ: Borçlu vekilinin temyiz itirazlarının kabulü ile Mahkeme kararının
 
 ## Yargıtay 19. HD 2015/14419 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/139259400)
+
 Davalılar vekili, görevli mahkemenin asliye ticaret mahkemesi olmayıp asliye hukuk mahkemesi olduğunu, davacı yabancı şirketin teminat gösterme zorunluluğu bulunduğunu, tahkim şartını içeren sözleşmenin ve hakem kararının usulüne uygun ve onaylı tercümelerinin ibraz edilmediğini, hakem kararının 5718 Sayılı Milletlerarası Özel Hukuk ve Usul Hukuku Hakkındaki Kanun' un 62. maddesinde belirtilen hususları taşımadığını, hakem mahkemesi yargılaması esnasında müvekkili A..D.. savunma haklarına riayet edilmediğini, hakemlerin seçiminden ve tahkim prosedüründen haberdar edilmediğini, herhangi bir tebligat yapılmadığını, hakem kararının metninde de bu müvekkilinin savunmasına rastlanılmadığını, kararın tebliğ edilmediğini ve dolayısıyla kesinleşmediğini savunarak, davanın reddini istemiştir.
 
 …
@@ -93,6 +105,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün davalılar yararına BOZULMASI
 
 ## Yargıtay 17. HD 2014/15023 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/371186800)
+
 Davacı vekili, davalı şirkete Zorunlu Mali Sorumluluk Sigortacısı olduğu aracın davacıların desteği...ın yolcu olarak bulunduğu araca çarparak ölümüne neden olduğunu belirterek destekten yoksun kalma tazminatı nın davalıdan tahsilini talep etmiştir.
 
 …
@@ -102,11 +116,15 @@ Kesin olan kararların temyiz istemleri hakkında mahkemece bir karar verilebile
 
 ## Yargıtay 12. HD 2011/2935 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/56657200)
+
 İİK.nun 16.maddesinde, icra ve iflas dairelerinin yaptıkları işlemler hakkında kanuna aykırı olmasından veya olaya uygun bulunmamasından dolayı icra mahkemesine şikayet olunabileceği belirtilmiştir. Borçlu da yasada belirtilen bu hakkını kullanarak icra müdürü işleminin yasaya aykırı olduğunu ileri sürerek icra mahkemesine şikayette bulunmuştur. Bu durumda mahkemece takibe konu hakem kararının buna ilişkin ret kararı da incelenerek, milletlerarası tahkim kanununa uygun olarak takibe konulup konulmadığı araştırılarak ve böylece icra müdürlüğü işlemi denetlenmek sureti ile oluşacak sonuca göre bir karar vermek gerekir iken yerinde bulunmayan gerekçe ile istemin reddi isabetsizdir.
 
 SONUÇ :Borçlu belediye vekilinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK.366. ve HUMK.428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 13. HD 2009/1807 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/831334700)
 
 Davacı, serbest muhasebeci olduğunu, davalı ile aralarındaki sözleşmeye dayanarak defter ve kayıtlarını tuttuğunu, sözleşmenin yenilendiğini, sözleşmenin yenilenmesinden sonra davalının akti fesh ettiğini, aralarındaki sözleşme nedeniyle uyuşmazlığın hakemde çözümlenmesinin gerektiğini ileri sürerek 28.000 YTL nın tahsiline karar verilmesini istemiştir.
 
@@ -120,11 +138,15 @@ SONUÇ:Açıklanan nedenlerle temyiz olunan kararın davalı yararına BOZULMASI
 
 ## Yargıtay 15. HD 2008/6936 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/858105400)
+
 Hakemlerce verilen kararlarda da uygulanması gereken HUMK’nın 388 ve 389. maddelerinde verilen kararda iki tarafa yükletilen ve verilen borç ve hakların birer birer açık, şüphe ve tereddüt uyandırmayacak şekilde gösterilmesi zorunludur. Hal böyle olmasına rağmen temyiz konusu hakem kararında sadece davacının davasının reddine denilmekle yetinilmiş, harç, yargılama gideri, vekâlet ücreti ve taraflara aidiyeti konusunda hüküm kurulmadığından infazda tereddüt oluşturacak biçimde verilen kararın bozulması gerekmiştir.
 
 SONUÇ:Yukarıda 1. bendde yazılı nedenlerle davacının diğer temyiz itirazlarının reddine, 2. bent uyarınca kabulü ile temyiz olunan hakem kararının BOZULMASINA …
 
 ## Yargıtay 15. HD 2008/5499 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/858108000)
 
 Milletlerarası Özel Hukuk ve Usul Hukuku Hakkındaki Kanunun 44. maddesine göre tenfiz davasında dava dilekçesine tahkim sözleşmesi veya şartının aslı yahut usulüne uygun biçimde onanmış örneği ile hakem kararının usulen kesinleşmiş ve icra kabiliyeti kazanmış aslı veya onanmış örneğinin tam olarak eklenmesi gerekir. Eldeki davada sözü edilen belgelerin aslı, onaylı örnekleri ve onaylı tercümelerine rastlanmamıştır. Dosyaya ibraz edilen belgelerin bir kısmı onaysız olduğu gibi metnin tamamını da içermemektedir.
 
@@ -133,6 +155,8 @@ Milletlerarası Özel Hukuk ve Usul Hukuku Hakkındaki Kanunun 44. maddesine gö
 SONUÇ: Yukarıda 1. bentte yazılı nedenlerle davalı-karşı davacının karşı davaya yönelik temyiz itirazlarının reddine, 2. bent uyarınca kabulüyle hükmün asıl dava yönünden BOZULMASINA. Asıl davayla ilgili diğer temyiz itirazlarının şimdilik incelenmesine yer olmadığına 550 …
 
 ## Yargıtay 12. HD 2007/20478 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/72753600)
 
 İcra takibinin dayanağı davacı ile davalı arasında çıkan anlaşmazlığın çözümlenmesi için oluşturulan 17.03.2006 tarihli hakem kararı Yargıtay 15.Hukuk Dairesi'nin 28.09.2006 tarih ve 2006/3073 E. 2006/5372 K. sayılı kararı ile onanarak kesinleşmiştir. HUMK'nun 536.maddesi gereğince kesinleşen hakem kararları ilamlı icra hükümlerine göre infaz edilir. HUMK'nun 440,III/4 maddesi hükmüne göre de hakem kararları için karar düzeltme yolu öngörülmediğinden takip dayanağı ilamın infaz edilebilir hale geldiğinin kabulü gerekir.
 
@@ -143,6 +167,8 @@ Hakem kararının hüküm bölümünün 2/a bendinde (...Davalı idarenin temerr
 SONUÇ : Alacaklı vekilinin karar düzeltme isteminin kabulü ile Dairemizin 12.07.2007 tarih ve 2007/9882 E. 2007/14529 K. sayılı onama kararının kaldırılmasına ve mahkeme kararının yukarıda (2) no'lu bentte yazılı nedenlerle alacaklı yararına İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 15. HD 2007/3842 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/861577500)
 
 Davacı “Hakem kararlarının infazı lazım geldiğine dair mahkeme başkanı tarafından verilen şerh” nedeniyle yatırdığı karar ve ilâm harcının da iadesine karar verilmesini talep etmiştir.
 
@@ -159,6 +185,8 @@ Oysa, 492 sayılı Harçlar Kanunu’nun ikinci Bölümünün “Harçtan Müste
 SONUÇ:Yukarıda 1.bentte açıklanan nedenlerle davacının sair temyiz itirazlarının reddine, 2.bentte gösterilen sebeplerle kararın davacı yararına BOZULMASINA …
 
 ## Yargıtay 1. HD 2006/12249 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/78017200)
 
 Davacı, davalı idare adına kayıtlı .parsel sayılı taşınmazın denizden doldurulmak suretiyle kazanılan kamunun istifadesine ayrılmış tescile tabi olmayan yerlerden olduğunu, hakemde tescile karar verilemeyeceği halde hakem kararı ile yolsuz olarak davalı adına tescil edildiğini, görev aşımı suretiyle verilen tescil kararının kesin olduğundan söz edilemeyeceğini ileri sürüp tapu kaydının iptali ile tescil dışı bırakılması gereken yerlerden olduğunun tespitine karar verilmesini istemiştir.
 

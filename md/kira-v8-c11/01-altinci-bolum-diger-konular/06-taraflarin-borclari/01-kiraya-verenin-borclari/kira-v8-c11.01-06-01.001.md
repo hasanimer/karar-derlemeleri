@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 3. HD 2025/5209 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204948100)
+
 Davacı vekili; davalı ile imzalanan 01.10.2013 başlangıç ve 31.03.2024 bitiş tarihli kira sözleşmesinin (8.) maddesi ile taşınmazın kiraya veren tarafından her türlü noksandan ari olarak tüm tesisatları sağlam ve çalışır durumda teslim edileceği, kiracı tarafından da resmi kurumlardan izin almayı gerektirmeyen dekorasyon amaçlı tadilat çalışmalarının yapılabileceği, (10.) maddesinde ise kiraya verenin binayı komple restore edilmiş vaziyette baştan aşağı yenileyerek teslim edeceğinin belirlendiğini, ancak davalının taşınmazı sözleşmede kararlaştırılan sürede ve şartlarda teslim etmediğini, bu nedenle .... 8. …
 
 … Uyulan bozma ilamında; kiracının aynı şartlarla sözleşme konusuna benzer kiralananı kiralaması için gereken makul süre tespit edilerek bu süre içindeki kiracı kârının tespitiyle mahrum kalınan kârın tespit edilmesi gerektiği belirtilmiştir.
@@ -31,6 +33,8 @@ Hal böyle olunca Mahkemece; uyulan bozma ilamında açıklandığı şekilde, b
 … 2. Temyiz olunan Mahkeme kararının 6100 sayılı Hukuk Muhakemeleri Kanunu'nun Geçici 3. maddesi atfıyla 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 428. maddesi gereğince davalı yararına BOZULMASINA …
 
 ## Yargıtay 3. HD 2021/13798 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/731669100)
 
 Davacı; davalı ...’na ait tarla vasfındaki üç adet taşınmazı noterde yaptıkları icar sözleşmesi ile kiraladığını, diğer davalı ...’ın ise kiraladığı tarlaları yer sahibi ile birlikte ekeceğini beyan ederek tarlalarda ekim dikim faaliyetini başlatan kişi olduğunu, 2010 yılının Kasım ayında davacının taşınmazlarda ekim hazırlığı yaparken davalı ...’ın bu tarlalarda çalıştığını gördüğünü, çalışmaları sonlandırmasını istemesi üzerine davalının diğer davalı ... adına taşınmazı işlediğini bildirdiğini, davalının mevcut kontrata karşın çalışmasına izin vermeyerek tarlayı kendisinin ekeceğini bildirdiğini, davalının sözleşmeyi fesih beyanına rağmen kendisine resmi veya yazılı bir bildirimde bulunulmadığını, feshin tek taraflı beyanla gerçekleşemeyeceğini, davalının eyleminin açıkça hukuka aykırı olduğunu, fesih sürelerine uyarak sözleşmeyi feshedebileceğini ileri sürerek; dava konusu taşınmazlara davalıların sözleşme sonu olan 31/10/2011 tarihine kadar müdahalelerinin men’ine karar verilmesini talep etmiş, birleşen davada ise; davalının hukuka aykırı eylemleri nedeniyle kiraladığı taşınmazlarda ekim faaliyetini gerçekleştiremediğinden domates ekimi gerçekleştirebilseydi elde edeceği
 kazancına karşılık olmak üzere şimdilik 10.000 TL’nin işleyecek yasal faizi ile birlikte davalıdan tahsilini talep etmiştir. …
@@ -43,6 +47,8 @@ Bozmaya uyularak yapılan yargılama sonucunda mahkemece; yeni ekim sezonunda ek
 
 ## Yargıtay 3. HD 2020/7092 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/624137100)
+
 … Kira sözleşmesinin iki taraflı sözleşmelerden olduğu hususunda kuşku yoktur. Sözleşmeye bağlılık ilkesi uyarınca taraflar akdettikleri sözleşmedeki hüküm ve koşullar ile bağlıdır. Kiralananın kullanıma elverişsiz hale gelmesi veya kullanımının önemli ölçüde azalması davacının kasıtlı olmayan bir eylemi ile meydana gelmiş olsa dahi, davalı kiralayan TBK'nın 301. maddesi gereğince kiralananın kullanıma elverişli halde bulundurulması yükümlüğünden kurtulamaz.
 
 Tüm bu açıklamalara göre, davalının kasıtlı olarak kiralanan alandaki elektriği kesme eylemi nedeniyle davacının abonelerine belirli bir süre kaliteli iletişim hizmeti veremediğinin ve bu hali ile zarar görmüş olduğunun kabulü gerekmektedir.
@@ -51,16 +57,22 @@ Zarar kapsamının net olarak belirlenememesi hallerinde mahkemece, TBK'nın 51.
 
 ## Yargıtay 3. HD 2019/7495 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/555999500)
+
 … Bu durumda; davalı kiraya verenin, TBK'nın 301. maddesi uyarınca kiralananı, sözleşme süresince kullanıma elverişli bulundurma yükümlülüğünü yerine getirmediği, sözleşmeye aykırı hareket ettiği, sözleşmeyi haksız olarak feshettiği anlaşılmış olup; davacı kiracı, haksız fesih nedeniyle davalıdan menfi zarar kapsamında, ispat edilebilen, icra takibine konu baz istasyonu söküm masraflarının kendisine ödenmesini isteyebilecektir.
 
 Hal böyle olunca, mahkemece; haksız fesih nedeniyle davacı kiracının menfi zarar kapsamında, sözleşme uyarınca yapmış olduğu masrafları isteyebileceği dikkate alınarak, davacı tarafından yapıldığı ispat edilebilen takibe konu masraf bedelinin tespiti ile hasıl olacak sonuca göre bir karar verilmesi gerekirken; eksik inceleme ve yanılgılı değerlendirme ile yazılı şekilde davanın reddine karar verilmesi doğru görülmemiş, bozmayı gerektirmiştir. …
 
 ## Yargıtay 6. HD 2015/8378 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/126001600)
+
 Davalı kiraya verenin 15.8.2010-tarihinde başlayan yenilenen dönemin süresi bitmeden kiralananı yıkarak sözleşmeye son verdiği anlaşılmaktadır.Bu nedenle TBK nun 301 maddesine göre kiralananı sözleşme sonuna kadar kullanmaya hazır bulundurma yükümlülüğünü yerine getirmemiştir.Bu durumda kiracı, kusursuz olduğunu kanıtlayamayan kiraya veren davalıdan kar kaybı zararını isteyebilir.Ancak kar kaybının hesabında kiracının benzer nitelikteki bir iş yerinin kiralanması için gereken makul süre tesit edilip,tespit edilen bu süre içindeki kiracı karının ne olabileceği tespit edilerek mahrum kalınan karın belirlenmesi gerekir.Ayrıca TBK 123(BK 106) ve TBK 124(BK 108) maddeleri gereğince kar kaybı zararına uğrayan tarafın isteyebileceği zararın saptanmasında kıyasen TBK 408 (BK 325 maddesi) hükmünde gösterilen kesinti yönteminin uygulanması gerekir.Bu yönteme göre kar kaybı sözleşme ifa ile bitse idi zarar görenin elde etmesi muhtemel bütün gelirlerden yapması gereken bilcümle zorunlu harcama kalemleri ile sözleşme süresinden evvel feshedildiğinden süresinden evvel fesih nedeniyle sağladığı tasarruf ettiği haklar yine bu süre içerisinde başka işten sağlayacağı veya kasten sağlamaktan
 kaçındığı kazanç miktarları toplamı indirilerek bulunur.Elde edilecek fark miktara da net kâr denilir.Bu yöntemde uygun kar kaybı zararı hesaplanırken davacının davalıya ödemesi gereken kira paraları da elbette davacının yapması gereken zorunlu giderlerdendir.Bu nedenle mahkemece yapılacak iş. konusunda uzman bilirkişi marifetiyle benzer nitelikteki bir işyerinin kiralanması için gerekli sürenin belirlenmesi ve belirlenen bu süre kadar mahrum kalınan kar kaybı zararının hesaplanması gerekirken sözleşme süresince kar mahrumiyeti hesaplanması da doğru değildir.
 
 ## Yargıtay 6. HD 2014/8355 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/97328500)
 
 Davacı vekili, dava dilekçesinde;Davalıya ait S.. G.. …
 
@@ -72,6 +84,8 @@ Olayımızda, mahkemece yukarıda açıklandığı şekilde öncelikle kiracın�
 … SONUÇ:Yukarıda açıklanan nedenlerle davacının temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428.maddesi uyarınca hükmün BOZULMASINA …
 
 ## Adana BAM 9. HD 2024/907 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1038522600)
 
 Yine taraflar arasında 5 yıl süreli kira ilişkisi bulunduğu sabit olup, kiralayan durumundaki ... Ltd.Şti'nin kiralananı kullanıma elverişli olarak bulundurmadığı ve kiracının da kira bedeli ödeme yükümlülüğünün kiralanın kullanıma elverişli olarak bulundurulması halinde doğacağı, kiralayan olan ... Ltd.ŞTİ'nin eylemi nedeniyle kiracı ... A.Ş'nin sözleşmeyi feshetmek zorunda kalmasından dolayı taşınmazı kullanamadığı döneme isabet eden 43.606,90 TL yi kiralayandan geri istemeye hakkı olduğu anlaşılmıştır.
 

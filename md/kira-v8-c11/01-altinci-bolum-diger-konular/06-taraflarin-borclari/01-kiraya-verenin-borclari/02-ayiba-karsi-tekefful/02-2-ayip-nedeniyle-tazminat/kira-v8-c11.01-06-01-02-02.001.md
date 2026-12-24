@@ -24,17 +24,23 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2016/763 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/232821200)
+
 … Yukarıdan beri yapılan açıklamalar da birlikte değerlendirildiğinde, sözleşmenin 5 inci maddesindeki ilave 6 aylık süre kira tazminatı istenebilecek azami süre olmayıp, inşaatın bitirilmesi için yükleniciye verilen ilave süredir. Bir diğer anlatımla arsa maliki 2 nci maddede belirtilen 40 aylık inşaat süresinin bitiminden sonra, 5 inci maddede gösterilen ilave 6 aylık süre içinde fesih hakkını kullanmaktan vazgeçmiştir. Ancak bu sürenin dolmasıyla da sözleşme kendiliğinden sona ermemekte, arsa maliki Borçlar Kanununun 106 ncı maddesinde benimsenen biçimde hem ifayı hem de gecikmeden doğan zararı isteme hakkını haiz olmaktadır. Bu haliyle arsa maliki inşaatın bitirilip teslim edileceği tarihe kadar, yani 6 aylık ek süre ile bağlı kalmayarak, ifayı ve kira tazminatını isteyebilir.
 
 Hal böyle olunca, Hukuk Genel Kurulunca da benimsenen Özel Daire bozma kararına uyulmak gerekirken, önceki kararda direnilmesi usul ve yasaya aykırıdır. …
 
 ## Yargıtay 6. HD 2025/3828 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1193069100)
+
 … Sözleşmede dairelerin teslim tarihinin sözleşmenin imzalandığı 30.03.2018 tarihinden itibaren 21 ay olarak kararlaştırıldığı, inşaat süresinin 30.12.2019'da bittiği iskân ruhsatının yüklenici tarafından 25.09.2020'de alındığı, asıl davada davacı arsa sahibi payına düşen kira tazminatının 12 adet bağımsız bölümün 30.12.2019 teslim tarihi ile 25.09.2020 iskân ruhsatının alındığı tarih arasındaki 9 aylık süre için sözleşmede kararlaştırılan aylık 1.500,00 TL kira bedeli üzerinden hesaplandığında (1.500,00 TL aylıkx9 ay=13.500,00 TL) 12 daire kira bedeli 13.500, 00... ay=162.000,00 TL olduğu tespitinin doğru olduğu, birleşen davada ise eksik ve ayıplı işler bedeli olarak ıslahla talep olunan miktarın tamamına mahkemece hükmedildiği; reddedilen bir kısım olmadığı, eksik ve ayıplı işler bedellerinin dava tarihindeki mahalli piyasa rayiçlerine göre hesaplanmasında bir usulsüzlük olmadığı gibi birleşen davada hüküm altına alınan alacağa da dava tarihinden önce davalı yüklenicinin temerrüde düşürüldüğü kanıtlanamadığından faizin dava ve ıslah tarihinden yürütülmesinin doğru olduğu anlaşılmıştır.
 
 Bölge Adliye Mahkemelerinin nihai kararlarının bozulması 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 371. maddesinde yer alan sebeplerin birinin varlığı halinde mümkündür. …
 
 ## Yargıtay 6. HD 2024/1470 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1094567100)
 
 … Bu şekilde açıklamalar yaptırılıp, belediyeden gerekli belge ve işlem dosyası da getirtildikten sonra konusunda uzman teknik bilirkişi kurulu marifetiyle mahallinde yeniden keşif de yapılarak sözleşme ve ekleri, yapı ruhsatı tasdikli projesi ile imar mevzuatına göre yüklenicinin 582 ada 7 ve 8 ile 583 ada 8 parsel sayılı taşınmazlar üzerindeki inşaatları tamamlayarak teslim edip etmediği, yapı kullanma izin belgesi alınıp alınmadığı alınmamış ise alınmasının mümkün olup olmadığı ile arsa sahiplerinin vereceği açıklama dilekçesini de gözönünde tutarak ve ek sözleşme ile yüklenici şirketin arsa sahiplerine ait inşaat ve bağımsız bölümleri 15.11.2009 tarihine kadar tamamlayıp teslimi taahhüt ettiği kabul edilerek asıl davada arsa sahiplerinin sözleşmenin feshini istemekte haklı olup olmadıkları, isteyebilecekleri gecikme tazminatı-kira bedeli ile eksik ve kusurlu işlerin giderim bedeli ve karşı davada yüklenicinin talep ettiği tapu paylarına hak kazanıp kazanmadığı konusunda gerekçeli ve denetime elverişli rapor alınmalıdır.
 
@@ -43,6 +49,8 @@ Tüm bu deliller toplandıktan sonra yapı kullanma izin belgesi halen alınmam�
 Toplanan tüm deliller ile alınacak bilirkişi raporuna göre yüklenicinin sözleşme ve eklerine aykırı ruhsatsız ve kaçak olarak yapıp yasal hale getirilmesi mümkün olmayan ve yapı kullanım izni alınması mümkün olmayan bir inşaat yapmış olması ve yapı kullanma izin belgesinin alınmaması halinde asıl davadaki sözleşmenin feshi-gecikme tazminatı eksik ve kusurlu işlerin giderim bedeli ile karşı davadaki tapu iptâli ve tescil talebi konusunda, inşaat yasal olup feshedilemeyecek aşamaya geldiği kabul edilirse ve yüklenici tarafından yapı kullanma izin belgesi alınırsa asıl davada hükmedilecek eksik ve kusurlu işlerin bedel ve gecikme tazminatının ödenmesi koşuluyla ve birlikte ifa suretiyle karşı davanın kabulü ve bu halde arsa sahipleri karşı davaya karşı çıkmakta haklı olduklarından karşı davada harç ücreti, vekalet ve yargılama giderleri ile sorumlu tutulamayacakları gözetilerek sonucuna uygun bir karar verilmesi gerekir. …
 
 ## Yargıtay 4. HD 2023/13957 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1115883700)
 
 … Ne var ki; sigorta ettirenin kiracı sıfatıyla kullandığı taşınmazın, yapı projesinde "sığınak" olarak düzenlendiği, (projesine aykırı biçimde) taşınmazı depo olarak kiralayıp kullanan sigorta ettirenin, zararın doğmasında bu nedenle müterafik kusurunun bulunduğu gözetilmelidir. Zira; sigorta ettiren, yaşanabilecek zararlandırıcı olaylarda maddi kayıp yaşamamak için, emtiasını depolamak amacıyla kullandığı taşınmazı seçerken basiretli davranıp özenli hareket etmeli; bu yükümlülüklerine uygun hareket tarzını benimsemediği durumda da tam tazmine dair haklarının zayi olması sonucuna katlanmalıdır.
 
@@ -53,6 +61,8 @@ VI. KARAR
 1\. …
 
 ## Yargıtay 11. HD 2023/7549 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/990186500)
 
 … V. TEMYİZ
 
@@ -88,6 +98,8 @@ VI. KARAR …
 
 ## Yargıtay 6. HD 2023/373 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/897418700)
+
 İlk Derece Mahkemesi, yukarıda tarih ve sayısı belirtilen kararında;
 Yargıtay bozma ilamı gereği rayiç kira bedeli ve taleple bağlılık kuralı gözetilerek, bilirkişilerin belirlemiş olduğu bedel taleple bağlılık kuralı kapsamında kalan bedelden yüksek olduğundan, 30/10/2009 - 31/03/2011 aylık 5.000,00 TL olduğundan 17 aylık süreçte gecikme tazminatının 85.000,00 TL olacağı, 31/03/2011 - 26/04/2011 tarihleri arasında aylık 5.000,00 TL olduğundan gecikme tazminatının 4.333,34 TL olacağı, bu durumda toplam gecikme tazminatının toplam 89.333,34 TL olacağı kanaatine varılarak bu bedelin birleşen dosya davalısından alınarak davacıya verilmesine, eksik ve ayıplı işlere yönelik Yargıtay Kararı incelendiğinde, "... hükme esas alınan bilirkişi kök ve ek raporları, bodrum, otopark, izolasyonlu tuğla kalemleri yönünden...", "...Bu durumda, mahkemece, eskiz projesi, mimari proje ve tadilat projesi temin edildikten sonra mahallinde keşif ve inceleme yapılarak, projelerde birleşen davada davacı arsa sahibinin imzasının bulunup bulunmadığı da gözetilerek eksik ve ayıplı işlere yönelik anılan kalemler noktasında sözleşmeye, eskiz projeye ve projeye aykırılık olup olmadığı hususlarında bilirkişiden itirazları da cevaplandırır nitelikte ayrıntılı, gerekçeli, denetime
 elverişli rapor alınıp, sonucuna göre bir karar verilmesi gerekirken, eksik incelemeye dayalı hüküm tesisi doğru olmamıştır...." hususlarında bozma yapıldığı, söz konusu kalemlere ilişkin ayrıntılı ve denetime elverişli bilirkişi raporundan anlaşılacağı üzere 12.521,25 TL eksik ve kusurlu işler bedeli belirlendiği, asansör ve yangın merdiveni gibi diğer hususlara ilişkin eksik ve ayıplı işler bedeli talebinin bozma kapsamında olmadığından fazlaya ilişkin talebin reddine karar vermek gerektiği, arsa sahibi bozmadan sonra faiz talebinde bulunmuş ise de Yerleşik Yargıtay Kararları gereği bozma ilamından sonra ıslah mümkün olmadığından, bu yöndeki talebin bozmadan sonra ancak başka bir dava ile dava konusu edilebileceğinden, ıslah ile talep edilen faiz talebinin reddine karar vermek gerektiği, bozma ilamında her ne kadar davacı müteahhide verilecek taşınmazların birlikte ifa kuralına bağlanarak davacıya verilmesi yönünde karar verilmiş ise de mahkemece bozma ilamında yer alan birlikte ifa kuralı gözden kaçırılarak sehven kesinleştirme kararı verildiği, kesinleşmenin hemen akabinde taşınmazların davacı tarafından dava dışı kişilere devredilmiş olup, dava konusu 1,2,3 ve 4 numaralı
@@ -100,15 +112,21 @@ de uygun olduğu, gerektiğinde fiili durumun korunması için bu bağımsız b�
 
 ## Yargıtay 4. HD 2022/10487 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/843381700)
+
 … Diğer yandan; davacının kiracı sıfatıyla kullandığı taşınmazın, yapı projesinde "sığınak" olarak düzenlendiği, (projesine aykırı biçimde) taşınmazı depo olarak kiralayıp kullanan davacının, zararın doğmasında bu nedenle müterafik kusurunun bulunduğu gözetilmelidir. Zira; davacı, yaşanabilecek zararlandırıcı olaylarda maddi kayıp yaşamamak için, emtiasını depolamak amacıyla kullandığı taşınmazı seçerken basiretli davranıp özenli hareket etmeli; bu yükümlülüklerine uygun hareket tarzını benimsemediği durumda da tam tazmine dair haklarının zayi olması sonucuna katlanmalıdır.
 
 Açıklanan tüm bu nedenlerle; zararlandırıcı olayın meydana gelmesinde kusursuz olan davacıya karşı, dava dışı bina malikiyle birlikte müteselsil sorumlu olan davalı İSKİ'nin kusur indirimsiz tam tazminattan sorumlu olduğu; ancak, projesinde sığınak olarak düzenlenen taşınmazı kiralayıp kullanmak suretiyle davacının da zararın doğmasında müterafik kusurlu olduğu gözetilerek tazminat tutarından makul oranda müterafik kusur indirimi yapılarak hüküm tesisi gerektiğinden, kararın bozulması gerekmiştir. …
 
 ## Yargıtay 6. HD 2022/5241 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/840320600)
+
 Bu durumda mahkemece, davaya konu 16.02.2000 tarihli arsa payı karşılığı inşaat sözleşmesi uyarınca tüm arsa maliklerinin davalı olarak davada yer alması sağlanarak, tüm arsa maliklerinin eksik ve ayıplı işler ile kira tazminatlarının tespiti ile varsa yükleniciye düşen ancak arsa malikleri tarafından satılan bağımsız bölüm bedeli mahsup edilmek suretiyle, belirlenen bedel mahkeme veznesine depo edildikten sonra tescil hükmü kurulması, yani birlikte ifa kuralının gözetilmesi gerekirken bozma ilamı yanlış yorumlanarak sadece dava konusu bağımsız bölüm maliklerinin eksik ve ayıplı işler ile kira bedellerinin depo ettirilerek davanın kabulüne karar verilmesi doğru görülmemiştir.
 
 ## Yargıtay 3. HD 2022/4142 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/779353200)
 
 … Geçerli bir kira sözleşmesi, tarafların birbirine uygun irade beyanları sonrası fesih ile mahkeme kararı ile ya da kiralananın yok olması ile sona erer. Aksi takdirde haksız feshin koşullarının bulunması halinde dahi mahkeme kararı ile tahliye ilamı alınmadığı sürece akdin sona erdiğinden söz edilemez. Bu durumda ifa alacaklısı konumdaki kiracı, kiralananın kullanıma elverişli şekilde kendisine teslimini ve geç ifa yahut ayıplı ifa nedeniyle bu süreçte uğradığı zararın tazminini talep edebilir.
 
@@ -116,6 +134,8 @@ Somut olayda; taraflar arasında 20/04/2012 başlangıç tarihli ve bir yıl sü
 Bu durumda mahkemece, önceki bozmada belirtilen usuller de dikkate alınarak, Türk Borçlar Kanunu’nun 125. madde hükmü gereğince kâr kaybı zararına uğrayan tarafın isteyebileceği zararın saptanmasında kıyasen yine aynı Kanun’un 325. maddesinde gösterilen kesinti yöntemi de uygulanmak suretiyle, sözleşmenin ifa ile bitmesi halinde zarar görenin elde etmesi muhtemel bütün gelirlerden, yapması gereken bilcümle zorunlu harcama kalemleri ile sözleşme süresinden evvel feshedildiğinden süresinden evvel fesih nedeniyle sağladığı yani tasarruf ettiği haklar ve yine bu süre içerisinde başka işten sağlayacağı veya kasten sağlamaktan kaçındığı kazanç miktarları toplamı indirilerek, yine davacının davalıya ödemesi gereken kira paralarının da davacının yapması zorunlu giderleri kapsamında değerlendirilmek suretiyle ve zararın belirlenmesi kapsamında kiralananla benzer şekilde faaliyete devam eden emsal işyerlerinin elde edebileceği kar da gözetilerek, kiracının zararının hesaplanması gerekirken, eksik inceleme ve yanılgılı değerlendirme ile yazılı şekilde karar verilmesi doğru görülmemiş, bozmayı gerektirmiştir. …
 
 ## Yargıtay 3. HD 2021/13833 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/733301000)
 
 … (818 sayılı BK'nın 414.) maddesi gereğince masraf ve harcamaların kiraya verenden istenebilmesi mümkündür. Kiralananda yapılan imalatların, imal tarihindeki değerleri, yıpranma durumları, faydalı ve zorunlu ya da lüks imalat olup olmadıkları ayrıntılı olarak belirlenerek sonucuna göre bir karar verilmesi gerekir.
 
@@ -127,27 +147,39 @@ Bu nedenle, ilk derece mahkemesince; davacı kiracı tarafından yapılan tadila
 
 ## Yargıtay 15. HD 2021/1851 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/701170400)
+
 Kat karşılığı inşaat sözleşmelerinde yüklenicinin kendisine düşen bağımsız bölümlere hak kazanabilmesi için kendi edimini yerine getirmesi gerekir. Davacı yüklenici tarafından Ankara 11. Asliye Hukuk Mahkemesinde açılan ve 6 no.lu bağımsız bölüme ilişkin olan tapu iptali ve tescil davasında, binanın iskan ruhsatının alındığı ancak arsa sahipleri tarafından bina ve dairelerdeki eksik ve ayıplı işler için Sulh Hukuk Mahkemesine ayrı dava açıldığından herhangi bir bedel blokesine gerek olmadan tapu iptal ve tescil davasının kabulüne, kira ve tazminat talebinin reddine karar verilmiştir. Yüklenici tarafından iskan alınmış ise de bina eksiklikleri tamamlanmadığı ve açılmış bir dava olduğu anlaşılmakla, davacı yüklenicinin sözleşme gereği edimleri tamamlamadığından, davalı arsa sahibinin daireyi teslim etme yükümlülüğü olmayıp, davacının bu aşamada kira alacağı istemesi mümkün değildir. Bu talebin de reddi gerekirken kabulü doğru olmamıştır.
 
 ## Yargıtay 3. HD 2020/1675 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/620551500)
 
 Kiralanan şeyin ayıpları kiralayanın (davalının) tekeffülü altındadır. Bu ayıplar, kiralananın sözleşme ile güdülen amaca uygun biçimde kullanılmasını veya işletilmesini imkânsız kılacak yahut da bu kullanım ve işletmeyi önemli surette azaltacak çeşitten olmalıdır. Kiracı (davacı) kira parasının indirilmesini isteyebileceği gibi sözleşmeden dönme hakkını da kullanabilir. Kiracının iki seçimlik hakkı vardır. Ya akdi fesih eder ve akdin feshi nedeniyle maruz kaldığı zararının tazminini ister, ya da ücretten uygun bir miktar indirilmesini ister. (BK. md. 249/2) 6098 sayılı Türk Borçlar Kanunu'nun 301. maddesinde de kiraya verenin, kiralananı kararlaştırılan tarihte, sözleşmede amaçlanan kullanıma elverişli bir durumda teslim etmek ve sözleşme süresince bu durumda bulundurmakla yükümlü olduğu düzenlenmiştir.
 
 ## Yargıtay 3. HD 2019/7484 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/554570000)
+
 Davalının mahrum kalınan kara ilişkin hükme yönelik temyiz itirazına gelince; Kiralanan şeyin ayıpları kiralayanın (davalının) tekeffülü altındadır. Bu ayıplar, kiralananın sözleşme ile güdülen amaca uygun biçimde kullanılmasını veya işletilmesini imkânsız kılacak yahut da bu kullanım ve işletmeyi önemli surette azaltacak çeşitten olmalıdır. Kiracı (davacı) kira parasının indirilmesini isteyebileceği gibi sözleşmeden dönme hakkını da kullanabilir. Kiracının iki seçimlik hakkı vardır. Ya akdi fesih eder ve akdin feshi nedeniyle maruz kaldığı zararının tazminini ister, ya da ücretten uygun bir miktar indirilmesini ister. (BK. md. 249/2) 6098 sayılı Türk Borçlar Kanunu'nun 301. maddesinde de kiraya verenin, kiralananı kararlaştırılan tarihte, sözleşmede amaçlanan kullanıma elverişli bir durumda teslim etmek ve sözleşme süresince bu durumda bulundurmakla yükümlü olduğu düzenlenmiştir.
 
 ## Yargıtay 15. HD 2019/3063 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/514945800)
+
 Yapı kullanma izin belgesi alma borcunun yükleniciye bırakıldığı arsa payı karşılığı inşaat yapım sözleşmelerinde yüklenicinin edimini yerine getirdiğinin kabulü için inşaatı tamamlayıp teslim etmiş olması yeterli olmayıp, yapı kullanma izin belgesinin alınmış olması da zorunludur. İnşaat ya da bağımsız bölüm arsa sahibine fiilen teslim edilse dahi arsa sahibi yapı kullanma izin belgesi bulunmayan inşaat ya da bağımsız bölümleri oturarak kullanmaya ya da kiraya vererek gelir elde etmeye zorlanamayacağından hukuki teslim gerçekleşmiş sayılmaz. Arsa sahibi, yüklenicinin üstlendiği yapı kullanma izin belgesi alınıncaya kadar gecikme tazminatı ya da kararlaştırılmış ise cezai şartı isteyebilir.
 
 ## Yargıtay 3. HD 2018/12639 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/467707900)
 
 Bir mahkemenin Yargıtay Dairesince verilen bozma kararına uyması sonunda, kendisi için o kararda gösterilen şekilde inceleme ve araştırma yaparak, yine o kararda belirtilen hukuki esaslar gereğince hüküm verme yükümlülüğü doğar. “Usuli kazanılmış hak” olarak tanımlanan bu olgu mahkemeye, hükmüne uyduğu Yargıtay bozma kararında belirtilen çerçevede işlem yapma ve hüküm kurma zorunluluğu getirmektedir (09.05.1960 gün ve 21/9 sayılı Y.İ.B.K.).Bu ilke, kamu düzeni ile ilgili olup; Yargıtay'ca kendiliğinden dikkate alınması gerekir. Hakimin değişmesi dahi açıklanan bu hukuki ilkeye etki yapamaz. (Aynı yönde ...nun 26.2.1986 gün ve 1986/1-50 E.-174 K.; 11.5.1994 gün ve 1994/8-252 E.-314 K.; 1.12.1999 gün ve 1999/18-1041 E.-1006 K.; 11.5.2005 gün ve 2005/2-315 E.-333 K.; 27.09.2006 gün ve 2006/19-635 E.-573 K. sayılı ilamları).Bu ilkeler ışığında somut olayda; yerel mahkeme bozma kararına uymakla birlikte bozma gereğini yerine getirmemiştir.
 Zira; bozma ilamında, TBK'nun 301. maddesinde ''Kiraya veren, kiralananı kararlaştırılan tarihte, sözleşmede amaçlanan kullanıma elverişli bir durumda teslim etmek ve sözleşme süresince bu durumda bulundurmakla yükümlüdür '' düzenlemesi, aynı yasanın 308. Maddesinde de ''Kiraya veren, kusuru olmadığını ispat etmedikçe, kiralananın ayıplı olmasından doğan zararları kiracıya ödemekle yükümlüdür'' düzenlemesi bulunmaktadır. Bu durumda kiraya verenin sorumluluktan kurtulması için kusuru olmadığını ispat etmesi gerekmekte olup yasa değişikliği kusuru ortadan kaldırmaz. O halde davalı kiraya verenler bakımından işin esasının incelenmesi yani tazminat miktarının hesaplanması gerektiği belirtildiği halde, mahkemece; yeniden davalıların kusurlu olmadığından bahisle davanın reddine karar verilmiştir. TBK.nun 301. maddesinde de belirtildiği gibi, kiraya verenlerin sözleşme süresince kiralananı, sözleşmede amaçlanan kullanıma elverişli bir durumda teslim etmek ve sözleşme süresince bu durumda bulundurmakla yükümlüdür ve bu yükümlüğün ihlali durumunda oluşan zararlardan da sorumludurlar.
 Bu nedenle; davacı tarafından yapılan imalat kalemlerinin imalat tarihi itibariyle yıpranma payı düşülmüş bedellerinin, sözleşme hükümleri uyarınca 5 yıllık sözleşme süresinden tahliyeden sonraki kalan kira süresi ile orantılı olarak tespiti ve sökülüp götürülebilecek imalatların istenemeyeceğinin de nazara alınarak sonucuna göre bir karar verilmesi gerekirken, yazılı şekilde hüküm kurulması doğru görülmemiş, bozmayı gerektirmiştir.
 
 ## Yargıtay 3. HD 2018/11897 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/463407200)
 
 … Diğer bir anlatımla kiraya veren sözleşme süresince kiralananın kullanmaya elverişli halde bulunması için gerekli önlemleri almak durumundadır. Bu yükümlülüğe aykırı davranıldığı takdirde kiracının bu nedenle oluşan zararının tazmini sorumluluğu gündeme gelir.
 
@@ -157,6 +189,8 @@ Davacı, kira sözleşmesine güvenerek, işyeri olarak kullanmak üzere kiralad
 
 ## Yargıtay 3. HD 2018/7141 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/430171600) ⚠ Bedesten künyesindeki karar tarihi (26.06.2018) metindeki hüküm tarihiyle (05.06.2018) uyuşmuyor; metin bu künyeye ait olmayabilir.
+
 … 6098 Sayılı Türk Borçlar Kanunu'nun 301. maddesi (mülga 818 Sayılı Borçlar Kanunu'nun 249/1 maddesi) hükmü gereği kiraya veren kiralananı kararlaştırılan tarihte, sözleşmede amaçlanan kullanıma elverişli bir durumda teslim etmek ve sözleşme süresince bu durumda bulundurmakla yükümlüdür. Kira, sürekli bir akit olduğundan hem sözleşmenin kurulmasından önce var olan, hem de akdin devamı süresince kiracının bir kusuru olmaksızın ortaya çıkan ayıplar kiralayanın tekeffülü altındadır. Bu yükümlülüğe aykırı davranıldığı takdirde kiracının bu nedenle oluşan zararının tazmini sorumluluğu gündeme gelir. Teslim borcunu gereği şekilde yerine getirmeyen ya da kiralananı tahsis amacına uygun surette arz etmeyen kiraya verene karşı borçlunun temerrütü hükümleri uygulanabileceği gibi, bundan dolayı doğan bir zarar varsa bunun da tazmini yoluna gidilebilir.
 
 Kural olarak kiracı tarafından kiralanana yapılan faydalı ve zorunlu imalat bedellerinin dava tarihi itibarıyla uygulanması gereken vekâletsiz işgörme ( BK.nun m. 414) ve sebepsiz zenginleşme (BK.nun m. 61 vd.) hükümlerine göre kiraya verenden istenmesi mümkündür. Yerleşik uygulama, kiracının kiralanana yaptığı faydalı ve zorunlu masrafların yapıldığı tarih itibariyle 6098 Sayılı Türk Borçlar Kanunu'nun 527. maddesi ( mülga 818 Sayılı Borçlar Kanunu'nun, 414. maddesi ) kapsamında vekâletsiz iş görme hükümlerine göre kiraya verenden isteme hakkı olduğu yönündedir. Kural olarak bu gibi zorunlu ve faydalı masrafların kira sözleşmesinin başlangıcında yapılmış olduğu kabul edilmektedir. Bu nedenle kiracı kiralananda kalan ve kiraya veren tarafından benimsenen imalat için sebepsiz zenginleşilen oranda ve yapıldıkları tarih itibarıyla rayiç bedeller üzerinden bedelin tazminini talep edebilir.
@@ -165,15 +199,21 @@ Bu durumda davacı kiracının kira sözleşmesine dayanarak vekaletsiz iş gör
 
 ## Yargıtay 23. HD 2018/5787 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/467230600)
+
 … Gecikme tazminatı kural olarak sözleşmede kararlaştırılan teslim tarihinden, (teslim edilmesi gereken tarihten) eserin eksiksiz ve ayıpsız olarak sözleşmeye uygun biçimde fiilen teslim edildiği tarihe kadar ya da iş sahibinin bağımsız bölümü fiilen kullanmaya başladığı veya 3. kişiye oturulabilir şekilde kiraya verdiği ya da (teslim edilmesi gereken tarihten sonra) sattığı tarihe kadar istenebilir. Kiraya vermek suretiyle ekonomik yarar sağlandığında gecikme tazminatı istenemez.
 
 Dosya kapsamından davacı arsa sahibinin müflis davalının bitiremediği inşaatın bitirilmesi amacıyla kendisine düşen 2 bağımsız bölümü müflisin işaret ettiği taşeron şirkete devrettiği ve bir bağımsız bölümünü de arkadaşına satış göstererek kredi çekmesini sağladığı ve bu tutarı genel iskân ruhsatı almak amacıyla harcanmak üzere müflis davalıya verdiği anlaşılmaktadır. Mahkemece bahsi geçen 3 bağımsız bölüm bedellerinin davalı kooperatiften tahsiline karar verilmesine rağmen ayrıca kira tazminatına da hükmedilmesi yukarıdaki ilkelere uygun düşmemektedir. Bu itibarla, mahkemece 3 adet bağımsız bölümün devir tarihlerinde henüz teslim sürelerinin dolup dolmadığı belirlenip devirlerin teslimi gereken tarihten sonra olması halinde teslim edilmesi gereken tarihten devir tarihine kadar kira tazminatı belirlenmek üzere önceki bilirkişi heyetinden ek rapor alınması suretiyle veya yeni bir bilirkişi heyetinden, bu hususl... ayrıntılı ve denetime elverişli yeni bir rapor alınıp sonucuna göre bir karar verilmesi gerekirken, yazılı şekilde hüküm kurulması doğru görülmemiş, hüküm bu nedenle bozmayı gerektirmiştir. …
 
 ## Yargıtay 17. HD 2018/2806 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/453444800)
+
 Kanun hükümlerinin açık lafzından da anlaşılacağı üzere, munzam zarar; borçlunun temerrütü nedeniyle uğranılmış olan ve temerrüt faizini aşması nedeniyle borçlu tarafından karşılanmayan zarardır. Alacaklı, temerrüt nedeniyle uğradığı ve temerrüt faizini aşan bakiye zararının borçludan tahsilini talep edebilir. Ancak munzam zararın olduğu hususunun alacaklı tarafından ispatlanması gerekir. Diğer bir anlatımla fiilen uğranılan zararın somut veri ve belgelerle tevsik edilmesi gerekir. Zira munzam zarar, alacaklının öz varlığından, ekonomik ve sosyal faaliyetlerinden, toplum içerisindeki statüsünden, başına gelen olaylardan kaynaklanan, somut olgular nedeniyle uğramış olduğu fiili zarardır (HGK'nın 31.10.2007 tarih ve 2007/11-668 E.-2007/798 K. ilamı).Soyut anlatımlar, muhtemel kar kayıpları, elde edilmesi tahmin edilen gelir kalemleri munzam zararın ispatı için yeterli değildir.Sigorta Tahkim Komisyonunun 17/04/2013 tarih 2013/E-726.5 K-2013/694 sayılı Uyuşmazlık Hakem Kararının incelenmesinde; davacı ...'a ait ... ve ... plaka sayılı araçların kiralanması bahanesi ile paravan şirket olarak kurulan dava dışı ...Lojistik İnşaat Oto San Tic. Ltd.
 Şti ile kira ilişkisi kurulduğu zannı ile bir protokol akdedildiği, ancak ilk ay sonunda davacı gibi birçok kişinin birlikte dolandırıldığı, aslında gerçek bir kiralama ilişkisinin bulunmayıp bahsi geçen şirketin de paravan şirket olarak dolandırıcılık maksadı ile kurulduğu, her ne kadar davalı ... A.Ş şirketince davaya konu araç ve damper poliçelerinde "Anahtarın ele geçirilmesi ile çalınma"yı güvence altına alan kloz bulunmasına ve davalı ... tarafından Birleşik Kasko Sigorta Poliçesi Klozları 1.16 maddesinde "Araç anahtarının aracın kendi iradesi ile teslim edilmesi ve araç anahtarını-aracı teslim alan 3. Şahıslar tarafından emniyeti suistimal yolu ile çalınması" halinin teminat kapsamı dışında bırakıldığı, bu sebeple tazminat ödenmesinin mümkün bulunmadığı yönünde savunmada bulunulmuş ise de, adı geçen şirket sahibi kişi ve kişiler hakkında ... C.
 
 ## Yargıtay 3. HD 2017/1324 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/318169200)
 
 Kiralanan şeyin ayıpları kiralayanın (davalının) tekeffülü altındadır. Bu ayıplar, kiralananın sözleşme ile güdülen amaca uygun biçimde kullanılmasını veya işletilmesini imkansız kılacak, yahut da bu kullanım ve işletmeyi önemli surette azaltacak çeşitten olmalıdır. Kiracı (davacı) kira parasının indirilmesini isteyebileceği gibi sözleşmeden dönme hakkını da kullanabilir. Kiracının iki seçimlik hakkı vardır. Ya akdi fesih eder ve akdin feshi nedeniyle maruz kaldığı zararının tazminini ister, ya da ücretten uygun bir miktar indirilmesini ister. (BK. md. 249/2). 6098 sayılı Türk Borçlar Kanunu'nun 301. maddesinde de kiraya verenin, kiralananı kararlaştırılan tarihte, sözleşmede amaçlanan kullanıma elverişli bir durumda teslim etmek ve sözleşme süresince bu durumda bulundurmakla yükümlü olduğu düzenlenmiştir.

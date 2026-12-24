@@ -24,6 +24,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Adana BAM 3. HD 2023/1241 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/910765400)
+
 … Hakkaniyet ve takdiri indirim nedeniyle, davanın kısmen reddedilmesi halinde, indirimden dolayı reddedilen kısım için davalı yararına yargılama gideri ve vekalet ücreti takdir edilemeyeceğinden reddedilen kısım yönünden davalı lehine vekalet ücreti takdir edilmemiştir.
 
 HMK'nın 355. Maddesi gereği, kamu düzenine aykırılık teşkil eden hususlar hariç tutularak, istinaf neden ve gerekçeleri ile sınırlı olmak üzere yapılan incelemede;
@@ -58,17 +60,23 @@ b)Davacının manevi tazminata ilişkin davasının kısmen kabulü ile, davacı
 
 ## İstanbul BAM 44. HD 2023/1119 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/945626800)
+
 Maddesi gereği, kamu düzenine aykırılık teşkil eden hususlar hariç tutularak, istinaf neden ve gerekçeleri ile sınırlı olmak üzere yapılan incelemede; Dava davacıya ait tescilsiz tekstil tasarımına davalının vaki tecavüzünün ve haksız rekabetin tespiti, önlenmesi ile maddi ve manevi tazminat istemlerine ilişkindir. Mahkemece yukarıda yazılı olduğu üzere karar verilmiş, maddi tazminat talebi üzerinden hesaplanan 3.931,00 TL ücret takdirine, manevi tazminat talebi üzerinden hesaplanan 3.931,00 TL ücret takdirine, bu ücretin davalıdan alınarak davacıya verilmesine, red edilen manevi tazminat talebi üzerinden hesaplanan 3.931,00 TL ücret takdirine, bu ücretin davalıdan alınarak davacıya verilmesine karar verilmiş olup, davacı vekili vekalet ücreti yönünden ve manevi tazminat isteminin reddedilen kısmı yönünden kararı istinaf etmiştir.
 Davacının tasarım hakkına tecavüzünün ve haksız rekabetin tespiti, önlenmesi talebi ayrı bir dava olup, kabul edilen tecavüz ve haksız rekabet davası üzerinden Avukatlık Asgari Ücret Tarifesi gereğince ayrıca vekalet ücreti takdir edilerek davalıdan tahsili ile davacıya ödenmesine de karar verilmesi gerekirken bu hükümle ilgili vekalet ücreti taktir edilmemiş olması doğru görülmemiştir. Öte yandan, davacının tasarım hakkına tecavüz sebebiyle manevi tazminat isteme hakkı bulunduğu, mahkemece somut olayın özelliği, tarafların durumu ile hak, nesafet ve adalet ilkesini gözeterek 10.000,00 TL manevi tazminatın hüküm altına alındığı, manevi tazminata ilişkin hükümde hukuka aykırı bir yön bulunmadığı anlaşılmıştır. Sonuç olarak, tasarım hakkına tecavüz ve haksız rekabetin önlenmesi hükmü yönünden davacı yararına vekalet ücretine karar verilmesi gerektiğinden, davacı vekilinin, istinaf başvurusunun kısmen kabulü gerektiği sonucuna varılmıştır.
 Davacı vekilinin İstinaf başvurusunun kısmen kabulü ile HMK 353/1-b-2 maddesi gereğince kararın kaldırılmasına, mahkeme hükmünün vekalet ücreti yönünden düzeltilmesine karar verilmesi gerektiği kanaat ve sonucuna varılarak aşağıdaki hüküm kurulmuştur.
 
 ## İstanbul BAM 8. HD 2023/1097 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/913970700)
+
 Dosya içerisindeki bilgi ve belgelere mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp değerlendirilmesiyle çıkarılan sonuç ve oluşturulan hükümde istinaf edenin sıfatına ve istinaf nedenlerine göre usul ve yasaya aykırı bir yön bulunmamasına ve özellikle kaldırma kararı doğrultusunda işlem ve araştırma yapılarak davalı ... Şirketi'nin işleten sıfatının kalmadığının doğru bir biçimde tespit edilmiş olmasına, ayrıca her ne kadar ilk derece mahkemesince verilen önceki kararda, hakkındaki dava pasif husumet yokluğundan reddedilen davalı ...
 Şirketi lehine sadece 1.800,00-Tl vekalet ücretine hükmedilmiş ise de, davacı tarafın ısrarlı bir şekilde adı geçen davalının maddi ve manevi tazminattan sorumlu olduğunu ileri sürdüğü bu nedenle de mahkemece adı geçen davalının hukuki durumunun tespitine yönelik araştırma ve incelemenin derinleştirildiği ve manevi tazminat talepleri bakımından ilk karardaki belirlemelerden ayrılınarak daha yüksek miktarda manevi tazminata hükmedildiği gözetildiğinde vekile temsil edilen bu davalı lehine önceki karar gereğince hüküm altına alınan vekalet ücretinin istinaf eden davacı yönünden usulü kazanılmış hak oluşturmayacağı, verilen kararın önceki karardan bağımsız yeni bir karar niteliğinde olduğu belirgin bulunduğundan ilk derece mahkemesince verilen ve istinaf isteğine konu bulunan kararla reddedilen maddi ve manevi tazminatlar yönünden yeni karar tarihinde yürürlükte bulunan AAÜT hükümleri uyarınca davalı ...
 Şirketi yararına maddi ve manevi tazminatlar bakımından ayrı ayrı red vekalet ücreti hükmedilmiş olmasında herhangi bir isabetsizlik tespit edilememesine, ayrıca kazanın tarihi, oluş şekli, müteveffa kazanın oluşumunda kusurlu değil ise de müterafik kusurlu bulunuşu kaza tarihindeki paranın alım gücü ve tarafların dosyaya yansıyan sosyo ekonomik durumları birlikte değerlendirildiğinde istinaf eden davacı yararına hüküm altına alınan manevi tazminat miktarının 22/06/1999 gün ve 7/7 sayılı içtihadı birleştirme kararında gösterilen ilkelere ve 4721 sayılı Türk Medeni Kanununun 4.
 
 ## Ankara BAM 26. HD 2023/1033 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/974582500)
 
 … HÜKÜM : Gerekçesi yukarıda izah edildiği üzere;
 
@@ -86,6 +94,8 @@ Buna göre;
 
 ## Adana BAM 3. HD 2023/1029 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/901259600)
+
 … HMK 353/1-b-2 maddesine göre" Yargılamada eksiklik bulunmamakla beraber, kanunun olaya uygulanmasında hata edilip de yeniden yargılama yapılmasına ihtiyaç duyulmadığı takdirde veya kararın gerekçesinde hata edilmiş ise düzelterek yeniden esas hakkında" duruşma yapılmadan karar verilebileceği düzenlenmiştir.
 Dosya kapsamına göre yeniden yargılama yapılmasına gerek bulunmadığı anlaşılmakla davalı vekilinin istinaf başvurusunun kısmen kabulü ile davacı ... yönünden hükmolunan geçici iş göremezlik tazminatından %40 oranında indirim yapılarak davanın kısmen kabulüne yasal düzenlemeler gereği, TBK'nun 51. ve 52. maddelerinden kaynaklanan hakkaniyet ve takdiri indirimler nedeniyle, davanın kısmen reddedilmesi halinde, indirimden dolayı reddedilen kısım için davalı yararına vekalet ücreti takdir edilemeyeceğinden davalı vekili lehine müterafik kusur ve hatır taşıması nedeniyle yapılan indirimden dolayı geçici iş göremezlik tazminatı yönünden vekalet ücretine hükmedilmemesine karar verilmek üzere HMK'nın 353/1-b.2 maddesi uyarınca ilk derece mahkemesi kararının yeniden hüküm kurulmak üzere ortadan kaldırılmasına, davalı vekilinin davacı ... tarafından açılan davada kabul edilen kısma yönelik istinaf başvurusunun miktar itibariyle kesin karar niteliğinde olduğundan usulden reddine karar verilmesi gerekmiş olup aşağıdaki şekilde hüküm kurulmuştur.
 
@@ -99,6 +109,8 @@ Hukuk Muhakemeleri Kanunu'nun 353.maddesinin 1.fıkrası (b) bendinin 2.maddesi 
 
 ## İzmir BAM 20. HD 2023/985 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/908606700)
+
 … Yargılama gideri olan vekalet ücretine hükmedilmesi için bir duruşmaya katılma veya bir dilekçe vermek yeterli olup, mahkemece manevi tazminat istemlerinin kısmen kabul edilmesi nedeniyle davalılar ... ve ... yararına Tarife hükümlerine göre belirlenen ücrete hükmedilmesi yerindedir. Vekilinin istifa etmesi, davalıların vekalet ücretini kazanmasına engel değildir. Ayrıca yargılama ve hüküm, ancak davanın tarafları hakkında verilebilir. 6100 sayılı HMK’nun 330. maddesine göre, dava sonunda mahkemece hükme bağlanan vekalet ücreti, lehine hüküm verilen tarafa aittir. (Yargıtay 4. Hukuk Dairesinin 2018/2242 Esas, 2018/5756 Karar sayılı ilamı aynı doğrultudadır.)
 
 O hâlde, mahkemece davacılar vekilinin bu yöndeki tavzih talebinin reddine ilişkin ek karar usul ve yasaya uygun olduğundan, davacılar vekilinin ek karara yönelik istinaf kanun yolu başvurusunun esastan reddi gerekmiştir.
@@ -108,6 +120,8 @@ O hâlde, mahkemece davacılar vekilinin bu yöndeki tavzih talebinin reddine il
 6098 sayılı TBK'nın 56. maddesi hükmüne göre, hakimin özel halleri göz önünde tutarak manevi zarar adı ile hak sahibine verilmesine karar vereceği bir para tutarı adalete uygun olmalıdır. Manevi tazminat, zarara uğrayanda, manevi huzuru gerçekleştirecek ve tazminata benzer bir fonksiyonu da olan özgün bir nitelik taşır. Manevi tazminat bir ceza olmadığı gibi, mamelek hukukuna ilişkin zararın karşılanmasını da amaç edinmemiştir. Zarar görenin zenginleşmemesi, zarar sorumlusunun da fakirleşmemesi gerekmektedir. Takdir edilecek miktar, mevcut halde elde edilmek istenen tatmin duygusunun etkisine ulaşmak için gerekli olan kadar olmalıdır. 22.6.1966 günlü ve 7/7 sayılı İçtihadı Birleştirme Kararı’nın gerekçesinde takdir edilecek manevi tazminatın tutarını etkileyecek özel hal ve şartlar açıkça gösterilmiştir. Bunlar her olaya göre değişebileceğinden, hakim bu konuda takdir hakkını kullanır iken ona etkili olan nedenleri de karar yerinde objektif ölçülere göre isabetli bir biçimde göstermelidir. …
 
 ## İstanbul BAM 16. HD 2023/946 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/913736400)
 
 URL adresleri dahil olmak üzere dava konusu görüntülerin bulunduğu tüm URL adreslerinin) çıkarılmasına; çıkarılması mümkün olmadığı takdirde söz konusu web sitelerine erişimin engellenmesine, d)-Davacı yanın cezai şarta ilişkin tazminat isteminin kabulü ile 27.000-USD ceza-i şartın dava tarihinden itibaren 3095 sayılı yasanın 4/a maddesi uyarınca işletilecek US faizi ile birlikte davalıdan alınıp davacıya verilmesine, e)- Davacının manevi zararına yönelik takdiren 30.000 TL manevi tazminatın dava tarihinden itibaren yürütülecek yasal faizi ile birlikte davalıdan alınarak davacıya verilmesine, f)- Masrafı davalıdan alınmak üzere kesinleşen hüküm özetinin yurtçapında yayın yapan trajı en yüksek 3 gazeteden birinde bir kez ilanına, 5- İlk derece yargılaması yönünden; a)Karar tarihinde yürürlükte bulunan Harçlar Tarifesi uyarınca markaya tecavüz yönünden 179,90 TL, haksız rekabet yönünden 179,90 TL, cezai şart yönünden 5.283,75 TL, manevi tazminat yönünden hesap olunan 2.049,30 TL olmak üzere toplam 7.692,85 TL karar harcından, peşin yatırılan 2.181,56 TL harcın mahsubu ile bakiye 5.511,29 TL harcın davalıdan tahsil edilerek hazineye irat kaydına, b)Davacı yararına markaya tecavüz
 talebine ilişkin olarak Avukatlık Asgari Ücret Tarifesine göre hesaplanan 2.860,00 TL vekalet ücretinin davalıdan alınarak kendisini vekille temsil ettiren davacıya verilmesine, c)Davacı yararına haksız rekabet talebine ilişkin olarak Avukatlık Asgari Ücret Tarifesine göre hesaplanan 5.900,00 TL vekalet ücretinin davalıdan alınarak kendisini vekille temsil ettiren davacıya verilmesine, ç)Davacı yararına kabul edilen manevi tazminat talebine ilişkin olarak Avukatlık Asgari Ücret Tarifesine göre hesaplanan 3.600,00 TL vekalet ücretinin davalıdan alınarak kendisini vekille temsil ettiren davacıya verilmesine, d)Davalı yararına ret edilen manevi tazminata ilişkin olarak Avukatlık Asgari Ücret Tarifesine göre hesaplanan 2.860,00 TL vekalet ücretinin davacıdan alınarak kendisini vekille temsil ettiren davalıya verilmesine, e)Davacı yararına kabul edilen cezai şart talebi yönünden Avukatlık Asgari Ücret Tarifesine göre hesaplanan 15.000,00 TL vekalet ücretinin davalıdan alınarak kendisini vekille temsil ettiren davacıya verilmesine, f)Davacı tarafından yapılan yargılama gideri olan 1.500,00 TL bilirkişi ücreti, 200,00 TL posta gideri olmak üzere toplam 1.700,00 TL'nin ret ve kabule göre
@@ -120,18 +134,26 @@ davalıdan alınarak davacıya verilmesine,7-Gerek ilk derecede gerekse istinaf 
 
 ## İstanbul BAM 8. HD 2023/896 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/904602600)
+
 Bu durumda mahkemece, ...'nın açmış olduğu maddi tazminat talepli davanın 1.000,00-TL olduğu gözetilerek, davalı taraf yararına 1.000,00-TL vekalet ücretine hükmedilmiş olmasında da bir yanılgı bulunmamaktadır.Ne var ki eldeki davada davacılar, ihtiyari dava arkadaşı konumunda olup, her bir davacının talebi birbirinden bağımsız nitelik taşıdığından, hüküm altına alınan manevi tazminatlar bakımından nasıl davacılar yararına ayrı ayrı vekalet ücreti tayin ve takdir edilmiş ise, reddedilen manevi tazminatlar bakımından da davalı taraf yararına yine her bir davacı yönünden ayrı ayrı ret vekalet ücretine hükmedilmesi gerekirken, reddedilen manevi tazminatlar bakımından, davalı taraf yararına tek bir dava varmış gibi tek vekalet ücretine hükmedilmiş olması isabetsiz olmuştur.Ancak vekalet ücretine ve müterafik kusura ilişkin olarak, hatalı olduğu sonucuna varılan hususların giderilmesi, yeniden yargılama yapılmasını gerektirmediğinden, istinaf yasa yoluna başvuran tüm davalıların müterafik kusura ilişkin istinaf itirazları ile davalı ... vekilinin vekalet ücretine ilişkin istinaf itirazının kabulü ile ilk derece mahkemesince verilen kararın HMK'nın 353/1-b/2 madde hükmü uyarınca
 kaldırılmasına ve istinaf yasa yoluna başvuru konusu yapılmayan hususlar ile reddedilen istinaf itirazları nedeniyle, taraflar yararına oluşan usulü kazanılmış haklar dikkate alınarak, hatalı olduğu sonucunda varılan hususların davalı taraf yararına düzeltilmek suretiyle ve davacı ... lehine hükmedilen maddi tazminattan %20 oranında müterafik kusur indirimi yapılmak ve fakat yapılan indirimin takdiri indirim olması nedeniyle reddedilecek kısım bakımından istinaf eden davalı taraf yararına vekalet ücreti takdiri gerekmediği ve aynı nedenle yargılama giderleri yönünden taraflar arasında paylaştırma yapılamayacağı da gözetilerek, yeniden esas hakkında hüküm tesis edilmesi gerektiği sonuç ve kanaatine varılmıştır.
 
 ## İzmir BAM 11. HD 2023/882 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/903513000)
+
 Kabule göre ise; davanın manevi tazminat istemi yönünden, Avukatlık Asgari Ücret Tarifesi ile Tarifenin 10/1.fıkrasında manevi tazminat davalarında avukatlık ücretini, hüküm altına alınan miktar üzerinden bu tarifenin üçüncü kısmına göre belirleneceği, 10/2. fıkrasında davanın kısmen reddi durumunda, karşı taraf vekili yararına bu Tarifenin üçüncü kısmına göre hükmedilecek ücretinin, davacı vekili lehine belirlenen ücreti geçemeyeceği ve 10/4. Fıkrasında manevi tazminat davasının, maddi tazminat veya parayla değerlendirilmesi mümkün diğer taleplerle birlikte açılması durumunda; manevi tazminat açısından avukatlık ücreti ayrı bir kalem olarak hükmedileceği yönündeki yasal düzenlemeler dikkate alınarak, davacının manevi tazminat davası kısmen kabul edildiğinden kabul edilen miktar üzerinden hüküm tarihinde yürürlükte olan Avukatlık Asgari Ücret Tarifesine göre vekalet ücretine hükmedilmesi gerekir iken, bu hususta hüküm kurulmaması isabetli görülmemiştir.
 
 ## Erzurum BAM 3. HD 2023/876 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/924736200)
+
 Öte yandan, TBK'nın 51. ve 52. maddelerinden kaynaklanan hakkaniyet ve takdiri indirimler nedeniyle, davanın kısmen reddedilmesi halinde, indirimden dolayı reddedilen kısım için davalı yararına vekalet ücreti takdir edilemez. Ancak somut olayda mahkemece davacı lehine hesaplanan maddi tazminatlardan, müterafik kusur nedeniyle yapılan indirimler sonucu belirlenen tazminat tutarları hüküm altına alınırken, davanın kısmen reddine karar verildiğinden, davalı lehine vekalet ücretine ve ret oranına göre yargılama giderlerine hükmedilmiş olup kanundan kaynaklanan müterafik kusur indirimlerinden dolayı reddedilen kısım için davalı lehine vekalet ücretine ve yargılama giderine hükmedilmesi de doğru görülmemiştir. (Yargıtay 17 HD 13/11/2019 tarih, 2017/2928 Esas 2019/10602 Karar sayılı ilamı)…
 
 ## İzmir BAM 20. HD 2023/829 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/904921300)
 
 … HÜKÜM: Yukarıda açıklanan nedenlerle;
 
@@ -149,14 +171,20 @@ Kabule göre ise; davanın manevi tazminat istemi yönünden, Avukatlık Asgari 
 
 ## Trabzon BAM 4. HD 2023/675 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1056687300)
+
 Öte yandan davacıların manevi tazminat istemini sadece davalı ............ ve ..................'na yönelttiği gözetildiğinde reddedilen manevi tazminat kalemi bakımından sadece bu davalılar yararına vekalet ücretine hükmedilmesi gerekirken gerekçeli kararın hüküm fıkrasının 6-b bendinde davalı .........yararına da vekalet ücretine hükmedilmesi suretiyle infazda tereddüt yaratılması da doğru görülmemiştir.
 
 ## İstanbul BAM 40. HD 2023/662 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/896638500)
 
 Sigorta Şirketi ile ...'a verilmesine, 2-Manevi tazminat davasının kısmen kabulüne, a) 500,00 TL manevi tazminatın dava tarihinden itibaren işleyecek yasal faiziyle birlikte davalı ...'dan alınarak davacıya verilmesine, b) Harçlar Kanunu uyarınca alınması gereken ve hükmolunan manevi tazminatın miktarına göre hesaplanan 34,15 TL nispi karar ve ilam harcı peşin alındığından bu konuda karar verilmesine yer olmadığına, c) İlk derece mahkemesinin karar tarihinde yürürlükte bulunan AAÜT'nin 13 üncü maddesinin 2 nci fıkrası uyarınca kabulüne karar verilen manevi tazminat miktarına göre belirlenen 500,00 TL vekâlet ücretinin davalı ...'dan tahsili ile vekille temsil edilen davacıya verilmesine, ç) İstinaf nedeni olara ileri sürülmediğinden inceleme dışı kalan ilk derece mahkemesinin davalı ... lehine hükmolunan vekâlet ücretine ilişkin hüküm fıkrası yinelenerek; reddine karar verilen manevi tazminat talebi yönünden, ilk derece mahkemesinin hüküm tarihinde yürürlükte bulunan AAÜT uyarınca 2.500,00 TL vekalet ücretinin davacıdan alınarak, davalı ...'a verilmesine,3-Davacı tarafından harcanan 2.750,00 TL bilirkişi ücreti, 496,60 TL tebligat masrafı, 25,20 TL başvurma harcı olmak üzere toplam
 3.271,80 TL yargılama giderinden, davanın kabul ve ret oranına göre hesaplanan 2.071,70 TL'nin davalılardan müştereken ve müteselsilen tahsil edilerek davacıya verilmesine, davalı ... Sigorta Şirketinin 1.910,07 TL yargılama giderinden sorumlu tutulmasına, kalan yargılama giderinin davacı üzerinde bırakılmasına, 4-Davacı tarafından peşin ödenen ve maddi tazminata ilişkin karar ve ilam harcından mahsubuna hükmolunan 546,50 TL'nin davalılar ... Sigorta Şirketi ile ...'dan müştereken ve müteselsilen alınarak davacıya verilmesine, 5-Davacı tarafından peşin ödenen ve manevi tazminata ilişkin karar ve ilam harcından mahsubuna hükmolunan 34,15 TL'nin davalı ...'dan alınarak davacıya verilmesine, 6-Harcanmayan gider avansının HMK'nin 333 üncü maddesinin 1 inci fıkrası uyarınca ilk derece mahkemesince kendiliğinden yatıran tarafa geri verilmesine, II-İstinaf incelemesi bakımından;…
 
 ## İzmir BAM 20. HD 2023/589 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/883154000)
 
 … HÜKÜM: Yukarıda açıklanan nedenlerle;
 
@@ -180,6 +208,8 @@ f-Davacı kendisini vekille temsil ettirdiğinden, hüküm tarihinde yürürlük
 
 ## İstanbul BAM 13. HD 2023/563 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/882170200)
+
 … Davalının istinaf başvurusu ise haksızdır. Sonuç olarak, dava dosyası içerisindeki bilgi ve belgelere göre davalı vekilinin istinaf başvurusunun HMK 353/1-b-1 maddesi gereğince esastan reddine, davacı vekilinin istinaf başvurusunun usulen kabulü ile, mahkemece deliller toplanılmış olup, yeniden yargılama yapılmasını gerektirir bir husus bulunmadığından HMK'nın 353/1-b-2 maddesi uyarınca ilk derece mahkemesi kararının kaldırılmasına, Dairemizce esas hakkında yeniden karar verilmesi gerektiği kanaatine varılmış ve aşağıdaki şekilde hüküm kurulmuştur.
 
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;
@@ -190,21 +220,29 @@ B)Davacının istinaf başvurusunun KABULÜ ile; İstanbul 5. Asliye Ticaret Mah
 
 ## İstanbul BAM 40. HD 2023/518 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/883206500)
+
 Harçlar Kanunu uyarınca alınması gereken ve hükmolunan manevi tazminat tutarına göre hesaplanan 1.366,20 TL nispi karar ve ilam harcından, davacılar tarafından peşin yatırılan karar ve ilam harcından manevi tazminat talebine isabet eden 426,94 TL'nin mahsubu ile bakiye 939,26 TL karar ve ilam harcının, davalı ...'den tahsili ile Hazineye gelir kaydına, ç)Dairemizin hüküm tarihinde yürürlükte olan AAÜT'nin 10 uncu maddesinin 1 inci fıkrası ile 13 üncü maddesinin 1 inci fıkrası uyarınca kabulüne karar verilen manevi tazminat miktarına göre belirlenen 9.200,00 TL maktu vekâlet ücretinin, davalı ...'den tahsil edilerek, vekille temsil edilen davacı ...'ya verilmesine, d)Dairemizin hüküm tarihinde yürürlükte olan AAÜT'nin 10 uncu maddesinin 1 inci fıkrası ile 13 üncü maddesinin 1 inci fıkrası uyarınca kabulüne karar verilen manevi tazminat miktarına göre belirlenen 9.200,00 TL maktu vekâlet ücretinin, davalı ...'den tahsil edilerek, vekille temsil edilen davacı ...'ya verilmesine, e)Dairemizin hüküm tarihinde yürürlükte olan AAÜT'nin 10 uncu maddesinin 2 nci fıkrası uyarınca kısmen reddine karar verilen manevi tazminatın miktarı ile davacı lehine hükmolunan vekâlet ücretine göre
 belirlenen 9.200,00 TL maktu vekâlet ücretinin, davacı ...'dan tahsil edilerek, vekille temsil edilen davalı ...'ye verilmesine, f)Dairemizin hüküm tarihinde yürürlükte olan AAÜT'nin 10 uncu maddesinin 2 nci fıkrası uyarınca kısmen reddine karar verilen manevi tazminatın miktarı ile davacı lehine hükmolunan vekâlet ücretine göre belirlenen 9.200,00 TL maktu vekâlet ücretinin, davacı ...'dan tahsil edilerek, vekille temsil edilen davalı ...'ye verilmesine, 3-Maddi tazminat davasında hükmolunan karar ve ilam harcından mahsubuna karar verilen toplam 114,42 TL karar ve ilam harcının davalılar ...
 
 ## İstanbul BAM 40. HD 2023/512 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/892722500)
 
 Yasal düzenlemeler gereği 6098 sayılı TBK’nın 51. ve 52. maddelerinden kaynaklanan hakkaniyet ve takdiri indirimler nedeniyle davanın kısmen reddedilmesi halinde, indirimden dolayı reddedilen kısım için davalı yararına vekalet ücreti takdir edilemeyeceğinden davalı yararına hatır taşıması indiriminden dolayı reddedilen kısım için vekalet ücretine hükmedilmesi doğru olmamıştır. 2- Davalı vekilinin istinaf itirazlarının incelenmesi; 5237 sayılı TCK nın 73/7. maddesine göre "Kamu davasının düşmesi, suçtan zarar gören kişinin şikâyetten vazgeçmiş olmasından ileri gelmiş ve vazgeçtiği sırada şahsi haklarından da vazgeçtiğini ayrıca açıklamış ise artık hukuk mahkemesinde de dava açamaz." Ceza yargılamasının yapıldığı Dinar Sulh Ceza Mahkemesinin 2013/211 Esas 2013/ 466 K. sayılı kararı ile sanık ... hakkında bilinçli taksirle yaralama suçundan cezalandırılmasına ve HAGB karar verilmiş, karar itiraz etmeden kesinleşmiştir. Somut olayda TCK nın 73/7. maddesinin uygulanma koşulları oluşmadığından davalı vekilinin bu yöne ilişkin istinaf itirazı yerinde görülmemiştir.
 Kaza tarihi 06.05.2013 olup, kaza tarihi itibariyle geçici iş göremezlik zararı teminat kapsamında olduğundan geçici iş göremezlik tazminatından davalının sorumlu tutulmasında usul ve yasaya aykırılık bulunmamaktadır. Dosya kapsamından yolcu konumunda bulunan davacının, araç sürücüsü ile birlikte alkol aldığı, araç sürücüsünün alkollü olduğunu bildiği araca binmekle müterafik kusuru olduğu anlaşılmıştır. Mahkemece, hükme esas alınan bilirkişi raporunda hesaplanan tazminat miktarından Yargıtay'ın yerleşik uygulamasına göre %20 oranında müterafik kusur indirimi yapılması gerekirken müterafik kusur indirimi yapılmaksızın karar verilmesi doğru olmamıştır. Yargıtay'ın yerleşik uygulamalarına göre hatır taşıması yönünden yapılması gereken indirim oranı %20 iken mahkemece düşük oranda hatır taşıması indirimi yapılması isabetsizdir.Faiz başlangıç tarihine yönelik istinaf itirazının incelenmesine gelince; ... yönünden faizin başlangıç (temerrüt) tarihi belirlenirken, ilgililerce gerekli belgeler de ibraz edilerek ...
 
 ## Gaziantep BAM 3. HD 2023/500 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/993091500)
+
 TBK'nın 51. ve 52. maddelerinden kaynaklanan hakkaniyet ve takdiri indirimler nedeniyle, davanın kısmen reddedilmesi halinde, takdiri indirimden dolayı reddedilen kısım için davalı yararına vekalet ücreti takdir edilemeyecektir. Yasadan kaynaklanan takdiri indirim bulunmamasına rağmen, reddedilen kısım yönünden, davalı lehine vekalet ücretine hükmedilmemesi de isabetsiz olmuş, açıklanan nedenlerle davalı vekilinin istinaf itirazının kabulü ile HMK'nın 353/1-a,6 maddesi uyarınca mahkeme kararının kaldırılmasına karar verilmesi gerekmiştir.
 
 … Asliye Hukuk Mahkemesi'nin 01/07/2021 tarih ve 2021/54 E., 2021/535 K. sayılı kararının HMK'nın 353/1-a,6 maddeleri uyarınca KALDIRILMASINA. …
 
 ## İstanbul BAM 3. HD 2023/491 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/864255800)
 
 37.17 TL'lik 2 adet fatura düzenlenmiş ise de; bilirkişi raporunda da tespit edildiği üzere, davacı kayıtlarında enerjinin fiilen kesilmediği, kesme bağlama faturasından önceki ve sonraki aylarda da tüketimin hala devam ettiği, kesme-bağlama faturası olarak tahakkuk ettirilen faturalar toplamı olan 37.17 TL'nin de talep edilemeyeceği anlaşıldığından bu faturalara yönelik istemin de reddine ve yine davacı yanca talep olunan gecikme faizi ve KDV yönünden yasal faiz oranı esas alınmak suretiyle belirlenen hesaplama esas alındığından ve bu haliyle de TBK'nun 52/2. maddesi gereği hakkaniyet indirimi yapıldığından, reddedilen kısım üzerinden davalı lehine vekalet ücreti takdir edilmemiş ve yargılama giderleri yönünden de, aynı sebeple taraflar arasında paylaştırmaya gidilememiş, ancak zamanaşımı nedeniyle reddedilen toplam; 4.901,50 TL ve kesme-bağlama faturası olarak tahakkuk ettirilen faturalar toplamı olan 37.17 TL olmak üzere toplam;
 4.938,67 yönünden davalı borçlu lehine vekalet ücreti takdir edilmiş ve yargılama giderleri yönünden de, aynı miktar üzerinden taraflar arasında paylaştırmaya gidilmiş ve ayrıca davacı/alacaklı tarafça icra inkar tazminatı talep edildiği ve yargılama konusu olan ve kabul edilen 14.039,50 asıl alacağın likit olduğu anlaşıldığından, asıl alacağın %20'si oranında belirlenen 2.807,90 TL icra inkar tazminatına hükmedilmesi gerektiği incelenen tüm dosya kapsamı ile anlaşılmış ve davanın kısmen kabulüne karar verilerek, aşağıdaki şekilde hüküm kurulmuştur." gerekçeleriyle Davanın KISMEN KABULÜ İle; Davalı borçlunun İstanbul ... İcra Müdürlüğü'nün ... Esas sayılı dosyasına yönelik itirazının KISMEN İPTALİ ile; takibin, 14.039,50 TL enerji bedeli, 6.651,10 TL gecikmiş gün faizi ve 1.197,20 TL faizin KDV'si olmak üzere toplam: 21.887,80 TL üzerinden takip talebindeki şartlarla aynen DEVAMINA, Fazlaya ilişkin istemin REDDİNE, -Hükmolunan asıl alacağın %20'si oranında hesaplanan, 2.807,90 TL icra inkar tazminatının davalıdan alınarak davacıya VERİLMESİNE karar verilmiştir. Karara karşı davacı ve davalı tarafça istinaf kanun yoluna başvurulmuştur.
@@ -214,5 +252,7 @@ TBK'nın 51. ve 52. maddelerinden kaynaklanan hakkaniyet ve takdiri indirimler n
 K A R A R: Yukarıda açıklanan nedenlerle; Davacının ve davalının istinaf başvurularının HMK 353/1-b-1 maddesi uyarınca ayrı ayrı reddine, Davacıdan alınması gereken 179,90-TL karar ve ilam harcından, peşin alınan 80,70-TL harcın mahsubu ile bakiye 99,20-TL'nin istinaf eden davacıdan alınarak hazineye irat kaydına, Davalıdan alınması gereken 1.495,15-TL karar ve ilam harcından, peşin alınan 373,78-TL harcın mahsubu ile bakiye 1.121,37-TL'nin istinaf eden davalıdan alınarak hazineye irat kaydına, İstinaf yargılama giderlerinin istinaf edenler üzerinde bırakılmasına, İstinaf sebebiyle yatırılan gider avansı bakiyesi varsa karar kesin olmakla istinaf edene ilk derece mahkemesince iadesine, Dair dosya üzerinden yapılan inceleme sonunda HMK 362/1-a maddesi gereğince kesin olmak üzere oybirliği ile karar verildi.16/02/2023
 
 ## Ankara BAM 22. HD 2023/441 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/885491200)
 
 Cezai şartın tenkisi halinde, takdiri indirim nedeniyle reddedilen kısım için davalı yararına vekalet ücreti takdir edilemeyeceğine ilişkin yerleşmiş Yargıtay içtihadı gözetildiğinde, davalı lehine reddedilen kısım için vekalet ücretine hükmedilmemesi doğru olduğundan davalının bu yöne değinen istinaf itirazı yerinde görülmemiştir.

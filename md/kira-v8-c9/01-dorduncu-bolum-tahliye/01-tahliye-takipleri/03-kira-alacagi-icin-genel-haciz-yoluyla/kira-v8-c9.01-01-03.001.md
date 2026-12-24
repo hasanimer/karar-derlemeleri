@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2024/380 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1055797900)
+
 … 5. 2004 sayılı Kanun'un 269/b-1 maddesinde kira sözleşmesine itiraz ve sonuçları düzenlenmiştir. Kira sözleşmesine itiraz, borçlunun (alacaklının iddia ettiği) kira sözleşmesinin varlığını inkâr etmesidir, yani kabul etmemesidir. Alacaklı sözlü bir kira sözleşmesinin varlığını iddia ediyorsa, borçlunun böyle bir (sözlü) kira sözleşmesini inkâr etmesi, kira sözleşmesine itirazdır. Alacaklı yazılı bir kira sözleşmesine dayanmakta ise borçlu kiracının bu sözleşmede kendisine izafe olunan imzayı inkâr etmesi kira sözleşmesine itirazdır (2004 sayılı Kanun md.. 269/b,1). Borçlu, itirazında kira sözleşmesini inkâr ettiğini, yani kira sözleşmesini ve varsa buna ait yazılı kira sözleşmesindeki imzasını kabul etmediğini açık ve kesin olarak bildirmelidir; aksi hâlde, borçlu kiracı, kira sözleşmesini kabul etmiş sayılır (2004 sayılı Kanun md. 269/2, c.2) (Kuru, s.837).
 
 6\. Kira akdi dışındaki itirazlar ise 2004 sayılı Kanun'un 269/c maddesinde düzenlenmiştir. Borçlunun (kiracının), kira sözleşmesine itiraz etmeyip (bilâkis kira sözleşmesini kabul ederek; 2004 sayılı Kanun md. 269/2, c. 2), kiranın daha az olduğu, ödendiği, muaccel olmadığı, takas veya kiralananı tahliye ettim gibi bir sebeple ödeme emrine itiraz etmesine kira sözleşmesi dışındaki itirazlar denir. Kira sözleşmesi dışındaki itiraz ile de ilâmsız tahliye takibi durur. Takibe devam edilebilmesi için alacaklının icra mahkemesinden itirazın kaldırılmasını ve tahliye istemesi gerekir. Burada da itirazın kesin kaldırılması söz konusudur. Yani burada da itirazın geçici kaldırılması müessesesinin yeri yoktur. Çünkü borçlu kira sözleşmesini kabul etmiş durumdadır. Artık bu durumda, kira sözleşmesinin mevcut olup olmadığı araştırılmaz; yalnız borçlunun ödeme ve takas gibi kira sözleşmesi dışındaki itirazları incelenir. Borçlu, itirazında kira sözleşmesine açıkça itiraz etmeyip kira sözleşmesi dışında bir itirazda (meselâ ödeme itirazında) bulunduğu için bununla kira sözleşmesini kabul etmiş sayılır (2004 sayılı Kanun md. 269/2, c.2).
@@ -29,10 +31,14 @@ Bu nedenle, icra mahkemesinde artık kira sözleşmesinin mevcut olup olmadığ�
 
 ## Yargıtay HGK 2023/616 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/920512800)
+
 "...Genel haciz yolu ile ilamsız takipte, örnek 7 numaralı ödeme emrinin tebliği üzerine borçlunun yasal sürede borca ve ferilerine itiraz ettiği, alacaklının takibin devamını sağlamak amacıyla itirazın kaldırılması istemiyle icra mahkemesine başvurduğu, mahkemece davanın reddine karar verildiği, ilk derece mahkemesi kararına karşı alacaklı tarafından istinaf yoluna başvurması üzerine, Bölge Adliye Mahkemesince istinaf başvurusunun esastan reddine karar verildiği, alacaklının temyiz istemi üzerine, Yargıtay 8.
 Hukuk Dairesinin 27/06/2019 tarihli, 2019/3817 Esas ve 2019/6604 Karar sayılı ilamıyla; ...Borçlu kira ilişkisine ve miktarına açıkça karşı çıkmadığından, İİK'nin 269/2. maddesi gereğince kira ilişkisinin ve kira miktarının kesinleştiği, borçlunun kiranın ödendiğini veya istenemeyeceğini İİK’nun 269/c maddesinde belirtilen belgelerle kanıtlaması gerektiğinden işin esası incelenerek sonucuna göre bir karar vermek gerektiği gerekçesiyle bozulduğu, mahkemece, bozmaya uyularak, İİK’nun 269/c maddesinde belirtilen belgeleri ibraz etmesi için verilen kesin süre içinde borçlunun bir belge sunmadığı gerekçesiyle davanın kabulü ile itirazının kesin olarak kaldırılmasına, borçlu aleyhine icra inkâr tazminatına hükmedilmesine karar verildiği anlaşılmaktadır.
 
 ## Yargıtay HGK 2021/1722 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/744316800)
 
 … İtiraz genel haciz yoluyla takip hükümlerine göre (İİK m. 269/2, 62) yapılır. Ödeme emrine itiraz sebepleri kira sözleşmesine itiraz veya kira sözleşmesi dışındaki itirazlar şeklinde ikiye ayrılır.
 
@@ -42,6 +48,8 @@ Hukuk Dairesinin 27/06/2019 tarihli, 2019/3817 Esas ve 2019/6604 Karar sayılı 
 
 ## Yargıtay HGK 2021/1670 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/734336800)
+
 … (TBK’nın 315 veya 362.) maddelerinde belirtilen (on, otuz veya altmış gün) belli bir süre içinde ödemesi, itiraz süresi içinde (İİK m. 62'ye göre) ödeme emrine itiraz etmez ve ödeme süresi içinde borcu (kirayı) ödemez ise kiraya verenin (alacaklının) kesinleşen kira alacağı için haciz isteyebileceği (İİK m.78 vd) ve icra mahkemesinden (kiracının) kiralanan taşınmazdan tahliyesini isteyebileceği ihtar edilir.
 
 14\. Borçlu-kiracı ödeme emrine itiraz etmek isterse ödeme emrinin tebliğinden itibaren (İİK’nın 269/son fıkrasında yazılı istisna hariç) yedi gün içinde itiraz sebeplerini icra dairesine bildirmelidir. İtiraz genel haciz yoluyla takip hükümlerine göre (İİK m. 269/2, 62) yapılır. Ödeme emrine itiraz sebepleri kira sözleşmesine itiraz veya kira sözleşmesi dışındaki itirazlar şeklinde ikiye ayrılır.
@@ -49,6 +57,8 @@ Hukuk Dairesinin 27/06/2019 tarihli, 2019/3817 Esas ve 2019/6604 Karar sayılı 
 15\. Borçlunun (kiracının), kira sözleşmesine itiraz etmeyip (bilâkis kira sözleşmesini kabul ederek; İİK m. 269/2, c. 2), kiranın daha az olduğu, ödendiği, muaccel olmadığı, takas, kiralananın tahliye edildiği gibi bir sebep ile ödeme emrine itiraz etmesi hâlinde kira sözleşmesi dışındaki itirazlar denir. Kira sözleşmesi dışındaki itiraz ile de ilâmsız tahliye takibi durur. Takibe devam edilebilmesi için, alacaklının icra mahkemesinden itirazın kaldırılmasını ve tahliye istemesi gerekir. Burada da, itirazın kesin kaldırılması söz konusu olup itirazın geçici kaldırılması müessesesinin uygulama yeri yoktur. Çünkü, borçlu kira sözleşmesini kabul etmiş durumdadır. Artık bu durumda, kira sözleşmesinin mevcut olup olmadığı araştırılmaz; yalnız borçlunun ödeme, takas gibi kira sözleşmesi dışındaki itirazları incelenir. Borçlu, itirazında kira sözleşmesine açıkça itiraz etmeyip, kira sözleşmesi dışında bir itirazda (meselâ ödeme itirazında) bulunduğu için, bununla kira sözleşmesini kabul etmiş sayılır (İİK m. 269/2 c.2). Bu nedenle, icra mahkemesinde artık kira sözleşmesinin mevcut olup olmadığı hakkında bir inceleme yapılamaz (Kuru, s. 838, 846, 847). …
 
 ## Yargıtay HGK 2021/1423 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/726574000)
 
 … İtiraz genel haciz yoluyla takip hükümlerine göre (İİK m. 269/2, 62) yapılır. Ödeme emrine itiraz sebepleri kira sözleşmesine itiraz veya kira sözleşmesi dışındaki itirazlar şeklinde ikiye ayrılır.
 
@@ -60,15 +70,21 @@ Hukuk Dairesinin 27/06/2019 tarihli, 2019/3817 Esas ve 2019/6604 Karar sayılı 
 
 ## Yargıtay HGK 2021/1320 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/729283000)
+
 Açıklanan yasal düzenlemelere göre okul aile birliğinin tüzel kişiliği olmadığından takip ehliyeti (dava ehliyeti) yoktur. Bu nedenle itirazın kaldırılmasını ve tahliyeyi talep hakkı da bulunmamaktadır. Milli Eğitim Bakanlığı Okul Aile Birliği Yönetmeliğinde okul aile birliğine özel hukuk alanında hukukî işlem, kiralama sözleşmesi yapma yetkisi verilmiş ise de bu sözleşmeden dolayı takip yapma, itirazın kaldırılması ve tahliyeyi isteme hak ve yetkisi de Milli Eğitim Bakanlığına aittir.
 
 ## Yargıtay HGK 2021/705 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/688851900)
 
 … 20. İİK’nın 269. maddesinin 2. fıkrasında ödeme emrinin tebliğinden sonra borçlunun itiraz sebeplerini icra dairesine bildirip yasal ödeme süreleri geçtikten sonra alacaklının icra mahkemesinden itirazın kaldırılması ve tahliye isteyebileceği öngörülmüştür. Ödeme emri kiracılardan ...’a tebliğ edilmediğinden henüz itiraz hakkı doğmamış olup, belirtilen maddedeki itiraz ve ödeme süreleri işlemez. Ödeme emri ile ihtar tebliğ edilmediğinden kiracının temerrüdünden de söz edilemez. İhtar yapılmadığı için kira akdi sona ermeyeceğinden tahliye kararı verilemez. Borçlunun haricen icra takibini öğrenip, icra dairesine itiraz etmesi Kanunun emredici hükümleri karşısında hukukî sonuç doğurmaz.
 
 21\. Kiracılar arasında zorunlu dava arkadaşlığı olduğundan ve tahliye istemi bölünemeyeceğinden, kiracılardan her birine usulüne uygun olarak ödeme emri ile tahliye ihtarı tebliğ edilmiş olmadıkça, birine tebliğ edilen ödeme emri ve yapılan itirazlara dayanılarak itirazın kaldırılması ve tahliye kararı verilemez. O hâlde alacaklının itirazın kaldırılması ve tahliye isteminin reddine karar verilmesi gerekir. …
 
 ## Yargıtay HGK 2017/1069 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/343024400)
 
 … Yargıtay 4. Hukuk Dairesince davaya bakmakla Yargıtay 6. Hukuk Dairesinin görevli olduğu gerekçesiyle görevsizlik kararı verilmiş ve bu kararın temyiz edilmeden kesinleşmesi ve davacı vekilinin talebi üzerine dosyaYargıtay 6. Hukuk Dairesine gönderilmiştir.
 
@@ -78,15 +94,21 @@ Açıklanan yasal düzenlemelere göre okul aile birliğinin tüzel kişiliği o
 
 ## Yargıtay HGK 2016/59 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/185641500)
+
 Her ne kadar Yargıtay bozma kararında 885 TL eksik ödeme ile ilgili itirazın kaldırılmasına karar verilmesi gerektiği belirtilmiş ise de; yukarıda açıklandığı üzere davalı borçlu tarafından takip konusu edilen asıl alacağın tamamı ödendiğinden, nitekim bu ödemenin Yargıtay bozmasında belirtildiği üzere ekim 2012 kirasını da kapsadığı belirtildiğinden, eksik ödendiği iddia edilen 885 TL takibe konu edilmediğinden, bu ihtilaflı durum takip tarihinden sonra işleyen kira bedellerine ilişkin olduğundan, bu miktar için itirazın kaldırılmasına karar verilmesi hukuken mümkün değildir.
 
 ## Yargıtay HGK 2015/1234 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/113634900)
 
 Takibe konu edilen ve hükme esas alınan 01.04.2010 başlangıç tarihli ve üç yıl süreli kira sözleşmesinde taraflar arasında bir uyuşmazlık bulunmamaktadır. Sözleşmede yıllık kiranın 8.250 TL olduğu ve her ayın 5'inde nakit olarak ödeneceği kararlaştırılmıştır.Davacı bu kira sözleşmesine dayanarak tahliye istemli olarak 08.12.2010 tarihinde başlattığı icra takibi ile aylık 8.250 TL'den 2010 Kasım-Aralık ayları arası kira bedeli toplam 16.500 TL ile 73.23 TL işlemiş faizin tahsilini istemiştir. Ödeme emri davalılara 14.12.2010 tarihinde tebliğ edilmiştir.
 Davalılar vekili 21.12.2009 tarihli itiraz dilekçesi ile “alacaklı tarafa kiradan mütevellit herhangi bir borcumuz bulunmamaktadır.”diye itiraz etmişlerdir .Davalılar duruşmaya katılmamışlar ise de son oturum günü 31.05.2011 tarihinde ilgili mahkemeye gönderilmek üzere İzmir 2.İcra Müdürlüğü'nün 2011/406 muhabere kaydıyla verilen ve 14.06.2011 tarihli esas mahkeme hakimin havalesi ile dosyaya konulan dilekçesinde sözleşmede yıllık kira bedelinin 8.250 TL olarak belirlendiğini aylık kira bedelinin ise 687.50 TL olduğunu savunmuşlardır .İİK.nun 63.maddesinde “itiraz eden borçlu itirazın kaldırılması duruşmasında, alacaklının dayandığı senet metninden anlaşılan dışında itiraz sebeplerini değiştiremez ve genişletemez” hükmüne yer vermiştir.Her ne kadar davalılar itirazlarında takibe konu borç miktarına karşı çıkmamışlar ise de takibe dayanak yapılan kira sözleşmesinde yıllık kira açıkça 8.250 TL olarak belirlendiğine göre aylık kiranın da 687.50 TL olduğunun kabulü gerekir.
 Borç senet metninden anlaşılmakla davalıların savunması itirazın genişletilmesi olarak düşünülemez.Bu nedenle takibe konu aylar kira bedeli yönünden aylık kira miktarı üzerinden itirazın kaldırılmasına karar verilmesi gerekirken yazılı şekilde karar verilmesi doğru olmadığından hükmün bozulması gerekmiştir...)…
 
 ## Yargıtay HGK 2012/829 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/77451600)
 
 … Kira tespiti kararı kira akdinin ücret unsurunu oluşturur. Gerçekten kiralayanın kirayı isteme hakkı veya kiracının kirayı ödeme borcu, kiranın tespitine ilişkin karardan değil, kira sözleşmesinden kaynaklanır. Bu nedenle bazı olaylarda yeni dönemin kirası başlangıç günü de gösterilmek suretiyle mahkemece tespit edilmiş ve hatta buna dair karar kesinleşmiş olsa bile ödeme gününün gelmemiş olması nedeniyle kirayı isteme hakkı henüz doğmamış olabilir. Bu gibi durumlarda alacaklı, elinde tespit ilamı olmasına rağmen kiranın ödeme gününün gelmesini bekleyecek ve o gün gelmeden de kiracı aleyhine icraya başvuramayacağı gibi BK.nun 260. maddesinde gösterilen biçimde ihtar da gönderemeyecektir.
 
@@ -104,6 +126,8 @@ Davacı tarafından açılan, Beyoğlu 4.Sulh Hukuk Mahkemesi’nin 2009/38-585 
 
 ## Yargıtay HGK 2008/123 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/76610100)
+
 … Davalı borçlu ödeme emrinin tebliği üzerine yapmış olduğu itirazında kira ilişkisine ve kira miktarına karşı çıkmayıp borcu olmadığı savunmasında bulunduğuna göre İ.İ.K.’nun 68.maddesindeki belgelerden birisi ile savunmasını kanıtlamak zorundadır. Oysa davalı; İİK.nun 68.maddesinde belirtilen nitelikte bir belge ibraz etmemiş ve savunmasını kanıtlayamamıştır. Ayrıca davalı yargılama aşamasında kapıcı olması nedeniyle kiracılığından söz edilemeyeceği ve kira sözleşmesinin bilmeden imzalatıldığı savunmasında bulunmuş ise de, İ.İ.K.’nun 63.maddesi gereğince borçlu, 62.maddesinin 4.fıkrasındaki istisnalar dışında itiraz değiştiremez ve genişletemez. Bu durumda Mahkemece istemin kabulü ile itirazın kaldırılmasına, takibin devamına ve davalının kiralanandan tahliyesine karar verilmesi gerekirken yazılı gerekçe ile istemin reddine karar verilmesi doğru değildir...) gerekçesiyle bozularak dosya yerine geri çevrilmekle, yeniden yapılan yargılama sonunda, mahkemece önceki kararda direnilmiştir.
 
 TEMYİZ EDEN: Davacı vekili
@@ -115,6 +139,8 @@ Hukuk Genel Kurulunca incelenerek direnme kararının süresinde temyiz edildiğ
 Tarafların karşılıklı iddia ve savunmalarına, dosyadaki tutanak ve kanıtlara, bozma kararında açıklanan gerektirici nedenlere göre,Hukuk Genel Kurulu’nca da benimsenen Özel Daire bozma kararına uyulmak gerekirken,önceki kararda direnilmesi usul ve yasaya aykırıdır. …
 
 ## Yargıtay HGK 2005/224 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/76687200)
 
 … Senet veya makbuzun alacaklı tarafından inkarı halinde 68 inci madde hükmü kıyasen uygulanır.
 

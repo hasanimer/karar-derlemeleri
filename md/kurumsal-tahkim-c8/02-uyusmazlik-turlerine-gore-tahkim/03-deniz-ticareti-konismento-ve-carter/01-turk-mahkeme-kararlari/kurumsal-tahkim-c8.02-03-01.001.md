@@ -34,6 +34,8 @@ Bu itibarla mahkemece, açıklanan hususlar nazara alınarak, öncelikle konişm
 
 ## Yargıtay HGK 2012/82 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/62466100)
+
 Davalı H… A.G.’yi izafeten Ha… A.Ş. vekili, taraflara arasında navlun sözleşmesi niteliğindeki bağlantı metninde ihtilaf halinde İngiliz hukukunun uygulanacağı, uyuşmazlığın Londra’da tahkim yolu ile çözüleceğinin kararlaştırıldığını, mahkemenin bu davayı görmeye yetkili ve görevli olmadığını, TTK.nun 1069. maddesi hükmüne göre gönderilenin sürestarya ücreti ile sorumlu olduğunu, gemilerin gecikmesine davacı neden olduğunu savunarak, davanın reddine karar verilmesini talep etmiştir.
 
 …

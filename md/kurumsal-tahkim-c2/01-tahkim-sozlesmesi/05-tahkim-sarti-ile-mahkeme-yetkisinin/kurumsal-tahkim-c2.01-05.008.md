@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 12. HD 2021/1114 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/670613300)
+
 İLK DERECE MAHKEMESİ KARARI: Mahkemece, dava konusu hisse devir sözleşmesinin 7. Maddesinde İran Yasalarının uygulanacağı, Adli Makamlarının İran Adli Makamları olduğu ve konunun İran Ticaret Odası Hakemlerinde icra edileceğinin düzenlendiği, davacı tarafından delil olarak sunulan sözleşmenin, davalının muvafakati olmadan geri alamayacağından (HMK.196/1 md.) uyuşmazlığın, sözleşmenin 7.
 
 …
@@ -33,6 +35,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusunu
 
 ## İstanbul BAM 13. HD 2021/884 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/663011100)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ:İlk Derece Mahkemesi 12/11/2020 tarih ve 2019/706 Esas - 2020/670 Karar sayılı kararında;"...Dava; taraflar arasında imzalanan tek satıcılık sözleşmesinden kaynaklanan davacının denkleştirme bedeli, rücuen tazminat ve yedek parça stokunun geri alınması talebine iişkin alacağın varlığı, varsa miktarına dairdir. Taraflar arasında imzalanan 25.06.1985 tarihli tek satıcılık sözleşmesi, 25.02.2013 te davalı unvan değişikliği nedeniyle aynı mahiyet ve kapsamdaki yenileme sözleşmesi incelenmiş ve değerlendirilmiştir. Davalının cevap dilekçesi ile ileri sürdüğü tahkim ilk itirazı bulunmaktadır.
 
 …
@@ -43,6 +47,8 @@ Limited’in değiştiğine dair sözleşme olup 25.06.1985 tarihli sözleşme m
 HÜKÜM : Yukarıda açıklanan nedenlerle; 1-Davacının istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2020/790 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/585591800)
 
 Davalı vekili cevap dilekçesi ile, davacı hakkında yapılan üretici ve meslek mensuplarının kayıtlarının zorunlu olarak bulunduğu hal kayıt sistemindeki sorgu neticesinde herhangi bir sıfata rastlanılmadığını, davacının üretici veya meslek mensubu sıfatına haiz olmadığından hal hakem heyetinin görevsizlik kararının yerinde olduğunu, bu davanın red kararının iptalinin isteminden ibaret olduğundan davanın reddine karar verilmesi gerektiğini, müvekkili firma ile davacının üretici sıfatıyla müvekkilinin sebze meyve toptancı hali no:111 adresine gelerek ürettiği malların toptan satışına aracılık etmesi konusunda anlaşıldığını, taraflar arasında müvekkili tarafından kaydı tutulan müstahsil cari 2017 yılı ve 2018 yılı olmak üzere iki ayrı şekilde düzenlendiğini, müvekkili ile davacı arasında düzenlenen müstahsil cari hesap defterindeki alacak ve borç kayıtlarının gerçeği birebir yansıttığını, müvekkilinin davacıdan alarak üçüncü kişilere satımı konusuna aracılık ettiği malların satış bedelinden kanuni kesinti oranı %8 oranında komisyon bedelini keserek sorumlu olduğu malın alış bedelini davacıya yasal süre içerisinde ödediğini, davacının, davalı müvekkili ile faaliyetlerini yeni dönemde de
 sürdürmek istediğini müvekkiline ilettiğini, davacının kötü niyetli olduğunu, davacının Hal Hakem heyetine müvekkili aleyhine 77.402,08 TL tutarında alacak başvurusunda bulunduğunu ve Hal Hakem heyeti tarafından davacının başvurusunun 16/10/2018 tarihinde heyet tarafından reddedildiğini beyan ederek davacının beyanlarının gerçeği yansıtmaması sebebiyle haksız ve hukuka aykırı olarak açılan davanın reddine karar verilmesini talep etmiştir.
@@ -59,14 +65,20 @@ HÜKÜM : Yukarıda açıklanan nedenlerle; Davacının istinaf başvurusunun KA
 
 ## İstanbul BAM 9. HD 2020/678 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/579328100)
+
 GEREĞİ DÜŞÜNÜLDÜ: İncelenen dosya kapsamına göre; Sigortacılık Kanunu'nun 30/16 maddesi gereğince Hakem ...'un görevlendirme tarihini gösteren belgenin dosya içeresinde bulunmadığı anlaşılmıştır. Sigortacılık Kanunu'nun 30/16 maddesine göre; Hakemler, görevlendirildikleri tarihten itibaren en geç dört ay içinde karar vermeye mecburdur. Aksi halde, uyuşmazlık yetkili mahkemece halledilir. Ancak, bu süre tarafların açık ve yazılı muvafakatleriyle uzatılabilir. Hakem, kararını Komisyon müdürüne tevdi eder. Komisyon müdürü, kararı, en geç üç iş günü içinde, Hukuk Usûlü Muhakemeleri Kanununun 532 nci maddesi uyarınca gereğinin yapılabilmesi için davayı görmeye yetkili mahkemeye iletir. Sigortacılık Kanunu'nun 30/16 maddesi gereğince Hakem ...'un görevlendirme tarihini gösteren belgenin dosya içeresine konulmak üzere dosyanın HMK'nın 352. maddesi uyarınca geri çevrilmesine karar verilmiştir.
 
 ## İstanbul BAM 17. HD 2020/204 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/562051400)
 
 GEREĞİ DÜŞÜNÜLDÜ;İstanbul Anadolu1. Asliye Ticaret Mahkemesinin 2017/4402 D.İş Esas, 2017/4402 Karar sayılı dosyada saklanmasına karar verilen Sigorta Tahkim Komisyonu İtiraz Hakem Heyetinin 17.08.2017-2017/İHK -3111 sayılı kararına karşı, davacı ve davalı tarafça istinaf kanun yoluna başvurulmuş, dosya istinaf incelemesi yapılmak üzere dairemize gönderilmiştir. Talep, “ İnşaat Tüm Riskler Sigorta Poliçesi “ kapsamında yangın hasar bedelinin tazmini istemine ilişkindir.Dosyanın incelenmesinden, başvuru tarihinin 25.08.2016 olduğu, Sigorta Tahkim Komisyonu tarafından, hakemlerin 14.10.2016 tarihinde görevlendirildiği, 09.02.2017 tarihli hakeme ait mailde, dosyada her iki tarafında 4 aylık ek süreye muvafakat ettiğinin belirtilerek sisteme işlenmesi hususunun bildirildiği , Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyetinin 15.06.2017 tarihinde, Sigorta Tahkim Komisyonu İtiraz Hakem Heyetinin ise 17.08.2017 tarihinde karar verdiği anlaşılmıştır. Bilindiği üzere, 5684 sayılı Sigortacılık Kanunun 30. maddesinde “ Sigortacılıkta Tahkim “ düzenlenmiştir.
 30/16. bentte, hakemlerin, görevlendirildikleri tarihten itibaren en geç dört ay içinde karar vermeye mecbur olduğu, aksi halde, uyuşmazlığın yetkili mahkemece halledileceği, ancak bu sürenin tarafların açık veya yazılı muvafakatlarıyla uzatılabileceği ifade edilmiştir. Yasal düzenleme emredici mahiyettedir. Somut olayda, hakemlerin görevlendirildikleri tarihten itibaren yukarıda ifade edilen 4 aylık uzatma haricinde, dosya içerisinde, başkaca bir uzatma talebine veya kararına rastlanılmamıştır. Yazışmaların maillerle de yapıldığı dikkate alınarak, dosyada buna dair konunun sağlıklı şekilde incelenebilmesi için, tarafların, sürenin uzatılmasına ilişkin muvafakat veya muvafakatlarının tarihleri, buna dair varsa alınan kararların incelenmesine ihtiyaç duyulmuştur. Açıklanan nedenlerle, hakemlerin karar vermesine ilişkin sürenin uzatılmasına dair talep veya talepler ile ilgili kararlar tamamlandıktan sonra dosyanın istinaf incelemesi yapılmak üzere dairemize gönderilmesine dair karar verilmesi gerekmekle aşağıdaki şekilde hüküm kurulmuştur.
 
 ## İstanbul BAM 17. HD 2019/2272 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/555117500)
 
 İLK DERECE MAHKEMESİ KARARI:İlk derece mahkemesince; ''..Davanın KABULÜNE,İstanbul Yeminli Mali Müşavirler Odası Hakem Heyetinin 2017/4 nolu 10.12.2017 tarihli kararının İPTALİNE,Hakem kararının icraya konulduğu İstanbul Anadolu .... İcra Dairesinin ...
 
@@ -78,6 +90,8 @@ Maddesindeki "Tahkim yerindeki mahkemede" ibaresi "Tahkim yeri Bölge Adliye Mah
 H Ü K Ü M :Gerekçesi yukarıda izah edildiği üzere,1-Tarafların istinaf başvurusunun esasa ilişkin sebepler incelenmeksizin KABULÜNE,2-İstanbul 1. Asliye Ticaret Mahkemesi 2018/45 esas, 018/628 karar ve 07/06/2018 tarihli kararının ...nın 353/1-a/3. bendi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 12. HD 2019/1172 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/535618000)
 
 DAVA:Davacı vekili dava dilekçesinde; Türkiye'deki ihracatçıların Irak’tan olan akreditiflere dayalı alacaklarının tahsili hususunda ... Bankası ile ... Bank ve ... Bank arasında 18.11.1991 tarihinde Borç Yeniden Yapılandırma Sözleşmesi imza edilmiş olduğunu, sözleşmenin Irak Merkez Bankası tarafından garantör sıfatıyla imza edilmiş olduğunu, .... Bank’ın ... Bankasına ödeyeceği tutarın 12.427.060.-USD, ... Bank’ın 19.411.540.-USD olduğunu, Irak’a olan ambargonun kalkmasından 6 ay sonra başlamak üzere 6 şar aylık eşit taksitler halinde 24 ayda ödeneceğini, ... Bankasının 15.03.2001 tarihinde BDDK tarafından alınan karar ile TMSF'ye devredilmiş olduğunu, devredilen bankanın daha sonra ... (...
 Bankası) ile birleştirildiğini, davalılarla yapılan yazışmalar sonucunda davalıların borçları 05.06.2004 tarihli yazıları ile kabul ettiklerini, ...’ın alacaklarını 27.03.2006 tarihli Temlik Sözleşmesi ile TMSF’ye devir etmiş olduğunu, davalılarla yapılan görüşmelerden netice alınamadığını, bu nedenle 31.838.600.-USD alacağın tahsili için bu davanın açıldığını belirterek 18.11.1991 tarihli sözleşmenin yapıldığı tarihten itibaren sözleşmede belirlenen oranda işleyecek faizi ile birlikte fiili ödeme tarihindeki TL karşılığı üzerinden TMSF'ye ödenmesine karar verilmesi talep edilmiştir.
@@ -98,6 +112,8 @@ HÜKÜM :Yukarıda açıklanan nedenlerle: Davalılar vekilinin istinaf başvuru
 
 ## İstanbul BAM 13. HD 2019/830 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/508599800)
+
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ: İstanbul 15. Asliye Ticaret Mahkemesi 27/09/2018 tarih 2017/912 Esas 2018/992 Karar sayılı kararında; " ... Taraflar, tahkim sözleşmesi ile aralarındaki bir uyuşmazlığın çözümlenmesi için tahkim yoluna başvurmayı kararlaştırabilirler. Milletler Arası Tahkim Kanunu' nun 4/2 fıkrasında " Tahkim anlaşması yazılı şekilde yapılır.
 
 …
@@ -112,6 +128,8 @@ HÜKÜM : Gerekçesi yukarıda açıklandığı üzere; Davacı vekilinin istina
 
 ## İstanbul BAM 15. HD 2019/742 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/506194800)
+
 GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ : Dava, kapı otomasyon sistemlerinin imalatı ve montajının yapılması işini konu alan yazılı eser sözleşmesi kapsamında bakiye iş bedeli alacağının tahsili için başlatılan icra takibine yönelik itirazın iptali ile takibin devamı ve icra inkar tazminatı talebine ilişkin olup; mahkemece, sözleşmede kararlaştırılan tahkim şartı nedeniyle davalının buna yönelik ilk itirazı kabul edilerek davanın HMK'nın 413/1 maddesi gereğince usulden reddine dair verilen karar davacı vekilince süresinde ve usulünce istinaf edilmiştir. Davacı vekili istinaf talep dilekçesinde özetle; taraflar arasında yapılan sözleşmenin 11. Maddesinde belirlenen tahkim şartıyla birlikte, aynı maddede uyuşmazlığın hakemde çözülememesi halinde çözüm için İstanbul mahkemelerinin de yetkili olduğunun kabul edilmiş olmasına göre, ihtilafın çözümünde hakemin tek yetkili olmaması karşısında tahkim şartının geçerli olmadığını belirterek kararın kaldırılarak davanın kabulüne karar verilmesini talep etmiştir. Taraflar arasında yazılı eser sözleşmesi ilişkisi bulunduğu uyuşmazlık dışıdır. Taraflarca düzenlenen sözleşmenin "anlaşmazlıkların çözümü" başlıklı 11.
 Maddesinde "...Taraflar arasında bu sözleşmenin uygulanması konusunda çıkabilecek anlaşmazlığın çözümü için ilk etapta her iki tarafın kabul edeceği bir hakeme başvurulacaktır. Anlaşmazlığın tek hakemle çözülememesi halinde, çözüm için İstanbul Mahkemeleri yetkilidir" şeklinde düzenleme yapılmıştır.
 
@@ -121,6 +139,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1-Davacı vekinin istinaf 
 
 ## İstanbul BAM 17. HD 2019/173 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/470460200) ⚠ Bedesten künyesindeki karar tarihi (04.02.2019) metindeki hüküm tarihiyle (24.01.2019) uyuşmuyor; metin bu künyeye ait olmayabilir.
+
 Uyuşmazlık hakemince, dosyada bulunan bilgi ve belgeleri yeterli görerek ve taleple bağlılık ilkesi gereği de başvurunun kabulü ile 10.000,00 TL tazminatın 15/12/2017 tarihinden itibaren işlenecek yasal faizi ile sigorta şirketinden alınarak başvuru sahibine verilmesine karar verilmiş, uyuşmazlık hakem kararına karşı her iki tarafın itiraz etmesi üzerine, yüksek hakem heyeti 25/06/2018 tarihli kararında, karar verme süresi olan iki aylık süre sonunda karar aşamasına gelemeyeceği anlaşıldığından dosyanın karar verilmek üzere görevli ve yetkili mahkemeye gönderilmesine oy çokluğu (hakem ...' in muhalefeti ile )ile karar verilmiştir.
 
 …
@@ -128,6 +148,8 @@ Uyuşmazlık hakemince, dosyada bulunan bilgi ve belgeleri yeterli görerek ve t
 a)İstanbul Anadolu 6. Asliye Ticaret Mahkemesinin 2018/5156 D.İş Esas, 2018/5156 D.İş Karar ve 03/08/2018 tarihli kararı ile saklanmasına karar verilen, Sigorta Tahkim Komisyonu İtiraz Hakem Heyetinin 25/06/2018 -2018/İHK-5209 sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 8. HD 2019/127 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/463632200)
 
 Davacı vekili Sigorta Tahkim Komisyonuna sunduğu dava dilekçesi ile; davalı ... şirketince ZMSS poliçesi ile sigortalanan ... plakalı aracın 17/04/2012 tarihinde yaya olan davacıya çarpması şeklinde meydana gelen kaza sonucu davacının yaralandığını, davalı ... şirketine yapılan başvurudan sonuç alınamadığını belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik 5.100,00-TL sürekli sakatlık tazminatının davalı ... şirketinden tahsiline karar verilmesini talep etmiş, 13/12/2016 tarihli ıslah dilekçesi ile talebini 54.589,00-TL'ye yükseltmiştir.
 
@@ -142,6 +164,8 @@ Dosyanın incelenmesinden Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyetince 
 Davalı....Sigorta A. Ş. vekilinin istinaf talebinin KABULÜNE, istinaf talebine konu Sigorta Tahkim Komisyonu İtiraz Hakem Heyetinin 18/04/2017 tarih ve 2017/İ.226-2017/İHK.1316 sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 17. HD 2018/2255 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/457447000)
 
 Davalı tarafa, dosyada yeteri kadar gider avansı bulunmadı- ğından tebligat yapılamadığı ve bu nedenle savunma verilmediği görülmüştür.
 
@@ -159,6 +183,8 @@ Sonuç olarak, yukarıda yapılan açıklamalar ışığında, ilk derece mahkem
 
 ## İstanbul BAM 8. HD 2018/660 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/409548500)
+
 Davacı vekili Sigorta Tahkim Komisyonuna sunduğu dava dilekçesi ile;
 11.04.2014 tarihinde meydana gelen trafik kazası sonucunda ... plâkalı otobüste yolcu konumunda olan davacı ...'ın yaralandığını ve en az %25 oranında malûl kaldığını, davacının araçta yolcu olarak bulunması nedeniyle herhangi bir kusurunun bulunmadığını, kazaya karışan ... plâkalı otobüsün davalı ... şirketince ZMMS ve kasko sigorta poliçeleri ile sigortalanmış olduğunu, davalıya yapılan başvurunun sonuçsuz kaldığını belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla ZMMS poliçesi kapsamında 40.500,00-TL sürekli işgöremezlik, 250,00-TL geçici işgöremezlik ve 250,00-TL geçici bakıcı gideri olmak üzere toplam 41.000,00-TL, kasko poliçesi kapsamında 500,00-TL sürekli işgöremezlik, 250,00-TL geçici işgöremezlik ve 250,00-TL geçici bakıcı gideri olmak üzere toplam 1.000,00-TL tazminatın davalı ... şirketinden tahsiline karar verilmesini talep etmiş, Uyuşmazlık Hakem Heyetince verilen karardan sonra İtiraz Hakem Heyetine yapılan itiraz üzerine yapılan yargılama sırasında sunmuş olduğu ıslah dilekçesi ile ZMSS Poliçesi yönünden sürekli işgöremezlik talebine ilişkin olarak talebini 188.523,45-TL'ye yükseltmiş, kasko sigorta poliçesi yönündeki taleplerini atiye bıraktıklarını
 belirtmiştir.
@@ -173,6 +199,8 @@ karar verilmiş, karara karşı davalı ... şirketi vekilince istinaf yoluna ba
 Usul ve esas yönünden hukuka uygun bulunan 07/02/2017 tarih ve 2016/İ.3664-2017/İHK-427 sayılı Sigorta Tahkim Komisyonu İtiraz Hakem Heyeti kararına karşı davalı ....Sigorta A. Ş. vekili tarafından yapılan istinaf başvurusunun HMK. 353/1-b/1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 12. HD 2018/443 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/400144800)
 
 Bakırköy 2.Asliye Ticaret Mahkemesi 2017/985 Esas 2017/1299 Karar sayılı ve 20/12/2017 tarihli kararı ile HMK'nun 410.maddesi gereğince tahkim yargılamasında mahkeme tarafından yapılacağı belirtilen işlerde görevli ve yetkili mahkemenin tahkim yeri bölge adliye mahkemesi olduğu, süreye ilişkin 427/2 maddesinde de Bölge Adliye Mahkemesince karar verileceği dikkate alındığında davacının davasının yargı yolu nedeniyle dava şartı yokluğundan usulden reddine karar verilmiştir.
 

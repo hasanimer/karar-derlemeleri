@@ -37,6 +37,8 @@ Temyizen edilen kararın dayandığı bilgi ve belgelere, taraflar arasında 01.
 
 ## Yargıtay 3. HD 2025/1346 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1154513800)
+
 … 2. Davacı vekilinin ileri sürdüğü temyiz itirazları yönünden yapılan incelemede; davacı tarafça dava açıldığı tarihteki mevzuat ile Yargıtay Hukuk Genel Kurulunun 11.05.2011 tarihli ve 2011/1-331 E., 2011/308 K. sayılı ilamı gereği davacının dava tarihi itibariyle göre tespit talebinde bulunmakta haklı olduğu, bu kapsamda dava açıldıktan sonra yürürlüğe giren ve geçmişe etkili yasa değişikliği gereği tespit davasının kabul edilmemesi nedeniyle haksız çıkmasına rağmen yargılama giderlerinden sorumlu tutulamayacağı kuşkusuzdur.
 
 Hal böyle olunca, İlk Derece Mahkemesince; dava açıldıktan sonra hasıl olan yasa değişikliği nedeniyle, davacının dava açmasında haksız sayılamayacağı gözetilerek, tespit davasının hukuki yarar yokluğundan usulden reddine karar verilmesi ile yetinilmesi gerekirken, ayrıca davacı aleyhine yargılama giderlerine hükmedilmiş olması usul ve yasaya aykırı olup, bozmayı gerektirir. …

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 13. HD 2014/2373 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/347393800)
+
 Davacı, 27.1.2011 tarihinde davalıya ait gayrimenkulun satışı konusunda anlaştıklarını, 28.6.2011 tarihine kadar devam eden sözleşmeye istinaden 14.5.2011 tarihinde alıcı bularak bu kişi ile sözleşme imzaladıklarını, ancak davalının tüm aramalara rağmen satış işlemine gelmemesi üzerine ihtar gönderip hakkında takip başlattıklarını, takibe haksız itiraz edildiğini ileri sürerek, takibe vaki itirazın iptalini talep etmiştir.
 
 Davalı, taraflar arasında imzalanan sözleşmenin 4. maddesine göre ihtilafın ... Ticaret Odası Tahkim Uzlaştırma Hakem bilirkişilik yönetmeliği uyarınca kurulacak hakem kurulu tarafından çözülmesi gerektiğini savunarak ilk itirazda bulunmuş, esastan da davanın reddini dilemiştir.
@@ -35,6 +37,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle kararın temyiz eden davacı yararına 
 
 ## Yargıtay 11. HD 2013/20702 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/731959600)
+
 Davacı vekili, davacı tarafın Avusturya'da işyeri ve olağan ikametgahı olmayan davalıya 06.12.2004 tarihinde çit parmaklığı ısmarladığını, 06.12.2004 tarihli bu siparişin geçerli olması için taraflar arasında 08.12.2004 tarihinde imzalanan Müşteri Koruma Anlaşması'nın hukuken geçerli bir şekilde yapılması şart koşulduğunu, bu anlaşmanın 3. maddesinde davalı davacının müşterileri ile ne doğrudan ne de dolaylı olarak davacının onayı olmadan ilişki kuramayacağı ve sözleşmenin ihlali halinde 50.000 Euro ceza ödemesi kararlaştırıldığını, bu yükümlülüğe rağmen davalı tarafın 2008 yılında davacının onayı olmadan davacının bir müşterisi ile iş bağlantısı kurduğunu ve sözleşmeyi ihlal ettiğinden davacının aralarındaki tahkim anlaşması uyarınca Avusturya Ticaret Odası Uluslararası Hakem Mahkemesi'ne başvurduğunu, yapılan hakem yargılaması sonucunda davalının cezayı ödemesine karar verildiğini, kararın kesinleştiğini ileri sürerek, Avusturya Ticaret Odası Uluslararası Hakem Mahkemesi'nin 17.02.2012 tarihli kararının tenfizine ve tanınmasına karar verilmesini, talep ve dava etmiştir.
 
 Davalı vekili, 5718 sayılı kanunda düzenlenen tanıma ve tenfiz şartlarının oluşmadığını, yine yasada ön görülen belgelerin dosyaya sunulmadığını, davalının hükmü veren mahkemeye usulüne uygun şekilde çağrılmadığını, kararın kesinleşme şerhinin bulunmadığını, tenfizi talep edilen kararın konusu kamu düzenine aykırı olduğunu, savunarak davanın reddini istemiştir.
@@ -47,9 +51,13 @@ SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin bütün tem
 
 ## Yargıtay 19. HD 2012/18854 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/813802800)
+
 Dava konusu tenfizi talep edilen .r Ticaret Odası (.) Tahkim Divanı'nın 15.02.2011 tarihli ve 16960/CYK kararında davalı şirketin davacı şirkete 624.375 Amerikan Doları tazminat ödemesine karar verildiği görülmüştür. Hükmü temyiz eden davalı vekili tarafından Harçlar Kanunu'na göre nisbi temyiz harcı yatırılması gerekirken, maktu temyiz harcı yatırılması nedeniyle eksik harcın tamamlanması için muhtıra çıkarılarak HUMK’nun 434/3 maddesi uyarınca işlem yapıldıktan sonra sonucuna göre gönderilmesi, ayrıca, 5718 sayılı MÖHUK’un 61/1-a. maddesi uyarınca tahkim sözleşmesinin veya şartının aslının veya usulüne göre onanmış bir örneği ile tercüme edilmiş ve usulen onanmış örneğinin de eklenerek yeniden gönderilmesi için dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, 12.12.2012 gününde oybirliğiyle karar verildi.
 
 ## Yargıtay 19. HD 2012/10137 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/805718200)
 
 Mahkemece yetki yönünden dava dilekçesinin reddine dair 14/06/2010 tarihli karar taraf vekillerinin temyizi üzerine Dairemizin 05/05/2011 tarih 2010/12674 Esas ve 2011/6178 Karar sayılı ilamı ile "Mahkemenin tercümesini yaptırdığı sözleşmede tarafların imzalarının bulunmadığı anlaşılmaktadır. Tarafların imzasını içermeyen sözleşmeye dayanılarak tahkim anlaşması yapıldığından söz edilemez. Ne var ki davalı vekili tarafların imzasını taşıyan proforma faturalarda uyuşmazlığın ... Ticaret Odası Kurulunun Ticari Tahkim Kurallarına uygun olarak Seul'de çözümleneceği kararlaştırıldığından, bu yön üzerinde durularak iddia, savunma ve toplanacak deliller çerçevesinde bir karar verilmesi gerekirken tarafların imzasını içermeyen sözleşmeye göre hüküm kurulması doğru görülmemiştir" gerekçesiyle bozulmuştur.
 
@@ -59,9 +67,13 @@ SONUÇ : Yukarıda açıklanan nedenle hükmün davacılar yararına BOZULMASINA
 
 ## Yargıtay 15. HD 2012/713 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/474949600)
+
 Taraflar arasındaki uyuşmazlık 08.09.1999 tarihli sözleşmeden kaynaklanmaktadır. Sözleşme 160 ton bor asidinin davacıya satışına ilişkin olup tenfizi istenen ... Ticaret ve Sanayi Odası Hakem Mahkemesi kararında da uyuşmazlığın bor asidi satışından kaynaklandığı belirtildiğinden hakem kararındaki hukuki tavsif de dikkate alındığında uyuşmazlık ticari satım akdinden kaynaklandığından ve taraflar arasında eser sözleşmesi ilişkisi bulunmadığından temyiz incelemesi görevi Dairemize ait olmayıp Yargıtay Yüksek 19. Hukuk Dairesi’ne aittir. Ne var ki sözü edilen daire tarafından da görevsizlik kararı verildiğinden oluşan görev uyuşmazlığının çözümü için dosyanın Yargıtay Yüksek Hukuk Daireleri Başkanlar Kurulu’na gönderilmesi gerekmiştir.
 
 ## Yargıtay 11. HD 2011/12524 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1033857600)
 
 Davacı vekili, davacı şirketlerin yetkilileri olan davacı gerçek kişiler ile davalılardan KLÜH BETEİLİGUNS GMBH (Temmuz 2008 itibariyle Klüh-... Yemek San A.Ş.’nin %100 hisse sahibi) şirketi arasında, davacı şirketlerin tüm müşteri çevresi, isim hakları, yemek üretim izin hakları vb. tüm değerlerinin %51’nin 01.01.2008 tarihinde, …
 
@@ -93,6 +105,8 @@ SONUÇ:Yukarıda (1) nolu bentte açıklanan nedenlerle davacının temyiz itira
 
 ## Yargıtay 19. HD 2011/6178 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/812399600)
+
 Davalılar vekili, uyuşmazlığın Güney Kore hukukuna tabi olup münhasıran Kore Cumhuriyeti Tahkim Kurumunda görülmesi gerektiği, Hyosung Corparation Manufacturer Exporter firmasının Türkiye’de bir temsilciliği bulunmadığı, her iki tarafın imzasını içeren proforma faturalarda ihtilafın Kore Ticaret Odası Kurulundan Ticari Tahkim kurallarına göre Kore’de çözüleceğinin kararlaştırıldığı, bunun 4686 sayılı Kanun’un 4.maddesinin 2.fıkrasına uygun olduğu, ayrıca 5718 sayılı Kanunun 4/1.maddesinde “Sözleşmeden doğan borç ilişkileri tarafların açık olarak seçtikleri hukuka tabidir.
 
 …
@@ -108,6 +122,8 @@ Mahkemenin tercümesini yaptırdığı sözleşmede tarafların imzalarının bu
 SONUÇ : Yukarıda açıklanan nedenlerle hükmün taraflar yararına BOZULMASINA …
 
 ## Yargıtay 19. HD 2010/2367 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/814977600)
 
 Davacı vekilince ... Ticaret Odası Hakem Heyeti Başkanlığına verilen dilekçede davalı şirketin müvekkilinin yetkili satıcısı olduğunu ve müvekkilinden satın aldığı ürünlerin bedellerini ödemeyerek temerrüde düştüğünü, bunun üzerine müvekkiline teminat olarak verilen ve diğer davalının malik olduğu taşınmazın üzerinde kurulu bulunan ipoteğin paraya çevrilmesi için takibe geçildiğini, ancak davalıların haksız itirazları sonucu takibin durduğunu, taraflar arasında akdedilen sözleşmede uyuşmazlık halinde ... Hakem Heyetine başvurulacağının hüküm altına alındığını belirterek, davalıların itirazlarının iptali ile %40 tazminata hükmedilmesini talep ve dava etmiştir.
 
@@ -134,6 +150,8 @@ Dosya kapsamından, davacı tarafça ... Tahkim Merkezi (“...”) nezdinde gö
 
 ## Samsun BAM 3. HD 2025/1825 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184246100)
+
 Davacı vekilinin 30/08/2024 tarihli dava dilekçesinde özetle; davalı ile 09/10/2019 tarihli İnşaat ve Tünel İşleri Hidromekanik Tedarik HES Kuyuma/ Türkiye Ana sözleşmesi kapsamında eserin tamamlanarak teslim edildiği, kesilen faturalara yasal 8 günlük süre içerisinde ve sonrasında itiraz edilmediği, …
 
 …
@@ -150,6 +168,8 @@ Taraflar arasında imzalanan sözleşmenin 18.2.1 maddesinde, sözleşmeden kayn
 Maddesi gereğince, davacının öncelikle tahkimde alacağının varlığını ispatlayacak ve miktarını tespit edecek bir karar alması, bu karara istinaden borçlu aleyhine iflâs yolu ile takip yapması ve iflâs davası açması gerekirken, tahkim şartını etkisiz hale getirecek şekilde doğrudan iflâs takibi yapması ve bunu dayanak göstererek iflâs davası açmasının mümkün olmadığı gerekçesiyle davanın usulden reddine dair mahkeme gerekçesi ve kararında isabetsizlik olmadığı, verilen kararın usul ve yasaya uygun olduğu, gerekçede hata edilmediği, davacı vekilinin istinaf sebeplerinin yerinde olmadığı anlaşılmakla, davacı vekilinin istinaf kanun yolu başvurusunun 6100 sayılı HMK'nın 353/(1)-b-1. maddesi gereğince esastan reddine karar vermek gerekmiş, aşağıdaki şekilde hüküm kurulmuştur. (benzer yönde Yargıtay 6.Hukuk Dairesinin.... esas, .... karar sayılı ilamı)
 
 ## Sakarya BAM 7. HD 2025/1295 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1158873400)
 
 Davacı vekili dava dilekçesinde özetle; davacı “I.R.M.C.” LLC ile eski ticaret unvanı “Art Teknik Isıtma ve Soğutma Sistemleri Sanayi ve Ticaret Limited Şirketi” olan ve 29 Aralık 2022 tarihli ve 10736 Türkiye Ticaret Sicili Gazetesinde yayınlanan tescil işlemi ile nevi değişikliği sonucunda yeni unvanı “Art Teknik İklimlendirme ve Otomotiv Anonim Şirketi” olarak değiştiren (Ek-1: Unvan ve nevi değişikliğini gösteren Türkiye Ticaret Sicil Gazetesinin sureti) davalı arasında 21 Kasım 2018 tarihli ve ... No’lu bir alım satım sözleşmesi akdedildiğini, imzalanan Sözleşmeye göre, davalının belirli malları üretip davacıya satma, …
 
@@ -172,6 +192,8 @@ Tenfizi engelleyen haller New York Sözleşmesinin V. maddesinde düzenlenmişti
 
 ## İstanbul BAM 14. HD 2025/1293 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1159300900)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ İlk Derece Mahkemesince yapılan yargılama sonucunda; "...Somut olayda; icra edilebilirliğine ilişkin Mahkememizden belge verilmesi istenilen talep konusu Milletlerarası Ticaret Odası Tahkim Divanı tarafından ... numaralı dosyanın tahkim yargılaması sonucunda 26 Ekim 2023 tarihli hakem kararına karşı iptal talebi ile karşı tarafın başvuru yaptığı ve yargılama sonucu İstanbul Bölge Adliye Mahkemesi 14. Hukuk Dairesi 2023/5 Esas, 2024/5 Karar sayılı dosyası ile davanın reddine karar verildiği, karşı tarafın bu sefer temyiz yoluna başvurduğunu ve bu temyiz incelemesi sonucu Yargıtay 11. Hukuk Dairesi'nin 10/04/2025 tarih 2024/6541 E.-2025/2304 K.
 Sayılı ilamıyla istinaf kararın onandığı ve kararın 10/04/2025 tarihinde kesinleştiği anlaşılmakla, söz konusu hakem kararının icra edilebilirliğine ilişkin 4686 Sayılı Milletlerarası Tahkim Kanunu'nun 15/B maddesindeki gerekli yasal koşulların gerçekleştiği..." gerekçesiyle, talep konusu (ICC) Milletlerarası Ticaret Odası Tahkim Divanı tarafından ... sayılı dosyasında verilen tahkim yeri İstanbul/Türkiye olan, 26/10/2023 tarihli nihai hakem kararının, 4686 Sayılı Milletlerarası Tahkim Yasası'nın 15/B maddesi gereğince icra edilebilir olduğuna, karar verilmiştir. Bu karara karşı, karşı taraf vekilince istinaf başvurusunda bulunulmuştur.
 
@@ -186,6 +208,8 @@ yargılama usulüne tabi olduğunu, bu hükme göre tenfiz istemine ilişkin dil
 HÜKÜM: Yukarıda açıklanan gerekçelerle;HMK'nın 353/1.b.2 maddesi uyarınca dosya üzerinden yapılan istinaf incelemesi sonucunda, karşı taraf vekilinin istinaf başvurusunun kabulü ile ilk derece mahkemesinin istinafa konu kararın kaldırılmasına …
 
 ## İstanbul BAM 12. HD 2025/1191 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1159379000)
 
 DAVA: Davacı vekili; müvekkili şirketin Bulgaristan'da faaliyet gösterdiğini, davalılarla 30/04//2019 tarihinde "Ahşap Pelet Üretim Tesisi Alım ve Satım Sözleşmesi" akdedildiğini, bu sözleşmeye ek olarak 10/02/2020 tarihli sözleşmenin imzalandığını, davalıların müvekkili şirkete karşı yerine getirmesi gereken akdi yükümlülükleri yerine getirmemesi üzerine sözleşmedeki tahkim şartı uyarınca Bulgaristan Ticaret ve Sanayi Odası Tahkim Mahkemesinde dava açıldığını, tahkim süreci sonunda 42.306-Euro gecikme cezası, 1.650-Euro masraf, 7.77,90-BGN yargılama masraflarının müvekkiline ödenmesine karar verildiğini belirterek Bulgaristan Ticaret Sanayi Odası Tahkim Mahkemesi'nin 19.07.2022 tarih ve 23/2021 sayılı kararının tenfizine karar verilmesini talep ve dava etmiştir.
 

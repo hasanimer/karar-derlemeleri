@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2017/6864 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/388350800)
+
 Davacı vekili, dava dışı ... Demir Çelik San. A.Ş’nin ... Aliağa’dan Birkenhead İngiltere’ye ihraç edilen çelik emtiasını geniş teminat (all risks) bakımından sigortaladığını, sigortalı emtianın Emma Janneke gemisine 30/10/2010 tarihinde hasardan ari olarak yüklenip yüklemeye ilişkin olarak gemi kaptanı tarafından konişmento düzenlendiğini, 19/11/2010 tarihinde tahliye esnasında sigortalı emtianın deniz suyu ile ıslanarak paslandığının sigortalı tarafından donatana ihbar edildiğini, ardından da gemi kaptanı, P&I kulüp temsilcileri huzurunda eksperler tarafından tespit yapıldığını, zararın deniz suyu nedeniyle meydana geldiğinin tespit edildiğini, zararın 55.000 Sterlin tutarında olduğunu ve müvekkilince dava dışı sigortalıya ödendiğini, bu nedenle müvekkilinin eTK m. 1301 uyarınca halef sıfatını kazandığını, halef sıfatı ile davalıya karşı Beyoğlu 1. İcra Müdürlüğünün 2011/18166, 2011/18167, 2011/18168 ve 2011/18169 sayılı dosyalarından icra takibi başlatıldığını ancak davalının takiplere itiraz ettiğini, itirazların haksız olduğunu, ayrıca dava konusu alacağın müvekkiline eTK m.
 1235/7 uyarınca gemi alacaklısı hakkı verdiğini beyanla itirazın iptalini ve müvekkili lehine %40’tan az olmamak üzere icra inkâr tazminatına hükmedilmesini talep etmiştir.
 
@@ -35,6 +37,8 @@ Mahkemece, bozma ilamı doğrultusunda, TTK nın 1110. maddesine göre taşıyan
 SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 15. HD 2017/2237 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/359698400)
 
 Dava, eser sözleşmesinden kaynaklanıp kısmen temlik edilen iş bedeli alacağının temlik alacaklılarınca tahsili istemine ilişkindir.
 
@@ -53,6 +57,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile hük
 
 ## Yargıtay 11. HD 2015/1246 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/167113800)
+
 Davacı vekili, davacı nezdinde sigortalı bulunan emtianın Türkiye'den İngiltere'ye, 6 konişmento tahtında, davalı tarafından taşınması sırasında hasarlandığını, 6 ayrı hasar nedeniyle sigortalıya yaptıkları ödemenin davalıdan rücuen tahsili için başlattıkları icra takibine haksız olarak itiraz ettiğini ileri sürerek İcra Müdürlüğü'nün 2012/2817-2818-2819-2820-2821-2822 Esas sayılı dosyalarına davalı yanca yapılan itirazın iptaline, %20'den az olmamak üzere inkar tazminatına hükmedilmesine, .... gemisi üzerinde aynı alacak ve ferileri için kanuni rehin hakkı doğduğunun tespitine karar verilmesini talepve dava etmiştir. etmiştir.
 
 …
@@ -65,6 +71,8 @@ SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin bütün tem
 
 ## Yargıtay 11. HD 2014/13934 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/102035100)
+
 Davalı vekili, konişmentoya göre söz konusu bir ihtilafın doğması halinde uyuşmazlıkta Londra hakem kurulunun görevli olduğunun belirtildiğini, taşımaya ilişkin 27/08/2010 tarihli konişmentonun Tahkim başlıklı 8. maddesinde bu konişmentoya ilişkin bütün taleplerin Londra'da hakem huzurunda İngiliz Hukuku uygulanmak suretiyle çözüleceğini, mahkemenin görev ve yetkisine itiraz ettiklerini, belirterek davanın usulden ve esastan reddini talep etmiştir.
 
 …
@@ -74,6 +82,8 @@ Davaya konu alacak TTK’nın 1235/7. maddesinde öngörülen gemi alacaklısı 
 SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin ve temlik alan vekillerinin temyiz itirazlarının kabulü ile kararın BOZULMASINA …
 
 ## Yargıtay 11. HD 2013/16283 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1041241300)
 
 Davacı vekili,......Bölgesi'nde metro çalışmaları esnasında 19 Eylül 2001 tarihinde meydana gelen tünel göçmesi neticesinde göçük altında kalan araçta oluşan 4.200 TL'lik tazminatın tahsili talebi ile müvekkili aleyhine dava açıldığını, davanın 22.12.2006 tarihinde kabul edildiğini ve verilen kararın kesinleştiğini, müvekkilinin icra dosyasına 13.935,12 TL ödeme yapıldığını, ancak “İstanbul Metrosu ...- Unkapanı Arası Metro İnşaatı İşi” kapsamında müvekkili ile davalılar “...- ... - ... - ... Ortak Girişimi” arasında yapılan ihale sözleşmesinin 21.5. maddesine göre bu zarardan davalıların sorumlu bulunduğunu ileri sürerek 13.935,12 TL'nin ödeme tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep ve dava etmiştir.
 
@@ -90,6 +100,8 @@ Diğer davalıların temyiz itirazlarına gelince, dava eser sözleşmesinden ka
 SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenle, davalı Liberty Sigorta A.Ş. vekilinin tüm temyiz itirazlarının REDDİNE, (2) nolu bentte açıklanan nedenle diğer davalılar vekilinin temyiz itirazının kabulü ile hükmün yukarıda yazılı nedenle diğer davalılar yararına BOZULMASINA …
 
 ## Yargıtay 9. HD 2013/6664 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/524112700)
 
 DAVA : Davacı vekili, davacı işçinin iş sözleşmesinin geçerli neden olmadan ve sendikal nedenle feshedildiğini belirterek 4857 sayılı İş Kanunu'nun 18 ve devamı maddeleri uyarınca feshin geçersizliğine ve işe iadesine, işe başlatmama tazminatının 2821 sayılı Sendikalar Kanunu'nun 31/6 maddesi uyarınca belirlenmesine karar verilmesini talep etmiştir.
 
@@ -113,6 +125,8 @@ Temyiz olunan kararın, yukarıda yazılı sebepten dolayı BOZULMASINA …
 
 ## Yargıtay 15. HD 2013/1427 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/256170100) ⚠ Bedesten künyesindeki karar tarihi (01.03.2013) metindeki hüküm tarihiyle (28.02.2013) uyuşmuyor; metin bu künyeye ait olmayabilir.
+
 Davacı vekilinin temyiz itirazları incelendiğinde; yukarıda açıklandığı gibi, Hakem Kurulu'nca verilen kararın 1086 Sayılı HUMK'nın 536. maddesi hükmü gereğince, mahkemece onaylanması gerekirken, istemin reddine karar verilmesinin doğru olmadığı ileri sürülerek, yukarıda sayısı açıklanan mahkeme kararı temyiz edilmiştir.
 
 Mahkemece, Hakem Kurulu kararının kesinleştirilmesine ilişkin usulüne uygun bir başvuru bulunmadığı gerekçesiyle talep yönünden esas hakkında karar verilmesine yer olmadığına karar verilmiştir. Somut olayda; 1086 Sayılı HUMK'nın tahkime ilişkin hükümlerinin uygulanması gerekir.
@@ -130,6 +144,8 @@ SONUÇ:Yukarıda 1. bentte belirtilen nedenlerle Erzurum 3. Asliye Hukuk Mahkeme
 
 ## Yargıtay 11. HD 2012/7400 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1058262200)
+
 Davacı vekili, müvekkili banka borçlusu dava dışı Sistem Yapı ve İnşaat A.Ş'nin 30.12.2008 tarihli hisse alım ve devir sözleşmesi ile dava dışı Remondis Su ve Atık Su Sis. Tek. San.Tic A.Ş deki hisselerini davalıya devrettiğini ve bu devirden doğan alacağını 17.04.2009 tarihli temlik sözleşmesiyle müvekkili bankaya temlik ettiğini, temlikname davalıya tebliğ olunmuş ise de temliknamede yazılı meblağın ödenmediğini ileri sürerek, 1.972.275 TL temlik alacağının faizi ile birlikte davalıdan tahsilini talep ve dava etmiştir.
 
 Davalı şirket vekili, hisse alım ve devir sözleşmesinin 11. maddesi uyarınca uyuşmazlığın Alman Tahkim Kuruluşunda görülmesi gerektiğini, mahkemenin görevsiz olduğunu, temlik edenin borcu muaccel olmadığından temlik edilecek bir alacağı da olmadığını, davacının temliği yazılı olarak bildirmediğini, öte yandan temlik edenin de dava dışı Remondis Su ve Atık Su Sis. Tek.
@@ -144,6 +160,8 @@ SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin bütün tem
 
 ## Yargıtay 11. HD 2011/5566 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1022427100)
+
 Davacı vekili,müvekkil şirkete nakliyat sigorta poliçesiyle sigortalı soya fasulyesi emtiasının Arjantin-Türkiye arası deniz yoluyla taşınması işini davalının üstlendiğini, emtianın bir kısmının eksik ve hasarlı olduğunun tespit edildiğini, hasar miktarının sigortalıya ödendiğini ileri sürerek, 17.579,49 USD karşılığı 22.135 TL'nın 20.08.2008 tarihinden itibaren avans faiziyle davalıdan tahsilini talep ve dava etmiştir.
 
 Davalı vekili, konşimentoda tahkim şartının düzenlendiğini, mahkemenin görevli olmadığını savunarak,davanın reddini istemiştir.
@@ -156,11 +174,15 @@ SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin bütün tem
 
 ## Yargıtay 15. HD 2008/4294 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/859380200)
+
 Bu durumda asıl yüklenici ile davalı iş sahibi arasındaki hakem mahkemesi ve Kadıköy Asliye 3. Ticaret Mahkemesi’nin 2006/602 Esas sayılı dava dosyalarında dava konusu ile ilgili kesin hesap çıkartılarak alacak-borç ilişkisi belirleneceğinden, mahkemece bu davaların sonuçlanıp kesinleşmesi beklenerek temlik tarihi itibariyle davalının def’i ve itirazlarında haklı olup olmadığı da değerlendirilmek suretiyle davanın sonuçlandırılması gerekirken eksik inceleme sonucu yazılı gerekçeyle davanın reddi doğru olmamış, kararın bozulması uygun bulunmuştur.
 
 SONUÇ:Yukarıda (1.) bentte yazılı nedenlerle davalının tüm, davacıların diğer temyiz itirazlarının reddine, (2.) bent uyarınca kabulü ile hükmün davacılar yararına BOZULMASINA …
 
 ## Yargıtay 11. HD 2006/8410 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16019500)
 
 Mahkemece, toplanan kanıtlara dayanılarak, davacılar vekili tarafından talep sonucunun ıslah edilerek "marka devrinin tespiti ve muarazanın önlenmesinin" istendiği, taraflar arasındaki sözleşmenin 6/1 nci maddesinde tahkim iradesinin açık ve kesin biçimde ortaya konulduğu, bu maddede "acil durumlarda mahkemeler nezdinde ihtiyati haciz, ihtiyati tedbir gibi talep ve almanın saklı olduğunun" belirtilmesinin bir hukuki zorunluluğu açıklamak amaçlı olduğu ve tahkim iradesinin açık ve kesin olduğu sonucunu değiştirmeyeceği, uyuşmazlığın kamu düzenine ilişkin bulunmaması ve HUMK.nun 518 nci maddesinde belirtilen tarafların arzusuna tabi olmayan meselelerden de olmaması nedeniyle tahkim şartının geçersizliğinin ileri sürülemeyeceği, tahkim sözleşmesinin tarafların mirasçılarını ve alacağı taraflardan birinden devralan kişileri de bağlayacağından, davacı gerçek kişilerin kurduğu diğer davacı A…
 
@@ -173,6 +195,8 @@ Mahkemece, toplanan kanıtlara dayanılarak, davacılar vekili tarafından talep
 SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, davacılar vekilinin temyiz itirazlarının kabulü ile kararın davacılar yararına BOZULMASINA …
 
 ## Yargıtay 11. HD 2004/9234 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16350600)
 
 Davacı vekili, müvekkili şirkete sigortalı film emtiasının, İzmir'den Amerika'ya denizyolu ile taşınması işini davalının üstlendiğini, varma yerinde malların nemli olduğunun belirlendiğini, müvekkilince sigortalısına 39.128.100.000-TL ödeme yapıldığını ileri sürerek, bu meblağın temerrüt faiziyle birlikte rücuan tahsilini talep ve dava etmiştir.
 

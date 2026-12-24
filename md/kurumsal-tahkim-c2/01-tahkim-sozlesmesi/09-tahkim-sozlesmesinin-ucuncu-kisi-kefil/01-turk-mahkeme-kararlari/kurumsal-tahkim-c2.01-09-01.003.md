@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İzmir BAM 17. HD 2024/1434 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1059980500)
+
 Davacı vekili 08/04/2024 tarihli dilekçesi ile; mahkemenin 2024/302 E. sayılı dosyası üzerinden görülen davada, 18.03.2024 tarihli dava dilekçemiz ile ihtiyati haciz kararı verilmesi talep edildiği, bunun üzerine mahkemece 27.03.2024 tarihinde onaylanan ihtiyati haciz kararının (3) numaralı hükmü ile ihtiyati haciz taleplerinin talebin %15’i oranında teminat yatırılması suretiyle kabulüne karar verildiği, öte yandan, öngörülen teminata ilişkin olarak, müvekkilinin İtalya’da mukim bir şirket olması, banka hesaplarının ve çalıştığı bankaların İtalya'da olması, muhabir bankalar aracılığıyla teminat mektubu alınması/ yurt dışı nakit transferi gibi süreçlerin zaman alması nedeniyle Mahkemenizin 27.03.2024 onay tarihli kararı ile öngörülen teminatın, süresi içerisinde mahkemeye depo edilemediği, mahkemece bilindiği üzere, her ne kadar ihtiyati haciz kararı ile öngörülen teminatın süresi içerisinde yatırılıp infaz işlemlerine geçilemediğinden ihtiyati haciz kararı kendiliğinden ortadan kalksa da, teminat şartı yerine getirilmek suretiyle bir kez daha ihtiyati haciz kararı talep etmenin önünde bir engel bulunmadığını, nitekim bu hususun Bölge Adliye Mahkemesi kararları ile sabit olduğunu,
 açıklanan sebeplerle, 2004 sayılı İcra İflas Kanunu 257/1 maddesinin bir para borcunun vadesi gelmiş, borç muaccel olmuş, fakat buna rağmen ödenmemişse ve rehinle de temin edilmemiş ise ihtiyati haciz istenebilecektir, düzenlemesi ışığında, müvekkilinin Milletlerarası Ticaret Odası Milletlerarası Tahkim Divanı'nın 22515/GR numaralı ve 15 Şubat 2021 tarihli nihai ve bağlayıcı yabancı hakem kararı ile vadesi gelen, muaccel olan ve rehinle de temin edilmemiş, 315.272,45-EURO alacak; 80.000,00-EURO ve 84.000,00-USD masraf ve vekalet ücreti alacağına istinaden ihtiyati haciz kararı verilmesini talep etmiştir.
 
@@ -37,10 +39,14 @@ Muğla Asliye Ticaret Mahkemesinin 2024/302 Esas sayılı dosyasında verilen 29
 
 ## İstanbul BAM 15. HD 2024/481 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1038067600)
+
 Yine 12.10.2016 tarihli Sulh protokolü incelendiğinde, 22.09.2016 tarihli tahkim yargılaması hakem kararı kapsamında, protokolde belirtilen edimler yerine getirilmek kayıt ve şartı ile taraflar arasında ticari ilişkiden kaynaklanan alacak e borç ilişkisini sona erdirmek, hakem kararını icra takibine konu etmeden borcun tasfiyesini sağlamak, her türlü ticari ilişkiden dolayı oluşan hak ve yükümlüklerden tarafların birbirini ibra etme şartların düzenlendiği, sulh protokolünün 3.11 maddesinde 22.09.2016 tarihli tahkim yargılaması hakem kararı ile belirlenen yükümlükler kaldırılmamak kaydıyla, kararın uygulanmasına yönelik olmak üzere düzenlenen iş bu sulh protokolü ile taraflar arasındaki alacak / borç ilişkisinin sona ermekte olduğu, tarfların Sulh protokolü'nde belirlenen edimlerin yerine getirilmesi kayıt ve şartı ile aralarındaki her türlü ticari ilişkiden kaynaklanan alacak-borçlardan, gizli ayıplar dışındaki her türlü yapılan yapılmayan işlerden, kira bedeli, ecri misil bedeli ve benzeri kalemleri ile diğer tüm konularda tarafların birbirlerini en geniş anlamda gayrikabili rücu ibra ettikleri belirtilmiştir.
 Tahkim Yargılama Hakem Kararı incelendiğinde, davacı-karşı davalı ... ve grup şirketleri ... turizm şirketi, ... bilgisayar ve görüntü sistemleri şirketi ( iş bu davanın davacı şirketi) escort teknoloji yatırım şirketi olduğu, davalı ve karşı davacı ise; ... geliştirme şirketi ve grup şirketleri ... yapı-..., ... yapı şirketi olduğu, taraflar arasındaki imzalanan tahkim sözleşmesi kapsamında asıl ve karşı dava yönünden karar verilmiş olduğu görülmektedir. Tüm dosya kapsamı itibariyle, davacı şirketin içerisinde bulunduğu ... şirketleri ile davalı şirketlerin içerisinde olan ... şirketleri arasında tahkim şartı içeren yüklenici sözleşmeleri imzalanmış olduğu anlaşılmaktadır. Davacı şirketin içerisinde bulunduğu ... şirketleri tarafından " fazladan fatura edilen işlerin tutarının 20 milyon TL civarında olduğu." iddiası içerisinde olmak toplam 14 madde kapsamında tahkim yargılamasına başvurulmuş, tahkim heyeti tarafından 22.09.2016 tarihli kararı ile hüküm verilmiş olduğu anlaşılmaktadır.
 
 ## İstanbul BAM 15. HD 2024/314 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1024182200)
 
 413.maddesinde ise; tahkim sözleşmesinin konusunu oluşturan bir uyuşmazlığın çözümü için mahkemede dava açılmışsa, karşı tarafın tahkim ilk itirazında bulunabileceği, bu durumda tahkim sözleşmesi hükümsüz, tesirsiz veya uygulanması imkansız değilse mahkemenin tahkim itirazını kabul edeceği ve davayı usulden reddedeceği hususunun düzenlendiğini , dosya kapsamına göre, ...
 A.Ş. ile ... arasında Tahkim Sözleşmesi akdedildiği, sözleşme ile; ... tarafından (ortak ve bağlı grup şirketler tarafından) ... adına (ortak ve bağlı grup şirketler adına) yapılan işlerin maliyet tutarına %15 ilave edilerek bulunacak tutarın, Nar tarafından ... ödeneceği hususunda taraflar arasında anlaşma bulunduğu ve aralarındaki ihtilafların hakem yoluyla çözülmesini kararlaştırdıkları, hakem tarafından yapılan yargılama sonucunda 22/09/2016 tarihli hakem kararı verildiğinin anlaşıldığını , tarafların hakem kararı sonrasında 12/10/2016 tarihli Tahkim Sulh Protokolü düzenlediğini , taraflar arasında imzalanan Tahkim Sulh Protokolü ile "22/09/2016 tarihli tahkim yargılaması hakem kararı kapsamında belirlenen taraflar arasındaki alacak borç ilişkisini sona erdirmek, hakem kararını icra takibine konu etmeden borcun tasfiyesini sağlamak, ... alacağının ödenmesi şartlarını ve işbu protokol tarihi itibariyle taraflar arasındaki her türlü ticari ilişkiden dolayı oluşan hak ve yükümlülüklerden taraflardan birini ibra etme şartlarını düzenlemenin amaçlandığını ,mahkemece, davacı tarafın dava konusu ettiği yeminli mali müşavir raporunda tespit edildiği ileri sürülen hususların sulh
@@ -64,6 +70,8 @@ Mahkemece yapılan yargılama neticesinde; davacı adına vekili tarafından, da
 
 ## İstanbul BAM 45. HD 2023/910 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/913258600)
+
 DAVA Davacı vekili dava dilekçesinde özetle; İspanya Futbol Federasyonu'na kayıtlı menajerlik faaliyetleri yürüten müvekkili ile davalı ... A.Ş. arasında imzalanan sözleşme gereği, davalı ... A.Ş.'nin futbolcusu ...'in 2015/2016 sezonunda İtalyan Kulübü ...'ye geçici transferi karşılığında, müvekkiline hizmet bedeli ödemeyi taahhüt ettiğini, davalı tarafça borcun zamanında ödenmemesi üzerine davalı aleyhine İsviçre Lozan şehrinde bulunan Spor Tahkim Mahkemesi'nde (...) açılan alacak davasının kabulüne karar verildiğini, Türkiye Cumhuriyeti'nin Yabancı Hakem Kararlarının Tanınması ve İcrası Hakkındaki New York Sözleşmesi'ne taraf olduğunu, anılan kararın, Türkiye'de icra edilebilmesi için tenfizine karar verilmesi gerektiğini ileri sürerek dilekçesinde bildirdiği diğer nedenlerle ... (...) 04/01/2018 tarihli ve 2017/O/5261 sayılı hakem kararının tenfizine karar verilmesini talep ve dava etmiştir.
 
 CEVAP Davalı vekili cevap dilekçesinde özetle; görev itirazında bulunduklarını ve MÖHUK 51.madde uyarınca görevli mahkemenin Asliye Hukuk Mahkemeleri olduğunu, New York Sözleşmesi'nin V/I-A maddesi uyarınca taraflar arasında geçerli bir tahkim sözleşmesi bulunmadığını, müvekkilinin çift imza ile temsil edildiğini, kabul anlamına gelmemek kaydıyla, imzanın tek bir yönetim kurulu üyesi tarafından atılmış olması nedeniyle taraflar arasındaki uyuşmazlığın ticari olmadığının kabulü gerekeceğini, bu doğrultuda söz konusu hakem kararının New York Sözleşmesi'nin I/3.maddesi gereğince tenfizinin mümkün olmadığını ayrıca kararın kesinleşmiş olması gerektiğini ileri sürerek dilekçesinde bildirdiği diğer nedenlerle davanın reddini savunmuştur.
@@ -86,6 +94,8 @@ HÜKÜM: Gerekçesi Yukarıda Açıklandığı Üzere 1-Davacı vekilinin istina
 
 ## İzmir BAM 17. HD 2022/1971 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/841180300)
+
 Davalı ... (...
 
 …
@@ -98,6 +108,8 @@ Taraflar arasında 3533 Sayılı 29.06.1938 kabul tarihli, 3533 Sayılı Umumi, 
 
 ## İstanbul BAM 3. HD 2022/1606 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/766092600)
+
 Dava, İİK 67 maddesine dayalı itirazın iptali talebine ilişkindir.
 
 …
@@ -109,6 +121,8 @@ Bütün bunlara rağmen dostça bir çözüme ulaşılamaz ise, konu hakem yoluy
 İş bu sözleşmenin adi ortaklığın tarafı olan ... ve ... yönünden bağlayıcı olduğu gibi sözleşmeyi kefil olarak imzalayan ... yönünden de bağlayıcı olduğu gözetil- diğinde tahkim şartının her iki davalı yönünden uygulanması gerektiği değerlendirilmiştir. Diğer yandan HMK'nun "Tahkim yeri" başlıklı 425.maddesinde (1) Tahkim yeri, taraflarca veya onların seçtiği bir tahkim kurumunca serbestçe karar- laştırılır. Bu konuda bir anlaşma yoksa tahkim yeri, hakem veya hakem kurulunca olayın özelliklerine göre belirlenir. (2) Hakem veya hakem kurulu, tahkim yargılamasının gerektirdiği durumlarda önceden taraflara bildirmek kaydıyla bir başka yerde de toplanabilir; duruşma, keşif gibi benzeri işlemleri de yapabilir hükmüne yer verilmiştir. Taraflar arasındaki sözleşmede tahkim yeri açıkça belirtilmemiş olmakla bu husus tahkim şartının geçersizliğini gerektirmeyip belirtilen kanun hükmü gereğince olayın özelliğine göre tahkim yerinin hakem veya hakem kurulunca belirlemesi sonucunu doğuracaktır.
 
 ## İstanbul BAM 12. HD 2022/320 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/738547500)
 
 DAVA: Davacı vekili; müvekkili şirket ile adresi Çin'de bulunan davalı arasında 2010 yılından bu yana devam eden bir ticari ilişki mevcut olduğunu,01/06/2013 tarihli Distribütörlük Sözleşmesi akdedildiğini müvekkili şirketin uzun yıllara yayılan satış, pazarlama vb. işlemleri yapan insan kaynağının temini ve eğitimi gibi yatırımları olduğunu, taraflar arasındaki münhasır distribütörlük sözleşmesinin, 1 Haziran 2020 tarihine kadar geçerli ve olmasına rağmen, davalı tarafın 13/06/2019 tarihinde henüz sözleşmenin sonlanmasına 1 yıl varken, elektronik posta yoluyla pazardaki değişiklikler vb. nedenlerle piyasaya artık kendilerinin gireceğini belirttiklerini,HMK 107. Maddesi kapsamında belirsiz alacak davası kapsamında, …
 
@@ -129,6 +143,8 @@ Açıklanan nedenlerle; davacı vekilinin istinaf nedeni yerinde görüldüğün
 HÜKÜM:Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusunun kabulüne, İstanbul Anadolu 13. Asliye Ticaret Mahkemesi'nin 2020/276 Esas - 2021/182 Karar sayılı 16/03/2021 tarihli kararının, HMK.'nın 353(1)a-4-6 gereği KALDIRILMASINA;"Davanın yeniden görülmek üzere dosyanın kararı veren mahkemeye gönderilmesine" Davacı tarafça yatırılan 59 …
 
 ## İstanbul BAM 43. HD 2021/616 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/666022800)
 
 DAVA: Davacılar vekili, müvekkillerinden ...’ın, 10/07/2018 tarihli hizmet sözleşmesini imzalayan, sözleşme hükümleri gereğince, sürücü ve müşteri tarafında yer alan, ulaşım hizmeti tedarikçisi ve araç sürücüsü gerçek kişi olduğunu, diğer müvekkili ...’ın ise, sözleşme hükümleri gereğince, ulaşım hizmetlerinde hizmet sunumu için kullanılan ... Plaka 2018 Model ve ... Markalı aracın ruhsat sahibi olup, sözleşmede yapılan tanımlamaya göre müşteri sıfatı ile işletmesi adına taraf olan kişi olduğunu, diğer müvekkili ...’a vermiş olduğu vekaletname, …
 
@@ -151,6 +167,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle: Davacılar vekilinin istinaf başvurus
 
 ## İstanbul BAM 43. HD 2021/528 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/654418500)
+
 CEVAP: Davalı vekili cevap dilekçesiyle; Mahkemenin görevsiz olup, görevli mahkemenin asliye hukuk mahkemesi olduğu, davanın nispi harca tabi olması nedeniyle harç tamamlatılmadan görülemeyeceği, tahkime esas sözleşme geçersiz olduğu gibi tenfiz engellerinin bulunduğu ayrıca davacının tahkim anlaşmasına taraf olmadığı ve hakem kararlarının tenfizi aşamasında üçüncü kişilere teşmil edilemeyeceğini belirterek davanın reddini savunmuştur.
 
 İLK DERECE MAHKEMESİ KARARI: Mahkemece, MHÖK 60. maddesi uyarınca hakem kararlarının tenfizi için gerekli koşullardan olan hakem kararının kesinleşmiş olduğuna ilişkin şerh veya yazı ibraz edilmediğinden davanın reddine karar verilmiştir.Bu karara karşı davacı vekili ve katılma yoluyla davalı vekili tarafından istinaf yoluna başvurulmuştur.
@@ -166,6 +184,8 @@ HÜKÜM :Yukarıda açıklanan nedenlerle: Davalı vekilinin istinaf başvurusun
 
 ## İstanbul BAM 16. HD 2020/1218 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/585650300)
+
 CEVAP; Davalı vekili cevap dilekçesinde özetle: davacının tedbir talebinin dayanağının olmadığını dürüstlük kuralına aykırı olarak talep ettiğini, tedbir kararının tüm davalılar yönünden reddini, tahkim itirazları, derdestlik itirazları dikkate alınarak dava şartı yokluğundan davanın reddini, aktif husumet yokluğundan davanın usulden reddini, pasif husumet yokluğundan vekil eden ... bakımından davanın usulden reddini, zaman aşımının dikkate alınmasını, 6100 sayılı HMK ve 5718 sayılı MÖHUK uyarınca yabancılık teminatı yatırılması hususunda davacıya kesin süre verilmesini yargılama giderleri ve vekalet ücretinin davacıya yükletilmesini talep etmiştir.
 
 …
@@ -176,6 +196,8 @@ Taraf vekillerinin beyanlarından, taraflar arasında İstanbul 1. FSHHM'nin 201
 H Ü K Ü M : Yukarıda açıklanan nedenlerle:1-Davacı vekilinin istinaf isteminin KISMEN KABULÜ ile, 6100 sayılı HMK'nın 353/1-a-4 maddesi gereğince İstanbul 3. Asliye Ticaret Makemesi'nin 09/07/2019 tarihli 2018/1131 Esas - 2019/642 Karar sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 12. HD 2020/184 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/569654100)
 
 DAVA : Davacı vekili dava dilekçesinde; dava dışı ... AŞ ile müvekkili arasında akdedilen finansal kiralama sözleşmesine istinaden 1 nolu davalının distribütörü olduğu, 2 nolu davalı tarafından ithal edilen ve 1 nolu davalı tarafça ithal işlemleri ile montaj ve bakımı gerçekleştirilen, yine bir kısım ekipmanların da 1 nolu davalı tarafından temin edilen makine ve ekipmanın dava dışı finansal kiralama şirketinden alınan muvafakatnameye istinaden ayıplı olması nedeniyle;
 
@@ -198,6 +220,8 @@ HÜKÜM : Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusu
 "Davalı ... & ..., kendisini vekille temsil ettirmiş olmakla karar tarihinde yürürlükte bulunan A.A.Ü.T. göre hesaplanan 2.725-TL vekalet ücretinin davacıdan tahsili ile bu davalıya verilmesine, Davacı tarafından yapılan masrafların kendi üzerinde bırakılmasına, İstinaf yoluna başvuran davacı tarafından yatırılan 44,40-TL peşin istinaf karar harcının istek halinde kendisine iadesine, İstinaf yoluna başvuran davacı tarafından yapılan masrafların kendi üzerinde bırakılmasına, hükümden sonra davalı ... & ... tarafından yapılan 58,20-TL posta masrafının davacıdan alınarak bu davalıya verilmesine, Gerekçeli kararın bir örneğinin taraf vekillerine tebliğine, HMK 'nun 361/1. maddesi uyarınca kararın tebliğ tarihinden itibaren iki hafta içinde temyiz yoluna başvurulabileceğine, dosya üzerinde yapılan inceleme sonucunda oy birliğiyle karar verildi. 13/02/2020 …
 
 ## İstanbul BAM 15. HD 2019/1089 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/526690000)
 
 Davacı vekili istinaf dilekçesinde, mahkemece verilen kararın HMK'nın 413. Maddesine aykırı olduğunu ve davalının savunmalarıyla da örtüşmediğini, hakem sözleşmesinin 2. Maddesinde tahkimin konusunun sadece davalının ileri sürdüğü alacak kalemleri ile alakalı bulunduğunun kesin bir şekilde tespit edildiğini, bu maddi durum karşısında huzurdaki davanın gizli ayıplı imalat bedeli olduğu olgusu nedeniyle hakem sözleşmesinin konusunu oluşturmayan bir hususun davalı yanca itiraz olunarak sunulmasının yasal dayanaktan yoksun olduğunu, mahkeme kararında gerekçe bulunmayıp, "ilk itiraz olarak tahkim ileri sürülür ise, bunu mahkeme göz önünde bulundurmak ve davayı usulden reddetmek zorundadır" ibarelerine yer verdiğini, sözleşmenin 2.
 Maddesindeki hakem koşulunun gizli ayıplar ile ilgili kısmı kapsamadığı açık olmakla birlikte mahkeme kararının gerekçesiz olması nedeniyle de kaldırılması gerektiğini, hiç bir beyanlarının dikkate alınmadığını, hakem koşulunun geçerli olup olmadığı, taraflar arasındaki hangi ihtilafları kapsadığı ve daha önceki hakem kararının hukuki niteliğinin tartışılmadığını, sadece hakem itirazı olduğundan davanın reddine karar verilmesinin yasal olmadığını belirterek, yerel mahkeme kararının kaldırılmasına karar verilmesini istemiştir.Taraflar arasında düzenlenen tahkim sözleşmesinin 2. Maddesinde; ... tarafından (ortak ve bağlı grup şirketler tarafından) ... Yatırım adına (ortak ve bağlı grup şirketler adına) yapılan işlerin maliyet tutarına %15 ilave edilerek bulunacak tutarın ...Yatırım tarafından ...'ya ödeneceği hususunda taraflar arasında anlaşma bulunduğu, bu anlaşma kapsamında, ...'nın, ... Yatırım adına bir kısım yapı ve inşaat işleri yaptığı, ...ı'nın geçen süreçte bir kısım maliyet faturalarını ve hak edişlerini ... Yatırım'a teslim ettiği, ... Yatırım tarafından da bir kısım ödemeler yapıldığı, hak edişlerin ödenmeyen kısmı ve/veya ...arafından ...

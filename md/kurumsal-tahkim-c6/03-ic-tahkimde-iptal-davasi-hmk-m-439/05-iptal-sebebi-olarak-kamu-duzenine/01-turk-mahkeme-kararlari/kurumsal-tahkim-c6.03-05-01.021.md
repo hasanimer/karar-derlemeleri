@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 13. HD 2023/398 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/871530300)
+
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ: İlk Derece Mahkemesi 23/11/2022 tarih 2022/167 Esas 2022/1108 Karar sayılı kararında; "Her ne kadar davacı taraf, sözleşmenin 35.1 maddesinde düzenlenen tahkim şartını gerek Brezilya hukukuna gerekse Türk hukukuna göre geçersiz olduğunu iddia etmiş ise de; tahkim şartını içeren sözleşmenin 35.1 maddesinde tahkim heyetinin kaç kişiden oluşacağı, tahkimde hangi yönetmeliğin uygulanacağı ve tahkim yerinin neresi olacağının kararlaştırıldığı, bu bağlamda tarafların uyuşmazlığın tahkimle çözülmesi hususundaki iradelerini açıkça ortaya koydukları, dolayısıyla sözleşmede belirtilen tahkim şartının geçerli olduğu mahkememizce değerlendirilmiştir.
 
 …
@@ -40,6 +42,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacının istinaf başvurusunun 6
 
 ## İstanbul BAM 12. HD 2022/1830 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/847352100)
+
 İLK DERECE MAHKEMESİ KARARI: Mahkemece, davalılar tarafından hakem kararının iptali için açılan davada İstanbul BAM. 14.
 
 …
@@ -56,6 +60,8 @@ Hukuk Dairesi'nin (İlk derece) 20.11.2019 tarih ve 2019/1 E., 2019/14 K. sayıl
 HÜKÜM:Yukarıda açıklanan nedenlerle: Davalılar vekilinin istinaf başvurusunun HMK'nun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 14. HD 2022/1618 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/848725600)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ İlk Derece Mahkemesince yapılan yargılama sonucunda; "...Tüm dosya kapsamı ve delilllerin değerlendirilmesi sonucunda; tenfizi istenen yabancı mahkeme kararının verildiği ülke kanuna göre kesinleştiği, Türk kamu düzenine aykırı olmadığı, ilamın Türk mahkemelerinin münhasır yetkisine girmeyen bir konuda olduğu anlaşıldığından davanın kabulüne, Singapur'da verilen 12/05/2017 tarihli 064/2015 SIAC Hakem kararının tanınmasına ve Tenfizine karar vermek gerekmiş ve aşağıdaki şekilde hüküm kurulmuştur." gerekçesiyle, davanın kabulüne, Singapur Uluslararası Hakem Merkezinin 12/05/2017 tarihli ve 064/2015 nolu kararının tanınmasına ve tenfizine, karar verilmiştir.
 
@@ -87,6 +93,8 @@ Yasal düzenleme ve yüksek mahkeme kararları ve dosya kapsamından New York S�
 
 ## İstanbul BAM 16. HD 2021/1670 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/684676400)
+
 Davalı vekili, hakem kararının Türk kamu düzenine açıkça aykırılık oluşturduğunu, yine tenfiz talebinin de açıkça kamu düzenine aykırılık sebebiyle reddinin gerektiğini, müvekkilinin hakem seçiminden haberdar edilmediğini, iddia ve savunma hakkından yoksun bırakıldığını, MÖHUK 62/d maddesi gereğince talep konusu hakem kararının tenfiz edilemeyeceğini bildirerek davanın reddini istemiştir. Mahkemece, toplanan delillere ve bilirkişi raporuna göre; davanın kısmen kabulüne, 8.305,66 USD yargılama giderinin tenfizi talebinin reddine, Hakem kararının hüküm kısmındaki 6.3 maddesi dışında kalan kısımlarının tenfizine karar verilmiş, kararı davalı vekili istinaf etmiştir.
 
 …
@@ -101,6 +109,8 @@ HÜKÜM: Gerekçesi ayrıntılı kararda açıklandığı üzere; 1-Davalı veki
 
 ## İstanbul BAM 15. HD 2021/1283 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/670712900)
+
 5718 sayılı MÖHÜK'un 51/L maddesinde yabancı mahkeme kararlarının tenfizinde Asliye Mahkemesinin görevli olduğu belirtilmiş, ancak Asliye Hukuk veya Asliye Ticaret şeklinde bir ayrıma da yer verilmemiştir. Buradaki Asliye Mahkemesi ibaresinin Ticaret Mahkemesini de kapsayıp kapsamadığı yönünden Ticaret Mahkemesinin görevine dair yasa hükümlerine de bakmak gerekir. 6100 sayılı HMK'nın 5/2. maddesine göre; bir yerde Asliye Ticaret Mahkemesi varsa, Aslîye Hukuk Mahkemesinin görevi içinde bulunan ve 4. madde hükmünce ticari sayılan davalarla özel hükümler uyarınca Ticaret Mahkemesinde görülecek diğer işlere bu mahkemede bakılır. Bu hükme göre, Asliye Hukuk Mahkemesinin görevi içinde olmakla birlikte 6102 sayıiı TTK 4. Madde gereğince ticari dava sayılan hallerde ticaret mahkemesi görevli olmaktadır. 6545 sayılı Kanun'un 45. maddesiyle yeniden düzenlenen ve 28.06.2014 tarihli Resmi Gazete'de yayınlanarak bu tarihte yürürlüğe giren 5235 sayılı Kanunrun 5. madde 3. fıkrasındaki düzenlemeden de bu husus açıkça anlaşılmaktadır.
 Bu maddede Asliye Ticaret Mahkemesince heyet halinde görülecek davalar sayılırken 4. bendde 6100 sayılı Hukuk Muhakemeleri Kanunu’na ve 4686 sayılı Milletlerarası Tahkim Kanunu’na göre yapılan tahkim yargılamasında; tahkim şartına dair itirazlara, iptal davalarına, hakemlerin seçimi ve reddine yönelik davalar ile yabancı hakem kararlarının tanıma ve tenfizine yönelik davalar da sayılmış olup bu düzenleme; öncesindeki mevzuata göre dahi bu davalara bakmaya Ticaret Mahkemesinin de görevli olduğunu, bu esasa göre Heyet halinde bakılması konusunda düzenleme yapıldığını, buradan hareketle yasa koyucunun iradesinin de bu yönde olduğunu açıkça ortaya koymaktadır. Yine aynı Yargıtay kararının devamında şöyle denilmektedir: "Yukarıda yapılan açıklama ve sözü edilen kurallarla birlikte somut olay değerlendirildiğinde; taraflar tacir ve tenfizi istenen karar sonucu itibariyle taraftarın ticari işletmesiyle ilgili olduğundan ticari dava bulunduğu için davaya bakmaya Asliye Ticaret Mahkemesi görevlidir”. Yargıtay 15.
 
@@ -112,6 +122,8 @@ Dosya konusu tahkim kararına esas teşkil eden uyuşmazlık; iki tacir arasınd
 
 ## İstanbul BAM 40. HD 2020/4179 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/633709600)
+
 HMK'nın 355. maddesi kapsamında istinaf itirazları ve kamu düzenine ilişkin hususlarla sınırlı olarak yapılan inceleme sonunda: Dava, TBK'nın 54. maddesi kapsamında yaralamalı trafik kazasından kaynaklanan bakıcı gideri tazminatı istemlerine ilişkindir. Yargıtay 17. Hukuk Dairesinin 24/12/2019 tarih, 2018/2521 Esas-2019/12433 Karar sayılı ilamında belirtildiği üzere; "...Her ne kadar; hakem kurulunca verilen karar taraflara tebliğ edilmiş olduğundan hakem heyetinin kararının saklanması ve değişik işin bu şekilde kapatılmasına karar verilmiş ise de; 5684 sayılı Sigortacılık Kanunu'nun 30. maddesinin 23. fıkrasında, bu kanunda hüküm bulunmayan hallerde Hukuk Usulü Muhakemeleri Kanunu hükümlerinin sigortacılıktaki tahkim hakkında da kıyasen uygulanacağı belirtilmiş, karar tarihinde yürürlükte bulunan 6100 sayılı HMK'nın tahkim usulüne ilişkin tebligatı düzenleyen 438. maddesinde de, taraflarca aksi kararlaştırılmadıkça tebligatın 11/02/1959 tarihli ve 7201 sayılı Tebligat Kanunu hükümlerine göre yapılacağı düzenlenmiştir.
 Bu itibarla hakem kararı kendisine verilen mahkeme, hakem kararının kendisine verildiğini ve kararın neden ibaret olduğunu iki tarafa da yazılı olarak tebliğ etmelidir. Her iki taraf hakkında da temyiz süresi ancak bu tebliğ tarihinden itibaren işlemeye başlar." Somut uyuşmazlıkta, Mahkemece, kesin hüküm oluşturduğu belirtilen Sigorta Tahkim Komisyonunun 04/06/2018-K-2018/35435 tarih ve sayılı dosyasının yapılan incelemesinde, yukarıdaki Yargıtay ilamında belirtildiği şekilde, asliye ticaret mahkemesi tarafından kararın taraflara tebliğ edilmediği tespit edilmiştir. Başka bir deyişle Sigorta Tahkim Komisyonunun ilgili kararı kesinleşmemiştir. Bu durumda, HMK'nın 114/i maddesinde belirtilen "Aynı davanın, daha önceden kesin hükme bağlanmamış olması" dava şartı yokluğundan davanın reddine karar verilmesi doğru olmadığından, davacı vekilinin istinaf başvurusundaki iddia ve itirazlar yerindedir. O halde, Mahkemece, davanın, bakıcı gideri tazminatı istemine ilişkin olduğu dikkate alınarak işin esasına girilmesi, davalı vekilinin cevap dilekçesinde belirttiği Ankara 9.
 
@@ -121,11 +133,15 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere : 1-Davacı vekilinin istina
 
 ## İstanbul BAM 14. HD 2020/917 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/597805500) ⚠ Bedesten künyesindeki karar tarihi (17.09.2020) metindeki hüküm tarihiyle (07.09.2020) uyuşmuyor; metin bu künyeye ait olmayabilir.
+
 Yukarıda açıklandığı üzere, MÖHUK'un 60. maddesine göre kesinleşmiş ve icra kabiliyetini kazanmış veya taraflar için bağlayıcı olan yabancı hakem kararları tenfiz istenebilir. MÖHUK'un 62. maddesinin 1. Fıkrasının (h) bendi uyarınca, hakem kararı tabi olduğu veya verildiği ülke hukuku hükümlerine veyahut tabi olduğu usule göre kesinleşmemiş yahut icra kabiliyeti veya bağlayıcılık kazanmamış veya verildiği yerin yetkili mercii tarafından iptâl edilmiş ise tenfiz mahkemesinin bu kararın tenfizi talebini reddetmesi gerekir. Somut olayda, dava konusu tenfizi istenen hakem kararına karşı verildiği yer ülkesinde iptal davası açıldığı iddia edilmediği gibi ICC Tahkim Kurallarına göre kararın kesin olduğu dikkate alındığında, hakem kararının infaz kabiliyeti kazandığı anlaşılmaktadır.Davalılar vekili, tenfize konu hakem kararına dayanak sözleşmedeki şirket yetkilisinin imzasına ve ICCA tahkim kararına itiraz ettiklerini ileri sürerek kararı istinaf etmiştir.
 Davalı vekilinin 2. cevap dilekçesi başlıklı sunduğu 30.03.2018 tarihli dilekçe içeriğindeki açıklamaları ile daha sonra şirket ortaklığından ayrılan ... tarafından sözleşmenin imzalandığı, şirketin eski ve yeni ortakları arasındaki sözleşmeler uyarınca bu tür tazminatlarda hukuki sorumluluğun eski ortaklarda bırakılması nedeniyle davaya bu şekilde cevap verildiği beyanları ile tenfizi istenen hakem kararına ilişkin yargılamaya davalının vekilleri aracılığı ile katıldıkları, bu yönde hakem yargılamasında bir iddiada ileri sürmedikleri gözetildiğinde, davalı vekilinin bu yöndeki istinaf nedenleri yerinde görülmemiştir. Hakem kararının ICC Tahkim kararları gereği kesin olduğu, yabancı hakem kararının kamu düzenine aykırı olmadığı ve yukarıda belirtilen tenfiz şartlarının somut olayda gerçekleştiği gözetildiğinde, ilk derece mahkemesince, hakem kararının tenfizine karar verilmesinde usule ve yasaya aykırılık görülmemiştir (Emsal Bkz.
 Yargıtay 11 HD, 16.07.2013 tarih, 2012/16024-2013/14728 E.K sayılı ilamı).Eldeki dava, yabancı hakem kararının tenfizi istemine ilişkin olup, hakem kararlarının tenfizi davalarında nispi harç alınacağına dair bir düzenleme bulunmadığından, maktu haç alınması gerekir. İlk derece mahkemesince yargılama harcı ile davacı yararına takdir edilen vekalet ücretinin, nispi değil maktu olarak belirlenmesi gereklidir. Bu durumda, ilk derece mahkemesince, nispi harç ile davacı yararına nispi vekalet ücretine hükmedilmesi doğru olmadığından, davalı vekilinin bu yöndeki istinafı yerinde olup, kararın bu yönden düzeltilmesine karar verilmiştir (Bkz. HGK, 27.06.2019 tarih, 2017/19-930 -2019/812 E.K ).Açıklanan bu gerekçelerle, HMK'nın 353/1.b.2. maddesi uyarınca, dosya üzerinde yapılan inceleme sonucunda, davalının istinaf talebinin kısmen haklı bulunduğu, harç ve vekalet ücreti konusundaki hüküm fıkrasının düzeltilmesi gerektiği kanaatine varıldığından, ilk derece mahkemesi kararının kaldırılarak yeniden hüküm verilmesine dair aşağıdaki hüküm verilmiştir.
 
 ## İstanbul BAM 17. HD 2020/150 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/571931400)
 
 Dava, iş yeri sigorta poliçesine dayalı tazminat istemine ilişkindir.
 

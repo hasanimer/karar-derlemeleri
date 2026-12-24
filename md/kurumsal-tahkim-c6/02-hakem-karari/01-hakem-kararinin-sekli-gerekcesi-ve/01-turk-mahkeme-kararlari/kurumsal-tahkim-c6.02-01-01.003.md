@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 4. HD 2025/12184 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1176859500)
+
 Davacı vekili dava dilekçesinde; davacının yolcu olarak bulunduğu davalı ...Ş.'ya trafik sigortalı araç ile diğer davalı ... Sigorta A.Ş.'ye trafik sigortalı aracın 29.05.2021 tarihinde yaptığı kaza nedeni ile müvekkilinin malul kaldığını beyanla belirsiz alacak davası olarak ikame edilen davada 40.000,00 TL sürekli iş göremezlik tazminatı ve 1.185,00 TL rapor ücreti olmak üzere 41.185,00 TL'nin temerrüt tarihinden itibaren işleyecek avans faizi ile birlikte davalılardan müştereken tahsilini talep etmiştir.
 
 …
@@ -39,6 +41,8 @@ Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabul�
 
 ## Yargıtay 4. HD 2025/10220 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188915300)
+
 Davacı vekili dava dilekçesinde; trafik sigortası olmayan aracın çarpması sebebiyle yaya olan müvekkilinin yaralandığını belirterek 6100 sayılı Hukuk Muhakemeleri Kanunu'nun (HMK) 107 nci maddesince belirsiz alacak istemli 42.000,00 TL maluliyet tazminatının temerrüt tarihinden avans faizi ile tahsilini talep etmiş, talebi 317.687,31 TL'ye artırmıştır.
 
 …
@@ -50,6 +54,8 @@ Davalı vekili cevap dilekçesinde; maluliyet raporunun yönetmeliğe uygun olma
 İtiraz Hakem Heyetinin 19.08.2022 tarihli KIT/2022/965 K. sayılı kararı ile 03.08.2022 tarihli maluliyet raporunda belirlenen sürekli maluliyet oranının daha yüksek olduğu, yeniden aktüer raporu alınması halinde tazminatın çok daha fazla olacağı, kararı davalının temyiz ettiği, aleyhe bozma yasağı uyarınca, hakem kararında belirlenen tazminat miktarından daha yüksek karar verilemeyeceğinden ve hakem kararına esas alınan bilirkişi raporunda hesaplamada bir hata bulunmadığından yeniden karar verilmesine gerek kalmadığı gerekçesiyle davalının itirazının reddine karar verilmiştir.
 
 ## Yargıtay 4. HD 2025/9910 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1176854500)
 
 Davacı vekili dava dilekçesi ile; 29.09.2012 tarihinde müvekkilinin tescilsiz motorsiklette yolcu olarak seyir halinde iken dava dışı ... isimli şahsın sevk ve idaresindeki patpat diye tabir edilen aracın çarpması sonucunda meydana gelen çift taraflı trafik kazasında, müvekkilinin yaralandığını ve bakıcıya muhtaç kaldığını belirterek fazlaya ilişkin hakları saklı kalmak üzere şimdilik 100.000,00 TL sürekli bakıcı gideri tazminatının her iki aracın da tescilsiz olması nedeniyle Güvence Hesabının sorumlu olduğunu beyanla, davalıdan müştereken ve müteselsilen tahsiline karar verilmesini talep etmiştir. Yargılama sırasında dava değerini 225.000,00 TL'ye yükseltmiştir.
 
@@ -67,6 +73,8 @@ Yukarıda (2) numaralı bentte açıklanan sebeplerle davalı vekilinin, (3) num
 
 ## Yargıtay 4. HD 2025/7129 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1175995000)
+
 Davacı vekili dava dilekçesinde; 06.12.2018 tarihinde davacının yolcu olarak bulunduğu davalı nezdinde Zorunlu Mali Sorumluluk Sigortası (ZMSS) poliçesi bulunan aracın karıştığı tek taraflı trafik kazasında davacının yaralanarak malul kaldığını, davalının tahkimden önce davacıya 26.11.2019 tarihinde 49.013,41 TL kısmi ödeme yaptığını, ödemenin eksik olduğunu, bakiye tazminat talep ettiklerini belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik 5.000,00 TL sürekli iş göremezlik tazminatının davalıya başvuru tarihini takip eden 15 günün bitiminden itibaren işleyecek yasal veya ticari faiziyle birlikte davalıdan tahsiline karar verilmesini talep etmiş, ıslah dilekçesi ile talebini 42.699,74 TL'ye yükseltmiştir.
 
 …
@@ -83,6 +91,8 @@ Yukarıda (1) numaralı bentte açıklanan nedenlerle davalı vekilinin temyiz i
 
 ## Yargıtay 3. HD 2025/6353 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207692200)
+
 Davacı vekili; davalının, müvekkilinin avukatlık işlerinin yürüttüğünü, aralarında yazılı sözleşme bulunduğunu, vekalet ücreti alacağına ilişkin hakeme başvurulup karar verildiğini, ancak tahkim yerinin yetkisiz olduğunu, uyuşmazlığın konusunu oluşturan Avukatlık Sözleşmesinin hukuka aykırı olduğunu, sözleşmenin 2. bendinde bedele ve cezai şarta ilişkin hüküm kurulduğunu, ancak tahkime başvuran tarafın sözleşmeye koyduğu bu hükmün talep ettiği vekalet ücreti için geçerli olmadığını, zira sözleşmedeki hüküm gereği başvurucunun ücrete hak kazanabilmesi için kendi müvekkili lehine bir sonuç çıkarması gerektiğini, dava konusu olayda böyle bir durumun gerçekleşmediğini, zira dava sonuçlanmadan vekalet ilişkisinin sona erdiğini, azil söz konusu olduğunda bu talebini isteyebileceğine dair olan sözleşme şartının da geçerli olmadığını, sözleşmenin tahkime elverişli olmasının mümkün olmadığını, ayrıca kendisinin okuma yazma bilmediğini belirterek, tahkim kararının iptaline karar verilmesini talep etmiştir.
 
 …
@@ -98,6 +108,8 @@ Mahkemenin yukarıda tarih ve sayısı belirtilen kararıyla; hakemin hukuku do�
 Temyiz olunan Bölge Adliye Mahkemesi (İlk Derece) kararının davacı yararına BOZULMASINA …
 
 ## Yargıtay 11. HD 2025/6277 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1181602500)
 
 Davacılar vekili dava dilekçesinde; müvekkilleri, davalı ve dava dışı kişiler arasında 12.01.2010 tarihli Hissedarlar Sözleşmesi imzalandığını, sözleşmenin 13. maddesi ile taraflar arasındaki uyuşmazlıklar bakımından tahkim şartı öngörüldüğünü, ... A.Ş. tarafından İsviçre'de bulunan ICC Milletlerarası Ticaret Odası Tahkim Divanı nezdinde müvekkilleri ve dava dışı kişiler aleyhine tahkim davası açıldığını, yargılama neticesinde ICC Tahkim Divanı'nca verilen 23.10.2018 tarihli kararın 686.b ve 687.h numaralı hükümlerinde ...
 
@@ -117,6 +129,8 @@ VI. SONUÇ: Yukarda açıklanan nedenlerle, davalı vekilinin temyiz itirazları
 
 ## Yargıtay 4. HD 2025/5777 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1165393700)
+
 Davacı vekili dava dilekçesinde; davalıya Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası (ZMSS) Poliçesi ile sigortalı aracın 14.07.2014 tarihinde karıştığı tek taraflı trafik kazası sonucunda araçta yolcu olan davacının yaralandığını ve malul kaldığını belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik 1.000,00 TL maddi tazminatın temerrüt tarihinden itibaren işletilecek faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiş, 28.02.2023 tarihli bedel arttırım dilekçesiyle talebini 268.000,00 TL'ye yükseltmiştir.
 
 …
@@ -135,6 +149,8 @@ Yukarıda (1) numaralı bentte açıklanan nedenlerle davalı vekilinin temyiz i
 
 ## Yargıtay 11. HD 2025/5297 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1186850800)
+
 Davalı vekili cevap dilekçesinde; davacının aynı talebe ilişkin başka davalar açtığını, davacının müvekkili ile dava dışı ...
 
 …
@@ -148,6 +164,8 @@ sözleşmesi dışında kalan bir konuda veya talebin tamamı hakkında karar ve
 VI. SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davacı vekilinin temyiz itirazlarının REDDİNE, (2) numaralı bentte açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile İlk Derece Mahkemesince verilen karara yönelik istinaf başvurusunun esastan reddine ilişkin Bölge Adliye Mahkemesi kararının BOZULARAK KALDIRILMASINA …
 
 ## Yargıtay 4. HD 2025/4868 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1172326400)
 
 Davacı vekili dava dilekçesinde; 09.02.2017 tarihinde davalıya ZMSS poliçesi ile sigortalı aracın, davacının yolcu konumunda olduğu araçla karıştığı çift taraflı trafik kazası sonucu davacının yaralanarak en az %19 oranında malul kaldığını, davalıya 16.05.2022 tarihinde yapılan başvurunun 03.07.2020 tarihinde 33.725,00 TL ödeme yapıldığı gerekçesiyle reddedildiğini, sunulan maluliyet raporunda artan maluliyet hususunun açıkça tespit edildiğini, maluliyette artışın yeni bir olgu olup yeniden başvuru yapılmasının mümkün olduğunu belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla 8.000,00 TL sürekli iş göremezlik tazminatının temerrüt tarihinden itibaren işleyecek avans faiziyle birlikte davalıdan tahsiline karar verilmesini talep etmiş; 24.03.2023 tarihli dilekçesiyle talebini 296.275,00 TL'ye yükseltmiştir.
 
@@ -165,6 +183,8 @@ Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazının kabulü i
 
 ## Yargıtay 11. HD 2025/4746 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1177129400)
+
 Davacı vekili dava dilekçesinde; İstanbul Tahkim Merkezi'nin 2023/DA-970 sayılı kararında hakemin buluşun ait olduğu grubu hatalı olarak belirlediğini, hakemin müvekkili şirket ve diğer çalışanların buluşa yapmış oldukları katkıları dikkate almadığını ve hesaplamaya dahil etmediğini, sunulan deliller ve tanık beyanları dikkate alınmadan tarafların eşitliği ve hukuki dinlenilme haklarına aykırı karar verildiğini, bilirkişi raporunun hatalar içerdiğini, hatalı hesaplamaya dayalı olarak verilen kararın da hatalı olduğunu, rapora itirazların sunulmuş olmasına rağmen ek rapor yahut yeni rapor alınmadan ve itirazlar tartışılmadan karar verilmekle hukuki dinlenilme hakkının ihlal edildiğini ve eşitlik ilkesine aykırı hatalı bir karar verildiğini, teşvik ödülünün davacının talebini aşar şekilde ve hatalı tespit edildiğini, yargılama giderlerinin müvekkiline yüklenmesinin hatalı olduğunu ileri sürerek İstanbul Tahkim Merkezi'nin 2023/DA-970 sayılı dosyada verilen 30.09.2024 tarihli hakem kararının iptaline karar verilmesini talep etmiştir.
 
 …
@@ -180,6 +200,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile 61
 V. SONUÇ: Davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 11. HD 2025/4659 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1165707100)
 
 Davacı vekili dava dilekçesinde, taraflar arasında 13.05.2019 tarihinde, ...'de bir biyogaz tesisi kurulması için tasarım ve ana elementlerin sağlanması amacıyla Türkiye'de yapılacak endüstriyel çalışmalar için belirlenen genel şartları da içeren bir sözleşme imzalandığını, müvekkilinin sözleşme ile yükümlendiği tüm edimlerini eksiksiz ve güvenilir bir şekilde yerine getirdiğini, ancak davalı şirketin 21.02.2020 tarihinde başka bir şirkete ..., ... ve ...’da, ....’dekinin aynısı olduğunu ifade ettiği biyogaz tesisi kurma teklifinde bulunduğunu, böylece müvekkilinin tüm gizli bilgilerini ve geliştirdiği yazılımlarını kendi projesi gibi sunduğunu, davalının bu davranışının sözleşmeden doğan borç ilişkisinin ihlalini oluşturduğunu, 5846 sayılı Fikir ve Sanat Eserleri Kanunu’nda (...) bilgisayar programları ve bunların hazırlık tasarımlarının ilim ve edebiyat eserleri arasına dahil edildiği, davalının anılan davranışının ...’i de ihlal ettiğini, müvekkili ile ...
 
@@ -197,6 +219,8 @@ V. SONUÇ: Davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının re
 
 ## Yargıtay 3. HD 2025/4638 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182856200)
+
 Davalı vekili; müvkkilinin davacı tarafından hiçbir gerekçe gösterilmeksizin azledildiğini, .. .. Noterliği 01.03.2024 tarihli ve ... yevmiye numaralı azilnamenin müvekkiline 05.03.2024 tarihinde tebliğ olduğunu, haksız azil üzerine davalı müvekkil tarafından, avukatlık sözleşmesinin 12. maddesi uyarınca Dr. ... hakemliğinde tahkim davası açıldığını, ilk toplantı ve duruşma olmak üzere 2 oturum neticesinde Dr. ... tarafından verilen kararın usul ve yasaya uygun olduğunu savunarak, davanın reddini istemiştir.
 
 …
@@ -208,6 +232,8 @@ Mahkemenin yukarıda tarih ve sayısı belirtilen kararıyla; hakem kararının 
 Temyiz olunan Bölge Adliye Mahkemesi (İlk Derece) kararının davacı yararına BOZULMASINA …
 
 ## Yargıtay 4. HD 2025/4157 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1160490900)
 
 Davacı vekili dava dilekçesinde; davacının sürücüsü olduğu motosiklet ile davalı tarafından Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası (ZMSS) Poliçesi ile teminat altına alınan aracın 08.04.2013 tarihinde karıştığı trafik kazası sonucu davacının yaralandığını, yaralanmasından kaynaklı maluliyetin gelişen duruma bağlı olduğunu belirterek fazlaya dair hakları saklı kalmak kaydı ile toplam 10.000,00 TL artan maluliyete yönelik tazminatın avans faiziyle birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
 
@@ -225,6 +251,8 @@ Davacı vekilinin tüm temyiz itirazlarının reddi ile temyiz olunan İtiraz Ha
 
 ## Yargıtay 6. HD 2025/3795 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182212600)
+
 Davalı vekili cevap dilekçesinde; davacının tahkim yargılamasında asıl davaya dayanak olduğunu iddia ettiği Anayasa Mahkemesi kararlarının somut uyuşmazlık için emsal teşkil etmediklerini, emsal Yargıtay kararlarının da munzam zararı olduğunu iddia eden davacının genel ekonomik durum ve enflasyon gibi soyut vakıalara dayanamayacağını, zararını somut olarak ispat etmesi gerektiği yönünde olduğunu, davacının tahkim yargılamasında iddialarına dayanak teşkil eden delillerini sunduğunu, davacının beyan dilekçelerindeki ifadelerinde alacağının soyut ve somut yönteme göre ispat ettiğini ifade edip daha sonra somut yönteme göre hiçbir inceleme yapılmadığını iddia ederek mahkemeyi yanılttığını, gerek MTK'da gerek ise HMK'da hakem kararının iptal davasında inceleme kapsamının kısıtlılığı ve esasa girme yasağı olduğunu, davacının hukuki güvenlik hakkına ve buna bağlı olarak dile getirdiği sürpriz karar yasağına ilişkin iddialarının da ciddiyetten uzak olduğunu belirterek, davanın reddini istemiştir.
 
 …
@@ -236,6 +264,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile ta
 Temyiz olunan Bölge Adliye Mahkemesi kararının HMK m. 370/1. md. uyarınca ONANMASINA …
 
 ## Yargıtay 1. HD 2025/3757 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1181462700)
 
 Davacı vekili dava dilekçesinde; dava konusu, Antalya ili, ... köyünde bulunan 376 parsel sayılı taşınmazın Hazine adına tespit edildikten sonra komsiyon kararı ile ... adına tespit edildiğini, tespite karşı ... .. Kadastro Mahkemesinde açtığı davaya müdahil olduklarını, Mahkemece yapılan yargılama sonucunda taşınmazın 40.300 metrekaresinin orman olarak tapuya tescil edildiğini, 56.500 metrekarelik kısmının ise vakıf tapusu kapsamında ve orman sınırında kalmadığından ve yine taşınmazda ... .. hakkı bulunmadığından Hazine adına tesciline karar verildiğini, kararın davalı ... tarafından temyiz edilmesi üzerine Yargıtay 7.
 
@@ -252,6 +282,8 @@ Yargıtay 8. Hukuk Dairesinin 07.02.2011 tarih ve 1978/1 Esas, 2011/1 Karar say�
 Davacı ... vekilinin ve davalı ... vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 6. HD 2025/3740 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1192254900)
 
 Davacı vekili dava dilekçesinde; davacı iş sahibi ile davalı yüklenici arasında 12.10.2015 tarihli Proje ve Bina Yapım Koordinatörlüğü sözleşmesinin imzalandığını, sözleşme kapsamında davalı yüklenici ile dava dışı şirketler arasında alt yüklenicilik sözleşmesinin imzalandığını, davacı tarafından ayıplı ve eksik işler ile ilgili olarak dava açıldığını, yargılama sırasında sözleşmede tahkim şartının bulunması nedeniyle davanın usulden reddine karar verildiğini, kararın kesinleşmesi üzerine davacı tarafından tahkim başvurusunda bulunulduğunu, hakem heyetinin oluşturulduğunu ancak hakem heyeti tarafından aynı konuya ilişkin mahkemede görülmekte olan dava bulunması ve bu nedenle de tahkim yargılamasının etkisiz olacağı gerekçesiyle HMK'nın 435/1-c maddesi uyarınca tahkim yargılamasını sonlandırdığını belirterek ...
 

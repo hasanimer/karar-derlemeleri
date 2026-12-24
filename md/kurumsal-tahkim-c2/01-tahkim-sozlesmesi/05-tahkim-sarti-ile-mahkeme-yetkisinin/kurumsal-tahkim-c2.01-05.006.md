@@ -22,11 +22,15 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 17. HD 2012/14105 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/795386800)
+
 …
 
 karşılıklı olarak görevsizlik kararı verilmiştir. HUMK'nun 532 ve 5684 Kanunun 30. maddesinin 16. fıkrasında hakem kararının davayı görmekle yetkili mahkemeye verileceği belirtilmiştir. Davaya ilişkin anlaşmazlık işveren mali sorumluluk sigorta poliçesinden kaynaklanmakta olup,davacının başvuru formunda talep ettiği miktar 3.520,00 TL'dir. Türk Ticaret Kanununun 5. maddesinde “aksine hüküm olmadıkça, dava olunan şeyin değerine göre asliye hukuk veya sulh hukuk mahkemesi ticari davalara dahi bakmakla vazifelidir” hükmüne yer verilmiştir. Dava tarihi olan 2010 yılındaki dava değerine göre yetkili ve görevli mahkeme Beyoğlu 2.Sulh Hukuk Mahkemesidir.
 
 ## Yargıtay 11. HD 2012/3915 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1049428000)
 
 Davacı vekili, taraflar arasında davalının sahip olduğu Afyon Çimento San.
 
@@ -47,9 +51,13 @@ SONUÇ: Yukarıda (1) ve (2) numaralı bentlerde açıklanan nedenlerle davalı 
 
 ## Yargıtay 17. HD 2011/12868 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/798467900)
+
 Sulh Mahkemesine tevdi edilmiş, bunun üzerine ... 2.Sulh Hukuk Mahkemesi ve ... 2.Asliye Ticaret Mahkemelerince karşılıklı olarak görevsizlik kararı verilmiştir. HUMK'nun 532 ve 5684 sayılı Kanunun 30. maddesinin 16. fıkrasında hakem kararının davayı görmekle yetkili mahkemeye verileceği belirtilmiştir. Davaya ilişkin anlaşmazlık zorunlu mali sorumluluk sigorta poliçesinden kaynaklanmakta olup, davacının başvuru formunda talep ettiği miktar 2.610,00 TL'dir. Dava tarihi olan 2010 yılındaki dava değerine göre yetkili ve görevli mahkeme ... 2. Sulh Hukuk Mahkemesidir.
 
 ## Yargıtay 11. HD 2011/1675 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1014625400)
 
 Davacılar vekili, müvekkillerinin donatanı ve işleteni bulunduğu SC Sara isimli tankerin 25.11.2007 tarihinde Çanakkale Boğaz geçişi müsait olmadığından Bozcaada açıklarında demirlendiğini, 26.11.2007 tarihinde fırtınalı deniz koşulları nedeniyle kaptanın römorkör talebinde bulunduğunu, davalıya ait iki adet römorkörün “kurtarma yardım sözleşmesi” imzalanmadan yardımda bulunamayacaklarını bildirdiğini, geminin tabanının karaya temas etmesinden sonra kaptanın 27.11.2007 tarihinde sözleşmeyi imzalamak zorunda kaldığını, römorkörlerin bu sefer hava koşullarının uygun olmadığını bildirip kurtarma hizmeti vermediğini ve geminin karaya oturduğunu, hava koşulları düzelince bu kez de dalgıç incelemesi ve planlama yapılmadan kurtarma hizmetine başladığını, bu nedenle tankerin zarar gördüğünü, ayrıca davalının talebi üzerine alınan ihtiyati tedbir kararı ile davalının (13.000.000) ABD Doları alacağının temini için seferden men kararı verildiğini, bunun üzerine de müvekkillerince davalıya aynı meblağda teminat mektubu verildiğini ileri sürerek, şimdilik (50.000) ABD Doları’nın temerrüt faiziyle birlikte davalıdan tahsilini, davalının hizmetinin çeki hizmeti olarak saptanması halinde hizmet
 bedelinin (150.000) ABD Doları, kurtarma ve yardım hizmeti olarak saptanması halinde (400.000) ABD Doları olarak tespitini, davalıya verilen teminat tutarının (1.000.000) ABD Doları’na indirilmesini talep ve dava etmiştir.
@@ -68,6 +76,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davacılar vekilin
 
 ## Yargıtay 15. HD 2010/6858 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17042900)
+
 HUMK'nın 529. maddesi hükmünce hakemler ilk toplanmalarından itibaren 6 ay zarfında karar vermek zorunda olup, süre uzatımı dışında tahkim süresinin geçmesi halinde yapılan işlemler batıl olduğundan uyuşmazlığın yetkili mahkemece çözümlenmesi gerekir. Aynı Kanunun 533. maddesinin birinci bendinde tahkim süresinin dolmasından sonra karar verilmesi bozma sebebi olarak kabul edilmiştir. Tahkim davalarının belli bir süreye bağlı olması kamu düzenine ilişkin olduğundan görev gereği hakemlerce ve temyiz aşamasında Yargıtay'ca kendiliğinden dikkate alınır. HUMK'nın 529. maddesinde belirtilen 6 aylık süre kanunun öngördüğü tahkim süresi olup taraflara tanınan sözleşme özgürlüğü nedeniyle bu sürenin tahkim şart ya da sözleşmesinde daha kısa olarak belirlenmesi mümkündür (Yargıtay 15.H.D.'nin 02.07.1997 gün 1997/256 Esas, 1997/3420 Karar sayılı ve Yargıtay 9. Hukuk Dairesi'nin 03.10.1997 gün 11898/13912 E.K. Sayılı ilâmları).
 
 …
@@ -75,6 +85,8 @@ HUMK'nın 529. maddesi hükmünce hakemler ilk toplanmalarından itibaren 6 ay z
 SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulüyle hakem kararının davacılar yararına BOZULMASINA …
 
 ## Yargıtay 15. HD 2009/2153 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16826400)
 
 Davalı cevabında, sözleşmenin 15. maddesi uyarınca davanın hakemde görülmesi gerektiğini ileri sürerek görev itirazında bulunmuştur. Mahkemece davanın tahkim yolu ile çözümlenmesi gerektiğinden bahisle dava dilekçesinin görev yönünden reddine karar verilmiş, karar davacı vekilince temyiz edil-miştir.
 
@@ -84,6 +96,8 @@ Sonuç: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz iti-razların�
 
 ## Yargıtay 14. HD 2008/7386 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/846457700)
+
 13.05.1964 tarih ve 1/3 sayılı Yargıtay İçtihatları Birleştirme kararı gereğince hakem ücretinin sözleşmede taraflarca belirtilmesi halinde bu ücretin hakemlerce alınması mümkündür. Aksi halde hakemler genel hükümler uyarınca yetkili mahkemelere başvurarak emeklerine karşılığı olan alacaklarının ödetilmesi için dava açabilir. Fakat hakemlerin kendilerine ücret takdiri mümkün değildir. Hakemlerin, değinilen bu yönü bir yana bırakarak kendilerine ücret takdir etmeleri de açıklanan nedenlerle doğru olmamıştır.
 
 SONUÇ: Yukarıda açıklanan nedenlerle temyiz olunan hakem kararının BOZULMASINA
@@ -91,6 +105,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle temyiz olunan hakem kararının BOZULMA
 …
 
 ## Yargıtay 15. HD 2008/1871 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/857316800)
 
 HUMK’nın 529. maddesinde hakemlerin ilk toplanmalarından itibaren 6 ay içinde karar verme durumunda oldukları, aksi halde yapılan işlemlerin batıl olup uyuşmazlığın yetkili mahkemece halledileceği hükmü getirilmiş, aynı maddede sürenin iki tarafın açık ve yazılı muvafakatleriyle veya mahkeme başkanının ya da hakiminin kararıyla uzatılabileceği kabul edilmiştir. Somut olayda hakem kurulu ilk toplantısını 14.02.2005 tarihinde yapmış olup karar 01.03.2006 günü ve 6 aylık süre geçtikten sonra verilmiştir. Usulün 529. maddesi uyarınca sürenin uzatıldığına dair dosyada tarafların yazılı muvafakati veya mahkeme kararı bulunmamaktadır.
 
@@ -100,6 +116,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle davalının temyiz itirazlarının kabul
 
 ## Yargıtay 15. HD 2007/8085 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/861177300)
+
 HUMK’nın 529.maddesinde hakemlerin ilk toplantılarından itibaren altı ay zarfında karar vermek zorunlu oldukları, aksi halde yapılan muamelelerin batıl olup, uyuşmazlığın yetkili mahkemece çözüleceği, sürenin iki tarafın açık ve yazılı muvafakatları veya mahkeme başkanı hakimin kararıyla uzatılabileceği hükme bağlanmıştır. HUMK’nın 533/1.maddesinde de süresinde karar verilmemesi bozma nedenleri arasında sayılmıştır. Somut olayda hakemler ilk toplantılarını 23.05.2006 tarihinde gerçekleştirmiş olup, tarafların anlaşmaları veya hakim kararı ile süre uzatılmamış karar altı aylık süre geçtikten sonra 14.12.2006 tarihinde verilmiştir. Bu haliyle hakem kararının tahkim süresi içinde verilmediği anlaşıldığından, uyuşmazlık mahkemede çözülmek üzere kararın bozulmasına karar vermek gerekmiştir (Yargıtay 15.Hukuk Dairesi’nin 20.10.1994 gün 1994/4940 Esas, 1994/6061 Karar, 25.11.1994 gün 1994/2508 Esas, 1994/7056 Karar, 21.12.2006 gün 2006/6675 Esas, 2006/7535 Karar sayılı ilâmları).
 
 …
@@ -107,6 +125,8 @@ HUMK’nın 529.maddesinde hakemlerin ilk toplantılarından itibaren altı ay z
 SONUÇ:Yukarıda (1.)bentte açıklanan nedenlerle davalının temyiz isteminin reddine, (2.), (3.) ve (4.) bentler uyarınca davacının temyiz itirazlarının kabulü ile Hakem kararının lehine BOZULMASINA …
 
 ## Yargıtay 15. HD 2007/4389 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/863571800)
 
 Davalı taraf cevabında; hakem bildiriminin Milletlerarası Tahkim şartına uygun olarak yapıldığını, geçerli olduğunu buna yönelik itirazın ancak hakem mahkemelerinde yapılabileceğini savunarak davanın reddini istemiştir.
 
@@ -163,6 +183,8 @@ Açıklanan nedenlerle, 6100 sayılı HMK'nın 355. madde hükmü uyarınca isti
 
 ## İstanbul BAM 12. HD 2026/649 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1205052800)
+
 DAVA: Davacılar vekili; müvekkillerinin davalıdan olan alacağının tahsili için İstanbul 1. İcra Dairesinin ... esas sayılı dosyası ile takibe başlandığını, davalının takibe haksız olarak itirazda bulunarak takibi durdurduğunu, taraflar arasında yapılan 13/05/2015 tarihli münferit hisse satış sözleşmesinin cezai hüküm başlıklı 8.1 maddesinde "taraflardan biri bu sözleşme kapsamındaki yükümlülüğünü yerine getirmezse diğer tarafa cezai şart ödeyeceğinin" belirtildiğini, taraflar arasında yapılan 13/05/2015 tarihli hisse satış sözleşmesinin 9.2 maddesinde de "taraflardan biri bu sözleşme kapsamındaki yükümlülüğünü yerine getirmezse ihlal eden tarafın diğer tarafa cezai şart ödeyeceğinin" belirtildiğini, davalı tarafın hisse satış bedelini ödemediğini, ... ... şirketini geliştirmek için yapılandırma yapmadığını, projenin geliştirilmesi için şirkete kredi niteliğinde borç vermediğini, genel kurulu toplamadığını, sözleşmedeki yükümlülükleri yerine getirmediğini, bu nedenle kararlaştırılan cezai şartı davalı tarafın ödemekle yükümlü olduğunu belirterek, davalının itirazının iptali ile müvekkili lehine icra inkar tazminatına karar verilmesini talep etmiştir.
 
 CEVAP: Davalı vekili; yabancı uyruklu davacılar bakımından teminat alınması gerektiğini, davanın hak düşürücü süre içerisinde açılmadığını, münferit hisse satış sözleşmesinin 9.1 maddesi uyarınca davanın tahkim şartı nedeniyle reddi gerektiğini, münferit hisse satış sözleşmesinin 10. maddesinde yargı yeri Zürih Mahkemesi olduğu gibi hisse satış sözleşmesinin 10. maddesinde de Londra Mahkemelerinin yetkili kılındığını, bu nedenle davanın yetki şartı nedeniyle reddi gerektiğini, davacıların davaya konu sözleşmeler evvelinde ... ...'nın tüm hisselerinin sahibi olduklarını, adı geçen şirketin tek faaliyet konusu ve mal varlığının ...
@@ -179,6 +201,8 @@ Bütün davacıların taraf bulunduğu sözleşmenin 10. maddesinde Londra Mahke
 Davacılar vekilinin istinaf başvurusunun kabulüne, İstanbul 20. Asliye Ticaret Mahkemesi'nin 2020/366 Esas- 2021/164 Karar sayılı 19/02/2021 tarihli kararının, HMK.'nun 353(1)b-2 gereği KALDIRILMASINA;
 
 ## İstanbul BAM 53. HD 2026/590 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1206580200)
 
 İtiraz üzerine mahkemece murafaalı yapılan inceleme sonucunda istinafa konu 19.02.2026 tarihli ara karar ile; talep konusu teminat mektuplarını düzenleyen banka genel müdürlüklerinin mahkemenin yetki alanında kalması, ...Bankası tarafından düzenlenen teminat mektubunda İstanbul Mahkemelerinin yetkili kabul edilmiş olması, diğer teminat mektubunda Ankara Mahkemelerinin yetkisi kabul edilmiş ise de uyuşmazlığın niteliği itibariyle iş bu mektuplar yönünden asıl davanın birlikte görülecek olması, dosyadaki beyanlara göre yetkili mahkeme ve görev kapsamında tam bir uyuşma bulunmaması, İstanbul Tahkim Merkezi mi yoksa Milletlerarsı Tahkim Merkezi mi ya da Mersin Mahkemelerinin mi yetkili olacağı hususunda kesinleşmiş bir karar olmaması, teminat mektuplarının aynı uyuşmazlıktan kaynaklanması sebebiyle yetki itirazının reddine, esas bakımından ise bu aşamada davacı yüklenicinin yapmış olduğu iş ve hakediş yönünden teminat mektubunun paraya çevrilmesi koşullarının oluşup oluşmadığı henüz tespit edilmediğinden ve paraya çevrilmesi halinde telafisi imkansız zararlar doğması muhtemel olduğundan esasa yönelik itirazlar da reddedilmiştir.
 

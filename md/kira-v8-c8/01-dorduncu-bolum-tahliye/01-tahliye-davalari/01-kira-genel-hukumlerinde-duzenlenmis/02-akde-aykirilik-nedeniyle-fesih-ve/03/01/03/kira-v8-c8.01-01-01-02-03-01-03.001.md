@@ -25,13 +25,19 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2021/1738 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/737184500)
+
 15\. Kiracı, kiralananı sözleşmeye uygun kullanmalı, ona zarar verecek davranışlardan kaçınmalı, kendi malına gösterdiği dikkat ve özeni göstermelidir. Bunun yanında kiracı, kiraya veren ile kiralananın bulunduğu taşınmazda oturan kişilere ve komşulara gerekli saygıyı göstermekle yükümlüdür. Kiracının bu yükümlülüğe aykırı davranması durumunda sözleşmeye aykırılık nedeniyle tahliyesine karar verilebilmesi için kiraya verenin konut ve çatılı işyeri kirasında kiracıya en az otuz gün süre vererek aykırılığın giderilmesini, aksi takdirde sözleşmeyi feshedeceğini yazılı olarak bildirmesi ve tanınan bu süre içerisinde de akde aykırılığın giderilmemiş olması gerekir.
 
 ## Yargıtay HGK 2015/1180 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/113497200)
+
 Türk Borçlar Kanununun 316.maddesi hükmü uyarınca kiracı kiralananı sözleşmeye uygun olarak özenle kullanmak ve kiralananın bulunduğu taşınmazda oturan kişiler ile komşulara gerekli saygıyı göstermekle yükümlüdür. Kiracının bu yükümlülüğe aykırı davranması durumunda sözleşmeye aykırılık nedeniyle tahliyesine karar verilebilmesi için kiraya verenin konut ve çatılı işyeri kirasında kiracıya en az otuz gün süre vererek aykırılığın giderilmesini, aksi takdirde sözleşmeyi feshedeceğini yazılı olarak bildirmesi ve tanınan bu süre içerisinde de akde aykırılığın giderilmemiş olması gerekir. Diğer kira ilişkilerinde ise, kiraya veren, kiracıya önceden bir ihtarda bulunmaksızın, yazılı bir bildirimle sözleşmeyi hemen feshedebilir. Konut ve çatılı işyeri kirasında, kiracının kiralanana kasten ağır bir zarar vermesi, kiracıya verilecek sürenin yararsız olacağının anlaşılması veya kiracının bu yükümlülüğe aykırı davranışının kiraya veren veya aynı taşınmazda oturan kişiler ile komşular bakımından çekilmez olması durumlarında kiraya veren, yazılı bir bildirimle sözleşmeyi hemen feshedebilir.
 
 ## Yargıtay HGK 2013/859 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/77430100)
 
 … 1 Temmuz 2012 tarihinde yürürlüğe giren 6098 sayılı Türk Borçlar Kanunu'nun 316.maddesinin ilk fıkrasında; kiracıya kiralananı sözleşmeye uygun olarak özenle kullanma mükellefiyeti getirilmiştir. Aynı maddenin ikinci fıkrasında kiracının özenle kullanma mükellefiyetini yerine getirmeyerek sözleşmeye aykırı davranışını sürdürmesi durumunda, kiraya verenin konut ve çatılı işyeri kiralarında, kiracıya 30 günlük süreli ihtar göndererek aykırılığın giderilmesi, aksi takdirde sözleşmeyi feshedeceği düzenlenmiştir.
 
@@ -51,6 +57,8 @@ Konut ve çatılı işyeri kiralarında sözleşmenin sona ermesi, TBK'nun 347 v
 
 ## Yargıtay HGK 2013/845 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/77413400)
+
 … 1 Temmuz 2012 tarihinde yürürlüğe giren 6098 sayılı Türk Borçlar Kanunu'nun 316. maddesinin ilk fıkrasında; kiracıya kiralananı sözleşmeye uygun olarak özenle kullanma mükellefiyeti getirilmiştir. Aynı maddenin ikinci fıkrasında kiracının özenle kullanma mükellefiyetini yerine getirmeyerek sözleşmeye aykırı davranışını sürdürmesi durumunda, kiraya verenin konut ve çatılı işyeri kiralarında, kiracıya 30 günlük süreli ihtar göndererek aykırılığın giderilmesi, aksi takdirde sözleşmeyi feshedeceği düzenlenmiştir.
 
 Yukarıdaki belirtilen, düzenlemelerden 818 sayılı BK'nun 256/1-2 ve 6098 sayılı TBK'nun 316/1-2 maddelerindeki düzenlemelerin, kiralananın kullanımıyla ilgili olarak birbirine aykırı düzenleme değildir. Öncelikle ve yeni düzenlemelerde de kiralananın kullanım biçimine aykırı davranış, özen göstermeme akte aykırılığı oluşturmaktadır.
@@ -69,6 +77,8 @@ Kiracının binanın arka cephesinde bulunan bağlantı kirişini söküp binan�
 
 ## Yargıtay 3. HD 2025/5226 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183937800)
+
 … Kiralananın, konut ve çatılı iş yeri kiralarına ilişkin hükümlerine tabi olması halinde, ihtarnamede akde aykırılığın giderilmesi için en az otuz gün süre verilmesi zorunlu olup bu süre sözleşmeyle kiracı aleyhine olacak şekilde azaltılamaz.
 
 Dosya kapsamından, kiralananın, 6098 sayılı Kanunun birinci bölümünde düzenlenen genel hükümlere mi yoksa ikinci bölümde düzenlenen konut ve çatılı işyeri kiraları hakkındaki hükümlerine mi tabi olduğu anlaşılamamaktadır.
@@ -77,19 +87,27 @@ Hal böyle olunca İlk Derece Mahkemesince; öncelikle kiralananın niteliğinin
 
 ## Yargıtay 3. HD 2022/2605 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/781105300)
+
 TBK’nın 316. madde hükmü uyarınca; kiracı kiralananı kira süresi boyunca tam bir ihtimam dairesinde kullanmak zorundadır. Bu itibarla kiralananın aynına veya kiraya verenin hukukuna zarar verme olgusu akde aykırılık sayılır. Anılan madde hükmü gereğince, konuta çatılı iş yeri kirasında akde aykırılıktan dolayı kiracının tahliyesine karar verilebilmesi için, **kiracıya akde aykırı davranışına son vermesi hususunda kiraya veren tarafından süreli bir ihtar tebliğ ettirilmesi ve tanınan bu süre içerisinde de akde aykırılığın giderilmemiş olması gerekir. Diğer kira ilişkilerinde ise, kiraya veren, kiracıya önceden bir ihtarda bulunmaksızın, yazılı bir bildirimle sözleşmeyi hemen feshedebilir**.
 
 ## Yargıtay 3. HD 2018/8704 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/453351400)
 
 Sözleşmenin feshi durumunda davacının tazminat ile sorumlu tutulabilmesi için öncelikle feshin davalı idare yönünden haklı nedene dayanıyor olması gerekir. Kira akdinin sona erme sebeplerinden biri de akde aykırılık nedeniyle tahliye olup akdin feshinin biçim ve koşulları 6098 sayılı Türk Borçlar Kanunu'nun 316. maddesinde düzenlenmiştir. Buna göre, Türk Borçlar Kanunu’nun 316. maddesi hükmü uyarınca kiracı kiralananı sözleşmeye uygun olarak özenle kullanmak ve kiralananın bulunduğu taşınmazda oturan kişiler ile komşulara gerekli saygıyı göstermekle yükümlüdür. Kiracının bu yükümlülüğe aykırı davranması durumunda sözleşmeye aykırılık nedeniyle tahliyesine karar verilebilmesi için kiraya verenin konut ve çatılı işyeri kirasında kiracıya en az otuz gün süre vererek aykırılığın giderilmesini, aksi takdirde sözleşmeyi feshedeceğini yazılı olarak bildirmesi ve tanınan bu süre içerisinde de akde aykırılığın giderilmemiş olması gerekir. Diğer kira ilişkilerinde ise, kiraya veren, kiracıya önceden bir ihtarda bulunmaksızın, yazılı bir bildirimle sözleşmeyi hemen feshedebilir.
 Konut ve çatılı işyeri kirasında, kiracının kiralanana kasten ağır bir zarar vermesi, kiracıya verilecek sürenin yararsız olacağının anlaşılması veya kiracının bu yükümlülüğe aykırı davranışının kiraya veren veya aynı taşınmazda oturan kişiler ile komşular bakımından çekilmez olması durumlarında kiraya veren, yazılı bir bildirimle sözleşmeyi hemen feshedebilir.
 
 ## Yargıtay 3. HD 2018/5590 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/426225100)
+
 2-) Türk Borçlar Kanununun 316. maddesi hükmü uyarınca kiracı kiralananı sözleşmeye uygun olarak özenle kullanmak ve kiralananın bulunduğu taşınmazda oturan kişiler ile komşulara gerekli saygıyı göstermekle yükümlüdür. Kiracının bu yükümlülüğe aykırı davranması durumunda sözleşmeye aykırılık nedeniyle tahliyesine karar verilebilmesi için kiraya verenin konut ve çatılı işyeri kirasında kiracıya en az otuz gün süre vererek aykırılığın giderilmesini, aksi takdirde sözleşmeyi feshedeceğini yazılı olarak bildirmesi ve tanınan bu süre içerisinde de akde aykırılığın giderilmemiş olması gerekir. Diğer kira ilişkilerinde ise, kiraya veren, kiracıya önceden bir ihtarda bulunmaksızın, yazılı bir bildirimle sözleşmeyi hemen feshedebilir.
 Konut ve çatılı işyeri kirasında, kiracının kiralanana kasten ağır bir zarar vermesi, kiracıya verilecek sürenin yararsız olacağının anlaşılması veya kiracının bu yükümlülüğe aykırı davranışının kiraya veren veya aynı taşınmazda oturan kişiler ile komşular bakımından çekilmez olması durumlarında kiraya veren, yazılı bir bildirimle sözleşmeyi hemen feshedebilir.Davaya dayanak yapılan 28/08/1972 başlangıç tarihli, otuz yıl süreli kira sözleşmesi konusunda uyuşmazlık bulunmamaktadır. Yargılamada alınan bilirkişi raporunda, trafonun bina içerisinde olamayacağı, can ve mal güvenliği açısından tehlike arzettiği bildirilmiştir. …
 
 ## Yargıtay 3. HD 2017/17121 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/383922200)
 
 Davacı; davalılardan ...’in 28.04.1998 tarihli kira sözleşmesi gereği kiracısı olduğunu, taşınmazın eczane olarak kullanılmak üzere kiralanmasına rağmen, kiracının kardeşi olan diğer davalı tarafından "..." olarak kullanıldığının vakıf mütevellisi tarafından tespit edildiğini, bunun üzerine davalılardan ...'e hitaben düzenlenen ... 9. Noterliğinin 14/12/2015 tarih ve ... yevmiye numaralı ihtarnamesi ile tahliye isteminde bulunulduğunu ancak verilen makul süreye rağmen fuzuli işgalci tarafından taşınmazın tahliye edilmediğini, davalı kiracının diğer davalı fuzuli işgalciye kira sözleşmesini devredebilmesi için davacı müvekkilinin açık ve yazılı muvafakati gerektiğini, davacının ise bu yönde bir muvafakatinin olmadığını belirterek davalı ...'in akde aykırılık ve diğer davalının ise fuzuli işgalci olması nedeni ile kiralananın tahliyesine karar verilmesini talep etmiştir. …
 
@@ -101,15 +119,21 @@ Olayımıza gelince; davanın hukuksal dayanağını oluşturan Türk Borçlar K
 
 ## Yargıtay 3. HD 2017/14814 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/391044800)
+
 Türk Borçlar Kanunu'nun 316.maddesi hükmü uyarınca kiracı kiralananı sözleşmeye uygun olarak özenle kullanmak ve kiralananın bulunduğu taşınmazda oturan kişiler ile komşulara gerekli saygıyı göstermekle yükümlüdür. Kiracının bu yükümlülüğe aykırı davranması durumunda sözleşmeye aykırılık nedeniyle tahliyesine karar verilebilmesi için kiraya verenin konut ve çatılı işyeri kirasında kiracıya en az otuz gün süre vererek aykırılığın giderilmesini, aksi takdirde sözleşmeyi feshedeceğini yazılı olarak bildirmesi ve tanınan bu süre içerisinde de akde aykırılığın giderilmemiş olması gerekir.Diğer kira ilişkilerinde ise, kiraya veren, kiracıya önceden bir ihtarda bulunmaksızın, yazılı bir bildirimle sözleşmeyi hemen feshedebilir. Konut ve çatılı işyeri kirasında, kiracının kiralanana kasten ağır bir zarar vermesi, kiracıya verilecek sürenin yararsız olacağının anlaşılması veya kiracının bu yükümlülüğe aykırı davranışının kiraya veren veya aynı taşınmazda oturan kişiler ile komşular bakımından çekilmez olması durumlarında kiraya veren, yazılı bir bildirimle sözleşmeyi hemen feshedebilir.
 Somut olayda; davacı ile davalı arasında imzalanan 25.10.2010 başlangıç tarihli üç yıl süreli kira sözleşmesi ile dava konusu fotokopi odasının kiralandığı hususunda uyuşmazlık bulunmamaktadır.Davacı tarafından düzenlenen 22.08.2014 tarihli ve 17.10.2014 tarihli tutanaklarda akde aykırılığın giderilmesi için 10 günlük süre verildiği, akde aykırılığın giderilmemesi halinde akdin feshi ve tahliye davası açılacağı hususunun ihtar edilmediği anlaşılmaktadır. …
 
 ## Yargıtay 3. HD 2017/14803 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/391058500)
+
 1- Türk Borçlar Kanunu'nun 316.maddesi hükmü uyarınca kiracı kiralananı sözleşmeye uygun olarak özenle kullanmak ve kiralananın bulunduğu taşınmazda oturan kişiler ile komşulara gerekli saygıyı göstermekle yükümlüdür. Kiracının bu yükümlülüğe aykırı davranması durumunda sözleşmeye aykırılık nedeniyle tahliyesine karar verilebilmesi için kiraya verenin konut ve çatılı işyeri kirasında kiracıya en az otuz gün süre vererek aykırılığın giderilmesini, aksi takdirde sözleşmeyi feshedeceğini yazılı olarak bildirmesi ve tanınan bu süre içerisinde de akde aykırılığın giderilmemiş olması gerekir.Diğer kira ilişkilerinde ise, kiraya veren, kiracıya önceden bir ihtarda bulunmaksızın, yazılı bir bildirimle sözleşmeyi hemen feshedebilir.
 Konut ve çatılı işyeri kirasında, kiracının kiralanana kasten ağır bir zarar vermesi, kiracıya verilecek sürenin yararsız olacağının anlaşılması veya kiracının bu yükümlülüğe aykırı davranışının kiraya veren veya aynı taşınmazda oturan kişiler ile komşular bakımından çekilmez olması durumlarında kiraya veren, yazılı bir bildirimle sözleşmeyi hemen feshedebilir.Akde aykırılık nedenine dayanılarak açılan davada tahliye kararı verilebilmesi için akde aykırı davranışın önemli ve doğrudan doğruya kiralananın bizzat kullanılması ile ilgili olması gerekir. …
 
 ## Yargıtay 3. HD 2017/8171 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/363840800)
 
 Davacı vekili, davacı ile davalı arasında 31/05/2012 imza tarihli 315 ada 23 parselde kayıtlı 4.098.96 m2 lik arsaya bina inşa edilmesi ve inşaat ruhsatının alınacak olduğu tarihin başlangıç tarihi sayılmak şartıyla 20 yıl süreli kira sözleşmesi imzalandığını, davaya konu taşınmazda sözleşme öncesinde toplam 62 adet zeytin ağacının bulunduğunu, binanın inşaasına boş alan sağlamak için 32 ağacın arsanın arka tarafına taşındığını, davalının sözleşme hükümlerine aykırı olarak 30 kadar zeytin ağacını keserek yok ettiğini, yapı ruhsatını 8 gün gecikme ile aldığını, kira bedellerinin düzensiz ve gecikmeli ödendiğini belirterek akde aykırı davranan davalının kiralanandan tahliyesine karar verilmesini talep etmiştir. …
 
@@ -121,33 +145,49 @@ SONUÇ: Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100
 
 ## Yargıtay 6. HD 2013/10240 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/659258700)
+
 Türk Borçlar Kanununun 316.maddesi hükmü uyarınca kiracı kiralananı sözleşmeye uygun olarak özenle kullanmak ve kiralananın bulunduğu taşınmazda oturan kişiler ile komşulara gerekli saygıyı göstermekle yükümlüdür. Kiracının bu yükümlülüğe aykırı davranması durumunda sözleşmeye aykırılık nedeniyle tahliyesine karar verilebilmesi için kiraya verenin konut ve çatılı işyeri kirasında kiracıya en az otuz gün süre vererek aykırılığın giderilmesini, aksi takdirde sözleşmeyi feshedeceğini yazılı olarak bildirmesi ve tanınan bu süre içerisinde de akde aykırılığın giderilmemiş olması gerekir. Diğer kira ilişkilerinde ise, kiraya veren, kiracıya önceden bir ihtarda bulunmaksızın, yazılı bir bildirimle sözleşmeyi hemen feshedebilir. Konut ve çatılı işyeri kirasında, kiracının kiralanana kasten ağır bir zarar vermesi, kiracıya verilecek sürenin yararsız olacağının anlaşılması veya kiracının bu yükümlülüğe aykırı davranışının kiraya veren veya aynı taşınmazda oturan kişiler ile komşular bakımından çekilmez olması durumlarında kiraya veren, yazılı bir bildirimle sözleşmeyi hemen feshedebilir.
 
 ## Yargıtay 6. HD 2013/5842 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/404355700)
 
 Türk Borçlar Kanununun 316.maddesi hükmü uyarınca kiracı kiralananı sözleşmeye uygun olarak özenle kullanmak ve kiralananın bulunduğu taşınmazda oturan kişiler ile komşulara gerekli saygıyı göstermekle yükümlüdür. Kiracının bu yükümlülüğe aykırı davranması durumunda sözleşmeye aykırılık nedeniyle tahliyesine karar verilebilmesi için kiraya verenin konut ve çatılı işyeri kirasında kiracıya en az otuz gün süre vererek aykırılığın giderilmesini, aksi takdirde sözleşmeyi feshedeceğini yazılı olarak bildirmesi ve tanınan bu süre içerisinde de akde aykırılığın giderilmemiş olması gerekir. Diğer kira ilişkilerinde ise, kiraya veren, kiracıya önceden bir ihtarda bulunmaksızın, yazılı bir bildirimle sözleşmeyi hemen feshedebilir. Konut ve çatılı işyeri kirasında, kiracının kiralanana kasten ağır bir zarar vermesi, kiracıya verilecek sürenin yararsız olacağının anlaşılması veya kiracının bu yükümlülüğe aykırı davranışının kiraya veren veya aynı taşınmazda oturan kişiler ile komşular bakımından çekilmez olması durumlarında kiraya veren, yazılı bir bildirimle sözleşmeyi hemen feshedebilir.
 
 ## Yargıtay 6. HD 2013/4597 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/544866300)
+
 Türk Borçlar Kanununun 316.maddesi hükmü uyarınca kiracı kiralananı sözleşmeye uygun olarak özenle kullanmak ve kiralananın bulunduğu taşınmazda oturan kişiler ile komşulara gerekli saygıyı göstermekle yükümlüdür. Kiracının bu yükümlülüğe aykırı davranması durumunda sözleşmeye aykırılık nedeniyle tahliyesine karar verilebilmesi için kiraya verenin konut ve çatılı işyeri kirasında kiracıya en az otuz gün süre vererek aykırılığın giderilmesini, aksi takdirde sözleşmeyi feshedeceğini yazılı olarak bildirmesi ve tanınan bu süre içerisinde de akde aykırılığın giderilmemiş olması gerekir. Diğer kira ilişkilerinde ise, kiraya veren, kiracıya önceden bir ihtarda bulunmaksızın, yazılı bir bildirimle sözleşmeyi hemen feshedebilir. Konut ve çatılı işyeri kirasında, kiracının kiralanana kasten ağır bir zarar vermesi, kiracıya verilecek sürenin yararsız olacağının anlaşılması veya kiracının bu yükümlülüğe aykırı davranışının kiraya veren veya aynı taşınmazda oturan kişiler ile komşular bakımından çekilmez olması durumlarında kiraya veren, yazılı bir bildirimle sözleşmeyi hemen feshedebilir.
 
 ## Yargıtay 6. HD 2013/4400 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/657288900)
 
 Türk Borçlar Kanununun 316.maddesi hükmü uyarınca kiracı kiralananı sözleşmeye uygun olarak özenle kullanmak ve kiralananın bulunduğu taşınmazda oturan kişiler ile komşulara gerekli saygıyı göstermekle yükümlüdür. Kiracının bu yükümlülüğe aykırı davranması durumunda sözleşmeye aykırılık nedeniyle tahliyesine karar verilebilmesi için kiraya verenin konut ve çatılı işyeri kirasında kiracıya en az otuz gün süre vererek aykırılığın giderilmesini, aksi takdirde sözleşmeyi feshedeceğini yazılı olarak bildirmesi ve tanınan bu süre içerisinde de akde aykırılığın giderilmemiş olması gerekir. Diğer kira ilişkilerinde ise, kiraya veren, kiracıya önceden bir ihtarda bulunmaksızın, yazılı bir bildirimle sözleşmeyi hemen feshedebilir. Konut ve çatılı işyeri kirasında, kiracının kiralanana kasten ağır bir zarar vermesi, kiracıya verilecek sürenin yararsız olacağının anlaşılması veya kiracının bu yükümlülüğe aykırı davranışının kiraya veren veya aynı taşınmazda oturan kişiler ile komşular bakımından çekilmez olması durumlarında kiraya veren, yazılı bir bildirimle sözleşmeyi hemen feshedebilir.
 
 ## Yargıtay 6. HD 2013/1375 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/244243800)
+
 Türk Borçlar Kanununun 316.maddesi hükmü uyarınca kiracı kiralananı sözleşmeye uygun olarak özenle kullanmak ve kiralananın bulunduğu taşınmazda oturan kişiler ile komşulara gerekli saygıyı göstermekle yükümlüdür. Kiracının bu yükümlülüğe aykırı davranması durumunda sözleşmeye aykırılık nedeniyle tahliyesine karar verilebilmesi için kiraya verenin konut ve çatılı işyeri kirasında kiracıya en az otuz gün süre vererek aykırılığın giderilmesini, aksi takdirde sözleşmeyi feshedeceğini yazılı olarak bildirmesi ve tanınan bu süre içerisinde de akde aykırılığın giderilmemiş olması gerekir. Diğer kira ilişkilerinde ise, kiraya veren, kiracıya önceden bir ihtarda bulunmaksızın, yazılı bir bildirimle sözleşmeyi hemen feshedebilir. Konut ve çatılı işyeri kirasında, kiracının kiralanana kasten ağır bir zarar vermesi, kiracıya verilecek sürenin yararsız olacağının anlaşılması veya kiracının bu yükümlülüğe aykırı davranışının kiraya veren veya aynı taşınmazda oturan kişiler ile komşular bakımından çekilmez olması durumlarında kiraya veren, yazılı bir bildirimle sözleşmeyi hemen feshedebilir.
 
 ## Yargıtay 6. HD 2012/16093 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1049623400)
 
 01.07.2012 tarihinde yürürlüğe giren 6098 sayılı Türk Borçlar Kanunu 316.maddesi hükmü uyarınca da, kiracı kiralananı sözleşmeye uygun olarak özenle kullanmak ve kiralananın bulunduğu taşınmazda oturan kişiler ile komşulara gerekli saygıyı göstermekle yükümlüdür. Kiracının bu yükümlülüğe aykırı davranması durumunda sözleşmeye aykırılık nedeniyle tahliyesine karar verilebilmesi için kiraya verenin konut ve çatılı işyeri kirasında kiracıya en az otuz gün süre vererek aykırılığın giderilmesini, aksi takdirde sözleşmeyi feshedeceğini yazılı olarak bildirmesi ve tanınan bu süre içerisinde de akde aykırılığın giderilmemiş olması gerekir. Diğer kira ilişkilerinde ise, kiraya veren, kiracıya önceden bir ihtarda bulunmaksızın, yazılı bir bildirimle sözleşmeyi hemen feshedebilir. Konut ve çatılı işyeri kirasında, kiracının kiralanana kasten ağır bir zarar vermesi, kiracıya verilecek sürenin yararsız olacağının anlaşılması veya kiracının bu yükümlülüğe aykırı davranışının kiraya veren veya aynı taşınmazda oturan kişiler ile komşular bakımından çekilmez olması durumlarında kiraya veren, yazılı bir bildirimle sözleşmeyi hemen feshedebilir.
 
 ## Yargıtay 6. HD 2012/9913 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1054375200)
+
 Taraflar arasında 05/01/2008 başlangıç tarihli 3 yıl süreli kira sözleşmesi üzerinde uyuşmazlık bulunmamaktadır. Sözleşme ile kiralanan yerin 88 m2 lik kapalı alan olduğu ve kafeterya olarak kullanılacağı yazılıdır. Sözleşme eki şartnamenin 19. Maddesinde kiralayan belediyeden izin alınmaksızın yapılan ek tesis ve tadilatların akde aykırılık olarak kabul edilerek tahliye sebebi olacağı, 29. Maddesinde ise kiracının şartnamedeki yükümlülüklerine aykırı davranışta bulunması halinde belediyenin sözleşmeyi tek taraflı feshetme yetkisine sahip olduğu, fesih öncesinde belediyenin 3 gün ile 30 gün arasında uygun bir süre vererek akde aykırılığın giderilmesi gereğini tebliğ ederek süre sonunu bekleyeceği düzenlenmiştir.
 
 ## Yargıtay 13. HD 2010/18359 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/779685900)
 
 nedeniyle gerekli izin verilmemiştir. Davacı 20.10.2005 tarihli sözleşme ile kiraladığı taşınmaz için 2005-2006 yılı kira bedelini ödediği gibi, 2007 yılı kirasını dahi ödemiştir. Taşınmazın orman vasfında olduğu ve tesis için Orman Genel müdürlüğünün izninin gerektiği, Orman Kanunu ve buna bağlı yönetmeliklerle de orman arazilerinin kullanımının sınırlandırıldığı bilinmektedir. Taraflar arasında imzalanan kira sözleşmesinde davalı kiralayana bu konuda izin alınması yönünde bir yükümlülük yüklenmemiştir. Sözleşmenin 8.maddesinde, sözleşmede öngörülen yükümlülüklerin taraflarca yerine getirilmemesi halinde,akde aykırılığın giderilmesi için 30 gün süre vermek suretiyle diğer tarafı yazılı olarak ihtar edeceği ve bu süre sonunda akde aykırılığın giderilmemesi halinde sözleşmenin feshedileceği kararlaştırılmıştır. Davacı bu madde kapsamında fesih hakkını kullandığını ileri sürmüş ise de gerekli iznin alınamaması davalıdan kaynaklanan ve davalı tarafından taahhüt edilen bir edim olmaması nedeniyle akde aykırılık sözkonusu değildir. Buna göre feshin haklı olduğundan da söz edilemez.
 Davacı kiracı fesih iradesini kullanmakla birlikte, kiraladığı taşınmazı davalı kiralayana teslim ettiği tarihe kadar kira sözleşmesi ile üstlendiği kira bedelini ödemekle yükümlüdür. Açıklanan nedenle taşınmazın davalıya teslim edilip edilmediği de araştırılarak sonucuna göre karar verilmesi gerekirken yazılı şekilde hüküm tesisi usul ve yasaya aykırı olup bozmayı gerektirir.

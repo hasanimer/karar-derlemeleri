@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 44. HD 2023/1404 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/964555300)
+
 DAVA: Davacı vekili dava dilekçesinde özetle; Davalı ...
 ("Davalı", "Şikayet Eden", "...") tarafından 4 Şubat 2022 tarihinde müvekkil ...'ın ("Davacı", "Müvekkil", "Şikayet Edilen") sahibi olduğu "...com" alan adının davalıya devredilmesi talebiyle WIPO (Dünya Fikri Mülkiyet Örgütü) Tahkim ve Arabuluculuk Merkezi'ne şikayette bulunduğunu, ... dava numaralı dosya üzerinden yapılan inceleme sonucu verilen İdari Hakem Kararı ("Karar") ile 2 hakemin oy çokluğuyla Alan Adı Uyuşmazlık Çözümü Politikası'nın ("Politika") 4(i) maddesi ve Alan Adı Uyuşmazlık Çözümü Politikası için Yeknesak Kurallar'ının ("Kurallar") 15. maddesi uyarınca ihtilaflı "...com" alan adının davalıya devrine karar verdiğini, (EK-1) verilen bu kararın haksız, hatalı, hukuka ve hakkaniyete aykırı olduğunu, uyuşmazlık konusu alan adının müvekkile ait olduğunun tespiti gerektiğini, Alan Adı Hukuku, Marka Hukuku ile bağlantılı ve fakat farklı bir alan olup internet ortamında “önce gelen alır (first comes, first served)” geçerli olduğunu, bu ilkeye göre, başkasına ait unvan, marka veya diğer ayırt edici işaretler başka kişiler tarafından alan adı olarak tescil ettirilebileceğini, bu tescil işlemi için tescil ettirenin "marka"sının bulunması zorunlu bir unsur olarak
 aranmayacağını, Müvekkiline ait alan adının, davalının marka tescil başvurusundan önceki tarihte tahsis edildiğini, kullanımına başlanmış olup davalı tarafın alan adı üzerinde hiçbir hak sahipliği olmadığı gibi müvekkili tarafından haksız rekabet teşkil edecek bir kullanımın da mevcut olmadığını, Marka Hukuku’nda tescilden doğan hakların, önceden kullananlara karşı ileri sürülemeyeceğini, burada esasen davalı tarafın kötü niyetli olduğunun ve Türk Medeni Kanunu’nun (“TMK”) “Dürüst Davranma” başlıklı 2. maddesi uyarınca hukuk düzeni tarafından kötü niyetin korunmasının mümkün olmadığının vurgulanması gerektiğini, dava süresince uyuşmazlık konusu alan adının devir işleminin durdurularak tedbiren askıya alınmasını, davanın kabulü ile "...com" uzantılı alan adı hak sahipliğinin müvekkiline ait olduğunun tespitini ve İdari Hakem Kararı'nın iptalini talep ve dava etmiştir.
@@ -45,6 +47,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1- Davacı vekilinin isti
 
 ## İstanbul BAM 15. HD 2023/549 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/905379900)
+
 …
 
 tahkim şartının geçersiz olduğuna ilişkin bir itiraz ileri sürmediğini, aksine davacı şirkete karşı dava açtığını, hakem kararının kesinleştiğini, MÖHUK ve New York Sözleşmesi uyarınca yabancı hakem kararının Türkiye'de tenfiz edilebilmesi için kararın kesinleşmesinin dahi gerekmediğini, taraflar açısından bağlayıcı olmasının yeterli olduğunu, tahkim davasının tabi olduğu ICC Kuralları'nın 35(6). maddesinde her kararın taraflar için bağlayıcı olduğu belirtildiğini, dolayısı ile hakem kararının verildiği anda taraflar için bağlayıcı hale geldiğini, hakem kararının kamu düzenine aykırı olmadığını, tenfiz davasına bakan mahkemenin yabancı hakem kararının esasını inceleme yetkisinin bulunmadığını, hakem heyetinin yanlı davranmadığını, hakem kararının gerekçeli olduğunu ve çelişki içermediğini, davalının adil yargılanma hakkının zedelenmediğini, haklarının göz ardı edilmediğini, davalının tahkim yargılaması sırasında adil yargılanma hakkının ihlal edildiği düşüncesinde olması halinde hakemlerin reddi yoluna başvurabileceğini, ancak böyle bir yola başvurmadığını, davalı tarafın tespit davasında hakem heyetinin kendisinin bağımsız bir bilirkişi ataması gerçekleştirmemesinin bir tenfiz
@@ -56,12 +60,16 @@ hakkının ihlal edildiğini, bu durumun tahkim kararının usuli anlamda kamu d
 
 ## İstanbul BAM 14. HD 2023/369 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/872587300)
+
 Taraflar, bir sözleşme ilişkisine uygulanacak maddi hukuk kurallarını serbestçe seçebilirler. Somut olayda da taraflar hukuk seçimi yapmışardır. Seçilen maddi hukuk kurallarına göre tazminat talep hakkının bulunup bulunmaması tahkim şatını geçersiz hale getirmez. Bu husus kamu düzeniyle de ilişkili bir husus olarak değerlendirilemez. Davacının tazminat talep hakkının bulunup bulunmadığı hakem tarafından değerlendirilecek bir konu olup tahkim sözleşmesinin geçerliliği ile ilgili değildir. Davacı, hak arama özgürlüğünü hakemde açacağı dava ile sağlayacağından, tahkim itirazının kabulünün davacının hak arama özgürlüğünü ihlal ettiği de söylenemez. Hukuk seçiminin hakkaniyete aykırı kabul edilmesini gerektiren bir husus bulunmamaktadır. Davacı vekilinin aksi yöndeki istinaf nedenleri yerinde görülmemiştir. Sözleşmenin feshedilmiş olması, fesihten sonra bu sözleşmeye dayı talepler bakımından sözleşmedeki tahkim koşuluna dayanılarak tahkim itirazında bulunulmasına engel değildir. Tahkim şartında, fesih dâhil her türlü uyuşmazlığın hakemde çözüleceği açıkça belirtilmiştir.
 Bu nedenle, tahkim ilk itirazının ileri sürülmesinin dürüstlük kuralına aykırı olduğuna dair istinaf nedeni de yerinde değildir. Açıklanan bu gerekçelerle, HMK'nın 353/1.b.1 maddesi uyarınca dosya üzerinden yapılan istinaf incelemesi sonucunda, davacı vekilinin istinaf başvurusunun esastan reddine dair aşağıdaki karar verilmiştir.
 
 KARAR: Yukarıda açıklanan gerekçelerle; 1-HMK'nın 353/1.b.1. maddesi uyarınca davacı vekilinin istinaf başvurusunun esastan reddine …
 
 ## İstanbul BAM 12. HD 2022/1208 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/804363000)
 
 Dava, yabancı hakem kararının tenfizi istemine ilişkindir.
 
@@ -78,6 +86,8 @@ Davalı tarafça tahkim yargılamasından usulüne uygun bir şekilde haberdar e
 HÜKÜM: Yukarıda açıklanan nedenlerle: Davacı ve davalı vekilinin istinaf başvurusunun HMK'nun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 17. HD 2022/811 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/781572500)
 
 GEREĞİ DÜŞÜNÜLDÜ: Davacı vekili dava dilekçesi ile; müvekkilleri ile yüklenici ... Ltd. Şti. A.Ş. arasında Beyoğlu ... Noterliği'nin 19/04/2011 tarih ve ... yevmiye numaralı "Düzenleme Şeklinde Gayrimenkul Satış Vaadi Ve Kat Karşılığı İnşaat Sözleşmesi" düzenlendiğini, yüklenici olarak sözleşmeyi akdeden ... Tic. Ltd. Şti.'nin 12/02/2020 tarihli 10014 sayılı Türkiye Ticaret Sicil Gazetesi'nde yayınlanan ilanla tam bölünme nedeni ile infisah ettiğini, şirketin varlıkları ile borçlarının davalı şirketlere devredildiğini, müvekkili tarafından Beyoğlu ... Noterliği'nin 09/03/2021 tarih ... yevmiye numaralı ihtarnamesi ile sözleşmeden doğan borçların bölünme planı uyarınca hangi şirkete devredildiği hakkında 7 gün içerisinde bilgi verilmesinin talep edildiğini, ancak davalı şirketlerin müvekkillerine cevap vermediğini, sözleşmesinin 9. maddesinde kat mülkiyeti kuruluncaya kadar emlak vergilerinin yüklenici tarafından ödeneceğinin kararlaştırıldığını, yükleniciye sözleşmede üstlendiği edimi yerine getirmesi için Beyoğlu ...
 Noterliği aracılığı ile 09/03/2021 tarih ... yevmiye numaralı ihtarname keşide edildiğini, ödemenin yapılması veya emlak vergisi borcunu karşılayacak tutardaki teminatın TBK md. 195/III uyarınca taraflarına tevdi edilmesi ihtarında bulunulduğunu, söz konusu ihtara cevap verilmediğini ve gereğinin yerine getirilmediğini, arabuluculuk yolundan da sonuç alamadıklarını, bunun üzerine İstanbul ... İcra Müdürlüğü'nün ... esas sayılı dosyasında emlak vergi borcu bakımından TBK md. 195/III uyarınca teminat gösterilmesi için iflas yolu ile icra takibi başlatıldığını, borçlu şirketlerin takibe itiraz ettiklerini, itirazlarının haksız ve mesnetsiz olduğunu belirterek davalıların takibe itirazın kaldırılarak iflaslarına kararı verilmesini talep ve dava etmiştir.
@@ -113,6 +123,8 @@ Ankara 5. Asliye Ticaret Mahkemesi'nin 17/06/2021 tarihli .... Karar sayılı ka
 
 ## İstanbul BAM 9. HD 2020/383 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/577252300)
+
 Dava yaralamalı trafik kazasından kaynaklanan sürekli, geçici iş göremezlik ve tedavi gideri tazminatı istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -126,6 +138,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere :1-Davacı vekilinin istinaf
 
 ## İstanbul BAM 9. HD 2019/4149 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/558869300)
+
 Oysa Sigorta Şirketine yapılan başvuru üzerine belirtilen hususa ilişkin bir eksiklik bildirilmemiştir. Bu durumda Sigorta Şirketi tarafından bir eksiklik bildirilmediği halde başvuran tarafından alınan sağlık raporunun olay tarihinde yürürlükte bulunan Yönetmelik hükümlerine göre düzenlenmemiş olmasının KTK'nın 97.maddesinde düzenlenen başvuru koşulunun yerine getirilmediği şeklinde yapılacak geniş bir yorum gerek Avrupa İnsan Hakları Sözleşmesi’nin 6. maddesi, gerekse Türkiye Cumhuriyeti Anayasası’nın 36. maddesinde teminat altına alınan hak arama özgürlüğünün ihlali sonucunu doğurur. Hak arama özgürlüğü, yargıya ulaşılabilirlik ve haklarını mahkeme/tahkim önünde ileri sürmek isteyen herkese aşılması güç bir engelle karşılaşmaksızın, bu yola başvurma imkanının sağlanması anlamına gelir. Tamamlanabilir dava şartı niteliğinde ki bir hususun eksik/ hatalı yerine getirilmiş olması halinde eksiliği gidermek üzere kesin mehil verilmeksizin başvuru koşulunun yerine getirilmediği kabul edilerek usulden red kararı verilmesi yargıya ulaşılabilirliğe engel mahiyette olacaktır.
 Kaldı ki hakem heyeti önüne gelen bir uyuşmazlıkta HMK'nın 281/2-3.maddesi gereğince denetim yaparak resen maluliyet raporunda ki eksiklik veya belirsizliğin tamamlanması için ara karar kurularak başvuran vekiline mehil verilebilir. Bu durumda İHH tarafından, davalı Sigorta Şirketine yapılan başvuruya 15 günlük cevap süresi içerisinde cevap verilmediğinden başvurunun sonuçsuz kaldığı ve KTK'nın 97. maddesi ile getirilen başvuru koşulunun yerine getirildiği ve olumsuz sonuçlandığı ve buna bağlı olarak 5684 sayılı Sigortacılık Kanunu'nun 30/13.maddesinde ki başvuru koşulunun da yerine getirildiği kabul edilerek, dosyaya sunulan maluliyet raporu eksik ya da hatalı ise bu eksikliği gidermek üzere davacı/başvuran vekiline kesin mehil verilmesi ve davalı vekilinin UHH kararına karşı diğer itirazları da incelenerek sonucuna göre karar verilmesi gerekirken yazılı olduğu şekilde usulden red kararı verilmiş olması doğru olmamıştır.
 
@@ -134,6 +148,8 @@ Kaldı ki hakem heyeti önüne gelen bir uyuşmazlıkta HMK'nın 281/2-3.maddesi
 KARAR: Gerekçesi yukarıda açıklandığı üzere :1-Davacı vekilinin istinaf başvurusunun KABULÜ ile; yukarıda esas ve karar numarası yazılı İtiraz Hakem Heyeti kararının HMK'nın 353/1-a/6. maddeleri uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 9. HD 2019/3779 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/553065400)
 
 Dava yaralamalı trafik kazasından kaynaklanan geçici ve sürekli iş göremezlik tazminatı istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
@@ -146,6 +162,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere :1-Davacı vekilinin istinaf
 
 ## İstanbul BAM 16. HD 2019/2686 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/549622000)
+
 Davalı vekili istinaf sebebi olarak; mahkemenin kamu düzenine aykırılık iddiasını yeterince incelemediğini, hakem kararının Türk kamu düzenine uygun olup olmadığının araştırılması gerektiğini, ICC'nin (UTH) verdiği kararda adil yargılanma ilkesini askıya aldığını, zira mücbir sebep olgusunun hakem heyetince yeterince incelenmediğini, savunma haklarının kısıtlandığını, delilleri yeterince incelenmiş olsaydı haklılıklarının ortaya çıkacağını, ICC Hakem kararında uygulanacak faiz oranının bileşik faiz olduğunu, bu durumun Türk kamu düzenine kesin olarak aykırı olduğunu, TBK'nun ve TTK'nun bileşik faiz yasağı getirdiğini, yabancı hakem kararının tenfizi için uyuşmazlık konusu kararın Türk kamu düzenine de aykırı olmaması gerektiğini bildirmiştir.
 Tenfize konu kararın tercümesinin incelenmesinde; taraflarının işbu dava ile aynı olduğu, kararın 12 Temmuz 2013 tarihinde verildiği, tahkim yargılaması sonunda davalının davacıya 34.522,00 USD ve yine anlaşmanın 8.maddesi gereği ödeme gününe kadar geçecek süre için bu tutar üzerinden yıllık %12 olarak hesaplanacak faiz tutarını ödeyeceği, davalının ayrıca 34.522,00 USD üzerinden ödeme gününe kadar tahakkuk ettirilecek faiz için yıllık %12 faiz ödeyeceği, tahkim maliyeti 30.000,00 USD'nin davalı tarafından ödeneceği, davalının, davacının 7,711,82 USD tutan maliyetlerini ödeyeceğinin karara bağlandığı, kararın içeriğinde davanın mücbir sebep savunmalarının tartışıldığı görülmüştür.Davanın başlangıçta maktu harçla açıldığı, daha sonra davacı tarafından 03/08/2016 tarihinde 3.576,00 TL tamamlama harcının yatırıldığı görülmüştür.
 
@@ -157,5 +175,7 @@ Ne var ki tenfiz kararı nispi harca tabi kararlardan olup mahkemece nihai karar
 HÜKÜM: Yukarıda açıklanan nedenlerle;1-Davalı vekilinin istinaf talebinin REDDİNE, 2-Kocaeli 1.Asliye Ticaret Mahkemesi'nin 14/12/2016 gün, 2016/808 Esas, 2016/1253 Karar sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 9. HD 2018/428 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/400567200)
 
 Mahkeme yerine, (usule uygun olup olmadığını denetlenme imkanı dahi bulunmadığımız) Tahkim Komisyonu Başkanlığının yaptığı tebligatların, sürenin başlangıcı açısından geçerli kabul edilmesi hak arama özgürlüğü, adil yargılanma, hukuki dinlenilme ve mahkemelere erişim hakkı bağlamında, yasa yolu incelemesi için esas kabul edilmesi tarafımca da uygun görülmediğinden karar tebliğ ve temyiz işlemleri açısından Yargıtay 11. Hukuk Dairesi ile aynı görüşte bulunmaktayım.

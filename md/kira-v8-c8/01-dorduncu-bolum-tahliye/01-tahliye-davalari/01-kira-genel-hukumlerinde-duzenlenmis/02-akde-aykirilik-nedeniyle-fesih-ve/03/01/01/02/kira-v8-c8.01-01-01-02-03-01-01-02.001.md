@@ -26,11 +26,15 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 3. HD 2026/59 K. (kanun yararına temyiz isteminin reddi)
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1201011500)
+
 … Özellikle konut kiralarında kiracının kiralananı bakmakla yükümlü olduğu yakın aile üyeleriyle birlikte kullanımı TBK m.322 de düzenlenen alt kira yasağına girmeyeceği gibi sözleşmeye aykırı kullanımda teşkil etmez. Kiralananda kiracının evlenmeyle ayrılması sonrasında yakın aile bireylerinin kira karşılığı yaklaşık dört yıldır oturmaya devam ettikleri halde kiraya verenin bu duruma uzun bir süre ses çıkarmaması, kiraya verenin bu kullanıma icazet verdiği anlamına gelir. Kiralananda kiracı ile birlikte otururken kiracının evlenmeyle kiralanandan ayrılması sonrasında kiracının bakmakla yükümlü olduğu yakın aile bireylerine kullandırılmasına uzun bir süre ses çıkarılmaması nedeniyle bu kullanımın sözleşmeye aykırılık teşkil ettiği iddiası ile fesih ve tahliye davası açılması TMK m.2 'de düzenlenen dürüstlük kuralı ve hakkın kötüye kullanılmaması ilkeleriyle bağdaşmaz. Bu sebeplerle Mahkemece davanın reddine karar verilmesinde bir isabetsizlik bulunmadığı anlaşılmakla, Adalet Bakanlığının kanun yararına temyiz isteminin reddine karar vermiştir.
 
 …
 
 ## Yargıtay 6. HD 2011/7514 E. 2011/12769 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1060952500)
 
 Taşınmazın akde aykırı kullanımının, kiraya verence başlangıçtan beri bilinip bilinmediği, bu kullanıma zımnen rıza gösterilip gösterilmediği tanık dair her türlü delil ile araştırılmalıdır.
 

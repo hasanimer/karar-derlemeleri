@@ -22,10 +22,14 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 18. HD 2021/1724 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/686117600)
+
 İlk derece mahkemesince; İhtiyati haciz isteminin Ek protokol 4.1 mad.gereğince tahkim şartı getirilmiş olduğundan talebin usulden reddine karar verilmiş bu karara karşı talep eden vekili tarafından istinaf kanun yoluna başvurulmuştur. Talep eden vekili istinaf dilekçesinde özetle; hakemlerin ihtiyati haciz kararı verme yetkisinin olmadığını, HMK'nın ilgili hükmü uyarınca hakem ve hakem kuruluna sadece ihtiyati tedbir kararı verebilme yetkisinin tanındığını, bu sebeple uyuşmazlığın esasının tahkimde çözülmesinin kararlaştırılmasına rağmen, talep edenin ihtiyati haciz talebinde bulunmasının hukuka uygun olduğunu, gerek mevzuat hükümleri, gerekse Yargıtay kararlarının uyuşmazlığın esasının tahkimde çözülmesi hususunda anlaşılmış olduğu hallerde dahi ihtiyati hacze ilişkin kararın mahkemeden alınması gerektiğini açıkça ortaya koyduğunu, bu sebeple mahkemenin ihtiyati haciz talebinin tahkim şartı olması sebebiyle reddine karar vermesinin usul ve yasaya aykırı doluğunu beyanla, ilk derece mahkemesi kararının kaldırılmasına karar verilmesini talep etmiştir. Dava, ihtiyati haciz talebine ilişkindir. İhtiyati haciz 2004 s.İİK.nun 257.m.sinde;
 " Rehinle temin edilmemiş ve vadesi gelmiş bir para borcunun alacaklısı, borçlunun yedinde veya üçüncü şahısta olan taşınır ve taşınmaz mallarını ve alacaklarıyla diğer haklarını ihtiyaten haczettirebilir.
 
 ## İstanbul BAM 14. HD 2021/1668 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/713007000)
 
 İlk derece mahkemesinin 09/09/2021 tarihli ihtiyati haciz kararının, talep eden vekili tarafından Tekirdağ İcra Dairesinin 2021/12341 İcra sayılı dosyası üzerinden uygulanmasının talep edildiği, İcra Müdürlüğü tarafından ise 10/09/2021 tarihli karar ile geminin seferden men edilmesi suretiyle kararın icrasına haczine karar verildiği anlaşıldığından, talep edenin aksi yöndeki istinaf nedeni de yerinde görülmemiştir. Mahkeme gerekçesinde de işaret edildiği üzere, uyuşmazlığın esasına ilişkin olarak tahkim yoluna başvurulduğu anlaşılmaktadır. TTK'nın 1356. maddesi uyarınca, ihtiyati haciz talebine konu alacak hakkında tahkimde dava açılmış olsa bile, 1354-1355.maddelere göre yetkili Türk mahkemesi, ihtiyati haciz kararı vermeye yetkili olduğu gibi, aynı kanunun 1358/1.c maddesi uyarınca, ihtiyati hacze itirazı incelemeye de yetkili ve görevlidir.
 Somut olayda, tahkimde esas yargılamanın devam ettiği, talep eden tarafından dosyaya sunulan talep dilekçesi ve ekinde alacağın zamanaşımına uğramadığına dair görüşün sunulduğu, alacağın esası yönünden zaman aşımının tahkim davasında uygulanacak hukuk bakımından sonuçlandırılacak olması ve esasen ihtiyati hacze itirazın İİK'nın 265. maddesinde sayılan sınırlı sebeplere dayalı olarak yapılabileceği dikkate alındığında, itiraz eden vekilinin bu konuda aksi yöndeki istinaf nedenleri yerinde görülmemiştir.
@@ -35,6 +39,8 @@ Somut olayda, tahkimde esas yargılamanın devam ettiği, talep eden tarafından
 KARAR: Gerekçesi yukarıda açıklandığı üzere; 1- HMK'nın 353/1.b.1 ve İİK'nın 265/5 maddeleri uyarınca borçlu vekilinin istinaf başvurusunun esastan reddine …
 
 ## İstanbul BAM 12. HD 2021/1375 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/685038000)
 
 TALEP:
 Davacı vekili, ... ile davalı ... arasında ...'nin ürettiği ilaçların Türkiye'de davalı Farma - Tek tarafından dağıtımı, ithalatı, pazarlamasına yönelik 2008 yılında Tek Satıcılık Sözleşmesi imzalandığını, 2011 yılında yapılan ek protokol ile müvekkilinin de sözleşmenin tarafı olduğunu, ...'nin Türkiye'deki faaliyetlerine Türkiye'de kurulu bir bağlı şirket ile devam etme kararı aldığını ve müvekkilinin kendisi ve ... adına 21 Ocak 2014 tarihinde Tek Satıcılık Sözleşmesi'nin 31 Ocak 2015'te sonlanacağına dair davalı ...'e Fesih İhbar Mektubu gönderdiğini, davalı şirketler arasında organik bağ bulunduğunu, Tek Satıcılık Sözleşmesi'nin sonlanma sürecine ilişkin davalılar ile müvekkili şirket, ... ve ...'nin taraf olduğu 11 Aralık 2014 tarihli Geçiş Anlaşması imzalandığını, Geçiş Anlaşması ile Tek Satıcılık Sözleşmesi'nin 31 Ocak 2015 tarihi itibariyle geçerli bir şekilde feshedildiğini ve Geçiş Anlaşması'nın onun yerine geçtiğini davalıların kabul ettiğini, Geçiş Anlaşması ile davalılara verilen sınırlı dağıtım haklarının süresinin 31 Aralık 2017'de sona ereceğinin düzenlendiğini, davalıların Geçiş Anlaşması'nı ihlal ettiklerini, davalıların Geçiş Anlaşması ile taahhüt ettikleri
@@ -64,6 +70,8 @@ Davacı tarafça dava dilekçesi ekinde Sigorta Tahkim Komisyonu Uyuşmazlık ha
 
 ## İstanbul BAM 13. HD 2021/1080 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/669405900)
+
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ: İlk Derece Mahkemesi 14/01/2021 tarih 2020/398 Esas sayılı ara kararında; " İtiraz eden tarafça tenfiz davasının bir alacak davası olarak kabul edilmesi halinde dava şartı olarak arabuluculuğa tabi olduğu, arabuluculuğa gidilmeden dava açıldığından ihtiyati haciz kararının kaldırılması gerektiği, alacak davası olarak kabul edilmediği durumda da gerek İİK'nun 264/3.maddesinin açık metnine aykırılık nedeniyle gerekse ihtiyati haczi tamamlayan merasim bakımından merasimin yerine gelmemesi sebebiyle ihtiyati haciz kararının kaldırılmasına karar verilmesi talep edilmiş ise de, MÖHUK 50/1. maddesine göre tenfiz kararı kesinleşmeden infazı mümkün olmamakla birlikte, bu karara dayanılarak ihtiyati haciz kararı verilmesine yasal bir engel bulunmamaktadır.
 
 …
@@ -77,6 +85,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Tarafların istinaf başvuruların�
 
 ## İstanbul BAM 15. HD 2021/1065 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/661737700)
+
 Karşı taraf vekili, ihtiyati haciz kararının görevsiz merci tarafından verildiğini, zira sözleşmede tahkim şartının düzenlendiğini ve müvekkilince 05/03/2020 tarihinde tahkim yoluna başvurulduğunu, bu nedenle derdestliğin de söz konusu olduğunu, öte yandan ihtiyati haciz talep eden tarafın yükümlülüklerini gereği gibi ifa etmediğini, geminin inşa edilmesi için temin ettiği malzemelerin kalitesiz ve deforme olmuş şekilde teslim edilmesi nedeniyle işin aksadığını, müvekkilinin bu nedenle ekstra masraflar yaptığını ve bedelini alamadığını, sözleşme uyarınca 50.000,00 USD başarı priminin de ödenmediğini, müvekkilinin yaptığı işçilik maliyetleri ve ilave masraflar bedeli 384.304,00 USD’nin tahsili için tahkim yoluna başvurulduğunu, tahkim yargılamasında son aşamaya gelindiğini, yaklaşık ispat koşulunun sağlanamadığını, müvekkilinin herhangi bir borcu olmayıp aksine alacaklı olduğunu, bağımsızlığından şüphe duyulan kişilerce tanzim edilen raporların müvekkilinin borcun olup olmadığını ortaya koyamadığını, geminin dümen boğazı montaj işleminin müvekkilince yapılmadığını, hakem kararını düzenleyen firma tarafından yapıldığını belirterek, ihtiyati haciz kararının kaldırılmasına, aksi halde
 teminat tutarının artırılmasına karar verilmesini istemiştir.
 
@@ -88,10 +98,14 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1-Karşı taraf vekilinin 
 
 ## İstanbul BAM 46. HD 2021/1017 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/656608700)
+
 GEREĞİ DÜŞÜNÜLDÜ: Dava; tacir olan taraflar arasında imzalanan ticari iş birliği sözleşmesinden kaynaklı yabancı mahkeme ilamının tanınması ve tenfizi talebine yöneliktir. İstanbul BAM İş Bölümü kararları ortak hükümler 7.madde" Yabancı mahkeme kararlarının tanınması ve tenfizi istemli davalar sonucu verilen kararlar ile hakemlerce ve hakemlere ilişkin her türlü işlerle ilgili hüküm ve kararların incelenmesi, esas davaya ait hükmü incelemekle görevli daire tarafından yapılır" düzenlemesini içermektedir. Somut olay ticari netilikteki iş birliği sözleşmesinden kaynaklı yabancı mahkeme ilamının tanınması ve tenfizi istemine yöneliktir. İstanbul Bölge Adliye Mahkemesi iş bölümü kararının "Ticari nitelikteki alım-satım sözleşmesinden kaynaklanan her türlü davalar (ihtiyati haciz talebine ve ihtiyati hacze itiraza ilişkin davalar dâhil) sonunda verilen hüküm ve kararlara" ilişkin ilamların istinaf incelemeleri 12,13,14 ve 43. Dairelerine ait olup istinaf incelemesi yönünden bu daireler görevlidir. Hal böyle olunca HMK 352.madde gereğince dosyanın istinaf incelemesi 12, 13, 14 ve 43.
 Hukuk dairelerine ait olmakla dosyanın görevli daireye gönderilmesine karar vermek gerekmiş ve aşağıdaki şekilde hüküm tesis edilmiştir.
 
 ## İstanbul BAM 14. HD 2021/938 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/669475100)
 
 İLK DERECE MAHKEMESİ KARARI ÖZETİ İlk Derece Mahkemesi, itirazı değerlendirdiği 29.04.2021 tarihli ek kararında; " ....İhtiyati haciz, para alacaklarına ilişkin doğmuş (mevcut) veya doğacak (müstakbel) takibin sonucunun güvence altına alınması için mahkeme kararı ile borçlunun mal varlığına el konulmasını sağlayan geçici bir hukuksal korumadır. İhtiyati haciz dava değil, geçici bir hukuksal korumadır. İstemde bulunan; Alacaklı mahkemeye başvurarak ihtiyati haciz ister. İhtiyati haciz bir dilekçe ile istenir. Görevli mahkeme; İhtiyati hacizde görevli mahkeme genel hükümlere (HMK 1-4)göre belirlenir. İhtiyati hacizde genel mahkemeler görevlidir; icra mahkemesi ihtiyati hacze karar veremez. Dava açıldıktan sonra, ancak davaya bakan mahkemeden ihtiyati haciz istenebilir. Hakemler de ihtiyati haciz kararı veremez. Yetkili mahkeme; Yetkili mahkemenin belirlenmesinde genel hükümler (HMK m.5-20) uygulanır (İİK m.258/1'in yollamasıyla m.50).Kamu düzenine ilişkin yetki durumu söz konusu olmadıkça mahkeme kendiliğinden yetkili olup olmadığına bakamaz; doğrudan doğruya yetkisizlik kararı veremez. Yargılama; ihtiyati haciz yargılamasının iki önemli özelliği bulunmaktadır. 1.
 İhtiyati haciz yargılanmasında mahkeme iki tarafı dinleyip dinlememekte serbesttir. Karşı taraf dinlenmeden de alacaklının istemi üzerine ihtiyati hacze karar verilmesi mümkündür (İİK m.258/2). 2. İhtiyati haciz yargılamasında tam ispat aranmaz yaklaşık ispat yeterlidir. Buna gerçeğe benzerlik karinesi denilir. İhtiyati haciz isteyen alacaklı, alacağını ve ihtiyati haciz nedenlerini ispat etmelidir.
@@ -101,6 +115,8 @@ Hukuk dairelerine ait olmakla dosyanın görevli daireye gönderilmesine karar v
 Mahkemesinin ihtiyati haciz kararı vermeye yetkili mahkemelerden olduğu ve muaccel olan para borcu için İİK'nın 257/1. maddesindeki yasal koşulların gerçekleştiği anlaşılmıştır. Diğer yandan, ihtiyati haciz isteyenin hak sahipliği bir birini izleyen muntazam ciro silsilesinden anlaşılmaktadır. Bunun dışındaki, çekin iktisabındaki ağır kusur veya kötü niyet ihtiyati haciz yargılamasının konusu olmayıp, itiraz eden tarafından tarafından açıldığı bildirilen istirdat davasında tartışılacaktır. Benzer özellik gösteren başka bir olayda, icra mahkemesince verilen yetkisizlik kararının, eldeki dosya bakımından kesin hüküm veya delil olma özelliği bulunmamaktadır. Alacağın miktarının az veya çok olması ihtiyati haciz yönünden önemli olmayıp, aşkın hacze ilişkin iddiaların da ihtiyati hacze itiraz nedenleri arasında bulunmadığı, bu tür iddiaların, şikayet olarak ilgili merci önünden ileri sürülmesi gerektiği anlaşılmakla, itiraz eden vekilinin istinaf başvuru nedenleri yerinde görülmemiştir. Açıklanan bu gerekçelerle, HMK'nın 353/1.b.1 maddesi uyarınca dosya üzerinden yapılan inceleme sonucunda, itiraz eden vekilinin istinaf başvurusunun esastan reddine dair aşağıdaki karar verilmiştir.
 
 ## İzmir BAM 11. HD 2021/763 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/664621500)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ :İlk derece mahkemesince dosya üzerinde yapılan inceleme sonunda; İİK 257/2 ve 258/1 maddeleri gereğince ihtiyati haciz talebinde davalının sigorta şirketi olduğu, talebin yasal koşullarının bulunmadığı gerekçesiyle ihtiyati haciz talebinin reddine karar verilmiştir.
 
@@ -114,6 +130,8 @@ Mahkemesinin ihtiyati haciz kararı vermeye yetkili mahkemelerden olduğu ve mua
 
 ## İstanbul BAM 13. HD 2020/328 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/575402200)
+
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ: İlk Derece Mahkemesi 14/10/2019 tarih 2019/1378 D. İş 2019/1391 Karar sayılı kararında; ''...Somut olayda İstanbul 12.
 
 …
@@ -126,9 +144,13 @@ HÜKÜM : Yukarıda açıklanan nedenlerle; İhtiyati haciz talep eden alacaklı
 
 ## İstanbul BAM 12. HD 2020/214 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/571739300)
+
 GEREĞİ DÜŞÜNÜLDÜ :Alacaklı vekilinin; yabancı hakem kararının tenfizine ilişkin İstanbul 13.Asliye Ticaret Mahkemesinin 2018/748 Esas sayılı dosyasında verilen kararın, borçluların mal kaçırma ihtimaline binaen ihtiyati haczini talep ettiği, mahkemece, talebe konu tenfiz ilamının konusunun, yabancı hakem kararı olup, kesinleşmiş bir mahkeme kararı da olmadığı, borçlunun mal kaçırdığına dair bir delil bulunmadığı, ihtiyati haciz şartlarının oluşmadığı gerekçesiyle ihtiyati haciz talebinin reddine karar verilmiştir. Somut olayda; ihtiyati haciz isteminin reddine ilişkin karar istinaf edilmişse de; aynı konuda İstanbul 13.Asliye Ticaret Mahkemesi'nin 2019/1188 D.İş 2019/1261 Karar sayılı dosyasında yapılan istinaf istemi üzerine İstanbul Bölge Adliye Mahkemesi'nin 14.Hukuk Dairesi'nin 2019/2410 Esas 2020/158 Karar sayılı 12/02/2020 Tarihli kararıyla; ilk derece mahkemesi kararının kaldırılarak, ihtiyati haciz talebinin kabulüne karar verildiğinden, istinaf incelemesi talep edilen karara ilişkin başvuru konusuz kaldığından, ihtiyati haciz isteyen vekilinin istinaf başvurusu hakkında karar verilmesine yer olmadığına karar verilmiştir.
 
 ## İstanbul BAM 14. HD 2020/158 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/569486300)
 
 Asliye Ticaret Mahkemesinin 2018/748 E. ve 2019/450 K. sayılı tenfiz kararında, tenfize konu Milletlerarası Ticaret Odası (MTO / ICC) nezdinde görülmüş olan ... numaralı tahkim yargılaması çerçevesinde verilen 9 Mart 2018 tarihli hakem kararında, davacının tahkim davası yüzünden katlanmış olduğu toplam 1.641.236,21 ABD Doları, 3.789.421,36 Euro ve 42.244,06 İsviçre Frangı tutarındaki masrafın, 9 Mart 2018 tarihinden itibaren 3095 sayılı Kanunun 4/a maddesi uyarınca işleyecek faizi ile birlikte tahsiline karar verildiği, tenfiz kararının istinaf edilmesi üzerine, Dairemizin 31.01.2020 tarih, 2019/2100-2020/74 E.K sayılı kararıyla davalıların harç ve vekalet ücreti hususu dışındaki istinaf sebeplerinin reddine, ilk derece mahkemesi kararının harç ve vekalet ücreti yönünden düzeltilmesine karar verildiği, ilamın taraflara tebliğ aşamasında olduğu anlaşılmıştır.
 Yukarıda yapılan açıklamalar, borçluların mal kaçırma iddiası ve buna ilişkin sunulan belgeler, istinafa konu karardaki ihtiyati haciz talebinin reddine ilişkin gerekçeler ve tüm dosya kapsamı gözetildiğinde, aynı konudaki ihtiyati haciz talebinin reddinden sonra ortaya çıkan maddi vakıalara ve delillere dayalı olarak işbu ihtiyati haciz talebinde bulunulmasında alacaklının hukuki yararının bulunduğu gibi, somut olayda hakkın kötüye kullanılmasından da sözedilemeyeceğinden derdestlik nedeniyle talebin reddi doğru görülmemiştir. Somut olayda, ihtiyati haciz talebi yabancı hakem kararının tenfizine karar verilen İstanbul 13. Asliye Ticaret Mahkemesinin 2018/748 E., 2019/450 K. sayılı ilamına dayalıdır. 5718 Sayılı Milletlerarası Özel Hukuk ve Usul Hukuku Hakkında Kanunun 60-63. maddelerinde yabancı hakem kararlarının tenfizi düzenlenmiştir. Buna göre, “kesinleşmiş” ve “icra kabiliyeti kazanmış” veya “taraflar için bağlayıcı olan” yabancı hakem kararlarının tenfiz şartlarını, yabancı mahkeme kararlarının tenfizi şartlarından farklı olarak ayrıntılı olarak düzenlenmiştir.
@@ -143,10 +165,14 @@ KARAR: Yukarıda açıklanan gerekçelerle; İlk derece mahkemesinin istinafa ko
 
 ## İstanbul BAM 17. HD 2019/2256 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/549502800)
+
 GEREĞİ DÜŞÜNÜLDÜ: İstanbul 3. Asliye Ticaret Mahkemesinin 2018/154 Esas, 2018/1338 Karar ve 27/12/2018 tarihli kararına karşı taraf vekili tarafından istinaf kanun yoluna başvurulmuş, dosya istinaf incelemesi yapılmak üzere dairemize gönderilmiştir.Dava, yabancı hakem kararının tenfizi istemine ilişkindir. Somut olayda, uyuşmazlığın 5684 sayılı Sigortacılık Kanunu'ndan kaynaklandığı anlaşılmıştır. 5235 sayılı Adli Yargı İlk Derece Mahkemeleri İle Bölge Adliye Mahkemelerinin Kuruluş, Görev ve Yetkileri Hakkında Kanunun 7035 sayılı kanun İle değişik 35. maddesi uyarınca, ceza ve hukuk dairelerinin numaraları İle aralarındaki iş bölümünün belirlenmesine ilişkin Hakimler ve Savcılar Kurulu Birinci Dairesinin sayılı kararı gereğince, ticari nitelikteki sigortacılık kanunu sözleşmesinden kaynaklanan her türlü davalar ( ihtiyati haciz talebine ve ihtiyati hacze itiraza ilişkin davalar dahil) sonunda verilen hüküm ve kararlara yönelik istinaf kanun yolu başvurularını İnceleme görevi İstanbul Bölge Adliye Mahkemesi 12,13 ve 14. Hukuk Dairesine verilmiştir.
 İstanbul Bölge Adliye Mahkemelerinin İş Bölümü kriterlerini düzenleyen ortak hükümlerin “7”.bendinde ise, yabancı mahkeme kararlarının tanınması ve tenfizi istemli davalar sonucu verilen kararlar İle hakem ve hakemlere ilişkin her türlü işlerle ilgili hüküm ve kararların incelenmesinin, esas davaya ait hükmü incelemekle görevli daire tarafından yapılacağı belirtilmiştir. Somut olayda, uyuşmazlığın 5684 sayılı Bankacılık Kanunu'ndan kaynaklandığı anlaşılmıştır.Açıklanan nedenlerle ve özellikle taraflar arasında yukarıda ayrıntılı şekilde ifade edildiği üzere Dairemizin görev alanına giren bir uyuşmazlık bulunmadığından, Dairemizin görevsizliğine, Dosyanın görevli ve İş bölümü bakımından yetkili İstanbul Bölge Adliye Mahkemesi 12,13 veya 14. Hukuk Dairesine gönderilmesine dair karar verilmesi gerekmekle aşağıdaki şekilde hüküm kurulmuştur.
 
 ## İstanbul BAM 12. HD 2019/1505 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/547060200)
 
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ:İlk derece mahkemesince yapılan yargılama sonucunda, davacı tarafın asıl alacaklı olduğu geminin önceki malikinin iflasına karar verilmiş olduğu; 6 Ekim 2014 tarihli alım satım anlaşması ile Bölge Mahkemesi tarafından atanan iflas idaresi tarafından gerçekleştirilen açık arttırma sonucunda davalının gemiyi satın aldığı, oysa ki TTK’nun 1350. m. uyarınca satış tarihinde İzmir limanında bulunan dava konusu yabancı uyruklu gemi hakkında Litvanya Hukuku’na göre, Litvanya makamlarınca ne surette olursa olsun yapılmış olan bir satış muamelesinin, Türk Hukuku açısından cebri icranın sonuçlarını doğuramayacağı, mahkemenin 2015/142 esas sayılı değişik iş dosyasında verilen ihtiyati haciz kararında da gerekçe olarak bu hususun belirtildiği ve kararın Yargıtay 11.
 
@@ -161,6 +187,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle;Davalı vekilinin istinaf başvurusunu
 
 ## İstanbul BAM 14. HD 2019/1279 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/538552800)
+
 Somut uyuşmazlıkta davacı ile geminin önceki maliki arasında yapılmış bulunan iş sözleşmesi gereği davacının işçilik alacağı talep edilmektedir. Davalı hizmet sözleşmesine taraf olmadığından, bahsi geçen sözleşmede yer alan tahkim şartı ve yetki sözleşmesi, sözleşmelerin nisbiliği ilkesi gereği, davalı tarafından ileri sürülemeyecektir. Bu nedenle, davalı vekilinin tahkim şartına ilişkin istinaf nedenleri ve yetki sözleşmesine dayalı istinaf nedenleri yerinde değildir. Gemi alacaklarını da kapsayan deniz alacaklarında, esas hakkında yetkili mahkemeyi düzenleyen TTK m.1359 hükmüne göre, deniz alacağının esasına ilişkin olarak yapılmış bir yetki veya tahkim sözleşmesi yoksa, esas hakkında açılacak davada, ihtiyati haciz kararı veren mahkeme de yetkilidir. Somut olaya konu alacak hakkında Kocaeli 1. Asliye Ticaret Mahkemesince ihtiyati haciz kararı verilmiş olduğundan, kararı veren ilk derece mahkemesi yetkilidir. Bu nedenlerle, davalı vekilinin yetkiye dair istinaf nedenleri yerinde değildir.Davaya konu icra takibi gemi malikine izafeten acentası aleyhine başlatılmıştır.
 Acente, fiilen aracılıkta bulunduğu veya müvekkili adına ve hesabına bizzat gerçekleştirdiği sözleşmeler kapsamında müvekkili namına davaya muhatap olabilecektir. Somut olaya uygulanması gereken 6102 Sayılı TTK m.105/2 gereğince, acente aleyhine ancak müvekkiline izafeten dava açılabilir. Doğrudan hasım gösterilerek acente aleyhine dava açılamaz.
 
@@ -169,6 +197,8 @@ Acente, fiilen aracılıkta bulunduğu veya müvekkili adına ve hesabına bizza
 HÜKÜM : Gerekçesi yukarıda açıklandığı üzere;1-HMK'nın 353/1.b.1. maddesi uyarınca, istinaf başvurusunun esastan reddine …
 
 ## İstanbul BAM 13. HD 2018/1134 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/453768200)
 
 Davacı vekili davalı aleyhine İsviçre'de verilmiş olan 23/05/2018 tarihli hakem kararının tenfizini ve kesinleşmiş yabancı hakem kararı ile alacakları sabit olduğundan davalının taşınır, taşınmaz malları ile üçüncü kişilerdeki hak ve alacakları üzerine ihtiyati haciz konulmasını talep etmiş, mahkemece 10/08/2018 tarihli gerekçeli ara kararla "asıl uyuşmazlığı çözecek nitelikte ihtiyati haciz kararı verilmesine hukuken imkan bulunmadığı gibi taraflar arasındaki uyuşmazlığın yargılamayı gerektirdiğinden istemde İİK 257 vd. madde hükümlerinde öngörülen koşullar gerçekleşmediğinden " bahisle talebin reddine karar verilmiştir.
 

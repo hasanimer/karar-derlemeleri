@@ -41,9 +41,13 @@ Türk Borçlar Kanunu'nun "İfa Zamanı" başlıklı 314. maddesi ''Kiracı, aks
 
 ## Yargıtay 8. HD 2018/17252 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/454373400)
+
 … TBK.nin madde 315 uyarınca ''......, kiralananın tesliminden sonra muaccel olan kira bedelini veya yan gideri ödeme borcunu ifa etmezse, kiraya veren ......ya yazılı olarak bir süre verip, bu sürede de ifa etmeme durumunda, sözleşmeyi feshedeceğini bildirebilir. ......ya verilecek süre en az on gün, konut ve çatılı işyeri kiralarında ise en az otuz gündür. Bu süre, ......ya yazılı bildirimin yapıldığı tarihi izleyen günden itibaren işlemeye başlar.'' Davaya konu takip dosyasında gönderilen ödeme emri ile borçluya 30 günlük ödeme süresi verildiği anlaşılmaktadır. Ödeme emri borçluya 24.02.2016 tarihinde tebliğ edilmiştir. …
 
 ## Yargıtay 3. HD 2018/1866 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/417943600)
 
 Davacı; gönderdikleri ihtarnameye rağmen kiracı davalının kira bedellerini ödemediğini, hakkında başlatılan icra takibine haksız itiraz ettiğini ileri sürerek, davalının itirazının iptaline ve temerrüt nedeniyle tahliyesine karar verilmesini istemiştir. …
 

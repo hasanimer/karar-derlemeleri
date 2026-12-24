@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 15. HD 2021/1283 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/670712900)
+
 Görüşme yolu ile çözülmeyen ihtilaf ve tartışmalar, Rusya Federasyonu'nun yürürlükteki mevzuatına uygun olarak Moskova Şehri Tahkim Mahkemesi'ne sevk edilmesine tabidir..." hükmünün yer aldığı, sözleşme gereğince taraflar arasındaki uyuşmazlık hakkında Moskova Şehri Tahkim Mahkemesinin ... numaralı dosyasında 05/03/2015 tarihinde karar verildiği, kararın kesinleştiği, tenfiz şartlarının gerçekleştiği gerekçesiyle davanın kabulüne, Moskova Şehri Tahkim Mahkemesi'nin A40-197200/14 dosya numaralı 05/03/2015 tarihli kararının tenfizine karar verilmiştir.
 Davalı vekili istinaf dilekçesiyle, davanın görevsiz mahkemede açıldığını, davanın görevli olan asliye hukuk mahkemesinde görülmesi gerektiğini, MÖHUK m.51 uyarınca tanıma ve tenfiz davalarında görevli mahkemenin asliye mahkemeleri olduğunu, asliye mahkemeleri tabirinden kastedilenin de asliye hukuk mahkemeleri olduğunu, hukuk sistemimizde revizyon yasağı olduğu için tenfiz davalarında esasa girilemeyeceğinden, tenfiz hâkiminin karara konu teşkil eden ticari uyuşmazlık üzerinde durmasının söz konusu olmadığını, bu nedenle tenfiz davalarında yabancı karara konu teşkil eden uyuşmazlık ticari de olsa ticaret mahkemelerinin kurulmasına sebep teşkil eden ihtisası gerektiren bir yön bulunmadığını, bundan dolayı ticari konulara ilişkin tenfiz davaları asliye hukuk mahkemesi tarafından görülmesi gerektiğini, yabancı makamlarca verilen kararın kamu düzenine uygun olup olmadığı incelenmeksizin tenfiz kararı verilmesinin hukuka aykırı olduğunu belirterek, yerel mahkeme kararının kaldırılması için istinaf kanun yoluna başvurmuştur. Uyuşmazlık, 6098 sayılı Türk Borçlar Kanunu'nun 470. ve devamı maddelerinde düzenlenen eser sözleşmesinden kaynaklanmaktadır.
 Davacı yüklenici, davalı ise iş sahibidir. İstinafa konu eldeki davada istinafa başvuran davalı yanın davanın görevsiz mahkemede açıldığı, aslında Asliye Hukuk Mahkemesi'nde görülmesi gerektiği ileri sürülmüş ise de, Yargıtay 15. Hukuk Dairesi’nin 28/02/2017 tarih ve 2016/6123 Esas, 2017/832 Karar sayılı kararında açıkça ifade edildiği üzere;
@@ -37,6 +39,8 @@ Milletlerarası özel hukuk bakımından kamu düzenine bakıldığında ise, ke
 mümkün olan konularda bilirkişiye başvurulamaz.” Keza aynı ilke 6754 sayılı Bilirkişilik Kanunu’nun Temel İlkeler başlıklı 3. maddesinin 2 ve 3’ncü fıkralarında da vurgulanmaktadır. İstinaf incelemesine konu davanın, tamamen hukuki bilgi ve inceleme çerçevesinde değerlendirilerek hakimlik mesleki gereğince ve takdir hakkı kapsamında karara bağlanabilecek hususları içerdiği, bu itibarla HMK’nın 266. maddesi hükmü gereğince bilirkişi raporu ile çözümlenecek bir uyuşmazlık olmadığı anlaşılmaktadır. Yapılan bu açıklamalar ışığında somut olayda; mahkemece tüm bu hususlar gözetilmek suretiyle davacı vekilinin tenfiz talebinin kabulüne karar verilmesi isabetli olmuştur. Açıklanan nedenlerle, 6100 sayılı HMK'nın 355. madde hükmü uyarınca istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak ve kamu düzeni gözetilerek yapılan istinaf incelemesi sonucunda, dosya kapsamına, kararın dayandığı delillerle yasaya uygun gerektirici nedenler ve ileri sürülen istinaf sebeplerine göre, mahkeme kararında usul ve esas yönünden yasaya aykırılık bulunmadığı anlaşılmakla, davalı vekilinin istinaf başvurularının HMK'nın 353/1-b-1. bendi gereğince esastan reddine karar verilmesi gerekmiştir.
 
 ## İstanbul BAM 46. HD 2021/1017 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/656608700)
 
 GEREĞİ DÜŞÜNÜLDÜ: Dava; tacir olan taraflar arasında imzalanan ticari iş birliği sözleşmesinden kaynaklı yabancı mahkeme ilamının tanınması ve tenfizi talebine yöneliktir. İstanbul BAM İş Bölümü kararları ortak hükümler 7.madde" Yabancı mahkeme kararlarının tanınması ve tenfizi istemli davalar sonucu verilen kararlar ile hakemlerce ve hakemlere ilişkin her türlü işlerle ilgili hüküm ve kararların incelenmesi, esas davaya ait hükmü incelemekle görevli daire tarafından yapılır" düzenlemesini içermektedir. Somut olay ticari netilikteki iş birliği sözleşmesinden kaynaklı yabancı mahkeme ilamının tanınması ve tenfizi istemine yöneliktir. İstanbul Bölge Adliye Mahkemesi iş bölümü kararının "Ticari nitelikteki alım-satım sözleşmesinden kaynaklanan her türlü davalar (ihtiyati haciz talebine ve ihtiyati hacze itiraza ilişkin davalar dâhil) sonunda verilen hüküm ve kararlara" ilişkin ilamların istinaf incelemeleri 12,13,14 ve 43. Dairelerine ait olup istinaf incelemesi yönünden bu daireler görevlidir. Hal böyle olunca HMK 352.madde gereğince dosyanın istinaf incelemesi 12, 13, 14 ve 43.
 Hukuk dairelerine ait olmakla dosyanın görevli daireye gönderilmesine karar vermek gerekmiş ve aşağıdaki şekilde hüküm tesis edilmiştir.
@@ -63,13 +67,19 @@ Hukuk Dairesi'nin 16.11.2017 tarih, ....K. sayılı ilamı ile Yargıtay 11. Huk
 
 ## İstanbul BAM 46. HD 2021/507 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/642929700)
+
 GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ: Dava, Yabancı hakem kararını tanıma ve tenfiz istemidir. Dairemizin görev alanı HSK'nın 02/09/2020 tarihli kararında belirtilen işlerle sınırlıdır. Hakimler ve Savcılar Kurulu'nun 02/09/2020 tarihli İstanbul Bölge Adliye Mahkemesi iş bölümü kararı gereğince 6545 sayılı yasasının 45.maddesi ile değişik 5235 sayılı yasanın 5.maddesi gereğince yabancı hakem kararlarının tenfiz ve tanınmasına ilişkin ilamların istinaf incelemeleri 12,13,14 ve 43. Hukuk Dairelerine ait olup istinaf incelemesi yönünden bu daireler görevlidir. Hal böyle olunca HMK 352.madde gereğince; dava dosyasının görevli İstanbul Bölge Adliye Mahkemesi 12,13,14 ve 43 Hukuk Dairelerine gönderilmesine karar vermek gerektiği kanaatine varılmış ve aşağıdaki şekilde hüküm tesis edilmiştir.
 
 ## İstanbul BAM 40. HD 2020/3731 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/592891500)
+
 GEREĞİ DÜŞÜNÜLDÜ: Dava ve uyuşmazlık, şirket ortaklığından kaynaklanan davaya ilişkin olarak Milletlerarası Ticaret Odası nezdinde görülmüş tahkim yargılaması çerçevesinde verilen hakem kararının tenfizi istemine ilişkindir. Hâkimler ve Savcılar Kurulu'nun, İstanbul Bölge Adliye Mahkemesi Hukuk ve Ceza Daireleri arasında yapılan iş bölümüne ilişkin 25/06/2020 gün ve 2020/564-586 sayılı kararı gereğince, uyuşmazlık konusu olan şirket ortaklığından kaynaklanan davaya ilişkin olarak Milletlerarası Ticaret Odası nezdinde görülmüş tahkim yargılaması çerçevesinde verilen hakem kararının tenfizi davalarının istinaf incelemesinin İstanbul Bölge Adliye Mahkemesi 12, 13, 14 ve 43'üncü Hukuk Dairelerine ait bulunduğu anlaşılmakla, dava dosyasının görevli daireye gönderilmesine dair aşağıdaki şekilde karar verilmiştir.
 
 ## İstanbul BAM 13. HD 2020/248 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/577134900)
 
 Bahis konusu ICC kararı incelendiğinde taraflar arasında tahkim şartının olduğu ve verilen kararın emredici hukuk kaidelerine, kanun düzenine aykırı bir durumun olmadığı, kararın kesin nitelikte olup tenfiz şartlarınında olduğu anlaşılmakla asıl davanın Reddine, Birleşen Bursa 2 Asliye Ticaret Mahkemesi' nin 2017/689 Esas sayılı davanın kabulüne ... " karar verilmesi gerektiği gerekçeleri ile;
 
@@ -79,9 +89,13 @@ Bahis konusu ICC kararı incelendiğinde taraflar arasında tahkim şartının o
 
 ## İstanbul BAM 12. HD 2020/214 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/571739300)
+
 GEREĞİ DÜŞÜNÜLDÜ :Alacaklı vekilinin; yabancı hakem kararının tenfizine ilişkin İstanbul 13.Asliye Ticaret Mahkemesinin 2018/748 Esas sayılı dosyasında verilen kararın, borçluların mal kaçırma ihtimaline binaen ihtiyati haczini talep ettiği, mahkemece, talebe konu tenfiz ilamının konusunun, yabancı hakem kararı olup, kesinleşmiş bir mahkeme kararı da olmadığı, borçlunun mal kaçırdığına dair bir delil bulunmadığı, ihtiyati haciz şartlarının oluşmadığı gerekçesiyle ihtiyati haciz talebinin reddine karar verilmiştir. Somut olayda; ihtiyati haciz isteminin reddine ilişkin karar istinaf edilmişse de; aynı konuda İstanbul 13.Asliye Ticaret Mahkemesi'nin 2019/1188 D.İş 2019/1261 Karar sayılı dosyasında yapılan istinaf istemi üzerine İstanbul Bölge Adliye Mahkemesi'nin 14.Hukuk Dairesi'nin 2019/2410 Esas 2020/158 Karar sayılı 12/02/2020 Tarihli kararıyla; ilk derece mahkemesi kararının kaldırılarak, ihtiyati haciz talebinin kabulüne karar verildiğinden, istinaf incelemesi talep edilen karara ilişkin başvuru konusuz kaldığından, ihtiyati haciz isteyen vekilinin istinaf başvurusu hakkında karar verilmesine yer olmadığına karar verilmiştir.
 
 ## İstanbul BAM 16. HD 2020/151 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/571342800)
 
 GEREKÇE:Dava, yabancı hakem kararının tenfizi talebine ilişkindir. Davalı vekili, asliye hukuk mahkemelerinin görevli olduğunu ileri sürmüş ise de, tarafların tacir olduğu ve uyuşmazlığın da ticari ilişkiden kaynaklandığı anlaşıldığından davanın asliye ticaret mahkemesinde görülmesi gerekir. Dolayısıyla davalı vekilinin bu yöne ilişkin istinaf talebi yerinde değildir. Davalı taraf istinaf dilekçesinde Bandırma mahkemelerinin yetkili olduğunu ileri sürmüş ise de, davalının cevap dilekçesinde bu hususu ileri sürmediği, kaldı ki dosya içerisinde örneği bulunan sözleşmede ve davalı vekilince dosyaya sunulan 02/05/2016 tarihli süre tutum dilekçesinde, davalının adresinin Bayrampaşa/İstanbul olarak belrtildiğinden bu husustaki istinaf talepleri de yerinde değildir. Öte yandan İngiltere ile Türkiye arasında iki taraflı adli yardımlaşma anlaşması mevcut olup (resmi gazete 05/07/1932/1681, resmi gazete 29/11/1940/4673) bu anlaşmada hakem kararlarının tenfizi düzenlenmemiştir. Bununla birlikte Anayasa'nın 90.maddesine göre usulüne uygun olarak onaylanan milletlerarası anlaşmalar kanun hükmündedir.
 
@@ -91,20 +105,28 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davalı vekilinin istinaf talebinin
 
 ## İstanbul BAM 17. HD 2019/2256 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/549502800)
+
 GEREĞİ DÜŞÜNÜLDÜ: İstanbul 3. Asliye Ticaret Mahkemesinin 2018/154 Esas, 2018/1338 Karar ve 27/12/2018 tarihli kararına karşı taraf vekili tarafından istinaf kanun yoluna başvurulmuş, dosya istinaf incelemesi yapılmak üzere dairemize gönderilmiştir.Dava, yabancı hakem kararının tenfizi istemine ilişkindir. Somut olayda, uyuşmazlığın 5684 sayılı Sigortacılık Kanunu'ndan kaynaklandığı anlaşılmıştır. 5235 sayılı Adli Yargı İlk Derece Mahkemeleri İle Bölge Adliye Mahkemelerinin Kuruluş, Görev ve Yetkileri Hakkında Kanunun 7035 sayılı kanun İle değişik 35. maddesi uyarınca, ceza ve hukuk dairelerinin numaraları İle aralarındaki iş bölümünün belirlenmesine ilişkin Hakimler ve Savcılar Kurulu Birinci Dairesinin sayılı kararı gereğince, ticari nitelikteki sigortacılık kanunu sözleşmesinden kaynaklanan her türlü davalar ( ihtiyati haciz talebine ve ihtiyati hacze itiraza ilişkin davalar dahil) sonunda verilen hüküm ve kararlara yönelik istinaf kanun yolu başvurularını İnceleme görevi İstanbul Bölge Adliye Mahkemesi 12,13 ve 14. Hukuk Dairesine verilmiştir.
 İstanbul Bölge Adliye Mahkemelerinin İş Bölümü kriterlerini düzenleyen ortak hükümlerin “7”.bendinde ise, yabancı mahkeme kararlarının tanınması ve tenfizi istemli davalar sonucu verilen kararlar İle hakem ve hakemlere ilişkin her türlü işlerle ilgili hüküm ve kararların incelenmesinin, esas davaya ait hükmü incelemekle görevli daire tarafından yapılacağı belirtilmiştir. Somut olayda, uyuşmazlığın 5684 sayılı Bankacılık Kanunu'ndan kaynaklandığı anlaşılmıştır.Açıklanan nedenlerle ve özellikle taraflar arasında yukarıda ayrıntılı şekilde ifade edildiği üzere Dairemizin görev alanına giren bir uyuşmazlık bulunmadığından, Dairemizin görevsizliğine, Dosyanın görevli ve İş bölümü bakımından yetkili İstanbul Bölge Adliye Mahkemesi 12,13 veya 14. Hukuk Dairesine gönderilmesine dair karar verilmesi gerekmekle aşağıdaki şekilde hüküm kurulmuştur.
 
 ## İstanbul BAM 13. HD 2019/1918 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/553327900)
+
 GEREĞİ DÜŞÜNÜLDÜ :Taraflar arasındaki uyuşmazlık, Hayat Koruma Sigortası kapsamında gerçekleşen riziko bedelinin tahsili talebinden kaynaklanmaktadır. Hâkimler ve Savcılar Kurulu Birinci Dairesi'nin 21/06/2019 tarih ve 678 sayılı kararı ile düzenlenen iş bölümünün Ortak Hükümler bölümünün 7. maddesine göre; "Yabancı mahkeme kararlarının tanınması ve tenfizi istemli davalar sonucu verilen kararlar ile hakemlerce ve hakemlere ilişkin her türlü işlerle ilgili hüküm ve kararların incelenmesi, esas davaya ait hükmü incelemekle görevli daire tarafından yapılır.." hükmü ile 17. Hukuk Dairesi iş bölümü 6. bendine göre; riziko mahalli konut ve işyeri olan mal ve sorumluluk sigortası sözleşmesi ile taşıma hukukundan doğup doğmadığına bakılmaksızın can-hayat sigortası sözleşmelerinden kaynaklanan davalar sonucu (rücu dâhil) verilen hüküm ve kararların istinaf inceleme görevi dairemize ait olmayıp 17. Hukuk Dairesi' ne ait olduğundan, dosyanın İstanbul Bölge Adliye Mahkemesi 17. Hukuk Dairesi' ne gönderilmesine karar verilmiştir.
 
 ## İstanbul BAM 17. HD 2019/1161 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/513052500)
 
 GEREĞİ DÜŞÜNÜLDÜ: İstanbul 13. Asliye Ticaret Mahkemesinin 2017/73 Esas, 2018/1079 Karar ve 29/11/2018 tarihli kararına karşı davacı vekili tarafından istinaf kanun yoluna başvurulmuş, dosya istinaf incelemesi yapılmak üzere dairemize gönderilmiştir. Dava, tanıma ve tenfiz istemine ilişkindir. Dava konusu, yabancı mahkeme kararının tercümelerinden, alacak isteminin otel bina yapımına ilişkin inşaat işlerine dair olduğu anlaşılmıştır. 6098 sayılı TBK nun 470 vd maddelerinde eser sözleşmesi düzenlenmiştir. Yasada, eser sözleşmesi, yüklenicinin bir eser meydana getirmeyi, iş sahibinin de bunun karşılığında bir bedel ödemeyi üstlendiği sözleşme olarak tanımlanmıştır. Eser sözleşmesi bir iş görme sözleşmesi olmakla birlikte, bu sözleşmede önemli olan husus çalışmanın kendisinden çok, bu çalışmadan ortaya çıkan ve objektif olarak gözlenmesi kabul olan sonuçtur. Hizmet sözleşmesinin konusu insan emeği, insan faaliyeti iken, eser sözleşmesinde konu bir şeyin, eserin ücret karşılığında imalıdır.
 5235 sayılı Adli Yargı İlk Derece Mahkemeleri İle Bölge Adliye Mahkemelerinin Kuruluş, Görev ve Yetkileri Hakkında Kanunun 7035 sayılı kanun İle değişik 35. maddesi uyarınca, hukuk ve ceza dairelerinin numaraları ile aralarındaki iş bölümünün belirlenmesine ilişkin Hakimler ve Savcılar Kurulu Birinci Dairesinin 13.02.2018 tarihli ve 208 sayılı kararı gereğince, “ İşin niteliği ve tarafların sıfatına bakılmaksızın eser (istisna) sözleşmelerinden kaynaklanan davalar sonucu verilen hüküm ve kararlar “ a yönelik istinaf kanun yolu başvurularını İnceleme görevi İstanbul Bölge Adliye Mahkemesi 15.Hukuk Dairesine verilmiştir. Aynı kararda, “Tacirler arası hizmet alım sözleşmesinden kaynaklanan her türlü davalar ( rücu dahil ) sonucu verilen hüküm kararlar “ a yönelik istinaf kanun yolu başvurularını inceleme görevi İstanbul Bölge Adliye Mahkemesi 17.Hukuk Dairesine verilmiştir. Somut olayda, taraflar arasında ki uyuşmazlık eser sözleşmesidir.
 Ortak hükümlerin yedinci bendinde, yabancı mahkeme kararlarının tanınması ve tenfizi istemli davalar sonucu verilen kararlar ile hakemler ile hakemlerce ve hakemlere ilişkin her türlü işler ile ilgili hüküm ve kararların incelenmesinin esas davaya ait hükmü incelemekle görevli daire tarafından yapılacağı, 9. Bentte ise alacağın temliki ve borcun akdinden doğan davalara ilişkin olarak verilen hüküm ve kararların istinaf incelemesinin alacak ve borcu doğuran temel uyuşmazlık ile ilgili davalar sonucu verilen hüküm ve kararları iş bölümüne göre incelemekle görevli daire tarafından yapılacağına yer verilmiştir. Yukarıda ifade edildiği üzere, taraflar arasında Dairemizin görev alanı içerinde bulunan tacirler arası hizmet alım sözleşmesi mevcut değildir. Açıklanan nedenlerle ve özellikle taraflar arasında Dairemizin görev alanı içerisinde bulunan bir uyuşmazlık bulunmaması nedeniyle Dairemizin görevsizliğine, Dosyanın görevli ve iş bölümü bakımından yetkili İstanbul Bölge Adliye Mahkemesi 15.Hukuk Dairesine gönderilmesi gerektiğine dair aşağıdaki karar verilmiştir.
 
 ## İstanbul BAM 5. HD 2019/917 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/499848600)
 
 Bununla birlikte asliye mahkemelerinden sayılan ticaret mahkemelerinin görev alanına 6545 sayılı Yasa ile değişik 5235 sayılı yasanın 5/4 maddesi ile ekleme yapılmıştır. İş bu 5/4.madde "12/1/2011 tarihli ve 6100 sayılı Hukuk Muhakemeleri yasanına ve 21/6/2001 tarihli ve 4686 sayılı Milletlerarası Tahkim yasasına göre yapılan tahkim yargılamasında; tahkim şartına ilişkin itirazlara, iptal davalarına, hakemlerin seçimi ve reddine yönelik davalar ile yabancı hakem kararlarının tanıma ve tenfizine yönelik davalara, ilişkin tüm yargılama safhaları, bir başkan ve iki üye ile toplanacak heyetçe yürütülür ve sonuçlandırılır..." hükmünü içermektedir.Böylelikle 5235 sayılı yasanın 5/4 maddesi ile MÖHUK 51 kapsamına göre görevli ve yetkili mahkemenin İstanbul Anadolu 9. Asliye Ticaret Mahkemesi olduğu anlaşıldığından, ilgili mahkemece yargılamaya devam edilmesi gerekirken, yazılı şekilde karar verildiğinden, davalı ... Sistemleri İnş.San. ve Tic.Ltd.Şti. Adına ...'nun istinaf itirazının kabulüne dair aşağıdaki şekilde karar verilmiştir.
 
@@ -113,6 +135,8 @@ Bununla birlikte asliye mahkemelerinden sayılan ticaret mahkemelerinin görev a
 2-6100 sayılı HMK 353/1-a-3. maddesi uyarınca İstanbul 9. Asliye Ticaret Mahkemesinin 07/09/2017 tarih ve 2017/898-688 sayılı görevsizlik kararının KALDIRILMASINA …
 
 ## İstanbul BAM 12. HD 2019/537 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/503001000)
 
 İLK DERECE MAHKEMESİ KARARI:Mahkemece; mahkemenin 28/05/2018 günlü celsesine mazeret bildirmeksizin katılmadığından, dava dosyasının HMK.150.maddesi gereğince işlemden kaldırıdığı, dosya işlemden kaldırıldıktan sonra HMK.nun 150/4,5.maddesi gereğince taraflarca usülüne uygun olarak 3 aylık yasal süre içerisinde yenilenmediğinden, HMK.nun 150/5 maddeleri uyarınca, davanın açılmamış sayılmasına karar verilmiştir.
 
@@ -128,9 +152,13 @@ HÜKÜM :Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusun
 
 ## İstanbul BAM 13. HD 2019/324 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/480416500)
+
 GEREĞİ DÜŞÜNÜLDÜ: Taraflar arasındaki uyuşmazlık; 5957 Sayılı Kanun' un 47/1 maddesine aykırılık nedeni ile kestiği idari para cezasının iptaline ilişkin İstanbul Hal Hakem Heyeti kararının iptali talebinden kaynaklanmaktadır. Hâkimler ve Savcılar Kurulu Birinci Dairesi' nin 25/10/2018 tarih ve 1666 sayılı kararı ile düzenlenen iş bölümünün Ortak Hükümler 7. bendine göre; " Yabancı mahkeme kararlarının tanınması ve tenfizi istemli davalar sonucu verilen kararlar ile hakemlerce ve hakemlere ilişkin her türlü işlerle ilgili hüküm ve kararların incelenmesi, esas davaya ait hükmü incelemekle görevli daire tarafından yapılır " hükmü gereğince ve 8. ve 9. Hukuk Daireleri iş bölümü 9. bendine göre; Özel yasalardan kaynaklanıp (Maden Kanunu, Taş Ocakları Nizamnamesi, Milli Müdafaa Mükellefiyeti Kanunu gibi) diğer hukuk dairelerinin görevi dışında kalan davalar nedeniyle verilen hüküm ve kararlar sonucu verilen hüküm ve kararların istinaf inceleme görevi dairemize ait olmayıp 8. ve 9. Hukuk Daireleri' ne ait olduğundan, dosyanın İstanbul Bölge Adliye Mahkemesi 8. veya 9. Hukuk Dairesi' ne gönderilmesine karar verilmiştir.
 
 ## İstanbul BAM 9. HD 2018/1891 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/460912200)
 
 Hakimler ve Savcılar Kurulu'nun 13/02/2018 tarih ve 208 sayılı İstanbul Bölge Adliye Mahkemesi Hukuk ve Ceza Daireleri arasında yapılan iş bölümü kararının ortak hükümlerinin 7.maddesine göre ''Yabancı mahkeme kararlarının tanınması ve tenfizi istemli davalar sonucu verilen kararlar ile hakemlerce ve hakemlere ilişkin her türlü işlerle ilgili hüküm ve kararların incelenmesi, esas davaya ait hükmü incelemekle görevli daire tarafından yapılır.'' Aynı iş bölümüne göre Dairemiz 3533 sayılı Tahkim Kanunu’ndan kaynaklanan uyuşmazlıklar nedeniyle verilen hüküm ve kararların istinaf incelemesi ile görevlidir.
 
@@ -147,6 +175,8 @@ Hakimler ve Savcılar Kurulu'nun 13/02/2018 tarih ve 208 sayılı İstanbul Böl
 Taraf vekillerinin istinaf başvurusunun HMK 'nun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 12. HD 2018/796 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/415544000)
 
 DAVA : Davacı vekili, davacının Norveç bayraklı, ... IMO numaralı ... adlı römorkörün maliki ve donatanı olduğunu, S... adlı römorkörün, 31 Ekim 2016 tarihli LOF 2000 formunda düzenlenen Kurtarma Sözleşmesi tahtında Bolivya bayraklı, ... IMO numaralı ... adlı gemiye ve içinde yüklü 3.075 mt hurda demir eşyasına kurtarma hizmeti verdiğini,davacının Beyoğlu... Noterliği'nin .... yevmiye nolu ihbarnamesiyle, .... A.Ş'ye, kurtarma ücret ve masraflarına ilişkin ihtilafın Kurtarma Sözleşmesi hükümlerine göre Londra'da Lloyd's kurtarma ve tahkim kuralları uyarınca tahkim yoluyla çözüleceğini, uyuşmazlık hakkında Londra'da Lloyds Kurtarma Tahkim Şubesi nezdinde tahkim davasını başlattığını, tahkim yargılaması sonucu Hakem... tarafından Temmuz 2017 tarihli kesinleşmiş hakem kararı ile;
 79.360-usd, kurtarma ücretinin ve1 Kasım 2016 tarihinden hakem kararının verildiği 11 Temmuz 2017 tarihine kadar işletilecek senelik %4,5 faiz ile hakem kararı tarihi 11 Temmuz 2017 tarihinden fiili ödeme gününe kadar %5,25 faizin, 25.642,58-usd masrafın 4.675-İngiliz Sterlini hakem kararı masrafının, 175-İngiliz Sterlini hakem atama ücretinin, 4.500-İngiliz Sterlini hakem ücretinin, 15.000-İngiliz Sterlini avukatlık ücretinin, davalı ... A.Ş tarafından davacıya ödemesine karar verildiğini belirterek tahkim kararı sonucu toplam 24.350- İngiliz Sterlini ile bu miktara dava tarihinden itibaren 3095 Sayılı yasa md 4-a hükmü gereğince Devlet Bankalarının I yıl vadeli Ingiliz Sterlini hesaba uyguladığı en yüksek faizinin fiili ödeme günündeki T.C Merkez Bankası efektif satış kuru karşılığı Türk Lirasının davalıdan tahsiline karar verilmesini talep etmiştir.

@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 15. HD 2007/7365 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/860384300)
+
 Yargıtayca verilen bozma kararına uyularak hüküm verilmiş olmasına ve Yargıtay İçtihadı Birleştirme Hukuk Genel Kurulu'nun 28.1.1994 günlü ve Esas: 1993/4, Karar:1994/1 Sayılı İçtihadı Birleştirme Kararında taraflar tahkim sözleşmesi veya şartında hakemlerin, uyuşmazlığı maddi hukuk kurallarına göre çözümlenmelerini öngördükleri takdirde, buna aykırı karar verilmesinin temyiz nedeni oluşturacağı kabul edilmesine taraflar arasındaki hakem şartında, uyuşmazlığın maddi hukuk kurallarına göre çözümleneceğine dair herhangi bir hüküm bulunmamasına bu nedenle temyiz konusu kararın HUMK’nın 533. maddesinde sayılan nedenlerle bozulabileceğinden dayanılan temyiz itirazları yasada öngörülen temyiz nedenlerinden hiç birisine uymadığından, davacı ... ve ...’ün tüm, davalı ve karşı davacılar ....San.Ltd.Şti. ile Tasfiye Halinde ... Konut Yapı Kooperatifi'nin aşağıdaki bendin kapsamı dışındaki sair temyiz itirazlarının reddi gerekmiştir.
 
 …
@@ -30,6 +32,8 @@ Yargıtayca verilen bozma kararına uyularak hüküm verilmiş olmasına ve Yarg
 SONUÇ:Yukarıda (1.)bentte yazılı nedenlerle davacı ve karşı davalı ... ve ...’ün tüm, davalı ve karşı davacılar şirket ile kooperatifin sair temyiz itirazlarının (1.)bent gereğince reddine, (2.)bent gereğince hakem kararının temyiz eden davalı ve karşı davacılar ....San.Ltd.Şti. ve ... Konut Yapı Kooperatifi yararına BOZULMASINA …
 
 ## Yargıtay 15. HD 2007/3494 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/859528000)
 
 Davacı (taşınmazın paydaşı), sözleşmenin ilk aşamasını yani imâr plânlarının hazırlanması ve onaylatılması işlerini davalı yapmadığı halde, yapmış gibi gösterdiğini, yapıldığı kabul edilse bile taşınmazlardan %40 yerine %52 oranında kesinti yapıldığından işin ayıplı olduğunu, bu konuda imâr planlarının iptâli için dava açtığını vs. ileri sürerek fesih hakkını kullandığını belirterek 06.05.2002 tarihinde noterde düzenlenen 20528 ve 20529 No’lu iki adet sözleşmenin feshini talep ve dava etmiştir.
 
@@ -45,6 +49,8 @@ SONUÇ: Yukarıda açıklanan sebeplerle davacının temyiz itirazlarının kabu
 
 ## Yargıtay 15. HD 2006/5635 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/861202600)
+
 Yargıtay İçtihadı Birleştirme Hukuk Genel Kurulu’nun 28.01.1994 ... ve Esas 1993/4, Karar 1994/1 sayılı İçtihadı Birleştirme Kararı ile “tarafların tahkim sözleşmesi veya şartında hakemlerin uyuşmazlığı maddi hukuk kurallarına göre çözümlenmesini öngördükleri takdirde buna aykırı karar verilmesinin temyiz nedeni oluşturacağı” kabul edilmiştir. Yanlar arasında imzalanan 19.03.1987 tarihli sözleşmenin 67.1 maddesinde ihtilâfların hakemde çözümleneceği, 80. maddesinde de “bu sözleşmenin uzatılan süre sonuna kadar T.C.Hükümetinin geçerli kanunlarına uygun olarak yürütüleceği, açıklamasının da kanunlara göre yapılacağı” kararlaştırıldığından ve hakemlerce tahkim yargılaması HUMK hükümlerine göre yapılmış olduğundan tarafların hakem kararına yönelik temyiz itirazları HUMK ve sözleşme hükümleri çerçevesinde incelenip değerlendirilmiştir.
 
 Hakemlerce yapılan yargılamaya, toplanan delillere, yanlar arasında imzalanan sözleşme hükümlerine, hükme dayanak asıl ve ek rapor içeriklerine, asıl dava konusu kesintilerin derecattan geçerek kesinleşen ilâm uyarınca yerinde olduğunun saptanmış bulunmasına göre taraf vekillerinin aşağıdaki bentlerin kapsamı dışında kalan diğer temyiz itirazları yerinde görülmemiş reddi gerekmiştir.
@@ -54,6 +60,8 @@ Hakemlerce yapılan yargılamaya, toplanan delillere, yanlar arasında imzalanan
 SONUÇ:Yukarıda 1. bentte açıklanan nedenlerle tarafların sair temyiz itirazlarının reddine, 2. ve 3. bentler uyarınca hakem kararının davalı ve karşı davacı idare yararına, 4. bent uyarınca davacı ve karşı davalı ortak girişim yararına BOZULMASINA …
 
 ## Yargıtay 15. HD 2006/5373 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/860065100)
 
 Yargıtay İçtihadı Birleştirme Hukuk Genel Kurulu’nun 28.01.1994 günlü ve E.1993/4 K.1994/1 sayılı içtihadı birleştirme kararında taraflar tahkim sözleşmesi veya şartında hakemlerin uyuşmazlığı maddi hukuk kurallarına göre çözümleneceğini öngördükleri takdirde buna aykırı karar verilmesinin temyiz nedeni oluşturacağı kabul edilmiştir. Taraflar arasındaki sözleşmenin Bölüm I Anlaşmazlıklar başlıklı 24. maddesinde bu sözleşmenin uygulanmasından dolayı taraflar arasında çıkan anlaşmazlıkların tahkim yolu ile ve Türk maddi ve usul hukuku kurallarına göre çözümleneceği, uyuşmazlığın çözümlenmesinde bu sözleşme ve ekleri ile Türkiye Cumhuriyeti Kanunlarının uygulanacağı kabul edilmiştir. Bu nedenle temyiz konusu karar HUMK.nun 533. maddesinde sayılan nedenlerle ve yasa ve sözleşme hükümlerine aykırılık hallerinde de bozulabileceğinden dosya ve temyiz nedenlerinin bu doğrultuda incelenmesi gerekli görülmüştür.
 
@@ -65,6 +73,8 @@ SONUÇ:Yukarıda 1. bentte yazılı nedenlerle davalı idarenin tüm, davacı y�
 
 ## Yargıtay 15. HD 2006/4739 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/860636300)
+
 Yanlar arasındaki 10.5.1985 tarihli sözleşmenin “Anlaşmazlıkların Çözümü” başlıklı 67.1 maddesinde ihtilafın hakemler eliyle karara bağlanacağı ve uyuşmazlığın giderilmesinde sözleşme hükümleri ile T.C. Tahkim Kanunu ve Mevzuatının dikkate alınacağı, “Sözleşmede Geçerli Olan Kanun” başlıklı 81. maddede ise T.C. Hükümetinin geçerli kanunlarına uygun olarak çözümleneceği hükme bağlanmıştır. Yargıtay İçtihadı Birleştirme Hkuk Genel Kurulu’nun 28.1.1994 gün ve 1993/4 esas, 1994/1 karar sayılı içtihadı birleştirme kararında tarafların tahkim şartı veya sözleşmede aralarındaki uyuşmazlığın çözümünde maddi hukuk kurallarının uygulanmasını öngörmeleri halinde hakemlerin bu kurallar uyarınca karar vermeleri gerektiği, buna aykırı karar verilmesinin temyiz sebebi oluşturacağı kabul edilmiş olduğundan temyize konu hakem kurulu kararının HUMK.nun 533. maddesinde sayılan sebebler dışında kanunlara ve sözleşmeye uygunluğu açısından da incelenmesi gerekmiştir.
 
 …
@@ -72,6 +82,8 @@ Yanlar arasındaki 10.5.1985 tarihli sözleşmenin “Anlaşmazlıkların Çöz�
 SONUÇ : Yukarıda 1. bentte yazılı nedenlerle tarafların sair temyiz itirazlarının reddine, hakem kurulu kararının 2. bentte yazılı nedenlerle davalı idare, 3. bentte yazılı nedenlerle taraflar yararına BOZULMASINA. 450 …
 
 ## Yargıtay 15. HD 2006/4723 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/860618600)
 
 Taraflar arasında imzalanan 21.05.1993 tarihli “Düzenleme Şeklinde Gayrimenkul Satış Vaadi ve Daire Karşılığı İnşaat Mukavelesi” başlıklı sözleşmenin 22. maddesinde; taraflar arasında ihtilaf olduğu takdirde anlaşmazlığın çözümlenmesi için Hakem kuruluna başvurulacağı belirtildikten sonra, hakemlerin seçilme usulü gösterilmiş ve “Hakem Kurulu Hukuk Mahkemeleri Kanunu’nun hükümlerine göre görev yapar” hükmüne yer verilmiştir. Hakemlerce de uyuşmazlık maddi hukuk kurallarına göre çözümlenmiş, taraflarca da bu hususta bir itirazda bulunulmamıştır. Yargıtay İçtihadı Birleştirme Hukuk Genel Kurulu’nun 28.01.1994 günlü ve Esas 1993/4, Karar 1994/1 sayılı İçtihadı Birleştirme Kararında, taraflar tahkim sözleşmesi veya şartında hakemlerin uyuşmazlığı, maddi hukuk kurallarına göre çözümlemelerini öngördükleri takdirde buna aykırı karar verilmesinin temyiz nedeni oluşturacağı kabul edildiğinden, temyiz incelemesi HUMK.daki düzenlemeler dışında yasa ve sözleşme hükümleri de dikkate alınarak yapılmıştır.
 
@@ -124,6 +136,8 @@ Yargıtay 6. Hukuk Dairesi'nin 12/02/2026 tarihli 2026/529 E. 2026/517 K. sayıl
 
 ## Ankara BAM 24. HD 2026/848 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1209859500)
+
 Yabancı hakem kararının Türk kamu düzenine aykırı olup olmadığının denetlenmesi sırasında kararın içeriğinin kamu düzenine aykırı olup olmadığı değil, kararın ülkemizde icra edilmesinin ve kararın icrasının sonuçlarının Türk kamu düzenine aykırı olup olmadığı incelenmelidir. Zira tenfiz hâkimince, yabancı hakem kararı esastan incelenemez ve hukuka uygunluğu denetlenemez. Şu durumda tenfiz hâkiminin, tenfiz şartları dışında, kararın içeriği üzerinde incelemede bulunma hak ve yetkisi bulunmamaktadır. Aksi hâlin kabulü, tenfiz hâkimini üst mahkeme görevini kendinde bulması şeklindeki bir sonuca götürecektir. (Yargıtay Hukuk Genel Kurulunun 2022/11-660 e., 2023/1066 k. sayılı ilamı)
 
 …
@@ -133,6 +147,8 @@ Davalının istinaf talebinin HMK.'nın 353/1/b-1.maddesi gereğince ESASTAN RED
 …
 
 ## Ankara BAM 31. HD 2026/475 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1206402400)
 
 Davacı vekili; davalının ve diğer üçüncü kişilerin dahil olduğu bir konsorsiyum ile Bahreyn'de bir kombine çevrim gaz türbini enerji santrali yapım işinin üstlenildiğini, müvekkilinin sözleşmeden doğan yükümlüklerin yerine getirdiğinden muaccel hale gelen alacağının ödenmesini talep edildiğini, tarafların alacak konusunda mutabık kalmalarına rağmen ödeme yapılmadığından sözleşmede yer alan tahkim şartı uyarınca tahkim davası ikame edildiğini, tahkim kararında hükmedilen miktarların halen ödenmemesi üzerine kararın tanınması gerektiğini ileri sürerek, Milletler arası Ticaret odası, Milletler arası Tahkim Divanının, 12 Haziran 2023 tarihli ve Dava No: 27123/0S1/KFH (EPP) numaralı Kararının ve 19 Eylül 2023 tarihli Ek Karar ile düzeltilmiş halinin tenfizine karar verilmesini talep ve dava etmiştir.
 
@@ -146,6 +162,8 @@ Her ne kadar mahkememizin 26/06/2025 tarihli ve 2024/838 E - 2025/492 K sayılı
 " şeklinde düzenleme yapılarak değiştirildiği, bu durumda, Yargıtay Hukuk Genel Kurulu'nun 27/06/2019 tarih 2017/19-930 Esas 2019/812 Karar sayılı ilamından da anlaşılacağı üzere , yabancı hakem kararlarının tanınması ve tenfizine ilişkin davalar maktu harca tabi olup, nispi harca tabi olmadığından ve davacı vekilince maktu harcın yatırılmış olduğu anlaşılmakla mevcut duruma göre yargılamaya devam olunmuştur.
 
 ## İstanbul BAM 15. HD 2026/271 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1197738100)
 
 Davacı arsa maliki vekili dava dilekçesi ile; taraflar arasında 15.03.2022 tarihinde Kartal 32 Noterliğinde ... yevmiye numaralı arsa payı karşılığı inşaat sözleşmesi yapıldığını, sözleşmenin 11/3 maddesinde "projenin hazırlanmasından sonrada aynı firma tarafından proje üzerinden arsa sahiplerine kalan bağımsız bölümlerin cephe, manzara, yön, blok ve konumu büyüklüğü vs hususları dikkate alarak farklı şerefiye bölgesi belirleyecektir." şeklinde hüküm bulunduğunu, davacı tarafından işlemlerin takip edilmesi için Kartal 32. Noterliğinin 15.03.2022 tarih ... yevmiye numaralı vekaletname verildiğini, vekaletname uyarınca işlemler takip edildiğini ve davacıya ... Ada 1 PArsel A1 blok 3. Normal ...nolu bağımsız bölümün tescilinin vekaletname ile davacının bilgisi dışında yapıldığını, davacının bu durumdan e-devlet üzerinden haberdar olduğunu, dairenin cephesinin doğu cephe peyzaj bölümüne cepheli olduğunu öğrenince; Kartal 9.
 Noterliğinin 23.06.2023 tarih ... yevmiye ile ihtarname gönderdiğini ve ihtarnamede daha önceki vaziyet planında, güney cepheli ... manzaralı olan dairesinin yerine verilmiş olan doğu cepheli peyzaj manzaralı daireyi kabul etmediğini ve bu durumun düzeltilmesi talebini ilettiğini, bu ihtara davalı şirket tarafından herhangi bir cevap verilmediğini, teslim edilen daire ile teslim edilmesi gereken daire arasında fiyat farkı olduğunu, davalıdan tahsiline karar verilmesi için iş bu davanın açıldığını, belirterek; daireler arasındaki fiyat farkı olarak; şimdilik 10.000,00 TL (fazlaya ilişkin haklarımız saklı kalmak ve daha sonra artırılmak üzere ) tazminatın 23.06.2023 tarihinden itibaren işleyecek avans faizi ile davalıdan tahsilini taleple dava etmiştir.
@@ -183,6 +201,8 @@ Taraflar arasında ihtilaf konusu alacakla ilgili tahkim şartının varlığı 
 
 ## Samsun BAM 3. HD 2025/1825 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184246100)
+
 Davacı vekilinin 30/08/2024 tarihli dava dilekçesinde özetle; davalı ile 09/10/2019 tarihli İnşaat ve Tünel İşleri Hidromekanik Tedarik HES Kuyuma/ Türkiye Ana sözleşmesi kapsamında eserin tamamlanarak teslim edildiği, kesilen faturalara yasal 8 günlük süre içerisinde ve sonrasında itiraz edilmediği, borcun ödenmemesi üzerine Samsun 6.noterliğinin 29/06/2021 tarihli ihtarnamenin keşide edildiğini, bunun üzerine davalı tarafın iade faturası düzenleyerek müvekkiline tebliğ ettiğini, müvekkilinin de iade faturasına noter kanalıyla itiraz ederek kabul etmediğini, davalı hakkında Vezirköprü icra müdürlüğünün .... esas sayılı dosya ile "iflas yolu ile adi takip" başlattığını, davalı takibe karşı itiraz ederek takibi durduğunu, işin DSİ genel müdürlüğü tarafından 23/10/2020 tarihinde geçici kabulünün yapıldığını, ....arafından 30/10/2020 tarihli tutanakla enerjiye uygun olduğunun onaylandığını, eksik ve ayıplı ifa iddiasının gerçeği yansıtmadığı gibi süresi içerisinde bildirilen eksik ve ayıpların tamamlandığını, esasen davalının sözleşmeyi feshetmediğini, müvekkili nam ve hesabına işlerin ikmalini sağlamadığını, patlayan boru sebebiyle müvekkilinin sorumluluğunun olmadığını, bu süreçte
 üretim kaybının olmadığını, takibe konu alacağın daha önce itirazın iptali davasına konu olduğunu, İstanbul Anadolu 3.asliye ticaret mahkemesinin .... sayılı dosyasında usulden red kararı verildiğini sonrasında hakem mahkemesince de yetkisizlik kararı verildiğini, bu davanın dayanağının yargıtay hukuk genel kurulunun .... esas .... karar sayılı ilamı olduğunu, bu karara göre tahkim sözleşmesinin bulunmasına rağmen iflas yoluyla ilamsız takip yapılmasını mümkün olduğunu beyanla Vezirköprü icra müdürlüğünün.... esas sayılı dosyasında davalının itirazının kaldırılarak depo kararı verilmesini ve gereği yerine getirilmez ise iflasına karar verilmesini talep ve dava ettiği anlaşılmıştır.
 
@@ -192,6 +212,8 @@ Yargıtay Hukuk Genel Kurulunun .... esas .... karar sayılı ilamının TMK 2.m
 Yargıtay Hukuk Genel Kurulu Çerçevesinde Tahkim Şartının Varlığı Halinde Genel İflas Yoluyla Takip Yapılmasının Değerlendirilmesi, Ankara Hacıbayram Üniversitesi Hukuk Fakültesi Dergisi, C.XXVI.Y 2022 Sa. 3)
 
 ## İstanbul BAM 45. HD 2025/1536 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188179400)
 
 Davacı vekili dava dilekçesinde özetle; müvekkili firma ile davalı firma arasında 19/01/2024 tarihli 00587260 sıra nolu "Denetim ve Tasdik Sözleşmesi" akdedildiğini, müvekkili sözleşme gereği yükümlülüğünü yerine getirdiğini ve davalıya sunduğu hizmet karşılığında fatura keserek tebliğ ettiğini, faturaların ödenmemesi sebebiyle alacağın tahsili için Bakırköy İcra 16. Dairesi'nin ... E. Sayılı takibi başlatıldığını ancak davalı firma borçlu olunmadığından bahisle takibe ve ferilerine itiraz ettiğini beyan ederek, itirazın iptaline, icra inkar tazminatına hükmedilmesine karar verilmesini talep ve dava etmiştir.
 

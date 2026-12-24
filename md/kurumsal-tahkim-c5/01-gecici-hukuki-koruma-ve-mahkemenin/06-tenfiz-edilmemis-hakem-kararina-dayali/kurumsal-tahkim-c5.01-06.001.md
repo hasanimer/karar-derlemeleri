@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 12. HD 2015/10027 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/397739600)
+
 Alacaklı tarafından ... 1. Asliye Hukuk Mahkemesi'nin 2014/106 D.İş sayılı ve 15.10.2014 tarihli ihtiyati haciz kararının uygulanması için aynı gün icra müdürlüğüne başvurulduğu, borçlunun talebi üzerine icra müdürlüğünce 27.10.2014 tarihinde 7 günlük süre içerisinde esas takibe geçilmediğinden ihtiyati hacizlerin kaldırılmasına karar verildiği, bu sefer alacaklının ihtiyati hacizlerin kaldırılması işleminin durdurulması ve yeniden hacizlerin konulması talebi üzerine icra müdürlüğünce 31.10.2014 tarihinde tenfizin bir dava olmadığı ve esas takibe geçilmediği nedeniyle talebin reddetmesi üzerine, alacaklının memurluk kararının iptali talebi ile icra mahkemesine başvurduğu anlaşılmıştır.
 
 İİK.nun 264. maddesi ihtiyati haczi tamamlayan merasimin koşullarını ve ihtiyati haczin düşmemesi için gerekli işlemlerin nelerden ibaret olduğunu düzenlemektedir. Bu maddenin 1.fıkrası uyarınca ihtiyati haciz dava açılmadan veya icra takibine başlanmadan evvel yaptırılmış ise alacaklının, haczin uygulanmasından, haciz gıyabında yapılmışsa haciz tutanağının kendisine tebliğinden itibaren yedi gün içinde takip talebinde bulunması ya da dava açması zorunludur.Somut olayda; ... 1. Asliye Hukuk Mahkemesi'nin 2014/106 D.İş sayılı ve 15.10.2014 tarihli ihtiyati haciz kararının 15.10.2014 tarihinde icra müdürlüğüne sunularak uygulanmasının istendiği ve alacaklı tarafından ... 1. Asliye Hukuk Mahkemesi 2014/394 Esas sayılı dosya ile Milletlerarası Ticaret Odası Arabuluculuk ve Tahkim Kuralları çerçevesinde tek hakem tarafından verilen ... numaralı ve 24.04.2014 tarihli hakem kararının tenfizi için 15.10.2014 tarihinde dava açıldığı görülmüştür.Buna göre Milletlerarası Ticaret Odası Arabuluculuk ve Tahkim Kuralları çerçevesinde verilen hakem kararının tenfizi için açılan dava, İİK. nun 264/1.maddesinde belirtilen dava kavramı içine ihtiyati haciz geçerliliğini sürdürmektedir.
@@ -29,11 +31,15 @@ O halde mahkemece şikayetin kabulü gerekirken yazılı gerekçe ile reddine ka
 
 ## Yargıtay 11. HD 2015/3429 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/171008600)
+
 İstem, ihtiyati haciz kararının kaldırılması talebine ilişkin olup, mahkemece hakem kararlarının kesinleşmesine gerek olmadığı gerekçesiyle itiraz reddedilmiştir. Ancak, ihtiyati haciz kararına dayanak gösterilen hakem kararı limited şirketten çıkma ve çıkma payının tahsili istemine ilişkindir. Çıkma kararı ise inşai nitelikte bir karar olup bu karara göre hesap ve tahakkuk eden çıkma payı ancak bu kararın kesinleşmesi ile infazı mümkün alacaklardandır. Bu durumda, ihtiyati haczin istem tarihi itibariyle muaccel bir para alacağından söz edilemez. Nitekim, alacaklı tarafça girişilen icra takiplerinin de bu gerekçeyle yetkili mahkemece iptal edilmiş olduğu anlaşılmaktadır. Bu durumda alacaklının İİK'nın 257. maddesinde öngörülen koşulların varlığını iddia ve ispat etmemiş olması da gözetilerek borçlunun 265. madde çerçevesindeki itirazının kabulüne karar vermek gerekirken aksi düşünceyle reddi doğru görülmemiş, bozmayı gerektirmiştir.
 
 SONUÇ: Yukarıda açıklanan nedenlerle, ihtiyati hacze itiraz eden vekilinin temyiz itirazlarının kabulü ile kararın ihtiyati hacze itiraz eden yararına BOZULMASINA …
 
 ## Yargıtay 19. HD 2011/7268 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/807349300)
 
 Mahkemece, MÖHUK’un 41/2.maddesi uyarınca tenfiz kararlarının kesinleşmeden icra edilemeyeceği, bu nedenle ihtiyati haczin kesin hacze dönüştürülmesinin mümkün olmadığı belirtilerek itirazın kabulüne, ihtiyati haczin kaldırılmasına karar verilmiş, hüküm ihtiyati haciz isteyen vekili tarafından temyiz edilmiştir.
 
@@ -75,6 +81,8 @@ Açıklanan nedenlerle, 6100 Sayılı HMK 355.madde hükmü uyarınca istinaf di
 
 ## İstanbul BAM 43. HD 2026/845 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1206654400)
+
 İLK DERECE MAHKEMESİ KARARI:İstinaf incelemesine konu 25/12/2025 tarihli ek kararı veren ilk derece mahkemesi tarafından ihtiyati tedbirin kaldırılmasını talebi hakkında yapılan inceleme ve değerlendirme sonunda,"İhtiyati tedbirin kaldırılmasını isteyen taraf vekilince de, 03/11/2025 tarihli tahkim kararı sunulmuş ise de, kararın kesinleştiğine ilişkin herhangi bir belge/evrak sunulmamıştır, ayrıca hakem kararının 03/11/2025 tarihinde verilmesi nedeniyle talep tarihi olan 18/11/2025 tarihi itibari ile hakem kararının kesinleşmesinin söz konusu olmayacağı anlaşılmaktadır.
 
 …
@@ -83,6 +91,8 @@ Anılan hakem kararı üzerine ihtiyati tedbirin kaldırılması talep edilmişt
 Ancak, HMK'nın 396/1.Maddesinde itiraz üzerine verilen kararlara karşı kanun yoluna başvurulması hakkındaki fıkraya atıf yapılmadığından, durum ve koşulların değişmesi sebebine dayalı olarak verilen ihtiyati tedbirin değiştirilmesine veya kaldırılmasına ya da talebin reddine ilişkin kararlara karşı istinaf yolu açık değildir.Her ne kadar ilk derece mahkemesinin ihtiyati tedbirin kaldırılmasına ilişkin talebin reddine dair kararına karşı istinaf yoluna başvurulmuş ise de; mahkemenin istinafa konu kararı, HMK'nın 396/1. maddesi gereğince durum ve koşulların değişmesi nedenine dayalı talep üzerine verilmiş olup, söz konusu ek karara karşı istinaf kanun yoluna başvurulması mümkün olmadığından ihtiyati tedbirin kaldırılmasını talep eden vekilinin istinaf dilekçesinin reddine karar verilmiştir.
 
 ## İstanbul BAM 13. HD 2026/670 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1200701100)
 
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ: Mahkemece; itiraza konu ihtiyati haciz kararına dayanak belgeler olan.... Noterliğinin ../11/2025 Tarih ve ... yevmiye nolu işlemle tercüme edilmiş 15/01/2025 tarihli nihai hakem kararı, ... Noterliğinin ./11/2025 Tarih ve ...yevmiye nolu işlemle tercüme edilmiş 04/08/2025 tarihli İsviçre Federal Mahkemesi 1. Hukuk Dairesi kararı ile kararın kesinleştiğine ilişkin tasdikname; itiraza cevap dilekçesi ve eklerine göre davacının yabancılık unsuru yönünden teminattan bağışık olması, tenfiz davasında irdelenecek tenfiz şartlarının olup olmamasının ihtiyati haciz irdelemesi yönünden belirleyici bir etkisinin olmaması, ihtimale göre mevcut kapsam itibariyle yakın ispat kuralları içinde engel bir tenfiz şartı eksikliğinin varid olmaması, …
 
@@ -99,10 +109,14 @@ Mahkemenin ''alacağın varlığına kanaat edinmiş olmasından'' anlaşılmas�
 
 ## İstanbul BAM 15. HD 2026/345 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1200979900)
+
 Davacı yan yüklenici, davalı ise iş sahibidir.Taraflar arasında; 03.08.2022 tarihli ...no'lu sözleşmesi akdedilmiştir.Somut olayda; talep eden vekili; İstanbul Tahkim Merkezi'nin 2024/DA-210 sayılı dosyasında verilen alacak olan toplam 6.080.810,87-TL' için ihtiyati haciz talep etmiş, mahkemece bu kararın ilam hükmünde olması sebebi ile teminatsız şekilde ihtiyati haciz kararı verilmiştir.Davalı yan bu kararın iptali için İstanbul Bölge Adliye Mahkemesinin 2025/7 hakem dosyası ile dava açmış, dava reddedilmiş ve halen Yargıtay aşamasındadır. Talep eden ise İstanbul 41. Asliye Hukuk Mahkemesinde , karara konu hakem kararının icra edilebilirlik şerhini almak için dava açmış, is bu davda ise Ticaret Mahkemesine görevsizlik kararı verilmiş, kararın istinaf edilmesi sonucu, İstanbul Bölge Adliye Mahkemesi 53 Hukuk Dairesi tarafından; 2026/84 E., 2026/93 K sayılı, 23.01.2026 tarihli kararı ile istinaf başvurusunun esastan reddine karar verilmiştir.Yurt içinde (Türkiye’de) verilmiş bir hakem kararına dayanarak ihtiyati haciz talep edilmesi süreci, 6100 sayılı Hukuk Muhakemeleri Kanunu (HMK) hükümlerine tabidir.
 Süreç, kararın kesinleşip kesinleşmediğine ve icra edilebilirlik durumuna göre iki ana başlıkta toplanır. Hakem Kararı Verildikten Sonra İhtiyati Haciz'de; hakem kararı olsa bile, bu karar doğrudan bir "ilam" (mahkeme kararı) gibi icra edilemez. İhtiyati haciz bu aşamada kritik bir koruma sağlar. İcra edilebilirlik şerhi öncesi, yani kararın uygulanabilir olduğunu gösteren belge alınana kadar geçen sürede ihtiyati haciz talep edilebilir.
 
 ## İstanbul BAM 12. HD 2025/1811 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1177113200)
 
 TALEP: Alacaklı vekili; ihtiyati haciz talep eden tarafından Yağlı Tohumlar ve Yağ Birlikleri Federasyonu (...) tarafından ver ilen 03/04/2024 tarihli ve ... numaralı numaralı kesinleşmiş tahkim kararında, tarafların sözleşmeyi 13/09/2022 akdettikleri ve ihtiyati haciz talep edenin karşı taraftan alacaklı olduğunu iddia ettiği, İstanbul Anadolu 4. ATM nin 2024/812 Esas 2025/491 Karar sayılı ilamı ile yabancı tahkim kararının tenfizine karar verildiği ancak tenfiz kararının henüz kesinleşmediği gerekçesiyle ihtiyati haciz kararı verilmesini talep etmiştir.
 
@@ -118,6 +132,8 @@ verilmiştir.
 
 ## İstanbul BAM 12. HD 2025/1624 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1172541000)
+
 GEREĞİ DÜŞÜNÜLDÜ : İhtiyati haciz isteyen taraf, yabancı hakem kararına göre lehine para alacağına hükmedildiğini belirterek ihtiyati haciz isteminde bulunmuş, Mahkemece ihtiyati haciz kararı verilmiş, itiraz eden, hakem kararının kesinleşmediğini, temyiz yolunun açık olduğunu, tenfiz edilmediğini, apostille şerhinin olmadığını belirterek ihtiyati haczin kaldırılmasını talep etmiştir.
 
 İtiraz üzerine mahkemece; karşı tarafın yabancı hakem kararına karşı 02/04/2025 tarihinde temyiz yoluna başvurduğu, böylece tahkimde verilen kararın da henüz kesinleşmediği, nitekim talep edenin de apostille şerhini sunamadığı görüldüğünden itirazın kabulü ile ihtiyati haciz kararının kaldırılmasına karar verilmiştir.Alacaklı vekili; karşı tarafın, GAFTA kararının temyizde olması nedeniyle kesinleşmediği iddiasının, ihtiyati haciz kurumunun niteliğiyle bağdaşmadığını, karşı tarafın, karara karşı temyiz yoluna başvurmuş olması, kararın "bağlayıcı" niteliğini ve ihtiyati haciz için "güçlü delil" olma vasfını ortadan kaldırmayacağını, ihtiyati haciz, nihai bir icra işlemi olmadığından, kararın tüm kanun yollarından geçerek kesinleşmesi şartı aranmadığını ileri sürerek itirazın kabulüne ilişkin ek kararın kaldırılmasına karar verilerek itirazın reddine karar verilmesini talep etmiştir.Yabancı hakem kararının temyiz edildiğinden henüz keşinleşmediği anlaşılmaktadır. MÖHUK 60 (1)madde uyarınca "Kesinleşmiş ve icra kabiliyeti kazanmış veya taraflar için bağlayıcı olan yabancı hakem kararları tenfiz edilebilir.
@@ -128,6 +144,8 @@ Yerleşik yargı uygulamasında; kesinleşmiş hakem kararı açılan tenfiz dav
 İhtiyati haciz talep eden vekilinin istinaf başvurusunun HMK'nun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Adana BAM 9. HD 2025/699 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1139202900)
 
 Davacı vekili dava dilekçesinde özetle; taraflar arasında Londra’da görülen tahkim yargılaması sonucunda 15.01.2024 tarihli hakem kararı ile davacı şirketin alacaklı olduğuna hükmedildiğini, hakem kararının tanınması ve tenfizi istendiğini, karara konu alacağın rehin veya başka şekilde güvence altına alınmadığı ileri sürülerek teminat aranmaksızın 55.495,80 USD alacağı karşılayacak şekilde borçlunun taşınır ve taşınmaz malları ile üçüncü kişilerdeki hak ve alacaklarının ihtiyaten haczine karar verilmesi talep edilmiştir.
 
@@ -141,6 +159,8 @@ Somut olayda, davacı tarafından, taraflar arasındaki sözleşme kapsamında d
 dair verilen ara kararda isabetsizlik yoktur. Bu sebeplerle, davacı vekilinin aksi yöndeki istinaf sebepleri yerinde görülmemiştir.
 
 ## İstanbul BAM 43. HD 2025/559 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1137318000)
 
 TALEP : İhtiyati haciz talep eden davacı vekili dava dilekçesinde özetle; ... (...) nezdinde yürütülen tahkim yargılamasında verilen 29/04/2024 tarihli ve 1206 sayılı 26/07/2024 tarihli ve 1206A sayılı hakem kararlarının tenfizini talep ettiklerini, davacı ile davalı arasında 24/08/2022 tarihinde +/-%10 opsiyonlu 6.000 ton Rus menşeli keten tohumunun CIF Marmara koşullarında ton başına 570 ABD doları üzerinden davacı tarafından davalıya satılmasını konu alan bir satış sözleşmesinin akdedildiğini, Sözleşmenin 14.maddesine göre, sözleşme, …
 
@@ -158,6 +178,8 @@ GEREKÇE:Talep; yabancı mahkeme kararının tenfizi istemiyle açılan derdest 
 HÜKÜM: Yukarıda açıklanan nedenlerle: İhtiyati hacze itiraz eden davalı vekilinin istinaf başvurusunun KABULÜ İLE; istinaf incelemesine konu İlk Derece Mahkemesinin 20.02.2025 tarihli ihtiyati hacze vaki itirazın reddine ilişkin ara kararın HMK'nın 353(1)b-2 maddesi uyarınca KALDIRILMASINA …
 
 ## Ankara BAM 31. HD 2025/264 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1129274500)
 
 İhtiyati haciz talep eden davacı vekili tarafından verilen 12/12/2024 tarihli dava dilekçesinde özetle; Milletlerarası Ticaret Odası Tahkim kuralları uyarınca tanzim edilen 27123/OSI/KFH (EPP) numaralı ve 12/06/2023 tarihli hakem kararının tenfizine karar verilmesini ve dava sonuçlanıncaya kadar tenfize konu hakem kararında müvekkili lehine hükmedilen 1.838.631,62 USD (1.398.373,66 USD ana para alacağı ve 440.257,96 USD faiz alacağı) muaccel alacağın teminat altına alınması amacıyla davalının taşınır, taşınmaz malları ve 3. kişilerdeki hak ve alacakları üzerine ihtiyati haciz konulmasına karar verilmesini talep etmiştir.
 

@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2025/723 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1206065200)
+
 Davacı vekili; müvekkili ile davalı arasında bazı malların müvekkiline satışı ve gönderilmesi hususunda anlaşıldığını, bu kapsamda proforma faturada yer alan ürünleri temin ederek göndermesi karşılığında 106.100 USD mal bedeli ve 18.625 USD nakliye bedeli olmak üzere toplam 124.725 USD ödendiğini ancak davalının mallardan bir kısmını aradan geçen iki yıla yakın zamana rağmen göndermediğini, ihtarnameyle ürün bedeli ve nakliye ücreti için ödenen toplam 86.500 USD nin iadesinin talep edildiğini ancak davalının mallara gemi taşıması sırasında Yunanistan makamlarınca el konulduğunu belirttiğini, bu durumdan davalının sorumlu olduğunu ileri sürerek 86.500 USD alacağın temerrüt tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -37,9 +39,13 @@ Davacı vekilinin temyiz itirazlarının reddi ile direnme kararının ONANMASIN
 
 ## İstanbul BAM 13. HD 2024/1230 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1048333300)
+
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacının istinaf başvurusunun 6100 sayılı HMK' nın 353/1-b1 maddesi gereğince ESASTAN REDDİNE, 2-Harçlar Kanunu gereğince istinaf eden tarafından yatırılan istinaf kanun yoluna başvurma harcının hazineye gelir kaydına, 3-Karar tarihi itibariyle Harçlar Kanunu gereğince alınması gereken 427,60-TL istinaf karar harcı istinaf eden davacı tarafından peşin olarak yatırıldığından yeniden harç alınmasına yer olmadığına, yatırılan harcın hazineye gelir kaydına, 4-İstinaf yargılama giderlerinin istinaf talep eden üzerinde bırakılmasına, 5-Artan gider avansı bulunması ve talep halinde yatıran tarafa iadesine, Dosya üzerinde yapılan inceleme sonucunda HMK'nın 361/1. maddesi gereğince kararın taraflara tebliğ tarihinden itibaren iki haftalık yasal süre içerisinde Yargıtay temyiz yasa yolu açık olmak üzere 12/07/2024 tarihinde oy birliği ile karar verildi.
 
 ## İstanbul BAM 13. HD 2021/340 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/646338000)
 
 İlk derece Mahkemesinde yapılan inceleme sonucunda verilen karara karşı istinaf kanun yoluna başvurulmuş olmakla dava dosyası incelendi:
 
@@ -61,6 +67,8 @@ devletlerde bulunan taraflar arasındaki mal satım sözleşmelerine uygulanaca�
 arasında kararlaştırılan bedel çeşitli zamanlarda ödendiğini belirterek davalı şirketin davacı tarafa herhangi bir borcu bulunmadığından davanın reddine ve davacı tarafından haksız ve kötüniyetli olarak başlatılan icra takibi nedeniyle % 20 kötüniyet tazminatına hükmedilmesine karar verilmesini talep etmiştir.
 
 ## Yargıtay 15. CD 2018/4636 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/434800600)
 
 Dolandırıcılık suçunun iadeye engel oluşturacak suç kapsamında olmadığı ve dosya kapsamına göre, başkaca bir iade engelinin de bulunmadığı dikkate alınarak, mahkemece, 5237 sayılı TCK’nın 9 ve 6701 sayılı Kanun’un 18/1 ve 19/1. maddeleri gereğince verilen iade talebinin kabulüne dair kararda bir isabetsizlik bulunmamıştır.
 
@@ -85,6 +93,8 @@ Davalı satıcı bilirkişi raporuna itiraz gerekçesinde mal bedelinin %30’un
 
 ## Yargıtay HGK 2021/112 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/660658500)
+
 Davacı vekili dava dilekçesinde; müvekkilinin Köy Hizmetleri Genel Müdürlüğü bünyesinde mevsimlik işçi olarak çalışmaya başladığını, işe başladığı tarihten itibaren Türkiye Yol-İş Sendikası üyesi olduğunu, 2001 yılında kadroya alındığını, 2005 yılında Köy Hizmetleri Genel Müdürlüğü’nün kapatılması üzerine İzmir İl Özel İdaresinde daha sonra kurumlar arası geçiş yaptırılarak İzmir Tarım İl Müdürlüğünde çalışmaya devam ettiğini, müvekkilinin 2001 yılında kadroya alınması sırasında mevsimlik işçi statüsünde çalıştırıldığı önceki hizmet süresinin derece ve kademe tespitinde dikkate alınmaması nedeni ile eksik ücret aldığını, bu durumun eşitlik ve eşit davranma ilkesine aykırı olduğunu belirterek yapılan intibakının yanlış yapıldığının tespiti ile derece ve kademesinin belirlenerek bir kısım fark işçilik alacaklarının davalıdan tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -101,6 +111,8 @@ Davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel D
 
 ## İstanbul BAM 13. HD 2025/334 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1124565100)
+
 İLERİ SÜRÜLEN İSTİNAF SEBEPLERİ: Davalı vekili istinaf dilekçesinde özetle; Dava dilekçesi ve tensip zabtı müvekkili şirkete 22.11.2022 tarihinde teslim edildiği ptt sorgusunda gözükse de ekte sunulan ptt sorgu belgesinden, dava dilekçesinin yer aldığı ... nolu tebligat hangi daimi çalışana teslim edildiğinin yazılmadığını ve bilinmediğini, Uyap sisteminde tebligat zarfına ulaşılamadığını, müvekkil şirketin kesinlikle kendilerine dava dilekçesinin tebliğ edilmediği konusunda ısrar ettiğini, tebligat zarfı fiziken dosyada aranacak olup tebliğ mazbatası taraflarınca inceleneceğini, iş bu inceleme neticesinde müvekkili davalı şirkete usulüne uygun tebliğ yapılmadığının sübuta ereceğini, tebligatın usulüne uygun olarak yapılmadığını, Ayrıca dosyadan ekte sunulan ptt sorgusuna konu ... nolu tebligat yine ekte sunulan ptt sorgusu sonucunu gösteren belgede tebligatın daimi çalışan ...
 Teslim edildiği şerh düşüldüğünü, (şirket yetkilisi ... ) haberdar olunca taraflarınca talep edildiği ve yerinde inceleme yapıldığını, bu inceleme sırasında dosyaya ayıba ilişkin mailler sunulduğunu ve davacı tarafça da kabul edildiğini, Mahkemenin süresi içinde cevap dilekçesi verilmediği gerekçesi ile ayıp ihbarlarını dikkate almaması ve yargılamayı bitirmesinin hatalı olduğunu, davacı tarafında kabulü olmasına rağmen ayıp ihbarına konu maillerin yok sayılmasının hatalı olduğunu, Rapora karşı beyan dilekçesinde de belirttiği üzere davaya konu faturalara karşı müvekkili şirketin davacıdan ihracata konu ürünü satın aldığını, davacı şirketin ürünü hazırladığını ve müvekkilinin muhatap olduğu şirkete gönderildiğini, Yurt dışı prosedürleri gereğince , ihracat yapılan firmanın ürünü teslim aldıktan sonra ayıbı ihbar ettiğini, Dosyaya sunulan mail tarihi dikkate alındığında Türk Borçlar Kanunu ve Uluslararası satım sözleşmelerine göre CISG' de derhal bildirim yükümlülüğü sadece CISG 39/1 anlamında uygun bir süre içerisinde talep edildiğini, bu süre asgari olan süre olduğunu, sürelerin maksimum olduğu an ise , gizli ayıplarda geçerli olduğunu ve iki yıl olduğunu, Dosyaya sunulan ayıp
 ihbarı ve iade faturalarından da anlaşılacağı üzere davacının da kabul ettiği üzere müvekkili davalının ihracat yaptığı firma tarafından ayıp ihbarında bulunulduğunu, bunun üzerine müvekkil davalının yasal süresi içinde kendisine gelen maili eklemek sureti ile davacıya durumu bildirdiğini, Bilirkişinin de tespit ettiği üzere iade faturaları kesildiğini, davacının kabulünde olduğu üzere mail ile ihbar yapıldığını ve davacının hiçbir süreçte sattığı malın ayıplı olmadığı konusunda beyanı olmadığını, İlk derece mahkemesinin yargılamayı yaparken; Öncelikle usulsüz tebligat hususunu atladığını, akabinde davalı müvekkil şirketin beyan ve kabullerinde ayıba konu mailleri yok saydığını, ayrıca davacının kabulünde olan ve bilirkişi raporunda dahi ayıba konu mailler irdelenmesine rağmen dikkate alınmadığını, İleri sürerek, ilk derece mahkemesi kararının kaldırılarak davanın reddine karar verilmesini talep etmiştir.
@@ -110,6 +122,8 @@ ihbarı ve iade faturalarından da anlaşılacağı üzere davacının da kabul 
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davalının istinaf başvurusunun 6100 Sayılı HMK' nın 353/1-b1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Yargıtay 11. HD 2023/739 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/912135500)
 
 Davacı vekili dava dilekçesinde; davalının sattığı kullanılmış katalitik konvertörlerin yaptırılan muayenesinde satıcı tarafından beyan ve taahhüt edilen özellikleri taşımadığının, tehlikeli kimyasal kirliliği haiz olduğunun, dolayısıyla geri dönüşümde kullanılmasının mümkün olmadığının anlaşıldığını, gönderilen malların ayıplı olduğunu ileri sürerek sözleşmeden dönülerek malın davalıya iadesi ve davalıya ödenen 164.785,00 USD'nin 18.06.2013 tarihinden itibaren işleyecek en yüksek mevduat faiziyle birlikte davalıdan tahsilini talep etmiştir.
 
@@ -130,6 +144,8 @@ Milletlerarası Mal Satımına İlişkin Sözleşmeler Hakkında Birleşmiş Mil
 İlk Derece Mahkemesi kararının BOZULMASINA …
 
 ## İstanbul BAM 16. HD 2020/1183 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/583810900)
 
 GEREKÇE: Dava, Hakem kararının tenfizi istemine ilişkindir. Eldeki davanın davalısı ... A.Ş, eldeki davanın davacısı ise ... aleyhine İsviçre Daireleri Tahkim Kurumu'nda açtığı davanın yargılaması sonunda taleplerinin reddedildiği ve ... A.Ş'nin ...'ye tahkim süresince hukuki temsil nedeniyle maruz kaldığı maliyetler konusunda tazminat olarak 24.405,05 İsviçre frangı ödemesine karar verilmiş olup davacı taraf hakem kararındaki bu hükmün infazını istemektedir. Taraflar arasındaki sözleşmenin incelenmesinde, 3.maddede tahkim hususunun düzenlendiği, uyuşmazlığın tahkimle çözüleceğinin, tahkimin Zurih'te yapılacağı ve İsviçre maddi hukukunun geçerli olduğunun kabul edildiği görülmüştür. Ayrıca tahkim sürecinde Zurih'te taraflarca belirlenen kurallar çerçevesinde tahkim yargılamasının yapıldığı, tarafların savunma hakkına uyulduğu, hakem kararında Türk kamu düzenine, genel ahlaka aykırı bir yön bulunmadığı, kararın usulüne uygun bir şekilde kesinleştiği, kararın MÖHUK uyarınca tenfizinin kabil olduğu anlaşılmıştır. Ayrıca karar düzeltme talebinin de reddedilerek kararın 02/02/2015 tarihinde kesinleştiği görülmüştür.
 Davalı taraf her ne kadar istinaf dilekçesinde savunma haklarının kısıtlandığını, Hakemin, müvekkilinin sunduğu 12/11/2014 tarihli dilekçeyi reddettiğini, müvekkilinin bu dilekçesinde yapılan mutabakat ile 160.000,00 USD tazminat alacağından sadece 65.000,00 USD'lik kısmının ödendiğini ve ödemeyi ... şirketinin yaptığı ve bu şirketin karşı tarafın Türkiye acentesi olduğu ve onun adına hareket ettiğine dair belgeleri sunduğunu ileri sürmüş ise de, Hakem kararının dairemizce yapılan incelemesinde bu delillerin değerlendirildiği, tartışıldığı ve bir sonuca varıldığı görülmüştür. Yapılan bu açıklamalar gözetildiğinde davalı vekilinin istinaf talepleri yerinde görülmemiştir.Hal böyle olunca usul ve yasaya uygun olan ilk derece mahkemesi kararına yönelen davalı vekilinin istinaf taleplerinin reddi gerekmiş ve aşağıdaki şekilde hüküm kurulmuştur.
@@ -168,6 +184,8 @@ Davalı vekili cevap dilekçesinde özetle: Davacının piyasada yaptığı ara�
 
 ## Yargıtay 19. HD 2007/9808 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/891519600)
+
 Davanın temelinin, ... 1.İcra Müdürlüğü’nün 2006/6701 sayılı dosyası olmasına rağmen; dosya içinde aynı İcra Müdürlüğü’nün 2006/670 sayılı dosyasının bulunduğu görülmüştür. Bu durumda ilgili ... 1.İcra Müdürlüğü’nün 2006/6701 sayılı icra dosyasının eklenmesinden sonra gönderilmek üzere dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 08.11.2007 gününde oybirliğiyle karar verildi.
 
 ## İstanbul Anadolu 1. Asliye Ticaret Mahkemesi 2026/277 K.
@@ -177,6 +195,8 @@ Sözleşmenin 7.2. maddesinde yer alan yetki sözleşmesinin borç ilişkisinden
 Somut uyuşmazlıkta, münhasır yetki veya kamu düzeninin söz konusu olmadığı, yetkili kılınan mahkemenin belirli olduğu, yetki şartında öngörülebilirlik koşulunun gerçekleştiği, yetki sözleşmesinin taraflarının tacir olduğu, tacirler arasında TTK hükümlerinin uygulanması gerektiğinden TBK'nın 20.vd. maddelerinin genel işlem şartlarına ilişkin hükümlerinin uygulanmasında tacirin özenli davranma borcunun da gözetilmesi gerektiği, buna göre yetki sözleşmesinin geçerlilik koşullarını taşımakta olduğu, HMK'nın 17. maddesi gereğince yetki sözleşmesinde belirlenen yetki şartının genel yetkili mahkemelerin yetkisini kaldırdığı anlaşılmaktadır.Açıklanan nedenlerle, davalı vekilinin milletlerarası yetki itirazının kabulü ile; 5718 sayılı MÖHUK 47. maddesi ile taraflar arasındaki sözleşmenin 7.2. maddesi gereğince sözleşmeye dayalı davalarda ---------- Eyalet Mahkmeleri'nin yetkili olduğu, bundan dolayı taraflar arasındaki uyuşmazlıkta 6100 sayılı HMK'nın 114/1-a maddesi uyarınca Türk Mahkemeleri'nin yargı hakkının bulunmadığı tespit edilerek davanın usulden reddine karar verilmiş ve aşağıdaki şekilde hüküm kurulmuştur.
 
 ## İstanbul BAM 13. HD 2025/370 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1126363600)
 
 İlk derece Mahkemesinde yapılan inceleme sonucunda verilen karara karşı istinaf kanun yoluna başvurulmuş olmakla dava dosyası incelendi:
 

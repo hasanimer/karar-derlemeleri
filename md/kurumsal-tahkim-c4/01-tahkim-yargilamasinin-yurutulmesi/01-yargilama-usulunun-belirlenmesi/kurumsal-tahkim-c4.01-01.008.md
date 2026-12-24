@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 45. HD 2023/910 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/913258600)
+
 İLK DERECE MAHKEMESİ KARARI Mahkemece; "Dava konusu somut uyuşmazlıkta yabancı hakem kararının konusunun taraflar arasında yapılmış geçici transfere ilişkin düzenlenen sözleşmeden kaynaklandığı, bu bilgiler ışığında Yargıtayın (19. Hukuk Dairesinin 26/01/2007 tarih, 2016/11095 Esas, 2007/451 Karar) yerleşik içtihat ve uygulamaları ile esas uyuşmazlığın konusuna göre mahkememiz işbu davaya bakmaya görevli olduğu anlaşıldığından, davalı tarafın görev itirazının reddine karar verilmiştir.
 
 …
@@ -59,6 +61,8 @@ Davacı vekilinin istinaf başvurusunun KABULÜ ile, Ankara 1. Asliye Ticaret Ma
 
 ## İstanbul BAM 12. HD 2022/1208 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/804363000)
+
 Dava, yabancı hakem kararının tenfizi istemine ilişkindir.
 
 …
@@ -74,6 +78,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle: Davacı ve davalı vekilinin istinaf 
 
 ## Ankara BAM 27. HD 2022/361 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/750047700)
+
 Davalı ......Ltd. Şti. vekili özetle; sözleşmede her türlü uyuşmazlığın tahkim yoluyla çözüleceğinin kararlaştırıldığını, davaya konu uyuşmazlık da tahkim şartı gereğince yürütülmüş olan hakem yargılamasından doğduğundan tahkimde görülmesi ve bu nedenle davanın usulden reddine karar verilmesi gerektiğini, müvekkiline husumet yöneltilemeyeceğini, talebin hakeme yöneltilmesi gerektiğini, hakem kararının iptali üzerine taraflarca yeniden tahkim yargılaması başlatıldığını, hakem heyetinin Ankara 10.
 
 …
@@ -86,6 +92,8 @@ Sözleşmede tahkim şartı bulunmaktaysa da, hakem ücretine ilişkin uyuşmazl
 Somut olayda hakem kararı iptal edilmiş olmakla hakem ücretinin haklılık durumuna göre paylaştırılması mümkün bulunmadığından hakem ücretinin tamamından tahkim yargılamasını başlatmış olan davalılar sorumlu olduğundan davanın kabulüne dair mahkeme kararı dosya kapsamına, usul ve yasaya uygun bulunduğundan davalı ... ...A.Ş. vekilinin istinaf başvurusunun esastan reddine; kanunda yazılı haller dışında, yargılama giderlerinin aleyhine hüküm verilen taraftan alınmasına karar verilmesi gerektiği (HMK 326) ve davanın kabulüne karar verilmekle kendisini vekille temsil ettirmiş olan davacı lehine karar tarihindeki Avukatlık Asgari Ücret Tarifesi gereğince hüküm altına alınan meblağ üzerinden hesaplanacak avukatlık ücretinin hüküm altına alınması gerekirken davacı lehine avukatlık ücretine karar verilmemiş olması doğru olmadığından davacı vekilinin istinaf başvurusunun kabulüyle, HMK 353/1.b.2 madde gereğince kararın kaldırılmasına, davanın kabulü ile davacı lehine avukatı ücretine karar vermek suretiyle yeniden hüküm tesisine karar verilmiştir.
 
 ## Sakarya BAM 7. HD 2021/1592 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/711221300)
 
 Davalı vekili cevap dilekçesinde özetle; davacının tahkim sözleşmesinin aslını dava dilekçesi ile birlikte sunmamış olduğundan davanın reddinin gerektiğini, davacının alacak miktarını dava dilekçesinde belirtmiş olduğu belirtmiş olduğu alacak miktarı üzerinden harç yatırmadığını, davacının 6100 sayılı HMK'nın 121. maddesi ve 194. maddesi hükmünü yerine getirmediğini, davalı Özmak Dış Ticaret Şirketi'nin XCMG firmasından olan alacağının tahsili talebi ile Kocaeli 2.
 
@@ -105,6 +113,8 @@ Yabancı hakem kararlarının tenfizi konusundaki diğer mevzuat ise New York Ko
 
 ## İstanbul BAM 9. HD 2018/1510 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/456920400)
+
 Uyuşmazlık Hakemi, maluliyet oranını belirtilen raporun davacı tarafça ibraz edilmemesini, tahkim yargılamasında süre kısıtlılığı nedeniyle, davacı tarafın raporun tahkim yargılaması aşamasında alınması talebinin yerinde görülmemesini gerekçe göstererek, başvurunun usulden reddine, özürlülüğü gösterir rapor alması halinde yeni dava açabileceğine karar vermiştir.
 
 …
@@ -112,6 +122,8 @@ Uyuşmazlık Hakemi, maluliyet oranını belirtilen raporun davacı tarafça ibr
 HMK'nın 353/1-a-6 maddesi gereğince, davacı vekilinin İstinaf başvurusunun KABULÜNE, İstanbul Anadolu 7. Asliye Ticaret Mahkemesi 'nin 28/04/2017 tarih, 2017/1958 D.İş Esas - 2017/1958 D.İş Karar sayılı kararı ile saklanmasına karar verilen Sigorta Tahkim Komisyonu/Uyuşmazlık Hakemi'nin 06/04/2017 tarih K-2017/13379 Karar sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 8. HD 2018/661 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/409549300)
 
 Davacı vekili Sigorta Tahkim Komisyonuna sunduğu dava dilekçesi ile; davalı şirket nezdinde kasko sigorta poliçesi ile sigortalı bulunan davacı şirket adına kayıtlı ... plâkalı aracın 10.02.2016 tarihinde Artvin Şavşat İlçesinde sürücü .. ...'un sevk ve idaresindeyken tek taraflı olarak karışmış olduğu trafik kazası sonucunda ağır derecede hasara uğradığını, kazanın meydana gelmesinde araç sürücüsünün %100 oranında kusurlu olduğunu, araçta meydana gelen hasarın KDV hariç 329.902,89-TL olduğunu, aracın piyasa değerinin yaklaşık 415.000,00-TL civarında olduğunu, hasar bedelinin ödenmesi için davalı ... şirketine yapılan başvurunun meydana gelen hasarın beyan ile uyumlu olmaması gerekçe gösterilerek teminat dışı olması nedeniyle reddedildiğini belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik 40.100,00-TL maddi tazminatın davalı ... şirketinden tahsiline karar verilmesini talep etmiş, 01/12/2016 tarihinde ıslah dilekçesi ile talebini 295.000,00-TL'ye yükseltmiştir.
 
@@ -127,6 +139,8 @@ Usul ve esas yönünden hukuka uygun bulunan 20/03/2017 tarih ve 2017/İ.167-201
 
 ## İstanbul BAM 8. HD 2018/506 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/404906500)
+
 Davacı, Sigorta Tahkim Komisyonuna sunmuş olduğu dava dilekçesi ile; adına kayıtlı ... plâkalı aracın yeğeni olan ...'in kullanımındayken çalınmış olduğunu, kasko sigorta poliçesi gereğince davalı sigorta şirketine yapılan başvurunun, aracın Rent A Car (Kirâlık Araç) olarak kullanıldığı gerekçesiyle reddedildiğini belirterek, fazlaya ilişkin hakları saklı kalmak kaydıyla 47.000,00-TL tazminatın davalı sigorta şirketinden tahsiline karar verilmesini talep etmiştir.
 
 Davalı sigorta şirketi vekili cevap dilekçesi ile; müvekkili şirkete olayın ihbarı üzerine konunun araştırılması için görevlendirilen araştırma firması tarafından yapılan araştırma sonucunda söz, konusu aracın kirâlık araç olarak kullanıldığı, kısa bir zaman aralığında 3 farklı sürücü kullanımında 3 adet kazaya karışmış olduğu, İstanbul sınırları içerisinde 22 adet OGS-HGS kaçak geçiş kaydı bulunduğu hususlarının tespit edildiği ve söz konusu aracın davacının yeğeni tarafından gayri resmi olarak kirâlamaya verildiği kişiler tarafından kopya anahtar kullanılarak çalınmış olabileceği kanaatine varıldığının belirlendiğini, bu nedenle aracın çalınması şeklinde gerçekleşen olayın kasko sigortası teminatı kapsamına girmediğini belirterek talebin reddine karar verilmesini istemiştir.
@@ -141,6 +155,8 @@ Usul ve esas yönünden hukuka uygun bulunan 18/08/2016 tarih ve 2016/İ.1606-20
 
 ## İstanbul BAM 8. HD 2018/437 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/401799000)
+
 Davacı vekili Sigorta Tahkim Komisyonuna sunduğu dava dilekçesi ile; 26/05/2012 tarihinde ...'nin sevk ve idaresindeki ... plakalı aracın direksiyon hakimiyetini kaybetmesi sonucu meydana gelen trafik kazasında araçta yolcu konumunda bulunan davacının yaralandığını ve sakat kaldığını, kazanın meydana gelmesinde sürücü ....'nin tam kusurlu olduğunu, Niğde Devlet Hastanesinin 07/05/2015 tarihli Engelli Sağlık Kurulu Raporu ile davacının özür oranın %24 olarak belirlendiğini, davalı ... şirketine yapılan başvurudan bir sonuç alınamadığını belirterek, fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik 16.000,00-TL. maddi tazminatın davalı ... şirketinden tahsiline karar verilmesini talep etmiş, 02/05/2016 tarihli ıslah dilekçesi ile talebin 92.264,00-TL'ye yükseltmiştir.
 
 Davalı ... şirketi vekili cevap dilekçesi ile; talebin teminat dışı olduğunu istiap haddi fazlası 8 yolcunun kamyona binmiş olduğunu, sürücü ...'nin 303.49 promil alkollü olduğunu, davacının tüm bu hususları bilmesine rağmen araca binmesi nedeniyle asli kusurlu bulunduğunu, tazminat talep etme hakkının bulunmadığını, talebin reddine karar verilmesi gerektiğini, tazminata hükmedilmesi gerektiği düşünülürse davacının alkollü olduğunu bildiği sürücünün aracına binmesi, yolcu taşınmasına izin verilmeyen kasada yolculuk etmesi ve araçta istiap haddini aşılması nedeniyle tazminat miktarından müterafik kusur nedeniyle indirim yapılması gerektiği belirterek talebin reddine karar verilmesini istemiştir.
@@ -154,6 +170,8 @@ Sigorta Tahkim Komisyonunca Niğde Devlet Hastanesinin 07/05/2015 tarihli Engell
 Usul ve esas yönünden hukuka uygun bulunan 21/08/2016 tarih ve 2016/İ.1809-2016/İHK-2149 sayılı Sigorta Tahkim Komisyonu İtiraz Hakem Heyeti kararına yönelik olarak davalı ... A. Ş. vekili tarafından yapılan istinaf başvurusunun HMK. 353/1-b/1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 8. HD 2018/373 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/400332900)
 
 Davacı vekili Sigorta Tahkim Komisyonuna sunduğu dava dilekçesi ile, davalı sigorta şirketi tarafından ZMSS poliçesi ile sigortalanan ... plâka sayılı aracın 17.01.2015 tarihinde yaya olan davacıya çarpması şeklinde meydana gelen trafik kazasında davacının malûl kaldığını belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik 5.000,00-TL tazminatın davalı sigorta şirketinden tahsiline karar verilmesini talep etmiş, 30/05/2016 tarihli ıslah dilekçesi ile talebini 83.597,44-TL'ye yükseltmiştir.
 

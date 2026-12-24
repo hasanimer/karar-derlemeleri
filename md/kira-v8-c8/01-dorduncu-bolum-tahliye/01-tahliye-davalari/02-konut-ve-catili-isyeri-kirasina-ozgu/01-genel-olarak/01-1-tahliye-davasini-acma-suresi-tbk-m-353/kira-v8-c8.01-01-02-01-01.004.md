@@ -24,85 +24,125 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 6. HD 2011/14907 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1060478000)
+
 6570 sayılı Yasanın 7/b-c-ç maddelerine dayanan süreli kira sözleşmelerinde tahliye davasının anılan yasa maddeleriyle İc.İf.K.272. maddesinin kıyasen uygulanması ve yerleşmiş içtihatlar uyarınca kira akdinin hitamını takip eden bir ay içinde açılması gerekir. Daha önce veya bir aylık dava açma süresi içinde tahliye iradesi kiracıya bildirilmişse bu irade açıklaması süreyi koruyacağından bu bildirimi takip eden dönemin sonuna kadar dava açma hakkı saklı tutulmuş sayılır. Kira sözleşmesi süresiz ise 6570 Sayılı Kanunun 1. maddesi uyarınca Borçlar Kanunu'nun 262/1. maddesi hükmü dikkate alınması gerekir.
 
 ## Yargıtay 6. HD 2011/14498 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1059981400)
 
 6570 sayılı Yasanın 7/ c maddesi hükmüne göre ihtiyaç iddiasına dayalı olarak açılacak tahliye davalarının İİK.nun 272. maddesinin kıyasen uygulanması suretiyle kira sözleşmesinin bitimini takip eden bir ay içinde açılması gerekir. Daha önce veya bu bir aylık süre içerisinde sözleşmenin yenilenmeyeceğine ilişkin tahliye iradesi kiracıya bildirilmiş ise bu bildirimi takip eden dönem sonuna kadar dava açılabilir. Dava açma süresi kamu düzenine ilişkin olup, davalı ileri sürmese bile mahkemece kendiliğinden göz önünde bulundurulması gerekir.
 
 ## Yargıtay 6. HD 2011/11464 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1079540900)
+
 6570 Sayılı Yasanın 7/ç maddesi hükmüne göre taşınmazın yeniden inşa veya imar amacıyla esaslı surette tamir tevsi ve tadilat için açılacak davaların İ.İ.K.nun 272.maddesinin kıyasen uygulanması suretiyle kira sözleşmesinin bitimini takip eden bir ay içinde açılması gerekir. Daha önce veya bu bir aylık süre içerisinde sözleşmenin yenilenmeyeceğine ilişkin tahliye iradesi kiracıya bildirilmiş ise bu bildirimi takip eden dönem sonuna kadar dava açılabilir. Dava açma süresi kamu düzenine ilişkin olup davalı ileri sürmese bile mahkemece kendiliğinden gözönünde bulundurulması gerekir.
 
 ## Yargıtay 6. HD 2011/9845 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1059825600)
 
 Takipte ve davada dayanılan 23.06.2005 başlangıç tarihli beş yıl süreli kira sözleşmesi ile kiralananın Borçlar Kanununa tabi olduğu konusunda taraflar arasında uyuşmazlık bulunmamaktadır. Borçlar Kanunu kapsamındaki taşınmazlara ilişkin süreli kira sözleşmeleri, süre sonunda sona erer. Bu durumda, tahliye davasının İ.İ.K.'nun 272. maddesi uyarınca akdin sonunda ve bir ay içinde açılması ya da icra takibi yapılarak tahliye istenmesi mümkündür. Süre bitiminden önce veya bir aylık dava açma süresi içinde fesih iradesi kiracıya bildirilirse, davanın kira süresinin bitiminden itibaren bir ay içinde açılması zorunlu değildir. Bu durumda akit süresiz hale gelmeyeceğinden Borçlar Kanununun 262. maddesi koşulları aranmaz. Borçlar Kanununa tabi süreli kira sözleşmesinin sonunda, tahliye davası açıldığında, başka bir sebep aranmaksızın tahliyeye karar verilir. Davacı kiralayan akit sona ermeden 06.01.2010 keşide ve 11.01.2010 tebliğ tarihli ihtarname ile akdi yenilemeyeceğini davalı kiracıya bildirmek suretiyle 20.07.2010 tarihinde icra takibinde bulunmuştur.
 Davalı kiracı sözleşmenin uzatıldığına veya yenilendiğine ilişkin İ.İ.K.'nun 275.maddesinde yazılı nitelikte bir belge ibraz edemediğinden itirazın kaldırılmasına karar vermek gerekirken sözleşmenin 5. maddesine yanlış anlam verilerek yazılı şekilde karar verilmesi doğru görülmemiştir.
 
 ## Yargıtay 6. HD 2011/9691 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1059593600)
+
 6570 Sayılı Gayrimenkul Kiraları Hakkında Kanun’un 7/b ve c maddesi hükmüne göre açılacak tahliye davalarının İcra İflas Kanunu’nun 272. maddesinin kıyasen uygulanması suretiyle kira sözleşmesinin bitimini takip eden bir ay içinde açılması gerekir. Daha önce veya bu bir aylık süre içerisinde sözleşmenin yenilenmeyeceğine ilişkin tahliye iradesi kiracıya bildirilmiş ise bu bildirimi takip eden dönem sonuna kadar dava açılabilir. Dava açma süresi kamu düzenine ilişkin olup davalı ileri sürmese bile mahkemece kendiliğinden göz önünde bulundurulması gerekir.
 
 ## Yargıtay 6. HD 2011/9461 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1058944100)
 
 6570 Sayılı Gayrimenkul Kiraları Hakkında Kanun’un 7 / b-c ve ç maddeleri hükmüne göre açılacak tahliye davalarının ise İcra İflas Kanunu’nun 272. maddesinin kıyasen uygulanması suretiyle kira sözleşmesinin bitimini takip eden bir ay içinde açılması gerekir. Daha önce veya bu bir aylık süre içerisinde sözleşmenin yenilenmeyeceğine ilişkin tahliye iradesi kiracıya bildirilmiş ise bu bildirimi takip eden dönem sonuna kadar dava açılabilir. Dava açma süresi kamu düzenine ilişkin olup davalı ileri sürmese bile mahkemece kendiliğinden göz önünde bulundurulması gerekir.
 
 ## Yargıtay 6. HD 2011/7410 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1059163100)
+
 6570 Sayılı Yasanın 7/ç maddesi hükmüne göre taşınmazı yeniden inşa veya imar amacıyla esaslı surette tamir tevsi ve tadilat için açılacak davaların İ.İ.K.nun 272.maddesinin kıyasen uygulanması suretiyle kira sözleşmesinin bitimini takip eden bir ay içinde açılması gerekir. Daha önce veya bu bir aylık süre içersinde sözleşmenin yenilenmeyeceğine ilişkin tahliye iradesi kiracıya bildirilmiş ise bu bildirimi takip eden dönem sonuna kadar dava açılabilir. Dava açma süresi kamu düzenine ilişkin olup davalı ileri sürmese bile mahkemece kendiliğinden gözönünde bulundurulması gerekir.
 
 ## Yargıtay 6. HD 2011/5518 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1056061900)
+
 6570 sayılı Yasanın 7/ç maddesi hükmüne göre taşınmazı yeniden inşa veya imar amacıyla esaslı surette tamir, tevsi ve tadilat için açılacak tahliye davalarının İİK.nun 272. maddesinin kıyasen uygulanması suretiyle kira sözleşmesinin bitimini takip eden bir ay içinde açılması gerekir. Daha önce veya bu bir aylık süre içerisinde sözleşmenin yenilenmeyeceğine ilişkin tahliye iradesi kiracıya bildirilmiş ise bu bildirimi takip eden dönem sonuna kadar dava açılabilir. Dava açma süresi kamu düzenine ilişkin olup, davalı ileri sürmese bile mahkemece kendiliğinden gözönünde bulundurulması gerekir.
 
 ## Yargıtay 6. HD 2011/3592 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1058850800)
 
 Hükme esas alınan 25.3.2009 başlangıç tarihli ve 31.12.2009 bitiş tarihli kira sözleşmesi konusunda taraflar arasında bir uyuşmazlık bulunmamaktadır.Sözleşmede kiralananın adresi olarak ... Mahallesi ... Caddesi ... Blok zemin kat taksi durağı ve kiralananın cinsi olarak da işyeri(taksi durağı) ve süresi de bir yıl olarak belirtilmiş, sözleşme sonu 31.12.2009 tarihi olarak kararlaştırılmıştır.Bu durumda sözleşme sonunun bu tarih olduğunun kabulü gerekir.Davacı ...
 12.10.2009 tarihli yazılı ihtarla sözleşmenin 31.12.2009 tarihinde son bulduğunu ve sözleşmenin yenilenmeyeceğini ihtar etmiş bu ihtar davalıya 15.10.2009 tarihinde tebliğ edilmiştir.Davacı sözleşme sone ermeden veya dava açma süresi içerisinde ihtiyaç iradesini ve sözleşmeyi yenilemeyeceğine dair ihtar tebliğ ettirdiği takdirde dava açma süresi bir dahaki dönem sonuna kadar uzar.Bu durumda davacı kira sözleşmesi sona ermeden sözleşmeyi yenilemeyeceğini bildirdiğine göre kiralanan Borçlar Kanunu hükümlerine veya 6570 Sayılı Gayrı Menkul Kiraları Hakkındaki Kanun hükümlerine tabi olsa da 2.2.2010 tarihinde açılan dava süresindedir.Bu nedenle işin esasının incelenerek sonucuna göre bir karar verilmesi gerekirken yazılı gerekçeyle davanın reddine karar verilmesi doğru olmadığından hükmün bozulması gerekmiştir.
 
 ## Yargıtay 6. HD 2011/2685 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1058436600)
+
 İcra takibinde ve davada dayanılan, karara esas alınan 1.1.2006 başlangıç tarihli ve üç yıl süreli kira sözleşmesi konusunda uyuşmazlık bulunmamaktadır. Sözleşme ile ... Çamlığı ... ... Mesire yeri davalı kiracıya kiralanmıştır. Kiralanan bu niteliği itibariyle Borçlar Kanunu hükümlerine tabidir. Kira sözleşmesi üç yıl olan süresinin dolmasıyla 1.1.2009 tarihinde sona ermiştir. İcra İflsa Kanunu'nun 272. maddesindeki düzenlemeye göre kira süresinin sonunu takip eden bir ay içinde icraya başvurularak kiralananın tahliyesi istenebilir. Davacı kiralayan da ... İcra Müdürlüğü’nün 2009 / 385 sayılı dosyası ile sözleşme gereği kiralananın tahliyesi için İcra ve İflas Kanunu’nun 272. maddesine göre davalı kiracı hakkında 7.2.2009 tarihinde icra takibi başlatmış, davalı kiracıya Örnek 14 tahliye emri 25.2.2009 tarihinde tebliğ olunmuştur. Davalı kiracının takibe yasal süresinde itiraz etmesi üzerine işbu dava açılmıştır Ne var ki anılan madde gereği icra takibi kira süresinin bitiminden itibaren bir ay içinde yapılmamış olmakla süresinde değildir.
 Bu durumda mahkemece itirazın kaldırılması isteminin reddine karar vermek gerekirken yazılı şekilde karar verilmesi isabetsiz olup bozmayı gerektirmiştir.
 
 ## Yargıtay 6. HD 2011/2293 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1056653200)
+
 Haciz ve tahliye isteğini taşıyan ödeme emri davalıya 8.8.2009 tarihinde tebliğ olunmuş, dava ise yasal 30 günlük ödeme süresi ile İİK'nun 269/a maddesinde açıklanan ilave 6 aylık dava açma süresi geçirildikten sonra 26.5.2010 tarihinde açılmış olduğundan, mahkemece bu gerekçe ile davanın süresinde açılmadığından bahisle davanın reddine karar verilmesi gerekirken, iflasın erteleme kararının varlığından bahisle davanın reddedilmesi doğru değildir.
 
 ## Yargıtay 6. HD 2011/1727 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1057612500)
+
 6570 Sayılı Gayrimenkul Kiraları Hakkındaki Yasa’nın 7 / b ve c maddesi hükmüne göre ihtiyaç iddiasına dayalı olarak açılacak tahliye davalarının İcra İflas Yasası’nın 272. maddesinin kıyasen uygulanması suretiyle kira sözleşmesinin bitimini takip eden bir ay içinde açılması gerekir. Daha önce veya bu bir aylık süre içerisinde sözleşmenin yenilenmeyeceğine ilişkin tahliye iradesi kiracıya bildirilmiş ise bu bildirimi takip eden dönem sonuna kadar dava açılabilir. Dava açma süresi kamu düzenine ilişkin olup davalı ileri sürmese bile mahkemece kendiliğinden göz önünde bulundurulması gerekir.
 
 ## Yargıtay 6. HD 2010/10379 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1061866700)
 
 Davacı tarafından dayanılan ve hükme esas alınan kira sözleşmesi 01.03.1977 tarihli ve bir yıl sürelidir. Sözleşme kiracı ... ile kiralayan ... mirasçıları arasında düzenlenmiş olup ibraz edilen mirasçılık belgesine göre kiracı ...’in 05.03.1981 tarihinde öldüğü, davalının ise 6570 Sayılı Yasanın 13. Maddesi uyarınca taşınmazda kiracı olduğu anlaşılmaktadır. 6570 Sayılı Yasanın 7/ç maddesi hükmüne göre taşınmazı yeniden inşa veya imar amacıyla esaslı surette tamir tevsi ve tadilat için açılacak davaların İİK’nun 272. Maddesinin kıyasen uygulanması suretiyle kira sözleşmesinin bitimini takip eden bir ay içinde açılması gerekir. Daha önce veya bu bir aylık süre içinde sözleşmenin yenilenmeyeceğine ilişkin tahliye iradesi kiracıya bildirilmiş ise bu bildirimi takip eden dönem sonuna kadar dava açılabilir. Dava açma süresi kamu düzenine ilişkin olup davalı ileri sürmese bile mahkemece kendiliğinden göz önünde bulundurulması gerekir. Kira sözleşmesi 01.03.1977 başlangıç tarihli olup dava 06.02.1009 tarihinde açılmıştır.
 Davacı vekilince sözleşme başlangıç tarihinin 01.01.1992 olarak değiştirildiği iddia edilmiş ve sözleşmeye sonradan ilave edildiği anlaşılan “mukavele tadilatı” başlıklı yazıya dayanılmıştır. Bahsi geçen yazıda kira başlangıç tarihi olarak 1.1.1992 tarihinin esas alınacağı belirtilmiş ve "varisler adına ..." imzası ile imzalanmıştır. Mahkemece bu tarih esas alınarak davanın kabulüne karar verilmiş ise de ...’in davanın tarafı olmadığı gibi mirasçıları temsil ehliyetinin bulunduğu da kanıtlanamamıştır. Şu durumda sözleşme başlangıç tarihinin 01.01.1992 olarak kabulü olanaklı değildir. Mahkemece süresinde açılmayan davanın reddine karar verilmesi gerekirken yazılı şekilde davanın kabulüne karar verilmesi doğru olmayıp hüküm bu nedenle bozulmalıdır.
 
 ## Yargıtay 6. HD 2010/10090 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1061501700)
+
 Yukarıda açıklandığı üzere yazılı taahhüt nedeniyle tahliye davasının taahhüt edilen tarihi izleyen bir ay içinde açılması yada bu süre içinde icra takibi yapılması gerekir. Davacı tahhütnamedeki tahliye tarihi olan15.1. 2010 tarihinden itibaren bir ay içerisinde 3.2.2010 tarihinde icra takibi yapmış ve itiraz üzerine 23.2.2010 tarihinde bu davayı açmıştır. Bu durumda dava süresindedir. Mahkemece davalının imza itirazı üzerinde durularak işin esasının incelenmesi gerekirken yazılı gerekçeyle red kararı verilmesi doğru olmadığından hükmün bozulması gerekmiştir.
 
 ## Yargıtay 6. HD 2010/5136 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/635634100)
 
 6570 sayılı yasanın 7/b-c-ç maddelerine dayanan tahliye davasının anılan yasa maddeleriyle İc.İf.K.272.maddesinin kıyasen uygulanması ve yerleşmiş içtihatlar uyarınca kira akdinin hitamını takip eden bir ay içinde açılması gerekir. Daha önce veya bir aylık dava açma süresi içinde tahliye iradesi kiracıya bildirilmişse bu irade açıklaması süreyi koruyacağından bu bildirimi takip eden dönemin sonuna kadar dava açma hakkı saklı tutulmuş sayılır. Bu gibi durumlarda aktin başlangıcı olan ayın kirasının ihtirazı kayıtlı alınıp alınmaması önemli değildir.
 
 ## Yargıtay 6. HD 2010/4993 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/638968300)
+
 1-6570 sayılı Yasanın 7/b, c ve ç maddesi hükmüne göre ihtiyaç veya yeniden inşa iddiasına dayalı olarak açılacak tahliye davalarının İİK.nun 272. maddesinin kıyasen uygulanması suretiyle kira sözleşmesinin bitimini takip eden bir ay içinde açılması gerekir. Daha önce veya bu bir aylık süre içerisinde sözleşmenin yenilenmeyeceğine ilişkin tahliye iradesi kiracıya bildirilmiş ise bu bildirimi takip eden dönem sonuna kadar dava açılabilir. Dava açma süresi kamu düzenine ilişkin olup, davalı ileri sürmese bile mahkemece kendiliğinden gözönünde bulundurulması gerekir.
 
 ## Yargıtay 6. HD 2010/3903 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/635611800)
 
 6570 Sayılı Yasanın 7/b ve c maddesi hükmüne göre ihtiyaç iddiasına dayalı olarak açılacak tahliye davalarının İİK.nun 272.maddesinin kıyasen uygulanması suretiyle kira sözleşmesinin bitimini takip eden bir ay içinde açılması gerekir. Daha önce veya bu bir aylık süre içerisinde sözleşmenin yenilenmeyeceğine ilişkin tahliye iradesi kiracıya bildirilmiş ise bu bildirimi takip eden dönem sonuna kadar açılabilir. Dava açma süresi kamu düzenine ilişkin olup, davalı ileri sürmese bile mahkemece kendiliğinden gözönünde bulundurulması gerekir.
 
 ## Yargıtay 6. HD 2010/2577 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/630323100)
+
 Taahhüt nedeniyle açılacak tahliye davasının taahhüt edilen tarihi izleyen bir ay içinde açılması veya bu süre içinde taahhüde dayalı olarak icra takibi yapılmış olması gerekir. Daha önce kiracıya bildirilen tahliye iradesinin süre koruyucu niteliği yoktur. Ancak yapılan icra takibi süreyi koruyacağından bir ay geçtikten sonra da dava açılabilir.
 
 ## Yargıtay 6. HD 2010/2037 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/612525500)
+
 6570 sayılı Yasanın 7/b ve c maddesine göre ihtiyaç iddiasına dayalı olarak açılacak tahliye davalarının İİK.nun 272. maddesinin kıyasen uygulanması suretiyle kira sözleşmesinin bitimini takip eden bir ay içinde açılması gerekir. Daha önce veya bu bir aylık süre içerisinde sözleşmenin yenilenmeyeceğine ilişkin tahliye iradesi kiracıya bildirilmiş ise bu bildirimi takip eden dönem sonuna kadar dava açılabilir. Dava açma süresi kamu düzenine ilişkin olup, davalı ileri sürmese bile mahkemece kendiliğinden gözönünde bulundurulması gerekir.
 
 ## Yargıtay 6. HD 2009/5104 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16865800)
 
 … Kiralananın Borçlar Kanununa tabi olması halinde süreli sözleşmelerde kira süresinin sonunda ve yerleşen içtihatlara göre bir ay içinde akdin feshi ve kiralananın tahliyesi istenebilir. Süre bitiminden önce akdin yenilenmeyeceği hususundaki irade karşı tarafa ulaşmış ise, o takdirde kira süresinin bitiminden itibaren bir ay içinde dava açılması zorunlu değildir. Bu durumda tahliye için başka bir sebep aramaya gerek kalmaz.
 
@@ -110,9 +150,13 @@ Olayımızda; davacı ile davalı arasında düzenlenen 01.06.2004 başlangıç 
 
 ## Yargıtay 6. HD 2009/776 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16719300)
+
 Borçlar Kanunu'na tabi süresiz sözleşmelerde feshi ihbar ve dava açma süresi aynı Yasa'nın 262. maddesi hükmüne göre belirlenir. Anılan madde hükmü gereğince, süresiz sözleşmelerde sözleşmenin başlangıcı nazara alınarak üç ay önceden kiracıya feshi ihbar tebliğ ettirilmesi ve altı aylık dönem sonunda dava açılması gerekir. Altı aylık dönemin birinde tebliğ ettirilen feshi ihbar ancak bu dönem sonunda dava açma hakkı verir. Bu feshi ihbar sonraki dönem için kullanılamaz. Borçlar Kanunu'nun kapsamına giren yerlerin tahliyesi için feshi ihbar yeterli olup, başka sebep aramaya gerek yoktur.
 
 ## Yargıtay 6. HD 2007/1197 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16230300)
 
 Taahhüt nedeniyle açılacak tahliye davasının taahhüt edilen tarihi izleyen bir ay içinde açılması veya bu süre içinde taahhüde dayalı olarak icra takibi yapılmış olması gerekir. Daha önce kiracıya bildirilen tahliye iradesinin süre koruyucu niteliği yoktur.
 
@@ -174,6 +218,8 @@ TBK'nun 353. maddesi uyarınca kiraya veren, daha önce veya en geç davanın a�
 
 ## İstanbul BAM 13. HD 2024/621 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1017844000)
+
 … 6098 sayılı Türk Borçlar Kanunun 520/1. maddesinde simsarlık sözleşmesinin tanımı "...simsarın taraflar arasında bir sözleşme kurulması imkanının hazırlanmasını veya kurulmasına aracılık etmeyi üstlendiği ve bu sözleşmenin kurulması halinde ücrete hak kazandığı sözleşmedir" şeklinde tanımlanmıştır. Bu hüküm, mehaza uygun olarak, "Simsarlık, simsarın bir ücret karşılığında, ya diğer tarafa bir sözleşmenin kurulması fırsatını göstermeyi ya da ona bir sözleşme görüşmesi için aracılık etmeyi borçlandığı bir sözleşmedir" şeklinde anlaşılmalıdır. Simsarlık sözleşmesinin unsurları şu şekildedir: a) Simsarlık ilişkisinin tarafları simsar ile iş sahibidir ve simsar, iş sahibi için, konusu özel olarak belirlenmiş bir vekalet edimi üstlenmiştir. O (simsar), iş sahibi için yerine getireceği faaliyetin karşılığında ücret alacaktır. b) Simsarlık faaliyetinin konusu, çeşitli işlere ilişkin sözleşmelerin kurulması hususunda aracılık etmektir. Bu aracılık faaliyeti, bir sözleşme kurma fırsatı vermek şeklinde olabileceği gibi bir sözleşme görüşmesi için aracılık etmek şeklinde de olabilir.
 Simsarın kural olarak iş sahibini temsil yetkisi yoktur; fakat sözleşme ile kendisine bu yetki verilebilir. c) Simsarlık ilişkisi, simsar ile iş sahibi arasında yapılan bir sözleşme ile kurulur. Simsar ile iş sahibi arasında sürekli bir hukuki bağlantı yoktur. Simsarlık sözleşmesinin geçerliliği bir şekle bağlı değildir; ne var ki 6098 sayılı Türk Borçlar Kanunun 520/3. maddesi (mülga 818 sayılı Borçlar Kanunu m. 404/3) taşınmazlar konusundaki simsarlık sözleşmesi için bir geçerlilik şekli kabul etmiştir. Buna göre, "taşınmazlar konusundaki simsarlık sözleşmesi, yazılı şekilde yapılmadıkça geçerli olmaz". Simsarlık faaliyeti sonucu kurulacak sözleşme herhangi bir nitelikte sözleşme olabilir. Nitekim Yargıtay Hukuk Genel Kurulunun 15.03.2017 gün, 2017/13-644 E., 2017/460 K. sayılı kararında da aynı ilkelere işaret edilmiştir. Simsarlık ücretini talep hakkı, hemen simsarlık sözleşmesinin kurulmasıyla doğmaz. TBK.'nun 521. maddesi gereğince; tellal ancak yaptığı faaliyet sonucunda sözleşme kurulursa ücrete hak kazanır. Tellalın , ücret isteyebilmesi için simsarlık sözleşmesinde sözü edilen kiralama işinin, tellalın aracılığıyla ve çalışması ile gerçekleşmesi gerekir. …
 
@@ -186,6 +232,8 @@ Türk Borçlar Kanunu'nun 351.maddesinde "Kiralananı sonradan edinen kişi, onu
 Kira sözleşmesinin başlangıcı 06/09/2010 tarihi olup, 1 yıllık sözleşme süresi 06/09/2011 tarihindebittiğinden, bu tarihten itibaren 10 yıllık uzama süresi 06/09/2021 tarihi itibarı ile dolmuştur. Davacı tarafından kiracıya 18/02/2022 tarihinde, biten dönemden 3 ay öncesinde JNNNNNNNN Noterliğinden keşide edilerek gönderilen ihtar davalı kiracıya 19/02/2022 tarihi itibarı ile süre bitiminden 3 ay öncesinde tebliğ edilmiş olmasına ve 3 aylık ihtar koşulu yerine getirilmiş olmasına rağmen 06/09/2022 tarihinden itibaren | aylık yasal süresi içinde 06/10/2022 tarihine kadar tahliye davası açılması gerekirken 18/05/2023 tarihinde 10 yıllık süre bitimi nedeni ile dava açılmış olduğundan, açılan bu dava süresinde değildir. Dava açma süresi kamu düzenine ilişkin olupyargılamanın her aşamasında re'sen dikkate alınması gerektiğinden süresinde açılmayan davanın reddine karar vermek gerekmiş ve aşağıdaki şekilde hüküm kurulmuştur.
 
 ## İstanbul BAM 44. HD 2022/541 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/751839000)
 
 Sayılı ilamı ile ortaya çıktığından, sebepsiz zenginleşme ve istirdat davasında dava açma süresinin 16/11/2020 tarihli Yargıtay 12 HD. kararı ile başlatılması gerektiğini, (Yargıtay 3 HD. E.2021/6312, K. 2021/11810 sayılı 22.11.2021 tarihli ilamı) Usul ve yasa hükümlerine aykırı kararın kaldırılmasını talep etmiştir. İnceleme 6100 Sayılı Hukuk Muhakemeleri Kanunu'nun (HMK)355. Maddesi hükmü uyarınca istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak kamu düzenine aykırı hususların olup olmadığı gözetilerek yapılmıştır. Davacı tarafın talebi; dava dışı ... Tic. Ltd. Şti ile davalı arasındaki finansal kiralama sözleşmesi uyarınca, kira bedellerinin ödenmemesi sebebiyle borçlu şirket aleyhine başlatılan icra takip dosyasında, aleyhine takip başlatılmamasına rağmen, şirketin borcuna taşınmazını ipotek ettiğinden bahisle gönderilen icra emri üzerine ödeme yaptığından ve icra emri iptal edildiğinden, fazla ödediği miktarın tespiti ile davalı taraftan tahsiline ilişkindir.Mahkemece;
 Davanın hukuki niteliğinin mahkemece belirleneceği, davacı talebinin İİK 72/7. maddesindeki istirdat davası olup, 1 yıllık hak düşürücü süre içinde açılması gerektiği ve davacının 19/07/2018 ve 20.07.2018 tarihlerinde ödeme yaptığı, davasını ise 1 yıllık hak düşürücü süre geçtikten sonra 06/05/2021 tarihinde açtığından bahisle, hak düşürücü süre dava şartı eksikliği sebebiyle reddine karar verilmiştir. Davacı vekili karar aleyhine istinaf yasa yoluna başvurmuştur. 1-İstanbul ... İcra Dairesi'nin ... takip dosyasının incelenmesinden; 10/11/2017 tarihinde ... A.Ş. tarafından, ... Pazarlama İth. İhr. Tic. Ltd. Şti aleyhine 88.252,00 Euro alacağın tahsili için ipoteğin paraya çevrilmesi yolu ile takip başlatıldığı, davacı hakkında başlatılmış bir takip bulunmadığı tespit edilmiştir. 2004 Sayılı İİK'nın 149. maddesinde; "İcra müdürü, ibraz edilen akit tablosunun kayıtsız şartsız bir para borcu ikrarını ihtiva ettiğini ve alacağın muaccel olduğunu anlarsa, borçluya ve taşınmaz üçüncü şahıs tarafından rehnedilmiş veya taşınmazın mülkiyeti üçüncü şahsa geçmişse ayrıca bunlara birer icra emri gönderir.

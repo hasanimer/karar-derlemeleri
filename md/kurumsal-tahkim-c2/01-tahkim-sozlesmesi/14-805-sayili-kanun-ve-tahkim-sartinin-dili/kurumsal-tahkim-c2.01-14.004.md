@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 13. HD 2020/1235 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/603400000)
+
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ: İlk Derece Mahkemesi 22/01/2020 tarih ve 2018/428 Esas - 2020/49 Karar sayılı kararı ile; " ... taraflar arasında düzenlenen 03/03/2010 tarihli sözleşmenin uygulanmasından çıkan uyuşmazlıkların Seyahat Acenteleri El Kitabı'nın 812 nolu kararının 12.2.3 bölümündeki düzenlemeye göre, davacı şirketin 2. bölgede bulunması nedeni ile Türkiye'deki acenteler için Cenevre veya İsviçre Tahkim merkezleri görevli ve yetkili kılındığı sabit olup, sözleşmede geçerli bir tahkim şartının düzenlendiği, …
 
 …
@@ -32,11 +34,15 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacının istinaf başvurusunun 6
 
 ## İstanbul BAM 15. HD 2020/606 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/585571400)
+
 Mahkemece, taraflar arasında yapılan ve uygulanmakta olan sözleşmenin İngilizce olduğununun ve bu nedenle sözleşmede yer alan tahkim şartının geçersiz sayılması gerektiğinin yargılama aşamasında ileri sürülmesinin Türk Medeni Kanunu'nun 2. maddesinde yer alan dürüstlük kuralına aykırılık teşkil ettiği, sözleşmenin 11.6.maddesinde bu sözleşme ile bağlantılı olarak ortaya çıkan bütün uyuşmazlıklar için takim şartı kararlaştırıldığı ve sözleşmenin kapsamının belirlendiği 2.1 maddesi dikkate alındığında tahkim şartının dava konusu uyuşmazlığı kapsadığı gerekçesiyle görevsizlik nedeniyle davanın reddine karar verilmiştir.Davacı vekili istinaf dilekçesinde;
 Türk hukukunun kamu düzenine ilişkin ve doğrudan uygulanabilir nitelikteki emredici hükümlerine aykırı şekilde düzenlenen tahkim itirazına konu tahkim anlaşmasının geçersiz olduğunu, 805 Sayılı Kanun'un 1. maddesinde Türk şirketlerinin kendi aralarında ve yurt içinde akdedecekleri her türlü sözleşmeyi Türkçe olarak akdetmeye mecbur olduğunu, olaya 805 Sayılı Kanun'un uygulanması gerektiğini, bu kapsamda İngilizce olarak düzenlenen tahkim şartının 805 Sayılı Kanunun 27.maddesi uyarınca kesin hükümsüz olduğunu, tahkim anlaşmasının geçersiz olduğunun ileri sürülebilecek ilk aşamanın bu davanın açılması olduğundan dürüstlük kuralına aykırı hareketin söz konusu olamayacağını, Yargıtay Hukuk Genel Kurulu kararına göre kamu düzenine aykırı sözleşme hükümlerine dayalı bir uyuşmazlıkta hakkın kötüye kullanılması durumunun söz konusu olamayacağının belirtildiğini, ayrıca davaya konu alacağın tahkim şartının yer aldığı 18.01.2016 tarihli sözleşmeye dayanmadığını, taraflar arasında 18.01.2016 tarihli sözleşme kapsamında bulunmayan bir cihazın kullanımına ilişkin başka bir sözleşme bulunduğunu, ortada iki farklı ve birbirinden bağımsız sözleşme bulunduğunu, mahkemece bu hususun
 araştırılmadığını belirterek usul ve yasaya aykırı yerel mahkeme kararının kaldırılmasına karar verilmesini istemiştir.Taraflar arasındaki sözleşme, niteliğince TBK'nın 470 ve devamı maddelerinde düzenlenen bir eser sözleşmesidir.
 
 ## İstanbul BAM 43. HD 2020/249 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/603570400)
 
 DAVA: Davacı vekili dava dilekçesiyle, Müvekkilinin 03/03/2010 tarihinde davalı ... acenteliğine kabul edildiği ve bu tarihten itibaren uçak bileti düzenleme yetkisine sahip olduğu ve BSP ( Fatura ve Hesap Planlama sistemi) elektronik platformu kullanmaya başladığı, havayolu şirketlerine karşı olası borçlarının teminatı için Garanti bankasının 23/02/2010 tarihli 261.000 USD bedelli teminat mektubunun ...ya verildiği, müvekkilinin ...nın acentesi olduğu tarihten itibaren nakit kabul etmek suretiyle bilet satışı yaptığı, …
 
@@ -59,6 +65,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle: 1-Davacı vekilinin istinaf başvurusu
 
 ## İstanbul BAM 17. HD 2020/229 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/571968900)
+
 İDDİA: Davacı vekili, 18.09.2017 tarihli dava dilekçesinde, müvekkili şirketin davalı şirketin talebi üzerine, Mardin’de bulunan ... projesinde saha hizmetlerini sunmak için fiyat tekliflerini bildirdiğini, davalı şirketinde bu teklifleri 27.03.2015 ve 24.11.2015 tarihli teyit yazıları ile kabul ettiğini, ayrıca müvekkili şirketin, davalı şirketin kabul mektubu kapsamında ... Projesinde “ Saha Teknik Danışmanlık “ hizmeti verdiğini, müvekkili şirketin sözleşmeler kapsamındaki yükümlülüklerini tam ve zamanında yerine getirdiğini, teklifler kapsamında müvekkili şirket tarafından kesilip davalıya gönderilmiş olan 30.09.2015 tarihli faturaya 36.353,47 USD kısmi ödeme yapıldığını, bu faturadan 122.238,53 USD tutarında bakiye alacak kaldığını.
 
 …
@@ -79,6 +87,8 @@ Kanunun “1”. maddesinde, Türk tabiiyetindeki her nevi şirket ve müeesesel
 HÜKÜM:Gerekçesi yukarıda açıklandığı üzere; 1-Davacı vekilinin istinaf başvurusunun esasa dair hususlar incelenmeksizin KABULÜNE, 2- İstanbul 4. Asliye Ticaret Mahkemesinin 2017/815 Esas, 2018/1052 Karar ve 11.10.2018 tarihli kararının KALDIRILMASINA …
 
 ## İstanbul BAM 43. HD 2020/167 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/600771900)
 
 CEVAP :Davalı vekili, müvekkili 1 nolu davalı ...'ın taşıyan sıfatına haiz olmadığını, doğrudan husumet yöneltilemeyeceğini, birinci davalının taşıyanın acentesi olarak davrandığından kendisine karşı doğrudan dava açılmasının mümkün olmadığını, birinci davalıya karşı açılan davanın pasif husumet yokluğu nedeniyle reddi gerektiğini, ikinci davalı .... LTD'ye ye karşı açılan davanın tahkim itirazları nedeniyle görevsizlik nedeniyle reddi gerektiğini, süresinde yapılmış bir hasar ihbarı veya geçerli bir sigorta hasar ekspertiz raporu bulunmadığını, davacının sigortalısına yaptığı ödemenin ex gratia ödemesi olduğunu, rücu hakkının elde etmediğini, sigorta poliçesinin geçersiz olduğunu, sigortaya süresinde bildirim ve hasara tespiti yapılmamasına rağmen sigortanın ödeme yaptığını, emtianın nakliyat genel şartlarına göre kokunun sigorta kapsamı dışında olduğunu, kaldı ki hasar bedelinin dava dışı sigortalıya ödendiğini belirterek davanın reddine karar verilmesini istemiştir.
 

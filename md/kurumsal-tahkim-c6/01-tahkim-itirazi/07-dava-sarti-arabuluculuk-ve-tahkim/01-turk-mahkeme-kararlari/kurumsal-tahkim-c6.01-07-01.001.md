@@ -32,6 +32,8 @@ Kurallar, arabuluculuk faaliyeti sonucunda yargıya başvurmayı engelleyici bir
 
 ## Danıştay İDDK 2023/1830 E., 2024/1165 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1048284100)
+
 Davacı tarafından, 6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu'nda Arabuluculuk Kuruluna dava konusu Türkiye Arabulucular Etik Kuralları'nı düzenleme yetkisinin verilmediği ileri sürülmekte ise de; adı geçen Kanun'un 30. ve 32. maddelerinde, Arabuluculuk Daire Başkanlığına, arabuluculuk hizmetlerinin düzenli ve verimli olarak yürütülmesini sağlama; Arabuluculuk Kuruluna ise, arabuluculuk meslek kurallarını belirleme görev ve yetkisinin verildiği görüldüğünden, Arabuluculuk Daire Başkanlığı tarafından hazırlanarak Arabuluculuk Kurulu tarafından kabul edilen dava konusu düzenlemede yetki unsuru yönüyle hukuka aykırılık bulunmadığı sonucuna varılarak, davacının maddelere yönelik hukuka aykırılık iddialarının incelenmesine geçildği, …
 
 …
@@ -52,6 +54,8 @@ Yukarıda özetlenen gerekçeyle kısmen davanın reddi, kısmen iptale ilişkin
 
 ## Danıştay İDDK 2021/2112 E., 2022/578 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/798657700)
+
 1136 sayılı Kanun'un 12. maddesinde, hakemlik, arabuluculuk, tasfiye memurluğu, yargı mercilerinin veya adli bir dairenin verdiği herhangi bir görev veya hizmetin, avukatlıkla birleşebilen işler arasında sayıldığı; aynı Kanun'un 35. maddesinde, kanun işlerinde ve hukuki meselelerde mütalaa vermenin,, mahkeme, hakem veya yargı yetkisini haiz bulunan diğer organlar huzurunda gerçek ve tüzel kişilere ait hakları dava etme ve savunmanın, adli işlemleri takip etmenin, bu işlere ait bütün evrakı düzenlemenin yalnız baroda yazılı avukatların yapabileceği işler arasında sayıldığı, …
 
 Yönetmelik'te yapılan değişikliklerde, açıkça "avukat" ifadesine yer verilmemekle birlikte, "kanuni temsilcilik dışında tarafları temsil edebilmesi mümkün kişiler" ifadesine yer verildiği ve yine Yönetmeliğe eklenen 14/A maddesinde de, fiilen sigorta hakemliği yapmak isteyen hakemlerin, sigorta davalarını vekil sıfatıyla takip etmeyeceğine dair taahhütname vermesi gerektiğinin belirtildiği, …
@@ -61,6 +65,8 @@ Yönetmelik'te yapılan değişikliklerde, açıkça "avukat" ifadesine yer veri
 Davanın kısmen reddine, kısmen iptale, kısmen karar verilmesine yer olmadığına ilişkin Danıştay Onuncu Dairesinin temyize konu 05/10/2020 tarih ve E:2016/456, K:2020/3447 sayılı kararının ONANMASINA …
 
 ## Danıştay 10. D. 2021/6436 E., 2025/1993 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1169159500)
 
 Maddenin 19. fıkrasında, sigorta hakemleri ve raportörlerin tarafsız olmak zorunda oldukları, sigorta şirketlerinin, reasürans şirketlerinin, sigortacılık yapan diğer kuruluşların, sigorta eksperlerinin, sigorta acentelerinin ve brokerlerin ortakları, yönetim ve denetiminde bulunan kişiler ve bunlar adına imza atmaya yetkili olanlar ile tüm bu kuruluşlarda meslekî faaliyette bulunanlar ve sigorta eksperleri, sigorta acenteleri ve brokerlerin sigorta hakemliği yapamayacakları, bu sınırlandırmaların söz konusu kimselerin eş ve çocukları için de geçerli olduğu, 1086 sayılı Hukuk Usûlü Muhakemeleri Kanunu'nun 28. maddesinin (Hukuk Muhakemeleri Kanunu'nun 34. maddesinin) sigorta hakemleri hakkında da uygulanacağı; 21. fıkrasında, sigorta hakemlerinin çalışma usûl ve esaslarının yönetmelikle düzeneleneceği; 23. fıkrasında, bu Kanun'da hüküm bulunmayan hâllerde 1086 sayılı Hukuk Usûlü Muhakemeleri Kanunu hükümlerinin, sigortacılıktaki tahkim hakkında da kıyasen uygulanacağı hükme bağlanmıştır.
 
@@ -105,6 +111,8 @@ Bu değerlendirmeden sonra tahkime elverişlilik tartışmasına dönüldüğün
 Davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının HMK'nın 371. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2017/1426 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/386878800)
 
 Davacı, şirketin bünyesinde bulunan işyerleri için 2822 sayılı kanunun 16. Maddesine istinaden Belediye-İş sendikasının işletme toplu iş sözleşmesi yapmaya yetkili olduğuna dair 23.09.2011 tarihli yetki belgesini verildiğini, şirketin üye olduğu Yerel Yönetimler Kamu İşverenleri Sendikası (YERELSEN) ile yetki verilen işçi sendikası arasında toplu iş sözleşmesi görüşmelerine 02.11.2011 tarihinde başlandığını, arabulucu aşamasında da anlaşma sağlanamadığını, İlgili sendikanın, arabulucu raporunun alınmasından sonra doğrudan Yüksek Hakem Kuruluna Başvurduğunu, TİS görüşmeleri yürütülen ...
 

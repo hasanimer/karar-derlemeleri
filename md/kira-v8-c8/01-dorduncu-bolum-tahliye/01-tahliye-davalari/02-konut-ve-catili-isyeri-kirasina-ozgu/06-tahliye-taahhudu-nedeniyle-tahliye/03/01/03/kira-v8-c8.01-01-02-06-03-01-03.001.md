@@ -25,6 +25,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 43. HD 2023/1485 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/991960900)
+
 … Taraflar arasında 08/06/2010 tarihli Akaryakıt Bayilik Sözleşmesi ve 13/07/2010 tarihli Otogaz Bayilik Sözleşmesi imzalandığı hususu ihtilafsızdır. Sözleşmede sürenin 08/06/2010 tarihinde başlar (Başlangıç Tarihi) ve 08.06.2015 tarihine (Bitiş tarihi) kadar devam edeceği düzenlenmiştir. 08/06/2010 tarihinde taraflar arasında akdedilen Bayilik Sözleşmesinin 11. maddesinde “İhlal ve Fesih başlığında; 11.1.... işbu maddede düzenlenen Bayilik Sözleşmesi'nin ve ayrılmaz işbu ek Genel Esaslar ve Şartlar Hükümleri'nin ihlali veya kararlaştırılan edimin ifa edilmemesi dolayısıyla Bayi'ye karşı sahip olabileceği tüm kanuni hukuk yolları saklı kalmak kaydıyla ..., Bayilik Sözleşmesi ve işbu Genel Şartlar ve Esaslar Hükümleri doğrultusunda yazılı fesih bildirimi düzenleyerek tüm sözleşmeleri derhal feshedebileceği gibi fesihle birlikte cezai şart ve sair tazminat talep edebileceği gibi edimin ifası ile birlikte cezai şart ve sair tazminatları talebinde de bulunabilir. Bunlarla sınırlı olmamak kaydıyla, ... tarafından sözleşmenin feshi için ihlal sayılabilecek durumlar şunlardır;
 11.1.6 Eğer Bayi, herhangi bir nedenle İstasyon'un zilyetlik hakkını kaybederse..." Sözleşmenin ayrılmaz bir parçası olan ekinin 11.4 maddesinde ise; "Ayrıca, ..., "BAYİ"nin “...”'den başka kaynaklardan petrol ürünlerini temin ettiğinin saptanması ya da işbu Bayilik Sözleşmesi'nin BAYİ tarafından haksız olarak feshi ya da ifa edilmemesi ya da ifasının kusurlu olarak imkansız hale getirilmesi halinde ödeme günündeki T.C. …
 

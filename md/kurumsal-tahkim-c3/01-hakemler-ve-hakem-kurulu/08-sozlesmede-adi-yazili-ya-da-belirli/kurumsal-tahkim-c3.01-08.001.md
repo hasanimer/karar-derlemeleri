@@ -69,6 +69,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanunun 370/1 ma
 
 ## Yargıtay 6. HD 2024/4130 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1112395000)
+
 İlk derece mahkemesince, alacağın tahsili için başlatılan icra takibinde itirazın iptali istemli davada taraflar arasında noterde düzenleme şeklinde arsa bedeli karşılığı hasılat paylaşımlı inşaat yapım sözleşmesi akdedildiği, sözleşmenin 16. maddesinde "taraflar arasında çıkabilecek her türlü ihtilaf hakem heyeti tarafından çözülecektir." düzenlemesine yer verilmiş olup bunun tahkim sözleşmesi niteliği taşıdığı, HMK m.412'de sayılan şartları haiz olduğu, eldeki davanın taşınmazın aynına ilişkin bir uyuşmazlık taşımaması nedeniyle HMK m.408'e uygun olarak tahkime elverişli olduğu, bu nedenle uyuşmazlığın tahkim yoluyla da çözümlenebileceği, tahkim itirazının ilk itiraz olması nedeniyle mahkemece kendiliğinden göz önüne alınamayacağı fakat davalı tarafın cevap dilekçesiyle tahkim ilk itirazını ileri sürdüğü, …
 
 …
@@ -78,6 +80,8 @@ Kamu düzenine aykırılık hallerinin re'sen gözetildiği, istinaf nedenleriyl
 SONUÇ: Yukarıda açıklanan nedenlerle İstnabul Bölge Adliye Mahkemesi 3. Hukuk Dairesi kararına ilişkin davacı vekilinin tüm temyiz istemlerinin reddiyle usul ve kanuna uygun bulunan kararın ONANMASINA …
 
 ## Yargıtay 6. HD 2023/2839 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/958250700)
 
 İlk Derece Mahkemesi kararı davalılar vekili tarafından duruşma istemli temyiz edilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, 19.09.2023 tarihinde duruşma yapılmasına ve duruşma gününün taraflara davetiye ile bildirilmesine karar verilmiştir.
 
@@ -113,6 +117,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanunun 370 nci 
 
 ## Yargıtay 11. HD 2017/5688 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/387072400)
+
 Davacı vekili; müvekkilleri ile davalılar arasında “şirket harici devir ön sözleşmesi” imzalandığını, müvekkillerinin sözleşme ile yüklenmiş oldukları edimleri yerine getirmelerine rağmen davalıların edimlerini ifa etmediklerini, taraflar arasındaki sözleşmede tahkim şartı olmakla birlikte sözleşme ile belirlenen hakemlerin tarafsız olmadıklarını ileri sürerek sözleşmeden doğan alacakların ödenmesine karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili; tarafların arasındaki sözleşmede doğmuş ve doğacak olan sorunların hakem tayini ile çözüleceği hükmünün bulunduğunu beyanla davanın reddini savunmuştur.
@@ -131,6 +137,8 @@ SONUÇ: Yukarıda (1) ve (2) nolu bentlerde açıklanan nedenlerle kararın dava
 
 ## Yargıtay 11. HD 2013/23752 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/616650300)
+
 Yargılamanın iadesini talep eden vekili, taraflar arasında akdedilen protokol uyarınca, bu protokolden çıkacak uyuşmazlıkların çözümünün hakem tarafından yapılmasının kararlaştırıldığını, karşı tarafın hakeme müracaat ederek tazminat ve alacak talebinin hakem tarafından çözümlenmesini talep ettiğini, hakemin de karar verdiğini ancak, kararın müvekkili yurt dışında ikamet edip yaşadığından annesine tebliğ edildiğini, müvekkilinin 8.1.2012 tarihinde Türkiye'ye geldiğinde bu karardan haberdar olduğunu, dava konusu kararı veren hakemin usulüne uygun olarak hakemlik görevine başlamadığını, dolayısıyla kanuna uygun olarak teşekkül etmiş bir hakem kurumunun bulunmadığını, kararın reddi gereken bir hakem tarafından verildiğini, ifadesi karara esas alınan tanıkların yalan tanıklık yaptığının sabit olduğunu, karşı tarafın hileli davranışlarda bulunduğunu ileri sürerek, HMK'nın 375/1-a,b,ç,h, madde ve bentleri uyarınca hakem kararına ilişkin yargılamanın iadesi ile kesinleşmiş hakem kararının iptaline karar verilmesini talep ve dava etmiştir.
 
 Karşı taraf vekili, yargılamanın yenilenmesi ile ilgili kanunda belirtilen koşulların bulunmadığını savunarak, davanın reddini istemiştir.
@@ -147,6 +155,8 @@ SONUÇ:Yukarıda (1) numaralı bentte açıklanan nedenlerle, karşı taraf veki
 
 ## Yargıtay 15. HD 2010/5521 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/775730900)
+
 Dava, arsa payı karşılığı inşaat yapım sözleşmesi uyarınca gecikme tazminatı alacağının tahsili istemine ilişkindir. Mahkemenin davanın hakemde bakılması gerektiğinden dava dilekçesinin reddine dair verdiği karar, davacılar vekilince temyiz edilmiştir.
 
 Yanlar arasında Kadıköy 4. Noterliği’nde imzalanan 25.10.1995 gün 53516 yevmiye nolu Düzenleme Şeklinde Gayrimenkul Satış Vaadi ve Kat Karşılığı İnşaat Sözleşmesinin ihtilâfların halli başlıklı 12. maddesinde “Bu sözleşmeden doğacak ihtilâflar tahkim yoluyla çözümlenecektir.” denilmek suretiyle tahkim şartı konulmuş ve aynı maddenin devamında Avukat ... ve Avukat ... hakem olarak ismen belirlenmiştir. Davacılara vekâleten davayı açan Avukat ... hakemlerden birisi olduğu gibi aynı hakem 01.04.2009 gün ve 4746 yevmiye nolu ihtarname ile taraflardan birisinin vekilliğini üstlenmiş olması ve diğer sebeplerle hakemlik görevini kabul etmediğini davalı yükleniciye bildirmiş, davadan önce keşide edilen bu ihtarname 03.04.2009 günü tebliğ edilmiştir. Kural olarak hakem sözleşmeleri taraflar ile hakemler arasında yapılan iki yanlı sözleşmelerden olup Borçlar Kanunu’nun vekâlet sözleşmesi hükümlerine tabidir. Hukuki vasıflandırma bu şekilde olduğundan hakemlerden bir veya bir kaçının çekilmesi, tarafların avukatlığını yapmış olması sebebiyle reddedilip red isteminin kabul edilmesi veya ölmesi hallerinde hakemleri ismen belirleyen tahkim sözleşmesi hükümsüz hale gelir.
@@ -158,11 +168,15 @@ SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile karar
 
 ## Yargıtay 15. HD 2009/2082 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16804300)
+
 Davacının temyiz itirazlarına gelince; Davacı ile davalı kooperatif arasında imzalanan 05.07.2006 tarihli tahkim sözleşmesinde yanlar arasında çıkacak tüm uyuşmazlıkların hakemde çözümlenmesini ve hakem olarak davalı S.. A..’in seçilmesini kabul etmişlerdir. Sözleşme ile hakem olarak görevlendirilen kişi tek hakem olarak belirlenmiştir. Tahkim sözleşmesinde hakemin ismen gösterilmiş olması halinde ihtilâf o kişi tarafından halledilecektir. İsmen gösterilen tek hakem vefat eder, istifa eder veya hakemliği kabul etmezse tahkim sözleşmesi hükümsüz kalır. HUMK’nın 28. maddesinde iki taraftan birinin vekili sıfatıyla hareket eden kişinin davaya hakem olarak bakmaktan memnu olduğu açıklanmış olup aynı Kanunun 521. maddesi gereğince hakemlerin hakimlerin reddi sebeplerine istinaden reddedilebileceği hükme bağlanmıştır. Bu sebeple de ismen gösterilen hakemin davaya bakması imkânı kalmadığından ve ihtilâflara mahkemede bakılması gerektiğinden mahkemece tahkim sözleşmesinin geçersizliğine de karar verilmesi yerine bu istemin reddedilmesi doğru olmamış kararın bozulması uygun bulunmuştur.
 
 SONUÇ: Yukarıda (1.) bendde yazılı nedenlerle davalıların temyiz itirazlarının reddine, (2.) bent uyarınca davacının temyiz itirazlarının kabulüyle kararın davacı yararına BOZULMASINA …
 
 ## Yargıtay 15. HD 2009/787 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/853978900)
 
 …
 
@@ -175,6 +189,8 @@ Diğer yandan HUMK’nın 522/II. maddesi uyarınca hakemlerden birinin red veya
 SONUÇ:Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile kararın davacı yararına BOZULMASINA …
 
 ## İstanbul BAM 44. HD 2026/9 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194018400)
 
 Davacılar vekili dava dilekçesinde özetle: “...” ve “... ...” markalarının müvekkillerinden ...'in babası ...'in, ailesi tarafından 1870'li yıllardan bu yana başta İstanbul, Selanik, Ankara gibi şehirlerde kullanılmış ve halen kullanılmakta olduğunu, İstirati ... ile katılan ortaklar diğer müvekkili A.Ş. ve davalı ... ... Tic. A.Ş. arasında 27.11.1998 tarihinde Beyoğlu 33. Noterliğinin ... numaralı “MARKA KULLANMA SÖZLEŞMESİ TEKNİK YÖNETMELİĞİ” akdettiklerini, buna göre “...” ve “... ...” ibarelerinin ortak marka olarak tescillinin ve bu markaların müşterek kullanım hükümlerinin ve çıkacak sorunlarının düzenlenmiş olduğunu, söz konusu ortak markalar olan “... ...” markası ... tescil numarası ile “...” markası ... tescil numarası ile 09.12.1998 tarihinden bu yana 44. sınıfta “Bitki bakım evleri, çelenk hazırlama, çiçek düzenleme, bahçe düzenlemesi (peyzaj), bahçecilik, bahçıvanlık” hizmetleri bakımından müvekkilleri ..., Şehir ... A.Ş. ve davalı ... ...
 A.Ş. adına tescilli olduğunu, Noter onaylı sözleşme başlığının “MARKA KULLANMA SÖZLEŞMESİ TEKNİK YÖNETMELİĞİ” denilmiş olsa da SMK anlamında ortak marka olmadığını, ortak markanın söz konusu olabilmesi için teknik şartnamenin marka başvurusu ile birlikte TPMK'ya sunulmasının gerekli olduğunu, bu halde dava konusu markaların ortak marka değil, paylı mülkiyete sahip ferdi markalar olduğunu, ancak ortak marka ile paylı mülkiyete konu ferdi marka olması arasında bir farkın olmadığını, her iki kanuni düzenlemede davalının marka sahibi olarak silinmesi hakkını davacılara tanıdığını ileri sürdüğünü, SMK 32/3 madde hükmü uyarınca ortak marka teknik şartnamesinin, ortak markayı kullanmaya yetkili işletmeler ile bu işletmelerin oluşturdukları topluluğa üyelik şartlarını, markanın kullanım şartları ve varsa müeyyideleri belirlediğini, aynı şekilde paylı mülkiyete konu ferdi marka olması hakkında paydaşlıktan çıkarma başlıklı MK 696 madde hükmünün “ Kendi tutum ve davranışlarıyla veya malın kullanılmasını bıraktığı ya da fillerinden sorumlu olduğu kişilerin tutum ve davranışlarıyla diğer paydaşların tamamıma veya bir kısmına karşı olan yükümlülüklerini ağır biçimde çiğneyen paydaş, bu yüzden

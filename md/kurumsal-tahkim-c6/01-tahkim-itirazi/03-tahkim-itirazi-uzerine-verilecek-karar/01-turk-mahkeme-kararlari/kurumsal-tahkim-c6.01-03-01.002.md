@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 3. HD 2023/2872 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/986068200)
+
 Davacı vekili; tarafların ... isimli profesyonel futbolcunun davacı klüpten davalı klübe gerçekleşecek kesin transferi kapsamında 10.07.2018 tarihli sözleşmeyi akdettiklerini, sözleşmenin 4. maddesinde futbolcunun davalı kulüp tarafından başka bir kulübe/şirkete kesin ve/veya geçici transferi halinde davacı kulübün elde edeceği transfer bedelinin %30’unun, takas yoluyla transferinin gerçekleşmesi halinde ise futbolcunun güncel piyasa değerinin transfer rayici olarak belirlenecek %30’unun davalı kulüp tarafından davacı kulübe ödeneceği hususlarında karşılıklı olarak mutabakata vardıklarını, davalı klübün futbolcu ile imzaladığı Profesyonel Futbolcu Sözleşmesi’nde belirlenen şartlara riayet etmeyerek futbolcunun sözleşmesini haklı nedenle feshetmesine neden olduğunu, davalının taraflar arasındaki sözleşmenin 4. maddesinde belirtilen davacı kulübün hak kazanacağı transfer ücreti ihtimalini de kendi kusuru ile ortadan kaldırdığını, davalıya bu konuda gönderilen ihtarda söz konusu bedelin davacıya ödenmesi için verilen sürenin 22.08.2019 tarihinde dolduğunu ileri sürerek futbolcunun güncel piyasa değerinin tespiti ile sonradan talebi artırma hakkı saklı kalmak kaydıyla şimdilik
 20.000,00 TL’nin 22.08.2019 tarihinden itibaren işleyecek ticari faiziyle birlikte davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
 
@@ -44,6 +46,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 Sayılı Hukuk Muhakemele
 
 ## Yargıtay 6. HD 2023/1874 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/927422000)
+
 Bölge Adliye Mahkemesi kararı davacı tarafından duruşma istemli olarak temyiz edilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, 17.05.2023 tarihinde duruşma yapılmasına ve duruşma gününün taraflara davetiye ile bildirilmesine karar verilmiştir.
 
 …
@@ -55,6 +59,8 @@ Bölge Adliye Mahkemesi kararı davacı tarafından duruşma istemli olarak temy
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2022/8966 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/848461200)
 
 Davacı vekili, dava dışı Desiba Enerji İnşaat Gayrımenkul Sanayi ve Ticaret A.Ş. ile davacı arasında 28/02/2018 tarihinde temlik sözleşmesi akdedildiğini, davacının, temlik eden şirketin davalı şirketten alacağı olan 46.151,86-USD'yi temlik aldığını, davalı şirket ile dava dışı temlik eden şirket arasında Recom model 270 watt polkristal ürünün satımı ile ilgili 22/08/2017 tarihli satış sözleşmesi akdedildiğini, dava dışı şirket tarafından ürünlerin davalı şirkete teslim edilmesine rağmen davalı şirketin ürün bedellerini ödememesi üzerine başlatılan icra takibine davalının itiraz ettiğini ileri sürerek, itirazın iptaline, takibin devamına ve davalı aleyhine icra inkar tazminatına karar verilmesini talep ve dava etmiştir.
 
@@ -73,6 +79,8 @@ SONUÇ: Yukarda açıklanan nedenlerle, davalı vekilinin temyiz isteminin reddi
 …
 
 ## Yargıtay 11. HD 2022/1742 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/760967600)
 
 Davacı vekili, müvekkili şirket ile davalı ... Electronics Inc.
 
@@ -96,6 +104,8 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle birleşen (tefrik edile
 
 ## Yargıtay 6. HD 2021/1979 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/713199000)
+
 Davacılar vekili, arsa sahipleri olan müvekilleri ile yüklenici davalı arasındaki 23.05.2008 tarihli arsa payı karşılığı inşaat sözleşmesi gereği, teslimi gereken bağımsız bölümlerin iptal edilerek kat irtifakı kurulmasının engellendiğini, inşaatta 2. kat otoparkının yapılmadığını, sözleşmeye göre inşaatın süresinin 15 ay olduğunu, davalının bu süre içinde inşaatı bitirememesi durumunda bitirme tarihine kadar her ay için kira yönünden rayiç bedeli üzerinden gecikme cezası ödemeyi kabul ettiğini ileri sürerek müvekkillerinden .... için 100.000,00 TL .... için 100.000,00 TL ..... için 100.000,00 TL olmak üzere 300.000,00 TL gecikme tazminatının en yüksek reeskont faizi ile birlikte davalıdan tahsil edilerek müvekkillerine verilmesine karar verilmesini talep ve dava etmiştir.
 
 …
@@ -112,6 +122,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, asıl ve birleşen davada davalı veki
 
 ## Yargıtay 11. HD 2020/5050 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/630259400)
+
 Davacı vekili, davacı ile davalı arasında imzalanan sözleşmenin temelinden sarsılması nedeniyle taraflar biraraya gelerek “ayrılma sözleşmesi” imzaladıklarını, sözleşmenin 3. maddesinde “Yukarıda belirtilmiş olan ödemeler için işlem vergisinin oluşması halinde yazılı olan taksitlere usulüne uygun fatura kesimine göre kanuni işlem vergisi tutarı eklenecektir ve birlikte ödenecektir.
 
 …
@@ -126,6 +138,8 @@ Bölge Adliye Mahkemesince, dava konusu uyuşmazlığın taraflar arasındaki ay
 Dosyadaki yazılara, kararın dayandığı delillerle gerektirici sebeplere göre, davacı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle muhakeme hukukuna uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 15. HD 2020/2913 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/613291900)
 
 Davalının sözleşmede tahkim şartı bulunması sebebiyle yaptığı tahkim ilk itirazı ilk derece mahkemesince yerinde görülerek davanın usulden reddine karar verilmiş, davacının yaptığı istinaf başvurusunun bölge adliye mahkemesince esastan reddi üzerine yine davacı tarafça yasal süresi içinde temyiz kanun yoluna başvurulmuştur.
 
@@ -142,6 +156,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davacının temyiz itirazlarının kabu
 
 ## Yargıtay 15. HD 2020/1091 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/585863300)
+
 Davacı vekili, davalı ile davacı şirketin aralarında akdettiği inşaat sözleşmesinden kaynaklı ticari ilişki neticesinde, Sosyal Güvenlik Kurumu nezdindeki yükümlülüklerin yerine getirilmemesi sonucunda doğan zararın tahsiline ilişkin olarak ...17. İcra Müdürlüğü’nün 2015/1194 Esas sayılı dosyası üzerinden davalı şirkete rücu edildiğini, davalı şirketin takibe itiraz ettiğini belirterek davalı şirketin icra takibine itirazının iptâline ve %20 oranında kötü niyet tazminatına hükmedilmesine karar verilmesini talep etmiştir.
 
 Davalı, davacı ile yapılan 30.11.2010 tarihli sözleşmenin 9. maddesinde tahkim şartı bulunduğunu, davacı tarafından iş bu davaya konu edilen uyuşmazlığın tahkim yolu ile çözümlenmesi gerektiğini, açık sözleşme hükmüne rağmen mahkeme nezdinde adli yargı yoluna başvurulmuş olması nedeniyle tahkim ilk itirazında bulunduklarını belirterek, davanın öncelikle usulden, aksi halde esastan reddine karar verilmesini istemiştir.
@@ -153,6 +169,8 @@ Somut olayda; davanın, tahkim itirazı nedeniyle usulden reddine karar verilmi�
 SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davacının sair temyiz itirazlarının reddine, 2. bent uyarınca hüküm fıkrasının 4. bendinde yer alan "...54.771,84 TL ücreti vekâletin..." ifadesinin çıkartılarak yerine "1.500,00 TL maktu ücreti vekâletin" ifadesinin yazılmasına, hükmün düzeltilmiş bu şekliyle DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 19. HD 2019/5114 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/565122100)
 
 Davacı vekili, davalı şirketin Almanya'da medikal ürün üretimi işi ile uğraştığını, 2006 yılından itibaren davacı şirketin Türkiye'de kardiyoloji alanı başta olmak üzere medikal ürünlerin pazarlaması ve satışı faaliyetini gerçekleştirdiğini, davalı tarafça davacıya gönderilen ihtarla taraflar arasındaki ticari ilişkinin sonlandırıldığının bildirildiğini, davalı tarafın Türkiye’de faaliyet gösteren başka bir şirketle anlaşma yaptıklarının anlaşıldığını, dava dışı şirketin davacının faaliyetleri neticesinde oluşan, müşteri çevresinden, iktisadi avantajdan yararlanacağını, davacının zarara uğrayacağını belirterek zararlarına karşılık şimdilik 10.000,00 TL'nin, sözleşmenin haksız feshi nedeni ile manevi zararlarına karşılık 50.000,00 TL'nin, davacının uğradığı diğer zararlar, kar payına karşılık gelmek üzere 5.000,00 TL 'nin işleyecek avans faizi ile birlikte davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
 
@@ -168,11 +186,15 @@ SONUÇ :Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 19. HD 2019/1355 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/492595900)
+
 Mahkemece davalı tarafın tahkim itirazı kabul edilerek davanın usulden reddine karar verilmiş, davacı vekilinin temyizi üzerine görevsizlik kararı niteliğindeki bu hüküm Dairemizin 08/05/2017 tarihli ve 2016/3016-2017/3524 E.-K sayılı ilamı ile onanmıştır.
 
 Davacı vekili karar düzeltme talebinde bulunmuş ise de HUMK'nun 440/III-3 maddesi hükmü gereğince mahkemece verilen görevsizlik kararlarının onanması veya bozulmasına ilişkin Yargıtay karalarına karşı karar düzeltme yoluna başvurulamayacağından karar düzeltme talebinin REDDİNE …
 
 ## Yargıtay 13. HD 2019/1333 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/479706500)
 
 Davacı, davalı kulüp ile aralarında 2014/2015 basketbol sezonu için yaptıkları sözleşmeye göre, muaccel hale gelen 10.08.2014 tarihinden 10.05.2015 tarihine kadar vadelendirilmiş toplam 264.000,00 TL ücret alacağının, keşide edilen ihtarnameye rağmen, davalı kulüp tarafından ödenmediğini ileri sürerek; fazlaya dair haklar saklı tutulmak suretiyle 10.000,00 TL'nin tahsiline karar verilmesini istemiştir.
 
@@ -188,6 +210,8 @@ Tahkimin dili İngilizce olacaktır. ...'in alacağı tahkim kararı Lozan, İsv
 SONUÇ: Yukarıda açıklanan nedenlerle, temyiz olunan hükmün BOZULMASINA …
 
 ## Yargıtay 11. HD 2019/842 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/485455800)
 
 Davacı vekili, davalı ile müvekkili arasında acentelik sözleşmesi olduğunu, davalının üç aylık olağan fesih hakkını kullanarak sözleşmeyi sona erdirdiğini, müvekkilinin fesihte kusuru olmadığını, ... 122. madde gereği denkleştirme alacağı alma hakkı olduğunu ileri sürerek şimdilik 200.000 ... Doları veya tahsil tarihindeki TL karşılığı tutarında denkleştirme tazminatının dava tarihinden itibaren işleyecek faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
 
@@ -206,6 +230,8 @@ Somut olayda taraflar arasındaki tahkim şartını içeren acentalık sözleşm
 SONUÇ: Yukarıda açıklanan gerekçelerle, davacı vekilinin temyiz itirazının kabulü ile İlk Derece Mahkemesinin karara yönelik istinaf başvurusunun esastan reddine dair Bölge Adliye Mahkemesi kararının BOZULARAK KALDIRILMASINA …
 
 ## Yargıtay 11. HD 2019/833 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/485398300)
 
 Davacı vekili, müvekkili ile davalılar arasında deniz taşıma sözleşmesi düzenlendiği, bu sözleşme kapsamında 29.500 USD'nin fazladan tahsil edildiğini, buna dayalı olarak davalılar aleyhine icra takibine girişildiğini ancak davalıların itirazı üzerine takibin durduğunu ileri sürerek itirazın iptali ile takibin devamına, % 20'den aşağı olmamak üzere icra inkar tazminatına hükmedilmesini talep etmiştir.
 

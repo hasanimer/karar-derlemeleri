@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 14. HD 2022/1373 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/828224700)
+
 Somut olayda taraflar, bu sözleşmeyle ve şirketle ilgili olarak ortaya çıkacak uyuşmazlıkların arabuluculuk yoluyla çözülmemesi halinde tahkim yoluyla çözüleceğine dair açık ve kesin iradelerini ortaya koymuşlardır. Tahkim sözleşmesi, bu bakımdan da geçerlidir. Üçüncü olarak; tahkim sözleşmesinin konusu, tahkime elverişli her türlü hukuki uyuşmazlıklardır. Uyuşmazlığın sözleşmeden, haksız fiilden, sebepsiz zenginleşmeden ya da kanundan doğmuş olmasının bir önemi yoktur. Hangi konuların tahkime elverişli olduğu HMK'nın 408. maddesinde düzenlenmiştir. Madde hükmüne göre, taşınmaz mallar üzerindeki ayni haklardan veya iki tarafın iradelerine tabi olmayan işlerden kaynaklanan uyuşmazlıklar tahkime elverişli değildir. Bu hüküm, MTK'nın 1. maddesinin 4. fıkrasında, "Bu Kanun, Türkiye’de bulunan taşınmaz mallar üzerindeki aynî haklara ilişkin uyuşmazlıklar ile iki tarafın iradelerine tâbi olmayan uyuşmazlıklarda uygulanmaz" şeklinde tekrarlanmıştır.
 Bu yasal düzenlemelere ve öğretideki kabule göre, tarafların üzerinde serbestçe tasarruf edebilecekleri uyuşmazlıklar, tahkime elverişlidir (KURU, Baki, İstinaf Sistemine Göre Yazılmış Medenî Usul Hukuku, Legal Yayınevi, İstanbul, 2016, s.934). Özellikle tarafların üzerinde sulh olabilecekleri uyuşmazlıklar taraf iradesine tabi uyuşmazlıklardır (Hakan PEKCANITEZ/ Muhammet ÖZEKES/ Mine AKKAN/ Hülya TAŞ KORKMAZ, Pekcanıtez Usul- Medeni Usul Hukuku, C:III, 15.Basım, İstanbul 2017, s.2632). Maddi hukuktaki tasarruf yetkisi, usul hukukunda tasarruf ilkesi olarak karşımıza çıkar. Tasarruf ilkesi, tarafların dava konusuna etki edebilmelerini ifade eder. Daha somut ifadesiyle; davanın ancak taraflarca açılacağı, davanın konusunun davacı tarafından belirleneceği, feragat, kabul ve sulh gibi işlemlerle dava konusu ve yargılama üzerinde tasarrufun mümkün olduğu, davanın geri alınabileceği gibi hususlar tasarruf ilkesinin görünümleridir. Tahkime elverişlilik, sözleşme özgürlüğünün sınırlarına tabidir. Bu konudaki özgürlüğün sınırları kanunla belirlenir.
 
@@ -36,6 +38,8 @@ Türk tahkim hukuku da bu çaba doğrultusunda, çağdaş tahkimin tüm uluslara
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1-HMK'nın 353/1.b.1 maddesi uyarınca, davacı vekilinin istinaf başvurusunun esastan reddine …
 
 ## İstanbul BAM 17. HD 2022/1173 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/818552400)
 
 GEREĞİ DÜŞÜNÜLDÜ: Davacı vekili dava dilekçesinde özetle; davalının, müvekkiline cari hesap borcu bulunmakta olup işbu cari hesap ilişkisinin 01.01.2018 tarihinde başladığını, davanın dayanağı iflas yoluyla takibe konu alacak ile ilgili davalı ve müvekkili arasında 19/09/2019 tarihli mutabakat yapıldığını, bu mutabakata göre müvekkilinin 19/09/2019 tarihi itibariyle 171.163,79 USD. alacaklı olduğunun kabul edildiğini, davalının ödeme yapmaması üzerine davalı aleyhinde Bakırköy ... İcra Müdürlüğünün ... Esas sayılı dosyası ile iflas yolu ile adi takip başlatıldığını, işbu takibe davalı borçlu tarafından itiraz edildiğini beilrterek fazlaya ilişkin dava ve talep haklarının saklı tutulması kaydıyla Bakırköy ... İcra Müdürlüğünün ... Esas sayılı dosyasına davalı borçlu şirket tarafından yapılan haksız ve hukuka aykırı itirazın kaldırılması ile davalı borçlu şirket aleyhine depo kararı verilerek şartların oluşması halinde davalı borçlunun iflasına karar verilmesini talep ve dava etmiştir.
 
@@ -56,6 +60,8 @@ ettiği üzere davacı şirketin 15.01.2019 tarihli belgeden hareketle sorumlu k
 
 ## İstanbul BAM 14. HD 2022/805 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/778639300)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ İlk Derece Mahkemesince yapılan yargılama sonucunda; "...Talep İİK 265 ve devamı maddelerinde düzenlenen ihtiyati hacze ilişkindir. İİK 258 maddesinde ihtiyati haciz talep edenin haklılığına kanaat oluşturacak yeterlilikte deli göstermeye mecbur olduğu kabul edilmiş olup sunulan taraflar arasındaki uyuşmazlık nedeniyle tahkim yargılamasının devam ettiği ve dayanak hisse devir sözleşmesi hükümleri incelendiğinde ihtiyati haciz talep eden yönünden haklılığın yaklaşık ispat ölçüsünde ortaya konulamadığı..." gerekçesiyle, ihtiyati haciz talebinin reddine karar verilmiştir. Bu karara karşı, ihtiyati haciz isteyen vekilince istinaf başvurusunda bulunulmuştur.
 
 …
@@ -63,6 +69,8 @@ ettiği üzere davacı şirketin 15.01.2019 tarihli belgeden hareketle sorumlu k
 KARAR: Gerekçesi yukarıda açıklandığı üzere; 1-HMK'nın 353/1.b.1 ve İİK'nın 258/3. maddeleri uyarınca, ihtiyati haciz talep eden alacaklı vekilinin istinaf başvurusunun esastan reddine …
 
 ## İstanbul BAM 17. HD 2022/313 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/740954700)
 
 CEVAP:
 Davalı vekili cevap dilekçesinde özetle; dava dilekçesi ve tensip zaptının 19.11.2020 tarihinde müvekkil şirket'in eski merkezine gönderildiğini, tebligatın bila tebliğ dönmesi üzerine Tebligat Kanunu m.35 uyarınca tebligat yapıldığını, müvekkil şirketin adresini 8.12.2020 tarihinde değiştirdiğini, yeni adres bilgilerinin 10220 Sayılı ve 9.12.2020 tarihli Türkiye Ticaret Sicili Gazetesi'nde yayınlandığını, tebligatın usulsüz olduğunu, mahkemece, yapılan usulsüz tebligatlar göz ardı edilerek 14.01.2021 tarihinde ön inceleme duruşması yapılarak tahkikat aşamasına geçildiğini, hatta dosyanın defter incelemesi yapılmak üzere bilirkişiye tevdi edildiğini, davadan 21.01.2020 tarihinde haricen haberdar olduklarını, 28.01.2021 tarihinde dosyaya beyan dilekçesi sunduklarını, 14.01.2021 tarihinde yapılan ön inceleme duruşmasında 05.02.2021 tarihinde defter incelemesi yapılmasına ilişkin verilen (2) numaralı ara karardan rücu edilmesini talep ettiklerini, mahkemece verilen 29.01.2021 tarihli ara karar uyarınca bu taleplerinin reddedildiğini, dilekçeler aşaması tamamlanmadan ön inceleme duruşması yapıldığını, kararın usulden kaldırılması gerektiğini, davacı tarafından müvekkil şirket aleyhine
@@ -82,6 +90,8 @@ Bununla birlikte mahkemece, depo emri gereğinin süresinde yerine getirilmesi n
 
 ## İstanbul BAM 16. HD 2021/268 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/629839900)
+
 Fakat her emredici hükmün ihlali hâlinde veya her emredici hükmü ihlal eden bir yabancı kararın Türk kamu düzenine aykırı bulunduğunu söylemek olanaklı değildir. İç hukuktaki kamu düzeninin çerçevesi, Türk hukukunun temel değerlerine, Türk genel adap ve ahlak anlayışına, Türk kanunlarının dayandığı temel adalet anlayışına, Anayasada yer alan temel hak ve özgürlüklere, milletlerarası alanda geçerli ortak prensiplere, medeni toplulukların müştereken benimsedikleri ahlak ilkeleri ve adalet anlayışının ifadesi olan hukuk prensiplerine, toplumun medeniyet seviyesine, siyasi ve ekonomik rejimine, insan hak ve özgürlüklerine aykırılık şeklinde çizilebilir. Yabancı mahkeme kararının Türk kamu düzenine aykırı olup olmadığının denetlenmesi sırasında içeriği tetkik yasağı devreye girmekte olup, bu yasağın takdir hakkı ile ortadan kaldıramayacağı açıktır. MÖHUK’da kabul edilen sisteme göre, tenfiz hâkimince, yabancı mahkeme kararı esastan incelenemez ve hukuka uygunluğu denetlenemez. Şu durumda tenfiz hâkiminin, tenfiz şartları dışında, ilamın içeriği üzerinde incelemede bulunma hak ve yetkisi bulunmamaktadır.
 Aksi hâlin kabulü, tenfiz hâkimini, üst mahkeme görevini kendinde bulması şeklindeki bir sonuca götürecektir. Tanıma ve tenfiz talebine konu yabancı mahkeme kararının Türk kamu düzenine aykırı olup olmadığının tespiti, esas itibariyle hâkimin takdirine bırakılmıştır. Ancak hâkim, takdir yetkisini kullanırken milletlerarası özel hukukun varlık sebebini ve bu hukukun genel prensiplerini dikkate almak durumundadır. Bu itibarla tenfiz hâkimi, sırf Türk hukukundakinden farklı maddi ve usul kuralları uygulanarak verildiği için yabancı bir kararı kamu düzenine aykırı sayıp tenfizini ret edemez. Yabancı bir kararın Türk kamu düzenine açıkça aykırı sayılabilmesi için, kararda yer alan hüküm fıkrasının Anayasanın veya hukuk sisteminin temel ilkelerine (vazgeçilmez prensiplerine), Türk toplumunun genel örf-adet ve ahlak telakkilerine aykırı olması gerekir (Şanlı, Cemal: Milletlerarası Özel Hukuk, İstanbul 2013, s. 486).
 
@@ -96,6 +106,8 @@ Tarafların karşılıklı iddia ve savunmalarına, dosyadaki tutanak ve kanıtl
 H Ü K Ü M: 1 - Davacı yanın istinaf başvurusunun HMK 353/1-b-1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 17. HD 2019/901 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/506861800)
 
 GEREĞİ DÜŞÜNÜLDÜ: Davacı vekili dava dilekçesi ile; müvekkil şirket ile ... arasında 2011 yılı için 03/01/2011, 2012 yılı için 20/01/2012 tarihinde sözleşme yapıldığını, ancak şirket tarafından istenen tasdik raporlarını vermediğini, eksik inceleme ve özensiz çalışması sebebiyle sözleşmenin 2014 yılında feshedildiğini, bunun üzerine vergi dairesine şikayette bulunduğunu, 184.427,00 TL maddi zararının oluştuğunu belirterek miktarın ve manevi zararları için 20.000,00 TL manevi tazminatın tahsilini talep ve dava etmiştir. İlk Derece Mahkemesi; Davalı ... Limited Şirketi yönünden süresinde yapılan tahkim itirazı nedeni ile davanın usulden reddine, Davalı ... yönünden davanın pasif husumet yokluğu nedeni ile reddine,.Davacı ... yönünden aktif husumet yokluğu nedeni ile reddine karar vermiştir.Hüküm taraflarca istinaf edilmiştir.Davada, davacı şirket açısından maddi, davacı gerçek kişi açısından da manevi tazminat talep edilmektedir. Her iki dava arasında zorunlu dava arkadaşlığı bulunmamaktadır. Hüküm her iki davacı ve davalılar tarafından istinaf edilmiştir. O halde istinaf harçlarının da ayrı ayrı yatırılması gerekir.
 Oysa dosyanın incelenmesinde sadece davacı ve davalı şirketler adına istinaf harcı yatırıldığı, gerçek kişi davacı ve davalı adına istinaf harcı yatırılmadığı ancak hükmün onlar adına da istinaf edildiği görülmektedir.

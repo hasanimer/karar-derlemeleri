@@ -226,6 +226,10 @@ def uygula(kok=KOK, baglantilar=None, sessiz=False, uyarilar=None):
             ekle = {}
             for r in rs:
                 s0 = esle.get(r["satir"])
+                if r["kunye"] is None:          # konu notu: bağlantı almaz, yalnız satırı taşınır
+                    if s0 is None:
+                        raise ValueError(f"{dosya}:{r['satir']}: konu notunun satırı bulunamadı")
+                    continue
                 if s0 is None or temiz[s0 - 1] != "## " + r["kunye"]:
                     raise ValueError(f"{dosya}:{r['satir']}: '## {r['kunye']}' satırı bulunamadı")
                 if r["id"] in baglantilar:
@@ -344,6 +348,12 @@ def denetle(kok=KOK, baglantilar=None, uyarilar=None):
             if r["dosya"] not in onbellek:
                 onbellek[r["dosya"]] = _oku(os.path.join(kok, r["dosya"])).split("\n")
             L = onbellek[r["dosya"]]
+            if r["kunye"] is None:      # konu notu: künyesi, TSV satırı ve bağlantısı yoktur; satir metnin ilk satırıdır
+                if not (0 < r["satir"] <= len(L)) or not L[r["satir"] - 1].strip() or L[r["satir"] - 1].startswith("## "):
+                    hatalar.append(f"{r['id']}: satir {r['satir']} konu notunu göstermiyor")
+                if r["id"] in tsv or r["id"] in baglantilar:
+                    hatalar.append(f"{r['id']}: konu notunun TSV satırı ya da bağlantısı var")
+                continue
             if not (0 < r["satir"] <= len(L)) or L[r["satir"] - 1] != "## " + r["kunye"]:
                 hatalar.append(f"{r['id']}: satir {r['satir']} künyeyi göstermiyor")
                 continue

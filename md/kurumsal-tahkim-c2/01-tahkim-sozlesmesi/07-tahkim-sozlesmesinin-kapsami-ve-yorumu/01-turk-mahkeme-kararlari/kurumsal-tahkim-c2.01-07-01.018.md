@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 45. HD 2023/910 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/913258600)
+
 DAVA Davacı vekili dava dilekçesinde özetle; İspanya Futbol Federasyonu'na kayıtlı menajerlik faaliyetleri yürüten müvekkili ile davalı ... A.Ş. arasında imzalanan sözleşme gereği, davalı ... A.Ş.'nin futbolcusu ...'in 2015/2016 sezonunda İtalyan Kulübü ...'ye geçici transferi karşılığında, müvekkiline hizmet bedeli ödemeyi taahhüt ettiğini, davalı tarafça borcun zamanında ödenmemesi üzerine davalı aleyhine İsviçre Lozan şehrinde bulunan Spor Tahkim Mahkemesi'nde (...) açılan alacak davasının kabulüne karar verildiğini, Türkiye Cumhuriyeti'nin Yabancı Hakem Kararlarının Tanınması ve İcrası Hakkındaki New York Sözleşmesi'ne taraf olduğunu, anılan kararın, Türkiye'de icra edilebilmesi için tenfizine karar verilmesi gerektiğini ileri sürerek dilekçesinde bildirdiği diğer nedenlerle ... (...) 04/01/2018 tarihli ve 2017/O/5261 sayılı hakem kararının tenfizine karar verilmesini talep ve dava etmiştir.
 
 CEVAP Davalı vekili cevap dilekçesinde özetle; görev itirazında bulunduklarını ve MÖHUK 51.madde uyarınca görevli mahkemenin Asliye Hukuk Mahkemeleri olduğunu, New York Sözleşmesi'nin V/I-A maddesi uyarınca taraflar arasında geçerli bir tahkim sözleşmesi bulunmadığını, müvekkilinin çift imza ile temsil edildiğini, kabul anlamına gelmemek kaydıyla, imzanın tek bir yönetim kurulu üyesi tarafından atılmış olması nedeniyle taraflar arasındaki uyuşmazlığın ticari olmadığının kabulü gerekeceğini, bu doğrultuda söz konusu hakem kararının New York Sözleşmesi'nin I/3.maddesi gereğince tenfizinin mümkün olmadığını ayrıca kararın kesinleşmiş olması gerektiğini ileri sürerek dilekçesinde bildirdiği diğer nedenlerle davanın reddini savunmuştur.
@@ -39,6 +41,8 @@ A.Ş.'nin sicile kayıtlı olduğu yer olarak Türk hukukuna tabi olduğu, Türk
 HÜKÜM: Gerekçesi Yukarıda Açıklandığı Üzere 1-Davacı vekilinin istinaf talebinin 6100 sayılı HMK'nın 353/1.b.2 maddesi uyarınca KABULÜNE, 2-İstanbul 11. Asliye Ticaret Mahkemesi'nin 21/11/2019 tarihli 2018/987 E. 2019/927 K. sayılı kararının KALDIRILMASINA ve DAİREMİZCE YENİDEN HÜKÜM TESİS EDİLMESİNE …
 
 ## Ankara BAM 21. HD 2023/648 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/899060000)
 
 Davacı vekili dava dilekçesinde özetle; müvekkili .... A.Ş ile .... Şti. arasında bir taşıma işi gerçekleştirilmesi için sözleşme akdedildiğini, sözleşme çerçevesinde ......Ltd Şti'nin ...
 
@@ -58,11 +62,15 @@ Davacı vekilinin istinaf başvurusunun HMK'nın 353/(1)-b.1 maddesi gereğince 
 
 ## İstanbul BAM 17. HD 2023/527 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/894368400)
+
 DAİREMİZİN 11/04/2018 TARİH VE 2018/628 ESAS 2018/676 KARAR SAYILI KARARI İLE:
 Dosya kapsamından, taraflar arasında, müşterinin davalı şirket, yeminli mali müşavirin ise davacı şirket olduğu birden fazla sözleşmenin imzalandığı, davalı şirketin Tahkim ilk itirazına konu ettiği sözleşmenin, 24.01.2012 tarihli sözleşme olduğu, taraflar arasında imzalanan 27.01.2015 tarihli sözleşmede, bir önceki sözleşmede olduğu gibi, uyuşmazlıkların çözüm yeri olarak hakem kurulunun belirlenmediği, takip konusu faturanın ise bu sözleşmenin konusunu ve dönemini oluşturduğu, yani bu sözleşmede Hakem Kurulunun görevli kabul edilmediği belirtilerek Mahkemece, öncelikle davalı tarafın Tahkim ilk itirazına ilişkin savunması doğrultusunda davacı vekilinden beyanının alınması ve gerekirse 6100 sayılı Hukuk Muhakemeleri Kanunun 31. maddesi gözetilerek, davacı tarafa takip konusu fatura alacağının dayanağı sözleşme konusunda açıklama yaptırması ve sonucuna göre karar vermesi gerekirken, usul kurallarının hatalı uygulanması ve farklı sözleşmenin karara esas alınarak davanın usulden reddinin yerinde görülmediği, ayrıca kabul şekline göre ise, Mahkeme kararının 6100 sayılı Hukuk Muhakemeleri Kanununun 297. maddesinde düzenlenen, hükmün kapsamına dair usul kuralına da uygun olmadığı ve
 yasanın belirlediği şekilde verilmiş bir gerekçeli karardan bahsetmenin mümkün görülmediğinden bahisle davacı vekilinin istinaf başvurusunun esasa ilişkin hususlar incelenmeksizin kabulü ile mahkemece tesis edilen kararın kaldırılmasına dair karar verilmiştir.
 
 ## Ankara BAM 31. HD 2023/321 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/873631100)
 
 Davacı vekili; taraflar arasında imzalanan sözleşme uyarınca, davalı taraf için yapılan poligon işi bedeli olarak, davalı şirkete 02/04/2020 tarih ve ... sayılı 1.000.640,00 TL bedelli e-fatura düzenlendiğini, 05/09/2019 tarihinden başlayarak 15/01/2020 tarihine kadar davalı tarafından kısmi ödemelerin yapıldığını, ancak 361.890 TL'nin ödenmediğini, ödenmeyen miktar yönünden Eskişehir 4. İcra Müdürlüğü'nün 2020/2735 E sayılı dosyasında ihtiyati haciz işlemi yapılmış ve ardından Eskişehir 5. İcra Müdürlüğü'nün 2020/2915 E sayılı dosyası ile davalı hakkında takip başlatıldığını, ancak davalı tarafça borca kötü niyetli ve haksız olarak itiraz edildiğini, ileri sürerek, davanın kabulüne, itirazın iptaline ve takibin devamına karar verilmesini talep ve dava etmiştir.
 
@@ -76,6 +84,8 @@ Davalı vekili; davanın dayanağı olarak gösterilen 05/08/2019 tarihli sözle
 İcra müdürlüğünün 2020/2915 sayılı takip dosyasına konu 123.910 TL asıl alacak yönünden itirazın iptaline, alacak eser sözleşmesinden kaynaklı olup likit sayılamayacağından davacı yararına icra inkar tazminatı takdirine yer olmadığına, davacının fazlaya ilişkin talebinin reddine, reddedilen bölüm yönünden davacının kötü niyeti ispatlanmadığından davalı yararına haksız takip tazminatı takdirine yer olmadığına karar verilmiştir.
 
 ## İzmir BAM 20. HD 2023/301 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/870894400)
 
 Davalı ...vekili cevap dilekçesinde özetle; öncelikle müvekkili şirketin merkez adresinin İstanbul Ticaret Odası kayıtlarından da anlaşılacağı üzere ... Mahallesi, ...
 
@@ -93,6 +103,8 @@ Davacı vekilinin İzmir 4. Asliye Ticaret Mahkemesi'nin 2017/48 Esas - 2017/782
 
 ## İzmir BAM 20. HD 2022/2047 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/853201700)
+
 Mahkemece; yukarıda yazılı gerekçelerle ihtiyati tedbir talebinin kabulüne karar verildiği, davalı banka vekili tarafından yapılan itiraz üzerine 03.10.2022 tarihli ara karar ile itirazın reddine karar verildiği, bu ara karara karşı davalı banka vekili tarafından istinaf kanun yoluna başvurulduğu anlaşılmıştır.
 
 …
@@ -105,6 +117,8 @@ kuralı çerçevesinde şu aşamada mahkemece verilen tedbir kararında usul ve 
 Karşı taraf/davalı vekilinin İzmir 6. Asliye Ticaret Mahkemesi'nin 2021/437 Esas sayılı dosyasından verilen 03/10/2022 tarihli ara kararına yönelik istinaf itirazlarının HMK’nın 353/1-b.1. maddesi gereğince ESASTAN REDDİNE …
 
 ## Ankara BAM 22. HD 2022/1686 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/847787300)
 
 Davalı vekili 04/03/2020 tarihli cevap dilekçesinde özetle; müvekkili ile davacı arasında imzalanan 01/03/2015 tarihli ve 09/04/2018 tarihli sözleşmelerde tahkim şartının ve yetki düzenlemesinin bulunduğunu, davanın tahkim ilk itirazı nedeniyle usulden reddinin gerektiğini, aksi halde mahkemenin yetkisiz olması nedeniyle yetki yönünden reddi gerektiğini beyan etmiş, süre uzatım talebinin kabulü üzerine 19/03/2020 tarihinde sunulan ayrıntılı cevap dilekçesinde özetle; zamanaşımı ve hak düşürücü sürelerin geçtiğini, haksız rekabet nedeniyle tazminat talebi ile diğer talepler yönünden davaların ayrılması gerektiğini, 2010 ve 2015 tarihli sözleşmelerin davacı ile ...
 
@@ -122,6 +136,8 @@ Davacı vekili istinaf başvuru dilekçesinde özetle; mahkemenin kabulünün ak
 Uyuşmazlık, sözleşmelerin 805 Sayılı Kanun kapsamında geçerli olup olmadığı, tahkim ilk itirazının usulüne uygun ileri sürülüp sürülmediği, tahkim ilk itirazı nedeniyle davanın reddi gerekip gerekmediği hususlarında toplanmaktadır.
 
 ## Ankara BAM 22. HD 2022/1462 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/828926700)
 
 Davacı vekili, 22/12/2003 tarihli taraflar arasındaki ham petrol alım-satım anlaşması uyarınca İstanbul Ticaret Odası Tahkim Heyetinin yetkilendirildiğini, bu nedenle açılacak davalarda dava şartı olarak arabulucuya başvurma zorunluluğu bulunmadığını, ancak dava konusu uyuşmazlığın esasının anayasaya aykırılık itirazı içermesi nedeniyle konunun tahkim usulü ile çözülmesinin de mümkün olmadığını, taraflar arasındaki sözleşmenin 8. maddesinde fiyat düzenlenirken Petrol Piyasası Kanunun 10. maddesine atıf yapıldığını ve kanundaki değişikliklerin sözleşmeye aynen yansıtılacağının belirtildiğini, bunun kanundan kaynaklı bir zorunluluk olarak sözleşmeye eklendiğini, ancak kanunda değişiklik yapıldığını, fiyat hesaplanmasına yönelik sözleşmedeki menfaat dengesinin temelden sarsıldığını, özelleştirme yapıldığında şirketi satın alanların uygulanmakta olan yerli ham petrol sözleşmelerini o günün koşullarında kabul ettiklerini, ancak son dönemde yapılan değişikliklerin özelleştirmede var olan şartları esaslı biçimde değiştirdiğini ve hukukun öngörülebilirlik ilkesini ciddi biçimde zedelediğini belirterek, kanun değişikliğinin Anayasa'ya aykırılığı nedeniyle Anayasa Mahkemesine başvurularak
 ilgili maddelerin iptalinin istenilmesine ve kanun değişikliği nedeniyle fazladan ödemek zorunda kaldıkları şimdilik 10.000,00 TL'nin ödeme tarihinden itibaren avans faizi ile birlikte davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
@@ -161,6 +177,8 @@ Yabancı Hakem Heyeti Kararlarına ilişkin olarak Yargıtay ...HD'nin ... E. - 
 
 ## İstanbul BAM 14. HD 2022/1373 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/828224700)
+
 761'in aksine hüküm somut olaya göre yetkili olan mahkemeler yanına bir diğer yetkili mahkeme daha eklenmekte, yoksa inhisarî yetkiyi haiz bir mahkemeyi göstermemektedir. Tahkim ve yetki sözleşmesi yapmak yolu açıktır.". Gerekçe açıkça, şirket uyuşmazlıkları bakımından tahkim yolunun açık olduğunu ifade etmektedir. Şirket uyuşmazlıkları bakımından tahkim yolunun açılması ve esas sözleşmelere tahkim şartının konulabilmesi, yatırımların teşviki bakımından son derece önemlidir. Çünkü, günümüzde sermaye, tüm zamanlara göre daha fazla küreselleşmiştir. Uluslararası sermaye, kendisine en cazip kâr olanaklarını sunan ülkelere doğrudan veya dolaylı yatırımlar yapmaktadır. Uluslararası yatırım yapan sermayedarların yatırım yaptıkları yabancı ülke hukukuna ve yargı sistemine dair yeterli bilgiye sahip olmaması nedeniyle hukuki öngörülebilirlik ihtiyacı ortaya çıkmıştır. Tahkim kurumu, bu ihtiyacın karşılanmasında önemli bir işlev üstlenmiştir. Tahkimin yatırımları teşvik eden bu özelliğini fark eden devletler, hukuk sistemlerini bu ihtiyaç doğrultusunda yeniden düzenleme çabasına girmişlerdir.
 Türk tahkim hukuku da bu çaba doğrultusunda, çağdaş tahkimin tüm uluslararası düzenlemelerini benimsemiş, bu bağlamda, uluslararası sözleşmelere taraf olmuş, HMK ve MTK'daki tahkim düzenlemeleri bakımından ... Model Kanununu esas almıştır (AKINCI, Ziya, Milletlerarası Tahkim, İstanbul, 2020, s.52; TUNÇ YÜCEL, Müjgan, HMK Uyarınca İhtiyati Tedbir ve Delil Tespiti, Ankara, 2013, s.68). Türk kanun koyucusunun tahkimi teşvik eden bu iradesinin, temel kanunların yorumlanmasında da dikkate alınması gerekir. Çağdaş hukuk sistemlerinin pek çoğunda, tahkimi destekleyen bir yorum tercih edilmektedir. Böylece mahkemelerin iş yükünün azaltılması ve yerli ve yabancı yatırımların teşvik edilmesi amaçlanmaktadır. Bunun sonucu olarak, tahkim itirazını inceleyen mahkemeler, tahkim sözleşmesini olabildiğince geniş yorumlayarak, tahkim sözleşmesinin geçerli olmasını sağlamaktadır (İLHAN, s.129).
 
@@ -175,6 +193,8 @@ Nitekim öğretide fesih ve tasfiyenin şahsın hukukunu ilgilendirdiği, tüzel
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1-HMK'nın 353/1.b.1 maddesi uyarınca, davacı vekilinin istinaf başvurusunun esastan reddine …
 
 ## İstanbul BAM 12. HD 2022/1310 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/807904900)
 
 EK KARAR: Mahkemece; ihtiyati tedbir talep eden şirketin yabancı sermayeli (Lüksemburg) bir şirket olup, taraflar arasındaki ilişkinin MilletlerarasıTahkim Kanunu madde 2(3) kapsamında yabancılık unsuru içerdiği, bu sebeple uyuşmazlığa Milletlerarası Tahkim Kanunu'nun uygulanmasının gerekeceği, anılı kanunun 10 (A) maddesi uyarınca 30 günlük süre içerisinde tahkim davasının İstanbul Tahkim Merkezi'nde açıldığına ilişkin kaydın talep eden tarafça sunulduğu, verilen ihtiyati tedbir kararının yürürlükte olduğunun anlaşıldığı, somut olayda, dayanılan sözleşme ve sözleşme kapsamındaki teminat mektubu ile ilgili düzenleme itibariyle, davanın esası yönünden talep edenin kendisinin haklılığının yaklaşık ispatı için yeterli görüldüğü gibi, tedbir talep edenin ileride telafisi güç zararların önlenmesi bakımından 29.04.2022 tarihli ihtiyati tedbir kararının usul ve yasaya uygun olduğu gerekçesiyle, itirazın reddine karar verilmiştir.
 

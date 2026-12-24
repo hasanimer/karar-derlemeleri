@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 15. HD 2011/5055 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/763833800)
+
 Davacı vekili davalılar vekilinin ... yönünden husumet itirazında bulunması üzerine davalılar vekilinin temyiz dilekçesine eklediği belgelere göre duruşmanın bırakıldığı saat olan 14.30’dan önce aynı gün saat 14.16’da davalılar hakkında İstanbul 8. Asliye Ticaret Mahkemesi'nin 2011/286 Esasına kayıtlı itirazın iptali davasını açmış ve eldeki davanın aynı günlü duruşmasında vazgeçme beyanını bildirmiştir. Davalı ... hakkındaki talep husumet yönünden reddedilmiş olup temyiz edilmediğinden bununla ilgili genel mahkemelerde dava açılabileceğine dair kabul kesinleşmiştir.
 
 …
@@ -32,6 +34,8 @@ Bu durumda davacı şirketin sözleşmedeki tahkim şartına rağmen nihai karar
 SONUÇ:Yukarıda açıklanan nedenlerle taraf vekillerinin temyiz itirazlarının kabulü ile kararın taraflar yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2011/3865 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/754038400)
 
 Davacı, davalılar ile aralarında 7.10.1997 tarihinde Seyahat ve Turizm İşletmeciliği konusunda bir ortaklık anlaşması imzaladıklarını, davalı tarafın sözleşme hükümlerine aykırı davranarak müşterilerden tahsil ettiği 11.015.77 Euroyu kendisine ödemediklerini ileri sürerek bu paranın tahsiline karar verilmesini istemiştir.
 
@@ -47,6 +51,8 @@ SONUÇ: Yukarıda birinci bentte açıklanan nedenle temyiz olunan kararın dava
 
 ## Yargıtay 15. HD 2011/2857 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/763887200)
+
 Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle taraflar arasındaki 02.01.2006 tarihli “128 adet konteyner tesisi ve 2.131 km FO kablo tesisi alt yüklenici genel sözleşmesi”'nin 12. maddesinin e bendinde “taraflar kanun 15/a hükmü kapsamında iptâl davası açma haklarından tamamen koşulsuz ve gayrikabili rücu şekilde feragat ederler” hükmüne yer verilmiş ise de, 4686 Sayılı Milletlerarası Tahkim Kanunu'nun 15. maddesinin A fıkrasının 5. bendi uyarınca, tarafların tahkim anlaşmasına koyacakları bir beyanla iptâl davası açma haklarından feragat edebilmeleri için “her iki tarafın yerleşim yerleri veya olağan oturma yerlerinin Türkiye dışında” bulunması şart olup, sözleşme ve dosya kapsamından tarafların yerleşim yerlerinin Türkiye olduğu anlaşıldığından, sözleşmede kararlaştırılan iptâl davası açma hakkından feragata ilişkin düzenlemenin bağlayıcılığının bulunmamasına, mahkemece bu konunun da red gerekçesi yapılması doğru değilse de, bu yanlışlığın sonuca etkili olmamasına göre davacıların aşağıdaki bentlerin kapsamı dışında kalan temyiz itirazlarının reddi gerekmiştir.
 
 …
@@ -54,6 +60,8 @@ Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici n
 SONUÇ:Yukarıda 1. bentte açıklanan nedenlerle davacılar vekilinin sair temyiz itirazlarının reddine, 2, 3, ve 4. bentler uyarınca kararın davacılar yararına BOZULMASINA …
 
 ## Yargıtay 9. HD 2011/1379 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/561388400)
 
 Davacı vekili, davacı işçinin iş sözleşmesinin geçerli neden olmadan ve sendikal nedenle feshedildiğini belirterek feshin geçersizliğine, işe iadesine ve işe başlatmama tazminatının 2821 sayılı Sendikalar Kanunu’nun 21. Maddesi uyarınca belirlenmesine karar verilmesini talep etmiştir.
 
@@ -68,6 +76,8 @@ SONUÇ: Temyiz olunan kararın yukarıda yazılı sebepten BOZULMASINA …
 
 ## Yargıtay 15. HD 2010/4960 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/774725200)
+
 …
 
 tarafından açılan davada “tahkim itirazında” bulunan arsa sahipleri, kendi davalarında sözleşmedeki tahkim koşulunu dikkate almadan genel mahkemede davalarını açmışlardır. Geçerli tahkim sözleşmesi veya şartına rağmen sözleşmenin taraflarınca davalarını hakem yerine mahkemelerde açmış olmaları durumunda; tahkim sözleşmesinin veya şartının uygulanmasından vazgeçmiş olduklarının kabulü gerekir. Çünkü TMK'nın 2. maddesi gereğince herkes, haklarını kullanırken ve borçlarını yerine getirirken dürüstlük kurallarına uymak zorundadır. Bir hakkın açıkça kötüye kullanılmasını hukuk düzeni korumaz. Yukarıda açıklandığı üzere, arsa payı karşılığı inşaat sözleşmesinin tarafları, sözleşmede kararlaştırılan tahkim şartının uygulanması olanağını ortadan kaldırmışlardır. Açıklanan bu sebeplerle davalılarca yapılan tahkim itirazı kabul edilemez. Mahkemece, uyuşmazlığın esasına girilerek çözüme bağlanmalıdır.
@@ -78,6 +88,8 @@ SONUÇ: Yukarıda açıklanan sebeplerle davacının temyiz itirazlarının kabu
 
 ## Yargıtay 15. HD 2010/4724 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/775135300)
+
 Sözleşmedeki tahkim şartına rağmen asıl dava mahkemede açılmış, davalı ise tahkim itirazına rağmen şartlı olarak karşı davasını harcını da yatırmak suretiyle aynı mahkemede ikame etmiştir. Böylece ihtilâfın genel mahkemelerde görüleceği hususunda tarafların iradelerinin birleştiği ve tahkim itirazından vazgeçildiği kabul edilmelidir. Esasen benzer ihtilâflarda da Dairemizce aynı yönde uygulama yapılmakta olup tahkim itirazının dahi şartlı yapılmaması zorunludur. İtirazla birlikte karşı davanın açılmış olması itirazdan vazgeçildiği anlamını taşır (Dairemizin 23.03.2010 gün 2010/1581 Esas ve 2010/1652 sayılı kararı).
 
 Bu durumda mahkemece esasen önceden reddedilmiş bulunan tahkim itirazı gözetilmeden her iki davanın esası incelenerek sonuçlandırılması gerekirken asıl davada görevsizlik kararı verilmesi doğru olmamış, kararın bu nedenle bozulması uygun bulunmuştur.
@@ -86,6 +98,8 @@ SONUÇ: Yukarıda açıklanan sebeplerle kararın BOZULMASINA …
 
 ## Yargıtay 13. HD 2009/8769 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/834529000)
+
 Ancak bir hak üzerinde ihtilafa düşen tarafların kamu düzenine ilişkin olmayan konularda anlaşarak bu uyuşmazlığın giderilmesini mahkemeler yerine, özel kişilere bırakmaları mümkündür. Usul Hukukumuzda, bir davanın hakemler marifetiyle bakılıp sonuçlandırılması özel bir yargı yoludur. Kanunların açıkça veya zımni olarak cevaz verdiği hallerde tahkim yolu açıktır. Taraflar aralarındaki uyuşmazlığın hakem yolu ile çözülmesi hususunda irade serbestisine sahiptirler. Davacı ile davalı Şirket arasında düzenlenen müşteri sözleşmesinin 15.maddesindeki tahkim şartına dayanarak, dava hakem heyetinde açılmış ve hakem heyetince görülerek sonuçlandırılmıştır.
 
 …
@@ -93,6 +107,8 @@ Ancak bir hak üzerinde ihtilafa düşen tarafların kamu düzenine ilişkin olm
 SONUÇ: Yukarıda açıklanan nedenlerle kararın BOZULMASINA …
 
 ## Yargıtay 13. HD 2007/8383 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/839278000)
 
 Davacı, davalı ... şirketinin inşaa etmekte olduğu binalardan 135 ada B/04 nolu taşınmazı, aralarında düzenlenen 3.6.1998 tarihli sözleşme ile satın aldığını,ayıplı teslimden dolayı Tüketici Mahkemesi’nde açtığı davanın sözleşmenin 10. maddesi gereğince tahkim yoluyla çüzümlenmesi gerekçesiyle reddine karar verildiğini,... oğlu ... ...’ı hakem olarak tayin ettiğini ileri sürerek,davalıya tebliği ile davalının da kendi hakemini tayin ile 3. hakemin mahkemece tayin edilmesine karar verilmesini istemiştir.
 
@@ -180,6 +196,8 @@ Diğer yandan Mülga HUMK m. 536’ya göre, hakem kararının icra edilebilir h
 
 ## İstanbul BAM 12. HD 2026/472 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204453300)
+
 Davacı tarafça; taraflarca akdedilen protokol kapsamında davacının işletmekte olduğu eczanenin ve içerisindeki kozmetik ürünlerinin davalıya devredildiği, 2.500.000-TL olan devir bedelinden bakiye 1.875.000-TL'nin ve ayrıca kozmetik ürünlerinin bedelinin ödenmediği, davacının ağabeyi tarafından imzalanan ibranamenin geçersiz olduğu ileri sürülmüş olup, protokol örneğine delil olarak dayanılmıştır. İstinaf aşamasında ise davacı vekilince, protokol aslının müvekkilince elde edildiği bildirilmiştir.
 
 Davalı tarafça ise; davacı ile aralarında herhangi bir protokol akdedilmediği belirtilerek protokol inkar edilmekle birlikte, eczanenin devrine ilişkin hukuki prosedürün uygulanmadığı, imzasını inkar etmediği ibranamede imzası bulunan davacının ağabeyi ...'nın vekaletnamesinde ibra yetkisinin bulunduğu savunulmuştur.
@@ -208,6 +226,8 @@ Davalı vekilinin cevap dilekçesinde özetle; Müvekkilinin sorumluluğunun pol
 Bölge Adliye Mahkemesince, davalı tarafın davada haksız olduğu dolayısıyla zorunlu arabuluculuk masraflarından davalının sorumlu olacağı gerekçesiyle arabuluculuk giderlerinin davalıdan tahsiline şeklinde hüküm kurulmuş ise de yukarıda açıklandığı üzere, trafik kazası sonucu davacının tazminat taleplerini öncelikle sigortacıya ilettiği, bu haliyle dava açmadan önce sigortacıya başvuru dava şartının yerine getirildiği, Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu'na eklenen 18/A maddesinin 18 inci fıkrasına göre artık zorunlu arabuluculuk hükümlerinin uygulanamayacağı bu itibarla yargılama gideri olarak arabuluculuk masraflarının davalıya yükletilemeyeceği gözetilmeksizin yazılı şekilde karar verilmesi bozmayı gerektirmiştir. " şeklinde ifade edildiği üzere eldeki davada alternatif uyuşmazlık çözüm yolu öngörüldüğünden arabuluculuğun zorunlu dava şartı olmadığı anlaşılmakla Mahkememizin önceki uygulamasından vazgeçilerek yapılan arabuluculuk masrafının davacı üzerinde bırakılmasına karar verilmiştir.
 
 ## Ankara BAM 23. HD 2025/992 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1181941400)
 
 Davacı vekili özetle; taraflar arasında satış ve eser sözleşmesi imzalandığını, davalının sözleşme tarihinden kısa süre sonra teslim tarihini ötelemeye çalıştığını, ekipmanın zamanında teslim edilmemesi halinde YEKDEM teşviklerinden yararlanma imkanlarının ortadan kalkma riski bulunduğundan zarara uğrayacaklarını değerlendirerek davalının süre uzatım taleplerinin kabul edilmediğini, davalının sözleşmeyi eylemli ve haksız olarak 2019 yılında feshettiğini, buna rağmen bir yıl sonra ihtarname göndererek cezai şart talebinde bulunduğunu, müvekkilinin de cevabi ihtarname ile cezai şart talebinde bulunduğunu ve Bakırköy 2. Asliye Ticaret Mahkemesi'nin 2024/993 esas sayılı itirazın kaldırılması ve iflas talepli davayı açtığını, müvekkilinin cezai şart alacağının tahsili için başlattığı Ankara 5. Genel İcra Dairesi'nin 2024/87253 sayılı iflas yolu ile takibin davalının haksız itirazı üzerine durduğunu ileri sürerek davaların birleştirilmesine ve davalının icra takibine vaki itirazın kaldırılması ile iflasına karar verilmesini talep etmiştir.
 

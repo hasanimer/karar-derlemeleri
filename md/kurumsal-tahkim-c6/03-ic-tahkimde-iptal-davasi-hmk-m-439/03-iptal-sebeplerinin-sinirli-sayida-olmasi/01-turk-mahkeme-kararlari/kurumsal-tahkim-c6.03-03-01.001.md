@@ -53,6 +53,8 @@ Davalı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel D
 
 ## Yargıtay HGK 2023/1348 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/984243600)
+
 Davacı vekili dava dilekçesinde; davalı tarafından İstanbul 15. Asliye Ticaret Mahkemesinin 2014/1571 Esas sayılı dosyasında müvekkilinin hâkim ortağı olduğu ... Grup isimli şirket ile iş geliştirme, …
 
 …
@@ -86,6 +88,8 @@ Madde gerekçesinde açıkça belirtildiği üzere, hukukun doğru uygulanıp uy
 Davacı vekilinin temyiz itirazlarının reddi ile direnme kararının yukarıda açıklanan gerekçe ile ONANMASINA …
 
 ## Yargıtay HGK 2018/1365 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/457008400)
 
 Davalı vekili, iptal davasında maddi hukuk esaslarının incelenemeyeceğini, hakem kararının üç profesör tarafından oy birliği ile verildiğini, ihtara rağmen davacı hakemini seçmeyince mahkeme tarafından hakem atandığını, tahkim yargılamasının usulüne uygun yürütüldüğünü, kamu düzenine aykırılık bulunmadığını, yürürlüğe girişinden sonra HMK hükümlerinin uygulanmasının yerinde olduğunu savunarak davanın reddini istemiştir.
 

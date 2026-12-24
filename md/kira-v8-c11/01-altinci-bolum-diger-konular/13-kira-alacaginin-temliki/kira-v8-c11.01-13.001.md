@@ -31,6 +31,8 @@ ihtarlardan haricen haberdar olunduğu kabul edilerek yasal 30 günlük ödeme s
 
 ## Yargıtay 6. HD 2014/1614 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/97256100)
+
 Davacı alacaklı vekili, dava dilekçesinde, kiraya veren A..G.. L...Şti ile davalı kiracı N.. T..
 
 Takibe dayanak yapılan ve hükme esas alınan 1.9.2009 başlangıç tarihli ve bir yıl süreli kira sözleşmesinde kiraya veren A..G.. Ltd.Şti., kiracı ise N...T.. Tic.Ltd.Şti.'dir. Davalı A.. S.. ve N.. İ.. sözleşmeyi müşterek ve müteselsil kefil olarak imzalamışlardır. Sözleşmenin özel şartlarının 13. maddesinde kefillerin sorumlu olduğu süre ve asgari miktar belirlendiğinden, kefillerin sorumluluğu bu maddede belirtilen 5 yıl süre ile sınırlı olup, kefiller hakkında takip yapılmasında bir usulsüzlük bulunmamaktadır. Kiraya veren kira alacaklarını Ankara 30. Noterliğince düzenlenen 9.3.2011 tarih ve 6788 sayılı temlikname ile davacıya devir etmiştir. Davalı kiracıya 14.3.2011 tarihinde tebliğ edilen temliknamenin 3.maddesinde, 2012 yılının Mart ayı kirası dahil 27.500 TL tamamlanıncaya kadar tüm kiraların temlik edildiği belirtilmiştir. Davacı bu temliknameye dayanarak kira sözleşmesi hükümleri gereğince 19.10.2012 tarihinde başlattığı takip talebi ile ödenmeyen 2012 Şubat-Ekim arası aylar kira bedelinin tahsilini istemiş, ödeme emri borçlu davalılara 22.10.2012 tarihinde tebliğ edilmiştir. Davalılar yasal süresi içerisinde ödeme emrine itiraz etmişlerdir.

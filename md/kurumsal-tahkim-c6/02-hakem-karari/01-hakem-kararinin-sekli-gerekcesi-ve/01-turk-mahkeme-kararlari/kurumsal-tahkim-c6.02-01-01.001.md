@@ -31,6 +31,8 @@ Bu nedenlerle İstinaf Mahkemesinin direnme kararının onanması gerekirken boz
 
 ## Yargıtay HGK 2023/1348 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/984243600)
+
 Davalı vekili cevap dilekçesinde; davacının İstanbul 15.
 
 …
@@ -45,6 +47,8 @@ Hukuk Dairesi vermiş olduğu kararda özetle ... ... taraf sıfatı bulunmadı�
 
 ## Yargıtay HGK 2023/1066 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/978424300)
+
 Mahkemece, 13.12.2012 tarihli hakem kararının Türk mahkemelerince verilmiş ve kesinleşmiş mahkeme kararı ile çeliştiği, 19.12.2013 (doğrusu 19.06.2013) tarihli kararın ise adil yargılanma hakkının ihlali suretiyle yapılan tahkim yargılaması sonucu verildiği ve kamu düzenine aykırı olduğu gerekçesi ile davanın reddine karar verilmiştir.
 
 …
@@ -57,6 +61,8 @@ Yukarıda (B) bendinde (§17-43) belirtilen gerekçeyle MTO hakem heyetinin 13.1
 
 ## Yargıtay HGK 2012/47 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/61177900)
+
 Mahkemece, 7.10.2008 tarihli bilirkişi raporu hükme esas alınmak suretiyle, tenfiz koşullarının oluştuğu gerekçesiyle davanın kabulüne, 8.2.2007 tarihli tahkim kararının tenfizine karar verilmiş, hüküm, taraflarca temyiz edilmiştir.
 
 …
@@ -66,9 +72,13 @@ bulunmaması bile kamu düzenine aykırılık teşkil etmeyecektir.
 
 ## Yargıtay HGK 2007/554 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/76592000)
+
 Hakem sözleşmesi, tarafların uyuşmazlığın mahkeme dışında çözümleneceği esasından hareketle imzalanır. Taraflar tahkimle ilgili olarak hakem yargılamasında belirlenecek usulû de serbestçe kararlaştırabilirler. Bu belirleme hakem sözleşmesi veya tahkim şartında yer alabileceği gibi sonradan tarafların kabul edecekleri yeni bir anlaşma veya dava konusu olaydaki gibi görev belgesinin imzalanması suretiyle de gerçekleştirilebilir. Bu durumda belirledikleri usûl kuralları çerçevesinde haklarını arayabilirler. Görev belgesinde -dosyada yok ise de- hakem kararının iptâl davasına konu edilebileceği açıkça yazılmış, vekillerce de imzalanmıştır. Bu durumda yargılama sonunda verilen karar iptâl davasına konu edilebilecektir. Nitekim hakemlerce tarafların anlaştıkları usul dışında karar verilmesi 4686 sayılı Kanunun 15.nci maddesinin 1/f maddesinde iptâl nedeni olarak gösterilmiştir. Hal böyle olunca usûle ilişkin uyuşmazlık iptâl davasında incelenecek ve bu kararın temyiz olunması hâlinde Yargıtay’ca denetlenecektir.
 
 ## Yargıtay HGK 2006/656 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/77077300)
 
 Bu Karar, hakemlerden Prof Dr. Z..A.. tarafından Hukuk Usulü Muhakemeleri Kanunu’na göre yetkili Antalya Ticaret Mahkemesi’ne tevdi edilmiş ve Antalya 1. Asliye Ticaret Mahkemesi 2004/2390 D. İşler sayılı dosyasında Hakem kararının taraflara tebliğ kararı verilmiş ancak aynı konuda iptal davası açıldığı gerekçesi ile Hakem Kararının tebliğine ilişkin kararın 03.01.2005 tarihinde iptaline karar verilmiştir.Kararda söz edilen iptal davası eldeki davadır.
 

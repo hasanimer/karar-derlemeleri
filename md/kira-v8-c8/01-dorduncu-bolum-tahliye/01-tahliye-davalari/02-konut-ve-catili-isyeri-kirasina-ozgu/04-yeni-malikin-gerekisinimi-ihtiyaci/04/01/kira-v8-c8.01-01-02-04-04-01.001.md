@@ -24,6 +24,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2021/878 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/686798500)
+
 … 15. Hemen belirtmek gerekir ki, mülga 6570 sayılı Gayrimenkullerin Kiralanması Hakkında Kanun kapsamına giren bir taşınmazı iktisap eden kimse dilerse eski malik ile kiracı arasında yapılmış sözleşmeye dayanarak sözleşmenin sonunda, dilerse Kanun’un 7/(d) maddesinde öngörülen sürelerden yararlanarak ihtiyaç nedeniyle tahliye davası açabilir. Yeni malikin bu seçeneklerden hangisi yararına ise onu tercih etme hakkı vardır.
 
 16\. Mülga 6570 sayılı Gayrimenkullerin Kiralanması Hakkında Kanun’un 7/(d) maddesi;
@@ -36,9 +38,13 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 3. HD 2025/3931 K. (kanun yararına bozma)
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1175084400)
+
 6098 sayılı Kanun’un 351/1 maddesine dayalı olarak yeni malikin ihtiyaç nedeniyle tahliye davasını açabilmesi için öncelikle **edinme tarihinden başlayarak bir ay içinde durumu kiracıya yazılı olarak bildirmesi gerektiği** halde bildirimin en geç 09.01.2023 tarihine kadar yapılması gerekirken süresinde yapılmadığı…
 
 ## Yargıtay 3. HD 2017/12812 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/371154500)
 
 … 1- Konut ya da çatılı işyeri niteliğindeki bir taşınmazı iktisap eden kimse dilerse eski malik ile kiracı arasında yapılmış sözleşmeye dayanarak sözleşmenin sonunda bir ay içinde, dilerse TBK.’nun 351. maddesi uyarınca edinme günü de dahil olmak üzere edinme tarihinden başlayarak bir ay içinde durumu kiracıya yazılı olarak bildirmek koşuluyla edinme tarihinden itibaren altı ay sonra ihtiyaç nedeniyle tahliye davası açabilir. Davanın altı ayın sonunda hemen açılması şart olmayıp sözleşme sonuna kadar açılması mümkündür. Ancak edinmeyi izleyen bir ay içerisinde bildirimin tebliği zorunlu olup bunun sonradan giderilmesi mümkün değildir. Açılacak davada tahliyeye karar verilebilmesi için ihtiyacın varlığının kanıtlanması gerekir.
 

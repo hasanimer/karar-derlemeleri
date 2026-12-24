@@ -32,9 +32,13 @@ Bu nedenlerle İstinaf Mahkemesinin direnme kararının onanması gerekirken boz
 
 ## Yargıtay HGK 2025/671 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1186928400)
+
 Dosya içerisindeki bilgi ve belgelere göre; kat mülkiyeti kurulu anataşınmazda davacı 9 nolu bağımsız bölüm maliki olup, bağımsız bölümünü 23/06/2011 tarihinde ...'a satmıştır. İhbar edilen kat malikleri ..., ..., ... ve ... ile davalı ...Ş. arasında anabinada baz istasyonu kurulmak üzere 06/06/2005 başlangıç tarihli beş yıllık kira sözleşmesinin imzalandığı, kira bedelinin yıllık 8000 TL olup iki yıllık kiranın peşin, geri kalanın yıllık peşin olarak ve TÜFE oranında yıllık kira artışı yapılmak üzere kira sözleşmesi yapıldığı, kiranın kiralayanlar arasında payları oranında alındığı anlaşılmıştır.
 
 ## Yargıtay HGK 2022/1797 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/863615600)
 
 … 1-Taraflar arasında düzenlenen kira sözleşmesine göre, yıllık kira bedeli her kasım ayının 5. gününe kadar peşin ödenmesi, aylık %8'den aşağı olmamak üzere Tüfe oranında arttırılması, herhangi bir kira bedelini ödememesi halinde aylık %5 faiz ödemesi, herhangi bir yılın kira bedelini ödemekte temerrüde düşmesi halinde diğer yıllar kira bedellerinin muaccel olması kararlaştırılmıştır. İlk yıl kira bedelinin peşin ödendiği ihtilaflı değildir.
 
@@ -46,12 +50,16 @@ Bilirkişi raporunda; Taşınmazın tahliye edildiği tarih ile yeniden kiraya v
 
 ## Yargıtay HGK 2022/1375 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/847946500)
+
 … Sözleşme süresi 10 yıl olup bu süre sözleşmenin imzalanması tarihinden itibaren başlayacaktır. Sözleşme konusu ünitelerin proje doğrultusunda yapımı işi bu süreye dahildir (m.4). Sözleşme konusu işin ilk yıl kira bedeli 445.000,00 TL'dir. 01.01.2004 tarihinden itibaren ödenmeye başlayacak olan kira bedeli TEFE oranında arttırılarak encümence belirlenecektir (m.5). Ekli proje, şartnamelere, kıyı kanunu, imar kanunu, çevre kanunu ve buna ilişkin diğer yasal mevzuata göre kiralama alanındaki tüm üniteler ve düzenlemelerin yapımı yüklenici tarafından idareden hiçbir bedel talep etmeden yapılacaktır (m.6). Kira süresinin sonunda sözleşme konusu yere yapılan tüm yapılar bedelsiz olarak belediyeye terk edilecektir (m.9/6).
 
 Davada sözleşmenin imzalanmasından sonra sözleşme eki projenin revize edilerek davalı belediyeye 17.11.2003 tarihinde sunulduğu, belediyenin 19.11.2003 tarihinde revize projeyi onaylamasına rağmen kendi onayladığı projeye göre yapılan tesisleri yıktırdığı, yapılan 103 ünitenin yıktırılması nedeniyle davacının ağır bir şekilde zarar uğradığı, davalının, davacının reklam, tanıtım ve sponsorluk gelirlerinin elde etmesini engellediği, haksız rekabete yol açtığı, onaylı projeye göre yapılan projelere ruhsat vermediği ileri sürülerek diğer talepler yanında davalının hukuka, yasaya ve sözleşmeye aykırı olarak davacı şirkete vermiş olduğu zararların tahsili istenmiş, mahkemece davanın kabulüne karar verilerek davacı tarafça yapılan imalât bedellerinden kaynaklanan zarar kapsamında 3.669.036,00 TL, davacı şirketin kiracısı . tarafından yapılan imalât bedellerinden kaynaklanan zarar kapsamında 3.517.204,00 TL, mevcut kira gelir kaybından kaynaklanan zarar kapsamında 3.396.833,75 TL, muhtemel kira gelir kaybından kaynaklanan zarar kapsamında 5.565.000,00 TL, reklam panosu gelir kaybından kaynaklanan zarar kapsamında 3.557.444,85 TL, sökülen 20 adet hediyelik eşya dükkanının üst yapısından
 kaynaklanan zarar kapsamında 20.000,00 TL olmak üzere toplam 19.725.518,60 TL’nin dava tarihinden itibaren işletilecek ticari reeskont faiziyle birlikte davalıdan tahsiline karar verilmiştir. …
 
 ## Yargıtay HGK 2013/465 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/45608100)
 
 … Bu durumda, cari enflasyon oranı kira parasının belirlenmesinde belirleyici olacaktır. Esasen uygulamada kural olarak, ÜFE oranında artış yapılmakta ve Yargıtay dergilerinin son sayfalarında aylık ve yıllık ÜFE artış oranları her ay ilan edilmektedir.
 
@@ -65,13 +73,19 @@ Bu bağlamda, bu düzenlemelerin kira tespitinde esas alınacağı, kira alacağ
 
 ## Yargıtay HGK 2013/425 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/85856100)
+
 İcra takibine dayanak 01.06.2009 başlangıç tarihli kira sözleşmesinin aylık kira bedelini düzenleyen özel 61.maddesinde 1.kira yılında aylık kira bedelinin 6150.-TL +KDV olduğu, 2.kira yılında kiraya %25 artış yapılacağı, sonraki yıllarda ise her kira yılı başında bir önceki kira yılının aylık kira bedeline TÜİK tarafından ilan edilen TÜFE oranı+kiranın %8'i oranında artırılacağı düzenlenmiş, 62.maddesinde ise doluluk oranının %75'in altında olduğu hallerde kiracının kira bedelinin %50'sini ödeyeceği kararlaştırılmıştır. Nitekim davacı alacaklı vekili de 15.07.2010 tarihinde başlattığı icra takibiyle sözleşmenin bu özel hükümlerine dayanarak icra takibine konu kira bedellerinin %50 indirimli olarak tahsilini istemiştir. Bu açık düzenlemeler karşısında uyuşmazlıkta yargılamayı gerektiren bir hal bulunmamaktadır. Davalı kiracı icra takibine konu kira parasını ödediğini İİK.nın 269/c maddesinde sayılan belgelerden biriyle kanıtlayamadığına göre itirazın kaldırılmasına ve tahliyeye karar vermek gerekirken, yazılı gerekçeyle istemin reddine karar verilmesi hatalıdır.
 
 ## Yargıtay HGK 2011/210 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/76979700)
+
 Somut olayda; davacının bayii olan önceki kiralayan ve malik S...Z...I.. ile davalı arasında 01.12.1999 başlangıç tarihli ve on yıl süreli kira sözleşmesi düzenlenmiş; bu kira sözleşmesinde kira parasının aylık net 3.000.USD, yıllık 36.000.USD olduğu ve peşin ödeneceği kararlaştırılmıştır. Daha sonra taraflar, 06.02.2002 tarihli ek protokol ile, 01.12.2001 tarihinden itibaren geçerli olmak üzere, aylık kira parasının net 3.300.000.000.TL olarak aylık ödeneceği ve kira parasının her dönem Devlet İstatistik Enstitüsü (DİE) tarafından belirlenen yıllık ortalama Toptan Eşya Fiyat Endeksi (TEFE) oranında artırılacağını kararlaştırarak, kira sözleşmesinin kira parası ve artış şartına ilişkin kısmını tadil etmişlerdir. Sözleşmede kararlaştırılan bu kira parası ve artış şartı belirli ve muayyen olup tarafları bağlar.
 
 ## Yargıtay HGK 2010/159 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/76734000)
 
 … (...Davacı kiracı tarafından; kira sözleşmesi uyarınca her yıl TÜFE oranında artırılan kiranın 1.5.2007 tarihinden başlayan dönem için TÜFE nazara alınmaksızın (6.500,00 YTL iken 14.900,00 YTL'ye ) artırılması istendiğinden, yeni dönemde sözleşmeye göre 2006 yılı kirasının 511,55 YTL artırılarak (7.011,55 YTL olarak ) kira parasının tespiti istenmiştir.
 
@@ -84,6 +98,8 @@ Kural olarak; koşulları oluştuğu takdirde kiracının da, kira tespit davas�
 Açılan bir tespit davasında hukuksal ilişki ve hukuksal yarar şartının bulunup bulunmadığı, davanın her safhasında res'en araştırılır. Tarafların bu şartların mevcut olmadığına ilişkin bir itirazda bulunmamaları ve hatta buna rıza göstermeleri halinde bile her iki şart bulunmadığı müddetçe tespit davası dinlenemez. …
 
 ## Yargıtay HGK 2008/661 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16750100)
 
 Kesinleşen önceki hüküm, davacının uğradığı zarar miktarının satıma konu taşınmazın getirebileceği kira geliri esas alınmak suretiyle belirlenmesi gereğini öngördüğüne ve teslimin gerçekleşeceği tarihe kadar da aynı tutarın esas alınması yönünde bir zorunluluk söz konusu olmadığına göre; Yerel Mahkemenin, 14.2.2003/30.9.2003 tarihleri arasındaki süre için TEFE oranındaki artışla belirlediği aylık .421 YTL. üzerinden tazminata hükmetmiş olmasında usul ve yasaya aykırılık bulunmamaktadır.
 
@@ -109,6 +125,8 @@ Uyuşmazlık, kira alacağının tahsili için başlatılan takibe vaki itirazı
 Temyiz olunan Bölge Adliye Mahkemesi kararında; hukuki ilişkinin ve bu ilişki nedeniyle ortaya çıkan uyuşmazlığa ilgili kanun maddelerinin doğru şekilde uygulanmasına, kira sözleşmesi uyarınca davacı kiraya veren konumunda bulunmakla malik olma zorunluluğunun olmamasına, davalı tarafça kira bedelinin ödendiğine dair delil sunulmamasına, kiraya veren davacı tarafından başlatılan icra takibi kapsamında geçerli kira sözleşmesi uyarınca likit ve muayyen nitelikteki kira borcunu ödemekte temerrüde düşen davalının tahliyesine ve aleyhine icra inkar tazminatına karar verilmesinde isabetsizlik bulunmamasına göre, davalının temyiz itirazlarının reddi ile usul ve kanuna uygun bulunan kararın onanmasına karar verilmiştir. …
 
 ## Yargıtay 12. HD 2026/717 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203700600)
 
 … Her iki tarafın da kabulünde olan tarihsiz ek protokole göre kira bedelinin 6.000,00 TL'ye düşürüldüğü ve metro çalışması bitiminden sonra kira artışının başlayacağı zamanda 14.000,00 TL üzerinden artışın yapılacağının kararlaştırıldığı, 10.06.2011 başlangıç tarihli 5 yıllık kira sözleşmesine göre ise kira bedelinin 14.000,00 TL ve kira bedellerinin her ayın 10-15'i arasında peşin olarak davacının banka hesabına yatırılacağı, kira artışlarının ise "TEFE TÜFE oranında" yapılmasının kararlaştırıldığı anlaşılmıştır.
 
@@ -146,6 +164,8 @@ Bölge adliye mahkemelerinin nihai kararlarının bozulması 6100 sayılı Kanun
 
 ## Yargıtay 12. HD 2025/7199 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1190882100)
+
 … Bu maddeye göre, yapma borçları ifa şekilleri açısından şahsa bağlı olmayan işler (borcun konusu olan iş, borçlunun kişisel özelliklerini gerektirmiyorsa - örneğin bir duvarın örülmesi edimi- borçlu tarafından yapılmaması durumunda, masrafı borçludan tahsil edilmek üzere üçüncü bir kişiye yaptırılabilir) ve şahsa bağlı olan işler (borcun sadece borçlu tarafından yapılabilecek nitelikte olması durumunda -örneğin bir ressamın tablo yapması edimi- borçlunun edimi yerine getirmeye zorlanması para cezası ve tazyik hapsi gibi yaptırımlarla sağlanır) şeklinde iki temel kategoriye ayrılır.
 
 İcra takibinin konusu olan "kira sözleşmesi yapma borcu", borçlunun bizzat rıza göstermesi, imzalaması ve bu imzayla bir hukuki işlem iradesini açıklaması gereken bir eylemdir. Bu edim, paranın tahsili, taşınır veya taşınmazın teslimi gibi fiziksel olarak gerçekleştirilebilen edimlerden köklü bir şekilde ayrılır İİK m. 30/II'nin öngördüğü tazyik hapsi, borçlunun sadece fiziksel bir eylemi yerine getirmesini sağlamak için bir baskı aracıdır. Bu yaptırım, borçlunun hukuki iradesini zorla beyan etmesini sağlamak amacıyla kullanılamaz.
@@ -158,36 +178,52 @@ O halde, İlk Derece Mahkemesince; şikayetin kabulü ile borçlu hakkındaki ta
 
 ## Yargıtay 12. HD 2024/7709 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1106875800)
+
 … maddesinde yazılı bir önceki kira yılının tüketici fiyat endeksindeki on iki aylık değişim oranının aşılmaması gereklidir. Dosya arasında bulunan taşınmazın eski maliki ile borçlu arasında imzalanan 30.04.2018 tarihli kira sözleşmesinde herhangi bir artış oranı belirlenmemiş, kiralananın el değiştirmesi sonucu alacaklı yeni malik ile borçlu arasında imzalanan 31.03.2021 tarihli ek kira sözleşmesinde ise kira bedeli 2021 yılı için 18.000 TL, 2022 yılı için 23.000 TL + ÜFE olarak belirlenmiştir. Ne var ki, hükme esas alınan 06.07.2023 tarihli bilirkişi raporunda hem temel kira miktarı dikkate alınmamış hem de ÜFE oranında artış dikkate alınarak hesaplama yapılmıştır.
 
 O halde, İlk Derece Mahkemesince, yeniden alanında uzman bilirkişi marifeti ile takip konusu 2022 yılı Kasım ayı kira bedeli farkı için, 23.000 TL + TÜFE oranı dikkate alınarak aylık kira bedeli hesaplandıktan sonra borçlunun takip konusu aya ilişkin ödemesinin gözönüne alınması, borçlunun temerrüdünün gerçekleşip gerçekleşmediğinin tespit edilmesi oluşacak sonuca göre karar verilmesi gerekirken yazılı şekilde hüküm tesisi isabetsizdir. …
 
 ## Yargıtay 3. HD 2024/3926 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1104772200)
+
 2\. Dairece verilen 19.09.2019 tarihli ve 2015/728 E., 2019/6930 K. sayılı ilamla; davacı tarafından dördüncü artış yılının içerisinde bulunan 23.09.2014 tarihinden itibaren kira bedelinin tespiti istendiği, bu nedenle mahkemece; tespiti talep edilen dönemin endeks dönemi olduğunun kabul edilmesi ve bir önceki yıl ödenen kira bedelinin ÜFE endeksi oranında arttırılması suretiyle (davalı tarafından en son ödenen bedelden az olmamak üzere kira bedelinin tespitine karar verilmesi gerektiğinden bahisle, karar bozulmuştur.
 
 ## Yargıtay 2. HD 2024/737 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1008773200)
 
 Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile İlk Derece Mahkemesince, erkeğe yüklenen kusurların yerinde olduğu, erkeğin ayrıca kadına sürekli şiddet uyguladığı ve hakaret ettiği, kadının kusurunun bulunmadığı, kadının evlenmeden önce psikolojik rahatsızlığını erkekten sakladığı yönüyle kadına kusur verilmemesinin nispi butlan sebebi olması sebebiyle yerinde olduğu, kadın için aldırılan doktor raporunun yeterli olduğu, tarafların sosyal ve ekonomik durumlarına göre, kadının ev hanımı olduğu, kira giderinin bulunmadığı, üzerine kayıtlı bir arsasının olduğu, erkeğin ise emekli maaşı aldığı, üzerine kayıtlı bir taşınmaz ve bir aracının olduğu, tarafların gerçekleşen ekonomik ve sosyal durumlarına, günün ekonomik şartlarına, hakkaniyete ve ölçülülük ilkesine göre kadın yararına hükmedilen yoksulluk nafakasının yetersiz olduğu, kadın yararına takdir edilen maddi ve manevi tazminat miktarının yetersiz kaldığı İlk Derece Mahkemesi tarafından erkeğin tazminat talepleri hakkında olumlu ya da olumsuz karar verilmediği gerekçeleri ile, gerekçenin vakıalar yönünden düzeltilmesine, ... erkeğin maddi ve manevi tazminat talebinin reddine, kadın için aylık 1.000,00 TL
 yoksulluk nafakasının ... erkekten alınıp davalı-davacı kadına ödenmesine, bu nafakanın her yıl ÜFE oranında arttırılmasına, 20.000,00 TL maddi, 20.000,00 TL manevi tazminatın boşanma kararının kesinleşme tarihinden itibaren işleyecek yasal faizi ile birlikte ... erkekten alınıp davalı-davacı kadına ödenmesine, tarafların sair istinaf taleplerinin esastan reddine karar verilmiş, Bölge Adliye Mahkemesi kararı vefat ettiği anlaşılan erkeğin mirasçılarına tebliğ edilmiştir.
 
 ## Yargıtay 3. HD 2023/3021 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/995545100)
+
 1\. Yapılan ihale sonrasında taraflar arasında 21.05.2012 başlangıç tarihli ve 10 yıl süreli kira sözleşmesi imzalanmış olup, ilk yıl kira bedelinin 12.000,00 TL+KDV olarak belirlendiği ve müteakip yıllar için ÜFE oranında artış yapılacağının kararlaştırıldığı, yine sözleşmenin 5 inci maddesinin (a) fıkrasında kiralanan yüzme havuzu üzerinin ... İşleri Müdürlüğünce hazırlanan avam projesi ve teknik şartnamesine uygun olarak en geç 01.06.2013 tarihine kadar kapatılacağının kararlaştırıldığı hususlarında taraflar arasında uyuşmazlık bulunmamaktadır.
 
 ## Yargıtay 12. HD 2023/2414 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/898388700)
 
 … İcra Müdürlüğünün 2019/3279 Esas sayılı dosyasına yapmış olduğu itirazın kaldırılmasına, takibin devamına, asıl alacağın (65.145,40 TL) %20'si oranında icra inkar tazminatının davalı borçludan alınarak davacı alacaklıya verilmesine, davacı alacaklının tahliyeye ilişkin davasının reddine karar verilmiştir. …
 
 ## Yargıtay 3. HD 2023/2164 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/963539300)
+
 5\. Kabule göre de; davacı, 2006 yılı işletme bedeli 259.668,23 TL, 2007 yılı işletme bedeli 289.737,78 TL, 2008 yılı işletme bedeli 306.948,15 TL, 2009 yılı işletme bedeli 331.841,63 TL ve 2010 yılı 134 günlük işletme bedeli 129.050,04 TL olmak üzere toplam 1.317.245,83 TL kira alacağının tahsilini talep etmiştir. Hükme esas alınan bilirkişi raporunda ise TEFE oranında artış yapılmak suretiyle kira bedelleri; 2006 yılı için 268.271,67 TL, 2007 yılı için 294.240,38 TL, 2008 yılı için 319.574,48 TL, 2009 yılı için 353.257,64 TL, 2010 yılı için 127 günlük 130.485,83 TL olarak hesaplanmış, bu rakamlar esas alınarak kira bedellerinden indirim yapılarak kira alacağına hükmedilmiş olup, davacının talebini aşar şekilde belirlenen kira bedellerinin esas alınması doğru değildir.
 
 ## Yargıtay 7. HD 2023/877 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/884160700)
+
 … Bununla birlikte; 25.05.1938 tarihli ve 29/10 sayılı Yargıtay İçtihadı Birleştirme Kararı ve Yargıtay'ın aynı yoldaki yerleşmiş içtihatları uyarınca, ecrimisil davaları beş yıllık zamanaşımına tabi olup bu beş yıllık süre dava tarihinden geriye doğru işlemeye başlar. Öte yandan; ilke olarak, kira geliri üzerinden ecrimisil belirlenmesinde, taşınmazın dava konusu ilk dönemde mevcut haliyle serbest şartlarda getirebileceği kira parası, emsal kira sözleşmeleri ile karşılaştırılarak, taşınmazın büyüklüğü, niteliği ve çevre özellikleri de nazara alınarak yöredeki rayiçe göre belirlenir. Sonraki dönemler için ecrimisil değeri ise ilk dönem için belirlenen miktara ÜFE artış oranının tamamının yansıtılması suretiyle bulunacak miktardan az olmamak üzere takdir edilir. Somut olaya gelince; davacının 23.05.2007 tarihinde kayyım tayin edildiği ve 08.11.2010 tarihinde ecrimisil istemli eldeki davayı açtığı sabittir. Az yukarıda ifade edildiği üzere kayyım, atanma kararından önceki dönemler için ecrimisil isteminde bulunabilir. …
 
 ## Yargıtay 12. HD 2023/760 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/889943600)
 
 … III. İLK DERECE MAHKEMESİ KARARI
 
@@ -208,6 +244,8 @@ C. Gerekçe ve Sonuç
 Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile; borçlunun takip konusu kira sözleşmesinde aylık ve yıllık kira tutarlarında değişiklik yapıldığı iddiası olup bunlarda paraf bulunmadığından ve borçlu tarafından sözleşmedeki yazılar kabul edilmediğinden, İİK'nın 269/b maddesi gereğince adi yazılı kira sözleşmesi ile itirazın kaldırılması ve tahliye talep edilemeyeceği ve uyuşmazlığın yargılamayı gerektirdiği gerekçeleri ile, alacaklının istinaf başvurusunun esastan reddine karar verilmiştir. …
 
 ## Yargıtay 3. HD 2023/386 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/885256200)
 
 2\. Yargıtay (Kapatılan) 6. Hukuk Dairesinin 02.03.2016 tarihli ve 2015/6169 E., 2016/1569 K. sayılı ilamıyla; sözleşmedeki artış şartının belli ve muayyen olmadığı, ancak davacı kiracının ÜFE oranında artışı kabul ettiği, buna göre ÜFE oranında arttırım yapılmak suretiyle kira bedeli belirlenerek sonucuna göre karar verilmesi gerektiği gerekçesiyle karar bozulmuştur.
 

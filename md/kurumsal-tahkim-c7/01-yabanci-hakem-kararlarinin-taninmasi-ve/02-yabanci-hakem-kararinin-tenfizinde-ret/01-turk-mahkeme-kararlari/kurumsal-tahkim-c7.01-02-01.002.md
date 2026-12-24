@@ -23,9 +23,13 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2021/4406 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/670559600)
+
 Dairemizin yerleşik uygulamaları doğrultusunda, yabancı hakem heyetlerinin tanınması ve tenfizi istemi konusu 5718 sayılı MÖHUK’un 60 vd. maddelerinde düzenlenmiş olmakla birlikte, Anayasa’mızın 90.maddesi hükmü doğrultusunda bu konuda öncelikle, ülkemizin de tarafı olduğu 10.06.1958 tarihli Yabancı Hakem Kararlarının Tanınması ve Tenfizi Hakkındaki New York Sözleşmesi hükümlerinin uygulanması gerekmektedir. Yabancı hakem kararlarının tanınması ve tenfizini engelleyen haller Sözleşmede sayılmış olup, bunlardan birisi de Sözleşmenin 5/2.maddesinde düzenlenen “2. Hakem kararının tanınması ve icrası istenen memleketin yetkili makamı tarafından aşağıdaki hallerin bulunduğu görülecek olursa, tanıma ve icra isteği kezalik reddolunabilir: … (b) Hakem kararının tanınması ve icrasının zikri geçen memleketin amme intizamı kaidelerine aykırı olması” hükmüdür. Anılan ret sebebi, mutlak bir ret sebebi olup, mahkemelerce de re’sen dikkate alınmalıdır. 5718 sayılı MÖHUK’un 62/1-b maddesinde de tekrar edilmiştir.
 
 ## Yargıtay 11. HD 2021/1051 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/659936000)
 
 Davacı vekili, ICC Milletlerarası Ticaret Odası Tahkim Divanı'nın 17586/FM/MHM/EMT no'lu dosyasından yapılan yargılama neticesi verilen 13/12/2012 ve 19/06/2013 tarihli kararların New York Sözleşmesi uyarınca tanınmasını ve tenfizini talep ve dava etmiştir.
 
@@ -43,6 +47,8 @@ SONUÇ: Yukarıda (1) no’lu bentte yer alan sebeplerle davalı taraf vekilinin
 
 ## Yargıtay 19. HD 2020/568 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/582862400)
+
 Davacı vekili, taraflar arasında 23.04.2012 ve ...-1/2012 numaralı "Alım-Satım Sözleşmesi" akdedildiğini, bu sözleşme uyarınca 16.941,771 ton Rus menşeli kazan kömürü, ... limanından ... taşınarak, ... Çimento San. ve Tic.
 
 …
@@ -53,6 +59,8 @@ Bölge Adliye Mahkemesince,İngiltere ve Türkiye'nin yabancı hakem kararların
 Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere ,delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle muhakeme hukukuna ve maddi hukuka uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 11. HD 2019/4259 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/517252400)
 
 Davacı vekili, taraflar arasında bir ön anlaşma imzalandığını, bu anlaşma ile belli koşulların yerine gelmesine bağlı olarak ileride Turkcell Holding A.Ş.’nin hisselerinin satışına ilişkin yazılı şekil şartına tabi bir pay devri sözleşmesi yapma konusunda taahhütte bulunulduğunu, bu bağlamda hisse alım sözleşmesi taslak sözleşmesinin hazırlanarak ön anlaşmaya ek yapıldığını, hem ön anlaşmada hem de taslak hisse alım sözleşmesinde ayrı ayrı tahkim şartının bulunduğunu, her iki tahkim şartı da taraflar arasında ilgili metinle bağlantılı uyuşmazlık çıkması halinde tahkime gidileceğinin öngörüldüğünü, davalının ön anlaşmadaki tahkim şartına dayanarak müvekkili aleyhine hisselerin kendisine devri bunun mümkün olmaması halinde hisse bedeline hükmolunması talebini içeren tahkim davası açtığını, bu davada hem ön anlaşmaya hem de hisse alım sözleşmesine dayalı taleplerde bulunulduğunu, ön anlaşmaya istinaden karar vermesi gereken hakem heyeti kendisini ön anlaşma ve hisse alım sözleşmesi kapsamındaki talepler bakımından yetkili görerek münhasıran hisse alım sözleşmesine dayalı olarak müvekkili aleyhine tazminata hükmettiğini, oysaki ön anlaşmadaki tahkim şartına istinaden yetkilendirilen
 hakemlerin hisse alım sözleşmesinden doğan uyuşmazlıkları karara bağlama yetkisinin bulunmadığını, bunun üzerine müvekkili şirketin hisse alım sözleşmesindeki tahkim şartına dayanarak hakem heyetine başvurduğunu, hisse alım sözleşmesinin yürürlüğe hiç girmemiş olduğunun ve davalının hisse alım sözleşmesindeki tahkim şartını ihlal etmiş olduğunun tespitini ve bunun için müvekkiline tazminat ödemesine hükmedilmesini talep ettiğini, davalının bu davada önceki tahkim kararın kesin hüküm teşkil ettiğinden itirazda bulunduğunu, ancak ICC Hakem Mahkemesinin 12/05/2014 tarihli ve 18628/GZ/GFG sayılı hükmünde, ön anlaşma hakem heyetinin hisse alım sözleşmesine ilişkin uyuşmazlıklar hakkında karar vermek suretiyle yetkisini aştığını tespit ederek ayrıca hisse alım sözleşmesi ile ilgili uyuşmazlıklar bakımından münhasıran kendisinin yetkili olduğunu hükme bağladığını, davalının lehine verilen ve hatalı olan hekem kararını her an Türkiye'de icra ve infazına teşebbüs edilebileceğini ileri sürerek, tanınma şartlarına haiz ICC Hakem Mahkemesinin 12/05/2014 tarihli ve 18628/GZ/GFG sayılı kararının tanınmasını talep ve dava etmiştir.
@@ -76,6 +84,8 @@ SONUÇ: Yukarda açıklanan nedenlerle, davacı vekilinin temyiz itirazlarının
 
 ## Yargıtay 15. HD 2019/3656 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/538955100)
+
 2-... 9. Asliye Ticaret Mahkemesi'nin 2016/644 Esasına kayıtlı olarak açılıp birleştirilen davada, asıl davada tenfizi talep edilen hakem davasındaki ve asıl davadaki hakem kararından ayrı tahkim masraflarının tespit ve sorumluluğuna yönelik 29.02.2012 ve 22.10.2014 tarihli yabancı hakem kurulu kararlarının tenfizi talep edilmiştir. Mahkemenin de kabulünde olduğu gibi söz konusu hakem kararı ile ilgili 5718 sayılı Milletlerarası Özel Hukuk ve Usul Hukuku Hakkındaki Kanun'un yabancı hakem kararlarının tenfizi ile ilgili 60 ve devamı maddelerindeki koşulların gerçekleştiği, 62/1.a, b, c bentlerindeki ret sebeplerinin oluşmadığı ve diğer bentlerdeki ret sebeplerinin karşı çıkan tenfiz ve hakem davası davalısı tarafından kanıtlanmadığı, hakem kurulu kararında iş sahibi tarafından yüklenici aleyhine açılan davada bedel ve antenin davacıya teslimi yönünden aynen kabul edilmiş, İngiliz Tahkim Hukuku'na göre yargılama giderleri ile ilgili taraflar anlaşamadığından birleşen davanın konusu olan yargılama giderlerinin tespit ve ödenmesine ilişkin hakem kararları oluşturulmuştur.
 Asıl davada hükmedilen alacağın dava dışı 3. kişiye temlik edilmiş olması nedeniyle söz konusu hakem kararının 2.995.000 Euro alacak ve faizinin davalıdan tahsiline ilişkin kısmının tenfizi talebinin reddi temyiz incelemesi sonucunda Dairemizin 26.11.2015 gün 2014/7258 Esas, 2015/6032 Karar sayılı ilamında da benimsenmiştir. Buna göre temlik edilen ve tenfizi istenemeyecek olan kısım asıl davada tenfizi talep edilen 16.05.2011 tarihli hakem kararının 2.995.000 Euro ve faizinin davalıdan tahsiline yönelik kısmıdır. Birleşen davanın konusunu teşkil eden ve hükmedilen masraf ve yargılama giderlerine ilişkin hakem ve tenfiz davacısının dava dışı 3. kişilere temliki söz konusu değildir.
 
@@ -84,6 +94,8 @@ Asıl davada hükmedilen alacağın dava dışı 3. kişiye temlik edilmiş olma
 SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle asıl ve birleşen dosya davalısının tüm, asıl ve birleşen dosya davacısının diğer temyiz itirazlarının reddine, 2. bent uyarınca kabulü ile hükmün asıl ve birleşen dosya davacısı yararına BOZULMASINA …
 
 ## Yargıtay 11. HD 2018/7501 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/471843800)
 
 Davacı vekili, ICC Milletlerarası Ticaret Odası Tahkim Divanı'nın 17586/FM/MHM/EMT no'lu dosyasından yapılan yargılama neticesi verilen .../.../2012 ve .../06/2013 tarihli kararların New York Sözleşmesi uyarınca tanınmasını ve tenfizini talep ve dava etmiştir.
 
@@ -103,9 +115,13 @@ SONUÇ: Yukarida açıklanan nedenlerle davacı vekilinin temyiz itirazlarının
 
 ## Yargıtay 20. HD 2017/7167 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/369785000)
+
 Somut olayda açıkça, yabancı hakem kararının usulüne uygun olarak verilip kesinleştiği gerekçesiyle tenfizi istenmiştir. Dolayısıyla HMK'nın 407 ve devamı maddelerinden kaynaklanan "tahkim" usulüne ilişkin bir talep söz konusu olmadığı gibi HMK'nın 407. maddesi açıkça "Bu kısımda yer alan hükümler, 21/6/2001 tarihli ve 4686 sayılı Milletlerarası Tahkim Kanununun tanımladığı anlamda yabancılık unsuru içermeyen ve tahkim yerinin Türkiye olarak belirlendiği uyuşmazlıklar hakkında uygulanır." denilmek suretiyle, yabancılık unsuru içermeyen ve tahkim yerinin Türkiye olarak belirlendiği uyuşmazlıklar, 6100 sayılı HMK kapsamındadır.
 
 ## Yargıtay 19. HD 2015/17519 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/194724200)
 
 Davacı vekili, müvekkili ile davalı şirket arasında imzalanan krom cevheri satım sözleşmesinden doğan edimlerin davalılarca ifa edilmemesi sebebiyle müvekkilinin zarara uğradığını, taraflar arasında imzalanan 16.07.2008 tarihli tahkim sözleşmesine göre uyuşmazlıkların....Uluslararası Ekonomik ve Ticaret Tahkim Komisyonunca çözümleneceğini ve tahkim kararının her iki taraf için bağlayıcı olduğunu ileri sürere... Uluslararası Ekonomik ve Ticaret Tahkim Komisyonu'nca verilen ve kesinleşen 19.02.2010 tarihli hakem kararının tenfizine karar verilmesini talep ve dava etmiştir.
 
@@ -123,6 +139,8 @@ SONUÇ : Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 7. HD 2014/405 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/307571000)
+
 Dava yabancı hakem kararının tanınması ve tenfizi istemine ilişkindir.
 
 …
@@ -132,6 +150,8 @@ Hemen belirtmek gerekir ki tahkim sözleşmesi istisnai bir nitelikte olup sözl
 SONUÇ : Yukarıda (1) numaralı bentte açıklanan nedenlerle davalı tarafın tüm,davacı tarafın ise sair temyiz itirazlarının REDDİNE, kararın (2) numaralı bentte açıklanan nedenle davacı taraf yararına BOZULMASINA …
 
 ## Yargıtay 11. HD 2013/14728 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1043594500)
 
 Davacı vekili, müvekkili şirket ile ..., ... ve ... arasında Mün'akid 16.10.2007 tarihli ortaklık sözleşmesi ve 29.02.2008 tarihli Ortaklık Ek Sözleşmesinin "L. İhtilaflar " maddesinin 2.
 
@@ -152,6 +172,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazların�
 
 ## Yargıtay 11. HD 2013/7002 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/497083400)
+
 Davacı vekili, müvekkilinin borç sözleşmeleri ve bunları takip eden garanti sözleşmelerinden doğan alacaklarına yönelik olarak Sofya' da bulunan Bulgaristan Ticaret Sanayi Odası Hakem Mahkemesi'ne başvurusu üzerine görülen uluslararası hakem davası üzerine verilen ve kesinleşen 23.02.2010 tarihli 14/2009 sayılı Sofya'daki Bulgaristan Ticaret Sanayi Odası Hakem Mahkemesi kararına istinaden alacağının tahsiline karar verildiğini, hakem mahkemesi kararına konu borç sözleşmelerinde ve ek olarak davalıların imzaladıkları garanti sözleşmelerinde hakem şartı öngörüldüğünü, borçluların borçlarını ödemediklerini, ayrıca davalıların sahibi ve ortağı oldukları Bulgaristan kökenli Ace İnternatıonel ODD şirketinin hakem kararında 3. borçlu konumunda olup şirketin iflasına karar verildiği için bu şirketten alacaklarının tahsil imkanı kalmadığını, hakem kararının 23.03.2010 tarihinde kesinleştiğini, ileri sürerek Bulgaristan Ticaret Sanayi Odası Hakem Mahkemesi'nin 23.02.2010 tarih 14/2009 sayılı kesinleşmiş kararının tenfizini ve borca yetecek miktarda davalıların mallarına ihtiyati haciz konulmasını, talep ve dava etmiştir.
 
 Davalı ... vekili, karşılıklılık ilkesinin mahkemece araştırılması gerektiğini, hakem mahkemesince müvekkiline yapılan tebligatların usulsüz olup müvekkilinin savunma hakkının kısıtlandığını, müvekkilinin tebligat yapılan tarihlerde Türkiye' de olup davacı tarafça da bilindiğini, Türkiye adresinin araştırılmadığını ve Türkiye'deki adresine tebligat çıkartılmamış olması davacı tarafın kötüniyetli olduğunu gösterdiğini, tenfizi talep edilen kararın 3. borçlusu olan Ace şirketinin Bulgaristan'da faaliyet gösterdiği ve bahsi geçen borç sözleşmelerinin davacı ile bu şirket arasında imzalandığını, bu şirketin iflası söz konusu olmayıp şirketin malvarlığı davacı tarafından haczedildiğini, müvekkilinin şahsi sorumluluğunu doğuracak nitelikteki garanti sözleşmesinin ise Bulgaristan hukukuna göre geçerli olabilmesi için noterde yapılması, ayrıca müvekkilinin Türk vatandaşı, sözleşme metinleri ise İngilizce olduğu için akdin bağıtlanması anında bir tercümanın hazır bulunması gerektiğini, bu şartların gerçekleşmediğini, kararın tenfizinin mümkün olmadığını, savunarak davanın reddini istemiştir.
@@ -170,6 +192,8 @@ SONUÇ: Yukarda açıklanan nedenlerle, davacı vekilinin temyiz itirazlarının
 
 ## Yargıtay 15. HD 2008/5499 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/858108000)
+
 Milletlerarası Özel Hukuk ve Usul Hukuku Hakkındaki Kanunun 44. maddesine göre tenfiz davasında dava dilekçesine tahkim sözleşmesi veya şartının aslı yahut usulüne uygun biçimde onanmış örneği ile hakem kararının usulen kesinleşmiş ve icra kabiliyeti kazanmış aslı veya onanmış örneğinin tam olarak eklenmesi gerekir. Eldeki davada sözü edilen belgelerin aslı, onaylı örnekleri ve onaylı tercümelerine rastlanmamıştır. Dosyaya ibraz edilen belgelerin bir kısmı onaysız olduğu gibi metnin tamamını da içermemektedir.
 
 …
@@ -177,6 +201,8 @@ Milletlerarası Özel Hukuk ve Usul Hukuku Hakkındaki Kanunun 44. maddesine gö
 SONUÇ: Yukarıda 1. bentte yazılı nedenlerle davalı-karşı davacının karşı davaya yönelik temyiz itirazlarının reddine, 2. bent uyarınca kabulüyle hükmün asıl dava yönünden BOZULMASINA. Asıl davayla ilgili diğer temyiz itirazlarının şimdilik incelenmesine yer olmadığına 550 …
 
 ## Yargıtay 19. HD 2007/3199 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/891727900)
 
 Davacı vekili, ...’da mukim ve gıda ürünü alım-satımı ile uğraşan müvekkili ile davalı arasında fındık alımı konusunda sözleşmeler imzalandığını, davalının sözleşmeler ile üstlendiği edimini yerine getirmediğini sözleşmede de yer alan tahkim şartı gereği hakeme başvurulduğunu, hakem heyetinin müvekkilini haklı gördüğünü ve hakem kararının kesinleştiğini belirterek 30.6.2004 tarihli hakem kararının tenfizini talep etmiştir.
 
@@ -189,6 +215,8 @@ Uyuşmazlık 17.2.2003 tarihli Bu 31725 ve Bu 31726 numaralı ve 10.4.2003 tarih
 SONUÇ:Yukarıda açıklanan nedenlerle davacı vekilinin temyiz isteminin kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 19. HD 2006/11747 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/912054700)
 
 Heyetçe incelenmesine gerek görülen hakem kararının dayanağını teşkil eden tahkim şartlı sözleşmenin aslı veya usulüne uygun olarak onanmış tercümesi ile hakem kararının aslı ve tercümesi yapılmış onanmış örneğinin birlikte gönderilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE,8.12.2006 gününde oybirliğiyle karar verildi.
 

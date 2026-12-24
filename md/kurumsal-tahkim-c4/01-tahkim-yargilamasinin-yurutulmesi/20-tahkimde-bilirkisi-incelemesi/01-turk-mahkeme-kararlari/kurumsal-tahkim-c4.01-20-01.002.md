@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 6. HD 2025/1118 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1144233500)
+
 Davacı vekili dava dilekçesinde; davalı ile Osmaniye Merkez İçme Suyu ve Kanalizasyon Şebekesi Yapım İşi Lot 1 kapsamında 22.10.2022 tarihli sözleşme imzalandığını, sözleşmenin 24. maddesi uyarınca tarafların aralarında çıkacak uyuşmazlıkların hakem kararıyla çözüleceğinin kararlaştırıldığını, yaşanan deprem felaketi sonucunda işin ifasının imkansız hale gelmesi sebebiyle davalı tarafından 09.03.2023 tarihli 127 numaralı Cumhurbaşkanlığı Kararnamesi'nin 3-1-a maddesi gereği sözleşmenin tasfiye edilmesi talebinin davacı tarafından kabul edildiğini, yapılan tasfiye işlemi neticesinde davalının kesin hak edişe itiraz ederek hakeme başvurduğunu, hakem kararının oluşa ve hakkaniyete aykırı olduğunu, 6100 sayılı HMK'nın 439. maddesi kapsamında iptal şartlarının oluştuğunu belirterek hakem kararının iptaline karar verilmesini talep etmiştir.
 
 …
@@ -47,6 +49,8 @@ Temyiz olunan Bölge Adliye Mahkemesi (İlk Derece Mahkemesi Sıfatıyla) karar�
 
 ## Yargıtay 6. HD 2025/950 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1144122100)
+
 Davacılar vekili dava dilekçesinde; davalı ile dava dışı...arasında Karabük 1. Noterliği'nin 01.09.2015/11960 yevmiye numaralı Düzenleme Şeklinde Taşınmaz Satış Vaadi ve Arsa Payı Karşılığı İnşaat Sözleşmesi' nin imzalandığını, taşınmazın 23.12.2018 tarihinde müvekkillerine devredildiğini, davalı tarafça yapılması gereken işlerin yerine getirilmediğini, davalının 13.05.2020 tarihine kadar ruhsat alarak inşaata başlaması gerektiğini, müvekkillerinin iyi niyetle 26.06.2020 tarihine kadar beklediklerini, ancak hiçbir girişim olmadığını, bunun üzerine müvekkillerince 20.06.2020 tarihinde sözleşmenin feshedildiğini, sözleşmede tahkim şartı bulunduğunu, oy çokluğuyla feshin haksızlığının tespitine ve iptaline karar verildiğini, Karabük 1.
 Asliye Hukuk Mahkemesi'nin 2020/220 Esas - 2021/14 Karar sayılı dosyası ile Avukat ...'nun hakem heyeti başkanı olarak tayin edildiğini, taraflarca da birer üye seçildiğini, hakem heyetince dosyanın bilirkişiye tevdi edildiğini, bilirkişi tarafından hukuki değerlendirme yapılmak suretiyle pandemi sürecinin mücbir sebep olarak sayıldığını, feshin haksız olduğunun tespit edildiğini, hakem heyeti yerine karar verildiğini, bilirkişi raporuna itiraz edilmiş ise de, ek rapor alınmadığını, hakem heyetince belge ve bilgiler toplanarak yapılan yargılama neticesinde sözleşmenin feshinin haksızlığına karar verildiğini, kararın oy çokluğu ile verildiğini, muhalefet şerhi koyan üyenin yapı denetim firması sahibi olduğunu, inşaat işinin pandemi sürecinde devam edemeyecek işler arasında sayılmadığını, kendisine ait firmanın pandemi sürecinde bitirdiği inşaatların listesini sunduğunu, yine muhalif üyenin davalının müvekkillerine gönderdiği 13.09.2020/924 yevmiye numaralı ihtarnameyi gerekçe göstererek davanın reddedilmesi gerektiğini belirttiğini, bahse konu ihtarın dosya içerisinde bulunduğunu, sözleşme tarihinden itibaren 3 ay içerisinde inşaat ruhsatı alınarak işe başlanacağının, aksi halde
 davalının dava ve talep hakkından feragat edeceğinin belirtildiğini, mevcut durumda davalının hakem heyetine müracaat etmek dahil her türlü davadan feragat ettiğinin aşikâr olduğunu, buna rağmen davalının hakem heyetine yaptığı başvuruya yönelik eksik inceleme ile karar verildiğini, hakem heyeti kararının yaklaşık 1 yıl sonra yazıldığını, dosyanın mahkemeye iade edildiğini, mahkemece dosyanın hakem heyetine iade edilmesi gerektiğinin belirtildiğini öne sürerek hakem heyeti kararın iptaline karar verilmesini talep etmiştir.
@@ -67,6 +71,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemele
 
 ## Yargıtay 11. HD 2024/1114 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1018286400)
+
 Davacı vekili dava dilekçesinde; müvekkili Buba Yönetim Dan.
 
 …
@@ -83,6 +89,8 @@ esasının, yerinde olup olmadığının, hukuku doğru uygulayıp uygulamadığ
 Davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 11. HD 2023/7556 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1003483300)
 
 Davacı vekili dava dilekçesinde; taraflar arasında ''Sertifikalı Tohumluk Patates Üretim Sözleşmesi'' kapsamında patates tohumluklarını müvekkilinin sağlayacağı, üretim vs. giderleri ile davalının karşılayacağı, elde edilen hasatın yarı yarıya paylaşılacağının kararlaştırıldığı, …
 
@@ -107,6 +115,8 @@ Davalının diğer temyiz itirazına gelince, mahkemece bu davanın davalısı t
 İlk Derece Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 6. HD 2023/4290 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/990808900)
 
 Bölge Adliye Mahkemesince bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın reddine karar verilmiştir.
 
@@ -137,6 +147,8 @@ Dairemizin 28.03.2023 tarihli ve 2023/989 Esas, 2023/1241 Karar sayılı kararı
 kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 6. HD 2023/3348 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/982947400)
 
 Davacı vekili dava dilekçesinde özetle; davacı vekili, taraflar arasında 13.05.2008 tarihinde akdedilen sözleşme ile davalının Demirpark Alışveriş Merkezi ve Dedeman Zonguldak Otelinin mekanik tesisat işlerini işlerinin yapımını üstlenen davalı tarafça sözleşmeden doğan alacaklara ilişkin anlaşmazlık yaşandığını, davalının tahkim yoluna başvurduğunu, hakem kurulu anlaşmazlığına ilişkin 02/12/2022 tarihli hakem kararı ve 20/02/2023 tarihli Hakem Heyeti Kararı'nın tavzihi, düzeltilmesini ve tamamlanmasına ilişkin ek karar verdiğini, oyçokluğu ile alınmış bir karar bulunmadığını, heyetin hakediş hesaplamasını sözleşme hükümlerine göre yapacağına ilişkin tutanağa rağmen yetkinin aşıldığını, geçici kabul ve kesin hakediş yapılmadığını, ilave iş hesaplama yönteminin yanlış olduğunu, tarafların eşitliği ilkesine riayet edilmediğini, ispat yükü karşı tarafta olmasına rağmen kendilerinde bilgi ve belge bulunmaması sebebiyle davacının iddialarının doğru kabul edildiğini, davacının hazırlamış olduğu hakediş taslağı üzerinden karar verilmesinin hatalı olduğunu, denetime elverişli hesap raporu alınmadan karar verildiğini, üç heyet üyesinin mutabık kaldığının teknik rapor bulunmadığını, hakediş
 hesaplamaları nihai kararla gönderildiğini, taraflarınca sözleşme kapsamında yapılan ödemenin 1.443.171,53 TL olduğunu, ödemelerin hakem kararında 1.395.000 TL olarak dikkate alındığını, ek kararda ise 1.388.000 TL olarak kabul edildiğini, hesaplamada gecikme bedeli kesintisi yapılması gerektiğini, yüklenicinin teknik yeterlilikte personelin bulunmama sebebiyle hakedişinden kesinti yapılmasının gerektiğini, mimari, statik ve mekanik, elektrik ve peyzaj projelerinin tamamı dava dışı firmaya fatura karşılığı yaptırılmasına rağmen bu bedelin hakedişten düşülmesi gerektiğini, sözleşmede sabit fiyat esası belirlendiğini, yeni birim fiyat belirlemesi üzerinden hesaplama yapılmasının doğru olmadığını, daha önceki hakem heyeti dosyasında teknik bilirkişi raporuyla davacının hakedişi 120.165,16 TL belirlenmişken, heyet raporu bağlayıcı iken bu raporun dikkate alınmadığını, fazi başlangıç tarihinin yanlış belirlendiğini, hakem heyeti kararının ve ek kararın iptaline karar verilmesini talep ve dava etmiştir.

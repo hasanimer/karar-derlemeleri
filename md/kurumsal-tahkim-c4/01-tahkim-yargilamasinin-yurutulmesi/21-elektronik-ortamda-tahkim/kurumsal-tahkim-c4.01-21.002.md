@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 6. HD 2023/4010 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/989657900)
+
 İptal davasında davacı vekili, davalı (tahkim davacısı) şirketin 15.01.2016 tarihli "GES EPC sözleşmesinin "11. maddesindeki tahkim şartına dayalı olarak davacı (tahkim davalısı) şirket aleyhine açmış olduğu dava neticesinde, …
 
 …
@@ -44,6 +46,8 @@ davacının delillerin toplanmadığı ve bilirkişi ile incelemesine yönelik i
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanunun 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 6. HD 2023/4009 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/989657000)
 
 İptal davasında davacı vekili, davalı tarafın bakiye bedellerin ödenmediği ve haksız fesih iddialarıyla İstanbul Tahkim Merkezi nezdinde 2022/430-DA numaralı tahkim dava dosyasıyla tahkime başvurduğunu, taraflar arasında akdedilen hizmet sözleşmesinin 11.maddesine göre sözleşmeden doğan uyuşmazlıkların İstanbul Tahkim Merkezi nezdinde tahkim yargılamasıyla çözümleneceğini, tahkim yargılaması sırasında tahkim heyeti tarafından taraflara usuli zaman çizelgesi gönderildiğini, bu zaman çizelgesine göre duruşma tarihinin 07/11/2022 günü olarak belirlendiğini, nihai karar tarihinin ise duruşma sonrası dilekçenin sunulmasının ardından 1 ay olarak belirlendiğini, İSTAÇ Seri Tahkim Kuralları 7.madde uyarınca nihai hakem kararının dosyanın hakeme havale edilmesinin ardından 3 ay olduğunu, ancak tahkim hakeminin talebi üzerine iş yoğunluğu nedeniyle bu sürenin 04/01/2021 tarihine uzatıldığını, davanın taraflarınca da bu talebin kabul edildiğini, gelinen aşamada nihai hakem kararının 05/01/2021 tarihinde saat 16.53'te taraflara İSTAÇ Hakem Sekreteryası tarafından e-posta yoluyla gönderildiğini, buna mukabil ıslak imzalı nihai hakem kararının 16/01/2023 tarihinde taraflarına tebliğ edildiğini,
 yasanın amir hükmü uyarınca hakem kararının tahkim süresi içerisinde verilmemesinin hakem kararının iptal nedeni olduğunu, olayda hakem kararının süresi içerisinde verilmediğini, e-posta gönderisi esas alınsa dahi 05/01/2023 günü kararın verildiğini, alacaklı vekilince hakem kararının Ankara 29.İcra Müdürlüğü'nün 2023/418 Esas sayılı dosyasıyla ilamlı icra takibi konusu yapıldığını ileri sürerek 04/01/2023 tarihli hakem kurulu kararının iptaline karar verilmesini talep ve dava etmiştir.
@@ -72,6 +76,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanunun 370 inci
 
 ## Yargıtay 3. HD 2023/562 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/897381800)
+
 Davacı vekili; davalı tarafından aralarında düzenlenen sözleşmelere bilgisi ve izni olmadan eklemeler yapıldığını, 06.02.2017, 09.04.2018 ve 19.02.2019 tarihli sözleşmelerin "Ücretin Tutarı ve Ödeme Şekli" başlıklı 2 inci maddesindeki ilk boşluğa davalı tarafından "beyannamede yer alan KDV iade tutarının %10 net" ibaresinin eklendiğini, ancak anlaşmanın raporun verilmesinden sonra vergi dairesi tarafından ödenecek olan tutarın %10'unun ödenmesi şeklinde olduğunu, 19.08.2016 tarihli sözleşmenin anlaşma doğrultusunda bu şekilde düzenlendiğini, beyannamede yer alan tutarın %10'unun davalıya ödenmesinin hayatın olağan akışına ve ticari hayatın teamüllerine aykırı olduğunu, beyannamede yer alan tutarın hepsini alıp almayacağı ya da herhangi bir tutarın alınıp alınmayacağının belirsiz olduğunu, işin gerektiği gibi yapılmaması durumunda iadenin de söz konusu olmayacağını, bu nedenle ücret sözleşmesinin "beyannamede yer alan KDV iade tutarının %10 net" olarak düzenlenmesinin imkansız olduğunu, bu konudaki itirazlarının dinlenmediğini, bu durumun esasa etkili olduğunu, Tahkim Kurulu Başkanlığı tarafından pandemi sebebi ile duruşmaların 6100 sayılı Hukuk Muhakemeleri Kanunu'nun (6100 sayılı
 Kanun) 149 uncu maddesi gereğince online duruşma düzenine uygun olarak yapılmasına karar verildiğini, bu kararın tüm ilgililere tebliğ çıkartıldığını, ancak;
 16.07.2020 tarihinde yapılan duruşmada, her nasılsa davalı ile aynı zamanda davalının meslektaşı olan tahkim kurulu başkanı ...'ın yan yana duruşmaya katıldıklarını, huzurda duruşma yapılacağına ilişkin bir bilgi verilmesi durumunda kendi tercihlerinin de bu yönde olacağını, ancak hakem heyetinin bu haklarını elinden aldığını, bu durumda duruşmanın ertelenmesi gerektiğini, duruşmanın ertelememesinin doğrudanlık ilkesine aykırı olduğunu, davalının heyet başkanına duruşma sırasında bizzat elden belge gösterme hakkını elde ettiğini, bu hakkın kendileri tarafından kullanılamadığını, adil yargılanma ve silahların eşitliği ilkesine aykırı bu usulü davranışa itiraz ettiklerini, online duruşmada verilen şifahi beyanlar ile 6100 sayılı Kanun'un 149 uncu maddesi gereğince tutanakta yer alan beyanların birbiri ile örtüşmediğini, tahkim kurulunun tutanaklara göre bir karar vermeden önce şifahi beyanların bir bilirkişi vasıtası ile çözümünün yapılmasını talep ettiklerini ve aynı zamanda bu duruşmaların bilirkişi marifeti ile çözümünü istediklerini, Tahkim Başkanlığı tarafından tutanakların mail ortamında gönderildiğini, davalının tutanaklara adeta kes yapıştır marifeti ile eklemeler yaptığını,
@@ -95,6 +101,8 @@ Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, uy
 
 ## Yargıtay 15. HD 2019/5261 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/558373300)
+
 Hakemler işi ifaya zorlanamayacaklarından, haklı bir neden olmaksızın görevini yerine getirmekten kaçındıkları takdirde, tarafların bu nedenle uğradığı zararı HMK’nın 419. maddesi hükmünce gidermekle yükümlü olmakla birlikte, hakem veya hakemler tahkim davasının her aşamasında hakemlikten istifa edebilir. Tahkim şartında bunun aksinin kararlaştırılması mümkün olmadığı gibi, kararlaştırılmış olsa dahi geçersizdir. İstifa halinde hakem seçimine ilişkin prosedüre göre yerine başka bir hakem seçilir. Hakemlerden birinin karar verildikten sonra istifa etmiş olması halinde, karar tüm hakemlerin katıldığı toplantıda oy çokluğu ile verilmiş olduğu ve geçerli olduğundan, istifa eden hakemin yerine yeni bir hakemin seçilmesine gerek bulunmamaktadır.
 
 İptâl davasına konu olan hakem yargılamasında 28.03.2019 tarihinde yapılan ve hakem kurulunu oluşturan üç hakemin de katıldığı toplantıda bir sonraki toplantı tarihi kararlaştırılmamıştır. 10.04.2019 tarihl...dışındaki iki hakem tarafından düzenlenen toplantı tutanağında, 05.04.2019 tarihinde üç hakemin bir araya gelerek toplantı düzenledikleri yazılmış ise de; dosya kapsamında ve hakem dosyasında tüm hakemlerin katılımıyla düzenlenip imzalanan 05.04.2019 tarihli bir toplantı tutanağı bulunmamaktadır. Gerek 05.04.2019 tarihinde yapıldığı belirtilen, gerekse kararın verildiği 10.04.2019 tarihli toplantıya iptâl davası davacısı hakemi ...’ün usulden davet edildiğine dair, hakem dosyasında tebligat belgesi, e-mail, mektup ve diğer bildirim belgesi ve delil bulunmamaktadır. Hakem kararının iptâli davasının davalıları tarafından da iptâl davası sürecinde bu konuda bir delil ibraz edilmemiş ve ...’ün 10.04.2019 tarihli karar toplantısına davet edildiği kanıtlanamamıştır. Hakem ...’ün istifası da 11.04.2019 tarihinde ve diğer iki hakemin toplanarak karar verdikleri 10.04.2019 tarihinden bir gün sonradır. Hakemin karar toplantısı ve alınan karardan sonra istifası söz konusu değildir.
@@ -105,6 +113,8 @@ Bu durumda dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun ge
 SONUÇ: Yukarıda açıklanan nedenlerle davalıların temyiz itirazlarının reddi ile hakem kararının iptâline ilişkin .... Bölge Adliye Mahkemesi 15. Hukuk Dairesi’nin ilk derece mahkemesi sıfatıyla verdiği hükmün ONANMASINA …
 
 ## Yargıtay 11. HD 2018/371 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/405894400)
 
 Davacı vekili; müvekkili ile davalının Yüceyurt Enerji Üretim Tic. ve San. A.Ş. ve Ortaçağ Enerji Üretim A.Ş. hisselerinin davacıya devri konusunda 29/06/2015 tarihinde ...'da ön protokol yaptıklarını, davalının ön protokolü ihlal etmesi nedeniyle müvekkilinin protokolde öngörüldüğü şekilde tahkim yoluna gittiğini ileri sürerek Viyana Uluslararası Tahkim Mahkemesinin 07/10/2015 tarihli kararı ile kesinleşen 13/09/2015 tarihli kararının tenfiz edilmesini talep etmiştir.
 
@@ -117,6 +127,8 @@ Mahkemece iddia, savunma ve tüm dosya kapsamına göre; 5718 sayılı Milletler
 SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 11. HD 2015/3319 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/169615900)
 
 Davacı vekili, davacının M/V ... isimli geminin sahibi olduğunu, taraflar arasındaki 25/03/2013 tarihli taşıma sözleşmesi ile davacının davalıya ait çimento yükünü Türkiye'den Libya'ya taşınması işini üstlendiğini, davalı şirketin malın gemiye yüklenmesi ve boşaltılması sırasında doğan sürastarya alacağını ödemediğini, boşaltma limanında ortaya çıkan vergi borcunu da ödemekten kaçınarak geminin haksız şekilde zaman kaybı yaşamasına neden olduğunu ileri sürerek sürastarya alacağından ve davalının ödenmesi gereken vergi borcunun davacı tarafından ödenmesi ile nedeniyle oluşan alacak olmak üzere toplam 18.775,05 USD'nin faiziyle tahsilini talep ve dava etmiştir.
 
@@ -132,6 +144,8 @@ SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin bütün tem
 
 ## Yargıtay 13. HD 2015/607 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/171924700)
+
 Davacı, 14.4.2008 tarihli vekaletname ile, davalıyı ...İş Mahkemesinin 2008/788, ... Asliye Ticaret Mahkemesinin 2008/12 ve 2009/551 esas sayılı davaları ile tahkim yargılamasında avukat olarak temsil ettiğini, ancak 20.5.2010 tarihinde haksız olarak azledildiğini, vekalet ücretlerinin ise ödenmediğini, ... Asliye Ticaret Mahkemesine ait 2009/551 esas sayılı dava nedeniyle hak etmiş olduğu 53.327 TL vekalet ücretinin tahsili için takip başlattığını, ne var ki takibe itiraz edildiğini ileri sürerek, itirazın iptaline, %40 inkar tazminatının ödetilmesine karar verilmesini istemiştir.
 
 …
@@ -145,9 +159,13 @@ SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle hükmün davalı yararı
 
 ## Yargıtay 13. HD 2014/20419 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/381192700) ⚠ Bedesten künyesindeki karar tarihi (23.06.2014) metindeki hüküm tarihiyle (17.06.2014) uyuşmuyor; metin bu künyeye ait olmayabilir.
+
 Elektronik olarak dairemize gönderilen temyize konu edilen dava dosyasının UYAP ortamında incelenmesinde; davacı temyiz dilekçesinde dava konusu kesinti ile ilgili olarak hakem heyetinin karar verdiğini ve icraya konulduğunu ve kesinti miktarının davalının hesabına iade edildiğini ileri sürmüştür. Ancak hakem heyeti dosyası, icra dosyası ve iadeye ilişkin belgelerin elektronik ortama aktarılmadığı anlaşılmıştır.
 
 ## Yargıtay 19. HD 2013/9912 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/572612000)
 
 Davacı vekili, müvekkili Hong Kong uyruklu şirket ile davalı şirket arasında konsantre krom cevherinin alım satımına ilişkin imzalanan 21.04.2009 tarihli Satış ve Satın Alma Sözleşmesinde 19. maddesinde kararlaştırılan tahkim şartı uyarınca sözleşmeden doğan uyuşmazlıkların Milletlerararası Ticaret Odası Tahkim Divanınca çözümleneceğini, yapılan tahkim yargılaması sonucunda 15.02.2011 tarihli Divan toplantısında onaylanan nihai tahkim kararı ile davalı şirketin müvekkili şirkete 624.375-Amerikan Doları tazminat ödemesine, davalı şirketin ayrıca 54.000 Amerikan Doları tahkim masrafları ile 30.000 Amerikan Doları yargılama masrafları ödemesine karar verildiğini ileri sürerek Milletlerarası Ticaret Odası (ICC) Tahkim Divanı'nın 15.02.2011 tarihli ve 16960/CYK sayılı tahkim kararının tenfizine karar verilmesini talep ve dava etmiştir.
 

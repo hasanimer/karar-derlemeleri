@@ -64,6 +64,8 @@ Kanunları arasında olan HUMK'nın 516 ve devamı maddelerinde iç tahkim davas
 
 ## Danıştay İDDK 2024/2776 E., 2025/2245 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1190371600)
+
 Davacının maddi tazminat istemi yönünden;Uyuşmazlığa konu işlemden kaynaklı oluşan maddi zararın tespitine yönelik Dairelerinin 03/04/2024 tarihli ara kararı ile davacının iddia ettiği zararını tespit edebilmek amacıyla davacı ve davalı idareden; davacı şirkete ait Özel ... Anadolu Sağlık ve Meslek Lisesinin 2014-2015, 2015-2016 eğitim öğretim yılında her iki dönem için ve her sınıf seviyesinde ayrı ayrı olmak üzere; okulun toplam kontenjanı; okula nakil gelen öğrenci sayısı; okuldan nakil giden öğrenci sayısı, taban puan uygulaması olmaksızın gerçekleşen toplam nakil ve geçiş sayısı, 2014-2015 ve 2015-2016 eğitim öğretim yılı için ilan edilen eğitim öğretim ücreti;
 
 …
@@ -81,6 +83,8 @@ Danıştay Sekizinci Dairesinin temyize konu 05/07/2024 tarih ve E:2020/357, K:2
 
 ## Danıştay 6. D. 2023/5048 E., 2023/6608 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1009601500)
+
 …
 
 ... vekili Av. ... tarafından Diyarbakır ili, Sur ilçesi, ... Mahallesi, ... ada ... parselde bulunan davacı adına kayıtlı taşınmaz hakkında ... İdare Mahkemesinin E.... sayılı dosyasında açılan davanın sonucu beklenilmeden ... Asliye Hukuk Mahkemesi'nin E.... esasına kayıtlı dosyasıyla bedel tespiti suretiyle taşınmazın kamulaştırılmasına ilişkin işlemin; Sur ilçesinde meydana gelen terör olayları sebebiyle çoğunluğu yakılıp yıkılan taşınmazlar yönünden 26/03/2016 tarihli Bakanlar Kurulu Kararıyla acele kamulaştırma kararı alındığı, birçok kişinin davalı idareyle uzlaşma yoluna giderek kamulaştırma bedelini aldığı, davacının ise davalı idarenin seçeneklerini reddederek yerinde konut talebinde bulunduğu, yerinde konut talebiyle davalı idareyle sözleşme imzalayan davacının konutunun kendisine teslim edilmesini beklerken davalı idarece Acele Kamulaştırma konu başlıklı ... tarihli, ... sayılı işlemi ile yerinde konut yada iş yeri yapılmayacağı, uzlaşma sağlanmayan taşınmazlar yönünden 25/03/2016 tarih ve 29664 sayılı Resmi Gazetede yayımlanan Bakanlar Kurulu Kararı gereği acele kamulaştırmaya konu edileceğinin bildirdiği, ... tarihli, ... sayılı işleme karşı ...
@@ -91,6 +95,8 @@ Danıştay Sekizinci Dairesinin temyize konu 05/07/2024 tarih ve E:2020/357, K:2
 He ne kadar Mahkemesince; davacıya ait taşınmazın acele kamulaştırılmasına ilişkin 25/03/2016 tarihli, 29664 sayılı Resmi Gazetede yayımlanan (mülga) Bakanlar Kurulunun 21/03/2016 tarihli, 8659 sayılı kararına karşı dava açıldığı belirtilerek dosya Dairemize gönderilmiş ise de, dava dilekçesinde acele kamulaştırma işleminin iptaline ilişkin bir ibarenin bulunmadığı …
 
 ## Danıştay 6. D. 2023/3988 E., 2023/6368 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1007884000)
 
 Kanunların şekil bakımından denetlenmesi, son oylamanın, öngörülen çoğunlukla yapılıp yapılmadığı; Anayasa değişikliklerinde ise, teklif ve oylama çoğunluğuna ve ivedilikle görüşülemeyeceği şartına uyulup uyulmadığı hususları ile sınırlıdır. Şekil bakımından denetleme, Cumhurbaşkanınca veya Türkiye Büyük Millet Meclisi üyelerinin beşte biri tarafından istenebilir.
 Kanunun yayımlandığı tarihten itibaren on gün geçtikten sonra, şekil bozukluğuna dayalı iptal davası açılamaz; def'i yoluyla da ileri sürülemez...." hükmüne, Anayasa'nın "Olağanüstü hal yönetimi" başlıklı 119. maddesinde "Cumhurbaşkanı; savaş, savaşı gerektirecek bir durumun başgöstermesi, seferberlik, ayaklanma, vatan veya Cumhuriyete karşı kuvvetli ve eylemli bir kalkışma, ülkenin ve milletin bölünmezliğini içten veya dıştan tehlikeye düşüren şiddet hareketlerinin yaygınlaşması, anayasal düzeni veya temel hak ve hürriyetleri ortadan kaldırmaya yönelik yaygın şiddet hareketlerinin ortaya çıkması, şiddet olayları nedeniyle kamu düzeninin ciddî şekilde bozulması, tabiî afet veya tehlikeli salgın hastalık ya da ağır ekonomik bunalımın ortaya çıkması hallerinde yurdun tamamında veya bir bölgesinde, süresi altı ayı geçmemek üzere olağanüstü hal ilan edebilir. Olağanüstü hal ilanı kararı, verildiği gün Resmî Gazetede yayımlanır ve aynı gün Türkiye Büyük Millet Meclisinin onayına sunulur. Türkiye Büyük Millet Meclisi tatilde ise derhal toplantıya çağırılır; Meclis gerekli gördüğü takdirde olağanüstü halin süresini kısaltabilir, uzatabilir veya olağanüstü hali kaldırabilir.
@@ -147,6 +153,8 @@ Davalı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel D
 
 ## Yargıtay HGK 2023/1348 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/984243600)
+
 Davacı vekili dava dilekçesinde; davalı tarafından İstanbul 15. Asliye Ticaret Mahkemesinin 2014/1571 Esas sayılı dosyasında müvekkilinin hâkim ortağı olduğu ... Grup isimli şirket ile iş geliştirme, …
 
 …
@@ -178,6 +186,8 @@ Bu durumda 14/03/2018 tarihli 7101 Sayılı Kanun'la 5235 Sayılı Kanun'da yap�
 Davacı vekilinin temyiz itirazlarının reddi ile direnme kararının yukarıda açıklanan gerekçe ile ONANMASINA …
 
 ## Yargıtay HGK 2023/1136 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/976309900)
 
 İlk Derece Mahkemesince verilen kararın taraf vekilleri tarafından istinaf edilmesi üzerine, Bölge Adliye Mahkemesince taraf vekillerinin istinaf başvurularının ayrı ayrı kabulüne, İlk Derece Mahkemesi kararının kaldırılmasına, el atmanın önlenmesi, ecrimisil ve tazminat talebinin reddine, tapu kaydındaki şerhin terkini talebi hakkında karar verilmesine yer olmadığına, dava dilekçesinde talep edilen miktar üzerinden vekâlet ücretine karar verilmiştir.
 

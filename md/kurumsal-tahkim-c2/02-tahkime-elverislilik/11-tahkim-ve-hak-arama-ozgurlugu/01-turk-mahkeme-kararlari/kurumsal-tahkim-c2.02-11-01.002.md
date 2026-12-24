@@ -54,6 +54,8 @@ Genel mahkemede usuli bir eksiklik (takipsizlik) nedeniyle esası incelenmeden s
 
 ## Yargıtay 11. HD 2026/1114 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203229400)
+
 Davacılar vekili dava dilekçesinde; müvekkillerinin ortağı ve yöneticisi oldukları ...Telekomünikasyon A.Ş.'nin %100 hissesinin davalıya devri konusunda sözleşme imzalanmasının kararlaştırıldığını, 13.06.2020 tarihinde sözleşme imzalanmadan şirket sistemine siber saldırı gerçekleştirildiğini, siber saldırıdan davalının bilgilendirildiğini, imza sürecinin durdurulduğunu, sistemin güvenli hale gelmesi ile hisse devri sürecinin devam ettiğini, satış sözleşmesinin 16.06.2020 tarihinde imzalandığını, şirketin davalıya devrinden sonra bir kez daha siber saldırıya uğradığını, Şirket, siber saldırının arkasındaki Hacker'i sistemden kendi çabalarıyla çıkaramayınca ... şirketinden hizmet aldığını ve saldırganın 07.11.2020 tarihinde sistemden çıkartıldığını, bu süreçte 5 senelik abonelikler içeren siber güvenlik yazılımı, güvenlik duvarı satın alındığı, kriz yönetimi, sosyal medya PR danışmanlığı, hukuki danışmanlık gibi yüklü miktarda hizmet satın alındığını, akabinde hisse devir sözleşmesinde yer alan garantilere dayanılarak 07.11.2020 tarihinde sona eren siber saldırı nedeniyle Şirketin zarara uğradığı, satış sözleşmesindeki maddelerin gerçeği yansıtmadığı ileri sürülerek alıcı ...NV
 tarafından tahkime başvurulduğunu, sözleşmedeki taahhütler gerçek olsaydı bu zararın oluşmayacağını, Kasım saldırganının 5 aydır sistemde olduğunu ve veri sızdırdığını Haziran ve Kasım saldırısının bağlantılı olduğunu, veri koruma yasalarına riayet edilmeyerek daha önce kredi kartı verilerinin depolandığını, kişisel verilerde ihlalin meydana gelmesinin sözleşmenin 12.9.1 maddesi kapsamında ihlal niteliğinde olduğunu, Kişisel Verilerin Korunması Kurumu (KVKK) tarafından 07.06.2022 tarihinde verilen idari para cezasından müvekkilleri davacıların sorumlu olduğunu, sözleşmede sınırsız olduğu belirtilen Nutanix adlı yazılımın abonelik temelli olduğunun anlaşıldığını ve bu durumun sözleşmeye aykırılık teşkil ettiği ileri sürülerek 1.700.000,00 euro talep edildiğini, Hakem Heyeti tarafından 602.375,00 euro +130.909,00 GBP+ 588.605,00 USD+2.504.764,00 TL olmak üzere ...'nin taleplerinin kabul edildiğini, hakem heyetinin tamamının hukukçulardan oluştuğunu, siber güvenlik gibi uzman olmadıkları bir konuda bilirkişi raporu almadan ... tarafından sunulan "Deloitte" raporunu esas alarak karar verildiğini, bilirkişi raporu alınmasından feragat etmedikleri halde feragat ettiklerinin yazıldığını,
 tazminata konu taleplerin tamamı siber güvenlik hizmetleri ve bedellerinden oluştuğu halde teknik inceleme yaptırılmadan adil yargılanma hakkının ihlal edildiğini, tazminata konu avukatlık ücretlerinin makul piyasa koşullarına uygun olup olmadığı, siber saldırı ile illiyet bağı olup olmadığı, her iki saldırı arasında illiyet bağı olup olmadığı, saldırıdan sonra alınan hizmetlerin davacıyı zenginleştirip zenginleştirmediği, alınan sistemlerin siber saldırı sonrasında alınmasının gerekip gerekmediği hususları aydınlatılmadan karar verildiğini, hakem heyetinin kasım saldırısında kredi kartı verilerine erişildiği hususundaki tek verinin hacker ile yapılan mail yazışmaları olduğunu, hackerin kredi kartı verilerine eriştiği hususunda delil bulunmadığını, Kasım 2020 saldırısında tüm idarenin davalı şirkette olduğunu, Haziran saldırısı ile ilgili olarak para cezası uygulanmadığını, ...
@@ -74,6 +76,8 @@ VI. SONUÇ: Açıklanan sebeplerle davacılar vekilinin yerinde görülmeyen tü
 
 ## Yargıtay 4. HD 2025/15465 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1197908000)
+
 Davacı vekili dava dilekçesinde; Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası (ZMSS) Poliçesi bulunmayan aracın 23.09.2021 tarihinde karıştığı trafik kazası sonucu davacının yaralanarak malul kaldığını belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik 240.000,00 TL sürekli iş göremezlik tazminatı, 750,00 TL rapor ücreti olmak üzere toplam 240.750,00 TL tazminatın kaza tarihinden işleyecek avans faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiş; bedel artırım dilekçesiyle taleplerini 430.000,00 TL'ye yükseltmiştir.
 
 …
@@ -89,6 +93,8 @@ Davalı vekili cevap dilekçesinde; başvuru şartı gerçekleşmediği için ba
 Değerlendirme bölümünün (1) numaralı bendinde açıklanan sebeplerle davalı ... vekilinin temyiz itirazlarının kabulü ile temyiz olunan İtiraz Hakem Heyeti kararının BOZULMASINA …
 
 ## Yargıtay 4. HD 2025/14447 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1190618200)
 
 Davacı vekili dava dilekçesinde; davalı tarafından Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası (ZMSS) Poliçesi ile teminat altına alınan ve araçta yolcu konumunda olan müvekkilinin 14.07.2022 tarihinde yaralandığını belirterek fazlaya dair hakları saklı kalmak kaydı ile şimdilik 50.000,00 TL sürekli iş göremezlik tazminatının temerrüt tarihinden itibaren işleyecek avans faiziyle birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
 
@@ -106,6 +112,8 @@ Değerlendirme bölümününde açıklanan sebeplerle davacı vekilinin temyiz i
 
 ## Yargıtay 4. HD 2025/12572 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1189642100)
+
 Davacı vekili dava dilekçesinde; davalıya Kasko Sigorta Poliçesi ile sigortalı aracın 08.05.2021 tarihinde karıştığı trafik kazası sonucu 102.071.81 TL hasara uğradığını belirterek fazlaya dair hakları saklı kalmak kaydıyla 5.000,00 TL tazminatın davalıdan tahsiline karar verilmesini talep etmiş; ıslah dilekçesiyle talebini 74.242.72 TL’ye yükseltmiştir.
 
 …
@@ -121,6 +129,8 @@ Uyuşmazlığın mahiyeti, toplanacak delillerin durumu, olayın oluş şekli ve
 Değerlendirme bölümünün (1) numaralı bendinde açıklanan sebeplerle davalı vekilinin temyiz itirazlarının kabulü ile temyiz olunan İtiraz Hakem Heyeti kararının BOZULMASINA …
 
 ## Yargıtay 6. HD 2025/3291 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1180270100)
 
 Davacı yüklenici vekili dava dilekçesinde özetle; taraflar arasında "Isparta .... .... Yenileme Kamulaştırma Planı ve Arazi Edinim Planı Sözleşmesi" imzalandığını, finansmanın ....
 
@@ -138,6 +148,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemele
 
 ## Yargıtay 11. HD 2025/1795 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1136981800)
+
 Davalı vekili cevap dilekçesinde; davacının sözleşmeden doğan hisse bedelini ödeme yükümlülüğünü yerine getirmemesi nedeniyle icra takibi başlattıklarını, itiraz üzerine de haklı olarak hakemde dava açtıklarını, müvekkilinin bakiye 2.400.000,00 TL alacağının kaldığını, bu paranın ödenmesini karşı tarafa ihtar etmelerine rağmen sonuç alınamaması üzere davaya konu icra takibinin başlatıldığını, karşı tarafın bu takibe haksız olarak itiraz ettiğini, iş bu iptal davasına konu tahkim yargılaması sonucunda verilen hakem kararıyla itirazın iptaline hükmedildiğini, müvekkilinin karşı tarafa herhangi bir taşınmaz değil, şirket hissesi sattığını, şirket hisselerinin şirkete ait aktif ve pasiflerle devredilmiş olduğunu, bu nedenle bodrumdaki villalar ile ilgili gizli ayıp iddialarının müvekkiline karşı ileri sürülemeyeceğini, üç yılı aşkın süredir müvekkilinin alacağının ödenmediğini, aynı sözleşme uyarınca hisse devreden diğer hissedarlar tarafından ... aleyhine ilamsız icra takipleri yapıldığını, bu takiplere itiraz üzerine İSTAC nezdinde itirazın iptali davasının açıldığını, o davada da hakem heyetince tıpkı eldeki davada olduğu gibi itirazın iptali ile takibin devamına hükmedildiğini,
 kararın derecattan geçerek onandığını, hakem heyetinin itirazın iptali davası bakımından yetkisinin bulunduğunun yerleşik Yargıtay içtihatlarıyla ve öğretide benimsendiğini, bu yöne ilişkin iptal talebinin de haksız olduğunu savunarak davanın reddini istemiştir.
 
@@ -152,6 +164,8 @@ dayalı iptal sebebinin de yerinde görülmediği gerekçesiyle iptal davasını
 V. SONUÇ: Davacının yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 4. HD 2025/1684 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1174392600)
 
 Davacı vekili dava dilekçesinde; davacı şirkete ait 34 ... 979 plakalı aracın 25.06.2019 tarihinde Fransa'nın ... Limanında park halinde iken alev aldığını ve araçta yangın çıktığını, tutanak altına alındığını ve davalı şirkete ihbarda bulunulduğunu, tüm ısrarlara rağmen Fransa kolluk makamları tarafından resmi tutanak tutulmadığını, ... destek talep edildiğini ancak herhangi bir sonuç elde edilemediğinden aracın Türkiye'ye getirildiğini ve yetkili servis ...
 
@@ -169,9 +183,13 @@ Yukarıda (1) numaralı bentte açıklanan nedenlerle davacı vekilinin temyiz i
 
 ## Yargıtay 4. HD 2025/347 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1170677400)
+
 Her ne kadar temyiz dilekçesi ekinde sunulan Anayasa Mahkemesi kararında, Asliye Ticaret Mahkemesi kararı tebliğ edilmeden Sigorta Tahkim Komisyonun bildirimi ile temyiz süresinin başlatılmasının mahkemeye erişim hakkını ihlal ettiğine karar verilmiş ise de 5684 sayılı Sigortacılık Kanunu'nun 30 uncu maddesinin (16) numaralı fıkrasında, 7251 sayılı Kanun'un 56 ncı maddesi ile yapılan değişiklik sonrasında temyiz süresinin, Sigorta Tahkim Komisyonunun tebliği ile başlatılmasında mevzuata aykırılık bulunmamaktadır.
 
 ## Yargıtay 11. HD 2025/306 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1116549900)
 
 Davacı vekili dava dilekçesinde; davalının taraflar arasındaki distribütörlük sözleşmesinde yer alan tahkim şartına rağmen ilamsız icra takibi başlattığını, itirazın iptali davalarının tahkime elverişli olmadıklarını, bu nedenle hakem kararının kamu düzenine aykırı olduğu ve iptali gerektiğini, davalının ilamsız takipte alacağının dayanağı olarak yalnızca ...
 
@@ -189,6 +207,8 @@ ve bunun iptal sebebi teşkil ettiği yönündeki davacı iddiasının da yerind
 Davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 4. HD 2024/6955 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1109783700)
 
 Davacı vekili dava dilekçesinde; 27.06.2020 tarihinde davalı tarafından Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigorta (ZMSS) poliçesiyle teminat altına alınan aracın yapmış olduğu tek taraflı trafik kazasında yolcu konumunda bulunan davacının yaralanarak malul kaldığını, tazminat ödemesine yönelik başvurmalarına rağmen davalı ... şirketince herhangi bir cevap verilmediğini ileri sürerek, fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik 36.350,00 TL sürekli maluliyet tazminatı, 1.020,00 TL geçici iş göremezlik tazminatı, 1.020,00 TL geçici bakıcı gideri, 1.260,00 TL rapor ücreti ile 450,00 TL yol masrafı olmak üzere toplam 40.100,00 TL'nin temerrüt tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
 
@@ -211,6 +231,8 @@ Açıklanan maddi ve hukuksal olgulara göre; tüm delillerin adil yargılanma h
 Değerlendirme bölümünün (1) numaralı bendinde açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile temyiz olunan İtiraz Hakem Heyeti kararının BOZULMASINA …
 
 ## Yargıtay 11. HD 2024/1041 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1124313900)
 
 Davacı vekili asıl davada dava dilekçesinde; hakem heyetince verilen kararın 6100 sayılı Hukuk Muhakemeleri Kanunu (6100 sayılı Kanun) 439 maddesinin; c, d, f, ğ bentlerine aykırılık teşkil ettiğini hakem veya hakem kurulunun, yetkisini aştığı ve Kararın kamu düzenine aykırı olduğunu, hakem heyetinin davacının talebini aşar mahiyette karar verdiğini, davacı tarafça talep edilmeyen bir hususta hüküm kurulmuş olduğunu, talep edilmemiş olmasına rağmen davalı lehine ticari temerrüt faizi yürütülmesine hükmettiğini, sürpriz karar verme yasağına aykırı ve hukuki dinlenilme hakkını ihlal edecek şekilde karar verildiğini ileri sürerek hakem kararının iptalini istemiştir.
 

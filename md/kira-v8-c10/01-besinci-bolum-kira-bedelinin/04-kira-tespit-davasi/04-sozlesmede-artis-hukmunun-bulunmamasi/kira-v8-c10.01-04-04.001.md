@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 3. HD 2025/5468 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1205946900)
+
 … VI. KARAR
 
 Açıklanan sebeplerle;
@@ -28,6 +30,8 @@ Açıklanan sebeplerle;
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri Kanunu’nun 370/1 maddesi uyarınca ONANMASINA, …
 
 ## Yargıtay 3. HD 2019/435 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/474182300)
 
 Kira sözleşmesinde artış hükmüne yer verilmemiştir. Bu durumda davacı sözleşmenin yenilendiği 01.01.2015 tarihinden itibaren kira bedelinin tespitini talep edebilmesi için, davanın bu dönemin başlangıcından en geç otuz gün önceki bir tarihte açılması ya da kiraya veren tarafından bu süre içinde kira bedelinin artırılacağına ilişkin olarak kiracıya yazılı bildirimde bulunulmuş olması gerekir.
 
@@ -37,6 +41,8 @@ Kira sözleşmesinde artış hükmüne yer verilmemiştir. Bu durumda davacı s�
 
 ## Yargıtay 3. HD 2018/9229 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/447966500)
+
 Olayımıza gelince; Taraflar arasında 2001 yılına dayalı, sözlü kira sözleşmesi bulunduğuna ve aylık kira bedelinin 01/06/2014 tarihine kadar 800 TL , bu tarihten sonra ise 900 TL olarak ödendiğine ilişkin uyuşmazlık bulunmamaktadır. Sözleşme sözlü olduğundan, kiracılık süreci içinde kira parasının artırılacağı davacı tarafından kanıtlanamamıştır.Bu durumda davacı sözleşmenin yenilendiği her iki tarafın da kabulünde olan 01/06/2014 tarihi için kira bedelinin tespitini talep edebilmesi için, davanın bu dönemin başlangıcından en geç otuz gün önceki bir tarihte açılması ya da kiraya veren tarafından bu süre içinde kira bedelinin artırılacağına ilişkin olarak kiracıya yazılı bildirimde bulunulmuş olması gerekir.
 
 **Taraflar arasındaki kira sözleşmesinde artış şartı bulunmadığına ve süresinde gönderilmiş ihtarname veya açılmış dava da olmadığına göre 11/12/2014 tarihinde açılan dava ile 01/06/2014 günü başlayan dönem için kira parasının tespitine karar verilemez. Ancak yargılama sırasında yeni dönemin (01/06/2015) başladığı da göz önünde bulundurularak, mahkemece bir sonraki dönem için (2015-2016) kira bedelinin tespitini isteyip istemediği hususunun davacı taraftan sorularak, istemesi halinde bir sonraki dönem için kira parasının tespitine karar verilmesi aksi halde**
@@ -44,5 +50,7 @@ Olayımıza gelince; Taraflar arasında 2001 yılına dayalı, sözlü kira söz
 **davanın reddine karar verilmesi gerekirken**, yanılgılı değerlendirme sonucu yazılı şekilde hüküm tesisi doğru değildir.
 
 ## Yargıtay 3. HD 2018/514 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/405770000)
 
 Kural olarak 21.11.1966 tarih ve 19/10 sayılı Y.İ.B.K uyarınca kira bedelinin tespiti davası her zaman açılabilir. Ancak, **kira bedelinin artırılması ile ilgili olarak gönderilen ihtarname veya aynı amaç için açılan davada dava dilekçesinin tebliğ tarihi tespit edilecek kira bedelinin geçerli olacağı dönemin belirlenmesi açısından önemlidir**. Anılan içtihatla benimsendiği üzere bu tebligatlardan en az birisinin tespit istenen dönem başlangıcından 15 gün öncesine kadar muhatabına ulaşması gerekir. Aksi takdirde dava açılan dönem için tespit yapılamaz. Ne var ki, bu durumda da mahkeme takip eden dönem için kira tespiti istenip istenmediğini davacıdan öğrenip istem halinde takip eden dönem yönünden kira bedelini tespit etmek konumundadır.

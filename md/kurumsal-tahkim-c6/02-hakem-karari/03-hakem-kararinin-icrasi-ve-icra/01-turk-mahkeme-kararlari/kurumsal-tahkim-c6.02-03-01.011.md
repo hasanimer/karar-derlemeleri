@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 12. HD 2022/981 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1046308800)
+
 İLK DERECE MAHKEMESİ KARARI: Mahkemece; 28/09/2020 tarihli çarterparti ile 08/10/2021 hakem kararının Türkçe tercümesinden; davacı ile davalı arasında akdedilen 28.09.2020 tarihli çarterparti sözleşmesi ile davacının donatanı olduğu “...” isimli gemiyi yükün 9-12 Ekim 2020 tarihleri arasında Suudi Arabistan’dan, İskenderun'a taşınması için davalıya kiraladığı, çarterparti koşullarını belirleyen bağlantı özetinin ek maddelerinde ve bağlantı özetinde atıf yapılan ... çarterpartinin 19. maddesinde bu ihtilâfların tahkimde çözümleneceğinin düzenlendiği, hakem kararının davalıya tebliğ edildiği ve kesinleştiği, ihtiyati haciz kararı verilebilmesi için yabancı hakem kararının tenfiz edilmiş olması koşulunun aranmasına gerek bulunmadığı, hakem kararında hüküm altına alınan alacak yönünden İİK'nın 257. maddesi gereğince ihtiyati haciz koşullarının oluştuğu gerekçesiyle, alacağın %10'u oranında teminat karşılığında davacı vekilinin ihtiyati haciz talebinin kabulüne karar verilmiştir.
 
 …
@@ -59,6 +61,8 @@ Karşı taraf vekilinin istinaf başvurusunun HMK'nın 353/1-b-1 maddesi gereği
 
 ## İstanbul BAM 15. HD 2021/2016 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/696214000)
+
 Madde ve bentlerine göre, tenfizi talep edilen hakem kararının usulen kesinleşmiş ve icra kabiliyeti kazanmış veya taraflar için bağlayıcılık kazanmış aslı veya usulüne göre onanmış örneğinin, ayrıca bu belgenin tercüme edilmiş ve usulen onanmış örneklerinin dava dilekçesine eklenmesi gerekmektedir. Davacı vekili istinafında, bunun aksine iddialarda bulunulmuş ve bir takım Yargıtay kararları sunulmuş ise de, söz konusu kanun maddesindeki açık düzenleme ve davalı vekilinin istinafına cevabında da örneklerine yer verilen yerleşik Yargıtay içtihatları göz önünde bulundurulduğunda, bu iddiaların yerinde olmadığı, söz konusu belgelerin dava dilekçesi ekinde davacı tarafça sunulması gereken belgeler oldukları anlaşıldığından, davacı vekilinin buna yönelik istinaf itirazı yerinde görülmemiştir.
 Ancak, her ne kadar mahkemece, tensip zaptı ve ön inceleme duruşmasında verilen ara karara rağmen davacı tarafından hakem kararının taraflara tebliğ edildiğine ve kesinleştiğine ilişkin belgelerin sunulmadığı gerekçesiyle istinafa konu karar verilmiş ise de, söz konusu tensip ve ön inceleme duruşması ara kararları incelendiğinde, davacı vekiline bu yönde usulüne uygun açıklama içeren bir ihtaratta bulunulmadığı, kurulan ara kararların HMK'nın 127, 128, 129, 139, 317-318. ve 322. Maddeleri kapsamında kurulan, dilekçe teatisi ve taraf delillerinin toplanmasına yönelik ara kararlar oldukları, davacı vekiline, tenfizi talep edilen hakem kararının usulen kesinleşmiş ve icra kabiliyeti kazanmış veya taraflar için bağlayıcılık kazanmış aslı veya usulüne göre onanmış örneğini, ayrıca bu belgenin tercüme edilmiş ve usulen onanmış örneklerini dosyaya sunması gerektiğine, aksi halde bunları sunmaktan çekinmiş sayılacağına ve dosyanın buna göre karara bağlanacağına dair usulüne uygun meşruhatlı ihtaratta bulunulmadığı görülmüştür.
 İhtaratın geçerli olması için taraflarca tamamlanması gereken işlemin açıkça belirtilmesi ve ihtarata uygun hareket edilmemesi halinde hangi hukuki sonuçla karşılaşılacağının açıklanması şarttır. Oysa ki somut olayda böyle bir ihtarat bulunmamaktadır. Bu nedenle davacı vekilinin istinaf itirazı bu bakımdan haklı bulunmuştur.
@@ -68,6 +72,8 @@ Ancak, her ne kadar mahkemece, tensip zaptı ve ön inceleme duruşmasında veri
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-Davacı vekilinin istinaf başvurusunun KABULÜNE, 2-İstanbul 4. Asliye Ticaret Mahkemesi'nin 04/02/2021 tarih, 2020/501 Esas, 2021/102 Karar sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 12. HD 2021/1375 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/685038000)
 
 İLK DERECE MAHKEMESİ KARARI: Mahkemece 18/06/2021 tarihli ara karar ile, dava konusu alacak, kesin nitelikteki bir yabancı mahkeme kararıyla hükme bağlandığı,belirli ve muaccel olduğundan İİK 257 vd. maddesinde gösterilen ihtiyati haciz koşullarının oluştuğu, dava konusu tutarın %15'i oranında teminatın davacı tarafça ibrazı halinde , belirtilen borç tutarı ile sınırlı olmak kaydıyla ve İİKnda muayyen tahditler dairesinde ihtiyaten haczine karar verilmiştir. Mahkemece 25/06/2021 tarihli ara karar ile, Davalıların İİK.nun 266.maddesi kapsamındaki taleplerinin kabulüne, 18/06/2021 tarihli ihtiyati haciz kararının davalı taraflarca ibraz edilen ...
 
@@ -99,6 +105,8 @@ Newyork Sözleşmesi gereğince hakem kararının tanınması ve icrası istenen
 
 ## İstanbul BAM 44. HD 2021/413 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/646281000)
+
 Davalıların, dava dışı mimar ...'nun ... şirketine çizdiği projenin bedelinin yarısını temlik aldıklarını, bu şirketin daha sonra tam bölünme ile iki şirket halinde geldiğini, birinin davacı şirket olduğunu, bu temlik sebebiyle TMMOB Mimarlar Odası İstanbul Büyükkent Şubesi Hakem Heyeti kararına taraf olduklarını ve söz konusu hakem heyeti kararını dayanak göstererek İstanbul ...İcra Müdürlüğünün ... esas sayılı dosya ile davacıya karşı icra takibi yaparak 598.759,79TL tahsil ettiklerini, öncelikle davalıların icra takibinin dayanağı olarak gösterilen Hakem Kararı'nın ilam hükmünde olmadığı gibi, davacı şirket yetkililerince davacıya ait gayrimenkul üzerine konan haciz ile öğrenildiğini, hacze konu takibin her ne kadar ilamlı takip olarak yapılmış ise de takibe konu Hakem Kararı'nın mahkeme münderecatından geçmediği için ilam hükmünde de olmadığını, bu nedenle davacı aleyhine başlatılan icra takibinin de hukuka aykırı olup, davacı şirketin icra takibi kapsamında borçlu olmadığını, hakem kararının öğrenilmesi ile birlikte ... Lojistik San Tic AŞ Yönetim Kurulu'nun 06/05/2013 tarihli kararı ile dava dışı ...'nun alacağının kesinleşmesi halinde devralan şirketlerden ...
 Lojistik San Tic AŞ tarafından ödeneceğinin karara bağlandığını, bu karar ile takibe konu alacak için alacağın kesinleşmesi halinde 1.derece sorumlu şirket bölünme sonucu kurulan ... Lojistik San Tic AŞ olduğunu, söz konusu kararın huzurdaki dava açısından önemi ise davalıların başlattıkları icra takibine konu bedeli ...'ndan temlik almış olması gerektiğini, bu çerçevede davacının borçlara karşı 2.derece sorumlu olup, 1.derece sorumluluk üstlenen ... Lojistik San Tic AŞ'nin borcu ödememesi/ödeyememesi halinde sorumluluğunun gündeme gelebileceğini, davacı şirketin zaten çalıntı projenin bedelinden sorumlu olmasının da mümkün olmadığını, şöyle ki, …
 
@@ -108,6 +116,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1- Usûl ve yasaya uygun 
 
 ## İstanbul BAM 14. HD 2020/917 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/597805500) ⚠ Bedesten künyesindeki karar tarihi (17.09.2020) metindeki hüküm tarihiyle (07.09.2020) uyuşmuyor; metin bu künyeye ait olmayabilir.
+
 Buna göre, “kesinleşmiş” ve “icra kabiliyeti kazanmış” veya “taraflar için bağlayıcı olan” yabancı hakem kararlarının tenfiz şartları, New York Sözleşmesi'ne paralel olarak düzenlenmiştir.MÖHUK'un 60/1. maddesinde "Kesinleşmiş ve icra kabiliyetini kazanmış veya taraflar için bağlayıcı olan yabancı hakem kararları tenfiz edilebilir." Aynı Yasa'nın 61. maddesine ve New York Sözleşmesi'nin IV. maddesine göre ise yabancı bir hakem kararının tenfizini isteyen tarafın dilekçesine tahkim sözleşmesi veya şartının aslı yahut usulüne göre onanmış örneğini, hakem kararının usulen kesinleşmiş ve icra kabiliyeti kazanmış veya taraflar için bağlayıcılık kazanmış aslı veya usulüne göre onanmış örneğini, sayılan belgelerin tercüme edilmiş ve usulen onanmış örneklerini eklemek zorundadır.Davacı vekili açmış olduğu iş bu davada, tahkim sözleşmesinin aslının onanmış sureti ile tercümesini, yabancı hakem kararının apostil şerhli ve tercümesi yapılmış belge örneklerini ibraz etmiştir.
 
 Yukarıda açıklandığı üzere, MÖHUK'un 60. maddesine göre kesinleşmiş ve icra kabiliyetini kazanmış veya taraflar için bağlayıcı olan yabancı hakem kararları tenfiz istenebilir. MÖHUK'un 62. maddesinin 1. Fıkrasının (h) bendi uyarınca, hakem kararı tabi olduğu veya verildiği ülke hukuku hükümlerine veyahut tabi olduğu usule göre kesinleşmemiş yahut icra kabiliyeti veya bağlayıcılık kazanmamış veya verildiği yerin yetkili mercii tarafından iptâl edilmiş ise tenfiz mahkemesinin bu kararın tenfizi talebini reddetmesi gerekir. Somut olayda, dava konusu tenfizi istenen hakem kararına karşı verildiği yer ülkesinde iptal davası açıldığı iddia edilmediği gibi ICC Tahkim Kurallarına göre kararın kesin olduğu dikkate alındığında, hakem kararının infaz kabiliyeti kazandığı anlaşılmaktadır.Davalılar vekili, tenfize konu hakem kararına dayanak sözleşmedeki şirket yetkilisinin imzasına ve ICCA tahkim kararına itiraz ettiklerini ileri sürerek kararı istinaf etmiştir.
@@ -116,11 +126,15 @@ Yargıtay 11 HD, 16.07.2013 tarih, 2012/16024-2013/14728 E.K sayılı ilamı).El
 
 ## İstanbul BAM 40. HD 2020/263 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/571481500)
+
 GEREĞİ DÜŞÜNÜLDÜ: 5684 sayılı Sigortacılık Kanunu’nun 30/12 maddesinde “....Beş bin Türk Lirasının altındaki uyuşmazlıklar hakkında verilen hakem kararları kesindir. Beş bin Türk Lirası ve daha üzerindeki uyuşmazlıklar hakkında verilen hakem kararlarına karşı kararın Komisyonca ilgiliye bildiriminden itibaren on gün içinde bir defaya mahsus olmak üzere Komisyon nezdinde itiraz edilebilir. İtiraz talebinde bulunmak için bu madde uyarınca belirlenen başvuru ücretinin Komisyona yatırılması şarttır. İtiraz üzerine hakem kararının icrası durur. İtiraz talebi münhasıran bu talepleri incelemek üzere Komisyon tarafından teşkil edilen hakem heyetlerince incelenir. İtiraz talebi hakkında işin heyete intikalinden itibaren iki ay içinde karar verilir….” hükmü düzenlenmiştir. Sigorta Tahkim Komisyonu uyuşmazlık hakemi tarafından verilen 20/05/2019 gün, 2019/17505E. 2019/43539 K sayılı karara karşı davacı tarafından itiraz edilmiştir.
 Her ne kadar Sigortacılıkta Tahkime İlişkin Yönetmeliğin 16/A maddesinde düzenlenen “İtirazın süresi içinde usulüne uygun yapılıp yapılmadığı itiraz yetkilisince incelenir” hükmü gereğince, itirazın süresi içinde usulüne uygun olup olmadığı hususu itiraz yetkilisi tarafından incelenerek, Sigorta Tahkim Komisyonu tarafından davacıya hitaben 24/06/2019 tarihli 2019.110113 sayılı, komisyon müdürü ve itiraz yetkilisi imzalı “itirazın kesin karara yönelik yapıldığı gerekçesiyle itiraz başvurusunun Komisyon tarafından değerlendirmeye alınamayacağına karar verildiği” bilgisini içeren yazı gönderilmiş ise de, “yönetmeliğin kanuna aykırı olamayacağı” ilkesi gereğince, itirazın süresi içinde usulüne uygun olup olmadığı incelemesinin de (5684 sayılı Sigortacılık Kanunu’nun 30/12 maddesinde belirtildiği gibi) münhasıran bu talepleri incelemek üzere Komisyon tarafından teşkil edilen hakem heyetince incelenmesi gerektiğinden ve dosya içerisinde buna ilişkin hakem heyeti kararının bulunmadığı anlaşıldığından, itirazın süresi içinde usulüne uygun yapılıp yapılmadığına ilişkin hakem heyeti kararının dosya içine konulması, ondan sonra istinaf incelemesi yapılmak üzere gönderilmesi için dosyanın
 mahkemesine geri çevrilmesine, karar vermek gerekmiştir.
 
 ## İstanbul BAM 14. HD 2019/301 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/483616200)
 
 İSTİNAF SEBEPLERİ Davacı vekilinin istinaf dilekçesinde özetle; taraflar arasındaki ihtilafın çözümlenmesi için akdedilen protokol gereğince hakem yoluna gidildiğini, oysaki ihtilafın tahkime elverişli olmadığını, seçilen hakem tarafından verilen kararın usule ve yasaya aykırı olduğunu, hakem kararının iptali için açılan davanın reddedildiğini, bu kararın temyiz aşamasında olduğunu, hakemin 10.03.2014 tarihli kararına itiraz edildiğini, 02.12.2014 tarihli ek kararında ara kararları ile açılan tahkikat sonuçlanıp, yeni bir son karar verilinceye kadar ilk kararın infazının durdurulmasına karar verildiğini, bu kararın karşı tarafa tebliğ edilmediği gibi ara kararlarında yer verdiği tahkikatın yapılmadığını, 24.11.2015 tarihinde hakemlikten çekinildiğini, dolayısıyla ortada uygulanabilir bir son kararın bulunmadığını, bu durumun tespitinin istenmesinde hukuki yararın olduğunu belirterek ilk derece mahkemesinin kararının kaldırılmasına karar verilmesini istemiştir.
 
@@ -132,6 +146,8 @@ Bu suretle, mahkemece davanın reddine ilişkin olarak verilen karar sonucu itib
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1-HMK 353/1.b.1.maddesi uyarınca, istinaf başvurusunun esastan reddine …
 
 ## İstanbul BAM 16. HD 2018/2046 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/435556400)
 
 Davacı vekili dava dilekçesinde; davalı ... . ile müvekkili arasında konusu ... Tekstil San. Ve Tic. Ltd. Şti deki ortaklığın işletildiği Suadiyedeki mağazacılık işletilmesi ile ilgili ilişkin ortaklık hukukuna ilişkin tüm çekişmelerin çözümlenmesi olan tahkim sözleşmesi akdedildiğini, hakem olarak Av. ... un tayin edildiğini ve hakem tarafından tahkim sözleşmesine uygun bir şekilde yürütülen yargılama sonuncunda 19/11/2013 tarihinde nihai karar verildiğini ve borçlu...'ın müvekkiline 293.021,00 TL ödenmesine ve 04/11/2013 tarihinden itibaren yasal faiz işletilmesine karar verildiğini, kararın infazı için İstanbul ...İcra Müdürlüğünün...E. Sayılı dosyalı ile ilamsız takip yapıldığını, borçlu tarafından borcun tamamına itiraz edildiğini, tahkim yargılaması sonucunda verilen hakem kararına karşı kanun yolları sınırlı olduğundan, borçlu tarafından yapılan itirazın reddi gerektiğini, ayrıca karşı tarafça tahkim yargılama sonucu verilen hakem kararına karşı İstanbul 14. Asliye Hukuk Mahkemesi 2013/481 E.
 Sayılı dosyası ile hakem kararının iptali konulu davanın reddedildiğini, bu nedenle borçlunun icra takibine yaptığı itirazın iptali ile takip konusu alacağın % 20'sinden az olmamak üzere tazminata mahkum edilmesine, karar verilmesini talep ve dava etmiştir.
@@ -154,6 +170,8 @@ Davaya konu hakem kararının iptaline yönelik İstanbul 14. Asliye Hukuk Mahke
 
 ## İstanbul BAM 13. HD 2018/1134 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/453768200)
+
 Davacı vekili davalı aleyhine İsviçre'de verilmiş olan 23/05/2018 tarihli hakem kararının tenfizini ve kesinleşmiş yabancı hakem kararı ile alacakları sabit olduğundan davalının taşınır, taşınmaz malları ile üçüncü kişilerdeki hak ve alacakları üzerine ihtiyati haciz konulmasını talep etmiş, mahkemece 10/08/2018 tarihli gerekçeli ara kararla "asıl uyuşmazlığı çözecek nitelikte ihtiyati haciz kararı verilmesine hukuken imkan bulunmadığı gibi taraflar arasındaki uyuşmazlığın yargılamayı gerektirdiğinden istemde İİK 257 vd. madde hükümlerinde öngörülen koşullar gerçekleşmediğinden " bahisle talebin reddine karar verilmiştir.
 
 …
@@ -165,6 +183,8 @@ Yabancı hakem kararının Türkiye' de tanınması ve icra edilebilmesi tanınm
 İhtiyati haciz talep eden davacı vekilinin istinaf başvurusunun 6100 sayılı HMK'nun 353/1-b1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 9. HD 2018/1002 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/416818100)
 
 Karara karşı davacı tarafın itirazı sonucunda İtiraz Hakem Heyeti'nce, davacı başvuru sahibinin itirazının kısmen kabulüne, bu doğrultuda anılan İlk Hakem kararının infazını temin amacıyla önceki kararın düzeltilmesine, başvurucunun aracı onarım bedeline ilişkin istemi, 25.000,00 TL ile, ekspertiz ücret isteminin KDV dahil 236,00 TL'lik kısmının kabulüne, onarım bedeline 17/03/2016 tarihinden ekspertiz ücretine 29/06/2016 tarihinden işletilecek avans faizleri ile davalı ...Ş.'den alınarak başvurucu ...'a verilmesine, ekspertiz ücreti bakımından fazla istemin reddine karar verilmiş, karara karşı davacı vekili tarafından istinaf başvurusunda bulunulmuştur.
 

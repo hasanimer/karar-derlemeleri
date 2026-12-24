@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2024/8385 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1112751200)
+
 Davacı vekili dava dilekçesinde; müvekkili şirket ile davalı arasında 11.11.2020 tarihinde bir takım inşaat malzemelerinin temini hususunda satış sözleşmesi akdedildiğini ve taraflar arasında yazılı protokol akdedildiğini, taraflar arasından protokolün akdinden sonra müvekkil şirket tarafından protokolde kararlaştırılan taksitler doğrultusunda ödeme aracı olarak çek tanzim edilerek davalıya teslim edildiğini, çek ödemeleri zamanında ve eksiksiz olarak yerine getirildiğini, akabinde sözleşmede kararlaştırılan sevk tarihlerine uyulmadığını ve ürünlerin sevkinin gerçekleştirilmediğini, bunun üzerine her ne kadar davalıya ihtarname gönderilmiş olsa da davalı tarafından ödemeye yanaşılmadığını, taraflar arasında imzalanan 11.11.2020 tarihli sözleşmenin 12. maddesinde "Bu sözleşmeden kaynaklanan veya bu sözleşmeyle ilişkili olan tüm uyuşmazlıklar İstanbul Tahkim Merkezi Tahkim Kuralları uyarınca tek hakem ile nihai olarak tahkim yoluyla çözümlenecektir." belirtilmekle tarafların işbu sözleşmeye aykırılık hallerinde uyuşmazlık çözümü için tahkim yolu belirlendiğini, işbu sebeple tahkim yoluna başvurulduğunu, yargılamanın tek hakem ile sürdürüldüğünü, yargılama dava dilekçesi ile
 başlandığını, davalı tarafından cevap verildiğini ve yine tarafınca replik dilekçesi verildiğini, davalının düplik dilekçesi sunmadığını, akabinde hakem tarafından taraf vekillerine mail ile ulaşılıp ara karar verildiğini, ara kararda davacı ve davalıya yapılması gereken işlerin bildiridiğini, süresi içerisinde ara karar gereklerinin yerine getirildiğini, müvekkilinin talimatları doğrultusunda hareket ettiğini, yargılama sonunda taraf vekilleri yararına vekâlet ücretine hükmedilmediğini, dava açılmasına sebebiyet veren davalının yargılama masraflarından sorumlu tutulması gerektiğini, hakem tarafından vekâlet ücreti dahil yargı giderlerinin hükmedilmemesinin kamu düzenine aykırılık teşkil ettiğini ileri sürerek ISTAC Tahkim Komisyonunun 07.03.2024 tarihli ve 2023/DA-990 numaralı kararının vekâlet ücreti ve yargılama giderleri yönünden iptali ile müvekkili lehine yargılama giderleri ve vekâlet ücretine hükmedilerek tahkim nedeniyle hak edilen vekâlet ücreti ve yargılama giderlerinin davalıdan tahsili ile müvekkile ödenmesine, davadaki yargı giderleri ve vekâlet ücretinin davalıya tahmiline karar verilmesini talep etmiştir.
 
@@ -40,6 +42,8 @@ hakem tarafından takdir hakkının kullanılarak ve tarafların yargılama sır
 Davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 11. HD 2024/7148 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1078660400)
 
 Davacı vekili dava dilekçesinde; davalının, müvekkili şirkete sözleşmeye konu olan panelleri gerek ana sözleşmede kararlaştırılan tarih aralığında gerekse ek sözleşmede kararlaştırılan tarihler itibariyle teslim etmemesi nedeniyle müvekkilinin güneş enerji santralinin devreye giremediğini, müvekkilinin bu sözleşmenin yerine getirilmesine güvenerek güneş enerji santralinin ödemeleri ile kredilerini planladığını ancak teslimatların gecikmesi ve santralin açılışının sürüncemede kalması sebebiyle müvekkili şirketin kredi ödemelerinde gecikmeler meydana geldiğini, santralin devreye girmemesi sebebiyle meydana gelen zarar ve yoksun kalınan kârdan davalının sorumlu olduğunu, Tahkim Heyetinin, taraflar arasındaki uyuşmazlığın çözümü adına, hukuk dışında özel veya teknik bilgi gerektiren konularda herhangi bir inceleme ve değerlendirmede bulunmadığını, bu konuda bilirkişi incelemesine başvurmadığını, keşif deliline başvurmalarına rağmen bu konuda herhangi bir olumlu/olumsuz bir değerlendirme yapılmadığını, Tahkim Heyeti tarafından 20.07.2022 tarihi itibariyle karar verileceği kararlaştırılmasına rağmen dosyanın 21.07.2022 tarihinde karara çıktığını ileri sürerek İstanbul Tahkim Merkezi'nin
 20.07.2022 tarihli ve 2021/DA-530 sayılı kararının iptaline karar verilmesini talep etmiştir.
@@ -59,6 +63,8 @@ Davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usu
 
 ## Yargıtay 11. HD 2024/6973 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1094452400)
+
 Davalılar vekili cevap dilekçesinde özetle; davanın HMK 439. maddesinde belirtilen bir aylık süre içerisinde açılmadığını, tahkim kararına tarafların iptal davası açma haklarından feragat etmeleri nedeniyle kesinleştiğini belirterek, davanın reddine karar verilmesini talep etmiştir.
 
 …
@@ -70,6 +76,8 @@ Bölge Adliye Mahkemesi'nin yukarıda tarih ve sayısı belirtilen kararı ile d
 Temyiz olunan Bölge Adliye Mahkemesi kararının ONANMASINA …
 
 ## Yargıtay 6. HD 2024/3239 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1108958700)
 
 Davacı vekili; davalılarca satın alınan bağımsız bölümlere ve ortak ortak alanlara ilişkin ayıp ve eksiklerin varlığını kabul etmediklerini, ayıp bildiriminin süresinde yapılmadığına ilişkin ve diğer davanın esasına ilişkin i̇tirazları ile birlikte somut uyuşmazlığın tahkime elverişli olmadığını, adi ortaklık sözleşmesinin 35. maddesine göre İstanbul Ticaret Odası Tahkim Merkezi'nin yetkili olduğunu, üçüncü baş hakemin İTO'dan seçilmediğini ileri sürerek öncelikle 09.08.2023 tarihli hakem heyeti kararının iptaline karar verilmesini talep etmiştir.
 
@@ -84,6 +92,8 @@ Davalı vekili, davanın reddini talep etmiştir.
 SONUÇ: Yukarıda (3) numaralı paragrafta açıklanan nedenlerle davacı vekilinin temyiz istemlerinin kabulüyle İstanbul Bölge Adliye Mahkemesi 53. Hukuk Dairesince verilen kararın kaldırılarak usulden verdiği karar usul ve yasaya aykırı görüldüğünden BOZULMASINA …
 
 ## Yargıtay 6. HD 2024/2389 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1085663800)
 
 Bölge Adliye Mahkemesi kararı davacı tarafından duruşma istemli temyiz edilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, 28.05.2024 tarihinde duruşma yapılmasına ve duruşma gününün taraflara davetiye ile bildirilmesine karar verilmiştir.
 
@@ -104,6 +114,8 @@ Davalı vekili cevap dilekçesinde özetle; davanın bir aylık sürede açılma
 Yukarıda açıklanan nedenlerle, davacının temyiz itirazlarının reddi ile sonucu itibarıyla doğru olan Bölge Adliye Mahkemesi kararının gerekçesinin değiştirilerek ve DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 3. HD 2024/1358 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1061068500)
 
 Davacı vekili; taraflar arasında imzalanan sözleşme gereğince Türkiye Tohumcular Birliği Hakem Kuruluna başvuruda bulunduklarını ancak, Hakem Kurulunun 07.01.2023 tarihinde yapılan oturumunda düzenli bir tutanağın yazılmadığını, iddia ve savunmanın özünü teşkil eden beyanlarının eksik şekilde tutanağa geçirildiğini, kararın duruşmada alınmadığını ve içeriği hakkında bilgi verilmediğini, Kurulun usul hukuka aykırı işlem yaptığını, soruşturmayı eksik yaptığını, delil toplamadan yanlı ve hukuka aykırı kararla tespiti istemediklerine karar verdiğini, sözleşmeye aykırılığın ve gizli ayıbın tespiti için sundukları delillerin toplanmadığını, tahkim yargılamasında yerinde keşif yapılması gerekirken bu konuda bir işlem yapılmadığını, delil tespiti ile sunulan bilgi ve belgelerin görmezden gelindiğini, TBK'nın 221 inci maddesine göre, satıcı, satılanın ayıbını alıcıdan hile ile gizlemiş ise, satımda tekeffül hükmünü kaldıran veya sınırlayan her türlü şartın batıl olduğunu, bu durum kamu düzenini ilgilendirdiğinden HMK'nın 439/2-ğ maddesi gereğince Hakem Heyeti kararının iptal edilmesi gerektiğini, davalının sözleşmenin başında mikado cinsi kayısılarda aşı-anaç uyuşmazlığını bilmesi veya
 bilebilecek durumda olması halinde zarardan sorumlu olacağını ileri sürerek, Türkiye Tohumcular Birliği Hakem Kurulunun 13/06/2023 tarih ve HK-2023/95 sayılı dosyada verilen kararının HMK'nun 439/2-(d) ve (ğ) maddesine aykırılığının tespiti ile kararın iptaline karar verilmesini istemiştir.
@@ -127,11 +139,15 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 371 i
 
 ## Yargıtay 6. HD 2024/1274 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1093908200)
+
 4686 sayılı Milletlerarası Tahkim Kanunu'nun 15. maddesinde hakem kararının tebliğinden itibaren 30 gün içinde iptâl davası açılabileceği düzenlenmiş olup, davanın hakem kurulu kararının tebliğinden itibaren 30 gün içinde açılmadığı anlaşıldığından, davacılar vekilinin temyiz itirazı yerinde görülmemiştir.
 
 Dava dosyası içerisindeki bilgi ve belgelere, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle Bölge Adliye Mahkemesince (ilk derece mahkemesi sıfatıyla) yapılan yargılama ve 4686 sayılı Milletlerarası Tahkim Kanunu'nun 15. maddesindeki düzenlemeler gözetildiğinde verilen kararda bir isabetsizlik olmadığının anlaşılmasına, dava şartları ve hukukun uygulanması bakımından da hükmün bozulmasını gerektirir bir neden ve kararın gerekçesinde dayanılan delillerin tartışılıp değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre yerinde olmayan bütün temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün HMK’nın 370/1. maddesi uyarınca ONANMASINA, alınması gereken harç peşin olarak yatırıldığından yeniden harç alınmasına yer olmadığına, 6100 sayılı Kanunun 372.maddesi hüküm uyarınca işlem yapılmak üzere dosyanın İstanbul Bölge Adliye Mahkemesi 53. Hukuk Dairesine gönderilmesine, 02.05.2024 tarihinde oy birliğiyle karar verildi.
 
 ## Yargıtay 6. HD 2024/602 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1007470700)
 
 Davacı vekili dava dilekçesinde özetle; müvekkili ile davalı arasında 27.11.2017 tarihinde iki adet sözleşme düzenlendiğini, sözleşmenin 5. maddesine göre süpervizörlük hizmeti bakımından 20 günü aşan her gün için davalı şirketin davacıya 750 Euro ödemesi gerektiğini, 218 gün süpervizörlük hizmeti verildiğini ve 139.448 Euro alacağın tahsili için hakem heyetine gidildiğini, ancak bilirkişi incelemesi yapılmadan adil yargılanma hakkına aykırı olarak karar verildiğini ileri sürerek, kamu düzenine aykırılık sebebiyle hakem heyeti kararının iptaline karar verilmesini talep etmiştir.
 
@@ -145,6 +161,8 @@ Temyiz olunan Bölge Adliye Mahkemesi (İlk Derece) kararının BOZULMASINA …
 
 ## Yargıtay 11. HD 2023/4366 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/956334700)
+
 Davalı vekili cevap dilekçesinde; davacıların, tahkim yargılaması sürecinde hakemin şahsına ve niteliklerine yönelik herhangi bir itirazda bulunmadıklarını ve hakem seçimine ilişkin kararın kesinleştiğini, davacı yanın iddia ettiği gibi taraflar arasında çerçeve niteliğinde bir tek satıcılık sözleşmesi ve bu sözleşmeden bağımsız birel satış sözleşmeleri bulunmadığını, sadece tek satıcılık sözleşmesi bulunduğunu, ticari ilişkinin bu sözleşme tahtında kurulup sürdürüldüğünü ve uyuşmazlığın da münhasıran bu sözleşmeden kaynaklandığını, taraflar arasındaki uyuşmazlığın sınırlarının, tahkim şartının ve yargılama sürecinde dair sair hususların tek hakem tarafından tanzim edilen ve taraflarca imzalanan görev belgesiyle belirlendiğini, davacıların tahkim yargılaması sürecinde bu belgeye ilişkin olarak da herhangi bir şekilde itirazda bulunmadıklarını, davacılarca iptal sebebi olarak ileri sürülen diğer hususların ise uyuşmazlığın esasına ilişkin olup işbu iptal davasında değerlendirilemeyeceğini savunarak davanın reddini istemiştir.
 
 …
@@ -157,6 +175,8 @@ dolayısıyla iptal davasında hakemle ilgili bir red sebebinin ileri sürüleme
 Davacılar vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 6. HD 2022/2948 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/780996200)
 
 Davacı vekili, dava dilekçesinde özetle, davalı yüklenici ile aralarında sağlık ve turizm tesisi inşaatına ilişkin eser sözleşmesi nedeniyle alacak uyuşmazlıkları bulunduğunu, tahkim heyetine başvurduklarını, tahkim yargılaması sırasında bilirkişi incelemesi yapıldığını, bilirkişi raporunun tebliğinden sonra itiraz süresinin dolması beklenmeksizin tahkim heyetince esastan karar verildiğini, savunma haklarının kısıtlandığını, tarafların eşitliği ve hukuki dinlenilme haklarının ihlal edildiğini, verilen kararın usul ve yasaya aykırı olduğunu belirterek İZTO Tahkim Heyetinin 2019/6 Tahkim 2021/4 K ve 04.05.2021 tarihli kararının iptaline karar verilmesini talep etmiştir.
 
@@ -175,10 +195,14 @@ SONUÇ: Yukarda açıklanan nedenlerle davalının temyiz itirazlarının kabul�
 
 ## Yargıtay 17. HD 2019/12180 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/554701800)
+
 Somut olayda, Sigorta Tahkim Komisyonu tarafından verilen başvuru sahibinin talebinin reddine, kararın tebliğinden itibaren bir ay içinde Yargıtay'da temyiz ve HMK 439/4 maddesi gereğince bir aylık süre içerisinde yerel mahkemede iptal davası açma yolları açık olmak üzere karar verilmiştir. Başvuru sahibinin, 26.02.2013 tarihinde İstanbul Anadolu 16. Asliye Ticaret Mahkemesinden hakem heyeti kararının iptalini talebi üzerine Mahkeme 13.03.2013 tarihinde iptal davasının tevzi ile açılması gerektiğine karar vermiştir.
 Davacı vekili tarafından bu karardan sonra İstanbul Anadolu 7.Asliye Ticaret Mahkemesi'nin 2014/14577 Esas sayılı dosyasında hakem heyeti kararının iptali için dava açılmış, Mahkeme itirazın kabulü ile hakem heyeti kararının iptaline karar vermiş, iptal kararı davalı DASK vekilinin temyizi üzerine Dairemizin 2014/14577 Esas-2017/1239 Karar sayılı 09.02.2017 günlü kararı ile sigorta tahkim komisyonu kararlarına karşı 5684 sayılı Sigortacılık Kanunu'nu gereği davanın usulden reddine karar verilmesi gerekirken esasa girilerek iptal kararı verilmesinin usul ve yasaya aykırı olduğu hakem heyeti kararına karşı itiraz ve temyiz yolunun açık olduğu gerekçesiyle karar bozulmuştur.
 
 ## Yargıtay 17. HD 2019/5711 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/518894200)
 
 …
 
@@ -186,9 +210,13 @@ kararlarının iptali talebi üzerine verilen kararlara karşı tebliğ tarihind
 
 ## Yargıtay 15. HD 2018/2465 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/429118900)
+
 Yukarıda yapılan açıklama ve sözü edilen kurallarla birlikte somut olay değerlendirildiğinde hüküm verildikten sonra yapılan kanun değişikliği ve çıkarılan 13.04.2018 tarih, ve 2016/2 Esas, 2018/4 Karar sayılı İçtihadı Birleştirme Kararına göre hakem kararına karşı başvurulacak kanun yolunun temyiz olmayıp iptâl davası açılması zorunlu hale gelmiş olmakla mahkemece hakem kararının usulüne uygun şekilde tebliğe çıkarılıp 1 ay içerisinde ilgili Bölge Adliye Mahkemesinde iptal davası açılmasının temini açısından temyiz istemi reddedilerek dosyanın mahal mahkemesine geri çevrilmesine karar vermek gerekmiştir.
 
 ## Yargıtay 15. HD 2018/2464 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/428885700)
 
 Davanın 6100 sayılı HMK'nın yürürlüğe girdiği tarihten önce ya da bölge adliye mahkemelerinin faaliyete geçtiği tarihten önce açılıp açılmadığının da bir önemi bulunmamaktadır. Bu kapsamda sözleşme tarihi itibarıyla hakem kararlarına karşı iptâl davası mı açılacağı ya da temyiz yoluna mı başvurulması gerektiği konusundaki Yargıtay Daireleri arasındaki görüş ayrılığı da 13.04.2018 tarih, ve 2016/2 Esas, 2018/4 Karar sayılı İçtihadı Birleştirme Kararı ile giderilip sözleşme tarihine bakılmaksızın hakem kararlarına karşı temyiz yoluna başvurulmayıp, sadece iptâl davası açılabileceği kabul edilmiştir.
 

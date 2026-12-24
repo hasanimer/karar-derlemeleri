@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 12. HD 2024/624 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1023240000)
+
 DAVA VE TALEP; Davacı vekili birleşen davada; müvekkili ile davalı ... Enerji AŞ arasında 01.01.2016 tarihli Doğalgaz Alımı Satımı Sözleşmesi imzalandığını, davalı ...
 AŞ'nin merkezi Rusya Federasyonu’nda bulunan dava dışı ... ile 11.09.2007 tarihli Doğalgaz İthalat Sözleşmesi imzaladığını, davalı şirkete 23/01/2017 tarihinde davalı TMSF'nin kayyım atandığını, taraflar arasındaki sözleşme'nin 8. maddesine dayalı olarak davalı şirketin dava dışı ... ile arasındaki gaz ithalat fiyatının 01.01.2017 tarihinden itibaren geçmişe yönelik olarak %10,25 artırdığını bildirerek müvekkili şirketten 5.833.577,49-USD ek alacak talebinde bulunduğunu, davalı şirketin, müvekkili tarafından ödemesi yapılan ticari ilişki sonrasında geriye dönük ücret farkı talebinde bulunduğunu, bu durumun haksız rekabet oluşturduğunu, taraflar arasındaki doğalgaz alım satım sözleşmesinin tahkim koşulu içerdiğini, müvekkili tarafından gaz satışlarının 01.01.2017 ile 30.10.2018 tarihleri aralığında mevcut sözleşmede yer alan cari fiyatlar ve EPDK'nın belirlediği sınırlar dahilinde yapıldığını, davalı şirketin tedarik süreci hakkında yanıltıcı beyanlarda bulunarak müvekkilinin kendisini koruyacak tedbirleri almasını veya diğer girişimlerde bulunmasını engellediğini, davalı şirketin dava dışı şirket ile gaz alım sözleşmesini gizlilik kaydı olduğu iddiasıyla paylaşmadığını ileri
 sürerek haksız rekabetin olduğunun tespiti ve meni ile geçmişe dönük fiyat farkı yansıtılmasına ilişkin maddi durumun ortadan kaldırılması istemli birleşen davada, dilekçede bilgileri yazılı ... AŞ'nin 03.07.2017 tarihli 1.787.708-USD bedelli;03.07.2017 tarihli 5.178.260-USD bedelli; ... bank AŞ'nin 03.10.2018 tarihli 2.408.221-USD bedelli; 10.08.2018 tarihli 1.589.514-USD bedelli; 22.09.2017 tarihli 778.963-USD bedelli toplam değeri 11.742.666,00 USD olan teminat mektuplarının teminatsız olarak paraya çevrilmesinin engellenmesi amacıyla ihtiyati tedbir kararı verilmesini talep etmiştir.
@@ -45,9 +47,13 @@ HÜKÜM:Yukarıda açıklanan nedenlerle: İhtiyati tedbir talep eden davacı ve
 
 ## İstanbul BAM 53. HD 2024/459 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1022968900)
+
 Taraflar arasında imzalandığı uyuşmazlık dışı olan talebe konu 07/09/2022 tarihli "Durusu Villa Tadilatı, İnşaat İşleri Yüklenici Sözleşmesi" başlıklı sözleşmenin ihtilafların halli başlıklı 7.3.8 maddesinde iş bu sözleşmeden kaynaklı ihtilaf doğması halinde uyuşmazlığın tahkimde çözüleceği düzenleme altına alınmış olup, dosyaya sunulan İstanbul Tahkim Merkezi İstac'ın 19/04/2023 tarihli yazısından talep edenin 19.04.2023 tarihinde İstac'a başvurarak tahkim davası açtığı anlaşılmıştır. HMK'nın 426/2 maddesinde taraflardan birinin mahkemeden ihtiyati tedbir veya ihtiyati haciz kararı almış ise iki hafta içinde tahkim davasını açmak zorunda olduğu, aksi halde ihtiyati tedbir veya ihtiyati haciz kendiliğinden kalkacağı düzenlenmiştir. Somut olayda talep eden alacaklının başvurusu üzerine ilk derece mahkemesince 07/03/2023 tarihinde ihtiyati haciz kararı verildiği, talep edenin 19/04/2023 tarihinde tahkim davasını açtığı, HMK'nın 426/2 maddesinde öngörülen 2 haftalık kesin süre içinde tahkim davası açılmadığından mahkemece verilen ihtiyati haciz kararının kendiliğinden kalktığı anlaşıldığından mahkemece verilen karar usul ve yasaya uygun olmuştur.
 
 ## İstanbul BAM 15. HD 2024/268 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1013418900)
 
 Bu konuda aksine bir düzenlemede bulunmadığından HMK'nın bu hükmünün tahkimde uygulanma kabiliyeti bulunmamaktadır." demek suretiyle bu aykırılığı giderdiğini ve Türk Mahkemelerinden verilen ihtiyati tedbire ilişkin kararlara yapılan itiraza da Türk Mahkemelerinde bakılabileceğini hüküm altına aldığını, mahkemenin itiraza konu hukuki meseleyi bir iç hukuk meselesi olarak değerlendirmeyerek kendi görev ve sorumluluk alanına giren bir konuda, yabancı bir hukuk kurumunu üstelik bir tahkim merkezini görevli ve yetkili saymasının açıkça hukuka aykırı olduğunu belirterek yerel mahkeme kararının kaldırılması için istinaf kanun yoluna başvurmuştur. Uyuşmazlık, 6098 sayılı Türk Borçlar Kanunu'nun 470. ve devamı maddelerinde düzenlenen eser sözleşmesinden kaynaklanmaktadır. Davacı taşeron, davalı ise yüklenicidir.Geçici hukuki koruma tedbirleri, mahkeme yargısında olduğu gibi tahkim yargılamasında da büyük öneme haizdir. Özel bir uyuşmazlık çözüm yöntemi olarak tahkimde, farklı aşamalarda çeşitli sorunların ortaya çıkması nedeniyle, geçici hukuki koruma önlemlerine başvurulmasına daha fazla ihtiyaç duyulmaktadır.
 Milletlerarası tahkime tabi uyuşmazlıklar açısından geçici hukuki koruma tedbirlerine ilişkin düzenleme MTK’nın 6. Maddesinde; milli tahkime ilişkin uyuşmazlıklar yönünden ise, Hukuk Muhakemeleri Kanunu'nun 414. Maddesinde ayrıntılı olarak düzenlenmiştir.Eldeki davada uyuşmazlık; tahkim yargılaması başlamadan önce yabancılık unsuru içeren tahkime tabi bir uyuşmazlığa ilişkin olarak Türk Mahkemesinden ihtiyati tedbir kararı alınması ve sonucunda tahkim yargılaması başladıktan sonra bu karara yapılacak itiraza bakmaya mahkemenin yetkili olup olmadığı hususundadır. Öncelikle uyuşmazlıkların milli tahkime mi, milletlerarası tahkime mi tabi olduğunun belirlenmesi ve milletlerarası tahkime tabi olması durumunda da 4686 sayılı Milletlerarası Tahkim Kanun'un uygulanıp uygulanmayacağının belirlemesi gerekmektedir. 4686 sayılı kanunun 1.
@@ -64,6 +70,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1-Karşı taraf vekilinin 
 
 ## İstanbul BAM 12. HD 2024/59 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/988711300)
+
 D.İŞ KARAR: İstanbul 21. ATM'nin 2022/395 D.İş sayılı 30/11/2022 tarihli kararıyla; ihtiyati tedbir talep eden vekili tarafından sunulan taraflar arasındaki kontrat, mektuplar ve fatura nazara alındığında, teminat mektubunun nakde çevrilmesinin ileride telafisi imkansız veya çok zor zararlara neden olma ihtimali bulunduğu, davacının ek fiyat farkı nedeniyle sorumluluğu bulunup bulunmadığının yargılamayı gerektirdiği, teminat mektuplarının USD cinsinden olması nedeniyle karşı tarafın tedbir nedeniyle bu aşamada alacağını tam olarak teminat mektuplarından ileride karşılayamama ihtimalinin bulunmadığı, karşı tarafın zararına ilişkin henüz bir belge bulunmadığı, davacı ile ... A.Ş. arasında devam eden tahkim yargılamasının temyizde olduğu, yine davacı tarafça davalılar aleyhinde açacağı tazminat davasında zararı olup olmadığı ve davalı ... ...A.Ş.'nin sorumlu olup olmadığının da yargılamayı gerektirdiği, açılacak tazminat davasında tedbirin değiştirilme veya kaldırılma imkanının da olduğu gerekçesiyle ihtiyati tedbir talebinin kabulü ile, ...
 A.Ş'nin lehine düzenlenen, ...Bankası A.Ş.'nin 03.07.2017 tarihli 1.787.708-USD bedelli,... bank A.Ş.'nin 03.10.2018 tarihli 2.408.221-USD bedelli, ...Bankası A.Ş.'nin 03.07.2017 tarihli 5.178.260-USD bedelli, ... bank A.Ş.'nin 10.08.2018 tarihli 1.589.514-USD bedelli, ... bank A.Ş.'nin 22.09.2017 tarihli 778.963-USD bedelli teminat mektuplarının paraya çevrilmesinin tedbiren durdurulmasına, ihtiyati tedbir talep edenden, teminat mektuplarının toplam bedeli olan 11.742.666-USD'nin (x 18,67=219.235.574,22-TL) %20'si oranında hesaplanan 43.847.114,84-TL teminat alınmasına karar verilmiştir.
 
@@ -73,9 +81,13 @@ HÜKÜM:Yukarıda açıklanan nedenlerle: İhtiyati tedbire itiraz edenler vekil
 
 ## Sakarya BAM 7. HD 2023/2206 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/985192600)
+
 Somut olayda, incelenen dosya kapsamına göre; dava dosyasına sunulan kanıtlara, ihtiyati tedbir talep eden tarafından ileri sürülen dava konusu olaylara ve iddialara, sunulan 08/01/2021 tarihli protokole göre, davacı tarafından talep edilen ihtiyati tedbir yönünden tedbire konu şirket hisselerinin uyuşmazlık konusu olduğu ve bu hisselerin yargılamanın devamı sırasında devrinin gerçekleşebileceği anlaşılmakla, bu aşamada ilk derece mahkemesince ihtiyati tedbir için gerekli yaklaşık ispat koşulunun da somut davada gerçekleştiği gözetilerek %40 oranındaki hisselerin 3. kişilere devrinin önlenmesine karar verilmesinde, yine teminat miktarının belirlenmesinde usul ve yasaya aykırı bir yön bulunmadığı ,davalının tahkim şartına itirazlarının ise yargılama sırasında incelenip değerlendirilebileceği anlaşılmıştır.
 
 ## İzmir BAM 14. HD 2023/1971 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/977439400)
 
 İhtiyati tedbir talep eden vekili sunmuş olduğu dilekçesi ile özetle; ... A.Ş.’ne ait, “...”nin inşası için hakkında ihtiyati tedbir istenen ... A.Ş. ile ... A.Ş. arasında sözleşme imzalandığı, Çek Cumhuriyeti’nde kurulu ve faaliyet gösteren ..., işin yapımına ilişkin müvekkili .... Şti. ile ayrı bir sözleşme imzaladığı, bu sözleşme kapsamında ... A.Ş. şirketine işin tamamlanması ve teslimi amacıyla teminat mektupları verildiği, …
 
@@ -101,6 +113,8 @@ Somut olayda, 4686 Sayılı Yasa'nın 2. maddesi gereğince taraflar arasındaki
 
 ## İstanbul BAM 53. HD 2023/1204 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/978003200)
+
 …
 
 dava açılmadan önce esas hakkında görevli ve yetkili mahkeme, dava açıldıktan sonra ise ancak asıl davanın görüldüğü mahkeme ise de, Yargıtay 6.
@@ -113,10 +127,14 @@ talebinde bulunulduğu, davacı tarafça sunulan tedbir dilekçesi ve ekleri (ya
 
 ## İstanbul BAM 44. HD 2023/1188 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/946191800)
+
 GEREKÇE;Davacı vekilinin çalışan buluşuna ilişkin uyuşmazlığın, SMK 114-115. Maddeler gereğince hakemde çözülmesi gerektiği, Noterden ihtarname göndermelerine rağmen, davalı tarafın hakem tayini taleplerini reddettiğini beyanla, baş ve yan hakemin mahkemece atanmasını talep ettiği, mahkemece talebin reddine karar verildiği, davacı vekilinin istinaf başvurusunda bulunduğu anlaşılmıştır.6100 Sayılı Yasanın "istinaf Yoluna Başvurulabilen Kararlar" başlıklı HMK 341/1 maddesinde; (1) (Değişik fıkra: 22.07.2020 - 7251 S.K./34. md) İlk derece mahkemelerinin aşağıdaki kararlarına karşı istinaf yoluna başvurulabilir:a) Nihai kararlar.b) İhtiyati tedbir ve ihtiyati haciz taleplerinin reddi kararları, karşı tarafın yüzüne karşı verilen ihtiyati tedbir ve ihtiyati haciz kararları, karşı tarafın yokluğunda verilen ihtiyati tedbir ve ihtiyati haciz kararlarına karşı yapılan itiraz üzerine verilen kararlar. (2) Miktar veya değeri üç bin Türk Lirasını geçmeyen malvarlığı davalarına ilişkin kararlar kesindir.Ancak manevi tazminat davalarında verilen kararlara karşı, miktar veya değere bakılmaksızın istinaf yoluna başvurulabilir. (Ek cümle: 24/11/2016-6763 S.K./41. md) ..." hükmü düzenlenmiştir.
 İstinaf başvurusuna konu kararın, HMK 341/1 maddesinde istinaf yolu açık kararlardan bulunmadığı, hakem seçimi talebine ilişkin olduğu, 6100 Sayılı HMK 416/2-son maddesinde "hakem seçimine ilişkin kararların kesin olduğu" kanun yoluna başvurulamayacağı düzenlenmekle, davacı vekilinin istinaf başvurusunun 6100 Sayılı HMK 416/2-son ve HMK 352. Madde gereğince usulden reddine karar verilmiş aşağıdaki şekilde hüküm kurulmuştur.
 
 ## İstanbul BAM 45. HD 2023/1162 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/916330400)
 
 İhtiyati tedbir talep eden taraf, tedbire esas olan hakkını, ihtiyati tedbir sebep veya sebeplerini, keza davanın esası yönünden de haklılığını ispat etmelidir. Ancak burada tam ispat aranmayıp yaklaşık ispatla yetinilecektir (m. 390/3). Yani, ispatı gereken hususların tam olarak değil; kuvvetle muhtemel gösterilmesi yeterlidir... yaklaşık ispat ispatsızlık veya sadece talepte bulunanın beyanlarıyla yetinileceği anlamına gelmemektedir. Talep eden, ispat ölçüsü düşürülmüş olsa dahi, bir ispat faaliyetinde bulunmak, bu çerçevede delillere dayanmak ve tam olmasa da iddia ettiği hususların gerçekliğini kuvvetle muhtemel olduğunu gösterecek şekilde ispat etmek durumundadır. Şu halde, ispat ölçüsünün düşürülmesi, tedbirin koşullarının, özellikle tedbire esas olan hakkın hüküm altına alınabilmesi için maddi hukuk kurallarında öngörülen koşul vakıaların bir kısmının incelenmeyeceği ya da üstün körü inceleneceği anlamına gelmemektedir. Zira ispat ölçüsü, incelemenin kapsamına değil, hakimdeki usuli kanaatin derecesine ilişkindir...
 Şüphesiz, talep eden bir ispat faaliyetinde bulunmuşsa bunu tam ispat seviyesinde aramamak gerekir; fakat tamamen ispatsız veya delile dayanmayan bir faaliyet de afaki tehlike olgusuna dayanılarak yeterli kabul edilemez (Pekcanıtez Usul, Prof. Dr. Hakan Pekcanıtez, Prof. Dr. Muhammet Özekes, Doç. Dr. Hülya Taş Korkmaz, Doç. Dr. Mine Akkan, Cilt.III, s.2476, 2477). Somut olayda, davacı tarafından 24.4.2023 tarihinde İSTAC nezdinde tahkim yargılamasına başlanıldığı, HMK'nun 390(1) maddesi gerekse 410(1). maddesi uyarınca ihtiyati tedbir talebinin tahkim yeri olan İstanbul Asliye Ticaret Mahkemeleri'nden talep edilebilmesinin gerekmesi nedeni ile İzmir 7.
@@ -126,6 +144,8 @@ GEREKÇE;Davacı vekilinin çalışan buluşuna ilişkin uyuşmazlığın, SMK 1
 H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davacının istinaf başvurusunun 6100 sayılı HMK'nin 353/1-b1. maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 12. HD 2023/1009 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/912067700)
 
 Sadece davalı ...'ın imzasını içeren 25/07/2022 tarihli kapanış beyanı ile ise 47.986.488 hisse karşılığında 269.247.962,21-TL kredi ödemesi yapılmasına dair yeni bir kapanış beyanı düzenlenerek ikinci dilim için 269.247.962,21-TL ödeme davacı ...'in davalı ...'ın kontrolünde bulunan ... nezdindeki hesabına yatırılmış, ancak yatırılan paranın serbest bırakılmasına izin verilmemiştir. Davacı, eldeki dava ile davalı ...'ın kontrolünde bulunan hesaba transfer ettiği 47.986.488 hisse karşılığında kredi ödemesinin yapılmadığını belirterek davalı tarafa rehin olarak transfer edilen hisselerin iadesini talep etmektedir. Davalı ... ise davacı ...'in sahibi olduğu ve kendisine rehnetmesi gereken hisselerden bakiye 110.000.000 adet (bölünme ile 189.000.000) ... hisselerini ... nezdindeki hesaba aktaracağına dair taahhütte bulunmasına rağmen taahhüdünü yerine getirmemesi nedeniyle ikinci dilim 269.247.962,21-TL ödemenin serbest bırakılmadığını, sözleşmenin davacı tarafından ihlal edildiğini, bu nedenle sözleşme hükümleri gereğince devri yapılan hisselerin mülkiyetinin kendisine geçtiğini savunmaktadır.
 Ancak davacı ... tarafından davalı ...'ın diğer davalı ... nezdindeki hesabına 50.000.000 (bölüme ile 85.891.620) adet hisseyi transfer ettiği, davalı ... tarafından sadece 2.013.512 adet hisse karşılığı 17.000.000-TL kredi ödemesi yapıldığı her iki tarafın da kabulünde olup, davalı ...'a rehin olarak devredilen 47.986.488 hisse karşılığında davacıya yapılan kredi ödemesi bulunmamaktadır. Bu durumda, tarafların taahhütlerini yerine getirip getirmediği, bu kapsamda sözleşmeyi ihlal edip etmedikleri, hisselerin davalı ...'ın mülkiyetine geçip geçmediği, sözleşmenin haksız olarak feshedildiği iddiaları yargılama sonucunda ortaya çıkacak hususlar olup yargılamanın bulunduğu aşama itibariyle davacının haklılığını yaklaşık olarak ispat ettiği anlaşılmaktadır. Kredi işleminin teminatını teşkil eden ve tedbire konu olan rehinli hisselerin satılması durumunda telafisi güç zararlar söz konusu olabileceğinden karşılığında kredi ödemesi yapılan hisseler de dahil olmak üzere karşı tarafa devri yapılan tüm hisselere ihtiyati tedbir konulmasında bir isabetsizlik bulunmamaktadır.
@@ -138,6 +158,8 @@ ATM'nin 2022/248 D.iş sayılı dosyasında verilen ihtiyati tedbir kararının 
 HÜKÜM:Yukarıda açıklanan nedenlerle: İhtiyati tedbire itiraz eden davalı ... Ltd vekilinin istinaf başvurusunun HMK'nun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Adana BAM 9. HD 2023/658 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/938062100)
 
 İhtiyati haciz talep eden vekili dilekçesinde özetle; Müvekkili şirket ve müvekkil şirket'in bağlı ortaklığı bulunan dava dışı ... ... ile davalı ... ... ...
 Gıda Tarım Yem Dış Ticaret A.Ş. arasında 2019'dan bu yana gelen ticari ilişki çerçevesinde ayçiçek yağı satım sözleşmeleri akdedildiğini, sözleşmeler uyarınca müvekkili şirket ve bağlı ortağı olan dava dışı ... ..., borçlu şirket'e ayçiçek yağı satmayı ve teslim etmeyi, şirketin ise bunun karşılığında sözleşmelerde belirlenen bedeli ödemeyi malın teslim tarihinde peşin olarak taahhüt ettiğini, müvekkili şirket tarafından sözleşmeden doğan tüm edimlerin tam ve eksiksiz olarak ifa edilmesine rağmen, borçlu şirket tarafından ödemeye ilişkin yükümlülüklerin yerine getirilmediğini, sözleşmeler kapsamında borçlu şirket'in, müvekkil şirket'e ve müvekkili şirket'in bağlı ortağı olan ... ...'ya toplamda 22.485.968.88 USD borcu bulunduğunu, müvekkili şirketin grup şirketlerinden ... ... sözleşmeyi ve sözleşme altındaki tüm alacaklarını usulüne uygun şekilde müvekkili şirket'e temlik ettiğini, müvekkili şirket tarafından sözleşmeye konu tüm ürünlerin borçlu şirket ya da borçlu şirket tarafından atanan şirketler tarafından teslim alındığını belirterek, fazlaya dair hak ve alacakları saklı kalmak kaydıyla şimdilik borçlular tarafından açıkça ikrar edilen 20.089.669,38 USD alacakları

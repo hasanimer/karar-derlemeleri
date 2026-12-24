@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 4. HD 2022/13852 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/899060500)
+
 Davacı vekili, 01.05.2011 tarihinde davalının trafik sigortacısı olduğu araçta yolcu olarak bulunan müvekkilinin karıştığı tek taraflı trafik kazası neticesinde yaralandığını belirterek, belirsiz alacak davası olarak fazlaya ilişkin hakları saklı kalmak kaydıyla 5.000,00 TL sürekli iş göremezlik tazminatı ile 100,00 TL geçici iş göremezlik tazminatının 05.11.2018 temerrüt tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiş, talep attırım dilekçesi ile talebini 64.801,00 TL’ye yükseltilmiştir.
 
 Davalı vekili, davanın reddini savunmuştur.
@@ -36,9 +38,13 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, davalı vekilinin
 
 ## Yargıtay 4. HD 2022/13613 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/843814000)
+
 Dosyanın incelemesinde; karar davalı vekili tarafından temyiz edildikten sonra davalı vekili Av. ... tarafından uyap üzerinden gönderilen 05/10/2022 tarihli dilekçe ile davacı tarafla sulh olunduğundan bahisle davacının davadan feragat etmesi nedeniyle davanın reddine veya davanın konusuz kaldığına dair karar verilmesi gerektiğini bildirdiğinden, davacı vekili Av. ... tarafından da, taleplerine bağlı zararları yargılama esnasında sulh çerçevesinde sigorta şirketince karşılandığından, başvurularından feragat ettiklerine dair 29/09/2022 tarihli dilekçe sunulduğundan Sigorta Tahkim Komisyonu İtiraz Hakem Heyetince, davacı vekilinin vekaletnamesinde davadan feragat yetkisi bulunup bulunmadığı da denetlenmek suretiyle davadan feragat ve sulh hususunda ek karar verilmesi için dosyanın İtiraz Hakem Heyetine iletilmek üzere İtiraz Hakem Heyeti kararının saklanması kararını veren İstanbul Anadolu 4. Ticaret Mahkemesine İŞLEMSİZ İADESİNE, davalı vekilinin temyiz dilekçesinin şimdilik incelenmesine yer olmadığına 02/11/2022 tarihinde oybirliğiyle karar verildi.
 
 ## Yargıtay 4. HD 2022/13471 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/883419300)
 
 Taraflar arasındaki sigorta tahkim yargılaması sonunda; kararda yazılı nedenlerden dolayı Uyuşmazlık Hakem Heyeti'nce başvurunun kısmen kabulüne dair verilen karara karşı davalı vekilince itiraz edilmesi üzerine İtiraz Hakem Heyeti tarafından verilen itirazın reddine dair asıl kararın davalı vekilince temyizi üzerine, saklayan mahkemece verilen davalı vekilinin temyiz kanun yoluna başvuru hakkından vazgeçmiş sayılmasına dair ek kararın süresi içinde davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi gereği düşünüldü:
 
@@ -47,6 +53,8 @@ Taraflar arasındaki sigorta tahkim yargılaması sonunda; kararda yazılı nede
 Hükmü temyiz eden davalı vekiline eksik yatırılan nispi temyiz karar harcının tamamlanması için muhtıra gönderilmesine rağmen, davalı vekili tarafından süresinde temyiz harcı tamamlanmamış olup mahkemece verilen 07/06/2022 tarihli davalı vekilinin temyiz kanun yoluna başvuru hakkından vazgeçmiş sayılmasına dair ek kararda bir isabetsizlik bulunmamaktadır. Dosyadaki yazılara, yasaya uygun gerektirici nedenlere göre davalı vekilinin yerinde olmayan temyiz itirazlarının reddi ile davalı vekilinin temyiz kanun yoluna başvuru hakkından vazgeçmiş sayılmasına dair ek kararın ONANMASINA ve aşağıda dökümü yazılı 80 …
 
 ## Yargıtay 4. HD 2022/13317 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/878420200)
 
 Davacı vekili, 16.07.2017 tarihinde davalının zorunlu trafik sigortacısı olduğu araç ile davacının içinde bulunduğu aracın karıştığı trafik kazası neticesinde yaralandığını belirterek, fazlaya ilişkin hakları saklı kalmak kaydıyla 1.000,00 TL maddi tazminatın temerrüt tarihinden itibaren işleyecek temerrüt faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiş, talebini 41.700,14 TL’ye yükseltmiştir.
 
@@ -60,27 +68,39 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davalı vekilinin temyiz itirazların�
 
 ## Yargıtay 4. HD 2022/13291 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/883413700)
+
 Sigorta Tahkim Komisyonu İtiraz Hakem Heyeti tarafından verilen karar davalı vekili tarafından temyiz edilmiş, saklayan mahkemece nispi temyiz harcının tamamlanması konusunda davalı tarafa muhtıra çıkartılmış, çıkartılan muhtıra 06/12/2020 tarihinde temyiz edene usulüne uygun biçimde tebliğ edilmesine rağmen, yasal süre içerisinde belirtilen eksiklik tamamlanmadığından, HMK’nın 344. maddesi gereğince davalının temyiz başvurusunun yapılmamış sayılmasına dair 26/05/2022 tarihli ek karar verilmiş olup, davalı vekili tarafından anılan ek karar temyiz edilmiştir.
 
 Davalı vekili, muhtıraya konu nispi temyiz harcını öngörülen kesin süre içerisinde yatırmamıştır. Mahkemece bu yön belirlenmek suretiyle verilen temyiz başvurusunun yapılmamış sayılmasına ilişkin kararda isabetsizlik bulunmamaktadır. Bu nedenle davalı vekilinin yerinde olmayan temyiz itirazının reddi ile temyiz başvurusunun yapılmamış sayılmasına ilişkin ek kararın 6100 sayılı HMK’nın 370/1. maddesi uyarınca ONANMASINA ve aşağıda dökümü yazılı 80 …
 
 ## Yargıtay 4. HD 2022/13243 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/878411900)
+
 İtiraz hakem heyetinin 06.04.2019 tarihli ek kararının taraflara tebliğ edilmediği (KEP yoluyla gönderilmediği, mail yoluyla gönderildiği) görülmekle taraflara usulüne uygun olarak tebliğ edilerek temyiz süresinin beklenmesi için dosyanın İtiraz Hakem Heyeti'ne iletilmek üzere hakem kararını saklayan İstanbul Anadolu 1. Asliye Ticaret Mahkemesi'ne GERİ ÇEVRİLMESİNE, 27.10.2022 gününde oybirliğiyle karar verildi.
 
 ## Yargıtay 4. HD 2022/12824 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/848425800)
 
 Açıklanan nedenlerle, taraf vekillerinin temyizinin bu aşamada incelenmesine yer olmadığına, İtiraz Hakem Heyetince tarafların sulh beyanına ilişkin olarak gerekli belgeler dosya içine alınarak, bu hususta ek karar verilebilmesi için dosyanın İtiraz Hakem Heyeti kararının saklanması kararını veren İstanbul Anadolu 7. Asliye Ticaret Mahkemesi'ne İŞLEMSİZ İADE EDİLMESİNE, 24/10/2022 gününde oybirliğiyle karar verildi.
 
 ## Yargıtay 4. HD 2022/12790 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/835078200)
+
 Denetime olanak sağlanması bakımından, dosya içerisinde ve UYAP ortamında yer almayan, davacı tarafından temyize konu edilen İtiraz Hakem Heyetinin 10/02/2022 tarihli ek kararı ile ek kararın taraflara tebliğine ilişkin belgelerin dosyaya eklenerek gönderilmesi için dosyanın geri çevrilmesi gerekmiştir.
 
 ## Yargıtay 4. HD 2022/12317 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/857850100)
+
 Dairemizce, katılma yoluyla temyiz talebinin değerlendirilebilmesi bakımından; muhtıra sonrası harç ve masrafların süresinde tamamlanıp tamamlanmadığı tespit edilmek suretiyle bir ek karar verilmediği anlaşılmakla, muhtıra, tebligat ve belgeler değerlendirilmek suretiyle bir ek karar verilmesi, ardından ek kararın taraflara usulüne uygun olarak tebliğ edilerek temyiz süresinin beklenilmesi ve belirtilen işlemler tamamlandıktan sonra başka temyiz talebi de bulunduğundan dosyanın Dairemize tekrar gönderilmesi için dosyanın hakem kararının saklanması kararını veren İstanbul Anadolu 2. Asliye Ticaret Mahkemesi'ne GERİ ÇEVRİLMESİNE, 17.10.2022 gününde oybirliğiyle karar verildi.
 
 ## Yargıtay 4. HD 2022/12145 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/894597200)
 
 Davacı vekili; müvekkiline ait ve davalıya kasko sigortalı aracın 09.02.2019 tarihinde çok taraflı kaza yapması sonucu hasar gördüğünü beyan ederek, sigorta şirketince teminat altına alınan 40.825,00 TL maddi hasarın(fazlaya ilişkin hakları saklı kalmak kaydı ile) temerrüt tarihinden itibaren yasal faizi ile davalıdan tahsiline karar verilmesini talep etmiştir.
 
@@ -90,6 +110,8 @@ Hal böyle olunca karşı tarafın kusuruna tekabül eden zarar bakımından dav
 
 ## Yargıtay 4. HD 2022/11878 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/878231300)
+
 Taraflar arasındaki sigorta tahkim yargılaması sonunda; kararda yazılı nedenlerden dolayı Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyeti'nce başvurunun kabulüne dair verilen karara karşı davalı vekilince itiraz edilmesi üzerine İtiraz Hakem Heyeti tarafından verilen 16/08/2020 tarih 2020/İHK-12777 sayılı itirazın reddine dair verilen asıl kararın ve davalı vekilinin temyiz talebinin reddine dair verilen 05/04/2022 günlü ek kararın süresi içinde davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi gereği düşünüldü:
 
 …
@@ -98,13 +120,19 @@ Hükmü temyiz eden davalı vekiline eksik yatırılan nispi temyiz karar harcı
 
 ## Yargıtay 4. HD 2022/11547 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/920502800)
+
 İtiraz Hakem Heyeti; ek karar ile başvuranın talebinin kısmen kabulü ile 4.375.00 TL'nin davalıdan tahsiline karar verdiğine göre; davalı aleyhine hükmedilen miktar kesinlik sınırı altında olduğundan, karar kesin niteliktedir. Açıklanan nedenlerle davalı vekilinin temyiz isteminin miktar yönünden reddine karar vermek gerekmiştir.
 
 ## Yargıtay 4. HD 2022/11454 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/830952700)
+
 Dosyanın incelenmesinde, temyiz incelemesi için ihtiyaç duyulan, Sigorta Tahkim Komisyonu tarafından hükme esas alınan adli trafik bilirkişisi ... ve aktüer bilirkişisi ...’dan oluşan bilirkişi heyeti tarafından tanzim edilen 05.06.2020 tarihli raporların, sigorta poliçesinin ve 10/08/2020 tarihli Uyuşmazlık Hakem Heyeti ek kararının dosya içerisinde bulunmadığı anlaşılmakla, temin edilerek dosya arasına konulmasından sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Sigorta Tahkim Komisyonu İtiraz Hakem Heyetine iletilmek üzere saklayan İstanbul Anadolu 4. Asliye Ticaret Mahkemesine GERİ ÇEVRİLMESİNE, 05/10/2022 gününde oybirliğiyle karar verildi.
 
 ## Yargıtay 11. HD 2022/9061 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/868133400)
 
 Davalı vekili, davacının tüm söylemleri ve istemlerinin taraflar arasındaki sözleşme ilişkisine, maddi vakıaya, uygulanması gereken sözleşme hükümlerine ve yasal düzenlemelere aykırı olduğunu, gerek usul gerekse de esas yönünden davanın reddine karar verilmesi gerektiğini, taraflar arasındaki sözleşme gereğince davanın öncelikle tahkim şartına göre çözümlenmesi gerektiğini, davacının HMK’nın 29. maddesinde ifade edilen dürüst davranma ve doğruyu sözleşme yükümlülüğüne aykırı hareket ettiğini, ileri sürdüğü taleplerinin 6098 sayılı TBK’nın 209. maddesine ve TTK’nın 23. vd. hükümlerine aykırı olduğunu savunarak davanın reddini istemiştir.
 
@@ -119,6 +147,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davacının temyiz isteminin kabulü i
 
 ## Yargıtay 4. HD 2022/2320 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/748053700)
+
 Davacı vekili; davalının trafik sigortacısı olduğu aracın davacıya ait araca çarpmasıyla araçta hasar oluştuğunu, aracın tamiri süresince araç mahrumiyetine uğrayan davacının bu zararından davalının sorumlu olduğunu belirterek, fazlaya ilişkin hakları saklı kalmak kaydıyla 450,00 TL araç mahrumiyet zararının avans faiziyle birlikte davalıdan tahsilini talep etmiştir.
 
 Davalı vekili; dolaylı zarar niteliğinde olan davaya konu zararın teminat dışı olduğunu belirterek davanın reddini savunmuştur.
@@ -128,6 +158,8 @@ Davalı vekili; dolaylı zarar niteliğinde olan davaya konu zararın teminat d�
 Sigorta hakemi tarafından verilen karara karşı, öncelikle İtiraz Hakem Heyeti'ne başvurulması gerektiği ve bu heyetçe verilecek karar için temyiz yoluna başvurulabileceği, davalının hakem kararını temyizde hukuki yararı bulunmadığı; davalı vekili tarafından temyiz dilekçesi olarak süresinde sunulan dilekçenin hakem kararına itiraz dilekçesi şeklinde değerlendirilmesiyle İtiraz Hakem Heyeti'nce bir karar verilmesi gerektiği hususları da dikkate alındığında, davalı vekilinin yukarıda anılan madde uyarınca temyizi kabil olmayan hakem kararına yönelik temyiz dilekçesinin reddine karar vermek gerekmiştir.
 
 ## Yargıtay 11. HD 2022/443 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/740466900)
 
 Mahallesi ... Caddesi ... Palas No:59/7 Taksim/İSTANBUL adresinde yapıldığı, takip eden toplantının da aynı yerde yapıldığı, daha sonra ... Mahallesi ...
 Caddesi No.127 ... /İSTANBUL adresinde toplantılar yapıldığı, son duruşmanın da bu son adreste 29.03.2019 tarihinde her iki taraf vekilinin katılımıyla yapıldığı ve hüküm verildiği, davacının hakem toplantılarının yapılacağı yerlerden haberdar edilmediğine ve toplantılara katılmasına imkan sağlanmadığına dair bir iddiası bulunmadığı, tahkim yerinin İstanbul olarak hakemlerce belirlenip, farklı adreslerde toplantıların tarafların bilgisi dahilinde yapıldığı anlaşıldığından bu iptal sebebinin de yerinde görülmediği, davacı vekilinin, hakem kurulunun yargılama sırasında tebligatları HMK'nın 438. maddesindeki düzenlemeye rağmen Tebligat Kanunu hükümlerine göre yapmayıp elektronik tebligat yolunu seçtiğini, güvenli elektronik tebligat şeklinde tebligat yapmayıp internet üzerinden tebligatlar yaparak yargılamayı sürdürdüğünü belirterek, HMK'nın 439/2.b maddesi uyarınca, hakem kararının iptaline karar verilmesini istediği, HMK'nın 438. maddesi uyarınca, taraflarca aksi kararlaştırılmamışsa tebligatın, 7201 sayılı Tebligat Kanunu hükümlerine göre yapılacağı, yasal düzenlemenin emredici olmadığı, taraflarca aksinin kararlaştırabileceği, tarafların bu konudaki anlaşmasının açık bir sözleşme
@@ -141,6 +173,8 @@ SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin bütün tem
 
 ## Yargıtay 15. HD 2021/148 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/632384900)
+
 Dava hakem kurulu tarafından verilen kararın 6100 sayılı HMK 439. maddesi uyarınca iptâli istemine ilişkindir.
 
 ... Bölge Adliye Mahkemesi 27. Hukuk Dairesi'nce iptâl davasının kabulü ile hakem kararının iptâline dair verilen kararın hakem davası davacısı, iptâl davası davalısı yüklenici şirket vekilince temyizi üzerine dairemizce devir yasağı sebebiyle ... Enerji Üretim A.Ş.'nin sözleşmenin tarafı olmayıp, taraf sıfatının bulunmaması sebebiyle verilen iptâl kararı sonucu itibariyle doğru olduğundan HMK 370/2. maddesi gereğince gerekçesi değiştirilmek suretiyle sonucu itibariyle doğru olduğundan onanmasına dair verilen kararına karşı, hakem davası davacısı, iptâl davası davalısı ... Enerji Üretim A.Ş. vekilince maddi hatanın düzeltilmesi talebinde bulunulmuştur.
@@ -153,6 +187,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hakem kurulu kararının davacısı, ip
 
 ## Yargıtay 17. HD 2019/12180 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/554701800)
+
 5684 sayılı Sigortacılık Kanunu'nun 30. maddesinin 23. fıkrasında, bu kanunda hüküm bulunmayan hallerde Hukuk Usulü Muhakemeleri Kanunu'nun hükümlerinin sigortacılıktaki tahkim hakkında da kıyasen uygulanacağı belirtilmiş, karar tarihinde yürürlükte bulunan 6100 sayılı HMK'nın tahkim usulüne ilişkin tebligatı düzenleyen 438. maddesinde de, taraflarca aksi kararlaştırılmadıkça tebligatın 11/02/1959 tarihli ve 7201 sayılı Tebligat Kanunu hükümlerine göre yapılacağı düzenlenmiştir. Bu itibarla hakem kararı kendisine verilen mahkeme, hakem kararının kendisine verildiğini ve kararın neden ibaret olduğunu iki tarafa da yazılı olarak tebliğ etmelidir. Her iki taraf hakkında da temyiz süresi ancak bu tebliğ tarihinden itibaren işlemeye başlar. Hakem heyeti kararını taraflara tebliğ etmek ve saklamakla görevli İstanbul Anadolu 16.
 Asliye Ticaret Mahkemesince yukarıda yapılan açıklamalar muvacehesinde taraflara usulüne uygun olarak tebliğ yapmadığından Mahkemenin 30.03.2017 tarihli kararı ile hakem heyeti kararının 18.02.2016 tarihinde tebliğ olduğu temyiz dilekçesinin 15 günlük süre geçtikten sonra 28.03.2017 tarihinde temyiz edildiği bu sebeple süreden temyiz başvurusunun reddine karar verilmesi doğru görülmemiş anılan ek kararın HUMK’nun 432/son maddesi (HMK.'nın 366. maddesi) uyarınca İstanbul Anadolu 16. Asliye Ticaret Mahkemesinin 30.03.2017 gün ve 2013/411 E.-110 K sayılı ek kararının ortadan kaldırılmasına, …
 
@@ -161,6 +197,8 @@ Asliye Ticaret Mahkemesince yukarıda yapılan açıklamalar muvacehesinde taraf
 Somut olayda, Sigorta Tahkim Komisyonu tarafından verilen başvuru sahibinin talebinin reddine, kararın tebliğinden itibaren bir ay içinde Yargıtay'da temyiz ve HMK 439/4 maddesi gereğince bir aylık süre içerisinde yerel mahkemede iptal davası açma yolları açık olmak üzere karar verilmiştir. Başvuru sahibinin, 26.02.2013 tarihinde İstanbul Anadolu 16. Asliye Ticaret Mahkemesinden hakem heyeti kararının iptalini talebi üzerine Mahkeme 13.03.2013 tarihinde iptal davasının tevzi ile açılması gerektiğine karar vermiştir. Davacı vekili tarafından bu karardan sonra İstanbul Anadolu 7.Asliye Ticaret Mahkemesi'nin 2014/14577 Esas sayılı dosyasında hakem heyeti kararının iptali için dava açılmış, Mahkeme itirazın kabulü ile hakem heyeti kararının iptaline karar vermiş …
 
 ## Yargıtay 11. HD 2019/6443 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/546671800)
 
 Davacı vekili, müvekkili adına davalı ... aleyhine Sigorta Tahkim Komisyonuna yaptıkları 17/05/2018 tarihli başvuru neticesinde verilen 2018 E. 39606 ve K-2018/71878 nolu karara karşı 12/11/2018 tarihinde Sigorta Tahkim Komisyonu İtiraz Hakem Heyetine itirazda bulunduklarını, itiraz sonucu verilen 2018.i.11489, 2018/İHK-285 nolu başvurunun reddine dair kararının TTK 1474 ve Genel Şartlar gereğince sigortalının avukatına ilişkin harcamalarının poliçe kapsamında olduğu gerekçesiyle iptali gerektiğini, Sigorta Tahkim Komisyonu İtiraz Hakem Heyeti kararının haksız ve hukuka aykırı olduğunu ileri sürerek, 07.02.2019 tarih ve 2019/İHK-285 sayılı Sigorta Tahkim Komisyonu İtiraz Hakem Heyeti kararının HMK'nın 439. maddesi gereğince iptal edilmesine karar verilmesini talep ve dava etmiştir.
 
@@ -182,6 +220,8 @@ SONUÇ: Yukarıda açıklanan nedenle davacı vekilinin 11.07.2019 günlü Bölg
 
 ## Yargıtay 15. HD 2019/3318 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/519347800)
+
 Yukarıda yapılan açıklama ve sözü edilen kurallarla birlikte somut olay değerlendirildiğinde; gerekçeli kararda, ilgili kanun maddeleri sıralandıktan sonra iptâli istenen hakem yargılamasının aşamaları açıklanmış, hakem kararının hüküm bölümü yazılmış, hakemlerce verilen ek karar ve ek kararın gerekçesi belirtilmiş, akabinde tarafların asıl ve birleşen dava dilekçesinde dayandıkları hakem kararının iptâl sebeplerinin neler olduğu ifade edildikten sonra gerekçeleri açıklanmaksızın dayanılan iptâl sebeplerinin yerinde görülmediği sonucuna ulaşılmıştır. Ancak gerekçede bu sonuca ulaşılmasını sağlayan hususlara değinilmemiş, tarafların kesin hükme yönelik itirazlarının neden yerinde olmadığı, uyuşmazlığın tahkime elverişli bulunmadığa dair itirazın hangi sebeple haklı görülmediği, hakem kararındaki kamu düzenine aykırılığı ileri sürülen kısımların niçin aykırılık içermediğinin gerekçeleri açıklanmamıştır. Bu durumda ilk derece mahkemesi sıfatı ile yargılama yapan ... Bölge Adliye Mahkemesi 27.
 Hukuk Dairesi’nce, asıl ve birleşen dosyalarda verilen hükümlerin gerekçeleri yazılmamış olup bu haliyle verilen kararın hukuka uygunluğunun denetlenmesi mümkün olmadığı gibi usulüne uygun yazılmış bir karar bulunduğunun kabulü de mümkün değildir.
 
@@ -191,15 +231,21 @@ SONUÇ: Yukarıda açıklanan nedenlerle taraf vekillerinin temyiz itirazların�
 
 ## Yargıtay 11. HD 2019/2289 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/492689500)
+
 Dava, hakem kararının tavzihi istemine ilişkin olup mahkemece reddedilmiş, Dairemizce de işbu karar onanmıştır. HMK’nın Geçici 3. maddesi delaletiyle uygulanmakta olan 1086 sayılı HUMK’nın 440/III-4. maddesi uyarınca hakemlerce verilen hükümlerin ve tahkim hükümlerine göre mahkemece verilecek kararların onanmasına veya bozulmasına ilişkin Yargıtay kararları hakkında karar düzeltme istenemez. Bu itibarla, davacı vekilinin karar düzeltme isteminin reddine karar vermek gerekmiştir.
 
 ## Yargıtay 11. HD 2018/1577 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/467629200)
 
 Karar düzeltme talebinde bulunan davacı vekilinin karar düzeltme istemi, hakem heyeti kararının iptali istemiyle açılan dava sonucunda verilen mahkeme kararını onayan Dairemiz ilamına ilişkindir.
 
 6100 sayılı HMK'nın 439/6. maddesinde hakem kararının iptali davası hakkında verilen kararlara karşı temyiz yoluna başvurulabileceği düzenlenmiştir. HMK'nın geçici .... madde .... bendinde Bölge Adliye Mahkemeleri göreve başlamadan önce temyiz edilen kararlar hakkında 1086 sayılı HMUK'nın 427 ilâ 454. madde hükümlerinin uygulanmasına devam edileceği belirtilmiş, 1086 sayılı HMUK'nın 440/III-4. maddesinde "Hakemlerin verdiği hükümlerin ve bu Kanun'un tahkim hükümlerine göre mahkemece verilecek kararların onanmasına veya bozulmasına ilişkin kararlar" hakkında karar düzeltme yoluna gidilemeyeceği ifade edilmiştir.
 
 ## Yargıtay 11. HD 2017/5518 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/377631300)
 
 Davacılar, taraflar arasındaki uyuşmazlığın çözümü amacıyla hakeme başvurulduğunu, 10.03.2014 tarihli Hakem kararının taraflarca açıkça belirtilmediği halde hak ve nesafet kurallarına göre verildiğini, Hakemce tarafların eşitliği ve hukuki dinlenilme haklarına riayet edilmediğini, kararın HMK nın 439. maddesinde sayılan kurallara aykırı olduğunu ileri sürerek, dava konusu Hakem kararının iptaline karar verilmesini talep ve dava etmiştir.
 

@@ -32,6 +32,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemele
 
 ## Yargıtay 6. HD 2023/4290 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/990808900)
+
 Bölge Adliye Mahkemesince bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın reddine karar verilmiştir.
 
 …
@@ -61,6 +63,8 @@ kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 6. HD 2021/1702 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/712419800)
+
 Asıl ve birleşen davada davacı vekili, ...’nin İzmir Ticaret Odası tarafından kurulduğunu,vakfın mütevelli heyet başkanının aynı zamanda Ticaret Odası başkanı olduğunu, üniversite ile odanın fiili - hukuki ve ekonomik olarak iç içe geçtiğini, hakem heyetinin 16.11.2020 tarihli oturumda yeni bir bilirkişi incelemesini karara bağladıkları halde, hakem Sn. ...’un bu kararı gizleyerek aynı gün ikinci bir tutanak düzenlendiğini ve yeni bilirkişi seçimi yapmalarını gizleme gereği duyduklarını, oysaki dosyada hüküm kurmaya elverişli bilirkişi raporunun mevcut olduğunu, ancak beklentilere uyumlu yeni bir rapor alınma gereği duyulduğunu, hakem Sn. ...'ın, yanında staj yapmış Sn. ...'ı bilirkişi tayin etmek suretiyle ilk raporla çelişkili yeni bir rapor elde edildiğini, ortada çelişkili iki adet rapor var iken hakem olarak görev yapan kişinin stajyerinden alınan bilirkişi raporu üzerinden hüküm tesis edildiğini, bu açıdan hakem heyetinin objektifliğini koruyamadığını, 8 ay süreli taahhüt işinin, imar plan değişikliği ve inşaat ruhsatının iptali nedeniyle durduğunu, müteahhidin ifa imkansızlığı nedeniyle işten el çektiğini, bu arada proje değişikliği ile imalat miktarının %59 oranında
 arttırıldığını, hakedişlerin mütevelli heyetin revize fiyat kararları esas alınarak hazırlandığını, 9 nolu hakedişten 22 nolu hakedişe kadar sorunsuz olarak mütevelli heyet kararları doğrultusunda hakedişlerin ödendiğini, ancak seçimler sonrası yeni mütevelli heyetin görevi devir alması sonrasında 23,24 ve 25 nolu hakedişlerin kabul edilmeyerek mütevelli heyet kararlarının yok sayıldığını, %59 iş artışının tanınmadığını, üç yıllık sürece bağlı demir ve çimento fiyatlarındaki artışın ret edildiğini, bunun hak ve adalet duygusunu rencide eden bir anlayış ve hüküm ortaya çıkardığını ileri sürerek, İzmir Ticaret Odası Tahkim Heyetinin 2019/2, birleşen dosya 2019/3 sayı ve 05.03.2021 tarihli kararının iptaline karar verilmesi talebinde bulunmuştur.
 
@@ -80,6 +84,8 @@ SONUÇ: Yukarda açıklanan nedenlerle davalının temyiz itirazlarının kabul�
 
 ## Yargıtay 15. HD 2006/2105 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/859626800)
+
 Davalının davaya hakemde bakılması gerektiği yolundaki (tahkim) itirazı mahkemece kabul edilerek görevsizlik kararı verilmiş, karar davacı vekilince temyiz edilmiştir.
 
 Yanlar arasında imzalanan 17.10.2003 tarihli sözleşmenin 33. maddesinde; bu sözleşmeden doğacak ihtilafların İzmir Ticaret Odası Tahkim Yönetmeliğine göre çözüleceği kabul edilmiştir. Davalı ... ile İzmir Ticaret Odası arasında organik bağ bulunmaktadır. Ticaret odasının başkanı aynı zamanda Organize Sanayi Bölgesinin başkanlığını yapmaktadır. Organize Sanayi Bölgesi İzmir Ticaret Odasının bünyesinde oluşturulan bir kuruluştur. Öte yandan dosyada mevcut (İzmir Ticaret Tahkim-Uzlaştırma-Hakem Bilirkişilik) Yönetmeliği İzmir Ticaret Odasınca hazırlanmış olup bu yönetmelikte hakemlerin listeden sırasıyla seçileceği, liste dışından seçilen hakemlerin vazife görmelerinin Oda Meclisinin onayına bağlı olduğu 17. maddede hüküm altına alınmıştır. Bu durumda tahkim şartının geçersiz olduğu kabul edilmelidir. Esasen ihtilafların çözümü kural olarak mahkemelerin görevinde olduğundan kesin tahkim iradesini yansıtmayan ya da açıkça yanlı olduğu gözlenen durumlarda tahkim şartının bağlayıcı bulunmadığı kabul edilmelidir. Bu durumda mahkemece tahkim itirazının reddi ile işin esasına girilerek davanın sonuçlandırılması gerekirken görevsizlik kararı verilmesi doğru olmamıştır.
@@ -88,6 +94,8 @@ Kabule göre de, vekâlet ücretinin tarifede kararlaştırılan miktarın üzer
 SONUÇ: Yukarıda açıklanan sebeplerle kararın temyiz eden davacı yararına BOZULMASINA …
 
 ## İzmir BAM 14. HD 2024/788 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1031001800)
 
 Davalı vekili tarafından verilen cevap dilekçesi ile özetle; Davacının dava dilekçesinden anlaşıldığı üzere, uyuşmazlığın konusu, ... Ada, ... parselde kayıtlı ... Bölgesi ... Sk.
 
@@ -106,6 +114,8 @@ HMK'nun 116. Maddesinde "(1) İlk itirazlar aşağıdakilerden ibarettir: a) Kes
 İzmir 4. Asliye Ticaret Mahkemesi'nin 07.11.2023 tarih ve 2023/887 Esas, 2023/881 Karar sayılı kararı, usul ve esas yönünden hukuka uygun bulunduğundan, davacı vekilinin bu karara karşı yapmış olduğu istinaf kanun yoluna başvurusunun, 6100 sayılı HMK'nın 353/(1)-b-1. maddesi gereğince ESASTAN REDDİNE …
 
 ## İzmir BAM 14. HD 2023/1871 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/977826000)
 
 Davalı vekili tarafından verilen cevap dilekçesi ile özetle; Taraflar arasındaki sözleşmenin 18. Maddesi uyarınca; Sözleşmeden doğan uyuşmazlıkların tahkim yolu ile çözülmesi kararlaştırılmış olup, İzmir Ticaret Odası tahkim merkezi olarak belirlendiği, davacı tarafça da tahkim yoluna gidilmiş ve İzmir Ticaret Odası Uzlaştırma ve Tahkim Merkezince, taraflardan birinin oda üyesi olmaması nedeniyle tahkim başvurusu reddedildiği, söz konusu karara karşı davacı tarafça İzmir 5. Asliye Ticaret Mahkemesi'nin 2015/915 E. 2016/253 K. Sayılı dosyasında itiraz edildiği, …
 

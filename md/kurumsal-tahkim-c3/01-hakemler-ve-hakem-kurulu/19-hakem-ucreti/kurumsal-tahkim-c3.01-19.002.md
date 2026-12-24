@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 15. HD 2019/2891 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/519747500)
+
 Hakem kararının iptâlinden sonra başhakem ... tarafından iş sahibi BOTAŞ aleyhine ... 3. Asliye Hukuk Mahkemesi'nin 2011/224 Esas sayılı dosyasında açılan hakem ücretinin tahsili davası sonucunda 13.12.2012 gün 2011/224 Esas, 2012/648 Karar sayılı ilamla 115.102,03 TL üzerinden davanın kısmen kabulüne karar verilmiş, iş sahibince bu kararın temyizi üzerine Yargıtay 4. Hukuk Dairesi'nin 01.04.2014 gün 2013/6770 Esas, 2014/555 Karar sayılı ilamı ile onanmak ve 21.10.2014 gün 2014/10278 Esas, 2014/13527 Karar sayılı ilamı ile karar düzeltme talebi reddedilmek suretiyle verilen karar kesinleşmiştir. İş sahibi BOTAŞ tarafından hakem tarafından yapılan icra takibi üzerine ... 7. İcra Müdürlüğü'nün 2012/19659 sayılı takip dosyasına toplam 210.102,38 TL ödenmiştir.
 
 Yanlar arasında imzalanan 23.09.2005 tarihli sözleşme ve anlaşmazlıkların çözümü başlıklı tahkim şartını içeren 32. maddesinde hakem ücretinin miktarı, kimin tarafından ne şekil ve zamanda ödeneceği ve hakem kararının iptâli halinde hakem ücretinin kime ait olduğu ile kim tarafından ödeneceği konusunda bir düzenleme bulunmamaktadır. İptâl edilen hakem kararında da hakem ücretinin taraflarca hangi miktar ya da oranda ödeneceğine dair bir hüküm bulunmamaktadır. Hakem yargılamasının tabi kılındığı Milletlerarası Tahkim Kanunu'nun 16/A maddesinde hakem ücretinin taraflarca aksi kararlaştırılmamışsa, dava konusu alacağın miktarı, uyuşmazlığın niteliği ve tahkim yargılamasının süresi de dikkate alınarak, hakem veya hakem kurulu ile taraflar arasında kararlaştırılacağı düzenlenmiştir. 28.12.2001 tarihli Resmi Gazete'de yayımlanan Milletlerarası Tahkim Ücreti Tarifesi Yönetmeliği ile taraflarla hakem veya hakem kurulu arasında ve tahkim sözleşmesi veya şartında hakem ücretinin belirlenmesine ilişkin bir hüküm bulunmaması halinde hakem ücretinin belirlenmesiyle ilgili ücret tarifesinin hazırlanmasına ilişkin usul ve esaslar açıklanmıştır.
@@ -39,6 +41,8 @@ SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davalıların tüm temyiz iti
 
 ## Yargıtay 15. HD 2017/2201 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/333245000)
+
 Davacı iş sahibi, davalı iş ortaklığı yüklenici ile aralarında eser sözleşmesi kurulduğunu, taraflar arasında ihtilaf doğması üzerine tahkim davası açıldığını, her bir tarafın hakemini seçtiğini, üçüncü hakem olarak ... ...’in heyet başkanı seçildiğini, tahkim yargılamasına ilişkin hakem heyeti kararının ... .... Asliye Ticaret Mahkemesi’nin 03/02/2010 tarihli ve 2009/737 Esas, 2010/45 Karar sayılı kararı ile iptâl edildiğini, anılan kararın iptâl edilmesine rağmen heyet başkanı tarafından hakem ücretinin tahsili amacıyla dava açıldığını, açılan dava sonucunda ... .... Asliye Hukuk Mahkemesi’nin ........2012 tarihli ve 2011/224 Esas, 2012/648 Karar sayılı kararı ile davanın kabulüne karar verildiğini, ... .... İcra Müdürlüğü’nün 2012/19659 takip sayılı dosyası nezdinde icra takibi başlatılması sonucu masraflar da dahil olmak üzere toplam 210.132,38 TL’nin ödendiğinden bahisle, ödenen miktarın davalı iş ortaklığından rücuen tahsili istenilmiştir.
 
 Yerel mahkemece yasal süresi içinde gerçekleştirilen tahkim ilk itirazı göz önünde bulundurulmuş olup, söz konusu uyuşmazlığın tahkim yargılamasına konu olacağı şeklinde davanın usulden reddine karar verilmiş ise de, davanın dayanağının taraflar arasında akdedilen sözleşme ilişkisi olmadığı, davacı tarafça ödenen hakem ücretinin rücuen tahsili istemine ilişkin olduğu; bu kapsamda işin esasının incelenip karar verilmesi gerekirken tahkim ilk itirazının kabul edilerek davanın usulden reddine hükmedilmesi doğru olmamış, kararın bozulması uygun bulunmuştur.
@@ -46,6 +50,8 @@ Yerel mahkemece yasal süresi içinde gerçekleştirilen tahkim ilk itirazı gö
 SONUÇ: Yukarıda yazılı nedenlerle kararın davacı yararına BOZULMASINA …
 
 ## Yargıtay 3. HD 2016/5423 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/205822700)
 
 Davacılar vekili dilekçesinde; davacı şirketler ile davalı şirket arasında bir adi ortaklığın kurulduğunu, ortaklık sözleşmesinin 16. maddesi ile çıkabilecek ihtilafların taraflarca atanacak birer hakem ile bu hakemlerin seçeceği baş hakemden oluşacak hakem heyeti tarafından çözümlenmesi ilkesinin benimsendiğini, davalı şirketin başlattığı tahkim süreci içerisinde taraflarca hakem olarak atanan kişilerin bildirildiğini, ancak bildirilen hakemlerde uzlaşılamadığını, bu nedenle davalı şirketçe hakemlerin atanması için ...38.
 
@@ -67,6 +73,8 @@ Bu nedenle, mahkemece; davanın, gerekçede bildirilen diğer nedenlerle reddine
 
 ## Yargıtay 15. HD 2015/6034 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/126303600)
+
 Dava, milletlerarası Tahkim Kanunu uyarınca taraflarla hakem kurulu arasında anlaşma bulunmaması ve tahkim şartında ücretin belirlenmesine ilişkin herhangi bir hüküm olmaması sebebiyle hakem ücreti alacağının tahsili istemine ilişkindir. Mahkemece davanın kısmen kabulüne dair verilen karar, taraf vekillerince temyiz edilmiştir.
 
 Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle tahkim yargılamasını yapan hakem ücreti tesbitinin bu konudaki tarifeye göre yapılması zorunlu olup haksız fiillerde uygulanan 6098 sayılı Türk Borçlar Kanunu'nun 50 ve 818 sayılı Borçlar Kanunu'nun 42. maddesi hükmünce, yerel mahkemece tarifeye göre hesaplanan miktardan hakkaniyet indirimi yapılması isabetsiz ise de; tahkim yargılaması Milletlerarası Tahkim Kanunu'nun 16/c maddesinin ikinci paragrafı uyarınca hakem masrafları (yargılama giderleri) için avans yatırılmaması sebebiyle sona erdirildiği, karar aşamasına kadar hakem kurulunca taraflara delillerini sunmaları için süre verilmemiş olduğu, bu halde Milletlerarası Tahkim Ücret Tarifesi'nin 4/3. maddesinde hakem veya hakem kurulunca, taraflara delillerin sunulması hususunda Milletlerarası Tahkim Kanunu 12. maddesinin (B) fıkrası uyarınca hakem yargılamasının sona ermesi halinde ücret tablosunda belirlenen ücretin yarısına hükmedileceğinin kabul edilmiş olması karşısında hesaplanan ücretin yarısına hükmedilmesinin sonucu itibariyle doğru bulunması sebebiyle davacı ile davalılar Bor-An İnş. Mak. Loj. Tic. A.Ş. ile D... İnş. Taah.
@@ -86,6 +94,8 @@ SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davacı ile davalılar B..-An
 
 ## Yargıtay 15. HD 2015/1011 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/180273100)
+
 Taraf vekillerince imzalanan 18.03.2010 tarihli “Protokol” başlıklı belge ile bozmadan sonra oluşturulan yeni hakem kurulunun oluşmasından sonra hakem ücreti olarak her bir hakem için net 50.000,00 TL'nin taraflarca yarı yarıya ödenmesi, serbest meslek makbuzu kesmeleri durumda buna ilave olarak KDV'nin de eklenmesi kararlaştırılmıştır. Bu protokoldeki hakem ücretinin taraflarca yatırıldığı anlaşılmaktadır. Davalı-karşı davacı vekilinin 10.02.2011 tarihli dilekçesine ekli “Ek Protokol” başlıklı belgede hakem ücretinin her bir hakem için net 30.000,00 TL artırılarak taraflarca yarı yarıya ödeneceği belirtilmiş ise de, bu ek protokol altında tarafların imzası bulunmadığı gibi dosya kapsamındaki belgelerden tarafların ek hakem ücreti belirleme konusunda mutabık kalmadıkları da anlaşılmaktadır. Buna rağmen hakem heyeti de 17.02.2011 tarihli ek kararla hakem ücretini 30.000,00'er TL artırmış, taraflarcada bu ek ücret yatırılmıştır. Hakem heyetince ilave hakem ücreti belirleyip hakem heyetine göndermeleri için taraflara süre verilmesine rağmen, taraflarca hakem ücretinin artırılarak yeniden belirlenmesine ilişkin bir protokol ibraz edilmemiş ve mutabakat sağlanmamıştır.
 Buna rağmen hakem kurulu 24.05.2012 gün 30 sayılı kararla 6100 sayılı HMK'nın 441 ve 442. maddeleri gereğince hakemlerin ücretlerini belirleyebilecekleri kabul edilerek HMK'nın Hakem Ücreti Tarifesine göre hakem heyeti ücretinin toplam 436.682,00 TL daha artırılmasına karar vermiştir.
 
@@ -103,6 +113,8 @@ SONUÇ:Yukarıda 1. bentte açıklanan nedenle davacı-karşı davalıların di�
 
 ## Yargıtay 15. HD 2015/918 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/180707200)
+
 Kural olarak, uyuşmazlıkların çözüm yeri mahkemelerdir. Ancak, sözleşmenin tarafları kamu düzenini ilgilendirmeyen ve arzularına bağlı olan konularda aralarında çıkacak uyuşmazlıkların halli için tahkim yolunu seçebilirler. Uyuşmazlığın tahkim yoluyla çözümlenebilmesi için taraflar arasında geçerli olarak yapılmış bir tahkim anlaşmasının varlığı zorunludur. Tahkim anlaşması, bağımsız bir tahkim sözleşmesi şeklinde yapılabileceği gibi asıl sözleşmeye tahkim şartı konulması suretiyle de yapılabilir. Tahkim anlaşmasının kurucu unsuru uyuşmazlıkların tahkim yoluyla çözümlenmesine ilişkin irade açıklaması olup, bu anlaşmanın geçerli olabilmesi için tarafların tahkim iradelerinin şüpheye ve karışıklığa yer vermeyecek şekilde açık ve kesin olması gerekir. Uyuşmazlıkların öncelikli olarak hakemlerce, olmazsa mahkemelerce çözüme bağlanacağı kararlaştırılan tahkim sözleşmeleri veya şartları açık ve kayıtsız şartsız (kesin) tahkim iradesini içermediğinden geçerli sayılamaz. Bu nedenle, tahkim sözleşmeleri ve şartlarının bu kurallar dairesinde incelenerek geçerli olup olmayacağı konusunda bir karar verilmesi gereklidir.
 
 Taraflar arasında akdedilen 13.05.2008 tarihli sözleşmenin 24. maddesinde, bu sözleşmenin uygulanmasından doğacak uyuşmazlıkların hakem marifetiyle çözümleneceği, taraflarca seçilen hakemlerin üçüncü hakemi seçeceği ve bu kurulun vereceği kararın geçerli olacağının, hakemlerin ......... Birliği üyesi olacakları ve hakem ücretlerinin taraflarca eşit olarak paylaştırılacağı açıklandıktan sonra hakem yoluyla çözümü mümkün olmayan uyuşmazlıklarla, sözleşme ve eklerinde belirtilen durumlarda ...... mahkemeleri ve icra dairelerinin yetkili olduğu ifade edilmiştir. Sözleşmenin bu hükmü dikkatlice incelendiğinde taraflar arasında bir ihtilâf doğduğunda bu ihtilâfın hakem kurulunca çözümlenmesi konusunda iradelerinin birleştiği anlaşılmaktadır.
@@ -114,6 +126,8 @@ Hakem yoluyla çözümü mümkün olmayan uyuşmazlıklarla, sözleşme ve ekler
 SONUÇ: Yukarıda açıklanan nedenlerle davalı şirketin temyiz itirazının kabulüyle hükmün BOZULMASINA …
 
 ## Yargıtay 17. HD 2013/18148 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/526791100)
 
 Davacı vekili, davalı şirkete kasko sigortalı aracın çift taraflı trafik kazasında hasarlanması üzerine araç hasarının sigorta kapsamında giderildiğini, ancak; araçta meydana gelen ve kasko sigortası kapsamında olmayan diğer zararlar için karşı araç işleten ve sürücüsü aleyhine Ankara 6.Sulh Hukuk Mahkemesinin 2011/441 E., ... K. sayılı dosyası üzerinden müvekkilince açılan tazminat davası için sağlanan hukuki yardım nedeniyle avukata 5.000,00 TL. vekalet ücreti ödendiğini, poliçede hukuki koruma klozu bulunduğunu ileri sürerek, şimdilik 4.500,00 TL. nın ticari faizi ile davalıdan tahsiline karar verilmesini talep etmiştir.
 
@@ -130,6 +144,8 @@ belirleyen A.4. Maddesinde de “ Bu genel şartlarla öngörülen hallerden do�
 SONUÇ; Yukarıda açıklanan nedenlerle, davalı vekilinin temyiz itirazlarının kabulüyle hükmün BOZULMASINA …
 
 ## Yargıtay 11. HD 2013/15531 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1029709400)
 
 Davacılar vekili, müvekkillerinin tahkim şartı içeren 17/03/2007 tarihli sözleşme ile davalıların hissedarı olduğu ...Aktifleştirilmiş Betonit A.Ş. işletmesini ve ...A.Ş. hissedarlarının kontrolündeki maden haklarını satın aldıklarını, sonrasında meydana gelen uyuşmazlıkların çözümü için davalılar aleyhine tahkim yoluna başvurulduğunu, hakem heyeti önünde davalıların da karşı dava açtıklarını, hakem heyetinin kararını verirken 4686 sayılı Milletlerarası Tahkim Kanunu'na aykırı olarak tarafların talepleri ile ilgili hiçbir müzakere yapmadıklarını, davacıların taleplerinden sadece ilki ile ilgili sonuç oylamasına gittiklerini, çoğunluk tarafından verilen hakem kararının yer ve tarih içermediği gibi karara karşı iptal davası açılabileceğinin de belirtilmediğini, hakem heyetinin 4686 sayılı Yasa'nın 10/E maddesinde emredici olarak düzenlenen görev belgesini hazırlamadığını, dava konusu tesisin hali hazır durumunun tespiti görevinin kanuna aykırı olarak genel mahkemelere devredildiğini, 21/08/2008 tarihli ara kararı ile karşılıklı anlaşma olmaksızın kendi ücretleri hakkında karar verildiğini, bazı ara kararlarını taraf avukatlarının iştiraki ile aldığını, böyle bir usulünün Türk tahkim
 hukukunda yer almadığını ileri sürerek, hakem kararının iptalini talep ve dava etmiştir.
@@ -152,6 +168,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davacılar vekilin
 
 ## Yargıtay 3. HD 2012/16370 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/534979200)
+
 Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü.Davacılar vekili dava dilekçesi ile; müvekkillerinin davalının taraf olduğu tahkim yargılamasında hakem olarak görev yaptığını ancak hakem ücretlerinin müvekkillerine ödenmediğini beyan ederek karara bağlanan her bir dosya için 235 TL'den toplam 2.508 TL hakem ücretinin her bir davacı için ayrı ayrı hakem dosyalarının karar tarihi olan 02.04.2009 tarihinden işleyecek yasal faiziyle davalıdan tahsilini talep ve dava etmiştir.Davalı taraf, davanın reddini savunmuştur.Mahkemece; hakem heyeti olarak karara bağlanan dosyaların tümünde davalı tarafa açılan davaların husumetten reddine karar verildiği, hakem ücretinin yargılama gideri niteliğinde olması nedeniyle davayı kaybeden tarafın yargılama giderinden sorumlu tutulması gerektiği gerekçeleriyle davanın reddi yönünde hüküm tesis edilmiş; hüküm davacılar vekilince temyiz edilmiştir.
 
 Dava dışı ... İnşaat ile davalı ... arasında 02.03.1998 tarihinde imzalanan kat karşılığı inşaat sözleşmesinin 7. maddesine göre; sözlşemenin uygulanmasından doğan ihtilafların çözümlenmesinde tarafların seçecekleri birer hakem ile bu hakemlerin seçeceği üçüncü bir hakemden oluşan heyetin yetkili olduğu düzenlenmiştir.Taraflar ve üçüncü kişiler arasında uyuşmazlık sözleşme hükmüne göre, hakem kurulu tarafından karara bağlanmıştır.
@@ -160,9 +178,13 @@ iadesine, 28.06.2012 tarihinde oybirliğiyle karar verildi.
 
 ## Yargıtay 4. HD 2012/10916 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1003892900)
+
 Uyuşmazlık ve temyiz eser sözleşmesinden kaynaklanan uyuşmazlığın tahkim yoluyla çözümünde görev alan hakemlerin hakemlik ücretine ilişkin olduğundan, temyiz inceleme görevi Yargıtay Yasası’nın 14. maddesi ve Başkanlar Kurulu kararı uyarınca Yargıtay 15. Hukuk Dairesine aittir. Ne var ki anılan dairece de görevsizilik kararı verildiğinden olumsuz görev uyuşmazlığının giderilmesi için dosyanın Yargıtay Hukuk Daireleri Başkanlar Kurulu'na gönderilmesi gerekir.
 
 ## Yargıtay 15. HD 2012/7982 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/517301100)
 
 Dava, hakem ücretinin tahsili istemiyle açılmış, mahkemece ıslah da dikkate alınarak davanın kısmen kabulüne karar verilmiş, karar davacı vekili ile davalı ... A.Ş. vekili tarafından temyiz edilmiştir.
 
@@ -180,6 +202,8 @@ SONUÇ:Yukarıda 1. bentte açıklanan nedenlerle davacının tüm, davalı ... 
 
 ## Yargıtay 11. HD 2011/16436 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1039485200)
+
 Davacı vekili, müvekkili ile davalı şirket arasında 31.01.2007 tarih ve 2007/5 sayılı Denetim ve Tam Tasdik Sözleşmesi'nin mevcut olduğunu, sözleşmenin davalı tarafça 04.01.2008 tarihinde feshedildiğini, feshin süresinde olmadığı gibi haklı bir nedene de dayanmadığını, bu nedenle Yeminli Mali Müşavirlik asgari ücret tarifesine göre 2008 yılına isabet eden 12.204,74 TL'nin taraflarına ödenmesi gerektiğini ileri sürerek, anılan bedelin yasal faizi ile birlikte davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, davacı şirketin yetkilisinin agresif tavırları nedeniyle vergi dairesi müdürü ile şirketlerinin aralarının açıldığını, şirketlerinin zarar gördüğünü, müşteri kaybettiklerini savunarak davanın reddini istemiştir.
@@ -193,11 +217,15 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazların�
 
 ## Yargıtay 14. HD 2008/7386 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/846457700)
+
 13.05.1964 tarih ve 1/3 sayılı Yargıtay İçtihatları Birleştirme kararı gereğince hakem ücretinin sözleşmede taraflarca belirtilmesi halinde bu ücretin hakemlerce alınması mümkündür. Aksi halde hakemler genel hükümler uyarınca yetkili mahkemelere başvurarak emeklerine karşılığı olan alacaklarının ödetilmesi için dava açabilir. Fakat hakemlerin kendilerine ücret takdiri mümkün değildir. Hakemlerin, değinilen bu yönü bir yana bırakarak kendilerine ücret takdir etmeleri de açıklanan nedenlerle doğru olmamıştır.
 
 SONUÇ: Yukarıda açıklanan nedenlerle temyiz olunan hakem kararının BOZULMASINA, peşin yatırılan harcın istek halinde yatırana iadesine, 09.06.2008 tarihinde oybirliği ile karar verildi.
 
 ## Yargıtay 15. HD 2008/7011 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/857404400)
 
 Yine hakem ücretleri taraflarca kararlaştırılmamışken, miktarı belirtilmeksizin infazı mümkün olmayacak şekilde ve bu konuda hakem ücretinin tesbiti davası açıldığı da bildirilmişken hakem ücretlerinin ödetme kararı verilmesi de isabetsiz görülmüştür. Belirtilen sebepler dikkate alınmaksızın usul ve yasaya aykırı olarak verilen kararın bozulması gerekmiştir.
 

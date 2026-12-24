@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 6. HD 2025/1431 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1152109500)
+
 Bölge Adliye Mahkemesi (İlk Derece) kararı davalılar vekilince duruşmalı olarak temyiz edilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, 20.02.2025 tarihinde duruşma yapılmasına ve duruşma gününün taraflara davetiye ile bildirilmesine karar verilmiştir.
 
 …
@@ -46,6 +48,8 @@ Davalılar vekilinin temyiz isteminin kabulü ile temyiz olunan Bölge Adliye Ma
 
 ## Yargıtay 11. HD 2024/4144 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1063801700)
+
 Davacı vekili dava dilekçesinde; davacı şirket tarafından dava dışı sigortalı ... Çelik San. ve Tic. A.Ş.’ye ait sigortalı emtianın taşınmasına ilişkin 16.08.2018-16.08.2019 tarihleri arası dönem için nakliyat abonman sigorta poliçesi düzenlendiğini, Antwerp/Belçika’da yerleşik tedarikçi Thyssenkrupp Steel Heavy Plate Antwerp N.V. tarafından hazırlanan 30 kap ve 137 plaka emtianın, Antwerp Limanından forwarder firma Normed Belgium organizasyonunda başka firmalara ait ürünlerle birlikte M/V BURHAN DIZMAN 3 gemisine yüklenerek İskenderun Limanına sevk edildiğini, varış limanında tahliye sırasında, emtiada deniz suyu izine rastlanıldığını, hasarın deniz taşıması sırasında meydana geldiğini, yapılan ekspertiz incelemesi sonucunda 104.857,40 TL'nin ödenerek sigortalının haklarına halef olunduğunu, alacağın tahsili amacıyla İstanbul Anadolu 20.
 
 …
@@ -61,6 +65,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile da
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2024/1088 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1018134100)
 
 Davacı vekili dava dilekçesinde; müvekkilinin Norveç Bayraklı Siem Pilot isimli römorkörün maliki ve donatanı olduğunu, römorkörün 31 Ekim 2016 tarihli LOF 2000 formunda düzenlenmiş olan kurtarma sözleşmesi tahtında Bolivya Bayraklı United Ocean adlı gemiye ve içindeki 3075 mt hurda ... eşyasına Akdenizde kurtarma hizmeti verdiğini, gemi ve eşyayı emniyete alarak kurtarma ücretine hak kazandığını, kurtarma sözleşmesinde ihtilaflar için Lloyds’s Standart Kurtarma ve Tahkim Kurallarının uygulanarak Londra'da tahkim yoluyla çözüleceğinin kabul edildiğini, davalı şirketin kurtarma hizmeti verilen gemide yüklü bulunan hurda ... emtiasının gönderileni ve maliki olduğunu, müvekkilinin geminin donatanı ile gemiye isabet eden kurtarma ücretleri ve masrafından dolayı haricen sulh olunduğunu, ancak davalı ile sulh olunamadığını, bu nedenle yüke ilişkin kurtarma ücreti alacağından dolayı Londra'da tahkim davası başlatıldığının davalıya bildirildiğini, ... ...
 
@@ -79,6 +85,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 .
 
 ## Yargıtay 11. HD 2024/721 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1017328900)
+
 Davalı Blue Anchor Line'a izafeten Kühne+Nagel Nak. Ltd.
 
 …
@@ -94,6 +102,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile da
 İlk Derece Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 11. HD 2023/4926 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/954584100)
 
 Davacı vekili dava dilekçesinde; müvekkilinin sigortalısı Ereğli Demir ve Çelik Fabrikaları A.Ş. tarafından İsviçre'de yerleşik Novex Trading SA adlı firmadan satın alınan demir emtiasının davalıların acentesi olduğu 9549657 IMO no.lu M/V Nephrite gemisi ile Rusya'dan Ereğli Limanına taşındığını, emtianın gemiden tahliyesinden sonra alıcının deposunda yapılan incelemede paslanma hasarı tespit edildiğini, ekspertiz çalışmaları sonucunda tespit edilen 200.530,29 USD hasar bedelinin 14.08.2018 tarihinde sigortalıya ödenerek sigortalının haklarına halef olunduğunu, davalıların Türk Ticaret Kanunu'nun (6102 sayılı Kanun) 1178 inci maddesi gereğince yükteki hasarından sorumlu olmaları nedeniyle sigortalıya ödenen hasar bedelinin rücusu amacıyla başlatılan takibe yönelik davalıların itirazının haksız olduğunu ileri sürerek davalıların takibe itirazının iptali ile takibinin devamına, % 20'den az olmamak üzere icra inkar tazminatının davalılardan tahsiline karar verilmesini talep etmiştir.
 
@@ -116,6 +126,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 i
 
 ## Yargıtay 11. HD 2023/2361 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/933425200)
+
 Davacı vekili dava dilekçesinde; müvekkilinin deniz yük sigorta poliçesi ile Habaş Sınai ve Tıbbi Gazlar İstihsal Endüstrisi A.Ş. tarafından İspanya'da kurulu Aceros Jose Agustin Ormazabal SA firmasına satılan galvanizli rulo cinsi yükü nakliye rizikolarına karşı sigortaladığını, yükün alıcısına teslimi amacıyla Aliağa İzmir'den teslim yeri Bilboa İspanya'ya deniz yolu ile taşınmasının davalının donatanı olduğu M/V Polarnet gemisi aracılığıyla gerçekleştirildiğini, gemi kaptanı adına acentesi Mertaş Turizm Denizcilik İşletmeciliği Nakliyat ve Tic.
 
 …
@@ -133,6 +145,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile ç
 
 ## Yargıtay 11. HD 2022/8276 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/868479700)
+
 Bölge Adliye Mahkemesince, ilk derece mahkemesi sıfatıyla yapılan yargılama, iddia, savunma ve tüm dosya kapsamına göre, davacının imzaladığı Şahsi Garanti Anlaşmasının Süresinin Uzatılması başlıklı belgenin 5. maddesinde “Şahsi garanti anlaşmasının 16. maddesi aşağıdaki şekilde değiştirilmiştir. Bu sözleşmeden doğan ya da bu sözleşme ile ilgili olarak tüm ihtilaflar Milletlerarası Ticaret Odası (ICC) Tahkim Kuralları uyarınca, bu kurallara göre atanan bir veya birden fazla hakem tarafından çözümlenir. Tahkim Yeri İstanbul, Türkiye'dir.
 Yargılamanın dili İngilizcedir” hükmüne yer verildiğini, tahkim düzenlemesinin davalı bankanın davacı ile paylaştığı uzatma taslağına dahil edildiği, şahsi garanti anlaşmasının süresinin uzatılması başlıklı tahkim düzenlemesinin yer aldığı süre uzatım belgesinin 15.03.2020 tarihinde davacı yanca imzalandığı, tahkim düzenlemesini içeren belgenin imzalanmış elektronik halinin 15.03.2020 tarihinde ve ardından da orjinalinin 18.03.2020 tarihinde davalı (temlik eden) bankaya iletildiği, tahkim sözleşmesini içerir belgenin MTK’nın 4/2. maddesi uyarınca değiş-tokuş edildiği, bu hali ile tahkim anlaşmasının geçerli olduğu, tahkim anlaşmasının esası yönünden bağlantılı Alman Hukukunun usulen uygulanmasında MTK’ya aykırılık görülmediği, hakemin, itirazın iptaline ve icra inkar tazminatına hükmetme yetkisi ve vekalet ücretine ilişkin kısmın iptal edilmesi gerektiği yönündeki iptal sebeplerinin kamu düzenine aykırılık teşkil etmediği, hakemin alacak miktarını ispatlaması için davalıya yardım etmesinin hakemin tarafsızlığına aykırı olduğu yönünde tahkim yargılaması sırasında itiraz olmadığı gibi delil de bulunmadığı, uyuşmazlığın niteliği itibariyle Türk hukukuna göre tahkime elverişli olduğu,
 4686 sayılı MTK 15/2-a m. kapsamında iptal nedeninin söz konusu olmadığı, iptal davasında ancak uluslararası hukuk kuralları uyarınca esasa ilişkin olarak yanlış ülke hukukunun uygulanmış olması halinin kamu düzenine ilişkinliği sebebiyle incelenebileceği, yanlış hukukun uygulanması söz konusu olmadığından, davacının bu yöne ilişkin iptal talebinin yerinde görülmediği, re'sen incelenmesi gereken kamu düzenine aykırılık ve tahkime elverişli olmama hali bulunmadığı gibi, davacının ileri sürdüğü iptal sebeplerinin 4686 sayılı MTK’nun 15. maddesinde belirtilen sebepler arasında yer almadığı, davanın esasına yönelik olduğu, iptal davası nedenleri dışında kaldığı gerekçesiyle davanın reddine karar verilmiştir.
@@ -142,6 +156,8 @@ Yargılamanın dili İngilizcedir” hükmüne yer verildiğini, tahkim düzenle
 SONUÇ: Yukarda açıklanan nedenlerle, davacı vekilinin temyiz isteminin reddi ile Bölge Adliye Mahkemesince verilen kararın ONANMASINA …
 
 ## Yargıtay 11. HD 2022/3980 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/790616300)
 
 Davacı vekili, müvekkili şirketin ...numaralı poliçe ile dava dışı sigortalı Kıroba Elektrik Üretim A.Ş.'ne ait ... 'da bulunan türbin ve ekipmanlarını makine kırılması rizikolarına karşı sigortaladığını, 25.03.2016 tarihinde günlük kontrol sırasında dört nolu türbinin B kanadında kopma olduğunun tespit edildiğini, kanat kopmasının üretimden kaynaklı gizli ayıp olduğunun bilirkişi raporu ile tespit edildiğini, eksper raporunun Sigortacılık Kanun'unun 22. maddesi gereğince kesin delil olduğunu, hasarı ödeyen müvekkilince İstanbul 29. İcra Dairesinin 2017/4005 Esas sayılı takip dosyasından ... , ... numaralı hasar dosyaları için ödenen 384.503,73 Euro için icra takibi başlatıldığını, İstanbul 29. İcra Dairesi'nin 2017/4006 Esas sayılı takip dosyasında 9167374 numaralı hasar dosyasında ödenen kayıp enerji bedeli 103.184,98 Euro tazmini için icra takibi başlatıldığını, başlatılan takibe davalının haksız itirazı üzerine takibin durduğunu belirterek, her iki takip dosyasında istenen toplam 487.688,71 Euro alacak üzerinden icra takibine yönelik itirazın iptali ile davalı aleyhine icra inkar tazminatına karar verilmesini talep ve dava etmiştir.
 
@@ -163,6 +179,8 @@ SONUÇ: Yukarda açıklanan nedenlerle, davacı vekilinin temyiz isteminin reddi
 
 ## Yargıtay 11. HD 2021/4152 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/667686800)
+
 Davacı vekili; davacı şirket tarafından ... numaralı Nakliyat Abonman Sigorta Poliçesi ile sigortalanan, İstanbul Gübre San. A.Ş'ye ait 22,000 MT dökme granül üre cinsi emtianın Mısır'dan Türkiye'ye nakliyesi işini davalının üstlendiğini, emtianın 1 numaralı konşimento tahtında, …
 
 …
@@ -180,6 +198,8 @@ Bölge Adliye Mahkemesince, fixture recapta yer alan tahkim şartının davacın
 SONUÇ: Yukarda (1) ve (2) numaralı bentlerde açıklanan nedenlerle, davacı vekilinin temyiz isteminin reddi ile Bölge Adliye Mahkemesince verilen kararın HMK'nın 370/1. maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 13. HD 2019/10372 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/549328900)
 
 Davacı, davalı ile dava dışı ... International ... A isimli şirket arasında futbolcu transferine ilişkin yapılan 12.06.2012 tarihli "..." başlıklı sözleşme kapsamında verilen hizmet nedeniyle hakedilen 400.000 EURO ücretin davalı tarafından ödenmediğini, 15.07.2014 tarihli sözleşme ile dava dışı şirket tarafından anılan alacak miktarının tarafına temlik edildiğini, bunun 200.000 EURO'luk kısmının tahsili için başlattığı takibe davalının itiraz ettiğini ileri sürerek; itirazın iptali ile takibin devamına ve ayrıca takip konusu yapılmayan 200.000 EURO'nun tahsiline karar verilmesini istemiştir.
 

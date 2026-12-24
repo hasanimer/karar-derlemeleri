@@ -27,6 +27,8 @@ Toplu sözleşme hakkının kapsamı, istisnaları, toplu sözleşmeden yararlan
 
 ## Danıştay 12. D. 2018/4095 E., 2021/1700 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/680491600)
+
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesince, Kartal Belediye Başkanlığı ile Tüm Belediye ve Yerel Yönetim Hizmetleri Emekçileri Sendikası arasında imzalanan 01/01/2010 - 31/12/2010, 01/01/2011 - 31/12/2011 ve 01/01/2012 - 31/12/2013 tarihleri arasında yürürlükte olan Toplu İş Sözleşmelerinde, 657 sayılı Devlet Memurları Kanunu'na tabi olarak görev yapan memurlara iyileştirme zammı adı altında ödeme yapılacağının, ayrıca belirli dönemlerde ikramiye ödeneceğinin öngörüldüğü, davalı idare kurul kararında ise, disiplin cezası alanlar ve performans değerlendirilmesi düşük olanların sözleşmeden yararlanamayacağı yolunda düzenleme yapıldığı; Toplu İş Sözleşmelerinde, …
 
 …
@@ -42,6 +44,8 @@ Buna göre, 2709 sayılı Türkiye Cumhuriyeti Anayasası'nın 53. maddesinde ya
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptali ve 36.124,44-TL'nin davalı idareye başvuru tarihi olan 05/06/2013 tarihinden itibaren işletilecek yasal faizi ile birlikte davacıya ödenmesine ilişkin temyize konu ... İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararının BOZULMASINA …
 
 ## Yargıtay 11. HD 2023/1250 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/931074100)
 
 Bölge Adliye Mahkemesince bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın kabulüne karar verilmiştir.
 
@@ -62,6 +66,8 @@ Dairemizin 27.04.2022 tarih ve 2020/8088 E., 2022/3493 K. sayılı kararı ile h
 Davalı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 11. HD 2022/3493 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/790697100)
 
 Davacı vekili, taraflar arasında 31.03.1962 tarihli acente sözleşmesi imzalandığını, davalının prim alacaklarının tahsili için sözleşmesi hükümlerine uygun olarak uyuşmazlığın çözümü için hakeme başvurduğunu, hakem kurulunun sözleşme yasaya uygun şekilde yargılamayı sürdürmediğinden kararın iptaline karar verilmesini talep ve dava etmiştir.
 
@@ -86,6 +92,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz isteminin kabu
 …
 
 ## Yargıtay 19. HD 2007/3199 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/891727900)
 
 Davacı vekili, ...’da mukim ve gıda ürünü alım-satımı ile uğraşan müvekkili ile davalı arasında fındık alımı konusunda sözleşmeler imzalandığını, davalının sözleşmeler ile üstlendiği edimini yerine getirmediğini sözleşmede de yer alan tahkim şartı gereği hakeme başvurulduğunu, hakem heyetinin müvekkilini haklı gördüğünü ve hakem kararının kesinleştiğini belirterek 30.6.2004 tarihli hakem kararının tenfizini talep etmiştir.
 

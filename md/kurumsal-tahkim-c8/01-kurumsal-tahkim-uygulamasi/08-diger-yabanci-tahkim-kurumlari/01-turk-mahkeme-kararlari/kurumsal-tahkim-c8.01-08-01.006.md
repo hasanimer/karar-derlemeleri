@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Adana BAM 9. HD 2025/677 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1139844200)
+
 Davacı vekili dava dilekçesinde özetle; tarafların aralarında yaptıkları e-posta yazışmaları ile davacı tarafından Rusya'dan gönderilecek mallara ilişkin bir satış sözleşmesi akdedildiğini, sözleşmede, sözleşmeden doğan uyuşmazlıkların GAFTA nın 125 tahkim kuralı uyarınca Londra'da tahkime tabi olduğunun kararlaştırıldığını, davalının sözleşmeyi ihlal etmesi nedeniyle müvekkilinin 15 Nisan 2020 tarihinde GAFTA nezdinde tahkim sözleşmesine dayanarak tahkim talebinde bulunduğunu, Londra'da ve GAFTA nezdinde bir tahkim yargılaması başlatıldığını, yargılama neticesinde hakem heyetinin verdiği kararın taraflara usulüne uygun olarak tebliğ edildiğini, davalı alıcının akdi yükümlülüklerini ihlal ettiği, …
 
 …
@@ -38,6 +40,8 @@ kararının, New York Sözleşmesi’nin 5. maddesi uyarınca tenfiz engeli teş
 İlk Derece Mahkemesi kararında özetle; "... Davalı vekilinin nispi harç alınması harcın tamamlatılması talebinin Yargıtay 19 H.Dnin 2019/2663 E 2019/5237 karar sayılı ilamında belirtildiği üzere yabancı hakem kararının tenfizi davasında nispi harç alınmayacağının kabulü gerekip, maktu harç alınacağına ilişkin emsal kararı dikkate alınarak açılan davanın maktu harca tabi olduğundan davalı vekilinin nispi harç alınarak harcın tamamlatılması talebi yerinde görülmediğinden mahkememizce ara kararı ile reddine karar verilerek maktu karar ve ilam harcı alınarak, maktu vekalet ücretine hükmedilmiştir, davanın KABÜLÜ ile; davacı ... ile davalı ... Tarımsal Ürünleri Pazarlama Sanayi ve Dış Ticaret A.Ş arasında Gafta tahkim yargılaması nezdinde verilen ... numaralı Gafta Tahkim kararının aynen tenfizine..." , şeklinde karar verildiği anlaşılmıştır.
 
 ## İstanbul BAM 43. HD 2025/223 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1125754800)
 
 DAVA:
 Davacı vekili dava dilekçesinde özetle; davacı ile davalı arasındaki 04/10/2022 tarihli çarter parti sözleşmesinden kaynaklanan alacakları nedeniyle davacının Londra Deniz Ticareti Hakemler Birliği'ne tahkim yoluyla başvurduğunu, tahkim yargılaması neticesinde verilen 24/07/2023 tarihli hakem kararında davalının davacıya tazminat ödemesine hükmedildiğini, ancak davalının bu tazminatı ödemediğini, taraflar arasında geçerli bir tahkim sözleşmesinin bulunduğunu, hakem kararının tenfizi için gereken şartların sağlandığını, tenfiz engelinin mevcut olmadığını, bu nedenlerle davalının mal varlığı ve hakları üzerinde 54.687,50 USD ve anılı tutara 30/11/2022 tarihinden itibaren işleyecek yıllık %8 faizi ile alacak tutarını, 15.000,00 USD ve anılı tutara 24/07/2023 tarihinden itibaren itibaren işleyecek yıllık %5 faizi ile yasal masrafları, 7.500 GBP ve anılı tutara 11/08/2023 tarihinden itibaren işleyecek yıllık %5 faizi ile tahkim yargılaması masrafları, 420 GBP ve anılı tutara 02/01/2023 tarihinden itibaren işleyecek yıllık %5 faizi hakem araması masrafı karşılayacak tutarda teminatsız olarak ihtiyati haczine, mahkeme aksi kanaatte ise takdir edilecek makul bir teminat karşılığında
@@ -86,6 +90,8 @@ Davalının istinaf başvuru talebinin ESASTAN REDDİNE …
 
 ## İstanbul BAM 15. HD 2024/764 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1071727100)
+
 …
 
 ... Bankası-...ve .... mektup numaralı 4.579,50 € ve 318.989,96 € değerinde iki adet avans ... ve ... mektup numaralı 655.775,00 € ve 1.250.000,00 € değerinde iki adet kesin,.... Bankası-.... mektup numaralı 318.989,95 € değerinde avans,....mektup numaralı 1.250.000,00 € değerinde kesin, ...
@@ -93,6 +99,8 @@ A.Ş. ... mektup numaralı 4.579,50 € değerinde avans, ... mektup numaralı 6
 (2) İhtiyati tedbir kararının etkisi, aksi belirtilmediği takdirde, nihai kararın kesinleşmesine kadar devam eder. (3) Tedbir kalkmış veya kaldırılmış ise bu husus ilgili yerlere bildirilir.
 
 ## İstanbul BAM 17. HD 2024/294 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1007429700)
 
 Hakemler üçüncü hakemin atanması konusunda hemfikirdir. Söz konusu hakemler üçüncü hakemin atanması konusunda anlaşamazlarsa, Türk hukukunda belirtilen uzlaştırma ve tahkim kuralları ile Türkiye'nin ilgili ve yetkili mahkemelerinin hükümlerine göre seçilir. Tahkim Türkiye Cumhuriyeti'nde yapılacaktır. Tahkim kararı her iki taraf için de nihai ve bağlayıcı olacak ve her iki taraf da karara iyi niyetle uyacaklardır. Tahkim kararına ilişkin hüküm, davada oldugu gibi adli kabul veya icra emri için mahkemeye sunulabilir. Taraflardan her biri kendi seçeceği hakemin masraf ve hizmetlerini üstlenecek ve üçüncü hakemin masraflarını birlikte paylaşacaklardır. İşlemlerin tahkime konu olan kısımları dışında, kalan işlerin yapılmasına taraflar titizlikle devam edeceklerdir.’’ hükmünü düzenlemektedir. 1-Davacı vekili, tahkim şartında, tahkimin nerede ve hangi tahkim merkezinde yapılacağının belli olmadığını, hakem veya hakem heyeti belirlenebilir değilse tahkim şartının geçerli olmayacağını ileri sürmüştür.Hukuk Muhakemeleri Kanunu’nun 407. maddesinde yer alan;
 "Bu Kısımda yer alan hükümler, 21/6/2001 tarihli ve 4686 sayılı Milletlerarası Tahkim Kanununun tanımladığı anlamda yabancılık unsuru içermeyen ve tahkim yerinin Türkiye olarak belirlendiği uyuşmazlıklar hakkında uygulanır." hükme gereğince yabancılık unsuru taşıyan uyuşmazlıklarda Milletlerarası Tahkim Kanunu, yabancılık unsuru taşımayan uyuşmazlıklarda ise Hukuk Muhakemeleri Kanunu’nun ilgili hükümleri uygulanacaktır. Davaya konu olayda hakem heyetinin seçimi tamamlandıktan sonra hakem heyeti uyuşmazlığın yabancılık unsuru taşıyıp taşımadığı hususunu öncelikle inceleyecek ve uygulanması gereken kanunu ve sonrasında tahkim yerini belirleyecektir. HMK'nın 425/1 fıkrası; "Tahkim yeri, taraflarca veya onların seçtiği bir tahkim kurumunca serbestçe kararlaştırılır. Bu konuda bir anlaşma yoksa tahkim yeri, hakem veya hakem kurulunca olayın özelliklerine göre belirlenir." hükmünü düzenlemektedir. Milletlerarası Tahkim Kanununun 9/1 fıkrası da aynı düzenlemeyi içermektedir.
@@ -104,6 +112,8 @@ Aynı yasanın 12. maddesi ise; "Tarafların uyuşmazlığın esasına uygulanac
 3-Davacı vekili ayrıca, davalının aynı sözleşmeden kaynaklı alacağın tahsili için icra takibi yaptığını ve takibe itiraz üzerine zorunlu arabulucuya başvurduğunu, arabuluculuk tutanağında, itirazın iptali davası açılması için arabulucuya başvurulduğu beyan ettiğinden tarafların uyuşmazlığın tahkim yolu çözülmesine yönelik iradesinin ortadan kalktığını ileri sürmüştür. Davalının aynı sözleşmelerden kaynaklı alacağı için icra takibi başlatması, tahkim şartından vazgeçildiği olarak değerlendirilemez. Tahkim anlaşması alacaklının icra takibi başlatmasına engel değildir. Öte yandan zorunlu arabulucuk, uyuşmazlığın esasının çözülmesi için yapılan bir yargılama olmayıp, zorunlu arabulucuya başvurulması da tahkim iradesinde vazgeçilmesi ve tahkim şartından vazgeçildiği olarak değerlendirilemeyeceğinden, davacının tarafların tahkim iradesinden vazgeçtiğine yönelik itirazının da reddi gerekmiştir.
 
 ## İstanbul BAM 14. HD 2023/1015 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/910054600)
 
 İLK DERECE MAHKEMESİ KARARI ÖZETİ İlk derece mahkemesi, borçlu vekilinin ihtiyati hacze itirazını değerlendirdiği 09.03.2023 tarihli ek kararla; "...Yargıtay kararları uyarınca, henüz tenfiz davasının devam ettiği sırada dahi ihtiyati haciz kararı verilebilmesi mümkündür. Tenfiz kararının amacı, yabancı ülkelerde hukuk davalarına ilişkin olarak verilmiş ve o devlet kanunlarına göre kesinleşmiş bulunan ilamların Türkiye'de icra olunabilmesini sağlamaya yöneliktir.
 
@@ -137,5 +147,7 @@ Taraflar arasında imzalanan 10/02/2015 tarihli Ukrayna Ayçiçeği Çekirdeği 
 Yabancı hakem kararlarının Türkiye’de icra edilebilmesi, tenfiz prosedürüne tabi olduğundan, GAFTA Hakem kararının New York Sözleşmesine göre, tenfiz şartlarının gerçekleşip gerçekleşmediğinin incelenmesine gelince; yabancı hakem kararlarının tenfizini engelleyen haller New York Sözleşmesinin (V). maddesinde düzenlenmiştir. Sözleşmenin (V). maddesindeki şartlardan bir kısmını tenfiz mahkemesi re’sen dikkate almak zorundadır. Diğer şartları ise tarafların iddia ve ispat etmesi gerekir.
 
 ## Adana BAM 9. HD 2023/658 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/938062100)
 
 Borçlu şirket vekilince yapılan istinaf başvurusunun incelenmesi sonucu; ... Tahkim Merkezi'nin yetkili olduğu, Türkiye hudutları içerisindeki mahkemelerin yetkili olmadıklarına ilişkin tahkim itirazı yönünden; 4686 sayılı Milletlerarası Tahkim Kanunu'nun 6.maddesinde taraflardan birinin, tahkim yargılamasından önce veya tahkim yargılaması sırasında mahkemeden ihtiyati tedbir veya ihtiyati haciz istemesi ve mahkemenin böyle bir tedbire veya hacze karar vermesi tahkim anlaşmasına aykırılık teşkil etmeyeceği yönündeki düzenlemesi gereği bu istinaf sebebi yerinde görülmemiştir.

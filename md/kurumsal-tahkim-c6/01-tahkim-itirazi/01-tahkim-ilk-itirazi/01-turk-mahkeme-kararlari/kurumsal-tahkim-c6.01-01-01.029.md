@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 16. HD 2020/1218 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/585650300)
+
 CEVAP; Davalı vekili cevap dilekçesinde özetle: davacının tedbir talebinin dayanağının olmadığını dürüstlük kuralına aykırı olarak talep ettiğini, tedbir kararının tüm davalılar yönünden reddini, tahkim itirazları, derdestlik itirazları dikkate alınarak dava şartı yokluğundan davanın reddini, aktif husumet yokluğundan davanın usulden reddini, pasif husumet yokluğundan vekil eden ... bakımından davanın usulden reddini, zaman aşımının dikkate alınmasını, 6100 sayılı HMK ve 5718 sayılı MÖHUK uyarınca yabancılık teminatı yatırılması hususunda davacıya kesin süre verilmesini yargılama giderleri ve vekalet ücretinin davacıya yükletilmesini talep etmiştir.
 
 …
@@ -40,6 +42,8 @@ H Ü K Ü M : Yukarıda açıklanan nedenlerle:1-Davacı vekilinin istinaf istem
 
 ## İstanbul BAM 13. HD 2020/1187 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/601299600)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ: İlk Derece Mahkemesi 17/06/2020 tarih ve 2020/76 Esas - 2020/259 Karar sayılı kararında; ".... Bir dava için birden fazla (genel ve özel) yetkili mahkeme varsa, davacı bu mahkemelerden birinde dava açmak hususunda seçimlik hakka sahiptir.
 
 …
@@ -52,6 +56,8 @@ Taraflar da dava şartı noksanlığını her zaman ileri sürebilirler, hükmü
 HÜKÜM: Yukarıda açıklanan nedenlerle; Davalının istinaf başvurusunun KABULÜ ile; 1-İstanbul 11. Asliye Ticaret Mahkemesi'nin 17/06/2020 tarih ve 2020/76 Esas - 2020/259 Karar sayılı kararının HMK' nın 353/1-a4 maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 12. HD 2020/1169 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/607649500)
 
 DAVA: Davacı vekili; müvekkili ile davalı arasında imzalanan 12.06.2008 tarihli sözleşme kapsamında davalı tarafın ürettiği Greet Wall marka araçların satışına ilişkin münhasır distribütörlüğün müvekkili tarafından üstlenildiğini ve sözleşme gereğince üstlenilen yükümlülüklerin yerine getirilerek gerekli yatırımların gerçekleştirilmesine rağmen davalı tarafın mevcut sözleşmeyi yenilemediği gibi yeni bir sözleşme imzalanacağı yönünde müvekkilinde oluşturduğu güvene rağmen yeni bir sözleşmede imzalamadığından müvekkilin oluşturulan güven nedeniyle yaptığı masraf ve yatırımlardan kaynaklı zararı kapsamında fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik 743.000-TL zararın davalı taraftan değişen oranlarda ticari avans faiziyle birlikte tahsilini talep ve dava etmiştir.
 
@@ -69,6 +75,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusun
 
 ## İstanbul BAM 12. HD 2020/901 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/595209600)
+
 İLK DERECE MAHKEMESİ KARARI: Mahkemece, taraflar arasında düzenlenen 03/03/2010 tarihli sözleşmenin uygulanmasından çıkan uyuşmazlıkların Seyahat Acenteleri El Kitabı'nın 812 nolu kararının 12.2.3 bölümündeki düzenlemeye göre, davacı şirketin 2. bölgede bulunması nedeni ile Türkiye'deki acenteler için Cenevre veya İsviçre Tahkim merkezleri görevli ve yetkili kılındığı sabit olup, sözleşmede geçerli bir tahkim şartının düzenlendiği, davalıların da ilk itiraz olarak tahkim itirazında bulunduğu, HMK'nun 116.Maddesi gereğince açılan davadaki uyuşmazlığın tahkim yolu ile çözülmesi gerekeceği gerekçesiyle davanın usulden reddine karar verilmiştir.
 
 …
@@ -84,6 +92,8 @@ HÜKÜM :Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusun
 
 ## İstanbul BAM 14. HD 2020/892 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/591199500)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ İlk Derece Mahkemesi 12/12/2018 tarihli, 2018/721 Esas - 2018/1410 Karar sayılı kararında, "...Toplanan deliller ve tüm dosya kapsamına göre; taraflar arasında düzenlenen, inkar edilmeyen ve alacağın dayanağını teşkil eden 21/01/2011 tarihli ana sözleşme ile bu sözleşmeye bağlı 10/03/2014 tarihli ek protokole göre taraflar arasındaki ihtilafın çözümünden 21/01/2011 tarihli sözleşmenin 17.2 maddesi gereğince tahkim şartının bulunduğu, uyuşmazlığın tahkim yoluna başvurulmak suretiyle çözümlenmesi gerektiği, davalı tarafın süresinde ve usulüne uygun olarak tahkim ilk itirazında bulunduğu, davalı tarafın tahkim itirazının haklı ve yasal olduğu değerlendirilerek davacı tarafından açılan davanın HMK 114/2 ve 413/1 maddeleri gereğince usulden reddi gerektiği..." gerekçesiyle, davanın HMK'nın 114/2 ve 413/1. maddeleri gereğince usulden reddine, karar verilmiştir.
 
 …
@@ -96,6 +106,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere; 1-HMK'nın 353/1.a.4. madde
 
 ## İstanbul BAM 13. HD 2020/729 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/585595900)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ:İlk derece Mahkemesi 03/10/2019 tarih ve 2018/294 Esas -2019/896 Karar sayılı kararında;"...Davalı vekilince süresi içinde sunulan cevap dilekçesinde Uluslararası Tahkim İlk itirazında bulunulmuş olup bu hususta mahkememizce yapılan incelemede davalı tarafça davacı şirkete gönderilen fiyat anlaşması belgesinde bu belgenin Kağıt ve Mukavvaya İlişkin Genel Ticari Hükümler'e dayandığı ve oradaki kuralların uygulanacağı belirtilmiştir.
 
 …
@@ -107,6 +119,8 @@ DELİLLERİN DEĞERLENDİRİLMESİ: HMK'nın 355. maddesine göre istinaf incele
 HÜKÜM : Yukarıda açıklanan nedenlerle; 1-Davacının istinaf başvurusunun 6100 Sayılı HMK' nın 353/1-b1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2020/705 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/582694100)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ :İlk derece mahkemesi 16/03/2017 tarih 2016/551 Esas 2017/212 sayılı kararı ile;"Tüm deliller ve dosya kapsamının birlikte değerlendirilmesi sonucu, davacı şirket ile davalı şirket arasında acentalık sözleşmesi bulunduğu, bu sözleşme kapsamında davalının donatanı bulunduğu geminin tamirat bedelinden takip konusu edilen faturalar karşılığında davacı şirketin dava dışı tamirat işini yapan ... şirketine bilirkişi raporları ile de tespit edildiği üzere 371.666,90 USD ödeme yaptığı, incelenen davacı şirket ticari defterleri ile dava dışı ... şirketinin ticari defterlerinin birbirini teyit ettiği, davacı şirketin acenta olarak davalı donatanın gemisinin tamiri için ödediği bedeli davacıdan talep edebileceği, esasen davalının da borcu kabul ederek ödeme savunmasında bulunduğu, …
 
@@ -126,11 +140,15 @@ HÜKÜM:Yukarıda açıklandığı üzere; A-Davalının istinaf talebinin HMK'n
 
 ## İstanbul BAM 15. HD 2020/606 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/585571400)
+
 Mahkemece, taraflar arasında yapılan ve uygulanmakta olan sözleşmenin İngilizce olduğununun ve bu nedenle sözleşmede yer alan tahkim şartının geçersiz sayılması gerektiğinin yargılama aşamasında ileri sürülmesinin Türk Medeni Kanunu'nun 2. maddesinde yer alan dürüstlük kuralına aykırılık teşkil ettiği, sözleşmenin 11.6.maddesinde bu sözleşme ile bağlantılı olarak ortaya çıkan bütün uyuşmazlıklar için takim şartı kararlaştırıldığı ve sözleşmenin kapsamının belirlendiği 2.1 maddesi dikkate alındığında tahkim şartının dava konusu uyuşmazlığı kapsadığı gerekçesiyle görevsizlik nedeniyle davanın reddine karar verilmiştir.Davacı vekili istinaf dilekçesinde;
 Türk hukukunun kamu düzenine ilişkin ve doğrudan uygulanabilir nitelikteki emredici hükümlerine aykırı şekilde düzenlenen tahkim itirazına konu tahkim anlaşmasının geçersiz olduğunu, 805 Sayılı Kanun'un 1. maddesinde Türk şirketlerinin kendi aralarında ve yurt içinde akdedecekleri her türlü sözleşmeyi Türkçe olarak akdetmeye mecbur olduğunu, olaya 805 Sayılı Kanun'un uygulanması gerektiğini, bu kapsamda İngilizce olarak düzenlenen tahkim şartının 805 Sayılı Kanunun 27.maddesi uyarınca kesin hükümsüz olduğunu, tahkim anlaşmasının geçersiz olduğunun ileri sürülebilecek ilk aşamanın bu davanın açılması olduğundan dürüstlük kuralına aykırı hareketin söz konusu olamayacağını, Yargıtay Hukuk Genel Kurulu kararına göre kamu düzenine aykırı sözleşme hükümlerine dayalı bir uyuşmazlıkta hakkın kötüye kullanılması durumunun söz konusu olamayacağının belirtildiğini, ayrıca davaya konu alacağın tahkim şartının yer aldığı 18.01.2016 tarihli sözleşmeye dayanmadığını, taraflar arasında 18.01.2016 tarihli sözleşme kapsamında bulunmayan bir cihazın kullanımına ilişkin başka bir sözleşme bulunduğunu, ortada iki farklı ve birbirinden bağımsız sözleşme bulunduğunu, mahkemece bu hususun
 araştırılmadığını belirterek usul ve yasaya aykırı yerel mahkeme kararının kaldırılmasına karar verilmesini istemiştir.Taraflar arasındaki sözleşme, niteliğince TBK'nın 470 ve devamı maddelerinde düzenlenen bir eser sözleşmesidir.
 
 ## İstanbul BAM 14. HD 2020/498 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/581675000)
 
 İLK DERECE MAHKEMESİ KARARI ÖZETİ İlk Derece Mahkemesinin kararında; "Taraf vekillerince davaya ilişkin tüm delilleri belge ve dayanakları ile birlikte dosyaya sunulmuştur. Gemi kira sözleşmesi için kullanılacak Konişmentonun incelenmesinde, yükletenin ..., alıcının ... olduğu, taşıma koşulları için arka sayfaya atıf yapıldığı, konişmentonun .. gemisi kaptanı ... tarafından imzalandığı, Fixcure recapın 14. sayfasındaki kloz ile uyuşmazlığın Londra' da tahkim yoluyla çözümleneceğinin kararlaştırıldığı anlaşılmıştır. Tahkim şartının davacının sigortalısı ile halefiyet koşulları gereğince davacı ... şirketini bağlayacağı dolayısıyla taraflar arasındaki uyuşmazlığın tahkimde çözümlenmesi gerektiği kanaatine varıldığından davalı vekilinin tahkim itirazının kabulü ile HMK'nun 116/1-b maddesi yollamasıyla aynı yasanın 117/3 maddesi gereğince usulden reddine " karar vermiştir. Bu karara karşı davacı vekili istinaf başvurusunda bulunulmuştur.
 
@@ -145,6 +163,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere; 1-HMK'nın 353/1.b.1. madde
 
 ## İstanbul BAM 12. HD 2020/250 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/575795400)
+
 İLK DERECE MAHKEMESİ KARARI: Mahkemece, davacı tarafça dosyaya sunulan taraflar arasındaki distribütörlük sözleşmesinin 17.2. hükmü uyarınca taraflar arasındaki sözleşme gereğince kaynaklanacak her türlü uyuşmazlığın tahkim yoluyla çözümleneceği ve tahkimin Kore Ticari Tahkim Komitesinin Ticari Tahkim Kurulları uyarınca 3 hakemli olarak Seul Kore'de yapılacağı kararlaştırıldığı, tahkim ilk itirazının ön sorun olarak ele alınmış olup, tahkim yoluna başvurulmadan iş bu davanın açıldığı anlaşılmış olup davalının tahkim ilk itirazının kabulü gerekçesi ile davacının davasının usulden reddine karar verilmiştir.
 
 …
@@ -155,6 +175,8 @@ HMK nun 116(1)-b maddesi uyarınca uyuşmazlığın tahkim yoluyla çözülmesi 
 HÜKÜM: Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusunun KABULÜNE;İstanbul 5.Asliye Ticaret Mahkemesi'nin 11/12/2019 Tarih 2017/147 Esas 2019/1293 Karar sayılı hükmün HMK 353(1)a-4-6 gereği KALDIRILMASINA; "Davanın yeniden görülmek üzere dosyanın kararı veren mahkemeye GÖNDERİLMESİNE …
 
 ## İstanbul BAM 14. HD 2020/248 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/577299600)
 
 İLK DERECE MAHKEMESİNİN KARAR ÖZETİ İlk derece mahkemesince yapılan yargılama sonucunda; davacı ile davalı ... arasındaki distribütörlük sözleşmesinin, sözleşmedeki açık hüküm gereğince sona erdiği, iddiaların fiili ilişkiye dayandırıldığı davacı tarafından iddia edilmiş ise de sözleşmedeki açık hükme rağmen tarafların sözleşmesel ilişkiyi devam ettirdikleri, bu ilişkiye sözleşme hükümlerinin değil de fiili sözleşmesel ilişki kurallarını uygulanmasının hem distribütörlük ilişkisinin karşılıklı bir çok hak ve borç içermesi nedeniyle hangi tarafın hangi hak ve borçlarının bulunduğunun tespitinin imkansız olması nedeniyle hakkaniyetli olmayacağı gibi sözleşmedeki şekli açık hükme rağmen yine tarafların süre sonundaki sözleşmesel ilişkinin devamına ilişkin iradelerinin de açık olduğu, şekli iradeye değil, sözleşmenin devamına yönelik bu açık fiili iradeye üstünlük tanınması gerektiği, Türk mevzuatında distribütörlük sözleşmesine ilişkin bir düzenleme bulunmayıp, acentelik sözleşmelerini düzenleyen hükümlerin kıyasen uygulanması gerektiği, TTK'nın 121/2. maddesi gereğince de belirli süre için yapılan bir acentelik sözleşmesinin, süre dolduktan sonra uygulanmaya devam edilmesi hâlinde,
 sözleşmenin belirsiz süreli hâle geleceği, tüm bunlara göre taraflar arasındaki distribütörlük sözleşmesinin süresiz hale geldiği, süresiz hale gelen bu sözleşmede geçerli tahkim şartının bulunduğu, tahkim şartına göre mahkemenin görevsiz olduğu gerekçesiyle, davalı ... açısından tahkim itirazının kabulü ile dava dilekçesinin görevsizlik nedeni ile reddine karar verilmiştir. Bu karara karşı, işbu davanın davacısı ... Ltd. Şti. vekili ile tefrik edilen İstanbul 18. Asliye Ticaret Mahkemesinin 2018/215 Esas sayılı dosyasının davacısı ... A.Ş. vekili tarafından istinaf başvurusunda bulunulmuştur.

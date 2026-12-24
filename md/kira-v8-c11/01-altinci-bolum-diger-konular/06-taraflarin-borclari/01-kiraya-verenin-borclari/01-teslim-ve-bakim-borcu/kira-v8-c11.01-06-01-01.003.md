@@ -23,21 +23,29 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 6. HD 2015/9316 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/149004500)
+
 … Kiralayanın en başta gelen yükümlülüğü kiracıya kira sözleşmesinin kurulmasından beklediği faydayı sağlayacak, kira sözleşmesine konu yeri sözleşmenin amacına uygun olarak kullanmasını temin edecek uygun bir yeri kiralamaktır. Bu husus 6098 sayılı Türk Borçlar Kanunu’nun 301 nci maddesinde(818 sayılı BK(nun 249.maddesi) açıkça düzenlenmiştir. Kira akdinin devamı sırasında kiralananın kullanılamayacak derecede hasarlı olduğu ve bu hali ile kullanımının can ve mal güvenliği açısından tehlike arz ettiğinin anlaşılmasına göre davacının 6098 sayılı Türk Borçlar Kanunu’nun 305 vd. Maddeleri(818 sayılı BK'nun 250 vd.maddeleri) gereğince sözleşmenin feshi hakkı bulunmaktadır. Davalı kiralayanın 6098 sayılı Türk Borçlar Kanunu’nun 112. nci maddesi(818 sayılı BK'nun 96..maddesi) uyarınca tazminat ile sorumlu tutulması mümkündür. Ancak, davacı kiracı A..
 B.. olup, elindeki imkanlar, imar izni, yapı kullanım belgesi, işyeri açma ruhsatlarının talep edilip, inceleme ve karar verme yetkisi olan tek merci olması karşısında kiralama sırasında kiralananın kiralama amacına uygun ve sağlam olup olmadığı hususlarında gerekli araştırmayı yapabilecek durumda bulunmasına rağmen yapmaması, basiretli davranmaması karşısında davalı kiralayan ile birlikte müterafik (birlikte ) kusurludur. Bu nedenle davacı kiracı kiralananın tahliye tarihine kadar olan kira parasından sorumlu olup, tahliye tarihinden sonraki döneme ilişkin varsa peşin ödenen kira paralarının iadesi gerekir. …
 
 ## Yargıtay 6. HD 2015/7566 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/127081200)
 
 … Ancak sözleşmede kiracı lehine erken fesih hakkı tanınabilir.28.10.2010 başlangıç tarihli kira sözleşmesinde kiracıya erken fesih imkanı tanınmamıştır. Türk Borçlar Kanunu'nun 301. maddesine göre “kiraya veren, kiralananı kararlaştırılan tarihte, sözleşmede amaçlanan kullanıma elverişli bir durumda teslim etmek ve sözleşme süresince bu durumda bulundurmakla yükümlüdür. Kiralayan yükümlülüğünü yerine getirerek kiralananı yasaya uygun şekilde kiracıya teslim etmiştir. Davacı kiracı tacirdir. T.T.K.nun tacir olmanın hükümlerini düzenleyen 18/2 maddesine göre her tacirin ticaretine ait bütün faaliyetlerinde basiretli bir iş adamı gibi hareket etmesi gerekir. Bu hükme göre kira sözleşmesini tacir olarak imzalayan davacının kiralama zamanındaki ve gelecekteki koşulları gerçek ve ölçülü bir şekilde değerlendirdiği ve buna göre hareket ettiği kabul edilmelidir. Davacı kiracının kiraladığı işyerinin bulunduğu AVM'nin beklenen ilgiyi görmemesini gerekçesiyle kira sözleşmesini feshi az önce açıklanan T.T.K. 18/2 maddesi hükmü karşısında haksızdır.
 TBK.nun 325.maddesi uyarınca kiracı sözleşme süresine veya fesih dönemine uymaksızın kiralananı geri verdiği takdirde kira sözleşmesinden doğan borçları, kiralananın benzer koşullarda gerekli çaba gösterilerek kiraya verilebileceği makul bir süre için devam eder. O nedenle mahkemece, mahallinde keşif yapılarak kabul edilen teslim tarihinden itibaren kiralanan taşınmazın aynı koşul ve şartlarda ne kadar sürede kiraya verilebileceği tespit edilmeli davalı kiralayanın uğradığı zarar giderildikten sonra karar verilmelidir. …
 
 ## Yargıtay 6. HD 2015/5054 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/148778200)
+
 mülk sahibinin zararının ve alacaklarının karşılanabilmesi için 3 aylık kira bedeli karşılığı 9.000.(Dokuz Bin) TL tutarlı teminatı ,mülk sahibine vermeyi kabul edeceği, 14. maddesinde ise kiracının, mülkü her türlü tadilat yapılmış ve yenilenmiş olarak tam ve eksiksiz olarak teslim aldığı,tahliye halinde aynı şekilde teslim edilmesinin zorunlu olduğu ,gerek gayrimenkulün gerekse de demirbaşların alındığı şekilde teslim edilmemesi halinde eski hale getirilmesi ve oluşan zararın kiracı tarafından karşılanmasının zorunlu olduğu düzenlenmiştir. Bu şartlar geçerli olup, tarafları bağlar.
 Davalı kiracı 14.10.2013 tarihinde keşide ettiği ihtarname ile kreş izni alamadığını belirterek kira akdini feshettiğini bildirmiş ,teminatın da iadesini talep etmiştir.Kiralanana ait anahtarların 15.11.2013 tarihinde kiraya verene teslim edildiği tarafların kabulündedir.Türk Borçlar Kanunu'nun 301. maddesine göre kiraya veren, kiralananı kararlaştırılan tarihte,sözleşmede amaçlanan kullanıma elverişli bir durumda teslim etmek ve sözleşme süresince bu durumda bulundurmakla yükümlüyse de kiracı da kiralananın, kullanımı amaçlanan işe uygun olup olmadığı yönünde gerekli araştırmayı yaparak basiretli davranmalıdır. Hukukumuzda sözleşmeye bağlılık ilkesi esas olup taraflar serbest iradeleri ile oluşturdukları kira sözleşmesi ile bağlıdır. Bu nedenle Türk Borçlar Kanunu 27. maddesinde yer alan konusu imkansız olan sözleşmelerin kesin olarak hükümsüz sayılacağı düzenlemesinin somut olayda uygulanabilmesi mümkün değildir.
 Ancak mahkemece Türk Borçlar Kanunu 304. ve 305. maddelerinde yer alan kiraya verenin kiralananın ayıplarından sorumluluğu şartlarının oluşup oluşmadığı üzerinde durularak sonucuna göre karar verilmesi gerekirken yazılı gerekçeyle davanın reddine karar verilmesi doğru değildir.
 
 ## Yargıtay 6. HD 2014/14673 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/97568700)
 
 Davada dayanılan ve hükme esas alınan 19.06.2012 başlangıç tarihli ve beş yıl süreli kira sözleşmesi konusunda taraflar arasında uyuşmazlık bulunmamaktadır. Sözleşme ile davalıya ait 14 ada parselin deniz yönündeki 3.000m2 lik bölümü ile bu parsele komşu milli emlakten kiraya veren adına kiralandığı belirtilen 9.500m2 lik dolgu alanı, üzerine güneşlenme, restoran, dükkanlar ve bağlantılı alanlar kurulmak ve işletilmek üzere davacı tarafından kiralanmıştır. Davacı tarafından deniz dolgu alanına sözleşme çerçevesinde çeşitli tesisler inşa edildiği belirtilerek 03.07.2012 tarihinde belediyeye ruhsat başvurusu yapılmıştır.
 Belediye başkanlığı ruhsat başvurusuna verdiği cevapta; sözleşmeye konu 14 ada parselin ikinci derecede doğal sit alanında yer aldığı ve üzerinde yapı bulunmadığı, kıyıdan dolgu yolu ile kazanılan alan üzerindeki yapı ve tesislere inşaat ruhsatı verilebilmesi için maliye bakanlığınca kiralama işlemi yapılmış olmasının gerektiği, bu belgenin tapu yerine geçeceği, bu şekilde tesislere yapı ruhsatı ve yapı kullanma izni alınması halinde talebin incelemeye alınacağı belirtilmiş akabinde işyeri ruhsat alınmadan faaliyette bulunulduğu gerekçesi ile 24.07.2012 tarihinde mühürlenerek faaliyetten men edilmiştir. Davacı vekili; kiralama ve kullanma hakkı kendisine ait olmayan bir taşınmaz parçasının davalı tarafından yanıltıcı bilgi ve beyanlarla müvekkiline kiralandığını, müvekkilinin davalı tarafından yanıltıldığını öne sürerek sözleşmenin baştan itibaren geçersiz olduğunun tespitini istemiştir. Sözleşme uyarınca deniz dolgu alanının hazineden kiralanmış olması gerektiği ancak böyle bir kiralamanın mevcut olmadığı dosya kapsamı ile anlaşılmaktadır. Sözleşmenin konuya ilişkin kiraya verenin hak ve yükümlülükleri bölümünün 1.maddesinde;
@@ -47,19 +55,27 @@ Bu durumda davacının bu tarihe kadar olan kira paralarından, bu tarihten sonr
 
 ## Yargıtay 6. HD 2014/14671 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/97566200)
+
 … Konuya ilişkin olarak Ankara Büyükşehir belediye Başkanlığının mahkemeye hitaben yazdığı 22.07.2010 tarihli yazıda; işyerinin onaylı projede bulunmadığı, nolu bağımsız bölümün içerisinde kaçak olarak oluşturulduğu belirtilmiştir. TBK'nun 301 maddesi gereğince kiraya veren kiralananı sözleşmede amaçlanan kullanıma elverişli bir durumda teslim etmek ve sözleşme süresince bu durumda bulundurmakla yükümlüdür. Davaya konu kiralananın sözleşme kurulduğu tarihte projeye aykırı olarak inşa edildiği açıktır. Davalı kiralayanın kendi taşınmazındaki bu hukuki ayıbı bilmesi ve kira sözleşmesi akdedilirken bu ayıbı davacı kiracının bilgisine sunmuş olması gerekir. Zira taraflar sözleşmenin kurulması sırasında birbirlerine tam ve doğru bilgi vermek zorundadırlar. Kiraya arz edilen bir yapının yasal mevzuata uygun bir şekilde inşa edildiğinin kabulü asıl olup, yanlış görünüm vermek veya kiralanandaki kusur ve ayıplar hakkında bilgilendirme yükümlülüğünü ihlal etmek sözleşmenin ihlali niteliğindedir. Bu yönü ile feshin davacı kiracı yönünden haklı gerekçeye dayandığının kabulü dosya içeriğine uygundur.
 Bu nedenle davacının kazanç kaybını istemekte haklı olduğu anlaşılsa da, bu kapsamda TBK 52.maddesi uyarınca zararın artmasını davacının engellemesi beklenen bir durumdur. Bu bağlamda davacının mahrum kaldığı kar nedeniyle doğan zararı benzer bir işyerini kiralayabileceği makul süre ile sınırlı tutulması gerekir. Mahkemece bu yön üzerinde durularak sonucu dairesinde bir karar verilmesi gerekirken, yazılı şekilde karar verilmesi doğru değildir.
 
 ## Yargıtay 6. HD 2014/13294 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/97405300)
 
 2-Taraflar arasındaki 04.01.2012 tarihli,bir yıl süreli kira sözleşmesinde aylık kira bedeli net 5.000 TL olup sözleşmenin özel şartlar bölümünün 1. maddesinde kira sözleşmesinin 01.03.2012 tarihinde başlayacağı,kiracının taşınma tarihinin 01.03.2012 olarak belirlendiği,kiralayanın, daireyi bu tarihe kadar kira sözleşmesi ekinde detayları bulunan projeye uygun olarak tamamlayacağı,dairenin yanı sıra ortak mahallerin (asansörler, koridorlar, bina çevresi, holler, danışma, otopark, ısıtma soğutma, elektrik, jeneratör, telefon işleri vs) tamamlanmış, temiz ve kullanıma hazır olması gerektiği,ayrıca kullanıma hazır hale getirilmiş olan ortak bölüm ve ekipmanların temizlik, güvenlik ve periyodik bakımlarının yapılmaya başlanmış olmasının koşul olduğu.Yukarıda anılan imalatların veya hizmetlerin eksikliği durumunda kira sözleşmesinin başlangıcının da aynı şekilde erteleneceği ve tarafların edim yükümlülüklerinin askıda olacağı ,taşınma tarihinin ertelenmesi durumunda depozit, kira veya aidatın ödenmeyeceği,kiracının, sözleşmenin yürürlükte olduğu süre içerisinde her zaman iki ay öncesinden bildirimde bulunarak sözleşmeyi tek taraflı olarak feshetme ve kiralananı tahliye etme hakkına
 sahip olduğu kararlaştırılmıştır. Bu şart geçerli olup, tarafları bağlar.6098 Sayılı Türk Borçlar Kanunu'nun 301. maddesi ( mülga 818 Sayılı Borçlar Kanunu'nun 249/1 maddesi ) hükmü gereği kiraya veren kiralananı kararlaştırılan tarihte, sözleşmede amaçlanan kullanıma elverişli bir durumda teslim etmek ve sözleşme süresince bu durumda bulundurmakla yükümlüdür. …
 
 ## Yargıtay 17. HD 2014/1983 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/106481700)
+
 Kiraya veren, BK. 249/1 (TBK. 304-305) hükmüne göre kiraya verilen yeri sözleşmeyle amaçlanan kullanım şekline uygun olarak kiracıya teslim ve sözleşme süresi boyunca da bu halde bulundurmakla yükümlüdür. Bu yükümlülüğe aykırı davranıldığı takdirde kiracının bu yüzden uğradığı zararın tazmini gerekir. Somut olayda, davalı tarafından kiraya verilen işyeri, pis su borusunun tıkanması nedeniyle su basması sonucu hasar görmüştür. Bu durumda mahkemece, davacı sigorta şirketinin, sigortalının (kiracı) uğradığı zarar için yaptığı ödemeyi yukarıda açıklanan yükümlülük çevrevesinde davalıdan rücuan talep edebileceği gözetilerek işin esasına girilmesi gerekirken yazılı şekilde hüküm kurulması doğru görülmemiştir.
 
 ## Yargıtay 3. HD 2013/10183 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/259349500)
 
 Borçlar Yasasının 249.maddesi uyarınca kiraya veren kiralananı sözleşme ile amaçlanan kullanıma uygun biçimde teslim etmek ve sözleşme süresince bu halde bulundurmakla yükümlüdür. Aksi durumda yani sözleşmede amaçlanan biçimde kullanmasının olanaksız olması halinde kiracı, sözleşmeyi feshe yahut kiradan uygun bir tutarın indirilmesini istemeğe yetkilidir.
 
@@ -68,6 +84,8 @@ Dava konusu kiralanan davalıya işyeri olarak kiraya verildiğine göre kiraya 
 Davacının karar düzeltme talebinin kabulü ile dairemizin 11.06.2012 gün ve 2012/11640-14734 sayılı onama kararının kaldırılmasına …
 
 ## Yargıtay 6. HD 2013/8165 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/550504900)
 
 Dava tarihinde yürürlükte bulunan BK.nun 249 maddesi gereğince kiralayan, kiralananın sözleşmedeki amaca uygun kullanmaya elverişli bir şekilde kiracıya teslim etmek ve sözleşme süresince de bu halde bulundurmak ile mükelleftir. Davacının yükümlülüğünü yerine getimemesi halinde, kiracı akdi feshedebileceği gibi kira parasından indirim de talep edebilir. Ayrıca B.K'nun 250/3 maddesi gereğince kiraya veren bu durumdan kendisinin kusuru olmadığını ispat edemez ise tazminat ile de mükellef olur. Mahkemece sorumluluğa karar verilmesi halinde tazminatın belirlenmesinde şartları var ise BK.nun 98 inci maddesi yollamasıyla BK.nun 44 üncü maddesinin tazminatın dengelenmesi açısında hâkim tarafından uygulanması gerekir.
 
@@ -79,15 +97,21 @@ Somut olayda, taraflar arasında.20.06.1995 tarihinde imzalanan 04.05.1993 başl
 
 ## Yargıtay 6. HD 2013/7803 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/540584700)
+
 Aynı Kanunun kiraya verenin borçları başlıklı 301.maddesinde, kiraya veren, kiralananı kararlaştırılan tarihte, sözleşmede amaçlanan kullanıma elverişli bir durumda teslim etmek ve sözleşme süresince bu durumda bulundurmakla yükümlüdür. Bu hüküm, konut ve çatılı iş yeri kiralarında kiracı aleyhine değiştirilemez; Diğer kira sözleşmelerinde ise, kiracı aleyhine genel işlem koşulları yoluyla bu hükme aykırı düzenleme yapılamaz. Hükmü öngörülmüştür.
 
 Az yukarıda açıklanan tanımlayıcı ve buyurucu kanun hükümleri karşısında, davalının itirazı ve savunması, kiraya verenin yasanın emredici hükümlerine aykırı davranışı ve kiralananın sözleşmedeki niteliklerine aykırı teslimine yönelik olduğu, kiralananın maddi ve hukuki ayıplarla illetli olup bu ayıpların kiraya veren tarafından giderilemediği, mahkemece hükme esas alınan bilirkişi raporunda da bu gerçeğin ifade edildiği hususları gözetildiğinde, uyuşmazlığın çözümünün yargılamayı gerektirdiği, dar yetkili icra mahkemesinde çözümlenmesi imkanı bulunmadığı benimsenerek, davanın reddine karar verilmesi görüşünde olduğumuzdan, aksine tezahür eden sayın çoğunluğun değerli görüşüne katılamıyoruz.02/05/2013 …
 
 ## Yargıtay 14. HD 2009/4523 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/848108600)
+
 Bilindiği üzere, kira sözleşmesinin konusu, bir şeyin geçici surette kullanımının kiracıya bırakılmasıdır. Kiracıya sözleşme ile devri yapılan kullanma hakkı şahsi nitelikte olduğundan, kiracı malik olmaz. Kiracı ancak kiralananın teslimiyle o şey üzerinde fer'i zilyet olur ve zilyetlikten kaynaklanan savunma haklarını kullanır. Kiralayana karşı ise, sözleşmeden kaynaklanan haklarını ileri sürebilir. Kiralayanın sözleşme süresi boyunca kira konusu şeyin kullanımına uygun bulundurma yükümlülüğü bulunmakta olup bu husus Borçlar Kanununun 249/1. maddesinde "Kiralayan, kiralananı akitten mahsut olan kullanmaya ... bir halde kiracıya teslim etmek ve kira müddeti zarfında bu halde bulundurmak ile mükelleftir" şeklinde ifade edilmiştir. Buna göre kiralayan, kiralananı kullanıma elverişli şekilde teslim ederken kullanım amacını gözeterek, diğer bir deyişle kira sözleşmesinde kararlaştırılan ve kiracının beklediği menfaati sağlamasına yardımcı olmalıdır. Aksi halde, teslim borcunun yerine getirildiğinin kabulü olanaklı değildir.
 
 ## İstanbul BAM 13. HD 2025/949 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1159801400)
 
 Liman İşletmesi) taşıyanın teslim borcunu yerine getirdiğine ve eşya üzerindeki hakimiyetinin sona erdiği bilirkişilerce açıklanmıştır. Eşyayı teslim edene kadar yapılan tahliye nezaret ve/veya survey ücretini taşıyanın yüke özen ve gözetim sorumluluğu kapsamında olmakla birlikte konşimento kayıtlarına göre taşıyanın teslim sorumlulğu boşaltma limanında gemi üzerinde sona ermiştir. Buna göre, alıcı davacının emtiaları teslim almasına kadar olan süreçte hem liman hem de gümrük müdürlüğü nezdinde yükle ilgili muhatapın davalı acente olduğu mahkemece değerlendirilmiştir.Bu kapsamda davalı acentenin bu aşamada her türlü olası inceleme ve muayene işlemlerinin yürütlmesi adına personel bulundurması gerektiği anlaşılmaktadır.
 Bu kapsamda her ne kadar bilirkişiler tarafından bu şekilde bir inceleme ya da survey hizmetinin verildiğinin davalı yanca ispatlanması gerektiğinden bahsedilmişse de, açıklandığı üzere yük ilgilisinin eşyayı teslim alması anına kadar yükle ilgili olası her türlü işlem için hazır bulunarak hizmet veren davalı acentenin TTK 20. maddesi gereği bu iş ve işlem için de bir ücret istemesinin mümkün olduğu değerlendirilerek, davacının bu bedelin iadesini isteyemeyeceği mahkemece kabul edilmiştir.Tahliye ücreti bakımından yapılan değerlendirmede; uygulamada gemilerin limanlarda çok hızlı bir şekilde tahliye ve yükleme operasyonların tamamlaması gerektiğinden bahisle ve gönderilenlerin kendi konteynerlerini kendi ayarlayacakları kreyn ve çalışanları ile gemiden fiilen tahliye ederek teslim alma imkanları da bulunmadığından, konşimento kayıtlarına bakılmaksızın bu hizmetin liman kreynleri tarafından verildiği ve bu hizmetlere ilişkin ücretlerin acentelerden tahsil edildiği bilirkişilerce açıklanmıştır.
@@ -95,10 +119,14 @@ Bunun gerekçesinin ise liman terminallerinin tahliye sırasında konteyner içe
 
 ## İstanbul BAM 43. HD 2025/13 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1114361600)
+
 … Noterliğinin 07/06/2016 Tarih ve ... YN'lu ihtarnamesi ile, sözleşmedeki ön şartın yerine geldiği ve teslim borcunu ifaya hazır oldukları ihtar edilmiştir. Davacı tarafından davalı muhatabına çekilen Mersin ... Noterliğinin 13/06/2016 Tarih ve ... YN'lu cevabi ihtarnamesi ile, malik ile kira sözleşmesinin imzalanamadığı ve sözleşme ön şartının gerçekleşmediğini beyanla prensip anlaşmasının feshedilmiş olması nedeniyle daha önce gönderilen 100.000,00 TL'nin iade edilmesi ihtar edilmiştir. Bu kez davalı tarafından davacı muhatabına çekilen Üsküdar ... Noterliğinin 01/07/2016 Tarih ve ... YN'lu ihtarnamesi ile, davacının iddiaları kabul edilmemiş ve tazminat haklarının saklı tutulduğu ihtar edilmiştir. Davacı tarafça, prensip anlaşmasının ön şartının gerçekleşmediği iddiasıyla davalıya devir bedeline mahsuben gönderilen tutarın iadesine karar verilmesi istemiyle eldeki dava açılmıştır.Tarafların iddia ve savunmalarına göre, davacının sözleşmeden döndüğü anlaşılmaktadır. İlk derece mahkemesince alınan bilirkişi raporundaki tespitte bu yöndedir.6098 sayılı Türk Borçlar Kanunu(TBK)'nun 125/3.
 Maddesine göre, sözleşmeden dönme hâlinde taraflar, karşılıklı olarak ifa yükümlülüğünden kurtulurlar ve daha önce ifa ettikleri edimleri geri isteyebilirler.Davacı tarafından, davalıya toplam 100.000,00 TL ödeme yapıldığı ihtilaf konusu değildir. Davacı, bu ödemenin davalının ihtiyacını karşılamak için yapıldığını, davalı ise devir bedeline mahsuben kaparo ödemesi olarak yapıldığını iddia etmiştir. Kapora, bağlanma parası hükmündedir. TBK'nın 177. …
 
 ## İstanbul BAM 44. HD 2024/1897 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1094001800)
 
 … AŞ, ... aleyhine 1.125.713,62 Euro asıl alacak, 5.397,26 Euro faiz olmak üzere toplam 1.131.110,88Euro üzerinden takip yapıldığı, borçlular ... AŞ ile ...'nin itirazı üzerine takibin durduğu görülmüştür.Davacı tarafça Taraflar arasında finansal kiralama konusu teknenin tesliminin yapılıp yapılmadığı ve teknenin teslim borcunun taraflardan hangisinde olduğu konusunda uyuşmazlık bulunduğu anlaşılmıştır. Temlik eden şirket ile kiracı ... LTD. Arasında imzalanan 10.03.2015 tarihinde ... Sözleşme Numaralı finansal kiralama sözleşmesi ek 2-2. Madde de: dava konusu teknenin tesliminin yurt dışında Cenova’da gerçekleşeceğinin ve Cenova'da satıcı yetkilisinden kiracı tarafından teslim alınacağının kiracının Deniz araçlarını teslim aldığı andan itibaren iş bu sözleşmedeki diğer yükümlülüklerinin yanı sıra teslim ile başlayan ve aşağıda belirtilen yada belirtilmemiş olsa dahi menvuzat gereği ifa etmesi gereken taahhütlerini ifa edeceği ve kiralayana karşı Deniz aracı ile ilgili herhangi bir hak talebinde bulunmayacağı... Deniz araçlarının yurt dışından satın alınmakta olması sebebiyle seçilen ödeme biçimi ve şartları/türü ve bu konulardan ... LTD.
 Doğacak tüm sorumluluğun kiracıya ait olacağı düzenlenmiştir. …
@@ -108,16 +136,22 @@ Maddesi gereğince yüklenecek sorumluluğun bulunmadığı anlaşılmakla; dava
 
 ## İstanbul BAM 14. HD 2024/1799 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1093282700)
+
 … Dosyada mevcut yapı kullanma izin belgesinin incelenmesinde, belgenin 13.06.2014 tarihli olduğu anlaşılmaktadır. Buna göre davalının, daireyi teslim borcunun 13.06.2014 tarihinde yerine getirildiğinin kabulü isabetlidir. Bu durumda davalı, yukarıda açıklanan aynı hukuki sebeple, birleşen davaya konu kira kaybı zararını tazminle yükümlüdür. Davaya konu dönem için davacının talep edebileceği alacak miktarı, ilk derece mahkemesince, bilirkişi raporundaki tespitler esas alınarak resen hesaplanmıştır. İlk derece mahkemesinin hesaplaması denetlenebilir niteliktedir. 07.03.2016 tarihli bilirkişi raporunda kira kaybı zararı, davacının kiraladığı taşınmaz kirası esas alınarak hesaplanmış ise de zararın, satıma konu dairenin rayiç kira bedeline göre hesaplanması gerektiğinden, dosya üçüncü bilirkişiye verilmiş ve 14.01.2018 tarihli rapor alınmıştır. Bu raporda, satıma konu dairenin rayiç kira geliri, emsaller de dikkate alınarak belirlenmiştir. Bu raporda yapılan hesaplama 01.04 2013- 13.06.2014 dönemine ilişkindir. Oysa yukarıda açıklandığı üzere, birleşen davada davacının talebi asıl davanın açıldığı 11.11.2013- 13.06.2014 dönemiyle sınırlıdır.
 İlk derece mahkemesi, davacının sınırlandırdığı tarihleri esas alarak davacının talep edebileceği kira geliri zararını hesaplamış ve hüküm altına almıştır. …
 
 ## İstanbul BAM 17. HD 2024/51 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/987166300)
 
 …
 Uyuşmazlık, konkordato tasdik şartlarının oluşup oluşmadığı noktasında toplanmıştır."Konkordatonun tasdiki şartları" başlığını taşıyan İİK'nun 305. maddesi aşağıda belirtildiği şekilde düzenlenmiştir."302 nci madde uyarınca yapılan toplantıda ve iltihak süresi içinde verilen oylarla kabul edilen konkordato projesinin tasdiki aşağıdaki şartların gerçekleşmesine bağlıdır: a) Adi konkordatoda teklif edilen tutarın, borçlunun iflâsı hâlinde alacaklıların eline geçebilecek muhtemel miktardan fazla olacağının anlaşılması; malvarlığının terki suretiyle konkordatoda paraya çevirme hâlinde elde edilen hasılat veya üçüncü kişi tarafından teklif edilen tutarın iflâs yoluyla tasfiye hâlinde elde edilebilecek bedelden fazla olacağının anlaşılması. b) Teklif edilen tutarın borçlunun kaynakları ile orantılı olması (bu kapsamda mahkeme, borçlunun beklenen haklarının dikkate alınıp alınmayacağını ve alınacaksa ne oranda dikkate alınacağını da takdir eder).c) Konkordato projesinin 302 nci maddede öngörülen çoğunlukla kabul edilmiş bulunması.d) 206 ncı maddenin birinci sırasındaki imtiyazlı alacaklıların alacaklarının tam olarak ödenmesinin ve mühlet içinde komiserin izniyle akdedilmiş borçların
 ifasının, alacaklı bundan açıkça vazgeçmedikçe yeterli teminata bağlanmış olması (302 nci maddenin altıncı fıkrası kıyasen uygulanır). e) Konkordatonun tasdikinin gerektirdiği yargılama giderleri ile konkordatonun tasdiki durumunda alacaklılara ödenmesi kararlaştırılan para üzerinden alınması gereken harcın, tasdik kararından önce, borçlu tarafından mahkeme veznesine depo edilmiş olması.Mahkeme konkordato projesini yetersiz bulursa kendiliğinden veya talep üzerine gerekli gördüğü düzeltmenin yapılmasını isteyebilir."Somut olayda, Mahkemenin 03/08/2022 tarihli ara kararı ile, müdahil ... …
 
 ## Ankara BAM 22. HD 2023/1730 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/981090200)
 
 … Kiralananın kiracı tarafından tesellümü (kabulü) makbuzuna göre; Finansal kiracı ... .. Ltd Şti., .... ile akdedilen Finansal Kiralama Sözleşmesine istinaden dökümü yazılı kiralananı sözleşme uyarınca ve her türlü yasal gereklere uygun ve kullanıma elverişli olarak teslim aldığını, ....’nin kiralananı cari mevzuat ve sözleşmeye uygun olarak teslim ederek kiralananı teslim borcunu tam olarak ve gereği gibi ifa ettiğini kabul ve beyan etmiştir.
 
@@ -129,6 +163,8 @@ Davacı banka, muhataplar asıl borçlu davalı ... Ltd.Şti., müteselsil kefil
 
 ## Bursa BAM 4. HD 2023/1346 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/911867400)
+
 Davacı vekili dava dilekçesinde özetle; müvekkili şirketin, Bandırma İlçesi Yeni Mahalle Düzbayır Mevkiinde kain ve tapuda 1036 ada, 78 parselde bulunan A/2 no.lu depoyu davalı şirkete aylık 5.500,00 TL + KDV olmak üzere 12.11.2018'de kiraya verdiğini, davalı şirketin ticari faaliyeti için A/2 no.lu depoya Bandırma Gümrüğü üzerinden ithal ettiği ayçiçeği kabuğu depoladığını, ancak kiracı depoladığı ürünün yağlı olması nedeniyle aşırı ısınmasına engel olacak tedbirleri almadığından 09.08.2019 tarihinde ürünün kızışmasına bağlı olarak yangın çıktığını ve itfaiyenin müdahalesiyle yangın söndürülmüş ise de, kiralanan A/2 no.lu depo ile bitişindeki depoda hasar oluştuğunu, her ne kadar bilirkişi raporunda hasarın giderilmesi için gerekli miktar KDV dahil 364.100,00 TL olarak tespit edilmiş ise de, bu işin daha az işçilik ve daha az malzeme ile bitirilebileceğini, bu nedenle şimdilik 296.180,00 TL zararlarının hüküm altına alınmasını talep etmiştir. …
 
 … 6098 sayılı TBK'nın 301. maddesine göre; kiraya veren, kiralananı kullanım amacına uygun tam ve eksiksiz bir şekilde kiracıya teslim etmek ve kira müddeti boyunca bu halde bulundurmakla mükelleftir. Kiraya verenin bu yükümlülüğünü yerine getirmemesi halinde; kiracı, TBK'nın 304. maddesi gereğince borçlunun temerrüdüne veya kiraya verenin kiralananın sonradan ayıplı duruma gelmesinden doğan sorumluluğuna ilişkin hükümlere başvurabilir.
@@ -139,6 +175,8 @@ Aynı Kanun'un 308. maddesine göre ise kiraya veren, kusuru olmadığını ispa
 
 ## İstanbul BAM 54. HD 2023/1141 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/909372400)
+
 … İcra ve İflas Kanunu’nun 302/IV. Bendi gereği mahkeme, çekişmeli alacağın hesaba katılıp katılmamasına ve ne oranda katılacağına yaklaşık ispat ölçüsünde ve gerektiğinde bilirkişi incelemesi yaptırarak karar verecektir. Bu şekilde inceleme yapan mahkemenin vereceği karar, maddi hukuk bakımından sonuç doğurmaz. Çekişmeli alacağın oylamaya katılmasına ve katılacağı orana karar veren mahkeme, İİK’nın 308/b-II. Bendi gereği tasdik kararında konkordato projesi uyarınca çekişmeli alacaklara isabet eden payın kararın kesinleşmesine kadar borçlu tarafından mahkemece belirlenen bir bankaya yatırılmasına karar verebileceği gibi çekişmeli alacağın oylamaya hiç katılmamasına da karar verebilir. Ancak ne yönde karar verilirse verilsin bu karar bağlayıcı olmayıp tasdik kararının ilanından itibaren İİK’nın 308/b-I. Bendi gereği alacağı itiraza uğrayan alacaklı tasdik kararından itibaren bir ay içinde dava açmak zorundadır. Çekişmeli alacaklar hakkındaki açılacak dava, görevli ve yetkili mahkeme ile yargılama usulleri ve ispat hukuku kuralları bakımından genel hükümlere tabi olacaktır.
 Örneğin çekişmeli alacak olacak kira sözleşmesi ise kaynaklı uyuşmazlık Sulh Hukuk Mahkemesi’nde işçilik alacaklarına ilişkin uyuşmazlık İş Mahkemesinde, ticari olmayan bir alacağa dayalı uyuşmazlık ise Asliye Hukuk Mahkemesi’nde, ticari nitelikte bir alacak ise Asliye Ticaret Mahkemesi’nde görülecektir. Kanun koyucu burada her uyuşmazlığın uzman mahkemelerde görülmesine ilişkin genel ilkeden ayrılmamıştır. Genel hükümlere tabi olma sadece bu konularda söz konusudur.
 
@@ -146,20 +184,28 @@ Aynı Kanun'un 308. maddesine göre ise kiraya veren, kusuru olmadığını ispa
 
 ## Kayseri BAM 3. HD 2023/571 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/874841800)
+
 Kira sözleşmesinde kiracının asli edim yükümü, kira bedelinin ödenmesi; kiraya verenin asli edim yükümü ise, kiralananı kira süresince kiracının kullanımına hazır bulundurmasıdır. Kira sözleşmesinin düzenlendiği ve yangının meydana geldiği tarihte yürürlükte bulunan mülga 818 sayılı Borçlar Kanunu (BK)’nun 249. maddesine göre (6098 sayılı Türk Borçlar Kanunu m. 301) “Mucir, mecuru akitten maksut olan kullanmağa salih bir halde müstecire teslim etmek ve icar müddeti zarfında bu halde bulundurmak ile mükelleftir.” Kiraya verenin teslim borcunu yerine getirmesi tek başına asli edim yükümlülüğünü yerine getirmesi anlamına gelmemekte olup sözleşme süresince de kiralananı kullanıma elverişli bir şekilde bulundurmakla yükümlüdür. Ayrıca BK.nun 258/2 maddesi gereğince "Mecurun alelade kullanılması için muktazi tathir ve ıslah masrafı müstecire ve tamir mucire aittir." Bu durumda, davalı kiracının kiralananın her türlü bakım ve onarımından sorumlu olduğu kabul edilemez.Öte yandan anılan Borçlar Kanunu'nun 58. maddesinde düzenlenen bina ve yapı eseri malikinin sorumluluğu, kusursuz sorumluluk türü olan özen (olağan sebep) sorumluluğudur.
 818 sayılı BK'nun 58/1. maddesinde "Bir bina veya imal olunan herhangi bir şeyin maliki, o şeyin fena yapılmasından yahut muhafazadaki kusurundan dolayı mesul olur" denilmektedir. Bina veya yapı eseri malikinin sorumluluğu yapı eserinin yapımındaki bozukluğa veya bakımındaki eksikliğe dayanmaktadır. Sorumluluğun doğmasında, yapılıştaki bozukluk- bakım eksikliği ayrımının bir önemi bulunmamaktadır. Zira, malikin sorumlu olması için bakım eksikliği veya yapılıştaki bozukluktan herhangi birinin varlığı yeterli görülmektedir. Her iki olasılıkta da yalnızca malikin sorumluluğu söz konusu olmaktadır.
 
 ## İstanbul BAM 14. HD 2023/479 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/883317700)
 
 … 396'da yer alan seçimlik haklardan şirket ortağı olan davalının, yapmış olduğu işlemlerin şirket adına yapılmış sayılması ve üçüncü kişiler hesabına yapılan sözleşmelerden doğan menfaatlerin şirkete ait olduğuna hükmedilmesi talebinden ibaret olduğu, dava dışı ...A.Ş.'nin 2016 ve 2017 yılları ticari defterlerinin lehine delil niteliğinin bulunduğu ancak 2016 yılı Yevmiye defteri kapanışının yasal süresi içerisinde yaptırılmadığından lehine delil niteliğinin bulunmadığı, dava dışı ... şirketinin kuruluş tarihinin, dava dışı ... şirketinin kuruluş tarihinden sonrasına denk geldiği, dava dilekçesi ekine sunulan 11/03/2016 tarihli kira sözleşmesi ile kasaya teslim edilen kira sözleşmesinin aslının aynı olmadığı, aslı olarak sunulan kira sözleşmesinde kiraya veren taraf olduğu iddia edilen dava dışı ... Şirketinin kaşesinin bulunmadığı, davacı beyanlarında tarihli kirâ sözleşmesine ilişkin olarak verildiği iddia edilen 141.600-7TL çek ile ilgili başkaca herhangi bir evrakın dosya kapsamına sunulmadığı, davalı ...'ın ortağı olduğu davadışı ... şirketinin ... ile ilgili birçok franchsing sözleşmesi bulunduğu, 12/03/2018 tarihli ... Bankası Cevabi yazısında ...
 Müşteri numaları ...'ın ... Bankası Bağcılar Şubesindeki .... numaralı hesabından “...” açıklamasıyla 22/06/2016, 07/09/2016 06/07/2017 tarihlerinde ... Esenyurt, ... Kurs Kira, Esenyurt ... açıklamalı ödemeler gerçekleştiği, ancak Davalı ...'ın ortağı olduğu dava dışı ... şirketinin ... ile ilgili birçok franchsing sözleşmesi bulunmakta olup, ilgili hesap hareketlerinden hangi sözleşmeye binaen ödeme yapıldığının anlaşılamadığı, bütün bu hususlar ve raporda ayrıntılarına yer verilen hususlar dikkate alındığında; davacının maddi ve manevi tazminata ilişkin iddialarının geçerli delillerle kanıtlamadığı, dolayısıyla davacının, zararların tespit ve tazminine ilişkin talebinin yerinde olmadığı, anonim şirket yönetim kurulu üyelerinin azledilmesi yetkisinin, münhasıran genel kurula ait olduğu, bu yetkinin devredilemez nitelik taşıdığı, bu bakımdan davacının, davalının ... şirketini temsil etme yetkisinin kaldırılarak bu yetkinin kendisine verilmesi yönündeki talebinin de yerinde olmadığı belirtilmiştir. …
 
 ## İstanbul BAM 12. HD 2022/1661 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/851850700)
+
 …
 A.Ş ye teslim edildiği sabittir.Davacı- satıcı ayıplı iş makinesinin davalıda bulunduğu süre içinde yararlandığını belirterek davalının elde ettiği ve elde etmeyi ihmal ettiği yararlanma bedelinin tahsilini talep etmiş ise de, 818 sayılı BK (TBK nun 229.)maddesinin başlığı,"(feshin )dönmenin sonuçları" başlıklı olup,"satış sözleşmesinden dönen alıcı ,satılanı ondan elde ettiği yararları ile birlikte satıcıya geri vermekle yükümlüdür.Buna karşılık alıcı da satıcıdan aşağıdaki istemlerde bulunabilir,1.ödemiş olduğu satış bedelini faiziyle birlikte geri verilmesi ,..3.Ayıplı maldan doğan doğrudan zararının giderilmesini ,satıcı kendisine hiç bir kusur yükletilemeyeceğini ispat etmedikçe ,alıcının diğer zararlarını da gidermekle yükümlüdür" hükmünü haizdir.Buna göre madde de tümüyle sözleşmeden dönmenin sonuçları düzenlenmiş olup ,somut olayda sözleşmeden dönme sözkonusu değildir.Davalı alıcı kooperatif 818 sayılı yasanın 203.1 maddesi ( TBK 227.4.maddesi) uyarınca ,satılanın ayıpsız bir benzeriyle değiştirilmesini isteme hakkını kullanmış,kesinleşen hüküm gereği de davalı satıcı muadilini teslim etme ile yükümlü kılınmıştır.İcra Dairesince yapılan ödeme ise İİK nun 24.maddesi uyarınca
 teslim olunması gerekirken teslim edilmeyen menkulün bedelinin tesbiti ile davalı alıcıya ödenmesinden ibaret olup ,İİK nun 24.madde uygulaması ile davacının dönme hakkını kullandığı kabul edilemeyeceğinden 818 sayılı BK 205/1 (TBK nun 229.) maddesinin de somut olayda uygulama yeri bulunmamaktadır. …
 
 ## İstanbul BAM 43. HD 2021/430 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/649416800)
 
 … HMK 190. ve TMK 6. maddesi gereği, geç teslim iddiasının, davacı tarafça kanıtlanması gerekir. 6098 sayılı TBK 117. maddesi uyarınca, muaccel bir borcun borçlusu, alacaklının ihtarıyla temerrüde düşer. Borcun ifa edileceği gün, birlikte belirlenmiş veya sözleşmede saklı tutulan bir hakka dayanarak taraflardan biri usulüne uygun bir bildirimde bulunmak suretiyle belirlemişse, bu günün geçmesiyle borçlu temerrüde düşmüş olur.Aynı yasanın 118.maddesine göre ise, temerrüde düşen borçlu, temerrüde düşmekte kusuru olmadığını ispat etmedikçe, borcun geç ifasından dolayı alacaklının uğradığı zararı gidermekle yükümlüdür. …

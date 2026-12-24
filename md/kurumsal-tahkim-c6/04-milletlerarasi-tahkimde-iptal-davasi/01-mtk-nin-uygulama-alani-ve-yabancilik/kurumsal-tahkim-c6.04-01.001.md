@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay İDDK 2021/2395 E., 2022/679 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/805819700)
+
 Uyuşmazlıkta, dayanak Kanun hükmü ile, bedelin ve ödeme şeklinin işveren ile çalışan arasında imzalanan sözleşme veya benzeri bir hukuki işlem ile belirlenebileceği ve çalışan buluşları ile ilgili olarak bedel tarifesi ve uyuşmazlık halinde izlenecek tahkim usulünün Yönetmelikle belirleneceğinin kurala bağlandığı, 6769 sayılı Kanun'un, çalışan buluşlarında uyuşmazlık çıkması halinde çözümünün tahkim ile yapılacağını açıkça ortaya koyduğu, "tahkimle çözümlenmesi hali" gibi bir olasılık sunmadığı, seçimlik bir yol öngörmediği, tahkimle çözüleceğinin kabulü ile tahkimin usulünün düzenlemesini Yönetmeliğe bıraktığı,
 
 …
@@ -33,6 +35,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Danıştay Onuncu Dai
 
 ## Danıştay 10. D. 2018/62 E., 2022/6437 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/904980800)
+
 Kısaca uyuşmazlıkların hakem veya hakemler aracılığıyla çözümü olarak tanımlanabilecek tahkim ise, genel olarak (4686 sayılı Milletlerarası Tahkim Kanunu kapsamında yabancılık unsuru içermeyen ve tahkim yeri Türkiye olarak belirlenen uyuşmazlıklar yönünden) 6100 sayılı Hukuk Muhakemeleri Kanunu'nda düzenlenmiş, bu kapsamda Kanun'un 416. maddesinde, hakemlerin bağımsız ve tarafsız olması gerektiği açıkça hükme bağlanmış; 417. maddesinde ise, hakemin tarafsız ve bağımsızlığından şüphe edilmeyi haklı gösteren durum ve koşulların varlığının hakemin reddi sebebi olacağı öngörülmüştür.
 
 …
@@ -41,6 +45,8 @@ Kısaca uyuşmazlıkların hakem veya hakemler aracılığıyla çözümü olara
 
 ## Danıştay 15. D. 2018/2278 E., 2018/8005 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/467185700)
+
 "Yargı yolu" başlıklı 125. maddesinde, "İdarenin her türlü eylem ve işlemlerine karşı yargı yolu açıktır (Ek hüküm: 13/8/1999-4446/2 md.). Kamu hizmetleri ile ilgili imtiyaz şartlaşma ve sözleşmelerinde bunlardan doğan uyuşmazlıkların milli veya milletlerarası tahkim yoluyla çözülmesi öngörülebilir. Milletlerarası tahkime ancak yabancılık unsuru taşıyan uyuşmazlıklar için gidilebilir.
 
 …
@@ -48,6 +54,8 @@ Kısaca uyuşmazlıkların hakem veya hakemler aracılığıyla çözümü olara
 Açıklanan nedenlerle, ... Mahkemesi ... Dairesi'nin ... tarih ve E:..., K:... sayılı kararının (... İdare Mahkemesi'nin E:... sayılı esasına kaydedildikten sonra ... tarih ve K:... sayılı kararı ile Dairemize gönderilen) BOZULMASINA …
 
 ## Danıştay 13. D. 2009/333 E., 2011/876 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/18456900)
 
 Davacı bu maddenin nükleer santral tipi ile bu tipte bir santral kuracak şirketin taşıması gereken şartlara ilişkin hükümler içermemesi nedeniyle yetersiz olduğunu; şirketin yeterlilik şartlarına ait düzenlemelerin şartname ve sözleşmelere bırakılmasının işin doğasına aykırı olduğunu iddia etmektedir.
 
@@ -124,6 +132,8 @@ Davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının HMK'nı
 
 ## Yargıtay HGK 2023/1348 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/984243600)
+
 Davacı vekili dava dilekçesinde; davalı tarafından İstanbul 15. Asliye Ticaret Mahkemesinin 2014/1571 Esas sayılı dosyasında müvekkilinin hâkim ortağı olduğu ... Grup isimli şirket ile iş geliştirme, …
 
 …
@@ -162,6 +172,8 @@ Davacı vekilinin temyiz itirazlarının reddi ile direnme kararının yukarıda
 
 ## Yargıtay HGK 2023/1185 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/984226400)
+
 Davacı vekili; müvekkili ile davalı ... Electronics Inc. arasında “... Güvenlik Sistemi Ürünleri”nin Türkiye’de dağıtımına, pazarlanmasına ilişkin ve münhasırlık esasına dayanan distribütörlük ilişkisi kurulduğunu, distribütörlük ilişkisi çerçevesinde müvekkili şirketin ilgili ürünlerin satış, pazarlama ve dağıtımını üstlendiğini, buna karşılık davalının bu ürünlere ilişkin tedarik, satış sonrası hizmetler, yedek parça temini ve ürünlerle ilgili garanti hizmetlerini sunmayı taahhüt ettiğini, müvekkili şirketin bu ticari ilişkiden kaynaklanan tüm hizmetleri büyük bir başarı ile yerine getirdiğini, ancak güvenlik sistemlerine ilişkin satış sonrası hizmetler ve özellikle yedek parça tedarik yükümlülüğünün davalı tarafından yerine getirilmediğini, buna rağmen müvekkilinin üstlenmiş olduğu yükümlülüklerini ihlâl etmemek için stoklarında bütün hâlde bulunan ve kullanıma hazır ürünleri parçalayarak yedek parça teminini sağlamak zorunda kaldığını, distribütörlük ilişkisinin devam ettiği süre zarfında ürünlerin üreticisi olan davalı tarafından uluslararası bir organizasyon olan ... üyeliğinin farklı bir yan kuruluşu olan ... ... Co.
 
 …
@@ -187,6 +199,8 @@ Görüldüğü üzere tahkim yerinin Türkiye dışında belirlendiği bir uyuş
 Davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı 6100 sayılı Kanun’un 371 inci maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2015/2020 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/114692000)
 
 Davalı, Hakem Heyetince verilmiş olan kararın iptalini gerektirecek şartların mevcut olmadığını, kararda kamu düzenine aykırı bir hususun da bulunmadığını, Tahkim Heyeti üyelerinin dallarında uzman kişiler olduğunu, tarafların uyuşmazlığın çözümünde devlet yargısı yerine milletlerarası tahkimi seçmiş olmaları nedeniyle davacının, karara bağlanmış bir uyuşmazlığı yeniden yargılama konusu yapamayacağını savunarak, Milletlerarası Ticaret Odası Tahkim Kararının iptaline yönelik talebin reddini dilemiştir.
 

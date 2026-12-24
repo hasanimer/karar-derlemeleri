@@ -115,6 +115,8 @@ Davalı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel D
 
 ## Yargıtay HGK 2022/973 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/794717600)
+
 Davacı vekili dava dilekçesinde; müvekkilinin Malatya’da Devlet Su İşleri Genel Müdürlüğüne (DSİ) ait olan Derme Sulama Sisteminin işletmesini 2005 yılında devraldığını, devir kapsamında tarımsal sulama şebekesinin büyük bir kısmının bakım, onarım ve işletmesini yaparak tarımsal sulama suyunu çiftçilere tevzi ettiğini, sulama kanalının davalı Türkiye Şeker Fabrikaları A.Ş.’nin (Şeker Fabrikası) akıttığı sular nedeniyle çamur ve atıkla dolduğunu, bu durumunun Malatya 1. Sulh Hukuk Mahkemesinin 2007/160 D.
 
 …
@@ -133,6 +135,8 @@ Davalı vekili cevap dilekçesinde; alacağın zamanaşımına uğradığını, 
 Davalı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında gösterilen ve yukarıda açıklanan ilâve nedenlerden dolayı 6217 sayılı Kanun’un 30. maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu’na eklenen “geçici madde 3” atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 429. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2022/285 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/766022600)
 
 4\.
 

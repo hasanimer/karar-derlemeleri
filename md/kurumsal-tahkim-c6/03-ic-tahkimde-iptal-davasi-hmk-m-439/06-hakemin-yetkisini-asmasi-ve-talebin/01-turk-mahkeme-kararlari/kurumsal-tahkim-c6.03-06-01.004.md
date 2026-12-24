@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2017/5518 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/377631300)
+
 Davacılar, taraflar arasındaki uyuşmazlığın çözümü amacıyla hakeme başvurulduğunu, 10.03.2014 tarihli Hakem kararının taraflarca açıkça belirtilmediği halde hak ve nesafet kurallarına göre verildiğini, Hakemce tarafların eşitliği ve hukuki dinlenilme haklarına riayet edilmediğini, kararın HMK nın 439. maddesinde sayılan kurallara aykırı olduğunu ileri sürerek, dava konusu Hakem kararının iptaline karar verilmesini talep ve dava etmiştir.
 
 …
@@ -39,6 +41,8 @@ HMK'nın 439/4. maddesi uyarınca 10/03/2014 tarihli hakem kararının iptali da
 SONUÇ: Yukarıda açıklanan nedenlerle, davacıların temyiz itirazlarının reddi ile HUMK 438/son maddesi uyarınca kararın gerekçesi düzeltilerek ONANMASINA …
 
 ## Yargıtay 13. HD 2016/5293 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/219403200)
 
 Davacı, davalı şirket ile imzalanan “GSM Mobil Telefon Sistemi Kurulması ve İşletilmesi ile İlgili Lisans Verilmesine İlişkin İmtiyaz Sözleşmesi”nin, 8. maddesi gereğince, aylık brüt satışların %15’inin her ay Hazineye ödenmesi gerektiğini, davalı tarafından “bağlayıcı tarife belirleme işlemleri nedeniyle işletmecilere iade edilen bedeller üzerinden Hazine payı ve kurum masraflarına katkı payı ödenmemesi gerektiğine ilişkin olarak, kendileri, Hazine Müsteşarlığı ve Ulaştırma Bakanlığı aleyhine Milletlerarası Ticaret Odası Tahkim Mahkemesinde (ICC) 17371/GZ Referans numarası ile dava açıldığını, Hakem Heyetince oyçokluğu ile özet olarak “arabağlantı tarifelerinin geçmişe etkili olarak uygulanmasından kaynaklanan iadelerin Hazine Payı matrahına dahil edilmeyeceğine, iade edilen bu belgeler üzerinden Hazine Payı ( EHKP dahil) ve KMKP ödenmesine gerek olmadığına” Prof.
 Dr. . .. karşı oyu ile birlikte oyçokluğu ile karar verildiğini, söz konusu kararın Kurum aleyhine olan kısımlarının 4686 sayılı Milletlerarası Tahkim Kanunu'nun 15. maddesinin, başta “kamu düzeni” olmak üzere ilgili maddeleri gereğince iptal edilmesi gerektiğini ileri sürerek, 11.12.2011 tarih ve 17371/GZ Referans numaralı ICC (Uluslararası Tahkim Mahkemesi) tahkim kararının kurum aleyhine verilmiş olan 1,2,3, ve 4. maddelerinin iptal edilmesine karar verilmesini istemiş, birleşen davada da davacı ..., aynı davalıya karşı açmış olduğu davada, söz konusu tahkim kararının aynı gerekçelerle aleyhe olan kısımlarının iptalini talep etmiştir.
@@ -59,6 +63,8 @@ SONUÇ: Yukarda açıklanan nedenlerle, temyiz edilen hükmün, temyiz eden ası
 
 ## Yargıtay 11. HD 2014/15714 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/369320100)
+
 Davacılar vekili, davalı ile gerçek kişi davacıların davacı şirketin hissedarı olduklarını, davalının şirkette genel müdür iken zimmetine para geçirdiğinin anlaşılması üzerine taraflar arasında, davalının şirket hisselerini devretmesi, karşılığında genel kurulda ibra edilmesi yönünde 07.04.2005 tarihinde beyan başlıklı belgenin imzalandığını, bu anlaşma ile ayrıca davalının ibra edilmemesi halinde kendisine 2.000.000 USD cezai şart ödeneceğinin kararlaştırıldığını ve doğabilecek uyuşmazlıkların İTO Tahkim Kuralları ve hakemleri eliyle çözülmesinin kararlaştırıldığını, şirket genel kurulunda davalı ibra edilmiş ise de, …
 
 …
@@ -72,6 +78,8 @@ Mahkemece, HMK'nın 439/2. maddesinde hakem heyeti kararlarının hangi yönlerd
 SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacılar vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 13. HD 2011/2553 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/762142100)
 
 Davacılar, davalıya ait altı otelin yenilenmesi veya yıkılarak yeniden inşası ve dekore edilmesine yönelik projenin yönetim hizmetlerinin verilmesi için 15.01.2002 tarihli “Proje Yönetimi Sözleşmesi” imzalandığını, sözleşmeden kaynaklanan bir uyuşmazlık çıkması halinde tahkim yolu ile çözümlenmesinin hüküm altına alındığını, projenin başarılı bir şekilde yürütülürken davalının iç ilişkisinde otelleri satma kararı aldığını, hukuki ve haklı nedenler olmadığı halde 04.08.2005 tarihli ihtarname ile sözleşmeyi fesih ettiğini bildirdiğini, maddi ve manevi zararları ile ilgili açılan davada sözleşmenin tahkim ile ilgili hükmü gereğince oluşturulan hakem heyetinin 17.01.2008 tarihli kararı verdiğini, ancak, hakem heyetinin gerek sözleşmenin nitelenmesinde gerekse, …
 
@@ -91,6 +99,8 @@ SONUÇ:Yukarıda (1) nolu bentte yazılı nedenlerle davacının tüm, davalı-b
 
 ## Yargıtay 15. HD 2006/6790 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/860322100)
+
 Davacının sair temyiz itirazlarına gelince; temyize getirilen iptal sebeplerini İstanbul Atatürk Stadyumu Ek 4 Sözleşmesi kapsamındaki işler oluşturmaktadır. Hakem davasının davacısı olan yüklenici şirketler bu sözleşme uyarınca ödenmeyen imalât bedelini, bunun faizini ve yaptırılmayan işlerden dolayı uğranılan kâr kaybı ile faizinin tahsiline karar verilmesini istemişlerdir. Hakem heyetince tayin olunan bir bilirkişinin huzuruyla keşif icra olunup mahallinde inceleme yaptırılmış ve bilirkişiden rapor alınmıştır.
 
 …
@@ -101,6 +111,8 @@ Bu nedenle mahkemece; talep edilmeyen bir konuda karar verilmesi nedeniyle 4686 
 SONUÇ:Yukarda (1.)bentte açıklanan nedenlerle davacının sair temyiz itirazlarının reddine, (2.)bent gereğince kararın davacı İstanbul Olimpiyat Oyunları Hazırlık ve Düzenleme Kurulu lehine BOZULMASINA …
 
 ## İstanbul BAM 14. HD 2018/1042 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/437464300)
 
 Davacı vekili dava dilekçesinde özetle; müvekkili ile davalı ... arasında 12/01/2010 tarihli hisse alım anlaşması imzalandığını ve bu anlaşmada tahkim şartına ilişkin düzenleme bulunduğunu, yine müvekkili ile davalı ... ..., ... . ....... ve ... A.Ş. arasında imzalanan 12/01/2010 tarihli hissedarlar sözleşmesinin 13. maddesinde tahkim şartı düzenlendiğini, müvekkili ile davalı .. ..., .. . ve ... Elektrik ..
 A.Ş. arasında imzalanan 12/01/2010 tarihli hissedarlar sözleşmesinin tahkim şartı ihtiva ettiğini, bu kapsamda tahkim yargılamasının yapıldığı ICC Milletler Arası Ticaret Odası Tahkim Divanın 30/06/2014 tarihli ve ICC 018050/FM/MHM/EMT nolu davaya ilişkin kesin kararının verildiğini, davalı ... tarafından 1998 tarihli ICC Tahkim Kurallarının 29/2. maddesi tahtında düzeltilmesi için başvuruda bulunulduğunu, yine müvekkilinin 31/07/2014 tarihli yazıyla ICC Sekreterliğine kesin kararın düzeltilmesi için başvuruda bulunduğunu, ICC Milletler Arası Ticaret Odası Tahkim Divanının, ICC 018050/FM/MHM/EMT nolu davaya ilişkin 03/11/2014 tarihli ek karar uyarınca hüküm tesis ettiğini ve hükmün kesinleştiğini belirterek sonuçta, ICC Milletlerarası Tahkim Divanının 30/06/2014 tarihli ve 08050/FM/MHM/EMT dava nolu dosyasında verdiği karar ile iş bu kesin karara ek olan 03/11/2014 tarihli ek kararın MÖHUK ve Newyork Sözleşmesi uyarınca tenfizine karar verilmesini talep ve dava etmiştir.

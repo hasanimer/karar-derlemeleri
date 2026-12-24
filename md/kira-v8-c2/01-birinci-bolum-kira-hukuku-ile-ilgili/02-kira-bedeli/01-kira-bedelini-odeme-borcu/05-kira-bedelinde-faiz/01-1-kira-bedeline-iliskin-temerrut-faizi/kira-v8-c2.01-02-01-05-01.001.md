@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 3. HD 2025/1147 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1133339800)
+
 Hal böyle olunca, Mahkemece; tarafların hür iradeleri ile kararlaştırdıkları sözleşme şartlarının geçerli olduğu, tarafları bağlayacağı, kira sözleşmesinde ödeme zamanı ve vadesinde ödenmediği takdirde uygulanacak faiz oranının belirlendiği, bu nedenle **kira alacağına vade tarihinden itibaren sözleşmede kararlaştırılan faiz oranının uygulanması gerektiği** dikkate alınarak, hasıl olacak sonuca göre bir karar verilmesi gerekirken; eksik inceleme ve yanılgılı değerlendirme ile yazılı şekilde hüküm tesisi bozmayı gerektirmiştir.
 
 ## Yargıtay 3. HD 2019/7004 K.

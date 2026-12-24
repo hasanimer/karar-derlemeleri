@@ -31,14 +31,20 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2022/1574 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/847940700)
+
 Ancak, fazla çalışma, hafta tatili ile ulusal bayram ve genel tatil ücretlerinden karineye dayalı makul indirime gidilmesi sebebiyle reddine karar verilen miktar bakımından, kendisini vekille temsil ettiren davalı yararına avukatlık ücretine hükmedilemez. Zira, bu ücretlerden karineye dayalı indirim sonucu davalı lehine vekâlet ücretine hükmedilmesi hakkaniyete aykırı sonuçlara sebep olduğundan ve konuyla ilgili olarak Avukatlık Asgari Ücret Tarifesinde de herhangi bir kurala yer verilmediğinden, indirim nedeniyle reddine karar verilen miktar bakımından, kendisini vekille temsil ettiren davalı yararına avukatlık ücretine hükmedilmeyeceği açıktır.
 
 ## Yargıtay HGK 2014/651 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/84127000)
 
 Dairemiz kararlarında fazla çalışma ücretlerinden yapılan indirim kabul edilen fazla çalışma süresinden indirim olmakla davalı tarafın kendisini avukat ile temsil ettirmesi durumunda reddedilen kısım için davalı yararına avukatlık ücretine hükmedilmesi gerektiği ifade edilmişse de(Yargıtay 9.HD. 11.02.2010 gün 2008/ 17722 E, 2010/ 3192 K.) işçinin davasını açtığı veya ıslah yoluyla dava konusu arttırdığı aşamada mahkemece ne miktarda indirim yapılacağı bilenememektedir. Dairemizce 2011 yılı itibarıyla maktu ve nispi vekalet ücretlerinin yüksek oluşu da dikkate alınarak konunun yeniden ve etraflıca değerlendirilmesine gidilmiş ve her türlü indirimden kaynaklanan red sebebiyle davalı yararına avukatlık ücretine karar verilmesinin adaletsiz sonuçlara yol açtığı sonucuna varılmıştır. Özellikle seri davalarda indirim sebebiyle kısmen reddine karar verilen az bir miktar için dahi her bir dosyada zaman zaman işçinin alacak miktarını da aşan maktu avukatlık ücretleri ödetilmesi durumu ortaya çıkmaktadır.
 Yine daha önceki kararlarımızda fazla çalışma asıl alacaktan indirim sebebiyle red vekalet ücretine hükmedilmekte ancak Borçlar Kanununun 161/son, 325/son maddeleri ile 43 ve 44. maddelerine göre ve yine 5953 sayılı Yasada öngörülen yüzde beş fazla ödemelerden yapılan indirim sebebiyle reddine karar verilen miktar için avukatlık ücretine hükmedilmemekteydi. Bu durum uygulamada hakkaniyete aykırı sonuçlara yol açmaktadır. Konuyla ilgili olarak Avukatlık Asgari Ücret Tarifesinde bir kurala yer verilmediğinden Dairemizce eski görüşümüzden dönülmüş ve fazla çalışma alacağından yapılan indirimler nedeni ile reddine karar verilen miktar bakımından kendisini vekille temsil ettiren davalı yararına avukatlık ücretine hükmedilemeyeceği kabul edilmiştir.
 
 ## Yargıtay HGK 2013/852 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/77424700)
 
 Dairemiz önceki kararlarında fazla çalışma ücretlerinden yapılan indirim, kabul edilen fazla çalışma süresinden indirim olmakla, davalı tarafın kendisini avukatla temsil ettirmesi durumunda reddedilen kısım için davalı yararına avukatlık ücretine hükmedilmesi gerektiği kabul edilmekteydi (Yargıtay 9.HD. 11.02.2010 gün 2008/17722 E, 2010/3192 K.). Ancak, işçinin davasını açtığı veya ıslah yoluyla dava konusu arttırdığı aşamada, mahkemece ne miktarda indirim yapılacağı işçi tarafından bilinemeyeceğinden, Dairemizce 2011 yılı itibarıyla maktu ve nispi vekâlet ücretlerinin yüksek oluşu da dikkate alınarak konunun yeniden ve etraflıca değerlendirilmesine gidilmiş, bu tür indirimden kaynaklanan ret sebebiyle davalı yararına avukatlık ücretine karar verilmesinin adaletsizliğe yol açtığı sonucuna varılmıştır. Özellikle seri davalarda indirim sebebiyle kısmen reddine karar verilen az bir miktar için dahi her bir dosyada zaman zaman işçinin alacak miktarını da aşan maktu avukatlık ücretleri ödetilmesi durumu ortaya çıkmaktadır.
 Yine daha önceki kararlarımızda, yukarıda değinildiği üzere fazla çalışma alacağından yapılan indirim sebebiyle ret vekâlet ücretine hükmedilmekle birlikte, Borçlar Kanununun 161/son, 325/son, 43 ve 44 üncü maddelerine göre, yine 5953 sayılı Yasada öngörülen yüzde beş fazla ödemelerden yapılan indirim sebebiyle reddine karar verilen miktar için avukatlık ücretine hükmedilmemekteydi. Bu durum uygulamada hakkaniyete aykırı sonuçlara neden olduğundan ve konuyla ilgili olarak Avukatlık Asgari Ücret Tarifesinde de herhangi bir kurala yer verilmediğinden, Dairemizce eski görüşümüzden dönülmüş ve fazla çalışma alacağından yapılan indirim nedeniyle reddine karar verilen miktar bakımından, kendisini vekille temsil ettiren davalı yararına avukatlık ücretine hükmedilemeyeceği kabul edilmiştir.
@@ -49,21 +55,29 @@ Hal böyle olunca, Bölge Adliye Mahkemesince; davacının davalı şirkete kar�
 
 ## Yargıtay 4. HD 2025/16249 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1206416200)
+
 … Aynı Tarifenin 13 üncü maddesinde, Tarifenin ikinci kısmının ikinci bölümünde gösterilen hukuki yardımların konusu para veya para ile değerlendirilebiliyor ise avukatlık ücreti, davanın görüldüğü mahkeme için Tarifenin ikinci kısmında belirtilen maktu ücretlerin altında kalmamak kaydıyla Tarifenin üçüncü kısmına göre belirleneceği ancak hükmedilen ücretin kabul veya reddedilen miktarı geçemeyeceği hüküm altına alınmıştır.
 
 Dosya kapsamından; mahkemece manevi tazminat talebinin kısmen kabulüne karar verildiği, ancak reddedilen kısım yönünden kendisini vekil ile temsil ettiren davalı ... yararına vekalet ücretine hükmedilmediği anlaşılmıştır. …
 
 ## Yargıtay 4. HD 2025/16119 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1189318000)
+
 Kabule göre; Yasal, hakkaniyet ve takdiri indirimler nedeni ile davanın kısmen kabul edilmesi halinde, indirimden dolayı reddedilen kısım yönünden davalı yararına vekalet ücreti takdir edilip edilmeyeceği önem kazanmaktadır. Kısmen reddedilen miktar, Borçlar Kanunu'nun 51. maddesinden kaynaklanan bir indirim ise indirim miktarı yasadan kaynaklandığından bu indirim nedeni ile davalı yararına vekalet ücreti takdir edilemeyecektir. Şu durumda; yerel mahkemece, kısmen reddedilen miktarın, asıl alacaktan takdiri indirim yapılması nedeniyle yasadan kaynaklandığı ve bu durumda davalı yararına vekalet ücreti takdir edilemeyeceği nazara alınarak karar verilmesi gerekirken, yazılı olduğu şekilde, TBK'nın 51 maddesi gereğince yapılan indirimden dolayı reddedilen kısım için davalılar yararına vekalet ücretine hükmedilmesi doğru olmadığından kararın bozulmasına karar verilmiştir.
 
 ## Yargıtay 4. HD 2025/15057 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1201144300)
 
 Karar tarihinde yürürlükte olan Avukatlık Asgari Ücret Tarifesi'nin 10. maddesi manevi tazminat davalarında avukatlık ücretini düzenlemiş olup, anılan maddenin ikinci fıkrasında davanın kısmen reddi durumunda, karşı taraf vekili yararına bu Tarifenin üçüncü kısmına göre hükmedilecek ücretin davacı vekili lehine belirlenen ücreti geçemeyeceği hüküm altına alınmış olmakla, mahkemece bozmaya uyularak kısmen kabul kararı verilmesine rağmen reddedilen miktar gözetilerek davalı lehine vekalet ücreti takdir edilmesi gerekirken bu husus üzerinde durulmamış olması doğru görülmemiş, kararın bu nedenle davalı yararına bozulması gerekmiştir.
 
 … İlk Derece Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile bozma ilamına uyulmasına karar verildiği, davaya konu olayda davacı ...'in %75 oranında, davalı ...'un ise %25 oranında kusurlu olduğu, yaya davacı ...'in meydana gelen kaza sebebiyle basit tıbbi müdahale ile giderilemeyecek şekilde yaralandığı, sürekli maluliyetinin %53 olduğu, iyileşme süresinin olay tarihinden itibaren 9 aya kadar uzayabileceği, bu durumda davacıda meydana gelen maluliyetin oranı, tarafların sosyal ve ekonomik durumları, kusur oranları gibi hususlar ile manevi tazminatın mahiyeti ve Yargıtay bozma ilamı dikkate alınarak davanın kısmen kabulüne, 30.000,00 TL manevi tazminatın haksız fiil tarihi olan 10.12.2011 tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan alınarak davacı tarafa verilmesine, fazlaya ilişkin talebin reddine karar verilmiştir. …
 
 ## Yargıtay 4. HD 2025/14681 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188370000)
 
 … 2. Yasal, hakkaniyet ve takdiri indirimler nedeni ile davanın kısmen kabul edilmesi halinde, indirimden dolayı reddedilen kısım yönünden davalı yararına vekalet ücreti takdir edilip edilmeyeceği önem kazanmaktadır. Kısmen reddedilen miktar, 6098 sayılı Türk Borçlar Kanunu'nun 51... nci maddelerinden kaynaklanan bir indirim ise indirim miktarı yasadan kaynaklandığından bu indirim nedeni ile davalı yararına vekalet ücreti takdir edilemeyecektir.
 
@@ -75,13 +89,19 @@ Karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi’nin 13
 
 ## Yargıtay 9. HD 2025/10048 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1196870800)
+
 Öte yandan karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi'nin (AAÜT) 10/4 hükmünde, "Manevi tazminat davasının, maddi tazminat veya parayla değerlendirilmesi mümkün diğer taleplerle birlikte açılması durumunda; manevi tazminat açısından avukatlık ücreti ayrı bir kalem olarak hükmedilir." düzenlemesi mevcut olup buna göre İlk Derece Mahkemesince davacının diğer taleplerinin yanında manevi tazminat talebinin kısmen kabulüne karar verilmesine karşın manevi tazminat açısından ayrı bir kalem olarak vekâlet ücretine hükmedilmemesi hatalı olup bozmayı gerektirir.
 
 ## Yargıtay 3. HD 2025/5771 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188896000)
+
 Fazla çalışma, ulusal bayram ve genel tatil alacaklarından yapılan takdiri indirimlerden dolayı reddine karar verilen miktar bakımından kendisini vekille temsil ettirmiş olan davalı yararına vekalet ücretine hükmedilemez. Somut uyuşmazlıkta, takdiri indirim sebebiyle red kısmı hariç tutularak vekalet ücretine hükmedilmesi gerekirken davalı lehine takdiri indirim sebebiyle red kısmı dahil edilerek vekalet ücretine hükmedilmiş olması usul ve kanuna aykırı olup, kararın bozulmasını gerektirir.
 
 ## Yargıtay 4. HD 2025/2474 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1132862000)
 
 … (Çelikoğlu, Cengiz Topel, “Karşı Tarafa Tahmil Olunan Avukatlık Ücretinin Hukuki Niteliği”, Dokuz Eylül Üniversitesi Hukuk Fakültesi Dergisi 16, Temmuz (Temmuz 2014): 1093-1139, s.1104, 1105, 1106, 1112)
 
@@ -103,6 +123,8 @@ V. KARAR
 
 ## Yargıtay 11. HD 2024/9145 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1106089800)
+
 … V. TEMYİZ İNCELEMESİ
 
 1\. Uyuşmazlık ve Hukuki Nitelendirme
@@ -119,14 +141,20 @@ Yapılan yargılama ve saptanan somut uyuşmazlık bakımından uygulanması ger
 
 ## Yargıtay 4. HD 2024/3931 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1077556400)
+
 Şu durumda; mahkemece 13.10.2020 tarihli karar ile %18 maluliyet oranına göre hesap edilen sürekli işgöremezlik tazminatına hükmedildiği, davacı tarafça kararın temyiz edilmediği, Dairemizin 14.10.2021 günlü bozma ilamı ile davacı lehine %18 maluliyet oranı üzerinden sürekli işgöremezlik tazminatına hükmedilmesi hususunun kesinleştiği ve %18 maluliyet oranı bakımından davalı sigorta şirketi yararına usuli kazanılmış hak oluştuğu anlaşılmasına göre, Yargıtay bozma ilamından sonra mahkemece davacı tarafından açılan ek dava ile talep edilen %26 oranlı maluliyet raporu ile ilk alınan %18 maluliyet raporu arasındaki farktan kaynaklanan 23.085,40 TL bakiye sürekli işgöremezlik tazminatının reddine karar verilmesi gerekirken yanılgılı değerlendirmeyle, yazılı olduğu şekilde karar verilmiş olması doğru görülmemiştir. Kararın bu nedenle bozulması gerekmiştir. 3-Davacı vekilinin temyiz itirazlarına gelince; davacı lehine hesaplanan tazminattan, davacının müterafik kusuru nedeniyle mahkeme tarafından yapılan indirim sonucu belirlenen tazminat tutarları hüküm altına alınırken, davanın kısmen reddine karar verildiğinden, davalı taraf lehine vekalet ücretine hükmedilmiştir.
 Oysa, yasal düzenlemeler gereği, TBK'nun 51. ve 52. maddelerinden kaynaklanan hakkaniyet ve takdiri indirimler nedeniyle, davanın kısmen reddedilmesi halinde, indirimden dolayı reddedilen kısım için davalı yararına vekalet ücreti takdir edilemeyeceğinin gözönüne alınması gerekirken, davalı yararına müterafik kusur indiriminden dolayı reddedilen kısım için vekalet ücretine hükmedilmesi doğru değildir..." gerekçesi ile hükmün bozulmasına karar verilmiştir.
 
 ## Yargıtay 4. HD 2024/1675 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1115027300)
+
 Somut davada, davacı idare lehine hesaplanan tazminattan, mahkemece yapılan indirim sonucu belirlenen maddi tazminat tutarı hüküm altına alınırken, davanın kısmen reddine karar verildiğinden, davalı lehine vekalet ücretine hükmedilmiştir. Oysa, yasal düzenlemeler gereği 6098 sayılı TBK’nın 51 ve (BK. 43) maddelerinden kaynaklanan hakkaniyet ve takdiri indirimler nedeniyle davanın kısmen reddedilmesi halinde, indirimden dolayı reddedilen kısım için davalı yararına vekalet ücreti takdir edilemeyeceğinin göz önüne alınması gerekirken, hesaplanan tazminattan yapılan hakkaniyet indiriminden dolayı reddedilen kısım için vekalet ücretine hükmedilmesi doğru olmamıştır. Ne var ki belirlenen bu yanılgının giderilmesi yeniden yargılamayı gerektirmediğinden, 6100 sayılı Kanun'un geçici 3 üncü maddesinin ikinci fıkrası atfıyla uygulanmasına devam olunan mülga 1086 sayılı Kanun'un 438 inci maddesinin yedinci fıkrası hükmü uyarınca Mahkeme kararının düzeltilerek onanması gerekmiştir.
 
 ## Yargıtay 11. HD 2024/1608 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1020416600)
 
 … V. TEMYİZ
 
@@ -156,6 +184,8 @@ Uyuşmazlık, endüstriyel tasarıma tecavüz ve haksız rekabetin tespiti, önl
 
 ## Yargıtay 3. HD 2024/1508 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1081088800)
+
 … 4. Karar tarihinde yürürlükte bulunan 2022 yılı Avukatlık Asgari Ücret Tarifesinin (AAÜT) 10 uncu maddesi.
 
 3\. Değerlendirme
@@ -166,11 +196,15 @@ Temyizen incelenen karar, tarafların karşılıklı iddia ve savunmalarına, da
 
 ## Yargıtay 11. HD 2024/628 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1017025200)
+
 … 2. Karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesinin "Manevi Tazminat Davalarında Ücret" başlıklı 10 uncu maddesinde manevi tazminat davalarında avukatlık ücretinin, hüküm altına alınan miktar üzerinden Tarifenin üçüncü kısmına göre belirleneceği, davanın kısmen reddi durumunda, karşı taraf vekili yararına Tarifenin üçüncü kısmına göre hükmedilecek ücretin, davacı vekili lehine belirlenen ücreti geçemeyeceği, bu davaların tamamının reddi durumunda avukatlık ücretinin Tarifenin ikinci kısmının ikinci bölümüne göre hükmolunacağı düzenlenmiştir.
 
 Karşı davacılar dava dilekçelerinde her bir ... kişi için 10.000,00'... TL'den toplam 30.000,00 TL manevi tazminatın tahsilini istemiş, Mahkemece, ... kişi karşı davacılar yararına 5.000,00'... TL manevi tazminata hükmedilmiştir. Bu haliyle her bir ... kişi karşı davacının manevi tazminat talepleri ayrı ayrı 5.000,00 TL yönünden kabul, 5.000,00 TL yönünden reddedilmiştir. Bu durumda reddedilen manevi tazminat talepleri yönünden her bir ... kişi karşı davacının ayrı ayrı vekalet ücreti ile sorumlu tutulması gerekirken karşı davada, reddedilen manevi tazminat talebi yönünden 5.000,00 TL vekalet ücretinin davalı-karşı davacılardan alınarak, alınarak davacı-karşı davalıya verilmesine dair hüküm tesisi ile ... bir vekalet ücreti taktiri bozmayı gerektirir. …
 
 ## Yargıtay 3. HD 2024/342 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1010860000)
 
 … V. TEMYİZ
 
@@ -202,6 +236,8 @@ Elektrik çarpmasına bağlı gerçekleşen yaralanma nedeniyle açılan eldeki 
 
 ## Yargıtay 11. HD 2024/325 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1059718300)
+
 … A. Temyiz Yoluna Başvuranlar
 
 Bölge Adliye Mahkemesinin yukarıda belirtilen kararına karşı süresi içinde taraf vekilleri temyiz isteminde bulunmuştur.
@@ -230,9 +266,13 @@ Uyuşmazlık, haksız rekabetin men'i, kaldırılması, engellenmesi ile maddi v
 
 ## Yargıtay 4. HD 2023/6542 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1013413800)
+
 Yukarıda bahsi geçen yasal düzenlemeler gereği 6098 sayılı Türk Borçlar Kanunu’nun (TBK) 51 inci ve 52 inci maddelerinden kaynaklanan takdiri indirim nedenlerinden olan hatır taşıması indirimi nedeniyle davanın kısmen reddedilmesi halinde, reddedilen kısım için davalı yararına vekalet ücreti takdir edilemeyeceği göz önüne alınması gerekirken, hatalı şekilde davalı ... yararına reddedilen kısım için vekalet ücretine hükmedilmiş olması doğru olmamıştır.
 
 ## Yargıtay 4. HD 2023/6088 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1006017100)
 
 … Ne var ki, belirlenen bu yanılgının giderilmesi yeniden yargılamayı gerektirmediğinden, mahkeme kararının, 6100 sayılı Kanun'un geçici 3 üncü maddesinin ikinci fıkrası atfıyla uygulanmasına devam olunan mülga 1086 sayılı Kanun'un 438 inci maddesinin yedinci fıkrası hükmü gereğince düzeltilerek onanması uygun görülmüştür.
 
@@ -242,11 +282,15 @@ VI. KARAR
 
 ## Yargıtay 9. HD 2023/5822 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/917229600)
+
 Karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi'nin (Tarife) 10 uncu maddesi; “Manevi tazminat davalarında avukatlık ücreti, hüküm altına alınan miktar üzerinden Tarifenin üçüncü kısmına göre belirlenir. Davanın kısmen reddi durumunda, karşı taraf vekili yararına Tarifenin üçüncü kısmına göre hükmedilecek ücret, davacı vekili lehine belirlenen ücreti geçemez. Bu davaların tamamının reddi durumunda avukatlık ücreti, Tarifenin ikinci kısmının ikinci bölümüne göre hükmolunur. Manevi tazminat davasının, maddi tazminat veya parayla değerlendirilmesi mümkün diğer taleplerle birlikte açılması durumunda; manevi tazminat açısından avukatlık ücreti ayrı bir kalem olarak hükmedilir.” şeklinde, 13 üncü maddesi ise;
 “Bu Tarifenin ikinci kısmının ikinci bölümünde gösterilen hukuki yardımların konusu para veya para ile değerlendirilebiliyor ise avukatlık ücreti, davanın görüldüğü mahkeme için bu Tarifenin ikinci kısmında belirtilen maktu ücretlerin altında kalmamak kaydıyla (7 nci maddenin ikinci fıkrası, 10'uncu maddenin üçüncü fıkrası ile 12'nci maddenin birinci fıkrası, 16'ncı maddenin ikinci fıkrası hükümleri saklı kalmak kaydıyla) bu Tarifenin üçüncü kısmına göre belirlenir. Ancak, hükmedilen ücret kabul veya reddedilen miktarı geçemez. Maddi tazminat istemli davanın kısmen reddi durumunda, karşı taraf vekili yararına bu Tarifenin üçüncü kısmına göre hükmedilecek ücret, davacı vekili lehine belirlenen ücreti geçemez. Maddi tazminat istemli davaların tamamının reddi durumunda avukatlık ücreti, bu Tarifenin ikinci kısmının ikinci bölümüne göre hükmolunur.” şeklinde düzenlenmiştir.
 Somut uyuşmazlıkta dava konusu manevi tazminat talebinin tamamının reddine karar verildiği görülmekle; yukarıda işaret edildiği üzere işsizlik sigortası alacağının da reddi gerekeceğinden reddedilen işsizlik sigortası alacağı talebi yönünden Tarife'nin 13 üncü maddesi uyarınca, reddedilen manevi tazminat talebi yönünden ise Tarife'nin 10 uncu maddesi uyarınca ayrı ayrı vekâlet ücretine hükmedilmesi gerektiği de göz önünde bulundurularak hüküm kurulması gerekmektedir.
 
 ## Yargıtay 4. HD 2023/4857 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/990430300)
 
 Hukuk Dairesi tarafından kaldırılan kararda hatır ve müterafik kusur indirimi uygulanmasına rağmen kararı istinaf edilmediği, hatır taşımasının olmadığına ve müterafik kusurun bulunmadığına ilişkin istinaf nedenleri yerinde olmadığı; davalı ... şirketi yönünden, SGK tarafından davacılara ödenen ölüm aylığının tamamının peşin sermaye değerinin tazminattan indirildiği, indirimin hatır ve kusurdan sonra yapıldığı ve reddedilen tazminattan taraflarına vekalet ücreti gerektiğine yönelik istinafında davacılara yapılan ölüm aylığı ödemeleri nedeniyle, SGK tarafından haklarında Ankara 13. Asliye İş Mahkemesine dava açıldığından bahisle yapılan ödemenin, hesaplanacak tazminattan indirilmesi talep edildiği, mahkemece bu karardan önce verilen ve davalının istinafı üzerine Ankara Bölge Adliye Mahkemesi 22.
 Hukuk Dairesi tarafından kaldırılan ilk derece mahkemesi kararında davacılara bağlanan ölüm aylığının peşin sermaye ödemesinin yarısının tazminattan indirilerek tazminatın belirlenmesine karar verildiği, kararın davacılar tarafından istinaf edilmediği gibi aksine peşin sermaye değerinin yarı oranında indirilmesinin yasaya uygun olduğu, SGK tarafından yapılan indirimin peşin sermaye değerinin %50'si kadar yapılmış olması, rücu edilebilmesi halinde, yapmış olduğu ödemenin kusuruna isabet eden miktarın %50'si kadarı SGK tarafından rücu edebileceğinden, tazminat miktarından da bu nedenle rücuya tabi olan kısmın indirilebileceğinden davalı vekilinin, SGK tarafından davacılara ödenen ölüm aylığının tamamının peşin sermaye değerinin, tazminattan rücu edilmesi gerektiği, bu indiriminde hatır ve müterafik kusur indiriminden sonra yapılması gerektiğine ilişkin itirazları yerinde görülmediği; mahkemece hükme esas alınan raporda davacı eşin evlenme ihtimali %17 kabul edilerek tazminattan indirim yapılmış olduğu, hakimin takdiri indirimine dayalı olarak reddedilmiş olmasına göre reddedilen kısım üzerinden davalı lehine vekalet ücreti takdir edilmemiş olmasında isabetsizlik görülmediğinden
@@ -254,6 +298,8 @@ istinaf taleplerinin reddine; mahkemece SGK tarafından, davacılara bağlanan �
 ATM'nin (2016/668 Esasında kayıtlı iken) birleşen dava dosyasında, davanın reddine, esas, davanın kısmen kabulü ile 171.037,57 TL'nin ( davacılardan Zeynep için 111.171,10 TL, Yiğit için 26.334,75 TL, Ayşenur için 33.531,72 TL olmak üzere) 12/03/2014 dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsili ile davacılara verilmesine karar verilmiştir.
 
 ## Yargıtay 11. HD 2023/3877 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1111903900)
 
 … V. TEMYİZ
 
@@ -280,6 +326,8 @@ Uyuşmazlık, Türk Patent ve Marka Kurumu nezdinde davacı adına tescilli 2005
 1.Bölge adliye mahkemelerinin nihai kararlarının bozulması 6100 sayılı Kanun’un 371 inci maddesinde yer alan sebeplerden birinin varlığı hâlinde mümkündür. …
 
 ## Yargıtay 11. HD 2023/2178 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/932791000)
 
 … Hukuk Dairesi'nin 29.01.2018 tarih, 2018/79 E. - 2018/110 K. sayılı tedbir kararının kaldırılmasına, teminatın karar kesinleştiğinde yatıran tarafa iadesine karar verilmiştir.
 

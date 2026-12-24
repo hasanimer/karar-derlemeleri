@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay İDDK 2021/3617 E., 2022/389 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/794376500)
+
 Uyuşmazlığa konu işlemin gerekçesi olarak ileri sürülen diğer hususların ise, kamulaştırma işlemi açısından mevzuatta öngörülen koşullar arasında değerlendirilemeyeceği, imar planlarında da herhangi bir kamusal kullanıma ayrılmayan ve hukuken kamulaştırılması mümkün olmayan taşınmaz açısından acele kamulaştırma işlemi de tesis edilemeyeceği sonucuna ulaşıldığından, Kamulaştırma Kanunu'na aykırı dava konusu kararda hukuka uyarlık görülmemiştir.
 
 Diğer yandan, 2942 sayılı Kanun'un 27. maddesi incelendiğinde, kamulaştırma işlemlerinde öngörülen yöntemlerin bir kısmının uygulanmayarak taşınmaza acele el konulabilmesi yolu istisnai olarak başvurulabilecek bir yöntem olarak düzenlendiğinden, madde hükmü ile acele kamulaştırmada olağan kamulaştırmaya oranla özel koşulların varlığı aranmış ve üç durumda acele kamulaştırma yolu ile taşınmaza el konulmasına olanak tanınmıştır. Bu koşullardan ikisi Milli Müdafaa Mükellefiyeti Kanunu'nun uygulanmasında yurt savunması ihtiyacına veya özel kanunlarda öngörülen olağanüstü durumlarda gerekli olması halleri şeklinde açıkça sayılmak suretiyle üstün kamu yararının ve kamu düzeninin korunmasının gerçekleştirilmesi amacıyla acele kamulaştırma yoluna gidilebileceği belirtilmiştir.
@@ -34,5 +36,7 @@ Olayda, ilk olarak 02/10/2009 tarih ve 27364 sayılı Resmi Gazete'de yayımlana
 Bu itibarla, temyiz isteminin kabulü ile temyize konu kararın bozulmasına ve dava konusu işlemin iptaline karar verilmesi gerektiği oyuyla …
 
 ## Danıştay 6. D. 2020/4518 E., 2021/11245 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/696848100)
 
 Bu durumda; kamu yatırımı olan proje ile Ülke ekonomisinin büyümesine katkı sağlaması, yabancı yatırımcıların Ülkeye yatırım yapmalarının önünün açılması ve bu suretle Ülkemizdeki istihdamın artırılması hedefleri dikkate alındığında kamu yararının varlığı açık olduğu gibi, davacılar tarafından imza altına alınan protokoller doğrultusunda taahhüt ettikleri inşaata dava konusu acele kamulaştırma kararının alındığı tarihe kadar başlanılmadığı, dava konusu parselin proje alanının tam ortasında kaldığı ve proje bütünlüğü bakımından proje paydaşlarının tümü tarafından binaların tamamının yapılması gerekliliği hususları da göz önüne alındığında, inşaatı belirli bir aşamaya gelen İstanbul Finans Merkezi Projesinin bir an evvel tamamlanması amacıyla yapılacak kamulaştırmada acelelik halinin bulunduğu sonucuna varıldığından, taşınmaza el konulmasına imkan veren dava konusu Cumhurbaşkanı kararında hukuka aykırılık bulunmamaktadır.

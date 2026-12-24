@@ -26,19 +26,27 @@ Eski imalatlardan gelen gazlar ocağa ani, öngörülemez ve baskın bir şekild
 
 ## Danıştay 13. D. 2023/3623 E., 2025/1917 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182783800)
+
 Öte yandan, davacı tarafından düzenlenen dilekçelere bakıldığında; Enerji ve Tabii Kaynaklar Bakanlığı ile 28/10/1998 tarihli İmtiyaz Sözleşmesinin; BOTAŞ ile 19/11/1999 tarihli Gaz Satış Anlaşmasının imzalandığının ve TEAŞ ile 19/11/1999 tarihli ESA'nın parafe edildiği; 4501 sayılı Kamu Hizmetleri İle İlgili İmtiyaz Şartlaşma ve Sözleşmelerinden Doğan Uyuşmazlıklarda Tahkim Yoluna Başvurulması Halinde Uyulması Gereken İlkelere Dair Kanun'un 22/01/2000 tarih ve 23941 sayılı Resmî Gazete'de yayımlanarak yürürlüğe girmesi ile anılan Kanunda öngörülen şartlar dâhilinde özel hukuk hükümlerine tâbi olmak için Enerji ve Tabii Kaynaklar Bakanlığına başvuru yaptıkları, adı geçen Bakanlığın özel hukuk hükümlerine göre düzenlenecek "Uygulama Sözleşmesi"ni uzunca bir süre müzakere konusu yaptığı, bu müzakerelerde davalı Bakanlığın öne sürdüğü taleplerin hepsinin taraflarınca kabul edildiği;
 28/10/2000 tarih ve 24214 sayılı Resmî Gazete'de yayımlanan 2000/1397 sayılı Bakanlar Kurulu Kararıyla projenin özel hukuk hükümlerinden yararlandırılmasının onaylandığı ve Uygulama Sözleşmesi ekleri üzerinde çalışmaya başlanıldığı, Bakanlığın talepleri doğrultusunda hazırlanıp parafe edilen Bakanlar Kurulu'na da sunularak onaylanmış olan Uygulama Sözleşmesine rağmen Bakanlığın sözleşmeyi tekrar müzakereye açtığı ve mâkul ölçüleri aşan başka taleplerde bulunduğu, bu süreçte 4628 sayılı Kanun'un yürürlüğe girdiği, Bakanlığın 4501 sayılı Kanun'da sözleşmelerin müzakeresi için öngörülen üç aylık sürenin dolmasına dört gün kala daha önce üzerinde mutabık kalınan sözleşme yerine farklı hükümleri içeren yeni bir uygulama sözleşmesini parafe etmek üzere taraflarına gönderdiği, kendilerinin daha önceki hükümlerden farklı hususları içeren kısımları çıkartmak suretiyle sözleşmeyi parafe edip 27/04/2001 tarihinde Bakanlığa gönderdiklerini, ancak Bakanlığın 31/05/2001 tarih ve 8094 sayılı yazısıyla Uygulama Sözleşmesi üzerinde mutabık kalınamadığını bildirdiği; kendilerinin projenin gerçekleştirilmesi için iyi niyetli her türlü çabayı gösterdikleri, davalı idarenin dava konusu Protokolden de
 anlaşılacağı üzere projenin gerçekleştirilmesi yönündeki iradesinin aslında çok uzun zaman önce ortadan kalktığından bahisle projenin davalı idarenin kusuru nedeniyle gerçekleştirilemediğinin tespitinin talep edildiği, davacının iddialarının daha çok 4501 sayılı Kanun'un yürürlüğe girdikten sonraki döneme ilişkin olduğu görülmektedir.
 
 ## Danıştay 1. D. 2000/68 E., 2000/76 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17864300)
+
 Sözleşmesi Danıştay onayından geçmiş ancak henüz imzalanmamış, Bakanlıkça tarife onayı alınmış, ancak diğer aşamalarda idari işlemleri devam etmekte olan ve Bakanlığa müracaat edilmiş olup da teklifleri halen değerlendirme aşamasında bulunan projelerin, 4501 sayılı Kamu Hizmetleri ile İlgili İmtiyaz Şartlaşma ve Sözleşmelerinden Doğan Uyuşmazlıklarda Tahkim Yoluna Başvurulması Halinde Uyulması Gereken İlkelere Dair Kanunun Geçici 1 inci maddesi gereğince, bu Kanunun yürürlüğe girmesinden önce başlatılmış proje ve işler olarak mütalaa edilip edilemeyeceği hususunda düşülen duraksama konusunda istişari düşünce istemine ilişkin Başbakanlık Kanunlar ve Kararlar Genel Müdürlüğünün 14.4.2000 günlü ve 1783 sayılı yazısının eki Enerji ve Tabii Kaynaklar Bakanlığı Enerji İşleri Genel Müdürlüğünün 11.4.2000 günlü ve 1676 sayılı yazısında aynen:
 
 ## Danıştay 1. D. 2000/60 E., 2000/55 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/18219600)
+
 Düşünce bildirilmesi istenilen Sözleşme Taslağının daha önce Danıştay'ca incelenmediği, Devlet Planlama Teşkilatı Müsteşarlığının 3.8.1999 günlü ve 2719 sayılı yazısında Pamuk Regülatörü ve Hidroelektrik Santralının 3096 sayılı Kanun çerçevesinde tesisi ve işletilmesinin uygun görüldüğünün bildirilmesi üzerine, Enerji ve Tabii Kaynaklar Bakanlığının istem yazısında, Bakanlık ile Şirket arasında imzalanacak olan İmtiyaz Sözleşmesinin mutabakata varılan bir örneğinin sunulduğu, firmanın özel hukuk ve tahkim ile ilgili bir talebi olmadığı belirtilerek, 3096 ve 4047 sayılı Kanunlar çerçevesinde yap-işlet-devret modeline göre hazırlanan sözleşme taslağı hakkında düşünce bildirilmesinin talep edildiği anlaşılmaktadır.
 
 ## Yargıtay HGK 2008/572 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16679000)
 
 Davalı MTA Genel Müdürlüğü vekili cevap dilekçesinde; kopan boruyu davacı idarenin temin ettiğini, fabrika hatası olduğunu, davanın reddine karar verilmesini cevaben istemiştir.
 
@@ -75,6 +83,8 @@ V. SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davacı vekilin
 
 ## Yargıtay 3. HD 2025/1519 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1163482600)
+
 Davacı vekili; davacı şirket ile davalı avukat arasında 28.04.2020 tarihli tahkim-danışmanlık hizmet sözleşmesi imzalandığını, yapılan karşılıklı anlaşma ile vekalet ilişkisinin sonlandırılmasına karar verildiğini, 24.07.2020 tarihinde davalı tarafın vekillikten azledildiğini, akabinde davalı tarafça İstanbul Tahkim Merkezine yapılan başvuru neticesinde 02.03.2021 tarihinde davanın kısmen kabulüne karar verildiğini, kararın Ankara 16.
 
 …
@@ -87,6 +97,8 @@ Hakem kararı nihaidir." şeklinde düzenlemenin yer aldığı, taraflar arasın
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 371. maddesi davacı yararına BOZULMASINA …
 
 ## Yargıtay 4. HD 2024/800 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1024817500)
 
 Davacı vekili dava dilekçesinde; 25.10.2021 tarihinde davacı yayaya davalı nezdinde ZMMS poliçesi olan aracın çarpması sonucu oluşan trafik kazasında davacının yaralanarak malul kaldığını belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik 100,00 TL sürekli iş göremezlik tazminatının temerrüt tarihinden itibaren işleyecek avans faiziyle birlikte davalıdan tahsilini talep etmiş; ıslah dilekçesi ile talebini toplam 430.000,00 TL'ye yükseltmiştir.
 
@@ -106,6 +118,8 @@ Değerlendirme bölümünün (2) numaralı bendinde açıklanan sebeplerle daval
 
 ## Yargıtay 3. HD 2024/212 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/999767100)
+
 Davacı vekili; davacının avukat olduğunu, taraflar arasında 25.09.2007 tarihli avukatlık sözleşmesi imzalandığını, sözleşmenin 2 nci maddesine göre, davalının taraf olduğu Ermenek Barajı, Fırtına Hes İnşaatı ve Ankara Hipodrom işlerine ilişkin dava dosyalarında davalıya hukuki yardımda bulunmayı ve ayrıca sürekli hukuki danışmanlık hizmeti vermeyi üstlendiğini, genel hukuki danışmanlık hizmetlerine karşılık olarak aylık net 2.000,00 TL ile sözleşmenin 2 nci maddesinde belirtilen dava dosyalarından dolayı da, kazanılan değer üzerinden sözleşmede kademeli olarak gösterilen oranlarda ayrıca ücret ödeneceğinin kararlaştırıldığını, taraflar arasında aylık ücretin yıllık artışı hususunda bir mutabakata varılamadığını, davalı şirketin bir süre sonra aylık danışmanlık ücretlerini ödemediğini, buna rağmen müvekkilinin vekalet görevine devam ettiğini, ancak davalı tarafından haksız bir şekilde başarısızlıkla suçlandığını, hak ettiği ücretler de ödenmediğinden 23.11.2009 tarihli ihtarla sözleşmeyi feshederek haklı olarak istifa ettiğini, haklı istifa nedeniyle aylık ve kademeli olarak ödenmesi gereken ücret ve ayrıca karşı taraf vekalet ücretlerinin ödenmesi gerektiğini ileri sürerek, fazlaya
 ilişkin hakları saklı kalmak kaydıyla şimdilik 150.000,00 TL'nin 23.11.2009 tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsiline karar verilmesini istemiştir.
 
@@ -123,6 +137,8 @@ Yine sözleşmenin devamında sözleşme bedeli başlığı altında üçünde m
 Vekalet ücretine konu Ankara 1. Asliye Ticaret Mahkemesinin 2008/507 Esas sayılı dosyasının incelenmesinde; tarafların sulh oldukları, davacının davadan feragati nedeniyle 02.01.2009 tarihinde feragat nedeniyle davanın reddine ve taraf vekillerinin beyanları göz önüne alınarak vekalet ücreti takdirine yer olmadığına karar verildiği görülmüştür. Davacı vekili 23.11.2009 tarihli ihtarı ile bu dava dosya nedeniyle kanuni vekalet ücreti talep etmiş olup …
 
 ## Yargıtay 11. HD 2023/4102 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/955919400)
 
 Davacı vekili dava dilekçesinde;
 AGILENT marka, AG6470AA model LC-MS/MS cihazın davalı ... tarafından Leasing All Risks Sigorta Poliçesi kapsamında sigortalandığını, 09.12.2019 tarihinde cihazın arızalandığından davalı ... şirketine arıza bildiriminde bulunulduğunu, ancak talebin işleme alınmasına rağmen davalı yanca müvekkili şirkete ekspertiz raporu tebliğ edilmediğini ve herhangi bir ödeme yapılmadığını, uzun süreli cihaz kullanılmadığından, tüm masrafları karşılanmak üzere müvekkili şirket tarafından tamirinin yapıldığını, ödenen toplam bedelin 33.925,00 USD olduğunu, bu tutarın fatura tarihindeki karşılığının 232.386,25 TL olduğunu, 06.07.2020 tarihli fatura kapsamında müvekkili şirket tarafından yapılan ödemelerin ''AJS Ceramic Upgrade Kit Agilent (test) 41.100,00 TL+ Katma Değer Vergisi (KDV), Capillary Agilent(test) 17.125,00 TL+KDV, OQPV Bakım Bedeli Agilent (tst) 102.750,00 TL+KDV ve Servis Hizmet Bedeli Agilent (test) 35.962,50 TL+KDV'' faturaları belirterek bu tamirata ilişkin faturalarla beraber davalı ... şirketine yeniden başvuru yapıldığını, ancak; davalı ... şirketinden herhangi bir ödeme yapılmadığını ileri sürerek fazlaya ilişkin haklarını saklı tutarak 41.100,00 TL hasar tazminatı talep etmiş,
@@ -145,6 +161,8 @@ Temyiz olunan Sigorta Tahkim Komisyonu İtiraz Hakem Heyeti kararının ONANMASI
 
 ## Yargıtay 11. HD 2022/6806 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/850813600)
+
 Davalı vekili; Hakem Heyetinin tarafsız ve bağımsız olmadığı yönündeki iddiasının gerçeği yansıtmadığını, Hakem Heyeti üyelerinden herhangi biri ile müvekkili arasında herhangi bir ilişki ispat edilemediğini, davacının hakem heyetinin teşekkülüne herhangi bir itirazda bulunulmadığını, davalının 4875 sayılı Doğrudan Yabancı Yatırımlar Kanunu kapsamında kaldığını, davalı ile Gazprom arasında görülen tahkim yargılaması neticesinde tesis edilen kararın takdiri delil olarak değerlendirildiğini, kararın yabancı hakem kararına dayanılarak tesis edilmediğini, mahkeme tarafından Tahkim'e konu uyuşmazlığın esasına ilişkin bir inceleme yapılması mümkün olmayıp, 20/06/2016 tarihli zeyilnamenin yorumlanmasının iptal sebebi olmadığını belirterek davanın reddini talep etmiştir.
 
 Bölge Adliye Mahkemesince, ilk derece mahkemesi sıfatıyla yapılan yargılamada; hakem heyetinin teşekkülü sırasında davacının hakemlere ilişkin herhangi bir itirazı bulunmadığı, hakemlerin geçmiş bir dönemde aynı avukatlık bürosunda iş ortaklığının bulunması tarafsızlık ilkesini tek başına zedeleyici nitelikte olmadığı gibi taraflarla ve dava ile ilgili olmayan geçmişteki iş ilişkilerini açıklama zorunlulukları da bulunmadığı, hakem heyetince 17/05/2019 tarihinde hakem yargılamasında usule uygulanacak hukuk bakımından HMK'nın uygulanmasına karar verildiği, davalının tahkim yargılamasına HMK'nın değil MTK'nın uygulanması gerektiğine dair itirazı üzerine ise yapılan incelemede davalı şirketin hissedarlık yapısı nedeniyle olayda MTK m.2/3 uyarınca yabancılık unsuru tespit edildiği gibi gerçekleştirilen işlemler bakımından MTK ve HMK hükümleri arasında fark bulunmadığı, hakem heyeti tarafından davalı ile dava dışı Gazprom arasındaki tahkim yargılaması sonucunda verilen karar delil olarak değerlendirilmiş, ayrıca iptal edilen indirim nedeniyle davacıya geçmişe dönük fiyat farkı yansıtma yapılmasına engel bir sözleşme hükmü bulunmadığı belirtilmiş olup, davacının fiyat farkına ilişkin
@@ -155,6 +173,8 @@ faturalara itirazı nedeniyle zeyilname eksikliğine dayanılması Hakem Heyetin
 SONUÇ: Yukarda açıklanan nedenlerle, davacı vekilinin temyiz isteminin reddi ile Bölge Adliye Mahkemesince verilen kararın ONANMASINA …
 
 ## Yargıtay 4. HD 2022/6104 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/835045300)
 
 Davacı vekili 17.05.2016 günü davalı ... şirketine Kasko Sigortası ile sigortalı aracının seyir halinde iken, araçta oluşan yangın nedeni ile hasarlandığını belirterek ve fazlaya ilişkin haklarını saklı tutarak 1.000,00 TL, talep etmiş daha sonra talebini 45.000,00 TL'ye yükseltmiştir.
 
@@ -170,6 +190,8 @@ Taraflar arasında düzenlenen 06.09.2015-08.09.2015 tarihli Genişletilmiş Tic
 SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazlarının kabulü ile, itiraz hakem heyeti kararının BOZULMASINA …
 
 ## Yargıtay 11. HD 2022/5158 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/794218000)
 
 Hakem heyetince, taraflar arasındaki 20.06.1988 tarihli enerji alışveriş sözleşmesinin 8. maddesi hükmü gereğince oluşan ve dosya içeriğine uygun benimsenen bilirkişi kurulu raporu doğrultusunda baz fiyatın 78.458,79 TL/ Kwh saat üzerinden yapılan hesaplama doğrultusunda davacının davasının kısmen kabulüne, davacının dava dilekçesini teslim tarihine kadar olan talebinin 114.468.376,38 TL'lik kısmının kabulü ile davalıdan tahsiline karar verilmiş, kararı hakem davasının davalı vekili HMK'nın 439. maddesi gereğince iptaline karar verilmesini talep ve dava etmiştir.
 

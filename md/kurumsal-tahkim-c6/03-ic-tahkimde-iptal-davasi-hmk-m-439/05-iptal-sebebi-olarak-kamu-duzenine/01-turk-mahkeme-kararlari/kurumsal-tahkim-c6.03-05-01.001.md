@@ -103,6 +103,8 @@ Davalı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel D
 
 ## Yargıtay HGK 2025/591 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1180513000)
+
 İlk Derece Mahkemesince verilen kararın taraf vekilleri tarafından istinaf edilmesi üzerine, Bölge Adliye Mahkemesince istinaf başvurularının ayrı ayrı esastan reddine karar verilmiştir.
 
 …
@@ -122,6 +124,8 @@ Hukuk Genel Kurulunda yapılan görüşmeler sırasında; iflâs davalarının, 
 kaldırılıp işin esasının incelenmesi gerektiğinden yeniden yargılama yapılarak bir karar verilmesi için dosyanın ilk derece mahkemesine gönderilmesine karar verildiği, ilk derece mahkemesince borçlu şirketin 2.400.692,17 TL bedelli teminat mektubunu icra dosyasına sunduğundan iflâs davasının konusuz kaldığı gerekçesi ile davanın esası hakkında karar verilmesine yer olmadığına karar verildiği, karara karşı davalıların istinaf başvurusunda bulundukları iflâs yolu ile takibin teminat gösterilmesine ilişkin olup verilen süre içinde depo emri yerine getirildiğinden iflâs davasının reddine karar verilmekle birlikte istinaf eden davalının sıfatına göre istinaf başvurularının ayrı ayrı reddine karar verildiği kararın taraf vekillerince temyiz edilmesi üzerine Özel Dairece sözleşmede tahkim şartı olması nedeniyle öncelikle davacının, İstanbul Ticaret Odası Hakem Heyeti nezdinde alacağının varlığının ve miktarını ispatlayarak bir karar alması bu karara istinaden borçlu aleyhine iflâs yolu ile takip yapması gerektiği gerekçesi ile Bölge Adliye Mahkeme kararının kaldırılarak ilk derce mahkeme kararının bozulmasına karar verildiği ilk derece mahkemesinin kararında direndiği görülmektedir.
 
 ## Yargıtay HGK 2023/1348 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/984243600)
 
 Davacı vekili dava dilekçesinde; davalı tarafından İstanbul 15. Asliye Ticaret Mahkemesinin 2014/1571 Esas sayılı dosyasında müvekkilinin hâkim ortağı olduğu ... Grup isimli şirket ile iş geliştirme, …
 
@@ -153,6 +157,8 @@ Davacı vekilinin temyiz itirazlarının reddi ile direnme kararının yukarıda
 
 ## Yargıtay HGK 2023/1066 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/978424300)
+
 Mahkemece, 13.12.2012 tarihli hakem kararının Türk mahkemelerince verilmiş ve kesinleşmiş mahkeme kararı ile çeliştiği, 19.12.2013 (doğrusu 19.06.2013) tarihli kararın ise adil yargılanma hakkının ihlali suretiyle yapılan tahkim yargılaması sonucu verildiği ve kamu düzenine aykırı olduğu gerekçesi ile davanın reddine karar verilmiştir.
 
 …
@@ -166,6 +172,8 @@ Bu itibarla dava konusu yabancı hakem kararının tanıma ve tenfiz şartların
 Yukarıda (B) bendinde (§17-43) belirtilen gerekçeyle MTO hakem heyetinin 13.12.2012 tarihli kararına yönelik davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı 6217 sayılı Kanun’un 30 uncu maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu’na eklenen geçici 3 üncü maddesi atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 429 uncu maddesi gereğince BOZULMASINA oy çokluğuyla …
 
 ## Yargıtay HGK 2021/1710 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/736943200)
 
 4\.
 
@@ -186,6 +194,8 @@ Asliye ticaret mahkemesi iflas davasını basit yargılama usulüne göre incele
 …
 
 ## Yargıtay HGK 2015/2020 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/114692000)
 
 Davalı, Hakem Heyetince verilmiş olan kararın iptalini gerektirecek şartların mevcut olmadığını, kararda kamu düzenine aykırı bir hususun da bulunmadığını, Tahkim Heyeti üyelerinin dallarında uzman kişiler olduğunu, tarafların uyuşmazlığın çözümünde devlet yargısı yerine milletlerarası tahkimi seçmiş olmaları nedeniyle davacının, karara bağlanmış bir uyuşmazlığı yeniden yargılama konusu yapamayacağını savunarak, Milletlerarası Ticaret Odası Tahkim Kararının iptaline yönelik talebin reddini dilemiştir.
 
@@ -210,6 +220,8 @@ Taraflar tahkim sözleşmesinde, tahkim yargılamasının tabi olacağı hukuku 
 SONUÇ: Davacılar vekillerinin temyiz itirazlarının kabulü ile, direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı BOZULMASINA …
 
 ## Yargıtay HGK 2015/1280 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/169353500)
 
 Mahkemece, toplanan delillere ve bilirkişi raporuna dayanılarak, davacının muvazaalı alt işverenlik ilişkisi sebebiyle asıl işveren davalının işçisi olduğu, bu nedenle de asıl işveren ile sendika arasındaki toplu iş sözleşmesinden yararlanması gerektiği gerekçesiyle davanın kabulüne karar verilmiştir.
 

@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2023/513 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/899834300)
+
 Davacılar vekili dava dilekçesinde; davalı şirketin... 2.
 
 …
@@ -43,6 +45,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 i
 
 ## Yargıtay 6. HD 2023/298 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/885428300)
+
 Davacı yüklenici vekili dava dilekçesinde özetle; müvekkili ile davalı arasında düzenlenen 08.05.2014 tarihli sözleşme ile yapımı üstlenilen namlu düzleştirici makinesinin tesliminin yapıldığını, ancak davalının makineyi iade etmek istemesi üzerine yapılan tahkim yargılaması sonucunda davalının tahkim başvurusunun reddine, tahkim masraflarının ve avukatlık ücretinin müvekkiline ödenmesine karar verildiğini, kararın icra edilebilirlik şerhi alındığı halde bedelin ödenmediğini ileri sürerek, 17/03/2019 tarihli Ad Hoc Tahkim kararı ve Zürih Kantonu Yüksek Mahkemesinin PG190006-O/u işletme numaralı icra edilebilirlik kararının tanıma ve tenfizine karar verilmesini talep etmiştir.
 
 …
@@ -59,6 +63,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanunun 370 nci 
 
 ## Yargıtay 6. HD 2023/246 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/885439600)
+
 İlk Derece Mahkemesince bozmaya uyularak yeniden yapılan yargılama sonucunda; asıl davanın reddine, birleşen dava bakımından bozma olmadığından bu konuda yeniden karar verilmesine yer olmadığına, karar verilmiştir.
 
 …
@@ -70,6 +76,8 @@ Milletlerarası hakem kararlarının icra edilebilmesi için, hakem kararının 
 Mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına göre yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA …
 
 ## Yargıtay 11. HD 2022/2796 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/767155900)
 
 Davacı vekili, müvekkili şirket ile davalı şirketin 20 Mart 2018 tarihinde rus menşeili buğday emtiası için satış sözleşmesi akdettiğini, sözleşmenin davalı tarafça fesih edilmesi ve sözleşme yükümlülüklerinin yerine getirilmemesi sonucu İskenderun Limanına taşınmış olan 9.000 tonu aşkın buğday emtiasının müvekkilince 3. kişilere düşük fiyattan satılmak zorunda kaldığını, tahliye ardiye ücretleri gibi zararların doğduğunu, taraflar arasında anlaşma sağlanamadığından Londra'da tahkime gidildiğini, Tahkim mahkemesinin, davalının müvekkiline 131.072,67 ABD Doları tutarında tazminat ödeme yükümlülüğünün bulunduğunu karara bağladığını, Tahkim Kararı’nda hükmedilen tutarların ödenmesi için davalıya gönderilen ihtarın ve akabinde başlatılan arabuluculuk sürecinin sonuçsuz kaldığını ileri sürerek 29 Ocak 2019 tarihli Gafta Tahkim Kararı'nın tenfizine karar verilmesini talep ve dava etmiştir.
 
@@ -91,6 +99,8 @@ SONUÇ: Yukarda açıklanan nedenlerle, davalı vekilinin temyiz isteminin reddi
 
 ## Yargıtay 3. HD 2022/2175 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/742734400)
+
 Davacı avukat olduğunu, 1998 yılından itibaren önce TOKİ daha sonra ... (...)’ın ve en sonunda söz konusu görevlerin TOKİ’ye devredilmesi ile TOKİ’nin vekilliğini yaptığını, vekalet ilişkisinin halen devam ettiğini, TOKİ'nin hukuki uyuşmazlıklarına bakmak ve hukuki konularda danışmanlık yapmak üzere yetkilendirildiğini, Avukatlık Kanunu’nun 164/4 maddesi gereğince dava konusu edilen ICC Hakem kararı ve bu kararın infazı için kesinleşen tenfiz kararı çerçevesinde ücret alacağının 9.654.985,00 TL olduğunu, Avukatlık Kanunu’nun 164/4 maddesi gereğince dava konusunun %20'si üzerinden vekalet ücreti alacağı olduğunu belirterek şimdilik 25.000,00-TL'nin davalıdan tahsiline karar verilmesini istemiştir.
 
 Davalı, zamanaşımı definde bulunarak davanın reddini dilemiştir.
@@ -105,6 +115,8 @@ BK. 126. maddesi) gereğince vekalet sözleşmesinden kaynaklanan alacaklar 5 y�
 SONUÇ: Yukarıda açıklanan nedenlerle temyiz olunan hükmün davacı yararına BOZULMASINA …
 
 ## Yargıtay 6. HD 2022/1422 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/752738300)
 
 Davalı ... ... Ltd.
 
@@ -123,6 +135,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle Isparta 3.Asliye Hukuk Mahkemesinin 201
 
 ## Yargıtay 12. HD 2021/4586 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/664774600)
+
 Öte yandan yabancı mahkemelerden hukuk davalarına ilişkin olarak verilmiş ve o devlet kanunlarına göre kesinleşmiş ilamların infazı için Türk mahkemeleri tarafından tenfiz kararı verilmesi (MÖHUK 50/1) ve bu tenfiz kararının usulünce kesinleşmesinden sonra ilamlı icraya konu edilebilirken, takibe konu Hakem kararının, hiç bir milli otorite tarafından denetlenmeksizin, doğrudan ilamlı takip başlatılması, gerek Türk hukuk mevzuatına, gerekse sözleşmeye uygun düşmeyecektir.
 
 …
@@ -131,9 +145,13 @@ SONUÇ : Borçlunun temyiz itirazlarının kısmen kabulü ile, yukarıda yazıl
 
 ## Yargıtay 11. HD 2021/4406 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/670559600)
+
 Somut olayda, tenfizi istenen Londra Tahkim Mahkemesi Hakem Heyeti tarafından yapılan yargılama sonucunda, 1.350.000 Euro tazminadın 30.09.2019 tarihinden itibaren 3’er aylık dönemler halinde interbank Euribor faiziyle birlikte tahsiline, ayrıca aylık %2 oranında bileşik faiz işletilmesine karar verildiği ve kararın bu şekilde yurtdışında kesinleştirildiği anlaşılmaktadır.
 
 ## Yargıtay 11. HD 2021/3966 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/659804800)
 
 Davacı vekili, tarafların 15.000 metre çelik hurdanın satışı konusunda 02.11.2011 tarihinde anlaştıklarını, anlaşma konusu malların 12.12.2012 tarihinde davacıya teslim edildiğini, teslimatı yapılan malların gerekli kaliteye sahip olmadığı gerekçesiyle 95.000 USD ödeme yapılmasına karar verilmesi talebiyle davalının İsviçre Zürih Tahkim Kurulu’na başvurduğunu, tahkim kurulunun 13.01.2015 tarihli kararıyla davalının başvurusunu reddedip, davalının davacıya 24.450,05 İsviçre Frangı ödemesine karar verdiğini, kararın kesinleştiğini ileri sürerek İsviçre Daireleri Tahkim Kurulu’nun 13.01.2015 tarih 600373-2014 sayılı nihai kararının tenfizine, ödeme tarihindeki kur üzerinden 24.450,05 İsviçre Frangının hakem karar tarihinden itibaren işlemiş faiziyle davalıdan tahsiline karar verilmesini istemiştir.
 
@@ -149,6 +167,8 @@ SONUÇ: Yukarda açıklanan nedenlerle, davalı vekilinin temyiz isteminin reddi
 
 ## Yargıtay 11. HD 2020/5051 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/630260200)
+
 Davacı vekili, davalının yurt dışında araçlarına yakıt temini ve sair ihtiyaçlarının giderilmesi için davacı ile ticari ilişki kurduğunu, davalının davacıya olan borcunu ödememesi üzerine dava açıldığını, Steyr Bölge Mahkemesinde görülen dava sonucunda davalının davacıya 270.987,87 Euro borçlu olduğuna karar verildiğini ileri sürerek, Steyr Bölge Mahkemesinin 29.04.2016 tarihli ve 3 Cg 15/13 a-84 sayılı kararının tanınmasına ve tenfizine karar verilmesini talep ve dava etmiştir.
 
 Davalı temsilcisi, taraflar arasındaki sözleşmeden doğacak tüm ihtilaflara Türk Hukukunun uygulanacağını, yetkili mahkemenin İstanbul Mahkemeleri olduğunu, ayrıca tenfizi istenen kararın tenfiz şartlarına haiz olmadığını belirterek, davanın reddini istemiştir.
@@ -162,6 +182,8 @@ Her ne kadar tanıma ve tenfize ilişkin olarak Bölge Adliye Mahkemesince daval
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 11. HD 2020/1516 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/598020700)
 
 Davacı vekili, davalının müvekkili şirkete yatırdığını iddia ettiği paranın iadesi için Almanya München Eyalet Mahkemesi'nde dava açtığını, açılan davanın reddine karar verildiğini, bu davanın Türkiye'de de delil olarak dikkate alınması için tanınmasının gerektiğini ileri sürerek, München Eyalet Mahkemesi'nin 15 O 17646/09 sayılı kararının tanınmasını talep etmiştir.
 
@@ -179,6 +201,8 @@ SONUÇ: Yukarıda açıklanan gerekçeyle, davalı vekilinin temyiz isteminin ka
 
 ## Yargıtay 19. HD 2020/568 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/582862400)
+
 Davacı vekili, taraflar arasında 23.04.2012 ve ...-1/2012 numaralı "Alım-Satım Sözleşmesi" akdedildiğini, bu sözleşme uyarınca 16.941,771 ton Rus menşeli kazan kömürü, ... limanından ... taşınarak, ... Çimento San. ve Tic.
 
 …
@@ -189,6 +213,8 @@ Bölge Adliye Mahkemesince,İngiltere ve Türkiye'nin yabancı hakem kararların
 Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere ,delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle muhakeme hukukuna ve maddi hukuka uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 19. HD 2020/154 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/581699400)
 
 Davacı vekili, taraflar arasındaki uyuşmazlıkla ilgili olarak ...
 
@@ -207,6 +233,8 @@ Kısmi dava HMK’nun 109. maddesi hükmünde "Talep konusunun niteliği itibari
 SONUÇ: Yukarıda açıklanan gerekçe doğrultusunda ve dosyadaki yazılara, kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 11. HD 2019/4264 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/517265600)
 
 Davacı vekili, müvekkili ile davalı Essentium Grupo SL arasında 12/01/2010 tarihli hisse alım anlaşması imzalandığını ve bu anlaşmada tahkim şartına ilişkin düzenleme bulunduğunu, yine müvekkili ile davalı Esentium GrupoSL, ..., ... ..., ... ... ve Essentium Enerji Yatırımları A.Ş. arasında imzalanan 12/01/2010 tarihli hissedarlar sözleşmesinin 13. maddesinde tahkim şartı düzenlendiğini, müvekkili ile davalı Essentium Grupo SL, ..., ... ... ve Redaş Elektrik ..
 

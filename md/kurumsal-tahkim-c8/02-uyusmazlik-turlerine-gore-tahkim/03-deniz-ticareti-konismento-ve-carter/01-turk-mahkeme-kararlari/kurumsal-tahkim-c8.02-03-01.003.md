@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2022/8232 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/871496300)
+
 Davacı vekili; müvekkili şirketin Almanya'da mukim bir sigorta şirketi olduğunu, Stahlrohr GmbH adlı firmanın ise müvekkilinin sigortalısı olduğunu, davacı müvekkili ile sigotalısı arasında nakliyat sigortası mevcut olup, sigortalı firma tarafından davalı ... şirketinden çelik borular satın aldığını ve bu malların bedelini-semeni ödediğini, çelik boruların 21.02.2014 tarihinde davalı ... tarafından Mersin Limanı'nda davalı ... ...'ın gemisine yüklendiğini, Mersin Limanı'nda çelik boruların yüklenmesi esnasında davalı ... firmasının gemi kaptanı tarafından mallarda 6 adet boruda deformasyonlar tespit edildiğini, tutanak tutulduğunu, emtianın Hollanda'nın Moerdijk limanına hasarlı teslim edildiğini, malın varışından itibaren ekspertiz incelemeleri yapıldığı ve akabinde hasarlı boruların mümkün olan en iyi şekilde değerlendirilmesine çalışıldığını, müvekkili tarafından sigortalının zararının karşılandığını ve alacağın temlik alındığını, Battermann&Tillery ekspertiz şirketinin eksper raporuna göre hasarın sebebinin yetersiz yük emniyeti ve istif hatası olduğu ve göndericinin sorumlu olduğu gibi ayrıca taşıyıcının da yüke nezaret yükümü bulunduğunu, zarardan davalıların müteselsilen
 sorumlu olduğunu ileri sürerek davalıların icra takibine haksız itirazlarının iptaline ve 94.215,5 Euro asıl alacak ve sigortacı olan müvekkilinin ödeme tarihi olan 22.01.2015 tarihinden işlemiş faiz 831,16 Euro olmak üzere toplam 95.046,66 Euro'nun davalılardan icra takibi tarihinden itibaren işleyecek kamu bankaları tarafından uygulanan en yüksek Euro faizi ile müteselsilen tahsiline, alacağın %20'sinden az olmamak üzere icra inkar tazminatına hükmedilmesine karar verilmesini talep ve dava etmiştir.
 
@@ -42,6 +44,8 @@ A.Ş. vekili tarafından yapılan istinaf başvurusunun 6100 sayılı HMK'nın 3
 Daire Bozma ilamının 1 no'lu bendindeki tahkim şartının konişmento hamili tarafından donatana karşı ileri sürülebilmesi için ya tahkim şartının mutlaka konişmento metninde yer alması, ya da atıf yapılan çarterpartinin bir suretinin konişmento hamiline verildiğinin ispatı gerektiği halde ispat edilemediği ve bu nedenle 6102 sayılı TTK'nın 1237/3. maddesindeki açık düzenleme ve Dairemizin yerleşik içtihatları doğrultusunda tahkim koşulunun geçersiz olduğu, mahkemece Monteverde yönünden de işin esasının incelenerek esas hakkında karar verilmesi gerektiğine ilişkin Bozma görüşüne ben de katılıyorum. Ancak sorumluluk gerek zararın miktarı, gerekse taşıtan ... ve taşıyanın Monteverde'nin şekli ve oranı yönünden sorumluluğunun boyut ve oranının birlikte değerlendirilmesi, özellikle tamamen yükleme ve istif hatasından mı, yüklemeye nezaret borcundan mı, yoksa konişmentodaki Clean On Board kaydına ithafen tamamen taşıyıcıda mı olduğunun Monteverde hakkında görülecek davada birlikte tartışılması gerektiğini düşündüğümden, davalı ...'ı sorumlu tutan hükmün peşinen onanmasına ilişkin 2 no’lu bozma gerekçesini isabetli bulmuyorum.
 
 ## Yargıtay 11. HD 2022/6217 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/838289000)
 
 Davacı vekili, davalıların sorumluluğunda taşınan emtianın hasarlanması üzerine sigortalıya ödenen sigorta bedelinin tahsili amacıyla başvurulan hakem heyeti tarafından geçerli bir tahkim anlaşması bulunmadığı gerekçesi ile hakem heyetinin uyuşmazlığın çözümünde yetkili olmadığına oy çokluğu ile karar verildiğini, oysa konişmentonun ön yüzünde yer alan "Çarter parti ile birlikte kullanılır" ve arka yüzünde yer alan "uygulanacak hukuk ve tahkim klozu dahil çarter partinin tüm hükmü konişmentoya dahil edilmiştir" klozları gereğince çarter partiye açıkça atıf yapılmış olduğundan, konişmento hamili Sheel Processing (Midlands) Ltd.'nin tahkim şartı ile bağlı olduğunu, bu nedenle aksi yöndeki hakem heyeti kararının iptali gerektiğini, tahkim şartının geçersizliğinin yalnızca konişmento hamili gönderilen Sheel Processing (Midlands) Ltd. tarafından ileri sürülebileceğini, tahkim yoluna konişmento hamilinin halefi sıfatıyla sigortacı başvurduğundan, çarter partiye atıf yapılıp yapılmadığının önemi olmadığını, TTK 1237/3 maddesi hükmünün konişmento hamilini korumak amacıyla düzenlendiğini, taşıyanın kendi imzaladığı çarter parti hükümlerinden kurtulması için gerekçe olamayacağını, taşıyanın
 kendi hazırladığı çarter partide yer verdiği tahkim şartının geçersizliğini iddia etmesinin dürüstlük kuralının düzenlendiği MK 2. maddeye aykırı olduğunu, hakem heyeti kararının bu sebeple iptali gerektiğini, davalı tarafın benzer carter partilerin kullanıldığı başka olaylarda hukuk mahkemeleri nezdinde açılan davalarda tahkim itirazında bulunduğunu, tahkim davası açıldığında ise tahkim şartının geçersizliğini ileri sürdüğünü, çelişkili davranış yasağına aykırı ve kötü niyetli itirazı dikkate alındığında tahkim şartının geçersiz olduğuna karar verilmesinin haksız olup iptali gerektiğini, dava konusu taşıma kapsamında tek bir çarter parti düzenlendiğinden konişmentoda çarter partinin tarihine atıf yapılmasının gerekmediğini, bu nedenle de hakem heyeti kararının iptali gerektiğini ileri sürerek hakem heyetinin 03/12/2020 tarihli kararının Milletlerarası Tahkim Kanununu 15/1-d maddesi uyarınca iptaline ve hakem heyetinin yetkili olduğuna karar verilmesini talep etmiştir.
@@ -63,6 +67,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz isteminin kabu
 
 ## Yargıtay 11. HD 2022/3672 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/790336600)
+
 Davacı vekili, müvekkili şirket ile ilgili davalı borçlu Cosco Shıppıng Co. Ltd. arasında Deniz Nakliye Anlaşması imzalandığını ve imzalanan sözleşme kapsamında müvekkili şirkete ait yüklerin belirlenen varış yerlerine teslimi konusunda anlaşmaya varıldığını, Limak İskenderun Ulus.
 
 …
@@ -81,6 +87,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz isteminin kab
 
 ## Yargıtay 11. HD 2020/1353 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/587326500)
+
 Davacı vekili, müvekkilinin Ukrayna'da bulunan ...n Trade LLP şirketinden 09/07/2009 tarihinde Londra'da yapılan sözleşme ile satın almış olduğu 3.969,802 metrikton mısır yükünü Ukrayna'nın Kherson Limanından Suriye'nin Tartous Limanına davalıya ait "Bugra Tomba" gemisi ile taşıyıp, müvekkiline teslim edilmek üzere anlaşmaya varıldığını, 09/08/2009 tarihinde müvekkili namına davalıya ait Bugra Tomba gemisine yüklenerek navlun ücretinin de peşin olarak ödendiğini, buna göre yükleteni ve taşıtanı (göndereni) müvekkili olan dökme mısır yükünün konişmentoda da açıkça belirtilmiş olduğu gibi müvekkilinin Suriye Tartous Limanındaki acentesine teslim edilmesi gerekirken, aradan bir yıla yakın zaman geçmesine karşın müvekkiline ya da acentesine teslim edilmediğini, yükün teslim edilmesi gereken tarih itibariyle değerinin 706.624,00 USD olduğunu ileri sürerek, fazlaya ilişkin hakları saklı kalmak kaydıyla yük bedeli olan 706.624,00 USD 'nin faiziyle davalıdan tahsiline talep ve dava etmiştir.
 
 Davalı vekili, tahkim ve husumet itirazında bulunmuş, taşımaya ilişkin 24/07/2009 tarihinde navlun sözleşmesi yapıldığını, anılan sözleşmede tahliye limanının Bandırma, İzmir ya da Tartous Limanlarının opsiyonlu olarak gösterildiğini, geminin süresi içerisinde yükleme limanı olan Ukrayna'nın Kherson Limanına vardığını, yükleme için hazırlık ./..
@@ -95,6 +103,8 @@ TTK'nın 1099. m. göre taşıyıcı Butoni'nin davacıya karşı yükü Tartous
 SONUÇ: Yukarıda (1) ve (2) numaralı bentlerde açıklanan nedenlerle, davalı vekilinin temyiz itirazlarının kabulü ile kararın davalı yararına BOZULMASINA …
 
 ## Yargıtay 11. HD 2019/3958 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/505737100)
 
 Davacı vekili; müvekkilinin davalının ile akdettiği 25.11.2010 tarihli çarterparti uyarınca davalı tarafından verilecek yükün İzmir’den Kongo’ya taşınmasının üstlenildiğini, çarterpartinin 42. maddesindeki tahkim şartı uyarınca uyuşmazlık halinde Londra’daki tahkime gidileceğinin ve uyuşmazlığa İngiliz Hukukunun uygulancağının kararlaştırıldığını, davalının, garantör sıfatıyla sorumluluğunun devam etmesi kaydıyla, çarterpartide verilen yetkiye dayanarak 30.11.2010 tarihli ayrı bir yazı ile çarterer olarak tayin edeceği üçünü kişinin çarterpartinin, ifası çerçevesinde çarterere düşen tüm borçları garantörü olduğunu teyit ettiğini, bu kapsamda davalının müvekkiline gönderdiği 27.06.2011 tarihli yazı ile çarterer olarak dava dışı Ceteel Trading Ltd. şirketini tayin ettiğini bildirdiğini, taşımanın sözleşmeye uygun olarak ifa edildiğini, ancak davalının ve tayin ettiği çartererın borçlarını ifa etmediğini, bunun üzerinde çarterpartideki tahkim şartı uyarınca dava dışı Ceteel Trading Ltd. aleyhine Londra’da tahkime gidildiğini, hakem tarafından müvekkili lehine verilen 23.05.2012 tarihli karar ile toplam 673.240,11 USD ve 3.400 GBP’nin faiziyle dava dışı çartererdan tahsiline karar
 verildiğini, ancak dava dışı çarterer tarafından anılan bedelin ödenmemesi üzerine garantör sıfatından dolayı davalı aleyhine, çarterpartideki tahkim şartı uyarınca Londra’da tahkime başvurulduğunu, 27.03.2013 tarihli hakem kararı ile davalı aleyhine toplam 673.240,11 USD ve 3.400 GBP’nin faiziyle tahsiline karar verildiğini, her iki ülkenin de New York Konvansiyonu’na taraf olduğunu ileri sürerek hakem ... tarafından verilen 27.05.2013 tarihli hakem kararının tenfizini talep ve dava etmiştir.
@@ -117,6 +127,8 @@ SONUÇ: Yukarda açıklanan nedenlerle, davalı vekilinin temyiz isteminin reddi
 
 ## Yargıtay 11. HD 2018/146 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/403672200)
+
 Davacı vekili, müvekkili şirketin ... dışından hayvan yemi ihracat-ithalat eden bir firma olduğunu, yükün Rusya Limanından yüklendiğini, yükü gemi kaptanının hasarsız olarak teslim aldığını, söz konusu yükün ... limanında tahliyesi anında yükün kullanılmaz hale geldiğinin görüldüğünü, müvekkili şirketin davalıdan ... 1352/1-h maddesi gereği deniz alacağı bulunduğunu, yükün taşıma sırasında kullanılmaz hale geldiğini, yükün bu hale gelmesinde davalının sorumlu olduğunu ileri sürerek başlatılan icra takibine vaki haksız itirazın iptalini, karşı tarafın %20 inkar tazminatına mahkum edilmesini talep ve dava etmiştir.
 
 Davalı vekili, tarafların makul bir anlaşmaya varamamaları halinde Londra'da öngörülen arabuluculuk prosedürü uyarınca uyuşmazlıklarını arabulucuya götürecekleri hususunda anlaşacaklarına dair sözleşme metni uyarınca davanın reddini savunmuştur.
@@ -135,6 +147,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazların�
 
 ## Yargıtay 11. HD 2017/6864 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/388350800)
+
 Davacı vekili, dava dışı ... Demir Çelik San. A.Ş’nin ... Aliağa’dan Birkenhead İngiltere’ye ihraç edilen çelik emtiasını geniş teminat (all risks) bakımından sigortaladığını, sigortalı emtianın Emma Janneke gemisine 30/10/2010 tarihinde hasardan ari olarak yüklenip yüklemeye ilişkin olarak gemi kaptanı tarafından konişmento düzenlendiğini, 19/11/2010 tarihinde tahliye esnasında sigortalı emtianın deniz suyu ile ıslanarak paslandığının sigortalı tarafından donatana ihbar edildiğini, ardından da gemi kaptanı, P&I kulüp temsilcileri huzurunda eksperler tarafından tespit yapıldığını, zararın deniz suyu nedeniyle meydana geldiğinin tespit edildiğini, zararın 55.000 Sterlin tutarında olduğunu ve müvekkilince dava dışı sigortalıya ödendiğini, bu nedenle müvekkilinin eTK m. 1301 uyarınca halef sıfatını kazandığını, halef sıfatı ile davalıya karşı Beyoğlu 1. İcra Müdürlüğünün 2011/18166, 2011/18167, 2011/18168 ve 2011/18169 sayılı dosyalarından icra takibi başlatıldığını ancak davalının takiplere itiraz ettiğini, itirazların haksız olduğunu, ayrıca dava konusu alacağın müvekkiline eTK m.
 1235/7 uyarınca gemi alacaklısı hakkı verdiğini beyanla itirazın iptalini ve müvekkili lehine %40’tan az olmamak üzere icra inkâr tazminatına hükmedilmesini talep etmiştir.
 
@@ -148,6 +162,8 @@ Mahkemece, bozma ilamı doğrultusunda, TTK nın 1110. maddesine göre taşıyan
 SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 11. HD 2017/6687 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/383649200)
 
 Davacı vekili müvekkili şirketin yurtdışından ... isimli dava dışı şirketten nohut satın aldığını, yükün ... Limanına gelmek üzere ...'nın ... limanından ... ... isimli gemiye yüklendiğini, yükün ... limanında boşaltıldığı sırada bir kısmının hasarlı olduğunun ortaya çıktığını, bunun üzerine müvekkili şirket tarafından gemi ilgililerine hasar bildiriminde bulunulduğunu, TTK'nın 1178 maddesinde taşıyanın navlun sözleşmesinin ifasında eşyanın yükletilmesi, istifi, elden geçirilmesi, taşınması, korunması, gözetimi ve boşaltılmasında tedbirli bir taşıyandan beklenen dikkat ve özeni göstermekle yükümlü olduğunu ileri sürerek müvekkilinin uğradığı zararların davalıdan tahsilini talep ve dava etmiştir.
 
@@ -163,6 +179,8 @@ TTK'nın 1237/3 maddesindeki açık düzenlemeye rağmen, çarter parti hüküml
 SONUÇ: Yukarıdaki gerekçeyle davacı vekilinin temyiz itirazlarının talebinin kabulü ile yerel mahkeme hükmünün davacı taraf yararına BOZULMASINA …
 
 ## Yargıtay 11. HD 2017/4494 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/372657700)
 
 Davacı vekili, sigortalı A.B Gıda şirketinin Helm A.G ünvanlı firmadan CFR esasıyla satın aldığı ve Güney Afrika'nın Richards Bay Limanı’ndan ... Limanı’na M.T JO Betula isimli gemi ile taşınan toplam 8.542,165 m. ton fosforik asit cinsi eşyanın müvekkili sigorta şirketi tarafından %10 oranında sigortalandığını, eşyanın tahliye limanında yetkili konişmento hamili şirkete 170.485 kg eksik teslim edildiğini, müşterek sigorta poliçesi şartlarına göre %10 üzerinden hesaplanan 5.635,75 ABD dolarının ödendiğini, davalı donatanın eksik eşya tesliminden dolayı oluşan zarardan sorumlu olduğunu ileri sürerek, 5.635,75 ABD dolarının faiziyle davalıdan tahsilini talep ve dava etmiştir.
 

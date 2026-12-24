@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 15. HD 2006/5635 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/861202600)
+
 Hükme dayanak ek bilirkişi raporunda davacıya yapılan fazla ödemenin 31.022.367 USD olduğu saptanmış, ancak %5 vergi tevkifatı ve ekleri 193 sayılı Gelir Vergisi Yasası’nın 94/4. maddesi hükmünce müteahhide verilmeyerek idarece kesilip vergi dairesine teslim edildiğinden davalının müteahhide ödemediği vergi dairesine teslim ettiği bu tutarı ikinci kez kesmesinin mükerrerliğe neden olacağı gerekçesiyle bu kesintiler hesap dışı bırakılmış, davacının sorumlu olduğu fazla ödeme tutarı 29.325.814 USD bulunmuştur. Bilirkişilerce de vergi dairesine yapılan bu ödemenin müteahhitten değil, vergi dairesinden geri alma girişiminin idareye ait bir husus olduğu vurgulanmıştır. Davalı idarenin itirazları da, teoride doğru ancak şirketin zarar etmesi halinde mahsup yapılamayacağı şeklinde cevaplandırılmıştır. Bu haliyle mükerrerlik denetime elverişli şekilde açıklanıp gösterilmeden yüklenicinin zarar olasılığına bağlanarak gerekçelendirilmiştir. O halde hakemlerce yapılması gereken iş, %5 vergi tevkifatının ve eklerinin iş sahibi Karayollarınca vergi dairesinden geri alınmasının mümkün olup olmadığı hususu sorulmalı, gerektiğinde konunun uzmanı bilirkişiden rapor alınarak sonuca varılmalıdır.
 Yetersiz bilirkişi raporu ile ve yasal dayanağı gösterilmeden hüküm tesisi bozmayı gerektirir.
 
@@ -31,6 +33,8 @@ SONUÇ:Yukarıda 1. bentte açıklanan nedenlerle tarafların sair temyiz itiraz
 
 ## Yargıtay 15. HD 2006/5373 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/860065100)
+
 Dosyadaki bilgilere, toplanan delillere, sözleşme ve yasa hükümlerine, hakemlerce yapılan yargılama sonucunda verilen kararda bir isabetsizlik bulunmamasına göre davalı idarenin tüm, davacı yüklenicinin ise aşağıdaki bendin kapsamı dışında kalan diğer temyiz itirazları yerinde görülmemiştir.
 
 …
@@ -38,6 +42,8 @@ Dosyadaki bilgilere, toplanan delillere, sözleşme ve yasa hükümlerine, hakem
 SONUÇ:Yukarıda 1. bentte yazılı nedenlerle davalı idarenin tüm, davacı yüklenici şirketin ise diğer temyiz itirazlarının reddine, 2. bentte açıklanan nedenlerle 29.03.2006 günlü hakem kurulu kararının 2.bendinde yer alan “100.914 YTL” rakamının hüküm fıkrasından çıkartılmasına, yerine “400,00 YTL” rakamının yazılmasına, hakem kararının düzeltilmiş bu şekli ile ONANMASINA …
 
 ## Yargıtay 15. HD 2006/4722 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/860610800)
 
 Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle davacı yüklenici şirketçe 21.03.2001 tarihli tasfiye dilekçesinin verildiği tarihte, davalı iş sahibi tarafından sözleşmenin feshi konusunda karar alınmış olmasına, davacı yüklenici şirketin duyulan güvene uygun hareket etmeyerek edimini sözleşme koşullarına uygun olarak yerine getirmemesi, davalı iş sahibinin de bu durumunu bildiği halde iş süresinin dolmasından sonra davacıya 4 kez süre uzatımı vermesi ve daha sonra da sözleşmeyi feshetmesine göre, fesihte tarafların ortak kusurlu bulunmalarına, fesihte kusuru bulunan iş sahibinin müsbet zararı kapsamında bulunan kâr kaybı ve eksik ve ayıplı işler bedelini isteme hakkının bulunmamasına, davacı yüklenici tarafından açılan dava nedeniyle hakemlerce kısmen kabul kararı verilip yüklenici istemlerinin kabul edilen bölümleri açıklandığına göre, bunun dışında kalan ve fesihte kusuru olması nedeniyle yüklenicinin isteyemeyeceği kâr kaybına ilişkin talep yönünden davanın reddedilmiş sayılmasının gerekmesine göre, davacı yüklenici şirketin tüm, davalı iş sahibinin aşağıdaki bentlerin kapsamı dışında kalan temyiz itirazlarının reddi gerekmiştir.
 
@@ -79,6 +85,8 @@ Sonuç olarak, istinaf başvurusunda bulunan davalı tarafça Yargıtay denetimi
 
 ## İstanbul BAM 53. HD 2026/601 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1206595400)
+
 Davacı ile davalı şirket arasında Atık su, ... İnşaat işine dair eser sözleşmesi ilişkisi bulunduğu, sözleşmenin 31.maddesinde tahkim şartının kararlaştırıldığı, davalı taşeronun işin ifası sırasında dava dışı ...'a ait alt yapı tesislerine zarar verdiği, ... tarafından açılan dava sonucunda davacı idarenin ödeme yaptığı ileri sürülmüştür.
 
 …
@@ -89,6 +97,8 @@ Açıklanan nedenlerle, 6100 sayılı HMK'nın 355. madde hükmü uyarınca isti
 
 ## İstanbul BAM 53. HD 2026/590 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1206580200)
+
 Talep, inşaat ve montaj işleri konu alan eser sözleşmeleri kapsamında talep eden taşeron şirket tarafından karşı taraf yüklenici şirkete verilen kesin teminat mektuplarının( tadil edilmiştir) paraya çevrilmesinin önlenmesine yönelik ihtiyati tedbir kararı verilmesine ilişkindir. Dosya kapsamı, taraf beyanları ve sözleşme hükümlerine göre somut uyuşmazlığa konu sözleşmelerde tahkim şartının bulunduğu anlaşılmaktadır.
 
 …
@@ -96,6 +106,8 @@ Talep, inşaat ve montaj işleri konu alan eser sözleşmeleri kapsamında talep
 İSTANBUL 16. ASLİYE TİCARET MAHKEMESİ'nin 19/02/2026 tarih, 2025/676 Esas, 2025/691 Karar sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 53. HD 2026/391 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204143400)
 
 Davacı vekili dava dilekçesinde; müvekkil ile davalı şirket arasında düzenlenen 20.01.2021 tarihli sözleşme ile Millet Bahçesi yapım işi kapsamında Sert Zemin Doğal Taş İşlerinin ve 01.10.2021 tarihli sözleşme ile ...
 
@@ -117,6 +129,8 @@ BAKIRKÖY 5. ASLİYE TİCARET MAHKEMESİ'nin 27/11/2023 tarih, 2023/624 Esas, 20
 
 ## İstanbul BAM 15. HD 2026/271 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1197738100)
+
 Dava; taraflar arasındaki arsa payı inşaat sözleşmesinden kaynaklanan değer farkı alacağının tahsili talebine ilişkin olup, mahkemece davanın tahkim şartı bulunması sebebi ile usulden reddine dair verilen karara karşı davacı vekili tarafından istinaf talebinde bulunulmuştur.
 
 …
@@ -125,6 +139,8 @@ Açıklanan nedenlerle, 6100 sayılı HMK'nın 355. madde hükmü uyarınca isti
 
 ## Ankara BAM 31. HD 2026/259 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1199431300)
+
 Davacı vekili; Davacı vekili; taraflar arasında aktedilen 09/10/2019 tarihli sözleşmenin 18. maddesinde sözleşme kapsamındaki uyuşmazlıkların çözümünde Viyana'da bulunan Federal Ekonomi/Ticaret Odası'nın, Uluslarası Tahkim Heyeti tarafından çözüleceğinin kararlaştırıldığını, sözleşme kapsamında ortaya çıkabilecek uyuşmazlıkların çözümü için Viyana'da bulunan Avusturya Federal Ticaret Odası Uluslarası Tahkim Merkezi'nin (VIAC) yetkili kılındığını, davalı tarafça başvurulan tahkim neticesinde oluşan hakem heyeti tarafından verilen 22/12/2023 tarihli karar ile davanın yetkisizlikle reddedildiğini, lehlerine tahkim masrafları ile yargılama giderine hükmedildiğini ve kararın 23/04/2024 tarihinde kesinleştiğini. İş bu hakem heyeti kararı ile kesinleşme şerhinin apostil onaylı belgelerinin yeminli tercüman ... tarafından tercüme edilerek, Ankara 6.
 
 …
@@ -132,6 +148,8 @@ Davacı vekili; Davacı vekili; taraflar arasında aktedilen 09/10/2019 tarihli 
 Taraf vekillerinin iş bu kararı istinafı üzerine Ankara BAM 31. HD nin 20/11/2025 tarih ve 2025/73E. 2025/1007K.Sayılı ilamıyla;" Taraflar arasında 09/10/2018 tarihinde hidroelektrik santralin bir kısım bölümlerinin yapımına dair sözleşme imzalanmıştır. Sözleşmenin 18.2 maddesinde taraflar arasındaki uyuşmazlıkların Viyana federal Ekonomik Ticaret Odası Tahkim kurallarına göre çözümleneceği düzenlemesine yer verilmiş, söz konusu bu hüküm de dava şartı olarak öngörülmüştür. Davalı yüklenici tahkim şartı doğrultusunda tahkime başvurmuş, Viyana Tahkim Merkezince yetkisizlik kararı verilerek, davacı iş sahibi lehine yargılama giderlerine hükmedilmiş, karar 23/04/2024 tarihinde kesinleşmiştir. Davacı iş bu kararın tanıma ve tenfizi istemiyle iş bu davayı açmıştır.
 
 ## İstanbul BAM 53. HD 2026/81 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1190539300)
 
 Somut olayda, tahkim yargılamasına konu uyuşmazlık davacı şirket ile dava dışı arsa malikleri arasında imzalanan kat karşılığı inşaat sözleşmesinden kaynaklanmaktadır. Kat karşılığı inşaat sözleşmesinin taraflardan birinin davacı şirket, diğerlerinin de gerçek kişi arsa sahipleri olduğu anlaşılmaktadır.
 Bir davanın ticari dava olarak Ticaret Mahkemesinde görülebilmesi için her iki tarafın tacir olması ve uyuşmazlığın da her iki tarafın ticari işletmesini ilgilendiren hususlardan doğmuş olması gerekir.Somut uyuşmazlığa konu dava mutlak ticari dava olmadığı gibi, hakem yargılamasına dayanak sözleşmenin taraflarından olan arsa maliklerinin de tacir olmaması nedeniyle mahkemece verilen görevsizlik kararı usul, yasa ve dosya kapsamına uygun olmuştur.Açıklanan nedenlerle, 6100 sayılı HMK'nın 355. madde hükmü uyarınca istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak ve kamu düzeni gözetilerek yapılan istinaf incelemesi sonucunda, dosya kapsamına, kararın dayandığı delillerle yasaya uygun gerektirici nedenler ve ileri sürülen istinaf sebeplerine göre, mahkeme kararında usul ve esas yönünden yasaya aykırılık bulunmadığı anlaşılmakla, davacı vekilinin istinaf başvurusunun HMK'nın 353/1-b-1. bendi gereğince esastan reddine karar verilmesi gerekmiştir.
@@ -150,6 +168,8 @@ Somut dava dosyasında; alacaklı davacı tarafın, taraflar arasında bulunan 0
 Hukuk Dairesinin (İlk Derece Mahkemesi sıfatı ile) ...Hakem Esas ...karar sayılı ilamı ile davacı vekilinin hakem heyeti kararının iptali konusunda açtığı davanın 6100 Sayılı HMK'nın 439/2. maddesi gereğince reddine 22/01/2024 tarihinde karar verildiği; karara karşı kooperatif tarafça temyiz yasa yoluna başvurulması neticesinde; Yargıtay ... Hukuk Dairesinin 24/04/2024 tarihli ...Esas... Karar sayılı ilamı ile hükmün onanmasına karar verilerek 24/04/2024 tarihinde kesinleştiği; davacı şirketin ilgili hakem kararını henüz kesinleşmeden 20/09/2023 tarihinde ... İcra Müdürlüğünün ...esas sayılı icra takip dosyası ile ilamlı icraya konu ettiği; ilgili icra dosyasında icra emrinin 01/10/2023 tarihinde davalı kooperatif vekiline tebliğ edilerek itiraz olmaması üzerine takibin kesinleştiği, bunun üzerine 02/052/2024 tarihinde davacı şirket tarafından iş bu iflas davasının ikame edildiği anlaşılmaktadır.
 
 ## Ankara BAM 21. HD 2025/1321 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182233300)
 
 Davalı vekili cevap dilekçesinde özetle; davanın belirsiz alacak davası yoluyla açılamayacağını, zaman aşımı ve husumet itirazlarında bulunduklarını, davalı Bankanın teminat mektubundan kaynaklı sorumluluğunun teminat mektubunun iadesi, Bankanın ibrası, vadenin sona ermesi ve teminat mektubunun hükümsüz kalması durumlarında bir tazmin gerekmeksizin sona ereceğini, dava konusu edilen teminat mektubu incelendiğinde ilk yazılı talepte bulunulması için bir vade öngörülmüş olduğunu, bu vade tarihi teminat mektubunun 6. paragrafından da açıkça anlaşılacağı üzere en geç 29/03/2016 tarihi olduğunu, ancak bu tarihte teminat mektubu hükümsüz kalmadığını, müvekkili Bankanın teminat mektubundan kaynaklı sorumluluğunun 20/07/2016 tarihine kadar devam ettiğini, yani dava konusu edilen teminat mektubunun 20/07/2016 tarihinde hükümsüz hale geldiğinin teminat mektubu metninden açıkça anlaşıldığını, her ne kadar davacı tarafından muhatabın teminat mektubunu iade etmemesi üzerine Uyuşmazlık Çözüm Kurulu'na başvurularak mektubun iadesine ilişkin kesin karar alındığını ve bunun da Bankanın ...
 
@@ -172,6 +192,8 @@ verilmiş bir karar var ise bu kararın davalı bankayı bağlayacağı, oysaki 
 Davacı vekilinin istinaf başvurusunun HMK'nın 353/(1)-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Ankara BAM 31. HD 2025/1007 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1179959400)
 
 Davacı vekili; taraflar arasında aktedilen 09/10/2019 tarihli sözleşmenin 18. maddesinde sözleşme kapsamındaki uyuşmazlıkların çözümünde Viyana'da bulunan Federal Ekonomi/Ticaret Odası'nın, Uluslarası Tahkim Heyeti tarafından çözüleceğinin kararlaştırıldığını, sözleşme kapsamında ortaya çıkabilecek uyuşmazlıkların çözümü için Viyana'da bulunan Avusturya Federal Ticaret Odası Uluslarası Tahkim Merkezi'nin (VIAC) yetkili kılındığını, davalı tarafça başvurulan tahkim neticesinde oluşan hakem heyeti tarafından verilen 22/12/2023 tarihli karar ile davanın yetkisizlikle reddedildiğini, lehlerine tahkim masrafları ile yargılama giderine hükmedildiğini ve kararın 23/04/2024 tarihinde kesinleştiğini. İş bu hakem heyeti kararı ile kesinleşme şerhinin apostil onaylı belgelerinin yeminli tercüman ... tarafından tercüme edilerek, Ankara 6.
 
@@ -199,9 +221,13 @@ Davacı vekilinin istinaf başvurusunun ESASTAN REDDİNE …
 
 ## Ankara BAM 27. HD 2025/166 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1119610400)
+
 Eser sözleşmesinden kaynaklanan ICSID hakem heyeti kararına ilişkin icra edilebilirlik şerhi talepli davada mahkemece davanın kabulüne dair verilen karara karşı süresi içinde davalı vekilince istinaf kanun yoluna başvurulması üzerine yapılan incelemede;
 
 ## İzmir BAM 14. HD 2024/1412 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1079747400)
 
 Davalı ...
 
@@ -215,6 +241,8 @@ Tarafların kendi iradelerinin uyuşması ile imzaladıkları sözleşme ile ön
 İzmir 5. Asliye Ticaret Mahkemesi'nin 06.06.2023 tarih ve 2022/999 Esas, 2023/474 Karar sayılı kararı, usul ve esas yönünden hukuka uygun bulunduğundan, davacı ...'in bu karara karşı yapmış olduğu istinaf kanun yoluna başvurusunun, 6100 sayılı HMK'nın 353/(1)-b-1. maddesi gereğince ESASTAN REDDİNE …
 
 ## Ankara BAM 31. HD 2024/1071 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1096702700)
 
 Bu itibarla, taraflar arasındaki sözleşme hükümleri, hak ediş belgeleri ve faturalar ile bilirkişi heyeti asıl ve raporları birlikte gözetildiğinde; taraflar arasında tanzim edilen taşeronluk sözleşmesine istinaden davacının, davalının dava dışı idare ile yaptığı eser sözleşmesi uyarınca yüklendiği yol yapım işinin stabilize malzeme serim ve sıkıştırma işini yüklendiği, davalının iddiasının ve Şemdinli Sulh Hukuk Mahkemesi'nin 2010/3 D.İş sayılı dosyasında alınan bilirkişi raporundaki tespitlerin aksine ayrıca asfalt yapım işinin davacı taşeronun yükleniminde olmadığı, yukarıda ayrıntılı olarak değinildiği üzere; değinilen delil tespit dosyasındaki bilirkişi raporundaki tespitlerin Mahkemece hükme esas alınamayacağı, davacı tarafından işin yapılarak teslim edilmesine rağmen bedelin bir kısmının ödenmediği iddiasıyla ödenmeyen bedelin faiziyle birlikte tahsili talebiyle derdest davanın açıldığı, istinaf dairesi 2.kaldırma kararı sonrasında bilirkişi heyetinden alınan 13/01/2024 tarihli ek rapor taraf ve Mahkememiz denetimine elverişli ve dosya kapsamındaki teknik veriler ve özellikle de sözleşme hükümleri ile dava dışı idare ile davalı asıl yüklenici arasındaki 3 no'lu hakedişe
 uygun olarak tanzim edilerek;

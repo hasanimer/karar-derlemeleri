@@ -44,9 +44,13 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 3. HD 2025/841 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1122815000)
+
 Yargıtay 4. Hukuk Dairesi tarafından temyiz inceleme görevinin Dairemize ait olduğu gerekçesiyle gönderilen dava dosyası üzerinde, 2797 sayılı Yargıtay Kanunu’nun (2797 sayılı Kanun) 40. ve Yargıtay İç Yönetmeliği’nin 18. maddeleri uyarınca yapılan ön incelemede; dava konusu uyuşmazlığın niteliği ve temyizin kapsamının, hakemin sorumluluğuna dayalı tazminat istemine ilişkin olduğu ve davaya dayanak olan tahkim yargılamasının ticari şirket ortağı ile aynı şirketin müdürü olan taraflar arasındaki uyuşmazlığın çözümüne ilişkin olduğu ve tahkim yapılması sonucu verilen kararın temyiz incelemesinin Yargıtay 11. Hukuk Dairesi tarafından yapıldığı anlaşılmıştır.
 
 ## Yargıtay 15. HD 2019/5261 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/558373300)
 
 Hakemler işi ifaya zorlanamayacaklarından, haklı bir neden olmaksızın görevini yerine getirmekten kaçındıkları takdirde, tarafların bu nedenle uğradığı zararı HMK’nın 419. maddesi hükmünce gidermekle yükümlü olmakla birlikte, hakem veya hakemler tahkim davasının her aşamasında hakemlikten istifa edebilir. Tahkim şartında bunun aksinin kararlaştırılması mümkün olmadığı gibi, kararlaştırılmış olsa dahi geçersizdir. İstifa halinde hakem seçimine ilişkin prosedüre göre yerine başka bir hakem seçilir. Hakemlerden birinin karar verildikten sonra istifa etmiş olması halinde, karar tüm hakemlerin katıldığı toplantıda oy çokluğu ile verilmiş olduğu ve geçerli olduğundan, istifa eden hakemin yerine yeni bir hakemin seçilmesine gerek bulunmamaktadır.
 
@@ -58,6 +62,8 @@ Hakemler işi ifaya zorlanamayacaklarından, haklı bir neden olmaksızın göre
 SONUÇ: Yukarıda açıklanan nedenlerle davalıların temyiz itirazlarının reddi ile hakem kararının iptâline ilişkin .... Bölge Adliye Mahkemesi 15. Hukuk Dairesi’nin ilk derece mahkemesi sıfatıyla verdiği hükmün ONANMASINA …
 
 ## Yargıtay 11. HD 2018/1313 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/407236900)
 
 Davacı vekili, müvekkili şirket ile davalı arasında 05/05/2000 tarihinde .. ... Sözleşmesi adı altında sözleşme yapıldığını, davalı tarafın Türkiye genelinde benzer firmalarla yaptığı sözleşmelerden daha farklı hükümlere havi bir sözleşme yaptığını ve müvekkiline daha farklı yükümlülükler yüklediği gibi müvekkiline daha farklı imkanlar sunduğunu, davalının sözleşmenin 4. maddesinin A1 maddesinde müvekkiline her ay için ayrı ayrı olmak üzere ayda 4500 USD reklam katkı payı ödemeyi üstlendiğini, sözleşmeye konu işletmenin 11/05/2010 tarihinde kapatıldığını, davalının 4500 USD miktarlı ödemeyi başlarda düzenli olarak yapsa da 05/12/2006 tarihinden sonraki ayların hiç birisinde bu ödeme mükellefiyetini yerine getirmediğini, müvekkilinin davalıdan 2007 Ocak ayında söz konusu ..... Şubesinin kapatıldığı 11/05/2010 tarihine kadar her ay için 4500 USD alacaklı olduğunun sabit olduğunu ileri sürerek 2007 Ocak ayına ilişkin 4500 USD'nın 31/01/2007 tarihinden itibaren faizi ile birlikte davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
 
@@ -71,6 +77,8 @@ SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin bütün tem
 
 ## Yargıtay 23. HD 2018/453 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/410104500)
+
 Davacı-karşı davalı vekili, taraflar arasında imzalanan 25.10.2010 tarihli hizmet alım sözleşmesine göre arıza, onarım ve bakım işlerinin müvekkiline ihale edildiğini, sözleşmenin 12. maddesine göre davalı kuruma verilen 151.136,00 TL bedelli kesin teminat mektubunun 12.4.1. maddesi gereğince şartların yerine getirilmesine rağmen iade edilmediğini, oysaki müvekkilinin ihale konusu işleri sözleşme ve eklerine göre ifa ettiğini, kabul tutanağı düzenlenip müvekkili şirketin zimmetindeki tüm malzemeyi teslim ettiğini, davalı kurumca açılmış olan 30 adet tüketici mahkemesinde görülen davayı bahane ederek teminat mektubunu iade etmediğini, görülen davalarla müvekkilinin bir ilgisi olmadığını, açılan davaların da tarafı olmayıp, müvekkilinin bakım ve onarımdan sonra olup 3. kişilerin uğradığı zararlardan sorumlu olmadığını ileri sürerek, teminat mektubunun iadesine ve karşı davanın reddine karar verilmesini talep ve dava etmiştir.
 
 Davalı-karşı davacı vekili, 50'ye yakın hakem heyeti kararı ve.... Asliye Hukuk Mahkemesi'nin 2011/137 E. sayılı dosyasından verilen karar nedeniyle 3. kişilere ödeme yapıldığını ve garanti süresinin dolmadığını ileri sürerek asıl davanın reddini savunmuş ve karşı davada ise;
@@ -80,6 +88,8 @@ Davalı-karşı davacı vekili, 50'ye yakın hakem heyeti kararı ve.... Asliye 
 Mahkemece iddia, savunma ve tüm dosya kapsamına göre; davalı-karşı davacı kurumun iddia ettiği tazminata konu zararların davacı-karşı davalının sözleşmeye aykırı eylemlerinden, yükümlülüklerini yerine getirmemesinden ve kusurundan kaynaklandığı ispatlanamadığı gibi hakem heyeti kararları ile icra dosyasına konu hasar ve tazminatlara ilişkin olayların davacı-karşı davalı şirket ile ilişkinin olmadığı ve davalı-karşı davacı ...'ın sorumluluğunda olan olaylar sebebiyle oluştuğu ve dolayısıyla da davacı-karşı davalı şirketin sözleşme gereği aldığı işi tamamlayıp kabulünü de yaptırarak teslim etmesine rağmen teminat mektubunun haksız yere iade edilmediği gerekçesiyle, asıl davanın kabulüne karşı davanın reddine dair verilen kararın asıl davada davalı-karşı davada davacı vekilinin temyiz etmesi üzerine Dairemiz'in 2015/1679 E., 2015/7934 K. sayılı kararı ile onanmasına karar verilmiştir.
 
 ## Yargıtay 15. HD 2012/7982 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/517301100)
 
 Hakem ücretine ayrıca KDV ekleneceğine ilişkin Milletlerarası Tahkim Kanunu’nda ve Adalet Bakanlığı’nca çıkarılan Yönetmelik ve Hakem Ücreti Tarifesinde herhangi bir düzenleme yer almamaktadır. Tarifede yazılı olan ücretlerin içerisinde KDV’nin dahil olduğunu kabul etmek zorunludur. Davacı vekili dava dilekçesinde KDV’nin dikkate alınmaması durumunda hakem ücreti alacağını 86.938,50 TL olarak belirleyip 20.000,00 TL istekte bulunduğuna göre, mahkemece karar altına alınabilecek hakem ücretinin tamamının 86.938,50 TL olması gerekir. Mahkemece bu durum dikkate alınmaksızın KDV eklenerek daha fazla miktarın tahsiline karar verilmesi doğru olmamıştır.
 
@@ -91,9 +101,13 @@ SONUÇ:Yukarıda 1. bentte açıklanan nedenlerle davacının tüm, davalı ... 
 
 ## Yargıtay 15. HD 2010/5038 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/774769300)
+
 Dava, hakem ücreti alacağının tahsili istemine ilişkindir. Yargıtay uygulama ve içtihatlarına göre uyuşmazlığın tarafları ile hakemler arasındaki hukuki ilişkide baskın unsur vekâlet ilişkisidir. Yargıtay İçtihadı Birliştirme Kurulunun 06.12.1969 tarih 69/866 sayılı kararına göre sözleşmede hüküm bulunmayan hallerde hakem ücreti hakkında Borçlar Kanunu'nun 386. maddesinin uygulanması gerekir. Uyuşmazlık belirlenen bu niteliğe göre vekâlet ilişkisinden kaynaklandığından kararın temyizen incelenmesi görevi Dairemizin olmayıp Yargıtay Yüksek 13. Hukuk Dairesine aittir.
 
 ## İstanbul BAM 12. HD 2025/1799 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183871100)
 
 DAVA : Davacı vekili, davalının 01/11/2016 tarihine kadar ... 'nın Türkiye distribütörü ve yetkili servisi olduğunu, müvekkilinin ... ürünlerini davalıdan temin ettiğini, taraflar arasındaki cari hesap ilişkisi kapsamındaki 66.360,34-TL asıl alacağın tahsili için davalı aleyhine İstanbul 34. İcra Dairesi'nin ... esas sayılı takibi başlatıldığını, ancak davalının takibe haksız olarak itiraz ettiğini ileri sürerek, davalının takibe itirazının iptaline ve icra inkar tazminatına karar verilmesini talep etmiştir.
 
@@ -111,6 +125,8 @@ Mahkemece, bu miktar üzerinden davanın kısmen kabulüne ve belirlenebilir lik
 Davalı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 37. HD 2023/1291 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/892797400)
 
 Eldeki davanın özü haksız fiile dayalıdır. Dolayısıyla tarafların sıfatına göre görevli mahkemenin tayini gerekir. Bu açıklamalara göre esas uyuşmazlığın yani maddi hukuk sözleşmesinin tarafları kıstas alınarak görevli mahkemenin tayin edilmesi hatalı bir değerlendirmedir. Davacı taraf esasen haksız fiil hükümlerine dayandığı gibi, kendisi tacir olsa dahi davalılar tacir vasfını haiz olmadıklarından mahkememizin görevli olduğundan söz edilemez. Tahkim yargılamasından doğan hususlar TTK'nın 4. maddesinde sayılan uyuşmazlıklara girmediğinden mutlak ticari dava niteliğinde olduğu da söylenemez. Hal böyleyken Asliye Hukuk Mahkemesince verilen görevsizlik kararı yargıçlığımızca usul ve yasaya aykırı bulunmuş olup ..." gerekçesiyle görevsizlik yönünde hüküm kurmuştur. Dava; hakemlerin hukuki sorumluluğundan kaynaklı tazminat istemine ilişkindir. 6100 sayılı HMK'nın 410. Maddesi '' (Değişik: 28/2/2018-7101/57 md.) Tahkim yargılamasında, mahkeme tarafından yapılacağı belirtilen işlerde görevli ve yetkili mahkeme, konusuna göre tahkim yeri asliye hukuk veya asliye ticaret mahkemesidir.
 Tahkim yeri belirlenmemiş ise görevli mahkeme, konusuna göre asliye hukuk veya asliye ticaret mahkemesi, yetkili mahkeme ise davalının Türkiye’deki yerleşim yeri, oturduğu yer veya işyeri mahkemesidir. '' hükmünü, 419. Maddesi ise '' (1) Taraflarca aksi kararlaştırılmamışsa, tahkim yargılamasında görevi kabul eden hakem, haklı bir neden olmaksızın görevini yerine getirmekten kaçındığı takdirde, tarafların bu nedenle uğradığı zararı gidermekle yükümlüdür. '' hükmünü içermektedir.

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 3. HD 2024/212 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/999767100)
+
 Davacı vekili; davacının avukat olduğunu, taraflar arasında 25.09.2007 tarihli avukatlık sözleşmesi imzalandığını, sözleşmenin 2 nci maddesine göre, davalının taraf olduğu Ermenek Barajı, Fırtına Hes İnşaatı ve Ankara Hipodrom işlerine ilişkin dava dosyalarında davalıya hukuki yardımda bulunmayı ve ayrıca sürekli hukuki danışmanlık hizmeti vermeyi üstlendiğini, genel hukuki danışmanlık hizmetlerine karşılık olarak aylık net 2.000,00 TL ile sözleşmenin 2 nci maddesinde belirtilen dava dosyalarından dolayı da, kazanılan değer üzerinden sözleşmede kademeli olarak gösterilen oranlarda ayrıca ücret ödeneceğinin kararlaştırıldığını, taraflar arasında aylık ücretin yıllık artışı hususunda bir mutabakata varılamadığını, davalı şirketin bir süre sonra aylık danışmanlık ücretlerini ödemediğini, buna rağmen müvekkilinin vekalet görevine devam ettiğini, ancak davalı tarafından haksız bir şekilde başarısızlıkla suçlandığını, hak ettiği ücretler de ödenmediğinden 23.11.2009 tarihli ihtarla sözleşmeyi feshederek haklı olarak istifa ettiğini, haklı istifa nedeniyle aylık ve kademeli olarak ödenmesi gereken ücret ve ayrıca karşı taraf vekalet ücretlerinin ödenmesi gerektiğini ileri sürerek, fazlaya
 ilişkin hakları saklı kalmak kaydıyla şimdilik 150.000,00 TL'nin 23.11.2009 tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsiline karar verilmesini istemiştir.
 
@@ -40,6 +42,8 @@ Vekalet ücretine konu Ankara 1. Asliye Ticaret Mahkemesinin 2008/507 Esas sayı
 
 ## Yargıtay 4. HD 2023/10251 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1114142800)
+
 Davacı vekili dava dilekçesinde; yaya olan müvekkiline davalıya zorunlu trafik sigortalı aracın 16.07.2012 tarihinde çarpması neticesinde %5 oranında malul kaldığını, belirsiz alacak davası olarak ikame ettikleri davada şimdilik 5.000,00 TL sürekli iş göremezlik tazminatının başvuru tarihi olan 24.09.2020 tarihinden itibaren ticari faizi ile birlikte davalıdan tahsilini talep etmiş.
 
 …
@@ -57,6 +61,8 @@ başvurunun usulden reddine karar verilmiştir.
 Değerlendirme bölümünde açıklanan sebeplerle davacı vekilinin temyiz itirazlarının kabulü ile temyiz olunan İtiraz Hakem Heyeti kararının BOZULMASINA …
 
 ## Yargıtay 11. HD 2023/4104 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/966149500)
 
 İlk Derece Mahkemesince bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın kabulüne karar verilmiştir.
 
@@ -79,6 +85,8 @@ Mahkeme kararının BOZULMASINA …
 
 ## Yargıtay 6. HD 2023/4009 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/989657000)
+
 Tek hakem taraflara gönderdiği 14/12/2022 tarihli e-mailde; duruşma sonrası beyan dilekçelerinin sunulması için son tarihin 21/11/2022 olarak öngörülmüş olması ve iş yoğunluğu nedeniyle tahkim süresinin 04/01/2023 Çarşamba gününe kadar uzatılmasını teklif etmiş, taraf vekillerince e-mail yoluyla bu talep kabul edilmiş, tek hakem tarafından 04/01/2023 tarihinde nihai karar verilmiştir. Hakem tarafından verilen 04/01/2023 tarihli nihai kararın Sekreteryaya iletilmesi akabinde 05/01/2023 tarihinde taraflara e-tebliğe çıkarılmıştır. Bu durumda karar, taraflarca muvafakat edilen 04/01/2023 tarihinde verilmiş, süresi içerisinde yargılamaya başlanmış ve yargılamanın süresi içerisinde bitirildiği anlaşılmıştır.
 
 …
@@ -86,6 +94,8 @@ Tek hakem taraflara gönderdiği 14/12/2022 tarihli e-mailde; duruşma sonrası 
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanunun 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 6. HD 2023/3991 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/989642100)
 
 Davacı vekili dava dilekçesinde özetle; müvekkilleri ile davalı şirket ve dava dışı iki kişi arasında akdedilen kat karşılığı inşaat sözleşmesinden kaynaklanan anlaşmazlıkların çözümü için sözleşmenin 18.maddesindeki tahkim şartına dayanılarak davalı şirket tarafından davacının aleyhine tahkimde açılan 2014/1, 2015/1 ve 2020/1 sayılı dosyalar ile davacılar tarafından açılan 2019/1 sayılı dosyaların birleştirilerek görüldüklerini, dört davanın da cezai şart talebine ilişkin olduğunu, tahkim yargılaması sonunda yüklenici tarafından açılan 2014/1 Esas, 2015/1 Esas ve 2020/1 Esas sayılı dosyalar için kısmi kabul kısmi ret, müvekkileri tarafından açılan 2019/1 Esas sayılı dosya için ise ret kararı verildiğini, tahkim sözleşmesinin yapılabilmesi için vekaletnamede açıkça ve özel olarak tahkim yetkisinin verilmiş olması gerektiğini, sözleşmeyi imzalayan kişilere verilen vekaletnamelerde vekillere tahkim sözleşmesi yapmak için herhangi bir özel yetki verilmediğini, bu nedenle sözleşmenin 18.maddesinde yer alan tahkim şartının geçersiz olduğunu, ayrıca HMK'nın 427.
 Maddesinde öngörülen 1 yıllık tahkim süresine uyulmadığını, faiz başlangıç tarihi konusunda nihai kararda çelişkiler olduğunu, cezai şartların hatalı hesaplandığını, karara dayanak yapılan bilirkişi raporu ve kararda yapılan hesaplamanın denetime elverişli olmadığını belirterek, davaya konu 03/03/2023 tarih ve 2023/1 karar sayılı hakem kararının iptaline karar verilmesini talep etmiştir.
@@ -104,6 +114,8 @@ Maddesinde öngörülen 1'er yıllık süreler içerisinde gerekli süre uzatım
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanunun 370 nci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2023/3532 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1111865100)
 
 Bölge Adliye Mahkemesince bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın reddine karar verilmiştir.
 
@@ -124,6 +136,8 @@ Dairemizin 21.09.2022 tarih, 2021/4695 E. ve 2022/6134 K. sayılı kararıyla ta
 Davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 3. HD 2023/3008 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/987479900)
 
 Davacı; kendisinin menajer, davalının ise profesyonel futbolcu olduğunu, taraflar arasında 05.05.2021 tarihli 24 ay süreli menajerlik sözleşmesi imzalandığını, sözleşmeyle münhasır yetkisi kabul edilmiş olmasına rağmen, menajerlik ilişkisi devam ederken ve bu ilişki kapsamında sözleşmeden doğan yükümlülüklerini yerine getirmekteyken, davalı futbolcunun kendisini devre dışı bırakarak Kasımpaşaspordan Trabzonspora transfer olduğunu ve böylece ücrete hak kazandığını, bunun üzerine ... Federasyonu Uyuşmazlık Çözüm Kuruluna 23.05.2022 tarihinde başvuru yapılarak menajerlik ücreti olan 2.450.000,00 TL'nin davalıdan tahsilini talep ettiğini, ancak talebin reddine karar verildiğini, bu karara karşı ...
 Federasyonu Tahkim Kuruluna itiraz ettiğini, itirazı ret edilip kararın onandığını, devre dışı bırakarak münhasırlık kaydınının ihlal edildiğini, sırf münhasırlığın ihlali nedeniyle dahi komisyon ücretine hak kazandığını, yükümlülüklerini eksiksiz olarak yerine getirip Trabzonspor kulübüyle ilk teması ve ön görüşmeleri gerçekleştirerek, komisyon ücretine hak kazandığını, hem Uyuşmazlık Çözüm Kurulunun, hem de Tahkim Kurulunun vermiş olduğu kararlar ile adil yargılanma hakkını ihlal ettiğini, Tahkim Kurulunun kararının süresi içerisinde verilmediğini, Uyuşmazlık Çözüm Kurulu kararının eksik bir incelemenin ürünü ve yetkili olmayan bir kurul tarafından karar verilmiş olduğunu, Tahkim Kuruluna 20.07.2022 tarihinde başvurduklarını, ancak kurulun kısa kararını dahi üç (3) ay içerisinde veremediğini, gerekçeli kararın ise 11.11.2022 tarihinde yazıldığı belirtilmiş olmasına rağmen tarafına 08.02.2023 tarihinde tebliğ edildiğini, Tahkim Kurulu kararının HMK'nın 439 uncu maddesi gereği iptali gerektiğini ileri sürerek, ...
@@ -150,6 +164,8 @@ Davalı; HMK 439 uncu madde kapsamında açılan iptal davasında, ... tahkim Ku
 Temyiz olunan Bölge Adliye Mahkemesi kararının ONANMASINA …
 
 ## Yargıtay 6. HD 2023/2839 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/958250700)
 
 İlk Derece Mahkemesi kararı davalılar vekili tarafından duruşma istemli temyiz edilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, 19.09.2023 tarihinde duruşma yapılmasına ve duruşma gününün taraflara davetiye ile bildirilmesine karar verilmiştir.
 
@@ -179,6 +195,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanunun 370 nci 
 
 ## Yargıtay 4. HD 2022/18004 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/942328900)
+
 Davacı vekili; 04/08/2015 tarihinde, davalının trafik sigortacısı olduğu aracın tek taraflı trafik kazası sonucu yolcu konumundaki müvekkilinin yaralandığını ve iş gücü kaybının oluştuğunu, maluliyet zararının giderilmesi amacıyla Adana 2. Asliye Ticaret Mahkemesinde açılan dava sonucunda müvekkiline 125.000,00 TL ödeme yapıldığını, ancak müvekkilinin maluliyet oranının yükselmesi nedeniyle 20/01/2017 tarihinde davalı ... şirketine yapılan yeni başvurudan sonuç alınamadığını belirterek gelişen maluliyet durumuna göre davalı ... şirketinden 100.000,00 TL bakiye maddi tazminatın tahsiline karar verilmesini istemiştir.
 
 Davalı vekili, davanın usul ve esastan reddini savunmuştur.
@@ -192,6 +210,8 @@ Davalı vekili, davanın usul ve esastan reddini savunmuştur.
 SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile ... kararının BOZULMASINA ve peşin alınan harcın istek halinde temyiz eden davacıya geri verilmesine 28.12.2022 gününde oybirliğiyle karar verildi.
 
 ## Yargıtay 4. HD 2022/15074 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/894656900)
 
 Davacı vekili, davacının sevk ve idaresindeki kamyonet ile davalı nezdinde ... poliçesi olan otomobilin karıştığı çift taraflı kazada davacının yaralanarak malul kaldığını belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla belirsiz alacak olarak şimdilik 5.000,00 TL maddi tazminatın temerrüt tarihinden itibaren işleyecek avans faiziyle birlikte davalıdan tahsilini talep etmiş; talep artırım dilekçesi ile talebini 53.462,59 TL’ye yükseltmiştir.
 
@@ -208,6 +228,8 @@ Eldeki dosyada, davacının davaya konu trafik kazasında yaralanarak malul kald
 SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile İtiraz Hakem Heyeti kararının BOZULMASINA …
 
 ## Yargıtay 11. HD 2022/8335 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/871554100)
 
 Davacı vekili, tahkim yargılamasının süresi içerisinde sonuçlanmadığını, İTOTAM Küçük Hukuk uyuşmazlıklarına ilişkin tahkim kurallarına göre hakem atanmasından itibaren üç ay içerisinde nihai kararı vermesi gerektiğini, divan kurulu tarafından hakeme 3 aylık ek süre verildiğini ve bu sürede tahkim süresinin sona erme tarihinden itibaren başlayacak denildiğini, süre sonunun 20/01/2021 olduğunu ancak kararın 03/02/2021 de açıklandığını ve sair sebepleri ileri sürerek, hakem kararının iptalini talep ve dava etmiştir.
 

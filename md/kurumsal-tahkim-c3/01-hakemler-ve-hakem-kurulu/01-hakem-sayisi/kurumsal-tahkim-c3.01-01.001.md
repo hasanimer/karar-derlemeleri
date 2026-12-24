@@ -73,6 +73,8 @@ Davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının yukarı
 
 ## Yargıtay HGK 2007/554 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/76592000)
+
 Dava konusu olayda hakemlerce oluşturulan karara karşı HUMK.nun 516 ve devamı maddelerindeki hükümler uyarınca temyiz yoluna mı gidileceği, yoksa 4686 sayılı Milletlerarası Tahkim Kanunu uyarınca iptal davası mı açılacağı hususunun öncelikle çözümlenmesi gerekir. Yanlar arasındaki sözleşme 05.07.2001 günlü resmi gazetede yayımlanarak aynı gün yürürlüğe giren 4686 sayılı Milletlerarası Tahkim Kanunu’ndan önce imzalanmıştır. Sözleşmenin “İhtilafların Halli” başlıklı 67.maddesinde, ihtilaf konusu hususların Uluslararası Ticaret Odası’nın anlaşma ve tahkim kurallarına göre ve seçilmiş üç hakem tarafından çözümleneceği kabul edilmiş, aynı maddenin devamında “hakemler Türk Yasalarına tabi olacaklardır” hükmüne yer verilmiştir. Görülüyor ki taraflar arasındaki sözleşmede Türk Yasalarına göre hakemlerin karar verecekleri kararlaştırılmıştır. Bu kuraldan anlaşılması gerekenin sözleşme tarihinde mevcut olan Türk Yasaları olduğu ortadadır. Taraflarca daha sonra yeniden tahkim anlaşması yapıldığı kabul edilebilir ise de yeni bir anlaşmanın varlığı ileri sürülmüş değildir.
 Asıl olan taraf iradelerinin kabul ettiği ve düzenlemesi HUMK. nun 516-526 maddeleri arasında bulunan hükümlerin uygulanmasıdır. Sonradan yürürlüğe giren Milletlerarası Tahkim Kanunu’nda, Kanunun yürürlüğe girdiği tarih hakkında ayrı ve özel bir hüküm bulunmadığından, Kanunun 05.07.2001 tarihinden sonraki uyuşmazlıklar hakkında uygulanacağının, daha önce var olan ve devam eden uyuşmazlıklarda ise tarafların serbest iradeleri ile bu tarihteki mevzuat uygulamasını seçtiklerinin kabulü zorunludur.
 
@@ -93,6 +95,8 @@ S O N U Ç : Davalı vekilinin temyiz itirazlarının kabulü ile, direnme karar
 
 ## Yargıtay 6. HD 2025/2073 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1157642600)
+
 Davacı vekili dava dilekçesinde; hakem kararının açıkça kamu düzenine ve hukuka aykırı olduğunu, tarafların eşitliği ve hukuki dinlenilme hakkına riayet edilmediğini, uyuşmazlığın mahiyeti gereğince davanın tek hakemle ve seri tahkim kurallarına göre görülmesinin hatalı olduğunu, tahkim yargılamasının 6100 sayılı HMK hükümlerine göre yürütülmediğini, dikkate alınmaması gereken tanık beyanlarının ve bilirkişi raporlarının hükme esas alındığını, taraflarınca aynı sözleşme ilişkisi kapsamında açılan hakem davasına da konu olan takas ve mahsup savunmalarının dikkate alınmadığını, davaya konu uyuşmalıkla ilgili olarak müvekkilinin eski şirket çalışanı hakkında yapılan şikayete dair soruşturma dosyası akıbetinin beklenmediğini belirterek, davaya konu hakem kararının iptaline karar verilmesini talep etmiştir.
 
 …
@@ -108,6 +112,8 @@ Bölge Adliye Mahkemesi'nin (İlk Derece Mahkemesi Sıfatıyla) yukarıda tarih 
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı HMK'nın 370/1 hükmü uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2023/1009 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/964413600)
 
 Davacılar vekili; müvekkili Quick Wrap ve davalı arasında, 01.04.2019 tarihli ve 10 yıllık kira sözleşmesi düzenlendiğini, diğer davacının ise sözleşmeyi garantör olarak imzaladığını, sözleşme gereği kira süresinin hava trafiğinin %80 oranına ulaştığının davalı tarafından müvekkiline bildirildiği 11.04.2019 tarihinde başladığını, sözleşmenin ifa zamanı geldiğinden davalının müvekkiline sözleşme kapsamında tahsis etmeyi taahhüt ettiği konumlardan başka konumlar tahsis ve teslim ettiğini, hem havalimanın öngörülen yolcu sayısına ulaşmaması hem de davalının tahsis ettiği alanların ideal yol güzergahları dışında kalması gibi gibi etkenlerin birleşmesiyle kiracının gelirlerinin sözleşmenin başlangıcından itibaren ön görülenin çok altında kaldığını ve bunun üzerine kiralama ücretinin revize edilmesi için görüşmeler yapıldığını, görüşmeler neticesinde sözleşmedeki alt sınır düzenlemesinin kaldırılmasına ve kira bedelinin müvekkilinin cirosunun %75’i olarak değiştirilmesi yönünde mutabakata varıldığını, bu mutabakat doğrultusunda müvekkilinin 2019 yılı Ekim, Kasım, Aralık aylarına ait kira bedelini 620.141 € olarak ödediğini, davalının bu tutarı itirazsız kabul ederek aynı bedel üzerinden
 fatura düzenlediğini, ilerleyen süreçte davalının sözleşmeye aykırı olarak iki adet valiz ambalajlama istasyonu kurduğunu, ardından da 18.02.2020 tarihinde müvekkilinin ekipmanlarının elektriği kesilerek personelinin havalimanına alınmamaya başladığını, böylece davalının sözleşmeyi eylemli olarak sona erdirdiğini, müvekkilini tahliye ettiğini ve ambalajlama istasyonlarını teslim etmediğini, davalının tahkim talebini iletmesi ile başlayan süreçte tarafların anlaşma sağlayamadığını, 14.01.2021 tarihinde ICC sekreterliği tarafından tek hakem ataması yapıldığını, hakemin 24.03.2022 tarihli kararı vererek taraflara bildirdiğini, hakem kararının tebliği üzerine davalının bazı hususların düzeltmesi talebiyle başvuru yaptığını ve bu talep uyarınca dosyanın yeniden hakeme verildiğini ve bu kez 21.06.2022 tarihli düzeltilmiş hakem kararının taraflara 24.06.2022 günü e-posta ile tebliğ edildiğini, kararın veren tek hakemin taraflar arasındaki uyuşmazlığın niteliğine ve tahkim şartı ile seçilen kurallara aykırı olarak atandığını, ihtilafın çözümünde Türk hukukunun uygulanacağını ancak hakemin Türk hukuku ile ilgili hiçbir eğitimi ve tecrübesi bulunmadığını, bu durumun Türk kamu düzenine aykırı
@@ -135,6 +141,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının davalı yararına BOZULMASINA 
 
 ## Yargıtay 6. HD 2021/1702 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/712419800)
+
 Davalı vekili asıl ve birleşen davalarda, taraflar arasında özgür iradeleri ile imza ettikleri yazılı sözleşme ile uyuşmazlığın çözümü için İZTO Hakem heyetinin yetkili kılındığını, davacının tacir olduğunu, uyuşmazlığın hakem yolu ile çözümleneceğini sözleşme ile kabul ettiğini, hiçbir ihtirazi kayıt koymadan hakemini seçip davasını açtığını, davacının HMK m.
 409, 412/3 ve 422/3 öngörülen sürede hiçbir itirazda bulunmadığını, davası reddedilmeden önce yargılama sırasında hiçbir şekilde dile getirmediği iddialarını, davası aleyhine sonuçlandıktan sonra belirtmesinin kötü niyetli olduğunu, davacının hakem heyetinin davalı ile organik ilişkisi olduğunu, tarafsız olmadığını, yargılama sırasındaki bilirkişinin hakemlerden birinin eski stajyeri olduğunu belirterek hakem kurulunun bağımsız ve tarafsızlığına, bilirkişi seçimine ve ara karar ile bilirkişi incelemesine yönelik iddialarının hiçbirini kesinlikle kabul etmemekle birlikte iş bu itirazların yargılama aşamasında dile getirilmediğini, davacının HMK 409, 412/3 gereği bu yöndeki itirazlarını yasa hükmü gereği yapmadığını, bu nedenle bu itiraz hakkından da feragat etmiş sayılacağını, kaldı ki bilirkişinin reddi veya çekinmesini gerektiren sebepler arasında hakemlerin yanında eskiden staj yapılmış olması gibi bir sebebin sayılmadığını, bilirkişinin reddi veya çekinmesi sebeplerinin HMK da açıkça belli olduğunu, davanın esası hakkında ise davacı ile kurum 15.11.2015 tarihinde sözleşme yapıldıktan sonra 12.05.2016 tarihinde inşaatın Balçova Belediyesi tarafından mühürlenerek durdurulduğunu,
 basiretli bir tacir olarak iş bu sözleşmeye inşaatın durdurulabileceğini, uzayabileceğini bilerek imza attığını, bu risklerin gerçekleşmesinden ötürü zarara uğradığından bahisle fiyat farkı taleplerinin yersiz ve hukuki dayanaktan yoksun olduğunu, kesinlikle kabul anlamına gelmemek kaydı ile fiyat farkı talebine dayalı 25 no'lu hak edişe konu alacak için bir mütevelli heyet kararı dahi bulunmadığını, 25 no'lu hak edişe dayalı talebin hiçbir hukuksal dayanağı olmadığını, bu alacak talebinin doğrudan reddi gerekmekte olduğundan İZTO hakem heyetince oybirliği ile reddedildiğini, sözleşmenin imzasından sonra hukuka aykırı mütevelli heyet kararları ile sözleşme hükümlerinin değiştirilmesinin mümkün olmadığını, sözleşmenin 5. maddesinde fiyat farkı istenemeyeceğinin yazıldığını, ancak davacının sözleşmenin 5. maddesinde fiyat farkı istenemeyeceği açık olarak belliyken daha sonra hukuka aykırı olarak kurumu zarara uğratma pahasına bu taleplerde ardı ardına bulunarak sözleşmeye aykırı davrandığını, dava konusu olayda denetime ve rekabete açık yeni sözleşme yapılmadan sözleşmeye, yasaya ve hukuka aykırı şekilde alınan mütevelli heyet kararları ile sözleşmenin tadil edildiğinden bahsetmenin
@@ -150,6 +158,8 @@ Bu maddeye göre; tahkim sözleşmesi, tarafların, sözleşme veya sözleşme d
 SONUÇ: Yukarda açıklanan nedenlerle davalının temyiz itirazlarının kabulü ile İzmir Bölge Adliye Mahkemesi 17. Hukuk Dairesinin ilk derece mahkemesi sıfatıyla verdiği kararın davalı yararına BOZULMASINA …
 
 ## Yargıtay 15. HD 2018/119 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/403812800)
 
 Davalı vekili; sözleşmenin 30. maddesi gereğince tahkim hususunun belirsiz hale geldiğini ve sulh yolu ile çözülmesi gerektiğini belirterek davanın reddini savunmuştur. mahkemece Bölge Adliye Mahkemesi'nin görevli olduğundan bahisle görevsizlik kararı verilmiş,verilen karar, davalı vekili tarafından yasal süresi içerisinde temyiz edilmiştir.
 
@@ -168,6 +178,8 @@ Prof. Dr. ...-Arş. Gör. ... Tahkim adlı eserlerinde (Adalet Yayınları Ankar
 SONUÇ: Yukarıda açıklanan nedenlerler davalı vekilinin temyiz itirazlarının kabulüyle hükmün davalı yararına BOZULMASINA …
 
 ## Yargıtay 11. HD 2016/8701 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/277203100)
 
 Davacı vekili, müvekkili ile davalı arasında Milletler Arası Ticaret Odası Arabuluculuk ve Tahkim Kuralları Çerçevesinde tek hakem tarafından görülen tahkim yargılaması sonucunda 18681/MHM/EMT dava numaralı ve ... Nisan 2014 tarihli karar verildiğini, yabancı hakem kararının tenfizine yasal engel bulunmadığını, taraflar arasındaki tedarik sözleşmesinin ....maddesine göre tarafların tedarik sözleşmesinden doğan uyuşmazlıkların .... tahkim kurallarına uygun şekilde yürütülecek bir tahkim yargılaması ile çözüleceği konusunda anlaştıklarını, yabancı hakem kararlarının tenfizine ilişkin şartların ..... Konvansiyonu çerçevesinde tahdidi olarak belirlendiğini, buna göre taraflar arasında geçerli bir tahkim anlaşması bulunduğunu, tahkim anlaşmasında ihtilafın .. kuralları uyarınca atanan bir tahkim heyeti tarafından çözümlenmesine karar verildiğini, 28 Ağustos 2012 tarihli davalı itirazı .... divanı tarafından ... Ekim 2012 tarihinde reddedilerek ...... tahkim kurallarına uygun olarak prosedür işletilip hakem belirlendiğini, kararın Türk kamu düzenine açıkça aykırı olmadığını ileri sürerek, anılan yabancı hakem kararının tenfizini talep ve dava etmiştir.
 

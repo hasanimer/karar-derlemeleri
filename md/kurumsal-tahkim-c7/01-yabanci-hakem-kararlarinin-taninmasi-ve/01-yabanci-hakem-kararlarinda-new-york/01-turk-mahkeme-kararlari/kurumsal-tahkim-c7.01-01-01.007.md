@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Kayseri BAM 6. HD 2025/1298 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1156287800)
+
 Davacı vekili dava dilekçesinde özetle; Müvekkili şirket ile tedarikçi davalı şirket arasında 17/07/2019 tarihli ... numaralı sözleşmenin akdedildiğini, müvekkilinin sözleşme doğrultusunda 1.997.169,21 Euro tutarında ödeme yaptığını, ancak davalının mal tesliminden kaçındığını bunun üzerine Moskova Tahkim Mahkemesi'ne başvurulduğunu ve Moskova Tahkim Mahkemesi'nin A-41-100183/22 dosya numaralı 12.04.2024 tarihli kararı ile davalının 641.997,08 EUR ve 200.000 Rus Rublesini ödemesine karar verildiğini, kararın kesinleştiğini ileri sürerek, Moskova Tahkim Mahkemesi'nin A-41-100183/22 dosya numaralı 12.04.2024 tarihli kararının tanıma ve tenfizine karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili cevap dilekçesinde özetle;
@@ -49,6 +51,8 @@ KAYSERİ 2. ASLİYE TİCARET MAHKEMESİ'nin istinafa konu edilen 25/03/2025 tari
 
 ## Sakarya BAM 7. HD 2025/1295 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1158873400)
+
 Davacı vekili dava dilekçesinde özetle; davacı “I.R.M.C.” LLC ile eski ticaret unvanı “Art Teknik Isıtma ve Soğutma Sistemleri Sanayi ve Ticaret Limited Şirketi” olan ve 29 Aralık 2022 tarihli ve 10736 Türkiye Ticaret Sicili Gazetesinde yayınlanan tescil işlemi ile nevi değişikliği sonucunda yeni unvanı “Art Teknik İklimlendirme ve Otomotiv Anonim Şirketi” olarak değiştiren (Ek-1: Unvan ve nevi değişikliğini gösteren Türkiye Ticaret Sicil Gazetesinin sureti) davalı arasında 21 Kasım 2018 tarihli ve ... No’lu bir alım satım sözleşmesi akdedildiğini, imzalanan Sözleşmeye göre, davalının belirli malları üretip davacıya satma, …
 
 …
@@ -72,6 +76,8 @@ Hakem kararının konusunu teşkil eden uyuşmazlığın tanıma veya tenfiz ist
 
 ## İstanbul BAM 16. HD 2025/1126 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1169577300)
+
 G E R E K Ç E:
 Dava, davalı adına TPMK’da tescilli bir kısım markalarla ilgili Meksika’da verilen hakem kararının tenfizi davasıdır.Mahkemece davanın reddine karar verilmiş, karara karşı her iki taraf vekili de istinaf yargı yoluna başvurmuştur.İstinaf incelemesi, HMK'nın 355. maddesi gereğince, ileri sürülen istinaf başvuru nedenleri ve kamu düzeni yönüyle sınırlı olarak yapılmıştır.Davalı vekili yalnızca mahkeme kararının bir kısım gerekçesinin karadan çıkartılması talebiyle istinaf talebinde bulunmuş olup, istinaf nedenlerine göre yapılan incelemede; taraflar arasında imzalanan 08 Ekim 2007 tarihli mutabakat sözleşmesinin 6. maddesinde tahkim şartına yer verildiği, tahkimin..., Meksika’da ve İspanyolca yapılacağının her iki tarafça kabul edildiği, marka kullanım hakkı ve mülkiyetinin tarafların üzerlerinde serbestçe tasarruf edebilecekleri haklar olduğu, ticari şirket olan her iki taraf arasında yapılan tahkim sözleşmesinin hukuken geçerli ve tarafları bağlayıcı olduğu, hakem kararı incelendiğinde genel ahlaka aykırı bir husus bulunmadığı, uygulanması gereken Yabancı Hakem Kararlarının Tanınması ve İcrası Hakkındaki 10 Haziran 1958 tarihli Newyork Sözleşmesi’ne ve MÖHUK’un 62.1.d,e,f.g ve h
 maddelerine aykırı bir durum tespit olunmadığı anlaşılmakla, davalı vekilinin istinaf talebinin reddine karar verilmiştir.Davacı vekilinin istinaf talebiyle ilgili yapılan incelemede; hakem kararı ile davalının TPMK nezdinde tescilli "..." esas unsurlu bir kısım markalarını davacıya devretmesine karar verilmiştir. Dava konusu uyuşmazlığın, yabancı tahkim kararının, sınai mülkiyet haklarına ilişkin ülkesellik ilkesi gözetildiğinde, Türk kamu düzenine açıkça aykırı olup olmadığı noktasında toplandığı anlaşılmaktadır. Yabancı Hakem Kararlarının Tanınması ve İcrası Hakkındaki 10 Haziran 1958 tarihli Newyork Sözleşmesi’nin 5/2-a maddesi uyarınca yabancı tahkim kararının, tenfizinin talep edildiği ülkenin hukukuna göre tahkim yoluyla çözümüne imkan tanınan bir uyuşmazlığa ilişkin olması, yine MÖHUK’un 62/1-c maddesi uyarınca yabancı tahkim kararının, Türk kanunlarına göre tahkim yoluyla çözümü mümkün olan bir uyuşmazlığa ilişkin olması gerekir.Fikri mülkiyet haklarında ülkesellik ilkesi, bu haklar ile bulundukları ülke arasında oluşan bağı ifade etmektedir.
@@ -80,6 +86,8 @@ maddelerine aykırı bir durum tespit olunmadığı anlaşılmakla, davalı veki
 H Ü K Ü M: Yukarıda açıklanan gerekçe ile: 1-6100 sayılı HMK.'nın 353/1-b-1 maddesi gereğince davacı vekili ile davalı ... Şirket vekilinin yerinde görülmeyen istinaf istemlerinin ayrı ayrı ESASTAN REDDİNE …
 
 ## İstanbul BAM 46. HD 2025/398 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1127352500)
 
 Dava; yabancı hakem kararının tanınması ve tenfizi istemine ilişkindir.
 
@@ -125,6 +133,8 @@ Davalının istinaf başvuru talebinin ESASTAN REDDİNE …
 
 ## Kayseri BAM 6. HD 2024/1956 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1080816600)
+
 Davalı vekili cevap dilekçesinde özetle;
 Yabancı hakem kararının tanınması ve tenfiz edilebilmesi için gerekli belgelerin usulünce onaylanmış suretinin sunulmadığını, tenfiz aşamasına kadar ki süreç içinde tüm aşamalarda müvekkili tarafından tahkim şartı içeren sözleşmenin müvekkili tarafından imzalanmadığın, davacının iddiasına konu sözleşmenin aslının sunulması gerektiğini ve yetkisine itiraz edildiğini, davacının tahkim şartı içerdiği iddia edilen sözleşme aslını tenfiz davasına kadar olan aşamada ICA tahkime sunulmadığını, davacı tarafından dosyaya sunulan fotokopi belge üzerindeki imzanın müvekkiline ait olmadığını, imza itirazını tahkim aşamasında ileri sürdüklerini ancak ICA tahkim tarafından fotokopi belge ile karar verildiğini, sözleşme aslının dava taraftan talep edilmediğini, dava tarafından aslına uygunluğu tasdik edilmiş hakem şartı içeren sözleşme suretinin sunulmadığını, hakem kararının dayandığı tahkim şartı veya sözleşmesinin aslını veya aslına uygunluğu onaylanmış suretinin, hakem kararının onaylanmış aslını veya aslına uygunluğu onaylanmış bir suretinin, hakem kararı ve tahkim şartı veya sözleşmesinin uygun ve onaylı tercümelerinin sunulması nedeniyle mesnetsiz davanını reddine, yargılama giderleri ve
 vekalet ücretinin davacı tarafa yükletilmesini talep etmiştir.
@@ -145,6 +155,8 @@ KAYSERİ 2. ASLİYE TİCARET MAHKEMESİ'nin istinafa konu edilen 11/06/2024 tari
 
 ## İstanbul BAM 13. HD 2024/1884 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1092574600)
+
 Savunma hakkının ihlali New York Sözleşmesinin V/1-b ve MÖHUK.nun 45/d ve e maddelerinde tenfiz taleplerinin reddini gerektiren bir sebep olarak belirlenmiştir. Bu durumda aleyhine hüküm verilen tarafa delillerin ikame fırsatının verilmemiş olması hakem kararının tenfizine engel olacaktır." \[YARGITAY 19. H.D. 7171/7602, 09.11.2000] "...Tenfiz kararının verilebilmesi için aranan son şart, savunma hakkının ihlâl edilmiş olmamasıdır. MÖHUK’nın 54/ç maddesi gereğince, kendisine karşı tenfiz istenen kişi, mahkemeye o yer kanunlarına göre usulüne uygun olarak çağrılmamış yani davet edilmemiş veya uygun çağrı yapılmadığı ya da yapıldığı hâlde temsil edilmemiş veyahut da o yer kanunlarına aykırı olarak kararın gıyabında veya yokluğunda verilmiş olması hâllerinde ilgilinin tenfize karşı Türk mahkemesinde itiraz etmesi üzerine yabancı mahkeme kararının tenfizi mümkün olmayacaktır. Görüldüğü üzere MÖHUK’nın 54/ç maddesi bütün savunma haklarını içine alacak bir genişliğe sahip olmadığı için savunma hakkını ihlâl eden diğer durumlar MÖHUK’nın 54/c maddesindeki kamu düzenine aykırılık nedeni ile tenfiz engeli olabilecektir (Aysel Çelikel/B.
 Bahadır Erdem, Milletlerarası Özel Hukuk, İstanbul, 2016, s. 706)." \[YARGITAY HGK, E.2022/800 K.2023/607 K.T. 07.06.2023] Tüm bu hususlar bilindiği takdirde, Davanın, Davacının kamu hizmeti veren bir kamu kurumu yani Rusya Denizcilik ve Gemi Sicil Dairesi olması sebebiyle, 6102 s. TTK'nun 4-5 maddeleri ile MÖHUK'nun 51'inci maddesi birlikte değerlendirilerek İstanbul 17. Asliye Ticaret Mahkemesi'nin, görevsizliğine karar verilmesi gerektiğini ve yine 6100 s. HMK'nun 114/1/c uyarınca, "mahkemenin görevli olması" bir dava şartı olarak düzenlenmesi sebebi ile HMK m.115/2 gereğince, "dava şartı noksanlığı" halinde davanın usulden reddine karar verilmesi gerektiğini,Rusya Arbitraj Mahkemesince alınan kararın, Müvekkil Şirket'in adil yargılanma, savunma ve hukuki dinlenilme hakkını ihlal ederek verilmiş olması sebebiyle, anılan kararın;
 
@@ -156,6 +168,8 @@ Asliye Ticaret Mahkemesi'nin 08.05.2024 tarih, 2023/92 Esas, 2024/212 Karar say�
 HÜKÜM:Yukarıda açıklanan nedenlerle; 1-Davalının istinaf başvurusunun 6100 Sayılı HMK' nın 353/1-b-1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2024/1791 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1093180200)
 
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ: İlk Derece Mahkemesi 19/12/2019 tarih 2019/388 Esas - 2019/608 Karar sayılı kararında; "...Tüm dosya kapsamı birlikte değerlendirildiğinde, Yabancı Hakem Kararlarının Tanınması ve İcrası Hakkındaki 10 Haziran 1958 tarihli New York Sözleşmesi ile 5718 sayılı Milletlerarası Özel Hukuk ve Usul Hukuk Hakkında Kanun uyarınca 1958 tarihli Yabancı Hakem Kararlarının Tanınması ve Tenfizine İlişkin Birleşmiş Milletler Konvansiyonu 60. Maddesine aranmış olduğu Yabancı Hakem Kararının Tenfizi için gerekli olan şartlardan tahkim şartını içeren sözleşmenin aslı hakem kararının kesinleşmiş ve onanmış örneğinin sunulduğu, yine bu kararların Türkçe diline tercümesinin yapılmış olduğu ve şekil şartlarının yerine getirildiği,
 

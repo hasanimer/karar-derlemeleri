@@ -33,6 +33,8 @@ Taşıtana ödediği hasar bedeli yönünden alacaklının haklarına halef oldu
 
 ## Danıştay İDDK 2024/87 E., 2025/47 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1209719700)
+
 Davacı tarafından, 5684 sayılı Kanun'un sigorta hakemi olmak için aradığı şartlara sahip olduğu, Kanun'da sınav şartı aranmadığı, Kanun'a aykırı olarak Yönetmelik ile sınav şartı getirilmesinin hukuka aykırı olduğunun iddia edildiği, …
 
 …
@@ -69,6 +71,8 @@ Davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının yukarı
 
 ## Yargıtay HGK 2025/618 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1186890900)
+
 Davacılar vekili; taraflar arasında yapılan 13.05.2015 tarihli "münferit hisse satış sözleşmesi"nin cezai hüküm başlıklı 8.1 maddesinde taraflardan birinin sözleşme kapsamındaki yükümlülüğünü yerine getirmemesi hâlinde diğer tarafa cezai şart ödeyeceğinin kararlaştırıldığını, yine aynı tarihli "hisse satış sözleşmesi"nin 9.2 maddesinde de cezai şart hükmüne yer verildiğini, davalı tarafın sözleşmeye aykırı davranarak hisse satış bedelini ödemediğini, hisse devrine konu ... ... Enerji Üretim Pazarlama A.Ş'yi (... A.Ş.) geliştirmek için yapılandırma yapmadığını, projenin geliştirilmesi için şirkete kredi niteliğinde borç verilmediğini, genel kurulu toplamadığını, sözleşmedeki yükümlülükleri yerine getirmediğini, bu nedenle kararlaştırılan cezai şartı davalı tarafın ödemekle yükümlü olduğunu, müvekkillerinin davalı borçludan olan cezai şart alacağının tahsili için İstanbul 1.
 
 …
@@ -81,6 +85,8 @@ Direnme kararının yukarıda belirtilen değişik gerekçe ve nedenlerden dolay
 
 ## Yargıtay HGK 2023/1348 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/984243600)
+
 Davalı vekili cevap dilekçesinde; davacının İstanbul 15.
 
 …
@@ -92,6 +98,8 @@ Davalı vekili cevap dilekçesinde; davacının İstanbul 15.
 Hukuk Dairesi vermiş olduğu kararda özetle ... ... taraf sıfatı bulunmadığı, taraf sıfatının bulunmamasının da kamu düzenine ilişkin olduğu bu nedenle de davanın kabulüne karar verilmesi gerektiği gerekçesiyle davanın reddine karar veren Bölge Adliye Mahkemesi kararını bozmuştur ve bu karara direnilmiştir.
 
 ## Yargıtay HGK 2023/1136 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/976309900)
 
 İlk Derece Mahkemesince verilen kararın taraf vekilleri tarafından istinaf edilmesi üzerine, Bölge Adliye Mahkemesince taraf vekillerinin istinaf başvurularının ayrı ayrı kabulüne, İlk Derece Mahkemesi kararının kaldırılmasına, el atmanın önlenmesi, ecrimisil ve tazminat talebinin reddine, tapu kaydındaki şerhin terkini talebi hakkında karar verilmesine yer olmadığına, dava dilekçesinde talep edilen miktar üzerinden vekâlet ücretine karar verilmiştir.
 
@@ -207,6 +215,8 @@ Davalı vekili cevap dilekçesinde; usulüne uygun başvuru şartı yerine getir
 
 ## Yargıtay 4. HD 2025/16787 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203228700)
+
 Davacı vekili dava dilekçesinde; 02.07.2022 tarihinde davacının yolcu olarak bulunduğu motosiklet ile plakası ve sürücüsü tespit edilemeyen aracın karıştığı çift taraflı trafik kazasında davacının yaralanarak malul kaldığını belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla belirsiz alacak olarak şimdilik 60.000,00 TL sürekli iş göremezlik tazminatı ve 750,00 TL adli tıp raporu ücreti olmak üzere toplam 60.750,00 TL tazminatın temerrüt tarihinden itibaren işleyecek avans faiziyle birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -222,6 +232,8 @@ Uyuşmazlık Hakem Heyetinin yukarıda tarih ve sayısı belirtilen kararı ile 
 Davacı vekilinin tüm temyiz itirazlarının reddi ile temyiz olunan İtiraz Hakem Heyeti kararının ONANMASINA …
 
 ## Yargıtay 4. HD 2025/13017 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1186342700)
 
 Davacı vekili dava dilekçesinde; davalı nezdinde Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası (ZMSS) poliçesi ile teminat altına alınan araç ile davacının sevk ve idaresinde bulunan araç arasında meydana gelen 28.07.2016 tarihli trafik kazası neticesinde davacının yaralanarak malul kaldığını ileri sürerek, fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik 8.000,00 TL sürekli iş göremezlik tazminatı, 100,00 TL geçici iş göremezlik tazminatı ve 1.600,00 TL tedavi giderinin temerrüt tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
 
@@ -239,6 +251,8 @@ Davacı vekilinin tüm temyiz itirazlarının reddi ile temyiz olunan İtiraz Ha
 
 ## Yargıtay 4. HD 2025/12572 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1189642100)
+
 Davacı vekili dava dilekçesinde; davalıya Kasko Sigorta Poliçesi ile sigortalı aracın 08.05.2021 tarihinde karıştığı trafik kazası sonucu 102.071.81 TL hasara uğradığını belirterek fazlaya dair hakları saklı kalmak kaydıyla 5.000,00 TL tazminatın davalıdan tahsiline karar verilmesini talep etmiş; ıslah dilekçesiyle talebini 74.242.72 TL’ye yükseltmiştir.
 
 …
@@ -254,6 +268,8 @@ Uyuşmazlığın mahiyeti, toplanacak delillerin durumu, olayın oluş şekli ve
 Değerlendirme bölümünün (1) numaralı bendinde açıklanan sebeplerle davalı vekilinin temyiz itirazlarının kabulü ile temyiz olunan İtiraz Hakem Heyeti kararının BOZULMASINA …
 
 ## Yargıtay 4. HD 2025/6512 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1186322400)
 
 Davacı vekili dava dilekçesinde; 30.03.2021 tarihinde plakası ve sürücüsü tespit edilemeyen aracın davacının sürücüsü olduğu motosiklete çarptığını ve müvekkilinin yaralandığını belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla 50,00 TL sürekli iş göremezlik tazminatı, 50,00 TL geçici iş göremezlik tazminatı, 50,00 geçici bakıcı gideri ve 50,00 TL tedavi giderinin davalıdan tahsilini talep etmiş, ıslah dilekçesi ile talebini 435.366,25 TL'ye yükseltmiştir.
 

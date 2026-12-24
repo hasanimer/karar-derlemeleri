@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2023/2807 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/933267100)
+
 Davacı vekili dava dilekçesinde; müvekkili ile davalı arasında ticari olarak metal satın alınmasına ilişkin bir mutabakat sağlandığını, söz konusu metal alımı için davalı tarafından düzenlenen proforma faturaya istinaden 81.090,20 USD tutarında bir avans ödemesi gerçekleştiğini, ancak emtianın dokuz ayı aşkın bir süre geçmesine rağmen gönderilmediğini, müvekkilinin avans ödemesinin iadesini talep etmişse de davalı tarafından ödemenin iadesi için herhangi bir adım atılmadığını, alacağın tahsili için son çare olarak icra takibi başlatıldığını, davalının haksız ve kötü niyetli olarak icra takibine itirazı ile takibin durduğunu ileri sürerek davalının itirazının iptali ile takibin devamına, alacağın %20' sinden az olmamak üzere icra inkar tazminatına mahkum edilmesine karar verilmesini talep etmiştir.
 
 …
@@ -41,6 +43,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile da
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2017/259 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/295456600)
 
 Davacı vekili, davalı ...’nun müvekkilinin Türkiye'de maden alım sözleşmeleri kapsamında malların belirlenen teslim yerlerine gönderilmesinden sorumlu olduğunu, davalı ... Madencilik A.Ş'nin müvekkili ile tedarikçiler arasında aracılık görevi yaptığını, malları kendi adına alıp müvekkiline sattığını, bu kapsamda M1319-P nolu maden alım sözleşmesi ile 1000 ton üzerinde madenin ... Madencilik A.Ş'den satın alındığını, bedel olarak 1.353.378,09 USD ödendiğini, madenlerin teslim yerine gönderilmek üzere davalı ... Depo.
 
@@ -72,6 +76,8 @@ S o n u ç: Yukarıda (1) nolu bentte açıklanan nedenlerle davacının temyiz 
 
 ## Yargıtay 19. HD 2009/8256 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16947800)
+
 Davacı vekili, taraflar arasında milletlerarası tahkim sözleşmesini ihtiva eden 31 Mart 2006 tarihli İngiltere Birleşik Kraliyeti İzmir Başkonsoloslugu'nca tasdikli Tedarik ve Satın Alım Münhasır Genel Bayiliği Sözleşmesi (EPAA) yapıldığını, sözleşmenin davalı yanca ihlalleri ve faturalanmış borçlarını da ödememesi nedeniyle davacının tahkim maddesi gereği davalı aleyhine (ICC) Milletlerarası Tahkim Mahkemesinde dava açtığı, mahkemece davalı aleyhine tazminata hükmolunup kararın kesinleştiğini belirterek tahkim mahkemesi kararının tenfizine karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, davacının yabancı uyruklu şirket olduğundan teminat yatırması gerektiği gibi sözleşmedeki hakem şartının yok hükmünde olup, tenfizinin mümkün olmadığını, ayrıca hakem kararına konu faturaların sahte olduğundan bu halin kamu düzenine de aykırı olduğunu bildirerek davanın reddi gerektiğini savunmuştur.
@@ -86,6 +92,8 @@ Sonuç: Yukarıda açıklanan nedenlerle hükmün (BOZULMASINA)
 
 ## Yargıtay 20. HD 2007/229 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/898968300)
+
 Dosya kapsamından, dava, Sulh Hukuk Mahkemesince görevsizlik kararı verilip dosyanın Baro Hakem Kuruluna gönderildiği, Baro Hakem Kurulu kararı bulunmadığı, ... Baro Başkanının 08/12/2006 tarihli yazısı ile Baro Hakem Kurulunun Anayasa Mahkemesince iptal edildiğinden bahisle dosyanın Sulh Hukuk Mahkemesine iade edildiği, Sulh Hukuk Mahkemesince ise, dosyanın yargı yeri belirlenmesi için Dairemize gönderildiği anlaşılmaktadır.
 
 Baro Hakem Kurullarının oluşumuna ilişkin 1136 sayılı Avukatlık Yasasında değişiklik yapan 02/05/2001 gün ve 4667 Sayılı Yasanın 167. maddesi Anayasa Mahkemesinin 03/03/2004 gün ve 2003/98 - 2004/31 sayılı kararı ile iptal edilmiş ve 10/07/2004 tarihli Resmi Gazetede yayımlanmış olup iptal edilen 167. madde ile Baro Hakem Kurulunun görev ve yetkisinin kalmadığı anlaşılmıştır.
@@ -93,6 +101,8 @@ Baro Hakem Kurullarının oluşumuna ilişkin 1136 sayılı Avukatlık Yasasınd
 H.Y.U.Y.'nın 25. maddesine göre yargı yeri belirlenmesi için her ne kadar karşılıklı olarak verilip kesinleşen görevsizlik kararı gerekli ise de, somut olayda; yasada yapılan değişiklik gözönüne alındığında, Baro Hakem Kurulları mevcut olmadığından, dosyanın ilk açıldığı ... 1. Sulh Hukuk Mahkemesinde görülüp sonuçlandırılması gerekir.
 
 ## Kayseri BAM 6. HD 2026/701 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202540000)
 
 Davacı vekili dava dilekçesinde özetle; müvekkili ile davalı arasında ticari ilişki mevcut olduğunu, 10 Mart 2023 tarih ve ...-... numaralı sözleşme ile ticari ilişkilerinin yazılı olduğunu, söze konu sözleşme itibari ile müvekkilinin ödemeler yaptığını, davalı borçlunun ise müvekkiline mal teslimatı yaptığını, müvekkilinin son olarak yine bir ticari ilişki gereği davalıya 840.357,44 EUR ödeme yaptığını, ancak davalı tarafından Mayıs 2024 tarihinde yapılması gereken mal teslimatının yapılmadığını, davalı yanca mal teslimatı yapmamasının tedarik dar boğazından kaynaklandığını iddia edilerek teslimatı Haziran 2024’e ertelenmiş ise de, …
 
@@ -113,6 +123,8 @@ Dosya üzerinden yapılan inceleme sonucunda; davacının dava dilekçesinde ile
 Kayseri 1.Asliye Ticaret Mahkemesi'nin istinafa konu edilen 22/12/2025 tarih ve 2025/456 E. - 2025/1142 K. sayılı nihai kararının usul ve esas yönünden hukuka uygun olduğu anlaşılmakla davacı vekilinin istinaf başvurusunun HMK'nın 353/1-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 15. HD 2026/367 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1201481500)
 
 Davacı vekili;
 Müvekkili şirketin alt işveren firma olup, tersane sektöründe faaliyet göstermekte olduğunu, davalı ile müvekkili firma arasında alt işveren-üst işveren ilişkisi tesis edilmiş olup, işbu alt işveren-üst işveren ilişkisine istinaden müvekkili firmanın davalı firma işyeri olan tersanede gemi bakım, onarım, montaj ve benzeri hizmetlerde çalışma gerçekleştirmekte olduğunu, ticari dava şartı kapsamında arabuluculuğa başvuru yapıldığını, ancak taraflar arasında anlaşma sağlanamamış olduğunu, müvekkili şirket ile davalı şirket arasında mevcut alt işveren-üst işveren ilişkisi kapsamında müvekkili firmanın davalı iş yerinde 2021-2022-2023 yıllarında gerçekleştirmiş olduğu çalışma karşılığında hak etmiş olduğu alacaklarının ödemesinini davalı şirket tarafından müvekkiline eksik yapılmış olduğunu, davalı şirketin hakediş bildirimlerinde, yapılan hizmet bedelinden, herhangi bir sözleşmeye veya hukuki düzenlemeye dayanmayan teminat ve kesinti temizlik adı altında iki ayrı kesinti kalemi bulunduğunu, bu kesintilerin, müvekkili şirketin fiilen yaptığı ve karşılığını hak ettiği hizmet bedelinden keyfi olarak düşülen ve ödenmeyen tutarları oluşturmakta olduğunu, hak edişlerin tespiti ve
@@ -143,6 +155,8 @@ bakımından hangi hakeme başvurulacağının açık ve kesin biçimde belirlen
 BAKIRKÖY 2. ASLİYE TİCARET MAHKEMESİ'nin 23/09/2025 tarih, 2025/496 Esas, 2025/856 Karar sayılı kararının KALDIRILMASINA …
 
 ## İzmir BAM 17. HD 2023/848 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/894753800)
 
 DAVA: Davacı dava dilekçesinde özetle; Müvekkili şirket ile davalı şirket arasında akdedilen 22.10.2020 tarihli ... Projesi Mühendislik Hizmeti Sözleşmesi gereği; müvekkili şirketin yüklenici sıfatıyla, Antalya İli Akseki İlçesi sınırlarında bulunan davalı şirkete ait ... önlisans numaralı ...'ne ilişkin, Kamulaştırma Planlarının Hazırlanması ve KYK ların alınması, İmara Esas Kurum Görüşleri, İmar Planlarının Yapım ve Onaylatılması, Varsa Mera Vasıf Değişikliklerinin /Tahsis Amacı Değişikliklerinin Yapılması, Kamulaştırma Tescillerinin Yapılması ve 22.10.2020 tarihli ... Projesi Mühendislik Hizmeti Sözleşmesi gereği;
 

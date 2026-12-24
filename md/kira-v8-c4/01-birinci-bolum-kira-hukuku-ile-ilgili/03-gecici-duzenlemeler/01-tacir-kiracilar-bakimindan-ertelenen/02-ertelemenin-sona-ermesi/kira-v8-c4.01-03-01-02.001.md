@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2022/1259 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/861779200)
+
 … 38. Kaldı ki, TBK’nın kira artışına ilişkin 344. maddesindeki düzenlemenin, kiracının tacir olması durumunda 6217 Sayılı Kanun’un geçici 2. maddesi gereğince bu Kanun hükmünün sekiz yıl süreyle uygulanamayacağı, 01.07.2012 ile 01.07.2020 tarihine kadarki dönemde ise TBK öncesinde uygulanan BK ile Yargıtay içtihatlarına göre uzun süreli kiralarda ancak “kira bedelinde uyarlama” talebinde bulunulabileceği de belirtilmelidir.
 
 39\. Bu durumda bozma kararında işaret edildiği üzere davacının talebinin sözleşmenin uyarlanması olduğunun kabulüyle, bu tür davaların temelini teşkil eden TBK’nın 138. maddesinde düzenlenen “aşırı ifa güçlüğü” ne ilişkin hususların araştırılması ve incelenmesiyle buradan ulaşılacak sonuca göre karar verilmesi gerekir.
@@ -29,6 +31,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 40\. Hâl böyle olunca; Mahkemece Hukuk Genel Kurulunca da benimsenen Özel Daire bozma kararına uyulması gerekirken önceki kararda direnilmesi usul ve yasaya aykırıdır. …
 
 ## Yargıtay 3. HD 2024/3821 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1107774300)
 
 … 14. 6098 sayılı Kanun’un 344 üncü maddesindeki düzenleme, 6217 sayılı Kanun’un geçici 2 nci maddesi uyarınca, kiracının tacir olduğu kira bedelinin belirlenmesi davalarında sekiz yıl süreyle uygulanamamıştır. Eş söyleyişle, 01.07.2012 ila 01.07.2020 tarihine kadarki dönemde, kiracının tacir olduğu davalarda, 6570 sayılı Kanun ile yukarıda yer verilen Yargıtay içtihadı Birleştirme kararları ve bu doğrultuda yerleşen Yargıtay uygulamaları uyarınca kira bedelinin tespiti yoluna gidilmiştir.
 
@@ -42,6 +46,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 6. HD 2014/9117 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/97352900)
+
 İcra takibinde ve davada dayanılan ve hükme esas alınan 01.03.2010 başlangıç tarihli ve bir yıl süreli kira sözleşmesi konusunda taraflar arasında uyuşmazlık bulunmamaktadır. Kiralanan konut olarak kullanılmak üzere davalı kiracıya kiralanmıştır. Sözleşmenin özel şartlar bölümü 6. maddesinde, kiracının kontrat bitiminde kira rayiç bedelini yıllık TEFE-TÜFE ortalaması oranında artıracağı, 8. maddesinde, kiracının kiralananı boşaltmak istediği takdirde bir ay evvelinden mal sahibine ulaşacak şekilde bildirmek zorunda olduğu ve 19. maddesinde de, bir kiranın ödenmemesi halinde gelecek kiraların muacceliyet kespedeceği, gelecek kiraların tahsiline gidileceği kararlaştırılmıştır. Davacı tarafından davalı aleyhine Ankara 10. İcra Müdürlüğü’nün 2011 / 10599 sayılı dosyasında 08.09.2011 tarihinde başlatılan icra takibinde, aylık 915 TL'den Temmuz 2011 -Şubat 2012 arası aylar kirası 7.320 TL'nin tahsili talep edilmiştir.
 Takibe yasal süresi içinde itiraz eden davalı, takip konusu edilen Temmuz 2011 ayı kirasını davacının banka hesabına 18.07.2011 tarihinde yatırdığını, bu aya ilişkin kira borcunun bulunmadığını, buna dayanarak kira borcunun muaccel hale geldiğinden söz edilemeyeceğini, ayrıca davacı tarafından evin tahliye edilmesi halinde Ağustos- Eylül 2011 ayları kirasının alınmayacağının bildirilmesine karşın, haksız şekilde bu takibin yapıldığını belirtmiştir. İtiraz üzerine açılan işbu davada, davacı vekili kiralananın 16.10.2011 tarihinde tahliye edildiğini, tahliye sonrasında 01.01.2012 tarihinde aylık 900 TL bedelle yeniden kiraya verildiğini beyan etmiştir. Kiralananın Ekim 2011 ayında tahliye edildiği davalının da kabulünde olmakla birlikte bu konuda bir tahliye tutanağı ya da başka bir yazılı delil ibraz edilmediğinden tam tahliye tarihi konusunda davacının beyanına itibar edilmesi gerekir.
 Diğer yandan davalının teklif ettiği yemini eda eden davacı, davalının itiraz ve savunmasında geçen Temmuz 2011 ayı içinde yapılan ödemenin bu ayın öncesine ait bir ödeme olduğunu, Ağustos-Eylül 2011 kirasını ödemeden kiralananı tahliye etmesi konusunda bir teklif ve taahhüdünün olmadığını beyan etmiştir. Var olan durum karşısında davalının Temmuz 2011 ayı ve takip eden aylar kirasını ödemeden, 16.10.2011 tarihinde davacıya herhangi bir feshi ihtarda bulunmadan kiralananı tahliye ettiği ve taşınmazın da yeniden 01.01.2012 tarihinde davacı tarafından kiraya verildiği anlaşılmaktadır. Davalı kiracının kira süresi sona ermeden kira sözleşmesini tek taraflı feshederek kiralananı tahliye etmesi durumunda, kural olarak kira süresinin sonuna kadar kira parasından sorumludur. Bununla birlikte davacı kiralaya verenin bu yerin yeniden kiralanması konusunda gayret göstermesi, böylece zararın artmasını önlemesi için kendisine düşen ödevi yapmak durumundadır. Bu durumda davacının zararı, tahliye tarihinden kiralananın aynı koşullarla yeniden kiraya verilebileceği tarihe kadar boş kaldığı süreye ilişkin kira parasından ibarettir.
@@ -50,8 +56,12 @@ Bu durumda taraflar sözleşmenin özel 8. maddesinde bir aylık feshi ihbar sü
 
 ## Yargıtay 6. HD 2013/15024 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/521890600)
+
 Dava da dayanılan ve hükme esasa alınan 15.10.1989 tarihli ve 10 yıl süreli kira sözleşmesi konusunda taraflar arasında bir uyuşmazlık bulunmamaktadır. Kira sözleşmesi 15.10.1999 tarihinden itibaren 6570 sayılı yasanın 11.maddesi gereğince birer yıllık dönemler halinde yenilenmektedir. Bir başka deyişle kira sözleşmesi uzun süreli olmayıp kısa sürelidir. Sözleşmenin sonunda tarafların sözleşmeyi yeni koşullarda yenileme veya sona erdirme imkânları bulunmakta olup, kısa süreli kira sözleşmelerinde tacir olan davacının sözleşmesinin yeni koşullara uyarlanmasını isteme imkânı bulunmamaktadır. Mahkemece davanın reddine karar verilmesi gerekirken yazılı şekilde hüküm verilmesi doğru değildir.
 
 ## Yargıtay 6. HD 2012/17115 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1054755800)
 
 Olayımızda; dava konusu taşınmazın 21.02.2011 başlangıç tarihli kira sözleşmesi ile kiralandığı, kira sözleşmesinin 21.02.2012 tarihinde sona ereceğinin, süre sonunda akdin yenilenmeyeceğinin Şehitkamil Belediye Başkanlığı tarafından 17.02.2012 tarihli yazı ile bildirildiği anlaşılmıştır.Kira sözleşmesinin sona erdiği 21.02.2012 tarihinden itibaren kiralananın 6570 sayılı Yasaya ya da Borçlar Kanunu’na tabi olup olmadığına bakılmaksızın mahkemeden veya mülki amirden tahliyesi istenebilir.Kira süresinin uzatıldığına ilişkin dosyada bir kanıt bulunmamaktadır.Sözleşmenin sona erdiği tarih itibariyle taraflar arasındaki kira ilişkisi sona erdiğinden, davacı kiracı haksız işgalci durumundadır. Bu durumda davanın bu gerekçeyle reddi gerekirken yazılı gerekçeyle reddine karar verilmesi doğru değil ise de sonucu itibariyle davanın reddine karar verildiğine göre hükmün yukarıda açıklanan gerekçe ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK 438.

@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2022/1742 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/760967600)
+
 Her iki taraf da, sona erme tarihinden en az otuz (30) gün önce yenilemeyi kabul etmedikçe, işbu sözleşme sürenin sonunda sona erecektir.” denildiği, sözleşmenin “Uygulanacak Hukuk” başlıklı 16. 1 maddesinde, “İşbu sözleşme, Kore Cumhuriyeti hukukuna tabi olup, buna göre yorumlanacaktır.” şeklinde düzenleme bulunduğu, yine aynı sözleşmenin “Tahkim/dava öncesi müzakere” başlıklı 16. 2 maddesinde, “Herhangi bir taraf, diğer tarafa normal iş akışında çözülmeyen herhangi bir uyuşmazlık hakkında yazılı bildirimde bulunabilir. İtiraz eden tarafın bildiriminin teslim edilmesinden itibaren on (10) iş günü içerisinde, her iki tarafın yöneticiler veya uyuşmazlığı çözmeye yetkili kişiler, dostane bir şekilde iyi niyetle anlaşmazlığı çözmeye teşebbüs etmek için karşılıklı olarak kabul edilebilir bir zamanda ve yerde ve bundan böyle makul olarak gerekli gördükleri sıklıkta bir araya geleceklerdir. Bir tarafın diğer tarafa bilgi için yapmış olduğu makul olan tüm istekler kabul edilecektir. Bu madde uyarınca, yapılan tüm görüşmeler gizlidir. Taraflar, ilk toplantıdan itibaren on (10) gün içerisinde uyuşmazlığı çözüme kavuşturamaz ise, her iki taraf da madde 16.
 3 hükümleri uyarınca, tahkim veya davayı başlatabilir.” denildiği, “Uyuşmazlıkların Çözümü” başlıklı 16. 3 maddesinde ise, “Taraflar arasında işbu sözleşme ile ilişkili veya bağlantılı olarak veya işbu sözleşmenin ihlali nedeniyle ortaya çıkabilecek tüm uyuşmazlıklar, ihtilaflar veya anlaşmazlıklar, nihai olarak tahkim yoluyla çözülecektir. Kore Ticari Tahkim Kurulu’nun Ticari Tahkim Kuralları uyarınca, tahkim, Seul, Kore Cumhuriyeti’nde üç (3) hakem tarafından yürütülecektir.
 
@@ -31,6 +33,8 @@ Her iki taraf da, sona erme tarihinden en az otuz (30) gün önce yenilemeyi kab
 SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle birleşen (tefrik edilen) dosyadaki davacı Alerta Elektronik ve Mühendislik Taahhüt Tic. A.Ş.’nin temyiz itirazlarının REDDİNE, (2) nolu bentte açıklanan nedenlerle davacı Alerta Elektronik ve Güvenlik Sistemleri San. ve Tic. Ltd. Şti.’nin temyiz isteminin kabulü ile İlk Derece Mahkemesince verilen karara yönelik istinaf başvurusunun esastan reddine ilişkin Bölge Adliye Mahkemesi kararının BOZULARAK KALDIRILMASINA …
 
 ## Yargıtay 19. HD 2020/154 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/581699400)
 
 Davacı vekili, taraflar arasındaki uyuşmazlıkla ilgili olarak ...
 
@@ -50,6 +54,8 @@ SONUÇ: Yukarıda açıklanan gerekçe doğrultusunda ve dosyadaki yazılara, ka
 
 ## Yargıtay 15. HD 2019/2896 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/519761900)
+
 Somut olayda, Bölge Adliye Mahkemesi’nce 27.02.2014 tarihli ilk hakem kararına karşı açılmış iptâl davaları bulunduğu, muacceliyet ve temerrüt olgularının cezai şartın başlangıcına esas alınan hususlardan olduğu, ilk hakem kararındaki temerrüt konusunun bu hakem kararına karşı açılan iptâl davaları sonuçlanmadığından kesinleşmediği, iptâli istenen 25.02.2015 tarihli hakem kararında da henüz kesinleşmemiş olan ilk hakem kararındaki temerrüt tarihi ve muacceliyet ile ilgili tespitlerin dayanak alındığı bu durumun hakem yargılamasının usul hükümlerine uygun yürütülmediğini gösterdiği belirtilmiş ise de, muacceliyet, temerrüt tarihi, cezai şartın başlangıç tarihi ile ilgili hususlar işin esası ile ilgili ve maddi hukuka ilişkin olup bu konularla ilgili uygulanacak hukuk kurullarının tespiti ve tahlili hakem heyetine aittir.
 Bir başka deyişle, hakemlerin temerrüdün oluşup oluşmadığı, temerrüt tarihi ve cezai şartın başlangıcı ile ilgili tespit ve değerlendirmeleri işin esası ile ilgili olup hakemlerin bu konulardaki takdir ve değerlendirmelerinin Bölge Adliye Mahkemesi tarafından tahkim yargılamasının usul hükümlerine uygun yürütülmemesi ve adil yargılama hakkının ihlâli olarak kabulü doğru olmamıştır. Hakem kurulunun temerrüt tarihi ve muacceliyet ile ilgili olarak 27.02.2014 tarihli ilk hakem kurulu kararındaki tespit ve değerlendirmeleri dayanak almaları da yine hakem kurulunun takdir ve değerlendirmesinde olan maddi hukukun uygulanması kapsamındadır. Hakem kararının yerinde olup olmadığı hakemlerin hukuku doğru uygulayıp uygulamadığı gibi hususlar ise az yukarıda değinildiği üzere hakem heyeti kararının iptâli istemli davada tartışma konusu yapılamaz. Aynı nedenle ilk hakem kararına karşı açılan iptâl davalarının sonucunun beklenmemesi nedeniyle ilk hakem kararındaki temerrüt konusunun kesinleşmediğinin de ileri sürülmesi mümkün değildir.
 Zira ilk hakem kararına karşı açılan iptâl davalarında da işin esasına yönelik hakemlerce hukukun doğru uygulanıp uygulanmadığının incelenmesi niteliğinde olan temerrüdün oluşup oluşmadığı, temerrüt oluşmuş ise hakemlerce başlangıç tarihinin yasaya uygun olarak belirlenip belirlenmediği hususlarının incelenmesi mümkün değildir.
@@ -59,6 +65,8 @@ Zira ilk hakem kararına karşı açılan iptâl davalarında da işin esasına 
 SONUÇ: Yukarıda açıklanan nedenlerle davalının temyiz itirazlarının kabulü ile Bölge Adliye Mahkemesi kararının temyiz eden davalı yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2019/1333 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/479706500)
 
 Davacı, davalı kulüp ile aralarında 2014/2015 basketbol sezonu için yaptıkları sözleşmeye göre, muaccel hale gelen 10.08.2014 tarihinden 10.05.2015 tarihine kadar vadelendirilmiş toplam 264.000,00 TL ücret alacağının, keşide edilen ihtarnameye rağmen, davalı kulüp tarafından ödenmediğini ileri sürerek; fazlaya dair haklar saklı tutulmak suretiyle 10.000,00 TL'nin tahsiline karar verilmesini istemiştir.
 
@@ -73,6 +81,8 @@ Benzer düzenleme HMK'da da yer almış, HMK'nın 413. maddesinde tahkim sözle�
 SONUÇ: Yukarıda açıklanan nedenlerle, temyiz olunan hükmün BOZULMASINA …
 
 ## Yargıtay 13. HD 2017/3322 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/353631000)
 
 Davacı, davalı şirket ile davacı kurum arasında 10.03.2006 TARİHLİ imtiyaz sözleşmesi imzalandığını, bu sözleşmenin bazı maddelerinin uygulanması konusunda ortaya çıkan itilaf nedeniyle davalı şirket tarafından ... nezdinde Milletlerarası Tahkim Mahkemesinde 18632/GZ/MHM numaralı dava açıldığını, hakem kararına konu olan uyuşmazlığın Danıştay'da çözümlenmesi gerektiği, bu nedenle hakem kurulunun yetkisiz olduğunu, tahkime konu alacağın ...
 
@@ -93,6 +103,8 @@ SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle hükmün davacı yararı
 
 ## Yargıtay 13. HD 2016/5292 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/219324000)
+
 Davacılar, davalı şirket ile imzalanan “GSM Mobil Telefon Sistemi Kurulması ve İşletilmesi ile İlgili Lisans Verilmesine İlişkin İmtiyaz Sözleşmesi”nin, 8. maddesi gereğince, aylık brüt satışların %15’inin her ay Hazineye ödenmesi gerektiğini, davalı tarafından “bağlayıcı tarife belirleme işlemleri nedeniyle işletmecilere iade edilen bedeller üzerinden Hazine payı ve kurum masraflarına katkı payı ödenmemesi gerektiğine ve bu nedenle yapılan ödemelerin iadesine” ilişkin olarak, kendileri, Hazine Müsteşarlığı ve Ulaştırma Bakanlığı aleyhine Milletlerarası Ticaret Odası Tahkim Mahkemesinde (ICC) 17314/GZ Referans numarası ile dava açıldığını, Hakem Heyetince talebin kabul edildiğini, söz konusu kararın Kurumlar aleyhine olan kısımlarının 4686 sayılı Milletlerarası Tahkim Kanunu'nun 15. maddesinin, başta “kamu düzeni” olmak üzere ilgili maddeleri gereğince iptal edilmesi gerektiğini ileri sürerek, 24.2.2012 tarih ve 17314/GZ Referans numaralı ICC (Uluslararası Tahkim Mahkemesi) tahkim kararının Kurumlar aleyhine verilmiş olan hükümlerinin iptal edilmesine karar verilmesini istemişler, birleşen davada da davacı ..., aynı davalıya karşı açmış olduğu davada, söz konusu tahkim kararının
 aynı gerekçelerle aleyhe olan kısımlarının iptalini talep etmiştir.
 
@@ -110,6 +122,8 @@ SONUÇ: Yukarda açıklanan nedenlerle, temyiz edilen hükmün, temyiz eden ası
 
 ## Yargıtay 15. HD 2014/5270 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/291733900)
+
 Dava hakem kararının iptâli istemine ilişkindir.
 
 …
@@ -117,6 +131,8 @@ Dava hakem kararının iptâli istemine ilişkindir.
 Bu durumda tahkim şartını da ihtiva eden yanlar arasındaki sözleşme maddi hukuk işlemi olduğu, taraflar uyuşmazlığın hakemde ve açıkça geçerli kanunlar (uygulanacak hukukun Türkiye Cumhuriyeti kanunları olduğu) denilmek suretiyle, sözleşmenin yapıldığı tarihte o kanun geçerli ve yürürlükte olduğundan HUMK'ya göre çözümünü kabul ettikleri ve bu sözleşme halen geçerli ve taraflar için bağlayıcı bulunduğundan sözleşme tarihindeki maddi ve usul hukuku kurallarının uygulanması gerekir. Somut olayda 6100 sayılı HMK'nın 439. maddesiyle getirilen hakem kararlarına karşı sadece iptâl davası açılabileceği hükmünün uygulanması olanağı bulunmamaktadır. Tarafların iradesiyle uygulanmasını kabul ettikleri Türk Kanunları arasında olan HUMK'nın 516 ve devamı maddelerinde iç tahkim davası sonucu verilen hakem kararına karşı temyiz yoluna başvurulabileceği kabul edildiğinden, iptâl davasının bu sebeple reddine karar verilmesi gerekir. Mahkemece iptâl davasının reddine karar verilmesi sonucu itibariyle doğru olduğundan 6100 sayılı HMK'nın geçici ....
 
 ## Yargıtay 11. HD 2014/49 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/342797300)
 
 Davacı vekili, müvekkilinin sahibi ve maliki olduğu demir emtiasının 03/02/2011 tarihli ... tahtında ... adlı gemi ile....'nın ... Limanı'ndan Türkiye . ... Limanı'na taşındığını, geminin 11/02/2011 tarihinde ... ...
 
@@ -134,6 +150,8 @@ SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin bütün tem
 
 ## Yargıtay 15. HD 2008/2138 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/856882400)
+
 Yargıtay İçtihadı Birleştirme Hukuk Genel Kurulu’nun 28.01.1994 gün 1993/4 E. 1994/1 K. Sayılı İçtihadı Birleştirme Kararında taraflar tahkim sözleşmesi veya şartında hakemlerin uyuşmazlığı maddi hukuk kurallarına göre çözümlemelerini öngördükleri takdirde buna aykırı karar verilmesinin temyiz nedeni oluşturacağı kabul edilmiştir. Taraflar arasındaki sözleşmenin “Uygulanacak Hukuk” başlıklı 20.3. maddesinde “Türkiye Cumhuriyeti Kanunlarına tâbi olacak ve bu Kanunlara göre yorumlanacak” düzenlemesine yer verilmiştir. Bu nedenle temyiz konusu karar HUMK’nın 533. maddesinde sayılan nedenlerle, yasa ve sözleşme hükümlerine aykırılıklar halinde bozulabileceğinden, dosya ve tarafların temyiz nedenlerinin bu doğrultuda incelenmesi gerekli görülmüştür.
 
 …
@@ -141,6 +159,8 @@ Yargıtay İçtihadı Birleştirme Hukuk Genel Kurulu’nun 28.01.1994 gün 1993
 SONUÇ:Yukarıda 1. bentte yazılı nedenlerle davalıların tüm, davacının sair temyiz itirazlarının reddine, 2. ve 3. bentlerde yazılı sebeplerle temyiz olunan hakem kararının davacı yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2007/8498 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/840537400)
 
 Davalı, Ulaştırma Bakanlığı ile yapılan Lisans Sözleşmesine, 4501 sayılı Kanunun geçici 1. maddesi ve Danıştay İdari İşler Kurulunun 5.4.2001 tarihli 2001/51 sayılı kararı gereğince bir ek maddenin eklenmesi hususunda taraflarca anlaşmaya varıldığını, 22.5.2001 tarihinde imzalanan ek sözleşme ile tarafların bu sözleşmenin kapsamı, uygulanması ve feshi ile ilgili konularda çıkan uyuşmazlıkları Tahkim yolu ile çözümlemeyi kabul ettiklerini, yenilenen sözleşmenin 51. maddesi gereğince lisans sözleşmesinden doğan uyuşmazlıkların ICC (Uluslararası Ticaret Odası) Tahkim kuralları çerçevesinde aynı kurallara göre seçilecek üç hakem tarafından tahkim yoluyla çözümlenmesi gerektiğini, bu nedenle davanın sözleşmede yazılı tahkim şartına göre Hakemde açılması gerektiğini, mahkemenin görevsiz olduğunu ileri sürerek, davanın öncelikle görev, kabul edilmediği takdirde ise esastan reddini savunmuş, %40 inkar tazminatının ödetilmesini talep etmiştir.
 
@@ -157,6 +177,8 @@ Dava konusu alacak ise “Kurum masraflarına katkı payı”na ilişkin olup, b
 SONUÇ: Yukarıda açıklanan nedenlerle temyiz edilen hükmün temyiz eden davacı yararına BOZULMASINA …
 
 ## Yargıtay 15. HD 2006/6790 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/860322100)
 
 Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle 25.12.2003 tarihli, taraf vekillerince imzalanan protokolde uyuşmazlığın 4686 sayılı Milletlerarası Tahkim Kanunu hükümleri çerçevesinde çözümlenmesinin kabul edildiği, protokolü imzalayan kişilerin bilahare yetkilendirilerek protokole icazet verilmiş bulunmasına, hak ve fiil ehliyetine uygulanacak hukukun milli hukuk olması gerektiğinden sözleşmeyi imzalayan kişilerin ehliyetsiz olduğuna ve sair iptal nedenlerine ilişkin temyiz itirazlarının reddi gerekmiştir.
 
@@ -194,6 +216,8 @@ tazminini talep etmek için gerekli şartların oluştuğunun, art arda teslimli
 İzmir 5. Asliye Ticaret Mahkemesinin 20/04/2022 tarih, 2018/724 Esas ve 2022/424 Karar sayılı kararına karşı davalının istinaf başvuru sebeplerinin HMK'nın 353/1-b-1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 15. HD 2026/367 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1201481500)
 
 Davalı vekili; Davanın yetkili mahkemede açılmaması bir yana, esasen davanın Devlet Mahkemelerinde görülmesinin de mümkün olmadığını, davacı ile müvekkili arasındaki 27.10.2021 tarihli Müteahhit Çerçeve Sözleşmesinin (kısaca "Sözleşme") 25.2. maddesi ve özellikle c bendinde tahkim anlaşması mevcut olduğunu, anılan maddede Müteahhit Davacı ile İş Sahibi Müvekkil Şirket arasında ortaya çıkacak uyuşmazlıklarda ... (...) hakemlik yapacağı ve ...'nin vereceği kararların her iki taraf için de nihai ve bağlayıcı olacağı açıkça ifade edilmiş durumda olduğunu, HMK m.
 

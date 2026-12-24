@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 8. HD 2018/1497 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/457568200)
+
 Davacı vekili Sigorta Tahkim Komisyonuna sunduğu dava dilekçesi ile; 12/12/2015 tarihinde sürücü ...'ın sevk ve idaresindeki ... plâka sayılı aracın karıştığı tek taraflı kaza sonucu araçta yolcu olarak bulunan davacı ...'in yaralandığını, Trakya Üniversitesi Tıp Fakültesi Hastanesi tarafından düzenlenen 19/08/2016 tarihli rapora göre davacının kaza nedeniyle %17 oranında sürekli sakat kaldığını, davalı ... şirketine yapılan başvurudan sonuç alınamadığını belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik 15.100,00-TL sürekli sakatlık tazminatının davalı ... şirketinden tahsiline karar verilmesini talep etmiş, 15.12.2016 tarihli talep artırım dilekçesi ile talebini 196.726,00-TL'ye yükseltmiştir.
 
 Davalı ... vekili cevap dilekçesi ile; kaza tarihi üzerinden 1 yıl geçmemesi nedeniyle davacının sürekli sakat kalıp kalmadığının bu aşamada tespitinin mümkün olmadığını, sorumluluğun sigorta poliçesi limiti ile sınırlı olduğunu belirterek talebin reddine karar verilmesini istemiştir.
@@ -37,6 +39,8 @@ olarak belirtilmesine rağmen fazlaya ilişkin haklar saklı tutulmak suretiyle 
 Usul ve esas yönünden hukuka uygun bulunan 24/02/2017 tarih ve 2017/İ.39-2017/İHK-636 sayılı Sigorta Tahkim Komisyonu İtiraz Hakem Heyeti kararına karşı davalı ... A. Ş. vekili tarafından yapılan istinaf başvurusunun HMK. 353/1-b/1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 8. HD 2018/1415 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/454933400)
 
 Davacı vekili Sigorta Tahkim Komisyonuna sunmuş olduğu dava dilekçesi ile; davacının kardeşi ile 09/09/2014 tarihinde Küçükçekmece İstasyon Mahallesi İstasyon Caddesi Volkan sokak yakının da bulunan Bezirganbahçe Parkı duvarında otururken davalı sigorta şirketi tarafından ZMMS poliçesi ile sigortalı ... plakalı aracın yoldan çıkarak kendilerine çarpması sonucu yaralandığını, kazanın meydana gelmesinde araç sürücünün tam kusurlu olduğunu, Haseki Eğitim ve Araştırma Hastanesi tarafından düzenlenen sağlık kurulu raporu ile davacıdaki maluliyet oranının %5 olarak belirlendiğini, bu rapora itiraz üzerine Okmeydanı Eğitim ve Araştırma Hastanesi sağlık kurulu tarafından düzenlenen raporda maluliyet oranının %5 olarak belirlendiğini, son olarak hakem hastane olan Şişli Etfal Eğitim ve Araştırma Hastanesi tarafından düzenlenen sağlık kurulu raporu ile davacının maluliyet oranının %29 olarak belirlendiğini, davalı sigorta şirketine yapılan başvuruya rağmen herhangi bir ödeme yapılmadığını belirterek, davacıdaki maluliyetin %29 olarak kabul edilerek fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik 5.500,00-TL maluliyet zararı ve diğer tedavi giderlerinin davalı sigorta şirketinden
 tahsiline karar verilmesini talep etmiş, 19/06/2017 tarihli ıslah dilekçesi ile talebini 219.857,00-TL'ye yükseltmiştir.
@@ -53,6 +57,8 @@ Usul ve esas yönünden hukuka uygun bulunan 31/07/2018 tarih ve 2017/İ.3444-20
 
 ## İstanbul BAM 8. HD 2018/1402 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/454867300)
+
 Davacılar vekili Sigorta Tahkim Komisyonuna sunduğu dava dilekçesi ile; 09/07/2015 tarihinde ... plâkalı aracın yapmış olduğu tek taraflı kaza sonucu araç sürücüsü olan çocukları ...ın vefat ettiğini, destekten yoksun kalma tazminatı talebiyle davalı ... şirketine yapılan başvurunun reddedildiğini, davacıların üçüncü kişi sıfatıyla tazminat talep etme haklarının bulunduğunu belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla davacı ... için 20.050,00-TL, davacı ... için 20.000,00-TL olmak üzere toplam 40.050,00-TL destekten yoksun kalma tazminatının davalı ... şirketinden tahsiline karar verilmesini talep etmiş, 24/10/2016 tarihli bedel artırım dilekçesi ile talebini ... için 49.897,67-TL'ye, ... için 40.921,32-TL'ye yükseltmiştir.
 
 Davalı ... şirketi vekili cevap dilekçesi ile; talebin yeni genel şartlar ve KTK 92.maddesi gereğince teminat kapsamı dışında kaldığını, davacıların mirasçı sıfatıyla dava açtıklarını, davacı ve davalı sıfatının birleştiğini belirterek talebin reddine karar verilmesini istemiştir.
@@ -67,6 +73,8 @@ durumunun da gerçekleşmemiş olmasına göre; itiraz hakem heyetince verilen k
 Usul ve esas yönünden hukuka uygun bulunan 08/02/2017 tarih ve 2016/İ.3409-2017/İHK-442 sayılı Sigorta Tahkim Komisyonu İtiraz Hakem Heyeti kararına karşı davalı vekili tarafından yapılan istinaf başvurusunun HMK. 353/1-b/1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 8. HD 2018/1312 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/450233100)
 
 Davalı sigorta şirketi vekili cevabında özetle; 25/08/2014 tarihinde meydana gelen trafik kazasına karışan ... plakalı aracın vekil edeni şirket nezdinde, Zorunlu Taşımacılık Mali Sorumluluk Sigorta poliçesi ile sigortalı bulunduğunu, davacının kaza nedeniyle malul kaldığına dayanarak Ankara 6.Asliye Ticaret Mahkemesine açtığı dava sonucunda kendisine poliçe limiti olan 268.000,00-TL'nin beden gücü zararı olarak ödendiğini, bakıcı giderinin tedavi gideri kapsamında olması nedeniyle ve 6111 sayılı yasayla değişik KTK hükümleri uyarınca, tedavi giderlerinden SGK'nın sorumlu olduğu, bu itibarla vekil edeni şirketin tedavi giderleri bakımından sorumluluğu olmadığını, olsa bile bu sorumluluğunun öncelikle Zorunlu Koltuk Ferdi Kaza Sigorta Poliçesinden tazmin edilmesini ileri sürerek davanın reddine karar verilmesini savunmuştur.
 
@@ -85,6 +93,8 @@ Usul ve esas yönünden hukuka uygun olan 10/04/2017 gün ve 2017/İ.643-2017/İ
 
 ## İstanbul BAM 8. HD 2018/1215 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/445693200)
+
 Dosya içerisindeki bilgi ve belgelere, hakem kararının gerekçesinde dayanılan delillerin tartışılıp değerlendirilmesinde ve özellikle oluşa uygun olarak düzenlenen, denetime elverir gerekçeler içeren uzman bilirkişi raporundaki belirleme ve değerlendirmelerin, hükme esas alınmasında herhangi bir isabetsizlik bulunmadığına, dava konusu aracın kiralık araç olarak kullanıldığı somut olarak kanıtlanmadığı gibi aracın kaza anında davacının eşi tarafından kullanıldığı gözetildiğinde, kazanın aracın kiralık olarak kullanılması sırasında gerçekleşmediğinin belirgin olması nedeniyle davalının ileri sürdüğü muafiyet durumunun somut olayda oluşmadığının açık bulunmasına; ayrıca trafikten çekildiğine dair belge olup olmadığı anlaşılamamakta ise de, uyuşmazlık hakem heyetince verilen kararda bu hususun dikkate alınarak davacıya ait yasal tüm sorumlulukların yerine getirilmesi şartı ile başvuru sahibinin talebinin kabulüne karar verildiği, anlaşılmış bulunduğuna göre davalı vekilinin istinaf başvurusunun reddi gerekmiştir. (HMK.m.353/1-b/1).
 
 …
@@ -92,6 +102,8 @@ Dosya içerisindeki bilgi ve belgelere, hakem kararının gerekçesinde dayanıl
 Usul ve esas yönünden hukuka uygun olan 21/06/2018 gün ve 2018/İ.4365-2018/İHK.5112 sayılı Sigorta Tahkim Komisyonu İtiraz Hakem Heyeti kararına yönelik olarak davalı ... vekili tarafından yapılan istinaf başvurusunun HMK.m.353/1-b/1 hükmü uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 8. HD 2018/1108 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/445688400)
 
 Yargılamanın tahkim yargılaması oluşu da gözönünde bulundurularak yapılan inceleme sonucunda; dosya içerisindeki bilgi ve belgelere, hakem kararının gerekçesine dayanılan delillerin tartışılıp değerlendirilmesinde ve Samsun Eğitim ve Araştırma Hastanesi'nin 19/10/2016 tarihli Sağlık Kurulu raporu ile davacıdaki kaza nedeniyle meydana gelen özür oranının % 34 olarak belirlenmesine, hesap bilirkişisi tarafından davacının tazminat talebine ilişkin olarak 09/01/2017 tarihli rapor düzenlendikten sonra 10/01/2017 tarihli hakem ara kararı ile davalı vekiline rapora karşı itirazlarını sunması hususunda raporun tebliğinden itibaren 5 günlük kesin süre verilmesine, raporun davalı vekiline 10/01/2017 tarihinde tebliğ edilmesine rağmen 5 günlük kesin süre içinde rapora itiraz edilmemesi nedeniyle ilk derecede ileri sürülemeyen hususların istinafta ileri sürülememesine(HMK m.
 357/1),bu nedenle 09/01/2017 tarihli bilirkişi raporunun hükme esas alınmasında bir isabetsizlik bulunmamasına, 16/01/2012 tarihinde meydana gelen trafik kazası sonucunda meydana gelen beden gücü kaybı zararı hesaplamasında izlenecek yöntem bakımından, kazadan çok sonra 01/06/2015 tarihinde yürürlüğe giren Genel Şartlardaki değişikliklerin uygulanabilir olmadığının açık olmasına, bu durumda kaza tarihi itibariyle Yargıtay uygulamaları ile kabul edilen PMF 1931 Yaşam Tablosu doğrultusunda sıfır teknik faiz uygulanmak suretiyle tazminat belirlemesi yapılmasında da herhangi bir yanılgı bulunmamasına göre; davalı vekilinin tüm istinaf taleplerinin HMK.m.353/1-b/1 hükmü uyarınca reddine karar verilmesi gerektiği sonucuna varılarak aşağıdaki biçimde hüküm tesis edilmiştir.
@@ -119,6 +131,8 @@ Usul ve esas yönünden hukuka uygun bulunan 19/12/2016 tarih ve 2016/İ.2922-20
 
 ## İstanbul BAM 8. HD 2018/1024 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/441894300)
+
 Davacı vekili dava dilekçesi ile; 04/05/2012 tarihinde davacının kullanmakta olduğu motosiklete arkadan gelen ...'nin sevk ve idaresindeki tescilsiz ve sigortasız motosikletin çarpması şeklinde meydana gelen kaza sonucu 9 Eylül Üniversitesi Uygulama ve Araştırma Hastanesince düzenlenen 28/03/2016 tarihli raporda belirtildiği üzere %17.2 oranında malûl kaldığını, davalı Güvence Hesabına yapılan başvurunun reddedildiğini belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik 5.000,00-TL malûliyet tazminatının davalıdan tahsiline karar verilmesini talep etmiş, 25/11/2016 tarihli ıslah dilekçesi ile talebini 59.948,00-TL'ye yükseltmiştir.
 
 Davalı Güvence Hesabı vekili cevap dilekçesi ile; davacı tarafından dosyaya sunulan malûliyet raporunun hükme esas alınamayacağını belirterek talebin reddine karar verilmesini istemiştir.
@@ -135,6 +149,8 @@ Usul ve esas yönünden hukuka uygun bulunan 17/04/2017 tarih ve 2017/İ.771-201
 
 ## İstanbul BAM 8. HD 2018/903 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/432250900)
+
 Davacı vekilinin istinaf nedenleri ise; hükme esas alınan bilirkişi raporundan da anlaşılacağı üzere, davacının olayın gerçekleşmesinde kusurunun sadece %35 olmasına ve 19/01/2018 tarihli dilekçede vekil edeninin kusuru dışında kalan %65 oranındaki kusur durumuna göre tazminat hesaplaması yapılması isteğinde bulunulmasına rağmen müteselsil sorumluluk ilkelerinin gözardı edilmesi sonucunda, sadece sigortalı araç sürücüsünün kusuruna isabet eden oranda tazminata hükmedilmesinin usul ve yasaya aykırı olduğu ve ayrıca davacıdaki maluliyetin %58 olduğu anlaşılması karşısında, bu oran üzerinden hesaplama ve değerlendirme yapılması gerekirken yazılı biçim ve gerekçeyle bu yöndeki taleplerin karşılanmamasının hatalı bulunduğu, kabule göre de kaldırma gönderme kararından sonra yapılan bilirkişi masraflarının yargılama giderlerinde dikkate alınmadığı hususlarına yöneliktir.
 
 …
@@ -147,6 +163,8 @@ belirleme gözetildiğinde; %46 maluliyete göre yapılan hesaplamanın davalı 
 İstinaf istemine konu Sigorta Tahkim Komisyonu İtiraz Hakem Heyetinin 05/03/2018 gün ve 2016/İ.1530-2016/İHK.1876 sayılı kararının KALDIRILMASINA;
 
 ## İstanbul BAM 8. HD 2018/735 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/413935200)
 
 Davalı ... şirketi vekili cevabında özetle; vekil edeni şirket nezdinde kasko sigortalı bulunan ... plâka sayılı aracın 10/04/2016 tarihinde karıştığı trafik kazasında hasarlandığı iddiasıyla talepte bulunulmuş ise de; yapılan incelemede aracın sürücüsü olduğu ileri sürülen ...'ın hiçbir mücbir sebep olmaksızın kaza yerinden ayrıldığı gibi aracı da kaza yerinden kaldırıp otoparka park ettiğinin belirlendiği, kamera kayıtlarına göre kazanın saat 01:00 olduğunun anlaşılmasına rağmen sürücünün kendi beyanlarında kazanın saat 21:30'da gerçekleştiğinin açıklandığı, ayrıca alınan ihbara göre kaza sırasında sürücünün alkollü olduğunun belirlendiği, kazanın sigorta şirketine olaydan 2 gün sonra bildirildiği, sigortalı olan ve kaza yapan aracın fotoğraflarının kaza yerinde değil sigortalının ikâmetgâhında çekildiğinin tespit edildiği, ayrıca araçtaki hasar dikkate alındığında ileri sürüldüğü şekilde kazanın gerçekleşmiş bulunma olasılığının olmadığı, tüm bu durumlar değerlendirildiğinde dava konusu kazanın kasko sigortası teminatı kapsamında sayılamayacağı ileri sürülerek davanın reddine karar verilmesi savunulmuştur.
 
@@ -164,6 +182,8 @@ Usul ve esas yönünden hukuka uygun bulunan 10/01/2017 gün ve 2016/İ.3068-201
 
 ## İstanbul BAM 8. HD 2018/669 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/410056800)
+
 Davalı ... vekili cevabında özetle; kazaya karışan ... plâka sayılı aracın vekil edeni şirket nezdinde Zorunlu Trafik Sigortalı bulunduğunu, ölüm teminatı limitinin 250.000,00-TL bulunduğunu, davalılardan destek zararlarının varlığını kanıtlamaları gerektiğini, kusurun Adli Tıp Kurumu tarafından belirlenmesinin istenildiğini açıklayarak davanın reddine karar verilmesini savunmuştur.
 
 …
@@ -175,6 +195,8 @@ Dosya arasındaki bilgi ve belgelere, hakem kararının gerekçesinde dayanılan
 Usul ve esas yönünden hukuka uygun bulunan 17/02/2017 gün ve 2017/İ.195-2017/İHK-549 sayılı Sigorta Tahkim Komisyonu İtiraz Hakem Heyeti kararına yönelik olarak davalı ...vekili tarafından yapılan istinaf başvurusunun HMK. 353/1-b/1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 8. HD 2018/649 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/408127400)
 
 Davacı vekili dava dilekçesinde özetle; vekil edenine ait ... plâka sayılı araç ile davalı sigorta şirketi nezdinde trafik sigortalı bulunan ... plâka sayılı aracın 13.04.2014 tarihinde çarpışması sonucunda meydana gelen trafik kazasında vekil edenine ait aracın hasarlanarak değer kaybına uğradığını, kazanın meydana gelmesinde tam kusurlu olanın davalı şirket nezdinde sigortalı bulunan araç sürücüsü olduğunu, sigorta şirketine yapılan başvurudan ise sonuç alınamadığını ileri sürerek fazlaya ilişen haklar saklı kalmak kaydıyla 10.000,00-TL'si hasar bedeli, 2.000,00-TL'si de değer kaybı zararına karşılık olmak üzere toplam 12.000,00-TL maddi tazminatın ihbar tarihinden 45 gün sonrasında işleyecek avans faiziyle birlikte davalı sigorta şirketinden tahsiline karar verilmesini istemiştir.
 
@@ -200,6 +222,8 @@ Usul ve esas yönünden hukuka uygun bulunan 25/03/2017 gün ve 2017/İ.725-2017
 
 ## İstanbul BAM 8. HD 2018/582 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/479331700)
+
 Dosya içerisindeki bilgi ve belgelere, hakem kararının gerekçesine dayanılan delillerin tartışılıp değerlendirilmesinde ve özellikle konusunda uzman bilirkişi tarafından düzenlenen rapor ile bu rapora davalı tarafın itirazı üzerine aynı bilirkişiden alınan ek rapordaki değerlendirme ve belirlemelerin, olaya ve yargıtay uygulamalarına uygun olması, denetlenebilir gerekçeler içermesi karşısında hükme esas alınmasında herhangi bir isabetsizlik bulunmadığına göre; davalı sigorta şirketi vekilinin aşağıdaki bent dışındaki tüm istinaf itirazlarının reddi gerekmiştir.
 
 …
@@ -207,6 +231,8 @@ Dosya içerisindeki bilgi ve belgelere, hakem kararının gerekçesine dayanıla
 İstinaf istemine konu Sigorta Tahkim Komisyonu İtiraz Hakem Heyeti'nin 30/01/2017 gün ve 2016/İ.3827-2017/İHK.358 sayılı kararının KALDIRILMASINA;
 
 ## İstanbul BAM 8. HD 2018/564 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/407472100)
 
 Davalı ... şirketi vekili davanın reddine karar verilmesini savunmuştur.
 

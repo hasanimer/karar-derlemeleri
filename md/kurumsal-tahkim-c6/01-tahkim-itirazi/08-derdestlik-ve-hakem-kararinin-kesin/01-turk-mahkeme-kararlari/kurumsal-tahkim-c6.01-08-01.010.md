@@ -188,6 +188,8 @@ Davacı vekilinin istinaf başvurusunun HMK.nın 353/1-a.6 maddesi gereğince ka
 
 ## Adana BAM 3. HD 2026/692 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1195979900)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ: Mahkemece, Davacının talep edebileceği sürekli iş göremezlik zararının bulunmadığı ve geçici iş göremezlik zararınına ilişkin olarak Sigorta Tahkim Komisyonunun ... tarihli ... karar sayılı tahkim dosyasına istinaden halihazırda tarafına ödeme yapılmış olduğundan davanın reddine karar verilmiştir.
 
 …
@@ -196,6 +198,8 @@ Tüm dosya kapsamından taraflar arasındaki uyuşmazlığın trafik sigortacıs
 Davacı vekilinin istinafı yerindedir.
 
 ## Sakarya BAM 3. HD 2026/647 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1200800000)
 
 Davalı vekili cevap dilekçesinde; müvekkili tarafından davacıya sigorta tahkim komisyonu itiraz hakem hayetinin kesin nitelikteki 19.07.2024 tarih ve 2024/İHK-48195 sayılı kararı gereği;
 9.444,16 TL geçici iş göremezlik, 13.918,35 TL sürekli bakıcı gideri, 3.000,00 TL tedavi gideri ödemesi yapıldığını, davacının tahsilde tekerrüre neden olacak şekilde huzurda görülen davayı açmakta hukuken menfaati olmadığını, kesin hüküm itirazları olduğunu, davacının 08.11.2023 tarihli ve 2023.E.464597 sayılı başvurusu ile Sigorta Tahkim Komisyonuna müracaat ederek 08.12.2021 tarihinde meydana gelen trafik kazasından doğan geçici iş göremezlik, bakıcı ve tedavi giderlerinin ödenmesini talep ettiğini, davacının STK başvurusu öncesi müvekkiline başvuruda bulunduğunu ancak müvekkilince davacının KOÜ'den alınan raporda 13.07.2021 tarihinde geçirdiği trafik kazasına bağlı olarak %12,6 oranında malul kaldığı ve başvuru konusu trafik kazası nedeniyle ek bir maluliyeti oluşmadığının bildirilmesi nedeniyle davacının başvurusuna olumsuz yanıt verildiğini, başvurunun reddi üzerine davacı tarafça STK'ya başvurulduğunu, STK nezdinde yapılan yargılama neticesinde Uyuşmazlık Hakem Heyetince 29.05.2024 tarih ve K-2024/242334 sayılı karar ile başvurunun kabulüne ve 9.444,16 TL geçici iş göremezlik tazminatı, 13.918,35 TL sürekli bakıcı gideri, 3.000,00 TL tedavi giderinin davacıya ödenmesine
@@ -211,9 +215,13 @@ Buna karşılık, davacının sürekli işgöremezlik tazminatına ilişkin tahk
 
 ## İstanbul BAM 12. HD 2026/602 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204453200)
+
 Dairemiz'in 11/01//2024 tarihli (2023/2384 E. 2024/77 K. Sayılı) ilamıyla; Sigorta Tahkim Komisyonu'nda yapılan başvurunun 03/03/2023'te yani Mahkemece nihai kararın verildiği 07/03/2023'ten dört gün önce kesin olarak usulden reddine karar verildiği, dosyadaki mevcut bilgilere göre, mahkemenin 03/03/2023 tarihi sonrasında ve karar tarihi itibariyle Tahkim Komisyonundaki davanın derdest olmadığı, dolayısıyla HMK m.115/3'e göre dava şartı noksanlığının hüküm anında giderildiği, mahkemece bu husus gözetilmeden 07/03/2023 olan karar tarihi itibariyle güncel olmayan bilgiyi içeren 23/02/2023 tarihli Sigorta Tahkim Komisyonu cevabına göre karar verilmesinin isabetli olmadığı gerekçesiyle davacı vekilinin istinaf başvurusunun kabulüne, kararın kaldırılarak, davanın yeniden görülmek üzere dava dosyasının kararı veren mahkemeye gönderilmesine karar verilmiştir.
 
 ## Ankara BAM 35. HD 2026/302 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1199220400)
 
 Davacı vekili dava dilekçesinde;
 27/10/2012 tarihinde sürücü ...’in sevk ve idaresindeki aracın yaya olan davacıya çarpması sonucu meydana gelen trafik kazasında davacının kalıcı şekilde yaralanarak sürekli işgöremez hale geldiğini, kazanın meydana gelmesinde sigortalı araç sürücüsünün tam ve asli kusurlu olduğunu, kazaya karışan aracın davalı sigorta şirketi tarafından ZMM sigorta poliçesi ile kaza tarihini kapsayan şekilde sigortalı olduğunu, davacının %25 maluliyeti olduğuna ilişkin 31.01.2014 tarihli rapor ile birlikte davalı sigorta şirketine yapılan başvuru üzerine davalı sigorta şirketi tarafından kısmi bir ödeme yapılmış ise de yapılan ödemenin yetersiz olduğunu, Balıkesir Üniversitesi Adli Tıp Raporu ile davacının maluliyetinin %38, geçici işgöremezlik süresinin 135 gün ve bakıcı ihtiyaç süresinin de 45 gün olduğunun tespit edildiğini, bunun üzerine davalı sigorta şirketine yeniden başvuruda bulunulduğunu ancak davalı sigorta şirketi tarafından zararın karşılanmadığını arabuluculuk görüşmelerinin de sonuçsuz kaldığını belirterek, fazlaya ilişkin talep ve dava hakkı saklı kalmak kaydıyla 50,00.-TL sürekli işgöremezlik, 50,00.-TL geçici işgöremezlik, 50,00.-TL tedavi gideri ve 50,00.-TL bakıcı gideri olmak
@@ -230,6 +238,8 @@ Mahkemece yapılan yargılama sonunda; davanın bakıcı gideri talebi yönünde
 Bu durumda mahkemece Uyuşmazlık Hakem Heyeti tarafından verilen 16.02.2021 tarihli kararın taraflara tebliğinden sonra itiraz edilip edilmediği, itiraz edilmiş ise ne yönde karar verildiği ve kesinleşip kesinleşmediği araştırılarak, yukarıda açıklandığı üzere, sigorta Tahkim Komisyonu tarafından verilen kararın eldeki dava konusu talepler hakkında maddi anlamda kesin hüküm teşkil ettiğinin tespit edilmesi halinde davacının artan maluliyetinin bulunmadığı ve gelişen durumun da söz konusu olmadığı gözetilerek, davacının Sigorta Tahkimi Komisyonu tarafından incelenip karara bağlanarak kesinleşen hususta eldeki davayı açtığının tespit edilmesi halinde (kesin hükme konu olacak talepler yönünden ayrı ayrı irdeleme yapılarak) kesin hükmün varlığı sebebiyle kesin hüküm teşkil eden alacak kalemleri yönünden davanın usulden reddine, kesin hüküm teşkil etmeyen hususlara ilişkin işin esasının incelenmesiyle sonucuna göre karar verilmesi gerekirken yasal olmayan gerekçelerle işin esasına girilerek talebin kabulü yönünde hüküm tesis edilmesi doğru değildir.
 
 ## İzmir BAM 11. HD 2026/176 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1192500700)
 
 Davalı .... A.Ş vekili, yetkisiz mahkemede açılan davanın yetkili İstanbul Mahkemelerine gönderilmesini, dava ile ilgili, önceden kesin hüküm olduğundan haksız davanın reddini, kusur tespiti için bilirkişi aracılığı ile inceleme yapılmasını, tazminat hesaplaması ZMS sigorta genel şartları 5/ç maddesi ve eklerinde yer alan esaslara göre yapılmasını, müterafik kusur indirimi tazminattan yapılmasını, faize ilişkin talepleri hükme esas alınmamasını talep etmiştir.
 

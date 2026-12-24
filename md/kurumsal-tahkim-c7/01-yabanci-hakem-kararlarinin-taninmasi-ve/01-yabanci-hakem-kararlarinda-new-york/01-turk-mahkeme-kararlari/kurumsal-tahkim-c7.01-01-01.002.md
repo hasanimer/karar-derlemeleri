@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2025/4827 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1177477600)
+
 Davacı vekili dava dilekçesinde; müvekkili şirket ile davalının 25.06.1985 tarihli bayilik sözleşmesi akdettiğini ve bu kapsamda davalının ... araçlarını ve bu araçlara ilişkin yedek parçaları satmak ve bunların servis hizmetini gerçekleştirmek için Türkiye distribütörü olarak atandığını, ... Cars Export Limited'in unvanının, daha sonra 30.03.2012 tarihinde ... Land ... ... Limited olarak değiştiğini, ... Land ... grubunun iç yapısındaki değişiklik nedeniyle ... Land ... ... Limited'in ihracat işini ana şirketi olan ... şirketine devrettiğini, bu kapsamda ... Land ... ... Limited, davalı ... Limited Şirketi ve müvekkili ...'in 25.02.2013 tarihinde yazılı bir yenileme sözleşmesi akdettiğini, söz konusu sözleşme ile ... Land ... ...
 Limited'in bayilik sözleşmesinden doğan tüm hak, borç ve yükümlülüklerini olduğu gibi müvekkili ...'e devrettiğini, bayilik sözleşmesi uyarınca davalı şirkete araç ve parçalar temin edildiğini, ancak davalı tarafından faturalanan araçlardan doğan 778.129,23 euro ve faturalanan parçalardan kaynaklanan 259.778,21 euronun müvekkili şirkete ödenmediğini, bayilik sözleşmesinin müvekkili tarafından 21.08.2012 tarihinde bir fesih bildirimi gönderilmek suretiyle feshedildiğini, sözleşmenin 20.08.2014 tarihi itibarıyla sona erdiğini, müvekkili şirketin bu tarihten sonrası için başka bir firma ile yeni bir distribütörlük sözleşmesi akdettiğini, taraflar arasındaki bayilik sözleşmesinin davalı şirketin kabulünde olduğu üzere 20.08.2014 tarihi itibarıyla sona ermiş olmasına rağmen davalı şirketin bayilik sözleşmesinin 10/(A)(iii) maddesi ile kendisine getirilen "Sözleşmenin sona ermesini müteakip derhal ve bunun ardından sürekli olarak ürünlerin ya da ... araçlarının adlarının baş harflerinin ya da cihazlarının veya bunlarla karıştırılabilecek her türlü ad, ilk harfler ya da cihazların kullanımını durduracağı" yönündeki yükümlülüğü ile yine bayilik sözleşmesinin 10/(A)(iv)maddesi ile kendisi
 için getirilen "Sözleşmenin sona ermesinden sonra ... araçlarının distribütörü ve bayisi olduğu izlenimini verecek her türlü reklam işaret ve bildirimlerin derhal kaldırılması ve bunlara son verilmesi" yönündeki yükümlülüğünü ihlal ettiğini, tüm bu ihlaller dolayısıyla müvekkili şirketin Londra'da Uluslararası Ticaret Odası Uluslararası Tahkim Mahkemesi'ne başvurduğunu, yapılan yargılama neticesinde Uluslararası Ticaret Odası Uluslararası Tahkim Mahkemesi tarafından tahkim sürecinde öne sürülen talepler üzerinde hakemin yargı yetkisini haiz olduğuna, 25.06.1985 tarihli bayilik sözleşmesi kapsamındaki tahkim anlaşmasının geçerli ve uygulanabilir olduğuna ve tahkim mahkemesinin yetkisinin davacı tarafından öne sürülen talepleri kapsadığına karar verildiğini, davalının müvekkili şirkete 778.129,23 euro ve 222.229,11 euro ödemesine, alternatif olarak davalının sözleşmeyi ihlalinden dolayı davacıya aynı miktarda tazminat ödemesine karar verildiğini, davalının karara bağlanan tutarlar üzerinden 20.08.2014 tarihinden ödeme tarihine kadar yıllık %4 oranında basit faizi davacıya ödemesine karar verildiğini, bu kararda 25.06.1985 tarihli bayilik sözleşmesinin geçerli ve davalı üzerinde
@@ -53,6 +55,8 @@ VI.SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazlar�
 
 ## Yargıtay 11. HD 2025/4681 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1165732100)
+
 Davacı vekili dava dilekçesinde; davalının ... Tahkim Kurumu (DIS) nezdinde açtığı davanın reddedildiğini, işbu davaki tenfiz taleplerinin, tahkim kararında hükmedilen vekâlet ücreti ile yargılama giderlerine yönelik olduğunu, taraflar arasındaki uyuşmazlığın kaynaklandığı acentelik sözleşmesinde tahkim şartı bulunduğunu, yabancı hakem kararının ... Hukuku uyarınca kesinleştiğini, verildiği ülkede kararın iptali için dava açılmadığını, Türkiye'nin Yabancı Hakem Kararlarının Tenfizi Hakkındaki .. ... Sözleşmesi'ne (.. ... Sözleşmesi) taraf olduğunu, tahkim kararına konu davanın bizzat davalı tarafından açıldığını, bu sebeple davalının tahkim şartının geçerli olmadığını ileri süremeyeceğini, davalının hakem tayininden haberdar edildiğini, tahkim sözleşmesinde uyuşmazlığın DIS kurallarına göre çözümleneceğinin kararlaştırıldığını, tenfizi istenen hakem kararının Türk Hukuku'na göre aranan tenfiz şartlarını taşıdığını ileri sürerek DIS'ın 20.02.2018 tarihli ve SV-JR-623/16 sayılı dosyasından verdiği kararın tenfizine karar verilmesini talep etmiştir.
 
 …
@@ -70,6 +74,8 @@ uygulanacağının düzenlenmediği, bu halde, taraf ehliyetine ve tahkim sözle
 VI.SONUÇ: Yukarıda açıklanan nedenlerle, davalı vekilinin temyiz itirazlarının reddi ile Bölge Adliye Mahkemesince verilen kararın HMK'nın 370/1 hükmü uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2025/1117 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1136376200)
 
 Davacı vekili dava dilekçesinde; Çin Uluslararası Ekonomik ve Ticaret Hakemlik Komisyonu'nun 11.06.2018 tarihinde vermiş olduğu hakem kararının tenfizine karar verilmesini talep etmiştir.
 
@@ -98,6 +104,8 @@ V. SONUÇ: Yukarda açıklanan nedenlerle, davalılar vekilinin temyiz itirazlar
 
 ## Yargıtay 11. HD 2024/7846 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1092919600)
+
 Davacı vekili dava dilekçesinde; taraflar arasında imzalanan satım sözleşmesinde asıl borçlu Aston FFI (Suisse) S.A., kefilin ise ... şirketi olduğunu, sözleşmenin ihlali nedeniyle geçerli tahkim şartının icra ettirildiğini, davalı tarafın anılan tahkim yargılamasında savunmada bulunduğunu, uygun hakem teşkilinin sağlandığını, uyuşmazlığa ilişkin tahkim kararının kesinleştiğini, tahkim yolunun caiz olduğunu ve kamu düzenine aykırılık bulunmadığını ileri sürerek Londra'da gerçekleşen tahkim yargılaması neticesinde verilmiş ve kesinleşmiş olan 4634 numaralı ve 4 Ağustos 2020 tarihli ve 4634A numaralı ve 13 Ocak 2021 tarihli hakem kararlarının 1958 tarihli Yabancı Hakem Kararlarının Tanınması ve İcrası Hakkında Sözleşme (New York Sözleşmesi) ve Milletlerarası Özel Hukuk ve Usul Hukuku Hakkında Kanun uyarınca tenfizine karar verilmesini, yargılama giderlerinin davalılara tahmiline karar verilmesini talep etmiştir.
 
 …
@@ -120,6 +128,8 @@ VI. SONUÇ: Yukarıda açıklanan nedenlerle, davalıların temyiz istemlerinin 
 
 ## Yargıtay 11. HD 2024/5664 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1070663400)
+
 Davacı vekili dava dilekçesinde; tarafların 19.09.2014-12.02.2015 tarihleri arasında, iş makinelerinin satımı için 8 adet sözleşme akdetmiş olduklarını ve sözleşmeden doğan uyuşmazlıkların tahkim yolu ile çözüleceği hususunda anlaştıklarını, müvekkilinin sözleşmelerden kaynaklanan edimini yerine getirmesine rağmen davalının üzerine düşen edimi ifa etmediğini, davalının, borcunun büyük bir bölümünü vadesinde ödemediğini, bunun üzerine müvekkili şirketin sözleşmede öngörülen tahkim yolu sürecini başlattığını, 17.04.2017’de Kore Tahkim Merkezi'ne KCAB/IA 17113-0011 dosya numaralı başvuruyu yaptıklarını, tahkim yargılaması neticesi sonucunda 17.05.2018'de Kore Tahkim Merkezi'nin verdiği kesin karar ile davalının müvekkiline toplam 4.632.472,54 USD'yi 23.03.2018 tarihinden itibaren işleyecek yıllık %18 faiz ile birlikte ve yine tahkim masrafları için ise 117.700.000-KRW’yi ödemesine karar verildiğini ileri sürerek işbu Ticari Tahkim Kurulu'nun (KCAB) 17.05.2018 tarih, 17113-0011 sayılı kararın tenfızine karar verilmesini talep etmiştir.
 
 …
@@ -141,6 +151,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 i
 
 ## Yargıtay 11. HD 2024/4692 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1058668100)
+
 Davacı vekili dava dilekçesinde; müvekkili tarafından, davalı şirket ile arasındaki 12.11.2019 tarihli ve 361 sayılı tedarik sözleşmesinden kaynaklı ortaya çıkan uyuşmazlığın çözümü amacıyla Romanya Ticaret ve Sanayi Oda Başkanlığı Uluslararası Ticari Tahkim Mahkemesine başvurulduğunu, 5718 sayılı Milletlerarası Özel Hukuk ve Usul Hukuku Hakkında Kanun’un (5718 sayılı Kanun) 54 üncü maddesi kapsamında yer alan şartlar sağlandığından, müvekkili ile davalı şirket arasındaki uyuşmazlığın çözümü amacıyla Uluslararası Ticari Tahkim Mahkemesi tarafından verilen söz konusu kararın tanınması ve tenfiz edilmesi için işbu davanın açılmasının zaruri hale geldiğini, davalı şirketin söz konusu uyuşmazlığının çözümü ve kendisini savunması için usulüne ve hukuka uygun bir şekilde dört defa tahkim yerine çağrıldığını, diğer bir ifade ile kendisine tahkim yerinde hazır bulunarak savunma hakkını kullanması imkanının defalarca tanındığını, taraflar arasında görülüp kesin olarak karara bağlanmış olan Uluslararası Ticari Tahkim Mahkemesinin 18.01.2021 tarih ve 2020/42 dosya numaralı ve 6 numaralı hakem kararına göre müvekkili lehine, ürün tutarı için 18.000,00 euro, uygun olmayan kalitedeki ürünlerin
 teslimatı için 18.000,00 euro, tahkim masrafları için ise 6.294,58 euro ve 15.665,00 Ley'e hükmedildiğini, davalı şirket tarafından müvekkili nezdinde bulunan hamur bölme makinesinin (“Ponder-Volumetric Dough Divider”) geri alınmasına da karar verildiğini, işbu hakem kararının 27.01.2021 tarihi itibariyle kesinleştiğini ve taraflara usulüne uygun bir şekilde tebliğ edildiğini, bu nedenlerle; davanın kabulü ile Romanya Ticaret ve Sanayi Oda Başkanlığı Uluslararası Ticari Tahkim Mahkemesinin tarih ve 2020/42 dosya numaralı ve 6 numaralı hakem kararının tenfizine karar verilmesini talep etmiştir.
 
@@ -161,6 +173,8 @@ Somut olayda, İlk Derece Mahkemesince davaya konu tenfizi istenen karar yabanc�
 Temyiz olunan Bölge Adliye Mahkemesi kararının re'sen BOZULMASINA …
 
 ## Yargıtay 11. HD 2024/4403 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1075687400)
 
 Davacılar vekili dava dilekçesinde; taraflar arasında davalının müvekkiline ait ürünleri Türkiye pazarında, müvekkilinin mensup bulunduğu Visko Teepak Group'un Genel Satış Hüküm ve Koşulları uyarınca satışına dair sözleşme ilişkisi bulunduğunu, sözleşmede taraflar arasındaki ihtilafların tahkim yoluyla halline ilişkin hüküm yer aldığını, tahkim yargılaması sırasında davalının tek hakemin görev yetkisini kabul ettiğini ileri sürerek taraflar arasındaki ihtilaf ile ilgili Finlandiya Ticaret Odası Tahkim Enstitüsü'nün 09/2018 dava no.lu nihai kararının tenfizine karar verilmesini talep ve dava etmiştir.
 

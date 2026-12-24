@@ -60,6 +60,8 @@ Davalı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel D
 
 ## Yargıtay HGK 2023/1348 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/984243600)
+
 Davacı vekili dava dilekçesinde; davalı tarafından İstanbul 15. Asliye Ticaret Mahkemesinin 2014/1571 Esas sayılı dosyasında müvekkilinin hâkim ortağı olduğu ... Grup isimli şirket ile iş geliştirme, …
 
 …
@@ -86,6 +88,8 @@ Davacı vekilinin temyiz itirazlarının reddi ile direnme kararının yukarıda
 
 ## Yargıtay HGK 2023/1136 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/976309900)
+
 İlk Derece Mahkemesince verilen kararın taraf vekilleri tarafından istinaf edilmesi üzerine, Bölge Adliye Mahkemesince taraf vekillerinin istinaf başvurularının ayrı ayrı kabulüne, İlk Derece Mahkemesi kararının kaldırılmasına, el atmanın önlenmesi, ecrimisil ve tazminat talebinin reddine, tapu kaydındaki şerhin terkini talebi hakkında karar verilmesine yer olmadığına, dava dilekçesinde talep edilen miktar üzerinden vekâlet ücretine karar verilmiştir.
 
 …
@@ -106,6 +110,8 @@ B) bendinde (§1-11) belirtilen nedenlerle davalı vekilinin temyiz itirazların
 
 ## Yargıtay HGK 2022/1844 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/863720900)
+
 Davalı vekili cevap dilekçesinde; iptali istenen hakem heyeti kararının usul ve yasaya uygun olduğunu, tarafların özgür iradeleri ile imzaladıkları yazılı sözleşmede ...
 
 …
@@ -120,6 +126,8 @@ yasal sürede söz konusu hakem kararının iptalinin talep edildiği anlaşılm
 Somut olayda; Bölge Adliye Mahkemesince ilk derece mahkemesi sıfatıyla yapılan yargılama sonucu davanın kabulüne, HMK’nın 439/2-a maddesinde düzenlenen “Tahkim sözleşmesinin taraflarından birinin ehliyetsiz ya da tahkim sözleşmesinin geçersiz olduğu” ve 439/2-f maddesinde düzenlenen “Tarafların eşitliği ilkesi ve hukuki dinlenilme hakkına riayet edilmediği” gerekçesiyle ... Ticaret Odası Hakem Heyetinin 2019/2 ve birleşen 2019/3 Tahkim sayılı dosyalarına ilişkin 05.03.2021 tarihli kararının iptaline dair verilen karar davalı vekilinin temyizi üzerine …
 
 ## Yargıtay HGK 2021/1710 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/736943200)
 
 4\.
 
@@ -138,6 +146,8 @@ Asliye ticaret mahkemesi iflas davasını basit yargılama usulüne göre incele
 …
 
 ## Yargıtay HGK 2018/1365 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/457008400)
 
 “…Davacı vekili, taraflar arasında düzenlenen sözleşmede bulunan tahkim şartı sebebiyle hakem heyeti tarafından karar verildiği, ancak hakem heyetinin 6100 sayılı HMK hükümlerini uygulamasının yerinde olmadığını, müvekkil şirketin hakeminin seçilmesinde sözleşmedeki usule uyulmayıp hakemin mahkeme tarafından tayin edildiğini, genel mahkemelerde görülmekte olan dava nedeniyle derdestlik hali bulunmasına rağmen tahkimin yerinde olmayan gerekçe ile derdestlik itirazını reddettiğini ve davalının mahkemeye başvurmakla tahkimden vazgeçmiş sayıldığı halde feragate dayalı itirazın kabul edilmediğini, genel mahkemenin müvekkilinin sözleşmenin geçersizliğine ve/veya sözleşmenin haklı sebeple feshedildiğine ilişkin taleplerinin tahkimde karara bağlanmasına hükmettiği halde tahkimin müvekkilin taleplerinin genel mahkemede değerlendirildiğinden ve bu hususun kesin hüküm teşkil ettiğinden bahisle verdiği kararın yerinde bulunmadığını, HMK'nın usul hükümlerine de uyulmadığını, tarafların eşitliğine ve hukuki dinlenilme haklarına riayet edilmediğini, hakemlerin muhasebe ve mali hususlarda uzman olmadığı halde denetime elverişli bir hesap raporu alınmadan karar verdiğini, kararın kamu düzenine
 aykırılık teşkil ettiğini, BK'nın 19 ve 20. maddeleri uyarınca sözleşme geçersiz olduğu halde hakem heyetinin bunu dikkate almadığını, davalının bizzat sözleşmeyi ihlal ettiğini, müvekkilinin her hangi bir süre vermeden sözleşmeyi fesih hakkının bulunduğunu, tazminatın yanlış hesaplandığını ileri sürerek 13.01.2014 tarihli hakem heyeti kararının iptalini talep ve dava etmiştir.

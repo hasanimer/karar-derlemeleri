@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay İDDK 2023/1830 E., 2024/1165 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1048284100)
+
 Davacı Baronun, dava konusu düzenlemenin amacı ve dayanakları da dikkate alınarak hukuk uyuşmazlıklarının alternatif çözüm yollarından olan arabuluculuk müessesesinin usul ve esaslarının belirlenmesine ilişkin mevzuat doğrultusunda düzenlenen meslek etik kurallarına karşı dava açmakta ehliyetli olduğu sonucuna varıldığından, davalı idarenin aksi yöndeki iddiasına itibar edilmediği, …
 
 …
@@ -39,6 +41,8 @@ Bununla birlikte, tahkim yoluyla uyuşmazlığı çözme görevi tevdi edilen ha
 Yukarıda özetlenen gerekçeyle kısmen davanın reddi, kısmen iptale ilişkin Danıştay Onuncu Dairesinin temyize konu 22/12/2022 tarih ve E:2018/62, K:2022/6437 sayılı kararının ONANMASINA …
 
 ## Danıştay 10. D. 2018/62 E., 2022/6437 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/904980800)
 
 Öte yandan; davacı Baro Başkanlığı tarafından verilen dava dilekçesinde Türkiye Arabulucular Etik Kurallarının tümünün iptalinin istenildiği belirtilmiş olmakla birlikte; dilekçenin içeriğinden hukuka aykırılık iddialarının, Türkiye Arabulucular Etik Kurallarının "Giriş" kısmında yer alan "Arabuluculuk Kurulu, Etik Kurallarının ihlali ve bu durumun öğrenilmesi halinde Kanunun 21. maddesinin ikinci fıkrası kapsamında ilgili arabulucunun sicilden silinmesi de dahil olmak üzere arabuluculuk mevzuatında öngörülen diğer yaptırımları uygulayabilir" ibaresi ile 4'üncü maddesinin 6'ncı fıkrasında geçen "Ancak, taraflar açık ve yazılı onayları ile birlikte talep ederlerse, açılan tahkim yargılamasında hakemlik yapabilir." kısmının ve 8'inci maddesinin "(3) Arabulucu, reklam ve tanıtım yaparken dürüstlük kuralına uygun bir tutum ve davranış sergilemelidir.
 
@@ -89,6 +93,8 @@ V. SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davacı vekilin
 
 ## Yargıtay 11. HD 2025/4081 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1164142100)
+
 Davacı vekili dava dilekçesinde; hakem veya hakem kurulunun tahkim anlaşması dışında kalan bir konuda karar vermesi veya istemin tamamı hakkında karar vermemesi ya da yetkisini aşmasının hakem kararının iptali sebeplerinden olduğunu, taraflar arasındaki protokolün 18.2. maddesi ile taraflar arasındaki anlaşma tahtında çıkacak tüm uyuşmazlıklar için tahkim şartının kabul edildiğini, sözleşmeden kaynaklanmayan diğer hususlara ilişkin hakem heyetinin yetkisinin bulunmadığını, davalı tarafından tahkim yargılamasında talep edilen ödemenin sözleşmeden kaynaklanmadığını, sebepsiz zenginleşmeye dayalı uyuşmazlıkların tahkim anlaşmasının kapsamında olmadığını, yargılama süreci boyunca hakem heyeti tarafından hukuki dinlenilme hakkına riayet edilmediğini, hakem heyetinin davayı aydınlatma görevini yerine getirmek yerine varsayımlara dayanarak karar verdiğini, davacının tahkim dilekçesinde dayanmadığı hukuki sebep ve vakıaların hakem heyetince re'sen nazara alındığını, gerekli belgelerin temin edilmediğini, kusur oranlarının tespiti bakımından bilirkişi atanmamış olmasının müvekkili şirketin hukuki dinlenilme hakkının ihlali niteliği taşıdığını, hakem heyetinin sürpriz karar verme yasağını
 ihlâl ettiğini, herhangi bir gerekçe olmaksızın verilen kararın hem adil yargılanma hakkına, hem de kamu düzenine aykırı olduğunu ileri sürerek İstanbul Tahkim Merkezinde (ISTAC) 2023/DA-1180 dava numarasıyla görülen davaya ilişkin olarak 22 Ekim 2024 tarihinde verilen nihai hakem kararının iptaline karar verilmesini talep etmiştir.
 
@@ -107,6 +113,8 @@ V. SONUÇ: Davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının re
 
 ## Yargıtay 11. HD 2024/1042 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1124315700)
+
 Davacılar vekili dava dilekçesinde, taraflar arasında 26 Ekim 2020 tarihli bir pay devri sözleşmesi akdedildiğini, sözleşmede ISTAC Tahkim Kurallarının uygulanacağına dair tahkim anlaşması olduğunu, akit sonrası taraflar arası sözleşmesel alacak iddiasının meydana geldiğini, bu suretle yapılan tahkim yargılamasında hakemin usulüne uygun seçilmediğini, hakem seçiminde davalı vekilinin etkin rol oynadığını, sundukları delillerin hiçbirinin hükümde tartışılmadığını ve bu durumun kamu düzenini zedeler nitelikte olduğunu, dava konusu idari para cezasının tebliği tarihinin hakemce yanlış belirlendiğini, iki kez vekalet ücretine hükmedildiğini, hakemin taraflı olduğunu, tahkim yargılaması sonrasındaki vergisel yükümlülüklerin usule aykırı belirlendiğini ileri sürerek hakem kararının iptaline, karar verilmesini talep etmiştir.
 
 …
@@ -122,6 +130,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile da
 Temyiz olunan Bölge Adliye Mahkemesi kararının ONANMASINA …
 
 ## Yargıtay 3. HD 2023/3404 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/996510800)
 
 Davacı vekili; ... Birliği Tahkim Merkezi tarafından verilen 21.07.2022 tarih ve 2022/1 E. sayılı kararına ait tahkim yargılamasında savunma haklarının ihlal edildiğini, ellerinde olmayan delillerin toplanması talebinde bulunmasına rağmen hakem tarafından dikkate alınmadığını, ayrıca bilirkişi incelemesi taleplerinin gerekçesiz olarak hukuka aykırı bir şekilde reddedildiğini, hakemin avukat olmasının hesap yapması için yeterli olmadığını ve mahkeme dosyaları celp edilerek dosyanın içerisine alındıktan sonra bir muhasebeci bilirkişi tarafından diğer yana gönderilen ve alınan ödemelerin masraf ve ücret ayrımı yapılmak suretiyle cari hesap incelemesine tabi tutulduktan sonra rapor düzenlenmesi gerektiğini, kararın gerekçe kısmında belirtilen delillerin hükme etkili olmayacağı şeklindeki ibarenin soyut nitelikte olduğunu ileri sürerek, Hakem Kararının iptaline karar verilmesini istemiştir.
 
@@ -140,6 +150,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının ONANMASINA …
 
 ## Yargıtay 11. HD 2021/618 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/638733400)
+
 Davacı vekili, davalı yanca, taraflar arasında 29.07.2010 tarihinde akdedilen otel yönetim sözleşmesiyle öngörülen cezai şartın tahsili talebiyle hakeme başvurulduğunu, hakemlikçe oy çokluğuyla talebin kabulüne karar verilmişse de kararın iptali gerektiğini, zira tahkim şartının oluşmadığına ilişkin itirazlarının haksız gerekçelerle reddedildiğini, sözleşmeyle öngörülen cezai şartı müvekkilinin mahvına sebebiyet verecek derece fahiş olmasına rağmen tenkise tabi tutulması taleplerinin bilirkişi incelemesi yapılmaksızın reddedildiğini, hukuki dinlenilme hakkının ihlali niteliğinde olan bu hususun kamu düzenine aykırılık teşkil ettiğini, keza sözleşme hükümlerinin genel işlem koşulu niteliğinde olduğuna ilişkin iddialarını ispat zımmında davalı yanca akdedilen emsal sözleşmelerin celbi taleplerinin de hukuki dinlenilme haklarını ihlal eder şekilde kabul görmediğini, hakem ...n’i reddetmiş olmalarına rağmen bu talepleriyle ilgili karar verilmediğini, kararın yokluklarında ve duruşma açılmaksızın verildiğini, kararın imza tarihinin sahte olarak düzenlendiğini zira muhalefet şerhindeki karar tarihiyle çoğunluk kararındaki karar tarihinin farklı olduğunu ileri sürerek, davaya konu hakem
 kararının iptaline karar verilmesini istemiştir.
 
@@ -156,6 +168,8 @@ SONUÇ: Yukarda açıklanan nedenlerle, davacı vekilinin temyiz isteminin reddi
 
 ## Yargıtay 11. HD 2019/5312 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/547601200)
+
 Davacı vekili, taraflar arasında hisse devrinden kaynaklanan hukuki ilişkiyi düzenleyen karma nitelikli bir protokol olduğunu, uyuşmazlık ve taleplerin çözümüne ilişkin tahkim yolu öngörüldüğünü, davalılar tarafından hakem olarak seçilen ..., İstanbul Anadolu 1. Asliye Ticaret Mahkemesinin 16/03/2016 tarih, 2016/115 Esas ve 2016/250 sayılı kararı ile atanan ... ve 03/04/2015 tarihli protokolün 15. maddesi uyarınca her iki hakem tarafından 25/07/2016 tarihinde üçüncü hakem olarak Av. ...'ın seçilmesi ile oluşan Özel Hakem Kurulu'nun tarafsız ve bağımsız olmadıklarını ileri sürerek hakem kurulunun tamamının reddini istemiştir.
 
 Davalı vekili, davaya bakmakla yetkili ve görevli mahkemenin İstanbul Bölge Adliye Mahkemeleri olduğunu, davanın süresinde açılmadığını, davacı yan hakemin reddi sebebini öğrenmiş olmasına karşın tahkim yargılamasına devam etmekle itiraz hakkından feragat ettiğini, hakemlere yönelik iddiaların gerçek dışı olduğunu savunarak davanın reddini talep etmiştir.
@@ -169,6 +183,8 @@ Dosyadaki yazılara, kararın dayandığı gerektirici sebepler ile 6100 Sayıl�
 SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan Bölge Adliye Mahkemesi kararının ONANMASINA …
 
 ## Yargıtay 15. HD 2014/5858 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/469977400)
 
 Davalı, asıl davadaki talep bakımından hak düşürücü sürenin geçirildiğini, birleşen davadaki hakem kararının iptaline ilişkin talebin ise yasada sayılan nedenlere dayanmadığını savunarak davanın reddine karar verilmesini talep etmiştir.
 
@@ -185,15 +201,21 @@ SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle feri müdahil ...'in temyiz i
 
 ## Yargıtay 15. HD 2014/2138 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/347603200)
+
 Dava, hakemin reddi talebi üzerine hakem kurulunca verilen red kararının iptâli istemine ilişkin olup, mahkemece istemin reddine dair verilen karar, hakemin reddi isteminde bulunan davacı ... vekilince temyiz edilmiştir.
 
 4686 sayılı Milletlerarası Tahkim Kanunu'nun 7/D bendinde hakemin reddi usulüyle ilgili düzenleme yapılmış olup, eldeki davada talep, aynı bendin III. fıkrası gereğince hakem heyetince verilen kararın asliye hukuk mahkemesince iptâline ilişkindir. Anılan Yasa'nın 7. maddesinin D bendi IV. fıkrasında asliye hukuk mahkemesinin bu fıkra uyarınca vereceği kararın kesin olacağı şeklinde yazılmış ise de; önceki fıkra hükümleriyle D bendinin gerekçesi birlikte değerlendirildiğinde "çoğun içinde az da vardır" kuralı uyarınca asliye hukuk mahkemesinin hakem heyeti kararlarına karşı, kararın kaldırılması istemi üzerine III. fıkraya göre verdiği kararın da kesin olduğunun kabulü zorunludur. Kesin olan kararların temyiz istemleri hakkında mahkemece karar verilebileceği gibi 01.06.1990 gün ve 3/4 sayılı İçtihadı Birleştirme Kararına göre, Yargıtay'ca da temyiz isteminin reddine karar verilebileceği, mahkemenin kesin olan kararın temyizi kabil olduğunu belirtmiş olması temyizi kabil hale getirmeyeceğinden, temyiz isteminin reddi gerekmiştir.
 
 ## Yargıtay 20. HD 2012/9645 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/815424700)
+
 4686 sayılı Yasanın 7/D maddesi gereğince, seçilen hakemin veya hakem kurulunun tümünün ya da karar çoğunluğunu ortadan kaldıracak sayıda hakemin reddi için asliye hukuk mahkemesi'nde açılan dava sonucunda verilecek kararlar kesin nitelikte olup temyiz edilebilirlikleri bulunmamaktadır.
 
 ## Yargıtay 15. HD 2012/2429 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/515915200)
 
 Davalı ... İnş. Tic. San. A.Ş. vekili tarafından hakem yargılaması devam ederken, 08.06.2011 tarihinde ... 4. Asliye Ticaret Mahkemesi'nin 2011/341 Esas sayısında kayıtlı davayı açarak hakem yargılamasını yürüten hakem kurulu başkanı Taşkın Ünal'ın reddi isteminde bulunmuş ve bu davanın açılmış olduğunu da hakem kurulunun bilgisine sunmuş bulunmaktadır.
 
@@ -206,6 +228,8 @@ Somut olayda hakem kurulunca uyuşmazlığın esası hakkında karar verilmeden 
 SONUÇ: Yukarıda açıklanan sebeplerle davalı vekilinin temyiz itirazının kabulüne, hakem kurulu kararının BOZULMASINA, bozma sebebine göre diğer temyiz itirazlarının şimdilik incelenmesine yer olmadığına, fazla alınan temyiz peşin harcının istek halinde temyiz eden davalıya geri verilmesine, 12.04.2012 gününde oybirliğiyle karar verildi.
 
 ## Yargıtay 15. HD 2006/6236 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/859763600)
 
 Hakem heyeti, belirlenen ek ücretin taraflarca yatırılmasına karar vermiş, bu karara davacı tarafın yapmış olduğu itiraz, hakem heyetinin 5.4.2006 günü yapmış olduğu toplantıda reddedilerek oturum 3.5.2006 tarihine ertelenmiş, bunun üzerine 7.4.2006 tarihinde temyize konu edilen hakemin reddi davası açılmıştır.
 

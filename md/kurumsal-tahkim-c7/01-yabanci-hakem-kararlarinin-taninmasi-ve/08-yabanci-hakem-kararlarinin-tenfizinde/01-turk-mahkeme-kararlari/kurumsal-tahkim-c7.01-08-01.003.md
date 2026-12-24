@@ -23,6 +23,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2018/4201 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/425644400)
+
 Davacı vekili, 3.9.2007 tarihli karar uyarınca müvekkil şirketin ... ve ...'dan herhangi ikisinin şirket kaşesi üzerine atacakları imza ile temsil edileceğinin karar altına alındığını, bu hususta gerekli evrakların davalı bankaya verildiğini, bu tarih sonrasında şirket ortaklarından ...'ın eşi olan ...'a şirket hesaplarından işlem yapılmak üzere şifre verildiğini, ... tarafından şirket hesaplarından bu şifre uyarınca EFT yapıldığını, davalı banka tarafından ...'a şirket adına düzenlenen çek karnelerinin ve kredi kartının verildiğini, yetkisiz kişi ... tarafından bu gibi işlemler nedeniyle müvekkil şirket hesaplarından usulsüz işlemler yapıldığını, 2007 yılı Ekim-2008 yılı Mart ayı döneminde yapılan işlemler nedeniyle uğranılan zarar miktarı bilinmemekle birlikte 550.000,00 TL tutarında bir zarar oluştuğunun tahmin edildiğini ileri sürerek fazlaya dair haklar saklı kalmak kaydıyla 50.000,00 TL'nin usulsuz işlemlerin yapılış tarihinden itibaren avans faiziyle birlikte davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, davanın reddini istemiştir.
@@ -39,6 +41,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, davacı vekilin k
 
 ## Yargıtay 15. HD 2018/119 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/403812800)
+
 Davalı vekili; sözleşmenin 30. maddesi gereğince tahkim hususunun belirsiz hale geldiğini ve sulh yolu ile çözülmesi gerektiğini belirterek davanın reddini savunmuştur. mahkemece Bölge Adliye Mahkemesi'nin görevli olduğundan bahisle görevsizlik kararı verilmiş,verilen karar, davalı vekili tarafından yasal süresi içerisinde temyiz edilmiştir.
 
 Mahkemece, hakem kararın iptâli talebiyle açılan davada asliye ticaret mahkemesinin değil Bölge Adliye (İstinaf) Mahkemesi'nin görevli olduğundan bahisle dava dilekçesinin görev yönünden reddine karar verilmiştir. Uyuşmazlık hakem seçimi talebiyle açılan davada asliye ticaret mahkemesinin mi, Bölge Adliye (İstinaf) Mahkemesi'nin mi görevli olduğu noktasında toplanmaktadır.
@@ -50,10 +54,14 @@ HMK’nın kabulünden sonra, 5235 sayılı Kanun’da yapılan bu değişiklikl
 
 ## Yargıtay 17. HD 2017/10686 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/376125700)
+
 HMK.’nın 439/1 maddesinde hakem kararına karşı yalnızca iptal davası açılabileceği, iptal davasının ise tahkim yerindeki mahkemede açılabileceği, HMK’nın 410. maddesinde ise tahkim yargılamasında, mahkeme tarafından yapılacağı belirtilen işlerde görevli ve yetkili mahkemenin tahkim yeri bölge adliye mahkemesi olduğu düzenlenmiştir.
 HMK.’nın 361. maddesinde bölge adliye mahkemesi hukuk dairelerinden verilen temyizi kabil nihai kararlar ile hakem kararlarının iptali talebi üzerine verilen kararlara karşı tebliğ tarihinden itibaren bir ay içinde temyiz yoluna başvurulabileceği düzenlenmiştir.Ayrıca 28 Haziran 2014 tarihinde yürürlüğe giren 6545 Sayılı Kanunun 45. maddesi ile 5235 Sayılı Adli Yargı İlk Derece Mahkemesi ile Bölge Adliye Mahkemelerinin Kuruluş Görev ve Yetkileri Hakkındaki Kanunun 5. maddesinin 2. fıkrası değiştirilerek 12/01/2011 tarihli ve 6100 sayılı Hukuk Muhakemeleri Kanununa ve 21/6/2001 tarihli ve 4686 sayılı Milletlerarası Tahkim Kanununa göre yapılan tahkim yargılamasında; tahkim şartına ilişkin itirazlara, iptal davalarına, hakemlerin seçimi ve reddine yönelik davalar ile yabancı hakem kararlarının tanıma ve tenfizine yönelik davalara asliye ticaret mahkemesinin heyetçe karar vereceği düzenlenmiştir.
 
 ## Yargıtay 11. HD 2017/7372 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/389585600)
 
 Davacılar vekili, davalı tarafça müvekkilleri ile dava dışı BTK aleyhine Uluslararası Ticaret Odası Uluslararası Tahkim Divanı nezdinde dava açıldığını, bu davada verilen kararın 4686 sayılı Kanun uyarınca iptalinin gerektiğini, zira kararda kamu düzenine aykırılık ve yetki aşımının bulunduğunu, tahkim şartı ile bağlı olmayan müvekkilleri hakkında karar verilmesinin yetki aşımı oluşturduğunu, sözleşmenin 51. maddesine göre Lisans Koordinasyon Kuruluna başvuru yolu tüketilmeden tahkime gidildiğini, Tahkim Mahkemesi kararının kamu düzenine de aykırılık teşkil ettiğini ileri sürerek, Uluslararası Tahkim Mahkemesi tarafından verilen kararın iptalini talep ve dava etmiştir.
 
@@ -71,6 +79,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davacılar vekilin
 
 ## Yargıtay 20. HD 2017/6602 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/367735700)
+
 Dava, davacı ile davalının yaptıkları sözleşme uyarınca hakem tayin edilmesi istemine ilişkindir.
 
 , davacının dayandığı 18.10.2010 tarihli mal paylaşım sözleşmesi ile davacı ... ile dahili davalı ... ile sağlığında anneleri arasında akledilen iş bu mal paylaşım sözleşmesinin son hükümler 8. maddesi ile, "İş bu sözleşmede yer alan hükümler karşılıklı olarak tüm taraflarca uygulanacağı kabul ve taahhüt edilmiştir.
@@ -78,6 +88,8 @@ Anlaşmazlık halinde, öncelikle ile birlikte, tarafları temsilen mali müşav
 Muhakemeleri Kanunu'na ve 21.06.2001 tarihli ve 4686 sayılı Milletlerarası Tahkim Kanunu'na göre yapılan tahkim yargılamasında, tahkim şartına ilişkin itirazlara, iptal davalarına, hakemlerin seçimi ve reddine yönelik davalar ile yabancı hakem kararlarının tanıma ve tenfizine yönelik davalara," 3. fıkradaki Asliye Ticaret Mahkemesi'nin dava değerine bakılmaksızın bakacağına ilişkin bu yasal düzenlemeler karşısında hakem heyetine üye atanmasına ilişkin talebin ticari dava sayılacağı gerekçesiyle görevsizlik kararı verilmiştir.
 
 ## Yargıtay 15. HD 2017/3986 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/392336600)
 
 Mahkemece, hakem kararın iptâli talebiyle açılan davada asliye ticaret mahkemesinin değil bölge adliye (istinaf) mahkemesinin görevli olduğundan bahisle dava dilekçesinin görev yönünden reddine karar verilmiştir. Uyuşmazlık hakem kararının iptâli talebiyle açılan davada asliye ticaret mahkemesinin mi bölge adliye (istinaf) mahkemesinin mi görevli olduğu noktasında toplanmaktadır.
 
@@ -87,6 +99,8 @@ Doktrindeki tüm bu görüşler çerçevesinde somut olayımıza gelince; hakem 
 Zira hakem kararının iptâli davası, 410 maddenin lafzında belirtildiği üzere hakem yargılaması sırasında mahkemenin görevli olduğu bir iş değildir. Hakem kararının iptâli davası, tahkim sonucunda verilen kararın iptâli istemine ilişkindir. Kaldı ki, hakem kararlarına karşı ancak iptâl davası açılabileceğinin kabul edildiği 6100 sayılı Hukuk Muhakemeleri Kanunu’nun 439. maddesinin gerekçe kısmında “…Hakem kararına ilişkin olarak yetkili ilk derece mahkemesi de bir iptâl sebebi görmemiş ise artık temyiz aşamasında karar icra edilmelidir.” ifadesine yer verildiğinden görevli mahkemenin ilk derece mahkemesi olduğu, bölge adliye mahkemesi olmadığının kanun koyucu tarafından da kabul edildiği sonucuna ulaşılmaktadır.
 
 ## Yargıtay 15. HD 2017/3883 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/392311400)
 
 Mahkemece, hakem kararın iptâli talebiyle açılan davada asliye ticaret mahkemesinin değil Bölge Adliye (istinaf) Mahkemesi'nin görevli olduğundan bahisle dava dilekçesinin görev yönünden reddine karar verilmiştir. Uyuşmazlık hakem kararının iptâli talebiyle açılan davada asliye ticaret mahkemesinin mi?
 
@@ -98,6 +112,8 @@ Tülin Kurtoğlu Özel Hukukta İstinaf Denetimi ve Yargılaması adlı eserinde
 01.10.2011 tarihinde yürürlüğe giren HMK’nın 410. maddesinde, tahkim yargılamasında mahkeme tarafından yapılacağı belirtilen işlerde görevli ve yetkili mahkemenin tahkim yeri istinaf mahkemesi olduğu, 439. maddesinde de, hakem kararlarına karşı yalnızca (tahkim yerindeki) mahkemede iptâl davası açılacağı, ayrıca bu kararlara karşı temyiz yoluna başvurulabileceği belirtilmiştir. Kanun’un 410. maddesinin gerekçesinde, mahkeme tarafından yapılacağı belirtilen işlerde görevli ve yetkili mahkemenin, tahkimin niteliği, gerektirdiği sürat ve uzmanlık göz önünde bulundurularak tahkim yeri istinaf …
 
 ## Yargıtay 15. HD 2017/3777 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/392296900)
 
 Davacı şirket vekili taraflar arasında 31.01.1997 tarihinde "... Hafif Raylı Sistem 1. Aşama Yapım Projesi Sözleşmesi" imzalandığını, bu sözleşmeden kaynaklı ihtilâfların halli için Uluslararası Ticaret Odası (İCC) nezdinde tahkim davası ikame ettiklerini, İCC tahkim kuralları çerçevesinde oluşturulan hakem heyetinin 11.07.2011 tarihinde .../...’de nihai kararını verdiğini belirterek yabancı hakem kararı niteliğindeki bu kararın tenfizini talep etmiştir.
 
@@ -120,6 +136,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle kararın davalı belediye yararına BOZ
 
 ## Yargıtay 11. HD 2016/8731 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/277504900)
+
 Davacı, kendisi ile davalılardan ...'ın dava dışı .. ... ....Ltd. Şti'nin ortağı olduklarını, müvekkili ile davalılardan ... ve ...’ın şirket müdürü olduklarını, davalılardan ... ile ... .... arasında ........2013 tarihinde tesis edilen hakem kararı ile müvekkilinin şirket hisselerine dair bir takım kararlar alındığını, şirket tarafı olmayan kişilerce hisse devrine dair verilemeyeceğini, hakem kararının geçersiz olduğunu ileri sürerek, ........2013 tarihli hakem kararının ve bu karara dayanarak yapılmış tüm işlemlerin geçersizliğinin tespitine karar verilmesini talep ve dava etmiştir.
 
 Davalı ... ..... vekili, davacının aktif husumet ehliyetine sahip olmadığı gibi, bu davadan önce müvekkilinin vermiş olduğu aynı hakem kararının iptali talepli olarak ve yargılaması halen devam etmekte olan ... .... Asliye Hukuk Mahkemesi'nin 2013/485 esas sayılı dosyasında davanın reddi yönünde yerel mahkemece karar verildiğini, bu kararın Yargıtay'ca onandığını, fakat davacı tarafından karar düzeltme talebinde bulunulduğunu, müvekkilinin davalı sıfatı ve davacının da dava ehliyetinin olmadığını, iptal talep edilen hakem kararının usule ve yasaya uygun olduğunu savunarak, davanın usulden ve esastan reddine karar verilmesini istemiştir.
@@ -140,6 +158,8 @@ SONUÇ: Yukarıda (...) nolu bentte açıklanan nedenlerle hükmün re'sen BOZUL
 
 ## Yargıtay 11. HD 2016/7777 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/273215400)
+
 Taraflar arasında görülen hakem kararının tenfizine ilişkin ... 5. Asliye Ticaret Mahkemesi’nce verilen 17/06/2015 tarih ve 2014/644-2015/577 sayılı kararın duruşmalı olarak incelenmesi davalı vekili tarafından istenmiş olup, duruşma için belirlenen 04/10/2016 günü hazır bulunan davacı vekili Av. ... ile davalı vekili Av. ... dinlenildikten sonra duruşmalı işlerin yoğunluğu ve süre darlığından ötürü işin incelenerek karara bağlanması ileriye bırakıldı. Tetkik Hakimi ... tarafından düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup incelendikten sonra işin gereği görüşülüp, düşünüldü:
 
 …
@@ -147,6 +167,8 @@ Taraflar arasında görülen hakem kararının tenfizine ilişkin ... 5. Asliye 
 SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 11. HD 2016/7388 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/329578600)
 
 Davacı vekili, müvekkili ile davalı arasında 07/12/2007 tarihinde gemi inşa sözleşmesi aktedildiğini, geminin sözleşme hükümlerine göre inşa edilip, klas sertifikalarının düzenlenmesinden sonra 04/02/2010 tarihinde teslime hazır hale getirildiğini ancak, davalının gemiyi teslim almaktan kaçınarak bakiye borcunu da ödemediğini, davalının temerrüt durumundan ve sorumluluktan kurtulmak için gemide küçük ve önemsiz nitelikteki bazı eksiklikler olduğuna yönelik iddiasının da müvekkili tarafından yaptırılan delil tespiti ile yerinde olmadığının ortaya konulduğunu, davalının imza yetkisi bulunmayan müvekkili şirket çalışanı tarafından imzalanan gemi inşa sözleşmesinde yer alan, müvekkilinin hukuki neticelerinden bihaber olduğu tahkim şartına dayanarak ihtilafı ...'da tahkime götürdüğünü, tahkim heyeti tarafından tek taraflı, adil olmayan ve kamu düzenine aykırı şekilde yapılan yargılama sonucunda verilen tahkim kararı ile müvekkilinin peşin olarak aldığı ilk taksitin iadesine ve tazminat talebinin reddine karar verildiğini, karar temyiz edilmek istenilmiş ise de, ...
 Yüksek Mahkemesi'nin hakem kararının temyiz edilmesine izin vermeyerek, başvuruyu reddettiğini ve müvekkilinin hakem kararını temyiz etme imkanından mahrum bırakıldığını oysa, hakem kararının sadece müvekkilinin menfaatlerini değil bütün denizcilik ve gemi inşaat sektörünün menfaatlerini ilgilendirdiğini, bu nedenle de sektöre verilen zarar ve kamu düzenine aykırılık olarak yorumlanması gerektiğini ileri sürerek, tahkim kararının yoklukla malul olduğunun yani, mutlak butlanla kesin olarak geçersiz olduğunun tespiti, olmadığı taktirde tahkim kararının iptalini talep ve dava etmiştir.
@@ -163,6 +185,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazların�
 
 ## Yargıtay 11. HD 2016/1421 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/217109200)
+
 Davacı vekili, müvekkili ile davalı şirket ve dava dışı ... arasında 13.12.2013 tarihli sözleşme imzalandığını, söz konusu sözleşmenin 10. maddesinde bu sözleşmeden kaynaklanan ihtilafların tahkim yoluyla çözümleneceğinin hükme bağlandığını, sözleşme uyarınca tarafların yerine getirmeyi taahhüt ettikleri edimlerin bulunduğunu, bu edimlerden en önemlisinin sözleşmenin imzalanması sonrasında sözleşme ile amaçlanan işlerin yapımı için tarafların sözleşmede belirlenen oranlarda hissedar olacakları bir limited şirketin kurulması olduğunu, bu edimin sözleşme uyarınca davalı şirket tarafından taahhüt edildiğini, davalı şirketin sözleşme uyarınca taahhüt ettiği limited şirket kurulmasına ilişkin edimlerini yerine getirmediğini, müvekkilince bu konuda davalı şirkete yapılan ihtarların sonuçsuz kaldığını, bu nedenle sözleşmenin feshedildiğini, müvekkilince taraflar arasında imzalanan sözleşmeye güvenilerek harcamalar yapıldığını, sözleşmenin feshi ile bu nedenle olaşan zararlarının tazmininin gerektiğini, bu kapsamda sözleşmenin davalının kusurundan kaynaklı feshi nedeniyle uğranılan zararın tazmini için sözleşme uyarınca tahkim yoluna gidileceğini ileri sürerek mahkemece taraflar arasında
 doğan uyuşmazlığın sözleşme hükümleri uyarınca tahkim yoluyla çözümüne yönelik hakem tayinine karar verilmesini talep ve dava etmiştir.
 
@@ -175,6 +199,8 @@ Mahkemece, iddia, savunma ve tüm dosya kapsamına göre; taraflar arasında imz
 Şeklindeki yasal düzenlemeden de anlaşılacağı üzere, hakem seçimleri bakımından görevli mahkeme “ASLİYE TİCARET MAHKEMESİ HEYETİ” dir. Asliye Ticaret Mahkemesi’nin tek hakimi ile bile karar verilmesi mümkün değildir.
 
 ## Yargıtay 11. HD 2016/708 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/225450000)
 
 Davacılar vekili, ....'da mukim davalının ipoteğin paraya çevrilmesi yoluyla başlattığı takibe müvekkilince itiraz edilmesi üzerine davalının itirazın iptali için tahkim yoluna başvurduğunu, hakem heyetince verilen kararın, hukuka aykırı olarak yetkili olduklarına karar vermeleri, tahkim yargılamasını usul açısından tarafların anlaşmalarına ve Türk hukukuna uygun olarak yürütülmemesi, tarafların eşitliği ilkesinin gözetilmemesi ve kamu düzenine aykırı karar verilmesi nedenleriyle iptali koşullarının oluştuğunu ileri sürerek 17.03.2015 tarihli hakem kararının iptalini talep ve dava etmiştir.
 
@@ -189,6 +215,8 @@ Mahkemece, tüm dosya kapsamına göre, davalının yabancı şirket olduğu, ta
 SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile kararın BOZULMASINA …
 
 ## Yargıtay 19. HD 2015/17519 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/194724200)
 
 Davacı vekili, müvekkili ile davalı şirket arasında imzalanan krom cevheri satım sözleşmesinden doğan edimlerin davalılarca ifa edilmemesi sebebiyle müvekkilinin zarara uğradığını, taraflar arasında imzalanan 16.07.2008 tarihli tahkim sözleşmesine göre uyuşmazlıkların....Uluslararası Ekonomik ve Ticaret Tahkim Komisyonunca çözümleneceğini ve tahkim kararının her iki taraf için bağlayıcı olduğunu ileri sürere... Uluslararası Ekonomik ve Ticaret Tahkim Komisyonu'nca verilen ve kesinleşen 19.02.2010 tarihli hakem kararının tenfizine karar verilmesini talep ve dava etmiştir.
 

@@ -34,6 +34,8 @@ Bu sözleşmelerin her birinin 32. bölümünde "İhtilaflar ve Hukuk" başlığ
 
 ## İzmir BAM 14. HD 2021/400 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/640104600)
+
 Davacı avukatı tarafından verilen 22.10.2015 tarihli dava dilekçesinde özetle; davalı .... şirketi ile İş sahibi .... şirketinin Libya'da Sirte ve Bingazi şehirleri arasındaki 554 km demiryolu inşaatının yapımını üstlendiğini, iş sahibi firma işin belli bölümlerini yaptırmak için alt yüklenici müvekkili .... firması ile 29/04/2010 tarihinde 122.669.738,66 Euro değerinde inşaat yapım sözleşmesi ve 26/08/2010 tarihinde 17.167.704,97 Euro değerinde proje tasarım sözleşmesi olmak üzere 2 adet sözleşme imzalandığını, müvekkilinin anılan sözleşmeler kapsamında davalı işveren firmadan 25/11/2010 tarihinde avans teminat mektupları karşılığında 2 proje kapsamında toplam 27.817.524,64 Euro avans aldığını, bu gelişmelerin akabinde 16/02/2011 tarihinde Libya'da iç savaş başladığı ve arkasında BM Güvenlik Konseyinin kararı ile askeri müdahale yapıldığını, davalı iş sahibinin müvekkiline tüm çalışmalarını durdurma talimatı verdiğini ve işin durdurulduğunu, bu süreçte alınan avanstan daha fazla hakediş yapıldığı ve böylece verilen teminat mektuplarından dolayı herhangi bir riskin kalmamış olduğunu, ancak teminat mektuplarının iade edilmediği, müvekkili şirketin 2012 yılından bu yana bankada bloke
 edilen parasını kullanamaz durumda bırakıldığını, bu meyanda müvekkili firma hakkında İzmir 2.
 
@@ -53,11 +55,15 @@ Her ne kadar somut olayda garanti sözleşmesi ve eser sözleşmesi olmak üzere
 
 ## İstanbul BAM 17. HD 2019/1161 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/513052500)
+
 GEREĞİ DÜŞÜNÜLDÜ: İstanbul 13. Asliye Ticaret Mahkemesinin 2017/73 Esas, 2018/1079 Karar ve 29/11/2018 tarihli kararına karşı davacı vekili tarafından istinaf kanun yoluna başvurulmuş, dosya istinaf incelemesi yapılmak üzere dairemize gönderilmiştir. Dava, tanıma ve tenfiz istemine ilişkindir. Dava konusu, yabancı mahkeme kararının tercümelerinden, alacak isteminin otel bina yapımına ilişkin inşaat işlerine dair olduğu anlaşılmıştır. 6098 sayılı TBK nun 470 vd maddelerinde eser sözleşmesi düzenlenmiştir. Yasada, eser sözleşmesi, yüklenicinin bir eser meydana getirmeyi, iş sahibinin de bunun karşılığında bir bedel ödemeyi üstlendiği sözleşme olarak tanımlanmıştır. Eser sözleşmesi bir iş görme sözleşmesi olmakla birlikte, bu sözleşmede önemli olan husus çalışmanın kendisinden çok, bu çalışmadan ortaya çıkan ve objektif olarak gözlenmesi kabul olan sonuçtur. Hizmet sözleşmesinin konusu insan emeği, insan faaliyeti iken, eser sözleşmesinde konu bir şeyin, eserin ücret karşılığında imalıdır.
 5235 sayılı Adli Yargı İlk Derece Mahkemeleri İle Bölge Adliye Mahkemelerinin Kuruluş, Görev ve Yetkileri Hakkında Kanunun 7035 sayılı kanun İle değişik 35. maddesi uyarınca, hukuk ve ceza dairelerinin numaraları ile aralarındaki iş bölümünün belirlenmesine ilişkin Hakimler ve Savcılar Kurulu Birinci Dairesinin 13.02.2018 tarihli ve 208 sayılı kararı gereğince, “ İşin niteliği ve tarafların sıfatına bakılmaksızın eser (istisna) sözleşmelerinden kaynaklanan davalar sonucu verilen hüküm ve kararlar “ a yönelik istinaf kanun yolu başvurularını İnceleme görevi İstanbul Bölge Adliye Mahkemesi 15.Hukuk Dairesine verilmiştir. Aynı kararda, “Tacirler arası hizmet alım sözleşmesinden kaynaklanan her türlü davalar ( rücu dahil ) sonucu verilen hüküm kararlar “ a yönelik istinaf kanun yolu başvurularını inceleme görevi İstanbul Bölge Adliye Mahkemesi 17.Hukuk Dairesine verilmiştir. Somut olayda, taraflar arasında ki uyuşmazlık eser sözleşmesidir.
 Ortak hükümlerin yedinci bendinde, yabancı mahkeme kararlarının tanınması ve tenfizi istemli davalar sonucu verilen kararlar ile hakemler ile hakemlerce ve hakemlere ilişkin her türlü işler ile ilgili hüküm ve kararların incelenmesinin esas davaya ait hükmü incelemekle görevli daire tarafından yapılacağı, 9. Bentte ise alacağın temliki ve borcun akdinden doğan davalara ilişkin olarak verilen hüküm ve kararların istinaf incelemesinin alacak ve borcu doğuran temel uyuşmazlık ile ilgili davalar sonucu verilen hüküm ve kararları iş bölümüne göre incelemekle görevli daire tarafından yapılacağına yer verilmiştir. Yukarıda ifade edildiği üzere, taraflar arasında Dairemizin görev alanı içerinde bulunan tacirler arası hizmet alım sözleşmesi mevcut değildir. Açıklanan nedenlerle ve özellikle taraflar arasında Dairemizin görev alanı içerisinde bulunan bir uyuşmazlık bulunmaması nedeniyle Dairemizin görevsizliğine, Dosyanın görevli ve iş bölümü bakımından yetkili İstanbul Bölge Adliye Mahkemesi 15.Hukuk Dairesine gönderilmesi gerektiğine dair aşağıdaki karar verilmiştir.
 
 ## İstanbul BAM 15. HD 2018/1330 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/441353500)
 
 Taraflar arasında düzenleme şeklinde 12.08.2008 tarihli Kat Karşılığı İnşaat Sözleşmesi ve 18.10.2012 tarihli Satış Vaadi ve Taahhüt Sözleşmesi imzalanmış olduğu ihtilafsızdır. Davacı arsa sahibince açılan davada her iki sözleşmeye dayalı alacak ve tazminat talebinde bulunulmuştur.12.08.2008 tarihli Kat Karşılığı İnşaat Sözleşmesinin 7.04 maddesinde bu sözleşmeden doğan ihtilaflar için tahkim şartı kabul edilmiş ise de 18.10.2012 tarihli 2.sözleşmenin "Uyuşmazlık" başlıklı 15.maddesinde bu sözleşmenin yorum ve uygulaması dolayısıyla usule gelen ihtilaflarda İstanbul Mahkeme ve İcra Dairelerinin yetkili olacağının kabul edildiği görülmüştür.
 Her iki sözleşmede aynı taşınmaza ilişkin olup, dava konusu uyuşmazlığın çözümünde her iki sözleşme birlikte yorumlanacağı Yargıtay Yerleşik İçtihatlarında da belirtildiği üzere tahkim şartının geçerli olması için tahkim iradesinin açık ve kesin olması gerekeceğinden 18.10.2012 tarihli sözleşmede de tahkim şartı bulunmadığı görülmüş olmakla mahkemesince davanın esası incelenerek karar verilmesi gerekirken Kat Karşılığı İnşaat Sözleşmesindeki tahkim şartına atıfla davanın görev yönünden usulden reddine karar verilmesi doğru olmamış, davanın esası incelenerek hüküm kurulmak üzere mahal mahkemesi kararı kaldrılarak dosyanın mahkemesine gönderilmesi gerektiği kanaatine varılmış aşağıdaki hüküm kurulmuştur.
@@ -68,9 +74,13 @@ Her iki sözleşmede aynı taşınmaza ilişkin olup, dava konusu uyuşmazlığ�
 
 ## İstanbul BAM 15. HD 2018/1097 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/428305700)
+
 Tüm bu açıklamalar kapsamında istinafa konu dosyanın incelenmesinde taraflar arasındaki sözleşmenin "ihtilafların çözümü" başlıklı 46. Ve "tahkim" başlıklı 47.maddesi düzenlemeleri değerlendirildiğinde, "anlaşmazlığın nihai olarak Türkiye Odalar ve Borsalar Birliği (TOBB) tahkim tüzüğü hükümlerine göre TOBB'un tahkim heyeti tarafından karara bağlanacağını" kabul edildiği görülmüştür. Taraflar arasındaki sözleşmede tahkim şartının kesin olarak kararlaştırıldığı, sözleşmenin eser sözleşmesi niteliğinde olduğu, talebin de sözleşme kapsamında hakediş alacağının tahsiline yönelik olduğu görülmüş olmakla tahkime elverişli olduğu davalı tarafça da dava dilekçesinin tebliği üzerine yasal süresi içerisinde tahkim itirazında bulunduğu tespit edilmiş olmakla mahkemesince davanın hakem şartı nedeniyle usulden reddine karar verilmiş olması, taraflar arasındaki sözleşmeye, dosya kapsamına, usul ve yasaya uygun olduğu kanaatine varılmış, davacı vekilinin istinaf talebinin reddine karar verilmesi gerekmiştir.
 
 ## İstanbul BAM 17. HD 2018/897 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/406588000)
 
 Davalı vekili, talep eden şirket ile müvekkili şirket arasında İşveren Sorumluluk Sigorta Poliçesinin düzenlendiğini, poliçenin mevzuu ve kapsamı başlığını taşıyan maddesinde, iş bu poliçede iş kazaları sonucunda işverene terettüp edecek hukuki sorumluluklar nedeniyle iş verene bir hizmet akdi ile bağlı ve SSK ‘ya tabi işçiler ve bunların hak sahipleri tarafından işverenden talep edilecek ve SSK ‘nun sağladığı yardımların üstündeki ve dışındaki tazminat talepleri ile yine aynı kurum tarafından işverene karşı iş kazası nedeniyle rücu davaları sonucu ödenecek tazminat miktarlarının poliçede yazılı miktarlara kadar temin eder hükmünü havi olduğunu, poliçeye dercedilen alt yüklenici klozu ile taşeronun işveren olarak hukuki sorumluluğunun da teminata dahil edildiğini, talep eden sigortalı iş verenin kendi işçisi olduğunu beyan ettiği ...’in vefatı nedeni ile hak sahiplerine yapmış olduğu ödemenin işveren sorumluluk poliçesi kapsamında müvekkili şirket tarafından karşılanması için iş bu başvurunun yapıldığını, ancak bu talebin haksız olduğunu, hasar dosyası açıldığında ...n işçi olmadığı, ....Ltd.Ştinin ortağı olduğu , ...’in ortağı olduğu şirket ile sigortalı şirket arasında taşeronluk
 sözleşmesi imzalandığı, taşeronluk sözleşmesi imzalayan ...’in işçi olmadığı, bizzat işveren konumunda olduğunu savunarak poliçenin konusu ve kapsamında olmayan haksız ve dayanaksız talebin reddi gerektiğini belirtmiştir.
@@ -83,9 +93,13 @@ kesinleştiği, başvuran şirketin ödediğini iddia ettiği 175.000,00 TL madd
 
 ## İstanbul BAM 17. HD 2018/758 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/401628700)
+
 Dosya kapsamından, taraflar arasında, 29 Temmuz 2013 tarihinde, Erbil İçme Suyu Arıtma tesisi için Elektromekanik Ekipman, Montaj ve Devreye alma dahil olmak üzere sözleşme imzalandığı, yüklenici firma olan davalı firmanın sözleşme kapsamında , teminat mektubundan tazmin edilen alacağın tahsili istemli İstanbul Ticaret Odası Tahkim Merkezine dava açtığı, 2015/3 Esas, 2017/1 ve 12.01.2017 tarihli Hakem Mahkeme Kararı İle, davanın kısmen kabulüne karar verildiği, istinaf konusu davada ise, hakem kararında davalı olan tarafın 12.01.2017 tarihli hakem kararının iptalini istediği anlaşılmıştır.Taraflar arasında imzalanan ve hakem kararına konu olan sözleşme eser sözleşmesidir.
 
 ## İstanbul BAM 15. HD 2018/329 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/396308200)
 
 Davacı vekili dava dilekçesinde, müvekkili şirketin, davalı şirket ...A.Ş.’den İstanbul ...
 
