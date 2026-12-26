@@ -20,6 +20,7 @@ değeri (sürüme özgüdür) ve parça dosyalarının bayt sayıları yeniden h
 
 Kullanım:  python3 araclar/bedesten_bagla.py [--denetle]
 """
+import argparse
 import collections
 import glob
 import gzip
@@ -379,7 +380,11 @@ def denetle(kok=KOK, baglantilar=None, uyarilar=None):
 
 
 if __name__ == "__main__":
-    if "--denetle" in sys.argv[1:]:
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter,
+                                 allow_abbrev=False)
+    ap.add_argument("--denetle", action="store_true",
+                    help="yalnız denetle; verilmezse bağlantılar md/, dizin/ ve veri/ dosyalarına işlenir")
+    if ap.parse_args().denetle:
         h = denetle()
         print("\n".join(h[:50]) or "TAMAM")
         sys.exit(1 if h else 0)

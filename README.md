@@ -13,16 +13,28 @@ Bu depodaki emsal karar derlemelerinin tamamını Av. Hakan Dimdik hazırlamış
 | Ne | Nerede | Kime |
 |---|---|---|
 | Okuma ve arama | `md/<kod>/`: konu başlığına göre klasörler, en çok 52 KB'lık dosyalar; her derlemenin dizini `00-icindekiler.md`, hepsinin dizini [dizin/derlemeler.md](dizin/derlemeler.md) | GitHub'da ya da klonda okuyanlar, Obsidian, kod yardımcıları |
-| Yükleme dosyaları | `python3 araclar/cilt.py <kod>` ile `yukle/<kod>/` altında üretilen, en çok 3 MB'lık ciltler; yanında [TALIMAT.txt](TALIMAT.txt) ve [dizin/konular.tsv](dizin/konular.tsv) | NotebookLM, ChatGPT, Claude Projects gibi dosya yüklenen ürünler |
+| Yükleme dosyaları | `python3 araclar/cilt.py <kod>` ile `yukle/<kod>/` altında üretilen, en çok 3 MB'lık ciltler; yanında konu dizini ve [TALIMAT.txt](TALIMAT.txt) | NotebookLM, ChatGPT, Claude Projects gibi dosya yüklenen ürünler |
 | Veri | `veri/kararlar/<kod>.jsonl.gz`: karar başına bir kayıt; [veri/README.md](veri/README.md) | Geliştiriciler (RAG, analiz) |
 
 Dosya yüklenen ürünlerde (NotebookLM, ChatGPT, Claude Projects) üç adım:
 
-1. Depoyu indirin, `python3 araclar/cilt.py kira` çalıştırın (kod, aşağıdaki tabloların "dizin" sütunundadır). Ciltler `yukle/kira/` altına yazılır; depoda tutulmaz.
-2. Ciltleri ve `dizin/konular.tsv` dosyasını ürüne kaynak olarak yükleyin. Ürünlerin dosya boyutu ve sayısı sınırları değişir; yüklemeden önce ürünün güncel sınırına bakın, cilt sığmıyorsa `md/<kod>/` altındaki küçük dosyaları kullanın.
+1. Depoyu indirin (aşağıda), `python3 araclar/cilt.py eser` çalıştırın (kod, aşağıdaki tabloların "dizin" sütunundadır; çok ciltli derlemede `kira-v8` bütün ciltleri seçer). Ciltler `yukle/eser/` altına yazılır; depoda tutulmaz. `--zip` eklerseniz 2. ve 3. adımın dosyaları da tek pakette toplanır (`yukle/eser-yukle.zip`).
+2. Ciltleri ve yanlarındaki `<kod>.konular.tsv` dosyasını ürüne kaynak olarak yükleyin. Ürünlerin dosya boyutu ve sayısı sınırları değişir; yüklemeden önce ürünün güncel sınırına bakın, cilt sığmıyorsa `md/<kod>/` altındaki küçük dosyaları kullanın.
 3. `TALIMAT.txt` içeriğini ürünün talimat kutusuna (Claude Projects'te proje talimatı, ChatGPT'de özel GPT ya da proje talimatı) yapıştırın; talimat kutusu yoksa (NotebookLM) dosyayı kaynak olarak ekleyin ve ilk iletide ona uyulmasını isteyin.
 
-Kabuk erişimi olan yardımcılar için: `python3 araclar/ara.py "icra inkar tazminati"` Türkçe harfe duyarsız arar ve tekrar eden alıntıları birleştirir.
+**İndirme.** Deponun tamamı açılınca yaklaşık 1,2 GB'tır (git geçmişiyle daha fazla). Yalnız istediğiniz derlemeyi almak için:
+
+```bash
+git clone --filter=blob:none --sparse --depth 1 https://github.com/hasanimer/karar-derlemeleri
+cd karar-derlemeleri
+git sparse-checkout set araclar dizin md/kira-v8-c8
+```
+
+Sonradan derleme eklemek için: `git sparse-checkout add md/<kod>`. `ara.py` yalnız indirilmiş `md/<kod>` klasörlerinde arar. ZIP indirirseniz Windows'ta kısa bir klasöre açın (ör. `C:\kd`); uzun yollar açılamayabilir. Windows'ta `python3` yerine `py` yazılır.
+
+**Arama.** Klonda `python3 araclar/ara.py "icra inkar tazminati"` Türkçe harfe duyarsız arar, tekrar eden alıntıları birleştirir ve eski sürümleri ayırır; künye de yazılabilir (`python3 araclar/ara.py "3. HD 2018/6854 K."`). İndirmeden aramak için GitHub'a giriş yapıp [depoda kod araması](https://github.com/search?q=repo%3Ahasanimer%2Fkarar-derlemeleri+path%3Amd+%22tahliye+taahh%C3%BCd%C3%BC%22&type=code) kullanın; bu arama metni yazıldığı gibi arar.
+
+**Claude'da kullanım.** Hazır beceri (skill) ve kurulumu: [claude/README.md](claude/README.md).
 
 Dosyalarda `#` konu başlığı, `##` karar künyesidir (ör. `Yargıtay HGK 2021/164 K.`); künyenin altındaki paragraflar o karardan alıntıdır.
 
@@ -34,14 +46,14 @@ Dosyalarda `#` konu başlığı, `##` karar künyesidir (ör. `Yargıtay HGK 202
 |---|--:|--:|--:|---|---|---|
 | Borçlar Genel Hukukuna İlişkin Emsal Kararlar | 1.112 | 3.752 | 3,9 | [borclar-genel](md/borclar-genel/00-icindekiler.md) | [PDF](https://drive.google.com/file/d/1Tds94HCnpZfAApwepPXlVd-jhQcg61t6/view) | [gönderi](https://x.com/hakandimdik/status/2124090681207472476) |
 | Özel Hukukun Temel İlkelerine İlişkin Emsal Kararlar | 154 | 469 | 0,5 | [temel-ilkeler](md/temel-ilkeler/00-icindekiler.md) | [PDF](https://drive.google.com/file/d/1JfqwStlCxN7KCkayO96pGLF6THx_1aro/view) | [gönderi](https://x.com/hakandimdik/status/2121554873317814690) |
-| Kira Hukuku Emsal Kararlar (V7) — ESKİ SÜRÜM (güncel hâli: `kira-v8-c1`) | 5.668 | 14.949 | 21,7 | [kira](md/kira/00-icindekiler.md) | [PDF](https://drive.google.com/file/d/1m2-_-6lDyG_3P3_cWJjBt7lU6FdOVm9W/view) | [gönderi](https://x.com/hakandimdik/status/2124454352404320562) |
+| Kira Hukuku Emsal Kararlar (V7) — ESKİ SÜRÜM (güncel hâli: `kira-v8-c1` … `kira-v8-c16`, 16 cilt) | 5.668 | 14.949 | 21,7 | [kira](md/kira/00-icindekiler.md) | [PDF](https://drive.google.com/file/d/1m2-_-6lDyG_3P3_cWJjBt7lU6FdOVm9W/view) | [gönderi](https://x.com/hakandimdik/status/2124454352404320562) |
 | Kira Tespit Davasında Karşı Vekâlet Ücretine İlişkin Emsal Kararlar (V2) | 324 | 456 | 1,1 | [kira-tespit-vekalet](md/kira-tespit-vekalet/00-icindekiler.md) | [PDF](https://drive.google.com/file/d/1sFaDRWqPDYW5khZomVemFFdS6B76U-fy/view) | [gönderi](https://x.com/hakandimdik/status/2130741989939319276) |
 | Adi Ortaklığa İlişkin Emsal Kararlar | 1.490 | 2.421 | 6,0 | [adi-ortaklik](md/adi-ortaklik/00-icindekiler.md) | [PDF](https://drive.google.com/file/d/1mxjfvWUORiih8Fi47levqi6phEZ4drVa/view) | [gönderi](https://x.com/hakandimdik/status/2125321992522150357) |
 | Arsa Payı Karşılığı İnşaat Sözleşmesi ve Kentsel Dönüşüme İlişkin Emsal Kararlar | 6.051 | 7.955 | 22,0 | [arsa-payi](md/arsa-payi/00-icindekiler.md) | [PDF](https://drive.google.com/file/d/1LDO38F_FatbwhaymCt75ai9Oz0D_evMe/view) | [gönderi](https://x.com/hakandimdik/status/2125661687864774675) |
 | Arsa Payı Karşılığı İnşaat Sözleşmesine İlişkin Emsal Kararlar — ESKİ SÜRÜM (güncel hâli: `arsa-payi`) | 29 | 72 | 0,1 | [arsa-payi-ilk](md/arsa-payi-ilk/00-icindekiler.md) | [PDF](https://drive.google.com/file/d/1Ct0Zefa-jizzCc-QLa21l5aoyipKtjKG/view) | [gönderi](https://x.com/hakandimdik/status/2120883737848320342) |
 | Yükleniciden Bağımsız Bölüm Satın Alanlara İlişkin Emsal Kararlar | 75 | 191 | 0,2 | [yukleniciden-satin-alan](md/yukleniciden-satin-alan/00-icindekiler.md) | [PDF](https://drive.google.com/file/d/1P06qvp9O6bmQShcZKs7KftUBJ9oizTYu/view) | [gönderi](https://x.com/hakandimdik/status/2123838189089763573) |
-| FIDIC Sözleşmelerine İlişkin Emsal Kararlar — ESKİ SÜRÜM (güncel hâli: `fidic-c1`) | 97 | 103 | 0,3 | [fidic](md/fidic/00-icindekiler.md) | [PDF](https://drive.google.com/file/d/18QEEL-K2Je-kVvYl0EcKTBAzQxHJxer-/view) | [gönderi](https://x.com/hakandimdik/status/2122564591293022527) |
-| CISG'e (Milletlerarası Mal Satımı) İlişkin Emsal Kararlar (V1) — ESKİ SÜRÜM (güncel hâli: `cisg-c1`) | 14 | 22 | <0,1 | [cisg](md/cisg/00-icindekiler.md) | [PDF](https://drive.google.com/file/d/11qXFVBAeykRHDVaQV-m0imZOUaLJ08Es/view) | [gönderi](https://x.com/hakandimdik/status/2121496753039966621) |
+| FIDIC Sözleşmelerine İlişkin Emsal Kararlar — ESKİ SÜRÜM (güncel hâli: `fidic-c1` … `fidic-c3`, 3 cilt) | 97 | 103 | 0,3 | [fidic](md/fidic/00-icindekiler.md) | [PDF](https://drive.google.com/file/d/18QEEL-K2Je-kVvYl0EcKTBAzQxHJxer-/view) | [gönderi](https://x.com/hakandimdik/status/2122564591293022527) |
+| CISG'e (Milletlerarası Mal Satımı) İlişkin Emsal Kararlar (V1) — ESKİ SÜRÜM (güncel hâli: `cisg-c1` … `cisg-c3`, 3 cilt) | 14 | 22 | <0,1 | [cisg](md/cisg/00-icindekiler.md) | [PDF](https://drive.google.com/file/d/11qXFVBAeykRHDVaQV-m0imZOUaLJ08Es/view) | [gönderi](https://x.com/hakandimdik/status/2121496753039966621) |
 | Taşınır Satış Sözleşmesine İlişkin Emsal Kararlar | 3.152 | 3.260 | 12,0 | [tasinir-satis](md/tasinir-satis/00-icindekiler.md) | [PDF](https://drive.google.com/file/d/15ha5G0B0nxyCQzWHazaFHGlJnImwbULF/view) | [gönderi](https://x.com/hakandimdik/status/2127313826223677458) |
 | Eser Sözleşmesine İlişkin Emsal Kararlar | 4.257 | 4.947 | 16,0 | [eser](md/eser/00-icindekiler.md) | [PDF](https://drive.google.com/file/d/1AdjGy_4nSrFb9_RCZll9DD83jGJ22FqH/view) | [gönderi](https://x.com/hakandimdik/status/2127430492542960010) |
 | Müspet ve Menfi Zarara İlişkin Emsal Kararlar | 811 | 1.175 | 2,8 | [muspet-menfi-zarar](md/muspet-menfi-zarar/00-icindekiler.md) | [PDF](https://drive.google.com/file/d/1ArIVODf-BISkRwa2jNzmyOT3pbTd7pR7/view) | [gönderi](https://x.com/hakandimdik/status/2130325483376058721) |
@@ -294,12 +306,12 @@ Dosyalarda `#` konu başlığı, `##` karar künyesidir (ör. `Yargıtay HGK 202
 
 ## Dönüştürme ve doğrulama
 
-Dönüştürme [pdf-md](https://github.com/hasanimer/pdf-md-skill) betiğiyle yapıldı. Her çıktı, PDF'ten ikinci bir motorla (`pdftotext`) çıkarılan metinle boşluklar atılarak karakter karakter karşılaştırıldı: 183 derleme tam eşleşti.
+Dönüştürme [pdf-md](https://github.com/hasanimer/pdf-md-skill) betiğiyle yapıldı. Her çıktı, PDF'ten ikinci bir motorla (`pdftotext`) çıkarılan metinle boşluklar atılarak karakter karakter karşılaştırıldı: 183 derleme tam eşleşti. Kalan 26 derlemedeki farkları araç “kabul edilebilir” saydı; farkların listesi ve oranı `log/<ad>.log` içindedir. Aşağıda yalnız ikisi açıklanmıştır.
 
 - Kapak ve içindekiler sayfaları atlandı (ilk yer imine kadar), `Sayfa N / M` altbilgileri atıldı, karar künyelerinin sonundaki `:` silindi.
 - *Arsa Payı Karşılığı İnşaat ve Kentsel Dönüşüm* derlemesindeki 3 fark kayıp değildir: başka yazı tipiyle basılmış `₺` ve `III` parçalarını başvuru metni satır sonuna atıyor, Markdown doğru yerde tutuyor.
 - *Trafik Kazaları, Cilt XV* için tek fark, 499. sayfada “sorumlusuna” sözcüğünü satır sonunda bölen tiredir. Markdown’da sözcük bitişik yazılıdır.
-- Yer imi sayısı ile başlık sayısı, Kira Hukuku V7 dışındaki tüm derlemelerde birebir tutuyor.
+- Yayımlanan konu başlığı sayısı ile PDF yer imi sayısı, Faiz Cilt 14 ve Kurumsal Tahkim Kuralları Cilt I dışındaki derlemelerde birebir aynıdır; bu ikisinde yer imi olmayan alt başlıklar da konu sayılmıştır.
 - `yapi.py` dönüştürücü çıktısını konu başlıklarına göre parçalara böler; `python3 yapi.py --dogrula` parça dosyalarından yeniden kurulan başlık dizisini ve boşluksuz metni dönüştürücü çıktısıyla karşılaştırır, dizinlerle veri kümesinin tutarlılığını ve üretimin yinelenebilirliğini denetler (`log/yapi.log`).
 
 Her dosyanın yoklama, dönüştürme ve doğrulama çıktısı `log/<ad>.log` içindedir.
@@ -309,8 +321,8 @@ Her dosyanın yoklama, dönüştürme ve doğrulama çıktısı `log/<ad>.log` i
 - Paragraf sınırları sezgiseldir; doğrulama yalnız metnin eksiksizliğini ölçer.
 - *Kira Hukuku V7*'de s. 1061 ve s. 4301 çevresinde 12 punto kalın olmayan bir bölüm var. Gövde metni başlık sanılmasın diye bu stil başlık sayılmadı. Bu yüzden düz satır olarak çıkan 3 kaynak satırı elle düzeltildi (`ek/Kira_Hukuku_Emsal_Kararlar_V7.satirlar.tsv`): `- Yargıtay 8. HD 2017/15084 K.:` → `#### Yargıtay 8. HD 2017/15084 K.`; `A. ARABULUCULUK ŞARTI SAĞLANMIŞ OLMAZ` → `### A. ARABULUCULUK ŞARTI SAĞLANMIŞ OLMAZ`; `B. ARABULUCULUK ŞARTI SAĞLANMIŞ OLUR` → `### B. ARABULUCULUK ŞARTI SAĞLANMIŞ OLUR`. Başlığa çevrilen satırlar konu başlığı ya da karar künyesi olarak işlenir; künyede baştaki liste tiresi ve sondaki iki nokta atılmıştır. Düzeltmeler `log/<ad>.log` içinde `=== yapi satirlar` altında, `log/yapi.log` içinde de yazılıdır.
 - Metin Unicode NFC biçimine getirilir (dönüştürücü çıktısındaki birkaç ayrık harf+işaret çifti birleşik harf olur); doğrulama da NFC'den sonra karşılaştırır. Kaynaktaki küçük kusurlar olduğu gibi kalır (ör. Boşanma derlemesinde `#` ile başlayan iki gövde satırı).
-- Başlıklar biçimine göre sınıflanır (konu, karar künyesi, FIDIC'te özgün metin/çeviri ara başlığı). Künye biçiminde olmayan 735 başlık satırı (Kira Hukuku V7'de başlık stiliyle yazılmış gövde cümleleri) düz paragraf olarak yazıldı. Sınıflayıcının kararsız kaldığı başlıklar `log/<ad>.log` içinde `=== yapi basliklar` altındadır; düzeltme `ek/<ad>.basliklar.tsv` (başlığın sınıfı) ya da `ek/<ad>.satirlar.tsv` (kaynak satırının kendisi) ile yapılır.
-- Künyelerin yalnız %5,3'inde esas numarası vardır; 1.273 künyenin altında metin yoktur (çoğu art arda sıralanmış seri kararlardır; hangi komşu alıntıyı paylaştıklarını kaynak söylemez, metin kopyalanmamıştır). Kayıtların yaklaşık %22'i başka bir kayıtla aynı alıntıyı taşır; künye sayısı bağımsız karar sayısı değildir.
+- Başlıklar biçimine göre sınıflanır (konu, karar künyesi, yabancı mahkeme ve hakem kararlarında özgün metin/çeviri ara başlığı). Künye biçiminde olmayan 735 başlık satırı düz paragraf olarak yazıldı (653 tanesi Kurumsal Tahkim Cilt I derlemesinde). Sınıflayıcının kararsız kaldığı başlıklar `log/<ad>.log` içinde `=== yapi basliklar` altındadır; düzeltme `ek/<ad>.basliklar.tsv` (başlığın sınıfı) ya da `ek/<ad>.satirlar.tsv` (kaynak satırının kendisi) ile yapılır.
+- Künyelerin yalnız %5,3'ünde esas numarası vardır; 1.273 künyenin altında metin yoktur (çoğu art arda sıralanmış seri kararlardır; hangi komşu alıntıyı paylaştıklarını kaynak söylemez, metin kopyalanmamıştır). Kayıtların yaklaşık %22'si daha önce geçen bir alıntının yinelenmesidir; künye sayısı bağımsız karar sayısı değildir.
 - Kişisel veriler (KVKK): 7.053 kayıtta 11.064 yer `...` olarak maskelendi (künye ve başlıklar hariç). Otomatik taramada gözden kaçan adlar olabilir. `id` ve `es` maskelemeden önceki metinden hesaplanır, kimlikler değişmez.
 - Alınmayanlar: eski sürümler (Kira V2–V6, Tahkim V1–V2) ve karar derlemesi olmayan paylaşımlar (dilekçe örnekleri, sunumlar, bilgi notları).
 - X araması eksiksiz olmayabilir; Google Drive dışında bir bağlantıyla paylaşılmış derleme varsa burada yoktur.
@@ -334,7 +346,7 @@ Bu depoyu üretken yapay zekâ araçlarıyla kullanırken Kişisel Verileri Koru
 
 Derlemeleri hazırlayan ve bu depoda yayımlanmasına izin veren Av. Hakan Dimdik'e teşekkür ederiz.
 
-- **Derlemeler:** Av. Hakan Dimdik — [x.com/hakandimdik](https://x.com/hakandimdik). `kaynaklar.tsv` her derlemenin paylaşıldığı gönderiyi, `indir.tsv` özgün PDF'in Drive kimliğini tutar.
+- **Derlemeler:** Av. Hakan Dimdik — [x.com/hakandimdik](https://x.com/hakandimdik). `kaynaklar.tsv` derlemelerin (çok ciltli serilerde klasörün) paylaşıldığı gönderiyi, `indir.tsv` özgün PDF'in Drive kimliğini tutar.
 - **Kira Hukuku derlemesi:** derleyenin belirttiği üzere Av. Yankı Büyüksezer'in paylaştığı kararlara da yer verilmiştir.
 - **Dönüştürme:** [pdf-md](https://github.com/hasanimer/pdf-md-skill).
 
@@ -344,7 +356,9 @@ Derlemeleri hazırlayan ve bu depoda yayımlanmasına izin veren Av. Hakan Dimdi
 
 ## Yeniden üretme
 
-Özgün PDF'ler depoda tutulmaz (`pdf/` yok sayılır); `indir.tsv` içindeki Drive kimliklerinden yeniden indirilir.
+Tam üretim yalnız özgün PDF'ler ve KVKK maskesi (`ek/maske.tsv`) ile, yani depo sahibinde yapılabilir. Tam bir klonda (yukarıdaki kısmi klonda değil) kılavuz metinleri `python3 yapi.py --belgeler` ile yenilenir; araçlar `python3 test_kunye.py`, `python3 test_ara.py` ve `python3 test_bedesten.py` ile sınanır.
+
+Gerekenler: bash, curl, Python 3, [uv](https://docs.astral.sh/uv/), `pdftotext` (poppler) ve [pdf-md](https://github.com/hasanimer/pdf-md-skill). Özgün PDF'ler depoda tutulmaz (`pdf/` yok sayılır); `indir.tsv` içindeki Drive kimliklerinden yeniden indirilir.
 
 ```bash
 ./indir.sh
@@ -353,8 +367,8 @@ python3 yapi.py && python3 yapi.py --dogrula
 python3 araclar/cilt.py            # isteğe bağlı: yükleme ciltleri (yukle/)
 ```
 
-Yalnız yeni dosyalar dönüştürüldüyse hem üretim hem doğrulama komutunda `KARAR_ARTIMLI=1` kullanın. Bu kip eski metinleri manifest ile doğrulanan maskeli JSONL verisinden okur. Eski metinlere yeni bir maske uygulamak için özgün girdi ve ilgili maske kuralları gerekir. Yalnızca yeni dosyaların kurallarını içeren bir listeyi eski PDF’lerin tam üretimi için kullanmayın.
+Yalnız yeni dosyalar dönüştürüldüyse hem üretim hem doğrulama komutunda `KARAR_ARTIMLI=1` kullanın. Bu kip eski metinleri manifest ile doğrulanan maskeli JSONL verisinden okur. Eski metinlere yeni bir maske uygulamak için özgün girdi ve ilgili maske kuralları gerekir. Yalnızca yeni dosyaların kurallarını içeren bir listeyi eski PDF’lerin tam üretimi için kullanmayın. Künye ayrıştırıcısı bilerek değiştirildiyse ilk üretimde bir kez `KARAR_KUNYE_YENILE=1` ekleyin; değişen alan sayıları yazılır.
 
-KVKK maskesi `ek/maske.tsv` dosyasındadır. Dosya maskelenen değerlerin kendisini içerdiği için depoda tutulmaz; `yapi.py` bu dosya olmadan çalışmaz.
+KVKK maskesi `ek/maske.tsv` dosyasındadır. Dosya maskelenen değerlerin kendisini içerdiği için depoda tutulmaz; tam üretim ve `--dogrula` bu dosya olmadan çalışmaz, `--belgeler` çalışır.
 
-`cevir.sh` betiği `~/.claude/skills/pdf-md/scripts/pdf2md.py` yolunda arar; başka yerdeyse `PDF2MD` değişkeniyle verin; çıktıyı `ara/<ad>/` altına yazar (depoda tutulmaz). Dosyaya özel seçenekler `ek/<ad>.args` içindedir. `derlemeler.tsv` derlemelerin kayıt defteridir (kod, ad, başlık, alan, sürüm, sıra); `yapi.py` (yalnız Python standart kitaplığı) `md/`, `dizin/`, `veri/` ile `AGENTS.md`, `llms.txt`, `TALIMAT.txt` ve bu dosyayı baştan üretir. `kaynaklar.tsv` her derlemenin paylaşım bağlantısını ve gönderi kimliğini tutar.
+`cevir.sh` betiği `~/.claude/skills/pdf-md/scripts/pdf2md.py` yolunda arar; başka yerdeyse `PDF2MD` değişkeniyle verin; çıktıyı `ara/<ad>/` altına yazar (depoda tutulmaz). Dosyaya özel seçenekler `ek/<ad>.args` içindedir. `derlemeler.tsv` derlemelerin kayıt defteridir (kod, ad, başlık, alan, sürüm, sıra); `yapi.py` (yalnız Python standart kitaplığı) `md/`, `dizin/`, `veri/` ile `AGENTS.md`, `llms.txt`, `TALIMAT.txt` ve bu dosyayı baştan üretir. `kaynaklar.tsv` paylaşım bağlantılarını ve gönderi kimliklerini tutar; çok ciltli seriler tek `<seri>_KLASOR` satırındadır, derleme başına bağlantı JSONL'deki `paylasim` alanındadır.
