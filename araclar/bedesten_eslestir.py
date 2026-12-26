@@ -5,8 +5,10 @@ Aşamalar (hepsi yeniden başlatılabilir):
   indeks   yerel Parquet veri setinden (Bedesten belge kimlikli) künye dizini kurar (DuckDB; metin yok)
   aday     derleme kayıtları için aday belgeleri bulur, yalnız aday belgelerin tam metnini ayrı tabloya alır
   calistir 10.000'lik partiler: eşleştir, yaz, uygula, denetle, checkpoint, commit, push
-  uygula   veri/bedesten/eslesmeler/*.jsonl içindeki 'kesin' bağlantıları md/ ve dizin/veri dosyalarına işler
-  denetle  veri bütünlüğü denetimi (bağlantılar çıkarılınca md özgün hâline döner mi, satır referansları doğru mu)
+  push-onayla   --push-beklet ile bekletilen partileri iter
+  yeniden-ara   başlığı künyeyle tutmayan kayıtlar için doğru belgeyi arar (yeniden_baglanan.jsonl)
+  baslik-duzelt metin başlığı kuralını işlenmiş partilere uygular
+Bağlantıları md/, dizin/ ve veri/ dosyalarına `bedesten_bagla.py` işler, `bedesten_bagla.py --denetle` denetler.
 
 Kesin eşleşme kuralı (hepsi birlikte):
   * kaynak satırın belge kimliği Bedesten belge kimliğidir (veri setinin kaynağı Bedesten ile aynı kimlik uzayı;
@@ -592,6 +594,32 @@ def _git(args, check=True):
     return p
 
 
+def parti_denetle(partiler, kayitlar, boy):
+    """Depodaki parti dosyaları artık konuma göre dilimlenmiş değildir (derlemeler sonradan eklendi). Var olan bir
+    parti başka kayıtlarla ezilecekse ya da bir kayıt iki partiye girecekse, hiçbir şey yazmadan durur."""
+    var, baska_yontem = {}, Counter()
+    for p in sorted((ROOT / BB.ESLESME_DIZIN).glob("parti-*.jsonl")):
+        with p.open(encoding="utf-8") as f:
+            for line in f:
+                o = json.loads(line)
+                var[o["id"]] = p.name
+                if o["match_status"] == "kesin" and o["match_method"] != YONTEM_MRFG:
+                    baska_yontem[p.name] += 1
+    adet = Counter(var.values())
+    for no in partiler:
+        ad = f"parti-{no:02d}.jsonl"
+        dilim = [r["id"] for r in kayitlar[(no - 1) * boy:no * boy]]
+        if baska_yontem[ad]:
+            raise SystemExit(f"{ad}: {baska_yontem[ad]} bağlantı bu betiğin üretemeyeceği bir yöntemle bulunmuş; "
+                             "parti ezilirse kaybolurlar. Hiçbir şey yazılmadı.")
+        baska = sum(1 for i in dilim if var.get(i, ad) != ad)
+        ayni = sum(1 for i in dilim if var.get(i) == ad)
+        if baska or ayni != adet.get(ad, 0):
+            raise SystemExit(f"{ad}: depodaki partiler bu dilimle uyuşmuyor ({baska} kayıt başka partide, "
+                             f"{adet.get(ad, 0) - ayni} kayıt açıkta kalırdı). `calistir` yalnız boş "
+                             f"{BB.ESLESME_DIZIN} ile baştan çalıştırmak içindir; hiçbir şey yazılmadı.")
+
+
 def _push(durum_yol, ck):
     for deneme in range(5):
         p = _git(["push", "origin", "HEAD:main"], check=False)   # asla --force
@@ -634,6 +662,13 @@ def ilerleme_yaz(kayitlar, ck):
             der[kod][o["match_status"]] += 1
     islenen = sum(v for k, v in durum.items() if ":" not in k)
     toplam = len(kayitlar)
+    notlar = sum(1 for r in kayitlar if r["tur"] == "konu-notu")
+
+    def bin_(n):
+        return f"{n:,}".replace(",", ".")
+
+    def yuzde(x):
+        return f"%{x}".replace(".", ",")
     j = {"toplam_kunye": toplam, "islenen": islenen, "yuzde": round(100 * islenen / toplam, 2),
          "baglanti_aktif": len(baglantilar), "baglanti_kaldirilan": durum["baglanti:kaldirilan"],
          "baglanti_mrfg_id": durum["kesin"], "bedesten_kontrol_edilen": sum(v for k, v in durum.items() if k.startswith("kontrol:")),
@@ -649,30 +684,32 @@ def ilerleme_yaz(kayitlar, ck):
 
     def oran(c, aktif):
         n = sum(c.values())
-        return f"{aktif:,} / {n:,} (%{100 * aktif / n:.1f})" if n else "-"
+        return f"{bin_(aktif)} / {bin_(n)} ({yuzde(f'{100 * aktif / n:.1f}')})" if n else "-"
     L = ["# Bedesten eşleştirme ilerlemesi", "",
          "Ayrıntılar [ilerleme.json](ilerleme.json) dosyasındadır. **Bağlantılı** sayısı, geri alınanlar "
          "çıkarıldıktan sonra metinde bağlantısı olan kayıtları gösterir. Bir karar birden fazla kayıtta geçebilir. "
          "Yerel eşleştirmede mahkeme, daire, karar numarası, varsa esas ve tarih ile alıntı karşılaştırılır. "
          "Her yeni partiden rastgele 20 örnek Bedesten üzerinden ayrıca kontrol edilir.", "",
          "| | sayı |", "|---|---:|",
-         f"| Toplam künye | {toplam:,} |", f"| İşlenen | {islenen:,} (%{j['yuzde']}) |",
-         f"| Kesin eşleşen (geri alınanlar dahil) | {j['baglanti_mrfg_id']:,} |",
-         f"| Geri alınan | {j['baglanti_kaldirilan']:,} |",
-         f"| **Bağlantılı** | **{j['baglanti_aktif']:,}** |",
-         f"| Bedesten'de kontrol edilen | {j['bedesten_kontrol_edilen']:,} "
+         f"| Toplam kayıt ({bin_(notlar)} konu notu dahil) | {bin_(toplam)} |", f"| İşlenen | {bin_(islenen)} ({yuzde(j['yuzde'])}) |",
+         f"| Kesin eşleşen (geri alınanlar dahil) | {bin_(j['baglanti_mrfg_id'])} |",
+         f"| Geri alınan | {bin_(j['baglanti_kaldirilan'])} |",
+         f"| **Bağlantılı** | **{bin_(j['baglanti_aktif'])}** |",
+         f"| Bedesten'de kontrol edilen | {bin_(j['bedesten_kontrol_edilen'])} "
          f"({', '.join(f'{k} {v}' for k, v in j['bedesten_kontrol'].items()) or '-'}) |",
-         f"| Olası (bağlantı yok) | {j['olasi']:,} |", f"| Eşleşmeyen | {j['eslesmedi']:,} |",
-         f"| Birden çok aday | {j['cok_aday']:,} |", f"| Hatalı/eksik künye | {j['hatali_kunye']:,} |",
-         f"| Kapsam dışı (AYM, kurullar, yabancı, Uyuşmazlık, ilk derece) | {j['kapsam_disi']:,} |",
+         f"| Olası (bağlantı yok) | {bin_(j['olasi'])} |", f"| Eşleşmeyen | {bin_(j['eslesmedi'])} |",
+         f"| Birden çok aday | {bin_(j['cok_aday'])} |", f"| Hatalı/eksik künye | {bin_(j['hatali_kunye'])} |",
+         f"| Kapsam dışı (AYM, kurullar, yabancı, Uyuşmazlık, ilk derece, konu notu) | {bin_(j['kapsam_disi'])} |",
          "", "## Nedenler", "", "| neden | sayı |", "|---|---:|"]
-    L += [f"| {k} | {v:,} |" for k, v in j["nedenler"].items()]
+    L += [f"| {k} | {bin_(v)} |" for k, v in j["nedenler"].items()]
     L += ["", "## Mahkeme türüne göre (bağlantılı / işlenen)", "", "| tür | bağlantılı |", "|---|---:|"]
     L += [f"| {k} | {oran(v, aktif_tur[k])} |" for k, v in sorted(tur.items())]
     L += ["", "## Derlemeye göre (bağlantılı / işlenen)", "", "| derleme | bağlantılı |", "|---|---:|"]
     L += [f"| {k} | {oran(v, aktif_der[k])} |" for k, v in sorted(der.items())]
-    L += ["", f"Son işlem: {ck.get('son_checkpoint') or '-'}", "", f"Son commit: {ck.get('son_commit') or '-'}", "",
-          f"Son push: {ck.get('son_push') or '-'}", ""]
+    for ad, k in (("Son işlem", "son_checkpoint"), ("Son commit", "son_commit"), ("Son push", "son_push")):
+        if ck.get(k):
+            L += ["", f"{ad}: {ck[k]}"]
+    L.append("")
     (ROOT / "veri/bedesten/PROGRESS.md").write_text("\n".join(L), encoding="utf-8")
     return j
 
@@ -753,7 +790,7 @@ def ornek_yaz(no, by_id, rapor, gecti):
          f"({sum(k['sonuc'] != 'UYUSMADI' for k in rapor)}/{len(rapor)}).", ""]
     for i, k in enumerate(rapor, 1):
         r = by_id[k["id"]]
-        L += [f"{i}. **{r['kunye']}** — `{r['dosya']}:{r['satir']}` (`{k['id']}`)",
+        L += [f"{i}. **{r['kunye']}** — `{r['dosya']}` (`{k['id']}`)",
               f"   - Bağlantı: {URL_BICIMI.format(k['doc'])}",
               f"   - Bedesten başlığı: {k.get('baslik', '')[:150]}",
               f"   - Sonuç: {k['sonuc']}; alıntı örtüşmesi {k.get('kapsama', '-')}"
@@ -942,6 +979,7 @@ def calistir(a):
     m = Eslestirici(a.db, threads=a.threads, mem=a.bellek)
     canli = Canli(durum, aralik=a.aralik, gunluk_tavan=a.gunluk_tavan)
     partiler = [a.parti] if a.parti else [b for b in range(1, parti_sayisi + 1) if b not in ck["tamamlanan"]]
+    parti_denetle(partiler, kayitlar, boy)
     beklet = set(a.push_beklet or []) - set(ck.get("onaylanan", []))
     elle = {}
     ep = ROOT / "veri/bedesten/dogrulanmis.jsonl"
@@ -1072,7 +1110,6 @@ def main():
     q.add_argument("--tek-parti", action="store_true", help="bir parti işleyip dur")
     q.add_argument("--aralik", type=float, default=16.0, help="canlı istekler arası en az saniye (>= 16)")
     q.add_argument("--gunluk-tavan", type=int, default=1000)
-    q.add_argument("--tavan-dolunca", choices=["bekle", "olasi"], default="bekle")
     q.add_argument("--push-beklet", type=int, nargs="*", help="bu partilerin push'unu onaya kadar beklet")
     q.add_argument("--push-yok", action="store_true")
     q.add_argument("--ornek-tohum", type=int, help="örnek kapısı için farklı rastgele tohum (yeniden işlemede)")

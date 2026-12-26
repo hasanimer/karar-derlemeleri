@@ -18,8 +18,8 @@ Bağlantı vermek için sayfa kökü: `https://github.com/hasanimer/karar-derlem
 
 ## Konuya göre bulma
 
-1. `dizin/derlemeler.md`: bütün derlemeler, hukuk alanına göre; her derlemenin kodu (`md/<kod>/`) ve ana bölümleri.
-2. `md/<kod>/00-icindekiler.md`: o derlemenin konu başlıkları ve dosya bağlantıları (bağlantılar bu dosyaya göredir). **Kira** derlemesi iki düzeylidir: bir bölümün tüm alt başlıkları `md/kira/00-icindekiler-<NN>.md` dosyasındadır (ör. tahliye için `00-icindekiler-04.md`).
+1. `dizin/derlemeler.md`: bütün derlemeler, hukuk alanına göre; her derlemenin kodu (`md/<kod>/`) ve içindekiler bağlantısı (ana bölümler oradadır). **`ESKİ SÜRÜM` yazan derlemeleri atla** (`kira`, `arsa-payi-ilk`, `fidic`, `cisg`); yalnız kullanıcı eski sürümü isterse kullan ve eski olduğunu söyle. Güncel kira derlemesi `kira-v8-c1` … `kira-v8-c16` ciltleridir (ör. tahliye için `kira-v8-c8`).
+2. `md/<kod>/00-icindekiler.md`: o derlemenin konu başlıkları ve dosya bağlantıları (bağlantılar bu dosyaya göredir). Bazı derlemelerin (ör. `cisg-c2`) dizini iki düzeylidir; alt dizin dosyasının adını tahmin etme, `00-icindekiler.md` içindeki bağlantıyı izle.
 3. Konu dosyası: `md/<kod>/<bölüm>/<konu>/<kod>.<no>.<NNN>.md`. Bir konu birkaç parçaya bölünmüş olabilir (`.001`, `.002` …); dosya başındaki `sonraki` alanı bir sonraki parçayı gösterir. Aradığını ilk parçada bulamazsan sonraki parçalara geç ve kaç parçaya baktığını söyle.
 4. Dosyada `#` konu başlığı, `##` karar künyesidir; künyenin altındaki paragraflar o karardan alıntıdır. Dosya başındaki `derleme`, `surum`, `konu` alanlarını atıfta kullan.
 

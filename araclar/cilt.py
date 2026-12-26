@@ -5,22 +5,27 @@
 Kullanım:
     python3 araclar/cilt.py [kod ...] [--zip] [--cikti DİZİN]
 
-Kod verilmezse derlemeler.tsv içindeki bütün derlemeler işlenir. Her derleme için
+Kod verilmezse derlemeler.tsv içindeki bütün derlemeler işlenir. Çok ciltli derlemede ortak kök yazılırsa
+(kira-v8) bütün ciltleri (kira-v8-c1, -c2, ...) seçilir; kök aynı zamanda bir kodsa (trafik) yalnız o derleme. Her derleme için
 `yukle/<kod>/<kod>.c<NN>-<MM>.md` dosyaları yazılır (NN = cilt no, MM = cilt sayısı). Bir cilt en çok
 3.000.000 bayttır. Ciltler dosya yükleyen ürünler (NotebookLM, ChatGPT, Claude Projects vb.) içindir;
 depoda tutulmaz (yukle/ git tarafından yok sayılır).
 
 Ciltlerde md/ parçalarından farklı olarak:
   - her künyenin altında bir kaynak satırı vardır: *[kod:sıra] kısa ad › konu yolu*
-  - konu başlıkları derinliğine göre `#`, `##`, ... ile, künyeler bir alt düzeyde yazılır
+  - konu başlıkları derinliğine göre `#`, `##`, ... ile, künyeler bir alt düzeyde yazılır (en çok `######`; altıncı
+    düzeyden sonra konu ile künye aynı düzeydedir, künyeyi altındaki kaynak satırı ayırır)
   - uzun paragraflardaki yumuşak satır kırmaları geri alınır (paragraf tek satırdır)
 
-`--zip` verilirse her derleme için `yukle/<kod>-yukle.zip` de yazılır (ciltler + dizin/konular.tsv +
+Yanlarına o derlemenin konu dizini de yazılır: `yukle/<kod>/<kod>.konular.tsv`.
+
+`--zip` verilirse her derleme için `yukle/<kod>-yukle.zip` de yazılır (ciltler + <kod>.konular.tsv +
 TALIMAT.txt + AGENTS.md; sabit zaman damgası, sıralı adlar).
 
 Yalnız Python 3 standart kitaplığı kullanır. Çıktı belirlenimlidir: saat ve rastgelelik yoktur.
 """
 
+import difflib
 import os
 import re
 import sys
@@ -35,6 +40,8 @@ RESMI = ("karararama.yargitay.gov.tr, emsal.uyap.gov.tr, karararama.danistay.gov
 NUMARALAYICI = re.compile(r"^(§\s*\d+\.?|KISIM\s+[IVXLC]+\s*[–-]?|[IVXLC]+\.|[A-ZÇĞİÖŞÜ]\.|\d+\.|"
                           r"\*?[a-zçğıöşü][.)])\s+")
 ON_BILGI_ANAHTARLARI = ("derleme", "kod", "surum", "derleyen", "kaynak_pdf", "paylasim", "surum_tarihi", "uyari")
+EKSIK = ("depo eksik ya da yarım indirilmiş olabilir; yeniden indirin (Windows'ta C:\\kd gibi kısa bir klasöre) ya da "
+         "kısmi klonda `git sparse-checkout add md/<kod>` çalıştırın")
 ZIP_TARIHI = (1980, 1, 1, 0, 0, 0)
 
 
@@ -143,14 +150,45 @@ def defter_oku():
         d["sira"] = int(d["sira"])
         D.append(d)
     D.sort(key=lambda d: d["sira"])
+    for d in D:
+        d["yerine_ad"] = yerine_adi(d, D)
     return D
+
+
+def yerine_adi(d, D):
+    """Eski sürümün güncel hâli: "<başlık> (<kod>)"; güncel hâli çok ciltliyse kod aralığı ve cilt sayısı."""
+    y = next((x for x in D if x["kod"] == d.get("yerine")), None)
+    if y is None:
+        return d.get("yerine") or ""
+    seri = [x["kod"] for x in D if y.get("seri") and x.get("seri") == y["seri"]]
+    if len(seri) > 1:
+        return f"{seri[0]} … {seri[-1]} ({len(seri)} cilt)"
+    return f"{y['baslik']} ({y['kod']})"
+
+
+def kod_sec(istenen, D):
+    """Yazılan ad -> kodlar. Tam kod önceliklidir; yoksa '<ad>-c<NN>' ciltlerinin hepsi."""
+    kodlar = [d["kod"] for d in D]
+    k = re.sub(r"^(\./)?md/", "", istenen.strip().replace("\\", "/")).strip("/").lower()
+    ciltler = [x for x in kodlar if re.fullmatch(re.escape(k) + r"-c\d+", x)]
+    if k in kodlar:
+        if ciltler:
+            print(f"not: yalnız {k} işleniyor; {ciltler[0]} … {ciltler[-1]} ({len(ciltler)} cilt) ayrı "
+                  "derlemelerdir, onları kodlarıyla yazın", file=sys.stderr)
+        return [k]
+    if ciltler:
+        return ciltler
+    yakin = list(dict.fromkeys([x for x in kodlar if k and x.startswith(k)]
+                               + difflib.get_close_matches(k, kodlar, 5, 0.6)))[:5]
+    raise CiltHatasi(f"bilinmeyen kod: {istenen}" + (f"; yakın kodlar: {', '.join(yakin)}" if yakin else "")
+                     + " (kodların listesi: dizin/derlemeler.md)")
 
 
 def konular_oku():
     """dizin/konular.tsv: kod -> belge sırasıyla düğümler (kararı olmayan başlıklar dahil)."""
     yol = os.path.join(KOK, "dizin", "konular.tsv")
     if not os.path.isfile(yol):
-        raise CiltHatasi("dizin/konular.tsv yok; önce `python3 yapi.py` çalıştırın")
+        raise CiltHatasi(f"dizin/konular.tsv yok; {EKSIK}")
     sat = [s.split("\t") for s in oku(yol).split("\n") if s]
     bas = sat[0]
     i_kod, i_bolum, i_yol, i_baslik, i_ust = (bas.index(x) for x in ("kod", "bolum", "yol", "baslik", "ust"))
@@ -243,13 +281,13 @@ def derleme_oku(d, dugumler):
     kok = os.path.join(KOK, "md", kod)
     ic = os.path.join(kok, "00-icindekiler.md")
     if not os.path.isfile(ic):
-        raise CiltHatasi(f"{kod}: md/{kod}/00-icindekiler.md yok; önce `python3 yapi.py` çalıştırın")
+        raise CiltHatasi(f"{kod}: md/{kod}/00-icindekiler.md yok; {EKSIK}")
     alan, _, _ = on_bilgi_oku(oku(ic).split("\n"), f"md/{kod}/00-icindekiler.md")
     for a in ON_BILGI_ANAHTARLARI:
         if a not in alan:
             raise CiltHatasi(f"{kod}: 00-icindekiler.md ön bilgisinde {a} yok")
     if yq_coz(alan["derleme"]) != d["baslik"]:
-        raise CiltHatasi(f"{kod}: md/ ile derlemeler.tsv başlığı uyuşmuyor; `python3 yapi.py` çalıştırın")
+        raise CiltHatasi(f"{kod}: md/ ile derlemeler.tsv başlığı uyuşmuyor; {EKSIK}")
     toplam = 0
     for n in dugumler:
         dizin = os.path.join(KOK, n.yol)
@@ -261,7 +299,8 @@ def derleme_oku(d, dugumler):
         n.parcalar = [parca_cevir(os.path.join(dizin, x), d, n) for x in adlar]
         toplam += sum(p.karar for p in n.parcalar)
     if toplam != int(alan.get("karar_sayisi", "-1")):
-        raise CiltHatasi(f"{kod}: parçalardaki karar sayısı ({toplam}) dizindekiyle uyuşmuyor")
+        raise CiltHatasi(f"{kod}: parçalardaki karar sayısı ({toplam}) dizindekiyle "
+                         f"({alan.get('karar_sayisi')}) uyuşmuyor; {EKSIK}")
     sira = 0
     for n in dugumler:                   # sıra numaraları kesintisiz 1..N olmalı
         for p in n.parcalar:
@@ -279,15 +318,21 @@ def bas_kismi(d, alan, cilt, sira, karar):
     fm = ["---", "derleme: " + alan["derleme"], "kod: " + d["kod"], "surum: " + alan["surum"],
           "derleyen: " + alan["derleyen"], "cilt: " + yq(cilt), "sira: " + yq(sira), f"karar_sayisi: {karar}",
           "kaynak_pdf: " + alan["kaynak_pdf"], "paylasim: " + alan["paylasim"],
-          "surum_tarihi: " + alan["surum_tarihi"], "uyari: " + alan["uyari"], "---", ""]
+          "surum_tarihi: " + alan["surum_tarihi"]]
+    eski = d.get("durum") == "eski-surum"
+    if eski:
+        fm += ["durum: " + yq(d["durum"]), "yerine: " + yq(d["yerine_ad"])]
+    fm += ["uyari: " + alan["uyari"], "---", ""]
     surum = f" ({d['surum']})" if d["surum"] and not d["baslik"].endswith(d["surum"]) else ""
     kapsam = f"sıra {sira} · {binlik(karar)} karar" if sira else "karar yok"
     # örnek konum gerçek bir sıra numarası olsun: bu ciltteki ilk karar (sıra 1'den başlar)
     ornek_sira = int(sira.split("-")[0]) if sira else 1
     bildirim = [
         f"> Av. Hakan Dimdik (x.com/hakandimdik), \"{d['baslik']}{surum}\" · cilt {cilt} · {kapsam}. "
-        f"Kararların seçimi, tasnifi ve başlıklar derleyenin emeğidir.",
-        f"> Künyenin altındaki `[{d['kod']}:{ornek_sira:05d}]` derleme içi sıra numarasıdır, künye değildir. Tek "
+        f"Kararların seçimi, tasnifi ve başlıklar derleyenin emeğidir."
+        + (f" **ESKİ SÜRÜM**; güncel hâli: {d['yerine_ad']}." if eski else ""),
+        f"> Künyenin altındaki `[{d['kod']}:{ornek_sira:05d}]` derleme içi sıra numarasıdır, künye değildir; altında bu "
+        f"satır olan başlık künyedir, ötekiler konu başlığıdır. Tek "
         f"başına `…` satırı atlanmış metni, metin içindeki `...` gizlenmiş adı gösterir. Altında metin olmayan "
         f"künyeye kaynak metin koymamıştır (çoğu art arda sıralanmış seri karardır; hangi komşu alıntıyı "
         f"paylaştığı yazmaz); önceki ya da sonraki metni ona mal etmeyin.",
@@ -425,7 +470,7 @@ def derleme_yaz(d, dugumler, cikti):
     hedef = os.path.join(cikti, kod)
     if os.path.isdir(hedef):              # yalnız bu aracın yazdığı dosyalar silinir
         for x in sorted(os.listdir(hedef)):
-            if re.fullmatch(re.escape(kod) + r"\.c\d{2}-\d{2}\.md", x):
+            if re.fullmatch(re.escape(kod) + r"\.(c\d{2}-\d{2}\.md|konular\.tsv)", x):
                 os.remove(os.path.join(hedef, x))
     gorulen, adlar, sayac, en_buyuk, bayt = set(), [], 0, 0, 0
     for j, girdiler in enumerate(ciltler, 1):
@@ -441,14 +486,17 @@ def derleme_yaz(d, dugumler, cikti):
         bayt += b
     if sayac != toplam:
         raise CiltHatasi(f"{kod}: ciltlerdeki karar sayısı ({sayac}) beklenenle ({toplam}) uyuşmuyor")
+    sat = oku(os.path.join(KOK, "dizin", "konular.tsv")).split("\n")
+    i_kod = sat[0].split("\t").index("kod")
+    yaz(os.path.join(hedef, f"{kod}.konular.tsv"),
+        "\n".join([sat[0]] + [x for x in sat[1:] if x and x.split("\t")[i_kod] == kod]) + "\n")
     return adlar, toplam, en_buyuk, bayt
 
 
 def zip_yaz(kod, adlar, cikti):
-    """<kod>-yukle.zip: ciltler + konular.tsv + TALIMAT.txt + AGENTS.md; sabit zaman, sıralı adlar."""
-    girdiler = [(a, os.path.join(cikti, kod, a)) for a in adlar]
-    girdiler += [("konular.tsv", os.path.join(KOK, "dizin", "konular.tsv")),
-                 ("TALIMAT.txt", os.path.join(KOK, "TALIMAT.txt")),
+    """<kod>-yukle.zip: ciltler + <kod>.konular.tsv + TALIMAT.txt + AGENTS.md; sabit zaman, sıralı adlar."""
+    girdiler = [(a, os.path.join(cikti, kod, a)) for a in adlar + [f"{kod}.konular.tsv"]]
+    girdiler += [("TALIMAT.txt", os.path.join(KOK, "TALIMAT.txt")),
                  ("AGENTS.md", os.path.join(KOK, "AGENTS.md"))]
     for ad, yol in girdiler:
         if not os.path.isfile(yol):
@@ -466,6 +514,11 @@ def zip_yaz(kod, adlar, cikti):
 
 
 def main(argv):
+    for akis in (sys.stdout, sys.stderr):     # Windows konsolu (cp1254) "→" yazamaz
+        try:
+            akis.reconfigure(encoding="utf-8", errors="replace")
+        except (AttributeError, ValueError):
+            pass
     zip_iste, cikti, kodlar = False, os.path.join(KOK, "yukle"), []
     i = 0
     while i < len(argv):
@@ -489,10 +542,7 @@ def main(argv):
         i += 1
     try:
         D = defter_oku()
-        bilinen = {d["kod"] for d in D}
-        for k in kodlar:
-            if k not in bilinen:
-                raise CiltHatasi(f"bilinmeyen kod: {k} (geçerli kodlar derlemeler.tsv içindedir)")
+        kodlar = {k for x in kodlar for k in kod_sec(x, D)}
         K = konular_oku()
         top_cilt = top_bayt = 0
         for d in D:
@@ -504,9 +554,15 @@ def main(argv):
             ek = ""
             if zip_iste:
                 ek = " · " + os.path.basename(zip_yaz(d["kod"], adlar, cikti))
+            elif os.path.isfile(os.path.join(cikti, f"{d['kod']}-yukle.zip")):
+                print(f"not: önceki {d['kod']}-yukle.zip güncellenmedi; --zip ile yenileyin", file=sys.stderr)
+            if d.get("durum") == "eski-surum":
+                print(f"UYARI: {d['kod']} ESKİ SÜRÜM; güncel hâli: {d['yerine_ad']}", file=sys.stderr)
             print(f"{d['kod']}: {len(adlar)} cilt · {binlik(karar)} karar · en büyük cilt "
                   f"{binlik(en_buyuk)} bayt{ek}")
         print(f"Toplam {top_cilt} cilt, {binlik(top_bayt)} bayt → {cikti}")
+        print("Sonraki adım: ciltleri ve <kod>.konular.tsv dosyasını yükleyin; TALIMAT.txt içeriğini ürünün talimat "
+              "(özel yönerge) kutusuna yapıştırın." + ("" if zip_iste else " Hepsini tek pakette almak için: --zip"))
     except CiltHatasi as e:
         print(f"cilt.py: HATA: {e}", file=sys.stderr)
         return 1

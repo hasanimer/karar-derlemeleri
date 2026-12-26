@@ -9,11 +9,11 @@ description: Av. Hakan Dimdik'in hasanimer/karar-derlemeleri arşivinde Türk hu
 
 ## Derlemede ara
 
-- Konuya göre [derleme dizininden](https://github.com/hasanimer/karar-derlemeleri/blob/main/dizin/derlemeler.md) ilgili `md/<kod>/00-icindekiler.md` dosyasını, oradan konu bağlantısını aç. Kira derlemesinde gerektiğinde `00-icindekiler-<NN>.md` alt dizinini izle. Kullanıcı tarihsel karşılaştırma istemedikçe `eski-surum` işaretli derlemeleri ele. Dosya başındaki `derleme`, `surum` ve `konu` alanlarını atıf için kullan.
-- Depo yerelde varsa mevcut kopyasının kökünde `araclar/ara.py` ile ara. Birden çok terim aynı alıntıda aranır. Bir öbeği birlikte aramak için tırnak kullan. `-b` başlık ve künye araması, `-m` merci, `-y` yıl ve `-n` gösterilecek sonuç sınırıdır. `-d` derleme kodunu kısmi eşler. Örneğin `-d arsa-payi` sonucunda `md/arsa-payi-ilk/` yollarını ayrıca ele.
+- Konuya göre [derleme dizininden](https://github.com/hasanimer/karar-derlemeleri/blob/main/dizin/derlemeler.md) ilgili `md/<kod>/00-icindekiler.md` dosyasını, oradan konu bağlantısını aç. İki düzeyli dizinlerde (ör. `cisg-c2`) `00-icindekiler.md` içindeki alt dizin bağlantısını izle. Kullanıcı tarihsel karşılaştırma istemedikçe `ESKİ SÜRÜM` (`durum: eski-surum`) işaretli derlemeleri kullanma; güncel kira derlemesi `kira-v8-c1` … `kira-v8-c16` ciltleridir. Dosya başındaki `derleme`, `surum` ve `konu` alanlarını atıf için kullan.
+- Depo yerelde varsa mevcut kopyasının kökünde `araclar/ara.py` ile ara. Birden çok terim aynı alıntıda aranır. Bir öbeği birlikte aramak için tırnak kullan. `-b` başlık ve künye araması, `-m` merci, `-y` yıl ve `-n` gösterilecek sonuç sınırıdır. `-d` derleme kodunu kısmi eşler, `-d "=<kod>"` tam eşler. Eski sürümler aramaya girmez; araç kaç sonucun dışarıda kaldığını yazar, `-e` onları da gösterir.
 
   ```bash
-  python3 araclar/ara.py -d kira -n 8 -- 'tahliye taahhüdü' 'teslim'
+  python3 araclar/ara.py -d kira-v8 -n 8 -- 'tahliye taahhüdü' 'teslim'
   rg -wF -- 'yargitay|3hd|k2018/6854' dizin/kararlar/
   ```
 

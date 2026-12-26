@@ -53,6 +53,9 @@ ORNEKLER = [
     ("Yargıtay 3. HD 2021/2236 K", dict(karar="2021/2236", bayrak=[])),
     ("Yargıtay 2. HD K.", dict(daire="2. HD", karar="", kararlar=[], yil=None, bayrak=["karar_no_yok"],
                                anahtarlar=["yargitay|2hd|"])),
+    ("Yargıtay HDBK 2019/101 K.", dict(daire="HDBK", karar="2019/101", anahtarlar=["yargitay|hdbk|k2019/101"])),
+    ("Uyuşmazlık Mahkemesi Genel Kurul 2013/93 E., 2013/223 K.",
+     dict(tur="uyusmazlik", daire="Genel Kurul", esas="2013/93", karar="2013/223")),
     ("Yargıtay HGK K.", dict(daire="HGK", karar="", bayrak=["karar_no_yok"])),
     # yazım hataları (başlık değişmez, yalnız ayrıştırma düzeltir)
     ("Yargtay 3. HD 2017/17713 K.", dict(tur="yargitay", mahkeme="Yargıtay", daire="3. HD", bayrak=["yazim"])),
@@ -124,6 +127,9 @@ YABANCI = [
           bayrak=[], anahtarlar=["yabanci|icc|"])),
     ("Braşov İstinaf Mahkemesi, 6/Ap sayılı karar, 04.02.2015",
      dict(tur="yabanci", mahkeme="Braşov İstinaf Mahkemesi", tarih="2015-02-04", **{"not": ""})),
+    # İngilizce tarih: (Ay G, YYYY)
+    ("Republic of Moldova v. Komstroy LLC, Court of Justice of the European Union, Case C-741/19, Judgment "
+     "(September 2, 2021) \\[İngilizce]", dict(tur="yabanci", tarih="2021-09-02", yil=2021)),
 ]
 
 
@@ -239,6 +245,13 @@ def main():
     assert not any(x[:3] in ("1. ", "2. ") for x in sar(("Bu husus 6100 sayılı Kanun. 1. maddeye göre. " * 60).strip())
                    .split("\n")[1:])
     n += 5
+
+    # iyelik eki okunuşa göre; geçersiz İngilizce tarih boş kalır
+    for s, ek in (("22", "22'si"), ("37", "37'si"), ("20", "20'si"), ("40", "40'ı"), ("100", "100'ü"), ("6", "6'sı")):
+        assert yapi.sayi_eki(s) == ek, (s, yapi.sayi_eki(s))
+    assert yapi.sayi_eki("5,3", True) == "5,3'ünde" and yapi.sayi_eki("5,2", True) == "5,2'sinde"
+    assert yapi._tarih_en("(February 30, 2021)") == ""
+    n += 9
 
     # başlıklar gerçekten derlemelerde geçiyor mu
     if os.path.isdir(os.path.join(KOK, "ara")):

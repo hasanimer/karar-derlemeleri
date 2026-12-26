@@ -13,7 +13,7 @@ Ana bölüm başlıkları için derlemelerin içindekiler bağlantılarını aç
 154 s. · 469 karar · 27 dosya · 0,5 MB · sürüm: –
 
 ### Kira Hukuku Emsal Kararlar — [md/kira/](../md/kira/00-icindekiler.md)
-5.668 s. · 14.949 karar · 691 dosya · 21,7 MB · sürüm: V7 · ESKİ SÜRÜM, güncel hâli: kira-v8-c1
+5.668 s. · 14.949 karar · 691 dosya · 21,7 MB · sürüm: V7 · ESKİ SÜRÜM, güncel hâli: `kira-v8-c1` … `kira-v8-c16`, 16 cilt
 
 ### Kira Tespit Davasında Karşı Vekâlet Ücretine İlişkin Emsal Kararlar — [md/kira-tespit-vekalet/](../md/kira-tespit-vekalet/00-icindekiler.md)
 324 s. · 456 karar · 35 dosya · 1,1 MB · sürüm: V2
@@ -25,16 +25,16 @@ Ana bölüm başlıkları için derlemelerin içindekiler bağlantılarını aç
 6.051 s. · 7.955 karar · 572 dosya · 22,0 MB · sürüm: –
 
 ### Arsa Payı Karşılığı İnşaat Sözleşmesine İlişkin Emsal Kararlar — [md/arsa-payi-ilk/](../md/arsa-payi-ilk/00-icindekiler.md)
-29 s. · 72 karar · 20 dosya · 0,1 MB · sürüm: – · ESKİ SÜRÜM, güncel hâli: arsa-payi
+29 s. · 72 karar · 20 dosya · 0,1 MB · sürüm: – · ESKİ SÜRÜM, güncel hâli: `arsa-payi`
 
 ### Yükleniciden Bağımsız Bölüm Satın Alanlara İlişkin Emsal Kararlar — [md/yukleniciden-satin-alan/](../md/yukleniciden-satin-alan/00-icindekiler.md)
 75 s. · 191 karar · 21 dosya · 0,2 MB · sürüm: –
 
 ### FIDIC Sözleşmelerine İlişkin Emsal Kararlar — [md/fidic/](../md/fidic/00-icindekiler.md)
-97 s. · 103 karar · 25 dosya · 0,3 MB · sürüm: – · ESKİ SÜRÜM, güncel hâli: fidic-c1
+97 s. · 103 karar · 25 dosya · 0,3 MB · sürüm: – · ESKİ SÜRÜM, güncel hâli: `fidic-c1` … `fidic-c3`, 3 cilt
 
 ### CISG'e (Milletlerarası Mal Satımı) İlişkin Emsal Kararlar — [md/cisg/](../md/cisg/00-icindekiler.md)
-14 s. · 22 karar · 9 dosya · <0,1 MB · sürüm: V1 · ESKİ SÜRÜM, güncel hâli: cisg-c1
+14 s. · 22 karar · 9 dosya · <0,1 MB · sürüm: V1 · ESKİ SÜRÜM, güncel hâli: `cisg-c1` … `cisg-c3`, 3 cilt
 
 ### Taşınır Satış Sözleşmesine İlişkin Emsal Kararlar — [md/tasinir-satis/](../md/tasinir-satis/00-icindekiler.md)
 3.152 s. · 3.260 karar · 330 dosya · 12,0 MB · sürüm: –

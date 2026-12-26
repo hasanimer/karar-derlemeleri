@@ -114,7 +114,7 @@ def main():
             j = BE.ilerleme_yaz(kayitlar, {})
             rapor = (Path(kok) / "veri/bedesten/PROGRESS.md").read_text(encoding="utf-8")
             if (j["islenen"], j["baglanti_mrfg_id"], j["baglanti_kaldirilan"], j["baglanti_aktif"]) != (2, 2, 1, 1) \
-                    or not all(f"| {k} | 1 / 2 (%50.0) |" in rapor for k in ("yargitay", "a")):
+                    or not all(f"| {k} | 1 / 2 (%50,0) |" in rapor for k in ("yargitay", "a")):
                 hata += 1
                 print("HATA: geri alınan bağlantı ilerleme sayımına yansımalı")
         for kotu in ({"id": "a:2", "bedesten_document_id": "999999", "neden": "bedesten_cift_kunye"},
