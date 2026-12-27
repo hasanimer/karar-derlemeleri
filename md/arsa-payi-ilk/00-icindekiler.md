@@ -9,7 +9,7 @@ karar_sayisi: 72
 dosya_sayisi: 20
 kaynak_pdf: "https://drive.google.com/file/d/1Ct0Zefa-jizzCc-QLa21l5aoyipKtjKG/view"
 paylasim: "https://x.com/hakandimdik/status/2120883737848320342"
-surum_tarihi: "2026-12-23"
+surum_tarihi: "2026-12-27"
 dogrulama: "tam eşleşme"
 durum: "eski-surum"
 uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künyelerin çoğunda esas numarası ve tarih yoktur. Kullanmadan önce kararın tam metnini resmî kaynaktan doğrulayın."
@@ -17,7 +17,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # Arsa Payı Karşılığı İnşaat Sözleşmesine İlişkin Emsal Kararlar
 
-> Av. Hakan Dimdik, "Arsa Payı Karşılığı İnşaat Sözleşmesine İlişkin Emsal Kararlar" · 29 sayfa · 72 karar · 20 dosya. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın. ESKİ SÜRÜM; güncel hâli: [md/arsa-payi/](../arsa-payi/00-icindekiler.md).
+> Av. Hakan Dimdik, "Arsa Payı Karşılığı İnşaat Sözleşmesine İlişkin Emsal Kararlar" · 29 sayfa · 72 karar · 20 dosya. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın. ESKİ SÜRÜM; güncel hâli: `arsa-payi` ([md/arsa-payi/](../arsa-payi/00-icindekiler.md)).
 
 Bağlantı, başlığın ilk parça dosyasına gider; sonraki parçalar dosyanın `sonraki` alanındadır. Bağlantısız başlıkların kendi kararı yoktur, kararlar alt başlıklarındadır.
 

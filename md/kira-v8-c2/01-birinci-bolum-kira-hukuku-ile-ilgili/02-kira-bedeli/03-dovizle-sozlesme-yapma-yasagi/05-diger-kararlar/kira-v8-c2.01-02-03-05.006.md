@@ -10,7 +10,7 @@ konu:
   - "E. DİĞER KARARLAR"
 bolum: "01-02-03-05"
 parca: "6/6"
-sira: "992-1012"
+sira: "993-1013"
 karar_sayisi: 21
 onceki: "kira-v8-c2.01-02-03-05.005.md"
 kaynak_pdf: "https://drive.google.com/file/d/1JHDE2dwhVaFtVw888e_t84p5azxa-Yd_/view"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # E. DİĞER KARARLAR
 
-> Av. Hakan Dimdik, "Kira Hukuku Emsal Kararlar V8 — Cilt II" › BİRİNCİ BÖLÜM: KİRA HUKUKU İLE İLGİLİ TEMEL BİLGİLER › §6. KİRA BEDELİ › III. DÖVİZLE SÖZLEŞME YAPMA YASAĞI › E. DİĞER KARARLAR · parça 6/6 · sıra 992-1012. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Kira Hukuku Emsal Kararlar V8 — Cilt II" › BİRİNCİ BÖLÜM: KİRA HUKUKU İLE İLGİLİ TEMEL BİLGİLER › §6. KİRA BEDELİ › III. DÖVİZLE SÖZLEŞME YAPMA YASAĞI › E. DİĞER KARARLAR · parça 6/6 · sıra 993-1013. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## İstanbul BAM 16. HD 2023/456 K.
 

@@ -10,7 +10,7 @@ konu:
   - "C. DİĞER KARARLAR"
 bolum: "01-03-01-03"
 parca: "2/4"
-sira: "1109-1141"
+sira: "1110-1142"
 karar_sayisi: 33
 onceki: "kira-v8-c2.01-03-01-03.001.md"
 sonraki: "kira-v8-c2.01-03-01-03.003.md"
@@ -20,7 +20,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. DİĞER KARARLAR
 
-> Av. Hakan Dimdik, "Kira Hukuku Emsal Kararlar V8 — Cilt II" › BİRİNCİ BÖLÜM: KİRA HUKUKU İLE İLGİLİ TEMEL BİLGİLER › §7. YAN GİDER › I. GENEL OLARAK › C. DİĞER KARARLAR · parça 2/4 · sıra 1109-1141. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Kira Hukuku Emsal Kararlar V8 — Cilt II" › BİRİNCİ BÖLÜM: KİRA HUKUKU İLE İLGİLİ TEMEL BİLGİLER › §7. YAN GİDER › I. GENEL OLARAK › C. DİĞER KARARLAR · parça 2/4 · sıra 1110-1142. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Yargıtay 3. HD 2021/11865 K.
 

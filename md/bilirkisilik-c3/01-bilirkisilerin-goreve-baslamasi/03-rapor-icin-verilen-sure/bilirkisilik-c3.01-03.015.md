@@ -13,6 +13,7 @@ karar_sayisi: 2
 onceki: "bilirkisilik-c3.01-03.014.md"
 kaynak_pdf: "https://drive.google.com/file/d/1wz6PRVlMdCVpNZ4c7Kr8aeU4iCut8ghy/view"
 uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künyelerin çoğunda esas numarası ve tarih yoktur. Kullanmadan önce kararın tam metnini resmî kaynaktan doğrulayın."
+devam: "Antalya Bilirkişilik Bölge Kurulu 2018/33 K. (sıra 203)"
 ---
 
 # III. RAPOR İÇİN VERİLEN SÜRE

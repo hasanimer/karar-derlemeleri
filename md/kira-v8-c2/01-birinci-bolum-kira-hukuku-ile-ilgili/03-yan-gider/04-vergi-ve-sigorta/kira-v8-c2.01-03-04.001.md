@@ -9,7 +9,7 @@ konu:
   - "IV. VERGİ VE SİGORTA"
 bolum: "01-03-04"
 parca: "1/2"
-sira: "1406-1428"
+sira: "1407-1429"
 karar_sayisi: 23
 sonraki: "kira-v8-c2.01-03-04.002.md"
 kaynak_pdf: "https://drive.google.com/file/d/1JHDE2dwhVaFtVw888e_t84p5azxa-Yd_/view"
@@ -18,7 +18,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # IV. VERGİ VE SİGORTA
 
-> Av. Hakan Dimdik, "Kira Hukuku Emsal Kararlar V8 — Cilt II" › BİRİNCİ BÖLÜM: KİRA HUKUKU İLE İLGİLİ TEMEL BİLGİLER › §7. YAN GİDER › IV. VERGİ VE SİGORTA · parça 1/2 · sıra 1406-1428. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Kira Hukuku Emsal Kararlar V8 — Cilt II" › BİRİNCİ BÖLÜM: KİRA HUKUKU İLE İLGİLİ TEMEL BİLGİLER › §7. YAN GİDER › IV. VERGİ VE SİGORTA · parça 1/2 · sıra 1407-1429. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Yargıtay HGK 2023/1234 K.
 

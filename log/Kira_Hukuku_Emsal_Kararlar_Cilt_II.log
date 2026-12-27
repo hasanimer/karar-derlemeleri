@@ -36,7 +36,7 @@ Not: bu denetim metnin eksiksizliğini ölçer; paragraf sınırlarını, başl�
 === yapi satirlar
 # ek/<ad>.satirlar.tsv ile sınıflandırmadan önce değiştirilen kaynak satırları
 # satır	kaynakta	yerine
-(yok)
+3949	- Yargıtay 8. HD 2017/15084 K.:	#### Yargıtay 8. HD 2017/15084 K.
 === yapi basliklar
 # kural 0 (ek/<ad>.basliklar.tsv), 6 (rakamsız BÜYÜK HARF -> KONU) ve 7 (hiçbir kalıba uymayan) kararları
 # satır	düzey	sınıf	kural	metin
@@ -46,9 +46,9 @@ Not: bu denetim metnin eksiksizliğini ölçer; paragraf sınırlarını, başl�
 4177	5	KONU	0	*2. FAZLA YAPILAN ÖDEME KİRA SÖZLEŞMESİNİN TADİLİ ANLAMINA GELMEYECEĞİ*
 === yapi
 kod: kira-v8-c2
-KONU: 42  KUNYE: 1438  ALT: 0  GOVDE: 1
-metinsiz künye: 1  konu notu: 0  tekrar (tekrar_sira > 0): 775
-dosya: 78  bayt: 2755518  en büyük dosya: 48573
-tür: bam=328  yargitay=1110
+KONU: 42  KUNYE: 1439  ALT: 0  GOVDE: 1
+metinsiz künye: 1  konu notu: 0  tekrar (tekrar_sira > 0): 139
+dosya: 78  bayt: 2755678  en büyük dosya: 48573
+tür: bam=328  yargitay=1111
 bayrak: karar_no_yok=1
 KVKK maskesi (ek/maske.tsv): 20 değişiklik, 11 kayıt

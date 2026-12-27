@@ -9,7 +9,7 @@ karar_sayisi: 53
 dosya_sayisi: 8
 kaynak_pdf: "https://drive.google.com/file/d/1raHQ3oA9jdcOJDPR5mkDjsZh2j8ar9fu/view"
 paylasim: "https://x.com/hakandimdik/status/2135623588631756899"
-surum_tarihi: "2026-12-23"
+surum_tarihi: "2026-12-27"
 dogrulama: "tam eşleşme"
 durum: "guncel"
 uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künyelerin çoğunda esas numarası ve tarih yoktur. Kullanmadan önce kararın tam metnini resmî kaynaktan doğrulayın."

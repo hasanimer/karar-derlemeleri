@@ -9,7 +9,7 @@ karar_sayisi: 144
 dosya_sayisi: 18
 kaynak_pdf: "https://drive.google.com/file/d/1Els8g2bgJpG9YadFX4_Bov5FEJ5MNVdk/view"
 paylasim: "https://x.com/hakandimdik/status/2135623631602417807"
-surum_tarihi: "2026-12-23"
+surum_tarihi: "2026-12-27"
 dogrulama: "tam eşleşme"
 durum: "guncel"
 uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künyelerin çoğunda esas numarası ve tarih yoktur. Kullanmadan önce kararın tam metnini resmî kaynaktan doğrulayın."

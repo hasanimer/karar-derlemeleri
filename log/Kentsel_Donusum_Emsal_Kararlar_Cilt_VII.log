@@ -1,0 +1,74 @@
+Dosya        : Kentsel_Donusum_Emsal_Kararlar_Cilt_VII.pdf
+Sayfa        : 192 (incelenen: 3–192) | Üretici: LibreOffice 24.2 | Başlık: Kentsel Dönüşüme İlişkin Emsal Kararlar - Cilt VII
+Metin        : sayfa başına ortanca 2983 karakter; yalnız görselden oluşan sayfa: 0/190
+Yer imi      : 14 (ilki s. 3: §16. YARGILAMA USULÜ)
+İçindekiler  : bulunamadı
+Üst/altbilgi (atılacak): 'Sayfa # / #'×190
+Gövde stili  : 11.5
+Başlık adayları (stil → düzey | satır sayısı | ilk örnek):
+      16b → 1 [yer imi] |      1 | s.3: §16. YARGILAMA USULÜ
+      13b → 2 [yer imi] |     16 | s.3: I. RİSKLİ YAPI İŞLEMLERİNDE GÖREVLİ YARGI YERİ
+    11.5b → 3 |    204 | s.3: Danıştay Danıştay 14. Daire Başkanlığı 2016/8636 E., 2017/10
+Paragraf     : satır sonu boşluk %80, sağ kenara dayanan %81 → kip: space
+Örneklem (15 sayfa): 0 görsel, 0 tablo
+Uyarılar     : yok
+Sonuç        : UYGUN
+=== convert (start-page 3 )
+Yazıldı      : ara/Kentsel_Donusum_Emsal_Kararlar_Cilt_VII/Kentsel_Donusum_Emsal_Kararlar_Cilt_VII.md (0.6 MB)
+Sayfa aralığı: 3–192
+Başlıklar    : h1: 1, h2: 13, h3: 202 | paragraf: 1461 | liste maddesi: 26 | aralıktaki yer imi: 14
+Başlık eşlemi: {'16b': 1, '13b': 2, '11.5b': 3} | paragraf kipi: space
+Atılan satır : üst/altbilgi 190, --drop 0, içindekiler 0, döndürülmüş 0
+  üst/altbilgi: 'Sayfa # / #'×190
+=== verify
+Karşılaştırma motoru: pdftotext -raw | sayfa 3–192
+Karakter (boşluksuz) : PDF 494727 | MD 494727
+Bilerek atılan, karşılaştırma dışı: üst/altbilgi 190 satır / 2176 karakter
+  üst/altbilgi: 'Sayfa # / #'×190
+PDF'te olup MD'de olmayan : 0 yer, 0 karakter
+MD'de olup PDF'te olmayan : 0 yer, 0 karakter
+Tek karakter farkı        : 0
+Sonuç: TAM EŞLEŞME — fark oranı %0.0000
+Not: bu denetim metnin eksiksizliğini ölçer; paragraf sınırlarını, başlık düzeylerini, sözcük arası boşlukları ve bilerek atılan satırların doğru seçilip seçilmediğini ölçmez.
+=== exit 0
+=== yapi satirlar
+# ek/<ad>.satirlar.tsv ile sınıflandırmadan önce değiştirilen kaynak satırları
+# satır	kaynakta	yerine
+11	- **Danıştay 6. D. 2019/2543 E., 2022/1328 K**.1:	### Danıştay 6. D. 2019/2543 E., 2022/1328 K.
+95	- **Yargıtay 20. HD 2018/3965 K**.2, 3:	### Yargıtay 20. HD 2018/3965 K.
+135	- **Yargıtay 20. HD 2018/6604 K**.4:	### Yargıtay 20. HD 2018/6604 K.
+147	- **Yargıtay 20. HD 2018/3965 K**.5, 6:	### Yargıtay 20. HD 2018/3965 K.
+163	- **Yargıtay 20. HD 2017/8917 K**.7, 8:	### Yargıtay 20. HD 2017/8917 K.
+909	- **Danıştay 4. D. 2023/12599 E., 2023/6880 K**.9:	### Danıştay 4. D. 2023/12599 E., 2023/6880 K.
+1315	- **Danıştay İDDK 2019/2837 E., 2021/1579 K**.10:	### Danıştay İDDK 2019/2837 E., 2021/1579 K.
+1393	- **Danıştay 4. D. 2024/3976 E., 2025/6865 K**.11:	### Danıştay 4. D. 2024/3976 E., 2025/6865 K.
+1465	- **Danıştay 4. D. 2024/3908 E., 2025/1508 K**.12:	### Danıştay 4. D. 2024/3908 E., 2025/1508 K.
+1491	- **Danıştay 4. D. 2024/3902 E., 2025/1507 K**.13:	### Danıştay 4. D. 2024/3902 E., 2025/1507 K.
+2405	- **Danıştay 6. D. 2021/5048 E., 2022/3542 K**.14:	### Danıştay 6. D. 2021/5048 E., 2022/3542 K.
+2429	- **Danıştay 6. D. 2019/2543 E., 2022/1328 K**.15:	### Danıştay 6. D. 2019/2543 E., 2022/1328 K.
+2485	- **Danıştay 6. D. 2021/10560 E., 2021/14406 K**.16:	### Danıştay 6. D. 2021/10560 E., 2021/14406 K.
+2559	- **Yargıtay 20. HD 2018/3233 K**.17, 18:	### Yargıtay 20. HD 2018/3233 K.
+2605	- **Danıştay 4. D. 2024/3976 E., 2025/6865 K**.19:	### Danıştay 4. D. 2024/3976 E., 2025/6865 K.
+2687	- **Danıştay 4. D. 2025/1348 E., 2025/3362 K**.20:	### Danıştay 4. D. 2025/1348 E., 2025/3362 K.
+2705	- **Danıştay 4. D. 2025/1981 E., 2025/3361 K**.21:	### Danıştay 4. D. 2025/1981 E., 2025/3361 K.
+2731	- **Danıştay 4. D. 2024/2992 E., 2025/2511 K**.22:	### Danıştay 4. D. 2024/2992 E., 2025/2511 K.
+2763	- **Danıştay 4. D. 2024/879 E., 2025/1689 K**.23:	### Danıştay 4. D. 2024/879 E., 2025/1689 K.
+2823	- **Danıştay 4. D. 2023/12152 E., 2023/7053 K**.24:	### Danıştay 4. D. 2023/12152 E., 2023/7053 K.
+2849	- **Danıştay 4. D. 2023/12599 E., 2023/6880 K**.25:	### Danıştay 4. D. 2023/12599 E., 2023/6880 K.
+2875	- **Danıştay 4. D. 2023/12146 E., 2023/5761 K**.26:	### Danıştay 4. D. 2023/12146 E., 2023/5761 K.
+2895	- **Danıştay 6. D. 2022/8923 E., 2023/3634 K**.27:	### Danıştay 6. D. 2022/8923 E., 2023/3634 K.
+3103	- **Yargıtay 5. HD 2025/17510 K**.28:	### Yargıtay 5. HD 2025/17510 K.
+3243	- **Yargıtay 3. HD 2019/4675 K**.29:	### Yargıtay 3. HD 2019/4675 K.
+3267	- **Yargıtay 20. HD 2018/5517 K**.30, 31:	### Yargıtay 20. HD 2018/5517 K.
+=== yapi basliklar
+# kural 0 (ek/<ad>.basliklar.tsv), 6 (rakamsız BÜYÜK HARF -> KONU) ve 7 (hiçbir kalıba uymayan) kararları
+# satır	düzey	sınıf	kural	metin
+(yok)
+=== yapi
+kod: kentsel-donusum-c7
+KONU: 14  KUNYE: 228  ALT: 0  GOVDE: 0
+metinsiz künye: 0  konu notu: 0  tekrar (tekrar_sira > 0): 62
+dosya: 22  bayt: 655085  en büyük dosya: 46484
+tür: aym=7  bam=2  danistay=153  uyusmazlik=35  yargitay=31
+bayrak: (yok)
+KVKK maskesi (ek/maske.tsv): 1 değişiklik, 1 kayıt

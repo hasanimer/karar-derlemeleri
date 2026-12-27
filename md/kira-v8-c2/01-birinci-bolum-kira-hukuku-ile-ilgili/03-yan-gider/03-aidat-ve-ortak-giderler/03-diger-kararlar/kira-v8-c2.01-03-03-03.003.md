@@ -10,7 +10,7 @@ konu:
   - "C. DİĞER KARARLAR"
 bolum: "01-03-03-03"
 parca: "3/4"
-sira: "1370-1387"
+sira: "1371-1388"
 karar_sayisi: 18
 onceki: "kira-v8-c2.01-03-03-03.002.md"
 sonraki: "kira-v8-c2.01-03-03-03.004.md"
@@ -20,7 +20,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. DİĞER KARARLAR
 
-> Av. Hakan Dimdik, "Kira Hukuku Emsal Kararlar V8 — Cilt II" › BİRİNCİ BÖLÜM: KİRA HUKUKU İLE İLGİLİ TEMEL BİLGİLER › §7. YAN GİDER › III. AİDAT VE ORTAK GİDERLER › C. DİĞER KARARLAR · parça 3/4 · sıra 1370-1387. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Kira Hukuku Emsal Kararlar V8 — Cilt II" › BİRİNCİ BÖLÜM: KİRA HUKUKU İLE İLGİLİ TEMEL BİLGİLER › §7. YAN GİDER › III. AİDAT VE ORTAK GİDERLER › C. DİĞER KARARLAR · parça 3/4 · sıra 1371-1388. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Yargıtay 18. HD 2009/4803 K.
 

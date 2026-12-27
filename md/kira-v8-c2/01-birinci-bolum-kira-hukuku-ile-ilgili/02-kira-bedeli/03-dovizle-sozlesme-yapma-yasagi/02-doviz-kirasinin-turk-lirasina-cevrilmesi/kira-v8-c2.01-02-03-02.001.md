@@ -10,7 +10,7 @@ konu:
   - "B. DÖVİZ KİRASININ TÜRK LİRASINA ÇEVRİLMESİ"
 bolum: "01-02-03-02"
 parca: "1/1"
-sira: "765-785"
+sira: "766-786"
 karar_sayisi: 21
 kaynak_pdf: "https://drive.google.com/file/d/1JHDE2dwhVaFtVw888e_t84p5azxa-Yd_/view"
 uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künyelerin çoğunda esas numarası ve tarih yoktur. Kullanmadan önce kararın tam metnini resmî kaynaktan doğrulayın."
@@ -18,7 +18,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # B. DÖVİZ KİRASININ TÜRK LİRASINA ÇEVRİLMESİ
 
-> Av. Hakan Dimdik, "Kira Hukuku Emsal Kararlar V8 — Cilt II" › BİRİNCİ BÖLÜM: KİRA HUKUKU İLE İLGİLİ TEMEL BİLGİLER › §6. KİRA BEDELİ › III. DÖVİZLE SÖZLEŞME YAPMA YASAĞI › B. DÖVİZ KİRASININ TÜRK LİRASINA ÇEVRİLMESİ · parça 1/1 · sıra 765-785. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Kira Hukuku Emsal Kararlar V8 — Cilt II" › BİRİNCİ BÖLÜM: KİRA HUKUKU İLE İLGİLİ TEMEL BİLGİLER › §6. KİRA BEDELİ › III. DÖVİZLE SÖZLEŞME YAPMA YASAĞI › B. DÖVİZ KİRASININ TÜRK LİRASINA ÇEVRİLMESİ · parça 1/1 · sıra 766-786. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Yargıtay HGK 2005/471 K.
 

@@ -10,7 +10,7 @@ konu:
   - "C. DİĞER KARARLAR"
 bolum: "01-03-01-03"
 parca: "1/4"
-sira: "1085-1108"
+sira: "1086-1109"
 karar_sayisi: 24
 sonraki: "kira-v8-c2.01-03-01-03.002.md"
 kaynak_pdf: "https://drive.google.com/file/d/1JHDE2dwhVaFtVw888e_t84p5azxa-Yd_/view"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. DİĞER KARARLAR
 
-> Av. Hakan Dimdik, "Kira Hukuku Emsal Kararlar V8 — Cilt II" › BİRİNCİ BÖLÜM: KİRA HUKUKU İLE İLGİLİ TEMEL BİLGİLER › §7. YAN GİDER › I. GENEL OLARAK › C. DİĞER KARARLAR · parça 1/4 · sıra 1085-1108. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Kira Hukuku Emsal Kararlar V8 — Cilt II" › BİRİNCİ BÖLÜM: KİRA HUKUKU İLE İLGİLİ TEMEL BİLGİLER › §7. YAN GİDER › I. GENEL OLARAK › C. DİĞER KARARLAR · parça 1/4 · sıra 1086-1109. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Yargıtay HGK 2024/320 K.
 

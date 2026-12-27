@@ -11,7 +11,7 @@ konu:
   - "*1. FAZLA YAPILAN ÖDEMELER TEAMÜL HÂLİNE GELMİŞ İSE GEÇERLİDİR*"
 bolum: "01-02-02-03-01"
 parca: "1/1"
-sira: "746-748"
+sira: "747-749"
 karar_sayisi: 3
 kaynak_pdf: "https://drive.google.com/file/d/1JHDE2dwhVaFtVw888e_t84p5azxa-Yd_/view"
 uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künyelerin çoğunda esas numarası ve tarih yoktur. Kullanmadan önce kararın tam metnini resmî kaynaktan doğrulayın."
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # *1. FAZLA YAPILAN ÖDEMELER TEAMÜL HÂLİNE GELMİŞ İSE GEÇERLİDİR*
 
-> Av. Hakan Dimdik, "Kira Hukuku Emsal Kararlar V8 — Cilt II" › BİRİNCİ BÖLÜM: KİRA HUKUKU İLE İLGİLİ TEMEL BİLGİLER › §6. KİRA BEDELİ › II. KİRA BEDELİNİN ARTIŞI › C. KİRACININ YAPMIŞ OLDUĞU FAZLA ÖDEMELER › *1. FAZLA YAPILAN ÖDEMELER TEAMÜL HÂLİNE GELMİŞ İSE GEÇERLİDİR* · parça 1/1 · sıra 746-748. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Kira Hukuku Emsal Kararlar V8 — Cilt II" › BİRİNCİ BÖLÜM: KİRA HUKUKU İLE İLGİLİ TEMEL BİLGİLER › §6. KİRA BEDELİ › II. KİRA BEDELİNİN ARTIŞI › C. KİRACININ YAPMIŞ OLDUĞU FAZLA ÖDEMELER › *1. FAZLA YAPILAN ÖDEMELER TEAMÜL HÂLİNE GELMİŞ İSE GEÇERLİDİR* · parça 1/1 · sıra 747-749. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Yargıtay 3. HD 2019/4357 K.
 

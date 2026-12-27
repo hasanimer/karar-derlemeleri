@@ -10,7 +10,7 @@ konu:
   - "A. AİDAT BORCUNUN KİRACIYA AİT OLMASI"
 bolum: "01-03-03-01"
 parca: "2/2"
-sira: "1236-1249"
+sira: "1237-1250"
 karar_sayisi: 14
 onceki: "kira-v8-c2.01-03-03-01.001.md"
 kaynak_pdf: "https://drive.google.com/file/d/1JHDE2dwhVaFtVw888e_t84p5azxa-Yd_/view"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # A. AİDAT BORCUNUN KİRACIYA AİT OLMASI
 
-> Av. Hakan Dimdik, "Kira Hukuku Emsal Kararlar V8 — Cilt II" › BİRİNCİ BÖLÜM: KİRA HUKUKU İLE İLGİLİ TEMEL BİLGİLER › §7. YAN GİDER › III. AİDAT VE ORTAK GİDERLER › A. AİDAT BORCUNUN KİRACIYA AİT OLMASI · parça 2/2 · sıra 1236-1249. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Kira Hukuku Emsal Kararlar V8 — Cilt II" › BİRİNCİ BÖLÜM: KİRA HUKUKU İLE İLGİLİ TEMEL BİLGİLER › §7. YAN GİDER › III. AİDAT VE ORTAK GİDERLER › A. AİDAT BORCUNUN KİRACIYA AİT OLMASI · parça 2/2 · sıra 1237-1250. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Yargıtay 6. HD 2012/16848 K.
 

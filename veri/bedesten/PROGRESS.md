@@ -4,47 +4,47 @@ Ayrıntılar [ilerleme.json](ilerleme.json) dosyasındadır. **Bağlantılı** s
 
 | | sayı |
 |---|---:|
-| Toplam kayıt (258 konu notu dahil) | 326.881 |
-| İşlenen | 326.881 (%100,0) |
-| Kesin eşleşen (geri alınanlar dahil) | 275.846 |
+| Toplam kayıt (258 konu notu dahil) | 330.789 |
+| İşlenen | 330.789 (%100,0) |
+| Kesin eşleşen (geri alınanlar dahil) | 279.297 |
 | Geri alınan | 34 |
-| **Bağlantılı** | **275.812** |
-| Bedesten'de kontrol edilen | 7.073 (tutar 7073) |
-| Olası (bağlantı yok) | 10.356 |
-| Eşleşmeyen | 20.864 |
-| Birden çok aday | 217 |
-| Hatalı/eksik künye | 97 |
-| Kapsam dışı (AYM, kurullar, yabancı, Uyuşmazlık, ilk derece, konu notu) | 19.501 |
+| **Bağlantılı** | **279.263** |
+| Bedesten'de kontrol edilen | 7.093 (tutar 7093) |
+| Olası (bağlantı yok) | 10.417 |
+| Eşleşmeyen | 21.125 |
+| Birden çok aday | 224 |
+| Hatalı/eksik künye | 106 |
+| Kapsam dışı (AYM, kurullar, yabancı, Uyuşmazlık, ilk derece, konu notu) | 19.620 |
 
 ## Nedenler
 
 | neden | sayı |
 |---|---:|
-| 2_aday | 217 |
-| alinti_kismen_uyuyor | 13 |
+| 2_aday | 224 |
+| alinti_kismen_uyuyor | 73 |
 | alinti_uyusmuyor | 7 |
 | alinti_yok | 1.174 |
-| esas_veya_tarih_uyusmuyor | 1.746 |
-| hatali_kunye | 97 |
-| kapsam_disi | 19.501 |
+| esas_veya_tarih_uyusmuyor | 1.855 |
+| hatali_kunye | 106 |
+| kapsam_disi | 19.620 |
 | kisa_alinti | 63 |
 | metin_numarasi_farkli | 473 |
-| metinde_karar_no_yok | 8.633 |
-| veri_setinde_anahtar_yok | 19.111 |
+| metinde_karar_no_yok | 8.634 |
+| veri_setinde_anahtar_yok | 19.263 |
 
 ## Mahkeme türüne göre (bağlantılı / işlenen)
 
 | tür | bağlantılı |
 |---|---:|
-| aym | 0 / 1.941 (%0,0) |
-| bam | 55.765 / 76.416 (%73,0) |
-| danistay | 13.029 / 14.462 (%90,1) |
+| aym | 0 / 1.980 (%0,0) |
+| bam | 55.775 / 76.430 (%73,0) |
+| danistay | 13.634 / 15.208 (%89,7) |
 | ilk-derece | 0 / 69 (%0,0) |
 | konu-notu | 0 / 258 (%0,0) |
 | kurul | 0 / 2.337 (%0,0) |
-| uyusmazlik | 0 / 109 (%0,0) |
+| uyusmazlik | 0 / 189 (%0,0) |
 | yabanci | 0 / 14.787 (%0,0) |
-| yargitay | 207.018 / 216.502 (%95,6) |
+| yargitay | 209.854 / 219.531 (%95,6) |
 
 ## Derlemeye göre (bağlantılı / işlenen)
 
@@ -154,6 +154,13 @@ Ayrıntılar [ilerleme.json](ilerleme.json) dosyasındadır. **Bağlantılı** s
 | kefalet-c7 | 240 / 280 (%85,7) |
 | kefalet-c8 | 171 / 172 (%99,4) |
 | kefalet-c9 | 1.292 / 1.574 (%82,1) |
+| kentsel-donusum-c1 | 61 / 89 (%68,5) |
+| kentsel-donusum-c2 | 105 / 126 (%83,3) |
+| kentsel-donusum-c3 | 77 / 126 (%61,1) |
+| kentsel-donusum-c4 | 67 / 119 (%56,3) |
+| kentsel-donusum-c5 | 152 / 188 (%80,9) |
+| kentsel-donusum-c6 | 121 / 151 (%80,1) |
+| kentsel-donusum-c7 | 149 / 228 (%65,4) |
 | kira | 13.970 / 14.949 (%93,5) |
 | kira-tespit-vekalet | 392 / 456 (%86,0) |
 | kira-v8-c1 | 1.495 / 1.576 (%94,9) |
@@ -164,7 +171,7 @@ Ayrıntılar [ilerleme.json](ilerleme.json) dosyasındadır. **Bağlantılı** s
 | kira-v8-c14 | 725 / 736 (%98,5) |
 | kira-v8-c15 | 549 / 654 (%83,9) |
 | kira-v8-c16 | 875 / 954 (%91,7) |
-| kira-v8-c2 | 1.359 / 1.438 (%94,5) |
+| kira-v8-c2 | 1.361 / 1.439 (%94,6) |
 | kira-v8-c3 | 1.187 / 1.239 (%95,8) |
 | kira-v8-c4 | 842 / 889 (%94,7) |
 | kira-v8-c5 | 316 / 376 (%84,0) |
@@ -213,6 +220,8 @@ Ayrıntılar [ilerleme.json](ilerleme.json) dosyasındadır. **Bağlantılı** s
 | tasarrufun-iptali | 8.478 / 9.071 (%93,5) |
 | tasinir-satis | 2.739 / 3.260 (%84,0) |
 | temel-ilkeler | 328 / 469 (%69,9) |
+| tenkis-c1 | 1.511 / 1.613 (%93,7) |
+| tenkis-c2 | 1.206 / 1.267 (%95,2) |
 | trafik | 180 / 263 (%68,4) |
 | trafik-c1 | 542 / 644 (%84,2) |
 | trafik-c10 | 436 / 593 (%73,5) |
@@ -260,4 +269,4 @@ Ayrıntılar [ilerleme.json](ilerleme.json) dosyasındadır. **Bağlantılı** s
 | yemin-delili | 3.235 / 3.746 (%86,4) |
 | yukleniciden-satin-alan | 137 / 191 (%71,7) |
 
-Son işlem: parti 32-36 (43.751 kayıt) 2026-12-24
+Son işlem: parti 37 (3.909 kayıt) 2026-12-27

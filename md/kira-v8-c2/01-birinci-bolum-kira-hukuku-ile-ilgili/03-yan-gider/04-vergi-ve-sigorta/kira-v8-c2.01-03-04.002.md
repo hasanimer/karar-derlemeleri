@@ -9,7 +9,7 @@ konu:
   - "IV. VERGİ VE SİGORTA"
 bolum: "01-03-04"
 parca: "2/2"
-sira: "1429-1438"
+sira: "1430-1439"
 karar_sayisi: 10
 onceki: "kira-v8-c2.01-03-04.001.md"
 kaynak_pdf: "https://drive.google.com/file/d/1JHDE2dwhVaFtVw888e_t84p5azxa-Yd_/view"
@@ -18,7 +18,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # IV. VERGİ VE SİGORTA
 
-> Av. Hakan Dimdik, "Kira Hukuku Emsal Kararlar V8 — Cilt II" › BİRİNCİ BÖLÜM: KİRA HUKUKU İLE İLGİLİ TEMEL BİLGİLER › §7. YAN GİDER › IV. VERGİ VE SİGORTA · parça 2/2 · sıra 1429-1438. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Kira Hukuku Emsal Kararlar V8 — Cilt II" › BİRİNCİ BÖLÜM: KİRA HUKUKU İLE İLGİLİ TEMEL BİLGİLER › §7. YAN GİDER › IV. VERGİ VE SİGORTA · parça 2/2 · sıra 1430-1439. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Yargıtay 20. HD 2010/15029 K.
 

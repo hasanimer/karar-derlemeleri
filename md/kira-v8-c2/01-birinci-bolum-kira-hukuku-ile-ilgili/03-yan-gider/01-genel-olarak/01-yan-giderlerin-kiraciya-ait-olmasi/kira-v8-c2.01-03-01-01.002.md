@@ -10,7 +10,7 @@ konu:
   - "A. YAN GİDERLERİN KİRACIYA AİT OLMASI"
 bolum: "01-03-01-01"
 parca: "2/2"
-sira: "1054-1081"
+sira: "1055-1082"
 karar_sayisi: 28
 onceki: "kira-v8-c2.01-03-01-01.001.md"
 kaynak_pdf: "https://drive.google.com/file/d/1JHDE2dwhVaFtVw888e_t84p5azxa-Yd_/view"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # A. YAN GİDERLERİN KİRACIYA AİT OLMASI
 
-> Av. Hakan Dimdik, "Kira Hukuku Emsal Kararlar V8 — Cilt II" › BİRİNCİ BÖLÜM: KİRA HUKUKU İLE İLGİLİ TEMEL BİLGİLER › §7. YAN GİDER › I. GENEL OLARAK › A. YAN GİDERLERİN KİRACIYA AİT OLMASI · parça 2/2 · sıra 1054-1081. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Kira Hukuku Emsal Kararlar V8 — Cilt II" › BİRİNCİ BÖLÜM: KİRA HUKUKU İLE İLGİLİ TEMEL BİLGİLER › §7. YAN GİDER › I. GENEL OLARAK › A. YAN GİDERLERİN KİRACIYA AİT OLMASI · parça 2/2 · sıra 1055-1082. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Yargıtay 6. HD 2015/10208 K.
 

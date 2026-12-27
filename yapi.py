@@ -56,8 +56,8 @@ import unicodedata
 KOK = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(KOK, "araclar"))
 import bedesten_bagla  # noqa: E402  (yalnız standart kitaplık; Bedesten bağlantıları metadata'dan okunur)
-SURUM_TARIHI = "2026-12-23"          # sabit; saatten okunmaz
-SURUM = "2026.12.23"
+SURUM_TARIHI = "2026-12-27"          # sabit; saatten okunmaz
+SURUM = "2026.12.27"
 SEMA = 1
 DEPO = "hasanimer/karar-derlemeleri"
 DERLEYEN = "Av. Hakan Dimdik"
@@ -1918,15 +1918,26 @@ def ozet_sayilar(D, ist, metin_boy, ms, yamalar, iki_duzey, o0, eski_sonda):
         S["dort_okuma"] = f" ({kimde} için dört)"
     S["yama_readme"] = S["yama_cumle"] = ""
     if yamalar:
-        liste = "; ".join(f"`{e}` → `{y}`" for d, ym in yamalar for _, e, y in ym)
-        dosyalar = ", ".join(f"`ek/{d['ad']}.satirlar.tsv`" for d, _ in yamalar)
-        n = sum(len(ym) for _, ym in yamalar)
-        S["yama_readme"] = (f" Bu yüzden düz satır olarak çıkan {n} kaynak satırı elle düzeltildi ({dosyalar}): "
-                            f"{liste}. Başlığa çevrilen satırlar konu başlığı ya da karar künyesi olarak işlenir; "
-                            f"künyede baştaki liste tiresi ve sondaki iki nokta atılmıştır. Düzeltmeler "
-                            f"`log/<ad>.log` içinde `=== yapi satirlar` altında, `log/yapi.log` içinde de yazılıdır.")
-        S["yama_cumle"] = (f" Tek istisna: dönüştürücünün düz satır olarak çıkardığı {n} başlık satırı elle "
-                           f"düzeltilmiştir ({liste}).")
+        # dipnotlu künyeler gibi toplu düzeltmeler tek tek yazılmaz, sayıyla özetlenir
+        az = [(d, ym) for d, ym in yamalar if len(ym) <= 5]
+        cok = [(d, ym) for d, ym in yamalar if len(ym) > 5]
+        toplu = ""
+        if cok:
+            toplu = (f" Sonunda dipnot numarası olduğu için başlık sayılmayan {sum(len(ym) for _, ym in cok)} künye de "
+                     f"(" + ", ".join(f"`{d['kod']}`" for d, _ in cok) + ") `ek/<ad>.satirlar.tsv` ile karar başlığına "
+                     "çevrildi; dipnot numarası künyeden çıkarıldı, dipnotun metni gövdede durur.")
+        S["yama_readme"], S["yama_cumle"] = toplu, toplu
+        if az:
+            liste = "; ".join(dict.fromkeys(f"`{e}` → `{y}`" for d, ym in az for _, e, y in ym))
+            dosyalar = ", ".join(f"`ek/{d['ad']}.satirlar.tsv`" for d, _ in az)
+            n = sum(len(ym) for _, ym in az)
+            S["yama_readme"] = (f" Bu yüzden düz satır olarak çıkan {n} kaynak satırı elle düzeltildi ({dosyalar}): "
+                                f"{liste}. Başlığa çevrilen satırlar konu başlığı ya da karar künyesi olarak işlenir; "
+                                f"künyede baştaki liste tiresi ve sondaki iki nokta atılmıştır. Düzeltmeler "
+                                f"`log/<ad>.log` içinde `=== yapi satirlar` altında, `log/yapi.log` içinde de yazılıdır."
+                                + toplu)
+            S["yama_cumle"] = (f" İstisna: dönüştürücünün düz satır olarak çıkardığı {n} başlık satırı elle "
+                               f"düzeltilmiştir ({liste})." + toplu)
     # KVKK maskesi: metinler yalnız maske uygulandıysa anılır (boş ek/maske.tsv maskesiz üretimi değiştirmez)
     S["maske_cumle"] = S["maske_readme"] = ""
     if ist["maske"]:
