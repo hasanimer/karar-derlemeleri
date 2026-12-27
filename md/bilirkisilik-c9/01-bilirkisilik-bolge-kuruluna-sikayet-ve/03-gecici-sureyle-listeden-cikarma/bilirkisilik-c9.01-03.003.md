@@ -14,6 +14,7 @@ onceki: "bilirkisilik-c9.01-03.002.md"
 sonraki: "bilirkisilik-c9.01-03.004.md"
 kaynak_pdf: "https://drive.google.com/file/d/1qIG6qBncX0D7vtUVHuDJl0Yz0KjGbKr4/view"
 uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künyelerin çoğunda esas numarası ve tarih yoktur. Kullanmadan önce kararın tam metnini resmî kaynaktan doğrulayın."
+devam: "Van Bilirkişilik Bölge Kurulu 2021/47 K. (sıra 54)"
 ---
 
 # III. GEÇİCİ SÜREYLE LİSTEDEN ÇIKARMA

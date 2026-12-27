@@ -1,5 +1,5 @@
 # Karar Derlemeleri: derleme ve konu dizini
-Derleyen: Av. Hakan Dimdik (x.com/hakandimdik). 209 derleme · 212.317 sayfa · 326.623 karar alıntısı · 21.371 dosya.
+Derleyen: Av. Hakan Dimdik (x.com/hakandimdik). 218 derleme · 214.938 sayfa · 330.531 karar alıntısı · 21.636 dosya.
 Metinler derleyenin seçtiği alıntılardır, kararın tamamı değildir; künyelerin çoğunda esas numarası ve tarih yoktur. Kullanmadan önce resmî kaynaktan doğrulayın. Kılavuz: [AGENTS.md](../AGENTS.md).
 
 Ana bölüm başlıkları için derlemelerin içindekiler bağlantılarını açın.
@@ -92,7 +92,7 @@ Ana bölüm başlıkları için derlemelerin içindekiler bağlantılarını aç
 
 ### Kira Hukuku (16 cilt)
 - [V8 Cilt I](../md/kira-v8-c1/00-icindekiler.md) Türler, Taraflar, Süre ve Şekil — 1.576 karar
-- [V8 Cilt II](../md/kira-v8-c2/00-icindekiler.md) Konut ve Çatılı İşyeri, Bedel ve Yan Gider — 1.438 karar
+- [V8 Cilt II](../md/kira-v8-c2/00-icindekiler.md) Konut ve Çatılı İşyeri, Bedel ve Yan Gider — 1.439 karar
 - [V8 Cilt III](../md/kira-v8-c3/00-icindekiler.md) Sona Erme ve İade — 1.239 karar
 - [V8 Cilt IV](../md/kira-v8-c4/00-icindekiler.md) Zamanaşımı, Tahliye Taahhüdü ve Özel Durumlar — 889 karar
 - [V8 Cilt V](../md/kira-v8-c5/00-icindekiler.md) Alternatif Çözüm Yolları — 376 karar
@@ -169,6 +169,15 @@ Ana bölüm başlıkları için derlemelerin içindekiler bağlantılarını aç
 - [Cilt IV](../md/imar-ihya-c4/00-icindekiler.md) — 578 karar
 - [Cilt V](../md/imar-ihya-c5/00-icindekiler.md) — 3.008 karar
 
+### Kentsel Dönüşüm (7 cilt)
+- [Cilt I](../md/kentsel-donusum-c1/00-icindekiler.md) Genel Esaslar ve Riskli Yapı — 89 karar
+- [Cilt II](../md/kentsel-donusum-c2/00-icindekiler.md) Riskli Alan ve Rezerv Yapı Alanı — 126 karar
+- [Cilt III](../md/kentsel-donusum-c3/00-icindekiler.md) Maliklerin Karar Alması ve Pay Satışı — 126 karar
+- [Cilt IV](../md/kentsel-donusum-c4/00-icindekiler.md) Tahliye, Yıkım ve Yüklenici — 119 karar
+- [Cilt V](../md/kentsel-donusum-c5/00-icindekiler.md) Hak Sahipliği, Kamulaştırma ve İmar — 188 karar
+- [Cilt VI](../md/kentsel-donusum-c6/00-icindekiler.md) Diğer Rejimler, Vergi ve Anayasal Boyut — 151 karar
+- [Cilt VII](../md/kentsel-donusum-c7/00-icindekiler.md) Yargılama Usulü — 228 karar
+
 ## Aile ve miras hukuku
 
 ### Boşanma Davalarına İlişkin Emsal Kararlar — [md/bosanma/](../md/bosanma/00-icindekiler.md)
@@ -182,6 +191,10 @@ Ana bölüm başlıkları için derlemelerin içindekiler bağlantılarını aç
 
 ### Nafakaya İlişkin Emsal Kararlar — [md/nafaka/](../md/nafaka/00-icindekiler.md)
 2.505 s. · 4.008 karar · 236 dosya · 8,7 MB · sürüm: –
+
+### Tenkis (2 cilt)
+- [Cilt I](../md/tenkis-c1/00-icindekiler.md) Koşullar, Kazandırmalar ve Hesaplama — 1.613 karar
+- [Cilt II](../md/tenkis-c2/00-icindekiler.md) Yerine Getirme, Süreler, Usul ve İnfaz — 1.267 karar
 
 ## İcra ve iflas hukuku
 

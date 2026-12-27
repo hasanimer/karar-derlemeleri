@@ -1,0 +1,64 @@
+Dosya        : Kentsel_Donusum_Emsal_Kararlar_Cilt_II.pdf
+Sayfa        : 103 (incelenen: 3–103) | Üretici: LibreOffice 24.2 | Başlık: Kentsel Dönüşüme İlişkin Emsal Kararlar - Cilt II
+Metin        : sayfa başına ortanca 3003 karakter; yalnız görselden oluşan sayfa: 0/101
+Yer imi      : 12 (ilki s. 3: §3. RİSKLİ ALAN)
+İçindekiler  : bulunamadı
+Üst/altbilgi (atılacak): 'Sayfa # / #'×101
+Gövde stili  : 11.5
+Başlık adayları (stil → düzey | satır sayısı | ilk örnek):
+      16b → 1 [yer imi] |      2 | s.3: §3. RİSKLİ ALAN
+      13b → 2 [yer imi] |     13 | s.3: I. RİSKLİ ALAN İLANININ KOŞULLARI (6306 SAYILI KANUN m. 2)
+    11.5b → 3 |    110 | s.3: Danıştay İDDK 2025/707 E., 2025/1266 K.:
+Paragraf     : satır sonu boşluk %81, sağ kenara dayanan %81 → kip: space
+Örneklem (15 sayfa): 0 görsel, 0 tablo
+Uyarılar     : yok
+Sonuç        : UYGUN
+=== convert (start-page 3 )
+Yazıldı      : ara/Kentsel_Donusum_Emsal_Kararlar_Cilt_II/Kentsel_Donusum_Emsal_Kararlar_Cilt_II.md (0.3 MB)
+Sayfa aralığı: 3–103
+Başlıklar    : h1: 2, h2: 10, h3: 110 | paragraf: 767 | liste maddesi: 16 | aralıktaki yer imi: 12
+Başlık eşlemi: {'16b': 1, '13b': 2, '11.5b': 3} | paragraf kipi: space
+Atılan satır : üst/altbilgi 101, --drop 0, içindekiler 0, döndürülmüş 0
+  üst/altbilgi: 'Sayfa # / #'×101
+=== verify
+Karşılaştırma motoru: pdftotext -raw | sayfa 3–103
+Karakter (boşluksuz) : PDF 264362 | MD 264362
+Bilerek atılan, karşılaştırma dışı: üst/altbilgi 101 satır / 1108 karakter
+  üst/altbilgi: 'Sayfa # / #'×101
+PDF'te olup MD'de olmayan : 0 yer, 0 karakter
+MD'de olup PDF'te olmayan : 0 yer, 0 karakter
+Tek karakter farkı        : 0
+Sonuç: TAM EŞLEŞME — fark oranı %0.0000
+Not: bu denetim metnin eksiksizliğini ölçer; paragraf sınırlarını, başlık düzeylerini, sözcük arası boşlukları ve bilerek atılan satırların doğru seçilip seçilmediğini ölçmez.
+=== exit 0
+=== yapi satirlar
+# ek/<ad>.satirlar.tsv ile sınıflandırmadan önce değiştirilen kaynak satırları
+# satır	kaynakta	yerine
+27	- **Danıştay İDDK 2024/1692 E., 2024/2527 K**.1:	### Danıştay İDDK 2024/1692 E., 2024/2527 K.
+127	- **Danıştay İDDK 2023/848 E., 2023/844 K**.2:	### Danıştay İDDK 2023/848 E., 2023/844 K.
+447	- **Uyuşmazlık Mahkemesi Hukuk Bölümü 2024/413 E., 2024/333 K**.3:	### Uyuşmazlık Mahkemesi Hukuk Bölümü 2024/413 E., 2024/333 K.
+515	- **Danıştay 4. D. 2023/13474 E., 2025/724 K**.4, 5:	### Danıştay 4. D. 2023/13474 E., 2025/724 K.
+611	- **Danıştay İDDK 2024/1692 E., 2024/2527 K**.6:	### Danıştay İDDK 2024/1692 E., 2024/2527 K.
+743	- **AYM İkinci Bölüm, 14.09.2021 tarihli, 2018/16483 Başvuru No**7:	### AYM İkinci Bölüm, 14.09.2021 tarihli, 2018/16483 Başvuru No
+753	- **AYM 15.11.2017 tarihli, 2016/133 E., 2017/155 K**.8:	### AYM 15.11.2017 tarihli, 2016/133 E., 2017/155 K.
+779	- **AYM 27.02.2014 tarihli, 2012/87 E., 2014/41 K**.9:	### AYM 27.02.2014 tarihli, 2012/87 E., 2014/41 K.
+1007	- **Danıştay 6. D. 2021/4473 E., 2025/68 K**.10:	### Danıştay 6. D. 2021/4473 E., 2025/68 K.
+1117	- **Danıştay İDDK 2025/563 E., 2025/1145 K**.11:	### Danıştay İDDK 2025/563 E., 2025/1145 K.
+1209	- **Danıştay 4. D. 2023/13474 E., 2025/724 K**.12, 13:	### Danıştay 4. D. 2023/13474 E., 2025/724 K.
+1277	- **Danıştay 6. D. 2023/1430 E., 2024/986 K**.14:	### Danıştay 6. D. 2023/1430 E., 2024/986 K.
+1353	- **Danıştay İDDK 2020/2134 E., 2021/1582 K**.15:	### Danıştay İDDK 2020/2134 E., 2021/1582 K.
+1367	- **Danıştay İDDK 2020/2135 E., 2021/1583 K**.16:	### Danıştay İDDK 2020/2135 E., 2021/1583 K.
+1385	- **Danıştay 6. D. 2023/1430 E., 2024/986 K**.17, 18:	### Danıştay 6. D. 2023/1430 E., 2024/986 K.
+1495	- **Danıştay 6. D. 2023/6447 E., 2024/2602 K**.19:	### Danıştay 6. D. 2023/6447 E., 2024/2602 K.
+=== yapi basliklar
+# kural 0 (ek/<ad>.basliklar.tsv), 6 (rakamsız BÜYÜK HARF -> KONU) ve 7 (hiçbir kalıba uymayan) kararları
+# satır	düzey	sınıf	kural	metin
+(yok)
+=== yapi
+kod: kentsel-donusum-c2
+KONU: 12  KUNYE: 126  ALT: 0  GOVDE: 0
+metinsiz künye: 0  konu notu: 0  tekrar (tekrar_sira > 0): 19
+dosya: 11  bayt: 351711  en büyük dosya: 48747
+tür: aym=4  danistay=121  uyusmazlik=1
+bayrak: (yok)
+KVKK maskesi (ek/maske.tsv): 0 değişiklik, 0 kayıt

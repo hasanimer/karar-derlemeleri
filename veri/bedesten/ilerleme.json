@@ -1,12 +1,12 @@
 {
- "baglanti_aktif": 275812,
+ "baglanti_aktif": 279263,
  "baglanti_kaldirilan": 34,
- "baglanti_mrfg_id": 275846,
+ "baglanti_mrfg_id": 279297,
  "bedesten_kontrol": {
-  "tutar": 7073
+  "tutar": 7093
  },
- "bedesten_kontrol_edilen": 7073,
- "cok_aday": 217,
+ "bedesten_kontrol_edilen": 7093,
+ "cok_aday": 224,
  "derleme": {
   "adi-ortaklik": {
    "eslesmedi": 79,
@@ -560,6 +560,50 @@
    "kesin": 1292,
    "olasi": 152
   },
+  "kentsel-donusum-c1": {
+   "eslesmedi": 18,
+   "kapsam_disi": 2,
+   "kesin": 61,
+   "olasi": 8
+  },
+  "kentsel-donusum-c2": {
+   "eslesmedi": 11,
+   "kapsam_disi": 5,
+   "kesin": 105,
+   "olasi": 5
+  },
+  "kentsel-donusum-c3": {
+   "eslesmedi": 19,
+   "hatali_kunye": 1,
+   "kapsam_disi": 8,
+   "kesin": 77,
+   "olasi": 21
+  },
+  "kentsel-donusum-c4": {
+   "eslesmedi": 19,
+   "kapsam_disi": 20,
+   "kesin": 67,
+   "olasi": 13
+  },
+  "kentsel-donusum-c5": {
+   "eslesmedi": 11,
+   "kapsam_disi": 23,
+   "kesin": 152,
+   "olasi": 2
+  },
+  "kentsel-donusum-c6": {
+   "eslesmedi": 8,
+   "kapsam_disi": 19,
+   "kesin": 121,
+   "olasi": 3
+  },
+  "kentsel-donusum-c7": {
+   "eslesmedi": 20,
+   "hatali_kunye": 8,
+   "kapsam_disi": 42,
+   "kesin": 149,
+   "olasi": 9
+  },
   "kira": {
    "cok_aday": 6,
    "eslesmedi": 663,
@@ -625,8 +669,8 @@
    "cok_aday": 1,
    "eslesmedi": 57,
    "hatali_kunye": 3,
-   "kesin": 1359,
-   "olasi": 18
+   "kesin": 1361,
+   "olasi": 17
   },
   "kira-v8-c3": {
    "eslesmedi": 43,
@@ -921,6 +965,17 @@
    "kesin": 328,
    "olasi": 13
   },
+  "tenkis-c1": {
+   "cok_aday": 4,
+   "eslesmedi": 97,
+   "kesin": 1511,
+   "olasi": 1
+  },
+  "tenkis-c2": {
+   "cok_aday": 3,
+   "eslesmedi": 58,
+   "kesin": 1206
+  },
   "trafik": {
    "cok_aday": 1,
    "eslesmedi": 61,
@@ -1156,44 +1211,45 @@
    "olasi": 5
   }
  },
- "eslesmedi": 20864,
- "hatali_kunye": 97,
- "islenen": 326881,
- "kapsam_disi": 19501,
+ "eslesmedi": 21125,
+ "hatali_kunye": 106,
+ "islenen": 330789,
+ "kapsam_disi": 19620,
  "kaynak": "hf:mrfg/turkish-court-decisions@e9062174adcdee8386b94cebd01df7264268e86b",
  "nedenler": {
-  "2_aday": 217,
-  "alinti_kismen_uyuyor": 13,
+  "2_aday": 224,
+  "alinti_kismen_uyuyor": 73,
   "alinti_uyusmuyor": 7,
   "alinti_yok": 1174,
-  "esas_veya_tarih_uyusmuyor": 1746,
-  "hatali_kunye": 97,
-  "kapsam_disi": 19501,
+  "esas_veya_tarih_uyusmuyor": 1855,
+  "hatali_kunye": 106,
+  "kapsam_disi": 19620,
   "kisa_alinti": 63,
   "metin_numarasi_farkli": 473,
-  "metinde_karar_no_yok": 8633,
-  "veri_setinde_anahtar_yok": 19111
+  "metinde_karar_no_yok": 8634,
+  "veri_setinde_anahtar_yok": 19263
  },
- "olasi": 10356,
- "son_checkpoint": "parti 32-36 (43.751 kayıt) 2026-12-24",
+ "olasi": 10417,
+ "son_checkpoint": "parti 37 (3.909 kayıt) 2026-12-27",
  "son_commit": null,
  "son_push": null,
- "toplam_kunye": 326881,
+ "toplam_kunye": 330789,
  "tur": {
   "aym": {
-   "kapsam_disi": 1941
+   "kapsam_disi": 1980
   },
   "bam": {
-   "eslesmedi": 11449,
+   "eslesmedi": 11450,
    "hatali_kunye": 33,
-   "kesin": 55786,
-   "olasi": 9148
+   "kesin": 55796,
+   "olasi": 9151
   },
   "danistay": {
    "cok_aday": 2,
-   "eslesmedi": 1427,
-   "hatali_kunye": 4,
-   "kesin": 13029
+   "eslesmedi": 1524,
+   "hatali_kunye": 13,
+   "kesin": 13634,
+   "olasi": 35
   },
   "ilk-derece": {
    "kapsam_disi": 69
@@ -1205,17 +1261,17 @@
    "kapsam_disi": 2337
   },
   "uyusmazlik": {
-   "kapsam_disi": 109
+   "kapsam_disi": 189
   },
   "yabanci": {
    "kapsam_disi": 14787
   },
   "yargitay": {
-   "cok_aday": 215,
-   "eslesmedi": 7988,
+   "cok_aday": 222,
+   "eslesmedi": 8151,
    "hatali_kunye": 60,
-   "kesin": 207031,
-   "olasi": 1208
+   "kesin": 209867,
+   "olasi": 1231
   }
  },
  "url_bicimi": "https://mevzuat.adalet.gov.tr/ictihat/{documentId}",

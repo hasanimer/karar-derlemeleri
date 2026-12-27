@@ -10,7 +10,7 @@ konu:
   - "C. DİĞER KARARLAR"
 bolum: "01-03-03-03"
 parca: "1/4"
-sira: "1313-1339"
+sira: "1314-1340"
 karar_sayisi: 27
 sonraki: "kira-v8-c2.01-03-03-03.002.md"
 kaynak_pdf: "https://drive.google.com/file/d/1JHDE2dwhVaFtVw888e_t84p5azxa-Yd_/view"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. DİĞER KARARLAR
 
-> Av. Hakan Dimdik, "Kira Hukuku Emsal Kararlar V8 — Cilt II" › BİRİNCİ BÖLÜM: KİRA HUKUKU İLE İLGİLİ TEMEL BİLGİLER › §7. YAN GİDER › III. AİDAT VE ORTAK GİDERLER › C. DİĞER KARARLAR · parça 1/4 · sıra 1313-1339. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Kira Hukuku Emsal Kararlar V8 — Cilt II" › BİRİNCİ BÖLÜM: KİRA HUKUKU İLE İLGİLİ TEMEL BİLGİLER › §7. YAN GİDER › III. AİDAT VE ORTAK GİDERLER › C. DİĞER KARARLAR · parça 1/4 · sıra 1314-1340. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Yargıtay HGK 2017/124 K.
 

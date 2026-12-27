@@ -10,7 +10,7 @@ konu:
   - "C. YASAKTAN ÖNCE KURULAN SÖZLEŞMELER"
 bolum: "01-02-03-03"
 parca: "1/1"
-sira: "786-796"
+sira: "787-797"
 karar_sayisi: 11
 kaynak_pdf: "https://drive.google.com/file/d/1JHDE2dwhVaFtVw888e_t84p5azxa-Yd_/view"
 uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künyelerin çoğunda esas numarası ve tarih yoktur. Kullanmadan önce kararın tam metnini resmî kaynaktan doğrulayın."
@@ -18,7 +18,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # C. YASAKTAN ÖNCE KURULAN SÖZLEŞMELER
 
-> Av. Hakan Dimdik, "Kira Hukuku Emsal Kararlar V8 — Cilt II" › BİRİNCİ BÖLÜM: KİRA HUKUKU İLE İLGİLİ TEMEL BİLGİLER › §6. KİRA BEDELİ › III. DÖVİZLE SÖZLEŞME YAPMA YASAĞI › C. YASAKTAN ÖNCE KURULAN SÖZLEŞMELER · parça 1/1 · sıra 786-796. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Kira Hukuku Emsal Kararlar V8 — Cilt II" › BİRİNCİ BÖLÜM: KİRA HUKUKU İLE İLGİLİ TEMEL BİLGİLER › §6. KİRA BEDELİ › III. DÖVİZLE SÖZLEŞME YAPMA YASAĞI › C. YASAKTAN ÖNCE KURULAN SÖZLEŞMELER · parça 1/1 · sıra 787-797. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Yargıtay İBK 2020/11 E., 2021/4 K.
 

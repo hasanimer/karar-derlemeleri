@@ -10,7 +10,7 @@ konu:
   - "E. DİĞER KARARLAR"
 bolum: "01-02-03-05"
 parca: "4/6"
-sira: "950-973"
+sira: "951-974"
 karar_sayisi: 24
 onceki: "kira-v8-c2.01-02-03-05.003.md"
 sonraki: "kira-v8-c2.01-02-03-05.005.md"
@@ -20,7 +20,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # E. DİĞER KARARLAR
 
-> Av. Hakan Dimdik, "Kira Hukuku Emsal Kararlar V8 — Cilt II" › BİRİNCİ BÖLÜM: KİRA HUKUKU İLE İLGİLİ TEMEL BİLGİLER › §6. KİRA BEDELİ › III. DÖVİZLE SÖZLEŞME YAPMA YASAĞI › E. DİĞER KARARLAR · parça 4/6 · sıra 950-973. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Kira Hukuku Emsal Kararlar V8 — Cilt II" › BİRİNCİ BÖLÜM: KİRA HUKUKU İLE İLGİLİ TEMEL BİLGİLER › §6. KİRA BEDELİ › III. DÖVİZLE SÖZLEŞME YAPMA YASAĞI › E. DİĞER KARARLAR · parça 4/6 · sıra 951-974. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Yargıtay 3. HD 2010/21643 K.
 

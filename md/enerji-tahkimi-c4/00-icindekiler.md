@@ -9,7 +9,7 @@ karar_sayisi: 146
 dosya_sayisi: 22
 kaynak_pdf: "https://drive.google.com/file/d/1dMPDCZ-bT2Gm3kad6zeFSRPuckYdD5wC/view"
 paylasim: "https://x.com/hakandimdik/status/2135623588631756899"
-surum_tarihi: "2026-12-23"
+surum_tarihi: "2026-12-27"
 dogrulama: "tam eşleşme"
 durum: "guncel"
 uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künyelerin çoğunda esas numarası ve tarih yoktur. Kullanmadan önce kararın tam metnini resmî kaynaktan doğrulayın."

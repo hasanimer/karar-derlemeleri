@@ -11,15 +11,15 @@ konu:
   - "*1. KİRA BEDELİNE İLİŞKİN TEMERRÜT FAİZİ YASAL FAİZ ORANININ YÜZDE YÜZ FAZLASINA KADAR OLABİLİR*"
 bolum: "01-02-01-05-01"
 parca: "1/1"
-sira: "708-710"
-karar_sayisi: 3
+sira: "708-711"
+karar_sayisi: 4
 kaynak_pdf: "https://drive.google.com/file/d/1JHDE2dwhVaFtVw888e_t84p5azxa-Yd_/view"
 uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künyelerin çoğunda esas numarası ve tarih yoktur. Kullanmadan önce kararın tam metnini resmî kaynaktan doğrulayın."
 ---
 
 # *1. KİRA BEDELİNE İLİŞKİN TEMERRÜT FAİZİ YASAL FAİZ ORANININ YÜZDE YÜZ FAZLASINA KADAR OLABİLİR*
 
-> Av. Hakan Dimdik, "Kira Hukuku Emsal Kararlar V8 — Cilt II" › BİRİNCİ BÖLÜM: KİRA HUKUKU İLE İLGİLİ TEMEL BİLGİLER › §6. KİRA BEDELİ › I. KİRA BEDELİNİ ÖDEME BORCU › E. KİRA BEDELİNDE FAİZ › *1. KİRA BEDELİNE İLİŞKİN TEMERRÜT FAİZİ YASAL FAİZ ORANININ YÜZDE YÜZ FAZLASINA KADAR OLABİLİR* · parça 1/1 · sıra 708-710. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Kira Hukuku Emsal Kararlar V8 — Cilt II" › BİRİNCİ BÖLÜM: KİRA HUKUKU İLE İLGİLİ TEMEL BİLGİLER › §6. KİRA BEDELİ › I. KİRA BEDELİNİ ÖDEME BORCU › E. KİRA BEDELİNDE FAİZ › *1. KİRA BEDELİNE İLİŞKİN TEMERRÜT FAİZİ YASAL FAİZ ORANININ YÜZDE YÜZ FAZLASINA KADAR OLABİLİR* · parça 1/1 · sıra 708-711. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Yargıtay 3. HD 2025/1147 K.
 
@@ -29,13 +29,17 @@ Hal böyle olunca, Mahkemece; tarafların hür iradeleri ile kararlaştırdıkla
 
 ## Yargıtay 3. HD 2019/7004 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/544854900)
+
 Davacı; davalı ile aralarında uzun dönem araç kiralama sözleşmesi düzenlendiğini, kira sözleşmesinin 10/c maddesi uyarınca; haklı bir sebep olmaksızın sözleşmeyi fesheden ya da kusuru ile sözleşmenin feshine sebep olan tarafın, kalan süreye karşılık gelen kira bedelinin yarısı kadar meblağı karşı tarafa cezai şart bedeli olarak ödeyeceğinin ve bu tutarın 6 aylık kira bedelinden az, bir yıllık kira bedelinden fazla olamayacağının kararlaştırıldığını; sözleşmeye konu her bir aracın aylık kira bedelinin 950,00 TL + KDV olduğunu, kiralanan araçların davalı kiracı tarafından erken teslim edildiğini, erken teslim nedeniyle bahse konu cezai şart bedelinin tahsili amacıyla İstanbul 7. İcra Müdürlüğü'nün 2014/22804 E. …
 
 … Hal böyle olunca, mahkemece; tarafların hür iradeleri ile kararlaştırdıkları sözleşme şartlarının geçerli olduğu, tarafları bağlayacağı, davalının sözleşmeyi haklı nedenle feshettiğine yönelik savunmasını ispatlayamadığı, sözleşmeye konu kiralanan araçların kira süresi sona ermeden erken teslim edildiği , sözleşme uyarınca davacı kiraya verenin cezai şart isteminde bulunabileceği dikkate alınarak, davanın kabulüne karar verilmesi gerekirken; yanılgılı değerlendirme sonucu yazılı şekilde hüküm tesisi doğru görülmemiş, bozmayı gerektirmiştir. …
 
 … SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile hükmün HUMK'nun 428. maddesi gereğince davacı yararına BOZULMASINA …
 
-- Yargıtay 8. HD 2017/15084 K.:
+## Yargıtay 8. HD 2017/15084 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/381534600)
 
 “Takibe dayanak kira sözleşmesi Hususi Şartlar Bölümü 4. maddesinde kira
 

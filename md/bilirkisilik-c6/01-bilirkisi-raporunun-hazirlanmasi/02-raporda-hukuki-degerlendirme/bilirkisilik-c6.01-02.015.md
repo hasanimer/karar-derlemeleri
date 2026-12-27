@@ -14,6 +14,7 @@ onceki: "bilirkisilik-c6.01-02.014.md"
 sonraki: "bilirkisilik-c6.01-02.016.md"
 kaynak_pdf: "https://drive.google.com/file/d/1z_FHfB9VBDFpLS9Y2IZdRdEUdL_erwA2/view"
 uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künyelerin çoğunda esas numarası ve tarih yoktur. Kullanmadan önce kararın tam metnini resmî kaynaktan doğrulayın."
+devam: "Bursa Bilirkişilik Bölge Kurulu 2019/197 K. (sıra 122)"
 ---
 
 # II. RAPORDA HUKUKİ DEĞERLENDİRME YAPILAMAMASI

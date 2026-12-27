@@ -10,7 +10,7 @@ konu:
   - "D. DÖVİZLE ÖDEMEDE KUR"
 bolum: "01-02-03-04"
 parca: "1/5"
-sira: "797-816"
+sira: "798-817"
 karar_sayisi: 20
 sonraki: "kira-v8-c2.01-02-03-04.002.md"
 kaynak_pdf: "https://drive.google.com/file/d/1JHDE2dwhVaFtVw888e_t84p5azxa-Yd_/view"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # D. DÖVİZLE ÖDEMEDE KUR
 
-> Av. Hakan Dimdik, "Kira Hukuku Emsal Kararlar V8 — Cilt II" › BİRİNCİ BÖLÜM: KİRA HUKUKU İLE İLGİLİ TEMEL BİLGİLER › §6. KİRA BEDELİ › III. DÖVİZLE SÖZLEŞME YAPMA YASAĞI › D. DÖVİZLE ÖDEMEDE KUR · parça 1/5 · sıra 797-816. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Kira Hukuku Emsal Kararlar V8 — Cilt II" › BİRİNCİ BÖLÜM: KİRA HUKUKU İLE İLGİLİ TEMEL BİLGİLER › §6. KİRA BEDELİ › III. DÖVİZLE SÖZLEŞME YAPMA YASAĞI › D. DÖVİZLE ÖDEMEDE KUR · parça 1/5 · sıra 798-817. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Yargıtay HGK 2023/937 K.
 

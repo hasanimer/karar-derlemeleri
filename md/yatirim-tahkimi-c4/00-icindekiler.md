@@ -9,7 +9,7 @@ karar_sayisi: 2039
 dosya_sayisi: 287
 kaynak_pdf: "https://drive.google.com/file/d/1RY-syQ4PrUbLY1CKIo12gLqLicd7AiPJ/view"
 paylasim: "https://x.com/hakandimdik/status/2134952077528871060"
-surum_tarihi: "2026-12-23"
+surum_tarihi: "2026-12-27"
 dogrulama: "kabul edilebilir"
 durum: "guncel"
 uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künyelerin çoğunda esas numarası ve tarih yoktur. Kullanmadan önce kararın tam metnini resmî kaynaktan doğrulayın."

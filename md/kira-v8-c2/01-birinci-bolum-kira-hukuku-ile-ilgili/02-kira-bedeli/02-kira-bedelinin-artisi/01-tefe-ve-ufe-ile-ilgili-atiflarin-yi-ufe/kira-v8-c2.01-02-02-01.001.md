@@ -10,7 +10,7 @@ konu:
   - "A. TEFE VE ÜFE İLE İLGİLİ ATIFLARIN Yİ-ÜFE’YE YAPILMIŞ SAYILIR"
 bolum: "01-02-02-01"
 parca: "1/1"
-sira: "742-742"
+sira: "743-743"
 karar_sayisi: 1
 kaynak_pdf: "https://drive.google.com/file/d/1JHDE2dwhVaFtVw888e_t84p5azxa-Yd_/view"
 uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künyelerin çoğunda esas numarası ve tarih yoktur. Kullanmadan önce kararın tam metnini resmî kaynaktan doğrulayın."
@@ -18,7 +18,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # A. TEFE VE ÜFE İLE İLGİLİ ATIFLARIN Yİ-ÜFE’YE YAPILMIŞ SAYILIR
 
-> Av. Hakan Dimdik, "Kira Hukuku Emsal Kararlar V8 — Cilt II" › BİRİNCİ BÖLÜM: KİRA HUKUKU İLE İLGİLİ TEMEL BİLGİLER › §6. KİRA BEDELİ › II. KİRA BEDELİNİN ARTIŞI › A. TEFE VE ÜFE İLE İLGİLİ ATIFLARIN Yİ-ÜFE’YE YAPILMIŞ SAYILIR · parça 1/1 · sıra 742-742. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Kira Hukuku Emsal Kararlar V8 — Cilt II" › BİRİNCİ BÖLÜM: KİRA HUKUKU İLE İLGİLİ TEMEL BİLGİLER › §6. KİRA BEDELİ › II. KİRA BEDELİNİN ARTIŞI › A. TEFE VE ÜFE İLE İLGİLİ ATIFLARIN Yİ-ÜFE’YE YAPILMIŞ SAYILIR · parça 1/1 · sıra 743-743. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## İstanbul BAM 64. HD 2025/252 K.
 

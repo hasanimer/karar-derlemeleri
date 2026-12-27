@@ -10,7 +10,7 @@ konu:
   - "D. DÖVİZLE ÖDEMEDE KUR"
 bolum: "01-02-03-04"
 parca: "4/5"
-sira: "855-873"
+sira: "856-874"
 karar_sayisi: 19
 onceki: "kira-v8-c2.01-02-03-04.003.md"
 sonraki: "kira-v8-c2.01-02-03-04.005.md"
@@ -20,7 +20,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # D. DÖVİZLE ÖDEMEDE KUR
 
-> Av. Hakan Dimdik, "Kira Hukuku Emsal Kararlar V8 — Cilt II" › BİRİNCİ BÖLÜM: KİRA HUKUKU İLE İLGİLİ TEMEL BİLGİLER › §6. KİRA BEDELİ › III. DÖVİZLE SÖZLEŞME YAPMA YASAĞI › D. DÖVİZLE ÖDEMEDE KUR · parça 4/5 · sıra 855-873. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Kira Hukuku Emsal Kararlar V8 — Cilt II" › BİRİNCİ BÖLÜM: KİRA HUKUKU İLE İLGİLİ TEMEL BİLGİLER › §6. KİRA BEDELİ › III. DÖVİZLE SÖZLEŞME YAPMA YASAĞI › D. DÖVİZLE ÖDEMEDE KUR · parça 4/5 · sıra 856-874. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## İstanbul BAM 44. HD 2024/730 K.
 

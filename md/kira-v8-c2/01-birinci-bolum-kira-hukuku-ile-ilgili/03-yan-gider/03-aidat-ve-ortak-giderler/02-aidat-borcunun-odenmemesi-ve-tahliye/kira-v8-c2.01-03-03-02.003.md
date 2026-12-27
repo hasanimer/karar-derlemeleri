@@ -10,7 +10,7 @@ konu:
   - "B. AİDAT BORCUNUN ÖDENMEMESİ VE TAHLİYE"
 bolum: "01-03-03-02"
 parca: "3/3"
-sira: "1292-1312"
+sira: "1293-1313"
 karar_sayisi: 21
 onceki: "kira-v8-c2.01-03-03-02.002.md"
 kaynak_pdf: "https://drive.google.com/file/d/1JHDE2dwhVaFtVw888e_t84p5azxa-Yd_/view"
@@ -19,7 +19,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # B. AİDAT BORCUNUN ÖDENMEMESİ VE TAHLİYE
 
-> Av. Hakan Dimdik, "Kira Hukuku Emsal Kararlar V8 — Cilt II" › BİRİNCİ BÖLÜM: KİRA HUKUKU İLE İLGİLİ TEMEL BİLGİLER › §7. YAN GİDER › III. AİDAT VE ORTAK GİDERLER › B. AİDAT BORCUNUN ÖDENMEMESİ VE TAHLİYE · parça 3/3 · sıra 1292-1312. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Kira Hukuku Emsal Kararlar V8 — Cilt II" › BİRİNCİ BÖLÜM: KİRA HUKUKU İLE İLGİLİ TEMEL BİLGİLER › §7. YAN GİDER › III. AİDAT VE ORTAK GİDERLER › B. AİDAT BORCUNUN ÖDENMEMESİ VE TAHLİYE · parça 3/3 · sıra 1293-1313. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Yargıtay 6. HD 2012/10232 K.
 

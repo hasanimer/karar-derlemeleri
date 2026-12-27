@@ -10,7 +10,7 @@ konu:
   - "A. 32 SAYILI KARARA GÖRE YASAĞIN KAPSAMI"
 bolum: "01-02-03-01"
 parca: "1/1"
-sira: "751-764"
+sira: "752-765"
 karar_sayisi: 14
 kaynak_pdf: "https://drive.google.com/file/d/1JHDE2dwhVaFtVw888e_t84p5azxa-Yd_/view"
 uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künyelerin çoğunda esas numarası ve tarih yoktur. Kullanmadan önce kararın tam metnini resmî kaynaktan doğrulayın."
@@ -18,7 +18,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # A. 32 SAYILI KARARA GÖRE YASAĞIN KAPSAMI
 
-> Av. Hakan Dimdik, "Kira Hukuku Emsal Kararlar V8 — Cilt II" › BİRİNCİ BÖLÜM: KİRA HUKUKU İLE İLGİLİ TEMEL BİLGİLER › §6. KİRA BEDELİ › III. DÖVİZLE SÖZLEŞME YAPMA YASAĞI › A. 32 SAYILI KARARA GÖRE YASAĞIN KAPSAMI · parça 1/1 · sıra 751-764. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Kira Hukuku Emsal Kararlar V8 — Cilt II" › BİRİNCİ BÖLÜM: KİRA HUKUKU İLE İLGİLİ TEMEL BİLGİLER › §6. KİRA BEDELİ › III. DÖVİZLE SÖZLEŞME YAPMA YASAĞI › A. 32 SAYILI KARARA GÖRE YASAĞIN KAPSAMI · parça 1/1 · sıra 752-765. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Yargıtay 3. HD 2026/5424 K.
 

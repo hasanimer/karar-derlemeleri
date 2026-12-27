@@ -9,7 +9,7 @@ konu:
   - "II. KİRA BEDELİNİN ARTIŞI"
 bolum: "01-02-02"
 parca: "1/2"
-sira: "711-731"
+sira: "712-732"
 karar_sayisi: 21
 sonraki: "kira-v8-c2.01-02-02.002.md"
 kaynak_pdf: "https://drive.google.com/file/d/1JHDE2dwhVaFtVw888e_t84p5azxa-Yd_/view"
@@ -18,7 +18,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # II. KİRA BEDELİNİN ARTIŞI
 
-> Av. Hakan Dimdik, "Kira Hukuku Emsal Kararlar V8 — Cilt II" › BİRİNCİ BÖLÜM: KİRA HUKUKU İLE İLGİLİ TEMEL BİLGİLER › §6. KİRA BEDELİ › II. KİRA BEDELİNİN ARTIŞI · parça 1/2 · sıra 711-731. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Kira Hukuku Emsal Kararlar V8 — Cilt II" › BİRİNCİ BÖLÜM: KİRA HUKUKU İLE İLGİLİ TEMEL BİLGİLER › §6. KİRA BEDELİ › II. KİRA BEDELİNİN ARTIŞI · parça 1/2 · sıra 712-732. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Yargıtay HGK 2021/1058 K.
 

@@ -9,7 +9,7 @@ konu:
   - "II. ISITMA, AYDINLATMA, SU VE BENZERİ GİDERLER"
 bolum: "01-03-02"
 parca: "2/2"
-sira: "1200-1207"
+sira: "1201-1208"
 karar_sayisi: 8
 onceki: "kira-v8-c2.01-03-02.001.md"
 kaynak_pdf: "https://drive.google.com/file/d/1JHDE2dwhVaFtVw888e_t84p5azxa-Yd_/view"
@@ -18,7 +18,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # II. ISITMA, AYDINLATMA, SU VE BENZERİ GİDERLER
 
-> Av. Hakan Dimdik, "Kira Hukuku Emsal Kararlar V8 — Cilt II" › BİRİNCİ BÖLÜM: KİRA HUKUKU İLE İLGİLİ TEMEL BİLGİLER › §7. YAN GİDER › II. ISITMA, AYDINLATMA, SU VE BENZERİ GİDERLER · parça 2/2 · sıra 1200-1207. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Kira Hukuku Emsal Kararlar V8 — Cilt II" › BİRİNCİ BÖLÜM: KİRA HUKUKU İLE İLGİLİ TEMEL BİLGİLER › §7. YAN GİDER › II. ISITMA, AYDINLATMA, SU VE BENZERİ GİDERLER · parça 2/2 · sıra 1201-1208. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## İstanbul BAM 3. HD 2025/617 K.
 

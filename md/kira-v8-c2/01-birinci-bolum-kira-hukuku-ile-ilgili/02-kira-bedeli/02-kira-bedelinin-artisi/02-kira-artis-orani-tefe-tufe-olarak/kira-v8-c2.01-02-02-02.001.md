@@ -10,7 +10,7 @@ konu:
   - "B. KİRA ARTIŞ ORANI TEFE-TÜFE OLARAK KARARLAŞTIRILMIŞ İSE TÜFE’YE ÜSTÜNLÜK TANINMALIDIR"
 bolum: "01-02-02-02"
 parca: "1/1"
-sira: "743-745"
+sira: "744-746"
 karar_sayisi: 3
 kaynak_pdf: "https://drive.google.com/file/d/1JHDE2dwhVaFtVw888e_t84p5azxa-Yd_/view"
 uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künyelerin çoğunda esas numarası ve tarih yoktur. Kullanmadan önce kararın tam metnini resmî kaynaktan doğrulayın."
@@ -18,7 +18,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # B. KİRA ARTIŞ ORANI TEFE-TÜFE OLARAK KARARLAŞTIRILMIŞ İSE TÜFE’YE ÜSTÜNLÜK TANINMALIDIR
 
-> Av. Hakan Dimdik, "Kira Hukuku Emsal Kararlar V8 — Cilt II" › BİRİNCİ BÖLÜM: KİRA HUKUKU İLE İLGİLİ TEMEL BİLGİLER › §6. KİRA BEDELİ › II. KİRA BEDELİNİN ARTIŞI › B. KİRA ARTIŞ ORANI TEFE-TÜFE OLARAK KARARLAŞTIRILMIŞ İSE TÜFE’YE ÜSTÜNLÜK TANINMALIDIR · parça 1/1 · sıra 743-745. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Kira Hukuku Emsal Kararlar V8 — Cilt II" › BİRİNCİ BÖLÜM: KİRA HUKUKU İLE İLGİLİ TEMEL BİLGİLER › §6. KİRA BEDELİ › II. KİRA BEDELİNİN ARTIŞI › B. KİRA ARTIŞ ORANI TEFE-TÜFE OLARAK KARARLAŞTIRILMIŞ İSE TÜFE’YE ÜSTÜNLÜK TANINMALIDIR · parça 1/1 · sıra 744-746. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Ankara BAM 40. HD 2026/2311 K. (Yankı Büyüksezer)
 

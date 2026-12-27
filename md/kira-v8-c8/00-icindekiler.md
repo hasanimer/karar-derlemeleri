@@ -9,7 +9,7 @@ karar_sayisi: 2505
 dosya_sayisi: 170
 kaynak_pdf: "https://drive.google.com/file/d/1THcNJdXHX4b8MCVFcJ9r1XI8fpdnOlBH/view"
 paylasim: "https://x.com/hakandimdik/status/2135247645165646263"
-surum_tarihi: "2026-12-23"
+surum_tarihi: "2026-12-27"
 dogrulama: "tam eşleşme"
 durum: "guncel"
 uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künyelerin çoğunda esas numarası ve tarih yoktur. Kullanmadan önce kararın tam metnini resmî kaynaktan doğrulayın."

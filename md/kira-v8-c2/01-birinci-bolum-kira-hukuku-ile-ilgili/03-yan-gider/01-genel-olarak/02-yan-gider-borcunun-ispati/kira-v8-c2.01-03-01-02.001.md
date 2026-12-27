@@ -10,7 +10,7 @@ konu:
   - "B. YAN GİDER BORCUNUN İSPATI"
 bolum: "01-03-01-02"
 parca: "1/1"
-sira: "1082-1084"
+sira: "1083-1085"
 karar_sayisi: 3
 kaynak_pdf: "https://drive.google.com/file/d/1JHDE2dwhVaFtVw888e_t84p5azxa-Yd_/view"
 uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künyelerin çoğunda esas numarası ve tarih yoktur. Kullanmadan önce kararın tam metnini resmî kaynaktan doğrulayın."
@@ -18,7 +18,7 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # B. YAN GİDER BORCUNUN İSPATI
 
-> Av. Hakan Dimdik, "Kira Hukuku Emsal Kararlar V8 — Cilt II" › BİRİNCİ BÖLÜM: KİRA HUKUKU İLE İLGİLİ TEMEL BİLGİLER › §7. YAN GİDER › I. GENEL OLARAK › B. YAN GİDER BORCUNUN İSPATI · parça 1/1 · sıra 1082-1084. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Kira Hukuku Emsal Kararlar V8 — Cilt II" › BİRİNCİ BÖLÜM: KİRA HUKUKU İLE İLGİLİ TEMEL BİLGİLER › §7. YAN GİDER › I. GENEL OLARAK › B. YAN GİDER BORCUNUN İSPATI · parça 1/1 · sıra 1083-1085. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 ## Yargıtay 3. HD 2019/8882 K.
 

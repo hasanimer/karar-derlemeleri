@@ -1,0 +1,146 @@
+Dosya        : Kentsel_Donusum_Emsal_Kararlar_Cilt_III.pdf
+Sayfa        : 131 (incelenen: 3–131) | Üretici: LibreOffice 24.2 | Başlık: Kentsel Dönüşüme İlişkin Emsal Kararlar - Cilt III
+Metin        : sayfa başına ortanca 3291 karakter; yalnız görselden oluşan sayfa: 0/129
+Yer imi      : 12 (ilki s. 3: §5. MALİKLERİN KARAR ALMASI)
+İçindekiler  : bulunamadı
+Üst/altbilgi (atılacak): 'Sayfa # / #'×129
+Gövde stili  : 11.5
+Başlık adayları (stil → düzey | satır sayısı | ilk örnek):
+      16b → 1 [yer imi] |      2 | s.3: §5. MALİKLERİN KARAR ALMASI
+      13b → 2 [yer imi] |     13 | s.3: I. TOPLANTIYA ÇAĞRI VE KARAR TUTANAĞI
+    11.5b → 3 |     28 | s.6: Danıştay 6. D. 2022/5696 E., 2023/4725 K.:
+Paragraf     : satır sonu boşluk %82, sağ kenara dayanan %82 → kip: space
+Örneklem (15 sayfa): 0 görsel, 0 tablo
+Uyarılar     : yok
+Sonuç        : UYGUN
+=== convert (start-page 3 )
+Yazıldı      : ara/Kentsel_Donusum_Emsal_Kararlar_Cilt_III/Kentsel_Donusum_Emsal_Kararlar_Cilt_III.md (0.5 MB)
+Sayfa aralığı: 3–131
+Başlıklar    : h1: 2, h2: 10, h3: 28 | paragraf: 1047 | liste maddesi: 98 | aralıktaki yer imi: 12
+Başlık eşlemi: {'16b': 1, '13b': 2, '11.5b': 3} | paragraf kipi: space
+Atılan satır : üst/altbilgi 129, --drop 0, içindekiler 0, döndürülmüş 0
+  üst/altbilgi: 'Sayfa # / #'×129
+=== verify
+Karşılaştırma motoru: pdftotext -raw | sayfa 3–131
+Karakter (boşluksuz) : PDF 362582 | MD 362582
+Bilerek atılan, karşılaştırma dışı: üst/altbilgi 129 satır / 1444 karakter
+  üst/altbilgi: 'Sayfa # / #'×129
+PDF'te olup MD'de olmayan : 0 yer, 0 karakter
+MD'de olup PDF'te olmayan : 0 yer, 0 karakter
+Tek karakter farkı        : 0
+Sonuç: TAM EŞLEŞME — fark oranı %0.0000
+Not: bu denetim metnin eksiksizliğini ölçer; paragraf sınırlarını, başlık düzeylerini, sözcük arası boşlukları ve bilerek atılan satırların doğru seçilip seçilmediğini ölçmez.
+=== exit 0
+=== yapi satirlar
+# ek/<ad>.satirlar.tsv ile sınıflandırmadan önce değiştirilen kaynak satırları
+# satır	kaynakta	yerine
+11	- **Danıştay 4. D. 2023/11588 E., 2024/7646 K**.1:	### Danıştay 4. D. 2023/11588 E., 2024/7646 K.
+25	- **Danıştay 4. D. 2023/12146 E., 2023/5761 K**.2:	### Danıştay 4. D. 2023/12146 E., 2023/5761 K.
+45	- **Danıştay 4. D. 2023/12154 E., 2023/5141 K**.3, 4:	### Danıştay 4. D. 2023/12154 E., 2023/5141 K.
+101	- **Yargıtay 20. HD 2017/7402 K**.5:	### Yargıtay 20. HD 2017/7402 K.
+131	- **Danıştay 4. D. 2024/3731 E., 2025/1309 K**.6:	### Danıştay 4. D. 2024/3731 E., 2025/1309 K.
+153	- **Danıştay 4. D. 2024/2210 E., 2024/4472 K**.7:	### Danıştay 4. D. 2024/2210 E., 2024/4472 K.
+187	- **Danıştay 6. D. 2022/2843 E., 2023/4969 K**.8:	### Danıştay 6. D. 2022/2843 E., 2023/4969 K.
+261	- **Yargıtay 20. HD 2018/7186 K**.9, 10:	### Yargıtay 20. HD 2018/7186 K.
+279	- **Yargıtay 20. HD 2018/5517 K**.11, 12:	### Yargıtay 20. HD 2018/5517 K.
+309	- **Yargıtay 20. HD 2018/1198 K**.13:	### Yargıtay 20. HD 2018/1198 K.
+327	- **AYM Genel Kurul, 10.02.2022 tarihli, 2018/1567 Başvuru No**14:	### AYM Genel Kurul, 10.02.2022 tarihli, 2018/1567 Başvuru No
+335	- **AYM Birinci Bölüm, 15.09.2021 tarihli, 2018/14460 Başvuru No**15:	### AYM Birinci Bölüm, 15.09.2021 tarihli, 2018/14460 Başvuru No
+353	- **AYM İkinci Bölüm, 14.09.2021 tarihli, 2018/16483 Başvuru No**16:	### AYM İkinci Bölüm, 14.09.2021 tarihli, 2018/16483 Başvuru No
+365	- **AYM Birinci Bölüm, 30.06.2021 tarihli, 2018/1406 Başvuru No**17:	### AYM Birinci Bölüm, 30.06.2021 tarihli, 2018/1406 Başvuru No
+377	- **Danıştay İDDK 2023/2837 E., 2025/747 K**.18:	### Danıştay İDDK 2023/2837 E., 2025/747 K.
+405	- **Danıştay İDDK 2022/2496 E., 2023/308 K**.19:	### Danıştay İDDK 2022/2496 E., 2023/308 K.
+419	- **Danıştay 4. D. 2024/3976 E., 2025/6865 K**.20:	### Danıştay 4. D. 2024/3976 E., 2025/6865 K.
+443	- **Danıştay 4. D. 2025/2540 E., 2025/6713 K**.21:	### Danıştay 4. D. 2025/2540 E., 2025/6713 K.
+467	- **Danıştay 6. D. 2025/1689 E., 2025/3312 K**.22:	### Danıştay 6. D. 2025/1689 E., 2025/3312 K.
+491	- **Danıştay 4. D. 2024/659 E., 2025/1499 K**.23:	### Danıştay 4. D. 2024/659 E., 2025/1499 K.
+511	- **Danıştay 4. D. 2024/660 E., 2025/1503 K**.24:	### Danıştay 4. D. 2024/660 E., 2025/1503 K.
+521	- **Danıştay 4. D. 2023/13474 E., 2025/724 K**.25, 26:	### Danıştay 4. D. 2023/13474 E., 2025/724 K.
+547	- **Danıştay 4. D. 2024/2210 E., 2024/4472 K**.27:	### Danıştay 4. D. 2024/2210 E., 2024/4472 K.
+561	- **Danıştay 4. D. 2023/12599 E., 2023/6880 K**.28:	### Danıştay 4. D. 2023/12599 E., 2023/6880 K.
+587	- **Danıştay 6. D. 2022/6466 E., 2023/4726 K**.29:	### Danıştay 6. D. 2022/6466 E., 2023/4726 K.
+597	- **Danıştay 6. D. 2022/8923 E., 2023/3634 K**.30:	### Danıştay 6. D. 2022/8923 E., 2023/3634 K.
+623	- **Danıştay 6. D. 2021/6539 E., 2023/1879 K**.31:	### Danıştay 6. D. 2021/6539 E., 2023/1879 K.
+639	- **Danıştay 6. D. 2022/7131 E., 2022/10761 K**.32:	### Danıştay 6. D. 2022/7131 E., 2022/10761 K.
+663	- **Danıştay 6. D. 2020/8160 E., 2022/1324 K**.33:	### Danıştay 6. D. 2020/8160 E., 2022/1324 K.
+675	- **Danıştay 6. D. 2019/2536 E., 2022/1327 K**.34:	### Danıştay 6. D. 2019/2536 E., 2022/1327 K.
+693	- **Danıştay 6. D. 2019/17796 E., 2021/11061 K**.35:	### Danıştay 6. D. 2019/17796 E., 2021/11061 K.
+709	- **Yargıtay HGK 2019/1368 K**.36:	### Yargıtay HGK 2019/1368 K.
+717	- **Yargıtay 6. HD 2022/5086 K**.37:	### Yargıtay 6. HD 2022/5086 K.
+729	- **Yargıtay 11. HD 2021/3297 K**.38:	### Yargıtay 11. HD 2021/3297 K.
+755	- **Yargıtay 20. HD 2019/3134 K**.39, 40:	### Yargıtay 20. HD 2019/3134 K.
+769	- **Yargıtay 20. HD 2017/7402 K**.41:	### Yargıtay 20. HD 2017/7402 K.
+781	- **Yargıtay 14. HD 2016/1513 K**.42:	### Yargıtay 14. HD 2016/1513 K.
+839	- **Danıştay 4. D. 2023/13474 E., 2025/724 K**.43, 44:	### Danıştay 4. D. 2023/13474 E., 2025/724 K.
+861	- **Danıştay 4. D. 2023/11588 E., 2024/7646 K**.45:	### Danıştay 4. D. 2023/11588 E., 2024/7646 K.
+889	- **Danıştay 4. D. 2024/2046 E., 2026/577 K**.46:	### Danıştay 4. D. 2024/2046 E., 2026/577 K.
+909	- **Danıştay 4. D. 2023/11588 E., 2024/7646 K**.47:	### Danıştay 4. D. 2023/11588 E., 2024/7646 K.
+937	- **Yargıtay 5. HD 2025/17510 K**.48:	### Yargıtay 5. HD 2025/17510 K.
+957	- **Yargıtay 5. HD 2025/7778 K**.49:	### Yargıtay 5. HD 2025/7778 K.
+977	- **Yargıtay 5. HD 2021/6030 K**.50:	### Yargıtay 5. HD 2021/6030 K.
+993	- **Yargıtay 20. HD 2020/2069 K**.51:	### Yargıtay 20. HD 2020/2069 K.
+1005	- **Yargıtay 20. HD 2019/6900 K**.52:	### Yargıtay 20. HD 2019/6900 K.
+1023	- **Yargıtay 20. HD 2018/7186 K**.53, 54:	### Yargıtay 20. HD 2018/7186 K.
+1041	- **Yargıtay 20. HD 2018/6604 K**.55:	### Yargıtay 20. HD 2018/6604 K.
+1053	- **Yargıtay 20. HD 2018/4793 K**.56, 57:	### Yargıtay 20. HD 2018/4793 K.
+1073	- **Yargıtay 20. HD 2018/2721 K**.58, 59:	### Yargıtay 20. HD 2018/2721 K.
+1095	- **Yargıtay 20. HD 2018/1198 K**.60:	### Yargıtay 20. HD 2018/1198 K.
+1109	- **Yargıtay 20. HD 2017/10027 K**.61, 62:	### Yargıtay 20. HD 2017/10027 K.
+1135	- **Danıştay İDDK 2024/2651 E., 2025/467 K**.63:	### Danıştay İDDK 2024/2651 E., 2025/467 K.
+1149	- **Danıştay İDDK 2023/2808 E., 2025/468 K**.64:	### Danıştay İDDK 2023/2808 E., 2025/468 K.
+1185	- **AYM Birinci Bölüm, 15.09.2021 tarihli, 2018/14460 Başvuru No**65:	### AYM Birinci Bölüm, 15.09.2021 tarihli, 2018/14460 Başvuru No
+1199	- **Danıştay 4. D. 2024/3976 E., 2025/6865 K**.66:	### Danıştay 4. D. 2024/3976 E., 2025/6865 K.
+1243	- **Danıştay 4. D. 2025/1348 E., 2025/3362 K**.67:	### Danıştay 4. D. 2025/1348 E., 2025/3362 K.
+1265	- **Danıştay 4. D. 2024/2992 E., 2025/2511 K**.68:	### Danıştay 4. D. 2024/2992 E., 2025/2511 K.
+1289	- **Danıştay 4. D. 2024/3902 E., 2025/1507 K**.69:	### Danıştay 4. D. 2024/3902 E., 2025/1507 K.
+1309	- **Danıştay 4. D. 2024/3908 E., 2025/1508 K**.70:	### Danıştay 4. D. 2024/3908 E., 2025/1508 K.
+1355	- **Danıştay 4. D. 2023/11571 E., 2024/2018 K**.71:	### Danıştay 4. D. 2023/11571 E., 2024/2018 K.
+1377	- **Danıştay 4. D. 2023/11472 E., 2023/5928 K**.72, 73:	### Danıştay 4. D. 2023/11472 E., 2023/5928 K.
+1399	- **Danıştay 6. D. 2021/6539 E., 2023/1879 K**.74:	### Danıştay 6. D. 2021/6539 E., 2023/1879 K.
+1429	- **Danıştay 6. D. 2021/11028 E., 2022/4921 K**.75:	### Danıştay 6. D. 2021/11028 E., 2022/4921 K.
+1449	- **Danıştay 6. D. 2021/240 E., 2022/625 K**.76:	### Danıştay 6. D. 2021/240 E., 2022/625 K.
+1473	- **Danıştay 6. D. 2019/2534 E., 2020/11081 K**.77, 78:	### Danıştay 6. D. 2019/2534 E., 2020/11081 K.
+1493	- **Danıştay İDDK 2024/2651 E., 2025/467 K**.79:	### Danıştay İDDK 2024/2651 E., 2025/467 K.
+1507	- **Danıştay 4. D. 2024/3976 E., 2025/6865 K**.80:	### Danıştay 4. D. 2024/3976 E., 2025/6865 K.
+1533	- **Danıştay 4. D. 2025/2540 E., 2025/6713 K**.81:	### Danıştay 4. D. 2025/2540 E., 2025/6713 K.
+1557	- **Danıştay 4. D. 2024/660 E., 2025/1503 K**.82:	### Danıştay 4. D. 2024/660 E., 2025/1503 K.
+1571	- **Danıştay 4. D. 2024/659 E., 2025/1499 K**.83:	### Danıştay 4. D. 2024/659 E., 2025/1499 K.
+1591	- **Danıştay 4. D. 2023/13370 E., 2024/4186 K**.84:	### Danıştay 4. D. 2023/13370 E., 2024/4186 K.
+1609	- **Danıştay 4. D. 2023/11472 E., 2023/5928 K**.85:	### Danıştay 4. D. 2023/11472 E., 2023/5928 K.
+1619	- **Danıştay 4. D. 2023/12154 E., 2023/5141 K**.86, 87:	### Danıştay 4. D. 2023/12154 E., 2023/5141 K.
+1647	- **Danıştay 6. D. 2021/6539 E., 2023/1879 K**.88:	### Danıştay 6. D. 2021/6539 E., 2023/1879 K.
+1663	- **Danıştay 6. D. 2019/2534 E., 2020/11081 K**.89, 90:	### Danıştay 6. D. 2019/2534 E., 2020/11081 K.
+1681	- **AYM İkinci Bölüm, 14.09.2021 tarihli, 2018/16483 Başvuru No**91, 92:	### AYM İkinci Bölüm, 14.09.2021 tarihli, 2018/16483 Başvuru No
+1699	- **Danıştay İDDK 2023/2837 E., 2025/747 K**.93, 94:	### Danıştay İDDK 2023/2837 E., 2025/747 K.
+1747	- **Danıştay 4. D. 2025/1348 E., 2025/3362 K**.95:	### Danıştay 4. D. 2025/1348 E., 2025/3362 K.
+1765	- **Danıştay 4. D. 2024/2665 E., 2025/2510 K**.96:	### Danıştay 4. D. 2024/2665 E., 2025/2510 K.
+1791	- **Danıştay 4. D. 2023/12102 E., 2023/7055 K**.97:	### Danıştay 4. D. 2023/12102 E., 2023/7055 K.
+1809	- **Danıştay 4. D. 2023/12152 E., 2023/7053 K**.98:	### Danıştay 4. D. 2023/12152 E., 2023/7053 K.
+1833	- **Danıştay 4. D. 2023/11472 E., 2023/5928 K**.99, 100, 101:	### Danıştay 4. D. 2023/11472 E., 2023/5928 K.
+1847	- **Danıştay 6. D. 2022/8923 E., 2023/3634 K**.102, 103:	### Danıştay 6. D. 2022/8923 E., 2023/3634 K.
+1873	- **Danıştay 6. D. 2022/7131 E., 2022/10761 K**.104, 105:	### Danıştay 6. D. 2022/7131 E., 2022/10761 K.
+1897	- **Danıştay 6. D. 2022/45 E., 2022/345 K**.106, 107:	### Danıştay 6. D. 2022/45 E., 2022/345 K.
+1901	- **Danıştay 6. D. 2021/10559 E., 2021/14405 K**.108, 109:	### Danıştay 6. D. 2021/10559 E., 2021/14405 K.
+1919	- **Uyuşmazlık Mahkemesi Hukuk Bölümü 2020/548 E., 2020/639 K**.110:	### Uyuşmazlık Mahkemesi Hukuk Bölümü 2020/548 E., 2020/639 K.
+1933	- **AYM Birinci Bölüm, 15.09.2021 tarihli, 2018/14460 Başvuru No**111:	### AYM Birinci Bölüm, 15.09.2021 tarihli, 2018/14460 Başvuru No
+1945	- **Danıştay İDDK 2023/2837 E., 2025/747 K**.112:	### Danıştay İDDK 2023/2837 E., 2025/747 K.
+2015	- **Danıştay 4. D. 2025/1981 E., 2025/3361 K**.113:	### Danıştay 4. D. 2025/1981 E., 2025/3361 K.
+2041	- **Danıştay 4. D. 2024/2020 E., 2025/1915 K**.114:	### Danıştay 4. D. 2024/2020 E., 2025/1915 K.
+2061	- **Danıştay 4. D. 2023/11588 E., 2024/7646 K**.115:	### Danıştay 4. D. 2023/11588 E., 2024/7646 K.
+2083	- **Danıştay 4. D. 2023/12102 E., 2023/7055 K**.116:	### Danıştay 4. D. 2023/12102 E., 2023/7055 K.
+2101	- **Danıştay 4. D. 2023/11472 E., 2023/5928 K**.117, 118:	### Danıştay 4. D. 2023/11472 E., 2023/5928 K.
+2115	- **Danıştay 13. D. 2023/172 E., 2023/1486 K**.119:	### Danıştay 13. D. 2023/172 E., 2023/1486 K.
+2135	- **Danıştay 6. D. 2019/2543 E., 2022/1328 K**.120:	### Danıştay 6. D. 2019/2543 E., 2022/1328 K.
+2149	- **Danıştay 13. D. 2022/39 E., 2022/258 K**.121:	### Danıştay 13. D. 2022/39 E., 2022/258 K.
+=== yapi basliklar
+# kural 0 (ek/<ad>.basliklar.tsv), 6 (rakamsız BÜYÜK HARF -> KONU) ve 7 (hiçbir kalıba uymayan) kararları
+# satır	düzey	sınıf	kural	metin
+(yok)
+=== yapi
+kod: kentsel-donusum-c3
+KONU: 12  KUNYE: 126  ALT: 0  GOVDE: 0
+metinsiz künye: 0  konu notu: 0  tekrar (tekrar_sira > 0): 9
+dosya: 16  bayt: 480435  en büyük dosya: 41578
+tür: aym=7  danistay=90  uyusmazlik=1  yargitay=28
+bayrak: (yok)
+KVKK maskesi (ek/maske.tsv): 3 değişiklik, 1 kayıt

@@ -4,7 +4,7 @@
 
 Bu depodaki emsal karar derlemelerinin tamamını Av. Hakan Dimdik hazırlamış ve X hesabında herkesin yararlanması için paylaşmıştır. Kararların seçimi, konulara göre tasnifi ve başlıklandırılması onun emeğidir. Bu depo yalnızca biçim dönüştürür: PDF'leri, başlık hiyerarşisini koruyarak Markdown'a çevirir; arama, not alma (Obsidian) ve yapay zekâ araçlarına yükleme kolaylaşsın diye.
 
-**209 derleme · 212.317 sayfa · yaklaşık 327 bin karar künyesi.** Son güncelleme 23.12.2026.
+**218 derleme · 214.938 sayfa · yaklaşık 331 bin karar künyesi.** Son güncelleme 27.12.2026.
 
 **Yapay zekâ araçları:** önce [AGENTS.md](AGENTS.md) dosyasını okuyun; konu dizini: [dizin/derlemeler.md](dizin/derlemeler.md).
 
@@ -95,7 +95,7 @@ Dosyalarda `#` konu başlığı, `##` karar künyesidir (ör. `Yargıtay HGK 202
 | Kefalete İlişkin Emsal Kararlar — Cilt XVII | 4 | 4 | <0,1 | [kefalet-c17](md/kefalet-c17/00-icindekiler.md) | [PDF](https://drive.google.com/file/d/1fSWVZEP6mEsV_0QVC5mltb8ls2MtmMVR/view) | [gönderi](https://x.com/hakandimdik/status/2132382423023329595) |
 | Denkleştirici Adalet İlkesine İlişkin Emsal Kararlar | 656 | 759 | 2,3 | [denklestirici-adalet](md/denklestirici-adalet/00-icindekiler.md) | [PDF](https://drive.google.com/file/d/110D6xydiJ1p9mT2Eco7I40zph4NH-Iwo/view) | [gönderi](https://x.com/hakandimdik/status/2131655273559572651) |
 | Kira Hukuku Emsal Kararlar V8 — Cilt I (V8 Cilt I) | 684 | 1.576 | 2,6 | [kira-v8-c1](md/kira-v8-c1/00-icindekiler.md) | [PDF](https://drive.google.com/file/d/1p39y7FjusIuyDTA9yhzxvGOzna1l0ad6/view) | [gönderi](https://x.com/hakandimdik/status/2135247645165646263) |
-| Kira Hukuku Emsal Kararlar V8 — Cilt II (V8 Cilt II) | 710 | 1.438 | 2,8 | [kira-v8-c2](md/kira-v8-c2/00-icindekiler.md) | [PDF](https://drive.google.com/file/d/1JHDE2dwhVaFtVw888e_t84p5azxa-Yd_/view) | [gönderi](https://x.com/hakandimdik/status/2135247645165646263) |
+| Kira Hukuku Emsal Kararlar V8 — Cilt II (V8 Cilt II) | 710 | 1.439 | 2,8 | [kira-v8-c2](md/kira-v8-c2/00-icindekiler.md) | [PDF](https://drive.google.com/file/d/1JHDE2dwhVaFtVw888e_t84p5azxa-Yd_/view) | [gönderi](https://x.com/hakandimdik/status/2135247645165646263) |
 | Kira Hukuku Emsal Kararlar V8 — Cilt III (V8 Cilt III) | 528 | 1.239 | 2,0 | [kira-v8-c3](md/kira-v8-c3/00-icindekiler.md) | [PDF](https://drive.google.com/file/d/1547JPGjVLMPFnlkGL5b9DU7L77b8TZF8/view) | [gönderi](https://x.com/hakandimdik/status/2135247645165646263) |
 | Kira Hukuku Emsal Kararlar V8 — Cilt IV (V8 Cilt IV) | 436 | 889 | 1,7 | [kira-v8-c4](md/kira-v8-c4/00-icindekiler.md) | [PDF](https://drive.google.com/file/d/1iZlS1Y6KCCLMKKTVll08PlxLau-p2hvD/view) | [gönderi](https://x.com/hakandimdik/status/2135247645165646263) |
 | Kira Hukuku Emsal Kararlar V8 — Cilt V (V8 Cilt V) | 193 | 376 | 0,7 | [kira-v8-c5](md/kira-v8-c5/00-icindekiler.md) | [PDF](https://drive.google.com/file/d/1BVoWGBdPgCrBFm4X1xM-6aEYqrSVYEz-/view) | [gönderi](https://x.com/hakandimdik/status/2135247645165646263) |
@@ -147,6 +147,13 @@ Dosyalarda `#` konu başlığı, `##` karar künyesidir (ör. `Yargıtay HGK 202
 | İmar İhya Davasına İlişkin Emsal Kararlar — Cilt III | 1.047 | 1.241 | 3,8 | [imar-ihya-c3](md/imar-ihya-c3/00-icindekiler.md) | [PDF](https://drive.google.com/file/d/15adhPO_MdqCH3l5yYfZsyfMGBBs5UGhg/view) | [gönderi](https://x.com/hakandimdik/status/2130886019377414440) |
 | İmar İhya Davasına İlişkin Emsal Kararlar — Cilt IV | 323 | 578 | 1,0 | [imar-ihya-c4](md/imar-ihya-c4/00-icindekiler.md) | [PDF](https://drive.google.com/file/d/15Rsj_kMk9RDPq0McL-a7njKdUZCIGQ-L/view) | [gönderi](https://x.com/hakandimdik/status/2130886019377414440) |
 | İmar İhya Davasına İlişkin Emsal Kararlar — Cilt V | 2.041 | 3.008 | 7,3 | [imar-ihya-c5](md/imar-ihya-c5/00-icindekiler.md) | [PDF](https://drive.google.com/file/d/1fh7b0oMHfc4c7NAHFLftzpcZX9zJLSuy/view) | [gönderi](https://x.com/hakandimdik/status/2130886019377414440) |
+| Kentsel Dönüşüme İlişkin Emsal Kararlar — Cilt I | 79 | 89 | 0,3 | [kentsel-donusum-c1](md/kentsel-donusum-c1/00-icindekiler.md) | [PDF](https://drive.google.com/file/d/1T15u0G8Van6wsLUqSdC9hN3ba8nXCFjb/view) | [gönderi](https://x.com/hakandimdik/status/2137122577768137182) |
+| Kentsel Dönüşüme İlişkin Emsal Kararlar — Cilt II | 103 | 126 | 0,4 | [kentsel-donusum-c2](md/kentsel-donusum-c2/00-icindekiler.md) | [PDF](https://drive.google.com/file/d/1GEcpisoc0ArCqlMDjMUBUeLM0NJXtf72/view) | [gönderi](https://x.com/hakandimdik/status/2137122577768137182) |
+| Kentsel Dönüşüme İlişkin Emsal Kararlar — Cilt III | 131 | 126 | 0,5 | [kentsel-donusum-c3](md/kentsel-donusum-c3/00-icindekiler.md) | [PDF](https://drive.google.com/file/d/1_hz4mr_JZtExBVlQ9ZDZdmiNucbxt0BU/view) | [gönderi](https://x.com/hakandimdik/status/2137122577768137182) |
+| Kentsel Dönüşüme İlişkin Emsal Kararlar — Cilt IV | 103 | 119 | 0,4 | [kentsel-donusum-c4](md/kentsel-donusum-c4/00-icindekiler.md) | [PDF](https://drive.google.com/file/d/1jf8UI1pwoUCERZ2ngBRaze_Dn13VbdWg/view) | [gönderi](https://x.com/hakandimdik/status/2137122577768137182) |
+| Kentsel Dönüşüme İlişkin Emsal Kararlar — Cilt V | 164 | 188 | 0,6 | [kentsel-donusum-c5](md/kentsel-donusum-c5/00-icindekiler.md) | [PDF](https://drive.google.com/file/d/19S5wWddVjdC4PQws7aGoidksMtcx3GW8/view) | [gönderi](https://x.com/hakandimdik/status/2137122577768137182) |
+| Kentsel Dönüşüme İlişkin Emsal Kararlar — Cilt VI | 165 | 151 | 0,6 | [kentsel-donusum-c6](md/kentsel-donusum-c6/00-icindekiler.md) | [PDF](https://drive.google.com/file/d/1JVGe1-EAZdpkt1Cfj-E_q4lL9Mg9g8tv/view) | [gönderi](https://x.com/hakandimdik/status/2137122577768137182) |
+| Kentsel Dönüşüme İlişkin Emsal Kararlar — Cilt VII | 192 | 228 | 0,7 | [kentsel-donusum-c7](md/kentsel-donusum-c7/00-icindekiler.md) | [PDF](https://drive.google.com/file/d/1ZSQm_WM1hZh9yRkFPZ91-T6E3U-rcURh/view) | [gönderi](https://x.com/hakandimdik/status/2137122577768137182) |
 
 ## Aile ve miras hukuku
 
@@ -156,6 +163,8 @@ Dosyalarda `#` konu başlığı, `##` karar künyesidir (ör. `Yargıtay HGK 202
 | Mal Rejiminin Tasfiyesine İlişkin Emsal Kararlar (V2) | 1.945 | 2.570 | 6,8 | [mal-rejimi](md/mal-rejimi/00-icindekiler.md) | [PDF](https://drive.google.com/file/d/1hZqKdm3U7Es9saYituJdoA8EoQ2CKtsu/view) | [gönderi](https://x.com/hakandimdik/status/2127771325448233130) |
 | Miras Hukukuna İlişkin Emsal Kararlar (V2) | 3.253 | 7.713 | 11,8 | [miras](md/miras/00-icindekiler.md) | [PDF](https://drive.google.com/file/d/1s4Uxu30tKzleDbePq996nvHd_TTgqDlP/view) | [gönderi](https://x.com/hakandimdik/status/2124817867946266977) |
 | Nafakaya İlişkin Emsal Kararlar | 2.505 | 4.008 | 8,7 | [nafaka](md/nafaka/00-icindekiler.md) | [PDF](https://drive.google.com/file/d/1FInSYCAr8jSuVbHOLfqLtfu6lHlHIpaX/view) | [gönderi](https://x.com/hakandimdik/status/2126770060718989571) |
+| Miras Hukukunda Tenkise İlişkin Emsal Kararlar — Cilt I | 948 | 1.613 | 3,0 | [tenkis-c1](md/tenkis-c1/00-icindekiler.md) | [PDF](https://drive.google.com/file/d/1i51Ab0ReGj8SGFCqAicupTfIN86zke0B/view) | [gönderi](https://x.com/hakandimdik/status/2131146418869953003) |
+| Miras Hukukunda Tenkise İlişkin Emsal Kararlar — Cilt II | 736 | 1.267 | 2,3 | [tenkis-c2](md/tenkis-c2/00-icindekiler.md) | [PDF](https://drive.google.com/file/d/149Bgy9wqyylcC-dqfNki7zxZQLg6SG-2/view) | [gönderi](https://x.com/hakandimdik/status/2131146418869953003) |
 
 ## İcra ve iflas hukuku
 
@@ -306,7 +315,7 @@ Dosyalarda `#` konu başlığı, `##` karar künyesidir (ör. `Yargıtay HGK 202
 
 ## Dönüştürme ve doğrulama
 
-Dönüştürme [pdf-md](https://github.com/hasanimer/pdf-md-skill) betiğiyle yapıldı. Her çıktı, PDF'ten ikinci bir motorla (`pdftotext`) çıkarılan metinle boşluklar atılarak karakter karakter karşılaştırıldı: 183 derleme tam eşleşti. Kalan 26 derlemedeki farkları araç “kabul edilebilir” saydı; farkların listesi ve oranı `log/<ad>.log` içindedir. Aşağıda yalnız ikisi açıklanmıştır.
+Dönüştürme [pdf-md](https://github.com/hasanimer/pdf-md-skill) betiğiyle yapıldı. Her çıktı, PDF'ten ikinci bir motorla (`pdftotext`) çıkarılan metinle boşluklar atılarak karakter karakter karşılaştırıldı: 191 derleme tam eşleşti. Kalan 27 derlemedeki farkları araç “kabul edilebilir” saydı; farkların listesi ve oranı `log/<ad>.log` içindedir. Aşağıda yalnız ikisi açıklanmıştır.
 
 - Kapak ve içindekiler sayfaları atlandı (ilk yer imine kadar), `Sayfa N / M` altbilgileri atıldı, karar künyelerinin sonundaki `:` silindi.
 - *Arsa Payı Karşılığı İnşaat ve Kentsel Dönüşüm* derlemesindeki 3 fark kayıp değildir: başka yazı tipiyle basılmış `₺` ve `III` parçalarını başvuru metni satır sonuna atıyor, Markdown doğru yerde tutuyor.
@@ -319,11 +328,11 @@ Her dosyanın yoklama, dönüştürme ve doğrulama çıktısı `log/<ad>.log` i
 ## Bilinen sınırlar
 
 - Paragraf sınırları sezgiseldir; doğrulama yalnız metnin eksiksizliğini ölçer.
-- *Kira Hukuku V7*'de s. 1061 ve s. 4301 çevresinde 12 punto kalın olmayan bir bölüm var. Gövde metni başlık sanılmasın diye bu stil başlık sayılmadı. Bu yüzden düz satır olarak çıkan 3 kaynak satırı elle düzeltildi (`ek/Kira_Hukuku_Emsal_Kararlar_V7.satirlar.tsv`): `- Yargıtay 8. HD 2017/15084 K.:` → `#### Yargıtay 8. HD 2017/15084 K.`; `A. ARABULUCULUK ŞARTI SAĞLANMIŞ OLMAZ` → `### A. ARABULUCULUK ŞARTI SAĞLANMIŞ OLMAZ`; `B. ARABULUCULUK ŞARTI SAĞLANMIŞ OLUR` → `### B. ARABULUCULUK ŞARTI SAĞLANMIŞ OLUR`. Başlığa çevrilen satırlar konu başlığı ya da karar künyesi olarak işlenir; künyede baştaki liste tiresi ve sondaki iki nokta atılmıştır. Düzeltmeler `log/<ad>.log` içinde `=== yapi satirlar` altında, `log/yapi.log` içinde de yazılıdır.
+- *Kira Hukuku V7*'de s. 1061 ve s. 4301 çevresinde 12 punto kalın olmayan bir bölüm var. Gövde metni başlık sanılmasın diye bu stil başlık sayılmadı. Bu yüzden düz satır olarak çıkan 4 kaynak satırı elle düzeltildi (`ek/Kira_Hukuku_Emsal_Kararlar_V7.satirlar.tsv`, `ek/Kira_Hukuku_Emsal_Kararlar_Cilt_II.satirlar.tsv`): `- Yargıtay 8. HD 2017/15084 K.:` → `#### Yargıtay 8. HD 2017/15084 K.`; `A. ARABULUCULUK ŞARTI SAĞLANMIŞ OLMAZ` → `### A. ARABULUCULUK ŞARTI SAĞLANMIŞ OLMAZ`; `B. ARABULUCULUK ŞARTI SAĞLANMIŞ OLUR` → `### B. ARABULUCULUK ŞARTI SAĞLANMIŞ OLUR`. Başlığa çevrilen satırlar konu başlığı ya da karar künyesi olarak işlenir; künyede baştaki liste tiresi ve sondaki iki nokta atılmıştır. Düzeltmeler `log/<ad>.log` içinde `=== yapi satirlar` altında, `log/yapi.log` içinde de yazılıdır. Sonunda dipnot numarası olduğu için başlık sayılmayan 256 künye de (`kentsel-donusum-c1`, `kentsel-donusum-c2`, `kentsel-donusum-c3`, `kentsel-donusum-c4`, `kentsel-donusum-c5`, `kentsel-donusum-c6`, `kentsel-donusum-c7`) `ek/<ad>.satirlar.tsv` ile karar başlığına çevrildi; dipnot numarası künyeden çıkarıldı, dipnotun metni gövdede durur.
 - Metin Unicode NFC biçimine getirilir (dönüştürücü çıktısındaki birkaç ayrık harf+işaret çifti birleşik harf olur); doğrulama da NFC'den sonra karşılaştırır. Kaynaktaki küçük kusurlar olduğu gibi kalır (ör. Boşanma derlemesinde `#` ile başlayan iki gövde satırı).
 - Başlıklar biçimine göre sınıflanır (konu, karar künyesi, yabancı mahkeme ve hakem kararlarında özgün metin/çeviri ara başlığı). Künye biçiminde olmayan 735 başlık satırı düz paragraf olarak yazıldı (653 tanesi Kurumsal Tahkim Cilt I derlemesinde). Sınıflayıcının kararsız kaldığı başlıklar `log/<ad>.log` içinde `=== yapi basliklar` altındadır; düzeltme `ek/<ad>.basliklar.tsv` (başlığın sınıfı) ya da `ek/<ad>.satirlar.tsv` (kaynak satırının kendisi) ile yapılır.
-- Künyelerin yalnız %5,3'ünde esas numarası vardır; 1.273 künyenin altında metin yoktur (çoğu art arda sıralanmış seri kararlardır; hangi komşu alıntıyı paylaştıklarını kaynak söylemez, metin kopyalanmamıştır). Kayıtların yaklaşık %22'si daha önce geçen bir alıntının yinelenmesidir; künye sayısı bağımsız karar sayısı değildir.
-- Kişisel veriler (KVKK): 7.053 kayıtta 11.064 yer `...` olarak maskelendi (künye ve başlıklar hariç). Otomatik taramada gözden kaçan adlar olabilir. `id` ve `es` maskelemeden önceki metinden hesaplanır, kimlikler değişmez.
+- Künyelerin yalnız %5,5'inde esas numarası vardır; 1.273 künyenin altında metin yoktur (çoğu art arda sıralanmış seri kararlardır; hangi komşu alıntıyı paylaştıklarını kaynak söylemez, metin kopyalanmamıştır). Kayıtların yaklaşık %22'si daha önce geçen bir alıntının yinelenmesidir; künye sayısı bağımsız karar sayısı değildir.
+- Kişisel veriler (KVKK): 7.421 kayıtta 11.845 yer `...` olarak maskelendi (künye ve başlıklar hariç). Otomatik taramada gözden kaçan adlar olabilir. `id` ve `es` maskelemeden önceki metinden hesaplanır, kimlikler değişmez.
 - Alınmayanlar: eski sürümler (Kira V2–V6, Tahkim V1–V2) ve karar derlemesi olmayan paylaşımlar (dilekçe örnekleri, sunumlar, bilgi notları).
 - X araması eksiksiz olmayabilir; Google Drive dışında bir bağlantıyla paylaşılmış derleme varsa burada yoktur.
 

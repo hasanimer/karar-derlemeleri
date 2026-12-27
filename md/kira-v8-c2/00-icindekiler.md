@@ -5,11 +5,11 @@ surum: "V8 Cilt II"
 derleyen: "Av. Hakan Dimdik (x.com/hakandimdik)"
 alan: "Borçlar ve sözleşmeler"
 sayfa: 710
-karar_sayisi: 1438
+karar_sayisi: 1439
 dosya_sayisi: 78
 kaynak_pdf: "https://drive.google.com/file/d/1JHDE2dwhVaFtVw888e_t84p5azxa-Yd_/view"
 paylasim: "https://x.com/hakandimdik/status/2135247645165646263"
-surum_tarihi: "2026-12-23"
+surum_tarihi: "2026-12-27"
 dogrulama: "tam eşleşme"
 durum: "guncel"
 uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künyelerin çoğunda esas numarası ve tarih yoktur. Kullanmadan önce kararın tam metnini resmî kaynaktan doğrulayın."
@@ -17,11 +17,11 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 # Kira Hukuku Emsal Kararlar V8 — Cilt II
 
-> Av. Hakan Dimdik, "Kira Hukuku Emsal Kararlar V8 — Cilt II (V8 Cilt II)" · 710 sayfa · 1.438 karar · 78 dosya. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
+> Av. Hakan Dimdik, "Kira Hukuku Emsal Kararlar V8 — Cilt II (V8 Cilt II)" · 710 sayfa · 1.439 karar · 78 dosya. Seçme alıntılardır, kararın tamamı değildir; resmî kaynaktan doğrulayın.
 
 Bağlantı, başlığın ilk parça dosyasına gider; sonraki parçalar dosyanın `sonraki` alanındadır. Bağlantısız başlıkların kendi kararı yoktur, kararlar alt başlıklarındadır.
 
-- BİRİNCİ BÖLÜM: KİRA HUKUKU İLE İLGİLİ TEMEL BİLGİLER — alt başlıklarıyla 1.438 karar · 78 dosya
+- BİRİNCİ BÖLÜM: KİRA HUKUKU İLE İLGİLİ TEMEL BİLGİLER — alt başlıklarıyla 1.439 karar · 78 dosya
   - §5. KONUT VE ÇATILI İŞYERİ KİRASI HÜKÜMLERİ — alt başlıklarıyla 284 karar · 16 dosya
     - [I. GENEL OLARAK](01-birinci-bolum-kira-hukuku-ile-ilgili/01-konut-ve-catili-isyeri-kirasi-hukumleri/01-genel-olarak/kira-v8-c2.01-01-01.001.md) — 19 karar · 1 dosya
     - [II. KİRACI ALEYHİNE DÜZENLEME YASAĞI](01-birinci-bolum-kira-hukuku-ile-ilgili/01-konut-ve-catili-isyeri-kirasi-hukumleri/02-kiraci-aleyhine-duzenleme-yasagi/kira-v8-c2.01-01-02.001.md) — 73 karar · 3 dosya
@@ -31,14 +31,14 @@ Bağlantı, başlığın ilk parça dosyasına gider; sonraki parçalar dosyanı
       - [B. MUACCELİYET KOŞULU](01-birinci-bolum-kira-hukuku-ile-ilgili/01-konut-ve-catili-isyeri-kirasi-hukumleri/04-muacceliyet-kosulu-ve-cezai-sart/02-muacceliyet-kosulu/kira-v8-c2.01-01-04-02.001.md) — 9 karar · 1 dosya
       - [C. DİĞER KARARLAR](01-birinci-bolum-kira-hukuku-ile-ilgili/01-konut-ve-catili-isyeri-kirasi-hukumleri/04-muacceliyet-kosulu-ve-cezai-sart/03-diger-kararlar/kira-v8-c2.01-01-04-03.001.md) — 2 karar · 1 dosya
     - [V. TAHLİYE SEBEPLERİNİN KİRACI ALEYHİNE DEĞİŞTİRİLEMEMESİ](01-birinci-bolum-kira-hukuku-ile-ilgili/01-konut-ve-catili-isyeri-kirasi-hukumleri/05-tahliye-sebeplerinin-kiraci-aleyhine/kira-v8-c2.01-01-05.001.md) — 72 karar · 4 dosya
-  - §6. KİRA BEDELİ — alt başlıklarıyla 747 karar · 42 dosya
-    - [I. KİRA BEDELİNİ ÖDEME BORCU](01-birinci-bolum-kira-hukuku-ile-ilgili/02-kira-bedeli/01-kira-bedelini-odeme-borcu/kira-v8-c2.01-02-01.001.md) — 1 karar · 1 dosya; alt başlıklarıyla 426 karar
+  - §6. KİRA BEDELİ — alt başlıklarıyla 748 karar · 42 dosya
+    - [I. KİRA BEDELİNİ ÖDEME BORCU](01-birinci-bolum-kira-hukuku-ile-ilgili/02-kira-bedeli/01-kira-bedelini-odeme-borcu/kira-v8-c2.01-02-01.001.md) — 1 karar · 1 dosya; alt başlıklarıyla 427 karar
       - [A. ÖDEME ZAMANI](01-birinci-bolum-kira-hukuku-ile-ilgili/02-kira-bedeli/01-kira-bedelini-odeme-borcu/01-odeme-zamani/kira-v8-c2.01-02-01-01.001.md) — 27 karar · 1 dosya
       - [B. ÖDEME YERİ VE ŞEKLİ](01-birinci-bolum-kira-hukuku-ile-ilgili/02-kira-bedeli/01-kira-bedelini-odeme-borcu/02-odeme-yeri-ve-sekli/kira-v8-c2.01-02-01-02.001.md) — 26 karar · 1 dosya
       - [C. PEŞİN ÖDEME](01-birinci-bolum-kira-hukuku-ile-ilgili/02-kira-bedeli/01-kira-bedelini-odeme-borcu/03-pesin-odeme/kira-v8-c2.01-02-01-03.001.md) — 23 karar · 1 dosya
       - [D. SENETLE ÖDEME](01-birinci-bolum-kira-hukuku-ile-ilgili/02-kira-bedeli/01-kira-bedelini-odeme-borcu/04-senetle-odeme/kira-v8-c2.01-02-01-04.001.md) — 27 karar · 1 dosya
-      - [E. KİRA BEDELİNDE FAİZ](01-birinci-bolum-kira-hukuku-ile-ilgili/02-kira-bedeli/01-kira-bedelini-odeme-borcu/05-kira-bedelinde-faiz/kira-v8-c2.01-02-01-05.001.md) — 319 karar · 15 dosya; alt başlıklarıyla 322 karar
-        - [*1. KİRA BEDELİNE İLİŞKİN TEMERRÜT FAİZİ YASAL FAİZ ORANININ YÜZDE YÜZ FAZLASINA KADAR OLABİLİR*](01-birinci-bolum-kira-hukuku-ile-ilgili/02-kira-bedeli/01-kira-bedelini-odeme-borcu/05-kira-bedelinde-faiz/01-1-kira-bedeline-iliskin-temerrut-faizi/kira-v8-c2.01-02-01-05-01.001.md) — 3 karar · 1 dosya
+      - [E. KİRA BEDELİNDE FAİZ](01-birinci-bolum-kira-hukuku-ile-ilgili/02-kira-bedeli/01-kira-bedelini-odeme-borcu/05-kira-bedelinde-faiz/kira-v8-c2.01-02-01-05.001.md) — 319 karar · 15 dosya; alt başlıklarıyla 323 karar
+        - [*1. KİRA BEDELİNE İLİŞKİN TEMERRÜT FAİZİ YASAL FAİZ ORANININ YÜZDE YÜZ FAZLASINA KADAR OLABİLİR*](01-birinci-bolum-kira-hukuku-ile-ilgili/02-kira-bedeli/01-kira-bedelini-odeme-borcu/05-kira-bedelinde-faiz/01-1-kira-bedeline-iliskin-temerrut-faizi/kira-v8-c2.01-02-01-05-01.001.md) — 4 karar · 1 dosya
     - [II. KİRA BEDELİNİN ARTIŞI](01-birinci-bolum-kira-hukuku-ile-ilgili/02-kira-bedeli/02-kira-bedelinin-artisi/kira-v8-c2.01-02-02.001.md) — 31 karar · 2 dosya; alt başlıklarıyla 40 karar
       - [A. TEFE VE ÜFE İLE İLGİLİ ATIFLARIN Yİ-ÜFE’YE YAPILMIŞ SAYILIR](01-birinci-bolum-kira-hukuku-ile-ilgili/02-kira-bedeli/02-kira-bedelinin-artisi/01-tefe-ve-ufe-ile-ilgili-atiflarin-yi-ufe/kira-v8-c2.01-02-02-01.001.md) — 1 karar · 1 dosya
       - [B. KİRA ARTIŞ ORANI TEFE-TÜFE OLARAK KARARLAŞTIRILMIŞ İSE TÜFE’YE ÜSTÜNLÜK TANINMALIDIR](01-birinci-bolum-kira-hukuku-ile-ilgili/02-kira-bedeli/02-kira-bedelinin-artisi/02-kira-artis-orani-tefe-tufe-olarak/kira-v8-c2.01-02-02-02.001.md) — 3 karar · 1 dosya

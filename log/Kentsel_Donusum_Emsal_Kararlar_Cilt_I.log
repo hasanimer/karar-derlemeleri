@@ -1,0 +1,69 @@
+Dosya        : Kentsel_Donusum_Emsal_Kararlar_Cilt_I.pdf
+Sayfa        : 79 (incelenen: 3–79) | Üretici: LibreOffice 24.2 | Başlık: Kentsel Dönüşüme İlişkin Emsal Kararlar - Cilt I
+Metin        : sayfa başına ortanca 3022 karakter; yalnız görselden oluşan sayfa: 0/77
+Yer imi      : 15 (ilki s. 3: §1. GENEL ESASLAR)
+İçindekiler  : bulunamadı
+Üst/altbilgi (atılacak): 'Sayfa # / #'×77
+Gövde stili  : 11.5
+Başlık adayları (stil → düzey | satır sayısı | ilk örnek):
+      16b → 1 [yer imi] |      2 | s.3: §1. GENEL ESASLAR
+      13b → 2 [yer imi] |     17 | s.3: I. 6306 SAYILI KANUN’UN AMACI VE KAPSAMI
+    11.5b → 3 |     68 | s.3: Danıştay İDDK 2025/707 E., 2025/1266 K.:
+Paragraf     : satır sonu boşluk %81, sağ kenara dayanan %81 → kip: space
+Örneklem (15 sayfa): 0 görsel, 0 tablo
+Uyarılar     : yok
+Sonuç        : UYGUN
+=== convert (start-page 3 )
+Yazıldı      : ara/Kentsel_Donusum_Emsal_Kararlar_Cilt_I/Kentsel_Donusum_Emsal_Kararlar_Cilt_I.md (0.2 MB)
+Sayfa aralığı: 3–79
+Başlıklar    : h1: 2, h2: 13, h3: 68 | paragraf: 546 | liste maddesi: 21 | aralıktaki yer imi: 15
+Başlık eşlemi: {'16b': 1, '13b': 2, '11.5b': 3} | paragraf kipi: space
+Atılan satır : üst/altbilgi 77, --drop 0, içindekiler 0, döndürülmüş 0
+  üst/altbilgi: 'Sayfa # / #'×77
+=== verify
+Karşılaştırma motoru: pdftotext -raw | sayfa 3–79
+Karakter (boşluksuz) : PDF 196047 | MD 196047
+Bilerek atılan, karşılaştırma dışı: üst/altbilgi 77 satır / 763 karakter
+  üst/altbilgi: 'Sayfa # / #'×77
+PDF'te olup MD'de olmayan : 0 yer, 0 karakter
+MD'de olup PDF'te olmayan : 0 yer, 0 karakter
+Tek karakter farkı        : 0
+Sonuç: TAM EŞLEŞME — fark oranı %0.0000
+Not: bu denetim metnin eksiksizliğini ölçer; paragraf sınırlarını, başlık düzeylerini, sözcük arası boşlukları ve bilerek atılan satırların doğru seçilip seçilmediğini ölçmez.
+=== exit 0
+=== yapi satirlar
+# ek/<ad>.satirlar.tsv ile sınıflandırmadan önce değiştirilen kaynak satırları
+# satır	kaynakta	yerine
+217	- **Yargıtay HGK 2019/1368 K**.1:	### Yargıtay HGK 2019/1368 K.
+227	- **AYM 27.02.2014 tarihli, 2012/87 E., 2014/41 K**.2:	### AYM 27.02.2014 tarihli, 2012/87 E., 2014/41 K.
+311	- **Danıştay İDDK 2022/1040 E., 2023/301 K**.3:	### Danıştay İDDK 2022/1040 E., 2023/301 K.
+349	- **Danıştay 6. D. 2019/2536 E., 2022/1327 K**.4:	### Danıştay 6. D. 2019/2536 E., 2022/1327 K.
+363	- **Danıştay 6. D. 2021/5293 E., 2022/1333 K**.5, 6:	### Danıştay 6. D. 2021/5293 E., 2022/1333 K.
+387	- **Danıştay 6. D. 2019/17249 E., 2021/14745 K**.7, 8:	### Danıştay 6. D. 2019/17249 E., 2021/14745 K.
+447	- **Danıştay 4. D. 2023/13731 E., 2023/6683 K**.9:	### Danıştay 4. D. 2023/13731 E., 2023/6683 K.
+453	- **Danıştay 14. D. 2016/662 E., 2017/4012 K**.10:	### Danıştay 14. D. 2016/662 E., 2017/4012 K.
+469	- **Danıştay İDDK 2024/2651 E., 2025/467 K**.11:	### Danıştay İDDK 2024/2651 E., 2025/467 K.
+483	- **Danıştay İDDK 2019/1187 E., 2021/1577 K**.12:	### Danıştay İDDK 2019/1187 E., 2021/1577 K.
+523	- **Danıştay 6. D. 2021/9597 E., 2023/1997 K**.13:	### Danıştay 6. D. 2021/9597 E., 2023/1997 K.
+545	- **Danıştay 6. D. 2020/5347 E., 2022/6573 K**.14:	### Danıştay 6. D. 2020/5347 E., 2022/6573 K.
+555	- **Danıştay 6. D. 2022/2994 E., 2022/6171 K**.15:	### Danıştay 6. D. 2022/2994 E., 2022/6171 K.
+559	- **Danıştay 6. D. 2021/5293 E., 2022/1333 K**.16:	### Danıştay 6. D. 2021/5293 E., 2022/1333 K.
+583	- **Danıştay 6. D. 2019/16858 E., 2021/12684 K**.17:	### Danıştay 6. D. 2019/16858 E., 2021/12684 K.
+723	- **Danıştay 6. D. 2020/5347 E., 2022/6573 K**.18:	### Danıştay 6. D. 2020/5347 E., 2022/6573 K.
+731	- **Danıştay 6. D. 2019/2536 E., 2022/1327 K**.19:	### Danıştay 6. D. 2019/2536 E., 2022/1327 K.
+791	- **Danıştay 4. D. 2024/1233 E., 2025/1917 K**.20:	### Danıştay 4. D. 2024/1233 E., 2025/1917 K.
+873	- **Danıştay 6. D. 2019/2536 E., 2022/1327 K**.21:	### Danıştay 6. D. 2019/2536 E., 2022/1327 K.
+907	- **Yargıtay 5. HD 2025/7778 K**.22:	### Yargıtay 5. HD 2025/7778 K.
+1015	- **Yargıtay 20. HD 2019/3134 K**.23, 24:	### Yargıtay 20. HD 2019/3134 K.
+=== yapi basliklar
+# kural 0 (ek/<ad>.basliklar.tsv), 6 (rakamsız BÜYÜK HARF -> KONU) ve 7 (hiçbir kalıba uymayan) kararları
+# satır	düzey	sınıf	kural	metin
+(yok)
+=== yapi
+kod: kentsel-donusum-c1
+KONU: 15  KUNYE: 89  ALT: 0  GOVDE: 0
+metinsiz künye: 0  konu notu: 0  tekrar (tekrar_sira > 0): 8
+dosya: 13  bayt: 262611  en büyük dosya: 37308
+tür: aym=2  bam=1  danistay=65  yargitay=21
+bayrak: (yok)
+KVKK maskesi (ek/maske.tsv): 1 değişiklik, 1 kayıt
